@@ -40,6 +40,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-instruments-make-sound",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-notes-sound-good-together",
    "links": [
     {

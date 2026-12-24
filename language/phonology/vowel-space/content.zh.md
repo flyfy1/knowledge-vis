@@ -52,7 +52,7 @@ s1er: 注意 heard /ɝ/ 的 F3 只有 {f3} Hz，明显低于其他 9 个元音�
 
 表：十个美式英语元音的 F1 和 F2 {#s1h .sub tag=h3 i18n=text}
 
-数据是 Peterson 和 Barney 1952 年录音的平均值，共 33 名男性、28 名女性、15 名儿童。粗略地说，嘴张得越开、舌头越低，F1 越高；舌头越靠前，F2 越高。 {#s1a .explain}
+数据是 Peterson 和 Barney 1952 年录音的平均值，共 33 名男性、28 名女性、15 名儿童。粗略地说，嘴张得越开、舌头越低，F1 越高；舌头越靠前，F2 越高。嗓子和小号有什么相同、有什么不同，见[[how-instruments-make-sound#ch7|《乐器发声原理》第 7 章]]。 {#s1a .explain}
 
 ::: html step1-2
 fvH1: "元音"

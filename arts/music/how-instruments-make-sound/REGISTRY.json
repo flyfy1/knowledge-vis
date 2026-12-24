@@ -125,6 +125,34 @@
       ]
     },
     {
+      "id": "flute-air-jet",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "笛子的发声原理",
+        "en": "How a flute makes sound"
+      },
+      "desc": {
+        "zh": "气流在吹口边缘一进一出地摆，管里的空气柱决定它摆得多快。",
+        "en": "A stream of breath flips in and out at the edge of the mouth hole, and the air column decides how fast."
+      },
+      "aliases": {
+        "zh": [
+          "笛子的发声原理",
+          "笛子发声原理",
+          "笛膜",
+          "长笛怎么发声"
+        ],
+        "en": [
+          "how does a flute make sound",
+          "dizi membrane",
+          "air jet"
+        ]
+      },
+      "relatedPages": [
+        "standing-wave"
+      ]
+    },
+    {
       "id": "open-closed-pipe",
       "anchor": "#ch6",
       "title": {

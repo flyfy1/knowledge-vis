@@ -18,6 +18,7 @@ The Doppler effect
 The equivalence principle
 The exposure triangle: trading aperture, shutter and ISO in stops
 Harmonics and timbre
+How a body turns string vibration into sound
 Superposition & interference
 Moment of inertia
 Net force & Newton’s second law
@@ -41,6 +42,7 @@ Continuity editing and types of cuts
 Free fall as the path of most own time
 Hidden variables: the note each particle might carry
 Pentagons that tile: 15 families
+Plucked strings and the Karplus–Strong loop
 Rayleigh's 1/λ⁴ law
 Simple ratios share harmonics
 Syncopation and groove
@@ -51,6 +53,7 @@ Beats and roughness
 Bell’s theorem
 Poiseuille's law: flow and the fourth power of radius
 One-, two- and three-point perspective: one projection
+How a piano makes sound
 Polyrhythm
 Shutter speed and motion blur
 The skylight spectrum peaks in the ultraviolet
@@ -63,6 +66,7 @@ Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix
 The dissonance curve
 Edit blindness and change blindness
 Einstein’s field equation
+How a flute makes sound
 ISO is gain, not sensitivity
 Handscrolls and parallel projection: no single viewpoint
 Reynolds number: laminar or turbulent
@@ -76,6 +80,7 @@ Gamma and perceived lightness: why mid-grey reflects only 18 percent
 Why a spinning top does not fall: precession
 The two halves of light bending
 Montage and the Kuleshov effect
+Open and closed pipes
 Penrose tilings
 Tapping in time: prediction and error correction
 Why sunsets are red: air mass
@@ -85,6 +90,7 @@ Average shot length
 Boundary layer and drag
 Colour temperature and colour constancy: why one dress has two colours
 Computational photography: merged bursts and synthetic blur
+How a drumhead vibrates
 Using entanglement: keys and teleportation
 Mercury’s extra 43 arcseconds
 How traditions count beats
@@ -94,6 +100,7 @@ Size constancy, perspective illusions and anamorphosis
 Deepest blue overhead, white at the horizon
 Turning with zero angular momentum: cats and reaction wheels
 The hat: an aperiodic monotile
+The attack and recognising instruments
 The entanglement frontier (2026)
 Open questions about film editing
 The limits of general relativity (2026)
@@ -107,6 +114,7 @@ Frontier: turbulence and the Navier–Stokes problem
 Why twelve notes to the octave
 The colour frontier: quantum dots, gene therapy for colour vision and a new colour
 Equal temperament and just intonation
+Frontier: building instruments by algorithm
 The Martian sky: butterscotch by day, blue at sunset
 Frontier: open tiling questions (December 2026)
 Consonance preference and culture

@@ -32,7 +32,7 @@ const STR = {
     nav2: "2 快慢与音高",
     s2step: "第 2 步 · ",
     s2k: "快慢与音高",
-    s2e: "这一步要回答：<strong>频率</strong>（每秒振动的次数，单位赫兹 Hz）和音高是什么关系？拖动频率：20 毫秒（0.02 秒）这一小段时间内，曲线里的完整振动次数 = 频率 × 0.02。频率越高，音调越高。“听一听”会用耳机/扬声器播放一个音量很小的纯音（点按钮才发声，1.2 秒自动停止）。",
+    s2e: "这一步要回答：<strong>频率</strong>（每秒振动的次数，单位赫兹 Hz）和音高是什么关系？拖动频率：20 毫秒（0.02 秒）这一小段时间内，曲线里的完整振动次数 = 频率 × 0.02。频率越高，音调越高。“听一听”会用耳机/扬声器播放一个音量很小的纯音（点按钮才发声，1.2 秒自动停止）。弦那么细，声音为什么传得开，见<a href=\"../../../arts/music/how-instruments-make-sound/#ch2\">《乐器发声原理》第 2 章</a>。",
     s2cv: "20 毫秒内的振动曲线",
     freq: "频率 f（赫兹 Hz）",
     listen: "听一听",
@@ -83,9 +83,10 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "波与声",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../math/geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../../math/geometry/trigonometry/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../sound-waves/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../sound-waves/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/music/how-instruments-make-sound/\">乐器发声原理：琴弦、笛子和鼓怎么发出声音</a>：<a href=\"../../../arts/music/how-instruments-make-sound/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../math/geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../../math/geometry/trigonometry/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../sound-waves/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../sound-waves/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -118,7 +119,7 @@ const STR = {
     nav2: "2 Speed and pitch",
     s2step: "STEP 2 · ",
     s2k: "SPEED AND PITCH",
-    s2e: "This step answers: how is <strong>frequency</strong> (vibrations per second, in hertz, Hz) related to pitch? Drag the frequency: in a 20 ms (0.02 s) window the number of full vibrations on the curve = frequency × 0.02. Higher frequency means a higher note. “Listen” plays a quiet pure tone (only when you press, and it stops itself after 1.2 s).",
+    s2e: "This step answers: how is <strong>frequency</strong> (vibrations per second, in hertz, Hz) related to pitch? Drag the frequency: in a 20 ms (0.02 s) window the number of full vibrations on the curve = frequency × 0.02. Higher frequency means a higher note. “Listen” plays a quiet pure tone (only when you press, and it stops itself after 1.2 s). For how such a thin string can be heard at all, see <a href=\"../../../arts/music/how-instruments-make-sound/#ch2\">How Do Instruments Make Sound?, chapter 2</a>.",
     s2cv: "The vibration curve over 20 ms",
     freq: "Frequency f (hertz, Hz)",
     listen: "Listen",
@@ -169,9 +170,10 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Waves & Sound",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../math/geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../../math/geometry/trigonometry/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../sound-waves/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../sound-waves/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../../../arts/music/how-instruments-make-sound/\">How Do Instruments Make Sound? Strings, Pipes and Drums</a>: <a href=\"../../../arts/music/how-instruments-make-sound/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../math/geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../../math/geometry/trigonometry/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../sound-waves/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../sound-waves/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

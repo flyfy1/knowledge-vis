@@ -28,6 +28,11 @@
    "anchor": "step1"
   },
   {
+   "from": "s4e",
+   "to": "how-instruments-make-sound",
+   "anchor": "ch9"
+  },
+  {
    "from": "s8e",
    "to": "standing-wave",
    "anchor": "step0"

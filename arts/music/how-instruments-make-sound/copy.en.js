@@ -364,12 +364,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
   "site.crumb.sub": "Music",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>; <a href=\"../why-notes-sound-good-together/#ch5\">its chapter 5</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.2": "<a href=\"../why-rhythm-moves-us/\">Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move</a>: <a href=\"../why-rhythm-moves-us/#ch10\">its chapter 10</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.3": "<a href=\"../../../language/phonology/vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../../../language/phonology/vowel-space/#step1\">its step 1</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.4": "<a href=\"../../../physics/waves/sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>: <a href=\"../../../physics/waves/sound-vibration/#step2\">its step 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../../../physics/waves/sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../../../physics/waves/sound-waves/#step3\">its step 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.6": "<a href=\"../../../physics/waves/standing-wave/\">Standing Waves: Nodes, Antinodes, Equations and Examples</a>: <a href=\"../../../physics/waves/standing-wave/#step3\">its step 3</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
   "site.rel.2": "<a href=\"../../../signal/systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>",
-  "site.rel.3": "<a href=\"../../../physics/waves/standing-wave/\">Standing Waves: Nodes, Antinodes, Equations and Examples</a>",
-  "site.rel.4": "<a href=\"../why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>",
-  "site.rel.6": "<a href=\"../why-rhythm-moves-us/\">Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/fourier/\">The Fourier Transform · One Interaction at a Time</a>"
+  "site.rel.3": "<a href=\"../../../variants/claude-code/fourier/\">The Fourier Transform · One Interaction at a Time</a>"
 };

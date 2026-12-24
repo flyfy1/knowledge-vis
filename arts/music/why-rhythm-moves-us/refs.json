@@ -56,9 +56,23 @@
    "from": "ch10.p9",
    "to": "why-notes-sound-good-together",
    "anchor": "ch9"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "how-instruments-make-sound",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-instruments-make-sound",
+   "links": [
+    {
+     "from": "ch8",
+     "to": null
+    }
+   ]
+  },
   {
    "from": "why-notes-sound-good-together",
    "links": [

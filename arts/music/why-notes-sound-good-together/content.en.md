@@ -91,7 +91,7 @@ You should notice two things. First, adding more partials makes the sound bright
 
 So “one note” is never a single frequency. It is a comb: a fundamental f, plus 2f, 3f, 4f..., with the teeth always the same distance apart. The next chapter looks at what happens when two such combs are put together. {#ch1.p4}
 
-A real string has thickness and stiffness, so the higher partials come out a little above the whole-number multiples. The body of the instrument and the air also change the strength of each partial: the body responds differently to different frequencies, and partials near a body <a href="../../../signal/systems/frequency-response/#step5">resonance</a> frequency are amplified. Wind instruments and the human voice also have partials that are close to whole-number multiples. The voice's timbre also relies on the mouth and throat resonating to boost certain frequency bands; these boosted bands are the <a href="../../../language/phonology/vowel-space/#step1">formants</a> that distinguish vowels. The partials of drums, bells and metal plates are not whole-number multiples; chapter 5 uses this. {#ch1.limit .take}
+A real string has thickness and stiffness, so the higher partials come out a little above the whole-number multiples. The body of the instrument and the air also change the strength of each partial: the body adds no energy, but it moves far more air than the string can, so more of the string’s energy leaves as sound, and it favours partials near a body <a href="../../../signal/systems/frequency-response/#step5">resonance</a> frequency. Wind instruments and the human voice also have partials that are close to whole-number multiples. The voice's timbre also relies on the mouth and throat resonating to boost certain frequency bands; these boosted bands are the <a href="../../../language/phonology/vowel-space/#step1">formants</a> that distinguish vowels. The partials of drums, bells and metal plates are not whole-number multiples; chapter 5 uses this. For how the body passes the vibration on to the air, see [[how-instruments-make-sound#ch2|How Do Instruments Make Sound?, chapter 2]]. {#ch1.limit .take}
 :::
 
 ::: strings
@@ -327,7 +327,7 @@ Stretched to 2.1 times, the valley standing in for the octave moves to 1284 cent
 
 This chapter uses the same model as chapter 4, with not one word of the formula changed; only the table of partials was swapped, and the valleys moved house. {#ch5.p4}
 
-The metal bar's numbers are the theoretical values for an ideal uniform beam; real bells and metallophone bars have complicated, varied shapes; the stretched timbre is artificial. The point here is only this: in the roughness model, the positions of the valleys are set by the spectrum. Whether people find that timbre sounds good with that scale is a question for a separate experiment. {#ch5.limit .take}
+The metal bar's numbers are the theoretical values for an ideal uniform beam; real bells and metallophone bars have complicated, varied shapes; the stretched timbre is artificial. The point here is only this: in the roughness model, the positions of the valleys are set by the spectrum. Whether people find that timbre sounds good with that scale is a question for a separate experiment. For why a drumhead’s partials are not whole-number multiples, see [[how-instruments-make-sound#ch8|How Do Instruments Make Sound?, chapter 8]]. {#ch5.limit .take}
 :::
 
 ::: strings

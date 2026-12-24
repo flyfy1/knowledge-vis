@@ -229,7 +229,7 @@ pi3c: "λ = 4L/n, n odd"
 pi3d: "f₁, 3f₁, 5f₁ … (f₁ = v/4L)"
 :::
 
-For the pipes, nodes and antinodes refer to the displacement of the air. Closing one end halves the fundamental of a pipe of the same length and removes the even harmonics, which changes the tone (<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave" rel="noopener">section 17.4</a> of the same book). For a 0.5 m pipe with sound at 343 m/s, f₁ is 343 ÷ 1 = 343 Hz open at both ends and 343 ÷ 2 ≈ 172 Hz with one end closed. {#pip .explain}
+For the pipes, nodes and antinodes refer to the displacement of the air. Closing one end halves the fundamental of a pipe of the same length and removes the even harmonics, which changes the tone (<a class="xlink" href="https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave" rel="noopener">section 17.4</a> of the same book). For a 0.5 m pipe with sound at 343 m/s, f₁ is 343 ÷ 1 = 343 Hz open at both ends and 343 ÷ 2 ≈ 172 Hz with one end closed. For why a clarinet sounds lower than a flute of about the same length, see [[how-instruments-make-sound#ch6|How Do Instruments Make Sound?, chapter 6]]. {#pip .explain}
 
 ::: strings
 c3a: "Mode n shape (slowed; true speed ratios)"

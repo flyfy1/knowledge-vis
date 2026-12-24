@@ -6307,6 +6307,21 @@
       "path": "engineering/materials/why-concrete-hardens/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-instruments-make-sound": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-instruments-make-sound-20261224",
+      "kind": "original",
+      "sourceRevision": "87292258d90ffe8c107ce258f03d6f1bbb94928b",
+      "previousSourceRevision": "87292258d90ffe8c107ce258f03d6f1bbb94928b",
+      "scope": {
+        "zh": "整篇长文从零编写：不同乐器的音色为什么不同？；琴弦自己几乎不出声，吉他的声音从哪里来？；拨在中间和拨在边上为什么不一样？；钢琴发声原理：按下一个键，里面发生了什么？；笛子里是什么在振动？；单簧管和长笛差不多长，为什么低这么多？；小号和嗓子有什么像的地方？；鼓为什么没有明确的音高？；剪掉开头，你还认得出是什么乐器吗？；前沿：能不能用算法造一件乐器？（2026 年 12 月）；怎么听出一件乐器？",
+        "en": "Whole essay written from scratch: Why do different instruments sound different?; A string alone is almost silent. How does a guitar make sound?; Why does it matter where you pluck a string?; How does a piano work? What one key press sets off; What vibrates inside a flute?; Why is a clarinet so much lower than a flute of the same length?; What do a trumpet and your voice have in common?; Why do most drums have no clear pitch?; Can you recognise an instrument with the start cut off?; Frontier: can an algorithm build an instrument? (December 2026); How can you tell instruments apart by ear?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/music/how-instruments-make-sound/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

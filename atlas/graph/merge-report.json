@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2186,
-    "edges": 3758,
+    "nodes": 2194,
+    "edges": 3772,
     "trails": 14,
     "questions": 124,
-    "fragments": 416
+    "fragments": 417
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6807,6 +6807,101 @@
       "page": "llm-sampling",
       "taughtBy": [
         "llm-sampling"
+      ]
+    },
+    {
+      "concept": "instrument-body-radiation",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
+      ]
+    },
+    {
+      "concept": "instrument-body-radiation",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "plucked-string-model",
+      "page": "standing-wave",
+      "taughtBy": [
+        "standing-wave"
+      ]
+    },
+    {
+      "concept": "plucked-string-model",
+      "page": "why-notes-sound-good-together",
+      "taughtBy": [
+        "harmonics-and-timbre",
+        "simple-ratios-shared-harmonics",
+        "beats-and-roughness",
+        "dissonance-curve",
+        "timbre-moves-consonance",
+        "pythagorean-tuning-comma",
+        "why-twelve-notes",
+        "equal-temperament",
+        "consonance-culture"
+      ]
+    },
+    {
+      "concept": "piano-hammer-action",
+      "page": "why-notes-sound-good-together",
+      "taughtBy": [
+        "harmonics-and-timbre",
+        "simple-ratios-shared-harmonics",
+        "beats-and-roughness",
+        "dissonance-curve",
+        "timbre-moves-consonance",
+        "pythagorean-tuning-comma",
+        "why-twelve-notes",
+        "equal-temperament",
+        "consonance-culture"
+      ]
+    },
+    {
+      "concept": "flute-air-jet",
+      "page": "standing-wave",
+      "taughtBy": [
+        "standing-wave"
+      ]
+    },
+    {
+      "concept": "open-closed-pipe",
+      "page": "standing-wave",
+      "taughtBy": [
+        "standing-wave"
+      ]
+    },
+    {
+      "concept": "drum-membrane-modes",
+      "page": "sound-vibration",
+      "taughtBy": [
+        "sound-vibration"
+      ]
+    },
+    {
+      "concept": "drum-membrane-modes",
+      "page": "why-rhythm-moves-us",
+      "taughtBy": [
+        "rhythm-beat-metre",
+        "syncopation-groove",
+        "polyrhythm-lcm",
+        "swing-microtiming",
+        "sensorimotor-synchronisation",
+        "metre-across-cultures",
+        "rhythm-frontier"
+      ]
+    },
+    {
+      "concept": "attack-transient-recognition",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
       ]
     },
     {
@@ -29028,16 +29123,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4533758,
+  "sizeBytes": 4546443,
   "questionsBytes": 173006,
-  "combinedBytes": 4706764,
-  "indexBytes": 85992,
+  "combinedBytes": 4719449,
+  "indexBytes": 86272,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 228592,
     "math.questions": 36438,
-    "waves.nodes": 120586,
-    "waves.edges": 224117,
+    "waves.nodes": 126101,
+    "waves.edges": 229276,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 96513,
@@ -29061,14 +29156,14 @@
     "computing.edges": 494730,
     "computing.questions": 2766,
     "society.nodes": 454275,
-    "society.edges": 611657,
+    "society.edges": 612010,
     "society.questions": 3743,
     "tech.nodes": 90041,
     "tech.edges": 148370,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
-    "titles.zh.waves": 4938,
+    "titles.zh.waves": 5132,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3362,
     "titles.zh.measurement": 3822,
@@ -29079,7 +29174,7 @@
     "titles.zh.society": 20384,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 5888,
+    "titles.en.waves": 6156,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4078,
     "titles.en.measurement": 4379,
@@ -29092,7 +29187,7 @@
   },
   "titleBytes": {
     "titles.zh.math": 3345,
-    "titles.zh.waves": 4938,
+    "titles.zh.waves": 5132,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3362,
     "titles.zh.measurement": 3822,
@@ -29103,7 +29198,7 @@
     "titles.zh.society": 20384,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 5888,
+    "titles.en.waves": 6156,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4078,
     "titles.en.measurement": 4379,
@@ -29118,5 +29213,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 113447
+  "upfrontBytes": 113727
 }

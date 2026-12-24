@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3670 linked page pairs · 2312 covered by an atlas edge · 14 with no concept on one side · **1344 to do**.
+3683 linked page pairs · 2322 covered by an atlas edge · 14 with no concept on one side · **1347 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1693,6 +1693,10 @@ anchor; a link to the page top has no anchor).
 
 - `sound-waves#step1` → `how-we-see-inside-the-body`: sound-waves → ?
 
+## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums
+
+- `sound-waves#step3` → `how-instruments-make-sound#ch9`: ? → attack-transient-recognition
+
 ## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples
 
 - `sound-waves#step2` → `standing-wave#step0`
@@ -1787,6 +1791,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-film-editing-works#ch10` → `what-switching-tasks-costs#ch8`: film-editing-frontier → media-multitasking-evidence
 
+## 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums → 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
+
+- `how-instruments-make-sound#ch8` → `why-rhythm-moves-us`: drum-membrane-modes → ?
+
 ## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `why-notes-sound-good-together` → `sampling#step3`: ? → sampling
@@ -1843,6 +1851,10 @@ anchor; a link to the page top has no anchor).
 ## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 一条健康新闻该信几分 / How to Read a Medical Study
 
 - `why-rhythm-moves-us#ch9` → `how-to-read-a-medical-study`
+
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums
+
+- `why-rhythm-moves-us#ch10` → `how-instruments-make-sound#ch8`: metre-across-cultures → drum-membrane-modes
 
 ## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 

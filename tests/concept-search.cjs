@@ -2057,6 +2057,15 @@ chapters.push(
   ['混凝土碳化', 'concrete spalling', CONCRETE + '#ch8'],
   ['古罗马混凝土', 'roman concrete', CONCRETE + '#ch9'],
 );
+// how-instruments-make-sound (2026-12-24, arts/music).
+const INSTR = 'arts/music/how-instruments-make-sound/';
+chapters.push(
+  ['吉他发声原理', 'how does a guitar make sound', INSTR + '#ch2'],
+  ['钢琴发声原理', 'how does a piano work', INSTR + '#ch4'],
+  ['笛子的发声原理', 'how does a flute make sound', INSTR + '#ch5'],
+  ['单簧管为什么比长笛低', 'why is a clarinet lower than a flute', INSTR + '#ch6'],
+  ['鼓为什么没有音高', 'why drums have no pitch', INSTR + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2393,6 +2402,11 @@ for (const q of ['巧克力为什么会变白', 'why does chocolate turn white']
 for (const q of ['混凝土为什么会变硬', 'why does concrete harden']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === CONCRETE, `"${q}" opens the page ${CONCRETE} itself (got ${hit && hit.href})`);
+}
+// how-instruments-make-sound: the question of the whole page opens the page itself.
+for (const q of ['乐器发声原理', 'how do instruments make sound']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === INSTR, `"${q}" opens the page ${INSTR} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

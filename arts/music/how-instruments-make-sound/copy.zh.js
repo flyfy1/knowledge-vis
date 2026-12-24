@@ -364,12 +364,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "艺术",
   "site.crumb.sub": "音乐",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../why-notes-sound-good-together/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.2": "<a href=\"../why-rhythm-moves-us/\">节奏和节拍有什么区别：为什么听了想动</a>：<a href=\"../why-rhythm-moves-us/#ch10\">该文第 10 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.3": "<a href=\"../../../language/phonology/vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../../../language/phonology/vowel-space/#step1\">该课第 1 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.4": "<a href=\"../../../physics/waves/sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>：<a href=\"../../../physics/waves/sound-vibration/#step2\">该课第 2 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step3\">该课第 3 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.6": "<a href=\"../../../physics/waves/standing-wave/\">驻波：形成、波节与波腹、公式和常见例子</a>：<a href=\"../../../physics/waves/standing-wave/#step3\">该课第 3 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
   "site.rel.2": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>",
-  "site.rel.3": "<a href=\"../../../physics/waves/standing-wave/\">驻波：形成、波节与波腹、公式和常见例子</a>",
-  "site.rel.4": "<a href=\"../why-notes-sound-good-together/\">为什么有些音放在一起好听</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>",
-  "site.rel.6": "<a href=\"../why-rhythm-moves-us/\">节奏和节拍有什么区别：为什么听了想动</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/fourier/\">傅里叶变换 · 一步一交互</a>"
+  "site.rel.3": "<a href=\"../../../variants/claude-code/fourier/\">傅里叶变换 · 一步一交互</a>"
 };

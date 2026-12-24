@@ -150,7 +150,7 @@ const STR = {
     pi3b: "波节、波腹",
     pi3c: "λ = 4L/n，n 为奇数",
     pi3d: "f₁, 3f₁, 5f₁ …（f₁ = v/4L）",
-    pip: "表中管子的波节、波腹指空气的位移。封住一端，同样长的管子基频低一半，而且少了偶数次谐波，所以音色不同（<a class=\"xlink\" href=\"https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave\" rel=\"noopener\">17.4 节</a>）。例如 0.5 m 长的管，声速取 343 m/s：两端开口时 f₁ = 343 ÷ 1 = 343 Hz，封住一端时 343 ÷ 2 ≈ 172 Hz。",
+    pip: "表中管子的波节、波腹指空气的位移。封住一端，同样长的管子基频低一半，而且少了偶数次谐波，所以音色不同（<a class=\"xlink\" href=\"https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave\" rel=\"noopener\">17.4 节</a>）。例如 0.5 m 长的管，声速取 343 m/s：两端开口时 f₁ = 343 ÷ 1 = 343 Hz，封住一端时 343 ÷ 2 ≈ 172 Hz。单簧管为什么比差不多长的长笛低，见<a href=\"../../../arts/music/how-instruments-make-sound/#ch6\">《乐器发声原理》第 6 章</a>。",
     c3a: "模式 n 的形状（慢放，快慢比例真实）",
     c3b: "频率台阶：竖条在 fₙ（Hz），高为 n",
     s3readout: "n = {n}：λₙ = 2L/n = {lam} m · fₙ = v/λₙ = {f} Hz = {r} × f₁（f₁ = v/2L = {f1} Hz）· 波节 {nn} 个（含两端）、波腹 {na} 个",
@@ -227,13 +227,14 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "波与声",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">该文第 10 章</a>",
-    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch5\">该文第 5 章</a>",
-    "site.bl.4": "<a href=\"../interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../interference/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../resonance/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.6": "<a href=\"../sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>：<a href=\"../sound-vibration/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/music/how-instruments-make-sound/\">乐器发声原理：琴弦、笛子和鼓怎么发出声音</a>：<a href=\"../../../arts/music/how-instruments-make-sound/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../arts/music/how-instruments-make-sound/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.2": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">该文第 10 章</a>",
+    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch5\">该文第 5 章</a>",
+    "site.bl.5": "<a href=\"../interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../interference/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../resonance/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.7": "<a href=\"../sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>：<a href=\"../sound-vibration/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -384,7 +385,7 @@ const STR = {
     pi3b: "node, antinode",
     pi3c: "λ = 4L/n, n odd",
     pi3d: "f₁, 3f₁, 5f₁ … (f₁ = v/4L)",
-    pip: "For the pipes, nodes and antinodes refer to the displacement of the air. Closing one end halves the fundamental of a pipe of the same length and removes the even harmonics, which changes the tone (<a class=\"xlink\" href=\"https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave\" rel=\"noopener\">section 17.4</a> of the same book). For a 0.5 m pipe with sound at 343 m/s, f₁ is 343 ÷ 1 = 343 Hz open at both ends and 343 ÷ 2 ≈ 172 Hz with one end closed.",
+    pip: "For the pipes, nodes and antinodes refer to the displacement of the air. Closing one end halves the fundamental of a pipe of the same length and removes the even harmonics, which changes the tone (<a class=\"xlink\" href=\"https://openstax.org/books/university-physics-volume-1/pages/17-4-normal-modes-of-a-standing-sound-wave\" rel=\"noopener\">section 17.4</a> of the same book). For a 0.5 m pipe with sound at 343 m/s, f₁ is 343 ÷ 1 = 343 Hz open at both ends and 343 ÷ 2 ≈ 172 Hz with one end closed. For why a clarinet sounds lower than a flute of about the same length, see <a href=\"../../../arts/music/how-instruments-make-sound/#ch6\">How Do Instruments Make Sound?, chapter 6</a>.",
     c3a: "Mode n shape (slowed; true speed ratios)",
     c3b: "Frequency ladder: bar at fₙ (Hz), height n",
     s3readout: "n = {n}: λₙ = 2L/n = {lam} m · fₙ = v/λₙ = {f} Hz = {r} × f₁ (f₁ = v/2L = {f1} Hz) · nodes: {nn} (counting both ends), antinodes: {na}",
@@ -461,13 +462,14 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Waves & Sound",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">its chapter 10</a>",
-    "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch5\">its chapter 5</a>",
-    "site.bl.4": "<a href=\"../interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../interference/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../resonance/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.6": "<a href=\"../sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>: <a href=\"../sound-vibration/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.1": "<a href=\"../../../arts/music/how-instruments-make-sound/\">How Do Instruments Make Sound? Strings, Pipes and Drums</a>: <a href=\"../../../arts/music/how-instruments-make-sound/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../arts/music/how-instruments-make-sound/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.2": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">its chapter 10</a>",
+    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch5\">its chapter 5</a>",
+    "site.bl.5": "<a href=\"../interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../interference/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../resonance/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.7": "<a href=\"../sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>: <a href=\"../sound-vibration/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

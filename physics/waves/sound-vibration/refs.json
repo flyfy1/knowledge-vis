@@ -1,8 +1,23 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "sound-vibration",
- "refs": [],
+ "refs": [
+  {
+   "from": "s2e",
+   "to": "how-instruments-make-sound",
+   "anchor": "ch2"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "how-instruments-make-sound",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "why-notes-sound-good-together",
    "links": [

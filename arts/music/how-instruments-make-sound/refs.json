@@ -63,14 +63,69 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-notes-sound-good-together",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    },
+    {
+     "from": "ch5",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-rhythm-moves-us",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "vowel-space",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "sound-vibration",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "sound-waves",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "standing-wave",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
   "resonance",
   "frequency-response",
-  "standing-wave",
-  "why-notes-sound-good-together",
-  "sound-vibration",
-  "why-rhythm-moves-us",
   "fourier"
  ],
  "bindings": [

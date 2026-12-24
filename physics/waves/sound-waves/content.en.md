@@ -246,7 +246,7 @@ nav3: "Timbre"
 s4k: "Timbre"
 :::
 
-What gives a sound its particular character at a given pitch is its **timbre**. Instruments and voices rarely produce a pure sine wave. They produce a sum of sine waves: a **fundamental** at frequency f₀ plus **harmonics** at 2f₀, 3f₀, … (the nth harmonic is n times the fundamental frequency). Below, f₀ = 220 Hz and the sliders set the amplitude of each harmonic. The first plot is the summed waveform (across: time in ms; the grey dashed line is the fundamental alone, a pure tone). The second is the **spectrum**: one bar per component, placed at its frequency, as tall as its amplitude. Point an oscilloscope-style phone app at yourself and say “aah” and you will see the same kind of repeating, angular waveform. {#s4e .explain}
+What gives a sound its particular character at a given pitch is its **timbre**. Instruments and voices rarely produce a pure sine wave. They produce a sum of sine waves: a **fundamental** at frequency f₀ plus **harmonics** at 2f₀, 3f₀, … (the nth harmonic is n times the fundamental frequency). Below, f₀ = 220 Hz and the sliders set the amplitude of each harmonic. The first plot is the summed waveform (across: time in ms; the grey dashed line is the fundamental alone, a pure tone). The second is the **spectrum**: one bar per component, placed at its frequency, as tall as its amplitude. Point an oscilloscope-style phone app at yourself and say “aah” and you will see the same kind of repeating, angular waveform. The first moment of a sound also helps us recognise an instrument; see [[how-instruments-make-sound#ch9|How Do Instruments Make Sound?, chapter 9]]. {#s4e .explain}
 
 ::: html step3-2
 lg4Wave: "Cyan: all components added up"

@@ -462,6 +462,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-trains-stay-on-track",
   "why-chocolate-turns-white",
   "why-concrete-hardens",
+  "how-instruments-make-sound",
   "scarcity-moves"
 ];
 
@@ -2384,6 +2385,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "电影几秒就换一次画面，观众却常常没注意到。从一秒 24 张静止的画讲到剪辑的种类、180 度轴线、动作中剪、库里肖夫效应和蒙太奇，再看镜头百年来怎样先变长、再变短。七个可以动手的模型。", en: "Films change picture every few seconds, yet we rarely notice. Try the types of cuts, the 180-degree rule, match on action, montage and the Kuleshov effect." },
     tags: [{ zh: "电影", en: "Film" }, { zh: "电影剪辑", en: "Film Editing" }, { zh: "蒙太奇", en: "Montage" }, { zh: "注意力", en: "Attention" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "film", stage: "senior", status: "live", path: "arts/film/how-film-editing-works/", created: "2026-12-24"
+  },
+  {
+    slug: "how-instruments-make-sound",
+    title: { zh: "乐器发声原理：琴弦、笛子和鼓怎么发出声音", en: "How Do Instruments Make Sound? Strings, Pipes and Drums" },
+    desc: { zh: "琴弦自己几乎不出声，笛子里振动的是空气，普通的鼓皮没有明确音高。从吉他、琵琶、钢琴讲到笛子、单簧管、小号和鼓，说清乐器怎么发声、音色为什么不同。五个可以动手、按了才响的模型，声音都由浏览器现场合成。", en: "A string alone is almost silent, a flute vibrates only its air, and most drums have no clear pitch. Hear how guitars, pianos, flutes and drums make sound." },
+    tags: [{ zh: "乐器", en: "Musical Instruments" }, { zh: "声学", en: "Acoustics" }, { zh: "音色", en: "Timbre" }, { zh: "声音合成", en: "Sound Synthesis" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/how-instruments-make-sound/", created: "2026-12-24"
   },
   {
     slug: "why-notes-sound-good-together",
