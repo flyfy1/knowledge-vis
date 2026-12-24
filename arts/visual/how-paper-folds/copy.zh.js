@@ -273,13 +273,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "艺术",
   "site.crumb.sub": "绘画与图像",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../which-shapes-tile-a-floor/#ch2\">该文第 2 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/sequences-series/\">数列与求和 · 叠砖与棋盘麦粒</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
   "site.rel.4": "<a href=\"../../../math/geometry/polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/symmetry-rotation/\">对称与旋转 · 对折与转圈</a>",
-  "site.rel.6": "<a href=\"../which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>",
-  "site.rel.7": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>",
-  "site.rel.8": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">什么是“计算”，有什么是永远算不出来的</a>"
+  "site.rel.6": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>",
+  "site.rel.7": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">什么是“计算”，有什么是永远算不出来的</a>"
 };

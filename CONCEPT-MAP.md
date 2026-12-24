@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2267 个概念 · 3885 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2273 个概念 · 3895 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2827,6 +2827,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 净力与牛顿第二定律 / Net force & Newton’s second law | https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law | — |
 | 牛顿运动定律 / Newton’s Laws of Motion | ../physics/mechanics/newton-laws/#step2 | newton-laws#step2 |
 | 简谐振动 / Harmonic motion | https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion | — |
+| 对折的纸长极限 / The paper used up by folding in half | ../arts/visual/how-paper-folds/#ch2 | how-paper-folds |
 | 画面投影：隔着一扇窗，用一只眼看 / Projection onto a picture plane: one window, one eye | ../arts/visual/how-perspective-works/#ch1 | how-perspective-works |
 | 抛体与圆周 / Projectiles & Circular Motion | ../physics/mechanics/projectile-circular/#step4 | projectile-circular#step4 |
 | 纠缠态 / The entangled state | ../physics/modern/what-entanglement-is/#ch3 | what-entanglement-is |
@@ -2843,6 +2844,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 色度图与颜色空间：品红为什么不在彩虹里 / The chromaticity diagram and colour spaces: why magenta is not in the rainbow | ../arts/colour/what-colour-is/#ch2 | what-colour-is |
 | 时序保护猜想 / The chronology protection conjecture | ../physics/modern/is-time-travel-possible/#ch5 | is-time-travel-possible |
 | 连贯剪辑与切的种类 / Continuity editing and types of cuts | ../arts/film/how-film-editing-works/#ch3 | how-film-editing-works |
+| 折痕：弯过头的纸 / Creases: paper bent past its limit | ../arts/visual/how-paper-folds/#ch4 | how-paper-folds |
 | 下落是自己的钟走得最多的路 / Free fall as the path of most own time | ../physics/modern/how-gravity-bends-time/#ch5 | how-gravity-bends-time |
 | 隐变量：每个粒子自带的纸条 / Hidden variables: the note each particle might carry | ../physics/modern/what-entanglement-is/#ch4 | what-entanglement-is |
 | 紫色怎么调：要偏蓝的红 / Mixing purple: it takes a bluish red | ../arts/colour/how-paint-colours-mix/#ch3 | how-paint-colours-mix |
@@ -2857,6 +2859,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 拍与粗糙度 / Beats and roughness | ../arts/music/why-notes-sound-good-together/#ch3 | why-notes-sound-good-together |
 | 贝尔定理 / Bell’s theorem | ../physics/modern/what-entanglement-is/#ch5 | what-entanglement-is |
 | 棕色是暗下去的橙色 / Brown is dark orange | ../arts/colour/how-paint-colours-mix/#ch4 | how-paint-colours-mix |
+| 一个点能不能压平：川崎定理和前川定理 / Flat folding at a point: Kawasaki’s and Maekawa’s theorems | ../arts/visual/how-paper-folds/#ch6 | how-paper-folds |
 | 祖父悖论 / The grandfather paradox | ../physics/modern/is-time-travel-possible/#ch6 | is-time-travel-possible |
 | 泊肃叶定律：流量与半径的四次方 / Poiseuille's law: flow and the fourth power of radius | ../physics/mechanics/how-fluids-flow/#ch5 | how-fluids-flow |
 | 一点、两点、三点透视：同一种投影 / One-, two- and three-point perspective: one projection | ../arts/visual/how-perspective-works/#ch3 | how-perspective-works |
@@ -2877,6 +2880,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | ISO 是放大，不是更敏感 / ISO is gain, not sensitivity | ../arts/visual/how-a-camera-makes-a-picture/#ch6 | how-a-camera-makes-a-picture |
 | 长卷与平行画法：不用一个视点 / Handscrolls and parallel projection: no single viewpoint | ../arts/visual/how-perspective-works/#ch5 | how-perspective-works |
 | 雷诺数：层流还是湍流 / Reynolds number: laminar or turbulent | ../physics/mechanics/how-fluids-flow/#ch6 | how-fluids-flow |
+| 三浦折叠：一拉就开的地图 / The Miura fold: a sheet with one movement | ../arts/visual/how-paper-folds/#ch7 | how-paper-folds |
 | 滚动：圈和盘谁先到底 / Rolling without slipping: ring against disc | ../physics/mechanics/why-things-keep-spinning/#ch5 | why-things-keep-spinning |
 | 自洽的历史与不动点 / Self-consistent histories and fixed points | ../physics/modern/is-time-travel-possible/#ch7 | is-time-travel-possible |
 | 摇摆比与微小时间差 / Swing ratio and microtiming | ../arts/music/why-rhythm-moves-us/#ch6 | why-rhythm-moves-us |
@@ -2891,6 +2895,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 光线偏折的两半 / The two halves of light bending | ../physics/modern/how-gravity-bends-time/#ch8 | how-gravity-bends-time |
 | 蒙太奇与库里肖夫效应 / Montage and the Kuleshov effect | ../arts/film/how-film-editing-works/#ch8 | how-film-editing-works |
 | 开管与闭管 / Open and closed pipes | ../arts/music/how-instruments-make-sound/#ch6 | how-instruments-make-sound |
+| 折纸作图：折出 2 的立方根 / Origami constructions: folding the cube root of 2 | ../arts/visual/how-paper-folds/#ch8 | how-paper-folds |
 | 三种颜料能调出多少颜色 / How far three paints reach | ../arts/colour/how-paint-colours-mix/#ch8 | how-paint-colours-mix |
 | 彭罗斯密铺 / Penrose tilings | ../arts/visual/which-shapes-tile-a-floor/#ch7 | which-shapes-tile-a-floor |
 | 跟拍子：预测与误差修正 / Tapping in time: prediction and error correction | ../arts/music/why-rhythm-moves-us/#ch7 | why-rhythm-moves-us |
@@ -2906,6 +2911,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 纠缠的用处：密钥与隐形传态 / Using entanglement: keys and teleportation | ../physics/modern/what-entanglement-is/#ch10 | what-entanglement-is |
 | 水星多转的 43 角秒 / Mercury’s extra 43 arcseconds | ../physics/modern/how-gravity-bends-time/#ch9 | how-gravity-bends-time |
 | 各地怎么数拍子 / How traditions count beats | ../arts/music/why-rhythm-moves-us/#ch10 | why-rhythm-moves-us |
+| 折叠的未解问题（2026） / Open questions about folding (2026) | ../arts/visual/how-paper-folds/#ch10 | how-paper-folds |
 | 颜料的遮盖力与罩染 / Hiding power and glazes | ../arts/colour/how-paint-colours-mix/#ch9 | how-paint-colours-mix |
 | 五度相生律与毕达哥拉斯音差 / Pythagorean tuning and the comma | ../arts/music/why-notes-sound-good-together/#ch6 | why-notes-sound-good-together |
 | 准晶体与伊斯兰几何花纹 / Quasicrystals and girih patterns | ../arts/visual/which-shapes-tile-a-floor/#ch8 | which-shapes-tile-a-floor |
@@ -5034,7 +5040,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-457 个页面拥有 2264 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+458 个页面拥有 2270 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -7502,6 +7508,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 拜耳滤镜、去马赛克与白平衡 / Bayer filter, demosaicing and white balance | `arts/visual/how-a-camera-makes-a-picture/#ch8` |
 | 计算摄影：连拍叠加与算出来的虚化 / Computational photography: merged bursts and synthetic blur | `arts/visual/how-a-camera-makes-a-picture/#ch9` |
 | 照片还是不是记录：规则与前沿（2026） / When is a photo still a record: rules and the frontier (2026) | `arts/visual/how-a-camera-makes-a-picture/#ch10` |
+
+### 一张纸最多能对折几次：折纸里的数学 / How Many Times Can You Fold a Piece of Paper? The Math of Origami
+
+`arts/visual/how-paper-folds/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 对折的纸长极限 / The paper used up by folding in half | `arts/visual/how-paper-folds/#ch2` |
+| 折痕：弯过头的纸 / Creases: paper bent past its limit | `arts/visual/how-paper-folds/#ch4` |
+| 一个点能不能压平：川崎定理和前川定理 / Flat folding at a point: Kawasaki’s and Maekawa’s theorems | `arts/visual/how-paper-folds/#ch6` |
+| 三浦折叠：一拉就开的地图 / The Miura fold: a sheet with one movement | `arts/visual/how-paper-folds/#ch7` |
+| 折纸作图：折出 2 的立方根 / Origami constructions: folding the cube root of 2 | `arts/visual/how-paper-folds/#ch8` |
+| 折叠的未解问题（2026） / Open questions about folding (2026) | `arts/visual/how-paper-folds/#ch10` |
 
 ### 一张平的画，为什么看着有远近？ / How Does Perspective Work?
 

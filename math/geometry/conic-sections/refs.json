@@ -35,6 +35,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-paper-folds",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "kepler-orbits",
    "links": [
     {

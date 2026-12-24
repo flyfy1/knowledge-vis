@@ -18,6 +18,11 @@
    "anchor": null
   },
   {
+   "from": "ch2.limit",
+   "to": "how-paper-folds",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch5.p2",
    "to": "symmetry-rotation",
    "anchor": "step2"
@@ -59,6 +64,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-paper-folds",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch2"
+    }
+   ]
+  },
   {
    "from": "why-atoms-stick-together",
    "links": [

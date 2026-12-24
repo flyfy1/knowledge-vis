@@ -6488,6 +6488,21 @@
       "path": "food/cooking/how-cheese-is-made/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-paper-folds": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-paper-folds-20261224",
+      "kind": "original",
+      "sourceRevision": "8c1bdec7e33d8b1bf0e7c67576268d3140b45854",
+      "previousSourceRevision": "8c1bdec7e33d8b1bf0e7c67576268d3140b45854",
+      "scope": {
+        "zh": "整篇长文从零编写：一张纸真的最多只能折七次吗？；对折一次要“吃掉”多少纸？；一张纸对折 42 次，真能到月亮吗？；纸为什么记得住折痕？；怎样的折痕能压平？；山折和谷折为什么总差两条？；什么样的地图一拉就开？；折纸能做到尺规做不到的事吗？；折纸怎么用到太空和医疗器械里？；关于折叠，还有什么没解决？；怎样自己检查一张折痕图？",
+        "en": "Whole essay written from scratch: Is it true that you can only fold paper seven times?; Why is it so hard to fold paper more than seven times?; How many folds would it take to reach the Moon?; Why does paper remember a crease?; Which crease patterns fold flat?; Why do mountain and valley folds always differ by two?; How does the Miura fold open a map in one pull?; Can origami do what ruler and compass can't?; How is origami used in space and medicine?; What don't we know about folding?; How can you check a crease pattern yourself?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/visual/how-paper-folds/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

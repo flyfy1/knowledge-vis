@@ -43,14 +43,23 @@
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "which-shapes-tile-a-floor",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "exponents-logarithms",
   "sequences-series",
   "materials-science",
   "polygon-angles",
   "symmetry-rotation",
-  "which-shapes-tile-a-floor",
   "conic-sections",
   "what-computers-cannot-compute"
  ],

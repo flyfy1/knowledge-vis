@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2267,
-    "edges": 3885,
+    "nodes": 2273,
+    "edges": 3895,
     "trails": 14,
     "questions": 124,
-    "fragments": 428
+    "fragments": 429
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -10001,6 +10001,81 @@
         "display-latency",
         "display-frontier",
         "display-troubleshoot"
+      ]
+    },
+    {
+      "concept": "paper-fold-length-loss",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "paper-fold-length-loss",
+      "page": "sequences-series",
+      "taughtBy": [
+        "sequences-series"
+      ]
+    },
+    {
+      "concept": "crease-plastic-memory",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "flat-fold-vertex-conditions",
+      "page": "polygon-angles",
+      "taughtBy": [
+        "polygon-angles"
+      ]
+    },
+    {
+      "concept": "flat-fold-vertex-conditions",
+      "page": "symmetry-rotation",
+      "taughtBy": [
+        "symmetry"
+      ]
+    },
+    {
+      "concept": "rigid-map-fold",
+      "page": "which-shapes-tile-a-floor",
+      "taughtBy": [
+        "tessellation-angle-condition",
+        "pentagon-tilings",
+        "wallpaper-groups",
+        "crystallographic-restriction",
+        "penrose-tiling-aperiodic",
+        "quasicrystals-girih",
+        "aperiodic-monotile",
+        "tiling-frontier"
+      ]
+    },
+    {
+      "concept": "origami-cubic-construction",
+      "page": "conic-sections",
+      "taughtBy": [
+        "conic-sections"
+      ]
+    },
+    {
+      "concept": "origami-cubic-construction",
+      "page": "symmetry-rotation",
+      "taughtBy": [
+        "symmetry"
+      ]
+    },
+    {
+      "concept": "origami-frontier",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
       ]
     },
     {
@@ -30246,16 +30321,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4656697,
+  "sizeBytes": 4665323,
   "questionsBytes": 173006,
-  "combinedBytes": 4829703,
-  "indexBytes": 88848,
+  "combinedBytes": 4838329,
+  "indexBytes": 89059,
   "chunkBytes": {
     "math.nodes": 76353,
-    "math.edges": 229778,
+    "math.edges": 231505,
     "math.questions": 36438,
-    "waves.nodes": 135258,
-    "waves.edges": 240791,
+    "waves.nodes": 138743,
+    "waves.edges": 244319,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 97283,
@@ -30276,7 +30351,7 @@
     "earth.edges": 156921,
     "earth.questions": 6822,
     "computing.nodes": 515667,
-    "computing.edges": 495887,
+    "computing.edges": 496256,
     "computing.questions": 2766,
     "society.nodes": 462085,
     "society.edges": 619748,
@@ -30286,7 +30361,7 @@
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3345,
-    "titles.zh.waves": 5579,
+    "titles.zh.waves": 5787,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
     "titles.zh.measurement": 4140,
@@ -30297,7 +30372,7 @@
     "titles.zh.society": 20886,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 6611,
+    "titles.en.waves": 6874,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
     "titles.en.measurement": 4673,
@@ -30310,7 +30385,7 @@
   },
   "titleBytes": {
     "titles.zh.math": 3345,
-    "titles.zh.waves": 5579,
+    "titles.zh.waves": 5787,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3832,
     "titles.zh.measurement": 4140,
@@ -30321,7 +30396,7 @@
     "titles.zh.society": 20886,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
-    "titles.en.waves": 6611,
+    "titles.en.waves": 6874,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4587,
     "titles.en.measurement": 4673,
@@ -30336,5 +30411,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 116303
+  "upfrontBytes": 116514
 }

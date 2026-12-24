@@ -477,6 +477,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-popcorn-pops",
   "why-onions-make-you-cry",
   "how-cheese-is-made",
+  "how-paper-folds",
   "scarcity-moves"
 ];
 
@@ -2434,6 +2435,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "光圈、快门决定有多少光进来，ISO 只决定这些光显示得多亮。从一个小孔讲起：对焦、景深、运动模糊、噪点、颜色、手机的计算摄影，以及算出来的照片还算不算记录。", en: "Aperture and shutter speed set how much light gets in; ISO only sets how bright it looks. Built up from a pinhole: focus, depth of field, blur, noise, colour, phones." },
     tags: [{ zh: "摄影", en: "Photography" }, { zh: "光学", en: "Optics" }, { zh: "图像", en: "Images" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-a-camera-makes-a-picture/", created: "2026-12-24"
+  },
+  {
+    slug: "how-paper-folds",
+    title: { zh: "一张纸最多能对折几次：折纸里的数学", en: "How Many Times Can You Fold a Piece of Paper? The Math of Origami" },
+    desc: { zh: "一张纸最多能对折几次？为什么常说七次，世界纪录十二次是怎么折出来的，对折 42 次真能到月亮吗。再看折纸的数学原理：哪些折痕能压平，地图怎么一拉就开。五个可以动手的模型。", en: "How many times can you fold a piece of paper? Why seven feels like the limit, how twelve was done, whether 42 folds reach the Moon, and the math of origami." },
+    tags: [{ zh: "折纸", en: "Origami" }, { zh: "几何", en: "Geometry" }, { zh: "翻倍", en: "Doubling" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-paper-folds/", created: "2026-12-24"
   },
   {
     slug: "how-perspective-works",

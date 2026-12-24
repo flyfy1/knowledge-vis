@@ -15,6 +15,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-paper-folds",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "logistic-growth",
    "links": [
     {

@@ -26,6 +26,7 @@ Moment of inertia
 Net force & Newton’s second law
 Newton’s Laws of Motion
 Harmonic motion
+The paper used up by folding in half
 Projection onto a picture plane: one window, one eye
 Projectiles & Circular Motion
 The entangled state
@@ -42,6 +43,7 @@ Bernoulli's principle and its conditions
 The chromaticity diagram and colour spaces: why magenta is not in the rainbow
 The chronology protection conjecture
 Continuity editing and types of cuts
+Creases: paper bent past its limit
 Free fall as the path of most own time
 Hidden variables: the note each particle might carry
 Mixing purple: it takes a bluish red
@@ -56,6 +58,7 @@ The 180-degree rule
 Beats and roughness
 Bell’s theorem
 Brown is dark orange
+Flat folding at a point: Kawasaki’s and Maekawa’s theorems
 The grandfather paradox
 Poiseuille's law: flow and the fourth power of radius
 One-, two- and three-point perspective: one projection
@@ -76,6 +79,7 @@ How a flute makes sound
 ISO is gain, not sensitivity
 Handscrolls and parallel projection: no single viewpoint
 Reynolds number: laminar or turbulent
+The Miura fold: a sheet with one movement
 Rolling without slipping: ring against disc
 Self-consistent histories and fixed points
 Swing ratio and microtiming
@@ -90,6 +94,7 @@ Why a spinning top does not fall: precession
 The two halves of light bending
 Montage and the Kuleshov effect
 Open and closed pipes
+Origami constructions: folding the cube root of 2
 How far three paints reach
 Penrose tilings
 Tapping in time: prediction and error correction
@@ -105,6 +110,7 @@ How a drumhead vibrates
 Using entanglement: keys and teleportation
 Mercury’s extra 43 arcseconds
 How traditions count beats
+Open questions about folding (2026)
 Hiding power and glazes
 Pythagorean tuning and the comma
 Quasicrystals and girih patterns

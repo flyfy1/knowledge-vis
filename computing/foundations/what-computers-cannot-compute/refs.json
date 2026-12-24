@@ -50,6 +50,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-paper-folds",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "which-shapes-tile-a-floor",
    "links": [
     {

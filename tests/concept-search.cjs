@@ -2174,6 +2174,16 @@ chapters.push(
   ['奶酪为什么有洞', 'why does cheese have holes', CHEESE + '#ch7'],
   ['植物奶酪为什么不拉丝', 'animal-free cheese', CHEESE + '#ch10'],
 );
+// how-paper-folds (2026-12-24, arts/visual).
+const PAPER = 'arts/visual/how-paper-folds/';
+chapters.push(
+  ['对折极限公式', 'paper folding theorem', PAPER + '#ch2'],
+  ['纸为什么会有折痕', 'why paper creases', PAPER + '#ch4'],
+  ['川崎定理', 'maekawa’s theorem', PAPER + '#ch6'],
+  ['三浦折叠', 'miura fold', PAPER + '#ch7'],
+  ['折纸公理', 'doubling the cube', PAPER + '#ch8'],
+  ['地图折叠问题', 'map folding problem', PAPER + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2570,6 +2580,11 @@ for (const q of ['切洋葱为什么会流泪', 'why do onions make you cry']) {
 for (const q of ['奶酪是怎么做的', 'how is cheese made']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === CHEESE, `"${q}" opens the page ${CHEESE} itself (got ${hit && hit.href})`);
+}
+// how-paper-folds: the question of the whole page opens the page itself.
+for (const q of ['一张纸能对折几次', 'how many times can you fold paper', '一张纸最多能对折几次', 'how many times can you fold a piece of paper']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PAPER, `"${q}" opens the page ${PAPER} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

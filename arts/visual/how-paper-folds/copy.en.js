@@ -273,13 +273,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
   "site.crumb.sub": "Pictures & Drawing",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../which-shapes-tile-a-floor/#ch2\">its chapter 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/sequences-series/\">Sequences & Series · Stacked Bricks and Chessboard Grains</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
   "site.rel.4": "<a href=\"../../../math/geometry/polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/symmetry-rotation/\">Symmetry & Rotation · Folding and Turning</a>",
-  "site.rel.6": "<a href=\"../which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>",
-  "site.rel.7": "<a href=\"../../../math/geometry/conic-sections/\">Conic Sections: Ellipse, Parabola, Hyperbola, Equations</a>",
-  "site.rel.8": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">What Computing Is, and What Can Never Be Computed</a>"
+  "site.rel.6": "<a href=\"../../../math/geometry/conic-sections/\">Conic Sections: Ellipse, Parabola, Hyperbola, Equations</a>",
+  "site.rel.7": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">What Computing Is, and What Can Never Be Computed</a>"
 };
