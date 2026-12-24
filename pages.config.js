@@ -433,6 +433,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-gravity-bends-time",
   "how-leverage-cuts-both-ways",
   "how-a-trade-gets-done",
+  "what-dark-matter-is",
   "scarcity-moves"
 ];
 
@@ -2757,6 +2758,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "月亮只在一边，海水为什么一天涨两次？从两头的引力差讲到大潮小潮、旋转的潮波、芬迪湾、钱塘江和潮汐表，配六个能动手的模型。", en: "Tides come from the difference in the Moon’s pull across the Earth. See why there are two high tides a day, spring vs neap tides, and how tide tables work." },
     tags: [{ zh: "潮汐", en: "Tides" }, { zh: "月球", en: "The Moon" }, { zh: "海洋", en: "Oceans" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-causes-tides/", created: "2026-12-23"
+  },
+  {
+    slug: "what-dark-matter-is",
+    title: { zh: "暗物质是什么，和暗能量有什么区别", en: "What Is Dark Matter? Dark Matter vs Dark Energy" },
+    desc: { zh: "看不见也摸不着，凭什么说暗物质在那里？六个能动手的模型，从称星系、称星系团讲到地下探测器和修正引力，分清哪些是定论、哪些在争、哪些没人知道，也讲清暗能量为什么是另一回事。", en: "What is dark matter made of, and how do we know it is there if nobody can see it? Six models you can run, what the searches rule out, and why dark energy differs." },
+    tags: [{ zh: "暗物质", en: "Dark Matter" }, { zh: "暗能量", en: "Dark Energy" }, { zh: "天文", en: "Astronomy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-dark-matter-is/", created: "2026-12-24"
   },
   {
     slug: "how-ocean-currents-work",

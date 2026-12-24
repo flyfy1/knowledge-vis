@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2018 个概念 · 3500 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2025 个概念 · 3510 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3476,6 +3476,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 碳循环 / The carbon cycle | ../earth/climate/carbon-cycle/#step2 | carbon-cycle#step2 |
 | 气候能量账本 / Climate energy budget | ../earth/climate/climate-energy/#step2 | climate-energy#step2 |
 | 气候反馈 · 放大或削弱初始升温 / Climate feedbacks · amplifying or damping the first warming | ../earth/climate/climate-feedback/#step2 | climate-feedback#step2 |
+| 暗物质可能是什么 / What dark matter could be made of | ../earth/astronomy/what-dark-matter-is/#ch8 | what-dark-matter-is |
 | 埃克曼输送：风推水，水往旁边走 / Ekman transport: wind pushes, water goes sideways | ../earth/climate/how-ocean-currents-work/#ch1 | how-ocean-currents-work |
 | 流体静力平衡：恒星为什么稳 / Hydrostatic equilibrium: why stars are stable | ../earth/astronomy/how-stars-live-and-die/#ch2 | how-stars-live-and-die |
 | 闰年：为什么四年多一天 / Leap years | ../earth/astronomy/how-calendars-keep-time/#ch1 | how-calendars-keep-time |
@@ -3488,6 +3489,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 引潮力：两处引力的差 / Tide-raising force: a difference in gravity | ../earth/astronomy/what-causes-tides/#ch1 | what-causes-tides |
 | 黑洞的大小与“密度” / Black hole size and 'density' | ../earth/astronomy/what-is-a-black-hole/#ch2 | what-is-a-black-hole |
 | 冷却快慢与晶体大小 / Cooling rate and crystal size | ../earth/geo/how-rocks-form/#ch3 | how-rocks-form |
+| 星系的旋转曲线 / Galaxy rotation curves | ../earth/astronomy/what-dark-matter-is/#ch2 | what-dark-matter-is |
 | 温室效应：一层只挡红外的大气 / Greenhouse effect: one infrared-absorbing layer | ../earth/climate/why-the-planet-warms/#ch2 | why-the-planet-warms |
 | 阳历、阴历和阴阳合历 / Solar, lunar and lunisolar calendars | ../earth/astronomy/how-calendars-keep-time/#ch2 | how-calendars-keep-time |
 | 磁层与磁镜：为什么不会直接灌进来 / The magnetosphere and the magnetic mirror | ../earth/astronomy/what-causes-the-northern-lights/#ch4 | what-causes-the-northern-lights |
@@ -3497,6 +3499,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 雪线：哪里能结冰 / The snow line: where ice can form | ../earth/astronomy/how-the-solar-system-formed/#ch3 | how-the-solar-system-formed |
 | 为什么一天涨两次潮 / Why there are two high tides a day | ../earth/astronomy/what-causes-tides/#ch2 | what-causes-tides |
 | 黑洞不会“吸” / Black holes don't suck | ../earth/astronomy/what-is-a-black-hole/#ch3 | what-is-a-black-hole |
+| 星系团缺的质量与子弹星系团 / Missing mass in clusters and the Bullet Cluster | ../earth/astronomy/what-dark-matter-is/#ch5 | what-dark-matter-is |
 | 排放高度：越高越冷，从高处散热 / Emission height: cooler air higher up radiates to space | ../earth/climate/why-the-planet-warms/#ch3 | why-the-planet-warms |
 | 格里高利历改革 / The Gregorian calendar reform | ../earth/astronomy/how-calendars-keep-time/#ch4 | how-calendars-keep-time |
 | 赫罗图与星团定年 / The Hertzsprung–Russell diagram and cluster ages | ../earth/astronomy/how-stars-live-and-die/#ch4 | how-stars-live-and-die |
@@ -3508,6 +3511,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 温盐环流：冷而咸的水沉进深海 / Thermohaline circulation: cold, salty water sinks | ../earth/climate/how-ocean-currents-work/#ch4 | how-ocean-currents-work |
 | 无潮点和旋转的潮波 / Amphidromic points and rotating tides | ../earth/astronomy/what-causes-tides/#ch5 | what-causes-tides |
 | 极光圈与 Kp 指数 / The auroral oval and the Kp index | ../earth/astronomy/what-causes-the-northern-lights/#ch6 | what-causes-the-northern-lights |
+| 宇宙微波背景的声波峰 / The peaks in the cosmic microwave background | ../earth/astronomy/what-dark-matter-is/#ch6 | what-dark-matter-is |
 | “已经饱和”与对数强迫 / "Already saturated" and logarithmic forcing | ../earth/climate/why-the-planet-warms/#ch4 | why-the-planet-warms |
 | 上升流与渔场 / Upwelling and fishing grounds | ../earth/climate/how-ocean-currents-work/#ch6 | how-ocean-currents-work |
 | 最内稳定圆轨道与光子球 / Innermost stable orbit and the photon sphere | ../earth/astronomy/what-is-a-black-hole/#ch4 | what-is-a-black-hole |
@@ -3522,11 +3526,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 核心塌缩超新星与中子星 / Core-collapse supernovae and neutron stars | ../earth/astronomy/how-stars-live-and-die/#ch8 | how-stars-live-and-die |
 | 厄尔尼诺和拉尼娜 / El Niño and La Niña | ../earth/climate/how-ocean-currents-work/#ch8 | how-ocean-currents-work |
 | 大碰撞：月球的来历 / The giant impact: how the Moon formed | ../earth/astronomy/how-the-solar-system-formed/#ch7 | how-the-solar-system-formed |
+| 修正引力 MOND / Modified gravity (MOND) | ../earth/astronomy/what-dark-matter-is/#ch10 | what-dark-matter-is |
 | 铀铅法测年 / Uranium–lead dating | ../earth/geo/how-rocks-form/#ch8 | how-rocks-form |
 | 潮汐力与面条化 / Tides and spaghettification | ../earth/astronomy/what-is-a-black-hole/#ch5 | what-is-a-black-hole |
 | 海湾共振与涌潮 / Tidal resonance in bays, and tidal bores | ../earth/astronomy/what-causes-tides/#ch7 | what-causes-tides |
 | 二十四节气 / The 24 solar terms | ../earth/astronomy/how-calendars-keep-time/#ch8 | how-calendars-keep-time |
 | 农历的闰月 / The Chinese leap month | ../earth/astronomy/how-calendars-keep-time/#ch9 | how-calendars-keep-time |
+| 暗能量，和暗物质的区别 / Dark energy, and how it differs from dark matter | ../earth/astronomy/what-dark-matter-is/#ch11 | what-dark-matter-is |
 | 地质年代表 / The geological time scale | ../earth/geo/how-rocks-form/#ch9 | how-rocks-form |
 | 太阳风暴的风险：电网、卫星、导航 / Solar storm risk: grids, satellites and GPS | ../earth/astronomy/what-causes-the-northern-lights/#ch8 | what-causes-the-northern-lights |
 | 引力时间膨胀与引力红移 / Gravitational time dilation and redshift | ../earth/astronomy/what-is-a-black-hole/#ch6 | what-is-a-black-hole |
@@ -3539,6 +3545,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 别的行星的极光与没弄懂的事（2026） / Auroras elsewhere and open questions (2026) | ../earth/astronomy/what-causes-the-northern-lights/#ch10 | what-causes-the-northern-lights |
 | 黑洞的影子 / The black hole shadow | ../earth/astronomy/what-is-a-black-hole/#ch7 | what-is-a-black-hole |
 | 历法里还没定下来的事（2026） / What is still unsettled in calendars (2026) | ../earth/astronomy/how-calendars-keep-time/#ch10 | how-calendars-keep-time |
+| 暗物质搜寻到了哪一步（2026） / The search for dark matter (2026) | ../earth/astronomy/what-dark-matter-is/#ch9 | what-dark-matter-is |
 | 测年前沿（2026） / The frontier of dating rocks (2026) | ../earth/geo/how-rocks-form/#ch10 | how-rocks-form |
 | 洋流与厄尔尼诺研究的前沿（2026） / The frontier of ocean circulation and El Niño (2026) | ../earth/climate/how-ocean-currents-work/#ch10 | how-ocean-currents-work |
 | 海洋的拖延与时间常数 / Ocean lag and the time constant | ../earth/climate/why-the-planet-warms/#ch7 | why-the-planet-warms |
@@ -4785,7 +4792,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-421 个页面拥有 2015 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+422 个页面拥有 2022 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8053,6 +8060,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 海湾共振与涌潮 / Tidal resonance in bays, and tidal bores | `earth/astronomy/what-causes-tides/#ch7` |
 | 分潮与潮汐表 / Tidal constituents and tide tables | `earth/astronomy/what-causes-tides/#ch8` |
 | 潮汐研究的前沿（2026） / The frontier of tide research (2026) | `earth/astronomy/what-causes-tides/#ch10` |
+
+### 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
+
+`earth/astronomy/what-dark-matter-is/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 暗物质可能是什么 / What dark matter could be made of | `earth/astronomy/what-dark-matter-is/#ch8` |
+| 星系的旋转曲线 / Galaxy rotation curves | `earth/astronomy/what-dark-matter-is/#ch2` |
+| 星系团缺的质量与子弹星系团 / Missing mass in clusters and the Bullet Cluster | `earth/astronomy/what-dark-matter-is/#ch5` |
+| 宇宙微波背景的声波峰 / The peaks in the cosmic microwave background | `earth/astronomy/what-dark-matter-is/#ch6` |
+| 修正引力 MOND / Modified gravity (MOND) | `earth/astronomy/what-dark-matter-is/#ch10` |
+| 暗能量，和暗物质的区别 / Dark energy, and how it differs from dark matter | `earth/astronomy/what-dark-matter-is/#ch11` |
+| 暗物质搜寻到了哪一步（2026） / The search for dark matter (2026) | `earth/astronomy/what-dark-matter-is/#ch9` |
 
 ### 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
 

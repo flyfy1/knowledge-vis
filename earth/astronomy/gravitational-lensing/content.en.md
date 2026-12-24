@@ -255,7 +255,7 @@ No light is created. The lens redirects toward us rays that would have missed us
 
 How does lensing reveal dark matter? {#q5 .sub tag=h3 i18n=text}
 
-Example 2 gives the total mass inside the ring. For galaxies and especially clusters, that is more than the stars and gas can account for. Weak lensing shows how the extra mass is spread out. {#a5 .explain}
+Example 2 gives the total mass inside the ring. For galaxies and especially clusters, that is more than the stars and gas can account for. Weak lensing shows how the extra mass is spread out. For how dark matter is weighed this way, see [[what-dark-matter-is#ch4|What Is Dark Matter?, chapter 4]]. {#a5 .explain}
 
 How long does a microlensing event last? {#q6 .sub tag=h3 i18n=text}
 

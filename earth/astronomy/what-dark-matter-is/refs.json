@@ -68,16 +68,66 @@
    "anchor": "ch11"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "gravitational-lensing",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-stars-live-and-die",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "kepler-orbits",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "doppler-effect",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-stars-live-and-die",
   "what-is-a-black-hole",
-  "kepler-orbits",
   "gravity-orbits",
-  "doppler-effect",
-  "gravitational-lensing",
   "cosmology-expansion",
-  "how-science-decides",
   "poisson-process",
   "hypothesis-testing"
  ],

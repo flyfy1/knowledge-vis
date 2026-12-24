@@ -91,6 +91,11 @@
    "from": "ch11.f3",
    "to": "cosmology-expansion",
    "anchor": null
+  },
+  {
+   "from": "ch11.f4",
+   "to": "what-dark-matter-is",
+   "anchor": "ch11"
   }
  ],
  "backlinks": [
@@ -109,6 +114,19 @@
     {
      "from": "ch1",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "what-dark-matter-is",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch8"
+    },
+    {
+     "from": "ch12",
+     "to": "ch11"
     }
    ]
   },

@@ -87,7 +87,7 @@ Step 3 · Synthesis {#s3k .step-kicker i18n=text}
 ## Read expansion as three rules {#s3t}
 
 ::: prose step3-2
-The scale factor rewrites distance, H₀ maps distance to average recession speed, and redshift records stretched wavelength. This is a homogeneous, isotropic teaching model, not a precision parameter fit. {#s3e .explain}
+The scale factor rewrites distance, H₀ maps distance to average recession speed, and redshift records stretched wavelength. This is a homogeneous, isotropic teaching model, not a precision parameter fit. For why the expansion is speeding up, see [[what-dark-matter-is#ch11|What Is Dark Matter?, chapter 11]]. {#s3e .explain}
 :::
 
 ::: strings

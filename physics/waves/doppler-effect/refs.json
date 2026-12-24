@@ -8,6 +8,11 @@
    "anchor": "step1"
   },
   {
+   "from": "s2e",
+   "to": "what-dark-matter-is",
+   "anchor": "ch2"
+  },
+  {
    "from": "x2p3",
    "to": "how-we-see-inside-the-body",
    "anchor": "ch4"
@@ -29,6 +34,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "what-dark-matter-is",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "how-weather-is-forecast",
    "links": [

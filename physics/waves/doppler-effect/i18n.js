@@ -69,7 +69,7 @@ const STR = {
     nav6: "听者在动",
     k6: "听者在动",
     x6p1: "不完全一样。声源动，改变的是波峰的间距；听者动，改变的是遇到波峰的快慢。速度远小于声速时，两种结果几乎相同；速度大了，声源动时变高得更多。",
-    s2e: "上面一条是声源以速度 s 驶向静止的你：它把空气中的波峰间距压成 (c − s)·T，所以 <strong>f′ = f·c/(c − s)</strong>。下面一条是声源静止、你以同样的速度 s 迎着声波跑：空气中的波峰间距仍是原来的波长 λ = c/f，一点没变；变的是你和波峰相遇的快慢，波峰以 c 迎面而来、你又以 s 迎上去，两者的接近速度是 c + s，所以 <strong>f′ = f·(c + s)/c</strong>。两种情况都由「空气中的间距 ÷ 相对空气的接近速度」算出；空气是传声的介质，它把「谁在动」区分开来。s 为负表示彼此远离。",
+    s2e: "上面一条是声源以速度 s 驶向静止的你：它把空气中的波峰间距压成 (c − s)·T，所以 <strong>f′ = f·c/(c − s)</strong>。下面一条是声源静止、你以同样的速度 s 迎着声波跑：空气中的波峰间距仍是原来的波长 λ = c/f，一点没变；变的是你和波峰相遇的快慢，波峰以 c 迎面而来、你又以 s 迎上去，两者的接近速度是 c + s，所以 <strong>f′ = f·(c + s)/c</strong>。两种情况都由「空气中的间距 ÷ 相对空气的接近速度」算出；空气是传声的介质，它把「谁在动」区分开来。s 为负表示彼此远离。用光的这种变化，可以量出星系转得多快，见<a href=\"../../../earth/astronomy/what-dark-matter-is/#ch2\">《暗物质是什么，和暗能量有什么区别》第 2 章</a>。",
     c2a: "上：声源驶向静止的你　下：声源静止，你跑向它",
     c2b: "听到的频率 ÷ 原频率，随 s/c 变化",
     s2lgCrest: "波峰（只画向右的）",
@@ -172,12 +172,13 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "波与声",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../modern/how-gravity-bends-time/#ch3\">该文第 3 章</a>",
-    "site.bl.3": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">该文第 3 章</a>"
+    "site.bl.1": "<a href=\"../../../earth/astronomy/what-dark-matter-is/\">暗物质是什么，和暗能量有什么区别</a>：<a href=\"../../../earth/astronomy/what-dark-matter-is/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../modern/how-gravity-bends-time/#ch3\">该文第 3 章</a>",
+    "site.bl.4": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">该文第 3 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -247,7 +248,7 @@ const STR = {
     nav6: "Moving listener",
     k6: "Moving listener",
     x6p1: "Not quite. A moving source changes the gap between crests; a moving listener changes how fast they are met. Far below the speed of sound the two answers almost agree; at higher speeds a moving source raises the pitch more.",
-    s2e: "Top lane: the source drives at speed s toward you while you stand still. It squeezes the crest spacing in the air to (c − s)·T, so <strong>f′ = f·c/(c − s)</strong>. Bottom lane: the source stands still and you run into the sound at the same speed s. The crests in the air are still one ordinary wavelength λ = c/f apart; nothing about them changed. What changes is how fast you meet them: they come at c, you go at s, so you close in at c + s, and <strong>f′ = f·(c + s)/c</strong>. Both answers come from the same rule, spacing in the air ÷ closing speed relative to the air. The air carries the sound, and it is the air that tells the two cases apart. A negative s means moving apart.",
+    s2e: "Top lane: the source drives at speed s toward you while you stand still. It squeezes the crest spacing in the air to (c − s)·T, so <strong>f′ = f·c/(c − s)</strong>. Bottom lane: the source stands still and you run into the sound at the same speed s. The crests in the air are still one ordinary wavelength λ = c/f apart; nothing about them changed. What changes is how fast you meet them: they come at c, you go at s, so you close in at c + s, and <strong>f′ = f·(c + s)/c</strong>. Both answers come from the same rule, spacing in the air ÷ closing speed relative to the air. The air carries the sound, and it is the air that tells the two cases apart. A negative s means moving apart. The same kind of shift in light shows how fast a galaxy turns; see <a href=\"../../../earth/astronomy/what-dark-matter-is/#ch2\">What Is Dark Matter?, chapter 2</a>.",
     c2a: "Top: source drives toward still you   Bottom: still source, you run toward it",
     c2b: "Heard ÷ emitted frequency against s/c",
     s2lgCrest: "crest (rightward ones only)",
@@ -350,12 +351,13 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Waves & Sound",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../modern/how-gravity-bends-time/#ch3\">its chapter 3</a>",
-    "site.bl.3": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">its chapter 3</a>"
+    "site.bl.1": "<a href=\"../../../earth/astronomy/what-dark-matter-is/\">What Is Dark Matter? Dark Matter vs Dark Energy</a>: <a href=\"../../../earth/astronomy/what-dark-matter-is/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../modern/how-gravity-bends-time/#ch3\">its chapter 3</a>",
+    "site.bl.4": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">its chapter 3</a>"
   }
 };
 let currentLang = 'en';

@@ -5923,6 +5923,21 @@
       "path": "investment/basics/how-a-trade-gets-done/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-dark-matter-is": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-dark-matter-is-20261224",
+      "kind": "original",
+      "sourceRevision": "2e9a906690728eb1fb672c8ed0c326fe641a0261",
+      "previousSourceRevision": "2e9a906690728eb1fb672c8ed0c326fe641a0261",
+      "scope": {
+        "zh": "整篇长文从零编写：看不见的东西，怎么称重？；星系为什么转得那么快？；星系团为什么没有散掉？；光也能称重吗？；两个星系团撞过以后，质量在哪里？；宇宙最早的光说了什么？；没有暗物质，星系来得及长出来吗？；暗物质可能是什么？；找了这么多年，排除了什么？；会不会是引力定律错了？；暗物质和暗能量有什么区别？；什么结果能了结这件事？",
+        "en": "Whole essay written from scratch: How do you weigh something you cannot see?; Why do galaxies spin so fast?; Why don't galaxy clusters fly apart?; Can you weigh things with light?; After two clusters collide, where is the mass?; What does the oldest light in the universe say?; Could galaxies have formed without dark matter?; What could dark matter be made of?; Have we found dark matter? What do the searches rule out?; Could the law of gravity be wrong instead?; Dark matter vs dark energy: what is the difference?; What would settle it?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/astronomy/what-dark-matter-is/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

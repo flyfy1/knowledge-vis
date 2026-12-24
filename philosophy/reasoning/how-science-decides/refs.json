@@ -13,6 +13,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch3.limit",
+   "to": "what-dark-matter-is",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch4.p8",
    "to": "bayes-updating",
    "anchor": "step2"
@@ -108,6 +113,19 @@
    "links": [
     {
      "from": "step0",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "what-dark-matter-is",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    },
+    {
+     "from": "ch12",
      "to": "ch4"
     }
    ]

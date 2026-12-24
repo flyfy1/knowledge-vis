@@ -21,6 +21,11 @@
    "from": "a2",
    "to": "what-is-a-black-hole",
    "anchor": "ch7"
+  },
+  {
+   "from": "a5",
+   "to": "what-dark-matter-is",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [
@@ -34,6 +39,23 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "what-dark-matter-is",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    },
+    {
+     "from": "ch4",
+     "to": "step4"
+    },
+    {
+     "from": "ch12",
+     "to": "step5"
     }
    ]
   },

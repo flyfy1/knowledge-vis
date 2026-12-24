@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2018,
-    "edges": 3500,
+    "nodes": 2025,
+    "edges": 3510,
     "trails": 14,
     "questions": 124,
-    "fragments": 392
+    "fragments": 393
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -15910,6 +15910,117 @@
       ]
     },
     {
+      "concept": "dark-matter",
+      "page": "how-stars-live-and-die",
+      "taughtBy": [
+        "hydrostatic-equilibrium-star",
+        "main-sequence-lifetime",
+        "hertzsprung-russell-diagram",
+        "white-dwarf-degeneracy",
+        "core-collapse-supernova",
+        "stellar-nucleosynthesis",
+        "stellar-frontier"
+      ]
+    },
+    {
+      "concept": "dark-matter",
+      "page": "what-is-a-black-hole",
+      "taughtBy": [
+        "schwarzschild-radius",
+        "black-hole-size-density",
+        "black-holes-dont-suck",
+        "isco-photon-sphere",
+        "spaghettification",
+        "gravitational-time-dilation",
+        "black-hole-shadow",
+        "sgr-a-star-s2",
+        "gravitational-wave-chirp",
+        "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "galaxy-rotation-curve",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "galaxy-rotation-curve",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "galaxy-rotation-curve",
+      "page": "doppler-effect",
+      "taughtBy": [
+        "doppler-effect"
+      ]
+    },
+    {
+      "concept": "cluster-missing-mass",
+      "page": "gravitational-lensing",
+      "taughtBy": [
+        "gravitational-lensing"
+      ]
+    },
+    {
+      "concept": "cmb-acoustic-peaks",
+      "page": "cosmology-expansion",
+      "taughtBy": [
+        "cosmic-expansion"
+      ]
+    },
+    {
+      "concept": "modified-gravity-mond",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "dark-energy",
+      "page": "cosmology-expansion",
+      "taughtBy": [
+        "cosmic-expansion"
+      ]
+    },
+    {
+      "concept": "dark-energy",
+      "page": "how-stars-live-and-die",
+      "taughtBy": [
+        "hydrostatic-equilibrium-star",
+        "main-sequence-lifetime",
+        "hertzsprung-russell-diagram",
+        "white-dwarf-degeneracy",
+        "core-collapse-supernova",
+        "stellar-nucleosynthesis",
+        "stellar-frontier"
+      ]
+    },
+    {
+      "concept": "dark-matter-searches-frontier",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "dark-matter-searches-frontier",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
       "concept": "energy-systems-critical-power",
       "page": "body-in-balance",
       "taughtBy": [
@@ -25979,16 +26090,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4267123,
+  "sizeBytes": 4278321,
   "questionsBytes": 173006,
-  "combinedBytes": 4440129,
-  "indexBytes": 80072,
+  "combinedBytes": 4451327,
+  "indexBytes": 80293,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 224237,
     "math.questions": 36438,
     "waves.nodes": 105524,
-    "waves.edges": 201871,
+    "waves.edges": 202283,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
     "circuits.edges": 94951,
@@ -26005,8 +26116,8 @@
     "life.nodes": 196973,
     "life.edges": 195237,
     "life.questions": 2806,
-    "earth.nodes": 81153,
-    "earth.edges": 124439,
+    "earth.nodes": 86484,
+    "earth.edges": 128656,
     "earth.questions": 6822,
     "computing.nodes": 515757,
     "computing.edges": 491548,
@@ -26025,7 +26136,7 @@
     "titles.zh.measurement": 3536,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9941,
-    "titles.zh.earth": 3591,
+    "titles.zh.earth": 3802,
     "titles.zh.computing": 24823,
     "titles.zh.society": 18858,
     "titles.zh.tech": 4093,
@@ -26036,7 +26147,7 @@
     "titles.en.measurement": 4034,
     "titles.en.matter": 5410,
     "titles.en.life": 12038,
-    "titles.en.earth": 4325,
+    "titles.en.earth": 4582,
     "titles.en.computing": 27455,
     "titles.en.society": 21993,
     "titles.en.tech": 4894
@@ -26049,7 +26160,7 @@
     "titles.zh.measurement": 3536,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9941,
-    "titles.zh.earth": 3591,
+    "titles.zh.earth": 3802,
     "titles.zh.computing": 24823,
     "titles.zh.society": 18858,
     "titles.zh.tech": 4093,
@@ -26060,7 +26171,7 @@
     "titles.en.measurement": 4034,
     "titles.en.matter": 5410,
     "titles.en.life": 12038,
-    "titles.en.earth": 4325,
+    "titles.en.earth": 4582,
     "titles.en.computing": 27455,
     "titles.en.society": 21993,
     "titles.en.tech": 4894
@@ -26069,5 +26180,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 107527
+  "upfrontBytes": 107748
 }

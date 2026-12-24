@@ -10,6 +10,7 @@ The colours of the aurora: which atoms get to shine
 The carbon cycle
 Climate energy budget
 Climate feedbacks · amplifying or damping the first warming
+What dark matter could be made of
 Ekman transport: wind pushes, water goes sideways
 Hydrostatic equilibrium: why stars are stable
 Leap years
@@ -22,6 +23,7 @@ The three types of rock
 Tide-raising force: a difference in gravity
 Black hole size and 'density'
 Cooling rate and crystal size
+Galaxy rotation curves
 Greenhouse effect: one infrared-absorbing layer
 Solar, lunar and lunisolar calendars
 The magnetosphere and the magnetic mirror
@@ -31,6 +33,7 @@ Ocean gyres and western jets: the Gulf Stream and the Kuroshio
 The snow line: where ice can form
 Why there are two high tides a day
 Black holes don't suck
+Missing mass in clusters and the Bullet Cluster
 Emission height: cooler air higher up radiates to space
 The Gregorian calendar reform
 The Hertzsprung–Russell diagram and cluster ages
@@ -42,6 +45,7 @@ Spring and neap tides
 Thermohaline circulation: cold, salty water sinks
 Amphidromic points and rotating tides
 The auroral oval and the Kp index
+The peaks in the cosmic microwave background
 "Already saturated" and logarithmic forcing
 Upwelling and fishing grounds
 Innermost stable orbit and the photon sphere
@@ -56,11 +60,13 @@ Solar wind and coronal mass ejections: when they arrive
 Core-collapse supernovae and neutron stars
 El Niño and La Niña
 The giant impact: how the Moon formed
+Modified gravity (MOND)
 Uranium–lead dating
 Tides and spaghettification
 Tidal resonance in bays, and tidal bores
 The 24 solar terms
 The Chinese leap month
+Dark energy, and how it differs from dark matter
 The geological time scale
 Solar storm risk: grids, satellites and GPS
 Gravitational time dilation and redshift
@@ -73,6 +79,7 @@ Tidal constituents and tide tables
 Auroras elsewhere and open questions (2026)
 The black hole shadow
 What is still unsettled in calendars (2026)
+The search for dark matter (2026)
 The frontier of dating rocks (2026)
 The frontier of ocean circulation and El Niño (2026)
 Ocean lag and the time constant

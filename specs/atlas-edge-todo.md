@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3258 linked page pairs · 2068 covered by an atlas edge · 14 with no concept on one side · **1176 to do**.
+3273 linked page pairs · 2073 covered by an atlas edge · 14 with no concept on one side · **1186 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -821,6 +821,10 @@ anchor; a link to the page top has no anchor).
 - `doppler-effect#step7` → `sound-waves#step2`
 - `doppler-effect#step5` → `sound-waves#step1`: ? → sound-waves
 - `doppler-effect#step5` → `sound-waves#step2`
+
+## 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
+
+- `doppler-effect#step6` → `what-dark-matter-is#ch2`: ? → galaxy-rotation-curve
 
 ## 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
 
@@ -2811,6 +2815,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-stars-live-and-die#ch2` → `what-causes-the-northern-lights#ch3`: hydrostatic-equilibrium-star → ?
 
+## 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
+
+- `how-stars-live-and-die#ch8` → `what-dark-matter-is#ch11`: core-collapse-supernova → dark-energy
+
 ## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `how-the-solar-system-formed#ch5` → `seasons-orbit#step1`
@@ -2858,6 +2866,32 @@ anchor; a link to the page top has no anchor).
 ## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
 
 - `what-causes-tides#ch9` → `how-the-solar-system-formed#ch7`: ? → giant-impact-moon
+
+## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+- `what-dark-matter-is#ch1` → `how-science-decides#ch3`: ? → auxiliary-hypotheses-duhem
+- `what-dark-matter-is#ch12` → `how-science-decides#ch4`
+
+## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
+
+- `what-dark-matter-is#ch2` → `doppler-effect#step2`: galaxy-rotation-curve → doppler-effect
+
+## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time
+
+- `what-dark-matter-is#ch4` → `how-gravity-bends-time#ch8`: ? → light-bending-two-halves
+- `what-dark-matter-is#ch12` → `how-gravity-bends-time#ch11`: ? → general-relativity-frontier
+
+## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
+
+- `what-dark-matter-is#ch11` → `how-stars-live-and-die#ch8`: dark-energy → core-collapse-supernova
+
+## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 黑洞到底是什么 / What Is a Black Hole, Really?
+
+- `what-dark-matter-is#ch12` → `what-is-a-black-hole#ch8`: ? → sgr-a-star-s2
+
+## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
+
+- `what-dark-matter-is#ch12` → `how-the-solar-system-formed`
 
 ## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 
@@ -4187,6 +4221,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-science-decides#ch3` → `how-gravity-bends-time#ch9`: auxiliary-hypotheses-duhem → mercury-perihelion-43
 
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
+
+- `how-science-decides#ch3` → `what-dark-matter-is#ch10`: auxiliary-hypotheses-duhem → modified-gravity-mond
+
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
 
 - `how-science-decides#ch4` → `gravitational-lensing#step0`
@@ -4319,6 +4357,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-gravity-bends-time#ch8` → `how-science-decides#ch4`: light-bending-two-halves → ?
 - `how-gravity-bends-time#ch9` → `how-science-decides#ch3`: mercury-perihelion-43 → auxiliary-hypotheses-duhem
+
+## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
+
+- `how-gravity-bends-time#ch11` → `what-dark-matter-is#ch11`: general-relativity-frontier → dark-energy
 
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
 

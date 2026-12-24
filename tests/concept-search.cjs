@@ -1822,6 +1822,17 @@ chapters.push(
   ['暗池是什么', 'payment for order flow', TRADE + '#ch7'],
   ['T+1是什么意思', 'what does t+1 mean', TRADE + '#ch8'],
 );
+// what-dark-matter-is (2026-12-24, earth/astronomy).
+const DARKM = 'earth/astronomy/what-dark-matter-is/';
+chapters.push(
+  ['旋转曲线', 'why do galaxies spin so fast', DARKM + '#ch2'],
+  ['子弹星系团', 'Bullet Cluster', DARKM + '#ch5'],
+  ['宇宙微波背景', 'cosmic microwave background', DARKM + '#ch6'],
+  ['轴子', 'what is dark matter made of', DARKM + '#ch8'],
+  ['找到暗物质了吗', 'has dark matter been found', DARKM + '#ch9'],
+  ['修正引力', 'MOND', DARKM + '#ch10'],
+  ['暗能量', 'dark matter vs dark energy', DARKM + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2038,6 +2049,11 @@ for (const q of ['leverage', 'how does leverage work']) {
 for (const q of ['股票是怎么成交的', 'how the stock market works']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === TRADE, `"${q}" opens the page ${TRADE} itself (got ${hit && hit.href})`);
+}
+// what-dark-matter-is: the question of the whole page opens the page itself.
+for (const q of ['暗物质', 'dark matter', '暗物质是什么', 'what is dark matter']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === DARKM, `"${q}" opens the page ${DARKM} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);
