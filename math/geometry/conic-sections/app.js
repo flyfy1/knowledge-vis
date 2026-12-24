@@ -178,7 +178,8 @@ function draw1() {
   ctx.fillStyle = C.text; ctx.fillRect(bx0, by + 13, q.L * sc, 4);
   ctx.restore();
   const kd = beta === 0 ? 'circleNote' : 'ellNote';
-  $('r1txt').textContent = t('s1readout', { d1: f2(q.d1), d2: f2(q.d2), sum: f2(q.sum), L: f2(q.L), a2: f2(2 * sh.a), c1: f2(q.toC1), c2: f2(q.toC2), note: t(kd) });
+  const p1 = f2(q.d1), p2 = f2(Number(f2(q.sum)) - Number(p1)); // the printed parts add up to the printed sum
+  $('r1txt').textContent = t('s1readout', { d1: p1, d2: p2, sum: f2(q.sum), L: f2(q.L), a2: f2(2 * sh.a), c1: p1, c2: p2, note: t(kd) });
 }
 
 /* ---------- step 2: pins and string ---------- */
