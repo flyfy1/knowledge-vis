@@ -114,9 +114,9 @@ s3ro: u₀ = {u0}: peak magnification A = {peak}; at t = {t} tE: u = {u}, A = {A
 lblSourceExt: source
 kRingLike: "a closed ring (the source covers the axis)"
 kTouch: "two crescents that meet at their tips (the edge of the source is exactly on the axis)"
-kArc: a stretched arc
-kTwo: two separate images
-s4deg: Each arc spans {deg}°.
+kArc: "two stretched arcs, each spanning {deg}°"
+kTwo: "two separate images, each spanning {deg}°"
+offScale: off the scale
 s4ro: β = {b}, source radius ρ = {r}: {kind}.
 lblObs: observer
 lblLensG: lens galaxy
@@ -235,7 +235,7 @@ lblFac: Source distance / lens distance
 recapTitle: Recap
 recap1: Light bends near a mass by α = 4GM/(c²b); the lens equation β = θ − 1/θ gives two images, and a source on the axis forms a ring.
 recap2: θE grows with the square root of the mass: milliarcseconds for stars (only a brightening, microlensing), arcseconds for galaxies and clusters (visible arcs and rings).
-recap3: Conversely, measuring the ring gives the lens’s total mass, whether it shines or not.
+recap3: Conversely, measuring the ring gives the total mass inside it, whether it shines or not.
 modelTitle: Scope and limits of the model
 modelText: Model: a point-mass lens, weak field, small angles and a thin lens, with distances subtracted Euclidean-style (an approximation at cosmological distances, where angular-diameter distances must be used). Real galaxy lenses are extended mass distributions that give more images and elliptical rings; the numbers show the order of magnitude and the mechanism.
 link0: → Convex Lens Imaging: how an ordinary lens forms images
