@@ -42,6 +42,7 @@ Real-time bidding: an auction while the page loads
 Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
 Counting signs: letters, syllables or words
+Silent letters
 Ping and ze: level and oblique tones
 Total fertility rate and the replacement level of 2.1
 The veil of ignorance · average rule vs maximin
@@ -62,6 +63,7 @@ Why Diseases Mostly Went One Way
 Bid shading: from second price to first price
 Why adults can't hear some foreign sounds
 Comparing Gini coefficients by country
+The Great Vowel Shift
 The halo effect: one impression colours every rating
 Heaps' law: the more you read, the slower new words come
 High Wages, Cheap Energy and Induced Innovation (Allen)
@@ -98,6 +100,7 @@ How Many Indigenous People Died After 1492
 Luck in hits: the parallel-worlds music experiment
 Duverger's tendency
 The Estates-General: voting by order or by head
+Etymological respelling
 Fake doors and minimum viable products
 Heritage language loss after school starts
 Independent Origins of Agriculture
@@ -136,6 +139,7 @@ Character frequency and coverage: a few thousand characters cover a book
 Common law vs civil law
 The long tail of overruns: the middle project is on budget, the average is not
 The grid method: how Linear B was read
+Deep and shallow spelling systems
 The demographic transition and why fertility falls
 The eight-legged essay
 Elite overproduction
@@ -200,6 +204,7 @@ Why revolutions take everyone by surprise (Kuran)
 An S-curve cannot tell you its ceiling
 The Black Death and Serfdom: Two Paths
 Plea bargains and settlements: how most cases end
+The trade-off in spelling reform
 States and Conversion
 Steam Engine Efficiency: From Newcomen to Cornwall
 What the original leaves out: he or she
@@ -216,6 +221,7 @@ Frontier: deciphering oracle bones, encoding rare characters, the future of hand
 The tragedy of the commons and how commons are governed
 Input and output: why you understand but can't speak
 Open questions about testing demand (2026)
+Frontier: autocorrect and language models (December 2026)
 Epidemics and Scapegoats
 How Farming Spread
 Floating rates: what a rate change does to the payment

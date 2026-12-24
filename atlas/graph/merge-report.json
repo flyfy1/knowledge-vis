@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2280,
-    "edges": 3905,
+    "nodes": 2286,
+    "edges": 3915,
     "trails": 14,
     "questions": 124,
-    "fragments": 430
+    "fragments": 431
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -26007,6 +26007,106 @@
       ]
     },
     {
+      "concept": "silent-letters",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "great-vowel-shift",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "great-vowel-shift",
+      "page": "vowel-space",
+      "taughtBy": [
+        "vowel-formants"
+      ]
+    },
+    {
+      "concept": "etymological-respelling",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "deep-orthography",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "deep-orthography",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "spelling-reform-tradeoff",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "english-spelling-frontier",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
       "concept": "foraging-return-rates",
       "page": "scarcity-moves",
       "taughtBy": [
@@ -30448,10 +30548,10 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4675437,
+  "sizeBytes": 4684267,
   "questionsBytes": 173006,
-  "combinedBytes": 4848443,
-  "indexBytes": 89320,
+  "combinedBytes": 4857273,
+  "indexBytes": 89537,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 231860,
@@ -30480,8 +30580,8 @@
     "computing.nodes": 515667,
     "computing.edges": 497063,
     "computing.questions": 2766,
-    "society.nodes": 466524,
-    "society.edges": 623553,
+    "society.nodes": 470145,
+    "society.edges": 627256,
     "society.questions": 3743,
     "tech.nodes": 90041,
     "tech.edges": 149822,
@@ -30496,7 +30596,7 @@
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 21195,
+    "titles.zh.society": 21369,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 6874,
@@ -30507,7 +30607,7 @@
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 24526,
+    "titles.en.society": 24712,
     "titles.en.tech": 5175
   },
   "titleBytes": {
@@ -30520,7 +30620,7 @@
     "titles.zh.life": 10109,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 21195,
+    "titles.zh.society": 21369,
     "titles.zh.tech": 4325,
     "titles.en.math": 3935,
     "titles.en.waves": 6874,
@@ -30531,12 +30631,12 @@
     "titles.en.life": 12210,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 24526,
+    "titles.en.society": 24712,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 116775
+  "upfrontBytes": 116992
 }

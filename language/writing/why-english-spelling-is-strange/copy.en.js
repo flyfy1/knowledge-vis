@@ -277,10 +277,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Language & Linguistics",
   "site.crumb.sub": "Writing",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../change/how-languages-change/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../../learning/why-learning-a-language-is-hard/\">How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?</a>: <a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">its chapter 2</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.3": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.4": "<a href=\"../how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../how-chinese-characters-work/#ch3\">its chapter 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../change/how-languages-change/\">Why Languages Change</a>",
-  "site.rel.2": "<a href=\"../../phonology/vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>",
-  "site.rel.3": "<a href=\"../how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>",
-  "site.rel.4": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>",
-  "site.rel.5": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>"
+  "site.rel.1": "<a href=\"../../phonology/vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>",
+  "site.rel.2": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>"
 };

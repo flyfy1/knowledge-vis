@@ -2195,6 +2195,15 @@ chapters.push(
   ['小语种翻译', 'low-resource languages', TRANSLATE + '#ch8'],
   ['谷歌翻译准确吗', 'is google translate accurate for japanese', TRANSLATE + '#ch10'],
 );
+// why-english-spelling-is-strange (2026-12-24, language/writing).
+const SPELLING = 'language/writing/why-english-spelling-is-strange/';
+chapters.push(
+  ['哑字母', 'why are there silent letters in English', SPELLING + '#ch2'],
+  ['元音大推移', 'great vowel shift explained', SPELLING + '#ch3'],
+  ['debt 为什么有 b', 'why is there a b in debt', SPELLING + '#ch5'],
+  ['正字法深度', 'is English phonetic', SPELLING + '#ch8'],
+  ['英语拼写改革', 'English spelling reform', SPELLING + '#ch9'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2601,6 +2610,11 @@ for (const q of ['一张纸能对折几次', 'how many times can you fold paper'
 for (const q of ['机器翻译的原理', 'how does google translate work']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === TRANSLATE, `"${q}" opens the page ${TRANSLATE} itself (got ${hit && hit.href})`);
+}
+// why-english-spelling-is-strange: the question of the whole page opens the page itself.
+for (const q of ['英语拼写为什么不规则', 'why is english spelling so weird']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SPELLING, `"${q}" opens the page ${SPELLING} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

@@ -140,7 +140,8 @@ const I18N = {
     "site.bl.6": "<a href=\"../../poetry/how-poems-keep-time/\">平仄怎么分：格律诗和英文诗的节奏是怎么来的</a>：<a href=\"../../poetry/how-poems-keep-time/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.7": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.8": "<a href=\"../../writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../../writing/how-chinese-characters-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.9": "<a href=\"../../writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../../writing/how-lost-scripts-are-read/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.9": "<a href=\"../../writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../../writing/how-lost-scripts-are-read/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.10": "<a href=\"../../writing/why-english-spelling-is-strange/\">英语单词为什么不按发音拼写</a>：<a href=\"../../writing/why-english-spelling-is-strange/#ch7\">该文第 7 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     docTitle: "Speech Sounds & Phonemes · From Mouth to Contrast",
@@ -281,7 +282,8 @@ const I18N = {
     "site.bl.6": "<a href=\"../../poetry/how-poems-keep-time/\">What Is Iambic Pentameter? How Poems Keep Time in English and Chinese</a>: <a href=\"../../poetry/how-poems-keep-time/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.7": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.8": "<a href=\"../../writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../../writing/how-chinese-characters-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.9": "<a href=\"../../writing/how-lost-scripts-are-read/\">How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read</a>: <a href=\"../../writing/how-lost-scripts-are-read/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.9": "<a href=\"../../writing/how-lost-scripts-are-read/\">How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read</a>: <a href=\"../../writing/how-lost-scripts-are-read/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.10": "<a href=\"../../writing/why-english-spelling-is-strange/\">Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift</a>: <a href=\"../../writing/why-english-spelling-is-strange/#ch7\">its chapter 7</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let lang=localStorage.getItem('knowledge-lang')||'zh';

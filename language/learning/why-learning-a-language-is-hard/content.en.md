@@ -142,7 +142,7 @@ quiz.low: <em>{k}</em> right out of {n}, about what guessing gives (at least thi
 
 At 0.1 the model drops from {=e.hit}% to {=e.low}%. That is what “I know they're different, but I can't hear it” looks like.
 
-The model has a single clue. Real speech also has timing, context and the shape of a mouth, so everyday life is kinder. When someone says “turn on the l…”, you already have the light. {.take}
+The model has a single clue. Real speech also has timing, context and the shape of a mouth, so everyday life is kinder. When someone says “turn on the l…”, you already have the light. Hearing a word clearly does not mean you can spell it; see [[why-english-spelling-is-strange#ch8|Why Is English Spelling So Weird?, chapter 8]]. {.take}
 
 ## Can adults train their ear and lose an accent? {#ch3}
 

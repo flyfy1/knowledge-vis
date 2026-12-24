@@ -111,6 +111,15 @@
      "to": "step1"
     }
    ]
+  },
+  {
+   "from": "why-english-spelling-is-strange",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step3"
+    }
+   ]
   }
  ],
  "related": [],

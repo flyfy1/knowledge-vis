@@ -123,7 +123,8 @@ const STRINGS = {
     "site.bl.3": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>",
     "site.bl.4": "<a href=\"../../change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../change/how-languages-change/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>：<a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.6": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../writing/why-english-spelling-is-strange/\">英语单词为什么不按发音拼写</a>：<a href=\"../../writing/why-english-spelling-is-strange/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Vowel Formants: F1 and F2 Chart for American English Vowels",
@@ -245,7 +246,8 @@ const STRINGS = {
     "site.bl.3": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">How Children Learn to Talk</a>",
     "site.bl.4": "<a href=\"../../change/how-languages-change/\">Why Languages Change</a>: <a href=\"../../change/how-languages-change/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../../learning/why-learning-a-language-is-hard/\">How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?</a>: <a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.6": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../writing/why-english-spelling-is-strange/\">Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift</a>: <a href=\"../../writing/why-english-spelling-is-strange/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

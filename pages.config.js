@@ -479,6 +479,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-cheese-is-made",
   "how-paper-folds",
   "how-machine-translation-works",
+  "why-english-spelling-is-strange",
   "scarcity-moves"
 ];
 
@@ -3493,6 +3494,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "没有人会读的文字，第一个字是怎么认出来的？罗塞塔石碑上写了什么，线形文字 B、玛雅文字和甲骨文怎样被读懂，哪些还没有，AI 能帮多少忙。五个可以动手的模型。", en: "How hieroglyphs were deciphered, what the Rosetta Stone says, how Linear B, Maya and Chinese oracle bones were read, and what AI can do with the rest." },
     tags: [{ zh: "古文字破译", en: "Decipherment" }, { zh: "圣书字", en: "Hieroglyphs" }, { zh: "甲骨文", en: "Oracle Bone Script" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "writing", stage: "senior", status: "live", path: "language/writing/how-lost-scripts-are-read/", created: "2026-12-24"
+  },
+  {
+    slug: "why-english-spelling-is-strange",
+    title: { zh: "英语单词为什么不按发音拼写", en: "Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift" },
+    desc: { zh: "英语单词为什么不按发音拼写？多数字母记的是六百年前的读音，后来元音整排挪了位，拼法却定住了；还有些字母是照着拉丁文添的，从来没人读过。五个可以动手的模型，看规则到底管得住多少词。", en: "Why is English spelling so weird? Most of it records how words sounded 600 years ago. Silent letters, the Great Vowel Shift, and what the rules still cover." },
+    tags: [{ zh: "英语拼写", en: "English Spelling" }, { zh: "不发音的字母", en: "Silent Letters" }, { zh: "元音大推移", en: "Great Vowel Shift" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "writing", stage: "senior", status: "live", path: "language/writing/why-english-spelling-is-strange/", created: "2026-12-24"
   },
   {
     slug: "is-the-golden-ratio-real",

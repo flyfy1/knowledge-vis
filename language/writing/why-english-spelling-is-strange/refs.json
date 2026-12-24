@@ -63,12 +63,46 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-languages-change",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-learning-a-language-is-hard",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-chinese-characters-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-languages-change",
   "vowel-space",
-  "how-chinese-characters-work",
-  "why-a-few-words-do-most-of-the-work",
   "why-a-few-firms-win"
  ],
  "bindings": [

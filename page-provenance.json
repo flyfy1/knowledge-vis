@@ -6518,6 +6518,21 @@
       "path": "language/statistics/how-machine-translation-works/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-english-spelling-is-strange": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-english-spelling-is-strange-20261224",
+      "kind": "original",
+      "sourceRevision": "525fb9c97a078a7e7d3687b43d6dfe279ae691c4",
+      "previousSourceRevision": "525fb9c97a078a7e7d3687b43d6dfe279ae691c4",
+      "scope": {
+        "zh": "整篇长文从零编写：英语拼写真的没有规律吗？；英语为什么有不发音的字母？从 knight 说起；元音大推移是什么？；是印刷工把拼写定住的吗？；debt 里的 b 是谁加的？；外来词为什么不改成英语的拼法？；拼写有没有在表示意思？；拼写规则到底能管住多少词？；英语拼写为什么改不动？；自动改错会改变英语拼写吗？；遇到生词怎么猜读音？",
+        "en": "Whole essay written from scratch: Does English spelling have any rules at all?; Why are there silent letters in English? The case of knight; What was the Great Vowel Shift?; Did printers freeze English spelling?; Who put the b in debt?; Why do borrowed words keep their foreign spelling?; Does English spelling carry meaning?; How many English words follow the rules?; Why don't we fix English spelling?; Will autocorrect change English spelling?; How do you pronounce a word you have never seen?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "language/writing/why-english-spelling-is-strange/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

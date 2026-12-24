@@ -78,6 +78,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-english-spelling-is-strange",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch4.p1",
    "to": "entropy",
    "anchor": "step2"
@@ -287,6 +292,15 @@
     {
      "from": "ch6",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-english-spelling-is-strange",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
     }
    ]
   },

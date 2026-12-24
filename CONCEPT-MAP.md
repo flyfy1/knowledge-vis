@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2280 个概念 · 3905 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2286 个概念 · 3915 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -4414,6 +4414,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 音变是成规律的：格林定律 / Regular sound change: Grimm’s law | ../language/change/how-languages-change/#ch2 | how-languages-change |
 | 谢林隔离模型：温和偏好推出强烈格局 / Schelling's segregation model: mild preferences, strong patterns | ../society/networks/how-small-choices-become-big-patterns/#ch1 | how-small-choices-become-big-patterns |
 | 数符号：字母、音节还是一字一词 / Counting signs: letters, syllables or words | ../language/writing/how-lost-scripts-are-read/#ch2 | how-lost-scripts-are-read |
+| 不发音的字母 / Silent letters | ../language/writing/why-english-spelling-is-strange/#ch2 | why-english-spelling-is-strange |
 | 平仄：平声和上、去、入 / Ping and ze: level and oblique tones | ../language/poetry/how-poems-keep-time/#ch2 | how-poems-keep-time |
 | 总和生育率与更替水平 2.1 / Total fertility rate and the replacement level of 2.1 | ../society/population/why-fewer-babies/#ch2 | why-fewer-babies |
 | 无知之幕 · 平均原则与最大最小原则 / The veil of ignorance · average rule vs maximin | ../psychology/ethics/veil-of-ignorance/#step0 | veil-of-ignorance#step0 |
@@ -4434,6 +4435,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 压价：第二价格换成第一价格以后 / Bid shading: from second price to first price | ../economics/markets/how-online-ads-pay-a-page/#ch4 | how-online-ads-pay-a-page |
 | 为什么听不出外语里的音 / Why adults can't hear some foreign sounds | ../language/learning/why-learning-a-language-is-hard/#ch2 | why-learning-a-language-is-hard |
 | 各国基尼系数能不能直接比 / Comparing Gini coefficients by country | ../society/inequality/why-the-rich-get-richer/#ch3 | why-the-rich-get-richer |
+| 元音大推移 / The Great Vowel Shift | ../language/writing/why-english-spelling-is-strange/#ch3 | why-english-spelling-is-strange |
 | 光环效应：总印象渗进每一项评分 / The halo effect: one impression colours every rating | ../society/work/why-performance-ratings-go-wrong/#ch2 | why-performance-ratings-go-wrong |
 | 希普斯定律：读得越多，新词来得越慢 / Heaps' law: the more you read, the slower new words come | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch2 | why-a-few-words-do-most-of-the-work |
 | 高工资、廉价能源与诱致性创新（Allen） / High Wages, Cheap Energy and Induced Innovation (Allen) | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch3 | why-the-industrial-revolution-started-in-britain |
@@ -4470,6 +4472,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 走红里的运气：平行世界的音乐实验 / Luck in hits: the parallel-worlds music experiment | ../society/networks/why-some-things-go-viral/#ch5 | why-some-things-go-viral |
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
 | 三级会议：按等级投票还是按人头投票 / The Estates-General: voting by order or by head | ../history/states/what-caused-the-french-revolution/#ch6 | what-caused-the-french-revolution |
+| 词源改写 / Etymological respelling | ../language/writing/why-english-spelling-is-strange/#ch5 | why-english-spelling-is-strange |
 | 假门测试和最小可行产品 / Fake doors and minimum viable products | ../economics/markets/will-anyone-want-it/#ch4 | will-anyone-want-it |
 | 一上学，家里的语言为什么变少 / Heritage language loss after school starts | ../language/change/how-a-home-language-gets-lost/#ch3 | how-a-home-language-gets-lost |
 | 农业的几个起点 / Independent Origins of Agriculture | ../history/economy/why-farming-began/#ch6 | why-farming-began |
@@ -4508,6 +4511,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 大陆法系和英美法系的区别 / Common law vs civil law | ../society/law/how-courts-decide/#ch6 | how-courts-decide |
 | 超支的长尾：中间的项目不超，平均却超 80% / The long tail of overruns: the middle project is on budget, the average is not | ../society/work/why-projects-run-late/#ch6 | why-projects-run-late |
 | 格子法：线形文字 B 的破译 / The grid method: how Linear B was read | ../language/writing/how-lost-scripts-are-read/#ch5 | how-lost-scripts-are-read |
+| 拼写的深浅：读和写各能猜对多少 / Deep and shallow spelling systems | ../language/writing/why-english-spelling-is-strange/#ch8 | why-english-spelling-is-strange |
 | 人口转变与生育率为什么下降 / The demographic transition and why fertility falls | ../society/population/why-fewer-babies/#ch5 | why-fewer-babies |
 | 八股文 / The eight-legged essay | ../history/states/how-the-keju-selected-officials/#ch7 | how-the-keju-selected-officials |
 | 精英过剩 / Elite overproduction | ../history/states/why-dynasties-cycle/#ch4 | why-dynasties-cycle |
@@ -4572,6 +4576,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | S 形曲线猜不出顶 / An S-curve cannot tell you its ceiling | ../history/technology/why-inventions-spread-slowly/#ch9 | why-inventions-spread-slowly |
 | 黑死病与农奴制：西欧瓦解，东欧加强 / The Black Death and Serfdom: Two Paths | ../history/economy/what-the-black-death-changed/#ch8 | what-the-black-death-changed |
 | 认罪认罚与和解：多数案子怎样结束 / Plea bargains and settlements: how most cases end | ../society/law/how-courts-decide/#ch9 | how-courts-decide |
+| 拼写改革的难处 / The trade-off in spelling reform | ../language/writing/why-english-spelling-is-strange/#ch9 | why-english-spelling-is-strange |
 | 国家与改信 / States and Conversion | ../society/religion/how-religions-spread/#ch7 | how-religions-spread |
 | 蒸汽机的效率：从纽科门到康沃尔 / Steam Engine Efficiency: From Newcomen to Cornwall | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch7 | why-the-industrial-revolution-started-in-britain |
 | 原文没说，译文必须说：他还是她 / What the original leaves out: he or she | ../language/statistics/how-machine-translation-works/#ch7 | how-machine-translation-works |
@@ -4588,6 +4593,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 公地悲剧与公地治理 / The tragedy of the commons and how commons are governed | ../society/cooperation/why-strangers-cooperate/#ch8 | why-strangers-cooperate |
 | 看得懂却说不出：输入和输出 / Input and output: why you understand but can't speak | ../language/learning/why-learning-a-language-is-hard/#ch8 | why-learning-a-language-is-hard |
 | 需求检验的未解问题（2026） / Open questions about testing demand (2026) | ../economics/markets/will-anyone-want-it/#ch10 | will-anyone-want-it |
+| 前沿：自动改错和语言模型（2026 年 12 月） / Frontier: autocorrect and language models (December 2026) | ../language/writing/why-english-spelling-is-strange/#ch10 | why-english-spelling-is-strange |
 | 瘟疫与替罪羊 / Epidemics and Scapegoats | ../history/economy/what-the-black-death-changed/#ch9 | what-the-black-death-changed |
 | 农业怎么传开 / How Farming Spread | ../history/economy/why-farming-began/#ch9 | why-farming-began |
 | 浮动利率：利率变了月供怎么变 / Floating rates: what a rate change does to the payment | ../economics/money/where-a-mortgage-payment-goes/#ch6 | where-a-mortgage-payment-goes |
@@ -5047,7 +5053,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-459 个页面拥有 2277 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+460 个页面拥有 2283 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9713,6 +9719,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 唯一解距离：要多少文字才够 / Unicity distance: how much text is enough | `language/writing/how-lost-scripts-are-read/#ch6` |
 | 还没破译的文字：线形文字 A、印度河、朗格朗格 / Undeciphered scripts: Linear A, Indus, rongorongo | `language/writing/how-lost-scripts-are-read/#ch9` |
 | 前沿：AI 与古文字破译（2026 年 12 月） / Frontier: AI and decipherment (December 2026) | `language/writing/how-lost-scripts-are-read/#ch10` |
+
+### 英语单词为什么不按发音拼写 / Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift
+
+`language/writing/why-english-spelling-is-strange/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 不发音的字母 / Silent letters | `language/writing/why-english-spelling-is-strange/#ch2` |
+| 元音大推移 / The Great Vowel Shift | `language/writing/why-english-spelling-is-strange/#ch3` |
+| 词源改写 / Etymological respelling | `language/writing/why-english-spelling-is-strange/#ch5` |
+| 拼写的深浅：读和写各能猜对多少 / Deep and shallow spelling systems | `language/writing/why-english-spelling-is-strange/#ch8` |
+| 拼写改革的难处 / The trade-off in spelling reform | `language/writing/why-english-spelling-is-strange/#ch9` |
+| 前沿：自动改错和语言模型（2026 年 12 月） / Frontier: autocorrect and language models (December 2026) | `language/writing/why-english-spelling-is-strange/#ch10` |
 
 ### 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
 

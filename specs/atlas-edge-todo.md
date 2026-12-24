@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3847 linked page pairs · 2427 covered by an atlas edge · 14 with no concept on one side · **1406 to do**.
+3858 linked page pairs · 2434 covered by an atlas edge · 14 with no concept on one side · **1410 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -4760,6 +4760,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-learning-a-language-is-hard#ch2` → `phonemes#step1`: foreign-accent-perception → phonemes
 
+## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 英语单词为什么不按发音拼写 / Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift
+
+- `why-learning-a-language-is-hard#ch2` → `why-english-spelling-is-strange#ch8`: foreign-accent-perception → deep-orthography
+
 ## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
 
 - `why-learning-a-language-is-hard#ch9` → `what-keeps-us-going#ch4`: ? → goal-gradient-middle-slump
@@ -4816,6 +4820,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-a-few-words-do-most-of-the-work#ch3` → `how-languages-change#ch9`: word-length-efficient-coding → glottochronology
 
+## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 英语单词为什么不按发音拼写 / Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift
+
+- `why-a-few-words-do-most-of-the-work#ch3` → `why-english-spelling-is-strange#ch8`: word-length-efficient-coding → deep-orthography
+
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
 
 - `why-a-few-words-do-most-of-the-work#ch6` → `embeddings#step1`: ? → embeddings
@@ -4861,6 +4869,14 @@ anchor; a link to the page top has no anchor).
 ## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
 
 - `how-lost-scripts-are-read#ch10` → `do-animals-have-language#ch10`: decipherment-frontier → animal-communication-frontier
+
+## 英语单词为什么不按发音拼写 / Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
+
+- `why-english-spelling-is-strange#ch8` → `why-a-few-words-do-most-of-the-work#ch3`: deep-orthography → word-length-efficient-coding
+
+## 英语单词为什么不按发音拼写 / Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift → 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?
+
+- `why-english-spelling-is-strange#ch11` → `why-learning-a-language-is-hard#ch2`: ? → foreign-accent-perception
 
 ## 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
 
