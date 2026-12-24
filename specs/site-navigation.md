@@ -180,7 +180,7 @@ never have a floating button over its words.
   search and notes buttons and the "saved for offline" message are transparent and let presses through. They come back
   0.35 s after the last sign has left. A button reached with the keyboard shows itself. Selecting text and the note toolbar
   are not affected. A page needs no rule or script of its own for this.
-- **Checks:** `node tests/urgent-signs.cjs` fails when a block with an emergency number is not listed.
+- **Checks:** `node tests/urgent-signs.cjs` fails when a block with an emergency number is not listed; it runs in `scripts/deploy-pi.py`.
   `PACK_DIR=<package> node tests/urgent-clear-browser.cjs [part of a path]` scrolls every sign through three phone
   screens and one of 1180 px, zh and en, signed in and out, and fails when anything fixed covers a word.
 
