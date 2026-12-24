@@ -97,6 +97,8 @@ function animate(name, ms, frame, done) {
 function stopAnim(name) { if (anims[name]) { cancelAnimationFrame(anims[name].id); delete anims[name]; } }
 function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frame(1); if (a.done) a.done(); }); }
 
+// Chinese sentences follow each other without a space.
+const gap = () => (document.documentElement.lang.startsWith('zh') ? '' : ' ');
 /* ---------- step 0: first price, rival bid known ---------- */
 function draw0() {
   const v = num('v0'), r = num('r0'), b = num('b0');
@@ -107,7 +109,7 @@ function draw0() {
   ctx.save(); clipTo(ctx, m); ctx.strokeStyle = C.cyan; ctx.lineWidth = 2.6; ctx.beginPath(); ctx.moveTo(m.x(0), m.y(0)); ctx.lineTo(m.x(r), m.y(0)); ctx.stroke();
   ctx.beginPath(); ctx.moveTo(m.x(r), m.y(v - r)); ctx.lineTo(m.x(100), m.y(v - 100)); ctx.stroke(); ctx.restore();
   const u = M.fpPayoff(v, b, r); dot(ctx, m.x(b), m.y(u), 6, C.text);
-  $('out0').textContent = t(b > r ? 's0win' : 's0lose', { b, r, u: fmt(u) }) + ' ' + (r < v ? t('s0best', { r, g: fmt(v - r) }) : t('s0none'));
+  $('out0').textContent = t(b > r ? 's0win' : 's0lose', { b, r, u: fmt(u) }) + gap() + (r < v ? t('s0best', { r, g: fmt(v - r) }) : t('s0none'));
 }
 
 /* ---------- step 1: first price, rival bid unknown ---------- */
@@ -122,8 +124,9 @@ function draw1() {
   M.RIVALS.forEach((r, i) => { const jy = ((i * 0.6180339887) % 1); ctx.fillStyle = r < b ? 'rgba(255,180,84,0.75)' : 'rgba(85,101,122,0.75)'; ctx.fillRect(A.x(r) - 1, A.y(0.06 + 0.88 * jy) - 1, 2, 2); });
   ctx.restore();
   vline(ctx, A, b, C.text, [], 1.6);
-  const yMax = 26, yMin = -12;
-  const B = panel(ctx, W, { top: 164, bottom: H - 26, xMin: 0, xMax: 100, yMin, yMax, yTicks: [-10, 0, 10, 20], title: t('c1b', { v }) });
+  const yMax = 26, yMin = Math.min(-12, v - 102), st = yMin > -32 ? 10 : yMin > -62 ? 20 : 30, tk = []; // deep enough for a bid of 100
+  for (let q = Math.ceil(yMin / st) * st; q <= yMax; q += st) tk.push(q);
+  const B = panel(ctx, W, { top: 164, bottom: H - 26, xMin: 0, xMax: 100, yMin, yMax, yTicks: tk, title: t('c1b', { v }) });
   vline(ctx, B, M.fpBest(v), C.green);
   curve(ctx, B, x => M.fpExpected(v, x), 0, 100, C.cyan);
   ring(ctx, B.x(b), B.y(Math.max(yMin, M.fpExpected(v, b))), 7, C.cyan);
@@ -155,7 +158,7 @@ function draw2() {
   const here = b > r ? t('s2win', { r, u: fmt(you) }) : t('s2lose', { r });
   const tr = v > r ? t('s2truthWin', { u: fmt(truth) }) : t('s2truthLose');
   const over = b === v ? t('s2same') : t(b < v ? 's2under' : 's2over', { lo, hi, gap: fmt(Math.abs(b - v)), el: fmt(M.spExpectedLoss(v, b), 2) });
-  $('out2').textContent = here + ' ' + tr + ' ' + t('s2all', { g: fmt(Math.max(0, cmp.maxGain)) }) + ' ' + over;
+  $('out2').textContent = here + gap() + tr + gap() + t('s2all', { g: fmt(Math.max(0, cmp.maxGain)) }) + gap() + over;
 }
 
 /* ---------- step 3: revenue of the two sealed-bid rules ---------- */
@@ -191,7 +194,7 @@ function draw3() {
   if (!k) { $('out3').textContent = t('s3empty', { n, th, f: fmt(M.eqBidFactor(n), 3) }); return; }
   const F = M.meanSd(R.map(q => q.first)), S = M.meanSd(R.map(q => q.second));
   const last = t('s3last', { w: cur.winner + 1, hv: fmt(cur.high), p1: fmt(cur.first, 2), p2: fmt(cur.second) });
-  $('out3').textContent = last + ' ' + t('s3readout', { k, cap: CAP3, a1: fmt(F.m, 2), a2: fmt(S.m, 2), th, d1: k > 1 ? fmt(F.sd, 1) : '—', d2: k > 1 ? fmt(S.sd, 1) : '—', t1: fmt(M.sdFirst(n), 1), t2: fmt(M.sdSecond(n), 1) });
+  $('out3').textContent = last + gap() + t('s3readout', { k, cap: CAP3, a1: fmt(F.m, 2), a2: fmt(S.m, 2), th, d1: k > 1 ? fmt(F.sd, 1) : '—', d2: k > 1 ? fmt(S.sd, 1) : '—', t1: fmt(M.sdFirst(n), 1), t2: fmt(M.sdSecond(n), 1) });
 }
 
 /* ---------- step 4: rising and falling clocks ---------- */
@@ -271,7 +274,7 @@ function draw5() {
   if (!k) { $('out5').textContent = t('s5empty', { th: fmt(th, 2), be }); return; }
   const ms = M.meanSd(L.map(a => a.profit)), lossShare = L.filter(a => a.profit < 0).length / k;
   const last = L[k - 1];
-  $('out5').textContent = t('s5last', { we: fmt(last.est[last.winner], 2), pay: fmt(last.pay, 2), u: fmt(last.profit, 2) }) + ' ' +
+  $('out5').textContent = t('s5last', { we: fmt(last.est[last.winner], 2), pay: fmt(last.pay, 2), u: fmt(last.profit, 2) }) + gap() +
     t('s5readout', { k, m: fmt(ms.m, 2), th: fmt(th, 2), loss: pct(lossShare), be });
 }
 
