@@ -1,0 +1,39 @@
+{
+  "slug": "which-shapes-tile-a-floor",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "arts",
+  "subtopic": "visual",
+  "stage": "senior",
+  "path": "arts/visual/which-shapes-tile-a-floor/",
+  "tags": [
+    { "zh": "密铺", "en": "Tessellation" },
+    { "zh": "对称", "en": "Symmetry" },
+    { "zh": "非周期铺砌", "en": "Aperiodic Tiling" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "dynamicKeys": {
+    "u": ["deg", "pct"],
+    "ch1": ["add", "closed"],
+    "ch1.say": ["start", "open", "dead", "alone", "mixed", "never"],
+    "ch2": ["all"],
+    "ch2.h": ["aria"],
+    "ch2.say": ["start", "go", "ring", "fill", "bad", "dent"],
+    "ch4": ["okay", "crossed"],
+    "ch4.h": ["aria"],
+    "ch4.side": ["0", "1", "2", "3"],
+    "ch4.say": ["bad", "flat", "slide", "half", "quarter"],
+    "ch5": ["none", "yes", "turn"],
+    "ch5.say": ["p1", "p2", "pm", "pg", "cm", "pmm", "pmg", "pgg", "cmm", "p4", "p4m", "p4g", "p3", "p3m1", "p31m", "p6", "p6m"],
+    "ch7.say": ["start", "go"],
+    "ch9.read": ["all", "mir", "share", "tried", "hit", "best", "a", "b", "kind"],
+    "ch9.kind": ["hat", "turtle", "one", "other"],
+    "ch9.say": ["grow", "ready", "shift", "bend", "hat", "turtle", "one"]
+  },
+  "generators": [
+    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }
+  ]
+}

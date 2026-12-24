@@ -1,0 +1,87 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "which-shapes-tile-a-floor",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "polygon-angles",
+   "anchor": "step7"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "polygon-angles",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "perimeter-area",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p2",
+   "to": "symmetry-rotation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "symmetry-rotation",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "linear-transform",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "is-the-golden-ratio-real",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "is-the-golden-ratio-real",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "polygon-angles",
+  "perimeter-area",
+  "symmetry-rotation",
+  "linear-transform",
+  "why-atoms-stick-together",
+  "is-the-golden-ratio-real",
+  "what-computers-cannot-compute"
+ ],
+ "bindings": [
+  "c.sets",
+  "c.types",
+  "c.alone",
+  "c.mixed",
+  "c.never",
+  "g.n",
+  "p.phi",
+  "p.close",
+  "h.all",
+  "h.mir",
+  "h.share",
+  "h.win",
+  "h.best",
+  "h.tried"
+ ]
+}
