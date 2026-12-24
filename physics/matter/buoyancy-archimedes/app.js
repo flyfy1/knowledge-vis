@@ -92,7 +92,7 @@ function springScale(ctx, cx, topY, hookY, reading, full) {
   ctx.fillStyle = '#1d2a3a'; ctx.strokeStyle = C.wall; ctx.fillRect(cx - hw / 2, y0, hw, hh); ctx.strokeRect(cx - hw / 2, y0, hw, hh);
   const py = y0 + 6 + (hh - 12) * Math.min(1, reading / full);
   ctx.strokeStyle = C.cyan; ctx.lineWidth = 1.2; ctx.beginPath();
-  const turns = 7; for (let i = 0; i <= turns * 2; i++) { const yy = y0 + 4 + (py - y0 - 4) * i / (turns * 2); ctx.lineTo(cx + (i % 2 ? 5 : -5), yy); } ctx.stroke();
+  const turns = py - y0 < 14 ? 3 : 7; for (let i = 0; i <= turns * 2; i++) { const yy = y0 + 4 + (py - y0 - 4) * i / (turns * 2); ctx.lineTo(cx + (i % 2 ? 5 : -5), yy); } ctx.stroke();
   ctx.fillStyle = C.cyan; ctx.fillRect(cx - hw / 2 + 2, py - 1.5, hw - 4, 3);
   ctx.strokeStyle = C.ghost; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(cx, y0 + hh); ctx.lineTo(cx, hookY); ctx.stroke();
   ctx.restore();
@@ -139,13 +139,14 @@ function draw0() {
 
 /* ---------- step 1: pressure on the faces ---------- */
 function draw1() {
-  const z = num('z1'), f = M.faces(z), B = M.BLOCK;
+  const z = num('z1'), L1 = M.LIQ[s1.liq], f = M.faces(z, L1), B = M.BLOCK;
+  $('liq1').querySelectorAll('button').forEach(b => { b.textContent = t(LIQKEY[b.dataset.liq]); b.setAttribute('aria-pressed', String(b.dataset.liq === s1.liq)); });
   $('z1v').textContent = z.toFixed(1);
   const { ctx, W, H } = fitCanvas($('c1'));
   title(ctx, t('c1scene'), 8, 19, W - 16);
-  const s = 7, surf = 52, cx = W / 2, bw = B.a * s, bh = B.h * s, k = 14; // k: px per N
+  const s = 6, surf = 84, cx = W / 2, bw = B.a * s, bh = B.h * s, k = 14; // k: px per N
   const bot = surf + z * s, topY = bot - bh;
-  tank(ctx, cx - Math.min(150, W / 2 - 20), cx + Math.min(150, W / 2 - 20), 32, surf, surf + 20 * s + 78);
+  tank(ctx, cx - Math.min(150, W / 2 - 20), cx + Math.min(150, W / 2 - 20), 62, surf, surf + 20 * s + 84, { oil: 'rgba(232,201,90,0.25)', water: C.water, brine: 'rgba(183,156,255,0.25)' }[s1.liq], LIQCOL[s1.liq]);
   ctx.save(); ctx.strokeStyle = C.ghost; ctx.lineWidth = 1.2; ctx.beginPath(); ctx.moveTo(cx, 26); ctx.lineTo(cx, topY); ctx.stroke();
   ctx.fillStyle = C.metal; ctx.fillRect(cx - bw / 2, topY, bw, bh); ctx.strokeStyle = C.wall; ctx.strokeRect(cx - bw / 2, topY, bw, bh); ctx.restore();
   // side pressures: short grey arrows at three depths on the submerged part
@@ -157,15 +158,16 @@ function draw1() {
   }
   if (f.Ftop > 0) arrow(ctx, cx - 6, topY - 4 - f.Ftop * k, cx - 6, topY - 2, C.pink, 3.5);
   arrow(ctx, cx + 6, bot + 4 + f.Fbot * k, cx + 6, bot + 2, C.cyan, 3.5);
-  const A = panel(ctx, W, { top: 322, bottom: H - 26, xMin: 0, xMax: 20, yMin: 0, yMax: 5, yTicks: [0, 1, 2, 3, 4, 5], xTicks: [0, 4, 8, 12, 16, 20], title: t('c1plot') });
-  const curve = fn => { const p = []; for (let i = 0; i <= 200; i++) { const v = 20 * i / 200; p.push([A.x(v), A.y(fn(M.faces(v)))]); } return p; };
+  const A = panel(ctx, W, { top: 312, bottom: H - 26, xMin: 0, xMax: 20, yMin: 0, yMax: 6, yTicks: [0, 2, 4, 6], xTicks: [0, 4, 8, 12, 16, 20], title: t('c1plot') });
+  const curve = fn => { const p = []; for (let i = 0; i <= 200; i++) { const v = 20 * i / 200; p.push([A.x(v), A.y(fn(M.faces(v, L1)))]); } return p; };
   path(ctx, curve(q => q.Ftop), C.pink, 2.2); path(ctx, curve(q => q.Fbot), C.cyan, 2.2); path(ctx, curve(q => q.net), C.orange, 2.6);
   ctx.save(); ctx.strokeStyle = C.ghost; ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.moveTo(A.x(8), A.P.t); ctx.lineTo(A.x(8), A.P.b); ctx.stroke(); ctx.restore();
   dot(ctx, A.x(z), A.y(f.Ftop), C.pink, 5); dot(ctx, A.x(z), A.y(f.Fbot), C.cyan, 5); dot(ctx, A.x(z), A.y(f.net), C.orange, 5.5);
-  $('r1').textContent = t('s1readout', { z: z.toFixed(1), Fbot: fmt(f.Fbot), Ftop: fmt(f.Ftop), net: fmt(f.net), Fb: fmt(M.lowered(z).Fb) });
+  $('r1').textContent = t('s1readout', { liq: t(LIQKEY[s1.liq]).replace(/\s*[\d.]+$/, ''), z: z.toFixed(1), Fbot: fmt(f.Fbot), Ftop: fmt(f.Ftop), net: fmt(f.net), Fb: fmt(M.lowered(z, L1).Fb) });
 }
 
 /* ---------- step 2: overflow can ---------- */
+const s1 = { liq: 'water' };
 const s2 = { mat: 'al', rec: new Map() };
 function buildMats2() {
   const box = $('mats2');
@@ -174,10 +176,10 @@ function buildMats2() {
     b.addEventListener('click', () => { s2.mat = k; record2(); draw2(); }); box.appendChild(b);
   });
 }
-function record2() { const V = num('V2'); s2.rec.set(s2.mat + '|' + V, { mat: s2.mat, V }); }
+function record2() { const V = num('V2'), part = num('p2') / 100; s2.rec.set(s2.mat + '|' + V + '|' + part, { mat: s2.mat, V, part }); }
 function draw2() {
-  const V = num('V2'), k = s2.mat, q = M.overflow(k, V);
-  $('V2v').textContent = String(V);
+  const V = num('V2'), k = s2.mat, part = num('p2') / 100, q = M.overflow(k, V, 1, part);
+  $('V2v').textContent = String(V); $('p2v').textContent = num('p2') + '%';
   $('mats2').querySelectorAll('button').forEach(b => { b.textContent = t(MATKEY[b.dataset.mat]); b.setAttribute('aria-pressed', String(b.dataset.mat === k)); });
   $('lg2').innerHTML = `<span class="lg"><span class="sw sw-ghost"></span><span>${t('s2lgLine')}</span></span><span class="lg"><span>${t('s2lgPts')}</span></span>` +
     Object.keys(M.MATS).map(m => `<span class="lg"><span class="sw" style="background:${MATCOL[m]};border-radius:50%;width:10px;height:10px"></span><span>${t(MATKEY[m])}</span></span>`).join('');
@@ -187,7 +189,7 @@ function draw2() {
   const s = 6, canW = 16 * s, canX = Math.max(14, W / 2 - canW - 20), canTop = 110, canBot = 220, rim = canTop + 10;
   tank(ctx, canX, canX + canW, canTop, rim, canBot);
   ctx.save(); ctx.strokeStyle = C.wall; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(canX + canW, rim + 2); ctx.lineTo(canX + canW + 26, rim + 12); ctx.stroke(); ctx.restore();
-  const side = Math.cbrt(V) * s, ox = canX + canW / 2, oy = rim + 14;
+  const side = Math.cbrt(V) * s, ox = canX + canW / 2, oy = part === 1 ? rim + 14 : rim - side * (1 - part);
   springScale(ctx, ox, 26, oy, q.reading, M.N(8.9 * 400) * 1.05);
   ctx.save(); ctx.fillStyle = MATCOL[k]; ctx.fillRect(ox - side / 2, oy, side, side); ctx.strokeStyle = C.wall; ctx.strokeRect(ox - side / 2, oy, side, side); ctx.restore();
   const bx = canX + canW + 40, bw = 8 * s, bTop = 140, bBot = 220, beakerCap = 450, lvl = bBot - (bBot - bTop) * q.spilledMass / beakerCap;
@@ -197,9 +199,10 @@ function draw2() {
   const A = panel(ctx, W, { top: 262, bottom: H - 26, xMin: 0, xMax: 450, yMin: 0, yMax: 4.5, yTicks: [0, 1, 2, 3, 4], xTicks: [0, 100, 200, 300, 400], title: t('c2plot') });
   path(ctx, [[A.x(0), A.y(0)], [A.x(450), A.y(M.N(450))]], C.ghost, 1.6, [6, 5]);
   const mats = Object.keys(M.MATS);
-  s2.rec.forEach(r => { const off = (mats.indexOf(r.mat) - 1.5) * 4; dot(ctx, A.x(r.V) + off, A.y(M.overflow(r.mat, r.V).Fb), MATCOL[r.mat], 4.2); });
-  dot(ctx, A.x(V), A.y(q.Fb), MATCOL[k], 7, true);
-  $('r2').textContent = cap(t('s2readout', { mat: t(MATKEY[k]), V, W: fmt(q.W), read: fmt(q.reading), Fb: fmt(q.Fb), sm: fmt(q.spilledMass, 0), sw: fmt(q.spilledWeight) }));
+  // same place, different sizes: dots of several materials on one spot show as rings
+  [...s2.rec.values()].sort((a, b) => mats.indexOf(a.mat) - mats.indexOf(b.mat)).forEach(r => dot(ctx, A.x(r.V * r.part), A.y(M.overflow(r.mat, r.V, 1, r.part).Fb), MATCOL[r.mat], 7.5 - 1.7 * mats.indexOf(r.mat)));
+  dot(ctx, A.x(V * part), A.y(q.Fb), MATCOL[k], 7, true);
+  $('r2').textContent = cap(t(part === 1 ? 's2readout' : 's2part', { mat: t(MATKEY[k]), V, p: num('p2'), Vs: fmt(V * part, 0), W: fmt(q.W, 3), read: fmt(q.reading, 3), Fb: fmt(q.Fb, 3), sm: fmt(q.spilledMass, 0), sw: fmt(q.spilledWeight, 3) }));
 }
 
 /* ---------- step 3: float, hover or sink ---------- */
@@ -249,7 +252,7 @@ function draw3() {
   s3.trail.forEach(p => { const qq = M.settle(p.r, M.LIQ[p.liq]); dot(ctx, A.x(p.r), A.y(qq.frac), LIQCOL[p.liq], 3.2); });
   ctx.save(); ctx.strokeStyle = LIQCOL[s3.liq]; ctx.globalAlpha = 0.6; ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.moveTo(A.x(L), A.P.t); ctx.lineTo(A.x(L), A.P.b); ctx.stroke(); ctx.restore();
   dot(ctx, A.x(r), A.y(q.frac), LIQCOL[s3.liq], 6.5, true);
-  const p = { liq: t(LIQKEY[s3.liq]).replace(/\s*[\d.]+$/, ''), ro: r.toFixed(2), rl: L.toFixed(2), W: fmt(q.W), Fb: fmt(q.Fb), N: fmt(q.support), pct: fmt(q.frac * 100, 1) };
+  const p = { liq: t(LIQKEY[s3.liq]).replace(/\s*[\d.]+$/, ''), ro: r.toFixed(2), rl: L.toFixed(2), W: fmt(q.W), Fb: fmt(q.Fb), N: fmt(q.support), pct: fmt(q.frac * 100, 1), fm: fmt(q.FbMax) };
   $('r3o').textContent = t(q.state === 'float' ? 's3float' : q.state === 'hover' ? 's3hover' : 's3sink', p);
 }
 
@@ -262,16 +265,16 @@ function draw4() {
   title(ctx, t('c4scene'), 8, 19, W - 16);
   const s = Math.min(12, (W - 60) / (Bt.L + 6)), surf = 110, bl = Bt.L * s, cx = W / 2, floor = surf + 9 * s + 8;
   tank(ctx, 14, W - 14, 40, surf, Math.min(floor, 232));
-  const bottomY = q.sinks ? Math.min(floor, 232) - 3 : surf + q.draft * s, hp = H4 * s;
+  const bottomY = q.sinks ? Math.min(floor, 232) - 12 : surf + q.draft * s, hp = H4 * s;
   ctx.save();
   if (q.sinks) { ctx.translate(cx, bottomY); ctx.rotate(-0.08); ctx.translate(-cx, -bottomY); }
   // hull (open box): bottom + two ends; cargo as a block inside
   ctx.fillStyle = 'rgba(150,165,185,0.25)'; ctx.fillRect(cx - bl / 2, bottomY - hp, bl, hp);
   const cargoH = Math.min(hp - 2, (c / 1500) * hp * 0.9);
   if (c > 0) { ctx.fillStyle = '#c89a5a'; ctx.fillRect(cx - bl * 0.3, bottomY - 3 - cargoH, bl * 0.6, cargoH); }
+  if (q.sinks) { ctx.fillStyle = C.water; ctx.fillRect(cx - bl / 2 + 2, bottomY - hp, bl - 4, hp - 2); }
   ctx.strokeStyle = q.sinks ? C.pink : C.metal; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(cx - bl / 2, bottomY - hp); ctx.lineTo(cx - bl / 2, bottomY); ctx.lineTo(cx + bl / 2, bottomY); ctx.lineTo(cx + bl / 2, bottomY - hp); ctx.stroke();
   ctx.restore();
-  if (q.sinks) { ctx.save(); ctx.fillStyle = C.water; ctx.fillRect(cx - bl / 2 + 2, bottomY - hp, bl - 4, hp - 2); ctx.restore(); }
   const yMax = 11, A = panel(ctx, W, { top: 262, bottom: H - 26, xMin: 0, xMax: 1500, yMin: 0, yMax, yTicks: [0, 2, 4, 6, 8, 10], xTicks: [0, 300, 600, 900, 1200, 1500], title: t('c4plot') });
   const cmax = Math.max(0, Math.min(1500, q.maxCargo));
   path(ctx, [[A.x(0), A.y(M.boat(H4, 0).draft)], [A.x(cmax), A.y(M.boat(H4, cmax).draft)]], C.cyan, 2.4);
@@ -279,7 +282,7 @@ function draw4() {
   s4.trail.forEach(p => { const qq = M.boat(p.H, p.c); if (p.H === H4) dot(ctx, A.x(p.c), A.y(Math.min(yMax, qq.draft)), qq.sinks ? C.pink : C.text, 3); });
   dot(ctx, A.x(c), A.y(Math.min(yMax, q.draft)), q.sinks ? C.pink : C.cyan, 6.5, true);
   const p = { H: H4.toFixed(1), c, m: q.mass, d: fmt(q.draft, 1), fb: fmt(q.freeboard, 1), avg: fmt(q.avg, 2), left: Math.max(0, q.maxCargo - c), max: Math.max(0, q.maxCargo), lv: fmt(q.lumpV, 0), lf: fmt(q.lumpFb), lw: fmt(q.lumpW) };
-  $('r4').textContent = q.maxCargo <= 0 && c === 0 ? t('s4none', p) : t(q.sinks ? 's4sink' : q.freeboard < 1e-9 ? 's4rim' : 's4float', p);
+  $('r4').textContent = q.maxCargo < 0 ? t('s4never', p) : q.maxCargo === 0 && c === 0 ? t('s4none', p) : t(q.sinks ? 's4sink' : q.freeboard < 1e-9 ? 's4rim' : 's4float', p);
 }
 function addTrail4() { const H4 = num('H4'), c = num('m4'); s4.trail = s4.trail.filter(p => !(p.H === H4 && p.c === c)); s4.trail.push({ H: H4, c }); }
 
@@ -330,8 +333,9 @@ function setup() {
     animate('s0', 4000, p => { const v = Math.round(p * 60) / 5; for (let k = 0; k <= Math.round(v * 5); k++) s0.seen.add(k); $('z0').value = v.toFixed(1); draw0(); });
   });
   $('clear0').addEventListener('click', () => { stopAnim('s0'); s0.seen.clear(); draw0(); });
+  Object.keys(M.LIQ).forEach(k => { const b = document.createElement('button'); b.type = 'button'; b.className = 'btn toggle'; b.dataset.liq = k; b.dataset.step = '1'; b.addEventListener('click', () => { s1.liq = k; draw1(); }); $('liq1').appendChild(b); });
   $('z1').addEventListener('input', draw1);
-  $('V2').addEventListener('input', () => { record2(); draw2(); });
+  ['V2', 'p2'].forEach(id => $(id).addEventListener('input', () => { record2(); draw2(); }));
   $('clear2').addEventListener('click', () => { s2.rec.clear(); record2(); draw2(); });
   $('r3').addEventListener('input', () => { addTrail3(); settle3(); });
   $('clear3').addEventListener('click', () => { s3.trail = []; addTrail3(); draw3(); });

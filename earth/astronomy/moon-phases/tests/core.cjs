@@ -97,6 +97,7 @@ ok(maxPerYear <= 3, 'never more than three umbral eclipses per year in the model
 ok(perYear[0] === 2 && zeroYears.includes(5), 'year 1 has two eclipses; year 6 (index 5) has none ("try year 6")');
 { const L0 = M.fullMoonsOfYear(0); ok(L0[2].kind === 'total' && L0[8].kind === 'total', 'year 1: full moons 3 and 9 total'); ok(/id="k4"[^>]*value="3"/.test(html), 'opens on full moon 3'); }
 // the eclipsed full moons creep earlier: first eclipse day per year (where in the first stretch) decreases by ≈ 18.6 days on average
+{ for (let y = 0; y < 8; y++) { const a = M.fullMoonsOfYear(y), b = M.fullMoonsOfYear(y, M.U0, 5.1), z = M.fullMoonsOfYear(y, M.U0, 0); ok(a.map(q => q.kind).join() === b.map(q => q.kind).join(), 'the slider value 5.1 gives the same eclipses as the exact tilt'); ok(z.every(q => q.kind === 'total' && Math.abs(q.h) < 1e-9), 'no tilt: a total eclipse at every full moon'); } }
 { const days = []; for (let y = 0; y < 8; y++) { const L = M.fullMoonsOfYear(y).filter(q => Math.abs(q.h) < 12000); days.push(L[0].day); } let falls = 0; for (let i = 1; i < days.length; i++) if (days[i] < days[i - 1] || days[i] > days[i - 1] + 300) falls++; ok(falls >= 6, 'stretches move earlier'); }
 // ---- step 5: quiz ----
 ok(M.QUIZ.length === 8 && new Set(M.QUIZ).size === 8 && M.QUIZ.every(a => a % 45 === 0), 'quiz covers the eight positions');
@@ -104,9 +105,9 @@ for (const tr of M.QUIZ) { ok(M.quizCorrect(tr + 22.5, tr) && M.quizCorrect(tr -
 near(22.5, 360 / 8 / 2, 0, 'half an eighth of a turn');
 ok(!M.quizCorrect(0, M.QUIZ[0]), 'slider default (0°) is not the first answer');
 // ---- text claims tied to numbers ----
-both({ key: 's2e', zh: /29\.53 天/, en: /29\.53 days/ }); both({ key: 'formula', zh: /29\.53/, en: /29\.53/ });
+both({ key: 'x2p1', zh: /29\.53 天/, en: /29\.53 days/ }); both({ key: 'formula', zh: /29\.53/, en: /29\.53/ });
 both({ key: 'boundary', zh: /27\.32 天[\s\S]*两天多/, en: /27\.32 days[\s\S]*over two more days/ }); both({ key: 'boundary', zh: /30 倍/, en: /30 Earth diameters/ });
-both({ key: 's4e', zh: /1737 千米/, en: /1737 km/ }); both({ key: 's4e', zh: /约 5°/, en: /about 5°/ });
+both({ key: 's4e', zh: /1737 千米/, en: /1737 km/ }); both({ key: 'x3p1', zh: /约 5°/, en: /about 5°/ });
 both({ key: 's4hint', zh: /19 天[\s\S]*第 6 年/, en: /19 days[\s\S]*year 6/ });
 both({ key: 's5e', zh: /22\.5°/, en: /22\.5°/ }); both({ key: 's2hint', zh: /第 15 天/, en: /day 15/ });
 // ---- bilingual keys and placeholders ----

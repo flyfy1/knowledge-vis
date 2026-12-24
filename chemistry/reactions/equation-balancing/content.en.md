@@ -6,7 +6,7 @@ lang: en
 back: "← Knowledge Index"
 navLabel: "Equation-balancing steps"
 pageTitle: "How to Balance Chemical Equations"
-tagline: "Balancing means one thing: change the numbers in front of the formulas until each kind of atom has the same count on both sides of the arrow. Here every element gets its own scale; when all of them are level, the equation is balanced."
+tagline: "Here every element gets its own scale. Change the coefficients until all of them are level, and the equation is balanced."
 foot: "How to Balance Chemical Equations · Built with Claude Code (written by claude-opus-5-5, merged and revised by claude-opus-5-6)"
 docTitle: "How to Balance Chemical Equations: Steps and Examples"
 category: "Chemistry"
@@ -21,6 +21,7 @@ stOkHalf: "Every scale is level, but there is half a molecule: multiply every co
 stBad: "Not level yet, {n} to go: {list}."
 lgHalf: "dashed box = half a molecule (does not exist)"
 hintFix: "Hint: look at {el} (left {L}, right {R}). Change the coefficient of {f} to {to}."
+hintBoth: "Hint: look at {el} (left {L}, right {R}). Levelling only this scale would tip another one, so go for a number that suits both: change the coefficient of {f} to {to}."
 hintLcm: "Hint: look at {el} (left {L}, right {R}). No single change fixes it: the molecules containing {el} hold {per} of it, so bring both sides to a common multiple (for example {lcm})."
 hintDone: "Everything is balanced; no hint needed."
 log: "Your moves ({n} so far): {list}"
@@ -42,15 +43,15 @@ nav0: "How to"
 k0: "How to"
 :::
 
-Count each kind of atom on both sides of the arrow, then **change only the numbers in front of the formulas** until every count matches, and reduce to the lowest whole numbers. For example, H₂ + O₂ → H₂O has 2 O on the left but only 1 on the right. Written as **2H₂ + O₂ → 2H₂O**, both sides have 4 H and 2 O, so it is balanced. {#x0p1 .explain}
+Count each kind of atom on both sides of the arrow, then **change only the numbers in front of the formulas (the coefficients)** until every count matches, and reduce to the lowest whole numbers. For example, H₂ + Cl₂ → HCl has 2 H and 2 Cl on the left but only 1 of each on the right. Written as **H₂ + Cl₂ → 2HCl**, both sides have 2 H and 2 Cl, so it is balanced. {#x0p1 .explain}
 
 Five steps {#x0h2 .sub tag=h3 i18n=text}
 
 ::: html step0-2
 x0l3i0: "Write the correct formula of every substance, and never touch the formulas again."
-x0l3i1: "List the elements and count the atoms on each side: coefficient × subscript."
+x0l3i1: "List the elements and count the atoms on each side: coefficient × subscript (the small number after a symbol)."
 x0l3i2: "Start with the element found in the fewest substances; leave a lone element (O₂, H₂, Fe) for last."
-x0l3i3: "If odd meets even, use the lowest common multiple, or write a half and then double every coefficient."
+x0l3i3: "If odd meets even, use the lowest common multiple, or write a half (such as 3.5 O₂) and then double every coefficient; both are shown below."
 x0l3i4: "Reduce to the lowest whole-number ratio and count every element once more."
 :::
 
@@ -75,15 +76,15 @@ nav6: "Coefficients"
 k6: "Coefficients"
 :::
 
-When the oxygen is off, there are two “quick” fixes: put a 2 in front of H₂O, or change the subscript to make H₂O₂. Both make the oxygen count match. Which one is allowed? The key: **subscripts decide what the substance is**; **coefficients only decide how many**. Change a coefficient and water is still water, just two molecules of it. Change a subscript and H₂O₂ is a different substance, hydrogen peroxide (the antiseptic in a first-aid kit), which is not a product of this reaction at all. So when balancing you may change coefficients only; the formulas themselves stay exactly as they are. {#s1e .explain}
+When the oxygen is off, there are two “quick” fixes: put a 2 in front of H₂O, or change the subscript to make H₂O₂. Both make the oxygen count match. Which one is allowed? The key: **subscripts decide what the substance is**; **coefficients only decide how many**. Change a coefficient and water is still water, just two molecules of it. Change a subscript and H₂O₂ is a different substance, hydrogen peroxide (the antiseptic in a first-aid kit), which is not a product of this reaction at all. {#s1e .explain}
 
 ::: html step6-2
 fixCoef: "Change a coefficient: write 2H₂O"
 fixSub: "Change a subscript: write H₂O₂"
-q1: "Think: in Fe + O₂ → Fe₂O₃ the oxygen is off (left 2, right 3). Which fix is correct?"
-q1a: "Change Fe₂O₃ to Fe₂O₂ so both sides have 2 O"
-q1b: "Change only the coefficients, e.g. put numbers in front of O₂ and Fe₂O₃"
-q1c: "Change O₂ to O₃ so both sides have 3 O"
+q1: "Think: in Fe + O₂ → Fe₂O₃ the oxygen is off (left 2, right 3). Which numbers level the oxygen without changing any formula?"
+q1a: "2 in front of O₂, 1 in front of Fe₂O₃"
+q1b: "3 in front of O₂, 2 in front of Fe₂O₃"
+q1c: "2 in front of O₂, 3 in front of Fe₂O₃"
 check: "Check"
 :::
 
@@ -92,8 +93,8 @@ What to try: press each button and look at the product molecules in the picture.
 OpenStax Chemistry uses the same example: writing H₂O₂ in place of H₂O turns water into hydrogen peroxide (<a class="xlink" href="https://openstax.org/books/chemistry-2e/pages/4-1-writing-and-balancing-chemical-equations" rel="noopener">section 4.1</a>). {#x6p1 .explain}
 
 ::: strings
-fb1ok: "Right. Fe₂O₂ and O₃ (ozone) both change a subscript and so change the substance; only coefficients may change. Balanced, this reaction is 4Fe + 3O₂ → 2Fe₂O₃."
-fb1no: "Look again: which option leaves every formula untouched? Changing a subscript turns it into a different substance."
+fb1ok: "Right: 3 × 2 = 6 on the left and 2 × 3 = 6 on the right. Now there are 4 Fe on the right, so Fe needs a 4. Balanced, this reaction is 4Fe + 3O₂ → 2Fe₂O₃."
+fb1no: "Count again: O₂ holds 2 oxygen atoms and Fe₂O₃ holds 3. Multiply each by the number in front; both sides must give the same total."
 r1coef: "Changing a coefficient: H₂ + O₂ → 2H₂O. Oxygen is level (left 2, right 2); hydrogen is now left 2, right 4, so H₂ still needs to become 2. But the product is still water, each molecule still 2 H and 1 O."
 r1sub: "Changing a subscript: H₂ + O₂ → H₂O₂. Both scales are level (H 2 = 2, O 2 = 2), but this now says hydrogen and oxygen make hydrogen peroxide. It is no longer the reaction “hydrogen burns to make water”. The numbers match; the substance is wrong."
 :::
@@ -165,7 +166,7 @@ solve: "Set a = 1 and solve in turn"
 reduce: "Reduce to simplest"
 :::
 
-What to try: press “Set a = 1 and solve in turn” and watch the coefficients fill in the order a → c → d → b, each one ticking its equation. Then press “Multiply every coefficient by 2”: 2, 10, 6, 8 also satisfies all three equations, and the readout shows a common factor of 2. “Reduce to simplest” takes you back to 1, 5, 3, 4. This page had a computer try every combination from 1 to 12: only 1, 5, 3, 4 and 2, 10, 6, 8 balance propane burning, the simplest ratio and its double. {#s4hint .hint i18n=text}
+What to try: press “Set a = 1 and solve in turn” and watch the coefficients fill in the order a → c → d → b, each one after a ticking its equation. Then press “Multiply every coefficient by 2”: 2, 10, 6, 8 also satisfies all three equations, and the readout shows a common factor of 2. “Reduce to simplest” takes you back to 1, 5, 3, 4. This page had a computer try every combination from 1 to 12: only 1, 5, 3, 4 and 2, 10, 6, 8 balance propane burning, the simplest ratio and its double. {#s4hint .hint i18n=text}
 
 ::: strings
 solveA: "set a = 1"

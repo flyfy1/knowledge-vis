@@ -202,12 +202,20 @@
      "to": "ch7"
     }
    ]
+  },
+  {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": "step10",
+     "to": "ch1"
+    }
+   ]
   }
  ],
  "related": [
   "eye-vision",
   "inside-a-phone",
-  "genetics-probability",
   "why-the-sky-is-blue",
   "eigenvectors",
   "linear-transform",

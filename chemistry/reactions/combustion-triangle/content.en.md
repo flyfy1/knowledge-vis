@@ -27,7 +27,7 @@ barBurn: "Heat from burning"
 barLoss: "Heat lost to the air"
 ignLabel: "Ignition point {T} °C"
 minLabel: "Extinction line {p}%"
-correct: "Right. The lid shuts out oxygen and turning off the heat stops the heating. Leave the lid on until the pan is cold, or the oil can catch fire again. Oil is lighter than water: cold water sinks under the hot oil, flashes into steam and throws burning oil out of the pan, making the fire bigger."
+correct: "Right. The lid shuts out oxygen and turning off the heat stops the heating. Leave the lid on until the pan is cold, or the oil can catch fire again. Oil is lighter than water: cold water sinks under the hot oil, flashes into steam and throws burning oil out of the pan, making the fire bigger. If the fire is already bigger, or the lid is out of reach, leave, close the door and call the emergency number."
 wrong: "Think again: cold water sinks under hot oil, flashes into steam and throws burning oil about; fanning blows in more oxygen. Which choice removes a side without creating a new danger?"
 gasAir: "air"
 gasPure: "pure oxygen"
@@ -46,7 +46,7 @@ nav0: "Three sides"
 s0k: "The three sides"
 :::
 
-The **fire triangle** names the three things every fire needs at the same time: **fuel** (something that can burn), **oxygen** (usually from the air) and **heat** (enough to bring the fuel to its ignition point). Take away any one side and a fire cannot start, or a burning one goes out. It is also called the combustion triangle. {#s0a .explain}
+Burning is a fast reaction of a fuel with oxygen that gives off heat and light. The **fire triangle** names the three things every fire needs at the same time: **fuel** (something that can burn), **oxygen** (usually from the air) and **heat** (enough to make the fuel start burning). Take away any one side and a fire cannot start, or a burning one goes out. It is also called the combustion triangle. {#s0a .explain}
 
 ::: html step0-3
 tria: "The fire triangle: its sides are fuel, oxygen and heat; a flame stands inside only when all three are present"
@@ -63,7 +63,7 @@ triSep: ", "
 
 How do we know all three are needed? The phosphorus experiment {#s0h2 .sub tag=h3 i18n=text}
 
-This classic textbook experiment separates the conditions one at a time. A beaker of hot water is covered with a copper plate. A small piece of **white phosphorus** and one of **red phosphorus** sit on the plate, and another piece of white phosphorus lies under the water. Copper conducts heat well, so the plate is at about the temperature of the water. Every fuel has an **ignition point**, the lowest temperature at which it starts to burn; textbooks give about 40 °C for white phosphorus and about 240 °C for red. Any two pieces differ in just one condition, so comparing which ones burn shows whether that condition is needed. (White phosphorus is toxic and can ignite by itself in air. This is for teacher demonstration only.) {#s0e .explain}
+This classic textbook experiment separates the conditions one at a time. A beaker of hot water is covered with a copper plate. A small piece of **white phosphorus** and one of **red phosphorus** sit on the plate, and another piece of white phosphorus lies under the water. Copper conducts heat well, so the plate is at about the temperature of the water. Every fuel has an **ignition point**, the lowest temperature at which it starts to burn; textbooks give about 40 °C for white phosphorus and about 240 °C for red. The white phosphorus on the plate differs from each of the other two pieces in just one condition, so comparing which ones burn shows whether that condition is needed. (White phosphorus is toxic and can ignite by itself in air. This is for teacher demonstration only.) {#s0e .explain}
 
 ::: html step0-2
 s0lgFlame: "Flame: burning"
@@ -102,7 +102,7 @@ light1: "Light it and start the clock"
 clearHist: "Clear history"
 :::
 
-What to watch: hold for 2 s, press “Light it”, and see the temperature climb part way and fall back. Drag the time slider to the moment the match comes away: only heat loss is left in the budget. Add 0.5 s each time and try again. From 3.3 s (the shortest time the model allows) the curve crosses the ignition point and never comes back down — once the match is gone, heat from burning alone is just enough to cover the loss. Grey lines keep your earlier attempts. {#s1hint .hint i18n=text}
+What to watch: hold for 2 s, press “Light it”, and see the temperature climb part way and fall back. Drag the time slider to the moment the match comes away: only heat loss is left in the budget. Add 0.5 s each time and try again. From 3.3 s (the shortest time the model allows) the curve crosses the ignition point and never drops below it again: once the match is gone, heat from burning alone is just enough to cover the loss. Grey lines keep your earlier attempts. {#s1hint .hint i18n=text}
 
 Worked example: how long must the match be held? {#wxh .sub tag=h3 i18n=text}
 
@@ -204,11 +204,51 @@ waterAmt: "Amount of water (g)"
 What to watch: start with the default, 0.5 g of water — the temperature dips and recovers. Raise the amount one notch at a time and find the first one that puts the fire out. Then press “Remove the fuel” and “Cover it” and see which side of the triangle goes dark. What all three have in common: heat from burning can no longer keep up with heat loss, and once the temperature falls below the ignition point the stick cannot relight itself. In a real fire hot embers can survive elsewhere, which is why firefighters keep soaking and turning over the remains. {#s3hint .hint i18n=text}
 
 ::: html step3-3
-quizPrompt: "Quick check: a pan of oil catches fire while you are cooking. What is the best thing to do?"
+quizPrompt: "Quick check: oil in a pan has just caught fire. The flames are small and the lid is within reach. What is the best thing to do?"
 quizA: "Throw a big bowl of cold water on it"
 quizB: "Put the lid on, then turn off the heat"
 quizC: "Fan it hard"
 check: "Check"
+:::
+
+Try a method on a fire {#fmh .sub tag=h3 i18n=text}
+
+Choose a fire and a way to fight it, and see what happens. Think first: which side does the method remove, and can it remove enough of it? This is an exercise about the triangle. In a real fire, get out and call for help unless you are trained and the fire is small. {#fmb .explain}
+
+::: html step3-6
+fmF: "The fire"
+fmM: "The method"
+fmF0: "Campfire"
+fmF1: "Oil in a pan"
+fmF2: "Burning gas leak"
+fmF3: "Forest"
+fmM0: "Water"
+fmM1: "Cover it"
+fmM2: "Take away the fuel"
+fmM3: "CO₂ extinguisher"
+:::
+
+::: strings
+fmOk: "Works."
+fmNo: "Not enough."
+fmBad: "Dangerous."
+fm00: "Water takes away heat. Soak the wood, stir it and soak it again, because embers can stay hot inside."
+fm01: "Sand or soil shuts out oxygen. But it also keeps the heat in, and embers can glow under it for a long time. Water is better."
+fm02: "Pull the logs apart and add none. The pieces cool, and with no more fuel the fire dies down."
+fm03: "The gas pushes oxygen away and the flames go out. Then it drifts off, the embers are still hot, and the fire can start again."
+fm10: "The water sinks into the hot oil, turns to steam at once and throws burning oil into the air."
+fm11: "The lid shuts out oxygen. Turn off the burner and leave the lid on until the pan is cold, because hot oil can catch fire again."
+fm12: "The oil itself is the fuel, and carrying the pan can spill it. Turning off the burner stops new heat, but hot oil keeps burning."
+fm13: "The jet can throw burning oil out of the pan, and CO₂ hardly cools the oil, so it can catch fire again."
+fm20: "Water cools, but the gas keeps coming. If the flame goes out, the gas collects and can explode."
+fm21: "You cannot shut the air out of a jet of gas that keeps coming."
+fm22: "Shut the valve, if you can reach it safely. Without gas the flame goes out. If you cannot reach it safely, get out and call the emergency number from outside."
+fm23: "The flame may go out while the gas still flows. The gas collects and can explode."
+fm30: "Large amounts of water, from hoses and aircraft, cool the edge of the fire. That is work for fire crews."
+fm31: "A forest is far too big to cover. Crews throw soil only on small flames."
+fm32: "Crews clear a strip down to bare soil. When the fire reaches it, there is nothing left to burn."
+fm33: "An extinguisher is empty in less than a minute, and in the open the wind blows the gas away."
+fmSide: "Side attacked: {s}. "
 :::
 
 Which side to remove for each kind of fire {#fth .sub tag=h3 i18n=text}
@@ -227,15 +267,15 @@ ft2b: "Slide on a lid, turn off the burner, leave the lid on until the pan is co
 ft2c: "Oxygen, then heat"
 ft2d: "Throw water; carry the pan"
 ft3a: "Gasoline and other flammable liquids"
-ft3b: "Class B extinguisher (dry chemical, foam, CO₂)"
-ft3c: "Oxygen; dry chemical also breaks the chain reaction"
+ft3b: "Extinguisher marked B (dry chemical, foam, CO₂)"
+ft3c: "Oxygen; dry chemical also stops the reactions inside the flame"
 ft3d: "Water: the fuel floats on it and spreads"
 ft4a: "Burning gas leak"
-ft4b: "Shut the valve, if you can do so safely"
+ft4b: "Shut the valve if you can do so safely; if not, get out and call the emergency number from outside"
 ft4c: "Fuel"
 ft4d: "Put out only the flame: the leaking gas can build up and explode"
 ft5a: "Live electrical equipment"
-ft5b: "Cut the power; Class C extinguisher (US classes)"
+ft5b: "Cut the power if you can do so safely; extinguisher marked for electrical fires (see the letters below)"
 ft5c: "Heat source and oxygen"
 ft5d: "Water before the power is off: risk of shock"
 ft6a: "Forest"

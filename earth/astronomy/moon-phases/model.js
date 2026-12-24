@@ -53,7 +53,7 @@
   // Angle the full moon moves along its orbit relative to the node line each lunation.
   const nodeStep = () => 360 * (SYNODIC / DRACONIC - 1);
   // Height of the full moon above Earth's orbital plane (km) when it is u degrees past the ascending node.
-  const fullMoonHeight = u => MOON_DIST * Math.sin(INCL * D2R) * Math.sin(u * D2R);
+  const fullMoonHeight = (u, incl = INCL) => MOON_DIST * Math.sin(incl * D2R) * Math.sin(u * D2R);
   function eclipseKind(h) {
     const a = Math.abs(h), U = umbraRadius();
     if (a <= U - R_MOON) return 'total';
@@ -62,10 +62,10 @@
   }
   // Full moons of "year" y (y = 0, 1, …): index j counts full moons from the start; u0 = node angle of j = 0.
   const U0 = -61.3; // illustrative: puts year 0's eclipse seasons near March and August–September
-  function fullMoonsOfYear(y, u0 = U0) {
+  function fullMoonsOfYear(y, u0 = U0, incl = INCL) {
     const per = YEAR / SYNODIC, j0 = Math.ceil(y * per - 1e-9), j1 = Math.ceil((y + 1) * per - 1e-9);
     const out = [];
-    for (let j = j0; j < j1; j++) { const u = wrap360(u0 + j * nodeStep()), h = fullMoonHeight(u); out.push({ j, day: (j - y * per) * SYNODIC, u, h, kind: eclipseKind(h) }); }
+    for (let j = j0; j < j1; j++) { const u = wrap360(u0 + j * nodeStep()), h = fullMoonHeight(u, incl); out.push({ j, day: (j - y * per) * SYNODIC, u, h, kind: eclipseKind(h) }); }
     return out;
   }
 

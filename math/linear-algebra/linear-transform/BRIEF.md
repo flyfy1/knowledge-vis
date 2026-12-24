@@ -47,3 +47,21 @@ The provenance label now says that the site owner, unnamed, confirmed the author
 - Borrowed, text only: a determinant near 0 makes the inverse magnify small errors, with one worked matrix (step 3); areas multiply when maps are composed, det(AB) = det(BA) = det A × det B, using example 4's matrices (step 5).
 - Not borrowed: the old labs. Grid, basis vectors, determinant as area, collapse and order of composition each have a lab here; that a shift is not linear is already in the Q&A.
 - `tests/core.cjs` (new) checks both passages.
+
+## 2026-12-24 lost labs restored (Claude Code, claude-opus-5-6; self-check only)
+
+Replaces "Not borrowed: the old labs" of 2026-12-23 and widens the Boundary line above: the page now also shows a shift (as a rule that is not linear) and how errors grow near det = 0. Maths of the new labs is in `model.js`; `tests/core.cjs` checks the numbers in their hints.
+
+| Loss | State |
+|---|---|
+| Lab: what counts as linear | restored, end of step 0 (`rule-canvas`) |
+| Lab: swing Ae₂ round | restored, step 2 (`swing-canvas`): one slider and the graph of det A; no animation |
+| Lab: nearly singular | restored, step 3 (`near-canvas`); error 0.1 instead of 0.2, so that the area at s = 1.8 stays in the picture |
+| Lab: when order does not matter | restored in a smaller form inside the step 4 lab: B can be the example, a 90° turn or a 180° turn, with any A. The angle and shear sliders are left out because the same point shows without them |
+| Text: Ap = x·(a, c) + y·(b, d) | restored, step 1 hint |
+| Text: formula of A⁻¹ | restored, step 3 |
+| Text: a 180° turn commutes with everything | restored, step 4 hint |
+| Weaker: quiz answer shown above it | the quiz has another matrix (det −2.5) and an answer for each mistake |
+| Weaker: determinant in the first table before it is explained | one paragraph above the table says what it is |
+
+The number in T(ku) = kT(u) was called c, which is also a matrix entry on this page; it is now k.

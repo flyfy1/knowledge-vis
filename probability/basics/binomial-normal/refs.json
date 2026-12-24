@@ -139,7 +139,7 @@
    "from": "poisson-process",
    "links": [
     {
-     "from": "step7",
+     "from": "step2",
      "to": "step2"
     }
    ]

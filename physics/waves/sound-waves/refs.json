@@ -13,14 +13,14 @@
    "anchor": "step2"
   },
   {
-   "from": "bdp",
-   "to": "how-we-see-inside-the-body",
-   "anchor": null
-  },
-  {
    "from": "wlp",
    "to": "doppler-effect",
    "anchor": "step1"
+  },
+  {
+   "from": "bdp",
+   "to": "how-we-see-inside-the-body",
+   "anchor": null
   },
   {
    "from": "s3e",
@@ -38,7 +38,7 @@
    "anchor": "step1"
   },
   {
-   "from": "s5e",
+   "from": "s8e",
    "to": "how-noise-cancelling-works",
    "anchor": "ch3"
   },

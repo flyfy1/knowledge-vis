@@ -25,7 +25,7 @@ s0step: "Step 0 · "
 s0k: A bond is a stream of cash
 :::
 
-<b>This step answers: a bond is a sequence of future cash flows.</b> A toy bond: principal 1,000, coupon 5%, maturing in 5 years. The future cash is 50 in each of years 1–4, and 50 + 1,000 in year 5. A bond's price is what that stream of future cash is worth today — which is exactly what discounting, the next step, computes. {#s0e .explain}
+A bond is an IOU. Someone borrows your money today and promises to pay it back on fixed terms. The amount paid back at the end is the **principal**. Until then you get a yearly payment, the **coupon**: the coupon rate times the principal. The time left until the principal comes back is the **maturity**. Take a made-up bond with a principal of 1,000, a coupon rate of 5% and 5 years to run. It pays 50 in each of years 1 to 4, and 50 + 1,000 in year 5. Its price is what those payments are worth today, and the next step shows how to work that out. {#s0e .explain}
 
 ::: html step0-2
 s0cv: The toy bond's future cash flows: 50 in years 1–4, 1,050 in year 5
@@ -57,7 +57,7 @@ lblYears: Years t
 :::
 
 ::: strings
-s1ro: 1,000 received in {t} years is worth {pv} today at r = {r}%; the higher r and the longer t, the less it is worth today.
+s1ro: 1,000 received after a wait of {t} yr is worth {pv} today at r = {r}%; the higher r and the longer t, the less it is worth today.
 :::
 
 ## Drag the rate: how does the whole bond's present value move? {#step2 h2=s2t pre=1}
@@ -71,7 +71,7 @@ s2step: "Step 2 · "
 s2k: The rate slider
 :::
 
-<b>This step answers: when the rate rises, the whole present-value curve moves down.</b> Discount each payment of the step-0 stream (50 a year, 1,050 at maturity) and add them up, and you have the bond's present value. Drag the rate: the curve falls everywhere — at a higher rate every future payment is worth less today, so the sum is smaller. Note the point at 5%: the present value is exactly 1,000, because the coupon rate equals the rate. {#s2e .explain}
+<b>This step answers: when the rate rises, the bond’s present value falls.</b> Discount each payment of the step-0 stream (50 a year, 1,050 at maturity) and add them up, and you have the bond's present value. Drag the rate: the dot slides down the curve — at a higher rate every future payment is worth less today, so the sum is smaller. Note the point at 5%: the present value is exactly 1,000, because the coupon rate equals the rate. {#s2e .explain}
 
 ::: html step2-2
 s2cv: The toy bond's present value against the rate
@@ -96,12 +96,14 @@ s3k: Why inverse
 <b>This step answers: because new buyers will only pay at the new rate.</b> Once rates reach 8%, new bonds pay 8% and sell for 1,000. The old bond pays only a 5% coupon: sold at 1,000 it would yield just 5%, and nobody would take it — so the old bond must fall until buying it yields 8% as well. Drag the new rate and see how far the old bond's price falls. {#s3e .explain}
 
 ::: html step3-2
-s3cv: The new bond (8% coupon, 1,000) against the old bond (5% coupon, fallen price)
+s3cv: The price of a new bond (1,000) against the price of the old 5% bond
 lblNewRate: New rate (%)
 :::
 
 ::: strings
-s3ro: At a new rate of {r}%, the old bond (5% coupon) must fall to {p}: buying at {p} is what lets its buyer earn {r}% a year as well.
+s3ro: "At a new rate of {r}%, the old bond (5% coupon) must fall to {p}: at that price its buyer earns {r}% a year as well. A new bond pays {g} more every year. Those 5 missing payments of {g} are worth {gap} today, exactly the amount the old bond has lost."
+s3roUp: "At a new rate of {r}%, the old bond (5% coupon) rises to {p}: at that price its buyer earns only {r}% a year as well. It pays {g} more every year than a new bond. Those 5 extra payments of {g} are worth {gap} today, exactly the amount the old bond has gained."
+s3roEq: "At a new rate of 5% the old bond and a new one pay the same, so both sell for 1,000."
 lblOldBond: Old bond price
 lblNewBond: New bond price
 :::
@@ -129,15 +131,15 @@ askSame: "The same as a new bond: this is the market price."
 ## For the same 1% rise, why does a long bond fall further? {#step4 h2=s4t pre=1}
 
 ::: strings
-nav4: 4 Duration intuition: longer means more sensitive
+nav4: 4 Longer means more sensitive
 :::
 
 ::: html step4-1
 s4step: "Step 4 · "
-s4k: Duration intuition
+s4k: Longer means more sensitive
 :::
 
-<b>This step answers: the longer money must wait, the more it fears a rate change.</b> Compare two bonds: 2-year and 10-year, both 5% coupon and 1,000 principal. When rates rise by the same amount, the 10-year bond's biggest payment (the principal) waits 10 years, so discounting hits it hardest and it falls further. This step covers direction and relative size only, not a duration formula. Drag the rate and watch the two present-value curves separate. {#s4e .explain}
+<b>This step answers: the longer money must wait, the more it fears a rate change.</b> Compare two bonds: 2-year and 10-year, both 5% coupon and 1,000 principal. When rates rise by the same amount, the 10-year bond's biggest payment (the principal) waits 10 years, so discounting hits it hardest and it falls further. Drag the rate and watch the two present-value curves separate. {#s4e .explain}
 
 ::: html step4-2
 s4cv: Present values of 2-year and 10-year bonds against the rate: the long one falls further
@@ -145,8 +147,36 @@ s4cv: Present values of 2-year and 10-year bonds against the rate: the long one 
 
 ::: strings
 s4ro: At a rate of {r}%: the 2-year bond is worth {p2} ({d2}% against principal), the 10-year {p10} ({d10}%). The further the rate is from 5%, the more the long bond moves, up or down.
+xYr: "years"
 lblShort: 2-year
 lblLong: 10-year
+:::
+
+What is duration? {#s4h2 .sub tag=h3 i18n=text}
+
+Money from a bond arrives at different times. **Duration** is the average wait in years, with each payment counted by its share of the bond’s present value. Picture the payments as weights on a plank: duration is where the plank balances. It also tells you how sensitive the price is: when the rate rises by 1 percentage point, the price falls by about duration ÷ (1 + rate) percent. {#s4d .explain}
+
+What to try: set the coupon to 0. Everything arrives on the last day, so duration equals the time to maturity. Raise the coupon and the balance point moves left, because more money arrives early. Then raise the rate and watch the outlines stay put while the filled bars shrink, the farthest one the most. {#s4dh .explain}
+
+::: html step4-3
+cv6A: "Payments of a bond as bars over the years, outline for the amount and filled for its present value, with the balance point marked"
+c6L: "Coupon rate (%)"
+n6L: "Years to maturity"
+r6L: "Rate r (%)"
+lg6a: "amount paid"
+lg6b: "worth today"
+lg6c: "duration: the balance point"
+q6p: "A bond has 10 years left and a 5% coupon, and the rate is 5%. If the rate goes up to 6%, its price falls by 73.60. If the rate goes down to 4% instead, by how much does the price rise?"
+q6a: "Less than 73.60"
+q6b: "Exactly 73.60"
+q6c: "More than 73.60"
+q6k: "Check"
+:::
+
+::: strings
+ro6: "Price {p}, duration {d} years. If the rate rises from {r}% to {r1}%, the price really changes by {x}%; the duration estimate is {e}%."
+q6ok: "Right: it rises by 81.11. Discounting works in both directions, but the price curve bends, so it climbs faster than it falls."
+q6no: "Look at the 10-year curve above: is it steeper to the left of 5% or to the right?"
 :::
 
 ## Worked example: what is the bond worth at 8%? {#step6 h2=s6t}
@@ -231,7 +261,7 @@ recap1: A bond is a sequence of future cash flows; its price is each payment dis
 recap2: Rates up, price down: new buyers pay only at the new rate, so the old bond must fall until it yields the same.
 recap3: Longer means more sensitive: the longer the principal must wait, the more discounting is hurt by a rate change.
 modelTitle: Scope and limits of the model
-modelText: Model: fixed coupons, principal repaid once at maturity, no default or tax; example bond 5% coupon, 1,000 principal; duration is qualitative intuition only, no formula applied. This page explains mechanisms only and is not investment advice.
+modelText: Model: fixed coupons, principal repaid once at maturity, no default or tax; example bond 5% coupon, 1,000 principal; duration is a straight-line estimate, good only for small rate changes. This page explains mechanisms only and is not investment advice.
 :::
 
 Not investment advice: this page uses fictional examples only to explain how rates relate to bond prices; it recommends no specific bond and predicts no rate move. {#disclaimer .disclaimer i18n=text}
@@ -242,7 +272,7 @@ licH2: Note
 licR1a: Definitions and explanations
 licR1b: Original to this site, rewritten from concept knowledge; no textbook text copied.
 licR2a: Investor.gov term alignment
-licR2b: Terms checked against Investor.gov only; Chinese renderings are marked as translated from Investor.gov; no SEC endorsement is implied.
+licR2b: Terms checked against Investor.gov only; no SEC endorsement is implied.
 licR3a: OpenStax / Saylor / Khan Academy
 licR3b: Textbook text not used; structure checked against concept lists only, zero sentences quoted.
 licR4a: Wikidata

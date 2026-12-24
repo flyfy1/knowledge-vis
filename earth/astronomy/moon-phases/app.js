@@ -183,7 +183,7 @@ function draw3() {
   if (moonAlt > 0) { const q = sky(M.skyOffset(th, tau)); litSphere(ctx, q.x, q.y, 11, M.viewSun(th), C.lit, '#2a3546', '#5a6b80'); }
   title(ctx, t('c3b'), 8, 18, W - 16);
   const nm = M.phaseName(th);
-  $('r3').textContent = t('s3readout', { time: clock(tau), sun: t(sunAlt > 0 ? 'sunUp' : 'sunDown'), moon: t(moonAlt > 0 ? 'moonUp' : 'moonDown'), name: t(nm), rise: clock(M.moonRise(th)), set: clock(M.moonSet(th)) }) + (nm === 'new' ? ' ' + t('s3newNote') : '');
+  $('r3').textContent = t('s3readout', { time: clock(tau), sun: t(Math.abs(sunAlt) < 0.5 ? 'sunEdge' : sunAlt > 0 ? 'sunUp' : 'sunDown'), moon: t(Math.abs(moonAlt) < 0.5 ? 'moonEdge' : moonAlt > 0 ? 'moonUp' : 'moonDown'), name: t(nm), rise: clock(M.moonRise(th)), set: clock(M.moonSet(th)) }) + (nm === 'new' ? ' ' + t('s3newNote') : '');
   document.querySelectorAll('[data-phase]').forEach(b => b.setAttribute('aria-pressed', Number(b.dataset.phase) === th ? 'true' : 'false'));
   $('play3').textContent = anims.s3 ? t('pause') : t('playDay');
 }
@@ -200,10 +200,10 @@ function play3() {
 /* ---------- step 4: eclipses ---------- */
 const s4 = { year: 0 };
 function draw4() {
-  const list = M.fullMoonsOfYear(s4.year), N = list.length;
+  const inc = num('i4'), list = M.fullMoonsOfYear(s4.year, M.U0, inc), N = list.length;
   $('k4').max = N; if (num('k4') > N) $('k4').value = N;
   const k = num('k4'), sel = list[k - 1];
-  $('k4v').textContent = String(k); $('prev4').disabled = s4.year === 0;
+  $('k4v').textContent = String(k); $('i4v').textContent = inc.toFixed(1) + '°'; $('prev4').disabled = s4.year === 0;
   const { ctx, W, H } = fitCanvas($('c4'), W => Math.min(360, Math.max(260, W * 0.42)));
   const P = { l: 54, r: W - 14, t: TOP + 12, b: H - 28 }, Hmax = 38000;
   const y = v => (P.t + P.b) / 2 - v / Hmax * (P.b - P.t) / 2, x = i => P.l + (i + 0.5) / 13 * (P.r - P.l), sc = (P.b - P.t) / 2 / Hmax;
@@ -223,7 +223,7 @@ function draw4() {
   });
   title(ctx, t('c4'), 8, 18, W - 16);
   const kinds = { total: 'kindTotal', partial: 'kindPartial', none: 'kindNone' };
-  $('r4').textContent = t('s4readout', { y: s4.year + 1, i: k, dir: t(sel.h >= 0 ? 's4above' : 's4below'), h: Math.round(Math.abs(sel.h)).toLocaleString('en-US'), kind: t(kinds[sel.kind]) });
+  $('r4').textContent = t(inc === 0 ? 's4flat' : 's4readout', { y: s4.year + 1, i: k, dir: t(sel.h >= 0 ? 's4above' : 's4below'), h: Math.round(Math.abs(sel.h)).toLocaleString('en-US'), kind: t(kinds[sel.kind]) });
   const tot = list.filter(q => q.kind === 'total').length, par = list.filter(q => q.kind === 'partial').length;
   $('y4').textContent = t('s4year', { n: N, k: tot + par, t: tot, p: par });
 }
@@ -281,7 +281,7 @@ function setup() {
   $('tau3').addEventListener('input', () => { stopAnim('s3'); addTrail(num('tau3')); draw3(); });
   $('play3').addEventListener('click', play3);
   document.querySelectorAll('[data-phase]').forEach(b => b.addEventListener('click', () => { stopAnim('s3'); s3.theta = Number(b.dataset.phase); s3.trail = []; addTrail(num('tau3')); draw3(); }));
-  $('k4').addEventListener('input', draw4);
+  $('k4').addEventListener('input', draw4); $('i4').addEventListener('input', draw4);
   $('prev4').addEventListener('click', () => { if (s4.year > 0) { s4.year--; draw4(); } });
   $('next4').addEventListener('click', () => { s4.year++; draw4(); });
   $('g5').addEventListener('input', () => { s5.checked = false; draw5(); });

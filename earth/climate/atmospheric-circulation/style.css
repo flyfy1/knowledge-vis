@@ -22,3 +22,4 @@ button.active{border-color:var(--selected);background:#4c3423}
 .cmp{width:100%;border-collapse:collapse;margin:14px 0;font-size:.95rem}.cmp th,.cmp td{border:1px solid var(--border);padding:7px 10px;text-align:left;vertical-align:top}.cmp thead th{color:var(--primary)}.cmp tbody th{font-weight:500;color:var(--ink);min-width:5.4em}
 .calc{color:#d3e1e7;margin:12px 0;padding-left:1.4em}.calc li{margin:4px 0}
 @media(max-width:520px){.cmp{font-size:.8rem}.cmp th,.cmp td{padding:6px 5px}}
+.quiz{background:var(--surface);border:1px solid var(--border);border-radius:var(--radius);padding:16px 18px;margin:14px 0}.quiz-prompt{font-weight:600;margin:0 0 10px}.quiz-options{display:grid;gap:8px;margin-bottom:14px}.quiz-options label{display:flex;gap:8px;align-items:flex-start;color:#d3e1e7;min-height:32px}.quiz-options input{margin-top:6px;accent-color:var(--primary)}.quiz-feedback{min-height:1.6em;margin:10px 0 0;color:var(--selected)}.quiz-feedback.ok{color:var(--success)}

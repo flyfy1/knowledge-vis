@@ -177,9 +177,13 @@ assert.deepEqual(
   [
     { id: 'step0', num: '0', text: '钩子' },
     { id: 'step1', num: '01', text: 'What Is a Wave?' },
-    { id: 'step2', num: '3', text: 'Summary' },
+    { id: 'step2', num: '', text: 'Summary' },
   ],
-  'extractChapterSpecs parses nav.step-nav digits and falls back cleanly'
+  'extractChapterSpecs parses nav.step-nav digits and gives no number to a label without one'
+); n++;
+assert.deepEqual(
+  core.extractChapterSpecs(mkDoc({ step: [mkAnchor('#a', 'One'), mkAnchor('#b', 'Two')], ids: ['a', 'b'] })).map((x) => x.num),
+  ['1', '2'], 'labels are counted when none has a number'
 ); n++;
 
 assert.equal(core.pickActiveChapter([], 0, 800, 3000), -1); n++;

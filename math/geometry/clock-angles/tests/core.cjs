@@ -11,4 +11,6 @@ const s = 720 / 11 * 60; assert.equal(Math.floor(s / 60), 65); assert.equal(Math
 const perHour = Array(12).fill(0); times(90).forEach(t => perHour[Math.floor(t / 60 + 1e-9)]++); assert.deepEqual(perHour, [2, 2, 1, 2, 2, 2, 2, 2, 1, 2, 2, 2]);
 assert.ok(times(90).some(t => Math.abs(t - 180) < 1e-6) && times(90).some(t => Math.abs(t - 540) < 1e-6), '3:00 and 9:00');
 for (const l of ['zh', 'en']) { const c = fs.readFileSync(path.join(__dirname, `../content.${l}.md`), 'utf8'); for (const v of ['75°', '292.5°', '1:05:27']) assert.ok(c.includes(v), l + ' ' + v); }
+const A = require('../app.js'); for (let th = 0; th <= 180; th += 5) assert.equal(A.crossings(th).length, times(th).length, 'crossings ' + th);
+for (let th = 5; th <= 175; th += 5) assert.equal(A.crossings(th).filter(x => x <= 720).length, 22);
 console.log('PASS clock angles core');

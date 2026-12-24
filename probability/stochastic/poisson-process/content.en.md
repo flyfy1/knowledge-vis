@@ -24,7 +24,7 @@ s0step: "STEP 0 · "
 s0k: A steady average rate
 :::
 
-A **Poisson process** is a model of events that happen at random moments but at a steady average rate: calls reaching a help desk, clicks of a Geiger counter, raindrops landing on a tile. It rests on three conditions. What happens in one stretch of time does not affect any other stretch; the average rate **λ** stays the same; and two events never happen at the same instant. Every formula in the table follows from these three. {#s0a .explain}
+A **Poisson process** is a model of events that happen at random moments but at a steady average rate: calls reaching a help desk, clicks of a Geiger counter, raindrops landing on a tile. It rests on three conditions. What happens in one stretch of time does not affect any other stretch; the average rate **λ** stays the same; and two events never happen at the same instant. Every formula in the table follows from these three. Use it as a summary to come back to: step 1 explains the exponential distribution, step 2 the Poisson distribution, and step 4 what merging streams and keeping each event with probability p do. {#s0a .explain}
 
 ::: html step0-3
 foH1: "Question"
@@ -49,7 +49,7 @@ fo5b: "rate pλ"
 
 Every moment is random, yet the long-run rate is steady {#s0h .sub tag=h3 i18n=text}
 
-This step asks: what does “events arriving randomly at a constant average rate” look like? Let the **rate λ** be the average number of arrivals per second (λ = 2 means 2 per second on average). Each arrival is a vertical line on the timeline, and the staircase below counts the running total N(t); the violet dashed line is the expected λt. A **Poisson process** means arrivals are independent, and the chance of an arrival in any short stretch depends only on λ and the length of that stretch. **What to do:** press Replay to watch the count build up, then change λ; the staircase wobbles around the dashed line but never hugs it. This is a pseudo-random simulation, not measured data. {#s0e .explain}
+This step asks: what does “events arriving randomly at a constant average rate” look like? Let the **rate λ** be the average number of arrivals per second (λ = 2 means 2 per second on average). Each arrival is a vertical line on the timeline, and the staircase below counts the running total N(t); the violet dashed line is the expected λt. **What to do:** press Replay to watch the count build up, then change λ; the staircase wobbles around the dashed line but never hugs it. This is a pseudo-random simulation, not measured data. {#s0e .explain}
 
 ::: html step0-2
 s0cv: Top: arrival times (ticks); bottom: running count staircase and the expected line
@@ -90,8 +90,9 @@ resetData: Clear and new random run
 ::: strings
 gapAxis: gap (s)
 densAxis: density
-legTheory: theory λe^(−λt)
+legTheory: theory: exponential distribution
 legData: data: {n} gaps
+s1none: "λ = {l}: no gaps yet. Press “Add samples”. The theoretical mean is 1/λ = {th} s."
 s1ro: λ = {l}: {n} gaps so far, sample mean {m} s against the theoretical 1/λ = {th} s; the rate recovered from the data is {lh} per second.
 :::
 
@@ -106,7 +107,7 @@ s2step: "STEP 2 · "
 s2k: Count what lands in a window
 :::
 
-This step asks: cut time into equal windows and count the arrivals in each; how are the counts distributed? Each window holds m = λ·w arrivals on average, and the counts follow the **Poisson distribution** P(k) = e<sup>−m</sup>·m<sup>k</sup>/k! (orange dots); the cyan bars are the actual shares over 300 windows ([[probability-distribution#step2|variance]] measures how far counts stray from the mean). The Poisson distribution has a signature: **variance = mean**, so their ratio (the “dispersion ratio”) is about 1. **What to do:** change λ or the window length and check that the bars keep hugging the dots; as the mean grows the shape turns into a symmetric bell. Pricing the last few seats on a plane also starts from how many people will turn up; see [[how-prices-are-chosen#ch7|How Do Companies Set Prices?, chapter 7]]. {#s2e .explain}
+This step asks: cut time into equal windows and count the arrivals in each; how are the counts distributed? Each window holds m = λ·w arrivals on average, and the counts follow the **Poisson distribution** P(k) = e<sup>−m</sup>·m<sup>k</sup>/k! (orange dots); the cyan bars are the actual shares over 300 windows ([[probability-distribution#step2|variance]] measures how far counts stray from the mean). The Poisson distribution has a signature: **variance = mean**, so their ratio (the “dispersion ratio”) is about 1. **What to do:** change λ or the window length and check that the bars keep hugging the dots; as the mean grows the shape turns into a symmetric bell. Insurers often model the number of claims in a year this way; [[risk-pooling#step1|Risk Pooling, step 1]] shows how the loss per person steadies as more people share it. Pricing the last few seats on a plane also starts from how many people will turn up; see [[how-prices-are-chosen#ch7|How Do Companies Set Prices?, chapter 7]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: Share of windows with k arrivals (cyan bars) against the Poisson distribution (orange dots)
@@ -119,6 +120,24 @@ fracAxis: share
 legPmf: Poisson P(k)
 legWin: measured: {n} windows
 s2ro: λ = {l}, window {w} s: theoretical mean m = {m}; measured mean {mu}, variance {va}, dispersion ratio {fano} (Poisson should give about 1).
+:::
+
+Where does the Poisson formula come from? {#s2fh .sub tag=h3 i18n=text}
+
+Cut 10 seconds into n equal slices. In each slice, toss an unfair coin: with probability p = λ × 10/n there is an event, otherwise there is none. The number of events then follows the [[binomial-normal#step2|binomial distribution]], which counts the successes in n independent tries (cyan bars), and its mean is np = 10λ however finely you cut. The orange dots are the Poisson distribution with the same mean. {#s2f .explain}
+
+::: html step2-3
+slCv: Top: one draw, with the slices that hold an event; bottom: binomial distribution (cyan bars) and Poisson distribution (orange dots)
+slN: Number of slices n
+slDraw: Draw again
+slTry: "Try it: keep λ at 0.4 and move n from 10 to 2000. The largest difference between a bar and its dot falls from 0.055 to 0.0002, and the variance climbs from 2.4 up to the mean, 4. Then set n = 10 and raise λ to 0.8: the fit gets worse, because a slice can hold only one event."
+:::
+
+::: strings
+slX: number of events k
+slTop: one draw: 10 s cut into slices
+slBin: binomial, n = {n}
+slRo: "n = {n}, p = {p}: mean np = {m}, variance np(1 − p) = {v}. Largest difference between a bar and its dot: {g}. Events in this draw: {k}."
 :::
 
 ## Having already waited a while, is the remaining wait shorter? {#step3 h2=s3t pre=1}
@@ -134,19 +153,56 @@ s3k: No memory
 
 This step asks: if you have waited s seconds with nothing arriving, how much longer must you wait? The orange bars keep only the samples whose gap exceeds s, subtract the s seconds already waited, and show the distribution of the **remaining wait**; the cyan outline is the distribution of all gaps. **Memorylessness** means the two have the same shape and the remaining wait still averages 1/λ — how long you have waited tells you nothing about the future. **What to do:** drag s: the orange sample shrinks (the readout gives the count and the theoretical survival chance e<sup>−λs</sup>) but its shape keeps tracking the cyan line. This is special to the exponential; it is not true of waiting times in general. {#s3e .explain}
 
-For contrast, suppose the gaps were spread evenly between 0 and 2 minutes, also 1 minute on average. After 1 minute with nothing, the rest is at most 1 minute and averages 0.5 minute, so the time already waited does count. With exponential gaps averaging 1 minute, the rest still averages 1 minute. {#s3d .explain}
+For contrast, choose “Uniform gaps”: every length between 0 and 2/λ is equally likely, so they also average 1/λ. Take λ = 1. After 1 second with nothing, at most 1 second is left, and 0.5 second on average, so now the time already waited does count. {#s3d .explain}
 
 ::: html step3-2
 s3cv: All gaps (cyan outline) and the remaining wait after s seconds (orange bars)
 waitedL: Already waited s (s)
+kindE: Exponential gaps
+kindU: Uniform gaps
 :::
 
 ::: strings
 waitAxis: time (s)
 legAll: all gaps: {n}
 legRem: remaining wait for gaps > {s} s: {n}
-s3ro: Waited {s} s: {n} samples survive ({frac} of all; theoretical survival e^(−λs) = {surv}); the remaining wait averages {m} s against 1/λ = {th} s.
+s3ro: Waited {s} s: {n} samples survive (share {frac}; theoretical survival chance {surv}); the remaining wait averages {m} s against 1/λ = {th} s.
+s3few: "Waited {s} s: only {n} of the 8000 samples are longer than that (theoretical share {surv}), too few for an average. The theory still says 1/λ = {th} s."
+s3ev: "Uniform gaps, waited {s} s: {n} samples survive (share {frac}); the remaining wait averages {m} s against {th} s for a fresh start."
+s3evNo: "Uniform gaps, waited {s} s: no gap is longer than 2/λ = {mx} s, so every wait is already over."
 :::
+
+A bus every 10 minutes on average: how long do you wait? {#s3bh .sub tag=h3 i18n=text}
+
+Compare two timetables over a 20-hour day. **Regular:** a bus exactly every 10 minutes. **Random:** the buses form a Poisson process, also with one every 10 minutes on average. In both cases 400 passengers turn up at random moments and take the next bus. Guess first: with the random timetable, how long is the average wait? {#s3b .explain}
+
+::: html step3-3
+bs5: 5 minutes
+bs10: 10 minutes
+bs20: 20 minutes
+bsCv: Top: two hours of buses (vertical lines) and passengers (dots, each with a line to the bus they take); bottom: how long the passengers waited
+bsReg: Regular timetable
+bsRnd: Random timetable
+bsGo: Send 400 passengers
+bsNew: Another day
+bsTry: "Try it: send the passengers with each timetable, then look at another day. In the upper picture, see which gaps the dots land in."
+:::
+
+::: strings
+bsGuess: "Your guess: {g} minutes. Now choose the random timetable and send the passengers."
+bsOk: "Your guess of 10 minutes is right: over many days the average settles at 10."
+bsNo: "Your guess was {g} minutes, but over many days the average settles at 10."
+bsTop: buses and passengers, first 2 hours (min)
+bsBot: share of passengers
+bsX: wait (min)
+bsMean: average wait
+bsIdle: "{k}: {b} buses in this day, one every {h} min on average. Nobody has turned up yet."
+bsPart: "{n} of 400 passengers so far."
+bsRoReg: "Regular: the 400 passengers waited {w} min on average (over many days: 5). Every gap is 10 min."
+bsRoRnd: "Random: the 400 passengers waited {w} min on average (over many days: 10). The gaps average {h} min counted bus by bus, but {g} min counted passenger by passenger. Gaps longer than 10 min are {hl}% of all gaps, yet {pl}% of the passengers landed in one."
+:::
+
+A long gap covers more of the day than a short one, so more passengers land in it. That is the **inspection paradox**: the gap a random passenger meets averages 20 minutes, twice the average gap between buses, and half of that gap is still to come. {#s3c .explain}
 
 ## Stack two Poisson streams: is the result still Poisson? {#step4 h2=s4t pre=1}
 
@@ -159,9 +215,9 @@ s4step: "STEP 4 · "
 s4k: Merge and thin
 :::
 
-This step asks: what do you get by merging two independent random arrival streams? Cyan is the stream of rate λ₁, violet the stream of rate λ₂, orange their merge; green keeps each event of the merged stream with probability p (“thinning”). The results: the merged stream is again a Poisson process with rate λ₁ + λ₂; the thinned stream is again Poisson with rate p·(λ₁ + λ₂). **What to do:** change the rates and p and compare the counts at the right of each row; in the readout, “measured” is the average rate from a separate 300-second simulation. {#s4e .explain}
+This step asks: what do you get by merging two independent random arrival streams? Cyan is the stream of rate λ₁, violet the stream of rate λ₂, orange their merge; green keeps each event of the merged stream with probability p (“thinning”). The results: the merged stream is again a Poisson process with rate λ₁ + λ₂; the thinned stream is again Poisson with rate p·(λ₁ + λ₂). **What to do:** change the rates and p and compare the counts after each row’s label; in the readout, “measured” is the average rate from a separate 300-second simulation. {#s4e .explain}
 
-The reason shows up in a tiny slice of time Δt. Stream A has an event in it with probability λ₁Δt and stream B with probability λ₂Δt; both at once is so rare that it can be ignored, so the merged stream has probability (λ₁ + λ₂)Δt. Thinning multiplies each slice’s probability by p. The slices still do not affect each other, so both results are Poisson processes. {#s4d .explain}
+The reason shows up in a tiny slice of time Δt. Stream A has an event in it with probability λ₁Δt and stream B with probability λ₂Δt; both at once is so rare that it can be ignored, so the merged stream has probability (λ₁ + λ₂)Δt. Thinning multiplies each slice’s probability by p. The slices still do not affect each other, so both results are Poisson processes. The same slice also tells you where an event of the merged stream came from: from A with probability λ₁/(λ₁ + λ₂), whatever the events before it were. {#s4d .explain}
 
 ::: html step4-2
 s4cv: Four rows of arrival times: stream A, stream B, merged, thinned
@@ -175,7 +231,7 @@ rowA: Stream A (λ₁ = {l})
 rowB: Stream B (λ₂ = {l})
 rowM: Merged
 rowT: Each kept with p = {p}
-s4ro: Theory: merged rate λ₁ + λ₂ = {sum}, thinned rate p·(λ₁ + λ₂) = {thin}; measured merged rate in a separate 300 s simulation {meas}; the merge shows {n} events in the 30 s drawn.
+s4ro: Theory: merged rate λ₁ + λ₂ = {sum}, thinned rate p·(λ₁ + λ₂) = {thin}; in a separate 300 s simulation the measured merged rate is {meas}, the measured thinned rate {tm} with dispersion ratio {tf} (near 1 for a Poisson process); the merge shows {n} events in the 30 s drawn.
 :::
 
 ## Does this data look like a Poisson process? {#step5 h2=s5t pre=1}
@@ -198,15 +254,6 @@ kind_regular: Regular (even gaps)
 kind_bursty: Clumped (in bursts)
 chk5: Check
 nx5: Next data
-recapTitle: Recap
-recap1: Poisson process: independent arrivals at a constant rate λ; gaps are exponential (mean 1/λ), counts per window are Poisson (mean λw, variance also λw).
-recap2: No memory: how long you have waited does not change how much longer you wait; independent Poisson streams add their rates when merged, and random thinning scales the rate.
-recap3: To judge data, check whether the dispersion ratio is near 1: below 1 means too regular, above 1 means clumped.
-modelTitle: Scope and limits of this model
-modelText: Scope: constant rate, independent arrivals, no simultaneous arrivals. Real queues and radioactive counts often have peaks and troughs (a changing rate), dead time, or clumping, and then the dispersion ratio strays from 1. Every “data set” on this page is simulated with pseudo-random numbers, not measured; “new random run” just changes the seed.
-link1: → Probability distributions: how expectation and variance quantify spread
-link2: → Monte Carlo: how frequencies approach probabilities
-link3: → Central limit theorem: why Poisson looks like a bell when the mean is large
 :::
 
 ::: strings
@@ -215,6 +262,38 @@ s5ro: Data set {idx}: window count mean {mu}, variance {va}, dispersion ratio {f
 s5roOk: Correct: this is {kind}, dispersion ratio {fano}.
 s5roNo: Not quite: you picked {guess}, but it is actually {kind} (dispersion ratio {fano}).
 docTitle: "Poisson Process: Definition, Formulas and Worked Examples"
+:::
+
+When busy and quiet hours alternate {#s5vh .sub tag=h3 i18n=text}
+
+A phone line is open from 8:00 to 20:00. Its rate λ(t), in calls per hour, follows the orange curve, which was made up for this page. As long as the calls do not affect each other, the number of calls in a time window is still Poisson, and its mean is the shaded **area** under the curve. The cyan bars count the calls in that window on 500 simulated days. {#s5v .explain}
+
+::: html step5-3
+vrCv: "Top: call rate through the day with a time window shaded; bottom: number of calls in the window over 500 days (cyan bars) and the Poisson distribution (orange dots)"
+vrA: Window starts at
+vrW: Window length (hours)
+vrTry: "Try it: with a 1-hour window, move the start from 8:00 to 16:30. The area goes from 3.5 to 13.9 calls, the bars move right and spread out, but the dispersion ratio stays near 1, between 0.86 and 1.14 wherever you put the window."
+:::
+
+::: strings
+vrTop: calls per hour
+vrX: calls in the window k
+vrDays: "{n} days"
+vrRo: "{a}–{b}: the area is {L} calls. Over 500 days: mean {m}, variance {v}, dispersion ratio {r}."
+:::
+
+Now ignore the clock and put the counts of all 12 hours of every day into one heap: mean 8.28, variance 19.84, dispersion ratio 2.4. Each hour on its own is Poisson, but the hours have different means, and that adds to the variance. So a ratio above 1 can mean clumps or a changing rate; to tell them apart, compare the same hour on many days. {#s5p .explain}
+
+::: html step5-4
+recapTitle: Recap
+recap1: Poisson process: independent arrivals at a constant rate λ; gaps are exponential (mean 1/λ), counts per window are Poisson (mean λw, variance also λw).
+recap2: No memory: how long you have waited does not change how much longer you wait; independent Poisson streams add their rates when merged, and random thinning scales the rate.
+recap3: To judge data, check whether the dispersion ratio is near 1: below 1 means too regular, above 1 means clumped, or a rate that changes.
+modelTitle: Scope and limits of this model
+modelText: Scope: constant rate, independent arrivals, no simultaneous arrivals. Real data often break these conditions. Customers who arrive in groups, such as a coach party, push the dispersion ratio above 1. Appointments, or a machine working in a fixed rhythm, make arrivals more regular than Poisson, with a ratio below 1; so does a counter that goes blind for a moment after each click (its dead time). Every “data set” on this page is simulated with pseudo-random numbers, not measured; “new random run” just changes the seed.
+link1: → Probability distributions: how expectation and variance quantify spread
+link2: → Monte Carlo: how frequencies approach probabilities
+link3: → Central limit theorem: why Poisson looks like a bell when the mean is large
 :::
 
 ## Worked examples: calls, visitors and a list of counts {#step6 h2=s6t}
@@ -267,14 +346,14 @@ It is a different idea. In survey statistics, **Poisson sampling** means going t
 
 Why does the wait for a bus feel longer than the average gap? {#fq3 .sub tag=h3 i18n=text}
 
-If buses came as a Poisson process, one every 10 minutes on average, you would wait 10 minutes on average, not 5. You are more likely to turn up during a long gap than a short one, and the gap you land in averages 20 minutes. A smaller example shows why. If the gaps alternate between 5 and 15 minutes, they average 10, but three quarters of the time falls in the long gaps, so the average wait is 0.25 × 2.5 + 0.75 × 7.5 = 6.25 minutes, not 5. The wait is shortest when all the gaps are equal. {#fa3 .explain}
+If buses came as a Poisson process, one every 10 minutes on average, you would wait 10 minutes on average, not 5; the bus stop in step 3 lets you try it. A smaller example shows why. If the gaps alternate between 5 and 15 minutes, they average 10, but three quarters of the time falls in the long gaps, so the average wait is 0.25 × 2.5 + 0.75 × 7.5 = 6.25 minutes, not 5. The wait is shortest when all the gaps are equal. {#fa3 .explain}
 
 What if the rate changes during the day? {#fq4 .sub tag=h3 i18n=text}
 
-Then it is a non-homogeneous Poisson process, with a rate λ(t) that depends on time. The count in a stretch of time is still Poisson, and its mean is the area under λ(t) over that stretch. The gaps no longer follow one exponential distribution. Pooling busy and quiet hours pushes the dispersion ratio above 1: if half the hours average 2 events and half average 8, the pooled counts have mean 5 and variance 5 + 9 = 14, a ratio of 2.8. {#fa4 .explain}
+Then it is a non-homogeneous Poisson process, with a rate λ(t) that depends on time. The count in a stretch of time is still Poisson, as the phone line in step 5 shows. The gaps no longer follow one exponential distribution. Pooling busy and quiet hours pushes the dispersion ratio above 1: if half the hours average 2 events and half average 8, the pooled counts have mean 5 and variance 5 + 9 = 14, a ratio of 2.8. {#fa4 .explain}
 
 How is it related to flipping coins? {#fq5 .sub tag=h3 i18n=text}
 
-Cut the time t into n tiny slots and let each slot hold an event with probability λt/n. The number of events is then [[binomial-normal#step2|binomial]], and as n grows it approaches the Poisson distribution. Its variance np(1 − p) approaches its mean np, which is why a Poisson count has variance equal to its mean. {#fa5 .explain}
+A Poisson process is what is left when you toss an unfair coin in every tiny slice of time and make the slices ever thinner; step 2 lets you do the cutting. The variance np(1 − p) of the binomial distribution then approaches its mean np, which is why a Poisson count has variance equal to its mean. {#fa5 .explain}
 
 Page complete. {#done .readout .success i18n=text}

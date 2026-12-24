@@ -13,6 +13,16 @@
    "anchor": "ch5"
   },
   {
+   "from": "skc",
+   "to": "buffer-capacity",
+   "anchor": "step0"
+  },
+  {
+   "from": "skc",
+   "to": "dissolution-saturation",
+   "anchor": "step2"
+  },
+  {
    "from": "a5",
    "to": "photosynthesis",
    "anchor": "step2"

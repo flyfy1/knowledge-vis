@@ -38,6 +38,7 @@ function featureVisible(n, iv) { const f = featureRelief(n); if (!f) return true
 function flowPath(n, x0, y0) {
   const pts = [[x0, y0]]; let x = x0, y = y0, end = 'edge';
   for (let k = 0; k < 2500; k++) { const g = grad(n, x, y), m = Math.hypot(g[0], g[1]); if (m < 0.6) { end = 'pit'; break; } const nx = x - 0.004 * g[0] / m, ny = y - 0.004 * g[1] / m; if (nx < 0 || nx > 1 || ny < 0 || ny > 1) { end = 'edge'; break; } if (hOf(n, nx, ny) >= hOf(n, x, y) - 1e-9) { end = 'pit'; break; } x = nx; y = ny; pts.push([x, y]); }
+  if (end === 'pit') { const [px, py] = pts[pts.length - 1], z = hOf(n, px, py), d = 30 / MAP_M; for (let k = 0; k < 16; k++) if (hOf(n, px + d * Math.cos(k * Math.PI / 8), py + d * Math.sin(k * Math.PI / 8)) <= z + 1e-6) { end = 'flat'; break; } }
   let len = 0; for (let i = 1; i < pts.length; i++) len += Math.hypot(pts[i][0] - pts[i - 1][0], pts[i][1] - pts[i - 1][1]) * MAP_M;
   return { pts, end, len, z0: hOf(n, x0, y0), z1: hOf(n, pts[pts.length - 1][0], pts[pts.length - 1][1]) };
 }
@@ -48,8 +49,8 @@ function route(n, thDeg, L) {
   return { pts, len: len * MAP_M };
 }
 function routeStats(n, th, L, p, iv) {
-  const r = route(n, th, L), k = Math.round(p / 100 * (r.pts.length - 1)); let up = 0, down = 0, mx = 0, cross = 0;
-  for (let i = 1; i < r.pts.length; i++) { const dz = r.pts[i].z - r.pts[i - 1].z; if (i <= k) { if (dz > 0) up += dz; else down -= dz; } mx = Math.max(mx, r.pts[i].z); const a = Math.floor(r.pts[i - 1].z / iv + 1e-9), b = Math.floor(r.pts[i].z / iv + 1e-9); cross += Math.abs(b - a); }
+  const drawn = new Set(levels(n, iv)), r = route(n, th, L), k = Math.round(p / 100 * (r.pts.length - 1)); let up = 0, down = 0, mx = 0, cross = 0;
+  for (let i = 1; i < r.pts.length; i++) { const dz = r.pts[i].z - r.pts[i - 1].z; if (i <= k) { if (dz > 0) up += dz; else down -= dz; } mx = Math.max(mx, r.pts[i].z); const a = Math.floor(r.pts[i - 1].z / iv + 1e-9), b = Math.floor(r.pts[i].z / iv + 1e-9); for (let l = Math.min(a, b) + 1; l <= Math.max(a, b); l++) if (drawn.has(l * iv)) cross++; }
   return { len: r.len, z: r.pts[k].z, up, down, max: Math.max(mx, r.pts[0].z), cross, k, pts: r.pts };
 }
 /*KIT-BEGIN*/
@@ -120,20 +121,21 @@ function drawS0() {
   const box = mapBox(W, 164, 230); drawContours(c, 'hill', box, IV0, { upto: H, cur: H });
 }
 function roS0() {
-  const H = S.h0, n = levels('hill', IV0).filter(l => l <= H + 1e-9).length; $('s0-h-o').textContent = H + ' ' + t('unitM');
-  $('s0-ro').textContent = t('s0ro', { h: H, n, iv: IV0, top: n ? Math.floor(H / IV0) * IV0 : 0 });
+  const H = S.h0, cut = levels('hill', IV0).filter(l => l <= H + 1e-9), n = cut.length; $('s0-h-o').textContent = H + ' ' + t('unitM');
+  $('s0-ro').textContent = t(n ? 's0ro' : 's0roNone', { h: H, n, iv: IV0, top: n ? cut[n - 1] : 0 });
 }
 /* ---- step 1 ---- */
 function drawS1() {
   const c = fit('s1-cv'), W = c.W, box = mapBox(W, 14, 300), P = drawContours(c, 'hill', box, IV0, { labels: true }), si = slopeInfo('hill', S.x1, S.y1, IV0), p = P(S.x1, S.y1);
   const m = Math.hypot(si.gx, si.gy) || 1, ux = si.gx / m, uy = si.gy / m;
-  if (isFinite(si.gap)) { const half = Math.min(60, (si.gap / MAP_M) * box.s / 2); arrow(c, p[0] - ux * half, p[1] - uy * half, p[0] + ux * half, p[1] + uy * half, C.cyan, 3); arrow(c, p[0] + ux * half, p[1] + uy * half, p[0] - ux * half, p[1] - uy * half, C.cyan, 3); }
+  if (isFinite(si.gap)) { const half = Math.min(60, (si.gap / MAP_M) * box.s / 2), qx = p[0] - uy * 16, qy = p[1] + ux * 16, a = [qx - ux * half, qy - uy * half], b = [qx + ux * half, qy + uy * half]; // beside the probe, with end ticks
+    c.save(); c.beginPath(); c.rect(box.x, box.y, box.s, box.s); c.clip(); ln(c, a[0], a[1], b[0], b[1], C.cyan, 3); [a, b].forEach(e => ln(c, e[0] - uy * 6, e[1] + ux * 6, e[0] + uy * 6, e[1] - ux * 6, C.cyan, 2.5)); c.restore(); }
   arrow(c, p[0], p[1], p[0] + ux * 26, p[1] + uy * 26, C.pink, 3); dt(c, p[0], p[1], 6, C.orange);
 }
 function roS1() {
   const si = slopeInfo('hill', S.x1, S.y1, IV0); $('s1-x-o').textContent = fmt(S.x1, 2); $('s1-y-o').textContent = fmt(S.y1, 2);
   const kind = !isFinite(si.gap) || si.slope < 0.003 ? t('s1flat') : t('s1' + slopeKind(si.ang));
-  $('s1-ro').textContent = t('s1ro', { z: fmt(hOf('hill', S.x1, S.y1), 1), iv: IV0, d: isFinite(si.gap) ? fmt(Math.min(si.gap, 9999), 0) : '∞', a: fmt(si.ang, 1), kind });
+  $('s1-ro').textContent = t(isFinite(si.gap) ? 's1ro' : 's1roTop', { z: fmt(hOf('hill', S.x1, S.y1), 1), iv: IV0, d: isFinite(si.gap) ? fmt(Math.min(si.gap, 9999), 0) : '∞', a: fmt(si.ang, 1), kind });
 }
 /* ---- step 2 ---- */
 function drawS2() { const c = fit('s2-cv'), box = mapBox(c.W, 14, 310); drawContours(c, S.ter2, box, S.iv2, { labels: true }); }
@@ -151,7 +153,7 @@ function drawS3() {
 function roS3() {
   $('s3-x-o').textContent = fmt(S.x3, 2); $('s3-y-o').textContent = fmt(S.y3, 2);
   if (!S.went3) { $('s3-ro').textContent = t('s3ro0'); return; }
-  const fp = flowPath(S.ter3, S.x3, S.y3); $('s3-ro').textContent = t(fp.end === 'pit' ? 's3roPit' : 's3roEdge', { z0: fmt(fp.z0, 0), z1: fmt(fp.z1, 0), len: fmt(fp.len, 0) });
+  const fp = flowPath(S.ter3, S.x3, S.y3); $('s3-ro').textContent = t(fp.end === 'pit' ? 's3roPit' : fp.end === 'flat' ? 's3roFlat' : 's3roEdge', { z0: fmt(fp.z0, 0), z1: fmt(fp.z1, 0), len: fmt(fp.len, 0) });
 }
 /* ---- step 4 ---- */
 function drawS4() {
@@ -162,11 +164,11 @@ function drawS4() {
   ln(c, ml, y0 + h, W - mr, y0 + h, C.muted, 1.5); ln(c, ml, y0, ml, y0 + h, C.muted, 1.5); tx(c, t('unitM'), ml + 4, y0 - 6, C.muted, 11, 'left');
   c.beginPath(); r.forEach((q, i) => { i ? c.lineTo(Xp(i), Yp(q.z)) : c.moveTo(Xp(i), Yp(q.z)); }); c.strokeStyle = '#4a5d80'; c.lineWidth = 1.5; c.setLineDash([4, 4]); c.stroke(); c.setLineDash([]);
   c.beginPath(); r.slice(0, st.k + 1).forEach((q, i) => { i ? c.lineTo(Xp(i), Yp(q.z)) : c.moveTo(Xp(i), Yp(q.z)); }); c.strokeStyle = C.cyan; c.lineWidth = 3; c.stroke();
-  for (let i = 1; i < r.length; i++) { const a = Math.floor(r[i - 1].z / IV0 + 1e-9), b = Math.floor(r[i].z / IV0 + 1e-9); if (a !== b && i <= st.k) dt(c, Xp(i), Yp(Math.max(a, b) * IV0), 3, '#ffd97a'); }
+  for (let i = 1; i < r.length; i++) { const a = Math.floor(r[i - 1].z / IV0 + 1e-9), b = Math.floor(r[i].z / IV0 + 1e-9); if (a !== b && i <= st.k && levels('hill', IV0).includes(Math.max(a, b) * IV0)) dt(c, Xp(i), Yp(Math.max(a, b) * IV0), 3, '#ffd97a'); }
   dt(c, Xp(st.k), Yp(r[st.k].z), 5, C.orange);
 }
 function roS4() {
-  const st = routeStats('hill', S.th4, S.len4, S.p4, IV0); $('s4-th-o').textContent = S.th4 + '°'; $('s4-len-o').textContent = fmt(S.len4 * MAP_M, 0) + ' ' + t('unitM'); $('s4-p-o').textContent = S.p4 + '%';
+  const st = routeStats('hill', S.th4, S.len4, S.p4, IV0); $('s4-th-o').textContent = String(S.th4).replace('-', '−') + '°'; $('s4-len-o').textContent = fmt(S.len4 * MAP_M, 0) + ' ' + t('unitM'); $('s4-p-o').textContent = S.p4 + '%';
   $('s4-ro').textContent = t('s4ro', { len: fmt(st.len, 0), p: S.p4, z: fmt(st.z, 1), up: fmt(st.up, 0), down: fmt(st.down, 0), max: fmt(st.max, 0), n: st.cross });
 }
 function redraw() { drawS0(); drawS1(); drawS2(); drawS3(); drawS4(); roS0(); roS1(); roS2(); roS3(); roS4(); }

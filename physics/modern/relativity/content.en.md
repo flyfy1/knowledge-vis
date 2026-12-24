@@ -17,7 +17,7 @@ c0b: "Clock moving right at β (ground view)"
 c1: "Spacetime (c = 1): x across, ct up, in light-seconds"
 c2strip: "The car as the ground sees it at time t"
 c2: "Spacetime (c = 1): x across, ct up, in light-seconds"
-c3: "Surviving fraction   distance fallen / km (ground measure)"
+c3: "Surviving fraction (up) · fall in km, ground (across)"
 c3g: "Ground view: 15 km of air, the muon’s clock runs γ times slow"
 c3m: "Muon view: the air rushes in, squashed to {h} km"
 c4: "Spacetime (c = 1): x / light-years, ct / years"
@@ -117,7 +117,7 @@ What to try: put B at (1, 3) and drag β. The cyan grid closes and opens like sc
 
 ::: strings
 kindTime: "timelike: every observer agrees that B happens after the event at the origin."
-kindSpace: "spacelike: the order depends on the observer; change β and ct′ can turn negative."
+kindSpace: "spacelike: the order depends on the observer: the sign of ct′ changes with β."
 kindLight: "lightlike: B sits exactly on a light ray from the origin."
 s1readout: "Event B: ground coordinates (x, ct) = ({x}, {ct}); the moving observer (β = {b}, γ = {g}) writes (x′, ct′) = ({xp}, {ctp}). Interval s² = {s1} (ground) = {s2} (moving), {kind}"
 :::
@@ -138,6 +138,8 @@ A train car (L = 4 light-seconds long by its own measure) moves right at β, and
 s2t: "A lamp flashes in the middle of a train car. Does the light reach both ends at once?"
 lg2Car: "World lines of the rear and front"
 lg2Light: "The two flashes"
+lg2Arr: "Where the light arrived (ring in the strip)"
+lg2Lamp: "World line of the lamp (thin dots)"
 lg2Now: "Passengers’ “same moment” line (through A, B)"
 lg2Ground: "The ground’s “now” (horizontal)"
 sBeta2: "Car speed β"
@@ -173,7 +175,7 @@ lg3Atm: "Atmosphere to cross (length in each view)"
 sBeta3: "Muon speed β"
 :::
 
-What to try: drag the speed to 0.9 first: the cyan line also drops towards 0 quickly. Then ease it towards 0.9995: the cyan line flattens out, while the orange dashed line stays glued to 0 (the readout puts it around 10⁻¹¹). In the bars below, the atmosphere stays the same length in the ground view and shrinks in the muon view; in the readout the two views always give the same surviving fraction. {#s3hint .hint i18n=text}
+What to try: drag the speed to 0.9 first: the cyan line also drops towards 0 quickly. Then ease it towards 0.9995: the cyan line flattens out, while the orange dashed line stays glued to 0 (the readout stays between about 10⁻¹¹ and 10⁻¹⁰). In the bars below, the atmosphere stays the same length in the ground view and shrinks in the muon view; in the readout the two views always give the same surviving fraction. {#s3hint .hint i18n=text}
 
 ::: strings
 s3readout: "β = {b}, γ = {g}. Flight time: {tg} µs on the ground’s clock, {tm} µs on the muon’s own clock. Fraction reaching the ground: without relativity {pc}; ground view (lifetime γτ = {gt} µs) {pg}; muon view ({hm} km of air) {pm}."
@@ -189,9 +191,9 @@ nav6: "Twins"
 k6: "Twins"
 :::
 
-Because only the ship turns round, so the two histories are not alike. For a trip at 0.8c to a star 4 light-years away and back, 2 × 4 ÷ 0.8 = **10 years** pass on Earth and 10 × 0.6 = **6 years** on the ship. {#x6p1 .explain}
+Because only the ship turns round, so the two histories are not alike. For a trip at 0.8c to a star 4 light-years away and back, 2 × 4 ÷ 0.8 = **10 years** pass on Earth and 10 × 0.6 = **6 years** on the ship, because at 0.8c clocks run at 0.6 of the normal rate. {#x6p1 .explain}
 
-Of two twins, one stays on Earth and one flies at speed β to a point D light-years away and turns straight round. How much has each aged when they meet again? The time ticked off by a clock carried along a world line is its **proper time**: add up √((Δct)² − (Δx)²) over every little piece. Earth’s world line is vertical, so its proper time is just ct; the ship’s is a bent line, and each leg’s proper time is only 1/γ of the ground time. Each tick mark is one year on that twin’s own clock. The set-up looks symmetric (the traveller sees Earth moving too), so why isn’t the Earth twin the younger one? Because the ship turns round: the outward and return legs are two different inertial frames (frames that feel no force and move in a straight line at constant speed), each with its own “same moment” line (cyan dashed). At the turn, the ship’s “same moment” sweeps over a long stretch of Earth’s world line in an instant, and that stretch is where the difference hides. {#s4e .explain}
+Of two twins, one stays on Earth and one flies at speed β to a point D light-years away and turns straight round. How much has each aged when they meet again? The time ticked off by a clock carried along a world line is its **proper time**: add up √((Δct)² − (Δx)²) over every little piece. Earth’s world line is vertical, so its proper time is just ct; the ship’s is a bent line, and each leg’s proper time is only 1/γ of the ground time. Each tick mark is one year on that twin’s own clock. The outward and return legs are two different inertial frames (frames that feel no force and move in a straight line at constant speed), each with its own “same moment” line (cyan dashed). At the turn, the ship’s “same moment” sweeps over a long stretch of Earth’s world line in an instant, and that stretch is where the difference hides. {#s4e .explain}
 
 ::: html step6-2
 s4t: "A round trip to a star a few light-years away: who comes back younger?"
@@ -207,7 +209,7 @@ showAll: "Show the whole trip"
 What to try: with the defaults β = 0.8, D = 4 press “Play the trip”. The tick marks on the ship’s bent line are spaced wider than on Earth’s vertical line; at the reunion the ship has 6 marks and Earth 10. Then look at the two cyan dashed lines: where they cross Earth’s line they are far apart, and that gap is the Earth time skipped at the turn. Then drag β: the closer to 1, the bigger the difference. {#s4hint .hint i18n=text}
 
 ::: strings
-s4readout: "On Earth {te} years pass; on the ship {tt} years, {diff} fewer. The books balance: on the way out the traveller ages {leg} years and reckons that Earth’s clock runs γ times slow, so only {earthLeg} years pass there, and the same on the way back; at the turn the “same moment” line jumps along Earth’s world line from year {nowOut} to year {nowIn}, skipping {jump} years. {earthLeg} × 2 + {jump} = {te} years, matching Earth’s own clock."
+s4readout: "On Earth {te} years pass; on the ship {tt} years, about {diff} fewer. The books balance: on the way out the traveller ages {leg} years and reckons that Earth’s clock runs γ times slow, so only {earthLeg} years pass there, and the same on the way back; at the turn the “same moment” line jumps along Earth’s world line from year {nowOut} to year {nowIn}, skipping {jump} years. {earthLeg} × 2 + {jump} ≈ {te} years, matching Earth’s own clock."
 s4progress: "Trip progress: Earth time {t} / {te} years."
 :::
 
@@ -223,7 +225,7 @@ k4: "Adding speeds"
 
 Not 1.2c, but (0.6 + 0.6)/(1 + 0.6 × 0.6) = 1.2/1.36 ≈ **0.882c**. {#x4p1 .explain}
 
-A ship flies at v relative to the ground and launches a probe forward at w relative to the ship. What speed u does the ground measure for the probe? Everyday experience says u = v + w, but then 0.6c + 0.6c = 1.2c, faster than light. The Lorentz transformation gives **u = (v + w)/(1 + vw/c²)**. The plot has w across and u up (both in units of c): the orange dashed line simply adds, the cyan line is relativity. When v and w are both much smaller than c the denominator is about 1 and the two agree; when w = c (the ship sends out light), u is exactly c whatever v is, which is just the constancy of light speed (compare [[doppler-effect#step1|Doppler effect: sound doesn’t pick up the source’s speed either; a moving source only changes the spacing of the wavefronts]]). {#s5e .explain}
+A ship flies at v relative to the ground and launches a probe forward at w relative to the ship. What speed u does the ground measure for the probe? Everyday experience says u = v + w. The Lorentz transformation gives **u = (v + w)/(1 + vw/c²)**. The plot has w across and u up (both in units of c): the orange dashed line simply adds, the cyan line is relativity. When v and w are both much smaller than c the denominator is about 1 and the two agree; when w = c (the ship sends out light), u is exactly c whatever v is, which is just the constancy of light speed (compare [[doppler-effect#step1|Doppler effect: sound doesn’t pick up the source’s speed either; a moving source only changes the spacing of the wavefronts]]). {#s5e .explain}
 
 ::: html step4-2
 s5t: "Launch a probe forward from a moving ship. Can the speeds add up past light?"

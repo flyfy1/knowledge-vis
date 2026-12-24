@@ -14,7 +14,7 @@ const OKEY = { now: 'offerNow', stream: 'offerStream', later: 'offerLater' };
 const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const num = id => Number($(id).value);
 // Trim trailing zeros only when there is a decimal point; show −0 as 0.
-const fmt = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s; };
+const fmt = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s.replace(/^-/, '−'); };
 const pct = (v, d = 1) => fmt(v * 100, d) + '%';
 const group = v => { const s = String(Math.round(Math.abs(v))).replace(/\B(?=(\d{3})+(?!\d))/g, ','); return (v < -0.5 ? '−' : '') + s; };
 const money = v => t('money', { v: group(v) });
@@ -135,7 +135,7 @@ function draw2() {
   curve(ctx, b, M.rule72Err, 0.01, 0.30, C.green, 2.2);
   vguide(ctx, b.x(r), b.P.t, b.P.b); dot(ctx, b.x(r), b.y(M.rule72Err(r)), 5.5, C.cyan, C.bg);
   const band = M.rule72Band(0.02);
-  $('rd2').textContent = t('s2readout', { r: pct(r), T: fmt(T, 2), R: fmt(M.rule72(r), 2), e: (M.rule72Err(r) >= 0 ? '+' : '') + pct(M.rule72Err(r), 1), k: k40, g: fmt(g40, g40 < 100 ? 1 : 0), lo: pct(band.lo, 1), hi: pct(band.hi, 1) });
+  $('rd2').textContent = t('s2readout', { r: pct(r), T: fmt(T, 2), R: fmt(M.rule72(r), 2), e: (M.rule72Err(r) >= 0 ? '+' : '') + pct(M.rule72Err(r), 1), k: k40, g: g40 < 100 ? fmt(g40, 1) : Math.round(g40).toLocaleString('en-US'), lo: pct(band.lo, 1), hi: pct(band.hi, 1) });
 }
 
 /* ---------- step 1: compounding frequency ---------- */
@@ -162,12 +162,15 @@ function draw1() {
   const XINF = 3.05, xOf = m => (m === Infinity ? XINF : Math.log10(m));
   const lo = r, hi = cap - 1, pad = (hi - lo) * 0.15 + 1e-6;
   const yt = [lo, (lo + hi) / 2, hi];
-  const B = panel(ctx, W, { top: 268, bottom: H - 28, left: 56, xMin: -0.15, xMax: XINF + 0.15, yMin: lo - pad, yMax: hi + pad, yTicks: yt, yFmt: v => pct(v, 2), xTickList: [[0, '1'], [Math.log10(4), '4'], [Math.log10(12), '12'], [Math.log10(52), '52'], [Math.log10(365), '365'], [XINF, '∞']], title: t('c1bot') });
+  const B = panel(ctx, W, { top: 268, bottom: H - 28, left: 56, xMin: -0.15, xMax: XINF + 0.15, yMin: lo - pad, yMax: hi + pad, yTicks: yt, yFmt: v => pct(v, hi - lo < 0.0004 ? 3 : 2), xTickList: [[0, '1'], [Math.log10(4), '4'], [Math.log10(12), '12'], [Math.log10(52), '52'], [Math.log10(365), '365'], [XINF, '∞']], title: t('c1bot') });
   ctx.save(); ctx.strokeStyle = C.text; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.4; ctx.beginPath(); ctx.moveTo(B.P.l, B.y(hi)); ctx.lineTo(B.P.r, B.y(hi)); ctx.stroke(); ctx.restore();
   curve(ctx, B, lx => M.ear(r, Math.pow(10, lx)), 0, Math.log10(365), C.grey, 1.4);
   M.FREQS.forEach(m => dot(ctx, B.x(xOf(m)), B.y(M.ear(r, m)), m === mm ? 6.5 : 4.5, C.orange, m === mm ? C.text : C.bg));
   const e = M.ear(r, mm);
-  $('rd1').textContent = t('s1readout', { r: pct(r), freq: t(`f${fkey(mm)}`), f: fmt(M.factor(r, mm), 5), ear: pct(e, 3), gain: fmt((e - r) * 100, 3), cap: pct(hi, 3), gap: fmt((hi - e) * 100, 3) });
+  $('rd1').textContent = t('s1readout', { r: pct(r), freq: t(`f${fkey(mm)}`), f: fmt(M.factor(r, mm), 5), ear: pct(e, 3), gain: fmt((e - r) * 100, 3), cap: pct(hi, 3), gap: hi - e > 0 && (hi - e) * 100 < 0.001 ? t('tinyGap') : fmt((hi - e) * 100, 3) }).replace('还差 不', '还差不');
+  const less = (x, y) => (Math.round(x) === Math.round(y) && x > y ? t('underOne') : money(Math.round(x) - Math.round(y)));
+  const yrs = num('t1'), D = 10000, A1 = D * M.factor(r, 1, yrs), Am = D * M.factor(r, mm, yrs), Ac = D * M.factor(r, Infinity, yrs); $('t1v').textContent = String(yrs);
+  $('rd1y').textContent = t(mm === 1 ? 's1yearly' : mm === Infinity ? 's1cont' : 's1years', { t: yrs, A: money(Am), A1: money(A1), d: less(Am, A1), g: less(Ac, Am) });
 }
 
 /* ---------- step 3: discounting ---------- */
@@ -187,7 +190,7 @@ function draw3() {
   vguide(ctx, m.x(tt), m.P.t, m.P.b);
   const pv = M.pv(F3, r, tt), pv1 = M.pv(F3, r + 0.01, tt);
   dot(ctx, m.x(tt), m.y(pv), 5.5, C.cyan, C.bg); dot(ctx, m.x(tt), m.y(pv1), 5, C.pink, C.bg);
-  $('rd3').textContent = t('s3readout', { r: pct(r), t: tt, pv: money(pv), df: fmt(M.dfac(r, tt), 4), F: money(M.compound(pv, r, tt)), r1: pct(r + 0.01), pv1: money(pv1), drop: pct(M.pvDrop(r, tt, 0.01), 1) });
+  $('rd3').textContent = t(tt ? 's3readout' : 's3now', { r: pct(r), t: tt, pv: money(pv), df: fmt(M.dfac(r, tt), 4), F: money(M.compound(pv, r, tt)), r1: pct(r + 0.01), pv1: money(pv1), drop: pct(M.pvDrop(r, tt, 0.01), 1) });
 }
 
 /* ---------- step 4: saving the same amount every year (from the earlier lesson at this address) ---------- */
@@ -244,7 +247,7 @@ function draw5() {
   ctx.save(); ctx.strokeStyle = C.text; ctx.lineWidth = 2.6; ctx.beginPath(); ctx.moveTo(B.x(0), B.y(L));
   s.months.forEach(mo => ctx.lineTo(B.x(mo.k / 12), B.y(mo.bal))); ctx.stroke(); ctx.restore();
   const hy = n / 2; vguide(ctx, B.x(hy), B.P.t, B.P.b, C.orange); dot(ctx, B.x(hy), B.y(s.halfBal), 5, C.orange, C.bg);
-  $('rd5').textContent = t('s5readout', { L: money(L), r: pct(r, 2), n, M: money(s.M), total: money(s.M * n * 12), int: money(s.totalInterest), ratio: pct(s.totalInterest / L, 0), half: fmt(hy, 1), hb: money(s.halfBal), hs: pct(s.halfBal / L, 0),
+  $('rd5').textContent = t('s5readout', { L: money(L), r: pct(r, 2), n, M: money(s.M), total: money(s.M * n * 12), int: money(s.totalInterest), ratio: pct(s.totalInterest / L, 0), half: fmt(hy, hy % 1 ? 1 : 0), hb: money(s.halfBal), hs: pct(s.halfBal / L, 0),
     cross: s.crossMonth === 1 ? t('s5crossFirst') : t('s5cross', { k: s.crossMonth }) });
 }
 
@@ -266,7 +269,7 @@ function setup() {
     const ok = !!choice && choice.value === 'b';
     $('quizFeedback').dataset.state = ok ? 'correct' : 'wrong'; showQuiz();
   });
-  $('r1').addEventListener('input', draw1);
+  ['r1', 't1'].forEach(id => $(id).addEventListener('input', draw1));
   ['r3', 't3'].forEach(id => $(id).addEventListener('input', draw3));
   $('r4').addEventListener('input', draw4);
   ['C4', 'rs4', 'n4'].forEach(id => $(id).addEventListener('input', drawSave));

@@ -59,7 +59,21 @@
   // Increments between neighbouring terms.
   const diffs = arr => arr.slice(1).map((v, i) => v - arr[i]);
 
-  const api = { SHAPES, row, block, seats, seatOrder, countRow, perTable, formula, tablesNeeded, diffs };
+  // Matchstick chains: neighbours share one stick. group 0 = the starter stick on the far left, group i = sticks shape i adds.
+  function sticks(shape, n) {
+    const seen = new Set(), out = [], k = p => p.map(v => Math.round(v * 1e6)).join();
+    row(shape, n).forEach((poly, i) => {
+      const sides = poly.map((v, j) => [v, poly[(j + 1) % poly.length]]);
+      if (!i) { const m = s => s[0][0] + s[1][0]; sides.sort((a, b) => m(a) - m(b)); }
+      sides.forEach(([a, b], j) => { const id = [k(a), k(b)].sort().join('|'); if (seen.has(id)) return; seen.add(id); out.push({ a, b, group: !i && !j ? 0 : i + 1 }); });
+    });
+    return out;
+  }
+  const stickTotal = (shape, n) => (SHAPES[shape] - 1) * n + 1;
+  // From a number of sticks back to the longest chain: how many shapes, sticks used, sticks left over.
+  function shapesFrom(shape, total) { const n = Math.max(0, Math.floor((total - 1) / (SHAPES[shape] - 1))); return n ? { n, used: stickTotal(shape, n), left: total - stickTotal(shape, n) } : { n: 0, used: 0, left: total }; }
+
+  const api = { sticks, stickTotal, shapesFrom, SHAPES, row, block, seats, seatOrder, countRow, perTable, formula, tablesNeeded, diffs };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.PATTERN_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

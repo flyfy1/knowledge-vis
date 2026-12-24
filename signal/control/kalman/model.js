@@ -154,7 +154,34 @@
     return { before, peak, ratio: peak / before, rec, maxerr, svBefore: sv(from - 1) };
   }
 
-  const api = { rng, gauss, SEEDS, S0, blendVar, fuse, blend, normPdf, S1, staticRun, varianceRun, steady, settleStep, S3, QGRID, walkScene, trackRun, tuningCurve, S4, cvMatrices, cvScene, cvRun, corr, ellipse, S5, gapRun, gapStats };
+  /* ---------- step 4: moving average against Kalman through a sudden change ---------- */
+  // 100 readings with σr = 1 m; at k = 50 the object jumps 4 m ('jump') or a cart at 1 m/s turns round ('turn').
+  // The filter for 'jump' assumes a random walk (q = σ_q); for 'turn' a steady speed with random accelerations (q = σ_a).
+  const S6 = { N: 100, at: 50, jump: 4, v: 1, sr: 1, after: 20 };
+  function cmpScene(kind, seed, noise = 1) {
+    const e = gauss(seed + 2000, S6.N), truth = [], z = [];
+    for (let k = 0; k < S6.N; k++) { const x = kind === 'jump' ? (k < S6.at ? 0 : S6.jump) : S6.v * (k <= S6.at ? k : 2 * S6.at - k); truth.push(x); z.push(x + noise * S6.sr * e[k]); }
+    return { truth, z };
+  }
+  function cmpRun(kind, win, q, seed, noise = 1) {
+    const sc = cmpScene(kind, seed, noise), R = S6.sr * S6.sr, ma = [], kf = [];
+    for (let k = 0; k < S6.N; k++) { const a = sc.z.slice(Math.max(0, k - win + 1), k + 1); ma.push(a.reduce((s, v) => s + v, 0) / a.length); }
+    if (kind === 'jump') { let x = sc.z[0], P = R; kf.push(x); for (let k = 1; k < S6.N; k++) { const f = fuse(x, P + q * q, sc.z[k], R); x = f.x; P = f.P; kf.push(x); } } else {
+      let p = sc.z[0], v = 0, a = R, b = 0, c = 4; kf.push(p); // P = [[a, b], [b, c]], first speed 0 ± 2 m/s
+      for (let k = 1; k < S6.N; k++) {
+        p += v; a += 2 * b + c + q * q / 4; b += c + q * q / 2; c += q * q;
+        const S = a + R, Kp = a / S, Kv = b / S, d = sc.z[k] - p; p += Kp * d; v += Kv * d;
+        c -= Kv * b; b *= 1 - Kp; a *= 1 - Kp; kf.push(p);
+      }
+    }
+    const rms = (est, i, j) => { let s = 0; for (let k = i; k < j; k++) s += (est[k] - sc.truth[k]) ** 2; return Math.sqrt(s / (j - i)); };
+    const st = est => ({ before: rms(est, S6.at - 25, S6.at), after: rms(est, S6.at + (kind === 'jump' ? 0 : 1), S6.at + S6.after + (kind === 'jump' ? 0 : 1)) });
+    return { ...sc, ma, kf, sMa: st(ma), sKf: st(kf), sRaw: st(sc.z) };
+  }
+  // Readings after the jump until 90 % of it is covered, without noise (null if not by the end).
+  function catchUp(win, q) { const r = cmpRun('jump', win, q, SEEDS[0], 0), f = est => { for (let k = S6.at; k < S6.N; k++) if (est[k] >= 0.9 * S6.jump - 1e-9) return k - S6.at + 1; return null; }; return { ma: f(r.ma), kf: f(r.kf) }; }
+
+  const api = { S6, cmpRun, catchUp, rng, gauss, SEEDS, S0, blendVar, fuse, blend, normPdf, S1, staticRun, varianceRun, steady, settleStep, S3, QGRID, walkScene, trackRun, tuningCurve, S4, cvMatrices, cvScene, cvRun, corr, ellipse, S5, gapRun, gapStats };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.KALMAN_MODEL = api;
 })(typeof window !== 'undefined' ? window : globalThis);

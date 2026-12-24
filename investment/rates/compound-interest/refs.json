@@ -3,11 +3,6 @@
  "page": "compound-interest",
  "refs": [
   {
-   "from": "s0fb",
-   "to": "interest-rates-bonds",
-   "anchor": "step2"
-  },
-  {
    "from": "s2e",
    "to": "exponents-logarithms",
    "anchor": "step2"
@@ -26,6 +21,11 @@
    "from": "pze",
    "to": "sequences-series",
    "anchor": "step3"
+  },
+  {
+   "from": "s0fb",
+   "to": "interest-rates-bonds",
+   "anchor": "step2"
   }
  ],
  "backlinks": [

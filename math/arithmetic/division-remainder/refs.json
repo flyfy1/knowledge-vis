@@ -38,6 +38,15 @@
      "to": "step0"
     }
    ]
+  },
+  {
+   "from": "clock-angles",
+   "links": [
+    {
+     "from": "step3",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

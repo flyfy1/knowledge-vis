@@ -240,3 +240,13 @@ operations 2027; third-party, AI-assisted page). Search summaries only — Scien
 **Left for the lead (minor)**: en ch8 live sentence capitalises "the Iron line" (radio label reused); ch11 CO2 slider default shows
 427 ppm while prose says 425 (log-slider step); `°` renders with odd spacing in live sentences (font); the sources paragraph
 points readers to BRIEF.md.
+
+## 2026-12-24: why oil and water do not mix (chapter 10)
+
+- Wrong before: the chapter said oil and water stay apart because of energy. Near room temperature the main cost is the entropy of
+  the water around a small oil molecule; the enthalpy change is small and can favour mixing. Energy takes over in hot water and at large surfaces.
+- The lab's one number (χ) is now called an effective free-energy cost, held constant with temperature, which does not fit oil and water.
+- Opened: Ashbaugh and Pratt, arXiv physics/0307109; Biochemistry Online (Tanford's butane values: water to liquid butane
+  ΔG −5.9, ΔH +0.8 kcal/mol). Not opened: Chandler 2005, Southall, Dill and Haymet 2002, Tanford's book.
+- Read by a separate agent in zh and en: three faults in the first round, corrected; passed in the second.
+- Canvas labels: the sweep failed with 337 older findings; all text now goes through say(), which keeps labels apart and inside.

@@ -3,6 +3,11 @@
  "page": "isomers",
  "refs": [
   {
+   "from": "s0e",
+   "to": "molecules-atoms",
+   "anchor": "step0"
+  },
+  {
    "from": "s4e",
    "to": "particles-states",
    "anchor": "step4"

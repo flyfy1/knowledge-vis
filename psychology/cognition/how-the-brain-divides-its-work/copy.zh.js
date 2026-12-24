@@ -370,7 +370,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/neuroscience-basics/\">神经科学基础 · 从静息到脉冲</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>",
+  "site.rel.2": "<a href=\"../../../physics/optics/eye-vision/\">近视为什么戴凹透镜？近视、远视、老花的原理与度数</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>",
   "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
   "site.rel.5": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>",

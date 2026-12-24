@@ -32,7 +32,7 @@ x7l2i1: "<strong>Second law (areas)</strong>: the line from the Sun to the plane
 x7l2i2: "<strong>Third law (periods)</strong>: the square of the period is proportional to the cube of the semi-major axis. Round the Sun, with T in years and a in astronomical units (AU), T² = a³."
 :::
 
-**Worked example (Mars):** a = 1.524 AU and e = 0.093. The period is T = √(1.524³) = √3.540 ≈ **1.881 years, about 687 days**. The closest distance is 1.524 × (1 − 0.093) ≈ 1.382 AU and the farthest 1.524 × (1 + 0.093) ≈ 1.666 AU, so Mars moves 1.093 ÷ 0.907 ≈ 1.21 times as fast at its closest as at its farthest. {#x7p3 .explain}
+**Worked example (Mars):** a = 1.524 AU (half the long axis of the ellipse) and e = 0.093 (the eccentricity: how far the ellipse is from a circle). The period is T = √(1.524³) = √3.540 ≈ **1.881 years, about 687 days**. The closest distance is 1.524 × (1 − 0.093) ≈ 1.382 AU and the farthest 1.524 × (1 + 0.093) ≈ 1.666 AU, and speeds at these two points go inversely with distance, so Mars moves 1.093 ÷ 0.907 ≈ 1.21 times as fast at its closest as at its farthest. {#x7p3 .explain}
 
 ## First law: the ellipse, perihelion and aphelion {#step0 h2=h0t pre=1}
 
@@ -81,7 +81,7 @@ nav1: "Areas"
 k1: "Areas"
 :::
 
-Cut one lap into 12 equal stretches of time, and see how far the planet moves in each and how much area the star–planet line sweeps. Kepler’s second law says the line sweeps **equal areas in equal times**. The reason: gravity always points at the star, so it can never speed up or slow down the planet’s turning about the star; physicists call this **conservation of angular momentum**, and the area swept per unit time is exactly half the angular momentum divided by the planet’s mass, so it stays constant. The page finds the position at each time from **Kepler’s equation** M = E − e·sin E (the second law written as a formula): M, the mean anomaly, is 2π × time elapsed ÷ period, and E is the parameter angle of P in the <a href="#step0">ellipse plot</a>. The shaded areas are then measured separately, polygon by polygon. The same conservation of angular momentum made a cloud of gas collapse into a flat disc; see [[how-the-solar-system-formed#ch2|How Did the Solar System Form?, chapter 2]]. {#s1e .explain}
+Cut one lap into 12 equal stretches of time, and see how far the planet moves in each and how much area the star–planet line sweeps. Kepler’s second law says the line sweeps **equal areas in equal times**. The reason: gravity always points straight at the star, so it has no sideways pull that could change the planet’s angular momentum (mass × distance × sideways speed). This is called **conservation of angular momentum**: when the distance shrinks, the sideways speed grows to match. The area swept per unit time is exactly half the angular momentum divided by the planet’s mass, so it stays constant. The page finds the position at each time from **Kepler’s equation** M = E − e·sin E (the second law written as a formula): M, the mean anomaly, is 2π × time elapsed ÷ period, and E is the parameter angle of P in the <a href="#step0">ellipse plot</a>. The shaded areas are then measured separately, polygon by polygon. The same conservation of angular momentum made a cloud of gas collapse into a flat disc; see [[how-the-solar-system-formed#ch2|How Did the Solar System Form?, chapter 2]]. {#s1e .explain}
 
 ::: html step1-2
 c1: "Every slice takes the same time: 1/12 of a period"
@@ -109,7 +109,7 @@ nav2: "Speed"
 k2: "Speed"
 :::
 
-Knowing the orbit and the planet’s present distance r from the star is enough to work out its present speed v. Energy conservation gives the **vis-viva equation**: **v² = GM (2/r − 1/a)**. G is the gravitational constant and M the star’s mass; together GM measures how strong the star’s pull is (the Sun’s value here). The closer in (smaller r), the faster; the speed depends only on r and a, not on which side of the orbit the planet is on. At perihelion and aphelion the velocity is exactly perpendicular to the star–planet line, so <a href="#step1">angular momentum conservation</a> gives a simpler ratio: **v_peri / v_aph = r_aph / r_peri = (1 + e)/(1 − e)** ([[gravity-orbits#step3|Gravity and orbits: why it moves faster near the centre]]). The example is still a = 1 AU around the Sun. {#s2e .explain}
+Knowing the orbit and the planet’s present distance r from the star is enough to work out its present speed v. Energy conservation gives the **vis-viva equation**: **v² = GM (2/r − 1/a)**. G is the gravitational constant and M the star’s mass; together GM measures how strong the star’s pull is (the Sun’s value here). The closer in (smaller r), the faster; the speed depends only on r and a, not on which side of the orbit the planet is on. At perihelion and aphelion the velocity is exactly perpendicular to the star–planet line, so <a href="#step1">angular momentum conservation</a> gives a simpler ratio: **v<sub>peri</sub> / v<sub>aph</sub> = r<sub>aph</sub> / r<sub>peri</sub> = (1 + e)/(1 − e)** ([[gravity-orbits#step3|Gravity and orbits: why it moves faster near the centre]]). The example is still a = 1 AU around the Sun. {#s2e .explain}
 
 ::: html step2-2
 c2a: "Velocity arrow on the orbit (length ∝ speed)"
@@ -121,10 +121,10 @@ qSlider: "Time t / T (fraction of a lap since perihelion)"
 playOrbit: "Play one lap"
 :::
 
-What to try: keep e = 0.5 and drag time t/T up from 0. In the orbit plot the arrow is longest at perihelion and shortest at aphelion; the speed plot draws the v(t) you have covered as a solid line. Note that v(t) is not a gentle symmetric wave: the peak near perihelion is narrow and steep (the fast part is brief) and the trough near aphelion is wide and flat (the slow part lasts). Then change e: at e = 0 the speed stays at 29.78 km/s, Earth’s mean orbital speed. {#s2hint .hint i18n=text}
+What to try: keep e = 0.5 and drag time t/T up from 0. In the orbit plot the arrow is longest at perihelion and shortest at aphelion; the speed plot draws the v(t) you have covered as a solid line. Note that the peak and the trough have different shapes: the peak near perihelion is narrow and steep (the fast part is brief) and the trough near aphelion is wide and flat (the slow part lasts). Then change e: at e = 0 the speed stays at 29.78 km/s, Earth’s mean orbital speed. {#s2hint .hint i18n=text}
 
 ::: strings
-s2readout: "t/T = {q}: r = {r} AU, v = {v} km/s (vis-viva). Perihelion {vp} km/s, aphelion {va} km/s, ratio {vr} = r_aph / r_peri = {rr}. A circular orbit with the same a moves at {vc} km/s."
+s2readout: "t/T = {q}: r = {r} AU, v = {v} km/s (vis-viva). Perihelion {vp} km/s, aphelion {va} km/s, ratio {vr} = aphelion distance ÷ perihelion distance = {rr}. A circular orbit with the same a moves at {vc} km/s."
 :::
 
 ## Third law: how does the period depend on the orbit’s size? {#step3 h2=h3t pre=1}
@@ -137,7 +137,7 @@ nav3: "Period"
 k3: "Period"
 :::
 
-Kepler’s third law says **T² ∝ a³**. Around the Sun, measuring T in years and a in AU, the constant is exactly 1: **T = √(a³) years**. The precise form is T = 2π√(a³/GM): it contains a but not e ([[gravity-orbits#step4|Gravity and orbits: bigger orbits take longer]]). In the orbit plot two planets leave perihelion together: cyan follows a circle of radius a, orange an ellipse with the same a and eccentricity e. The period plot uses **log scales** (each grid step is a factor of 10): a across, T up; the line is T = √(a³) and the dots are the measured periods of the eight planets and Halley’s comet. {#s3e .explain}
+Kepler’s third law says **T² ∝ a³**. Around the Sun, measuring T in years and a in AU, the constant is exactly 1: **T = √(a³) years**. The precise form is T = 2π√(a³/GM): it contains a but not e ([[gravity-orbits#step4|Gravity and orbits: bigger orbits take longer]]). In the orbit plot two planets leave perihelion together: cyan follows a circle of radius a, orange an ellipse with the same a and eccentricity e. The period plot uses **log scales** (equal steps multiply by the same factor: 10 per grid step upwards, about 3 across): a across, T up; the line is T = √(a³) and the dots are the measured periods of the eight planets and Halley’s comet. {#s3e .explain}
 
 ::: html step3-2
 c3a: "Same a: circle (cyan) and ellipse (orange)"
@@ -151,7 +151,7 @@ e3Slider: "Eccentricity e of the orange orbit"
 playLaps: "Run both for two laps"
 :::
 
-What to try: press “Run both for two laps”. Orange pulls ahead near perihelion and cyan catches up near aphelion, and at the end of every lap the two are back at the start together (same count). Drag e to 0.9 and run again: same result. Finally drag a: the white ring in the period plot slides along the line; make a 4 times larger and T becomes 8 times longer (√(4³) = 8). {#s3hint .hint i18n=text}
+What to try: press “Run both for two laps”. Orange pulls ahead near perihelion and cyan catches up near aphelion, and at the end of every lap the two are back at the start together (same count). Drag e to 0.9 and run again: same result. Finally drag a: the white ring in the period plot slides along the line; with a twice as large, T is about 2.83 times longer (√(2³)); 4 times as large, 8 times longer (√(4³) = 8). {#s3hint .hint i18n=text}
 
 ::: strings
 pause: "Pause"
@@ -208,7 +208,7 @@ nav4: "Transit"
 k4: "Transit"
 :::
 
-We cannot see a distant planet itself, but when it passes between its star and us (a **transit**) it hides a small patch of the star’s face. The fraction hidden is the fraction of light lost, called the **transit depth**. Treating the star as a uniformly bright disc (ignoring the darker rim, “limb darkening”), the depth once the planet is fully on the disc is (planet radius Rp ÷ star radius R★)². The duration depends on how fast the planet moves along its orbit: the closer the orbit, the shorter the period (see <a href="#step3">period</a>) and the quicker it crosses. Here the star is the Sun, the orbit is circular and the planet crosses the centre of the disc. Rp is in **Earth radii R⊕** (about 6371 km); Jupiter is about 11.2 R⊕. The lower plot is the **light curve**: hours from mid-transit across, the drop in brightness from the unblocked star up (0 = nothing blocked). {#s4e .explain}
+We cannot see a distant planet itself, but when it passes between its star and us (a **transit**) it hides a small patch of the star’s face. The fraction hidden is the fraction of light lost, called the **transit depth**. Treating the star as a uniformly bright disc (ignoring the darker rim, “limb darkening”), the depth once the planet is fully on the disc is (planet radius Rp ÷ star radius R★)². The duration depends on how fast the planet moves along its orbit: the closer the orbit, the shorter the period (see <a href="#step3">period</a>) and the quicker it crosses. Here the star is the Sun, the orbit is circular and the planet crosses the centre of the disc. Rp is in **Earth radii R⊕** (about 6371 km); Jupiter is about 11.2 R⊕. The lower plot is the **light curve**: hours from mid-transit across, the change in brightness from the unblocked star (0 = nothing blocked, downwards = dimmer). {#s4e .explain}
 
 ::: html step4-2
 c4b: "Light curve: brightness drop vs time (hours)"
@@ -244,6 +244,7 @@ Seen from afar, the angle between the orbital plane and our line of sight is des
 
 ::: html step5-2
 c5a: "Seen from Earth: the planet’s path"
+c5r: "Transits (%) against number of orbits placed"
 c5b: "Randomly oriented orbits: cos i (0 to 1)"
 s5lgStar: "Stellar disc"
 s5lgTrack: "Planet path (closest approach to the centre = b)"
@@ -294,7 +295,7 @@ When other bodies pull too, or very close to a large mass. The planets tug on on
 
 What does the Kepler telescope have to do with Kepler’s laws? {#x9h9 .sub tag=h3 i18n=text}
 
-It was named after him. From 2009 to 2018 it watched about 150,000 stars for the tiny dips made by transiting planets. The time between dips is the period, and with the star’s mass the third law then gives the size of the orbit (<a class="xlink" href="https://science.nasa.gov/exoplanets/how-we-find-and-characterize/" rel="noopener">NASA</a>). {#x9p10 .explain}
+It was named after him. It worked from 2009 to 2018, and for the first four years it watched one patch of sky with about 150,000 stars for the tiny dips made by transiting planets. The time between dips is the period, and with the star’s mass the third law then gives the size of the orbit (<a class="xlink" href="https://science.nasa.gov/exoplanets/how-we-find-and-characterize/" rel="noopener">NASA</a>). {#x9p10 .explain}
 
 ## Summary and formulas {#step6 h2=h6t pre=1}
 

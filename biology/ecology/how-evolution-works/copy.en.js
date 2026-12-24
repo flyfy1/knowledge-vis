@@ -344,10 +344,11 @@ window.ESSAY_COPY.en = {
   "site.bl.6": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../../earth/geo/how-rocks-form/#ch9\">its chapter 9</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.7": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: <a href=\"../../../health/body/why-we-age/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.8": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch4\">its chapter 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.9": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
-  "site.bl.10": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">its chapter 4</a>",
+  "site.bl.9": "<a href=\"../../../probability/basics/genetics-probability/\">Punnett Squares and Probability: Why 3:1 and 9:3:3:1?</a>: <a href=\"../../../probability/basics/genetics-probability/#step0\">its step 0</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.10": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.11": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">its chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/eye-vision/\">The Eye and Glasses · Why Short-Sightedness Needs a Concave Lens</a>"
+  "site.rel.3": "<a href=\"../../../physics/optics/eye-vision/\">Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight</a>"
 };

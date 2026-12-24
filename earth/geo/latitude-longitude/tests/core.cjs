@@ -150,3 +150,9 @@ ok(!html.includes('canvas-label-guard'), 'no label guard');
 for (let i = 0; i <= 7; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 
 console.log(`PASS latitude-longitude core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);
+// ---- peel.js: true widths on the peel, 1/cos on the rectangle, table values of the flat map ----
+{ const Q = require('../peel.js'), L = require('../model.js'), C = L.CITIES, near = (a, b, e) => ok(Math.abs(a - b) <= e, a + ' vs ' + b);
+  for (let la = 0; la <= 70; la += 5) { near(Q.stretch(la, 0), 1, 1e-12); near(Q.stretch(la, 1), L.stretchFormula('plate', la).ew, 1e-12); }
+  near(Q.flatKm(L, C.beijing, C.newyork), 21172, 2); near(Q.flatKm(L, C.london, C.newyork), 8305, 2);
+  for (const a of Object.values(C)) for (const b of Object.values(C)) if (a.lat < 89 && b.lat < 89) ok(Q.flatKm(L, a, b) >= L.distance(a.lat, a.lon, b.lat, b.lon) - 1e-6, 'the straight line on the map is never shorter');
+  console.log('PASS latitude-longitude peel'); }

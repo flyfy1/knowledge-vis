@@ -52,3 +52,16 @@
 ## 2026-12-23 search-intent rewrite (Claude Code, claude-opus-5-6; self-check only)
 
 Search Console, 2026-12-10 to 12-22: 183 impressions over the "chemical equation" queries, average position 7.8. Step 4 now says how to read coefficients and subscripts and counts both sides of the methane equation.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions.
+
+| Loss or fault | Now |
+|---|---|
+| Ledger with the total number of molecules and the mass; reaction 2 H2 + O2 | restored in step 4: two reactions, a total bar and a mass bar (H 1, C 12, O 16) |
+| Why mass is conserved | restored in the takeaway of step 4, with a link to mass-conservation |
+| Sodium sulfate in the electrolysis | restored in step 2 (source: RSC, exploding bubbles demonstration) |
+| Alcohol drying up, iodine vapour | restored as changes 8 and 9 in step 3, each with one line on why it is physical |
+| The "after" molecules were drawn before the guess | hidden until the reader has guessed |
+| Definition given three times | taken out of the tagline |

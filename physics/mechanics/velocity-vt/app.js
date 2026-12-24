@@ -115,7 +115,7 @@ function draw0() {
   for (let k = 0; k <= Math.floor(tt + 1e-9); k++) { const X = tr.x(M.distanceAt(M.constant(v), k)); ctx.beginPath(); ctx.moveTo(X, Y - 16); ctx.lineTo(X, Y - 6); ctx.stroke(); }
   ctx.restore();
   dot(ctx, tr.x(M.distanceAt(M.constant(v), tt)), Y, 7, C.cyan);
-  $('r0').textContent = t('s0readout', { v, t: fmt(tt), s: fmt(M.distanceAt(M.constant(v), tt)) });
+  $('r0').textContent = t(tt < 0.05 ? 's0start' : 's0readout', { v, t: fmt(tt), s: fmt(M.distanceAt(M.constant(v), tt)) });
 }
 
 /* ---------- step 1: two runners, track + x–t graph on one clock ---------- */
@@ -253,12 +253,14 @@ function quizModel() {
 const s6 = { work: false };
 function buildQuiz() {
   const Q = quizModel(), keep = name => { const c = document.querySelector(`input[name="${name}"]:checked`); return c ? c.value : null; };
-  const k1 = keep('q6a'), k2 = keep('q6b'), k3 = keep('q6c');
+  const k1 = keep('q6a'), k2 = keep('q6b'), k3 = keep('q6c'), k4 = keep('q6d'), last = Q.sum.segs[Q.sum.segs.length - 1];
   $('q6aP').textContent = t('q6aP', { t: M.QUIZ_T }); $('q6bP').textContent = t('q6bP', { T: Q.sum.T });
-  const opts = (name, list) => list.map(o => `<label><input type="radio" name="${name}" value="${o.v}"${o.v === { q6a: k1, q6b: k2, q6c: k3 }[name] ? ' checked' : ''}><span>${o.text}</span></label>`).join('');
+  const opts = (name, list) => list.map(o => `<label><input type="radio" name="${name}" value="${o.v}"${o.v === { q6a: k1, q6b: k2, q6c: k3, q6d: k4 }[name] ? ' checked' : ''}><span>${o.text}</span></label>`).join('');
   $('q6aO').innerHTML = opts('q6a', Q.q1.map(v => ({ v: String(v), text: t('optV', { v }) })));
   $('q6bO').innerHTML = opts('q6b', Q.q2.map(d => ({ v: String(d), text: t('optM', { d }) })));
   $('q6cO').innerHTML = opts('q6c', [{ v: 'true', text: t('optTrue') }, { v: 'false', text: t('optFalse') }]);
+  $('q6dP').textContent = t('q6dP', { a: last.t0, b: last.t1 });
+  $('q6dO').innerHTML = opts('q6d', [{ v: 'up', text: t('optUp') }, { v: 'flat', text: t('optFlat') }, { v: 'down', text: t('optDown') }]);
 }
 function draw6() {
   const Q = quizModel(), { ctx, W, H } = fitCanvas($('c6'));
@@ -273,16 +275,17 @@ function draw6() {
 }
 function check6(showWork) {
   const Q = quizModel(), pick = n => { const c = document.querySelector(`input[name="${n}"]:checked`); return c ? c.value : null; };
-  const a = pick('q6a'), b = pick('q6b'), c = pick('q6c'), fb = $('fb6');
+  const a = pick('q6a'), b = pick('q6b'), c = pick('q6c'), d = pick('q6d'), fb = $('fb6');
   const lines = [];
   if (!showWork) {
-    if (a === null || b === null || c === null) { fb.textContent = t('fbMiss'); fb.dataset.state = 'missing'; fb.style.color = C.orange; return; }
-    const r1 = Number(a) === Q.q1ok, r2 = Number(b) === Q.q2ok, r3 = c === 'false', n = [r1, r2, r3].filter(Boolean).length;
+    if (a === null || b === null || c === null || d === null) { fb.textContent = t('fbMiss'); fb.dataset.state = 'missing'; fb.style.color = C.orange; return; }
+    const r1 = Number(a) === Q.q1ok, r2 = Number(b) === Q.q2ok, r3 = c === 'false', r4 = d === 'down', n = [r1, r2, r3, r4].filter(Boolean).length;
     lines.push(t('fbRight', { n }));
     lines.push(r1 ? t('fb1ok', { t: M.QUIZ_T, v: Q.vAt }) : t('fb1no', { t: M.QUIZ_T }));
     lines.push(r2 ? t('fb2ok', { d: Q.q2ok }) : t('fb2no'));
     lines.push(r3 ? t('fb3ok') : t('fb3no'));
-    fb.dataset.state = n === 3 ? 'correct' : 'partial'; fb.style.color = n === 3 ? C.green : C.orange;
+    lines.push(r4 ? t('fb4ok') : t('fb4no'));
+    fb.dataset.state = n === 4 ? 'correct' : 'partial'; fb.style.color = n === 4 ? C.green : C.orange;
   }
   if (showWork || s6.work) {
     const [g1, g2, g3] = Q.sum.segs;

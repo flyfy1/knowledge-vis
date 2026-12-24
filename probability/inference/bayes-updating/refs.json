@@ -51,6 +51,15 @@
    ]
   },
   {
+   "from": "decision-trees",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "noise-into-pictures",
    "links": [
     {
@@ -168,6 +177,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": "step3",
+     "to": null
     }
    ]
   },

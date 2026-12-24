@@ -33,23 +33,11 @@ lgOnP: "Interest on the deposit (= simple interest)"
 lgOnI: "Interest on interest"
 lgSimple: "Simple-interest balance"
 rSlider: "Annual rate r"
-nSlider: "Years left on deposit, n"
+nSlider: "Years on deposit, n"
 play0: "Play year by year"
 :::
 
-What to try: keep r = 7% and n = 30 and press “Play year by year”; watch the orange layer grow from barely visible to the thickest one. Then drag n back to about 5: the orange is still thin and compound and simple are nearly the same. The difference needs time. Finally drag r from 7% to 14%: the rate only doubles, yet the orange layer after 30 years becomes about ten times as big. {#s0hint .hint i18n=text}
-
-What is a flat rate, and why does it look cheap? {#s0h2 .sub tag=h3 i18n=text}
-
-A **flat rate** on a loan charges interest on the full original amount for the whole term, even though you are paying the loan back. It is simple interest, so it cannot be compared directly with a normal loan rate. {#s0fa .explain}
-
-::: html step0-3
-fl1: "Borrow 10,000 for 3 years at a flat 5%: interest is 10,000 × 0.05 × 3 = 1,500, and 36 equal payments are 11,500/36 ≈ <b>319.44</b> a month."
-fl2: "At 5% charged only on what you still owe, the payment is 299.71 a month and the interest comes to about 790."
-fl3: "To arrive at 319.44 a month, the rate on what you still owe would have to be about <b>9.3%</b> a year, nearly twice the flat rate."
-:::
-
-So compare loans by the annual percentage rate or the total repaid, not by the flat rate. The other side of the same sum, what a fixed stream of payments is worth, is on [[interest-rates-bonds#step2|Interest Rates & Bonds]]. {#s0fb .explain}
+What to try: keep r = 7% and n = 30 and press “Play year by year”; watch the orange layer grow from barely visible to the thickest one. Then drag n back to about 5: the orange is still thin and compound and simple are nearly the same. The difference needs time. Finally set n back to 30 and drag r from 7% to 14%: the rate only doubles, yet the orange layer after 30 years becomes about ten times as big. {#s0hint .hint i18n=text}
 
 ::: strings
 c0title: "Balance at the end of each year ($)"
@@ -68,7 +56,7 @@ nav1: "1 How often"
 s1k: "Step 1 · How often interest is paid"
 :::
 
-The question for this step: with the same quoted annual rate r, does paying interest more often give you more money, and is there any limit? The **compounding frequency** m is how many times a year interest is added to the balance. Each time it pays r ÷ m, and it does so m times, so after a year you have (1 + r/m)ᵐ times the money. The **effective annual rate** is that multiple minus 1: what the money actually grows by in a year. A bigger m gives a bigger multiple, but the gains shrink, and the multiple approaches eʳ (e ≈ 2.718). Pushing m to infinity is called **continuous compounding**. In the top panel, across is the month within the year and up is the balance (deposit = 1): the cyan staircase steps up at each payment, and the white dashed curve is continuous compounding, eʳᵗ. In the bottom panel, across is the number of payments a year, m (log scale; the rightmost dot stands for continuous), and up is the effective annual rate; the orange dots are seven frequencies and the white dashed line is the ceiling eʳ − 1. {#s1e .explain}
+The question for this step: with the same quoted annual rate r, does paying interest more often give you more money, and is there any limit? The **compounding frequency** m is how many times a year interest is added to the balance. Each time it pays r ÷ m, and it does so m times, so after a year you have (1 + r/m)ᵐ times the money. The **effective annual rate** is that multiple minus 1: what the money actually grows by in a year. A bigger m gives a bigger multiple, but the gains shrink, and the multiple approaches eʳ (e ≈ 2.718). Pushing m to infinity is called **continuous compounding**. In the top panel, across is the month within the year and up is the balance (deposit = 1): the cyan staircase steps up at each payment, and the white dashed curve is continuous compounding, eʳᵗ. In the bottom panel, across is the number of payments a year, m (log scale; the rightmost dot stands for continuous), and up is the effective annual rate; the orange dots are seven frequencies and the white dashed line is the ceiling eʳ − 1. Over t years the same thing happens m × t times, so a deposit P grows to **P × (1 + r/m)ᵐᵗ**, and its ceiling is P × eʳᵗ. {#s1e .explain}
 
 ::: html step1-2
 c1a: "Top: balance stepping up through one year. Bottom: effective annual rate against payments per year, approaching a ceiling"
@@ -77,12 +65,17 @@ lgCont: "Continuous compounding (curve on top, ceiling below)"
 lgFactor: "Effective rate at seven frequencies"
 :::
 
-What to try: keep r = 8% and click from “Yearly” through to “Continuous”. On top, the steps get finer and hug the white dashed curve; below, the orange dots keep rising but flatten out, so going from monthly to daily adds only a few hundredths of a percentage point. Then drag r to 20%: frequency now matters more, but there is still the same kind of ceiling, eʳ − 1. {#s1hint .hint i18n=text}
+What to try: keep r = 8% and click from “Yearly” through to “Continuous”. On top, the steps get finer and hug the white dashed curve; below, the orange dots keep rising but flatten out, so going from monthly to daily adds only a few hundredths of a percentage point. Then drag r to 20%: frequency now matters more, but there is still the same kind of ceiling, eʳ − 1. Last, move the years: the last line of the readout turns the frequency into money. {#s1hint .hint i18n=text}
 
 ::: strings
 c1top: "Balance over one year (multiple) by month"
 c1bot: "Effective annual rate against payments per year, m"
-s1readout: "r = {r}, {freq}: after a year the money is {f} times as much, an effective annual rate of {ear}, {gain} percentage points more than paying once a year and {gap} points short of the continuous ceiling of {cap}."
+s1readout: "{freq} interest at r = {r}: after a year the money is {f} times as much, an effective annual rate of {ear}, {gain} percentage points more than paying once a year and {gap} points short of the continuous ceiling of {cap}."
+tSlider1: "Years on deposit, t"
+s1years: "$10,000, years on deposit: {t}. It becomes {A}. Yearly payment would give {A1}, a difference of {d}; continuous compounding would add {g} more."
+underOne: "less than $1"
+s1yearly: "$10,000 left for {t} years: {A}. Continuous compounding would add {g}."
+s1cont: "$10,000 left for {t} years: {A}. That is the ceiling, {d} more than with yearly payment."
 f1: "Yearly"
 f2: "Half-yearly"
 f4: "Quarterly"
@@ -156,6 +149,8 @@ What to try: fix r and drag t from 0 to 40. The present value keeps falling, but
 
 ::: strings
 c3title: "Present value of $10,000 ($) against years of waiting"
+tinyGap: "less than 0.001"
+s3now: "r = {r}, t = 0 years: the money arrives today, so its present value is {pv}. With no wait, the discount rate makes no difference."
 s3readout: "r = {r}, t = {t} years: present value {pv} (discount factor {df}). Check: deposit {pv} at {r} for {t} years and it grows back to exactly {F}. If the discount rate rises to {r1}, the present value falls to {pv1}, a drop of {drop}."
 :::
 
@@ -190,6 +185,7 @@ c4a: "Top: face amounts and present values of the three prizes by year. Bottom: 
 offerNow: "$10,000 today"
 offerStream: "$1,000 a year for 15 years"
 offerLater: "$25,000 in 20 years"
+lgLead: "the lead changes"
 lgNominal: "Face amount"
 :::
 
@@ -232,10 +228,22 @@ What to try: at the default 30 years and 5%, the first year’s bar is mostly or
 ::: strings
 c5top: "Paid each year ($): interest + principal"
 c5bot: "Balance still owed at year end ($)"
-s5readout: "Borrow {L} at {r} over {n} years: the monthly payment is {M}, you repay {total} in all, of which {int} is interest ({ratio} of the amount borrowed). Halfway through (end of year {half}) you still owe {hb}, {hs} of the loan. {cross}"
+s5readout: "Borrow {L} at {r} over {n} years: the monthly payment is {M}, you repay {total} in all, of which {int} is interest ({ratio} of the amount borrowed). Halfway through (after {half} years) you still owe {hb}, {hs} of the loan. {cross}"
 s5cross: "Only from month {k} on does more of each payment go to principal than to interest."
 s5crossFirst: "From the very first month, more of each payment goes to principal than to interest."
 :::
+
+What is a flat rate, and why does it look cheap? {#s0h2 .sub tag=h3 i18n=text}
+
+A **flat rate** on a loan charges interest on the full original amount for the whole term, even though you are paying the loan back. It is simple interest, so it cannot be compared directly with a normal loan rate. {#s0fa .explain}
+
+::: html step0-3
+fl1: "Borrow 10,000 for 3 years at a flat 5%: interest is 10,000 × 0.05 × 3 = 1,500, and 36 equal payments are 11,500/36 ≈ <b>319.44</b> a month."
+fl2: "At 5% charged only on what you still owe, the payment is 299.71 a month and the interest comes to about 790."
+fl3: "To arrive at 319.44 a month, the rate on what you still owe would have to be about <b>9.3%</b> a year, nearly twice the flat rate."
+:::
+
+So compare loans by the annual percentage rate or the total repaid, not by the flat rate. The other side of the same sum, what a fixed stream of payments is worth, is on [[interest-rates-bonds#step2|Interest Rates & Bonds]]. {#s0fb .explain}
 
 ## One rule: read forwards it is growth, read backwards it is discounting {#step6 h2=s6t pre=1}
 

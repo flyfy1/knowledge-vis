@@ -4,6 +4,19 @@
  "refs": [],
  "backlinks": [
   {
+   "from": "activation-energy",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step3"
+    },
+    {
+     "from": "step5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "which-way-reactions-go",
    "links": [
     {

@@ -25,8 +25,15 @@ for (const rx in M.REACTIONS) {
   const c = M.species(rx).map(() => 1); let guard = 0, h;
   while ((h = M.hint(rx, c)) && guard++ < 30) {
     const tl = M.tally(rx, c).find(q => q.el === h.el); ok(!tl.ok, 'hint names an unbalanced element');
-    if (h.idx >= 0) { c[h.idx] = h.to; ok(M.tally(rx, c).find(q => q.el === h.el).ok, 'the suggested change levels that scale'); } else break;
+    if (h.idx >= 0) { c[h.idx] = h.to; ok(h.both || M.tally(rx, c).find(q => q.el === h.el).ok, 'the suggested change levels that scale'); } else break;
   }
+}
+// following the hints ends in a balanced equation, from all ones and from other starts
+const start = (rx, n) => M.species(rx).map((_, i) => 1 + (n * (i + 3) + i * i) % 5);
+for (const rx in M.REACTIONS) for (let n = 0; n < 12; n++) {
+  const c = n ? start(rx, n) : M.species(rx).map(() => 1); let g = 0, h;
+  while ((h = M.hint(rx, c)) && g++ < 40) { if (h.idx >= 0) c[h.idx] = h.to; else { const s = ANSWERS[rx], k = Math.max(...c.map((v, i) => Math.ceil(v / s[i]))), j = c.findIndex((v, i) => v !== k * s[i]); c[j] = k * s[j]; } }
+  ok(M.balanced(rx, c), 'hints lead to a balanced equation: ' + rx + ' start ' + n + ' got ' + c);
 }
 // step 0 opening state: H level, O tipped left; the two moves in s0hint
 { const t0 = M.tally('water', [1, 1, 1]); ok(t0[0].ok && t0[0].L === 2 && t0[1].L === 2 && t0[1].R === 1, 'H 2:2, O 2:1');

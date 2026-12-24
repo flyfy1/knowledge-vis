@@ -361,7 +361,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../../physics/optics/pinhole-camera/\">小孔成像 · 一个孔的相机</a>：<a href=\"../../../physics/optics/pinhole-camera/#step3\">该课第 3 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/eye-vision/\">眼睛与眼镜 · 为什么近视要戴凹透镜</a>",
+  "site.rel.1": "<a href=\"../../../physics/optics/eye-vision/\">近视为什么戴凹透镜？近视、远视、老花的原理与度数</a>",
   "site.rel.2": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>",
   "site.rel.3": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>",
   "site.rel.4": "<a href=\"../../../computing/ml/noise-into-pictures/\">AI 是怎么把一团噪声变成一张图的</a>"

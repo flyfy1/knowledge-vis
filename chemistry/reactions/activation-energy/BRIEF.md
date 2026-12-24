@@ -17,3 +17,21 @@ Activation energy Eₐ, reaction enthalpy ΔH, exothermic/endothermic (0); gas c
 No orientation factor, tunnelling, T-dependent A, multi-step mechanisms or entropy; Boltzmann tail uses an exponential energy distribution; ball is not a real trajectory; fit noise is artificial.
 
 - 2026-11-09 canvas 文字修复（Claude Code，self-check）：页面加载 [`canvas-label-guard.js`](../../../canvas-label-guard.js)（说明见 specs/canvas-label-guard.md），重叠的画布标注会错开、文字不伸出画布。修后 `tests/canvas-text-overlap.cjs --sweep` 结果见 specs/reviews/canvas-text-survey-20261109.md。
+
+## 2026-12-24 one edition (Claude Code, claude-opus-5-6; facts checked by a separate Claude agent, corrections applied)
+
+Owner's decision: one edition per topic. The edition written in November by claude-opus-5-5 covers the subject of the earlier lesson, so its text, figures and model are now the page. Everything above this section describes the earlier lesson.
+
+New: a direct answer, the activation energy of the breakdown of hydrogen iodide calculated from measured rate constants (185 kJ/mol; the textbook rounds to 180), direct answers, questions. The plot of ln k against 1/T was a subject of the earlier lesson; it is now explained with that table. The rolling ball and the fit of recorded points of the earlier lesson are gone.
+Anchors: 0 diagram, 1 collisions, 2 heating, 3 catalysts, 4 both directions, 5 summary, 6 waiting time, 7 calculation, 8 questions. Shown in the order 0, 7, 1, 6, 2, 3, 4, 8, 5. Ids in app.js keep the numbers of the old edition.
+Sources opened: OpenStax Chemistry 2e, 12.5; Wikipedia: Activation energy.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss | Now |
+|---|---|
+| Record ln k against 1/T and fit the slope (lab) | restored in step 7, with three unknown reactions and up to 5% measuring error, so that close temperatures give a poor fit |
+| Launch one molecule with energy E | left out: step 1 (200 collisions) shows the same rule |
+| Catalyst with a temperature slider | covered by the catalyst and heating labs |

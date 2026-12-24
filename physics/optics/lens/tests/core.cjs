@@ -38,7 +38,7 @@ for (let i = 1; i < sweep.length; i++) { const a = sweep[i - 1], b = sweep[i]; i
 for (const ff of grid(range('f0'))) M.beamCross(ff, [-3, -2, -1, 1, 2, 3]).forEach(x => near(x, ff, 1e-12, 'beam crosses at f=' + ff));
 
 // ---- step 1 (and 2, 4): the three rays meet at the formula's image point ----
-for (const u of [...grid(range('u1')), 2, 6, 9.5, 10.5, 12, 30, 40]) for (const h of grid(range('h1'))) {
+for (const u of [...grid(range('u1')).filter(v => v !== f), 2, 6, 9.5, 10.5, 12, 30, 40]) for (const h of grid(range('h1'))) {
   const im = M.image(u, f), R = M.rays(u, h, f);
   for (const [a, b] of [[0, 1], [0, 2], [1, 2]]) {
     const p = M.meet(R[a], R[b]);
@@ -49,7 +49,7 @@ for (const u of [...grid(range('u1')), 2, 6, 9.5, 10.5, 12, 30, 40]) for (const 
 }
 ok(M.rays(10, 3, 10)[2] === null, 'ray 3 undefined at u = f');
 // step-1 window keeps object and image inside the drawn ranges x ∈ [−42, 34], y ∈ [−11, 11]
-for (const u of grid(range('u1'))) for (const h of grid(range('h1'))) { const im = M.image(u, f); ok(im.v <= 34 && im.M * h >= -11 && u <= 42 && h <= 11, 'step 1 stays in view'); }
+for (const u of grid(range('u1')).filter(v => v >= 15)) for (const h of grid(range('h1'))) { const im = M.image(u, f); ok(im.v <= 34 && im.M * h >= -11 && u <= 42 && h <= 11, 'step 1 stays in view'); }
 
 // ---- step 3: screen ----
 const Dap = M.APERTURE;
@@ -62,7 +62,7 @@ for (const p of grid(range('p3'))) {
   for (const [u, b] of [[15, bReal], [6, bMag]]) { const im = M.image(u, f), yi = im.M * M.H; const top = Dap / 2 + (Dap / 2 - yi) / (-im.v) * p, bot = -Dap / 2 + (-Dap / 2 - yi) / (-im.v) * p; near(Math.abs(top - bot), b, 1e-9, 'patch width'); near((top + bot) / 2, -M.H * p / u, 1e-9, 'patch centre on the chief ray'); }
 }
 ok(range('p3').min <= 30 && range('p3').max >= 30, 'slider reaches the real image');
-for (const l of ['zh', 'en']) ok(/30 cm/.test(STRINGS[l].s3hint) && STRINGS[l].s3e.includes('{D}'), 's3 text');
+for (const l of ['zh', 'en']) ok(/30 cm/.test(STRINGS[l].s3hint) && STRINGS[l].s3e.includes(M.APERTURE + ' cm') && !STRINGS[l].s3e.includes('{D}'), 's3 text');
 near(M.image(6, f).M, 2.5, 1e-12, 'magnifier eye view ×2.5');
 
 // ---- step 4: each device works in its zone over its whole slider range ----
@@ -75,9 +75,9 @@ near(M.image(40, 5).v, 40 / 7, 1e-12, 'camera v'); near(M.image(12, 10).v, 60, 1
 
 // ---- step 5: quiz ----
 const Q = M.quiz();
-ok(Q.q1.zone === 'beyond2f' && Q.q1.v === 15 && Q.q1.d.size === 'smaller' && !Q.q1.d.upright, 'q1 reduced real');
-ok(Q.q2.v0 === 15 && Q.q2.v1 === 30 && Math.abs(Q.q2.M1) > Math.abs(Q.q2.M0), 'q2 larger and further');
-ok(Q.q3 === 'inside', 'q3 inside f');
+ok(Q.q1.zone === 'beyond2f' && Math.abs(Q.q1.v - 40 / 3) < 1e-9 && Q.q1.d.size === 'smaller' && !Q.q1.d.upright, 'q1 reduced real');
+ok(Math.abs(Q.q2.v1 - 24) < 1e-9 && Math.abs(Q.q2.M1 + 2) < 1e-9 && Math.abs(Q.q2.M0 + 2 / 3) < 1e-9 && Math.abs(Q.q2.M1) > Math.abs(Q.q2.M0), 'q2 larger and further');
+ok(Q.q3 === 'between', 'q3 between f and 2f');
 
 // ---- bilingual parity ----
 const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();

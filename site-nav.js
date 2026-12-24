@@ -82,13 +82,15 @@
 
   // Extracts chapter specs [{ id, num, text }] from nav.toc (preferentially) or nav.step-nav.
   // Filters to links whose #id target exists in doc; returns [] if fewer than 2 valid targets exist.
+  // Labels without a number are counted by position only when no label on the page has one;
+  // otherwise a "Q&A" after "5 Mortgage" would get a number that clashes with the steps.
   function extractChapterSpecs(doc) {
     if (!doc || typeof doc.querySelectorAll !== 'function' || typeof doc.getElementById !== 'function') return [];
     var tocLinks = doc.querySelectorAll('nav.toc a[href^="#"]');
     var isToc = !!(tocLinks && tocLinks.length);
     var links = isToc ? tocLinks : doc.querySelectorAll('nav.step-nav a[href^="#"]');
     if (!links || !links.length) return [];
-    var out = [], seen = {};
+    var out = [], seen = {}, numbered = false;
     for (var i = 0; i < links.length; i++) {
       var a = links[i];
       var href = a.getAttribute ? a.getAttribute('href') : a.href;
@@ -121,14 +123,15 @@
         var m = raw.match(/^(\d+)\s+(.+)$/);
         if (m) {
           num = m[1];
+          numbered = true;
           text = m[2];
         } else {
-          num = String(out.length + 1);
           text = raw;
         }
       }
       out.push({ id: id, num: num, text: text });
     }
+    if (!isToc && !numbered) out.forEach(function (sp, k) { sp.num = String(k + 1); });
     return out.length < 2 ? [] : out;
   }
 

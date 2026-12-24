@@ -255,6 +255,15 @@
    ]
   },
   {
+   "from": "taylor-series",
+   "links": [
+    {
+     "from": "step9",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "what-travels-through-empty-space",
    "links": [
     {

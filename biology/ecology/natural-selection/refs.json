@@ -144,6 +144,15 @@
      "to": "step3"
     }
    ]
+  },
+  {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": "step4",
+     "to": "step4"
+    }
+   ]
   }
  ],
  "related": [],

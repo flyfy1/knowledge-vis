@@ -68,3 +68,13 @@ New: a direct answer with the two postulates, 60 minutes at 0.8c worked out, a t
 Changed: the GPS note now gives both parts (7 microseconds a day slow from speed, 45 fast from weaker gravity, 38 fast together); it named only the first. The readout of the twins says what the traveller reckons, not what the traveller sees: what is seen also contains the Doppler effect. One tick of the resting clock is shown with three decimals like the moving one.
 Anchors: 0 light clock, 1 spacetime diagram, 2 simultaneity, 3 muons, 4 adding speeds, 5 energy, 6 twins, 7 summary, 8 table, 9 questions. Shown in the order 0, 8, 1, 2, 3, 6, 4, 5, 9, 7. Ids in app.js keep the numbers of the old edition.
 Sources opened: OpenStax University Physics 3, 5.1 (postulates) and 5.3 (time dilation, muon at 0.95c, twins, Hafele and Keating); Ohio State University, Astronomy 162 (GPS). The rows of the table are checked against the model in tests/core.cjs.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Why a clock error becomes a distance error (300 m per µs) | restored in the GPS example |
+| Speed addition and twin answers given twice | second copy cut |
+| Column on the shrinking ruler before length contraction is explained | left as it is: the column heading says what it shows, and step 3 explains it |

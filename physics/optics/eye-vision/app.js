@@ -1,132 +1,378 @@
-/* eye-vision: pure model -> state -> render. Numbers shown are computed from the model at runtime. */
-const COL = { cyan: '#67d7f9', orange: '#f6a45b', green: '#74dfaa', red: '#e0644e', violet: '#b79cff', ink: '#eaf4f8', muted: '#a8bac4', grid: '#294052', dim: '#1b2d3c' };
+'use strict';
+// Eye and glasses lesson, first written as a parallel edition and moved here on 2026-12-23 by claude-opus-5-6. Author: Claude Code (claude-opus-5-5), 2026-11-10.
+// Every ray, dot and readout comes from window.EYE_MODEL (model.js). Canvas text is limited to panel titles,
+// axis ticks and a few part labels laid out in fixed rows; legends and numbers live in the DOM.
+(function () {
+
 const $ = id => document.getElementById(id);
+const M = window.EYE_MODEL;
+const t = (...a) => window.t(...a);
+const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', raw: '#55657a', ghost: '#8696aa', eye: '#3a4d66' };
 const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-function setup(c) {
-  const dpr = Math.max(1, Math.min(3, window.devicePixelRatio || 1));
-  const w = Math.max(200, Math.round(c.getBoundingClientRect().width || 300));
-  const ratio = (w >= 560 && c.dataset.wide) ? +c.dataset.wide : +c.dataset.ratio;
-  const h = Math.round(w * ratio);
-  c.style.height = h + 'px';
-  const bw = Math.round(w * dpr), bh = Math.round(h * dpr);
-  if (c.width !== bw) c.width = bw;
-  if (c.height !== bh) c.height = bh;
-  const ctx = c.getContext('2d');
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); c._dpr = dpr; c._labels = [];
-  ctx.clearRect(0, 0, w, h);
-  return { ctx, w, h, wide: w >= 560 };
+const num = id => Number($(id).value);
+// Trim trailing zeros only when there is a decimal point; show −0 as 0.
+const fmtRaw = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s; };
+const fmt = (...a) => fmtRaw(...a).replace(/^-/, '−');
+const sgn = (v, d = 2) => (v > 0 ? '+' : v < 0 ? '−' : '') + Math.abs(v).toFixed(d);
+const dist = u => (u === Infinity ? t('farLong') : u >= 1000 ? t('m', { x: fmt(u / 1000, 1) }) : t('cm', { x: fmt(u / 10, 1) }));
+const at = u => (u === Infinity ? t('atFar') : t('atDist', { d: dist(u) }));
+const distOrInf = u => (u === Infinity ? t('inf') : u === null ? t('none') : dist(u));
+const POSV = M.POS.map(u => -M.objV(u)); // object "closeness" in D (0 = far away); the plots' x axis
+
+function fitCanvas(canvas) {
+  const dpr = Math.min(3, window.devicePixelRatio || 1);
+  const width = Math.max(240, canvas.clientWidth || 600);
+  if (!canvas.dataset.h) { canvas.dataset.h = canvas.getAttribute('height') || 300; canvas.style.height = canvas.dataset.h + 'px'; }
+  const height = Number(canvas.dataset.h);
+  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) { canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr); }
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, width, height);
+  return { ctx, W: width, H: height };
 }
-// Canvas labels (2026-11-09 canvas text survey): within one drawing pass a label that would overlap one already
-// drawn on the same canvas moves a line down or up, and every label is kept inside the canvas. o.mw caps the width
-// (fillText maxWidth); o.free draws exactly at (x, y). Rotated or scaled text is drawn as given.
-let labelTurn = 0, labelTick = false;
-function text(ctx, s, x, y, o) {
-  o = o || {}; ctx.fillStyle = o.color || COL.muted; ctx.font = (o.bold ? '600 ' : '') + (o.size || 13) + 'px system-ui,sans-serif'; ctx.textAlign = o.align || 'left'; ctx.textBaseline = o.base || 'alphabetic';
-  const c = ctx.canvas, T = ctx.getTransform(), d = c._dpr || 1;
-  if (!o.free && String(s).trim() && T.b === 0 && T.c === 0 && Math.abs(T.a - d) < 1e-6 && Math.abs(T.d - d) < 1e-6) {
-    if (!labelTick) { labelTick = true; queueMicrotask(() => { labelTurn++; labelTick = false; }); }
-    if (c._labelTurn !== labelTurn) { c._labelTurn = labelTurn; c._labels = []; }
-    const m = ctx.measureText(s), sq = o.mw && m.width > o.mw ? o.mw / m.width : 1, W = c.width / d, H = c.height / d, ox = T.e / d, oy = T.f / d;
-    const b = { l: x - m.actualBoundingBoxLeft * sq + ox, r: x + m.actualBoundingBoxRight * sq + ox, t: y - m.actualBoundingBoxAscent + oy, b: y + m.actualBoundingBoxDescent + oy };
-    const dx = b.l < 2 ? 2 - b.l : b.r > W - 2 ? Math.max(2 - b.l, W - 2 - b.r) : 0, dy = b.t < 2 ? 2 - b.t : b.b > H - 2 ? Math.max(2 - b.t, H - 2 - b.b) : 0;
-    x += dx; y += dy; b.l += dx; b.r += dx; b.t += dy; b.b += dy;
-    const lh = b.b - b.t + 3, hit = (q, e) => q.s !== s || Math.abs(q.l - b.l) > 1 || Math.abs(q.t - b.t) > 1 ? Math.min(q.r, b.r) - Math.max(q.l, b.l) > 2 && Math.min(q.b, b.b + e) - Math.max(q.t, b.t + e) > 2 : false;
-    const e = [0, lh, -lh, 2 * lh, -2 * lh, 3 * lh, -3 * lh].find(e => b.t + e >= 2 && b.b + e <= H - 2 && !c._labels.some(q => hit(q, e))) || 0;
-    y += e; c._labels.push({ s, l: b.l, r: b.r, t: b.t + e, b: b.b + e });
+// One-line title that shrinks until it fits.
+function title(ctx, text, X, Y, maxW, color = C.text) {
+  let size = 12;
+  ctx.save(); ctx.fillStyle = color; ctx.textAlign = 'left';
+  do { ctx.font = `600 ${size}px system-ui,sans-serif`; if (ctx.measureText(text).width <= maxW) break; size -= 0.5; } while (size > 8);
+  ctx.fillText(text, X, Y, maxW); ctx.restore();
+}
+// Plot panel; the title sits in its own row above, ticks left of / below the plot.
+function panel(ctx, W, o) {
+  const P = { l: o.left || 40, r: W - (o.right || 14), t: o.top, b: o.bottom };
+  const x = v => P.l + (v - o.xMin) / (o.xMax - o.xMin) * (P.r - P.l);
+  const ymap = o.yMap || (v => v);
+  const y = v => P.b - (ymap(v) - ymap(o.yMin)) / (ymap(o.yMax) - ymap(o.yMin)) * (P.b - P.t);
+  ctx.save(); ctx.lineWidth = 1; ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted;
+  for (const v of o.yTicks || []) {
+    ctx.strokeStyle = v === o.yMin ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke();
+    ctx.textAlign = 'right'; ctx.fillText(o.yFmt ? o.yFmt(v) : fmt(v, 3), P.l - 6, y(v) + 4);
   }
-  if (o.mw) ctx.fillText(s, x, y, o.mw); else ctx.fillText(s, x, y);
+  if (o.xTickList) {
+    ctx.textAlign = 'center';
+    for (const v of o.xTickList) {
+      ctx.strokeStyle = C.grid; ctx.beginPath(); ctx.moveTo(x(v), P.b); ctx.lineTo(x(v), P.b + 4); ctx.stroke();
+      ctx.fillText(fmt(v, 2).replace('-', '−'), x(v), P.b + 15);
+    }
+  }
+  ctx.restore();
+  if (o.title) title(ctx, o.title, 8, P.t - 10, W - 16);
+  return { x, y, P };
 }
-function line(ctx, x1, y1, x2, y2, col, lw, dash) { ctx.strokeStyle = col; ctx.lineWidth = lw || 1; ctx.setLineDash(dash || []); ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke(); ctx.setLineDash([]); }
-function dot(ctx, x, y, r, col) { ctx.fillStyle = col; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.2832); ctx.fill(); }
-function slider(id, fn) { const e = $(id); e.addEventListener('input', () => { fn(+e.value); const o = $(id + 'v'); if (o) o.textContent = e.value; }); }
-const clamp = (v, a, b) => Math.max(a, Math.min(b, v));
-function arrow(ctx, x1, y1, x2, y2, col, lw) { line(ctx, x1, y1, x2, y2, col, lw || 2); const a = Math.atan2(y2 - y1, x2 - x1), s = 6 + (lw || 2) * 1.6; ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(x2, y2); ctx.lineTo(x2 - s * Math.cos(a - 0.4), y2 - s * Math.sin(a - 0.4)); ctx.lineTo(x2 - s * Math.cos(a + 0.4), y2 - s * Math.sin(a + 0.4)); ctx.closePath(); ctx.fill(); }
-function curve(ctx, pts, col, lw) { if (!pts.length) return; ctx.strokeStyle = col; ctx.lineWidth = lw || 2; ctx.beginPath(); pts.forEach((p, i) => { i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); }); ctx.stroke(); }
-function axes(ctx, L, col) { line(ctx, L.x, L.y, L.x, L.y + L.h, col || COL.grid, 1); line(ctx, L.x, L.y + L.h, L.x + L.w, L.y + L.h, col || COL.grid, 1); }
-/* deterministic RNG so every run of a demo is repeatable */
-function rng(seed) { let s = seed >>> 0; return () => { s = (s + 0x6D2B79F5) >>> 0; let x = s; x = Math.imul(x ^ (x >>> 15), x | 1); x ^= x + Math.imul(x ^ (x >>> 7), x | 61); return ((x ^ (x >>> 14)) >>> 0) / 4294967296; }; }
-const TICKERS = [];
-/* ticker(fn): fn(dtSeconds) returns false to stop. Stops when the tab is hidden. */
-function ticker(fn) { let id = 0, last = 0, on = false; const o = { get running() { return on; }, start() { if (on) return; on = true; last = 0; const loop = ts => { if (!on) return; const dt = last ? Math.min(0.05, (ts - last) / 1000) : 0.016; last = ts; if (fn(dt) === false) { on = false; return; } id = requestAnimationFrame(loop); }; id = requestAnimationFrame(loop); }, stop() { on = false; if (typeof cancelAnimationFrame === 'function') cancelAnimationFrame(id); } }; TICKERS.push(o); return o; }
-function onHide() { TICKERS.forEach(x => x.stop()); }
-function pointerXY(c, ev) { const r = c.getBoundingClientRect(); return [ev.clientX - r.left, ev.clientY - r.top]; }
-function slider10(id, fn) { const e = $(id); e.addEventListener('input', () => { fn(+e.value / 10); const o = $(id + 'v'); if (o) o.textContent = (e.value / 10).toFixed(1); }); }
-
-/* Model: reduced eye as a thin lens plus a retina at distance L. Powers in diopters (D = 1/m), distances in m or mm as named. Pure functions. */
-const PR = 1000 / 17;                                     // relaxed lens power of the reduced eye, about 58.8 D (focal length 17 mm)
-const imageDist = (P, u) => 1000 / (P - 1 / u);           // mm; negative means no real image (rays still diverge)
-const blurDiameter = (P, u, L, pupil) => { const v = imageDist(P, u); return v > 0 ? pupil * Math.abs(L - v) / v : pupil * 4; }; // mm on the retina; capped when no image
-const spherEq = L => 1000 / L - PR;                       // D: negative = myopic (eye too long), positive = hyperopic
-const requiredAccom = (L, u, P) => spherEq(L) - P + 1 / u;
-const sharpRange = (SE, A, P) => { const lo = P - SE, hi = P - SE + A; return { far: lo > 0 ? 1 / lo : Infinity, near: hi > 0 ? 1 / hi : NaN, hi: hi }; };
-const UPOS = [0.25, 0.3, 0.4, 0.6, 1, 2, 5, 20, Infinity];
-const THRESH = 0.01;                                       // visible-blur threshold on the retina in mm (about 2 arcminutes)
-function dofRange(focusU, pupil) { const L = 17, P = PR + 1 / focusU; let near = focusU, far = focusU; for (let u = focusU, i = 0; u > 0.1 && i < 3000; u *= 0.995, i++) { if (blurDiameter(P, u, L, pupil) < THRESH) near = u; else break; } for (let u = focusU, i = 0; u < 1e5 && i < 6000; u *= 1.005, i++) { if (blurDiameter(P, u, L, pupil) < THRESH) far = u; else break; } if (far > 5e4) far = Infinity; return { near: near, far: far }; }
-const PEOPLE = [{ id: 'pNormal', L: 17.0, A: 10 }, { id: 'pMyope', L: 17.6, A: 8 }, { id: 'pHyper', L: 16.6, A: 6 }, { id: 'pPresb', L: 17.0, A: 1 }];
-const fm = v => Number.isFinite(v) ? (v < 1 ? (v * 100).toFixed(0) + ' cm' : v.toFixed(2).replace(/\.?0+$/, '') + ' m') : null;
-const f1 = v => (Math.round(v * 10) / 10).toFixed(1), f2 = v => (Math.round(v * 100) / 100).toFixed(2), um = v => Math.round(v * 1000) + ' µm';
-const S = { u0: 0, u1: 0, A1: 8, L2: 17.0, L3: 17.5, P3: 0, pupil4: 4, foc4: 1, person: 1 };
-const uLabel = u => Number.isFinite(u) ? fm(u) : null;
-const showU = u => uLabel(u) || t('far');
-function rayDiagram(ctx, w, h, o) { const x0 = 16, lx = w * 0.3, s = Math.min(8, (w * 0.62) / Math.max(20, o.L)), rx = lx + o.L * s, cy = h * 0.46, ph = Math.min(30, o.pupil * 4);
-  ctx.fillStyle = '#16303f'; ctx.fillRect(lx - 3, cy - 46, 6, 46 - ph / 2); ctx.fillRect(lx - 3, cy + ph / 2, 6, 46 - ph / 2); line(ctx, lx, cy - ph / 2, lx, cy + ph / 2, COL.cyan, 4);
-  line(ctx, rx, cy - 52, rx, cy + 52, COL.red, 4); text(ctx, t('lblRetina'), rx, cy + 70, { align: 'center', size: 11, color: COL.red }); text(ctx, t('lblLens'), lx, cy - 54, { align: 'center', size: 11, color: COL.cyan }); line(ctx, x0, cy, rx + 20, cy, '#25384a', 1, [4, 4]);
-  const near = Number.isFinite(o.u) ? 0.6 / o.u : 0, v = imageDist(o.P, o.u), vx = lx + v * s, n = 5;
-  for (let i = 0; i < n; i++) { const f = (i / (n - 1) - 0.5) * 2, yl = cy + f * ph / 2, y0 = cy + f * (ph / 2) * (1 + near), yAt = x => yl + (cy - yl) * (x - lx) / (vx - lx);
-    line(ctx, x0, y0, lx, yl, COL.orange, 1.4); line(ctx, lx, yl, rx, yAt(rx), COL.orange, 1.4); if (vx > rx) { const xe = Math.min(vx, rx + 70); line(ctx, rx, yAt(rx), xe, yAt(xe), '#7a5a35', 1.2, [3, 3]); } }
-  if (vx < rx + 70) { dot(ctx, vx, cy, 4, COL.ink); text(ctx, t('lblFocusPt'), vx, cy - 10, { align: 'center', size: 10, color: COL.ink }); }
-  const b = blurDiameter(o.P, o.u, o.L, o.pupil), br = Math.min(34, Math.max(1.5, b * 60)); ctx.fillStyle = b < THRESH ? 'rgba(116,223,170,.65)' : 'rgba(224,100,78,.45)'; ctx.beginPath(); ctx.arc(rx + 26, cy, br, 0, 6.2832); ctx.fill(); text(ctx, t(b < THRESH ? 'lblSharp' : 'lblBlur'), rx + 26, cy + 52, { align: 'center', size: 10, color: b < THRESH ? COL.green : COL.red });
-  return { b: b, v: v }; }
-function render0() {
-  const { ctx, w, h } = setup($('cv0')), u = UPOS[S.u0], o = rayDiagram(ctx, w, h, { u, P: PR, L: 17, pupil: 4 }); $('u0v').textContent = showU(u);
-  $('ro0').textContent = t('s0ro', { u: showU(u), v: o.v > 0 ? f2(o.v) : '–', blur: um(o.b), verdict: o.b < THRESH ? t('vSharp') : t('vBlurred') });
+// Distance ticks on a "closeness" axis (1/distance): labels are placed in priority order and skipped if they would touch.
+const DIST_TICKS = [[0, '∞'], [1, '1 m'], [2, '50 cm'], [4, '25 cm'], [10, '10 cm'], [1000 / 150, '15 cm'], [1000 / 70, '7 cm'], [1000 / 3000, '3 m'], [1000 / 6000, '6 m']];
+function distAxis(ctx, m) {
+  ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.textAlign = 'center';
+  const taken = [];
+  for (const [v, label] of DIST_TICKS) {
+    const X = m.x(v), w = ctx.measureText(label).width, a = Math.max(2, X - w / 2), b = a + w;
+    if (b > m.P.r + 12 || taken.some(([p, q]) => a < q + 6 && b > p - 6)) continue;
+    taken.push([a, b]);
+    ctx.strokeStyle = C.grid; ctx.beginPath(); ctx.moveTo(X, m.P.b); ctx.lineTo(X, m.P.b + 4); ctx.stroke();
+    ctx.fillText(label, (a + b) / 2, m.P.b + 15);
+  }
+  ctx.restore();
 }
-function render1() {
-  const { ctx, w, h } = setup($('cv1')), u = UPOS[S.u1], A = S.A1, need = requiredAccom(17, u, 0), P = PR + Math.min(Math.max(need, 0), A), o = rayDiagram(ctx, w, h, { u, P, L: 17, pupil: 4 }), nearPt = sharpRange(0, A, 0).near;
-  $('u1v').textContent = showU(u); $('A1v').textContent = A.toFixed(1) + ' D'; $('ro1').textContent = t('s1ro', { u: showU(u), need: f2(need), A: A.toFixed(1), P: f1(P), near: fm(nearPt) || '–', verdict: need <= A + 1e-9 ? t('vSharp') : t('vBlurred') });
+function dot(ctx, X, Y, r, color, ring = false) {
+  ctx.save(); ctx.beginPath(); ctx.arc(X, Y, r, 0, 7);
+  if (ring) { ctx.strokeStyle = color; ctx.lineWidth = 2; ctx.stroke(); } else { ctx.fillStyle = color; ctx.fill(); }
+  ctx.restore();
 }
-function render2() {
-  const { ctx, w, h } = setup($('cv2')), L = S.L2, SE = spherEq(L), o = rayDiagram(ctx, w, h, { u: Infinity, P: PR, L, pupil: 4 }), far = SE < -0.01 ? 1 / -SE : Infinity; $('L2v').textContent = L.toFixed(1) + ' mm';
-  $('ro2').textContent = t('s2ro', { L: L.toFixed(1), se: f2(SE), kind: SE < -0.1 ? t('kMyopia') : SE > 0.1 ? t('kHyper') : t('kNormal'), v: f2(o.v), far: SE < -0.01 ? fm(far) : t('far') });
+function hline(ctx, m, v, color, dash = [5, 4], lw = 1.4) {
+  ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = lw; ctx.setLineDash(dash);
+  ctx.beginPath(); ctx.moveTo(m.P.l, m.y(v)); ctx.lineTo(m.P.r, m.y(v)); ctx.stroke(); ctx.restore();
 }
-function render3() {
-  const { ctx, w, h } = setup($('cv3')), L = S.L3, P = PR + S.P3, SE = spherEq(L), o = rayDiagram(ctx, w, h, { u: Infinity, P, L, pupil: 4 }); $('L3v').textContent = L.toFixed(1) + ' mm'; $('P3v').textContent = (S.P3 > 0 ? '+' : '') + S.P3.toFixed(1) + ' D';
-  $('ro3').textContent = t('s3ro', { L: L.toFixed(1), se: f2(SE), p: (S.P3 > 0 ? '+' : '') + S.P3.toFixed(1), best: (SE > 0 ? '+' : '') + f2(SE), blur: um(o.b), verdict: o.b < THRESH ? t('vSharp') : t('vBlurred') });
-}
-function render4() {
-  const { ctx, w, h } = setup($('cv4')), p = S.pupil4, fu = UPOS[S.foc4], L = { x: 44, y: 14, w: w - 60, h: h - 46 }, P = PR + 1 / fu, ymax = 0.06, lmin = Math.log10(0.2), lmax = Math.log10(50), X = u => L.x + (Math.log10(u) - lmin) / (lmax - lmin) * L.w, Y = b => L.y + L.h - Math.min(b, ymax) / ymax * L.h; axes(ctx, L);
-  line(ctx, L.x, Y(THRESH), L.x + L.w, Y(THRESH), COL.muted, 1, [4, 4]); text(ctx, t('lblThresh'), L.x + L.w, Y(THRESH) - 4, { align: 'right', size: 10 }); const pts = []; for (let i = 0; i <= 200; i++) { const u = Math.pow(10, lmin + (lmax - lmin) * i / 200); pts.push([X(u), Y(blurDiameter(P, u, 17, p))]); } curve(ctx, pts, COL.orange, 3);
-  const d = dofRange(fu, p), lo = X(Math.max(0.2, d.near)), hi = X(Math.min(50, d.far)); ctx.fillStyle = 'rgba(116,223,170,.18)'; ctx.fillRect(lo, L.y, hi - lo, L.h); line(ctx, X(fu), L.y, X(fu), L.y + L.h, COL.cyan, 1.5, [4, 3]);
-  [0.25, 0.5, 1, 2, 5, 10, 50].forEach(u => text(ctx, u + '', X(u), L.y + L.h + 14, { align: 'center', size: 10 })); text(ctx, t('axDist'), L.x + L.w, L.y + L.h + 28, { align: 'right', size: 11 }); text(ctx, t('axBlur'), L.x + 4, L.y + 10, { size: 11 });
-  $('pupil4v').textContent = p.toFixed(1) + ' mm'; $('foc4v').textContent = showU(fu); $('ro4').textContent = t('s4ro', { p: p.toFixed(1), fu: showU(fu), near: fm(d.near) || '–', far: Number.isFinite(d.far) ? fm(d.far) : t('far') });
-}
-function render5() {
-  const { ctx, w, h } = setup($('cv5')), pe = PEOPLE[S.person], SE = spherEq(pe.L), A = pe.A, un = sharpRange(SE, A, 0), Pc = SE, co = sharpRange(SE, A, Pc), L = { x: 16, y: 20, w: w - 32, h: h - 70 }, lmin = Math.log10(0.1), lmax = Math.log10(100), X = u => L.x + (Math.log10(Math.min(100, Math.max(0.1, u))) - lmin) / (lmax - lmin) * L.w;
-  [[un, 'lblUncorr', COL.orange], [co, 'lblCorr', COL.green]].forEach(([r, k, col], i) => { const y = L.y + i * (L.h / 2) + 6; text(ctx, t(k), L.x, y + 10, { size: 11, color: col }); ctx.fillStyle = '#101d2a'; ctx.fillRect(L.x, y + 18, L.w, 22); if (r.hi > 0 && !(Number.isNaN(r.near))) { const a = X(r.near), b = Number.isFinite(r.far) ? X(r.far) : L.x + L.w; ctx.fillStyle = col; ctx.fillRect(a, y + 18, Math.max(2, b - a), 22); } });
-  [0.1, 0.25, 1, 5, 100].forEach(u => text(ctx, u + '', X(u), L.y + L.h + 14, { align: 'center', size: 10 })); text(ctx, t('axDist'), L.x + L.w, L.y + L.h + 30, { align: 'right', size: 11 });
-  PEOPLE.forEach((q, i) => { const b = $('pp' + i); b.classList.toggle('active', i === S.person); b.setAttribute('aria-pressed', i === S.person ? 'true' : 'false'); });
-  const add = A < 3 ? f1(3 - A) : '0.0'; $('ro5').textContent = t('s5ro', { name: t(pe.id), se: (SE > 0 ? '+' : '') + f2(SE), A: A, nearU: fm(un.near) || '–', farU: Number.isFinite(un.far) ? fm(un.far) : t('far'), nearC: fm(co.near) || '–', rx: (Pc > 0 ? '+' : '') + f2(Pc), add: add });
-}
-function wire() {
-  slider('u0', v => { S.u0 = v; render0(); }); slider('u1', v => { S.u1 = v; render1(); }); $('A1').addEventListener('input', e => { S.A1 = +e.target.value / 2; render1(); });
-  slider10('L2', v => { S.L2 = v; render2(); }); slider10('L3', v => { S.L3 = v; render3(); }); $('P3').addEventListener('input', e => { S.P3 = +e.target.value / 10; render3(); });
-  $('pupil4').addEventListener('input', e => { S.pupil4 = +e.target.value / 10; render4(); }); slider('foc4', v => { S.foc4 = v; render4(); }); PEOPLE.forEach((q, i) => $('pp' + i).addEventListener('click', () => { S.person = i; render5(); }));
+// Greedy row layout for short labels: each label takes the first row where it does not touch its neighbour.
+function rowLayout(ctx, items, rows, minX, maxX, font) {
+  ctx.save(); ctx.font = font; const ends = rows.map(() => -Infinity), out = [];
+  items.slice().sort((a, b) => a.x - b.x).forEach(it => {
+    const w = ctx.measureText(it.text).width;
+    const X = Math.max(minX + w / 2, Math.min(maxX - w / 2, it.x));
+    let r = ends.findIndex(e => X - w / 2 >= e + 8); if (r < 0) r = ends.indexOf(Math.min(...ends));
+    ends[r] = X + w / 2; out.push({ ...it, X, Y: rows[r], w });
+  });
+  ctx.restore(); return out;
 }
 
-/* boot */
-const RENDERS = [render0, render1, render2, render3, render4, render5];
-function renderAll() { RENDERS.forEach(f => f()); }
-function boot() {
+/* ---------- the eye cross-section, shared by every step ---------- */
+// o: { L, u, Pg, acc }. Distances inside the eye are to scale; the stretch outside the eye is not.
+const DIAG = { top: 24, eyeTop: 66, eyeBot: 280, labelRows: [42, 58], bottomRow: 298 };
+function drawEye(ctx, W, o) {
+  const { L, u, Pg = 0, acc = 0 } = o;
+  const s = Math.min(11, (W - 56) / 38, (DIAG.eyeBot - DIAG.eyeTop) / 24);
+  const srcLen = Math.max(30, Math.min(260, W - 16 - 38 * s));
+  const x0 = (W - (srcLen + 38 * s)) / 2;
+  const srcX = x0, lensX = x0 + srcLen + 14 * s, retX = lensX + L * s, gX = lensX - M.VERTEX * s;
+  const mid = (DIAG.eyeTop + DIAG.eyeBot) / 2, Y = mm => mid - mm * s;
+  const Pe = M.P0 + acc;
+  ctx.save();
+  // optical axis
+  ctx.strokeStyle = C.grid; ctx.lineWidth = 1; ctx.setLineDash([3, 4]); ctx.beginPath(); ctx.moveTo(srcX, mid); ctx.lineTo(W - 6, mid); ctx.stroke(); ctx.setLineDash([]);
+  // eyeball: cornea at the front, retina is the back wall
+  const eL = lensX - 2.4 * s, cx = (eL + retX) / 2, rx = (retX - eL) / 2, ry = 11 * s;
+  ctx.fillStyle = 'rgba(58,77,102,0.18)'; ctx.strokeStyle = C.eye; ctx.lineWidth = 2;
+  ctx.beginPath(); ctx.ellipse(cx, mid, rx, ry, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  ctx.strokeStyle = C.pink; ctx.lineWidth = 3.5; ctx.beginPath(); ctx.ellipse(cx, mid, rx, ry, 0, -0.85, 0.85); ctx.stroke();
+  // iris around the 4 mm pupil, and the lens (thicker with more accommodation)
+  ctx.strokeStyle = C.muted; ctx.lineWidth = 3;
+  [[M.PUPIL / 2 + 0.2, 5.2], [-M.PUPIL / 2 - 0.2, -5.2]].forEach(([a, b]) => { ctx.beginPath(); ctx.moveTo(lensX - 0.9 * s, Y(a)); ctx.lineTo(lensX - 0.9 * s, Y(b)); ctx.stroke(); });
+  const lrx = (0.55 + 0.1 * acc) * s;
+  ctx.fillStyle = 'rgba(103,215,249,0.16)'; ctx.strokeStyle = 'rgba(103,215,249,0.75)'; ctx.lineWidth = 1.5;
+  ctx.beginPath(); ctx.ellipse(lensX, mid, lrx, 4.3 * s, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+  // glasses
+  if (Pg) {
+    const tC = Pg < 0 ? 0.5 : 0.5 + Math.abs(Pg) * 0.28, tE = Pg < 0 ? 0.5 + Math.abs(Pg) * 0.28 : 0.5, h = 6.5;
+    const xl = gX - tE * s / 2, xr = gX + tE * s / 2;
+    ctx.beginPath(); ctx.moveTo(xl, Y(h)); ctx.lineTo(xr, Y(h));
+    ctx.quadraticCurveTo(gX + tC * s - tE * s / 2, mid, xr, Y(-h)); ctx.lineTo(xl, Y(-h));
+    ctx.quadraticCurveTo(gX - tC * s + tE * s / 2, mid, xl, Y(h)); ctx.closePath();
+    ctx.fillStyle = 'rgba(183,206,232,0.22)'; ctx.fill(); ctx.strokeStyle = '#b7cee8'; ctx.lineWidth = 1.5; ctx.stroke();
+  }
+  // rays: five rays that cross the lens at −2…+2 mm
+  const heights = [-2, -1, 0, 1, 2], rays = heights.map(h => M.traceRay({ u, Pg, Pe, L }, h));
+  const srcPt = [srcX + 4, mid];
+  if (u !== Infinity) dot(ctx, srcPt[0], srcPt[1], 4, C.text);
+  ctx.strokeStyle = C.cyan; ctx.lineWidth = 1.5; ctx.globalAlpha = 0.9;
+  rays.forEach(r => {
+    const entryX = Pg ? gX : lensX, entryY = Pg ? r.yG : r.yE;
+    ctx.beginPath();
+    if (u === Infinity) ctx.moveTo(srcX, Y(entryY)); else ctx.moveTo(srcPt[0], srcPt[1]);
+    ctx.lineTo(entryX, Y(entryY));
+    if (Pg) ctx.lineTo(lensX, Y(r.yE));
+    ctx.lineTo(retX, Y(r.yR)); ctx.stroke();
+  });
+  ctx.globalAlpha = 1;
+  // focus behind the retina: show where the light would have met (dashed)
+  const fx = rays[0].xFocus, fX = lensX + fx * s;
+  if (fx > L) {
+    ctx.save(); ctx.setLineDash([3, 4]); ctx.strokeStyle = C.cyan; ctx.globalAlpha = 0.55; ctx.lineWidth = 1.2;
+    rays.forEach(r => { const xe = Math.min(W - 6, fX), ye = r.yR + (r.yE + r.sAfter * ((xe - lensX) / s) - r.yR); ctx.beginPath(); ctx.moveTo(retX, Y(r.yR)); ctx.lineTo(xe, Y(ye)); ctx.stroke(); });
+    ctx.restore();
+  }
+  // blur spot on the retina (true size, at least 3 px tall so it stays visible)
+  const ys = rays.map(r => r.yR), top = Y(Math.max(...ys)), bot = Y(Math.min(...ys)), hgt = Math.max(3, bot - top);
+  ctx.fillStyle = C.orange; ctx.fillRect(retX - 2.5, (top + bot) / 2 - hgt / 2, 5, hgt);
+  if (isFinite(fx) && fx > 0 && fX < W - 4) dot(ctx, fX, mid, 3.8, C.text);
+  // part labels in two rows above the eye; the object label in a row below it
+  const items = [{ x: lensX, text: t('lblLens'), c: C.cyan }, { x: retX, text: t('lblRetina'), c: C.pink }];
+  if (Pg) items.push({ x: gX, text: t('lblGlass', { P: sgn(Pg) }), c: '#b7cee8' });
+  rowLayout(ctx, items, DIAG.labelRows, 6, W - 6, '600 11px system-ui,sans-serif').forEach(it => {
+    ctx.fillStyle = it.c; ctx.font = '600 11px system-ui,sans-serif'; ctx.textAlign = 'center'; ctx.fillText(it.text, it.X, it.Y);
+  });
+  ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.textAlign = 'left';
+  const srcText = u === Infinity ? t('lblSrcFar') : t('lblSrc', { u: at(u) });
+  ctx.fillText(srcText, Math.max(6, Math.min(srcX, W - 6 - ctx.measureText(srcText).width)), DIAG.bottomRow, W - 12);
+  ctx.restore();
+}
+
+// "What the eye sees": a black tumbling E spread over a disc whose size follows the blur spot (illustrative).
+function drawView(id, blur) {
+  const cv = $(id), dpr = Math.min(3, window.devicePixelRatio || 1), S = 96;
+  if (cv.width !== S * dpr) { cv.width = S * dpr; cv.height = S * dpr; }
+  const ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.fillStyle = '#f4f1e8'; ctx.fillRect(0, 0, S, S);
+  const r = Math.min(14, 45 * blur), offs = [[0, 0]];
+  if (r > 0.4) [[6, 1 / 3], [12, 2 / 3], [18, 1]].forEach(([n, f]) => { for (let i = 0; i < n; i++) { const a = 2 * Math.PI * (i + f) / n; offs.push([r * f * Math.cos(a), r * f * Math.sin(a)]); } });
+  const bars = [[30, 26, 8, 44], [30, 26, 36, 8], [30, 44, 30, 8], [30, 62, 36, 8]];
+  ctx.fillStyle = '#111';
+  ctx.globalAlpha = offs.length === 1 ? 1 : Math.min(1, 2.4 / offs.length);
+  offs.forEach(([dx, dy]) => bars.forEach(([x, y, w, h]) => ctx.fillRect(x + dx, y + dy, w, h)));
+  ctx.globalAlpha = 1;
+  $(id + 's').textContent = blur <= M.BLUR_OK + 1e-12 ? t('sharp') : t('blurry');
+  $(id + 's').style.color = blur <= M.BLUR_OK + 1e-12 ? C.green : C.orange;
+}
+
+/* ---------- shared animation runner ---------- */
+const anims = {};
+function animate(name, ms, frame, done) {
+  stopAnim(name);
+  if (reduceMotion()) { frame(1); if (done) done(); return; }
+  const start = performance.now();
+  const tick = now => { const p = Math.min(1, (now - start) / ms); frame(p); if (p < 1) anims[name].id = requestAnimationFrame(tick); else { delete anims[name]; if (done) done(); } };
+  anims[name] = { id: requestAnimationFrame(tick), frame, done };
+}
+function stopAnim(name) { if (anims[name]) { cancelAnimationFrame(anims[name].id); delete anims[name]; } }
+function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frame(1); if (a.done) a.done(); }); }
+
+const PLOT = { top: 334 };
+const where = off => (Math.abs(off) < 0.005 ? t('onRetina') : off > 0 ? t('behind', { x: off.toFixed(2) }) : t('ahead', { x: Math.abs(off).toFixed(2) }));
+const verdict = b => (b <= M.BLUR_OK + 1e-12 ? t('sharp') : t('blurry'));
+
+/* ---------- step 0: relaxed eye, object moves ---------- */
+const s0 = { seen: new Set([0]) };
+function draw0() {
+  const i = num('u0'), u = M.POS[i]; s0.seen.add(i);
+  $('u0v').textContent = dist(u);
+  const f = M.focus(M.L0, M.objV(u), 0);
+  const { ctx, W, H } = fitCanvas($('c0'));
+  title(ctx, t('c0eye'), 8, 16, W - 16);
+  drawEye(ctx, W, { L: M.L0, u });
+  const m = panel(ctx, W, { top: PLOT.top, bottom: H - 26, xMin: -0.4, xMax: 15, yMin: 0, yMax: 6, yTicks: [0, 2, 4, 6], title: t('c0plot') });
+  distAxis(ctx, m);
+  const pts = [...s0.seen].sort((a, b) => a - b).map(k => [POSV[k], M.focus(M.L0, M.objV(M.POS[k]), 0).offset]);
+  ctx.save(); ctx.strokeStyle = C.cyan; ctx.globalAlpha = 0.5; ctx.lineWidth = 1.5; ctx.beginPath();
+  pts.forEach(([x, y], k) => (k ? ctx.lineTo(m.x(x), m.y(y)) : ctx.moveTo(m.x(x), m.y(y)))); ctx.stroke(); ctx.restore();
+  pts.forEach(([x, y]) => dot(ctx, m.x(x), m.y(y), 3.5, C.cyan));
+  dot(ctx, m.x(POSV[i]), m.y(f.offset), 7, C.text, true);
+  drawView('v0', f.blur);
+  $('r0').textContent = t('s0readout', { u: at(u), v: f.v.toFixed(2), where: where(f.offset), b: f.blur.toFixed(3), verdict: verdict(f.blur) });
+}
+
+/* ---------- step 1: accommodation ---------- */
+const s1 = { seen: new Set([5]), anim: false };
+function draw1() {
+  const i = num('u1'), u = M.POS[i], acc = num('a1'); s1.seen.add(i);
+  $('u1v').textContent = dist(u); $('a1v').textContent = `+${acc.toFixed(2)} D → f = ${(1000 / (M.P0 + acc)).toFixed(2)} mm`;
+  const Ve = M.objV(u), need = M.need(M.L0, Ve), f = M.focus(M.L0, Ve, acc), fNeed = 1000 / (M.P0 + need), fNow = 1000 / (M.P0 + acc);
+  const { ctx, W, H } = fitCanvas($('c1'));
+  title(ctx, t('c1eye'), 8, 16, W - 16);
+  drawEye(ctx, W, { L: M.L0, u, acc });
+  const fMin = 1000 / (M.P0 + M.A_YOUNG);
+  const m = panel(ctx, W, { top: PLOT.top, bottom: H - 26, xMin: -0.4, xMax: 15, yMin: 13, yMax: 17.5, yTicks: [13, 14, 15, 16, 17], title: t('c1plot') });
+  distAxis(ctx, m);
+  ctx.save(); ctx.fillStyle = 'rgba(126,226,168,0.13)'; ctx.fillRect(m.P.l, m.y(M.L0), m.P.r - m.P.l, m.y(fMin) - m.y(M.L0));
+  ctx.strokeStyle = 'rgba(126,226,168,0.55)'; ctx.lineWidth = 1; [M.L0, fMin].forEach(v => { ctx.beginPath(); ctx.moveTo(m.P.l, m.y(v)); ctx.lineTo(m.P.r, m.y(v)); ctx.stroke(); }); ctx.restore();
+  hline(ctx, m, fNow, C.text, [5, 4], 1.4);
+  [...s1.seen].forEach(k => { const n = M.need(M.L0, M.objV(M.POS[k])), fy = 1000 / (M.P0 + n); dot(ctx, m.x(POSV[k]), m.y(fy), 4, n > M.A_YOUNG + 1e-9 ? C.pink : C.cyan); });
+  dot(ctx, m.x(POSV[i]), m.y(fNeed), 7.5, C.text, true);
+  drawView('v1', f.blur);
+  let state;
+  if (need > M.A_YOUNG + 1e-9) state = t('stOut');
+  else state = Math.abs(f.offset) < 0.02 ? t('stOn') : f.offset > 0 ? t('stBehind', { x: f.offset.toFixed(2) }) : t('stAhead', { x: Math.abs(f.offset).toFixed(2) });
+  $('r1').textContent = (s1.anim ? t('s1prog', { acc: acc.toFixed(2) }) : '') + t('s1readout', { u: at(u), fneed: fNeed.toFixed(2), need: need.toFixed(2), acc: acc.toFixed(2), f: fNow.toFixed(2), state, b: f.blur.toFixed(3), verdict: verdict(f.blur) });
+}
+
+/* ---------- step 2: axial length ---------- */
+const s2 = { hist: ['17.0'] };
+function draw2() {
+  const L = num('L2'), i = num('u2'), u = M.POS[i], key = L.toFixed(1);
+  s2.hist = s2.hist.filter(k => k !== key); s2.hist.push(key); if (s2.hist.length > 6) s2.hist.shift();
+  $('L2v').textContent = L.toFixed(1); $('u2v').textContent = dist(u);
+  const a = M.autoFocus(L, u), R = M.refErr(L);
+  const { ctx, W, H } = fitCanvas($('c2'));
+  title(ctx, t('c2eye'), 8, 16, W - 16);
+  drawEye(ctx, W, { L, u, acc: a.acc });
+  const m = panel(ctx, W, { top: PLOT.top, bottom: H - 26, left: 62, xMin: -0.4, xMax: 15, yMin: 0, yMax: 1, title: t('c2plot') });
+  distAxis(ctx, m);
+  const rowH = Math.min(17, (m.P.b - m.P.t) / 6);
+  ctx.save(); ctx.font = '11px system-ui,sans-serif'; ctx.textAlign = 'right';
+  s2.hist.forEach((k, r) => {
+    const Lk = Number(k), Rk = M.refErr(Lk), lo = Math.max(0, -Rk), hi = Math.min(15, M.A_YOUNG - Rk), yc = m.P.t + rowH * (r + 0.5), cur = k === key;
+    ctx.fillStyle = cur ? C.text : C.muted; ctx.fillText(`${k} mm`, m.P.l - 6, yc + 4);
+    ctx.strokeStyle = C.grid; ctx.lineWidth = 1; ctx.beginPath(); ctx.moveTo(m.P.l, yc); ctx.lineTo(m.P.r, yc); ctx.stroke();
+    if (hi > lo) { ctx.fillStyle = cur ? C.cyan : C.raw; ctx.fillRect(m.x(lo), yc - rowH * 0.3, m.x(hi) - m.x(lo), rowH * 0.6); }
+  });
+  ctx.restore();
+  ctx.save(); ctx.strokeStyle = C.orange; ctx.lineWidth = 2.5; ctx.beginPath(); ctx.moveTo(m.x(POSV[i]), m.P.t - 2); ctx.lineTo(m.x(POSV[i]), m.P.b); ctx.stroke(); ctx.restore();
+  drawView('v2', a.blur);
+  const kind = Math.abs(R) < 0.005 ? t('kindNormal') : R < 0 ? t('kindMyopia') : t('kindHyper');
+  const state = Math.abs(a.residual) < 1e-9 ? t('stAcc', { acc: a.acc.toFixed(2) }) : a.residual < 0 ? t('stRelaxAhead', { x: Math.abs(a.offset).toFixed(2) }) : t('stMaxBehind', { x: a.offset.toFixed(2) });
+  $('r2').textContent = t('s2readout', { L: L.toFixed(1), kind, R: sgn(R), deg: M.degrees(R), far: distOrInf(M.farPoint(L)), near: distOrInf(M.nearPoint(L, M.A_YOUNG)), u: at(u), state, b: a.blur.toFixed(3), verdict: verdict(a.blur) });
+}
+
+/* ---------- step 3: glasses for distance ---------- */
+const s3 = { L: null, pts: new Map() };
+const status3 = (a, relaxed) => (a.blur > M.BLUR_OK + 1e-12 ? 'blur' : a.acc > 0.005 && !relaxed.sharp ? 'strain' : 'ok');
+function draw3() {
+  const L = num('L3'), Pg = num('g3');
+  if (s3.L !== L) { s3.L = L; s3.pts.clear(); }
+  const a = M.autoFocus(L, Infinity, Pg), relaxed = M.autoFocus(L, Infinity, Pg, 0);
+  s3.pts.set(Pg.toFixed(2), { Pg, blur: a.blur, st: status3(a, relaxed) });
+  $('L3v').textContent = L.toFixed(1); $('g3v').textContent = `${sgn(Pg)} D`;
+  const { ctx, W, H } = fitCanvas($('c3'));
+  title(ctx, t('c3eye'), 8, 16, W - 16);
+  drawEye(ctx, W, { L, u: Infinity, Pg, acc: a.acc });
+  const m = panel(ctx, W, { top: PLOT.top, bottom: H - 26, left: 46, xMin: -8, xMax: 4, yMin: 0, yMax: 1, yMap: Math.sqrt, yTicks: [0, 0.012, 0.1, 0.4, 1], xTickList: [-8, -6, -4, -2, 0, 2, 4], title: t('c3plot') });
+  hline(ctx, m, M.BLUR_OK, C.green, [5, 4], 1.4);
+  const col = { ok: C.cyan, strain: C.orange, blur: C.ghost };
+  s3.pts.forEach(p => dot(ctx, m.x(p.Pg), m.y(Math.min(1, p.blur)), 3.8, col[p.st]));
+  dot(ctx, m.x(Pg), m.y(Math.min(1, a.blur)), 7.5, C.text, true);
+  drawView('v3', a.blur);
+  const kind = Pg === 0 ? t('lensNone') : Pg < 0 ? t('lensConcave', { deg: M.degrees(Pg) }) : t('lensConvex', { deg: M.degrees(Pg) });
+  let state;
+  if (a.residual < -1e-9) state = t('st3Ahead', { x: Math.abs(a.offset).toFixed(2) });
+  else if (a.residual > 1e-9) state = t('st3Behind', { x: a.offset.toFixed(2) });
+  else state = a.acc > 0.005 && relaxed.sharp ? t('st3Near', { acc: a.acc.toFixed(2) }) : a.acc > 0.005 ? t(L < M.L0 - 1e-9 ? 'st3Short' : 'st3Strain', { acc: a.acc.toFixed(2) }) : t('st3On');
+  $('r3').textContent = t('s3readout', { P: sgn(Pg), kind, state, b: a.blur.toFixed(3), verdict: verdict(a.blur), best: sgn(M.bestLens(L)), pick: t(L < M.L0 - 1e-9 ? 'pickStrong' : 'pickWeak', { D: sgn(M.pickFarLens(L)) }) });
+}
+
+/* ---------- step 4: ageing eyes and reading glasses ---------- */
+const s4 = { ages: new Set([20]) };
+function draw4() {
+  const age = num('age4'), Pg = num('g4'); s4.ages.add(age);
+  $('age4v').textContent = String(age); $('g4v').textContent = `${sgn(Pg)} D`;
+  const A = M.ampAtAge(age), a = M.autoFocus(M.L0, M.READ, Pg, A), needR = M.need(M.L0, M.objV(M.READ));
+  const { ctx, W, H } = fitCanvas($('c4'));
+  title(ctx, t('c4eye'), 8, 16, W - 16);
+  drawEye(ctx, W, { L: M.L0, u: M.READ, Pg, acc: a.acc });
+  const m = panel(ctx, W, { top: PLOT.top, bottom: H - 26, xMin: 10, xMax: 70, yMin: 5, yMax: 300, yMap: Math.log, yTicks: [5, 10, 20, 50, 100, 200], xTickList: [10, 20, 30, 40, 50, 60, 70], title: t('c4plot') });
+  const npCm = ag => M.nearPoint(M.L0, M.ampAtAge(ag)) / 10;
+  ctx.save(); ctx.strokeStyle = C.ghost; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.5; ctx.beginPath();
+  for (let ag = 10; ag <= 70; ag += 0.5) { const X = m.x(ag), Yp = m.y(Math.min(300, npCm(ag))); if (ag === 10) ctx.moveTo(X, Yp); else ctx.lineTo(X, Yp); }
+  ctx.stroke(); ctx.restore();
+  hline(ctx, m, M.READ / 10, C.green, [6, 4], 1.6);
+  s4.ages.forEach(ag => dot(ctx, m.x(ag), m.y(Math.min(300, npCm(ag))), 3.8, C.cyan));
+  dot(ctx, m.x(age), m.y(Math.min(300, npCm(age))), 7.5, C.text, true);
+  const nearG = M.nearPoint(M.L0, A, Pg);
+  if (Pg && nearG) dot(ctx, m.x(age), m.y(Math.max(5, Math.min(300, nearG / 10))), 5, C.orange);
+  drawView('v4', a.blur);
+  const minLens = M.readingLens(age);
+  const state = a.need < -1e-9 ? t('st4Strong') : a.need <= A + 1e-9 ? t('st4Ok') : t('st4Short', { x: (a.need - A).toFixed(2) });
+  $('r4').textContent = t('s4readout', { age, A: A.toFixed(1), near: distOrInf(M.nearPoint(M.L0, A)), needR: needR.toFixed(2), P: sgn(Pg), needG: a.need.toFixed(2).replace('-', '−'), state, b: a.blur.toFixed(3), verdict: verdict(a.blur),
+    min: minLens === 0 ? t('noLens') : minLens === null ? t('none') : `${sgn(minLens)} D`, nearG: distOrInf(nearG), farG: distOrInf(M.farPoint(M.L0, Pg)) });
+}
+
+/* ---------- pupil size (added by claude-opus-5-6, 2026-12-24) ---------- */
+function draw9() {
+  const p = num('p9'), u = M.POS[num('u9')], r = M.sharpRange(p, u);
+  $('p9v').textContent = p.toFixed(1) + ' mm'; $('u9v').textContent = dist(u);
+  const { ctx, W } = fitCanvas($('c9'));
+  const m = panel(ctx, W, { top: 44, bottom: 112, left: 20, xMin: 0, xMax: 11, yMin: 0, yMax: 1, title: t('c9') });
+  ctx.save(); ctx.fillStyle = C.green; ctx.globalAlpha = 0.45;
+  const a = m.x(Math.max(0, r.c - r.d)), b = m.x(r.c + r.d); ctx.fillRect(a, m.P.t + 8, b - a, m.P.b - m.P.t - 16); ctx.restore();
+  ctx.save(); ctx.strokeStyle = C.axis; ctx.beginPath(); ctx.moveTo(m.P.l, m.P.b); ctx.lineTo(m.P.r, m.P.b); ctx.stroke(); ctx.restore();
+  dot(ctx, m.x(r.c), (m.P.t + m.P.b) / 2, 5, C.orange);
+  distAxis(ctx, m);
+  $('r9').textContent = t('q4ro', { p: p.toFixed(1), u: at(u).trim(), near: r.near >= 1000 ? t('m', { x: fmt(r.near / 1000, 2) }) : t('cm', { x: fmt(r.near / 10, 1) }), far: r.far === Infinity ? t('q4inf') : r.far >= 1000 ? t('m', { x: fmt(r.far / 1000, 2) }) : t('cm', { x: fmt(r.far / 10, 1) }) });
+}
+
+function refresh() { draw0(); draw1(); draw2(); draw3(); draw4(); draw9(); }
+
+function setup() {
+  $('u0').addEventListener('input', draw0);
+  $('u1').addEventListener('input', () => { stopAnim('s1'); s1.anim = false; draw1(); });
+  $('a1').addEventListener('input', () => { stopAnim('s1'); s1.anim = false; draw1(); });
+  $('auto1').addEventListener('click', () => {
+    const from = num('a1'), to = Math.max(0, Math.min(M.A_YOUNG, M.need(M.L0, M.objV(M.POS[num('u1')]))));
+    s1.anim = true;
+    animate('s1', 900, p => { const e = p < 1 ? 1 - Math.pow(1 - p, 3) : 1; $('a1').value = from + (to - from) * e; if (p >= 1) { $('a1').value = to; s1.anim = false; } draw1(); });
+  });
+  ['L2', 'u2'].forEach(id => $(id).addEventListener('input', draw2));
+  $('checkQuiz').addEventListener('click', () => {
+    const choice = document.querySelector('input[name="quiz"]:checked');
+    const ok = !!choice && choice.value === 'b';
+    $('quizFeedback').textContent = t(ok ? 'correct' : 'wrong');
+    $('quizFeedback').style.color = ok ? C.green : C.orange;
+    $('quizFeedback').dataset.state = ok ? 'correct' : 'wrong';
+  });
+  ['L3', 'g3'].forEach(id => $(id).addEventListener('input', draw3));
+  ['p9', 'u9'].forEach(id => $(id).addEventListener('input', draw9));
+  ['age4', 'g4'].forEach(id => $(id).addEventListener('input', draw4));
+
+  const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach((l, i) => l.classList.toggle('active', i === steps.indexOf(e.target))); }), { rootMargin: '-25% 0px -60% 0px' });
+    steps.forEach(s => io.observe(s));
+  }
+  let rz = null;
+  window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
   initLang();
   document.querySelectorAll('[data-lang]').forEach(b => b.addEventListener('click', () => setLang(b.dataset.lang)));
-  wire();
-  window.addEventListener('langchange', renderAll);
-  let raf = 0; window.addEventListener('resize', () => { cancelAnimationFrame(raf); raf = requestAnimationFrame(renderAll); });
-  document.addEventListener('visibilitychange', () => { if (document.hidden) onHide(); });
-  const links = [...document.querySelectorAll('.step-nav a')], steps = [...document.querySelectorAll('.step')];
-  if ('IntersectionObserver' in window) { const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id)); }), { rootMargin: '-30% 0px -60%' }); steps.forEach(s => io.observe(s)); }
-  renderAll();
+  window.addEventListener('langchange', refresh);
+  refresh();
 }
-if (typeof document !== 'undefined' && document.getElementById('ro0')) boot();
 
-if (typeof module !== 'undefined') module.exports = { PR, imageDist, blurDiameter, spherEq, requiredAccom, sharpRange, UPOS, THRESH, dofRange, PEOPLE };
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
+})();

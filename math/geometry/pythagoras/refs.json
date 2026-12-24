@@ -80,15 +80,6 @@
    ]
   },
   {
-   "from": "solid-geometry",
-   "links": [
-    {
-     "from": "step5",
-     "to": "step0"
-    }
-   ]
-  },
-  {
    "from": "space-diagonal",
    "links": [
     {

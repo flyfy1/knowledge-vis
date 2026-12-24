@@ -29,7 +29,7 @@ function phaseState(dr, lam, phi=0) {
 }
 function ampOf(dr, lam, phi=0) { return phaseState(dr,lam,phi).amp; }
 function classify(dr, lam, phi=0) { return phaseState(dr,lam,phi).cls; }
-function fmtPhase(v) { return v.toFixed(3); }
+function fmtPhase(v) { return v.toFixed(3).replace('-', '−'); }
 function fmtAmp(v) { return v>0&&v<.005?v.toExponential(2):fmtNum(v); }
 /* 包络线对应的 Δr（= r2 − r1）取值集合：加强线 kλ + φλ/2π，静线再偏半个 λ */
 function envelopeLevels(lam, phi, maxDr) {
@@ -74,18 +74,25 @@ function fitCanvas(cv) {
   if (cv.width !== bw) cv.width = bw; if (cv.height !== bh) cv.height = bh;
   const ctx = cv.getContext('2d'); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); cv._w = w; cv._h = h; return ctx;
 }
+/* Narrow screens: the canvas is no taller than its drawing, and text keeps a readable size (K = enlargement in drawing units). */
+let K = 1;
 function scene(id, w, h) {
-  const cv = $(id), ctx = fitCanvas(cv); ctx.clearRect(0, 0, cv._w, cv._h);
+  const cv = $(id);
+  if (!cv.dataset.fullH) cv.dataset.fullH = cv.getAttribute('height');
+  cv.dataset.cssH = Math.min(Number(cv.dataset.fullH), Math.round((cv.clientWidth || w) * h / w));
+  const ctx = fitCanvas(cv); ctx.clearRect(0, 0, cv._w, cv._h);
   const scale = Math.min(cv._w / w, cv._h / h);
   const ox = (cv._w - w * scale) / 2, oy = (cv._h - h * scale) / 2;
-  ctx.save(); ctx.translate(ox, oy); ctx.scale(scale, scale); cv._view = { w, h, scale, ox, oy }; return ctx;
+  ctx.save(); ctx.translate(ox, oy); ctx.scale(scale, scale); K = Math.max(1, 11.5 / (12.5 * scale)); cv._view = { w, h, scale, ox, oy }; return ctx;
 }
 function textC(ctx, str, x, y, color, size) {
-  ctx.font = `${size || 13}px system-ui,sans-serif`; ctx.fillStyle = color || muted;
-  ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(str, x, y);
+  ctx.font = `${(size || 13) * K}px system-ui,sans-serif`; ctx.fillStyle = color || muted;
+  ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  ctx.save(); ctx.lineJoin = 'round'; ctx.lineWidth = 5 * K; ctx.strokeStyle = '#161b22'; ctx.strokeText(str, x, y); ctx.restore(); // keeps lines out of the letters
+  ctx.fillText(str, x, y);
 }
 function textL(ctx, str, x, y, color, size) {
-  ctx.font = `${size || 13}px system-ui,sans-serif`; ctx.fillStyle = color || muted;
+  ctx.font = `${(size || 13) * K}px system-ui,sans-serif`; ctx.fillStyle = color || muted;
   ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.fillText(str, x, y);
 }
 function dot(ctx, x, y, color, r) { ctx.beginPath(); ctx.arc(x, y, r || 6, 0, 2 * Math.PI); ctx.fillStyle = color; ctx.fill(); }
@@ -143,7 +150,7 @@ function drawTop(cvId, o) {
   if (o.envPhi !== null && o.envPhi !== undefined) drawEnvelope(ctx, o.lam, o.envPhi);
   for (const s of o.sources) {
     dot(ctx, UX(s.x), UY(s.y), s.color, 5);
-    textC(ctx, s.label, UX(s.x), UY(s.y) - 16, s.color, 14);
+    textC(ctx, s.label, UX(s.x), UY(s.y) - 16 * K, s.color, 14);
   }
   if (o.P) {
     const cls = o.cls || 'mid';
@@ -153,11 +160,11 @@ function drawTop(cvId, o) {
       ctx.save(); ctx.setLineDash([4, 4]); ctx.beginPath(); ctx.arc(px, py, 13, 0, 2 * Math.PI);
       ctx.strokeStyle = pink; ctx.lineWidth = 1.6; ctx.stroke(); ctx.restore();
       /* 「静」标记与 P 标签拉开：斜上 28/−18（原 24/−14 与 P 的 14/12 太挤）；近右缘镜像到左侧防裁切 */
-      const mSide = px > 556 ? -1 : 1;
-      textC(ctx, t('silentMark'), px + 28 * mSide, Math.max(12, py - 18), pink, 13);
+      const mSide = px > 640 - 84 * K ? -1 : 1;
+      textC(ctx, t('silentMark'), px + 28 * mSide * K, Math.max(12 * K, py - 18 * K), pink, 13);
     }
     dot(ctx, px, py, col, 6 + 2 * (o.pY || 0));
-    textC(ctx, 'P', px + 15, py + 15, col, 14);
+    textC(ctx, 'P', px + (px > 640 - 24 * K ? -15 : 15) * K, py + (py > 360 - 24 * K ? -15 : 15) * K, col, 14);
   }
   ctx.restore();
 }
@@ -201,9 +208,9 @@ function render0() {
   }
   if (rP <= 10) {
     const x = 26 + rP * 37.8;
-    ctx.save(); ctx.setLineDash([4, 4]); line(ctx, [x, 44], [x, 168], orange, 1.2); ctx.restore();
+    ctx.save(); ctx.setLineDash([4, 4]); line(ctx, [x, 44], [x, 176 - 8 * K], orange, 1.2); ctx.restore();
     dot(ctx, x, 100 - yP * 52, orange, 5);
-    textC(ctx, 'P', x, 182, orange, 12.5);
+    textC(ctx, 'P', x, 183 - 5 * (K - 1), orange, 12.5);
   }
   line(ctx, [428, 100], [618, 100], '#2b3547', 1);
   if (st.hist.length > 1) {
@@ -229,13 +236,14 @@ function drawTraces(cvId, st) {
     { key: 'b', label: t('y2Lab'), color: orange, cy: 95 },
     { key: 's', label: t('sumLab'), color: green, cy: 157 }
   ];
+  const x0 = K > 1.2 ? 160 : 118, perS = (630 - x0) / 8;
   for (const row of rows) {
     textL(ctx, row.label, 8, row.cy, row.color, 12.5);
-    line(ctx, [118, row.cy], [630, row.cy], '#2b3547', 1);
+    line(ctx, [x0, row.cy], [630, row.cy], '#2b3547', 1);
     if (st.hist.length > 1) {
       ctx.beginPath();
       st.hist.forEach((sm, i) => {
-        const x = 630 - (st.t - sm.t) * 64, y = row.cy - sm[row.key] * (row.key === 's' ? 11 : 22);
+        const x = 630 - (st.t - sm.t) * perS, y = row.cy - sm[row.key] * (row.key === 's' ? 11 : 22);
         i === 0 ? ctx.moveTo(x, y) : ctx.lineTo(x, y);
       });
       ctx.strokeStyle = row.color; ctx.lineWidth = 1.8; ctx.stroke();
@@ -336,13 +344,13 @@ function render4() {
   const lv = envelopeLevels(S.s4.lam, 0, 2 * DS - 1e-6);
   lv.max.forEach(c => drawHyperbolaQ(ctx, c, ENV_MAX_COL, null, uy, 2.2));
   lv.min.forEach(c => drawHyperbolaQ(ctx, c, 'rgba(255,122,147,0.6)', [6, 5], uy));
-  dot(ctx, UX(SRC1[0]), uy(SRC1[1]), cyan, 5); textC(ctx, 'S₁', UX(SRC1[0]), uy(SRC1[1]) - 16, cyan, 14);
-  dot(ctx, UX(SRC2[0]), uy(SRC2[1]), orange, 5); textC(ctx, 'S₂', UX(SRC2[0]), uy(SRC2[1]) - 16, orange, 14);
+  dot(ctx, UX(SRC1[0]), uy(SRC1[1]), cyan, 5); textC(ctx, 'S₁', UX(SRC1[0]), uy(SRC1[1]) - 16 * K, cyan, 14);
+  dot(ctx, UX(SRC2[0]), uy(SRC2[1]), orange, 5); textC(ctx, 'S₂', UX(SRC2[0]), uy(SRC2[1]) - 16 * K, orange, 14);
   const cls = classify(1, S.s4.lam, 0);
   const col = cls === 'max' ? green : cls === 'min' ? pink : orange;
   dot(ctx, UX(-0.5), uy(0), col, 7);
-  textC(ctx, 'P', UX(-0.5) + 15, uy(0) + 15, col, 14);
-  if (cls === 'min') textC(ctx, t('silentMark'), UX(-0.5) + 30, uy(0) - 18, pink, 13);
+  textC(ctx, 'P', UX(-0.5) - 16 * K, uy(0) + 15 * K, col, 14);
+  if (cls === 'min') textC(ctx, t('silentMark'), UX(-0.5) - 20 * K, uy(0) - 18 * K, pink, 13);
   ctx.restore();
 }
 /* s4 画布高 300：世界 y ∈ [−3.75, 3.75]，单独一份双曲线绘制（与 UY 口径区分） */

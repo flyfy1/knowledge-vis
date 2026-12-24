@@ -96,6 +96,15 @@
    ]
   },
   {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "probability-frequency",
    "links": [
     {
@@ -161,7 +170,6 @@
  ],
  "related": [
   "bayes-diagnostics",
-  "genetics-probability",
   "random-walks"
  ],
  "bindings": [

@@ -172,6 +172,10 @@
    "from": "markov-chains",
    "links": [
     {
+     "from": "step1",
+     "to": "step6"
+    },
+    {
      "from": "step2",
      "to": "step3"
     },

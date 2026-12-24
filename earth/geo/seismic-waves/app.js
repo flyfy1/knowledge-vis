@@ -120,7 +120,7 @@ function cross(ctx, X, Y, s = 6, color = C.text) { ctx.save(); ctx.strokeStyle =
 
 /* ---------- Earth slice drawing (steps 3–5) ---------- */
 function earthView(ctx, W, H, ttl, rc = M.RCMB) {
-  const top = 26, size = Math.min(W - 16, H - top - 8), k = size / 2 / M.RE, cx = W / 2, cy = top + size / 2;
+  const top = 26, size = Math.min(W - 34, H - top - 28), k = size / 2 / M.RE, cx = W / 2, cy = top + 13 + size / 2; // room for the station outside the circle
   const V = { k, cx, cy, X: (r, phi) => cx + r * Math.sin(phi) * k, Y: (r, phi) => cy - r * Math.cos(phi) * k };
   const ring = (r, col) => { ctx.fillStyle = col; ctx.beginPath(); ctx.arc(cx, cy, r * k, 0, 7); ctx.fill(); };
   ctx.save(); ring(M.RE, '#24384e'); ring(rc, '#5a4126'); ring(M.RICB * rc / M.RCMB, '#8a6233');
@@ -171,11 +171,11 @@ function draw1() {
   const ex = num('ex1'), ey = num('ey1'), dl = num('dl1'), L = M.locate(ex, ey, dl, 1);
   $('ex1v').textContent = String(ex); $('ey1v').textContent = String(ey); $('dl1v').textContent = fmt(dl, 1);
   const { ctx, W, H } = fitCanvas($('c1'));
-  const top = 26, size = Math.min(W - 40, H - top - 24), k = size / 400, l = (W - size) / 2;
+  const top = 26, size = Math.min(W - 60, H - top - 24), k = size / 400, l = (W - size) / 2;
   const X = v => l + v * k, Y = v => top + size - v * k;
   ctx.save(); ctx.fillStyle = '#132131'; ctx.fillRect(l, top, size, size); ctx.strokeStyle = C.grid; ctx.lineWidth = 1;
   ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted; ctx.textAlign = 'center';
-  for (let v = 0; v <= 400; v += 100) { ctx.beginPath(); ctx.moveTo(X(v), top); ctx.lineTo(X(v), top + size); ctx.moveTo(l, Y(v)); ctx.lineTo(l + size, Y(v)); ctx.stroke(); ctx.fillText(String(v), X(v), top + size + 15); }
+  for (let v = 0; v <= 400; v += 100) { ctx.beginPath(); ctx.moveTo(X(v), top); ctx.lineTo(X(v), top + size); ctx.moveTo(l, Y(v)); ctx.lineTo(l + size, Y(v)); ctx.stroke(); ctx.fillText(String(v), X(v), top + size + 15); if (v) { ctx.textAlign = 'right'; ctx.fillText(String(v), l - 5, Y(v) + 4); ctx.textAlign = 'center'; } }
   ctx.beginPath(); ctx.rect(l, top, size, size); ctx.clip();
   const cols = [C.cyan, C.orange, C.green];
   M.STATIONS.forEach((s, i) => { ctx.strokeStyle = cols[i]; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(X(s.x), Y(s.y), L.radii[i] * k, 0, 7); ctx.stroke(); });
@@ -272,7 +272,7 @@ function draw4() {
   if (arr.S) list.push(t('s4arrS', { t: fmt(arr.S / 60, 2) }));
   if (arr.P && arr.S) list.push(t('s4sp', { t: fmt((arr.S - arr.P) / 60, 2) }));
   if (!arr.P && !arr.PKP) list.push(t('s4none'));
-  if (!arr.S && (arr.P || arr.PKP)) list.push(t('s4noS'));
+  if (!arr.S) list.push(t('s4noS'));
   $('r4').textContent = t('s4readout', { d, km: Math.round(d * Math.PI / 180 * M.RE), list: list.join(document.documentElement.lang.startsWith('zh') ? '；' : '; ') });
 }
 

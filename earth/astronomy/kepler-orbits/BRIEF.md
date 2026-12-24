@@ -80,3 +80,11 @@ Owner's decision: one edition per topic. The address had held the Claude Code le
 New: the three laws in one list, Mars worked out (687 days, 1.382 and 1.666 AU), a table of the eight planets, questions (satellites, why planets do not fall, other paths, limits, the Kepler telescope). References to step numbers became links.
 Anchors: 0 to 6 as before, 7 the three laws, 8 the planets, 9 questions. Shown in the order 7, 0, 1, 2, 3, 8, 4, 5, 9, 6.
 Sources opened: NASA, Orbits and Kepler's Laws (laws, 1609 and 1619); JPL, Approximate Positions of the Planets (a and e); NASA planetary fact sheet (periods, compared); NASA on the Kepler telescope. The table is checked against the model in tests/core.cjs.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Mars example uses a, e and the speed ratio before they are explained | explained in half a sentence each |

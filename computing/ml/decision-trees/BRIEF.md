@@ -68,3 +68,20 @@ Owner's decision: one edition per topic. The edition written in November by clau
 New: a direct answer, the play-tennis data worked through, questions. Classifying a new student was a subject of the earlier lesson; its figure is new.
 Anchors 0 to 5 keep the subjects of the earlier lesson; 6 and 7 from the old edition, 8 worked example, 9 questions.
 Sources opened: scikit-learn user guide (decision trees); Wikipedia: ID3 algorithm, Information gain. Ids in app.js keep the numbers of the old edition.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with the earlier lesson at this address (0c43b0a30) and the retired edition.
+
+| Loss or fault | Now |
+|---|---|
+| Drawing of the tree, grown one cut at a time | restored in step 2 beside the plane: forks, pies with the class shares, best weighted gain first (`growBestFirst` in model.js). With these data only one group is ever still mixed, so n cuts give the tree of depth n (tested) |
+| Readout of the latest cut | restored: group size, question, gain and weighted gain, next to the training accuracy |
+| Nested text list of the rules | replaced by the drawing; the rules in words are its description for screen readers |
+| Path of one point through the tree, with depth to choose | restored in step 4: the path lights up in the drawing, depth 1 to 6 |
+| Link to Bayesian updating (leaf shares behave like a prior) | restored in step 5 |
+| Two formulas for the Gini index | step 0 says why they agree for two classes |
+| Pruning and cross-validation not explained | explained at first use (step 3 and the scope paragraph) |
+| Repeated openings in steps 1 and 2 | cut to what the figure adds |
+| Growth to 15 cuts | left out because these data are sorted completely after 6; the same point (first cuts do most) is in the hint |
+| Share slider, best threshold shown at once, reset buttons | left out because the impurity lab, the table and the sweep cover them |

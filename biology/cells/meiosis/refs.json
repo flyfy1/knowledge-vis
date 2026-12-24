@@ -46,6 +46,31 @@
      "to": "step2"
     }
    ]
+  },
+  {
+   "from": "genetics-probability",
+   "links": [
+    {
+     "from": "step0",
+     "to": "step1"
+    },
+    {
+     "from": "step2",
+     "to": "step2"
+    },
+    {
+     "from": "step7",
+     "to": "step3"
+    },
+    {
+     "from": "step4",
+     "to": "step2"
+    },
+    {
+     "from": "step4",
+     "to": "step3"
+    }
+   ]
   }
  ],
  "related": [],

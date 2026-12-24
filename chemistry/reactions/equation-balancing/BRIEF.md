@@ -39,3 +39,14 @@ Kept from the earlier lesson: iron and oxygen with the lowest common multiple, n
 New: a direct answer, five steps, a table of balanced equations people look up, questions (mass against number, fractions, ionic equations).
 Anchors: 0 how to, 1 which element first, 2 odd counts, 3 algebra and lowest ratio, 4 practice, 5 summary, 6 coefficients only, 7 reference and questions. Shown in the order 0, 6, 1, 2, 3, 4, 7, 5 without step numbers.
 Source opened: OpenStax Chemistry 2e, 4.1 (definition, subscripts, ethane with 7/2). Every equation in the table is parsed and counted in tests/core.cjs.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+Compared with both old editions (a1ba43d2c).
+
+| Loss or fault | Now |
+|---|---|
+| Opening solved the first lab | opening uses hydrogen and chlorine |
+| Coefficient, subscript and half molecules used before they are explained | explained in the opening and the five steps |
+| Quiz 1 answered just above it | sentence cut |
+| Fe + O₂ lab of the earlier lesson | covered by the table and the potassium chlorate task |

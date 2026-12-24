@@ -39,3 +39,13 @@ All worked numbers recomputed with app.js and confirmed; no wrong claim found. F
 - Residence times, checked in IPCC AR5 WG1 figure 6.1 (pre-industrial: air 589, photosynthesis 108.9, sea uptake 60, intermediate and deep sea 37,100 with 101 out): 3.5 years and about 370 years. The old edition (3.4 and nearly 400) was nearer than this page (2.8 and 617), whose surface-to-deep flow of 60 is below the published 90 to 101. The model is unchanged, because its flows are tuned together and every number on the page follows from them; the text now gives both results and says which part is safe.
 - Fixed: the question on why the excess lasts repeated the new paragraph in step 4; it now reads off the new chart.
 - Recomputed: pulse 17/66% and 6/33%, 450 ppm at year 72, then 6.2, 3.2, 2.4.
+
+## 2026-12-24 What the merge had lost (Claude Code, claude-opus-5-6)
+
+| Loss or fault | Now |
+|---|---|
+| What limits the sinks (buffer factor, plant growth) | restored in step 3; the earlier decision to leave it out is reversed |
+| Holding CO2 at a chosen level | restored in step 5 on this page's holdRun() |
+| What removes the rest; meaning of CO2 fertilisation; GtC in the first table; links to buffers and dissolving | restored |
+| Pulse size slider | left out: the chart in step 4 makes the point with one size |
+| Quiz on what is left after 100 years | left out: the first chart of step 4 already shows it |

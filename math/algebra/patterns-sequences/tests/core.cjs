@@ -92,6 +92,8 @@ for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(
 // ---- numbers in the text added at this address ----
 { const sticks = (sides, n) => { const seen = new Set(), k = p => p.map(v => Math.round(v * 1e6)).join(); const sh = { 3: 'triangle', 4: 'square', 6: 'hexagon' }[sides]; M.row(sh, n).forEach(p => p.forEach((v, i) => seen.add([k(v), k(p[(i + 1) % p.length])].sort().join('|')))); return seen.size; };
   for (const s of [3, 4, 6]) for (let n = 1; n <= 100; n++) eq(sticks(s, n), (s - 1) * n + 1, 'matchsticks ' + s + ' × ' + n); }
+for (const sh of ['triangle', 'square', 'hexagon']) for (let n = 1; n <= 8; n++) { const l = M.sticks(sh, n); eq(l.length, M.stickTotal(sh, n), 'chain ' + sh + n); eq(l.filter(s => s.group === 0).length, 1, 'one starter'); for (let i = 1; i <= n; i++) eq(l.filter(s => s.group === i).length, M.SHAPES[sh] - 1, 'each shape adds the same'); }
+{ const b = M.shapesFrom('square', 46), c = M.shapesFrom('square', 50), d = M.shapesFrom('hexagon', 5); eq(b.n, 15, '46'); eq(b.left, 0, '46 fits'); eq(c.n, 16, '50'); eq(c.left, 1, '50 leaves 1'); eq(d.n, 0, 'too few'); }
 eq((46 - 1) / 3, 15, '46 sticks'); eq(3 * 16 + 1, 49, '16 squares use 49'); eq(20 % 3, 2, 'repeating group');
 
 console.log(`PASS patterns-sequences core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);
