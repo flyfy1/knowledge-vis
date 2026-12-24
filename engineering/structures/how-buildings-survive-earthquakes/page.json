@@ -114,5 +114,6 @@
         "figures/dg-*.html"
       ]
     }
-  ]
+  ],
+  "urgent": ["ch11.g1", "ch11.g2", "ch11.g3", "ch11.a1", "ch11.a2", "ch11.a3", "ch11.a4", "ch11.t1", "ch11.t2", "ch11.t3", "ch11.t4"]
 }
