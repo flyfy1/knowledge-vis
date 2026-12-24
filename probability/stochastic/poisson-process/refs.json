@@ -98,6 +98,15 @@
    ]
   },
   {
+   "from": "where-is-everybody",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "what-magnitude-means",
    "links": [
     {

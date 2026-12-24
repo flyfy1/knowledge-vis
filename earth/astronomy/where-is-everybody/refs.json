@@ -73,17 +73,66 @@
    "anchor": "ch11"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-the-solar-system-formed",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-travels-through-empty-space",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "monte-carlo",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-the-solar-system-formed",
   "how-stars-live-and-die",
-  "monte-carlo",
   "bayes-updating",
-  "what-travels-through-empty-space",
-  "poisson-process",
-  "how-evolution-works",
-  "numbers-lie",
-  "how-science-decides"
+  "poisson-process"
  ],
  "bindings": [
   "ch2.eg",

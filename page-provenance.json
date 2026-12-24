@@ -6046,6 +6046,21 @@
       "path": "history/evidence/how-carbon-dating-works/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "where-is-everybody": {
+      "developer": "Claude Code",
+      "edition": "claude-code-where-is-everybody-20261224",
+      "kind": "original",
+      "sourceRevision": "1a7f02163e508e6e09cf92be29e8df71a17d33a1",
+      "previousSourceRevision": "1a7f02163e508e6e09cf92be29e8df71a17d33a1",
+      "scope": {
+        "zh": "整篇长文从零编写：费米到底问了什么？；德雷克公式到底在算什么？；七个数里，哪些已经量出来了？；把“不知道”也算进去，答案会怎么变？；就算慢慢走，走遍银河要多久？；我们到底听了多少？；大过滤器在我们身后，还是在前面？；只有地球这一个样本，能推出什么？；黑暗森林、动物园……费米悖论的这些答案，各要付什么代价？；2026 年底，找到哪一步了？；看到“发现外星信号”的新闻，该问什么？",
+        "en": "Whole essay written from scratch: What did Fermi actually ask?; What does the Drake equation work out?; Which of the seven numbers have been measured?; What changes when you count what you don't know?; How long would it take to cross the galaxy slowly?; How much have we actually listened to?; Is the great filter behind us or ahead of us?; What can you learn from one example?; What do the dark forest, the zoo and other Fermi paradox solutions cost?; How far has the search got by the end of 2026?; What should you ask about an \"alien signal\" headline?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/astronomy/where-is-everybody/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

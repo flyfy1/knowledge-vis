@@ -126,7 +126,7 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s3k">第 3 步 · 无公式的面积</p>
     <h2 data-i18n="s3t">没有公式？撒就完了</h2>
-    <p class="explain" data-i18n-html="s3e">换上一个心形：它由右边的隐式方程定义，面积没有顺手的公式可套（硬算要上重积分）。但撒点不在乎有没有公式：在包围盒里均匀撒点，<strong>面积估值 = 包围盒面积 × 落入率</strong>。读数里的参考值不是解析真值，是用 1600×1600 的密网格一格一格数出来的数值积分——把口径摆在明处，估值慢慢贴上它，就是蒙特卡洛在干正经活。 <a class="fourier-link" href="../../../signal/systems/convolution/#step3">面积在卷积页是另一种算出法：输出 = 重叠面积 →</a></p>
+    <p class="explain" data-i18n-html="s3e">换上一个心形：它由右边的隐式方程定义，面积没有顺手的公式可套（硬算要上重积分）。但撒点不在乎有没有公式：在包围盒里均匀撒点，<strong>面积估值 = 包围盒面积 × 落入率</strong>。读数里的参考值不是解析真值，是用 1600×1600 的密网格一格一格数出来的数值积分——把口径摆在明处，估值慢慢贴上它，就是蒙特卡洛在干正经活。 <a class="fourier-link" href="../../../signal/systems/convolution/#step3">面积在卷积页是另一种算出法：输出 = 重叠面积 →</a>用同样的撒点法把“不知道”算进外星文明的个数，见<a href="../../../earth/astronomy/where-is-everybody/#ch4">《费米悖论：外星人在哪里》第 4 章</a>。</p>
     <div class="formula-box">
       <p class="formula big">(x² + y² − 1)³ − x²y³ ≤ 0</p>
       <p class="explain small" data-i18n-html="s3formulaNote">心形的定义方程。落入判定就是把点的坐标代进去看不等式成不成立——没有第二句规则。</p>
@@ -245,23 +245,24 @@
       <li data-i18n-html="site.bl.4"><a href="../../../computing/ml/llm-sampling/">大语言模型如何逐词生成</a>：<a href="../../../computing/ml/llm-sampling/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
       <li data-i18n-html="site.bl.5"><a href="../../../computing/ml/noise-into-pictures/">AI 是怎么把一团噪声变成一张图的</a>：<a href="../../../computing/ml/noise-into-pictures/#ch1">该文第 1 章</a> → <a href="#step3">本页第 3 步</a></li>
       <li data-i18n-html="site.bl.6"><a href="../../../computing/ml/overfitting/">过拟合</a>：<a href="../../../computing/ml/overfitting/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.7"><a href="../../../earth/climate/how-weather-is-forecast/">天气预报是怎么算出来的</a>：<a href="../../../earth/climate/how-weather-is-forecast/#ch6">该文第 6 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.8"><a href="../../../investment/derivatives/a-fair-price-for-a-bet/">对未来的一个赌注，怎么可能有“公道价”</a>：<a href="../../../investment/derivatives/a-fair-price-for-a-bet/#ch5">该文第 5 章</a>；<a href="../../../investment/derivatives/a-fair-price-for-a-bet/#ch12">该文第 12 章</a></li>
-      <li data-i18n-html="site.bl.9"><a href="../../../investment/planning/how-long-will-the-money-last/">存的钱够花多少年</a>：<a href="../../../investment/planning/how-long-will-the-money-last/#ch4">该文第 4 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.10"><a href="../../../investment/portfolio/how-much-risk-is-worth-taking/">多少风险值得冒</a>：<a href="../../../investment/portfolio/how-much-risk-is-worth-taking/#ch6">该文第 6 章</a></li>
-      <li data-i18n-html="site.bl.11"><a href="../../../math/applied/auction-basics/">维克里拍卖（第二价格拍卖）：为什么报真实价格最划算</a>：<a href="../../../math/applied/auction-basics/#step6">该课第 6 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.12"><a href="../../../math/arithmetic/fractions/">分数 · 把整体切开来数</a>：<a href="../../../math/arithmetic/fractions/#step6">该课第 6 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.13"><a href="../../basics/expected-value/">期望 · 彩票、骰子、保险放在同一台秤上</a>：<a href="../../basics/expected-value/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.14"><a href="../../basics/probability-frequency/">概率与频率 · 转得越多，越贴近概率</a>：<a href="../../basics/probability-frequency/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
-      <li data-i18n-html="site.bl.15"><a href="../../basics/why-probability-fools-us/">三门问题和生日悖论：概率为什么总骗人</a>：<a href="../../basics/why-probability-fools-us/#ch11">该文第 11 章</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.16"><a href="../../inference/bayes-updating/">贝叶斯 · 先查底子，再看证据</a>：<a href="../../inference/bayes-updating/#step6">该课第 6 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.17"><a href="../../statistics/central-limit-theorem/">中心极限定理 · 平均值总会变成钟形</a>：<a href="../../statistics/central-limit-theorem/#step3">该课第 3 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../statistics/central-limit-theorem/#step6">该课第 6 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.18"><a href="../bandit-arms/">多臂老虎机 · 探索还是利用</a>：<a href="../bandit-arms/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.19"><a href="../poisson-process/">泊松过程：定义、公式和算例</a>：<a href="../poisson-process/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.20"><a href="../random-walks/">随机游走与布朗运动</a>：<a href="../random-walks/#ch2">该文第 2 章</a></li>
-      <li data-i18n-html="site.bl.21"><a href="../risk-pooling/">风险池化与保险 · 一万人各摊一点</a>：<a href="../risk-pooling/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.22"><a href="../../../society/work/why-projects-run-late/">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</a>：<a href="../../../society/work/why-projects-run-late/#ch3">该文第 3 章</a> → <a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.23"><a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>：<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch9">该文第 9 章</a>；<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch14">该文第 14 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../../earth/astronomy/where-is-everybody/">费米悖论：宇宙这么大，外星人在哪里</a>：<a href="../../../earth/astronomy/where-is-everybody/#ch4">该文第 4 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../../earth/climate/how-weather-is-forecast/">天气预报是怎么算出来的</a>：<a href="../../../earth/climate/how-weather-is-forecast/#ch6">该文第 6 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../../../investment/derivatives/a-fair-price-for-a-bet/">对未来的一个赌注，怎么可能有“公道价”</a>：<a href="../../../investment/derivatives/a-fair-price-for-a-bet/#ch5">该文第 5 章</a>；<a href="../../../investment/derivatives/a-fair-price-for-a-bet/#ch12">该文第 12 章</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../../../investment/planning/how-long-will-the-money-last/">存的钱够花多少年</a>：<a href="../../../investment/planning/how-long-will-the-money-last/#ch4">该文第 4 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.11"><a href="../../../investment/portfolio/how-much-risk-is-worth-taking/">多少风险值得冒</a>：<a href="../../../investment/portfolio/how-much-risk-is-worth-taking/#ch6">该文第 6 章</a></li>
+      <li data-i18n-html="site.bl.12"><a href="../../../math/applied/auction-basics/">维克里拍卖（第二价格拍卖）：为什么报真实价格最划算</a>：<a href="../../../math/applied/auction-basics/#step6">该课第 6 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.13"><a href="../../../math/arithmetic/fractions/">分数 · 把整体切开来数</a>：<a href="../../../math/arithmetic/fractions/#step6">该课第 6 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.14"><a href="../../basics/expected-value/">期望 · 彩票、骰子、保险放在同一台秤上</a>：<a href="../../basics/expected-value/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.15"><a href="../../basics/probability-frequency/">概率与频率 · 转得越多，越贴近概率</a>：<a href="../../basics/probability-frequency/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
+      <li data-i18n-html="site.bl.16"><a href="../../basics/why-probability-fools-us/">三门问题和生日悖论：概率为什么总骗人</a>：<a href="../../basics/why-probability-fools-us/#ch11">该文第 11 章</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.17"><a href="../../inference/bayes-updating/">贝叶斯 · 先查底子，再看证据</a>：<a href="../../inference/bayes-updating/#step6">该课第 6 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.18"><a href="../../statistics/central-limit-theorem/">中心极限定理 · 平均值总会变成钟形</a>：<a href="../../statistics/central-limit-theorem/#step3">该课第 3 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../statistics/central-limit-theorem/#step6">该课第 6 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.19"><a href="../bandit-arms/">多臂老虎机 · 探索还是利用</a>：<a href="../bandit-arms/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.20"><a href="../poisson-process/">泊松过程：定义、公式和算例</a>：<a href="../poisson-process/#step5">该课第 5 步</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.21"><a href="../random-walks/">随机游走与布朗运动</a>：<a href="../random-walks/#ch2">该文第 2 章</a></li>
+      <li data-i18n-html="site.bl.22"><a href="../risk-pooling/">风险池化与保险 · 一万人各摊一点</a>：<a href="../risk-pooling/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.23"><a href="../../../society/work/why-projects-run-late/">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</a>：<a href="../../../society/work/why-projects-run-late/#ch3">该文第 3 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.24"><a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>：<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch9">该文第 9 章</a>；<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch14">该文第 14 章</a></li>
     </ul>
   </div>
 </section>

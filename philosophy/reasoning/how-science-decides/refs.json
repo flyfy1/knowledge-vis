@@ -23,6 +23,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch4.limit",
+   "to": "where-is-everybody",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.h.src",
    "to": "gravitational-lensing",
    "anchor": "step0"
@@ -132,6 +137,19 @@
     {
      "from": "ch12",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "where-is-everybody",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    },
+    {
+     "from": "ch11",
+     "to": "ch11"
     }
    ]
   },

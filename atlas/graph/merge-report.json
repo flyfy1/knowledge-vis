@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2067,
-    "edges": 3572,
+    "nodes": 2074,
+    "edges": 3583,
     "trails": 14,
     "questions": 124,
-    "fragments": 399
+    "fragments": 400
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -20052,6 +20052,135 @@
       ]
     },
     {
+      "concept": "drake-equation",
+      "page": "how-the-solar-system-formed",
+      "taughtBy": [
+        "nebular-hypothesis-disc",
+        "snow-line-condensation",
+        "planetesimal-accretion",
+        "planetary-migration",
+        "giant-impact-moon",
+        "meteorite-age-solar-system",
+        "planet-formation-frontier"
+      ]
+    },
+    {
+      "concept": "drake-equation",
+      "page": "how-stars-live-and-die",
+      "taughtBy": [
+        "hydrostatic-equilibrium-star",
+        "main-sequence-lifetime",
+        "hertzsprung-russell-diagram",
+        "white-dwarf-degeneracy",
+        "core-collapse-supernova",
+        "stellar-nucleosynthesis",
+        "stellar-frontier"
+      ]
+    },
+    {
+      "concept": "fermi-paradox-uncertainty",
+      "page": "monte-carlo",
+      "taughtBy": [
+        "montecarlo"
+      ]
+    },
+    {
+      "concept": "fermi-paradox-uncertainty",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "galactic-settlement-time",
+      "page": "how-the-solar-system-formed",
+      "taughtBy": [
+        "nebular-hypothesis-disc",
+        "snow-line-condensation",
+        "planetesimal-accretion",
+        "planetary-migration",
+        "giant-impact-moon",
+        "meteorite-age-solar-system",
+        "planet-formation-frontier"
+      ]
+    },
+    {
+      "concept": "seti-search-volume",
+      "page": "what-travels-through-empty-space",
+      "taughtBy": [
+        "em-field-as-real-thing",
+        "maxwell-equations-integral",
+        "em-wave-equation",
+        "refractive-index-fresnel",
+        "radiation-accelerating-charge",
+        "poynting-inverse-square-pressure",
+        "em-spectrum-photon-energy",
+        "atmospheric-windows",
+        "friis-link-budget",
+        "optical-fibre-loss-1550",
+        "diffraction-limit-rayleigh",
+        "em-frontier-2026"
+      ]
+    },
+    {
+      "concept": "seti-search-volume",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "great-filter",
+      "page": "how-evolution-works",
+      "taughtBy": [
+        "sources-of-genetic-variation",
+        "selection-coefficient-fixation",
+        "genetic-drift",
+        "speciation-reproductive-isolation",
+        "common-ancestry-phylogeny",
+        "complex-trait-stepwise-evolution",
+        "evolution-frontier"
+      ]
+    },
+    {
+      "concept": "observation-selection-effect",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "observation-selection-effect",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "life-elsewhere-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
       "concept": "money-as-iou",
       "page": "scarcity-moves",
       "taughtBy": [
@@ -26767,16 +26896,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4345728,
+  "sizeBytes": 4357102,
   "questionsBytes": 173006,
-  "combinedBytes": 4518734,
-  "indexBytes": 81754,
+  "combinedBytes": 4530108,
+  "indexBytes": 81991,
   "chunkBytes": {
     "math.nodes": 76353,
     "math.edges": 225572,
     "math.questions": 36438,
     "waves.nodes": 105453,
-    "waves.edges": 203818,
+    "waves.edges": 204237,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 95361,
@@ -26785,16 +26914,16 @@
     "systems.edges": 148922,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
-    "measurement.edges": 278066,
+    "measurement.edges": 279694,
     "measurement.questions": 30126,
     "matter.nodes": 93708,
     "matter.edges": 111720,
     "matter.questions": 7898,
     "life.nodes": 191299,
-    "life.edges": 191205,
+    "life.edges": 191634,
     "life.questions": 2806,
-    "earth.nodes": 91859,
-    "earth.edges": 134175,
+    "earth.nodes": 97105,
+    "earth.edges": 138636,
     "earth.questions": 6822,
     "computing.nodes": 515786,
     "computing.edges": 493245,
@@ -26813,7 +26942,7 @@
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9715,
-    "titles.zh.earth": 4095,
+    "titles.zh.earth": 4277,
     "titles.zh.computing": 24823,
     "titles.zh.society": 19711,
     "titles.zh.tech": 4325,
@@ -26824,7 +26953,7 @@
     "titles.en.measurement": 4379,
     "titles.en.matter": 5410,
     "titles.en.life": 11732,
-    "titles.en.earth": 4936,
+    "titles.en.earth": 5146,
     "titles.en.computing": 27455,
     "titles.en.society": 22904,
     "titles.en.tech": 5175
@@ -26837,7 +26966,7 @@
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4475,
     "titles.zh.life": 9715,
-    "titles.zh.earth": 4095,
+    "titles.zh.earth": 4277,
     "titles.zh.computing": 24823,
     "titles.zh.society": 19711,
     "titles.zh.tech": 4325,
@@ -26848,7 +26977,7 @@
     "titles.en.measurement": 4379,
     "titles.en.matter": 5410,
     "titles.en.life": 11732,
-    "titles.en.earth": 4936,
+    "titles.en.earth": 5146,
     "titles.en.computing": 27455,
     "titles.en.society": 22904,
     "titles.en.tech": 5175
@@ -26857,5 +26986,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 109209
+  "upfrontBytes": 109446
 }

@@ -1,9 +1,21 @@
 {
   "slug": "where-is-everybody",
   "kind": "essay",
+  "created": "2026-12-24",
+  "category": "earth",
+  "subtopic": "astronomy",
+  "stage": "senior",
+  "status": "live",
+  "path": "earth/astronomy/where-is-everybody/",
+  "tags": [
+    { "zh": "费米悖论", "en": "Fermi Paradox" },
+    { "zh": "德雷克公式", "en": "Drake Equation" },
+    { "zh": "天文", "en": "Astronomy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；写作时对照过公开来源，清单见 BRIEF.md，其中许多论文只读了摘要，正文在用到的地方注明；模型数字由页面代码算出并有测试钉住。另一个 Claude 会话做过独立评审，没有天文学家审过。",

@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3378 linked page pairs · 2142 covered by an atlas edge · 14 with no concept on one side · **1222 to do**.
+3392 linked page pairs · 2153 covered by an atlas edge · 14 with no concept on one side · **1225 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -2970,6 +2970,15 @@ anchor; a link to the page top has no anchor).
 
 - `what-dark-matter-is#ch12` → `how-the-solar-system-formed`
 
+## 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is → 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
+
+- `where-is-everybody#ch3` → `how-stars-live-and-die#ch3`: ? → main-sequence-lifetime
+
+## 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+- `where-is-everybody#ch9` → `how-science-decides#ch4`
+- `where-is-everybody#ch11` → `how-science-decides#ch11`
+
 ## 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
 
 - `how-hurricanes-form#ch4` → `atmospheric-circulation#step2`: eyewall-angular-momentum → atmospheric-circulation
@@ -4357,6 +4366,10 @@ anchor; a link to the page top has no anchor).
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
 
 - `how-science-decides#ch3` → `what-dark-matter-is#ch10`: auxiliary-hypotheses-duhem → modified-gravity-mond
+
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is
+
+- `how-science-decides#ch4` → `where-is-everybody#ch9`
 
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
 

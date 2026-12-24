@@ -148,6 +148,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch9.limit",
+   "to": "where-is-everybody",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch10.p2",
    "to": "reflection-refraction",
    "anchor": null
@@ -302,6 +307,15 @@
     {
      "from": "ch3",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "where-is-everybody",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch9"
     }
    ]
   },

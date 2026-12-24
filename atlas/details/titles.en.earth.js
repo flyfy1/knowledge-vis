@@ -11,6 +11,7 @@ The carbon cycle
 Climate energy budget
 Climate feedbacks · amplifying or damping the first warming
 What dark matter could be made of
+The Drake equation
 Ekman transport: wind pushes, water goes sideways
 Hydrostatic equilibrium: why stars are stable
 Leap years
@@ -25,6 +26,7 @@ Six conditions a hurricane needs to form
 Black hole size and 'density'
 Cooling rate and crystal size
 Angular momentum, the eye and the eyewall: why hurricanes spin
+The Fermi paradox and uncertainty
 Galaxy rotation curves
 Greenhouse effect: one infrared-absorbing layer
 Solar, lunar and lunisolar calendars
@@ -37,6 +39,7 @@ Why there are two high tides a day
 Black holes don't suck
 Missing mass in clusters and the Bullet Cluster
 Emission height: cooler air higher up radiates to space
+How long it takes to cross the galaxy
 The Gregorian calendar reform
 The Hertzsprung–Russell diagram and cluster ages
 Intensity and attenuation
@@ -54,6 +57,7 @@ Upwelling and fishing grounds
 Innermost stable orbit and the photon sphere
 The Islamic calendar
 Planetary migration: the giants moved
+SETI: how much we have searched
 S−P location and earthquake early warning
 Rock layers and relative age
 White dwarfs, degeneracy pressure and the Chandrasekhar limit
@@ -65,6 +69,7 @@ Core-collapse supernovae and neutron stars
 El Niño and La Niña
 What the forecast cone means
 The giant impact: how the Moon formed
+The great filter
 Modified gravity (MOND)
 Uranium–lead dating
 Tides and spaghettification
@@ -77,6 +82,7 @@ Solar storm risk: grids, satellites and GPS
 Gravitational time dilation and redshift
 Gutenberg–Richter law
 Dating meteorites: the age of the Solar System
+Observation selection effects
 Could the Atlantic overturning suddenly stop?
 Why the climate sensitivity range is so wide
 Stellar nucleosynthesis: where elements come from
@@ -87,6 +93,7 @@ The black hole shadow
 What is still unsettled in calendars (2026)
 The search for dark matter (2026)
 The frontier of dating rocks (2026)
+The search for life beyond Earth (2026)
 The frontier of ocean circulation and El Niño (2026)
 Ocean lag and the time constant
 Omori's law and aftershock probability

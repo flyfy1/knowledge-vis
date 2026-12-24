@@ -514,7 +514,7 @@ Until 1995 we knew of only one planetary system around a Sun-like star, and it w
 
 By 24 December 2026 NASA's Exoplanet Archive listed {=ch10.count} confirmed planets. On orbits close to the star, the commonest kind is one the Solar System does not have: bigger than the Earth and smaller than Neptune. A 2018 study estimated that about 30% of Sun-like stars have planets of the Earth's size or larger on orbits of up to a little over a year, usually more than one.
 
-But take care. [[kepler-orbits#step5|Most planets never pass in front of their star]], and big, close-in ones are the easiest to find. We are still poor at seeing planets like the Earth and Jupiter, so nobody can yet say how unusual the Solar System is.
+But take care. [[kepler-orbits#step5|Most planets never pass in front of their star]], and big, close-in ones are the easiest to find. We are still poor at seeing planets like the Earth and Jupiter, so nobody can yet say how unusual the Solar System is. For how many planets in the galaxy might suit life, see [[where-is-everybody#ch3|The Fermi Paradox Explained, chapter 3]].
 
 ### Systems being born {#h.disc .sub3}
 

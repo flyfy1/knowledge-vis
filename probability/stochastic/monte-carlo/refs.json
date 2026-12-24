@@ -3,6 +3,11 @@
  "page": "monte-carlo",
  "refs": [
   {
+   "from": "s3e",
+   "to": "where-is-everybody",
+   "anchor": "ch4"
+  },
+  {
    "from": "s6e",
    "to": "why-projects-run-late",
    "anchor": "ch3"
@@ -60,6 +65,15 @@
     {
      "from": "step5",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "where-is-everybody",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step3"
     }
    ]
   },

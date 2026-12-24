@@ -1912,6 +1912,14 @@ chapters.push(
   ['都灵裹尸布碳 14', 'Shroud of Turin carbon dating', CARBON14 + '#ch8'],
   ['核弹碳 14', 'bomb pulse dating', CARBON14 + '#ch10'],
 );
+// where-is-everybody (2026-12-24, earth/astronomy).
+const FERMI = 'earth/astronomy/where-is-everybody/';
+chapters.push(
+  ['德雷克方程', 'drake equation explained', FERMI + '#ch2'],
+  ['银河系殖民', 'galactic colonization', FERMI + '#ch5'],
+  ['大过滤器理论', 'great filter theory', FERMI + '#ch7'],
+  ['人择原理', 'anthropic principle', FERMI + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2163,6 +2171,11 @@ for (const q of ['台风怎么形成', 'how hurricanes form', '飓风怎么形�
 for (const q of ['碳 14 测年法的原理', 'how does carbon dating work', '碳 14 测年准吗', 'how accurate is carbon dating']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === CARBON14, `"${q}" opens the page ${CARBON14} itself (got ${hit && hit.href})`);
+}
+// where-is-everybody: the question of the whole page opens the page itself.
+for (const q of ['费米悖论', 'fermi paradox', '外星人在哪里', 'where is everybody']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === FERMI, `"${q}" opens the page ${FERMI} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

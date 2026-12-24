@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2067 个概念 · 3572 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2074 个概念 · 3583 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3484,6 +3484,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 气候能量账本 / Climate energy budget | ../earth/climate/climate-energy/#step2 | climate-energy#step2 |
 | 气候反馈 · 放大或削弱初始升温 / Climate feedbacks · amplifying or damping the first warming | ../earth/climate/climate-feedback/#step2 | climate-feedback#step2 |
 | 暗物质可能是什么 / What dark matter could be made of | ../earth/astronomy/what-dark-matter-is/#ch8 | what-dark-matter-is |
+| 德雷克公式 / The Drake equation | ../earth/astronomy/where-is-everybody/#ch2 | where-is-everybody |
 | 埃克曼输送：风推水，水往旁边走 / Ekman transport: wind pushes, water goes sideways | ../earth/climate/how-ocean-currents-work/#ch1 | how-ocean-currents-work |
 | 流体静力平衡：恒星为什么稳 / Hydrostatic equilibrium: why stars are stable | ../earth/astronomy/how-stars-live-and-die/#ch2 | how-stars-live-and-die |
 | 闰年：为什么四年多一天 / Leap years | ../earth/astronomy/how-calendars-keep-time/#ch1 | how-calendars-keep-time |
@@ -3498,6 +3499,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 黑洞的大小与“密度” / Black hole size and 'density' | ../earth/astronomy/what-is-a-black-hole/#ch2 | what-is-a-black-hole |
 | 冷却快慢与晶体大小 / Cooling rate and crystal size | ../earth/geo/how-rocks-form/#ch3 | how-rocks-form |
 | 角动量、眼和眼墙：台风为什么会转 / Angular momentum, the eye and the eyewall: why hurricanes spin | ../earth/climate/how-hurricanes-form/#ch4 | how-hurricanes-form |
+| 费米悖论与不确定性 / The Fermi paradox and uncertainty | ../earth/astronomy/where-is-everybody/#ch4 | where-is-everybody |
 | 星系的旋转曲线 / Galaxy rotation curves | ../earth/astronomy/what-dark-matter-is/#ch2 | what-dark-matter-is |
 | 温室效应：一层只挡红外的大气 / Greenhouse effect: one infrared-absorbing layer | ../earth/climate/why-the-planet-warms/#ch2 | why-the-planet-warms |
 | 阳历、阴历和阴阳合历 / Solar, lunar and lunisolar calendars | ../earth/astronomy/how-calendars-keep-time/#ch2 | how-calendars-keep-time |
@@ -3510,6 +3512,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 黑洞不会“吸” / Black holes don't suck | ../earth/astronomy/what-is-a-black-hole/#ch3 | what-is-a-black-hole |
 | 星系团缺的质量与子弹星系团 / Missing mass in clusters and the Bullet Cluster | ../earth/astronomy/what-dark-matter-is/#ch5 | what-dark-matter-is |
 | 排放高度：越高越冷，从高处散热 / Emission height: cooler air higher up radiates to space | ../earth/climate/why-the-planet-warms/#ch3 | why-the-planet-warms |
+| 走遍银河要多久 / How long it takes to cross the galaxy | ../earth/astronomy/where-is-everybody/#ch5 | where-is-everybody |
 | 格里高利历改革 / The Gregorian calendar reform | ../earth/astronomy/how-calendars-keep-time/#ch4 | how-calendars-keep-time |
 | 赫罗图与星团定年 / The Hertzsprung–Russell diagram and cluster ages | ../earth/astronomy/how-stars-live-and-die/#ch4 | how-stars-live-and-die |
 | 烈度与衰减 / Intensity and attenuation | ../earth/geo/what-magnitude-means/#ch3 | what-magnitude-means |
@@ -3527,6 +3530,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 最内稳定圆轨道与光子球 / Innermost stable orbit and the photon sphere | ../earth/astronomy/what-is-a-black-hole/#ch4 | what-is-a-black-hole |
 | 伊斯兰历：只跟月亮的历法 / The Islamic calendar | ../earth/astronomy/how-calendars-keep-time/#ch5 | how-calendars-keep-time |
 | 行星迁移：巨行星搬过家 / Planetary migration: the giants moved | ../earth/astronomy/how-the-solar-system-formed/#ch6 | how-the-solar-system-formed |
+| 寻找外星信号：我们听了多少 / SETI: how much we have searched | ../earth/astronomy/where-is-everybody/#ch6 | where-is-everybody |
 | S−P 定位与地震预警 / S−P location and earthquake early warning | ../earth/geo/what-magnitude-means/#ch4 | what-magnitude-means |
 | 地层与相对年龄 / Rock layers and relative age | ../earth/geo/how-rocks-form/#ch7 | how-rocks-form |
 | 白矮星、简并压与钱德拉塞卡极限 / White dwarfs, degeneracy pressure and the Chandrasekhar limit | ../earth/astronomy/how-stars-live-and-die/#ch6 | how-stars-live-and-die |
@@ -3538,6 +3542,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 厄尔尼诺和拉尼娜 / El Niño and La Niña | ../earth/climate/how-ocean-currents-work/#ch8 | how-ocean-currents-work |
 | 预测锥和预报圆是什么意思 / What the forecast cone means | ../earth/climate/how-hurricanes-form/#ch8 | how-hurricanes-form |
 | 大碰撞：月球的来历 / The giant impact: how the Moon formed | ../earth/astronomy/how-the-solar-system-formed/#ch7 | how-the-solar-system-formed |
+| 大过滤器 / The great filter | ../earth/astronomy/where-is-everybody/#ch7 | where-is-everybody |
 | 修正引力 MOND / Modified gravity (MOND) | ../earth/astronomy/what-dark-matter-is/#ch10 | what-dark-matter-is |
 | 铀铅法测年 / Uranium–lead dating | ../earth/geo/how-rocks-form/#ch8 | how-rocks-form |
 | 潮汐力与面条化 / Tides and spaghettification | ../earth/astronomy/what-is-a-black-hole/#ch5 | what-is-a-black-hole |
@@ -3550,6 +3555,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 引力时间膨胀与引力红移 / Gravitational time dilation and redshift | ../earth/astronomy/what-is-a-black-hole/#ch6 | what-is-a-black-hole |
 | 古登堡—里克特定律 / Gutenberg–Richter law | ../earth/geo/what-magnitude-means/#ch6 | what-magnitude-means |
 | 陨石定年：太阳系的年龄 / Dating meteorites: the age of the Solar System | ../earth/astronomy/how-the-solar-system-formed/#ch8 | how-the-solar-system-formed |
+| 观测选择效应 / Observation selection effects | ../earth/astronomy/where-is-everybody/#ch8 | where-is-everybody |
 | 大西洋翻转环流会不会突然停下 / Could the Atlantic overturning suddenly stop? | ../earth/climate/how-ocean-currents-work/#ch9 | how-ocean-currents-work |
 | 为什么敏感度的区间这么宽 / Why the climate sensitivity range is so wide | ../earth/climate/why-the-planet-warms/#ch6 | why-the-planet-warms |
 | 恒星核合成：元素从哪来 / Stellar nucleosynthesis: where elements come from | ../earth/astronomy/how-stars-live-and-die/#ch9 | how-stars-live-and-die |
@@ -3560,6 +3566,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 历法里还没定下来的事（2026） / What is still unsettled in calendars (2026) | ../earth/astronomy/how-calendars-keep-time/#ch10 | how-calendars-keep-time |
 | 暗物质搜寻到了哪一步（2026） / The search for dark matter (2026) | ../earth/astronomy/what-dark-matter-is/#ch9 | what-dark-matter-is |
 | 测年前沿（2026） / The frontier of dating rocks (2026) | ../earth/geo/how-rocks-form/#ch10 | how-rocks-form |
+| 寻找外星生命到了哪一步（2026） / The search for life beyond Earth (2026) | ../earth/astronomy/where-is-everybody/#ch10 | where-is-everybody |
 | 洋流与厄尔尼诺研究的前沿（2026） / The frontier of ocean circulation and El Niño (2026) | ../earth/climate/how-ocean-currents-work/#ch10 | how-ocean-currents-work |
 | 海洋的拖延与时间常数 / Ocean lag and the time constant | ../earth/climate/why-the-planet-warms/#ch7 | why-the-planet-warms |
 | 大森定律与余震概率 / Omori's law and aftershock probability | ../earth/geo/what-magnitude-means/#ch7 | what-magnitude-means |
@@ -4834,7 +4841,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-428 个页面拥有 2064 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+429 个页面拥有 2071 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8116,6 +8123,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 修正引力 MOND / Modified gravity (MOND) | `earth/astronomy/what-dark-matter-is/#ch10` |
 | 暗能量，和暗物质的区别 / Dark energy, and how it differs from dark matter | `earth/astronomy/what-dark-matter-is/#ch11` |
 | 暗物质搜寻到了哪一步（2026） / The search for dark matter (2026) | `earth/astronomy/what-dark-matter-is/#ch9` |
+
+### 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is
+
+`earth/astronomy/where-is-everybody/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 德雷克公式 / The Drake equation | `earth/astronomy/where-is-everybody/#ch2` |
+| 费米悖论与不确定性 / The Fermi paradox and uncertainty | `earth/astronomy/where-is-everybody/#ch4` |
+| 走遍银河要多久 / How long it takes to cross the galaxy | `earth/astronomy/where-is-everybody/#ch5` |
+| 寻找外星信号：我们听了多少 / SETI: how much we have searched | `earth/astronomy/where-is-everybody/#ch6` |
+| 大过滤器 / The great filter | `earth/astronomy/where-is-everybody/#ch7` |
+| 观测选择效应 / Observation selection effects | `earth/astronomy/where-is-everybody/#ch8` |
+| 寻找外星生命到了哪一步（2026） / The search for life beyond Earth (2026) | `earth/astronomy/where-is-everybody/#ch10` |
 
 ### 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone
 

@@ -83,6 +83,11 @@
    "anchor": "step5"
   },
   {
+   "from": "ch10.p3",
+   "to": "where-is-everybody",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch11.q3",
    "to": "plate-tectonics",
    "anchor": "step0"
@@ -153,6 +158,19 @@
     {
      "from": "ch12",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "where-is-everybody",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch10"
+    },
+    {
+     "from": "ch3",
+     "to": "ch4"
     }
    ]
   },

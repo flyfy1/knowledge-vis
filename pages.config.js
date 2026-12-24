@@ -442,6 +442,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-caused-the-french-revolution",
   "how-hurricanes-form",
   "how-carbon-dating-works",
+  "where-is-everybody",
   "scarcity-moves"
 ];
 
@@ -2771,6 +2772,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "看不见也摸不着，凭什么说暗物质在那里？六个能动手的模型，从称星系、称星系团讲到地下探测器和修正引力，分清哪些是定论、哪些在争、哪些没人知道，也讲清暗能量为什么是另一回事。", en: "What is dark matter made of, and how do we know it is there if nobody can see it? Six models you can run, what the searches rule out, and why dark energy differs." },
     tags: [{ zh: "暗物质", en: "Dark Matter" }, { zh: "暗能量", en: "Dark Energy" }, { zh: "天文", en: "Astronomy" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-dark-matter-is/", created: "2026-12-24"
+  },
+  {
+    slug: "where-is-everybody",
+    title: { zh: "费米悖论：宇宙这么大，外星人在哪里", en: "The Fermi Paradox Explained: The Drake Equation and Where Everybody Is" },
+    desc: { zh: "费米悖论的简单解释：星星那么多，为什么一个邻居都没听见？五个能动手的模型，讲清德雷克公式、大过滤器、黑暗森林各说了什么，哪些数量过，哪些只是猜。", en: "The Fermi paradox explained simply: so many stars, so why no neighbours? Five models you can run on the Drake equation, the great filter and how little we have searched." },
+    tags: [{ zh: "费米悖论", en: "Fermi Paradox" }, { zh: "德雷克公式", en: "Drake Equation" }, { zh: "天文", en: "Astronomy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/where-is-everybody/", created: "2026-12-24"
   },
   {
     slug: "how-hurricanes-form",
