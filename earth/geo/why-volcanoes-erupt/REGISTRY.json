@@ -1,0 +1,255 @@
+{
+  "slug": "why-volcanoes-erupt",
+  "path": "earth/geo/why-volcanoes-erupt/",
+  "category": "earth",
+  "subtopic": "geo",
+  "stage": "senior",
+  "title": {
+    "zh": "火山为什么会喷发，为什么有的流、有的炸",
+    "en": "Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes"
+  },
+  "desc": {
+    "zh": "岩浆从哪来，为什么会喷；同样是岩浆，为什么夏威夷的慢慢流，皮纳图博却炸了。讲清气体、黏稠度、火山类型、喷发指数，以及科学家能提前多久知道。配六个能动手的模型。",
+    "en": "Why volcanoes erupt, why some flow and others explode, the types of volcanoes, how eruptions are measured, and how far ahead scientists can warn."
+  },
+  "tags": [
+    {
+      "zh": "火山",
+      "en": "Volcanoes"
+    },
+    {
+      "zh": "岩浆",
+      "en": "Magma"
+    },
+    {
+      "zh": "自然灾害",
+      "en": "Natural hazards"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "magma-generation-ascent",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "岩浆的生成与上升",
+        "en": "How magma forms and rises"
+      },
+      "desc": {
+        "zh": "地幔是固体；压力降低或混进水，热岩石才部分熔化。熔体比固体轻，于是往上走。",
+        "en": "The mantle is solid. Hot rock partly melts when pressure drops or water is added, and the melt rises because it is lighter."
+      },
+      "aliases": {
+        "zh": [
+          "岩浆是怎么形成的",
+          "岩浆从哪里来",
+          "减压熔融",
+          "岩浆房"
+        ],
+        "en": [
+          "how is magma formed",
+          "decompression melting",
+          "flux melting",
+          "magma chamber",
+          "where does magma come from"
+        ]
+      },
+      "relatedPages": [
+        "plate-tectonics",
+        "density",
+        "seismic-waves"
+      ]
+    },
+    {
+      "id": "volatile-exsolution",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "岩浆里的气体析出",
+        "en": "Gas coming out of magma"
+      },
+      "desc": {
+        "zh": "溶在岩浆里的水随压力下降变成气泡，体积猛涨，推动喷发。",
+        "en": "Water dissolved in magma turns into bubbles as pressure falls; the swelling drives eruptions."
+      },
+      "aliases": {
+        "zh": [
+          "岩浆里的气体",
+          "火山喷发的动力",
+          "火山气体"
+        ],
+        "en": [
+          "volcanic gas",
+          "what makes a volcano erupt",
+          "gas in magma",
+          "exsolution"
+        ]
+      },
+      "relatedPages": [
+        "dissolution-saturation",
+        "pressure"
+      ]
+    },
+    {
+      "id": "effusive-explosive-switch",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "溢流还是爆发",
+        "en": "Effusive or explosive eruption"
+      },
+      "desc": {
+        "zh": "二氧化硅、水和温度决定岩浆的黏度；气能漏掉就流出，漏不掉就在管道里碎成火山灰。",
+        "en": "Silica, water and heat set how thick magma is. If gas escapes it flows; if not, the magma breaks into ash in the pipe."
+      },
+      "aliases": {
+        "zh": [
+          "火山为什么会爆炸",
+          "岩浆的黏度",
+          "熔岩穹丘是怎么形成的",
+          "火山爆发和溢流"
+        ],
+        "en": [
+          "why do volcanoes explode",
+          "effusive vs explosive eruptions",
+          "magma viscosity",
+          "explosive eruption",
+          "silica content of magma"
+        ]
+      },
+      "relatedPages": [
+        "how-fluids-flow",
+        "how-rocks-form"
+      ]
+    },
+    {
+      "id": "volcano-types-shape",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "火山的类型与形状",
+        "en": "Types of volcanoes"
+      },
+      "desc": {
+        "zh": "稀熔岩铺成盾状火山，熔岩与灰交替堆成层状火山，碎渣堆成火山渣锥，稠岩浆堆成穹丘。",
+        "en": "Runny lava builds shields, lava and ash in turn build composite cones, fragments build cinder cones, sticky lava builds domes."
+      },
+      "aliases": {
+        "zh": [
+          "火山类型",
+          "火山类型分为哪三种",
+          "盾状火山",
+          "层状火山",
+          "火山渣锥",
+          "复式火山"
+        ],
+        "en": [
+          "types of volcanoes",
+          "shield volcano",
+          "composite volcano",
+          "stratovolcano",
+          "cinder cone",
+          "lava dome"
+        ]
+      },
+      "relatedPages": [
+        "plate-tectonics",
+        "how-rocks-form"
+      ]
+    },
+    {
+      "id": "eruption-column-pyroclastic-flow",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "灰柱与碎屑流",
+        "en": "Ash columns and pyroclastic flows"
+      },
+      "desc": {
+        "zh": "热灰柱卷入空气而上升，垮下来就成碎屑流；碎屑流、海啸和泥石流夺走的生命远多于熔岩。",
+        "en": "A hot ash column rises by taking in air; if it collapses it becomes a pyroclastic flow. Such flows, tsunamis and lahars kill far more people than lava."
+      },
+      "aliases": {
+        "zh": [
+          "碎屑流",
+          "火山碎屑流",
+          "火山灰",
+          "火山泥石流",
+          "火山灰柱"
+        ],
+        "en": [
+          "pyroclastic flow",
+          "volcanic ash",
+          "lahar",
+          "eruption column",
+          "how dangerous is lava"
+        ]
+      },
+      "relatedPages": [
+        "atmospheric-circulation",
+        "density"
+      ]
+    },
+    {
+      "id": "volcanic-explosivity-index",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "火山爆发指数",
+        "en": "Volcanic Explosivity Index"
+      },
+      "desc": {
+        "zh": "用 0 到 8 级表示喷出物的多少，从 2 级起每级差十倍；它不衡量危险，也不预测下一次。",
+        "en": "A scale from 0 to 8 for how much an eruption throws out, ten times per step from level 2 up. It measures neither danger nor deaths."
+      },
+      "aliases": {
+        "zh": [
+          "火山爆发指数",
+          "火山喷发等级",
+          "超级火山",
+          "黄石火山"
+        ],
+        "en": [
+          "volcanic explosivity index",
+          "VEI",
+          "supervolcano",
+          "Yellowstone eruption",
+          "will Yellowstone erupt"
+        ]
+      },
+      "relatedPages": [
+        "what-magnitude-means",
+        "exponents-logarithms"
+      ]
+    },
+    {
+      "id": "eruption-forecast-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "火山喷发预报的前沿（2026）",
+        "en": "The frontier of eruption forecasting (2026)"
+      },
+      "desc": {
+        "zh": "皮纳图博的成功、御岳山与怀特岛的失败、漏报与虚惊的取舍，以及蒸汽喷发能否提前认出。",
+        "en": "The success at Pinatubo, the failures at Ontake and Whakaari, the trade between misses and false alarms, and whether steam eruptions can be foreseen."
+      },
+      "aliases": {
+        "zh": [
+          "火山喷发能预测吗",
+          "火山预警",
+          "皮纳图博火山",
+          "御岳山喷发"
+        ],
+        "en": [
+          "can volcanic eruptions be predicted",
+          "eruption forecasting",
+          "volcanic alert level",
+          "Mount Pinatubo",
+          "Ontake 2014"
+        ]
+      },
+      "relatedPages": [
+        "what-magnitude-means",
+        "bayes-diagnostics"
+      ]
+    }
+  ]
+}
