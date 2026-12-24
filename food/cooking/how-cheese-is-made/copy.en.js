@@ -332,11 +332,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Food & Flavor",
   "site.crumb.sub": "The Physics of Cooking",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>: <a href=\"../../../biology/cells/enzymes/#step1\">its step 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>: <a href=\"../why-oil-and-water-dont-mix/#ch8\">its chapter 8</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.3": "<a href=\"../../flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../flavor/why-fermented-tofu-tastes-good/#ch7\">its chapter 7</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.4": "<a href=\"../../flavor/why-spicy-is-not-a-taste/\">Why Spicy Is Not a Taste</a>: <a href=\"../../flavor/why-spicy-is-not-a-taste/#ch6\">its chapter 6</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.5": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../../../physics/optics/why-the-sky-is-blue/#ch7\">its chapter 7</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>",
-  "site.rel.2": "<a href=\"../why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>",
-  "site.rel.3": "<a href=\"../../../biology/cells/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/ph-scale/\">The pH Scale</a>",
-  "site.rel.5": "<a href=\"../why-cooking-times-vary/\">How Long Food Takes to Cook</a>",
-  "site.rel.6": "<a href=\"../how-bread-rises/\">How Dough Becomes Bread</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/ph-scale/\">The pH Scale</a>",
+  "site.rel.2": "<a href=\"../why-cooking-times-vary/\">How Long Food Takes to Cook</a>",
+  "site.rel.3": "<a href=\"../how-bread-rises/\">How Dough Becomes Bread</a>"
 };

@@ -103,11 +103,18 @@
      "to": "ch1"
     }
    ]
+  },
+  {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch4"
+    }
+   ]
   }
  ],
- "related": [
-  "bayes-updating"
- ],
+ "related": [],
  "bindings": [
   "ch2.f",
   "ch2.s1",

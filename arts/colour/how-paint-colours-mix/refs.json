@@ -55,10 +55,18 @@
      "to": "ch3"
     }
    ]
+  },
+  {
+   "from": "inside-a-phone",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    }
+   ]
   }
  ],
  "related": [
-  "inside-a-phone",
   "exponents-logarithms",
   "how-pixels-reach-a-screen"
  ],

@@ -3,6 +3,11 @@
  "page": "symmetry-rotation",
  "refs": [
   {
+   "from": "s0hint",
+   "to": "how-paper-folds",
+   "anchor": "ch8"
+  },
+  {
    "from": "s3e",
    "to": "which-shapes-tile-a-floor",
    "anchor": "ch5"

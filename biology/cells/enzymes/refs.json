@@ -8,6 +8,11 @@
    "anchor": "step3"
   },
   {
+   "from": "s1e",
+   "to": "how-cheese-is-made",
+   "anchor": "ch2"
+  },
+  {
    "from": "s2e",
    "to": "how-bread-rises",
    "anchor": "ch4"
@@ -16,6 +21,11 @@
    "from": "s2e",
    "to": "what-plastic-is",
    "anchor": "ch7"
+  },
+  {
+   "from": "s3e",
+   "to": "why-onions-make-you-cry",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [

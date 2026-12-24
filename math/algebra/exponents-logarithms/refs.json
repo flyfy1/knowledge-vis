@@ -3,6 +3,11 @@
  "page": "exponents-logarithms",
  "refs": [
   {
+   "from": "s0e",
+   "to": "how-paper-folds",
+   "anchor": "ch3"
+  },
+  {
    "from": "s3e",
    "to": "what-is-eulers-number",
    "anchor": "ch4"

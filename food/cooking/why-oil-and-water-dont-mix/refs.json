@@ -51,6 +51,16 @@
    "from": "ch7.p8",
    "to": "membrane-transport",
    "anchor": null
+  },
+  {
+   "from": "ch8.k1",
+   "to": "how-cheese-is-made",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.k3",
+   "to": "why-salt-melts-ice",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [

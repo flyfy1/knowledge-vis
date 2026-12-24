@@ -83,6 +83,15 @@
    ]
   },
   {
+   "from": "dissolution-saturation",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-ocean-currents-work",
    "links": [
     {
@@ -99,11 +108,18 @@
      "to": "ch9"
     }
    ]
+  },
+  {
+   "from": "why-oil-and-water-dont-mix",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
   }
  ],
  "related": [
-  "dissolution-saturation",
-  "why-oil-and-water-dont-mix",
   "how-rocks-form"
  ],
  "bindings": [

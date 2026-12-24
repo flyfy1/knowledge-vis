@@ -83,6 +83,24 @@
    ]
   },
   {
+   "from": "phonemes",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "vowel-space",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "why-a-few-words-do-most-of-the-work",
    "links": [
     {
@@ -102,7 +120,6 @@
   }
  ],
  "related": [
-  "vowel-space",
   "why-a-few-firms-win"
  ],
  "bindings": [

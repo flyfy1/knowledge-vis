@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3958 linked page pairs · 2495 covered by an atlas edge · 14 with no concept on one side · **1449 to do**.
+3981 linked page pairs · 2512 covered by an atlas edge · 14 with no concept on one side · **1455 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -36,6 +36,10 @@ anchor; a link to the page top has no anchor).
 ## 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
 - `numbers-lie` → `central-limit-theorem`
+
+## 一部手机里的十个道理 / Ten Ideas Inside One Phone → 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple?
+
+- `inside-a-phone` → `how-paint-colours-mix#ch1`
 
 ## 钱是从哪里来的 / Where Money Comes From → 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
 
@@ -1086,6 +1090,10 @@ anchor; a link to the page top has no anchor).
 
 - `resonance#step1` → `why-3d-prints-fail#ch8`
 
+## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out
+
+- `resonance#step1` → `how-animation-works#ch6`: ? → overlapping-action
+
 ## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `resonance#step5` → `interference#step3`
@@ -1549,6 +1557,10 @@ anchor; a link to the page top has no anchor).
 ## 马尔可夫链：转移矩阵、稳态分布和例子 / Markov Chains Explained: Transition Matrix, Steady State, Examples → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
 
 - `markov-chains#step8` → `probability-frequency#step4`
+
+## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `mechanical-energy#step5` → `what-is-the-trolley-problem#ch8`
 
 ## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → 杠杆与滑轮 · 支点挪一挪，省力见分晓 / Levers & Pulleys · Move the Fulcrum, Feel the Trade
 
@@ -3935,6 +3947,14 @@ anchor; a link to the page top has no anchor).
 
 - `why-oil-and-water-dont-mix#ch4` → `why-cooking-times-vary#ch3`: emulsifier-film → protein-set-temperatures
 
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt?
+
+- `why-oil-and-water-dont-mix#ch8` → `how-cheese-is-made#ch2`: ? → rennet-clotting
+
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream?
+
+- `why-oil-and-water-dont-mix#ch8` → `why-salt-melts-ice#ch7`: ? → ice-cream-frozen-fraction
+
 ## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
 
 - `why-onions-make-you-cry#ch3` → `why-spicy-is-not-a-taste#ch2`: onion-lachrymatory-factor → capsaicin-trpv1
@@ -3987,6 +4007,10 @@ anchor; a link to the page top has no anchor).
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
 
 - `why-spicy-is-not-a-taste#ch3` → `why-onions-make-you-cry#ch3`: sichuan-pepper-tingle → onion-lachrymatory-factor
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt?
+
+- `why-spicy-is-not-a-taste#ch6` → `how-cheese-is-made#ch1`: ? → casein-micelle
 
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 钱能买到多少快乐 / How Much Happiness Money Buys
 

@@ -52,15 +52,47 @@
      "to": "ch7"
     }
    ]
+  },
+  {
+   "from": "exponents-logarithms",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "conic-sections",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "polygon-angles",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "symmetry-rotation",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch8"
+    }
+   ]
   }
  ],
  "related": [
-  "exponents-logarithms",
   "sequences-series",
   "materials-science",
-  "polygon-angles",
-  "symmetry-rotation",
-  "conic-sections",
   "what-computers-cannot-compute"
  ],
  "bindings": [

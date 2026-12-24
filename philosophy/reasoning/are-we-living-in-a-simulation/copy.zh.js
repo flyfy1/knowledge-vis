@@ -379,6 +379,5 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../../ethics/is-pascals-wager-a-good-bet/\">帕斯卡的赌注：赌上帝存在，划算吗？</a>：<a href=\"../../ethics/is-pascals-wager-a-good-bet/#ch8\">该文第 8 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.4": "<a href=\"../../mind/what-consciousness-is/\">意识是什么：几种理论，以及人工智能会不会有意识</a>：<a href=\"../../mind/what-consciousness-is/#ch11\">该文第 11 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.5": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../how-arguments-work/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>"
+  "site.bl.6": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step1\">该课第 1 步</a> → <a href=\"#ch4\">本页第 4 章</a>"
 };

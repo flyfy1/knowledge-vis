@@ -280,9 +280,10 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../change/how-languages-change/\">语言为什么会变</a>：<a href=\"../../change/how-languages-change/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.2": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>：<a href=\"../../learning/why-learning-a-language-is-hard/#ch2\">该文第 2 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.3": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.4": "<a href=\"../how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../how-chinese-characters-work/#ch3\">该文第 3 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.3": "<a href=\"../../phonology/phonemes/\">语音与音位 · 从口腔到对立</a>：<a href=\"../../phonology/phonemes/#step3\">该课第 3 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.4": "<a href=\"../../phonology/vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../../phonology/vowel-space/#step1\">该课第 1 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.6": "<a href=\"../how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../how-chinese-characters-work/#ch3\">该文第 3 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../phonology/vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>",
-  "site.rel.2": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>"
+  "site.rel.1": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>"
 };

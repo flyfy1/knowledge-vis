@@ -11,6 +11,11 @@
    "from": "s5e",
    "to": "how-an-engine-moves-a-car",
    "anchor": "ch7"
+  },
+  {
+   "from": "s5e",
+   "to": "what-is-the-trolley-problem",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
