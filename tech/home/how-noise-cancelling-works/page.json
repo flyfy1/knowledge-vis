@@ -27,7 +27,7 @@
   "path": "tech/home/how-noise-cancelling-works/",
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261223bo",
+  "version": "20261223bp",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-6）从零编写；外部数字逐条对照来源核对（个别论文只读到摘要，文末注明），模型数字由页面代码算出并有测试钉住。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-6); outside figures were checked against their sources (for a few papers only the abstract, as noted at the end), and every model number comes from the page's own code and is pinned by tests."

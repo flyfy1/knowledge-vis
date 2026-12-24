@@ -21,7 +21,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261224b",
+  "version": "20261224c",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；历史和心理学的说法在写作时对照过公开来源，清单见 BRIEF.md，其中几篇只读到摘要；概率由页面代码精确算出，并在测试里用枚举和另写的模拟重算过。2026-12-23 由另一个 Claude Code（claude-opus-5-6）会话独立评审并修改；评审者也是 AI。",
     "en": "Written by Claude Code (claude-opus-5-6). Historical and psychological claims were checked against published sources while writing, listed in BRIEF.md; for several only the abstract was read. Probabilities are computed exactly by the page’s code and recomputed in tests by enumeration and separately written simulations. Independently reviewed and revised on 2026-12-23 by a separate Claude Code (claude-opus-5-6) session; the reviewer is also an AI."
