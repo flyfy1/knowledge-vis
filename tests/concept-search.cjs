@@ -91,7 +91,7 @@ for (const r of K.concepts) {
 // Ten everyday terms, both languages: first result's destination.
 const tx = v => v == null ? [] : typeof v === 'string' ? [v] : [v.zh, v.en].filter(Boolean);
 const items = [
-  ...pages.map(p => ({ kind: 'page', href: p.path, record: CS.prepare({ titles: tx(p.title), aliases: (p.tags || []).flatMap(tx), texts: tx(p.desc) }) })),
+  ...pages.map(p => ({ kind: 'page', href: p.path, record: CS.prepare({ titles: tx(p.title), aliases: [...(p.tags || []).flatMap(tx), ...(K.asks[p.path] || [])], texts: tx(p.desc) }) })),
   ...K.concepts.map(r => ({ kind: 'concept', href: r[2], record: CS.prepare({ titles: [r[3], r[4]], aliases: [...r[5], ...r[6]], texts: [r[7], r[8]] }) })),
 ];
 // Ties as on the homepage: a page before a concept, except an essay page (KNOWLEDGE_ESSAYS), whose chapters go first.
@@ -99,6 +99,38 @@ const essays = new Set(box.window.KNOWLEDGE_ESSAYS || []);
 const essayPaths = new Set(pages.filter(p => essays.has(p.slug)).map(p => p.path));
 const tie = x => x.kind === 'page' ? (essayPaths.has(x.href) ? 2 : 0) : 1;
 const first = q => CS.arrange(CS.rank(items, q).sort((x, y) => y.score - x.score || tie(x) - tie(y)), q, x => x.record)[0];
+// A question must find what its content words find: a description that happens to contain them no longer comes first (2026-12-24).
+for (const [q, href] of [['what is leverage', 'investment/portfolio/how-leverage-cuts-both-ways/'], ['标准差是什么意思', 'probability/statistics/what-standard-deviation-means/'],
+  ['what does standard deviation mean', 'probability/statistics/what-standard-deviation-means/'], ['what is half-life', 'physics/modern/how-a-reactor-stays-critical/#ch1'],
+  ['what is Gibbs free energy', 'chemistry/reactions/which-way-reactions-go/#ch4'], ['what is USB Power Delivery', 'computing/systems/how-thunderbolt-works/#ch7'],
+  ['what is Sharpe ratio', 'investment/portfolio/how-much-risk-is-worth-taking/#ch3'], ['what is machine learning', 'computing/ml/what-a-neural-network-is/#ch1']]) {
+  const hit = first(q);
+  ok(hit && hit.href === href, `"${q}" opens ${href} (got ${hit && hit.href})`);
+}
+ok(CS.score(rec(['Leverage'], [], ['what leverage is']), 'what is leverage') === 95, 'a description hit does not hide the title');
+// Hidden page phrases (search/page-phrases.json, 2026-12-24). Each opens its page, is needed (without the entry another result
+// comes first), and stays out of the page: hidden keywords in HTML, meta tags or structured data would hurt us with search engines.
+{
+  const bare = (path, q) => items.map(x => x.kind === 'page' && x.href === path ? { ...x, record: (p => CS.prepare({ titles: tx(p.title), aliases: [...(p.tags || []).flatMap(tx), ...K.asks[path].filter(a => a !== q)], texts: tx(p.desc) }))(pages.find(p => p.path === path)) } : x);
+  const without = (path, q) => CS.arrange(CS.rank(bare(path, q), q).sort((x, y) => y.score - x.score || tie(x) - tie(y)), q, x => x.record)[0];
+  const read = f => fs.existsSync(path.join(root, f)) ? fs.readFileSync(path.join(root, f), 'utf8') : '';
+  const flat = s => s.normalize('NFKC').toLowerCase().replace(/\s+/g, ' ');
+  for (const [p, list] of Object.entries(K.asks)) {
+    // What a visitor can read: the page's text, without head, scripts, attributes and comments.
+    const seen = html => flat(html.replace(/<head[\s\S]*?<\/head>|<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/g, ' ').replace(/<[^>]*>/g, ' '));
+    const html = read(p + 'index.html'), text = seen(html) + flat(read(p + 'content.zh.md') + read(p + 'content.en.md'));
+    ok(html, `${p} is built`);
+    for (const q of list) {
+      const hit = first(q), other = without(p, q), used = text.includes(flat(q));
+      ok(hit && hit.kind === 'page' && hit.href === p, `"${q}" opens the page ${p} itself (got ${hit && hit.href})`);
+      ok(!other || other.kind !== 'page' || other.href !== p, `"${q}" opens ${p} without search/page-phrases.json: remove it there`);
+      for (const f of ['index.html', 'page.json', 'copy.zh.js', 'copy.en.js', 'i18n.js', 'layout.html']) ok(used || !flat(read(p + f)).includes(flat(q)), `"${q}" is in ${p}${f} although the text does not use it`);
+      ok(used || !flat(read('index.html') + read('pages.config.js') + read('home-data.js')).includes(flat(q)), `"${q}" is on the home page or in pages.config.js`);
+    }
+  }
+  const users = fs.readdirSync(path.join(root, 'scripts'), { recursive: true }).filter(f => /\.(cjs|js|mjs|py)$/.test(f) && !f.includes('node_modules') && read('scripts/' + f).includes('page-phrases'));
+  assert.deepEqual(users, ['build-search-index.cjs'], 'only the search index build reads search/page-phrases.json'); checks++;
+}
 const expected = [
   ['傅里叶', 'Fourier', 'signal/transforms/fourier/'],
   ['利息', 'interest', 'investment/rates/'],
