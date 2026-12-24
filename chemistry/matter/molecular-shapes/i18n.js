@@ -205,7 +205,8 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../isomers/\">同分异构体：定义、类型、判断方法与数目（附例题）</a>：<a href=\"../isomers/#step9\">该课第 9 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../isomers/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../periodic-trends/\">元素周期律：原子半径、电离能、电负性的变化规律</a>：<a href=\"../periodic-trends/#step7\">该课第 7 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../periodic-trends/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.3": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../why-atoms-stick-together/#ch6\">该文第 6 章</a>；<a href=\"../why-atoms-stick-together/#ch11\">该文第 11 章</a>"
+    "site.bl.3": "<a href=\"../what-plastic-is/\">塑料是什么做的，瓶底的数字是什么意思</a>：<a href=\"../what-plastic-is/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../why-atoms-stick-together/#ch6\">该文第 6 章</a>；<a href=\"../why-atoms-stick-together/#ch11\">该文第 11 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -411,7 +412,8 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../isomers/\">Isomers: Definition, Types, Examples and How to Count</a>: <a href=\"../isomers/#step9\">its step 9</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../isomers/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../periodic-trends/\">Periodic Trends: Atomic Radius, Ionization, Electronegativity</a>: <a href=\"../periodic-trends/#step7\">its step 7</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../periodic-trends/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.3": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../why-atoms-stick-together/#ch6\">its chapter 6</a>; <a href=\"../why-atoms-stick-together/#ch11\">its chapter 11</a>"
+    "site.bl.3": "<a href=\"../what-plastic-is/\">What Is Plastic Made Of, and What Do the Recycling Numbers Mean?</a>: <a href=\"../what-plastic-is/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../why-atoms-stick-together/#ch6\">its chapter 6</a>; <a href=\"../why-atoms-stick-together/#ch11\">its chapter 11</a>"
   }
 };
 let currentLang = 'en';

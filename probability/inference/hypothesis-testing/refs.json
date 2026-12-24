@@ -123,6 +123,15 @@
    ]
   },
   {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": "ch8",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "signal-detection",
    "links": [
     {

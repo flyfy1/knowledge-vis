@@ -212,9 +212,10 @@ const STR = {
     "site.bl.1": "<a href=\"../atomic-structure/\">原子结构：质子、中子、电子和电子层排布</a>：<a href=\"../atomic-structure/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.2": "<a href=\"../isomers/\">同分异构体：定义、类型、判断方法与数目（附例题）</a>：<a href=\"../isomers/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../particles-states/\">粒子与物态 · 热闹程度即温度</a>：<a href=\"../particles-states/#step4\">该课第 4 步</a>",
-    "site.bl.4": "<a href=\"../../reactions/equation-balancing/\">化学方程式配平：方法、步骤与例题</a>：<a href=\"../../reactions/equation-balancing/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.5": "<a href=\"../../reactions/mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../../reactions/mass-conservation/#step1\">该课第 1 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../reactions/mass-conservation/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.6": "<a href=\"../../../physics/matter/density/\">密度是什么？公式、单位换算与常见物质密度表</a>：<a href=\"../../../physics/matter/density/#step8\">该课第 8 步</a>"
+    "site.bl.4": "<a href=\"../what-plastic-is/\">塑料是什么做的，瓶底的数字是什么意思</a>：<a href=\"../what-plastic-is/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../reactions/equation-balancing/\">化学方程式配平：方法、步骤与例题</a>：<a href=\"../../reactions/equation-balancing/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.6": "<a href=\"../../reactions/mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../../reactions/mass-conservation/#step1\">该课第 1 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../reactions/mass-conservation/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.7": "<a href=\"../../../physics/matter/density/\">密度是什么？公式、单位换算与常见物质密度表</a>：<a href=\"../../../physics/matter/density/#step8\">该课第 8 步</a>"
   },
   en: {
     languageLabel: "Language",
@@ -427,9 +428,10 @@ const STR = {
     "site.bl.1": "<a href=\"../atomic-structure/\">Atomic Structure: Protons, Neutrons, Electrons, Shells</a>: <a href=\"../atomic-structure/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.2": "<a href=\"../isomers/\">Isomers: Definition, Types, Examples and How to Count</a>: <a href=\"../isomers/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../particles-states/\">Particles & States · Temperature Is How Wildly They Move</a>: <a href=\"../particles-states/#step4\">its step 4</a>",
-    "site.bl.4": "<a href=\"../../reactions/equation-balancing/\">How to Balance Chemical Equations: Steps and Examples</a>: <a href=\"../../reactions/equation-balancing/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.5": "<a href=\"../../reactions/mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../../reactions/mass-conservation/#step1\">its step 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../reactions/mass-conservation/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.6": "<a href=\"../../../physics/matter/density/\">Density: Formula, Units, Table and How to Calculate It</a>: <a href=\"../../../physics/matter/density/#step8\">its step 8</a>"
+    "site.bl.4": "<a href=\"../what-plastic-is/\">What Is Plastic Made Of, and What Do the Recycling Numbers Mean?</a>: <a href=\"../what-plastic-is/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../reactions/equation-balancing/\">How to Balance Chemical Equations: Steps and Examples</a>: <a href=\"../../reactions/equation-balancing/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.6": "<a href=\"../../reactions/mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../../reactions/mass-conservation/#step1\">its step 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../reactions/mass-conservation/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.7": "<a href=\"../../../physics/matter/density/\">Density: Formula, Units, Table and How to Calculate It</a>: <a href=\"../../../physics/matter/density/#step8\">its step 8</a>"
   }
 };
 let currentLang = null;

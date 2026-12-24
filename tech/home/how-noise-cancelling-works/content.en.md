@@ -334,7 +334,7 @@ So "low" and "steady" are two separate advantages. Low gives the machine more ti
 
 A sudden noise, such as a door slam, a clap or a dropped plate, offers neither. Its start is new, so it cannot be guessed, and it is full of high frequencies that a small delay spoils. Learning takes time as well. In the measurements from Chapter 3, the three pairs needed about {=ch7.s0} to {=ch7.s1} milliseconds, depending on the band, from the start of the sound until cancelling settled, and the start of a clap is long over by then. To be fair, if feedforward is in time and its weights are already tuned, even a sudden **low** sound can be partly cancelled. The trouble is the high part, and whatever arrives too soon.
 
-This filter learns only the path through the ear cup, the three sounds are synthetic, and the machine's own noise is set at about −50 dB. A real one must also account for the path from speaker to ear; the common version is called FxLMS. With nudges that are too large it runs out of control, as gradient descent does. {.take}
+This filter learns only the path through the ear cup, the three sounds are synthetic, and the machine's own noise is set at about −50 dB. A real one must also account for the path from speaker to ear; the common version is called FxLMS. With nudges that are too large it runs out of control, as gradient descent does. For how people move before the beat arrives, see [[why-rhythm-moves-us#ch7|Rhythm, Time Signatures and Syncopation, chapter 7]]. {.take}
 
 ## Why can I still hear voices with noise cancelling on? {#ch8}
 

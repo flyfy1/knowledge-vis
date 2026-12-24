@@ -4,8 +4,8 @@
  "refs": [
   {
    "from": "hero.note",
-   "to": "central-limit-theorem",
-   "anchor": "step3"
+   "to": "what-standard-deviation-means",
+   "anchor": "ch4"
   },
   {
    "from": "hero.note",

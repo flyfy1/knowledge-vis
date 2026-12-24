@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "mean-median-mode",
- "refs": [],
+ "refs": [
+  {
+   "from": "s5e",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch1"
+  }
+ ],
  "backlinks": [
   {
    "from": "why-children-melt-down",
@@ -40,6 +46,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": null,
+     "to": null
     }
    ]
   }

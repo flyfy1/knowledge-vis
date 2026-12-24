@@ -376,6 +376,7 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step2\">its step 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.6": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch6\">its chapter 6</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.bl.7": "<a href=\"../../../probability/inference/hypothesis-testing/\">Hypothesis Testing & p-Values · A Courtroom for a Coin</a>: <a href=\"../../../probability/inference/hypothesis-testing/#step0\">its step 0</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.8": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>: <a href=\"../../../probability/statistics/what-standard-deviation-means/#ch8\">its chapter 8</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../earth/astronomy/kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>",
   "site.rel.2": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>"

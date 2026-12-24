@@ -48,7 +48,7 @@ nav1: 1 Parent Gallery
 
 Step 1 · Parent Gallery {#s1k .step-kicker i18n=text}
 
-Put the "raw material" (parent distributions) on stage one by one: flat, skewed, bimodal, discrete, heavy-tailed. Each comes with the **source formula** of its theoretical mean μ and standard deviation σ — every theory curve later is drawn from exactly these numbers, never from empirical estimates. The weirder the raw material, the better: the theorem's power is that it barely cares about the raw material. {#s1e .explain}
+Put the "raw material" (parent distributions) on stage one by one: flat, skewed, bimodal, discrete, heavy-tailed. Each comes with the **source formula** of its theoretical mean μ and standard deviation σ — every theory curve later is drawn from exactly these numbers, never from empirical estimates. The weirder the raw material, the better: the theorem's power is that it barely cares about the raw material. For what a standard deviation means and how to work it out, see [[what-standard-deviation-means#ch1|Standard Deviation vs Variance, chapter 1]]. {#s1e .explain}
 
 ::: html step1-1
 pUniform: Uniform U(0, 1)
@@ -114,7 +114,7 @@ nav3: 3 Price of Precision
 
 Step 3 · Price of Precision {#s3k .step-kicker i18n=text}
 
-Connect the empirical standard deviations at many n on a log-log plot and watch them land on the theory line σ·n^(−1/2) with slope **−1/2**. Want to halve the error? Multiply the sample size by 4. The Monte Carlo page's "one more digit costs 100× the points" is the same iron law wearing another face — <a class="fourier-link" href="../../stochastic/monte-carlo/#step2">revisit the Monte Carlo page</a>. {#s3e .explain}
+Connect the empirical standard deviations at many n on a log-log plot and watch them land on the theory line σ·n^(−1/2) with slope **−1/2**. Want to halve the error? Multiply the sample size by 4. The Monte Carlo page's "one more digit costs 100× the points" is the same iron law wearing another face — <a class="fourier-link" href="../../stochastic/monte-carlo/#step2">revisit the Monte Carlo page</a>. Do not mix up the standard error of a mean with the standard deviation of the data; see [[what-standard-deviation-means#ch8|Standard Deviation vs Variance, chapter 8]]. {#s3e .explain}
 
 ::: html step3-1
 s3runAll: Run n = 1 … 100 in one go (4,000 groups each)

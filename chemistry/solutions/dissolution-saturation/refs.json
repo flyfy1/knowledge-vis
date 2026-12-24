@@ -3,6 +3,11 @@
  "page": "dissolution-saturation",
  "refs": [
   {
+   "from": "s2e",
+   "to": "how-coffee-and-tea-extract",
+   "anchor": "ch2"
+  },
+  {
    "from": "s3e",
    "to": "where-wastewater-goes",
    "anchor": "ch7"
@@ -32,6 +37,15 @@
    "links": [
     {
      "from": "step3",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-coffee-and-tea-extract",
+   "links": [
+    {
+     "from": "ch2",
      "to": "step2"
     }
    ]

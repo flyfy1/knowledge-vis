@@ -63,6 +63,15 @@
    ]
   },
   {
+   "from": "why-rhythm-moves-us",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "seismic-waves",
    "links": [
     {

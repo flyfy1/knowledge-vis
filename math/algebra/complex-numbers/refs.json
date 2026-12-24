@@ -6,6 +6,11 @@
    "from": "s1hint",
    "to": "trigonometry",
    "anchor": "step1"
+  },
+  {
+   "from": "s3e",
+   "to": "what-is-eulers-number",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
@@ -28,6 +33,15 @@
     {
      "from": "step2",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "what-is-eulers-number",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step3"
     }
    ]
   },

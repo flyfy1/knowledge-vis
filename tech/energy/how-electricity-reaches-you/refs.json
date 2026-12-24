@@ -193,6 +193,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch10.limit",
+   "to": "what-causes-the-northern-lights",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch11.q3",
    "to": "how-electricity-is-priced",
    "anchor": "ch2"
@@ -254,6 +259,15 @@
     {
      "from": "ch12",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-causes-the-northern-lights",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch10"
     }
    ]
   },

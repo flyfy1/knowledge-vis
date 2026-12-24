@@ -3,6 +3,11 @@
  "page": "taylor-series",
  "refs": [
   {
+   "from": "s2e",
+   "to": "what-is-eulers-number",
+   "anchor": "ch5"
+  },
+  {
    "from": "s0e",
    "to": "derivative",
    "anchor": "step2"
@@ -34,6 +39,15 @@
     {
      "from": "ch1",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-is-eulers-number",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step4"
     }
    ]
   }

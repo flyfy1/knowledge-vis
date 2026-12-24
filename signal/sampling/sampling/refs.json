@@ -30,11 +30,29 @@
  ],
  "backlinks": [
   {
+   "from": "how-film-editing-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step7"
+    }
+   ]
+  },
+  {
    "from": "why-notes-sound-good-together",
    "links": [
     {
      "from": null,
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step7"
     }
    ]
   },

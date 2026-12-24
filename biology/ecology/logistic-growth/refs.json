@@ -13,6 +13,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s1e",
+   "to": "what-is-eulers-number",
+   "anchor": "ch3"
+  },
+  {
    "from": "s2e",
    "to": "how-a-home-language-gets-lost",
    "anchor": "ch9"
@@ -176,6 +181,15 @@
    "links": [
     {
      "from": "step5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-is-eulers-number",
+   "links": [
+    {
+     "from": "ch4",
      "to": "step2"
     }
    ]

@@ -48,6 +48,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch1.limit",
+   "to": "what-plastic-is",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch2.limit",
    "to": "what-sleep-does",
    "anchor": "ch9"
@@ -85,11 +90,29 @@
  ],
  "backlinks": [
   {
+   "from": "why-rhythm-moves-us",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-bacteria-beat-antibiotics",
    "links": [
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-plastic-is",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
     }
    ]
   },

@@ -53,6 +53,11 @@
    "anchor": null
   },
   {
+   "from": "ch5.limit",
+   "to": "what-causes-the-northern-lights",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch7.k1",
    "to": "what-is-a-black-hole",
    "anchor": "ch6"
@@ -74,6 +79,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "what-causes-the-northern-lights",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch5"
+    }
+   ]
+  },
   {
    "from": "what-is-a-black-hole",
    "links": [

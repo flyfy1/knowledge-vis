@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-1928 个概念 · 3354 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+1990 个概念 · 3458 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2744,6 +2744,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 圆锥曲线 / Conic sections | ../math/geometry/conic-sections/#step1 | conic-sections#step1 |
 | 排列与组合 / Permutations & combinations | ../probability/basics/counting-permutations/#step3 | counting-permutations#step3, number-combinatorics#step2 |
 | 导数与瞬时变化率 / Derivatives & instantaneous rates | ../math/calculus/derivative/#step2 | derivative#step2 |
+| 付息越来越勤，逼近自然常数 e / Euler's number e: the limit of ever more frequent interest | ../math/calculus/what-is-eulers-number/#ch2 | what-is-eulers-number |
 | 指数与对数 / Exponents & logarithms | ../math/algebra/exponents-logarithms/#step2 | exponents-logarithms#step2 |
 | 期望 / Expected value | ../probability/basics/expected-value/#step1 | expected-value#step1 |
 | 黄金分割比：全长比长截等于长截比短截 / The golden ratio: whole to longer as longer to shorter | ../math/arithmetic/is-the-golden-ratio-real/#ch1 | is-the-golden-ratio-real |
@@ -2754,11 +2755,17 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 音程与频率比 / Musical intervals & frequency ratios | ../math/applied/music-theory/#step0 | music-theory#step0 |
 | 元素周期律 / Periodic trends | ../chemistry/matter/periodic-trends/#step2 | periodic-trends#step2 |
 | 数列与求和 / Sequences & Series | ../math/algebra/sequences-series/#step1 | sequences-series#step1 |
+| eˣ 的陡度等于高度 / eˣ is its own slope | ../math/calculus/what-is-eulers-number/#ch3 | what-is-eulers-number |
 | 斐波那契数列：相邻两项的比走向黄金分割 / Fibonacci sequence: ratios of neighbours approach the golden ratio | ../math/arithmetic/is-the-golden-ratio-real/#ch3 | is-the-golden-ratio-real |
+| 自然对数 ln：长到 b 要多久 / The natural logarithm ln: the time to grow to b | ../math/calculus/what-is-eulers-number/#ch4 | what-is-eulers-number |
 | 叶序与黄金角：向日葵的螺旋为什么是 34 和 55 / Phyllotaxis and the golden angle: why sunflowers show 34 and 55 spirals | ../math/arithmetic/is-the-golden-ratio-real/#ch5 | is-the-golden-ratio-real |
 | 对数螺旋与鹦鹉螺：不是黄金螺旋 / The logarithmic spiral and the nautilus: not a golden spiral | ../math/arithmetic/is-the-golden-ratio-real/#ch7 | is-the-golden-ratio-real |
+| 1/e 与 37%：全部落空、错排和最佳选择 / 1/e and 37%: all misses, derangements and the best choice | ../math/calculus/what-is-eulers-number/#ch6 | what-is-eulers-number |
+| 指数衰减：冷却、药物、放射性是一个方程 / Exponential decay: cooling, medicine and radioactivity in one equation | ../math/calculus/what-is-eulers-number/#ch7 | what-is-eulers-number |
 | 黄金分割的传说：帕特农、金字塔、脸和审美 / Golden ratio myths: Parthenon, pyramids, faces and beauty | ../math/arithmetic/is-the-golden-ratio-real/#ch8 | is-the-golden-ratio-real |
+| 欧拉恒等式：转半圈到 −1 / Euler's identity: half a turn to −1 | ../math/calculus/what-is-eulers-number/#ch8 | what-is-eulers-number |
 | 前沿：花盘怎样长出斐波那契数，这种排列有多古老 / Frontier: how flower heads make Fibonacci numbers, and how old the pattern is | ../math/arithmetic/is-the-golden-ratio-real/#ch10 | is-the-golden-ratio-real |
+| 前沿：e、π 与沙努埃尔猜想（2026 年 12 月） / Frontier: e, π and Schanuel's conjecture (December 2026) | ../math/calculus/what-is-eulers-number/#ch10 | what-is-eulers-number |
 | 凸函数：局部最低就是全局最低 / Convex functions: a local minimum is the global one | ../math/calculus/the-best-under-constraints/#ch1 | the-best-under-constraints |
 | 行列式 · 有符号的面积倍率 / The determinant · a signed area scale factor | ../math/linear-algebra/linear-transform/#step2 | linear-transform#step2 |
 | 特征向量 / Eigenvectors | ../math/linear-algebra/eigenvectors/#step1 | eigenvectors#step1 |
@@ -2806,8 +2813,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | Snell关系与全反射 / Snell relation & total internal reflection | ../physics/optics/reflection-refraction/#snell-bridge | reflection-refraction |
 | 声音是波 / Sound Is a Wave | ../physics/waves/sound-waves/#step1 | sound-waves#step1 |
 | 速度–时间图 / Velocity–time graphs | ../physics/mechanics/velocity-vt/#step1 | velocity-vt#step1 |
+| 似动与闪烁融合 / Apparent motion and flicker fusion | ../arts/film/how-film-editing-works/#ch1 | how-film-editing-works |
 | 三种视锥，三个数：三色视觉与色盲 / Three cones, three numbers: trichromacy and colour blindness | ../arts/colour/what-colour-is/#ch1 | what-colour-is |
 | 多普勒效应 / The Doppler effect | ../physics/waves/doppler-effect/#step2 | doppler-effect#step2 |
+| 曝光三要素：光圈、快门、ISO 按档互换 / The exposure triangle: trading aperture, shutter and ISO in stops | ../arts/visual/how-a-camera-makes-a-picture/#ch7 | how-a-camera-makes-a-picture |
 | 泛音与音色 / Harmonics and timbre | ../arts/music/why-notes-sound-good-together/#ch1 | why-notes-sound-good-together |
 | 叠加与干涉 / Superposition & interference | ../physics/waves/interference/#step1 | interference#step1 |
 | 净力与牛顿第二定律 / Net force & Newton’s second law | https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law | — |
@@ -2815,39 +2824,58 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 简谐振动 / Harmonic motion | https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion | — |
 | 画面投影：隔着一扇窗，用一只眼看 / Projection onto a picture plane: one window, one eye | ../arts/visual/how-perspective-works/#ch1 | how-perspective-works |
 | 抛体与圆周 / Projectiles & Circular Motion | ../physics/mechanics/projectile-circular/#step4 | projectile-circular#step4 |
+| 节奏、节拍与拍号 / Rhythm, beat, metre and time signatures | ../arts/music/why-rhythm-moves-us/#ch3 | why-rhythm-moves-us |
 | 地震波探地心 / Seismic Waves Probing the Earth’s Core | ../earth/geo/seismic-waves/#step3 | seismic-waves#step3 |
 | 天空光是被空气拐弯的阳光 / Skylight is sunlight scattered by air | ../physics/optics/why-the-sky-is-blue/#ch1 | why-the-sky-is-blue |
 | 驻波 · 波节与波腹 / Standing waves · nodes and antinodes | ../physics/waves/standing-wave/#step1 | standing-wave#step1 |
 | 黏度与切应力 / Viscosity and shear stress | ../physics/mechanics/how-fluids-flow/#ch1 | how-fluids-flow |
 | 功与能量变化 / Work & energy changes | https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem | — |
+| 景深：多小的光斑算清楚 / Depth of field: how small a disc counts as sharp | ../arts/visual/how-a-camera-makes-a-picture/#ch3 | how-a-camera-makes-a-picture |
 | 伯努利原理及其适用条件 / Bernoulli's principle and its conditions | ../physics/mechanics/how-fluids-flow/#ch3 | how-fluids-flow |
 | 色度图与颜色空间：品红为什么不在彩虹里 / The chromaticity diagram and colour spaces: why magenta is not in the rainbow | ../arts/colour/what-colour-is/#ch2 | what-colour-is |
+| 连贯剪辑与切的种类 / Continuity editing and types of cuts | ../arts/film/how-film-editing-works/#ch3 | how-film-editing-works |
 | 瑞利散射的 1/λ⁴ 定律 / Rayleigh's 1/λ⁴ law | ../physics/optics/why-the-sky-is-blue/#ch2 | why-the-sky-is-blue |
 | 简单整数比与重合的泛音 / Simple ratios share harmonics | ../arts/music/why-notes-sound-good-together/#ch2 | why-notes-sound-good-together |
+| 切分音与想动的感觉 / Syncopation and groove | ../arts/music/why-rhythm-moves-us/#ch4 | why-rhythm-moves-us |
 | 消失点与地平线：平行线为什么会相交 / Vanishing points and the horizon: why parallel lines meet | ../arts/visual/how-perspective-works/#ch2 | how-perspective-works |
 | 加色混合与减色混合：灯越加越亮，墨越叠越暗 / Additive and subtractive mixing: lights add up, inks multiply down | ../arts/colour/what-colour-is/#ch3 | what-colour-is |
+| 180 度轴线 / The 180-degree rule | ../arts/film/how-film-editing-works/#ch4 | how-film-editing-works |
 | 拍与粗糙度 / Beats and roughness | ../arts/music/why-notes-sound-good-together/#ch3 | why-notes-sound-good-together |
 | 泊肃叶定律：流量与半径的四次方 / Poiseuille's law: flow and the fourth power of radius | ../physics/mechanics/how-fluids-flow/#ch5 | how-fluids-flow |
 | 一点、两点、三点透视：同一种投影 / One-, two- and three-point perspective: one projection | ../arts/visual/how-perspective-works/#ch3 | how-perspective-works |
+| 复节奏 / Polyrhythm | ../arts/music/why-rhythm-moves-us/#ch5 | why-rhythm-moves-us |
+| 快门速度与运动模糊 / Shutter speed and motion blur | ../arts/visual/how-a-camera-makes-a-picture/#ch4 | how-a-camera-makes-a-picture |
 | 天空光的光谱峰在紫外 / The skylight spectrum peaks in the ultraviolet | ../physics/optics/why-the-sky-is-blue/#ch3 | why-the-sky-is-blue |
 | 设备色域：sRGB、P3、Rec. 2020 和 RGB 到 XYZ 的矩阵 / Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix | ../arts/colour/what-colour-is/#ch4 | what-colour-is |
 | 不协和曲线 / The dissonance curve | ../arts/music/why-notes-sound-good-together/#ch4 | why-notes-sound-good-together |
+| 剪辑盲与变化盲 / Edit blindness and change blindness | ../arts/film/how-film-editing-works/#ch7 | how-film-editing-works |
+| ISO 是放大，不是更敏感 / ISO is gain, not sensitivity | ../arts/visual/how-a-camera-makes-a-picture/#ch6 | how-a-camera-makes-a-picture |
 | 长卷与平行画法：不用一个视点 / Handscrolls and parallel projection: no single viewpoint | ../arts/visual/how-perspective-works/#ch5 | how-perspective-works |
 | 雷诺数：层流还是湍流 / Reynolds number: laminar or turbulent | ../physics/mechanics/how-fluids-flow/#ch6 | how-fluids-flow |
+| 摇摆比与微小时间差 / Swing ratio and microtiming | ../arts/music/why-rhythm-moves-us/#ch6 | why-rhythm-moves-us |
 | 为什么天不是紫的：眼睛的三种视锥 / Why the sky isn't violet: the eye's three cones | ../physics/optics/why-the-sky-is-blue/#ch4 | why-the-sky-is-blue |
+| 拜耳滤镜、去马赛克与白平衡 / Bayer filter, demosaicing and white balance | ../arts/visual/how-a-camera-makes-a-picture/#ch8 | how-a-camera-makes-a-picture |
 | 焦距不改变透视，距离才改变：滑动变焦 / Distance, not focal length, sets perspective: the dolly zoom | ../arts/visual/how-perspective-works/#ch6 | how-perspective-works |
 | 伽马与感知亮度：为什么一半亮的灰只反射 18% / Gamma and perceived lightness: why mid-grey reflects only 18 percent | ../arts/colour/what-colour-is/#ch5 | what-colour-is |
+| 蒙太奇与库里肖夫效应 / Montage and the Kuleshov effect | ../arts/film/how-film-editing-works/#ch8 | how-film-editing-works |
+| 跟拍子：预测与误差修正 / Tapping in time: prediction and error correction | ../arts/music/why-rhythm-moves-us/#ch7 | why-rhythm-moves-us |
 | 落日为什么是红的：大气质量 / Why sunsets are red: air mass | ../physics/optics/why-the-sky-is-blue/#ch5 | why-the-sky-is-blue |
 | 音色决定哪些音程平滑 / Timbre decides which intervals are smooth | ../arts/music/why-notes-sound-good-together/#ch5 | why-notes-sound-good-together |
 | 卡门涡街与斯特劳哈尔数 / Kármán vortex street and Strouhal number | ../physics/mechanics/how-fluids-flow/#ch7 | how-fluids-flow |
+| 平均镜头长度 / Average shot length | ../arts/film/how-film-editing-works/#ch9 | how-film-editing-works |
 | 边界层与阻力 / Boundary layer and drag | ../physics/mechanics/how-fluids-flow/#ch9 | how-fluids-flow |
 | 色温与色彩恒常：同一条裙子为什么有两种颜色 / Colour temperature and colour constancy: why one dress has two colours | ../arts/colour/what-colour-is/#ch6 | what-colour-is |
+| 计算摄影：连拍叠加与算出来的虚化 / Computational photography: merged bursts and synthetic blur | ../arts/visual/how-a-camera-makes-a-picture/#ch9 | how-a-camera-makes-a-picture |
+| 各地怎么数拍子 / How traditions count beats | ../arts/music/why-rhythm-moves-us/#ch10 | why-rhythm-moves-us |
 | 五度相生律与毕达哥拉斯音差 / Pythagorean tuning and the comma | ../arts/music/why-notes-sound-good-together/#ch6 | why-notes-sound-good-together |
 | 大小恒常、透视错觉与歪像 / Size constancy, perspective illusions and anamorphosis | ../arts/visual/how-perspective-works/#ch9 | how-perspective-works |
 | 头顶最蓝、地平线发白 / Deepest blue overhead, white at the horizon | ../physics/optics/why-the-sky-is-blue/#ch6 | why-the-sky-is-blue |
+| 剪辑的前沿 / Open questions about film editing | ../arts/film/how-film-editing-works/#ch10 | how-film-editing-works |
 | 米氏散射：云为什么是白的 / Mie scattering: why clouds are white | ../physics/optics/why-the-sky-is-blue/#ch7 | why-the-sky-is-blue |
+| 照片还是不是记录：规则与前沿（2026） / When is a photo still a record: rules and the frontier (2026) | ../arts/visual/how-a-camera-makes-a-picture/#ch10 | how-a-camera-makes-a-picture |
 | 从图片倒推三维：前沿（2026） / From pictures back to three dimensions: the frontier (2026) | ../arts/visual/how-perspective-works/#ch10 | how-perspective-works |
 | 颜料色与结构色：吸收，还是干涉 / Pigment and structural colour: absorption or interference | ../arts/colour/what-colour-is/#ch7 | what-colour-is |
+| 节奏的前沿，和怎么给一首歌数拍子 / Open questions about rhythm, and how to count a song | ../arts/music/why-rhythm-moves-us/#ch11 | why-rhythm-moves-us |
 | 前沿：湍流与纳维–斯托克斯问题 / Frontier: turbulence and the Navier–Stokes problem | ../physics/mechanics/how-fluids-flow/#ch10 | how-fluids-flow |
 | 为什么一个八度是十二个音 / Why twelve notes to the octave | ../arts/music/why-notes-sound-good-together/#ch7 | why-notes-sound-good-together |
 | 颜色的前沿：量子点、色觉基因治疗与新颜色 / The colour frontier: quantum dots, gene therapy for colour vision and a new colour | ../arts/colour/what-colour-is/#ch8 | what-colour-is |
@@ -2994,6 +3022,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 平均数、中位数、众数之争 · 三个“平均”三个故事 / Mean, Median, Mode · Three “Averages”, Three Stories | ../probability/statistics/mean-median-mode/#step1 | mean-median-mode#step1 |
 | 概率与频率 · 大数定律 / Probability & frequency · the law of large numbers | ../probability/basics/probability-frequency/#step1 | probability-frequency#step1 |
 | 二项分布到正态 / Binomial to normal | ../probability/basics/binomial-normal/#step3 | binomial-normal#step3 |
+| 标准差怎么算：六步 / How to calculate standard deviation | ../probability/statistics/what-standard-deviation-means/#ch2 | what-standard-deviation-means |
 | 置信区间与标准误 / Confidence intervals & standard error | ../probability/inference/statistical-inference/#step1 | statistical-inference#step1 |
 | 估计与不确定度 / Estimation & uncertainty | ../chemistry/solutions/titration-curves/#step4 | titration-curves#step4 |
 | 可证伪性：说清什么会证明它错 / Falsifiability: say what would prove it wrong | ../philosophy/reasoning/how-science-decides/#ch1 | how-science-decides |
@@ -3008,6 +3037,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 均值回归 / Regression to the mean | ../probability/everyday/numbers-lie/#c1 | numbers-lie |
 | 滴定曲线与指示剂 / Titration curves and indicators | ../chemistry/solutions/titration-curves/#step2 | titration-curves#step2 |
 | 有效与可靠：真的是句子，有效的是关系 / Valid vs sound arguments: truth is about statements, validity about the link | ../philosophy/reasoning/how-arguments-work/#ch2 | how-arguments-work |
+| 方差 / Variance | ../probability/statistics/what-standard-deviation-means/#ch4 | what-standard-deviation-means, central-limit-theorem#step3 |
+| 为什么除以 n−1：贝塞尔校正 / Why divide by n − 1: Bessel's correction | ../probability/statistics/what-standard-deviation-means/#ch5 | what-standard-deviation-means |
 | “如果……那么”的四种推理：两种有效，两种无效 / Four conditional inferences: two valid, two invalid | ../philosophy/reasoning/how-arguments-work/#ch3 | how-arguments-work |
 | 消息是怎么来的：主持人知不知道 / How the news reached you: does the host know? | ../probability/basics/why-probability-fools-us/#ch2 | why-probability-fools-us |
 | 意识的神经相关物：双眼竞争、掩蔽和盲视 / Neural correlates of consciousness: rivalry, masking and blindsight | ../philosophy/mind/what-consciousness-is/#ch3 | what-consciousness-is |
@@ -3015,6 +3046,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 小样本波动更大 / Small samples swing more | ../probability/everyday/numbers-lie/#c2 | numbers-lie |
 | 辅助假设：预测错了，错在哪一环 / Auxiliary hypotheses: when a prediction fails, what is wrong? | ../philosophy/reasoning/how-science-decides/#ch3 | how-science-decides |
 | 伯特兰箱子悖论 / Bertrand’s box paradox | ../probability/basics/why-probability-fools-us/#ch4 | why-probability-fools-us |
+| 68–95–99.7 法则和切比雪夫不等式 / The 68–95–99.7 rule and Chebyshev's inequality | ../probability/statistics/what-standard-deviation-means/#ch6 | what-standard-deviation-means |
 | 全局工作空间与点燃，以及和它竞争的理论 / Global workspace, ignition and its rivals | ../philosophy/mind/what-consciousness-is/#ch6 | what-consciousness-is |
 | 幸存者偏差 / Survivorship bias | ../probability/everyday/numbers-lie/#c3 | numbers-lie |
 | 用三个圆圈检查三段论 / Testing a syllogism with a Venn diagram | ../philosophy/reasoning/how-arguments-work/#ch4 | how-arguments-work |
@@ -3022,8 +3054,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 常见逻辑谬误，以及什么时候不算错 / Common logical fallacies, and when they are not mistakes | ../philosophy/reasoning/how-arguments-work/#ch6 | how-arguments-work |
 | 整合信息理论与 Φ / Integrated information theory and Φ | ../philosophy/mind/what-consciousness-is/#ch7 | what-consciousness-is |
 | 多重比较 / Many comparisons | ../probability/everyday/numbers-lie/#c4 | numbers-lie |
+| 标准差和标准误的区别 / Standard deviation vs standard error | ../probability/statistics/what-standard-deviation-means/#ch8 | what-standard-deviation-means |
 | 简单性：贴合过去不等于猜中将来 / Simplicity: fitting the past is not predicting the future | ../philosophy/reasoning/how-science-decides/#ch5 | how-science-decides |
 | 生日悖论：23 个人就过半 / The birthday paradox: 23 people are enough | ../probability/basics/why-probability-fools-us/#ch6 | why-probability-fools-us |
+| 两份误差合起来：互不相干时按平方相加 / Combining two errors: squares add when they are unrelated | ../probability/statistics/what-standard-deviation-means/#ch9 | what-standard-deviation-means |
 | 身心问题：物理主义、二元论、泛心论和错觉论 / The mind–body problem: physicalism, dualism, panpsychism, illusionism | ../philosophy/mind/what-consciousness-is/#ch9 | what-consciousness-is |
 | 范式转移：库恩和拉卡托斯 / Paradigm shift: Kuhn and Lakatos | ../philosophy/reasoning/how-science-decides/#ch6 | how-science-decides |
 | 辛普森悖论与混杂因素 / Simpson's paradox and confounding | ../probability/everyday/numbers-lie/#c5 | numbers-lie |
@@ -3032,6 +3066,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 划界问题：科学和伪科学怎么区分 / The demarcation problem: science vs pseudoscience | ../philosophy/reasoning/how-science-decides/#ch7 | how-science-decides |
 | 极大数定律：巧合为什么常见 / The law of truly large numbers: why coincidences are common | ../probability/basics/why-probability-fools-us/#ch8 | why-probability-fools-us |
 | 动物和人工智能有没有意识：用什么标准判断 / Are animals or AI conscious? The criteria and why they disagree | ../philosophy/mind/what-consciousness-is/#ch11 | what-consciousness-is |
+| 异常值和稳健的散布量：MAD / Outliers and robust spread: the MAD | ../probability/statistics/what-standard-deviation-means/#ch10 | what-standard-deviation-means |
 | 滑坡：一条链的可能性 / Slippery slope: the probability of a chain | ../philosophy/reasoning/how-arguments-work/#ch8 | how-arguments-work |
 | 机器与论证的前沿（2026 年 12 月） / Machines and arguments: the frontier (December 2026) | ../philosophy/reasoning/how-arguments-work/#ch10 | how-arguments-work |
 | 意识研究的前沿：对手一起设计的实验（2026 年 12 月） / The frontier: rival theories tested together (December 2026) | ../philosophy/mind/what-consciousness-is/#ch8 | what-consciousness-is |
@@ -3059,7 +3094,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 随机游走与 √t 定律 / Random Walks and the √t Law | ../probability/stochastic/random-walks/#ch2 | random-walks |
 | 风险池化与保险 / Risk Pooling & Insurance | ../probability/stochastic/risk-pooling/#step1 | risk-pooling#step1 |
 | 信号检测论 · 敏感度 d′ 与判据 / Signal detection theory · sensitivity d′ and criterion | ../psychology/cognition/signal-detection/#step3 | signal-detection#step3 |
-| 方差 / Variance | ../probability/statistics/central-limit-theorem/#step3 | central-limit-theorem#step3 |
 | 布朗运动与扩散 / Brownian Motion and Diffusion | ../probability/stochastic/random-walks/#ch3 | random-walks |
 | 随机对照试验：为什么抛硬币分组管用 / Randomised controlled trials: why a coin toss works | ../probability/inference/how-we-know-what-causes-what/#ch2 | how-we-know-what-causes-what |
 | 双重差分：前后对比加对照组 / Difference in differences: before and after, against a control group | ../probability/inference/how-we-know-what-causes-what/#ch3 | how-we-know-what-causes-what |
@@ -3087,22 +3121,28 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | pH 标度 / The pH scale | ../chemistry/solutions/ph-scale/#step1 | ph-scale#step1 |
 | 缓冲溶液与缓冲容量 / Buffer solutions & buffer capacity | ../chemistry/solutions/buffer-capacity/#step1 | buffer-capacity#step1 |
 | 辣椒素和 TRPV1：烫的假警报 / Capsaicin and TRPV1: a false heat alarm | ../food/flavor/why-spicy-is-not-a-taste/#ch2 | why-spicy-is-not-a-taste |
+| 萃取率和浓度：一杯咖啡的两个数 / Extraction yield and strength: the two numbers of a cup | ../food/drinks/how-coffee-and-tea-extract/#ch1 | how-coffee-and-tea-extract |
 | 反应速率与碰撞理论 / Reaction rates & collision theory | ../chemistry/reactions/reaction-rates/#step0 | reaction-rates#step0 |
 | 厚一倍，时间四倍：热扩散时间 L²/α / Twice as thick, four times as long: the diffusion time L²/α | ../food/cooking/why-cooking-times-vary/#ch2 | why-cooking-times-vary |
 | 化学平衡 · 动态平衡与勒夏特列原理 / Chemical equilibrium · dynamic balance and Le Chatelier | ../chemistry/reactions/chemical-equilibrium/#step1 | chemical-equilibrium#step1 |
 | 面筋：兜住气的网 / Gluten: the net that holds the gas | ../food/cooking/how-bread-rises/#ch2 | how-bread-rises |
 | 美拉德反应与焦糖化：厨房里的两条褐变路线 / Maillard vs caramelisation: two browning routes | ../food/cooking/why-browning-tastes-good/#ch1 | why-browning-tastes-good |
+| 聚合：小分子连成长短不一的链 / Polymerisation: small molecules joined into chains of uneven length | ../chemistry/matter/what-plastic-is/#ch2 | what-plastic-is |
 | 蛋白质切成氨基酸才有味道 / Protein has to be cut into amino acids before you taste it | ../food/flavor/why-fermented-tofu-tastes-good/#ch1 | why-fermented-tofu-tastes-good |
 | 酱油的三段：制曲、酱醪、加热 / Soy sauce in three stages: koji, moromi, heating | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch1 | how-soy-sauce-gets-its-flavor |
 | 弱酸电离平衡 · Ka / Weak-acid equilibrium · Ka | ../chemistry/solutions/acid-base-equilibrium/#step1 | acid-base-equilibrium#step1 |
 | 含水量与烘焙百分比 / Dough hydration and baker's percentage | ../food/cooking/how-bread-rises/#ch3 | how-bread-rises |
+| 快冲洗、慢扩散：咖啡是怎么溶出来的 / Fast rinse, slow diffusion: how coffee dissolves | ../food/drinks/how-coffee-and-tea-extract/#ch2 | how-coffee-and-tea-extract |
 | 内切酶和外切酶的配合 / Endopeptidases and exopeptidases working together | ../food/flavor/why-fermented-tofu-tastes-good/#ch2 | why-fermented-tofu-tastes-good |
+| 塑料的玻璃化转变和结晶 / Glass transition and crystals in plastics | ../chemistry/matter/what-plastic-is/#ch4 | what-plastic-is |
 | 制曲：先养一批酶 / Koji: growing a batch of enzymes | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch2 | how-soy-sauce-gets-its-flavor |
 | 鸡蛋和肉：蛋白质在几度凝固 / Eggs and meat: the temperatures at which proteins set | ../food/cooking/why-cooking-times-vary/#ch3 | why-cooking-times-vary |
 | 花椒的麻 / The tingle of Sichuan pepper | ../food/flavor/why-spicy-is-not-a-taste/#ch3 | why-spicy-is-not-a-taste |
 | 100 °C 水墙：表面先干才开始上色 / The 100 °C water wall: dry first, brown second | ../food/cooking/why-browning-tastes-good/#ch3 | why-browning-tastes-good |
 | 酸碱度与小苏打：解放游离氨基 / pH and baking soda: freeing reactive amines | ../food/cooking/why-browning-tastes-good/#ch5 | why-browning-tastes-good |
 | 胶原变明胶：炖肉为什么要几个小时 / Collagen into gelatin: why a braise takes hours | ../food/cooking/why-cooking-times-vary/#ch4 | why-cooking-times-vary |
+| 意式咖啡的通道效应 / Channelling in espresso | ../food/drinks/how-coffee-and-tea-extract/#ch5 | how-coffee-and-tea-extract |
+| 瓶底三角里的塑料编号 / The recycling numbers on plastic | ../chemistry/matter/what-plastic-is/#ch6 | what-plastic-is |
 | 史高维尔辣度单位 / The Scoville scale | ../food/flavor/why-spicy-is-not-a-taste/#ch4 | why-spicy-is-not-a-taste |
 | 为什么酱油要加小麦 / Why soy sauce uses wheat | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch3 | how-soy-sauce-gets-its-flavor |
 | 鲜味与鲜味相乘 / Umami and umami synergy | ../food/flavor/why-fermented-tofu-tastes-good/#ch3 | why-fermented-tofu-tastes-good |
@@ -3111,23 +3151,31 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 辣感随浓度的对数增长 / Burn grows with the log of the dose | ../food/flavor/why-spicy-is-not-a-taste/#ch5 | why-spicy-is-not-a-taste |
 | 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | ../food/cooking/why-cooking-times-vary/#ch6 | why-cooking-times-vary |
 | 盐水里的接力：乳酸菌和酵母 / The relay in brine: lactic bacteria then yeast | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch4 | how-soy-sauce-gets-its-flavor |
+| 塑料能留多久，“450 年”从哪来 / How long plastic lasts, and where 450 years comes from | ../chemistry/matter/what-plastic-is/#ch7 | what-plastic-is |
 | 盐、水分活度和谁能活 / Salt, water activity and what can grow | ../food/flavor/why-fermented-tofu-tastes-good/#ch4 | why-fermented-tofu-tastes-good |
+| 六大茶类：差在哪一步 / The six types of tea, by deciding step | ../food/drinks/how-coffee-and-tea-extract/#ch7 | how-coffee-and-tea-extract |
 | 酸面种：酵母和乳酸菌谁长得快 / Sourdough: the balance of yeast and lactic bacteria | ../food/cooking/how-bread-rises/#ch6 | how-bread-rises |
 | 吃辣的敏化和脱敏 / Building tolerance to spicy food | ../food/flavor/why-spicy-is-not-a-taste/#ch7 | why-spicy-is-not-a-taste |
+| 微塑料：怎么量，有没有害 / Microplastics: how they are measured and whether they do harm | ../chemistry/matter/what-plastic-is/#ch9 | what-plastic-is |
 | 气味活度值：闻到的不是最多的 / Odour activity value: what you smell is not what is most abundant | ../food/flavor/why-fermented-tofu-tastes-good/#ch5 | why-fermented-tofu-tastes-good |
 | 炉内膨胀：进炉后的最后一胀 / Oven spring | ../food/cooking/how-bread-rises/#ch7 | how-bread-rises |
 | “锁住肉汁”是错的；先煎还是后煎 / Searing does not seal in juices; reverse searing | ../food/cooking/why-browning-tastes-good/#ch7 | why-browning-tastes-good |
 | 酱油为什么是黑的 / Why soy sauce is brown | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch5 | how-soy-sauce-gets-its-flavor |
+| 茶为什么会涩 / Why tea is astringent | ../food/drinks/how-coffee-and-tea-extract/#ch8 | how-coffee-and-tea-extract |
 | 杀菌是温度乘时间：D 值和 z 值 / Killing bacteria is temperature times time: D and z values | ../food/cooking/why-cooking-times-vary/#ch9 | why-cooking-times-vary |
 | 褐变研究的前沿：天冬酰胺酶、脉冲电场与视觉控温 / The frontier of browning science: asparaginase, PEF and vision control | ../food/cooking/why-browning-tastes-good/#ch10 | why-browning-tastes-good |
+| 咖啡因：一杯有多少，留多久 / Caffeine: how much is in a cup and how long it stays | ../food/drinks/how-coffee-and-tea-extract/#ch9 | how-coffee-and-tea-extract |
 | 松花蛋：碱渗进蛋里 / Century egg: alkali soaking into an egg | ../food/flavor/why-fermented-tofu-tastes-good/#ch6 | why-fermented-tofu-tastes-good |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | ../food/cooking/why-cooking-times-vary/#ch10 | why-cooking-times-vary |
+| 回收的逐圈损失和降级回收 / Recycling losses and downcycling | ../chemistry/matter/what-plastic-is/#ch10 | what-plastic-is |
 | 酱油的香从哪来 / Where soy sauce aroma comes from | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch6 | how-soy-sauce-gets-its-flavor |
 | 吃辣和健康：证据到哪一步 / Spicy food and health: what the evidence shows | ../food/flavor/why-spicy-is-not-a-taste/#ch9 | why-spicy-is-not-a-taste |
 | 淀粉糊化与面包定型、回生 / Starch gelatinisation, crumb setting and staling | ../food/cooking/how-bread-rises/#ch8 | how-bread-rises |
 | 氨基酸态氮：瓶子上的数字 / Amino-acid nitrogen: the number on the bottle | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch7 | how-soy-sauce-gets-its-flavor |
 | 面包科学的前沿与争议 / Open questions in bread science | ../food/cooking/how-bread-rises/#ch10 | how-bread-rises |
+| 咖啡和茶的前沿与争议 / Open questions about coffee and tea | ../food/drinks/how-coffee-and-tea-extract/#ch10 | how-coffee-and-tea-extract |
 | 发酵食物是同一个原理吗 / Do fermented foods work by the same principle? | ../food/flavor/why-fermented-tofu-tastes-good/#ch7 | why-fermented-tofu-tastes-good |
+| 塑料的前沿：可降解塑料和酶法回收（2026） / The frontier of plastics: biodegradable plastics and enzyme recycling (2026) | ../chemistry/matter/what-plastic-is/#ch11 | what-plastic-is |
 | 关于辣，没弄清和还在争的 / Spiciness: open questions | ../food/flavor/why-spicy-is-not-a-taste/#ch10 | why-spicy-is-not-a-taste |
 | 酿半年和做几天：酿造酱油、低盐固态和酸水解 / Six months or a few days: brewed, low-salt solid-state and acid-hydrolysed | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch8 | how-soy-sauce-gets-its-flavor |
 | 为什么有人觉得臭 / Why some people find it stinky | ../food/flavor/why-fermented-tofu-tastes-good/#ch8 | why-fermented-tofu-tastes-good |
@@ -3206,6 +3254,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 初次免疫应答：和病毒赛跑 / Primary immune response: the race against the virus | ../biology/body/how-vaccines-work/#ch1 | how-vaccines-work |
 | 静息电位 · 离子梯度的账本 / The resting potential · an ion-gradient ledger | ../biology/body/neuroscience-basics/#step0 | neuroscience-basics#step0 |
 | 从涂鸦到形状：画画的阶段和年龄 / From scribbles to shapes: the stages of drawing by age | ../childhood/learning/why-children-draw-that-way/#ch1 | why-children-draw-that-way |
+| 西格诺尔–利普斯效应 / The Signor–Lipps effect | ../biology/ecology/what-killed-the-dinosaurs/#ch2 | what-killed-the-dinosaurs |
 | 睡眠阶段与睡眠周期 / Sleep stages and the sleep cycle | ../health/body/what-sleep-does/#ch1 | what-sleep-does |
 | 遗传变异从哪里来 / Where genetic variation comes from | ../biology/ecology/how-evolution-works/#ch2 | how-evolution-works |
 | 统计学习与切词：在没有空格的语音里找出词 / Statistical learning and word segmentation: finding words in speech without spaces | ../childhood/learning/how-children-learn-to-talk/#ch1 | how-children-learn-to-talk |
@@ -3225,6 +3274,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 选择阴影：自然选择为什么不管老年 / The selection shadow: why natural selection fades with age | ../health/body/why-we-age/#ch2 | why-we-age |
 | 收入与幸福感：对数曲线和封顶之争 / Income and well-being: the log curve and the plateau dispute | ../psychology/emotion/what-makes-people-happy/#ch2 | what-makes-people-happy |
 | 信息性影响与规范性影响：两种从众 / Informational and normative influence: two kinds of conformity | ../psychology/social/why-we-go-along/#ch2 | why-we-go-along |
+| 铱层与小行星撞击说 / The iridium layer and the impact hypothesis | ../biology/ecology/what-killed-the-dinosaurs/#ch3 | what-killed-the-dinosaurs |
 | 脑损伤与双重分离：为什么要两个病人 / Brain lesions and double dissociation: why it takes two patients | ../psychology/cognition/how-the-brain-divides-its-work/#ch3 | how-the-brain-divides-its-work |
 | 卢里亚—德尔布吕克起伏实验 / The Luria–Delbrück fluctuation test | ../biology/cells/how-bacteria-beat-antibiotics/#ch3 | how-bacteria-beat-antibiotics |
 | 棉花糖实验的重做：预测力缩小了多少 / The marshmallow test replicated: how much prediction is left | ../childhood/mind/can-children-wait/#ch3 | can-children-wait |
@@ -3248,6 +3298,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 稳态应变负荷：长期压力的磨损 / Allostatic load: the wear of chronic stress | ../psychology/emotion/what-stress-does/#ch4 | what-stress-does |
 | 拮抗多效性：年轻时的好处，年老时的代价 / Antagonistic pleiotropy: early gain, late cost | ../health/body/why-we-age/#ch3 | why-we-age |
 | 食欲反馈：瘦素、饥饿素和守住下限的身体 / Appetite feedback: leptin, ghrelin and a body that defends its lower limit | ../health/body/why-weight-is-hard-to-lose/#ch4 | why-weight-is-hard-to-lose |
+| 希克苏鲁伯陨石坑 / The Chicxulub crater | ../biology/ecology/what-killed-the-dinosaurs/#ch4 | what-killed-the-dinosaurs |
 | 克隆选择：病毒挑出认得它的细胞 / Clonal selection: the virus picks the cells that fit | ../health/body/how-the-immune-system-decides/#ch5 | how-the-immune-system-decides |
 | 皮层地图与可塑性：地盘移动不等于重新布线 / Cortical maps and plasticity: a moved border is not new wiring | ../psychology/cognition/how-the-brain-divides-its-work/#ch5 | how-the-brain-divides-its-work |
 | 争吵和满意度，谁影响谁 / Do arguments cause unhappiness, or the reverse? | ../psychology/social/what-couples-arguments-predict/#ch6 | what-couples-arguments-predict |
@@ -3292,6 +3343,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 左脑右脑：功能会偏向一侧，人不会 / Left brain vs right brain: functions lean, people do not | ../psychology/cognition/how-the-brain-divides-its-work/#ch6 | how-the-brain-divides-its-work |
 | 后见之明偏差：我早就知道 / Hindsight bias: I knew it all along | ../psychology/cognition/why-we-believe-wrong-things/#ch6 | why-we-believe-wrong-things |
 | 质粒与基因的水平转移 / Plasmids and horizontal gene transfer | ../biology/cells/how-bacteria-beat-antibiotics/#ch5 | how-bacteria-beat-antibiotics |
+| 撞击冬天 / Impact winter | ../biology/ecology/what-killed-the-dinosaurs/#ch6 | what-killed-the-dinosaurs |
 | “23 分钟才能重新专心”与注意力残留 / The “23 minutes to refocus” claim and attention residue | ../psychology/cognition/what-switching-tasks-costs/#ch5 | what-switching-tasks-costs |
 | 领先时间与过度诊断：筛查的错觉 / Lead time and overdiagnosis: the illusions of screening | ../health/evidence/how-to-read-a-medical-study/#ch5 | how-to-read-a-medical-study |
 | 心理账户：钱在心里分了账 / Mental accounting: money in separate mental jars | ../psychology/decision/why-we-choose-badly/#ch4 | why-we-choose-badly |
@@ -3314,6 +3366,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 达克效应：那张图有多少是统计 / The Dunning–Kruger effect: how much of the chart is statistics | ../psychology/cognition/why-we-believe-wrong-things/#ch7 | why-we-believe-wrong-things |
 | 运动量和寿命的剂量曲线 / The dose curve of exercise and lifespan | ../health/body/what-exercise-changes/#ch8 | what-exercise-changes |
 | 发烧是设定点上调 / Fever as a raised set point | ../biology/body/body-in-balance/#ch5 | body-in-balance |
+| 五次生物大灭绝 / The five mass extinctions | ../biology/ecology/what-killed-the-dinosaurs/#ch9 | what-killed-the-dinosaurs |
 | 功能核磁共振量的是什么：血流信号与统计门槛 / What fMRI measures: blood flow and a statistical threshold | ../psychology/cognition/how-the-brain-divides-its-work/#ch8 | how-the-brain-divides-its-work |
 | 全基因组关联分析 / Genome-wide association studies | ../biology/cells/how-genes-become-traits/#ch6 | how-genes-become-traits |
 | GLP-1 类减重药：改的是食欲回路，停药会回升 / GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop | ../health/body/why-weight-is-hard-to-lose/#ch8 | why-weight-is-hard-to-lose |
@@ -3340,6 +3393,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 权威型教养与文化：又暖又有规矩，和“管” / Authoritative parenting across cultures: warm, firm, and guan | ../childhood/parenting/discipline-that-works/#ch7 | discipline-that-works |
 | 可得性与代表性：容易想到的就觉得常见 / Availability and representativeness: what comes to mind seems common | ../psychology/decision/why-we-choose-badly/#ch6 | why-we-choose-badly |
 | 逆火效应：纠正会适得其反吗 / The backfire effect: do corrections make it worse? | ../psychology/cognition/why-we-believe-wrong-things/#ch9 | why-we-believe-wrong-things |
+| 背景灭绝率与第六次大灭绝 / Background extinction rate and the sixth extinction | ../biology/ecology/what-killed-the-dinosaurs/#ch10 | what-killed-the-dinosaurs |
 | 双语孩子：每种语言跟着输入份额走，总词汇不少 / Bilingual children: each language follows its share of input, total vocabulary keeps pace | ../childhood/learning/how-children-learn-to-talk/#ch6 | how-children-learn-to-talk |
 | 复杂器官怎么一步步进化：眼睛 / How complex organs evolve step by step: the eye | ../biology/ecology/how-evolution-works/#ch7 | how-evolution-works |
 | 伴侣研究的前沿：还不知道什么 / The frontier of couples research: what is not known | ../psychology/social/what-couples-arguments-predict/#ch11 | what-couples-arguments-predict |
@@ -3370,6 +3424,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 行为科学的重复记录：哪些结论站住了 / The replication record of behavioural science: what held up | ../psychology/decision/why-we-choose-badly/#ch7 | why-we-choose-badly |
 | 脑图谱与脑机接口的前沿（2026） / The frontier of brain mapping and brain–computer interfaces (2026) | ../psychology/cognition/how-the-brain-divides-its-work/#ch10 | how-the-brain-divides-its-work |
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
+| 恐龙灭绝：还没有答案的（2026） / Dinosaur extinction: open questions (2026) | ../biology/ecology/what-killed-the-dinosaurs/#ch11 | what-killed-the-dinosaurs |
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | ../childhood/parenting/discipline-that-works/#ch10 | discipline-that-works |
 | 儿童画研究的前沿（2026） / The frontier of research on children's drawing (2026) | ../childhood/learning/why-children-draw-that-way/#ch9 | why-children-draw-that-way |
 | 幼儿情绪研究的前沿（2026） / The frontier of research on young children's emotions (2026) | ../childhood/mind/why-children-melt-down/#ch10 | why-children-melt-down |
@@ -3403,6 +3458,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 经纬网 / Latitude & longitude | ../earth/geo/latitude-longitude/#step1 | latitude-longitude#step1 |
 | 地球公转与四季 / Earth's orbit & the seasons | ../earth/astronomy/seasons-orbit/#step2 | seasons-orbit#step2 |
 | 大气环流与季风 / Atmospheric circulation & monsoons | ../earth/climate/atmospheric-circulation/#step2 | atmospheric-circulation#step2 |
+| 极光的颜色：谁来得及发光 / The colours of the aurora: which atoms get to shine | ../earth/astronomy/what-causes-the-northern-lights/#ch2 | what-causes-the-northern-lights |
 | 碳循环 / The carbon cycle | ../earth/climate/carbon-cycle/#step2 | carbon-cycle#step2 |
 | 气候能量账本 / Climate energy budget | ../earth/climate/climate-energy/#step2 | climate-energy#step2 |
 | 气候反馈 · 放大或削弱初始升温 / Climate feedbacks · amplifying or damping the first warming | ../earth/climate/climate-feedback/#step2 | climate-feedback#step2 |
@@ -3420,6 +3476,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 冷却快慢与晶体大小 / Cooling rate and crystal size | ../earth/geo/how-rocks-form/#ch3 | how-rocks-form |
 | 温室效应：一层只挡红外的大气 / Greenhouse effect: one infrared-absorbing layer | ../earth/climate/why-the-planet-warms/#ch2 | why-the-planet-warms |
 | 阳历、阴历和阴阳合历 / Solar, lunar and lunisolar calendars | ../earth/astronomy/how-calendars-keep-time/#ch2 | how-calendars-keep-time |
+| 磁层与磁镜：为什么不会直接灌进来 / The magnetosphere and the magnetic mirror | ../earth/astronomy/what-causes-the-northern-lights/#ch4 | what-causes-the-northern-lights |
 | 主序寿命：越重越短命 / Main-sequence lifetime: heavy stars die young | ../earth/astronomy/how-stars-live-and-die/#ch3 | how-stars-live-and-die |
 | 矩震级 / Moment magnitude | ../earth/geo/what-magnitude-means/#ch2 | what-magnitude-means |
 | 副热带环流与西边界急流：黑潮和湾流 / Ocean gyres and western jets: the Gulf Stream and the Kuroshio | ../earth/climate/how-ocean-currents-work/#ch3 | how-ocean-currents-work |
@@ -3430,11 +3487,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 格里高利历改革 / The Gregorian calendar reform | ../earth/astronomy/how-calendars-keep-time/#ch4 | how-calendars-keep-time |
 | 赫罗图与星团定年 / The Hertzsprung–Russell diagram and cluster ages | ../earth/astronomy/how-stars-live-and-die/#ch4 | how-stars-live-and-die |
 | 烈度与衰减 / Intensity and attenuation | ../earth/geo/what-magnitude-means/#ch3 | what-magnitude-means |
+| 磁尾与亚暴：攒够了才放 / The magnetic tail and substorms: load, then release | ../earth/astronomy/what-causes-the-northern-lights/#ch5 | what-causes-the-northern-lights |
 | 从尘埃到行星：星子与吸积 / From dust to planets: planetesimals and accretion | ../earth/astronomy/how-the-solar-system-formed/#ch4 | how-the-solar-system-formed |
 | 岩石循环的多条路径 / Paths through the rock cycle | ../earth/geo/how-rocks-form/#ch6 | how-rocks-form |
 | 大潮和小潮 / Spring and neap tides | ../earth/astronomy/what-causes-tides/#ch4 | what-causes-tides |
 | 温盐环流：冷而咸的水沉进深海 / Thermohaline circulation: cold, salty water sinks | ../earth/climate/how-ocean-currents-work/#ch4 | how-ocean-currents-work |
 | 无潮点和旋转的潮波 / Amphidromic points and rotating tides | ../earth/astronomy/what-causes-tides/#ch5 | what-causes-tides |
+| 极光圈与 Kp 指数 / The auroral oval and the Kp index | ../earth/astronomy/what-causes-the-northern-lights/#ch6 | what-causes-the-northern-lights |
 | “已经饱和”与对数强迫 / "Already saturated" and logarithmic forcing | ../earth/climate/why-the-planet-warms/#ch4 | why-the-planet-warms |
 | 上升流与渔场 / Upwelling and fishing grounds | ../earth/climate/how-ocean-currents-work/#ch6 | how-ocean-currents-work |
 | 最内稳定圆轨道与光子球 / Innermost stable orbit and the photon sphere | ../earth/astronomy/what-is-a-black-hole/#ch4 | what-is-a-black-hole |
@@ -3445,6 +3504,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 白矮星、简并压与钱德拉塞卡极限 / White dwarfs, degeneracy pressure and the Chandrasekhar limit | ../earth/astronomy/how-stars-live-and-die/#ch6 | how-stars-live-and-die |
 | 弹簧木块网格（Burridge–Knopoff / OFC） / Spring-block sheet (Burridge–Knopoff / OFC) | ../earth/geo/what-magnitude-means/#ch5 | what-magnitude-means |
 | 气候反馈：一度变三度 / Climate feedbacks: one degree becomes three | ../earth/climate/why-the-planet-warms/#ch5 | why-the-planet-warms |
+| 太阳风与日冕物质抛射：多久到，准不准 / Solar wind and coronal mass ejections: when they arrive | ../earth/astronomy/what-causes-the-northern-lights/#ch7 | what-causes-the-northern-lights |
 | 核心塌缩超新星与中子星 / Core-collapse supernovae and neutron stars | ../earth/astronomy/how-stars-live-and-die/#ch8 | how-stars-live-and-die |
 | 厄尔尼诺和拉尼娜 / El Niño and La Niña | ../earth/climate/how-ocean-currents-work/#ch8 | how-ocean-currents-work |
 | 大碰撞：月球的来历 / The giant impact: how the Moon formed | ../earth/astronomy/how-the-solar-system-formed/#ch7 | how-the-solar-system-formed |
@@ -3454,6 +3514,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 二十四节气 / The 24 solar terms | ../earth/astronomy/how-calendars-keep-time/#ch8 | how-calendars-keep-time |
 | 农历的闰月 / The Chinese leap month | ../earth/astronomy/how-calendars-keep-time/#ch9 | how-calendars-keep-time |
 | 地质年代表 / The geological time scale | ../earth/geo/how-rocks-form/#ch9 | how-rocks-form |
+| 太阳风暴的风险：电网、卫星、导航 / Solar storm risk: grids, satellites and GPS | ../earth/astronomy/what-causes-the-northern-lights/#ch8 | what-causes-the-northern-lights |
 | 引力时间膨胀与引力红移 / Gravitational time dilation and redshift | ../earth/astronomy/what-is-a-black-hole/#ch6 | what-is-a-black-hole |
 | 古登堡—里克特定律 / Gutenberg–Richter law | ../earth/geo/what-magnitude-means/#ch6 | what-magnitude-means |
 | 陨石定年：太阳系的年龄 / Dating meteorites: the age of the Solar System | ../earth/astronomy/how-the-solar-system-formed/#ch8 | how-the-solar-system-formed |
@@ -3461,6 +3522,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 为什么敏感度的区间这么宽 / Why the climate sensitivity range is so wide | ../earth/climate/why-the-planet-warms/#ch6 | why-the-planet-warms |
 | 恒星核合成：元素从哪来 / Stellar nucleosynthesis: where elements come from | ../earth/astronomy/how-stars-live-and-die/#ch9 | how-stars-live-and-die |
 | 分潮与潮汐表 / Tidal constituents and tide tables | ../earth/astronomy/what-causes-tides/#ch8 | what-causes-tides |
+| 别的行星的极光与没弄懂的事（2026） / Auroras elsewhere and open questions (2026) | ../earth/astronomy/what-causes-the-northern-lights/#ch10 | what-causes-the-northern-lights |
 | 黑洞的影子 / The black hole shadow | ../earth/astronomy/what-is-a-black-hole/#ch7 | what-is-a-black-hole |
 | 历法里还没定下来的事（2026） / What is still unsettled in calendars (2026) | ../earth/astronomy/how-calendars-keep-time/#ch10 | how-calendars-keep-time |
 | 测年前沿（2026） / The frontier of dating rocks (2026) | ../earth/geo/how-rocks-form/#ch10 | how-rocks-form |
@@ -4695,7 +4757,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-408 个页面拥有 1925 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+417 个页面拥有 1987 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -5522,7 +5584,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 深链 |
 | --- | --- |
 | 正态分布与中心极限定理 / Normal distributions & CLT | `probability/statistics/central-limit-theorem/#step2` |
-| 方差 / Variance | `probability/statistics/central-limit-theorem/#step3` |
 
 ### Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle
 
@@ -7078,6 +7139,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 颜料色与结构色：吸收，还是干涉 / Pigment and structural colour: absorption or interference | `arts/colour/what-colour-is/#ch7` |
 | 颜色的前沿：量子点、色觉基因治疗与新颜色 / The colour frontier: quantum dots, gene therapy for colour vision and a new colour | `arts/colour/what-colour-is/#ch8` |
 
+### 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works
+
+`arts/film/how-film-editing-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 似动与闪烁融合 / Apparent motion and flicker fusion | `arts/film/how-film-editing-works/#ch1` |
+| 连贯剪辑与切的种类 / Continuity editing and types of cuts | `arts/film/how-film-editing-works/#ch3` |
+| 180 度轴线 / The 180-degree rule | `arts/film/how-film-editing-works/#ch4` |
+| 剪辑盲与变化盲 / Edit blindness and change blindness | `arts/film/how-film-editing-works/#ch7` |
+| 蒙太奇与库里肖夫效应 / Montage and the Kuleshov effect | `arts/film/how-film-editing-works/#ch8` |
+| 平均镜头长度 / Average shot length | `arts/film/how-film-editing-works/#ch9` |
+| 剪辑的前沿 / Open questions about film editing | `arts/film/how-film-editing-works/#ch10` |
+
 ### 为什么有些音放在一起好听 / Why Some Notes Sound Good Together
 
 `arts/music/why-notes-sound-good-together/` · essay
@@ -7093,6 +7168,34 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 为什么一个八度是十二个音 / Why twelve notes to the octave | `arts/music/why-notes-sound-good-together/#ch7` |
 | 十二平均律与纯律 / Equal temperament and just intonation | `arts/music/why-notes-sound-good-together/#ch8` |
 | 协和偏好与文化 / Consonance preference and culture | `arts/music/why-notes-sound-good-together/#ch9` |
+
+### 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
+
+`arts/music/why-rhythm-moves-us/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 节奏、节拍与拍号 / Rhythm, beat, metre and time signatures | `arts/music/why-rhythm-moves-us/#ch3` |
+| 切分音与想动的感觉 / Syncopation and groove | `arts/music/why-rhythm-moves-us/#ch4` |
+| 复节奏 / Polyrhythm | `arts/music/why-rhythm-moves-us/#ch5` |
+| 摇摆比与微小时间差 / Swing ratio and microtiming | `arts/music/why-rhythm-moves-us/#ch6` |
+| 跟拍子：预测与误差修正 / Tapping in time: prediction and error correction | `arts/music/why-rhythm-moves-us/#ch7` |
+| 各地怎么数拍子 / How traditions count beats | `arts/music/why-rhythm-moves-us/#ch10` |
+| 节奏的前沿，和怎么给一首歌数拍子 / Open questions about rhythm, and how to count a song | `arts/music/why-rhythm-moves-us/#ch11` |
+
+### 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture?
+
+`arts/visual/how-a-camera-makes-a-picture/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 曝光三要素：光圈、快门、ISO 按档互换 / The exposure triangle: trading aperture, shutter and ISO in stops | `arts/visual/how-a-camera-makes-a-picture/#ch7` |
+| 景深：多小的光斑算清楚 / Depth of field: how small a disc counts as sharp | `arts/visual/how-a-camera-makes-a-picture/#ch3` |
+| 快门速度与运动模糊 / Shutter speed and motion blur | `arts/visual/how-a-camera-makes-a-picture/#ch4` |
+| ISO 是放大，不是更敏感 / ISO is gain, not sensitivity | `arts/visual/how-a-camera-makes-a-picture/#ch6` |
+| 拜耳滤镜、去马赛克与白平衡 / Bayer filter, demosaicing and white balance | `arts/visual/how-a-camera-makes-a-picture/#ch8` |
+| 计算摄影：连拍叠加与算出来的虚化 / Computational photography: merged bursts and synthetic blur | `arts/visual/how-a-camera-makes-a-picture/#ch9` |
+| 照片还是不是记录：规则与前沿（2026） / When is a photo still a record: rules and the frontier (2026) | `arts/visual/how-a-camera-makes-a-picture/#ch10` |
 
 ### 一张平的画，为什么看着有远近？ / How Does Perspective Work?
 
@@ -7150,6 +7253,34 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 生命树：人是猴子变的吗 / The tree of life: did humans evolve from monkeys? | `biology/ecology/how-evolution-works/#ch6` |
 | 复杂器官怎么一步步进化：眼睛 / How complex organs evolve step by step: the eye | `biology/ecology/how-evolution-works/#ch7` |
 | 进化生物学的前沿（2026） / The frontier of evolutionary biology (2026) | `biology/ecology/how-evolution-works/#ch10` |
+
+### 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+`biology/ecology/what-killed-the-dinosaurs/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 西格诺尔–利普斯效应 / The Signor–Lipps effect | `biology/ecology/what-killed-the-dinosaurs/#ch2` |
+| 铱层与小行星撞击说 / The iridium layer and the impact hypothesis | `biology/ecology/what-killed-the-dinosaurs/#ch3` |
+| 希克苏鲁伯陨石坑 / The Chicxulub crater | `biology/ecology/what-killed-the-dinosaurs/#ch4` |
+| 撞击冬天 / Impact winter | `biology/ecology/what-killed-the-dinosaurs/#ch6` |
+| 五次生物大灭绝 / The five mass extinctions | `biology/ecology/what-killed-the-dinosaurs/#ch9` |
+| 背景灭绝率与第六次大灭绝 / Background extinction rate and the sixth extinction | `biology/ecology/what-killed-the-dinosaurs/#ch10` |
+| 恐龙灭绝：还没有答案的（2026） / Dinosaur extinction: open questions (2026) | `biology/ecology/what-killed-the-dinosaurs/#ch11` |
+
+### 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean?
+
+`chemistry/matter/what-plastic-is/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 聚合：小分子连成长短不一的链 / Polymerisation: small molecules joined into chains of uneven length | `chemistry/matter/what-plastic-is/#ch2` |
+| 塑料的玻璃化转变和结晶 / Glass transition and crystals in plastics | `chemistry/matter/what-plastic-is/#ch4` |
+| 瓶底三角里的塑料编号 / The recycling numbers on plastic | `chemistry/matter/what-plastic-is/#ch6` |
+| 塑料能留多久，“450 年”从哪来 / How long plastic lasts, and where 450 years comes from | `chemistry/matter/what-plastic-is/#ch7` |
+| 微塑料：怎么量，有没有害 / Microplastics: how they are measured and whether they do harm | `chemistry/matter/what-plastic-is/#ch9` |
+| 回收的逐圈损失和降级回收 / Recycling losses and downcycling | `chemistry/matter/what-plastic-is/#ch10` |
+| 塑料的前沿：可降解塑料和酶法回收（2026） / The frontier of plastics: biodegradable plastics and enzyme recycling (2026) | `chemistry/matter/what-plastic-is/#ch11` |
 
 ### 原子为什么会粘在一起 / Why Atoms Stick Together
 
@@ -7867,6 +7998,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 陨石定年：太阳系的年龄 / Dating meteorites: the age of the Solar System | `earth/astronomy/how-the-solar-system-formed/#ch8` |
 | 行星形成的前沿（2026） / Open questions about planet formation (2026) | `earth/astronomy/how-the-solar-system-formed/#ch10` |
 
+### 极光是怎么形成的，太阳风暴有多危险 / What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field
+
+`earth/astronomy/what-causes-the-northern-lights/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 极光的颜色：谁来得及发光 / The colours of the aurora: which atoms get to shine | `earth/astronomy/what-causes-the-northern-lights/#ch2` |
+| 磁层与磁镜：为什么不会直接灌进来 / The magnetosphere and the magnetic mirror | `earth/astronomy/what-causes-the-northern-lights/#ch4` |
+| 磁尾与亚暴：攒够了才放 / The magnetic tail and substorms: load, then release | `earth/astronomy/what-causes-the-northern-lights/#ch5` |
+| 极光圈与 Kp 指数 / The auroral oval and the Kp index | `earth/astronomy/what-causes-the-northern-lights/#ch6` |
+| 太阳风与日冕物质抛射：多久到，准不准 / Solar wind and coronal mass ejections: when they arrive | `earth/astronomy/what-causes-the-northern-lights/#ch7` |
+| 太阳风暴的风险：电网、卫星、导航 / Solar storm risk: grids, satellites and GPS | `earth/astronomy/what-causes-the-northern-lights/#ch8` |
+| 别的行星的极光与没弄懂的事（2026） / Auroras elsewhere and open questions (2026) | `earth/astronomy/what-causes-the-northern-lights/#ch10` |
+
 ### 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 
 `earth/astronomy/what-causes-tides/` · essay
@@ -8328,6 +8473,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 离火以后还在熟：余温和静置 / Still cooking off the heat: carry-over and resting | `food/cooking/why-cooking-times-vary/#ch6` |
 | 杀菌是温度乘时间：D 值和 z 值 / Killing bacteria is temperature times time: D and z values | `food/cooking/why-cooking-times-vary/#ch9` |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | `food/cooking/why-cooking-times-vary/#ch10` |
+
+### 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour
+
+`food/drinks/how-coffee-and-tea-extract/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 萃取率和浓度：一杯咖啡的两个数 / Extraction yield and strength: the two numbers of a cup | `food/drinks/how-coffee-and-tea-extract/#ch1` |
+| 快冲洗、慢扩散：咖啡是怎么溶出来的 / Fast rinse, slow diffusion: how coffee dissolves | `food/drinks/how-coffee-and-tea-extract/#ch2` |
+| 意式咖啡的通道效应 / Channelling in espresso | `food/drinks/how-coffee-and-tea-extract/#ch5` |
+| 六大茶类：差在哪一步 / The six types of tea, by deciding step | `food/drinks/how-coffee-and-tea-extract/#ch7` |
+| 茶为什么会涩 / Why tea is astringent | `food/drinks/how-coffee-and-tea-extract/#ch8` |
+| 咖啡因：一杯有多少，留多久 / Caffeine: how much is in a cup and how long it stays | `food/drinks/how-coffee-and-tea-extract/#ch9` |
+| 咖啡和茶的前沿与争议 / Open questions about coffee and tea | `food/drinks/how-coffee-and-tea-extract/#ch10` |
 
 ### 辣为什么不是一种味道 / Why Spicy Is Not a Taste
 
@@ -8820,6 +8979,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 整数规划与分支定界：为什么整数难 / Integer programming and branch and bound: why whole numbers are hard | `math/calculus/the-best-under-constraints/#ch7` |
 | 最优化的前沿：内点法、一阶求解器、学出来的启发式（2026） / The optimisation frontier: interior points, first-order solvers, learned heuristics (2026) | `math/calculus/the-best-under-constraints/#ch8` |
 
+### 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity
+
+`math/calculus/what-is-eulers-number/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 付息越来越勤，逼近自然常数 e / Euler's number e: the limit of ever more frequent interest | `math/calculus/what-is-eulers-number/#ch2` |
+| eˣ 的陡度等于高度 / eˣ is its own slope | `math/calculus/what-is-eulers-number/#ch3` |
+| 自然对数 ln：长到 b 要多久 / The natural logarithm ln: the time to grow to b | `math/calculus/what-is-eulers-number/#ch4` |
+| 1/e 与 37%：全部落空、错排和最佳选择 / 1/e and 37%: all misses, derangements and the best choice | `math/calculus/what-is-eulers-number/#ch6` |
+| 指数衰减：冷却、药物、放射性是一个方程 / Exponential decay: cooling, medicine and radioactivity in one equation | `math/calculus/what-is-eulers-number/#ch7` |
+| 欧拉恒等式：转半圈到 −1 / Euler's identity: half a turn to −1 | `math/calculus/what-is-eulers-number/#ch8` |
+| 前沿：e、π 与沙努埃尔猜想（2026 年 12 月） / Frontier: e, π and Schanuel's conjecture (December 2026) | `math/calculus/what-is-eulers-number/#ch10` |
+
 ### 一张大表里到底有多少信息 / How Much Is Really in a Big Table?
 
 `math/linear-algebra/how-much-is-in-a-table/` · essay
@@ -8969,6 +9142,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 断点回归：门槛两边的人 / Regression discontinuity: people on either side of a cut-off | `probability/inference/how-we-know-what-causes-what/#ch5` |
 | 统计功效与可重复性危机 / Statistical power and the replication crisis | `probability/inference/how-we-know-what-causes-what/#ch6` |
 | 因果推断的前沿（2026） / The frontier of causal inference (2026) | `probability/inference/how-we-know-what-causes-what/#ch7` |
+
+### 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+`probability/statistics/what-standard-deviation-means/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 标准差怎么算：六步 / How to calculate standard deviation | `probability/statistics/what-standard-deviation-means/#ch2` |
+| 方差 / Variance | `probability/statistics/what-standard-deviation-means/#ch4` |
+| 为什么除以 n−1：贝塞尔校正 / Why divide by n − 1: Bessel's correction | `probability/statistics/what-standard-deviation-means/#ch5` |
+| 68–95–99.7 法则和切比雪夫不等式 / The 68–95–99.7 rule and Chebyshev's inequality | `probability/statistics/what-standard-deviation-means/#ch6` |
+| 标准差和标准误的区别 / Standard deviation vs standard error | `probability/statistics/what-standard-deviation-means/#ch8` |
+| 两份误差合起来：互不相干时按平方相加 / Combining two errors: squares add when they are unrelated | `probability/statistics/what-standard-deviation-means/#ch9` |
+| 异常值和稳健的散布量：MAD / Outliers and robust spread: the MAD | `probability/statistics/what-standard-deviation-means/#ch10` |
 
 ### 随机游走与布朗运动 / Random Walks and Brownian Motion
 

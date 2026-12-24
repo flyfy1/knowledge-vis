@@ -11,6 +11,11 @@
    "from": "s2e",
    "to": "how-bread-rises",
    "anchor": "ch4"
+  },
+  {
+   "from": "s2e",
+   "to": "what-plastic-is",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -64,6 +69,15 @@
     {
      "from": "ch4",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-coffee-and-tea-extract",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step1"
     }
    ]
   },

@@ -26,7 +26,7 @@ const STR = {
     nav1: "1 方差是散开程度",
     s1step: "第 1 步 · ",
     s1k: "方差是散开程度",
-    s1e: "<b>这一步回答：风险能不能用一个数来量？</b>能：方差量的就是结果离平均有多散。平均都是 5%，一个挤在 5% 附近，一个铺到 −10% 到 +20%，后者的方差大得多。方差说的是散开程度，不是好坏——散得开，意味着既可能更好，也可能更糟。拖动波动幅度，看方差怎么变。",
+    s1e: "<b>这一步回答：风险能不能用一个数来量？</b>能：方差量的就是结果离平均有多散。平均都是 5%，一个挤在 5% 附近，一个铺到 −10% 到 +20%，后者的方差大得多。方差说的是散开程度，不是好坏——散得开，意味着既可能更好，也可能更糟。拖动波动幅度，看方差怎么变。把方差换回原来的单位，就是标准差，见<a href=\"../../../probability/statistics/what-standard-deviation-means/#ch1\">《标准差和方差的区别》第 1 章</a>。",
     s1cv: "平均同为 5%，波动幅度越大，分布越铺开",
     lblSpread: "波动幅度（%）",
     s1ro: "平均仍是 5%，波动幅度 {w}%：均匀分布的方差约 {v}（方差 = 幅度² ÷ 3）。幅度越大，方差越大，单年结果越不可预测。",
@@ -101,7 +101,8 @@ const STR = {
     "site.bl.7": "<a href=\"../../derivatives/what-the-wheel-earns/\">卖期权收租：The Wheel 到底赚了多少</a>：<a href=\"../../derivatives/what-the-wheel-earns/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.8": "<a href=\"../../planning/how-long-will-the-money-last/\">存的钱够花多少年</a>：<a href=\"../../planning/how-long-will-the-money-last/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.9": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：→ <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.10": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch4\">该文第 4 章</a>"
+    "site.bl.10": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../../probability/statistics/what-standard-deviation-means/#ch11\">该文第 11 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.11": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch4\">该文第 4 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -128,7 +129,7 @@ const STR = {
     nav1: "1 Variance is spread",
     s1step: "Step 1 · ",
     s1k: "Variance is spread",
-    s1e: "<b>This step answers: can risk be measured with one number?</b> Yes: variance measures how spread out outcomes are around the mean. Two distributions can both average 5%, one hugging 5% and the other spread from −10% to +20%; the second has far larger variance. Variance speaks of spread, not of good or bad — wider spread means possibly better and possibly worse. Drag the swing and watch the variance move.",
+    s1e: "<b>This step answers: can risk be measured with one number?</b> Yes: variance measures how spread out outcomes are around the mean. Two distributions can both average 5%, one hugging 5% and the other spread from −10% to +20%; the second has far larger variance. Variance speaks of spread, not of good or bad — wider spread means possibly better and possibly worse. Drag the swing and watch the variance move. Put variance back into the original units and you have the standard deviation; see <a href=\"../../../probability/statistics/what-standard-deviation-means/#ch1\">Standard Deviation vs Variance, chapter 1</a>.",
     s1cv: "Same mean of 5%; a bigger swing spreads the distribution wider",
     lblSpread: "Swing (%)",
     s1ro: "Mean still 5%, swing {w}%: the uniform distribution's variance is about {v} (variance = swing² ÷ 3). A bigger swing means bigger variance and a less predictable single year.",
@@ -203,7 +204,8 @@ const STR = {
     "site.bl.7": "<a href=\"../../derivatives/what-the-wheel-earns/\">Renting Out a Stock: What the Wheel Really Earns</a>: <a href=\"../../derivatives/what-the-wheel-earns/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.8": "<a href=\"../../planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: <a href=\"../../planning/how-long-will-the-money-last/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.9": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.10": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch4\">its chapter 4</a>"
+    "site.bl.10": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>: <a href=\"../../../probability/statistics/what-standard-deviation-means/#ch11\">its chapter 11</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.11": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch4\">its chapter 4</a>"
   }
 };
 

@@ -132,6 +132,15 @@
    ]
   },
   {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "why-we-believe-wrong-things",
    "links": [
     {

@@ -296,7 +296,7 @@ k8: "常见问题"
 
 速度和磁场不垂直会怎样？ {#x8h5 .sub tag=h3 i18n=text}
 
-粒子走螺旋线：垂直于磁场的那部分速度让它转圈，沿磁场的那部分让它匀速前进。太阳来的带电粒子就这样绕着地球的磁感线进入高层大气，引起极光（<a class="xlink" href="https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field" rel="noopener">OpenStax</a>）。 {#x8p6 .explain}
+粒子走螺旋线：垂直于磁场的那部分速度让它转圈，沿磁场的那部分让它匀速前进。有些带电粒子就这样绕着地球的磁感线落进高层大气，引起极光（<a class="xlink" href="https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field" rel="noopener">OpenStax</a>）。不过夜里明亮的极光，电子多半来自地球背后被太阳风拉长的磁尾，不是从太阳直接灌进两极的（[[what-causes-the-northern-lights#ch4|为什么不会直接灌进来]]）。 {#x8p6 .explain}
 
 洛伦兹力和电场力有什么不同？ {#x8h7 .sub tag=h3 i18n=text}
 

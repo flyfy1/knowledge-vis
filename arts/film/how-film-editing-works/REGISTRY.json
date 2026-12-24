@@ -1,0 +1,253 @@
+{
+  "slug": "how-film-editing-works",
+  "path": "arts/film/how-film-editing-works/",
+  "category": "arts",
+  "subtopic": "film",
+  "stage": "senior",
+  "title": {
+    "zh": "蒙太奇是什么：剪辑为什么看着不跳",
+    "en": "Types of Cuts and the Kuleshov Effect: How Film Editing Works"
+  },
+  "desc": {
+    "zh": "电影几秒就换一次画面，观众却常常没注意到。从一秒 24 张静止的画讲到剪辑的种类、180 度轴线、动作中剪、库里肖夫效应和蒙太奇，再看镜头百年来怎样先变长、再变短。七个可以动手的模型。",
+    "en": "Films change picture every few seconds, yet we rarely notice. Try the types of cuts, the 180-degree rule, match on action, montage and the Kuleshov effect."
+  },
+  "tags": [
+    {
+      "zh": "电影",
+      "en": "Film"
+    },
+    {
+      "zh": "电影剪辑",
+      "en": "Film Editing"
+    },
+    {
+      "zh": "蒙太奇",
+      "en": "Montage"
+    },
+    {
+      "zh": "注意力",
+      "en": "Attention"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "apparent-motion-flicker",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "似动与闪烁融合",
+        "en": "Apparent motion and flicker fusion"
+      },
+      "desc": {
+        "zh": "静止的画隔几十毫秒换一张，大脑就看出运动；光亮灭得够快就不觉得闪。两件事需要的速度不同，都不靠“视觉暂留”。",
+        "en": "Still pictures a few tens of milliseconds apart are seen as motion, and light that flashes fast enough looks steady. The two need different speeds, and neither is explained by persistence of vision."
+      },
+      "aliases": {
+        "zh": [
+          "似动现象",
+          "视觉暂留是真的吗",
+          "电影为什么每秒24帧",
+          "闪烁融合频率",
+          "为什么电影会动"
+        ],
+        "en": [
+          "apparent motion",
+          "persistence of vision myth",
+          "why is film 24 fps",
+          "flicker fusion",
+          "phi phenomenon"
+        ]
+      },
+      "relatedPages": [
+        "how-pixels-reach-a-screen",
+        "sampling"
+      ]
+    },
+    {
+      "id": "continuity-editing",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "连贯剪辑与切的种类",
+        "en": "Continuity editing and types of cuts"
+      },
+      "desc": {
+        "zh": "换场、场内切、动作中切、视线切；让新画面回答旧画面留下的问题，切口就不显眼。",
+        "en": "Scene changes, cuts within a scene, matches on action and eyeline matches: a cut hides when the new picture answers a question left by the old one."
+      },
+      "aliases": {
+        "zh": [
+          "连贯剪辑",
+          "剪辑的种类",
+          "跳切",
+          "正反打",
+          "动作中切",
+          "接动作"
+        ],
+        "en": [
+          "types of cuts in film",
+          "continuity editing",
+          "jump cut",
+          "match on action",
+          "eyeline match",
+          "shot reverse shot"
+        ]
+      },
+      "relatedPages": [
+        "what-switching-tasks-costs"
+      ]
+    },
+    {
+      "id": "axis-of-action",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "180 度轴线",
+        "en": "The 180-degree rule"
+      },
+      "desc": {
+        "zh": "机位留在两人连线的一侧，左右就不变。这是约定，不是眼睛的定律；小津用的是一整圈。",
+        "en": "Keep every camera on one side of the line between two people and left stays left. It is a convention, not a law of the eye; Ozu used the whole circle."
+      },
+      "aliases": {
+        "zh": [
+          "180度规则",
+          "轴线规则",
+          "越轴",
+          "跳轴"
+        ],
+        "en": [
+          "180 degree rule",
+          "axis of action",
+          "crossing the line film",
+          "line of action"
+        ]
+      },
+      "relatedPages": [
+        "how-perspective-works"
+      ]
+    },
+    {
+      "id": "edit-change-blindness",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "剪辑盲与变化盲",
+        "en": "Edit blindness and change blindness"
+      },
+      "desc": {
+        "zh": "专门去数，人还是漏掉约六分之一的切；没被注意的东西换了也看不出，除非事先有人提醒。",
+        "en": "Even when counting, people miss about one cut in six; a change in something unattended goes unseen unless people are told to look for it."
+      },
+      "aliases": {
+        "zh": [
+          "变化盲",
+          "无意视盲",
+          "剪辑盲",
+          "穿帮镜头为什么看不出来"
+        ],
+        "en": [
+          "change blindness",
+          "inattentional blindness",
+          "edit blindness",
+          "why we miss continuity errors"
+        ]
+      },
+      "relatedPages": [
+        "memory-attention",
+        "signal-detection"
+      ]
+    },
+    {
+      "id": "montage-kuleshov",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "蒙太奇与库里肖夫效应",
+        "en": "Montage and the Kuleshov effect"
+      },
+      "desc": {
+        "zh": "同一张没有表情的脸，接上不同画面会被读出不同心情；原片已失，重做的结果有强有弱。",
+        "en": "The same blank face is read differently next to different pictures. The original film is lost, and repeats have given mixed results."
+      },
+      "aliases": {
+        "zh": [
+          "蒙太奇是什么意思",
+          "库里肖夫效应",
+          "苏联蒙太奇",
+          "爱森斯坦"
+        ],
+        "en": [
+          "kuleshov effect",
+          "what is montage in film",
+          "soviet montage",
+          "eisenstein montage"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "average-shot-length",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "平均镜头长度",
+        "en": "Average shot length"
+      },
+      "desc": {
+        "zh": "片长除以镜头个数。有声片初期变长到约 10.5 秒，近年约 4.3 秒；长短大致是对数正态分布。",
+        "en": "Running time divided by the number of shots. It rose to about 10.5 seconds with early sound and is about 4.3 in recent films; lengths are roughly lognormal."
+      },
+      "aliases": {
+        "zh": [
+          "平均镜头长度",
+          "镜头越来越短",
+          "电影节奏"
+        ],
+        "en": [
+          "average shot length",
+          "ASL film",
+          "are movie shots getting shorter",
+          "cinemetrics"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "film-editing-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "剪辑的前沿",
+        "en": "Open questions about film editing"
+      },
+      "desc": {
+        "zh": "短视频怎样数镜头、头戴设备里怎样切，以及整部电影、一屋子人时注意力怎样走。",
+        "en": "How to count shots in short video, how to cut for a headset, and how attention moves through a whole film in a full room."
+      },
+      "aliases": {
+        "zh": [
+          "短视频剪辑",
+          "竖屏短视频的镜头长度"
+        ],
+        "en": [
+          "short video shot length",
+          "editing for VR"
+        ]
+      },
+      "relatedPages": [
+        "why-some-things-go-viral"
+      ]
+    }
+  ],
+  "edges": [
+    "sampling>apparent-motion-flicker:connection",
+    "motion-blur>apparent-motion-flicker:connection",
+    "apparent-motion-flicker>continuity-editing:foundation",
+    "continuity-editing>axis-of-action:foundation",
+    "continuity-editing>edit-change-blindness:foundation",
+    "working-memory-attention>edit-change-blindness:foundation",
+    "continuity-editing>montage-kuleshov:connection",
+    "continuity-editing>average-shot-length:connection",
+    "edit-change-blindness>film-editing-frontier:application",
+    "average-shot-length>film-editing-frontier:application"
+  ]
+}

@@ -1,0 +1,277 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-is-eulers-number",
+ "refs": [
+  {
+   "from": "ch1.p5",
+   "to": "exponents-logarithms",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "limits-epsilon",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch2.p7",
+   "to": "compound-interest",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "derivative",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "integral",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p7",
+   "to": "compound-interest",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "logistic-growth",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "taylor-series",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "poisson-process",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch6.p7",
+   "to": "counting-permutations",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.e2",
+   "to": "how-coffee-and-tea-extract",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "how-a-reactor-stays-critical",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "body-in-balance",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "body-in-balance",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "complex-numbers",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.i3",
+   "to": "trigonometry",
+   "anchor": "step8"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "trigonometry",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p15",
+   "to": "fourier",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "central-limit-theorem",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "binomial-normal",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "real-number-line",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "is-the-golden-ratio-real",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "compound-interest",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "complex-numbers",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "exponents-logarithms",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "taylor-series",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "poisson-process",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "limits-epsilon",
+  "derivative",
+  "integral",
+  "counting-permutations",
+  "expected-value",
+  "how-a-reactor-stays-critical",
+  "body-in-balance",
+  "trigonometry",
+  "fourier",
+  "real-number-line"
+ ],
+ "bindings": [
+  "e3",
+  "e5",
+  "inv",
+  "inv4",
+  "ln2",
+  "ch1.yeast",
+  "ch1.yeast100",
+  "ch1.simple",
+  "ch2.n1",
+  "ch2.n2",
+  "ch2.n4",
+  "ch2.n12",
+  "ch2.n365",
+  "ch2.gap365",
+  "ch2.half365",
+  "ch2.nsec",
+  "ch2.d12",
+  "ch2.d15",
+  "ch2.d16",
+  "ch2.r5",
+  "ch2.m5",
+  "ch3.s2",
+  "ch3.s3",
+  "ch3.s27",
+  "ch3.s28",
+  "ch3.se",
+  "ch3.q2",
+  "ch4.ln3",
+  "ch4.lnhalf",
+  "ch4.chk",
+  "ch4.dbl5",
+  "ch5.p5",
+  "ch5.p10",
+  "ch5.inv5",
+  "ch5.inv5d",
+  "ch5.dig20",
+  "ch5.need",
+  "ch6.m10",
+  "ch6.m100",
+  "ch6.m1000",
+  "ch6.d4",
+  "ch6.d5",
+  "ch6.d10",
+  "ch6.e6",
+  "ch6.w2",
+  "ch6.b100",
+  "ch6.p100",
+  "ch6.p100x",
+  "ch6.p100y",
+  "ch6.x3",
+  "ch6.xe",
+  "ch6.x45",
+  "ch7.k",
+  "ch7.tea",
+  "ch7.caf",
+  "ch7.cafLo",
+  "ch7.cafHi",
+  "ch7.cafk",
+  "ch7.iod",
+  "ch7.iodk",
+  "ch7.life",
+  "ch7.e2",
+  "ch7.e3",
+  "ch7.still",
+  "ch7.pred",
+  "ch7.zero",
+  "ch8.a10",
+  "ch8.b10",
+  "ch8.a100",
+  "ch8.b100",
+  "ch8.a1000",
+  "ch8.len10",
+  "ch8.re4",
+  "ch8.re2",
+  "ch8.re6",
+  "ch8.re8",
+  "ch8.re10",
+  "ch8.re12",
+  "ch9.r",
+  "ch9.e2",
+  "ch9.f1",
+  "ch9.f10",
+  "ch9.top",
+  "ch9.topn",
+  "ch10.sum",
+  "ch10.prod"
+ ]
+}

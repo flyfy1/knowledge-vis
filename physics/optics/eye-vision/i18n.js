@@ -149,7 +149,7 @@ const STR = {
     nav6: "老花",
     k6: "老花",
     x6p1: "晶状体随年龄变硬，看近处时鼓不起来，书只好越拿越远，这就是<strong>老花</strong>（老视）。它和看书多少无关，近视的人也会老花。凸透镜替眼睛先收拢一部分光。",
-    s4e: "眼睛最多能加的屈光度叫<strong>调节幅度</strong>，它一年年变小。图里用一条常用的平均经验式：调节幅度 ≈ 18.5 − 0.3 × 年龄（D），最小取 0.5 D；个人差别很大。调节幅度变小，近点就越退越远。看 33 cm 外的书，眼睛要加约 3 D；不够时，<strong>凸透镜</strong>先替眼睛把光收拢一些，补上差额。远视眼也是同一个道理：像点落在视网膜后面，凸透镜把它往前拉。图里的眼轴固定为 17 mm（简化眼的正常值），物体是 33 cm 处的书页，镜片戴在眼前 12 mm。模型让眼睛用尽全部调节；真实的眼睛不到这一步就累了，所以看书吃力会比图里来得早。",
+    s4e: "眼睛最多能加的屈光度叫<strong>调节幅度</strong>，它一年年变小。图里用一条常用的平均经验式：调节幅度 ≈ 18.5 − 0.3 × 年龄（D），最小取 0.5 D；个人差别很大。调节幅度变小，近点就越退越远。看 33 cm 外的书，眼睛要加约 3 D；不够时，<strong>凸透镜</strong>先替眼睛把光收拢一些，补上差额。远视眼也是同一个道理：像点落在视网膜后面，凸透镜把它往前拉。图里的眼轴固定为 17 mm（简化眼的正常值），物体是 33 cm 处的书页，镜片戴在眼前 12 mm。模型让眼睛用尽全部调节；真实的眼睛不到这一步就累了，所以看书吃力会比图里来得早。相机的光圈做的是同一件事，见<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch3\">《相机是怎么拍出一张照片的？》第 3 章</a>。",
     c4eye: "眼睛剖面：看 33 cm 处的书",
     s4lgCurve: "不戴镜的近点（经验式）",
     s4lgTried: "试过的年龄",
@@ -236,11 +236,12 @@ const STR = {
     "site.crumb.sub": "光学",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>：<a href=\"../../../childhood/learning/why-children-draw-that-way/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>：<a href=\"../lens/#step7\">该课第 7 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../why-the-sky-is-blue/#ch10\">该文第 10 章</a>",
-    "site.bl.6": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.2": "<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/\">相机是怎么拍出一张照片的？</a>：<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch3\">该文第 3 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.3": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>：<a href=\"../../../childhood/learning/why-children-draw-that-way/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>：<a href=\"../lens/#step7\">该课第 7 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../why-the-sky-is-blue/#ch10\">该文第 10 章</a>",
+    "site.bl.7": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -390,7 +391,7 @@ const STR = {
     nav6: "Presbyopia",
     k6: "Presbyopia",
     x6p1: "With age the lens stiffens and can no longer bulge enough for close work, so books move further away. That is <strong>presbyopia</strong>. It has nothing to do with how much you read, and it comes to short-sighted people too. A convex lens does part of the gathering for the eye.",
-    s4e: "The most dioptres the eye can add, its <strong>range of accommodation</strong>, shrinks year by year. The graph uses a common average rule of thumb: range ≈ 18.5 − 0.3 × age (in D), never below 0.5 D; individuals vary a lot. As the range shrinks, the near point moves away. Reading at 33 cm takes about 3 D of extra power; when the eye cannot supply it, a <strong>convex lens</strong> gathers the light a little first and makes up the difference. Long sight works the same way: the image point lands behind the retina and a convex lens pulls it forward. In the figure the axial length is 17 mm, normal for this reduced eye, the object is a page 33 cm away, and the glasses sit 12 mm in front of the eye. The model lets the eye use its whole range; real eyes tire before that, so reading gets hard earlier than in the figure.",
+    s4e: "The most dioptres the eye can add, its <strong>range of accommodation</strong>, shrinks year by year. The graph uses a common average rule of thumb: range ≈ 18.5 − 0.3 × age (in D), never below 0.5 D; individuals vary a lot. As the range shrinks, the near point moves away. Reading at 33 cm takes about 3 D of extra power; when the eye cannot supply it, a <strong>convex lens</strong> gathers the light a little first and makes up the difference. Long sight works the same way: the image point lands behind the retina and a convex lens pulls it forward. In the figure the axial length is 17 mm, normal for this reduced eye, the object is a page 33 cm away, and the glasses sit 12 mm in front of the eye. The model lets the eye use its whole range; real eyes tire before that, so reading gets hard earlier than in the figure. A camera’s aperture does the same; see <a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch3\">How Does a Camera Make a Picture?, chapter 3</a>.",
     c4eye: "Cross-section: reading a page 33 cm away",
     s4lgCurve: "near point without glasses (rule of thumb)",
     s4lgTried: "ages tried",
@@ -477,11 +478,12 @@ const STR = {
     "site.crumb.sub": "Optics",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">Why Do Children Draw That Way?</a>: <a href=\"../../../childhood/learning/why-children-draw-that-way/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>: <a href=\"../lens/#step7\">its step 7</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../why-the-sky-is-blue/#ch10\">its chapter 10</a>",
-    "site.bl.6": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.2": "<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/\">How Does a Camera Make a Picture?</a>: <a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch3\">its chapter 3</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.3": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">Why Do Children Draw That Way?</a>: <a href=\"../../../childhood/learning/why-children-draw-that-way/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>: <a href=\"../lens/#step7\">its step 7</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../why-the-sky-is-blue/#ch10\">its chapter 10</a>",
+    "site.bl.7": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

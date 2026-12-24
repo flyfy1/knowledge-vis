@@ -1,0 +1,26 @@
+<figure class="lab" id="lab7">
+  <h3 data-i18n="ch7.model.title"></h3>
+  <p class="how" data-i18n="ch7.model.how"></p>
+  <div class="ctl">
+    <span class="seg" role="radiogroup" data-i18n-aria="ch7.ctl.light"><span class="lbl" data-i18n="ch7.ctl.light"></span>
+      <label><input type="radio" name="c7light" value="sun"><span data-i18n="ch7.ctl.sun"></span></label>
+      <label><input type="radio" name="c7light" value="cloud" checked><span data-i18n="ch7.ctl.cloud"></span></label>
+      <label><input type="radio" name="c7light" value="room"><span data-i18n="ch7.ctl.room"></span></label>
+    </span>
+  </div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch7.ctl.n"></span><input type="range" id="c7N" min="0" max="8" step="1" value="0"><output id="c7No" for="c7N"></output></label>
+    <label class="rng"><span data-i18n="ch7.ctl.t"></span><input type="range" id="c7T" min="0" max="11" step="1" value="0"><output id="c7To" for="c7T"></output></label>
+    <label class="rng"><span data-i18n="ch7.ctl.i"></span><input type="range" id="c7I" min="0" max="7" step="1" value="0"><output id="c7Io" for="c7I"></output></label>
+  </div>
+  <div class="btns"><button type="button" class="btn" id="c7A" data-i18n="ch7.btn.a"></button><button type="button" class="btn" id="c7B" data-i18n="ch7.btn.b"></button><button type="button" class="btn" id="c7C" data-i18n="ch7.btn.c"></button></div>
+  <div class="btns"><button type="button" class="btn" id="c7Bn" data-i18n="ch7.btn.bn"></button><button type="button" class="btn" id="c7Bt" data-i18n="ch7.btn.bt"></button><button type="button" class="btn" id="c7Bi" data-i18n="ch7.btn.bi"></button></div>
+  <div class="one"><canvas class="cv pic" id="c7Cv" role="img" data-i18n-aria="ch7.cv.aria"></canvas></div>
+  <div class="read">
+    <div><span data-i18n="ch7.read.off"></span><b id="c7Off" class="g"></b></div>
+    <div><span data-i18n="ch7.read.dof"></span><b id="c7Dof" class="n"></b></div>
+    <div><span data-i18n="ch7.read.mot"></span><b id="c7Mot" class="c"></b></div>
+    <div><span data-i18n="ch7.read.grain"></span><b id="c7Grain" class="r"></b></div>
+  </div>
+  <p class="say" id="c7Say" aria-live="polite"></p>
+</figure>

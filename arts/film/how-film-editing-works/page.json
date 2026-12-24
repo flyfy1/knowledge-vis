@@ -1,0 +1,144 @@
+{
+  "slug": "how-film-editing-works",
+  "kind": "essay",
+  "category": "arts",
+  "subtopic": "film",
+  "stage": "senior",
+  "status": "live",
+  "path": "arts/film/how-film-editing-works/",
+  "tags": [
+    { "zh": "电影", "en": "Film" },
+    { "zh": "电影剪辑", "en": "Film Editing" },
+    { "zh": "蒙太奇", "en": "Montage" },
+    { "zh": "注意力", "en": "Attention" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "tags": [
+    {
+      "zh": "电影",
+      "en": "Film"
+    },
+    {
+      "zh": "电影剪辑",
+      "en": "Film Editing"
+    },
+    {
+      "zh": "蒙太奇",
+      "en": "Montage"
+    },
+    {
+      "zh": "注意力",
+      "en": "Attention"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "category": "arts",
+  "subtopic": "film",
+  "stage": "senior",
+  "path": "arts/film/how-film-editing-works/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写；外部数字逐条对照来源核对（几篇论文只读到摘要，文中注明），模型数字由页面代码算出并有测试钉住；所有画面都是页面自己画的，没有使用任何电影的画面、台词或声音。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6); outside figures were checked against their sources (for some papers only the abstract, as noted in the text), model numbers come from the page's own code and are pinned by tests, and every picture is drawn by the page: no stills, lines or sound from any film."
+  },
+  "dynamicKeys": {
+    "ch1.say": [
+      "apart",
+      "move",
+      "fine",
+      "over"
+    ],
+    "ch2.say": [
+      "low",
+      "mid",
+      "high"
+    ],
+    "ch3.say": [
+      "look",
+      "react",
+      "none",
+      "pfirst",
+      "pmid",
+      "plast",
+      "short"
+    ],
+    "ch3.x": [
+      "letter",
+      "cake",
+      "broken"
+    ],
+    "ch4.say": [
+      "none",
+      "same",
+      "cross",
+      "line"
+    ],
+    "ch4.side": [
+      "A",
+      "B",
+      "line"
+    ],
+    "ch5.when": [
+      "before",
+      "during",
+      "after"
+    ],
+    "ch5.say": [
+      "match",
+      "still",
+      "skip",
+      "twice",
+      "skipBig",
+      "twiceBig"
+    ],
+    "ch7.type": [
+      "between",
+      "within",
+      "action",
+      "gaze"
+    ],
+    "ch7.say": [
+      "wait",
+      "run",
+      "zero",
+      "some",
+      "all",
+      "first",
+      "named",
+      "calm"
+    ],
+    "ch9.say": [
+      "silent",
+      "early",
+      "mid",
+      "late",
+      "short"
+    ],
+    "pl": [
+      "play",
+      "stop",
+      "next",
+      "pic",
+      "still"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}

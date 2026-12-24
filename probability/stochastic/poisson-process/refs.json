@@ -18,6 +18,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "s2e",
+   "to": "what-is-eulers-number",
+   "anchor": "ch6"
+  },
+  {
    "from": "s2f",
    "to": "binomial-normal",
    "anchor": "step2"
@@ -30,11 +35,29 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-bacteria-beat-antibiotics",
    "links": [
     {
      "from": "ch3",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-killed-the-dinosaurs",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
     }
    ]
   },
@@ -98,6 +121,15 @@
     {
      "from": "ch7",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-is-eulers-number",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step1"
     }
    ]
   },

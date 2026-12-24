@@ -48,8 +48,8 @@
     "en": ["pi", "what is pi", "why is pi 3.14", "circumference"]
   },
   "variance": {
-    "zh": ["标准差", "标准差是什么意思", "离散程度"],
-    "en": ["standard deviation", "what does standard deviation mean", "spread of data"]
+    "zh": ["标准差是什么意思", "离散程度", "标准差和方差的区别", "方差和标准差的区别", "变异系数"],
+    "en": ["spread of data", "variance vs standard deviation", "standard deviation vs variance", "coefficient of variation"]
   },
   "sine": {
     "zh": ["正弦", "余弦", "正弦和余弦", "sin cos", "三角函数 sin cos"],
@@ -324,8 +324,8 @@
     "en": ["expected value", "why the house always wins", "house edge", "expectation"]
   },
   "exp-log": {
-    "zh": ["指数函数", "对数函数", "自然常数e", "e 是什么"],
-    "en": ["exponential function", "exponential", "logarithm", "number e"]
+    "zh": ["指数函数", "对数函数"],
+    "en": ["exponential function", "exponential", "logarithm"]
   },
   "integral": {
     "zh": ["积分", "定积分"],

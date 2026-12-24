@@ -78,7 +78,7 @@ window.ESSAY_COPY.zh = {
   "ch2.cv.normal": "正态曲线",
   "ch2.cv.aria": "直方图：四千个随机游走的终点位置，叠加标准差为根号 n 的正态曲线",
   "ch2.say": "{n} 步之后，4,000 个人位置的标准差是 <em>{sd}</em>，理论值 √n = {th}。偏度 {skew}（理论 {skth}）：偏度越接近 0，形状越像对称的钟。",
-  "ch2.p3": "三种步子的宽度都是 √n，这是方差相加的直接结果。形状也会趋向同一个钟形，这是<strong>中心极限定理</strong>：很多独立小量的和趋向正态分布，不管每一小量本身长什么样。这里不重新讲它：钉板上的钟形见<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>，为什么和会变成正态、方差是什么，见<a href=\"../../statistics/central-limit-theorem/#step2\">正态分布与中心极限定理</a>和<a href=\"../../statistics/central-limit-theorem/#step3\">方差</a>。偏的步子一步的偏度是 1.15，100 步之后降到 0.12，按 1/√n 消失。",
+  "ch2.p3": "三种步子的宽度都是 √n，这是方差相加的直接结果。形状也会趋向同一个钟形，这是<strong>中心极限定理</strong>：很多独立小量的和趋向正态分布，不管每一小量本身长什么样。这里不重新讲它：钉板上的钟形见<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>，为什么和会变成正态、方差是什么，见<a href=\"../../statistics/central-limit-theorem/#step2\">正态分布与中心极限定理</a>和<a href=\"../../statistics/what-standard-deviation-means/#ch4\">方差</a>。偏的步子一步的偏度是 1.15，100 步之后降到 0.12，按 1/√n 消失。",
   "ch2.limit": "同一条规律反过来用，就是“平均数的误差按 1/√n 缩小”：n 个独立误差的和宽 √n，除以 n 得到平均数，宽度就是 1/√n。<a href=\"../../../variants/claude-code/monte-carlo/\">蒙特卡洛 · 撒豆子算 π</a>里样本翻四倍误差只减半，<a href=\"../../../variants/claude-code/risk-pooling/\">风险池化与保险 · 一万人各摊一点</a>里一万人分摊风险，都是这条规律。生物里也有一种两头有墙的随机游走，叫遗传漂变，见<a href=\"../../../biology/ecology/how-evolution-works/#ch4\">《进化是怎么发生的》第 4 章</a>。",
   "ch3.title": "布朗运动：看得见的分子",
   "toc.ch3": "布朗运动",

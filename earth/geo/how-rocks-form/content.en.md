@@ -525,7 +525,7 @@ Squeeze 4,567 million years into one year and the Cambrian begins in the middle 
 
 The age of the Earth itself is another matter. Its first surface rocks are gone. In 1956 Clair Patterson measured lead in meteorites instead and got 4.55 billion years, give or take 70 million (abstract only). For how the solar system began, see [[how-the-solar-system-formed#ch8|How Did the Solar System Form?, chapter 8]].
 
-People choose where the boundaries go. They first agree on a section of rock and a marker in it, then date it, so a few numbers on the chart change every few years; three did in June 2026. Early in 2024 the “Anthropocene” was turned down as a formal unit. That does not mean human influence is small. The argument was about whether, and where, to draw the line. For how fossils record the change of species, see [[how-evolution-works#ch6|How Evolution Works, chapter 6]]. {.take}
+People choose where the boundaries go. They first agree on a section of rock and a marker in it, then date it, so a few numbers on the chart change every few years; three did in June 2026. Early in 2024 the “Anthropocene” was turned down as a formal unit. That does not mean human influence is small. The argument was about whether, and where, to draw the line. For how fossils record the change of species, see [[how-evolution-works#ch6|How Evolution Works, chapter 6]]. That layer also holds traces of an asteroid impact; see [[what-killed-the-dinosaurs#ch3|What Killed the Dinosaurs?, chapter 3]]. {.take}
 
 ## What do geologists still not know about rocks? {#ch10}
 

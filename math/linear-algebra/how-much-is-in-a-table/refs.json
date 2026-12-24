@@ -19,8 +19,13 @@
   },
   {
    "from": "hero.note",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch4"
+  },
+  {
+   "from": "hero.note",
    "to": "central-limit-theorem",
-   "anchor": "step3"
+   "anchor": "step2"
   },
   {
    "from": "ch1.p1",

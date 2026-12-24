@@ -1,0 +1,248 @@
+{
+  "slug": "what-is-eulers-number",
+  "path": "math/calculus/what-is-eulers-number/",
+  "category": "math",
+  "subtopic": "calculus",
+  "stage": "senior",
+  "title": {
+    "zh": "自然常数 e 是怎么来的：从复利到欧拉公式",
+    "en": "What Is Euler's Number (e)? From Compound Interest to Euler's Identity"
+  },
+  "desc": {
+    "zh": "自然常数 e 约等于 2.71828。从利息的极限、陡度等于高度的曲线到欧拉公式，一步步算给你看：它怎么来的，有什么用，自然对数为什么自然，还有哪些没弄清。",
+    "en": "Euler's number e is about 2.71828. See where it comes from, what it is used for in interest, decay and the bell curve, and what Euler's identity really says."
+  },
+  "tags": [
+    {
+      "zh": "自然常数 e",
+      "en": "Euler's Number"
+    },
+    {
+      "zh": "指数增长与衰减",
+      "en": "Exponential Growth and Decay"
+    },
+    {
+      "zh": "欧拉公式",
+      "en": "Euler's Formula"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "eulers-number",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "付息越来越勤，逼近自然常数 e",
+        "en": "Euler's number e: the limit of ever more frequent interest"
+      },
+      "desc": {
+        "zh": "(1 + 1/n)ⁿ 在 n 无限变大时的极限，约 2.71828，也等于 1 + 1/1! + 1/2! + …。",
+        "en": "The limit of (1 + 1/n)ⁿ as n grows, about 2.71828; also 1 + 1/1! + 1/2! + …."
+      },
+      "aliases": {
+        "zh": [
+          "e 是什么",
+          "2.71828",
+          "欧拉数",
+          "连续复利的极限"
+        ],
+        "en": [
+          "number e",
+          "e = 2.718",
+          "value of e",
+          "what is e in math"
+        ]
+      },
+      "relatedPages": [
+        "compound-interest",
+        "limits-epsilon",
+        "taylor-series"
+      ]
+    },
+    {
+      "id": "exponential-own-derivative",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "eˣ 的陡度等于高度",
+        "en": "eˣ is its own slope"
+      },
+      "desc": {
+        "zh": "y = bˣ 的陡度和高度成正比，底数是 e 时比例为 1。",
+        "en": "Every curve y = bˣ has slope in proportion to height; with base e the proportion is 1."
+      },
+      "aliases": {
+        "zh": [
+          "e的x次方的导数",
+          "导数等于自己的函数",
+          "eˣ 的导数为什么是自己"
+        ],
+        "en": [
+          "derivative of e^x",
+          "function that is its own derivative",
+          "why is the derivative of e^x itself"
+        ]
+      },
+      "relatedPages": [
+        "derivative",
+        "exponents-logarithms"
+      ]
+    },
+    {
+      "id": "natural-logarithm",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "自然对数 ln：长到 b 要多久",
+        "en": "The natural logarithm ln: the time to grow to b"
+      },
+      "desc": {
+        "zh": "以 e 为底的对数，等于 1/x 下面从 1 到 b 的面积。",
+        "en": "The logarithm to base e, equal to the area under 1/x from 1 to b."
+      },
+      "aliases": {
+        "zh": [
+          "自然对数",
+          "ln 是什么",
+          "自然对数为什么自然",
+          "ln2"
+        ],
+        "en": [
+          "natural logarithm",
+          "natural log",
+          "what is ln",
+          "why is it called the natural log"
+        ]
+      },
+      "relatedPages": [
+        "exponents-logarithms",
+        "integral"
+      ]
+    },
+    {
+      "id": "one-over-e-rule",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "1/e 与 37%：全部落空、错排和最佳选择",
+        "en": "1/e and 37%: all misses, derangements and the best choice"
+      },
+      "desc": {
+        "zh": "n 个 1/n 的机会全部落空的可能靠近 1/e；信封全装错、最佳选择问题里也是它。",
+        "en": "n chances of 1/n all miss with probability near 1/e, as in derangements and the best-choice problem."
+      },
+      "aliases": {
+        "zh": [
+          "37%法则",
+          "错排问题",
+          "装错信封问题",
+          "秘书问题",
+          "最优停止"
+        ],
+        "en": [
+          "37% rule",
+          "secretary problem",
+          "derangements",
+          "derangement problem",
+          "optimal stopping",
+          "matching problem",
+          "1/e in probability"
+        ]
+      },
+      "relatedPages": [
+        "poisson-process",
+        "counting-permutations",
+        "expected-value"
+      ]
+    },
+    {
+      "id": "exponential-decay-equation",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "指数衰减：冷却、药物、放射性是一个方程",
+        "en": "Exponential decay: cooling, medicine and radioactivity in one equation"
+      },
+      "desc": {
+        "zh": "减少的速度和剩下的量成正比，剩下的就是 e^(−kt)；半衰期 = ln 2 ÷ k。",
+        "en": "If loss is in proportion to what is left, e^(−kt) remains; half-life = ln 2 ÷ k."
+      },
+      "aliases": {
+        "zh": [
+          "指数衰减",
+          "牛顿冷却定律",
+          "冷却公式"
+        ],
+        "en": [
+          "exponential decay",
+          "newton's law of cooling",
+          "exponential decay formula"
+        ]
+      },
+      "relatedPages": [
+        "how-a-reactor-stays-critical",
+        "body-in-balance"
+      ]
+    },
+    {
+      "id": "euler-identity-rotation",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "欧拉恒等式：转半圈到 −1",
+        "en": "Euler's identity: half a turn to −1"
+      },
+      "desc": {
+        "zh": "变化方向始终垂直于自己就是转圈，所以 e^(iθ) = cos θ + i sin θ，e^(iπ) = −1。",
+        "en": "Change always at right angles means turning, so e^(iθ) = cos θ + i sin θ and e^(iπ) = −1."
+      },
+      "aliases": {
+        "zh": [
+          "欧拉恒等式",
+          "e的iπ次方",
+          "e的iπ次方等于-1",
+          "虚数次方"
+        ],
+        "en": [
+          "euler's identity",
+          "e to the i pi",
+          "e^(i pi) = -1",
+          "imaginary exponent",
+          "what does euler's identity mean"
+        ]
+      },
+      "relatedPages": [
+        "complex-numbers",
+        "trigonometry",
+        "fourier"
+      ]
+    },
+    {
+      "id": "e-pi-transcendence-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "前沿：e、π 与沙努埃尔猜想（2026 年 12 月）",
+        "en": "Frontier: e, π and Schanuel's conjecture (December 2026)"
+      },
+      "desc": {
+        "zh": "e 是超越数（1873 年）。e + π 的情况取决于沙努埃尔猜想，2026 年 12 月有了一个声称的证明：通过了机器检查，未经同行评审。",
+        "en": "e is transcendental (1873). e + π depends on Schanuel's conjecture, for which a proof was claimed in December 2026: machine-checked, not refereed."
+      },
+      "aliases": {
+        "zh": [
+          "e是无理数吗",
+          "超越数",
+          "e+π 是无理数吗",
+          "沙努埃尔猜想"
+        ],
+        "en": [
+          "is e irrational",
+          "transcendental number",
+          "is e + pi irrational",
+          "Schanuel's conjecture"
+        ]
+      },
+      "relatedPages": [
+        "real-number-line"
+      ]
+    }
+  ]
+}

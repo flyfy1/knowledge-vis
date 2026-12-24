@@ -614,7 +614,12 @@
     "en": "The expected squared deviation from the mean, measuring spread: squaring removes the sign and punishes large misses more, but it also squares the units — so in practice we take the square root back to the original units, which is the standard deviation."
    },
    "formula": "Var(X) = E[(X−μ)²]",
-   "source": "../probability/statistics/central-limit-theorem/#step3"
+   "source": "../probability/statistics/what-standard-deviation-means/#ch4",
+   "stage": "senior",
+   "lessons": [
+    { "slug": "what-standard-deviation-means", "step": null, "anchor": "ch4", "category": "probability", "stage": "senior", "primary": true },
+    { "slug": "central-limit-theorem", "step": 3, "category": "probability", "stage": "university", "primary": false }
+   ]
   },
   {
    "id": "gaussian",

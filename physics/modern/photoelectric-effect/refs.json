@@ -20,6 +20,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "what-travels-through-empty-space",
    "links": [
     {

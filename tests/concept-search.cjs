@@ -1680,6 +1680,107 @@ chapters.push(
   ['技术普及越来越快吗', 'adoption lag', SPREAD + '#ch10'],
   ['生产率悖论', 'productivity paradox', SPREAD + '#ch11'],
 );
+// why-rhythm-moves-us (2026-12-24, arts/music).
+const RHYTHM = 'arts/music/why-rhythm-moves-us/';
+chapters.push(
+  ['拍号', 'difference between rhythm and beat', RHYTHM + '#ch3'],
+  ['切分音', 'syncopation', RHYTHM + '#ch4'],
+  ['复节奏', 'polyrhythm', RHYTHM + '#ch5'],
+  ['摇摆比', 'swing ratio', RHYTHM + '#ch6'],
+  ['跟拍子', 'sensorimotor synchronization', RHYTHM + '#ch7'],
+  ['板眼', 'odd time signatures', RHYTHM + '#ch10'],
+  ['怎么数拍子', 'how to count beats in a song', RHYTHM + '#ch11'],
+);
+// how-coffee-and-tea-extract (2026-12-24, food/drinks).
+const COFFEE = 'food/drinks/how-coffee-and-tea-extract/';
+chapters.push(
+  ['咖啡萃取率', 'coffee to water ratio', COFFEE + '#ch1'],
+  ['研磨度和萃取', 'coffee grind size', COFFEE + '#ch2'],
+  ['通道效应', 'espresso channeling', COFFEE + '#ch5'],
+  ['六大茶类', 'types of tea', COFFEE + '#ch7'],
+  ['茶为什么会涩', 'why is tea bitter', COFFEE + '#ch8'],
+  ['咖啡因半衰期', 'caffeine half-life', COFFEE + '#ch9'],
+  ['冷萃咖啡酸不酸', 'is cold brew less acidic', COFFEE + '#ch10'],
+);
+// how-a-camera-makes-a-picture (2026-12-24, arts/visual).
+const CAMERA = 'arts/visual/how-a-camera-makes-a-picture/';
+chapters.push(
+  ['背景虚化', 'depth of field', CAMERA + '#ch3'],
+  ['安全快门', 'rolling shutter', CAMERA + '#ch4'],
+  ['感光度', 'what is ISO in photography', CAMERA + '#ch6'],
+  ['曝光三要素', 'exposure triangle', CAMERA + '#ch7'],
+  ['拜耳滤镜', 'demosaicing', CAMERA + '#ch8'],
+  ['计算摄影', 'portrait mode', CAMERA + '#ch9'],
+  ['内容凭证', 'content credentials', CAMERA + '#ch10'],
+);
+// what-plastic-is (2026-12-24, chemistry/matter).
+const PLASTIC = 'chemistry/matter/what-plastic-is/';
+chapters.push(
+  ['聚合反应', 'how is plastic made', PLASTIC + '#ch2'],
+  ['玻璃化转变温度', 'glass transition temperature', PLASTIC + '#ch4'],
+  ['塑料瓶底的数字是什么意思', 'resin identification code', PLASTIC + '#ch6'],
+  ['塑料多久能降解', 'how long does plastic take to break down', PLASTIC + '#ch7'],
+  ['微塑料对人体有害吗', 'are microplastics harmful', PLASTIC + '#ch9'],
+  ['塑料能回收几次', 'downcycling', PLASTIC + '#ch10'],
+  ['可堆肥塑料', 'biodegradable vs compostable', PLASTIC + '#ch11'],
+);
+// what-standard-deviation-means (2026-12-24, probability/statistics).
+const STDEV = 'probability/statistics/what-standard-deviation-means/';
+chapters.push(
+  ['标准差怎么算', 'how to calculate standard deviation', STDEV + '#ch2'],
+  ['方差', 'variance', STDEV + '#ch4'],
+  ['方差和标准差的区别', 'variance vs standard deviation', STDEV + '#ch4'],
+  ['为什么除以n-1', 'why divide by n-1', STDEV + '#ch5'],
+  ['68-95-99.7法则', 'empirical rule', STDEV + '#ch6'],
+  ['标准差和标准误的区别', 'standard deviation vs standard error', STDEV + '#ch8'],
+  ['误差传递', 'combining uncertainties', STDEV + '#ch9'],
+  ['离群值', 'median absolute deviation', STDEV + '#ch10'],
+);
+// what-causes-the-northern-lights (2026-12-24, earth/astronomy).
+const AURORA = 'earth/astronomy/what-causes-the-northern-lights/';
+chapters.push(
+  ['极光为什么有不同颜色', 'why are the northern lights green', AURORA + '#ch2'],
+  ['磁镜', 'magnetosphere', AURORA + '#ch4'],
+  ['磁重联', 'auroral substorm', AURORA + '#ch5'],
+  ['Kp 指数', 'where can you see the northern lights', AURORA + '#ch6'],
+  ['日冕物质抛射', 'solar wind', AURORA + '#ch7'],
+  ['卡林顿事件', 'geomagnetic storm', AURORA + '#ch8'],
+  ['木星极光', 'do other planets have auroras', AURORA + '#ch10'],
+);
+// how-film-editing-works (2026-12-24, arts/film).
+const FILMCUT = 'arts/film/how-film-editing-works/';
+chapters.push(
+  ['似动现象', 'why is film 24 fps', FILMCUT + '#ch1'],
+  ['剪辑的种类', 'types of cuts in film', FILMCUT + '#ch3'],
+  ['180度规则', '180 degree rule', FILMCUT + '#ch4'],
+  ['变化盲', 'change blindness', FILMCUT + '#ch7'],
+  ['库里肖夫效应', 'kuleshov effect', FILMCUT + '#ch8'],
+  ['平均镜头长度', 'average shot length', FILMCUT + '#ch9'],
+  ['竖屏短视频的镜头长度', 'short video shot length', FILMCUT + '#ch10'],
+);
+// what-killed-the-dinosaurs (2026-12-24, biology/ecology).
+const DINO = 'biology/ecology/what-killed-the-dinosaurs/';
+chapters.push(
+  ['化石记录不完整', 'incomplete fossil record', DINO + '#ch2'],
+  ['铱层', 'iridium layer', DINO + '#ch3'],
+  ['希克苏鲁伯', 'Chicxulub', DINO + '#ch4'],
+  ['撞击冬季', 'asteroid winter', DINO + '#ch6'],
+  ['五次大灭绝', 'mass extinctions', DINO + '#ch9'],
+  ['第六次大灭绝', 'sixth mass extinction', DINO + '#ch10'],
+  ['德干火山', 'Deccan Traps', DINO + '#ch11'],
+);
+// what-is-eulers-number (2026-12-24, math/calculus).
+const EULER = 'math/calculus/what-is-eulers-number/';
+chapters.push(
+  ['连续复利的极限', 'value of e', EULER + '#ch2'],
+  ['e 是什么', 'number e', EULER + '#ch2'],
+  ['e的x次方的导数', 'derivative of e^x', EULER + '#ch3'],
+  ['自然对数', 'natural logarithm', EULER + '#ch4'],
+  ['37%法则', 'secretary problem', EULER + '#ch6'],
+  ['牛顿冷却定律', 'newton\'s law of cooling', EULER + '#ch7'],
+  ['欧拉恒等式', 'euler\'s identity', EULER + '#ch8'],
+  ['超越数', 'is e irrational', EULER + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -1851,6 +1952,31 @@ for (const [q, href] of [['强化学习', 'probability/stochastic/bandit-arms/']
 for (const [q, href] of [['covered call', FAIR + '#ch2'], ['备兑开仓', FAIR + '#ch2'], ['看跌期权', FAIR + '#ch2'], ['put-call parity', FAIR + '#ch2'], ['提前行权', FAIR + '#ch4'], ['american option early exercise', FAIR + '#ch4'], ['Delta 是什么', FAIR + '#ch7'], ['隐含波动率', FAIR + '#ch8'], ['定投', 'investment/planning/how-long-will-the-money-last/#ch10'], ['幸存者偏差', 'probability/everyday/numbers-lie/#c3']]) {
   const hit = first(q);
   ok(hit && hit.href.startsWith(href), `"${q}" stays with ${href} (got ${hit && hit.href})`);
+}
+// The bare words open the essay itself: its first screen has the meaning and the formula (2026-12-24).
+for (const [q, href] of [['标准差', STDEV], ['standard deviation', STDEV], ['Standard Deviation', STDEV], ['what does standard deviation mean', STDEV]]) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === href, `"${q}" opens the page ${href} itself (got ${hit && hit.href})`);
+}
+// what-causes-the-northern-lights: the question of the whole page opens the page itself.
+for (const q of ['极光', 'aurora', '极光是怎么形成的', 'what causes the northern lights']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === AURORA, `"${q}" opens the page ${AURORA} itself (got ${hit && hit.href})`);
+}
+// how-film-editing-works: the question of the whole page opens the page itself.
+for (const q of ['蒙太奇是什么', 'film editing']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === FILMCUT, `"${q}" opens the page ${FILMCUT} itself (got ${hit && hit.href})`);
+}
+// what-killed-the-dinosaurs: the question of the whole page opens the page itself.
+for (const q of ['恐龙是怎么灭绝的', 'what killed the dinosaurs']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === DINO, `"${q}" opens the page ${DINO} itself (got ${hit && hit.href})`);
+}
+// what-is-eulers-number: the question of the whole page opens the page itself.
+for (const q of ['自然常数', '自然常数 e', 'euler\'s number', '自然常数 e 是怎么来的', 'what is euler\'s number']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === EULER, `"${q}" opens the page ${EULER} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

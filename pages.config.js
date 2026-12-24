@@ -140,7 +140,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   ],
   "food": [
     { id: "flavor", name: { zh: "味道从哪来", en: "Where Flavor Comes From" } },
-    { id: "cooking", name: { zh: "烹饪的物理", en: "The Physics of Cooking" } }
+    { id: "cooking", name: { zh: "烹饪的物理", en: "The Physics of Cooking" } },
+    { id: "drinks", name: { zh: "饮品", en: "Drinks" } }
   ],
   "society": [
     { id: "civics", name: { zh: "投票与规则", en: "Voting & Rules" } },
@@ -202,6 +203,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "learning", name: { zh: "语言学习", en: "Learning a Language" } }
   ],
   "arts": [
+    { id: "film", name: { zh: "电影", en: "Film" } },
     { id: "music", name: { zh: "音乐", en: "Music" } },
     { id: "colour", name: { zh: "色彩", en: "Colour" } },
     { id: "visual", name: { zh: "绘画与图像", en: "Pictures & Drawing" } }
@@ -418,6 +420,15 @@ window.KNOWLEDGE_ESSAYS = [
   "where-wastewater-goes",
   "why-learning-a-language-is-hard",
   "why-inventions-spread-slowly",
+  "why-rhythm-moves-us",
+  "how-coffee-and-tea-extract",
+  "how-a-camera-makes-a-picture",
+  "what-plastic-is",
+  "what-standard-deviation-means",
+  "what-causes-the-northern-lights",
+  "how-film-editing-works",
+  "what-killed-the-dinosaurs",
+  "what-is-eulers-number",
   "scarcity-moves"
 ];
 
@@ -2335,11 +2346,32 @@ window.KNOWLEDGE_PAGES = [
     category: "arts", subtopic: "colour", stage: "senior", status: "live", path: "arts/colour/what-colour-is/", created: "2026-12-02"
   },
   {
+    slug: "how-film-editing-works",
+    title: { zh: "蒙太奇是什么：剪辑为什么看着不跳", en: "Types of Cuts and the Kuleshov Effect: How Film Editing Works" },
+    desc: { zh: "电影几秒就换一次画面，观众却常常没注意到。从一秒 24 张静止的画讲到剪辑的种类、180 度轴线、动作中剪、库里肖夫效应和蒙太奇，再看镜头百年来怎样先变长、再变短。七个可以动手的模型。", en: "Films change picture every few seconds, yet we rarely notice. Try the types of cuts, the 180-degree rule, match on action, montage and the Kuleshov effect." },
+    tags: [{ zh: "电影", en: "Film" }, { zh: "电影剪辑", en: "Film Editing" }, { zh: "蒙太奇", en: "Montage" }, { zh: "注意力", en: "Attention" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "film", stage: "senior", status: "live", path: "arts/film/how-film-editing-works/", created: "2026-12-24"
+  },
+  {
     slug: "why-notes-sound-good-together",
     title: { zh: "为什么有些音放在一起好听", en: "Why Some Notes Sound Good Together" },
     desc: { zh: "一个音其实是一叠泛音；两个音的泛音撞在一起会拍、会发糙。把粗糙加起来，简单的频率比自己冒出来；再把五度一个个叠上去，就明白钢琴为什么一个八度是十二个键。八个可以听、可以拖动的模型。", en: "A note is really a stack of harmonics, and when two notes' harmonics collide they beat and turn rough. Add up the roughness and the simple frequency ratios appear on their own; stack fifths one by one and you see why a piano has twelve keys to the octave. Eight models you can hear and drag." },
     tags: [{ zh: "泛音", en: "Harmonics" }, { zh: "协和与不协和", en: "Consonance & Dissonance" }, { zh: "律制", en: "Tuning Systems" }, { zh: "十二平均律", en: "Equal Temperament" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/why-notes-sound-good-together/", created: "2026-11-18"
+  },
+  {
+    slug: "why-rhythm-moves-us",
+    title: { zh: "节奏和节拍有什么区别：为什么听了想动", en: "Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move" },
+    desc: { zh: "节拍是你心里均匀的脉搏，节奏是声音实际落下的位置，两者错开一点，人就想动。从一下一下的拍子讲到拍号、切分、复节奏和摇摆，再看跟拍误差、想动的实验、会打拍子的动物和各地的数拍法。八个可以听、也可以静音看的模型。", en: "The beat is the even pulse you feel; the rhythm is where sounds fall. Hear time signatures, syncopation, polyrhythm and swing, and why music moves us." },
+    tags: [{ zh: "节奏", en: "Rhythm" }, { zh: "节拍与拍号", en: "Metre and Time Signatures" }, { zh: "切分音", en: "Syncopation" }, { zh: "音乐心理学", en: "Music Psychology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/why-rhythm-moves-us/", created: "2026-12-24"
+  },
+  {
+    slug: "how-a-camera-makes-a-picture",
+    title: { zh: "相机是怎么拍出一张照片的？", en: "How Does a Camera Make a Picture?" },
+    desc: { zh: "光圈、快门决定有多少光进来，ISO 只决定这些光显示得多亮。从一个小孔讲起：对焦、景深、运动模糊、噪点、颜色、手机的计算摄影，以及算出来的照片还算不算记录。", en: "Aperture and shutter speed set how much light gets in; ISO only sets how bright it looks. Built up from a pinhole: focus, depth of field, blur, noise, colour, phones." },
+    tags: [{ zh: "摄影", en: "Photography" }, { zh: "光学", en: "Optics" }, { zh: "图像", en: "Images" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-a-camera-makes-a-picture/", created: "2026-12-24"
   },
   {
     slug: "how-perspective-works",
@@ -2368,6 +2400,20 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "没有设计者也没有目标，新物种是怎么冒出来的？人是猴子变的吗？从变异、选择、遗传漂变讲到物种形成、生命树、眼睛的来历和证据，配六个可以动手的模型。", en: "How does evolution work with no designer and no goal? Mutation, natural selection, genetic drift, new species, and whether humans evolved from monkeys." },
     tags: [{ zh: "生物", en: "Biology" }, { zh: "进化", en: "Evolution" }, { zh: "物种形成", en: "Speciation" }, { zh: "长文", en: "Long-form Essay" }],
     category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/how-evolution-works/", created: "2026-12-23"
+  },
+  {
+    slug: "what-killed-the-dinosaurs",
+    title: { zh: "恐龙是怎么灭绝的：小行星、火山和五次大灭绝", en: "What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions" },
+    desc: { zh: "6600 万年前一颗小行星撞上墨西哥，天黑了几个月到两年，食物网从底层垮掉。证据是怎么找到的，火山占多大份，谁活了下来，五次大灭绝怎么比，今天算不算第六次。配六个能动手的模型。", en: "An asteroid hit Mexico 66 million years ago, the sky went dark and food webs failed. How we know, what volcanoes did, and whether a sixth extinction has begun." },
+    tags: [{ zh: "恐龙", en: "Dinosaurs" }, { zh: "大灭绝", en: "Mass extinction" }, { zh: "小行星", en: "Asteroids" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/what-killed-the-dinosaurs/", created: "2026-12-24"
+  },
+  {
+    slug: "what-plastic-is",
+    title: { zh: "塑料是什么做的，瓶底的数字是什么意思", en: "What Is Plastic Made Of, and What Do the Recycling Numbers Mean?" },
+    desc: { zh: "塑料是什么做的？为什么有的一热就软、有的不会？瓶底三角里的数字是什么意思？“450 年才降解”从哪来？微塑料、回收和可降解塑料说到什么程度算可靠？", en: "What is plastic made of, why doesn't it decompose, and what do the recycling numbers mean? Long chains, the 450-year claim, microplastics and recycling." },
+    tags: [{ zh: "化学", en: "Chemistry" }, { zh: "塑料", en: "Plastic" }, { zh: "回收", en: "Recycling" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "chemistry", subtopic: "matter", stage: "senior", status: "live", path: "chemistry/matter/what-plastic-is/", created: "2026-12-24"
   },
   {
     slug: "why-atoms-stick-together",
@@ -2692,6 +2738,13 @@ window.KNOWLEDGE_PAGES = [
     category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/how-the-solar-system-formed/", created: "2026-12-24"
   },
   {
+    slug: "what-causes-the-northern-lights",
+    title: { zh: "极光是怎么形成的，太阳风暴有多危险", en: "What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field" },
+    desc: { zh: "太阳风把地球磁场拉出一条长尾巴，尾巴松手时把电子推进高空，空气就亮了。六个能动手的模型，讲清极光的颜色、位置和预报，以及太阳风暴对电网、卫星和导航的影响。", en: "The solar wind stretches Earth's magnetic field into a tail. When the tail lets go, electrons rush down and make the air glow. Six models you can run yourself." },
+    tags: [{ zh: "极光", en: "Aurora" }, { zh: "太阳风暴", en: "Solar Storms" }, { zh: "天文", en: "Astronomy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "astronomy", stage: "senior", status: "live", path: "earth/astronomy/what-causes-the-northern-lights/", created: "2026-12-24"
+  },
+  {
     slug: "what-causes-tides",
     title: { zh: "潮汐是怎么形成的，为什么一天涨两次", en: "What Causes Tides, and Why Are There Two High Tides a Day?" },
     desc: { zh: "月亮只在一边，海水为什么一天涨两次？从两头的引力差讲到大潮小潮、旋转的潮波、芬迪湾、钱塘江和潮汐表，配六个能动手的模型。", en: "Tides come from the difference in the Moon’s pull across the Earth. See why there are two high tides a day, spring vs neap tides, and how tide tables work." },
@@ -2914,6 +2967,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "厚一倍的肉，为什么要煮四倍的时间？这篇从热怎样一层层传进食物讲起：水、蒸汽、烤箱和锅为什么快慢不同，扩散时间为什么和厚度的平方成正比，鸡蛋和肉里的蛋白质在几度凝固，胶原为什么要炖几个小时，低温慢煮怎样把温度和时间拆开，离火以后为什么还在熟，高原和高压锅改的是哪个数，微波是不是从里面加热，杀菌为什么是温度乘时间。六个可以动手的模型，最后是前沿和一套给新食材估时间的办法。", en: "Why does a piece of meat twice as thick take four times as long? Starting from how heat works its way into food layer by layer: why water, steam, an oven and a pan differ, why the diffusion time grows with the square of the thickness, at what temperatures the proteins in eggs and meat set, why collagen needs hours of braising, how sous vide separates temperature from time, why food keeps cooking off the heat, what altitude and a pressure cooker change, whether a microwave heats from the inside, and why killing bacteria is temperature times time; six hands-on models, ending at the frontier and a way to estimate the time for a food you have never cooked." },
     tags: [{ zh: "烹饪", en: "Cooking" }, { zh: "热传导", en: "Heat Conduction" }, { zh: "食品科学", en: "Food Science" }, { zh: "物理", en: "Physics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-cooking-times-vary/", created: "2026-12-10"
+  },
+  {
+    slug: "how-coffee-and-tea-extract",
+    title: { zh: "咖啡和茶是怎么泡出味道的", en: "How Coffee and Tea Give Up Their Flavour" },
+    desc: { zh: "同一包豆子，为什么有时酸、有时苦、有时刚好？从萃取率和浓度讲到研磨、水温、意式和冷萃，再到六大茶类、茶的涩和咖啡因，最后告诉你一杯不好喝时先调哪个。", en: "Why is the same coffee sour one day and bitter the next? Extraction yield, strength, grind, water, espresso, cold brew, tea and caffeine, explained." },
+    tags: [{ zh: "咖啡", en: "Coffee" }, { zh: "茶", en: "Tea" }, { zh: "食品科学", en: "Food Science" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "drinks", stage: "senior", status: "live", path: "food/drinks/how-coffee-and-tea-extract/", created: "2026-12-24"
   },
   {
     slug: "why-spicy-is-not-a-taste",
@@ -3161,6 +3221,13 @@ window.KNOWLEDGE_PAGES = [
     category: "math", subtopic: "calculus", stage: "university", status: "live", path: "math/calculus/the-best-under-constraints/", created: "2026-12-02"
   },
   {
+    slug: "what-is-eulers-number",
+    title: { zh: "自然常数 e 是怎么来的：从复利到欧拉公式", en: "What Is Euler's Number (e)? From Compound Interest to Euler's Identity" },
+    desc: { zh: "自然常数 e 约等于 2.71828。从利息的极限、陡度等于高度的曲线到欧拉公式，一步步算给你看：它怎么来的，有什么用，自然对数为什么自然，还有哪些没弄清。", en: "Euler's number e is about 2.71828. See where it comes from, what it is used for in interest, decay and the bell curve, and what Euler's identity really says." },
+    tags: [{ zh: "自然常数 e", en: "Euler's Number" }, { zh: "指数增长与衰减", en: "Exponential Growth and Decay" }, { zh: "欧拉公式", en: "Euler's Formula" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "math", subtopic: "calculus", stage: "senior", status: "live", path: "math/calculus/what-is-eulers-number/", created: "2026-12-24"
+  },
+  {
     slug: "how-much-is-in-a-table",
     title: { zh: "一张大表里到底有多少信息", en: "How Much Is Really in a Big Table?" },
     desc: { zh: "一千行一千列的表，为什么常常只用几十个数就能说清楚？这篇从奇异值分解讲起：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸就是最好的低秩近似；主成分分析、最小二乘和伪逆是同一把刀的不同用法；推荐系统用它给一张填不满的表补空；纯噪声自己也有奇异值，分不清的时候要先知道噪声的地板在哪。最后是随机化 SVD、LoRA 选多大的秩、嵌入到底用了几维。七个可以动手的模型，其中一个是蒙娜丽莎。", en: "A table with a thousand rows and a thousand columns can often be described with a few dozen numbers. Why? Starting from the singular value decomposition: every matrix is a rotation, a stretch and another rotation; dropping the small stretches gives the best low-rank approximation; principal components, least squares and the pseudoinverse are the same tool used three ways; recommender systems use it to fill in a table that is mostly blank; and pure noise has singular values of its own, so you need to know where the noise floor is. Then the frontier: randomised SVD, how large a rank LoRA needs, and how many dimensions embeddings really use. Seven hands-on models, one of them the Mona Lisa." },
@@ -3229,6 +3296,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "吃早饭的孩子成绩好，是早饭的功劳吗？两件事总是一起出现，怎么判断是一个引起了另一个？这篇从因果图讲起：混杂、反向因果和选择，随机对照试验，双重差分，工具变量，断点回归，统计功效和可重复性危机，六个可以动手的模型，最后是合成控制、因果森林和 2026 年大规模重复研究的前沿。", en: "Do children who eat breakfast do better at school because of the breakfast? When two things always appear together, how can we tell that one causes the other? Starting from causal diagrams: confounding, reverse causation and selection, randomised trials, difference in differences, instrumental variables, regression discontinuity, statistical power and the replication crisis, with six hands-on models, ending at the frontier of synthetic control, causal forests and the large replication projects of 2026." },
     tags: [{ zh: "因果推断", en: "Causal Inference" }, { zh: "计量经济学", en: "Econometrics" }, { zh: "实验设计", en: "Experimental Design" }, { zh: "长文", en: "Long-form Essay" }],
     category: "probability", subtopic: "inference", stage: "university", status: "live", path: "probability/inference/how-we-know-what-causes-what/", created: "2026-12-02"
+  },
+  {
+    slug: "what-standard-deviation-means",
+    title: { zh: "标准差和方差的区别：数据散得有多开", en: "Standard Deviation vs Variance: What Spread Really Tells You" },
+    desc: { zh: "标准差是什么意思，怎么一步一步算出来，和方差有什么区别，为什么除以 n−1？可以输入自己的数，看每一步。还讲标准差和标准误、68–95–99.7 法则什么时候不成立。", en: "How to calculate standard deviation step by step, how it differs from variance, and why you divide by n − 1. Type in your own numbers and see every step." },
+    tags: [{ zh: "标准差", en: "Standard Deviation" }, { zh: "方差", en: "Variance" }, { zh: "描述统计", en: "Descriptive Statistics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "probability", subtopic: "statistics", stage: "senior", status: "live", path: "probability/statistics/what-standard-deviation-means/", created: "2026-12-24"
   },
   {
     slug: "random-walks",

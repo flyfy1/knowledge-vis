@@ -73,6 +73,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-the-planet-warms#ch1` → `seasons-orbit#step0`: planetary-energy-balance → ?
 
+## 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+- `why-the-planet-warms#ch7` → `what-killed-the-dinosaurs#ch6`: ocean-lag → impact-winter
+
 ## 天为什么是蓝的 / Why Is the Sky Blue? → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
 
 - `why-the-sky-is-blue#ch6` → `how-perspective-works#ch8`: sky-gradient-horizon-white → ?
@@ -656,6 +660,10 @@ anchor; a link to the page top has no anchor).
 
 - `logistic-growth#step0` → `sequences-series#step2`
 - `logistic-growth#step5` → `sequences-series#step2`
+
+## 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve) → 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity
+
+- `logistic-growth#step1` → `what-is-eulers-number#ch3`: ? → exponential-own-derivative
 
 ## 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve) → 人口为什么会变少、变老 / Why Populations Shrink and Age
 
@@ -1452,6 +1460,10 @@ anchor; a link to the page top has no anchor).
 
 - `externalities#step5` → `climate-feedback#step0`
 
+## 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight → 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture?
+
+- `eye-vision#step6` → `how-a-camera-makes-a-picture#ch3`: ? → aperture-depth-of-field
+
 ## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
 
 - `gravitational-lensing#step6` → `how-science-decides#ch4`
@@ -1703,6 +1715,26 @@ anchor; a link to the page top has no anchor).
 
 - `what-colour-is#ch7` → `reflection-refraction#step2`: pigment-structural-colour → ?
 
+## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture?
+
+- `how-film-editing-works#ch1` → `how-a-camera-makes-a-picture#ch4`: apparent-motion-flicker → shutter-motion-blur
+
+## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
+
+- `how-film-editing-works#ch4` → `how-perspective-works#ch6`: axis-of-action → camera-distance-perspective
+
+## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”
+
+- `how-film-editing-works#ch7` → `signal-detection#step3`: edit-change-blindness → signal-detection-theory
+
+## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 为什么有的东西会火，大多数不会 / Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts
+
+- `how-film-editing-works#ch10` → `why-some-things-go-viral#ch10`: film-editing-frontier → virality-frontier
+
+## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention
+
+- `how-film-editing-works#ch10` → `what-switching-tasks-costs#ch8`: film-editing-frontier → media-multitasking-evidence
+
 ## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `why-notes-sound-good-together` → `sampling#step3`: ? → sampling
@@ -1736,6 +1768,38 @@ anchor; a link to the page top has no anchor).
 
 - `why-notes-sound-good-together#ch10` → `resonance`
 
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
+
+- `why-rhythm-moves-us#ch1` → `fourier#step0`
+
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
+
+- `why-rhythm-moves-us#ch5` → `sound-waves#step0`: polyrhythm-lcm → ?
+
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 降噪耳机原理：声音是怎么被抵消的 / How Does Noise Cancelling Work? Headphones That Subtract Sound
+
+- `why-rhythm-moves-us#ch7` → `how-noise-cancelling-works#ch7`: sensorimotor-synchronisation → adaptive-filter-lms
+
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 大脑是怎么分工的 / Parts of the Brain and What They Do
+
+- `why-rhythm-moves-us#ch8` → `how-the-brain-divides-its-work#ch11`
+
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
+
+- `why-rhythm-moves-us#ch8` → `how-habits-form#ch2`: ? → striatum-dopamine-prediction-error
+
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 一条健康新闻该信几分 / How to Read a Medical Study
+
+- `why-rhythm-moves-us#ch9` → `how-to-read-a-medical-study`
+
+## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
+
+- `how-a-camera-makes-a-picture#ch2` → `reflection-refraction`
+
+## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
+
+- `how-a-camera-makes-a-picture#ch3` → `eye-vision#step4`: aperture-depth-of-field → ?
+
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `how-perspective-works#ch1` → `eye-vision#step2`: picture-plane-projection → eye-vision
@@ -1747,6 +1811,10 @@ anchor; a link to the page top has no anchor).
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene
 
 - `how-perspective-works#ch4` → `how-threejs-draws-a-scene#ch4`: ? → projection-depth-precision
+
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works
+
+- `how-perspective-works#ch6` → `how-film-editing-works#ch4`: camera-distance-perspective → axis-of-action
 
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 天为什么是蓝的 / Why Is the Sky Blue?
 
@@ -1809,9 +1877,57 @@ anchor; a link to the page top has no anchor).
 
 - `how-evolution-works#ch4` → `binomial-normal#step2`: genetic-drift → ?
 
+## 进化是怎么发生的 / How Evolution Works → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+- `how-evolution-works#ch6` → `what-killed-the-dinosaurs#ch1`: common-ancestry-phylogeny → ?
+
 ## 进化是怎么发生的 / How Evolution Works → 人为什么会变老 / Why We Age
 
 - `how-evolution-works#ch9` → `why-we-age#ch3`: ? → antagonistic-pleiotropy
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 进化是怎么发生的 / How Evolution Works
+
+- `what-killed-the-dinosaurs#ch1` → `how-evolution-works#ch6`: ? → common-ancestry-phylogeny
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
+
+- `what-killed-the-dinosaurs#ch4` → `how-the-solar-system-formed#ch9`: chicxulub-impact → ?
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
+
+- `what-killed-the-dinosaurs#ch4` → `mechanical-energy#step5`: chicxulub-impact → ?
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms
+
+- `what-killed-the-dinosaurs#ch6` → `why-the-planet-warms#ch5`: impact-winter → climate-feedbacks
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 能量金字塔 · 为什么顶级捕食者那么少 / The Energy Pyramid · Why Top Predators Are Rare
+
+- `what-killed-the-dinosaurs#ch7` → `energy-pyramid#step1`: ? → energy-pyramid
+
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
+
+- `what-killed-the-dinosaurs#ch11` → `momentum-collision#step2`: dinosaur-extinction-frontier → momentum-collision
+
+## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → VSEPR 模型与分子的空间构型：形状表、键角与判断方法 / Molecular Geometry: VSEPR Chart, Shapes and Bond Angles
+
+- `what-plastic-is#ch1` → `molecular-shapes#step0`: ? → molecular-shapes
+
+## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → 随机游走与布朗运动 / Random Walks and Brownian Motion
+
+- `what-plastic-is#ch3` → `random-walks#ch2`: ? → random-walk-sqrt-t
+
+## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → 材料科学 · 应力如何变成断裂 / Materials Science · When Stress Becomes Fracture
+
+- `what-plastic-is#ch3` → `materials-science#step1`: ? → stress-strain
+
+## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count
+
+- `what-plastic-is#ch4` → `isomers#step1`: glass-transition-crystallinity → isomers
+
+## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
+
+- `what-plastic-is#ch11` → `carbon-cycle#step2`: plastics-frontier → carbon-cycle
 
 ## 原子为什么会粘在一起 / Why Atoms Stick Together → 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count
 
@@ -2169,7 +2285,10 @@ anchor; a link to the page top has no anchor).
 ## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
 - `noise-into-pictures#ch2` → `central-limit-theorem#step2`: forward-diffusion-process → gaussian
-- `noise-into-pictures#ch2` → `central-limit-theorem#step3`: forward-diffusion-process → variance
+
+## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+- `noise-into-pictures#ch2` → `what-standard-deviation-means#ch4`: forward-diffusion-process → variance
 
 ## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
 
@@ -2762,6 +2881,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-calendars-keep-time#ch10` → `what-causes-tides#ch9`: calendar-frontier → ?
 
+## 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die → 极光是怎么形成的，太阳风暴有多危险 / What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field
+
+- `how-stars-live-and-die#ch2` → `what-causes-the-northern-lights#ch3`: hydrostatic-equilibrium-star → ?
+
 ## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `how-the-solar-system-formed#ch5` → `seasons-orbit#step1`
@@ -2774,9 +2897,29 @@ anchor; a link to the page top has no anchor).
 
 - `how-the-solar-system-formed#ch7` → `what-causes-tides#ch9`: giant-impact-moon → ?
 
+## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+- `how-the-solar-system-formed#ch9` → `what-killed-the-dinosaurs#ch4`: ? → chicxulub-impact
+
 ## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence
 
 - `how-the-solar-system-formed#ch11` → `plate-tectonics#step0`
+
+## 极光是怎么形成的，太阳风暴有多危险 / What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
+
+- `what-causes-the-northern-lights#ch3` → `what-travels-through-empty-space#ch3`: ? → em-wave-equation
+
+## 极光是怎么形成的，太阳风暴有多危险 / What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field → 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
+
+- `what-causes-the-northern-lights#ch3` → `how-stars-live-and-die#ch2`: ? → hydrostatic-equilibrium-star
+
+## 极光是怎么形成的，太阳风暴有多危险 / What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field → 天气预报是怎么算出来的 / How Weather Is Forecast
+
+- `what-causes-the-northern-lights#ch7` → `how-weather-is-forecast`: cme-travel-forecast → ?
+
+## 极光是怎么形成的，太阳风暴有多危险 / What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
+
+- `what-causes-the-northern-lights#ch10` → `how-the-solar-system-formed`: aurora-frontier → ?
 
 ## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
 
@@ -3254,6 +3397,22 @@ anchor; a link to the page top has no anchor).
 
 - `why-cooking-times-vary#ch9` → `exponents-logarithms`: time-temperature-pasteurisation → ?
 
+## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+
+- `how-coffee-and-tea-extract#ch7` → `why-browning-tastes-good#ch1`: six-tea-types-processing → maillard-vs-caramelisation
+
+## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
+
+- `how-coffee-and-tea-extract#ch7` → `how-soy-sauce-gets-its-flavor`: six-tea-types-processing → ?
+
+## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `how-coffee-and-tea-extract#ch8` → `why-spicy-is-not-a-taste`: tea-astringency → ?
+
+## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
+
+- `how-coffee-and-tea-extract#ch9` → `what-sleep-does`: caffeine-half-life → ?
+
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 钱能买到多少快乐 / How Much Happiness Money Buys
 
 - `why-spicy-is-not-a-taste#ch8` → `what-makes-people-happy#ch5`: ? → hedonic-adaptation
@@ -3324,6 +3483,10 @@ anchor; a link to the page top has no anchor).
 ## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI
 
 - `what-sleep-does#ch3` → `what-consciousness-is#ch1`: rem-vs-deep-sleep → ?
+
+## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour
+
+- `what-sleep-does#ch3` → `how-coffee-and-tea-extract#ch9`: rem-vs-deep-sleep → caffeine-half-life
 
 ## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
 
@@ -3912,6 +4075,36 @@ anchor; a link to the page top has no anchor).
 
 - `the-best-under-constraints#ch1` → `regression-correlation#step1`: convexity-local-global → regression-correlation
 
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 定积分 · 把小条加回整体 / The Definite Integral · Adding the Strips Back Up
+
+- `what-is-eulers-number#ch4` → `integral#step1`: natural-logarithm → ?
+
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
+
+- `what-is-eulers-number#ch4` → `logistic-growth#step2`: natural-logarithm → logistic-growth
+
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 身体是怎么稳住的 / How the Body Keeps Things Steady
+
+- `what-is-eulers-number#ch7` → `body-in-balance#ch2`: exponential-decay-equation → drug-half-life-plateau
+- `what-is-eulers-number#ch7` → `body-in-balance#ch3`: exponential-decay-equation → alcohol-zero-order
+
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs
+
+- `what-is-eulers-number#ch8` → `trigonometry#step8`: euler-identity-rotation → ?
+- `what-is-eulers-number#ch8` → `trigonometry#step1`: euler-identity-rotation → unit-circle
+
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `what-is-eulers-number#ch9` → `binomial-normal#step3`: ? → binomial-normal
+
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 实数与数轴 · √2 落在哪一点 / Real Numbers & the Number Line · Where √2 Lands
+
+- `what-is-eulers-number#ch10` → `real-number-line#step1`: e-pi-transcendence-frontier → ?
+
+## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
+
+- `what-is-eulers-number#ch10` → `is-the-golden-ratio-real#ch2`: e-pi-transcendence-frontier → ?
+
 ## 一张大表里到底有多少信息 / How Much Is Really in a Big Table? → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
 
 - `how-much-is-in-a-table#ch6` → `diversification#step1`: random-matrix-noise-floor → diversification
@@ -4085,6 +4278,26 @@ anchor; a link to the page top has no anchor).
 
 - `how-we-know-what-causes-what#ch3` → `why-performance-ratings-go-wrong#ch4`: difference-in-differences → ?
 
+## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
+
+- `what-standard-deviation-means#ch6` → `why-probability-fools-us#ch8`: empirical-rule-chebyshev → law-of-truly-large-numbers
+
+## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure?
+
+- `what-standard-deviation-means#ch7` → `what-tests-measure#ch1`: ? → iq-score-norms
+
+## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+- `what-standard-deviation-means#ch8` → `how-science-decides#ch8`: sd-vs-standard-error → ?
+
+## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
+
+- `what-standard-deviation-means#ch8` → `hypothesis-testing`: sd-vs-standard-error → ?
+
+## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded
+
+- `what-standard-deviation-means#ch9` → `what-volatility-is#ch1`: independent-errors-in-quadrature → realized-volatility-estimators
+
 ## 随机游走与布朗运动 / Random Walks and Brownian Motion → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
 - `random-walks#ch1` → `probability-distribution`
@@ -4182,6 +4395,14 @@ anchor; a link to the page top has no anchor).
 ## 大脑是怎么分工的 / Parts of the Brain and What They Do → 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention
 
 - `how-the-brain-divides-its-work#ch8` → `what-switching-tasks-costs#ch3`: fmri-bold-signal → dual-task-interference
+
+## 大脑是怎么分工的 / Parts of the Brain and What They Do → 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
+
+- `how-the-brain-divides-its-work#ch11` → `why-rhythm-moves-us#ch8`
+
+## 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention → 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works
+
+- `what-switching-tasks-costs#ch8` → `how-film-editing-works#ch7`: media-multitasking-evidence → edit-change-blindness
 
 ## 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
 
@@ -4332,6 +4553,10 @@ anchor; a link to the page top has no anchor).
 ## 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain → 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess
 
 - `what-stress-does#ch10` → `what-a-smartwatch-can-measure#ch7`: stress-research-frontier → ?
+
+## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+- `what-tests-measure#ch1` → `what-standard-deviation-means#ch7`: iq-score-norms → ?
 
 ## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”
 
@@ -4661,6 +4886,10 @@ anchor; a link to the page top has no anchor).
 ## 冰箱和空调是怎么把热「搬」走的 / How a Heat Pump Moves Heat → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
 
 - `how-a-heat-pump-moves-heat#ch4` → `inverted-pendulum#step2`: heat-pump-cold-climate → feedback
+
+## 降噪耳机原理：声音是怎么被抵消的 / How Does Noise Cancelling Work? Headphones That Subtract Sound → 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
+
+- `how-noise-cancelling-works#ch7` → `why-rhythm-moves-us#ch7`: adaptive-filter-lms → sensorimotor-synchronisation
 
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
 

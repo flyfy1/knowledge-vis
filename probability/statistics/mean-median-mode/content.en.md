@@ -155,7 +155,7 @@ s5step: "STEP 5 · "
 s5k: WRAP-UP
 :::
 
-This step answers: for other data, how do the three “averages” relate? Type 3 to 15 numbers separated by commas or spaces. A mean larger than the median usually means a few very large values are pulling the mean up. {#s5e .explain}
+This step answers: for other data, how do the three “averages” relate? Type 3 to 15 numbers separated by commas or spaces. A mean larger than the median usually means a few very large values are pulling the mean up. Two sets of data with the same mean can be spread very differently; see [[what-standard-deviation-means#ch1|Standard Deviation vs Variance, chapter 1]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: Your data and the three “averages”

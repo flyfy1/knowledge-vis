@@ -155,6 +155,15 @@
      "to": "ch1"
     }
    ]
+  },
+  {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
   }
  ],
  "related": [

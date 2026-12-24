@@ -345,6 +345,8 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "投资",
   "site.crumb.sub": "衍生品",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../../probability/statistics/what-standard-deviation-means/#ch9\">该文第 9 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>",

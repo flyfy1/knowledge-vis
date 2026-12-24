@@ -296,7 +296,7 @@ Yes. The forces on all the moving charges in the wire add up to F = BIL·sinθ, 
 
 What if the velocity is not perpendicular to the field? {#x8h5 .sub tag=h3 i18n=text}
 
-It follows a helix: the part of the velocity across the field makes it circle, and the part along the field carries it steadily forward. Charged particles from the Sun spiral along the Earth’s field lines into the upper atmosphere this way and cause auroras (<a class="xlink" href="https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field" rel="noopener">OpenStax</a>). {#x8p6 .explain}
+It follows a helix: the part of the velocity across the field makes it circle, and the part along the field carries it steadily forward. Some charged particles spiral along the Earth’s field lines into the upper atmosphere this way and cause auroras (<a class="xlink" href="https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field" rel="noopener">OpenStax</a>). In the bright auroras of the night, though, most of the electrons come from the magnetic tail that the solar wind pulls out behind the Earth, not straight from the Sun ([[what-causes-the-northern-lights#ch4|why they don't stream straight in]]). {#x8p6 .explain}
 
 How does the magnetic force differ from the electric force? {#x8h7 .sub tag=h3 i18n=text}
 

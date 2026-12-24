@@ -1,0 +1,32 @@
+{
+  "slug": "how-coffee-and-tea-extract",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "food",
+  "subtopic": "drinks",
+  "stage": "senior",
+  "status": "live",
+  "path": "food/drinks/how-coffee-and-tea-extract/",
+  "tags": [
+    { "zh": "咖啡", "en": "Coffee" },
+    { "zh": "茶", "en": "Tea" },
+    { "zh": "食品科学", "en": "Food Science" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224c",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分只读到摘要，见 BRIEF.md），模型拿已发表的测量检验过。2026-12-24 由另一个没有参与写作的 Claude Code（claude-opus-5-6）独立评审并修改。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some only in abstract, see BRIEF.md) and the models were tested against published measurements. Independently reviewed and corrected on 2026-12-24 by another Claude Code session (claude-opus-5-6) that took no part in the writing."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "g", "mg", "ml", "um", "s", "min", "h", "clock", "r", "now"],
+    "ch1.say": ["in", "thin", "thick", "low", "high", "none"],
+    "ch2.say": ["early", "mid", "late"],
+    "ch3.say": ["fine", "slow", "done"],
+    "ch6.say": ["start", "mid", "end"],
+    "ch8.say": ["rinse", "short", "long"],
+    "ch9.say": ["fast", "mid", "slow", "long"]
+  }
+}

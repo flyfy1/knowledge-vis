@@ -8,6 +8,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "s3e",
+   "to": "what-killed-the-dinosaurs",
+   "anchor": "ch9"
+  },
+  {
    "from": "s3b",
    "to": "how-ocean-currents-work",
    "anchor": "ch5"
@@ -49,6 +54,15 @@
     {
      "from": "step6",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "what-plastic-is",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "step2"
     }
    ]
   },

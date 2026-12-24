@@ -154,7 +154,7 @@ The bomb will not go off. Heat the gas and it expands, expansion cools it, and t
 
 Now choose “pressure ignores temperature” with T⁴⁰. The thermostat is gone, and five per cent is enough for a runaway. Such gas exists. It will matter in Chapters 5, 6 and 8.
 
-This lab is my own illustration, not a solar model. The whole star is reduced to one size and one temperature, the leak of light is held constant in the ordinary gas, and the times are only a guide. The direction of each response is the reliable part. {.take}
+This lab is my own illustration, not a solar model. The whole star is reduced to one size and one temperature, the leak of light is held constant in the ordinary gas, and the times are only a guide. The direction of each response is the reliable part. The Sun sends out particles as well as light; see [[what-causes-the-northern-lights#ch3|What Causes the Northern Lights?, chapter 3]]. {.take}
 
 ## Why do massive stars die young? {#ch3}
 

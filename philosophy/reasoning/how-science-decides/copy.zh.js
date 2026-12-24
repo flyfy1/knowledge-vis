@@ -376,6 +376,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.6": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch6\">该文第 6 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.7": "<a href=\"../../../probability/inference/hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>：<a href=\"../../../probability/inference/hypothesis-testing/#step0\">该课第 0 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.8": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../../probability/statistics/what-standard-deviation-means/#ch8\">该文第 8 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../earth/astronomy/kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>",
   "site.rel.2": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>"

@@ -36,6 +36,15 @@
    ]
   },
   {
+   "from": "why-rhythm-moves-us",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "atlas",
    "links": [
     {
@@ -97,6 +106,15 @@
     },
     {
      "from": "step9",
+     "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "what-is-eulers-number",
+   "links": [
+    {
+     "from": "ch8",
      "to": "step5"
     }
    ]

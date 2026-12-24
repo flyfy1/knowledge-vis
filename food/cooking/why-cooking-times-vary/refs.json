@@ -53,6 +53,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-coffee-and-tea-extract",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch3.p1",
    "to": "why-atoms-stick-together",
    "anchor": "ch9"
@@ -116,6 +121,15 @@
     },
     {
      "from": "ch9",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-coffee-and-tea-extract",
+   "links": [
+    {
+     "from": "ch3",
      "to": "ch2"
     }
    ]

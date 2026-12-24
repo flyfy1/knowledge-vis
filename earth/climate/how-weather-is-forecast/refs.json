@@ -185,6 +185,15 @@
  ],
  "backlinks": [
   {
+   "from": "what-causes-the-northern-lights",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "what-causes-tides",
    "links": [
     {

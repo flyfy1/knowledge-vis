@@ -61,9 +61,23 @@
    "from": "ch11.p4",
    "to": "bayes-diagnostics",
    "anchor": "step3"
+  },
+  {
+   "from": "ch11.limit",
+   "to": "why-rhythm-moves-us",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
+  {
+   "from": "why-rhythm-moves-us",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch11"
+    }
+   ]
+  },
   {
    "from": "what-consciousness-is",
    "links": [

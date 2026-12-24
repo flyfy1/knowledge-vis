@@ -27,9 +27,9 @@ g.claim: Claimed
 kicker: Health & the Body · Weighing the Evidence · A Hands-on Essay
 :::
 
-“Study finds X cuts the risk of a disease by 30%.”<br>What does that sentence actually tell me? {.sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
+“Study finds X cuts the risk of a disease by 30%.”<br>What does that sentence actually tell me? {.sub}
 
 Stories like this arrive every day: coffee drinkers live longer, people who take a supplement get less cancer, a new drug halves some lab value. Some are overturned by bigger studies a few years later; some really do change what doctors do. **The same words, “a study found”, can stand for a handful of patients or for a randomised trial of tens of thousands; the same “30% lower risk” can mean one fewer case in a hundred people or one fewer in ten thousand. How do you tell from one sentence what it is worth?** Chapter 1 covers the five sources a health claim can come from. Chapter 2 covers the most common mistake of observational studies: people who look after themselves were healthier to begin with, and people who fall ill change their habits. Chapter 3 turns “30% lower” into “how many people must be treated for one to benefit”. Chapter 4 is about lab values that get better while the patient does not. Chapter 5 shows why screening almost always raises “five-year survival”. Chapter 6 reads confidence intervals and asks what happens when one trial is cut into many pieces. Chapter 7 pools many trials and looks at how the unpublished ones in the drawer change the answer. Chapter 8 follows a finding from the paper to the headline. Chapter 9 takes stock of which medical findings held up and which were overturned, Chapter 10 is the frontier, and Chapter 11 is seven questions to ask of any health story. {.lead}
 
@@ -74,7 +74,7 @@ The ladder is not a rigid rule. Almost all the evidence that smoking causes lung
 
 One more source sits below the ladder: mice, cells and test tubes. “Study finds compound inhibits cancer cells” often means a Petri dish with a concentration far above anything a person could eat. Such work matters for understanding mechanisms, but it is not about people; a headline that drops the words “in mice” is one of the exaggerations chapter 8 covers.
 
-The ladder ranks designs by how hard it is to rule out bias, not by how well a particular study was done: a randomised trial of a few dozen people, half of whom dropped out, may be worth less than a careful cohort of several hundred thousand. When you read a study, ask first which rung it is on, then how well it was done on that rung. "People who often eat spicy food die less" is a claim that rests on observational studies alone; see [[why-spicy-is-not-a-taste#ch9|Why Spicy Is Not a Taste, chapter 9]]. {.take}
+The ladder ranks designs by how hard it is to rule out bias, not by how well a particular study was done: a randomised trial of a few dozen people, half of whom dropped out, may be worth less than a careful cohort of several hundred thousand. When you read a study, ask first which rung it is on, then how well it was done on that rung. "People who often eat spicy food die less" is a claim that rests on observational studies alone; see [[why-spicy-is-not-a-taste#ch9|Why Spicy Is Not a Taste, chapter 9]]. For which rung the evidence on microplastics and health has reached, see [[what-plastic-is#ch9|What Is Plastic Made Of?, chapter 9]]. {.take}
 
 ## Adjusted, and still wrong: healthy users and reverse causation {#ch2}
 

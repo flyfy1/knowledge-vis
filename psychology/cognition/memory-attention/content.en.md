@@ -30,7 +30,7 @@ STEP 0 · WORKING MEMORY {#s0k .step-kicker i18n=text}
 ## How many items fit depends on capacity and grouping {#s0t}
 
 ::: prose step0-2
-Working memory is not an unlimited whiteboard. More items raise the load; **grouping** reduces the number of units you maintain at once. This is a teaching model, not an intelligence or clinical measure. That short-term and long-term memory are different things is known from two patients; see <a href="../how-the-brain-divides-its-work/#ch3">Parts of the Brain and What They Do, chapter 3</a>. Children use it when they draw; see <a href="../../../childhood/learning/why-children-draw-that-way/#ch5">Why Do Children Draw That Way?, chapter 5</a>. For whether training working memory makes people smarter, see [[what-tests-measure#ch6|What Do IQ, Big Five and MBTI Tests Actually Measure?, chapter 6]]. {#s0e .explain}
+Working memory is not an unlimited whiteboard. More items raise the load; **grouping** reduces the number of units you maintain at once. This is a teaching model, not an intelligence or clinical measure. That short-term and long-term memory are different things is known from two patients; see <a href="../how-the-brain-divides-its-work/#ch3">Parts of the Brain and What They Do, chapter 3</a>. Children use it when they draw; see <a href="../../../childhood/learning/why-children-draw-that-way/#ch5">Why Do Children Draw That Way?, chapter 5</a>. For whether training working memory makes people smarter, see [[what-tests-measure#ch6|What Do IQ, Big Five and MBTI Tests Actually Measure?, chapter 6]]. People also often miss what changed across a cut in a film; see [[how-film-editing-works#ch7|How Film Editing Works, chapter 7]]. {#s0e .explain}
 :::
 
 ::: strings

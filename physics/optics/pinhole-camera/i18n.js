@@ -81,7 +81,7 @@ const STR = {
     s3e: "这一步要回答：把孔开大，像为什么会变糊？小孔时，蜡烛上一个点发出的光只能从孔心一带穿过，落在屏上还是一个点。孔开大后，同一个点发出的光能从孔的上缘、中心、下缘各处穿过，落到屏上就摊开成一小片亮区——这叫<strong>光斑</strong>。拖孔径滑杆，看焰顶、焰底两点的光斑各摊多宽、又叠了多少。说明一句口径：图上每个物点只画 3 条代表光线（分别穿孔的上缘、中心、下缘）；真实的光有无数条，摊成的是一整片光斑——只画 3 条，是为了看清「摊开」这件事。",
     s3bridge: "先把孔径调小再调大：小孔让斑更窄但更暗，大孔让光更多却把每个物点摊得更开。",
     s3dLab: "孔径（孔的大小）",
-    s3hint: "在本几何光学模型中，缩小孔径会减小几何光斑并减少入光量；增大孔径则相反。真实极小孔的波动衍射会摊开光斑，限制清晰度，不能把本图外推为孔无限小就无限清晰。本步没有波长参数，不计算真实最佳孔径。",
+    s3hint: "在本几何光学模型中，缩小孔径会减小几何光斑并减少入光量；增大孔径则相反。真实极小孔的波动衍射会摊开光斑，限制清晰度，不能把本图外推为孔无限小就无限清晰。本步没有波长参数，不计算真实最佳孔径。孔最合适是多大，见<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch1\">《相机是怎么拍出一张照片的？》第 1 章</a>。",
     s3ro: "本步另用固定场景：H={H} cm、物距u={u} cm、像距v={v} cm。光斑宽 d(u+v)/u≈{w} cm（d={d} cm）；两光斑中心相距 H·v/u≈{sep} cm。{overlap}",
     s3roOverlap: "两个光斑已经叠在一起了——叠得越多，像的细节越分不清，就越糊",
     s3roNoOverlap: "两个光斑还没叠上，所以像还分得清",
@@ -139,11 +139,12 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "光学",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../math/algebra/linear-functions/\">一次函数 · 斜率是陡缓，截距是起点</a>：<a href=\"../../../math/algebra/linear-functions/#step2\">该课第 2 步</a> → <a href=\"#geometry-bridge\">本页#geometry-bridge</a>",
-    "site.bl.3": "<a href=\"../../../math/geometry/similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../../../math/geometry/similarity-scaling/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.4": "<a href=\"../eye-vision/\">近视为什么戴凹透镜？近视、远视、老花的原理与度数</a>：<a href=\"../eye-vision/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../eye-vision/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../eye-vision/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>：<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/\">相机是怎么拍出一张照片的？</a>：<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../math/algebra/linear-functions/\">一次函数 · 斜率是陡缓，截距是起点</a>：<a href=\"../../../math/algebra/linear-functions/#step2\">该课第 2 步</a> → <a href=\"#geometry-bridge\">本页#geometry-bridge</a>",
+    "site.bl.4": "<a href=\"../../../math/geometry/similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../../../math/geometry/similarity-scaling/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.5": "<a href=\"../eye-vision/\">近视为什么戴凹透镜？近视、远视、老花的原理与度数</a>：<a href=\"../eye-vision/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../eye-vision/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../eye-vision/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>：<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -225,7 +226,7 @@ const STR = {
     s3e: "Question: open the hole wider, and why does the image blur? With a tiny hole, light from one point of the candle can only pass near the hole's center, and lands on the screen as one point. With a wide hole, light from that same point can pass through the hole's top edge, center, and bottom edge, and spreads on the screen into a small patch of light — a <strong>blur spot</strong>. Drag the aperture slider and watch how wide each of the two points' spots spreads, and how much they overlap. One statement of method: the diagram draws only 3 representative rays per object point (through the hole's top edge, center, and bottom edge); real light has countless rays and spreads into a whole patch — only 3 are drawn so the “spreading” itself stays visible.",
     s3bridge: "Make the aperture small, then large: a small hole makes spots narrower but darker; a large hole admits more light while spreading each point wider.",
     s3dLab: "Aperture (size of the hole)",
-    s3hint: "In this geometrical-optics model, a smaller aperture reduces the geometric spot and admitted light; a larger aperture does the reverse. Wave diffraction at very small real apertures spreads the spot and limits sharpness, so the plot cannot be extrapolated to unlimited sharpness as the hole shrinks. This step has no wavelength parameter and does not calculate a real optimum aperture.",
+    s3hint: "In this geometrical-optics model, a smaller aperture reduces the geometric spot and admitted light; a larger aperture does the reverse. Wave diffraction at very small real apertures spreads the spot and limits sharpness, so the plot cannot be extrapolated to unlimited sharpness as the hole shrinks. This step has no wavelength parameter and does not calculate a real optimum aperture. For the best size of hole, see <a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch1\">How Does a Camera Make a Picture?, chapter 1</a>.",
     s3ro: "This step uses a separate fixed scene: H={H} cm, object distance u={u} cm, image distance v={v} cm. Spot width d(u+v)/u≈{w} cm (d={d} cm); the two spot centers are separated by H·v/u≈{sep} cm. {overlap}",
     s3roOverlap: "The two spots already overlap — the more they overlap, the less detail the image keeps, and the blurrier it gets",
     s3roNoOverlap: "The two spots do not overlap yet, so the image is still distinguishable",
@@ -283,11 +284,12 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Optics",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../math/algebra/linear-functions/\">Linear Functions · Slope Is Steepness, Intercept Is the Start</a>: <a href=\"../../../math/algebra/linear-functions/#step2\">its step 2</a> → <a href=\"#geometry-bridge\">this page #geometry-bridge</a>",
-    "site.bl.3": "<a href=\"../../../math/geometry/similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../../../math/geometry/similarity-scaling/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.4": "<a href=\"../eye-vision/\">Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight</a>: <a href=\"../eye-vision/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../eye-vision/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../eye-vision/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>: <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/\">How Does a Camera Make a Picture?</a>: <a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../math/algebra/linear-functions/\">Linear Functions · Slope Is Steepness, Intercept Is the Start</a>: <a href=\"../../../math/algebra/linear-functions/#step2\">its step 2</a> → <a href=\"#geometry-bridge\">this page #geometry-bridge</a>",
+    "site.bl.4": "<a href=\"../../../math/geometry/similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../../../math/geometry/similarity-scaling/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.5": "<a href=\"../eye-vision/\">Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight</a>: <a href=\"../eye-vision/#step0\">its step 0</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../eye-vision/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../eye-vision/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>: <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let _lang = null;

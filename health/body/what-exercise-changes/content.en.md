@@ -33,9 +33,9 @@ na: —
 kicker: Health & the Body · The Body · A long essay you can play with
 :::
 
-Both leave you tired. Why does one kind of training make you stronger,<br>and another only make you tired? {.sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
+Both leave you tired. Why does one kind of training make you stronger,<br>and another only make you tired? {.sub}
 
 After a session of intervals that leaves you gasping, your legs ache the next day and you are no faster; yet after two months of sessions like it, the same route feels far easier. One person runs three times a week for half an hour, and three months later weighs almost exactly the same, but their resting heart rate has dropped from the mid-seventies to the low sixties. Another trains to exhaustion every day and gets slower. **Whatever exercise does to the body, it is clearly more than "burning" something. What does it leave behind? When? Which kinds of training leave a lot, and which leave only fatigue?** Chapter 1 starts with the three ways muscle refuels and uses world records to draw a curve of how long a pace can last. Chapter 2 is about VO2max: in the oxygen chain of heart, blood and muscle, which link gives out first. Chapter 3 is about what happens after a single session: fatigue first, adaptation later. Chapters 4 and 5 cover what endurance training and strength training each change. Chapter 6 is about intensity zones and where "thresholds" come from. Chapter 7 is about how fast fitness fades when you stop. Chapter 8 is about the dose curve between exercise and lifespan, and why it has to be discounted. Chapter 9 is about why exercise takes off so little weight, and takes stock of which popular claims held up. Chapter 10 is the frontier, and chapter 11 shows how to read your own training plan. {.lead}
 

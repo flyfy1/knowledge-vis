@@ -125,7 +125,7 @@ Two patterns are worth remembering. First, **thinner layers cool faster**. Going
 
 To hold the nozzle steady, the machine measures its temperature over and over and adjusts the heater, usually by [[pid-control|PID control]]. If the temperature wanders, some layers bond better than others.
 
-The last readout works only for ABS, because I found no equally complete data for PLA. The model also assumes that the layers touch perfectly from the start. Real lines have rounded edges, and the next chapter deals with that. {.take}
+The last readout works only for ABS, because I found no equally complete data for PLA. The model also assumes that the layers touch perfectly from the start. Real lines have rounded edges, and the next chapter deals with that. For why plastic softens at a certain temperature, see [[what-plastic-is#ch4|What Is Plastic Made Of?, chapter 4]]. {.take}
 
 ## Why do 3D prints break along the layers? {#ch3}
 

@@ -1,0 +1,110 @@
+{
+  "slug": "how-a-camera-makes-a-picture",
+  "kind": "essay",
+  "category": "arts",
+  "subtopic": "visual",
+  "stage": "senior",
+  "status": "live",
+  "path": "arts/visual/how-a-camera-makes-a-picture/",
+  "tags": [
+    { "zh": "摄影", "en": "Photography" },
+    { "zh": "光学", "en": "Optics" },
+    { "zh": "图像", "en": "Images" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "category": "arts",
+  "subtopic": "visual",
+  "stage": "senior",
+  "path": "arts/visual/how-a-camera-makes-a-picture/",
+  "tags": [
+    {
+      "zh": "摄影",
+      "en": "Photography"
+    },
+    {
+      "zh": "光学",
+      "en": "Optics"
+    },
+    {
+      "zh": "图像",
+      "en": "Images"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224c",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；史料、数字和论文在写作时逐条打开来源核对，记录在 BRIEF.md；模型数字由页面代码算出并有测试钉住。尚未经独立评审。",
+    "en": "Written by Claude Code (claude-opus-5-6). Sources for the history, figures and papers were opened while writing and are logged in BRIEF.md; every model number comes from the page's own code and is pinned by tests. Not yet independently reviewed."
+  },
+  "dynamicKeys": {
+    "u": [
+      "m",
+      "mm",
+      "deg",
+      "pct",
+      "f",
+      "s",
+      "ps",
+      "sec",
+      "stop",
+      "stop1",
+      "e",
+      "cc",
+      "px",
+      "db"
+    ],
+    "ch1.say": [
+      "big",
+      "small",
+      "best"
+    ],
+    "ch3.say": [
+      "thin",
+      "some",
+      "inf"
+    ],
+    "ch5.say": [
+      "one",
+      "many",
+      "read"
+    ],
+    "ch6.say": [
+      "same",
+      "gain",
+      "clip"
+    ],
+    "ch7.say": [
+      "ok",
+      "over",
+      "under"
+    ],
+    "ch7": [
+      "plus",
+      "minus"
+    ],
+    "ch8.say": [
+      "true",
+      "bad",
+      "fine"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}

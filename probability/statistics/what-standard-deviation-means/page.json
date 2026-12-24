@@ -1,0 +1,35 @@
+{
+  "slug": "what-standard-deviation-means",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "probability",
+  "subtopic": "statistics",
+  "stage": "senior",
+  "status": "live",
+  "path": "probability/statistics/what-standard-deviation-means/",
+  "tags": [
+    { "zh": "标准差", "en": "Standard Deviation" },
+    { "zh": "方差", "en": "Variance" },
+    { "zh": "描述统计", "en": "Descriptive Statistics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成。历史和引用的数字在写作时对照过公开来源，清单和每条读到什么程度见 BRIEF.md，有一项研究只读到摘要；模型的数字用另写的计算和 NIST 的认证值核对过。没有统计学专业人士审阅过。",
+    "en": "Written by Claude Code (claude-opus-5-6). History and quoted figures were checked against published sources while writing; BRIEF.md lists them and how much of each was read (one study: abstract only). The models are tested against separately written calculations and NIST's certified values. No professional statistician has reviewed it."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "dynamicKeys": {
+    "u": ["min", "times", "pct"],
+    "ch2.say": ["s", "one", "oneP", "zero", "none"],
+    "ch2.msg": ["empty", "allbad", "bad", "comma", "cut", "ok"],
+    "ch2.st": ["mean", "table", "more", "ss", "vs", "vp", "sd", "none"],
+    "ch3.say": ["mean", "med", "off"],
+    "ch5.say": ["few", "go"],
+    "ch6.say": ["bell", "flat", "wait", "tail", "tailnear", "light", "worst", "worst1"],
+    "ch8.say": ["small", "mid", "big"],
+    "ch9.say": ["free", "part", "full", "most"]
+  }
+}

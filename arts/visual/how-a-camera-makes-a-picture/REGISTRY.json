@@ -1,0 +1,258 @@
+{
+  "slug": "how-a-camera-makes-a-picture",
+  "path": "arts/visual/how-a-camera-makes-a-picture/",
+  "category": "arts",
+  "subtopic": "visual",
+  "stage": "senior",
+  "title": {
+    "zh": "相机是怎么拍出一张照片的？",
+    "en": "How Does a Camera Make a Picture?"
+  },
+  "desc": {
+    "zh": "光圈、快门决定有多少光进来，ISO 只决定这些光显示得多亮。从一个小孔讲起：对焦、景深、运动模糊、噪点、颜色、手机的计算摄影，以及算出来的照片还算不算记录。",
+    "en": "Aperture and shutter speed set how much light gets in; ISO only sets how bright it looks. Built up from a pinhole: focus, depth of field, blur, noise, colour, phones."
+  },
+  "tags": [
+    {
+      "zh": "摄影",
+      "en": "Photography"
+    },
+    {
+      "zh": "光学",
+      "en": "Optics"
+    },
+    {
+      "zh": "图像",
+      "en": "Images"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "exposure-stops",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "曝光三要素：光圈、快门、ISO 按档互换",
+        "en": "The exposure triangle: trading aperture, shutter and ISO in stops"
+      },
+      "desc": {
+        "zh": "光圈和快门决定收多少光，ISO 决定显示多亮；一档是差一倍，同样亮度的不同配法各有代价。",
+        "en": "Aperture and shutter set the light collected and ISO how bright it looks; a stop is a factor of two, and equal brightness can be reached at different costs."
+      },
+      "aliases": {
+        "zh": [
+          "曝光三要素",
+          "曝光三角",
+          "光圈快门ISO的关系",
+          "光圈值",
+          "阳光16法则",
+          "曝光补偿"
+        ],
+        "en": [
+          "exposure triangle",
+          "aperture shutter speed ISO",
+          "f-number",
+          "f-stop",
+          "sunny 16 rule",
+          "exposure compensation"
+        ]
+      },
+      "relatedPages": [
+        "lens"
+      ]
+    },
+    {
+      "id": "aperture-depth-of-field",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "景深：多小的光斑算清楚",
+        "en": "Depth of field: how small a disc counts as sharp"
+      },
+      "desc": {
+        "zh": "没对上焦的点是一个圆斑，直径等于开口乘以像距的偏差；景深取决于选定的圆斑上限。",
+        "en": "A point out of focus becomes a disc whose size is the opening times the relative miss in image distance; depth of field depends on the chosen limit."
+      },
+      "aliases": {
+        "zh": [
+          "景深",
+          "背景虚化",
+          "散景",
+          "弥散圆",
+          "大光圈为什么背景模糊",
+          "超焦距"
+        ],
+        "en": [
+          "depth of field",
+          "bokeh",
+          "circle of confusion",
+          "why is the background blurry",
+          "hyperfocal distance"
+        ]
+      },
+      "relatedPages": [
+        "lens",
+        "eye-vision"
+      ]
+    },
+    {
+      "id": "shutter-motion-blur",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "快门速度与运动模糊",
+        "en": "Shutter speed and motion blur"
+      },
+      "desc": {
+        "zh": "拖影等于速度乘以曝光时间再乘以像的缩小比例；卷帘快门让画面各行不在同一时刻。",
+        "en": "Smear is speed times exposure time times image scale; a rolling shutter makes the rows of a picture different moments."
+      },
+      "aliases": {
+        "zh": [
+          "快门速度",
+          "安全快门",
+          "果冻效应",
+          "卷帘快门"
+        ],
+        "en": [
+          "shutter speed",
+          "rolling shutter",
+          "reciprocal rule photography"
+        ]
+      },
+      "relatedPages": [
+        "lens"
+      ]
+    },
+    {
+      "id": "iso-gain-noise",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "ISO 是放大，不是更敏感",
+        "en": "ISO is gain, not sensitivity"
+      },
+      "desc": {
+        "zh": "ISO 不增加收到的光子；它放大读数，让放大之后的电路噪声显得小，同时让亮处更早撑满。",
+        "en": "ISO collects no more photons; it amplifies the reading, which makes later circuit noise matter less and fills bright areas sooner."
+      },
+      "aliases": {
+        "zh": [
+          "ISO是什么",
+          "感光度",
+          "高ISO噪点",
+          "照片噪点",
+          "读出噪声",
+          "像素越高越好吗"
+        ],
+        "en": [
+          "what is ISO in photography",
+          "ISO noise",
+          "image noise",
+          "read noise",
+          "are more megapixels better",
+          "does ISO change sensitivity"
+        ]
+      },
+      "relatedPages": [
+        "inside-a-phone",
+        "poisson-process"
+      ]
+    },
+    {
+      "id": "bayer-demosaicing",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "拜耳滤镜、去马赛克与白平衡",
+        "en": "Bayer filter, demosaicing and white balance"
+      },
+      "desc": {
+        "zh": "每个像素只量一种颜色，其余两种由邻居估计；白平衡给三种颜色各乘一个数。",
+        "en": "Each pixel measures one colour and the other two are estimated from neighbours; white balance multiplies each colour by one number."
+      },
+      "aliases": {
+        "zh": [
+          "拜耳滤镜",
+          "拜耳阵列",
+          "去马赛克",
+          "相机白平衡",
+          "照片摩尔纹"
+        ],
+        "en": [
+          "Bayer filter",
+          "Bayer pattern",
+          "demosaicing",
+          "white balance photography",
+          "moire in photos"
+        ]
+      },
+      "relatedPages": [
+        "what-colour-is",
+        "sampling"
+      ]
+    },
+    {
+      "id": "computational-photography",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "计算摄影：连拍叠加与算出来的虚化",
+        "en": "Computational photography: merged bursts and synthetic blur"
+      },
+      "desc": {
+        "zh": "连拍相加是在多测量，扩大明暗范围；按估计的远近抹糊背景是在猜。",
+        "en": "Adding a burst is more measuring and widens the range from dark to bright; blurring by estimated distance is guessing."
+      },
+      "aliases": {
+        "zh": [
+          "计算摄影",
+          "人像模式",
+          "HDR照片",
+          "动态范围",
+          "手机虚化原理"
+        ],
+        "en": [
+          "computational photography",
+          "portrait mode",
+          "HDR photo",
+          "camera dynamic range",
+          "synthetic depth of field"
+        ]
+      },
+      "relatedPages": [
+        "inside-a-phone"
+      ]
+    },
+    {
+      "id": "photography-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "照片还是不是记录：规则与前沿（2026）",
+        "en": "When is a photo still a record: rules and the frontier (2026)"
+      },
+      "desc": {
+        "zh": "新闻摄影规则、AI 图像标识、内容凭证，以及数单光子、无镜头和事件相机。",
+        "en": "Press photo rules, labels for AI images, content credentials, and single-photon, lensless and event cameras."
+      },
+      "aliases": {
+        "zh": [
+          "内容凭证",
+          "AI图片标识",
+          "单光子相机",
+          "事件相机",
+          "无镜头相机"
+        ],
+        "en": [
+          "C2PA",
+          "content credentials",
+          "single-photon camera",
+          "event camera",
+          "lensless camera",
+          "is a computational photo real"
+        ]
+      },
+      "relatedPages": [
+        "noise-into-pictures"
+      ]
+    }
+  ]
+}

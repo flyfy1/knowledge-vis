@@ -13,6 +13,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "s3e",
+   "to": "what-plastic-is",
+   "anchor": "ch12"
+  },
+  {
    "from": "s4e",
    "to": "why-strangers-cooperate",
    "anchor": "ch8"
@@ -24,6 +29,15 @@
    "links": [
     {
      "from": "ch9",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "what-plastic-is",
+   "links": [
+    {
+     "from": "ch12",
      "to": "step3"
     }
    ]

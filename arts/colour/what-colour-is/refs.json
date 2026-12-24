@@ -128,6 +128,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-a-camera-makes-a-picture",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch7.p1",
    "to": "why-atoms-stick-together",
    "anchor": "ch3"
@@ -149,6 +154,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    }
+   ]
+  },
   {
    "from": "why-children-draw-that-way",
    "links": [

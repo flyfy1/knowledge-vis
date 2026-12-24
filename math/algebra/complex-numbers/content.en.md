@@ -117,7 +117,7 @@ nav3: 3 ×i Turns 90°
 
 Step 3 · Multiply by i {#s3k .step-kicker i18n=text}
 
-This step answers: **what is i, itself?** Pick a starting point and keep pressing “× i”: each press turns the arrow 90° counter-clockwise — watch the readout: the modulus does not budge, the argument gains exactly +90° each time (wrapping back by the principal value past 180°). Landing points and arcs stay on stage the whole time; press four times and the arrow faces its original direction again. Below runs the unit-point tour: 1 → i → −1 → −i → 1, landings pinned one by one on the axes. {#s3e .explain}
+This step answers: **what is i, itself?** Pick a starting point and keep pressing “× i”: each press turns the arrow 90° counter-clockwise — watch the readout: the modulus does not budge, the argument gains exactly +90° each time (wrapping back by the principal value past 180°). Landing points and arcs stay on stage the whole time; press four times and the arrow faces its original direction again. Below runs the unit-point tour: 1 → i → −1 → −i → 1, landings pinned one by one on the axes. Turn a little at a time and half a turn lands on −1; see [[what-is-eulers-number#ch8|What Is Euler's Number (e)?, chapter 8]]. {#s3e .explain}
 
 ::: html step3-1
 s3startLab: Starting point z:

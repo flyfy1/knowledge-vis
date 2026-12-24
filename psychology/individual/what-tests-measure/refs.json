@@ -8,6 +8,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch1.limit",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch2.p2",
    "to": "regression-correlation",
    "anchor": "step0"
@@ -102,6 +107,15 @@
     {
      "from": "step0",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
     }
    ]
   },

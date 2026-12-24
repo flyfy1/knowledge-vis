@@ -118,11 +118,29 @@
    ]
   },
   {
+   "from": "what-is-eulers-number",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "hypothesis-testing",
    "links": [
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step3"
     }
    ]
   },

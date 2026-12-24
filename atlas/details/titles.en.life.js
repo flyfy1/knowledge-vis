@@ -33,6 +33,7 @@ Predators & prey · oscillations from delay
 Primary immune response: the race against the virus
 The resting potential · an ion-gradient ledger
 From scribbles to shapes: the stages of drawing by age
+The Signor–Lipps effect
 Sleep stages and the sleep cycle
 Where genetic variation comes from
 Statistical learning and word segmentation: finding words in speech without spaces
@@ -52,6 +53,7 @@ The four horsemen and the 5 to 1 ratio: averages, not rules
 The selection shadow: why natural selection fades with age
 Income and well-being: the log curve and the plateau dispute
 Informational and normative influence: two kinds of conformity
+The iridium layer and the impact hypothesis
 Brain lesions and double dissociation: why it takes two patients
 The Luria–Delbrück fluctuation test
 The marshmallow test replicated: how much prediction is left
@@ -75,6 +77,7 @@ Zero-order elimination of alcohol
 Allostatic load: the wear of chronic stress
 Antagonistic pleiotropy: early gain, late cost
 Appetite feedback: leptin, ghrelin and a body that defends its lower limit
+The Chicxulub crater
 Clonal selection: the virus picks the cells that fit
 Cortical maps and plasticity: a moved border is not new wiring
 Do arguments cause unhappiness, or the reverse?
@@ -119,6 +122,7 @@ Hedonic adaptation: lottery wins, injuries and what we never get used to
 Left brain vs right brain: functions lean, people do not
 Hindsight bias: I knew it all along
 Plasmids and horizontal gene transfer
+Impact winter
 The “23 minutes to refocus” claim and attention residue
 Lead time and overdiagnosis: the illusions of screening
 Mental accounting: money in separate mental jars
@@ -141,6 +145,7 @@ How long should an antibiotic course be? The evidence
 The Dunning–Kruger effect: how much of the chart is statistics
 The dose curve of exercise and lifespan
 Fever as a raised set point
+The five mass extinctions
 What fMRI measures: blood flow and a statistical threshold
 Genome-wide association studies
 GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop
@@ -167,6 +172,7 @@ Does attachment last? The chain and the root
 Authoritative parenting across cultures: warm, firm, and guan
 Availability and representativeness: what comes to mind seems common
 The backfire effect: do corrections make it worse?
+Background extinction rate and the sixth extinction
 Bilingual children: each language follows its share of input, total vocabulary keeps pace
 How complex organs evolve step by step: the eye
 The frontier of couples research: what is not known
@@ -197,6 +203,7 @@ The frontier: switching in real work
 The replication record of behavioural science: what held up
 The frontier of brain mapping and brain–computer interfaces (2026)
 Cardiac output = heart rate × stroke volume
+Dinosaur extinction: open questions (2026)
 The frontier of discipline research (2026)
 The frontier of research on children's drawing (2026)
 The frontier of research on young children's emotions (2026)

@@ -35,9 +35,9 @@ stl.r: REM sleep
 kicker: Health · The Body · A hands-on long read
 :::
 
-We seem to do nothing for a third of every day.<br>Why does the body insist on it? {.sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
+We seem to do nothing for a third of every day.<br>Why does the body insist on it? {.sub}
 
 Falling asleep is not switching off. Through the night the brain moves back and forth between several states. Light sleep takes up about half. Deep sleep comes mostly in the first part of the night, with large, slow brain waves, and it is also when much of the night's growth hormone is released. REM sleep grows towards morning: the brain is busy, the muscles are limp, and most dreams happen then. **What suffers first and most clearly from short sleep is attention. Sleep does help memory, though by less than is often claimed. Whether the brain "washes itself" during sleep is still disputed.** Science has no agreed answer to what sleep is ultimately for. Chapters 1 to 4 cover the stages, the cycle and sleep trackers; Chapters 5 and 6 memory and brain "washing"; Chapters 7 to 9 what short sleep does and how much you need; Chapters 10 and 11 what is still unknown and when to see a doctor. {.lead}
 
@@ -159,7 +159,7 @@ In **REM sleep** the eyes dart about under the lids while the muscles of the arm
 
 "REM means dreaming" is not quite right either. People woken from the other stages can report a dream or a thought about half the time, though it is usually shorter and plainer.
 
-The share of deep sleep changes with age. A 2004 analysis of 65 studies and more than 3,500 people found that it falls through adulthood; a 2019 analysis of 169 studies found no clear decline. Both agree that total sleep gets shorter, by about 10 minutes per decade in the later one. Somewhat less deep sleep in later life is a common pattern. Whether someone who is asleep and dreaming counts as conscious depends on what the word means; see [[what-consciousness-is#ch1|What Is Consciousness?, chapter 1]]. {.take}
+The share of deep sleep changes with age. A 2004 analysis of 65 studies and more than 3,500 people found that it falls through adulthood; a 2019 analysis of 169 studies found no clear decline. Both agree that total sleep gets shorter, by about 10 minutes per decade in the later one. Somewhat less deep sleep in later life is a common pattern. Whether someone who is asleep and dreaming counts as conscious depends on what the word means; see [[what-consciousness-is#ch1|What Is Consciousness?, chapter 1]]. For what has been measured about caffeine and sleep, see [[how-coffee-and-tea-extract#ch9|How Coffee and Tea Give Up Their Flavour, chapter 9]]. {.take}
 
 ## How Accurate Are Sleep Trackers? {#ch4}
 

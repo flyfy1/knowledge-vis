@@ -8,6 +8,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s4e",
+   "to": "how-a-camera-makes-a-picture",
+   "anchor": "ch3"
+  },
+  {
    "from": "x7p4",
    "to": "eye-vision",
    "anchor": "step3"
@@ -19,6 +24,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "how-perspective-works",
    "links": [

@@ -73,6 +73,11 @@
    "anchor": "step4"
   },
   {
+   "from": "ch6.limit",
+   "to": "what-killed-the-dinosaurs",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch9.m3",
    "to": "why-we-age",
    "anchor": "ch3"
@@ -125,6 +130,15 @@
     {
      "from": "step4",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "what-killed-the-dinosaurs",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
     }
    ]
   },

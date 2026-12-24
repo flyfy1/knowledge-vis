@@ -24,8 +24,8 @@
   },
   {
    "from": "ch2.p3",
-   "to": "central-limit-theorem",
-   "anchor": "step3"
+   "to": "what-standard-deviation-means",
+   "anchor": "ch4"
   },
   {
    "from": "ch2.p4",
@@ -153,7 +153,17 @@
    "anchor": "step3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
   "probability-distribution",
   "monte-carlo",

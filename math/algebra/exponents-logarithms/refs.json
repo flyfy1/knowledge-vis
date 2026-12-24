@@ -3,6 +3,11 @@
  "page": "exponents-logarithms",
  "refs": [
   {
+   "from": "s3e",
+   "to": "what-is-eulers-number",
+   "anchor": "ch4"
+  },
+  {
    "from": "s5fin",
    "to": "how-rockets-reach-orbit",
    "anchor": "ch2"
@@ -260,6 +265,19 @@
     {
      "from": "step9",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-is-eulers-number",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    },
+    {
+     "from": "ch4",
+     "to": "step2"
     }
    ]
   },

@@ -50,7 +50,7 @@ s1step: "Step 1 · "
 s1k: Variance is spread
 :::
 
-<b>This step answers: can risk be measured with one number?</b> Yes: variance measures how spread out outcomes are around the mean. Two distributions can both average 5%, one hugging 5% and the other spread from −10% to +20%; the second has far larger variance. Variance speaks of spread, not of good or bad — wider spread means possibly better and possibly worse. Drag the swing and watch the variance move. {#s1e .explain}
+<b>This step answers: can risk be measured with one number?</b> Yes: variance measures how spread out outcomes are around the mean. Two distributions can both average 5%, one hugging 5% and the other spread from −10% to +20%; the second has far larger variance. Variance speaks of spread, not of good or bad — wider spread means possibly better and possibly worse. Drag the swing and watch the variance move. Put variance back into the original units and you have the standard deviation; see [[what-standard-deviation-means#ch1|Standard Deviation vs Variance, chapter 1]]. {#s1e .explain}
 
 ::: html step1-2
 s1cv: Same mean of 5%; a bigger swing spreads the distribution wider

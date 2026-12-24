@@ -15,6 +15,15 @@
  ],
  "backlinks": [
   {
+   "from": "what-causes-the-northern-lights",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-electricity-is-priced",
    "links": [
     {

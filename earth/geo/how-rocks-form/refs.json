@@ -71,6 +71,11 @@
    "from": "ch9.limit",
    "to": "how-evolution-works",
    "anchor": "ch6"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "what-killed-the-dinosaurs",
+   "anchor": "ch3"
   }
  ],
  "backlinks": [
@@ -79,6 +84,19 @@
    "links": [
     {
      "from": "step5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-killed-the-dinosaurs",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    },
+    {
+     "from": "ch4",
      "to": "ch9"
     }
    ]

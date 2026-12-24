@@ -115,6 +115,15 @@
  ],
  "backlinks": [
   {
+   "from": "why-rhythm-moves-us",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "can-children-wait",
    "links": [
     {

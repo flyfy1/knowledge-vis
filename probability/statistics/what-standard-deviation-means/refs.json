@@ -1,0 +1,263 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-standard-deviation-means",
+ "refs": [
+  {
+   "from": "hero.lead",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch2"
+  },
+  {
+   "from": "hero.note",
+   "to": "mean-median-mode",
+   "anchor": null
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-a-cpu-does-math",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "probability-distribution",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "binomial-normal",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "random-walks",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "central-limit-theorem",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch6.p7",
+   "to": "why-probability-fools-us",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "what-tests-measure",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "central-limit-theorem",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "statistical-inference",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p9",
+   "to": "how-science-decides",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "hypothesis-testing",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p9",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p9",
+   "to": "what-volatility-is",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "regression-correlation",
+   "anchor": null
+  },
+  {
+   "from": "ch10.p2",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch10.p6",
+   "to": "numbers-lie",
+   "anchor": "c8"
+  },
+  {
+   "from": "ch11.p3",
+   "to": "central-limit-theorem",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p3",
+   "to": "statistical-inference",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p3",
+   "to": "risk-return",
+   "anchor": "step1"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "noise-into-pictures",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "risk-return",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-much-risk-is-worth-taking",
+   "links": [
+    {
+     "from": null,
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": null,
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "probability-distribution",
+   "links": [
+    {
+     "from": null,
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "central-limit-theorem",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch1"
+    },
+    {
+     "from": "step3",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "mean-median-mode",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "how-a-cpu-does-math",
+  "statistical-inference",
+  "binomial-normal",
+  "why-probability-fools-us",
+  "how-science-decides",
+  "hypothesis-testing",
+  "regression-correlation",
+  "numbers-lie"
+ ],
+ "bindings": [
+  "ch1.a",
+  "ch1.b",
+  "ch1.ratio",
+  "ch2.ss",
+  "ch2.vs",
+  "ch2.vp",
+  "ch2.ss1",
+  "ch2.sp",
+  "ch2.gap100",
+  "ch3.aad",
+  "ch3.ssMean",
+  "ch3.saMed",
+  "ch3.topSq",
+  "ch3.topAb",
+  "ch3.ratio",
+  "ch4.sdMin",
+  "ch4.varMin",
+  "ch5.fourS",
+  "ch5.low5",
+  "ch5.low10",
+  "ch6.b1",
+  "ch6.b2",
+  "ch6.b3",
+  "ch6.w2",
+  "ch6.b3out",
+  "ch6.t3out",
+  "ch6.t3times",
+  "ch6.lsd",
+  "ch6.l1",
+  "ch6.l2",
+  "ch6.ppm3",
+  "ch7.zm",
+  "ch7.zp",
+  "ch7.pm",
+  "ch7.pp",
+  "ch8.lse",
+  "ch8.miss",
+  "ch8.missSe",
+  "ch8.auto",
+  "ch9.ten",
+  "ch9.stack",
+  "ch9.one",
+  "ch9.lead",
+  "ch9.two",
+  "ch9.year",
+  "ch10.clean",
+  "ch10.typo",
+  "ch10.times",
+  "ch10.z",
+  "ch10.maxz",
+  "ch10.mz",
+  "ch10.eff",
+  "ch11.rel"
+ ]
+}

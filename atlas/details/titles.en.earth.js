@@ -6,6 +6,7 @@ Contour lines
 Latitude & longitude
 Earth's orbit & the seasons
 Atmospheric circulation & monsoons
+The colours of the aurora: which atoms get to shine
 The carbon cycle
 Climate energy budget
 Climate feedbacks · amplifying or damping the first warming
@@ -23,6 +24,7 @@ Black hole size and 'density'
 Cooling rate and crystal size
 Greenhouse effect: one infrared-absorbing layer
 Solar, lunar and lunisolar calendars
+The magnetosphere and the magnetic mirror
 Main-sequence lifetime: heavy stars die young
 Moment magnitude
 Ocean gyres and western jets: the Gulf Stream and the Kuroshio
@@ -33,11 +35,13 @@ Emission height: cooler air higher up radiates to space
 The Gregorian calendar reform
 The Hertzsprung–Russell diagram and cluster ages
 Intensity and attenuation
+The magnetic tail and substorms: load, then release
 From dust to planets: planetesimals and accretion
 Paths through the rock cycle
 Spring and neap tides
 Thermohaline circulation: cold, salty water sinks
 Amphidromic points and rotating tides
+The auroral oval and the Kp index
 "Already saturated" and logarithmic forcing
 Upwelling and fishing grounds
 Innermost stable orbit and the photon sphere
@@ -48,6 +52,7 @@ Rock layers and relative age
 White dwarfs, degeneracy pressure and the Chandrasekhar limit
 Spring-block sheet (Burridge–Knopoff / OFC)
 Climate feedbacks: one degree becomes three
+Solar wind and coronal mass ejections: when they arrive
 Core-collapse supernovae and neutron stars
 El Niño and La Niña
 The giant impact: how the Moon formed
@@ -57,6 +62,7 @@ Tidal resonance in bays, and tidal bores
 The 24 solar terms
 The Chinese leap month
 The geological time scale
+Solar storm risk: grids, satellites and GPS
 Gravitational time dilation and redshift
 Gutenberg–Richter law
 Dating meteorites: the age of the Solar System
@@ -64,6 +70,7 @@ Could the Atlantic overturning suddenly stop?
 Why the climate sensitivity range is so wide
 Stellar nucleosynthesis: where elements come from
 Tidal constituents and tide tables
+Auroras elsewhere and open questions (2026)
 The black hole shadow
 What is still unsettled in calendars (2026)
 The frontier of dating rocks (2026)

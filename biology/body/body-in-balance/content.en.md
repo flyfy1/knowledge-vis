@@ -16,9 +16,9 @@ Biology · the body and drugs · a long essay you can play with {#hero.kicker .k
 # How the body keeps things steady {#hero.title}
 
 ::: prose hero-2
-A meal, a drink, a pill, a fever,<br>and why the numbers in your body still stay put {#hero.sub .sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#hero.nodoc .note}
+
+A meal, a drink, a pill, a fever,<br>and why the numbers in your body still stay put {#hero.sub .sub}
 
 Your blood sugar, your body temperature, the salt and water in your blood: something is always coming in and something is always going out, and the amounts keep changing. Yet over a day these numbers only wobble within a narrow range. This essay asks one question: **how does the body manage it? When you push it, with a meal, a drink, a pill, or a fever, how does it respond?** Below are nine models, and each one can be dragged. By the end you will see that the answer uses only three things: intake equals output, the shape of the outflow, and a feedback loop that corrects errors. {#hero.lead .lead}
 
@@ -131,7 +131,7 @@ The default half-life and interval are both 8 hours. Before each dose, the body 
 
 Two rules common on drug labels make sense in terms of this model. “Every 8 hours” rather than “with each of three meals” keeps the intervals even, so the peaks and troughs do not spread too far apart: the longer the interval relative to the half-life, the bigger the gap between peak and trough. At an interval of 3 times the half-life, the peak is 8 times the trough. “Do not take a double dose to make up for a missed one”: with the model's default settings, if the dose at hour 48 is missed and two doses go in at the next time, the peak reaches 2.49, about 25% higher than any normal peak on the plateau. If dosing simply continues on schedule, the trough dips to 0.49 for a while and returns to the plateau after a few half-lives. A missed dose costs a stretch of low levels; a double dose costs one high peak. Which matters more depends on how wide that drug's “window” is; chapter 6 returns to this model. What to do after missing a dose of a particular drug differs from drug to drug and is set by its label and by a doctor or pharmacist. {#ch2.p4}
 
-The model assumes the drug enters the blood entirely as soon as it is swallowed (real drugs take time to absorb, so the peaks are lower and rounder), and that a fixed fraction is cleared each hour. Liver and kidney function, age, and other drugs taken at the same time all change the half-life. {#ch2.limit .take}
+The model assumes the drug enters the blood entirely as soon as it is swallowed (real drugs take time to absorb, so the peaks are lower and rounder), and that a fixed fraction is cleared each hour. Liver and kidney function, age, and other drugs taken at the same time all change the half-life. For how long caffeine takes to halve in the body, and how much people differ, see [[how-coffee-and-tea-extract#ch9|How Coffee and Tea Give Up Their Flavour, chapter 9]]. {#ch2.limit .take}
 :::
 
 ::: strings

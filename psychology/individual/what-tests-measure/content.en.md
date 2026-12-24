@@ -88,7 +88,7 @@ Next, “compared with”. Thirty right answers score 100 against people today, 
 
 For how a bell curve can grow by itself, see [[binomial-normal#step3|Binomial to Normal]]: add up many small, unrelated influences and you often get one. That is why heights come close to a bell. IQ scores form a bell first of all because of the conversion.
 
-**The limit of this chapter.** A rank has an order but no distances. From 100 to 115 and from 115 to 130 are both 15 points, but that does not mean the “amount of cleverness” rises equally. Nor is someone who scores 140 “twice as clever” as someone who scores 70. {.take}
+**The limit of this chapter.** A rank has an order but no distances. From 100 to 115 and from 115 to 130 are both 15 points, but that does not mean the “amount of cleverness” rises equally. Nor is someone who scores 140 “twice as clever” as someone who scores 70. For using standard deviations to compare two different exams, see [[what-standard-deviation-means#ch7|Standard Deviation vs Variance, chapter 7]]. {.take}
 
 ## How accurate is one IQ score? Taking the test twice {#ch2}
 

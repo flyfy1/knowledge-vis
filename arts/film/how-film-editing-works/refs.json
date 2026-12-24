@@ -1,0 +1,97 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-film-editing-works",
+ "refs": [
+  {
+   "from": "ch1.p5",
+   "to": "how-a-camera-makes-a-picture",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "how-pixels-reach-a-screen",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch1.p5",
+   "to": "sampling",
+   "anchor": "step7"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "how-perspective-works",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "signal-detection",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "memory-attention",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "why-some-things-go-viral",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "what-switching-tasks-costs",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-perspective-works",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-pixels-reach-a-screen",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-switching-tasks-costs",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "sampling",
+  "memory-attention",
+  "signal-detection",
+  "why-some-things-go-viral"
+ ],
+ "bindings": [
+  "ch1.gap24",
+  "ch1.min",
+  "ch1.max",
+  "ch1.k120",
+  "ch2.f48",
+  "ch2.f72",
+  "ch7.shots",
+  "ch7.cuts",
+  "ch7.sec",
+  "ch9.sigma",
+  "ch9.sigmaSilent",
+  "ch9.med",
+  "ch9.x",
+  "ch11.asl"
+ ]
+}

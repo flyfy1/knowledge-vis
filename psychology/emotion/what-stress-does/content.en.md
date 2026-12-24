@@ -24,9 +24,9 @@ na: —
 kicker: Psychology · Emotion & Well-being · A hands-on long read
 :::
 
-Why does the same stress sometimes sharpen us<br>and sometimes wear us down? {.sub}
-
 **An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+
+Why does the same stress sometimes sharpen us<br>and sometimes wear us down? {.sub}
 
 Within seconds, stress speeds up your heart, raises your blood pressure and narrows your attention. Over the next half hour or so it pushes cortisol to a peak, which keeps fuel available. **Switched on briefly, this response is useful. Trouble starts when it cannot switch off, never stays off for long, or comes with the sense that nothing you do matters.** Chronic stress is linked to more colds, slower wound healing, worse sleep, a somewhat higher risk of heart disease, and depression; some of those links have experimental support and others are only correlations so far. In the brain, acute stress weakens working memory for a while, and that usually recovers. The claim that stress "burns out" the human hippocampus is far from settled. Chapters 1 and 2 cover the body's two responses and how they shut down, Chapter 3 the famous inverted U, Chapters 4 and 5 chronic stress, Chapters 6 to 8 control, appraisal and rank, and Chapters 9 to 11 what helps, what did not hold up, and which stress is worth cutting. {.lead}
 

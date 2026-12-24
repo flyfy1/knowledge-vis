@@ -24,8 +24,8 @@
   },
   {
    "from": "ch2.p3",
-   "to": "central-limit-theorem",
-   "anchor": "step3"
+   "to": "what-standard-deviation-means",
+   "anchor": "ch4"
   },
   {
    "from": "ch2.limit",
@@ -61,6 +61,11 @@
    "from": "ch3.limit",
    "to": "why-3d-prints-fail",
    "anchor": "ch2"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "how-coffee-and-tea-extract",
+   "anchor": "ch3"
   },
   {
    "from": "ch4.p2",
@@ -167,6 +172,15 @@
    ]
   },
   {
+   "from": "what-plastic-is",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "noise-into-pictures",
    "links": [
     {
@@ -234,6 +248,15 @@
   },
   {
    "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-coffee-and-tea-extract",
    "links": [
     {
      "from": "ch2",
@@ -377,6 +400,19 @@
     {
      "from": "ch9",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    },
+    {
+     "from": "ch9",
+     "to": "ch2"
     }
    ]
   },

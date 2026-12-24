@@ -46,7 +46,7 @@ nav1: 1 One step = ×10
 
 Step 1 · One step = ×10 {#s1k .step-kicker i18n=text}
 
-This step asks: if pH differs by 3, is the acid 3 times as strong? No. pH = −log₁₀[H⁺], and **[H⁺]** is the amount of hydrogen ions per litre (mol/L; bigger means more acidic). Each pH drop of 1 multiplies [H⁺] by 10, so a pH difference of Δ means [H⁺] differs by 10^Δ. Drag the two sliders: the gap between the pH bars on the left shows how many “×10”s you get on the right. {#s1e .explain}
+This step asks: if pH differs by 3, is the acid 3 times as strong? No. pH = −log₁₀[H⁺], and **[H⁺]** is the amount of hydrogen ions per litre (mol/L; bigger means more acidic). Each pH drop of 1 multiplies [H⁺] by 10, so a pH difference of Δ means [H⁺] differs by 10^Δ. Drag the two sliders: the gap between the pH bars on the left shows how many “×10”s you get on the right. Cold brew and hot coffee of almost the same pH can still hold different amounts of acid; see [[how-coffee-and-tea-extract#ch6|How Coffee and Tea Give Up Their Flavour, chapter 6]]. {#s1e .explain}
 
 ::: html step1-1
 s1stage: Left: pH bars for two solutions (longer = more acidic, length = 14 − pH); right: how many times more [H⁺] they hold

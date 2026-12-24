@@ -23,6 +23,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s4e",
+   "to": "how-a-camera-makes-a-picture",
+   "anchor": "ch3"
+  },
+  {
    "from": "x4p1",
    "to": "pinhole-camera",
    "anchor": "step3"
@@ -40,6 +45,15 @@
     {
      "from": "ch1",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step4"
     }
    ]
   },

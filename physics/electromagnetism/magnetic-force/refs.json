@@ -33,12 +33,26 @@
    "anchor": "step1"
   },
   {
+   "from": "x8p6",
+   "to": "what-causes-the-northern-lights",
+   "anchor": "ch4"
+  },
+  {
    "from": "x8p8",
    "to": "electric-fields",
    "anchor": "step4"
   }
  ],
  "backlinks": [
+  {
+   "from": "what-causes-the-northern-lights",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "electromagnetic-induction",
    "links": [

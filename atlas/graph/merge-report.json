@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 1928,
-    "edges": 3354,
+    "nodes": 1990,
+    "edges": 3458,
     "trails": 14,
     "questions": 124,
-    "fragments": 379
+    "fragments": 388
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -87,8 +87,8 @@
       "concept": "geometric-brownian-motion",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -860,6 +860,114 @@
         "quantum-error-correction",
         "quantum-frontier-2026",
         "reading-quantum-news"
+      ]
+    },
+    {
+      "concept": "exposure-stops",
+      "page": "lens",
+      "taughtBy": [
+        "convex-lens"
+      ]
+    },
+    {
+      "concept": "aperture-depth-of-field",
+      "page": "lens",
+      "taughtBy": [
+        "convex-lens"
+      ]
+    },
+    {
+      "concept": "aperture-depth-of-field",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "shutter-motion-blur",
+      "page": "lens",
+      "taughtBy": [
+        "convex-lens"
+      ]
+    },
+    {
+      "concept": "iso-gain-noise",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "iso-gain-noise",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "bayer-demosaicing",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "bayer-demosaicing",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "computational-photography",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
+      "concept": "photography-frontier",
+      "page": "noise-into-pictures",
+      "taughtBy": [
+        "generation-as-sampling",
+        "forward-diffusion-process",
+        "score-and-langevin",
+        "denoising-objective-tweedie",
+        "ddpm-vs-ddim",
+        "probability-flow-and-flow-matching",
+        "classifier-free-guidance",
+        "diffusion-memorisation",
+        "latent-diffusion-cross-attention",
+        "generative-model-frontier-2026"
       ]
     },
     {
@@ -3836,6 +3944,118 @@
       ]
     },
     {
+      "concept": "coffee-extraction-yield-strength",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "coffee-extraction-kinetics",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "coffee-extraction-kinetics",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "six-tea-types-processing",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "six-tea-types-processing",
+      "page": "how-soy-sauce-gets-its-flavor",
+      "taughtBy": [
+        "soy-sauce-process-timeline",
+        "koji-making-heat",
+        "soybean-wheat-ratio",
+        "moromi-microbial-relay",
+        "soy-sauce-browning",
+        "soy-sauce-aroma-sources",
+        "amino-acid-nitrogen-label",
+        "brewed-vs-hydrolysed-soy-sauce",
+        "soy-sauce-sodium"
+      ]
+    },
+    {
+      "concept": "tea-astringency",
+      "page": "why-spicy-is-not-a-taste",
+      "taughtBy": [
+        "capsaicin-trpv1",
+        "sichuan-pepper-tingle",
+        "scoville-scale",
+        "burn-log-dose",
+        "capsaicin-desensitisation",
+        "spicy-food-health-evidence",
+        "spicy-frontier"
+      ]
+    },
+    {
+      "concept": "caffeine-half-life",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "caffeine-half-life",
+      "page": "how-drugs-work",
+      "taughtBy": [
+        "drug-targets-occupancy",
+        "agonist-potency-efficacy",
+        "first-pass-bioavailability",
+        "cyp-drug-interactions",
+        "antibiotics-vs-viruses-trials",
+        "pharmacology-frontier"
+      ]
+    },
+    {
+      "concept": "caffeine-half-life",
+      "page": "what-sleep-does",
+      "taughtBy": [
+        "sleep-stages-cycle",
+        "rem-vs-deep-sleep",
+        "sleep-memory-consolidation",
+        "chronic-sleep-restriction",
+        "sleep-duration-need",
+        "insomnia-cbt-evidence",
+        "sleep-function-frontier"
+      ]
+    },
+    {
+      "concept": "coffee-tea-frontier",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
+      ]
+    },
+    {
       "concept": "container-process-not-vm",
       "page": "how-the-os-talks-to-hardware",
       "taughtBy": [
@@ -4908,6 +5128,85 @@
         "reliability-theory-ageing",
         "life-expectancy-vs-lifespan",
         "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "apparent-motion-flicker",
+      "page": "how-pixels-reach-a-screen",
+      "taughtBy": [
+        "framebuffer",
+        "pixel-clock",
+        "tearing-vsync",
+        "variable-refresh",
+        "display-engine",
+        "display-link",
+        "dsc-chroma",
+        "panel-rows",
+        "motion-blur",
+        "hdr-pq",
+        "display-latency",
+        "display-frontier",
+        "display-troubleshoot"
+      ]
+    },
+    {
+      "concept": "apparent-motion-flicker",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "continuity-editing",
+      "page": "what-switching-tasks-costs",
+      "taughtBy": [
+        "task-switch-cost",
+        "dual-task-interference",
+        "interruption-sequence-errors",
+        "interruption-return-time",
+        "work-in-progress-juggling",
+        "media-multitasking-evidence",
+        "attention-frontier-at-work"
+      ]
+    },
+    {
+      "concept": "axis-of-action",
+      "page": "how-perspective-works",
+      "taughtBy": [
+        "picture-plane-projection",
+        "vanishing-point-horizon",
+        "one-two-three-point-perspective",
+        "parallel-projection-scroll",
+        "camera-distance-perspective",
+        "size-constancy-anamorphosis",
+        "picture-to-3d-frontier"
+      ]
+    },
+    {
+      "concept": "edit-change-blindness",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "edit-change-blindness",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "film-editing-frontier",
+      "page": "why-some-things-go-viral",
+      "taughtBy": [
+        "branching-process-extinction",
+        "structural-virality",
+        "cultural-market-luck",
+        "emotion-and-sharing",
+        "false-news-spread",
+        "cascade-predictability-limit",
+        "virality-frontier"
       ]
     },
     {
@@ -12088,8 +12387,8 @@
       "concept": "shot-noise-frame-stacking",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -12371,8 +12670,8 @@
       "concept": "small-sample-variability",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -12458,8 +12757,8 @@
       "concept": "questions-to-ask-of-a-number",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -12473,8 +12772,8 @@
       "concept": "random-walk-sqrt-t",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -12525,8 +12824,8 @@
       "concept": "fat-tails-levy-stable",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -13255,8 +13554,8 @@
       "concept": "benchmark-noise",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -14167,6 +14466,135 @@
       ]
     },
     {
+      "concept": "auroral-emission-lines",
+      "page": "atomic-structure",
+      "taughtBy": [
+        "atomic-structure",
+        "electron-shells"
+      ]
+    },
+    {
+      "concept": "auroral-emission-lines",
+      "page": "blackbody-radiation",
+      "taughtBy": [
+        "blackbody-radiation"
+      ]
+    },
+    {
+      "concept": "magnetosphere-mirror",
+      "page": "magnetic-force",
+      "taughtBy": [
+        "magnetic-force"
+      ]
+    },
+    {
+      "concept": "magnetosphere-mirror",
+      "page": "why-fusion-is-hard",
+      "taughtBy": [
+        "binding-energy-fusion-yield",
+        "coulomb-barrier",
+        "gamow-peak-reactivity",
+        "lawson-triple-product",
+        "magnetic-confinement-drift",
+        "tokamak-scaling-hts",
+        "inertial-confinement",
+        "fusion-gain-definitions",
+        "fusion-engineering-tritium-neutrons",
+        "fusion-frontier-2026",
+        "fusion-thirty-years"
+      ]
+    },
+    {
+      "concept": "magnetosphere-mirror",
+      "page": "magnets",
+      "taughtBy": [
+        "magnets"
+      ]
+    },
+    {
+      "concept": "magnetotail-substorm",
+      "page": "magnetic-force",
+      "taughtBy": [
+        "magnetic-force"
+      ]
+    },
+    {
+      "concept": "auroral-oval-kp",
+      "page": "magnetic-force",
+      "taughtBy": [
+        "magnetic-force"
+      ]
+    },
+    {
+      "concept": "cme-travel-forecast",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "cme-travel-forecast",
+      "page": "how-stars-live-and-die",
+      "taughtBy": [
+        "hydrostatic-equilibrium-star",
+        "main-sequence-lifetime",
+        "hertzsprung-russell-diagram",
+        "white-dwarf-degeneracy",
+        "core-collapse-supernova",
+        "stellar-nucleosynthesis",
+        "stellar-frontier"
+      ]
+    },
+    {
+      "concept": "geomagnetic-storm-grid",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "geomagnetic-storm-grid",
+      "page": "how-electricity-reaches-you",
+      "taughtBy": [
+        "grid-inertia-swing-equation",
+        "governor-droop-agc",
+        "load-following-dispatch",
+        "high-voltage-line-loss",
+        "transformer-ac-dc",
+        "three-phase-power",
+        "duck-curve-net-load",
+        "grid-storage-round-trip",
+        "cascading-blackout-ufls"
+      ]
+    },
+    {
+      "concept": "geomagnetic-storm-grid",
+      "page": "how-gps-finds-you",
+      "taughtBy": [
+        "spread-spectrum-correlation",
+        "satellite-geometry-dilution",
+        "ionospheric-delay-correction",
+        "multipath-urban-canyon",
+        "carrier-phase-rtk",
+        "indoor-positioning-fusion",
+        "satellite-navigation-frontier"
+      ]
+    },
+    {
+      "concept": "aurora-frontier",
+      "page": "magnetic-force",
+      "taughtBy": [
+        "magnetic-force"
+      ]
+    },
+    {
       "concept": "tidal-force-differential",
       "page": "gravity-orbits",
       "taughtBy": [
@@ -14974,6 +15402,136 @@
       ]
     },
     {
+      "concept": "eulers-number",
+      "page": "compound-interest",
+      "taughtBy": [
+        "compound-interest"
+      ]
+    },
+    {
+      "concept": "eulers-number",
+      "page": "limits-epsilon",
+      "taughtBy": [
+        "limit-epsilon-delta"
+      ]
+    },
+    {
+      "concept": "eulers-number",
+      "page": "taylor-series",
+      "taughtBy": [
+        "taylor-series"
+      ]
+    },
+    {
+      "concept": "exponential-own-derivative",
+      "page": "derivative",
+      "taughtBy": [
+        "derivative"
+      ]
+    },
+    {
+      "concept": "exponential-own-derivative",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "natural-logarithm",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "natural-logarithm",
+      "page": "integral",
+      "taughtBy": [
+        "integral"
+      ]
+    },
+    {
+      "concept": "one-over-e-rule",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "one-over-e-rule",
+      "page": "counting-permutations",
+      "taughtBy": [
+        "counting-permutations"
+      ]
+    },
+    {
+      "concept": "one-over-e-rule",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "exponential-decay-equation",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "exponential-decay-equation",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "euler-identity-rotation",
+      "page": "complex-numbers",
+      "taughtBy": [
+        "complex"
+      ]
+    },
+    {
+      "concept": "euler-identity-rotation",
+      "page": "trigonometry",
+      "taughtBy": [
+        "sine",
+        "unit-circle"
+      ]
+    },
+    {
+      "concept": "euler-identity-rotation",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "e-pi-transcendence-frontier",
+      "page": "real-number-line",
+      "taughtBy": [
+        "real-number-line"
+      ]
+    },
+    {
       "concept": "intrinsic-extrinsic-motivation",
       "page": "how-habits-form",
       "taughtBy": [
@@ -15154,6 +15712,158 @@
         "availability-representativeness",
         "behavioural-replication-record",
         "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "signor-lipps-effect",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "signor-lipps-effect",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "iridium-layer",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "iridium-layer",
+      "page": "how-the-solar-system-formed",
+      "taughtBy": [
+        "nebular-hypothesis-disc",
+        "snow-line-condensation",
+        "planetesimal-accretion",
+        "planetary-migration",
+        "giant-impact-moon",
+        "meteorite-age-solar-system",
+        "planet-formation-frontier"
+      ]
+    },
+    {
+      "concept": "chicxulub-impact",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "chicxulub-impact",
+      "page": "how-the-solar-system-formed",
+      "taughtBy": [
+        "nebular-hypothesis-disc",
+        "snow-line-condensation",
+        "planetesimal-accretion",
+        "planetary-migration",
+        "giant-impact-moon",
+        "meteorite-age-solar-system",
+        "planet-formation-frontier"
+      ]
+    },
+    {
+      "concept": "impact-winter",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
+      ]
+    },
+    {
+      "concept": "impact-winter",
+      "page": "food-web",
+      "taughtBy": [
+        "food-web"
+      ]
+    },
+    {
+      "concept": "five-mass-extinctions",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "five-mass-extinctions",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "background-extinction-rate",
+      "page": "food-web",
+      "taughtBy": [
+        "food-web"
+      ]
+    },
+    {
+      "concept": "background-extinction-rate",
+      "page": "how-evolution-works",
+      "taughtBy": [
+        "sources-of-genetic-variation",
+        "selection-coefficient-fixation",
+        "genetic-drift",
+        "speciation-reproductive-isolation",
+        "common-ancestry-phylogeny",
+        "complex-trait-stepwise-evolution",
+        "evolution-frontier"
+      ]
+    },
+    {
+      "concept": "dinosaur-extinction-frontier",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "dinosaur-extinction-frontier",
+      "page": "why-the-planet-warms",
+      "taughtBy": [
+        "planetary-energy-balance",
+        "greenhouse-one-layer",
+        "emission-height",
+        "co2-saturation-log-forcing",
+        "climate-feedbacks",
+        "sensitivity-uncertainty",
+        "ocean-lag"
       ]
     },
     {
@@ -15734,6 +16444,122 @@
       ]
     },
     {
+      "concept": "polymerisation-chain-growth",
+      "page": "molecules-atoms",
+      "taughtBy": [
+        "molecules-atoms"
+      ]
+    },
+    {
+      "concept": "polymerisation-chain-growth",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "glass-transition-crystallinity",
+      "page": "why-3d-prints-fail",
+      "taughtBy": [
+        "slicing-toolpath",
+        "layer-weld-interdiffusion",
+        "printed-part-anisotropy",
+        "thermal-shrinkage-warping",
+        "melt-flow-limit",
+        "resin-and-powder-printing",
+        "additive-manufacturing-frontier"
+      ]
+    },
+    {
+      "concept": "glass-transition-crystallinity",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "resin-identification-code",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "plastic-persistence",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "plastic-persistence",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
+      "concept": "plastic-persistence",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "microplastics-measurement-health",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "microplastics-measurement-health",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "recycling-yield-downcycling",
+      "page": "externalities",
+      "taughtBy": [
+        "externalities"
+      ]
+    },
+    {
+      "concept": "plastics-frontier",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "plastics-frontier",
+      "page": "carbon-cycle",
+      "taughtBy": [
+        "carbon-cycle"
+      ]
+    },
+    {
       "concept": "qubit-born-rule",
       "page": "quantum-basics",
       "taughtBy": [
@@ -16107,6 +16933,163 @@
       "taughtBy": [
         "action-potential",
         "resting-potential"
+      ]
+    },
+    {
+      "concept": "calculate-standard-deviation",
+      "page": "mean-median-mode",
+      "taughtBy": [
+        "mean-median-mode"
+      ]
+    },
+    {
+      "concept": "calculate-standard-deviation",
+      "page": "how-a-cpu-does-math",
+      "taughtBy": [
+        "ieee754-bit-layout",
+        "ulp-spacing",
+        "rounding-modes",
+        "subnormals-nan-inf",
+        "cancellation-summation",
+        "fused-multiply-add",
+        "low-precision-formats",
+        "block-scaled-formats",
+        "simd-masks",
+        "auto-vectorization",
+        "latency-throughput-frequency",
+        "sve-sme-amx",
+        "cpu-math-frontier-2026"
+      ]
+    },
+    {
+      "concept": "bessel-correction",
+      "page": "central-limit-theorem",
+      "taughtBy": [
+        "variance",
+        "gaussian"
+      ]
+    },
+    {
+      "concept": "bessel-correction",
+      "page": "statistical-inference",
+      "taughtBy": [
+        "confidence-interval",
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "empirical-rule-chebyshev",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "empirical-rule-chebyshev",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "empirical-rule-chebyshev",
+      "page": "why-probability-fools-us",
+      "taughtBy": [
+        "monty-hall-problem",
+        "information-protocol",
+        "bertrands-box-paradox",
+        "boy-or-girl-paradox",
+        "birthday-problem",
+        "law-of-truly-large-numbers",
+        "probability-intuition-frontier"
+      ]
+    },
+    {
+      "concept": "sd-vs-standard-error",
+      "page": "statistical-inference",
+      "taughtBy": [
+        "confidence-interval",
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "sd-vs-standard-error",
+      "page": "central-limit-theorem",
+      "taughtBy": [
+        "variance",
+        "gaussian"
+      ]
+    },
+    {
+      "concept": "sd-vs-standard-error",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "sd-vs-standard-error",
+      "page": "hypothesis-testing",
+      "taughtBy": [
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "independent-errors-in-quadrature",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "independent-errors-in-quadrature",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "independent-errors-in-quadrature",
+      "page": "risk-return",
+      "taughtBy": [
+        "risk-return"
+      ]
+    },
+    {
+      "concept": "robust-spread-mad",
+      "page": "mean-median-mode",
+      "taughtBy": [
+        "mean-median-mode"
+      ]
+    },
+    {
+      "concept": "robust-spread-mad",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
       ]
     },
     {
@@ -21784,8 +22767,8 @@
       "concept": "performance-bell-or-long-tail",
       "page": "central-limit-theorem",
       "taughtBy": [
-        "gaussian",
-        "variance"
+        "variance",
+        "gaussian"
       ]
     },
     {
@@ -22331,6 +23314,65 @@
         "solow-growth-accounting-tfp",
         "beyond-gdp-boundaries",
         "frontier-gdpb-2025sna-nowcasting"
+      ]
+    },
+    {
+      "concept": "rhythm-beat-metre",
+      "page": "why-notes-sound-good-together",
+      "taughtBy": [
+        "harmonics-and-timbre",
+        "simple-ratios-shared-harmonics",
+        "beats-and-roughness",
+        "dissonance-curve",
+        "timbre-moves-consonance",
+        "pythagorean-tuning-comma",
+        "why-twelve-notes",
+        "equal-temperament",
+        "consonance-culture"
+      ]
+    },
+    {
+      "concept": "syncopation-groove",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "polyrhythm-lcm",
+      "page": "number-combinatorics",
+      "taughtBy": [
+        "euclidean-algorithm",
+        "prime-factorization",
+        "counting-permutations"
+      ]
+    },
+    {
+      "concept": "polyrhythm-lcm",
+      "page": "why-notes-sound-good-together",
+      "taughtBy": [
+        "harmonics-and-timbre",
+        "simple-ratios-shared-harmonics",
+        "beats-and-roughness",
+        "dissonance-curve",
+        "timbre-moves-consonance",
+        "pythagorean-tuning-comma",
+        "why-twelve-notes",
+        "equal-temperament",
+        "consonance-culture"
+      ]
+    },
+    {
+      "concept": "sensorimotor-synchronisation",
+      "page": "resonance",
+      "taughtBy": [
+        "resonance"
       ]
     },
     {
@@ -24253,83 +25295,83 @@
   "combinedBytes": 4287224,
   "indexBytes": 76801,
   "chunkBytes": {
-    "math.nodes": 72088,
-    "math.edges": 217481,
+    "math.nodes": 76353,
+    "math.edges": 224237,
     "math.questions": 36438,
-    "waves.nodes": 86427,
-    "waves.edges": 180777,
+    "waves.nodes": 100743,
+    "waves.edges": 195645,
     "waves.questions": 24627,
     "circuits.nodes": 31833,
-    "circuits.edges": 92254,
+    "circuits.edges": 94534,
     "circuits.questions": 12351,
     "systems.nodes": 45956,
-    "systems.edges": 143035,
+    "systems.edges": 144784,
     "systems.questions": 21577,
-    "measurement.nodes": 66743,
-    "measurement.edges": 261857,
+    "measurement.nodes": 71900,
+    "measurement.edges": 269767,
     "measurement.questions": 30126,
-    "matter.nodes": 83336,
-    "matter.edges": 101291,
+    "matter.nodes": 93680,
+    "matter.edges": 111720,
     "matter.questions": 7898,
     "life.nodes": 186896,
     "life.edges": 185124,
     "life.questions": 2806,
-    "earth.nodes": 75375,
-    "earth.edges": 114484,
+    "earth.nodes": 81153,
+    "earth.edges": 121327,
     "earth.questions": 6822,
     "computing.nodes": 515757,
-    "computing.edges": 490228,
+    "computing.edges": 491548,
     "computing.questions": 2766,
     "society.nodes": 416402,
-    "society.edges": 575061,
+    "society.edges": 575530,
     "society.questions": 3743,
     "tech.nodes": 85387,
-    "tech.edges": 140398,
+    "tech.edges": 142222,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh.math": 3036,
-    "titles.zh.waves": 3379,
+    "titles.zh.math": 3345,
+    "titles.zh.waves": 4016,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
-    "titles.zh.measurement": 3299,
-    "titles.zh.matter": 3943,
-    "titles.zh.life": 9515,
-    "titles.zh.earth": 3294,
+    "titles.zh.measurement": 3536,
+    "titles.zh.matter": 4475,
+    "titles.zh.life": 9715,
+    "titles.zh.earth": 3591,
     "titles.zh.computing": 24823,
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
-    "titles.en.math": 3582,
-    "titles.en.waves": 4106,
+    "titles.en.math": 3935,
+    "titles.en.waves": 4891,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
-    "titles.en.measurement": 3773,
-    "titles.en.matter": 4761,
-    "titles.en.life": 11506,
-    "titles.en.earth": 4001,
+    "titles.en.measurement": 4034,
+    "titles.en.matter": 5410,
+    "titles.en.life": 11732,
+    "titles.en.earth": 4325,
     "titles.en.computing": 27455,
     "titles.en.society": 21410,
     "titles.en.tech": 4894
   },
   "titleBytes": {
-    "titles.zh.math": 3036,
-    "titles.zh.waves": 3379,
+    "titles.zh.math": 3345,
+    "titles.zh.waves": 4016,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 2012,
-    "titles.zh.measurement": 3299,
-    "titles.zh.matter": 3943,
-    "titles.zh.life": 9515,
-    "titles.zh.earth": 3294,
+    "titles.zh.measurement": 3536,
+    "titles.zh.matter": 4475,
+    "titles.zh.life": 9715,
+    "titles.zh.earth": 3591,
     "titles.zh.computing": 24823,
     "titles.zh.society": 18376,
     "titles.zh.tech": 4093,
-    "titles.en.math": 3582,
-    "titles.en.waves": 4106,
+    "titles.en.math": 3935,
+    "titles.en.waves": 4891,
     "titles.en.circuits": 1871,
     "titles.en.systems": 2479,
-    "titles.en.measurement": 3773,
-    "titles.en.matter": 4761,
-    "titles.en.life": 11506,
-    "titles.en.earth": 4001,
+    "titles.en.measurement": 4034,
+    "titles.en.matter": 5410,
+    "titles.en.life": 11732,
+    "titles.en.earth": 4325,
     "titles.en.computing": 27455,
     "titles.en.society": 21410,
     "titles.en.tech": 4894
@@ -24338,5 +25380,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 104256
+  "upfrontBytes": 106445
 }
