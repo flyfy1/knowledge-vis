@@ -1,0 +1,21 @@
+{
+  "slug": "where-is-everybody",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；写作时对照过公开来源，清单见 BRIEF.md，其中许多论文只读了摘要，正文在用到的地方注明；模型数字由页面代码算出并有测试钉住。另一个 Claude 会话做过独立评审，没有天文学家审过。",
+    "en": "Written by Claude Code (claude-opus-5-6). Claims were checked against public sources while writing, listed in BRIEF.md; many papers were read only as abstracts, and the text says so where they are used. Model numbers come from the page's own code and are pinned by tests. A separate Claude session reviewed it independently; no astronomer has reviewed the page."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "yr", "wan", "yi", "ly", "c", "peryr", "one", "odds", "m", "b", "trips", "under"],
+    "ch2.cv": ["r", "p", "e", "l", "i", "c", "y"],
+    "ch2.say": ["none", "few", "many"],
+    "ch4.say": ["empty", "half", "some", "full"],
+    "ch5.say": ["quick", "slow", "never", "carry"],
+    "ch6.say": ["loud", "some", "missed", "apart"],
+    "ch8.say": ["weak", "mid", "strong", "exist", "second"]
+  }
+}
