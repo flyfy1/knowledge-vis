@@ -350,7 +350,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-standing-wave-20261223",
       "kind": "original",
-      "sourceRevision": "60358271bc5bcd822dc308aefe93834f192f2bd3",
+      "sourceRevision": "852481852b499207633f629933936f04a9f87379",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；问答中「同为零不等于同相」取自原版（Codex 修订）",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the question about two points both at zero follows the earlier lesson (as revised by Codex)"
@@ -359,7 +359,7 @@
       "path": "physics/waves/standing-wave/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "6a9019f46a9aad4a22f526312a53700cbec59011"
+      "previousSourceRevision": "60358271bc5bcd822dc308aefe93834f192f2bd3"
     },
     "convolution": {
       "developer": "Codex",
@@ -424,7 +424,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-vowel-space-20261108",
       "kind": "original",
-      "sourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758",
+      "sourceRevision": "852481852b499207633f629933936f04a9f87379",
       "scope": {
         "zh": "整课从零编写：基频与共振峰、F1–F2 元音平面、三组说话人与说话人归一化",
         "en": "Whole lesson written from scratch: F0 and formants, the F1–F2 vowel plane, three speaker groups and speaker normalisation"
@@ -432,7 +432,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "language/phonology/vowel-space/index.html",
       "originalSourceRevision": "0b10e5531f5804abfccf9a7e52904693c7ee0e81",
-      "previousSourceRevision": "d58c2b87c925f0a7c132593f4f03915220f1616e"
+      "previousSourceRevision": "981b43c5901c00d955246a2ebe20bcff866c6758"
     },
     "population-ecology": {
       "developer": "Codex",
@@ -2438,7 +2438,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-sata-works-20261114",
       "kind": "original",
-      "sourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda",
+      "sourceRevision": "8cf00fe0bff8bfad13f67479ecd6204649f0f40d",
       "scope": {
         "zh": "整篇长文从零编写：SATA、ATA 与 AHCI 的分层、并行总线的时序预算、8b/10b 编码与加扰、一条读命令的帧、NCQ、热插拔与链路省电、端口倍增器与 eSATA、为什么停在 6 Gb/s、SATA 前沿",
         "en": "Whole essay written from scratch: the SATA, ATA and AHCI layers, the timing budget of a parallel bus, 8b/10b encoding and scrambling, the frames of one read command, NCQ, hot plug and link power, port multipliers and eSATA, why SATA stopped at 6 Gb/s, the SATA frontier"
@@ -2446,7 +2446,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-14 by a separate Claude Code session (same model), see the page BRIEF.md; cross-model review pending",
       "path": "computing/systems/how-sata-works/index.html",
       "originalSourceRevision": "d1df3df80d6feef8082b1c6c7601b1af1397965a",
-      "previousSourceRevision": "9fcb9facbe7e6251b7e88154eec830a1f98f5ed1"
+      "previousSourceRevision": "9a470caf2cbab9074d88816d56817f5a915d3eda"
     },
     "how-sas-works": {
       "developer": "Claude Code",
@@ -3413,8 +3413,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-notes-sound-good-together-20261202",
       "kind": "original",
-      "sourceRevision": "74b9f4823a7f627b55dfd9b92db610eb16327678",
-      "previousSourceRevision": "fbf2fea3ebd71e4330fa4e65161678110adada0f",
+      "sourceRevision": "852481852b499207633f629933936f04a9f87379",
+      "previousSourceRevision": "74b9f4823a7f627b55dfd9b92db610eb16327678",
       "scope": {
         "zh": "整篇长文从零编写：一个音，其实是一叠音；简单的比，共用的泛音；拍和粗糙；把粗糙加起来；换一种音色，低谷就搬家；一个五度接一个五度；为什么偏偏是十二；平均律：每个调都一样地有点不准；这套解释能走多远；自己去听",
         "en": "Whole essay written from scratch: A Note Is Really a Stack of Notes; Simple Ratios, Shared Partials; Beats and Roughness; Adding Up the Roughness; Change the Timbre and the Valleys Move; One Fifth After Another; Why Twelve, of All Numbers; Equal Temperament: Every Key a Little Out of Tune; How Far This Explanation Goes; Go Listen for Yourself"
@@ -3428,8 +3428,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-which-way-reactions-go-20261202",
       "kind": "original",
-      "sourceRevision": "ef956877aa3c6590ccce5234fd65c6b1cd6ec7e9",
-      "previousSourceRevision": "5e8a4b158d18e24bc63150b62f0646d0de2a66c8",
+      "sourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
+      "previousSourceRevision": "ef956877aa3c6590ccce5234fd65c6b1cd6ec7e9",
       "scope": {
         "zh": "整篇长文从零编写：能量不是裁判；熵是在数排法；向周围借能量要付多少：玻尔兹曼因子；把总熵换成只看系统：吉布斯自由能；每种物质的那一份：化学势；Q、K 和平衡往哪边挪；多快是另一回事；把上坡的反应拖上去：耦合；合成氨：两头都不讨好；混还是不混：相分离；前沿在哪（2026 年 11 月）；收尾：看到一个反应，先问四件事",
         "en": "Whole essay written from scratch: Energy is not the judge; Entropy is counting arrangements; The cost of borrowing energy from the surroundings: the Boltzmann factor; Turning total entropy into a system-only quantity: Gibbs free energy ΔG; Each substance's share: chemical potential; Q, K and which way equilibrium shifts; How fast is a separate question; Pulling uphill reactions along: coupling; Ammonia synthesis: neither hot nor cold works; To mix or not: phase separation; Where the frontier is (November 2026); Closing: four questions to ask about any reaction"
@@ -3698,8 +3698,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-carbon-should-cost-20261202",
       "kind": "original",
-      "sourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
-      "previousSourceRevision": "6921b996fa531ed523292b5ac80518aeadf4dd79",
+      "sourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
+      "previousSourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
       "scope": {
         "zh": "整篇长文从零编写：把外部成本放回价格里；定价格还是定数量；减排从便宜的做起；一吨碳的社会成本，以及折现率为什么决定一切；小概率的大灾难怎么计价；只有一些国家定价：泄漏与边境调节；前沿在哪（2026 年 12 月）：碳价的覆盖、水平和效果；收尾：看到一个碳价数字，先问三件事",
         "en": "Whole essay written from scratch: Putting the external cost back into the price; Fix the price or fix the quantity; Cut the cheapest first; The social cost of carbon, and why the discount rate decides it; How to price the small-probability catastrophe; When only some countries price: leakage and border adjustment; The frontier (December 2026): carbon prices, coverage and effects; Closing: three questions to ask of any carbon price"
@@ -3713,8 +3713,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-bridges-stand-20261202",
       "kind": "original",
-      "sourceRevision": "85bd1ec79cb1e2ab1e662d745b666bb9d7583339",
-      "previousSourceRevision": "7c63988ddbf37302fdf5cb904bf2c88d6969dcb6",
+      "sourceRevision": "8cf00fe0bff8bfad13f67479ecd6204649f0f40d",
+      "previousSourceRevision": "85bd1ec79cb1e2ab1e662d745b666bb9d7583339",
       "scope": {
         "zh": "整篇长文从零编写：每个节点上，力都要抵消；梁怎么弯：弯矩和截面形状；细长的柱子不是被压碎的，是被压弯的；拱、悬索和斜拉：让材料只受拉或只受压；放大一倍为什么不行；风、人群和共振；留多少余量：安全系数与疲劳；前沿在哪（2026 年 12 月）：最长跨度、健康监测、垮塌调查",
         "en": "Whole essay written from scratch: Force balance at every joint; How a beam bends: bending moment and section shape; Slender columns are not crushed, they buckle; Arches, cables and cable-stays: keeping material in tension or compression; Why you cannot simply scale a bridge up; Wind, crowds and resonance; How much margin to leave: safety factors and fatigue; Where the frontier is (December 2026): record spans, health monitoring, collapse investigations"
@@ -4424,8 +4424,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-an-engine-moves-a-car-20261223",
       "kind": "original",
-      "sourceRevision": "ca7197ff999a1d4336ea992a8f8375d9fc2c58bf",
-      "previousSourceRevision": "2687108e7e794d0b0a170a3a93b4f2b465b98cbe",
+      "sourceRevision": "5b777cbedb2cf1bb9510b5a8db338bc7bbd91df9",
+      "previousSourceRevision": "ca7197ff999a1d4336ea992a8f8375d9fc2c58bf",
       "scope": {
         "zh": "整篇长文从零编写：四冲程发动机是怎么把汽油变成转动的？；发动机的效率为什么上不去？；扭矩和马力有什么区别？扭矩曲线为什么中间鼓？；油车为什么需要变速箱？；电动机是怎么转起来的？为什么一起步就有最大扭矩？；一百公里的能量去哪了？；城里输给刹车，高速输给风：动能回收能省多少？；电是烧煤发的，电车还更干净吗？；快充为什么充到 80% 以后变慢？；发动机和电机的前沿在哪里？（2026）；怎么看懂一张汽车参数表？",
         "en": "Whole essay written from scratch: How does a four-stroke engine turn petrol into rotation?; Why can’t a petrol engine be more efficient?; What is the difference between torque and horsepower?; Why do petrol cars need gears?; How does an electric motor work, and why is its torque instant?; Where does a car’s energy go over 100 km?; How does regenerative braking work, and why does range drop on the motorway?; Are electric cars really cleaner if the electricity comes from coal?; Why does EV charging slow down after 80%?; What is next for engines and electric cars? (2026); How do you read a car’s spec sheet?"
@@ -4604,7 +4604,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-sound-waves-20261223",
       "kind": "original",
-      "sourceRevision": "dc073b670543357ec0fb49eccd5e95fc01d31fa9",
+      "sourceRevision": "852481852b499207633f629933936f04a9f87379",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；拍、听觉频段和雷声测距三部分来自原版（Claude Sonnet）的内容",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the beats, hearing-range and thunder parts follow the earlier lesson (Claude Sonnet)"
@@ -4613,7 +4613,7 @@
       "path": "physics/waves/sound-waves/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "61e2a296f7142519f4d35f1bcfd904fb279f935b"
+      "previousSourceRevision": "dc073b670543357ec0fb49eccd5e95fc01d31fa9"
     },
     "seismic-waves": {
       "developer": "Claude Code",
@@ -4664,7 +4664,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-water-cycle-20261223",
       "kind": "original",
-      "sourceRevision": "6ed9cf3dd218aceddbf4473b15f447b07b454f35",
+      "sourceRevision": "755625884924999c1ed3921fa798eed29f0eec51",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；“温度怎样影响水循环”一节取自原版（Claude Sonnet）的题目，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the section on temperature takes up a question of the earlier lesson (Claude Sonnet) and was rewritten"
@@ -4673,7 +4673,7 @@
       "path": "earth/climate/water-cycle/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "8e0a110d6d1d316589d2a007f8834b34dfc97866"
+      "previousSourceRevision": "6ed9cf3dd218aceddbf4473b15f447b07b454f35"
     },
     "seasons-orbit": {
       "developer": "Claude Code",
@@ -5378,7 +5378,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-mass-conservation-20261224",
       "kind": "original",
-      "sourceRevision": "aad3034ae33d26a78307bb833f29b3f2e201524c",
+      "sourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；定律的直接答案、按质量守恒的计算题与数据表、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct statement of the law, the calculations with their table and the questions are new, by claude-opus-5-6"
@@ -5386,7 +5386,8 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition (8ad591fc900164db571776b7e1112108512c538b, variants/claude-code/mass-conservation/); promoted to this address on 2026-12-24 by Claude Code (claude-opus-5-6), which added a direct statement of the law, calculations with a table, and questions; numbers, facts and links checked on 2026-12-24 by a separate Claude agent, corrections applied",
       "path": "chemistry/reactions/mass-conservation/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
-      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+      "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
+      "previousSourceRevision": "aad3034ae33d26a78307bb833f29b3f2e201524c"
     },
     "day-night-rotation": {
       "developer": "Claude Code",
@@ -5609,8 +5610,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-rocks-form-20261224",
       "kind": "original",
-      "sourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
-      "previousSourceRevision": "26efdabfab4e41735882a682fb2cfff8e5ce3726",
+      "sourceRevision": "755625884924999c1ed3921fa798eed29f0eec51",
+      "previousSourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
       "scope": {
         "zh": "整篇长文从零编写：三大类岩石怎么区分？；岩浆要多久才能变成石头？；花岗岩和玄武岩有什么区别？；沙子和泥是怎么变成石头的？；没有熔化，石头怎么也会变？；岩石循环为什么不是一个圈？；怎么看出哪层石头更老？；怎么知道一块石头几岁？；恐龙灭绝是 6,600 万年前，这个数怎么来的？；关于石头，还有哪些事没有定论？；捡起一块石头，怎么认出它是什么？",
         "en": "Whole essay written from scratch: What are the three types of rock?; How long does magma take to turn into rock?; What is the difference between granite and basalt?; How do sand and mud turn into stone?; How do metamorphic rocks form without melting?; Why is the rock cycle not a circle?; How can you tell which rock layer is older?; How do we know how old a rock is?; How do we know the dinosaurs died out 66 million years ago?; What do geologists still not know about rocks?; How do you identify a rock you have picked up?"
@@ -5699,8 +5700,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-rhythm-moves-us-20261224",
       "kind": "original",
-      "sourceRevision": "5149b3eac87f19fde17e1f4ebb3425e6e15d7a52",
-      "previousSourceRevision": "74b9f4823a7f627b55dfd9b92db610eb16327678",
+      "sourceRevision": "852481852b499207633f629933936f04a9f87379",
+      "previousSourceRevision": "5149b3eac87f19fde17e1f4ebb3425e6e15d7a52",
       "scope": {
         "zh": "整篇长文从零编写：节奏和节拍有什么区别？；多快的拍子最舒服？；拍号是什么意思？3/4 和 6/8 差在哪里？；什么是切分音？；复节奏是怎么算出来的？；摇摆是什么？机器打的鼓为什么听着硬？；你跟拍子能跟多准？；为什么有的音乐让人特别想动？；一起动为什么会亲近？动物也会打拍子吗？；世界各地都是这样数拍子的吗？；还有什么没弄清？怎么给一首歌数拍子？",
         "en": "Whole essay written from scratch: What is the difference between rhythm and beat?; What tempo feels most natural?; What does a time signature mean, and how do 3/4 and 6/8 differ?; What is syncopation?; How does a polyrhythm work?; What is swing, and why can drum machines sound stiff?; How accurately can you tap to a beat?; Why does some music make you want to move so much?; Why does moving together bring people closer, and can animals keep a beat?; Does everyone in the world count beats this way?; What is still unknown, and how do you count a song?"
@@ -5744,8 +5745,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-plastic-is-20261224",
       "kind": "original",
-      "sourceRevision": "80d892f7b82de8821084c053c3b1cb7dd65a1863",
-      "previousSourceRevision": "7de36fb6f923d9e409d475abdbda1e2b3cefd2a8",
+      "sourceRevision": "755625884924999c1ed3921fa798eed29f0eec51",
+      "previousSourceRevision": "80d892f7b82de8821084c053c3b1cb7dd65a1863",
       "scope": {
         "zh": "整篇长文从零编写：塑料是什么做的？；小分子怎么连成一条长链？；链长一点，为什么就结实？；塑料为什么有的硬、有的软？；为什么有的能熔化重做，有的不能？；瓶底三角里的数字是什么意思？；塑料为什么这么难降解？“450 年”是真的吗？；微塑料是怎么来的？；微塑料对人有害吗？；塑料能回收几次？；“可降解”塑料真的能降解吗？；纸、玻璃、棉布就比塑料好吗？",
         "en": "Whole essay written from scratch: What is plastic made of?; How do small molecules become a long chain?; Why does a longer chain make a stronger plastic?; Why are some plastics hard and others soft?; Why can some plastics be melted again and others not?; What do the recycling numbers on plastic mean?; Why doesn't plastic decompose, and does a bottle really take 450 years?; Where do microplastics come from?; Are microplastics harmful to humans?; How many times can plastic be recycled?; Is “biodegradable” plastic really biodegradable?; Are paper, glass and cotton better than plastic?"
@@ -5834,8 +5835,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-gravity-bends-time-20261224",
       "kind": "original",
-      "sourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
-      "previousSourceRevision": "ebd232e8a10bcd478675d4fea33c86f436f9e371",
+      "sourceRevision": "8cf00fe0bff8bfad13f67479ecd6204649f0f40d",
+      "previousSourceRevision": "f89671b749a032da9677f0fe61b5e22f336745d5",
       "scope": {
         "zh": "整篇长文从零编写：往下掉的人，为什么感觉不到自己有重量？；光没有重量，为什么也会被引力弯曲？；高处的时间真的走得更快吗？快多少？；什么叫“自己的时间”？为什么照直走的人老得最多？；没有力在拉，苹果为什么还是会落下来？；掉下去就没有重量，那引力是假的吗？；爱因斯坦方程到底说了什么？；星光为什么比牛顿算的多弯一倍？；水星的轨道为什么自己会转？；广义相对论被证实了吗？；它还有什么解释不了？（2026 年 12 月）；橡皮膜的比喻错在哪？",
         "en": "Whole essay written from scratch: Why do you feel weightless in free fall?; Light has no weight. Why does gravity bend it?; Does time run faster higher up, and by how much?; What is your own time, and why does going straight make you oldest?; Why does an apple fall if nothing pulls it?; If falling removes gravity, is gravity just an illusion?; What does Einstein’s field equation say?; Why does starlight bend twice as much as Newton’s sum says?; Why does Mercury’s orbit slowly turn?; Has general relativity been proven?; What can’t general relativity explain? (December 2026); What is wrong with the rubber sheet picture of gravity?"
@@ -6132,8 +6133,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-buildings-survive-earthquakes-20261224",
       "kind": "original",
-      "sourceRevision": "85bd1ec79cb1e2ab1e662d745b666bb9d7583339",
-      "previousSourceRevision": "918eefc778ec05fbda63c94d1ddae67ef69b386b",
+      "sourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
+      "previousSourceRevision": "85bd1ec79cb1e2ab1e662d745b666bb9d7583339",
       "scope": {
         "zh": "整篇长文从零编写：地震是怎么把楼推倒的？；高楼和矮楼，哪个更怕地震？；什么是反应谱？；为什么抗震设计允许楼受损？；什么样的楼最容易在地震中倒塌？；软土和液化：为什么有时是地先坏了？；木头房子和斗拱真的更抗震吗？；隔震楼是什么？基础隔震怎么工作？；台北 101 的阻尼器有什么用？；抗震技术的前沿：震后马上能用的楼（截至 2026 年 12 月）；地震来了怎么办？“抗八级”又是什么意思？",
         "en": "Whole essay written from scratch: How do earthquakes make buildings collapse?; Are tall or short buildings safer in an earthquake?; What is an earthquake response spectrum?; Why do building codes allow earthquake damage?; Which buildings are most likely to collapse in an earthquake?; What are soil amplification and liquefaction?; Are wooden houses and dougong brackets really safer in earthquakes?; How does base isolation work?; What does the Taipei 101 tuned mass damper do?; What comes next: buildings you can use right after an earthquake (as of December 2026); What should you do during an earthquake, and what does \"resists magnitude 8\" mean?"
@@ -6267,7 +6268,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-trains-stay-on-track-20261224",
       "kind": "original",
-      "sourceRevision": "82f18861cf8e73fed5d06a698ca9ac25701da3d0",
+      "sourceRevision": "5b777cbedb2cf1bb9510b5a8db338bc7bbd91df9",
       "previousSourceRevision": "82f18861cf8e73fed5d06a698ca9ac25701da3d0",
       "scope": {
         "zh": "整篇长文从零编写：火车是被轮缘卡在铁轨上的吗？；火车的车轮为什么是斜的？；火车没有差速器，怎么转弯？；铁路弯道为什么外侧高？；火车为什么会左右晃？；什么情况下火车会脱轨？；铁轨为什么有缝隙，高铁为什么没有？；铁轨下面为什么铺石子？；磁悬浮列车是怎么浮起来的？；现在最快的列车有多快？（2026 年 12 月）；坐火车时，能听到和感到什么？",
@@ -6282,7 +6283,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-chocolate-turns-white-20261224",
       "kind": "original",
-      "sourceRevision": "8eac1d4a626c76af33118e87e6c2b3c545ce864b",
+      "sourceRevision": "755625884924999c1ed3921fa798eed29f0eec51",
       "previousSourceRevision": "8eac1d4a626c76af33118e87e6c2b3c545ce864b",
       "scope": {
         "zh": "整篇长文从零编写：变白的巧克力是发霉了吗？；巧克力是怎么做的？；可可脂为什么能凝固成六种样子？；调温到底在调什么？；三种调温办法差在哪里？；巧克力为什么“啪”地一声断开，又在嘴里化掉？；油霜和糖霜怎么分？；黑、牛奶、白巧克力和代可可脂，有什么不同？；水为什么会让巧克力结块？；能不能做出不用调温的巧克力？；巧克力怎么存放，变白了怎么办？",
@@ -6297,7 +6298,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-concrete-hardens-20261224",
       "kind": "original",
-      "sourceRevision": "1983c6c4e2f66f77aeef075622e82fccd331d54f",
+      "sourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
       "previousSourceRevision": "1983c6c4e2f66f77aeef075622e82fccd331d54f",
       "scope": {
         "zh": "整篇长文从零编写：混凝土是晾干的吗？；水泥是怎么做的？；水泥遇到水发生了什么？；水加多了会怎样？；为什么要浇水养护，水下也能硬吗？；混凝土为什么怕拉不怕压？；混凝土为什么会开裂？；钢筋为什么会生锈，把混凝土胀裂？；古罗马混凝土为什么能用两千年？；怎样做少排碳的水泥？（截至 2026 年 12 月）；看到一条裂缝，能看出什么、不能看出什么？",
@@ -6312,7 +6313,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-instruments-make-sound-20261224",
       "kind": "original",
-      "sourceRevision": "87292258d90ffe8c107ce258f03d6f1bbb94928b",
+      "sourceRevision": "852481852b499207633f629933936f04a9f87379",
       "previousSourceRevision": "87292258d90ffe8c107ce258f03d6f1bbb94928b",
       "scope": {
         "zh": "整篇长文从零编写：不同乐器的音色为什么不同？；琴弦自己几乎不出声，吉他的声音从哪里来？；拨在中间和拨在边上为什么不一样？；钢琴发声原理：按下一个键，里面发生了什么？；笛子里是什么在振动？；单簧管和长笛差不多长，为什么低这么多？；小号和嗓子有什么像的地方？；鼓为什么没有明确的音高？；剪掉开头，你还认得出是什么乐器吗？；前沿：能不能用算法造一件乐器？（2026 年 12 月）；怎么听出一件乐器？",
@@ -6327,7 +6328,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-elevators-work-20261224",
       "kind": "original",
-      "sourceRevision": "06ea05f873fdca1e40a5967885b93a30a39cda43",
+      "sourceRevision": "8cf00fe0bff8bfad13f67479ecd6204649f0f40d",
       "previousSourceRevision": "06ea05f873fdca1e40a5967885b93a30a39cda43",
       "scope": {
         "zh": "整篇长文从零编写：电梯的工作原理：它是被拉上去的吗？；电梯的配重有什么用？；钢丝绳只是搭在轮子上，为什么不打滑？；电梯钢丝绳断了会怎样？；电梯安全钳和限速器怎么工作？；电梯坠落时跳起来有用吗？；最长的一次电梯坠落：1945 年帝国大厦；大楼越高，电梯绳子越重：高楼的电梯怎么工作？；为什么等电梯总要等这么久？；前沿：超高层和无绳电梯（2026 年 12 月）；电梯停住了，被困电梯怎么办？",
