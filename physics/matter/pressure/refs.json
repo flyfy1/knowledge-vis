@@ -60,6 +60,15 @@
    ]
   },
   {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "why-planes-fly",
    "links": [
     {

@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2095 个概念 · 3619 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2102 个概念 · 3633 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3495,6 +3495,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 埃克曼输送：风推水，水往旁边走 / Ekman transport: wind pushes, water goes sideways | ../earth/climate/how-ocean-currents-work/#ch1 | how-ocean-currents-work |
 | 流体静力平衡：恒星为什么稳 / Hydrostatic equilibrium: why stars are stable | ../earth/astronomy/how-stars-live-and-die/#ch2 | how-stars-live-and-die |
 | 闰年：为什么四年多一天 / Leap years | ../earth/astronomy/how-calendars-keep-time/#ch1 | how-calendars-keep-time |
+| 岩浆的生成与上升 / How magma forms and rises | ../earth/geo/why-volcanoes-erupt/#ch1 | why-volcanoes-erupt |
 | 米兰科维奇循环：轨道的三种摇晃 / Milankovitch cycles: the three wobbles of the orbit | ../earth/climate/what-causes-ice-ages/#ch3 | what-causes-ice-ages |
 | 星云假说：旋转的云塌成盘 / The nebular hypothesis: a turning cloud becomes a disc | ../earth/astronomy/how-the-solar-system-formed/#ch2 | how-the-solar-system-formed |
 | 行星能量平衡与有效温度 / Planetary energy balance and effective temperature | ../earth/climate/why-the-planet-warms/#ch1 | why-the-planet-warms |
@@ -3518,8 +3519,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 雪线：哪里能结冰 / The snow line: where ice can form | ../earth/astronomy/how-the-solar-system-formed/#ch3 | how-the-solar-system-formed |
 | 夏季阳光：北纬 65° 的雪化不化得完 / Summer sunlight: whether the snow at 65° north melts | ../earth/climate/what-causes-ice-ages/#ch4 | what-causes-ice-ages |
 | 为什么一天涨两次潮 / Why there are two high tides a day | ../earth/astronomy/what-causes-tides/#ch2 | what-causes-tides |
+| 岩浆里的气体析出 / Gas coming out of magma | ../earth/geo/why-volcanoes-erupt/#ch2 | why-volcanoes-erupt |
 | 黑洞不会“吸” / Black holes don't suck | ../earth/astronomy/what-is-a-black-hole/#ch3 | what-is-a-black-hole |
 | 星系团缺的质量与子弹星系团 / Missing mass in clusters and the Bullet Cluster | ../earth/astronomy/what-dark-matter-is/#ch5 | what-dark-matter-is |
+| 溢流还是爆发 / Effusive or explosive eruption | ../earth/geo/why-volcanoes-erupt/#ch4 | why-volcanoes-erupt |
 | 排放高度：越高越冷，从高处散热 / Emission height: cooler air higher up radiates to space | ../earth/climate/why-the-planet-warms/#ch3 | why-the-planet-warms |
 | 走遍银河要多久 / How long it takes to cross the galaxy | ../earth/astronomy/where-is-everybody/#ch5 | where-is-everybody |
 | 格里高利历改革 / The Gregorian calendar reform | ../earth/astronomy/how-calendars-keep-time/#ch4 | how-calendars-keep-time |
@@ -3544,6 +3547,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 寻找外星信号：我们听了多少 / SETI: how much we have searched | ../earth/astronomy/where-is-everybody/#ch6 | where-is-everybody |
 | S−P 定位与地震预警 / S−P location and earthquake early warning | ../earth/geo/what-magnitude-means/#ch4 | what-magnitude-means |
 | 地层与相对年龄 / Rock layers and relative age | ../earth/geo/how-rocks-form/#ch7 | how-rocks-form |
+| 火山的类型与形状 / Types of volcanoes | ../earth/geo/why-volcanoes-erupt/#ch5 | why-volcanoes-erupt |
 | 白矮星、简并压与钱德拉塞卡极限 / White dwarfs, degeneracy pressure and the Chandrasekhar limit | ../earth/astronomy/how-stars-live-and-die/#ch6 | how-stars-live-and-die |
 | 登陆、风切变和冷尾迹：什么让台风减弱 / Land, wind shear and the cold wake: what weakens a hurricane | ../earth/climate/how-hurricanes-form/#ch7 | how-hurricanes-form |
 | 弹簧木块网格（Burridge–Knopoff / OFC） / Spring-block sheet (Burridge–Knopoff / OFC) | ../earth/geo/what-magnitude-means/#ch5 | what-magnitude-means |
@@ -3551,6 +3555,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 太阳风与日冕物质抛射：多久到，准不准 / Solar wind and coronal mass ejections: when they arrive | ../earth/astronomy/what-causes-the-northern-lights/#ch7 | what-causes-the-northern-lights |
 | 核心塌缩超新星与中子星 / Core-collapse supernovae and neutron stars | ../earth/astronomy/how-stars-live-and-die/#ch8 | how-stars-live-and-die |
 | 厄尔尼诺和拉尼娜 / El Niño and La Niña | ../earth/climate/how-ocean-currents-work/#ch8 | how-ocean-currents-work |
+| 灰柱与碎屑流 / Ash columns and pyroclastic flows | ../earth/geo/why-volcanoes-erupt/#ch7 | why-volcanoes-erupt |
 | 预测锥和预报圆是什么意思 / What the forecast cone means | ../earth/climate/how-hurricanes-form/#ch8 | how-hurricanes-form |
 | 大碰撞：月球的来历 / The giant impact: how the Moon formed | ../earth/astronomy/how-the-solar-system-formed/#ch7 | how-the-solar-system-formed |
 | 大过滤器 / The great filter | ../earth/astronomy/where-is-everybody/#ch7 | where-is-everybody |
@@ -3574,10 +3579,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 恒星核合成：元素从哪来 / Stellar nucleosynthesis: where elements come from | ../earth/astronomy/how-stars-live-and-die/#ch9 | how-stars-live-and-die |
 | 风暴潮：风把海水推上岸 / Storm surge: wind pushes the sea ashore | ../earth/climate/how-hurricanes-form/#ch9 | how-hurricanes-form |
 | 分潮与潮汐表 / Tidal constituents and tide tables | ../earth/astronomy/what-causes-tides/#ch8 | what-causes-tides |
+| 火山爆发指数 / Volcanic Explosivity Index | ../earth/geo/why-volcanoes-erupt/#ch8 | why-volcanoes-erupt |
 | 别的行星的极光与没弄懂的事（2026） / Auroras elsewhere and open questions (2026) | ../earth/astronomy/what-causes-the-northern-lights/#ch10 | what-causes-the-northern-lights |
 | 黑洞的影子 / The black hole shadow | ../earth/astronomy/what-is-a-black-hole/#ch7 | what-is-a-black-hole |
 | 历法里还没定下来的事（2026） / What is still unsettled in calendars (2026) | ../earth/astronomy/how-calendars-keep-time/#ch10 | how-calendars-keep-time |
 | 暗物质搜寻到了哪一步（2026） / The search for dark matter (2026) | ../earth/astronomy/what-dark-matter-is/#ch9 | what-dark-matter-is |
+| 火山喷发预报的前沿（2026） / The frontier of eruption forecasting (2026) | ../earth/geo/why-volcanoes-erupt/#ch10 | why-volcanoes-erupt |
 | 测年前沿（2026） / The frontier of dating rocks (2026) | ../earth/geo/how-rocks-form/#ch10 | how-rocks-form |
 | 冰期研究的前沿（2026） / The frontier of ice age research (2026) | ../earth/climate/what-causes-ice-ages/#ch10 | what-causes-ice-ages |
 | 寻找外星生命到了哪一步（2026） / The search for life beyond Earth (2026) | ../earth/astronomy/where-is-everybody/#ch10 | where-is-everybody |
@@ -4862,7 +4869,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-432 个页面拥有 2092 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+433 个页面拥有 2099 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -8244,6 +8251,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 古登堡—里克特定律 / Gutenberg–Richter law | `earth/geo/what-magnitude-means/#ch6` |
 | 大森定律与余震概率 / Omori's law and aftershock probability | `earth/geo/what-magnitude-means/#ch7` |
 | 为什么地震报不准 / Why earthquakes can't be predicted | `earth/geo/what-magnitude-means/#ch8` |
+
+### 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes
+
+`earth/geo/why-volcanoes-erupt/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 岩浆的生成与上升 / How magma forms and rises | `earth/geo/why-volcanoes-erupt/#ch1` |
+| 岩浆里的气体析出 / Gas coming out of magma | `earth/geo/why-volcanoes-erupt/#ch2` |
+| 溢流还是爆发 / Effusive or explosive eruption | `earth/geo/why-volcanoes-erupt/#ch4` |
+| 火山的类型与形状 / Types of volcanoes | `earth/geo/why-volcanoes-erupt/#ch5` |
+| 灰柱与碎屑流 / Ash columns and pyroclastic flows | `earth/geo/why-volcanoes-erupt/#ch7` |
+| 火山爆发指数 / Volcanic Explosivity Index | `earth/geo/why-volcanoes-erupt/#ch8` |
+| 火山喷发预报的前沿（2026） / The frontier of eruption forecasting (2026) | `earth/geo/why-volcanoes-erupt/#ch10` |
 
 ### 为什么有的国家富 / Why Some Countries Got Rich
 

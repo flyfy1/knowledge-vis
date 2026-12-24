@@ -447,6 +447,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-poems-keep-time",
   "what-causes-ice-ages",
   "why-oil-and-water-dont-mix",
+  "why-volcanoes-erupt",
   "scarcity-moves"
 ];
 
@@ -2825,6 +2826,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "新闻里的“7 级”量的是断层滑了多大一块、滑了多远；你家晃得多厉害要看距离、深度和地基；地震可以算概率，却报不出日子。八个可以拖动的模型：弹簧木块、矩震级、烈度衰减、预警秒数、木块网格、古登堡—里克特定律、余震概率和一场预测游戏。", en: "The “7” in the news measures how much fault slipped and how far; how hard your home shakes depends on distance, depth and ground; earthquakes have probabilities but no dates. Eight models you can push: a spring and block, moment magnitude, intensity fall-off, warning seconds, a sheet of blocks, the Gutenberg–Richter law, aftershock odds and a prediction game." },
     tags: [{ zh: "地震", en: "Earthquakes" }, { zh: "震级", en: "Magnitude" }, { zh: "地震预测", en: "Earthquake Forecasting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/what-magnitude-means/", created: "2026-11-18"
+  },
+  {
+    slug: "why-volcanoes-erupt",
+    title: { zh: "火山为什么会喷发，为什么有的流、有的炸", en: "Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes" },
+    desc: { zh: "岩浆从哪来，为什么会喷；同样是岩浆，为什么夏威夷的慢慢流，皮纳图博却炸了。讲清气体、黏稠度、火山类型、喷发指数，以及科学家能提前多久知道。配六个能动手的模型。", en: "Why volcanoes erupt, why some flow and others explode, the types of volcanoes, how eruptions are measured, and how far ahead scientists can warn." },
+    tags: [{ zh: "火山", en: "Volcanoes" }, { zh: "岩浆", en: "Magma" }, { zh: "自然灾害", en: "Natural hazards" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "earth", subtopic: "geo", stage: "senior", status: "live", path: "earth/geo/why-volcanoes-erupt/", created: "2026-12-24"
   },
   {
     slug: "why-some-countries-got-rich",

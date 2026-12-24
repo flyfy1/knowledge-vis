@@ -181,7 +181,7 @@ How slowly do real crystals grow? Katharine Cashman studied drill cores from Haw
 
 Do not mistake columns for crystals. The six-sided rock columns of Sai Kung in Hong Kong are about 1.2 metres across on average. They are cracks that opened as volcanic material about 140 million years old cooled and shrank. The grains inside each column are still very small.
 
-The rates at which seeds appear and crystals grow are this page’s own settings, tuned so that the sizes look like common rocks. Real magma also holds water. Most igneous minerals take in no water, so the last part to freeze is often rich in it. The water lets the atoms that crystals need move faster, and crystals can reach centimetres or more; such rock is called pegmatite. So large crystals do not always mean very slow cooling. Some rocks have large crystals set in fine grains: they began to cool slowly underground and were then erupted. {.take}
+The rates at which seeds appear and crystals grow are this page’s own settings, tuned so that the sizes look like common rocks. Real magma also holds water. Most igneous minerals take in no water, so the last part to freeze is often rich in it. The water lets the atoms that crystals need move faster, and crystals can reach centimetres or more; such rock is called pegmatite. So large crystals do not always mean very slow cooling. Some rocks have large crystals set in fine grains: they began to cool slowly underground and were then erupted. For why some magma is runny and some sticky, see [[why-volcanoes-erupt#ch3|Why Do Volcanoes Erupt?, chapter 3]]. {.take}
 
 ## How do sand and mud turn into stone? {#ch4}
 

@@ -284,7 +284,7 @@ window.ESSAY_COPY.en = {
   "ch8.e1": "In decline: statistical studies of 2016 and 2021 say that new species were appearing more and more slowly; the 2021 paper puts the start at about 76 million years ago <span class=\"tag as\">Abstract only</span>.",
   "ch8.e2": "Not in decline: two studies of 2025 disagree. In one, less rock of the right age is exposed in North America, so the drop is mostly in what we can find. In the other, dinosaurs in New Mexico were still varied during their last 400,000 years <span class=\"tag as\">Abstract only</span>.",
   "ch8.p6": "This is the old question from chapter 2: fewer fossils, or fewer dinosaurs? In 2024 a team tested this kind of statistics and found that the answer depends heavily on what the model assumes at the start <span class=\"tag as\">Abstract only</span>.",
-  "ch8.limit": "A careful summary: without the impact there is no sign that dinosaurs would all have disappeared at that moment. The volcanoes are the background, and how much they added is not settled.",
+  "ch8.limit": "A careful summary: without the impact there is no sign that dinosaurs would all have disappeared at that moment. The volcanoes are the background, and how much they added is not settled. For how one large eruption can cool the globe, see <a href=\"../../../earth/geo/why-volcanoes-erupt/#ch9\">Why Do Volcanoes Erupt?, chapter 9</a>.",
   "ch9.title": "What were the five mass extinctions, and which was the worst?",
   "toc.ch9": "The five mass extinctions",
   "ch9.law": "Five extinctions stand out in the past 500 million years. The one at the end of the Permian was the worst; the one that took the dinosaurs is the most famous, not the largest. The culprits differ, but the usual accomplice is the same: a climate changing too fast.",
@@ -400,7 +400,8 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../../../earth/climate/what-causes-ice-ages/\">What Caused the Ice Ages? Milankovitch Cycles Explained</a>: <a href=\"../../../earth/climate/what-causes-ice-ages/#ch1\">its chapter 1</a> → <a href=\"#ch9\">this page chapter 9</a>; <a href=\"../../../earth/climate/what-causes-ice-ages/#ch11\">its chapter 11</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.6": "<a href=\"../../../earth/climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../../../earth/climate/why-the-planet-warms/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.7": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../../earth/geo/how-rocks-form/#ch9\">its chapter 9</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.8": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">How Does Carbon Dating Work, and How Accurate Is It?</a>: <a href=\"../../../history/evidence/how-carbon-dating-works/#ch9\">its chapter 9</a>",
+  "site.bl.8": "<a href=\"../../../earth/geo/why-volcanoes-erupt/\">Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes</a>: <a href=\"../../../earth/geo/why-volcanoes-erupt/#ch9\">its chapter 9</a> → <a href=\"#ch8\">this page chapter 8</a>, <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.9": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">How Does Carbon Dating Work, and How Accurate Is It?</a>: <a href=\"../../../history/evidence/how-carbon-dating-works/#ch9\">its chapter 9</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../probability/stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>"

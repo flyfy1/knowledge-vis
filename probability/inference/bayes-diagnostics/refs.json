@@ -47,6 +47,15 @@
    ]
   },
   {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step6"
+    }
+   ]
+  },
+  {
    "from": "when-buyers-cant-see-quality",
    "links": [
     {

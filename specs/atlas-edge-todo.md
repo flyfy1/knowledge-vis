@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3439 linked page pairs · 2184 covered by an atlas edge · 14 with no concept on one side · **1241 to do**.
+3459 linked page pairs · 2195 covered by an atlas edge · 14 with no concept on one side · **1250 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1920,6 +1920,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-killed-the-dinosaurs#ch7` → `energy-pyramid#step1`: ? → energy-pyramid
 
+## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes
+
+- `what-killed-the-dinosaurs#ch8` → `why-volcanoes-erupt#ch9`
+
 ## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained
 
 - `what-killed-the-dinosaurs#ch9` → `what-causes-ice-ages#ch1`: five-mass-extinctions → ?
@@ -3049,6 +3053,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-rocks-form#ch3` → `density#step2`: cooling-rate-crystal-size → density
 
+## 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age → 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes
+
+- `how-rocks-form#ch3` → `why-volcanoes-erupt#ch3`: cooling-rate-crystal-size → ?
+
 ## 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
 
 - `how-rocks-form#ch4` → `carbon-cycle`
@@ -3097,6 +3105,31 @@ anchor; a link to the page top has no anchor).
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In
 
 - `what-magnitude-means#ch8` → `risk-pooling#step1`: earthquake-prediction → risk-pooling
+
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
+
+- `why-volcanoes-erupt#ch3` → `how-rocks-form#ch3`: ? → cooling-rate-crystal-size
+
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
+
+- `why-volcanoes-erupt#ch6` → `atmospheric-circulation`
+
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
+
+- `why-volcanoes-erupt#ch9` → `carbon-cycle`
+
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 一点点二氧化碳 · 地球为什么会变暖 / A Little CO₂ · Why the Planet Warms
+
+- `why-volcanoes-erupt#ch9` → `why-the-planet-warms#ch7`: ? → ocean-lag
+
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
+
+- `why-volcanoes-erupt#ch9` → `what-killed-the-dinosaurs#ch8`
+- `why-volcanoes-erupt#ch9` → `what-killed-the-dinosaurs#ch9`: ? → five-mass-extinctions
+
+## 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
+
+- `why-volcanoes-erupt#ch9` → `why-dynasties-cycle#ch7`
 
 ## 为什么有的国家富 / Why Some Countries Got Rich → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 
@@ -3931,6 +3964,10 @@ anchor; a link to the page top has no anchor).
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `why-dynasties-cycle#ch7` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
+## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes
+
+- `why-dynasties-cycle#ch10` → `why-volcanoes-erupt#ch9`: state-collapse-frontier-2026 → ?
 
 ## 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly → 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
 

@@ -469,7 +469,7 @@ The main progress of the past fifteen years is in data: hundreds of states in a 
 ### Evidence exists, still disputed {#h.demo .sub3}
 
 - **Whether states age.** Scheffer and colleagues (2023) find the risk rising over the first two centuries; Ciliberti (2025), with another list, still finds the data compatible with a constant risk. {#d1}
-- **Volcanoes and collapse.** The statistical link found by Gao and colleagues (2021) is strong. How it works, and how much it explains, is not settled. {#d2}
+- **Volcanoes and collapse.** The statistical link found by Gao and colleagues (2021) is strong. How it works, and how much it explains, is not settled. For how eruptions cool the weather, see [[why-volcanoes-erupt#ch9|Why Do Volcanoes Erupt?, chapter 9]]. {#d2}
 - **Structural-demographic theory applied to the Qing.** Orlandi and colleagues (2023) combine land, degrees and public finance into one index of pressure. It makes sense of the story, but the indicators and the permitted lag were chosen with the ending already known. {#d3}
 
 ### Claimed, with too little evidence {#h.claim .sub3}

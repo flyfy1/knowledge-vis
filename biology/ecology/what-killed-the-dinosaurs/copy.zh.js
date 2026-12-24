@@ -284,7 +284,7 @@ window.ESSAY_COPY.zh = {
   "ch8.e1": "在衰落：2016 年和 2021 年的统计说，新种出现得越来越慢，2021 年那篇认为从大约 7600 万年前就开始了 <span class=\"tag as\">只读摘要</span>。",
   "ch8.e2": "没有衰落：2025 年的两项研究说，北美洲最后那段时间适合保存化石的岩层变少了，看起来的减少多半是假象；在新墨西哥，直到最后 40 万年里恐龙仍然种类繁多 <span class=\"tag as\">只读摘要</span>。",
   "ch8.p6": "这正是第 2 章的老问题：化石少了，还是恐龙少了？2024 年有人专门检查了这类统计，发现答案很看模型里先假设了什么 <span class=\"tag as\">只读摘要</span>。",
-  "ch8.limit": "比较稳妥的说法：没有撞击，看不出恐龙会在那时整个消失。火山是背景，占多大份，还没有定论。",
+  "ch8.limit": "比较稳妥的说法：没有撞击，看不出恐龙会在那时整个消失。火山是背景，占多大份，还没有定论。一次大喷发怎样让全球变冷，见<a href=\"../../../earth/geo/why-volcanoes-erupt/#ch9\">《火山为什么会喷发》第 9 章</a>。",
   "ch9.title": "五次生物大灭绝是哪五次，哪一次最严重？",
   "toc.ch9": "五次大灭绝",
   "ch9.law": "最近五亿年里有五次灭绝特别突出，最严重的是二叠纪末那次，恐龙这次最有名，却不是最大的。凶手不一样，常见的帮凶却是同一个：气候变得太快。",
@@ -400,7 +400,8 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../../earth/climate/what-causes-ice-ages/\">冰河时期是怎么来的：米兰科维奇循环</a>：<a href=\"../../../earth/climate/what-causes-ice-ages/#ch1\">该文第 1 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../../../earth/climate/what-causes-ice-ages/#ch11\">该文第 11 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.6": "<a href=\"../../../earth/climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../../../earth/climate/why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.7": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../../earth/geo/how-rocks-form/#ch9\">该文第 9 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.8": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">碳 14 测年法的原理：能测多老，误差有多大</a>：<a href=\"../../../history/evidence/how-carbon-dating-works/#ch9\">该文第 9 章</a>",
+  "site.bl.8": "<a href=\"../../../earth/geo/why-volcanoes-erupt/\">火山为什么会喷发，为什么有的流、有的炸</a>：<a href=\"../../../earth/geo/why-volcanoes-erupt/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.9": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">碳 14 测年法的原理：能测多老，误差有多大</a>：<a href=\"../../../history/evidence/how-carbon-dating-works/#ch9\">该文第 9 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>"

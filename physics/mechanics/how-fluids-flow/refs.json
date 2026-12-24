@@ -18,6 +18,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-volcanoes-erupt",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch2.p6",
    "to": "blood-circulation",
    "anchor": "step2"
@@ -117,6 +122,15 @@
     {
      "from": "ch3",
      "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
     }
    ]
   },

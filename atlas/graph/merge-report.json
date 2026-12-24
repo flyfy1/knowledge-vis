@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2095,
-    "edges": 3619,
+    "nodes": 2102,
+    "edges": 3633,
     "trails": 14,
     "questions": 124,
-    "fragments": 403
+    "fragments": 404
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -26305,6 +26305,143 @@
       ]
     },
     {
+      "concept": "magma-generation-ascent",
+      "page": "plate-tectonics",
+      "taughtBy": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "concept": "magma-generation-ascent",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "magma-generation-ascent",
+      "page": "seismic-waves",
+      "taughtBy": [
+        "seismic-waves"
+      ]
+    },
+    {
+      "concept": "volatile-exsolution",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "volatile-exsolution",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "effusive-explosive-switch",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
+      ]
+    },
+    {
+      "concept": "effusive-explosive-switch",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "volcano-types-shape",
+      "page": "plate-tectonics",
+      "taughtBy": [
+        "plate-tectonics"
+      ]
+    },
+    {
+      "concept": "volcano-types-shape",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "eruption-column-pyroclastic-flow",
+      "page": "atmospheric-circulation",
+      "taughtBy": [
+        "atmospheric-circulation"
+      ]
+    },
+    {
+      "concept": "eruption-column-pyroclastic-flow",
+      "page": "density",
+      "taughtBy": [
+        "density"
+      ]
+    },
+    {
+      "concept": "volcanic-explosivity-index",
+      "page": "what-magnitude-means",
+      "taughtBy": [
+        "stick-slip-elastic-rebound",
+        "moment-magnitude",
+        "intensity-attenuation",
+        "sp-location-early-warning",
+        "burridge-knopoff-ofc",
+        "gutenberg-richter",
+        "omori-aftershocks",
+        "earthquake-prediction"
+      ]
+    },
+    {
+      "concept": "volcanic-explosivity-index",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "eruption-forecast-frontier",
+      "page": "what-magnitude-means",
+      "taughtBy": [
+        "stick-slip-elastic-rebound",
+        "moment-magnitude",
+        "intensity-attenuation",
+        "sp-location-early-warning",
+        "burridge-knopoff-ofc",
+        "gutenberg-richter",
+        "omori-aftershocks",
+        "earthquake-prediction"
+      ]
+    },
+    {
+      "concept": "eruption-forecast-frontier",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
       "concept": "gompertz-makeham-mortality",
       "page": "how-long-will-the-money-last",
       "taughtBy": [
@@ -27282,16 +27419,16 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4391148,
+  "sizeBytes": 4403044,
   "questionsBytes": 173006,
-  "combinedBytes": 4564154,
-  "indexBytes": 82750,
+  "combinedBytes": 4576050,
+  "indexBytes": 83026,
   "chunkBytes": {
     "math.nodes": 76353,
-    "math.edges": 225572,
+    "math.edges": 225934,
     "math.questions": 36438,
     "waves.nodes": 105453,
-    "waves.edges": 205832,
+    "waves.edges": 206896,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 95361,
@@ -27300,16 +27437,16 @@
     "systems.edges": 148922,
     "systems.questions": 21577,
     "measurement.nodes": 77307,
-    "measurement.edges": 280460,
+    "measurement.edges": 281151,
     "measurement.questions": 30126,
     "matter.nodes": 98515,
-    "matter.edges": 115922,
+    "matter.edges": 116292,
     "matter.questions": 7898,
     "life.nodes": 191299,
     "life.edges": 191996,
     "life.questions": 2806,
-    "earth.nodes": 102253,
-    "earth.edges": 144170,
+    "earth.nodes": 107017,
+    "earth.edges": 149388,
     "earth.questions": 6822,
     "computing.nodes": 515786,
     "computing.edges": 493245,
@@ -27328,7 +27465,7 @@
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4725,
     "titles.zh.life": 9715,
-    "titles.zh.earth": 4615,
+    "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
     "titles.zh.society": 19937,
     "titles.zh.tech": 4325,
@@ -27339,7 +27476,7 @@
     "titles.en.measurement": 4379,
     "titles.en.matter": 5698,
     "titles.en.life": 11732,
-    "titles.en.earth": 5538,
+    "titles.en.earth": 5743,
     "titles.en.computing": 27455,
     "titles.en.society": 23172,
     "titles.en.tech": 5175
@@ -27352,7 +27489,7 @@
     "titles.zh.measurement": 3822,
     "titles.zh.matter": 4725,
     "titles.zh.life": 9715,
-    "titles.zh.earth": 4615,
+    "titles.zh.earth": 4785,
     "titles.zh.computing": 24823,
     "titles.zh.society": 19937,
     "titles.zh.tech": 4325,
@@ -27363,7 +27500,7 @@
     "titles.en.measurement": 4379,
     "titles.en.matter": 5698,
     "titles.en.life": 11732,
-    "titles.en.earth": 5538,
+    "titles.en.earth": 5743,
     "titles.en.computing": 27455,
     "titles.en.society": 23172,
     "titles.en.tech": 5175
@@ -27372,5 +27509,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 110205
+  "upfrontBytes": 110481
 }

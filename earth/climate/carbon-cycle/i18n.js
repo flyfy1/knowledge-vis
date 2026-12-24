@@ -196,10 +196,11 @@ const STR = {
     "site.bl.6": "<a href=\"../what-causes-ice-ages/\">冰河时期是怎么来的：米兰科维奇循环</a>：<a href=\"../what-causes-ice-ages/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../what-causes-ice-ages/#ch9\">该文第 9 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.7": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../why-the-planet-warms/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.8": "<a href=\"../../geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../geo/how-rocks-form/#ch4\">该文第 4 章</a>",
-    "site.bl.9": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.10": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.11": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">碳 14 测年法的原理：能测多老，误差有多大</a>：<a href=\"../../../history/evidence/how-carbon-dating-works/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.12": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
+    "site.bl.9": "<a href=\"../../geo/why-volcanoes-erupt/\">火山为什么会喷发，为什么有的流、有的炸</a>：<a href=\"../../geo/why-volcanoes-erupt/#ch9\">该文第 9 章</a>",
+    "site.bl.10": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.11": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.12": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">碳 14 测年法的原理：能测多老，误差有多大</a>：<a href=\"../../../history/evidence/how-carbon-dating-works/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.13": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch5\">该文第 5 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -396,10 +397,11 @@ const STR = {
     "site.bl.6": "<a href=\"../what-causes-ice-ages/\">What Caused the Ice Ages? Milankovitch Cycles Explained</a>: <a href=\"../what-causes-ice-ages/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../what-causes-ice-ages/#ch9\">its chapter 9</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.7": "<a href=\"../why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../why-the-planet-warms/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../why-the-planet-warms/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.8": "<a href=\"../../geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../geo/how-rocks-form/#ch4\">its chapter 4</a>",
-    "site.bl.9": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.10": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.11": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">How Does Carbon Dating Work, and How Accurate Is It?</a>: <a href=\"../../../history/evidence/how-carbon-dating-works/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.12": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
+    "site.bl.9": "<a href=\"../../geo/why-volcanoes-erupt/\">Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes</a>: <a href=\"../../geo/why-volcanoes-erupt/#ch9\">its chapter 9</a>",
+    "site.bl.10": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.11": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.12": "<a href=\"../../../history/evidence/how-carbon-dating-works/\">How Does Carbon Dating Work, and How Accurate Is It?</a>: <a href=\"../../../history/evidence/how-carbon-dating-works/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.13": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch5\">its chapter 5</a>"
   }
 };
 let currentLang = 'en';

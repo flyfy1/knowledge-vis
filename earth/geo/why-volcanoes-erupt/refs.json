@@ -88,17 +88,68 @@
    "anchor": "step6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-killed-the-dinosaurs",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-rocks-form",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "plate-tectonics",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-magnitude-means",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "why-dynasties-cycle",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "plate-tectonics",
   "density",
   "seismic-waves",
   "dissolution-saturation",
   "pressure",
-  "how-fluids-flow",
-  "how-rocks-form",
   "atmospheric-circulation",
-  "what-magnitude-means",
   "exponents-logarithms",
   "bayes-diagnostics"
  ],

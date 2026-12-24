@@ -104,7 +104,7 @@ Setting a layer moving depends on two things: how hard it is dragged (viscosity)
 
 Where does viscosity come from? In a gas, molecules wander between layers carrying their speed with them, which evens out fast and slow; you can watch such molecules in [[kinetic-theory#step0|the lesson on gas pressure]]. In a liquid it has more to do with molecules attracting one another.
 
-The model is the exact solution for two very large plates and assumes a viscosity that does not depend on how fast the layers slide. Such a fluid is called **Newtonian**. Water, air and most honeys qualify. Ketchup, blood and paint do not: the faster you stir them, the thinner they get. Real honeys also differ severalfold with variety and water content; the table shows just one. {.take}
+The model is the exact solution for two very large plates and assumes a viscosity that does not depend on how fast the layers slide. Such a fluid is called **Newtonian**. Water, air and most honeys qualify. Ketchup, blood and paint do not: the faster you stir them, the thinner they get. Real honeys also differ severalfold with variety and water content; the table shows just one. The thickest magma is over a hundred million times thicker than the runniest; see [[why-volcanoes-erupt#ch3|Why Do Volcanoes Erupt?, chapter 3]]. {.take}
 
 ## Why does water speed up when you pinch a hose? {#ch2}
 

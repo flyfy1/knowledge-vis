@@ -1945,6 +1945,14 @@ chapters.push(
   ['蛋黄酱油水分离怎么救', 'how to fix broken mayonnaise', OILWATER + '#ch6'],
   ['肥皂去污原理', 'how does soap work', OILWATER + '#ch7'],
 );
+// why-volcanoes-erupt (2026-12-24, earth/geo).
+const VOLCANO = 'earth/geo/why-volcanoes-erupt/';
+chapters.push(
+  ['岩浆房', 'magma chamber', VOLCANO + '#ch1'],
+  ['盾状火山', 'types of volcanoes', VOLCANO + '#ch5'],
+  ['火山碎屑流', 'pyroclastic flow', VOLCANO + '#ch7'],
+  ['火山爆发指数', 'volcanic explosivity index', VOLCANO + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2216,6 +2224,11 @@ for (const q of ['冰河时期是怎么来的', 'what caused the ice ages']) {
 for (const q of ['油和水为什么不相溶', 'why don\'t oil and water mix']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === OILWATER, `"${q}" opens the page ${OILWATER} itself (got ${hit && hit.href})`);
+}
+// why-volcanoes-erupt: the question of the whole page opens the page itself.
+for (const q of ['火山为什么会喷发', 'why do volcanoes erupt']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === VOLCANO, `"${q}" opens the page ${VOLCANO} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

@@ -6106,6 +6106,21 @@
       "path": "food/cooking/why-oil-and-water-dont-mix/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-volcanoes-erupt": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-volcanoes-erupt-20261224",
+      "kind": "original",
+      "sourceRevision": "4bb1b71564ca108fdb7a701fb885839689069be0",
+      "previousSourceRevision": "4bb1b71564ca108fdb7a701fb885839689069be0",
+      "scope": {
+        "zh": "整篇长文从零编写：地下的石头为什么会熔化？；是什么把岩浆推出地面？；岩浆为什么有的稀、有的稠？；为什么有的火山流，有的火山炸？；火山有哪几种类型，是怎么堆出来的？；火山灰能冲多高？；火山最危险的是熔岩吗？；火山喷发怎么分级？黄石会不会喷？；火山喷发会让全球变冷吗？；火山喷发能预测吗？；去火山旅行之前，该看什么？",
+        "en": "Whole essay written from scratch: Why does rock melt underground?; What pushes magma out of the ground?; Why is some magma runny and some sticky?; Why do some volcanoes explode while others flow?; What are the main types of volcanoes, and how do they form?; How high can volcanic ash go?; Is lava the most dangerous part of a volcano?; How are eruptions measured, and will Yellowstone erupt?; Do volcanoes cool the climate?; Can volcanic eruptions be predicted?; What should you check before visiting a volcano?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "earth/geo/why-volcanoes-erupt/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

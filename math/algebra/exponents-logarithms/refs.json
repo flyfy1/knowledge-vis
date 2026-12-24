@@ -144,6 +144,15 @@
    ]
   },
   {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-some-countries-got-rich",
    "links": [
     {

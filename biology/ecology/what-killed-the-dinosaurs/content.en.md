@@ -431,7 +431,7 @@ In 2010 a panel of 41 specialists reviewed twenty years of research and conclude
 
 This is the old question from chapter 2: fewer fossils, or fewer dinosaurs? In 2024 a team tested this kind of statistics and found that the answer depends heavily on what the model assumes at the start <span class="tag as">Abstract only</span>.
 
-A careful summary: without the impact there is no sign that dinosaurs would all have disappeared at that moment. The volcanoes are the background, and how much they added is not settled. {.take}
+A careful summary: without the impact there is no sign that dinosaurs would all have disappeared at that moment. The volcanoes are the background, and how much they added is not settled. For how one large eruption can cool the globe, see [[why-volcanoes-erupt#ch9|Why Do Volcanoes Erupt?, chapter 9]]. {.take}
 
 ## What were the five mass extinctions, and which was the worst? {#ch9}
 

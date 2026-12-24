@@ -62,6 +62,15 @@
    ]
   },
   {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "why-ships-float",
    "links": [
     {

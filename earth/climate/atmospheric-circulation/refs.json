@@ -89,6 +89,15 @@
    ]
   },
   {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "why-planes-fly",
    "links": [
     {

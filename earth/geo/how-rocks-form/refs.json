@@ -23,6 +23,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-volcanoes-erupt",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch4.p2",
    "to": "water-cycle",
    "anchor": "step3"
@@ -157,6 +162,15 @@
     {
      "from": "step1",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
     }
    ]
   },

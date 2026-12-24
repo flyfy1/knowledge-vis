@@ -15,6 +15,7 @@ The Drake equation
 Ekman transport: wind pushes, water goes sideways
 Hydrostatic equilibrium: why stars are stable
 Leap years
+How magma forms and rises
 Milankovitch cycles: the three wobbles of the orbit
 The nebular hypothesis: a turning cloud becomes a disc
 Planetary energy balance and effective temperature
@@ -38,8 +39,10 @@ Ocean gyres and western jets: the Gulf Stream and the Kuroshio
 The snow line: where ice can form
 Summer sunlight: whether the snow at 65° north melts
 Why there are two high tides a day
+Gas coming out of magma
 Black holes don't suck
 Missing mass in clusters and the Bullet Cluster
+Effusive or explosive eruption
 Emission height: cooler air higher up radiates to space
 How long it takes to cross the galaxy
 The Gregorian calendar reform
@@ -64,6 +67,7 @@ Planetary migration: the giants moved
 SETI: how much we have searched
 S−P location and earthquake early warning
 Rock layers and relative age
+Types of volcanoes
 White dwarfs, degeneracy pressure and the Chandrasekhar limit
 Land, wind shear and the cold wake: what weakens a hurricane
 Spring-block sheet (Burridge–Knopoff / OFC)
@@ -71,6 +75,7 @@ Climate feedbacks: one degree becomes three
 Solar wind and coronal mass ejections: when they arrive
 Core-collapse supernovae and neutron stars
 El Niño and La Niña
+Ash columns and pyroclastic flows
 What the forecast cone means
 The giant impact: how the Moon formed
 The great filter
@@ -94,10 +99,12 @@ Why the climate sensitivity range is so wide
 Stellar nucleosynthesis: where elements come from
 Storm surge: wind pushes the sea ashore
 Tidal constituents and tide tables
+Volcanic Explosivity Index
 Auroras elsewhere and open questions (2026)
 The black hole shadow
 What is still unsettled in calendars (2026)
 The search for dark matter (2026)
+The frontier of eruption forecasting (2026)
 The frontier of dating rocks (2026)
 The frontier of ice age research (2026)
 The search for life beyond Earth (2026)

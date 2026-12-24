@@ -28,6 +28,11 @@
    "anchor": "step3"
   },
   {
+   "from": "a2",
+   "to": "why-volcanoes-erupt",
+   "anchor": "ch1"
+  },
+  {
    "from": "a7",
    "to": "density",
    "anchor": "step3"
@@ -75,6 +80,15 @@
     {
      "from": "ch9",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": null,
+     "to": "step1"
     }
    ]
   },
