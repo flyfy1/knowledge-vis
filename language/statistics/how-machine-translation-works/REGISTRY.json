@@ -1,0 +1,69 @@
+{
+  "slug": "how-machine-translation-works",
+  "path": "language/statistics/how-machine-translation-works/",
+  "category": "language",
+  "subtopic": "statistics",
+  "stage": "senior",
+  "title": { "zh": "机器翻译的原理：翻译软件为什么还会翻错", "en": "How Does Google Translate Work, and How Accurate Is It?" },
+  "desc": {
+    "zh": "机器翻译的原理是从大量对照的句子里学，再逐词写出译文。它准不准，看语言、看文章。从规则、统计到神经网络三个阶段讲起，附五个可以动手的小模型。",
+    "en": "How does Google Translate work? It learns from human translations, then writes word by word. How accurate it is depends on the languages. Five models to try."
+  },
+  "tags": [
+    { "zh": "机器翻译", "en": "Machine Translation" },
+    { "zh": "神经网络", "en": "Neural Networks" },
+    { "zh": "翻译", "en": "Translation" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "machine-translation-history", "anchor": "#ch2",
+      "title": { "zh": "机器翻译的三个阶段", "en": "Three stages of machine translation" },
+      "desc": { "zh": "先写规则，再数句子，后来神经网络自己学；谷歌 2006 年用统计，2016 年换神经网络。", "en": "Rules, then counting, then neural networks. Google used statistics from 2006 and went neural in 2016." },
+      "aliases": { "zh": ["机器翻译的发展历史", "基于规则的机器翻译", "神经机器翻译"], "en": ["history of machine translation", "rule-based machine translation", "how google translate worked before ai", "neural machine translation"] },
+      "relatedPages": ["how-a-chatbot-writes", "what-a-neural-network-is"]
+    },
+    {
+      "id": "word-alignment-em", "anchor": "#ch3",
+      "title": { "zh": "词对齐：从成对的句子里猜词义", "en": "Word alignment from sentence pairs" },
+      "desc": { "zh": "平分、累加、再分：三对句子就能让 der 认出 the；只有一对，永远打平。", "en": "Share, add up, share again: three pairs are enough to match der with the, and one pair stays a tie for ever." },
+      "aliases": { "zh": ["词对齐", "IBM模型1", "平行语料"], "en": ["word alignment", "IBM Model 1", "parallel corpus"] },
+      "relatedPages": ["how-lost-scripts-are-read"]
+    },
+    {
+      "id": "noisy-channel-translation", "anchor": "#ch4",
+      "title": { "zh": "统计机器翻译：意思分乘以通顺分", "en": "Statistical machine translation: meaning times fluency" },
+      "desc": { "zh": "一张表管意思，一张表管通顺；只看通顺，会把“狗咬人”排成“人咬狗”。", "en": "One table for meaning, one for fluency. Fluency alone turns a dog biting a man into a man biting a dog." },
+      "aliases": { "zh": ["统计机器翻译", "翻译模型和语言模型"], "en": ["statistical machine translation", "phrase-based translation"] },
+      "relatedPages": ["how-a-chatbot-writes", "counting-permutations"]
+    },
+    {
+      "id": "bleu-score", "anchor": "#ch6",
+      "title": { "zh": "BLEU 分数：量的是像不像", "en": "BLEU score: likeness, not correctness" },
+      "desc": { "zh": "数译文和参考译文有多少词串相同；漏掉“没有”照样得高分，换个说法可能得零分。", "en": "Counts word strings shared with a reference. Losing a \"not\" can still score well, and a good paraphrase can score zero." },
+      "aliases": { "zh": ["BLEU值", "机器翻译评价指标", "译文自动评分"], "en": ["BLEU", "machine translation evaluation", "what is a good BLEU score"] },
+      "relatedPages": ["numbers-lie", "why-performance-ratings-go-wrong"]
+    },
+    {
+      "id": "translation-underspecification", "anchor": "#ch7",
+      "title": { "zh": "原文没说，译文必须说：他还是她", "en": "What the original leaves out: he or she" },
+      "desc": { "zh": "消息在中间那种语言里没有了；总猜常见的，偏差会放大。", "en": "The information is gone in the middle language, and always guessing the commoner answer makes a bias grow." },
+      "aliases": { "zh": ["机器翻译的性别偏见", "代词省略"], "en": ["gender bias in machine translation", "pronoun dropping in translation"] },
+      "relatedPages": []
+    },
+    {
+      "id": "low-resource-translation", "anchor": "#ch8",
+      "title": { "zh": "小语种为什么翻得差：句子少，还不干净", "en": "Why small languages are translated worse" },
+      "desc": { "zh": "没见过的词学不到；数据多经得起脏，数据少经不起。", "en": "A word never seen can't be learned, and a small collection can't absorb bad pairs the way a big one can." },
+      "aliases": { "zh": ["低资源语言", "小语种翻译"], "en": ["low-resource languages", "low-resource machine translation"] },
+      "relatedPages": ["why-a-few-words-do-most-of-the-work"]
+    },
+    {
+      "id": "machine-translation-frontier", "anchor": "#ch10",
+      "title": { "zh": "前沿：机器翻译赶上人了吗（2026 年 12 月）", "en": "Frontier: has machine translation caught up with people? (December 2026)" },
+      "desc": { "zh": "2026 年的公开大考里，12 个方向中人译有 8 个在最好一档；差别因语言而异。", "en": "In the 2026 public test, human translation was in the top group in 8 of 12 language pairs. The gap depends on the language." },
+      "aliases": { "zh": ["机器翻译会取代人工翻译吗", "谷歌翻译准确吗"], "en": ["will ai replace translators", "how accurate is google translate", "human parity in machine translation", "is google translate accurate for japanese"] },
+      "relatedPages": ["what-a-frontier-model-takes"]
+    }
+  ]
+}
