@@ -103,7 +103,7 @@ let checks=0;function ok(v,m){assert.ok(v,m);checks++;}
    const summary=p.locator('[data-edge="sine:fourier"] .relation-reason>summary');await summary.focus();
    await p.keyboard.press('Enter');const opened=await summary.locator('..').getAttribute('open');
    await p.locator(`[data-lang=${lang==='en'?'zh':'en'}]`).click();assert.equal(await p.locator('[data-edge="sine:fourier"] .relation-reason').getAttribute('open'),opened);assert.equal(opened,'','a fold-out opens with the keyboard and stays open');
-   {const q=await p.context().newPage();const at=`${base}/atlas/?node=sine&lang=`,box=q.locator('[data-edge="sine:fourier"] .relation-reason');await q.goto(at+'zh');await box.locator('summary').click();await q.goto(at+'en');await box.waitFor();ok(await box.evaluate(e=>e.open),'an opened fold-out is still open on the page of the other language');await q.close();}
+   {const q=await p.context().newPage();const at=`${base}/atlas/?node=sine&lang=`,box=q.locator('[data-edge="sine:fourier"] .relation-reason');await q.goto(at+'zh');await box.locator('summary').click();await q.waitForFunction(()=>(sessionStorage.getItem('atlas-open')||'').includes('sine:fourier'));await q.goto(at+'en');await box.waitFor();ok(await box.evaluate(e=>e.open),'an opened fold-out is still open on the page of the other language');await q.close();}
    await p.locator(`[data-lang=${lang}]`).click();
    await p.evaluate(()=>scrollTo(0,0));
    if([390,1512].includes(width))await p.screenshot({path:path.join(output,`${lang}-${width}.png`),fullPage:true});
