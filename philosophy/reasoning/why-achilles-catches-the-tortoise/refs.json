@@ -169,6 +169,15 @@
    ]
   },
   {
+   "from": "when-is-a-true-belief-knowledge",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "which-came-first-chicken-or-egg",
    "links": [
     {

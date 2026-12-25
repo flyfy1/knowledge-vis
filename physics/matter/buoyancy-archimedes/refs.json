@@ -3,6 +3,11 @@
  "page": "buoyancy-archimedes",
  "refs": [
   {
+   "from": "s2hint",
+   "to": "how-canal-locks-work",
+   "anchor": "ch1"
+  },
+  {
    "from": "s1e",
    "to": "pressure",
    "anchor": "step2"
@@ -47,6 +52,15 @@
     },
     {
      "from": "ch7",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-canal-locks-work",
+   "links": [
+    {
+     "from": "ch1",
      "to": "step1"
     }
    ]

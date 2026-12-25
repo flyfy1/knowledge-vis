@@ -63,15 +63,53 @@
    "anchor": "step6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-instruments-make-sound",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "sound-waves",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "lti-systems",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-noise-cancelling-works",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch9"
+    },
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "sound-waves",
   "interference",
-  "lti-systems",
   "exponents-logarithms",
   "monte-carlo",
-  "regression-correlation",
-  "how-noise-cancelling-works"
+  "regression-correlation"
  ],
  "bindings": [
   "ch1.gap",

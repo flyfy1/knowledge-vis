@@ -38,6 +38,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-canal-locks-work",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p3",
    "to": "lever-pulley",
    "anchor": "step1"
@@ -64,6 +69,23 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-canal-locks-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    },
+    {
+     "from": "ch4",
+     "to": "ch7"
+    },
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
   {
    "from": "why-bridges-stand",
    "links": [

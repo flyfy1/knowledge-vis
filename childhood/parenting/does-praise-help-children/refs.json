@@ -48,14 +48,65 @@
    "anchor": "ch3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-play-is-learning",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "can-children-wait",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-a-young-brain-grows",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "discipline-that-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-a-medical-study",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-keeps-us-going",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "numbers-lie",
   "how-we-know-what-causes-what",
-  "what-keeps-us-going",
-  "can-children-wait",
-  "discipline-that-works",
-  "how-to-read-a-medical-study",
   "why-children-draw-that-way",
   "how-science-decides"
  ],

@@ -18,6 +18,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-roman-aqueducts-worked",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch3.limit",
    "to": "how-tunnels-are-built-underwater",
    "anchor": "ch3"
@@ -126,6 +131,15 @@
     {
      "from": "step4",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-roman-aqueducts-worked",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch2"
     }
    ]
   },

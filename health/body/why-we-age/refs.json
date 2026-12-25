@@ -38,6 +38,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch6.b3",
+   "to": "why-hair-turns-grey",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch10.d2",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch1"
@@ -82,6 +87,15 @@
     {
      "from": "ch4",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-hair-turns-grey",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
     }
    ]
   },

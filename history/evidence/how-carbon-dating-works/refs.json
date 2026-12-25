@@ -85,6 +85,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-knitting-and-weaving-work",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-fake-paintings-are-caught",
    "links": [
     {

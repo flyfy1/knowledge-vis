@@ -17,6 +17,7 @@ Same DNA, different cells
 The stages of cellular respiration
 Childhood amnesia (infantile amnesia)
 Confirmation bias: testing only what will say yes
+Children play more with what they have not figured out
 Critical pH of enamel
 The marshmallow test: how delay of gratification is measured
 The stages of digestion
@@ -28,8 +29,10 @@ The false-belief task: where will she look?
 The forgetting curve
 The Gompertz–Makeham law: mortality doubles every eight years
 Habits and goal-directed action: do you still act once the outcome is devalued?
+A hair as a timeline
 The HPA axis: how cortisol switches itself off
 Innate and adaptive immunity
+The structured interview: same questions, written scale
 Intrinsic and extrinsic motivation
 IQ scores: a rank put on a bell curve
 Life evaluation and experienced well-being: two ways to measure happiness
@@ -44,6 +47,7 @@ Phonemic awareness: taking speech apart into sounds
 Predators & prey · oscillations from delay
 Preferential looking
 Primary immune response: the race against the virus
+The clever-praise experiment, repeated
 The resting potential · an ion-gradient ledger
 From scribbles to shapes: the stages of drawing by age
 The secular trend in height
@@ -54,6 +58,7 @@ Statistical learning and word segmentation: finding words in speech without spac
 Inflow, outflow and the set point
 Study designs and the healthy-user effect: why observational studies mislead
 Subitizing: seeing how many without counting
+Synaptic pruning
 Systolic and diastolic pressure
 The two parts of a tantrum: anger peaks first, distress lasts
 Task-switch cost: how much a change of rule slows you
@@ -70,15 +75,18 @@ Dual-task interference: two tasks, one bottleneck
 The age of the earliest memory, and how it is dated
 Response vigour and the opportunity cost of time
 Falling while learning to walk
+The hair cycle and pigment
 Gastric emptying
 Gene switches: repressors, activators and memory
 Glycolysis and the Krebs cycle
 The four horsemen and the 5 to 1 ratio: averages, not rules
 How sharp a newborn's vision is
+Growth mindset: what it says and doesn't
 The selection shadow: why natural selection fades with age
 Average height as a gauge of living standards
 Income and well-being: the log curve and the plateau dispute
 Informational and normative influence: two kinds of conformity
+The double-edged sword of teaching: shown one use, children try fewer others
 The iridium layer and the impact hypothesis
 Brain lesions and double dissociation: why it takes two patients
 Phonics: joining letters to sounds
@@ -92,6 +100,7 @@ Number needed to treat: how many must be treated for one to benefit
 Perceptual narrowing: ears tuned to the home language
 The acid dip after sugar (Stephan curve)
 Present bias and hyperbolic discounting: inconsistent patience
+Regional timetables of brain growth
 Deep sleep and REM sleep
 Secondary response and memory cells
 The secure base: a loop of comfort and exploring
@@ -103,6 +112,7 @@ How long and how often tantrums usually are
 Reliability, validity and the error on one score
 The steps of theory of mind, and where the order differs
 Tubular reabsorption and secretion
+The 2022 revision: interview validity from 0.51 to 0.42
 V(D)J recombination: billions of receptors from a few parts
 VO2max: the product of an oxygen chain
 Age posing as birth order
@@ -117,6 +127,7 @@ Clonal selection: the virus picks the cells that fit
 Cortical maps and plasticity: a moved border is not new wiring
 The countercurrent multiplier
 Do arguments cause unhappiness, or the reverse?
+Critical and sensitive periods
 Defaults and choice architecture: not choosing is a choice
 Stomach acid and acidity along the gut
 The Easterlin paradox and relative income: comparing with others
@@ -137,12 +148,15 @@ Protection against infection vs severe disease
 Intellectual and visual realism: drawing what you know or what you see
 Interruptions and sequence errors: losing your place
 Judging a surface is relearned with each posture
+Melanocyte stem cells: the store
 Milgram's obedience studies and their rereading
 Regular spelling and a faster start in reading
 Partial reinforcement, extinction and the extinction burst
+Range restriction: only the hired are seen
 To wait or not: expected delay and trust in the adult
 Four ways bacteria resist antibiotics
 Sleep and memory consolidation
+A tenth of a standard deviation: an effect no single school can see
 The spacing effect
 The spindle checkpoint
 Estimating height from a thigh bone
@@ -150,6 +164,7 @@ The Strange Situation and the four patterns
 Sugar and decay: how often or how much
 Surrogate endpoints: a better number is not a healthier person
 Temporal motivation theory and procrastination
+Young children accept unusual rules more readily
 Violation of expectation
 The vocabulary spurt: acceleration without a switch
 Affinity maturation: how antibodies improve
@@ -183,9 +198,11 @@ Surface area of the small intestine
 Lead time and overdiagnosis: the illusions of screening
 Mental accounting: money in separate mental jars
 The stages of mitosis
+One-eye deprivation
 The optimal gap between study sessions
 Expectation in peekaboo
 Polygenic traits and the bell curve
+Panel or separate interviews: agreement is not accuracy
 How evidence replaces a theory: simple first, richer later
 Schedules of reinforcement: why variable rewards are the hardest to quit
 Reliability theory: machines that run out of redundancy
@@ -193,11 +210,14 @@ The self-teaching hypothesis: each word read teaches a little
 Parental sensitivity and the transmission gap
 How new species form: reproductive isolation
 Strength training: nerves first, muscle later
+Stress and grey hair: mice and people
 Who is missing from army height records
 Tumour doubling time and how long it stays hidden
 Vaccine efficacy as relative risk reduction
 Vocabulary norms, variability and late talkers
 Antidiuretic hormone and water channels
+Who is hiding in the average: for whom does it work?
+Childhood as a time for wide searching
 Comparing within families
 What causes allergies: IgE and mast cells
 Why antibiotics do not work on viruses
@@ -210,6 +230,7 @@ The tree of life: did humans evolve from monkeys?
 How long should an antibiotic course be? The evidence
 Cyclins and CDKs: the switch for division
 The Dunning–Kruger effect: how much of the chart is statistics
+Fadeout of early programmes
 The dose curve of exercise and lifespan
 Fever as a raised set point
 The five mass extinctions
@@ -235,11 +256,15 @@ Regular number words: ten-one and eleven
 The only-child stereotype
 Overconfidence and calibration: 90% intervals that are too narrow
 The overjustification effect and the dispute over rewards
+White hair overnight: legends and what could look like it
 The peak–end rule and duration neglect: memory is not experience
+Process praise and person praise
 The evidence on spanking: a small, consistent link, a disputed cause
 Pluralistic ignorance: everyone thinks everyone else agrees
+What the evidence on pretend play shows
 What a culture teaches children to wait for
 How much sleep and deep sleep you need
+Small bias, many rounds: how interview bias grows
 Spaced repetition and expanding intervals
 Temperament and goodness of fit: inborn differences
 Repairing trust: promises are quick, deception lingers
@@ -251,12 +276,14 @@ Why are there so few new antibiotics?
 Does attachment last? The chain and the root
 Authoritative parenting across cultures: warm, firm, and guan
 Availability and representativeness: what comes to mind seems common
+The interval for the average and the range of true effects
 The backfire effect: do corrections make it worse?
 Background extinction rate and the sixth extinction
 Bilingual children: each language follows its share of input, total vocabulary keeps pace
 The frontier of birth order research (2026)
 Black-and-white cards and infant vision
 Blood pressure thresholds and the trials behind them
+Where the Mozart effect and “set by three” come from
 Why drugs are combined: resistance is there from the start
 How complex organs evolve step by step: the eye
 The frontier of couples research: what is not known
@@ -270,7 +297,10 @@ Does attention training work? Near and far transfer
 The frontier of exercise science (2026)
 Fermentation and lactate: life without oxygen
 Finger counting: holding numbers for the mind
+Formula against judgement: combining the same facts
 Goal setting: effects and side effects
+Grey hair turning back: a hair, not a head
+Guided play, free play and direct teaching
 The large intestine and fermentation
 Changing a habit: friction, substitution and if-then plans
 The frontier of happiness research (2026)
@@ -292,6 +322,7 @@ Dose–response and the therapeutic window
 The balance of tissue renewal
 Coverage needed: threshold ÷ efficacy
 The frontier of weight-loss research (2026)
+The teenage brain and the dual systems model
 The frontier against resistant bacteria (2026)
 The frontier of attachment research (2026)
 The frontier: switching in real work
@@ -309,6 +340,7 @@ The frontier of research on early number (2026)
 The frontier of research on young children's emotions (2026)
 The frontier of evolutionary biology (2026)
 The frontier of habit research (2026)
+The frontier of grey hair research (2026)
 The frontier of immunology (2026)
 The frontier of infant memory research (2026)
 The frontier in kidney medicine
@@ -317,9 +349,12 @@ Prebunking, discernment and AI (2026)
 Where mitochondria came from, and open questions
 The frontier of motivation research (2026)
 The frontier of research on learning to walk (2026)
+Research on play: the frontier (December 2026)
 What a polygenic risk score can and cannot say
+Praise and mindset research: the frontier (December 2026)
 The frontier of psychological testing (2026)
 The frontier of research on learning to read (2026)
+The frontier of hiring research (December 2026)
 The frontier of research on children's self-control (2026)
 Why we sleep: known, disputed and open (2026)
 Stress research: what held up, what fell, and the frontier (2026)
@@ -329,6 +364,7 @@ When vision matures
 Waning protection and boosters
 Antibiotics and selection for resistance
 The frontier of behavioural economics (2026)
+Open questions in brain development
 The frontier from genotype to trait (2026)
 Feeling of knowing versus what you remember
 Open questions about infant vision

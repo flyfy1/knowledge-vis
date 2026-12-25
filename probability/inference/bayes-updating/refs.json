@@ -28,6 +28,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "s2hint",
+   "to": "when-is-a-true-belief-knowledge",
+   "anchor": "ch11"
+  },
+  {
    "from": "s5e",
    "to": "what-is-common-knowledge",
    "anchor": "ch7"
@@ -80,6 +85,19 @@
     {
      "from": "ch1",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-play-is-learning",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    },
+    {
+     "from": "ch4",
+     "to": "step2"
     }
    ]
   },
@@ -312,6 +330,15 @@
    ]
   },
   {
+   "from": "when-is-a-true-belief-knowledge",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "counting-permutations",
    "links": [
     {
@@ -445,6 +472,15 @@
     {
      "from": "ch6",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "do-job-interviews-predict-performance",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step3"
     }
    ]
   },

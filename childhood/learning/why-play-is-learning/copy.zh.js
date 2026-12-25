@@ -366,12 +366,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "儿童成长与养育",
   "site.crumb.sub": "语言、画画与玩",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>：<a href=\"../why-children-draw-that-way/#ch4\">该文第 4 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.2": "<a href=\"../../mind/can-children-wait/\">棉花糖之后：孩子的自控力从哪来</a>：<a href=\"../../mind/can-children-wait/#ch6\">该文第 6 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.3": "<a href=\"../../mind/why-babies-love-peekaboo/\">宝宝为什么爱玩躲猫猫？客体永久性是怎么回事</a>：<a href=\"../../mind/why-babies-love-peekaboo/#ch8\">该文第 8 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.4": "<a href=\"../../../probability/stochastic/bandit-arms/\">多臂老虎机 · 探索还是利用</a>：<a href=\"../../../probability/stochastic/bandit-arms/#step1\">该课第 1 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.5": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>：<a href=\"../../../psychology/motivation/what-keeps-us-going/#ch1\">该文第 1 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/bandit-arms/\">多臂老虎机 · 探索还是利用</a>",
-  "site.rel.3": "<a href=\"../../mind/can-children-wait/\">棉花糖之后：孩子的自控力从哪来</a>",
-  "site.rel.4": "<a href=\"../why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>",
-  "site.rel.5": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
-  "site.rel.6": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>",
-  "site.rel.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"
+  "site.rel.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
+  "site.rel.3": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>",
+  "site.rel.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"
 };

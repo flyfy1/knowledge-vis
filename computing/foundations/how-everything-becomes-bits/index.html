@@ -385,7 +385,7 @@
     <p data-i18n-html="ch6.p4">再算一笔账。手机拍的一张 1200 万像素照片，大约 4000 × 3000 个像素，每个像素 3 个字节，不压缩是 36,000,000 字节，大约 36 MB。一块 4K 屏幕（3840 × 2160）显示一帧要 24,883,200 字节，每秒刷新 60 次就是每秒 1,492,992,000 字节，将近 1.5 GB。可你相册里的照片通常只有几兆字节，视频每秒也不过几兆比特。照片差出来的十倍上下、视频差出来的上千倍，就是压缩，第 9 章再说。屏幕的这些字节怎样一行行送到面板上，在<a href="../../systems/how-pixels-reach-a-screen/">像素是怎么到屏幕上的</a>里。</p>
     <p data-i18n-html="ch6.p5">有时一个像素不止三个通道。要做半透明的图标、要把一张图叠在另一张上，就再加一个<strong>透明度通道</strong>（alpha），0 是完全透明，255 是完全不透明，一个像素四个字节、32 位。反过来，黑白照片只需要一个通道，一个像素一个字节，大小是彩色的三分之一，在上面的模型里切到“灰度”就能看到。</p>
     <p data-i18n-html="ch6.p6">位图之外，图还有另一种存法：<strong>矢量图</strong>。它不记每一格的颜色，而是记“从这里到那里画一条线，填上这个颜色”，字体和图标多用这种方式，放大多少倍都不会出现锯齿。本站文章里的示意图就是矢量图（SVG），它其实是一段文字，记录着一串画图的指令。</p>
-    <p class="take" data-i18n-html="ch6.limit">这个模型只做“量化”：把 0 到 255 的值重新分到 2ⁿ 级。它没有处理真实图像里的两件事：一是 8 位的值和亮度不是正比关系，中间有一条“伽马”曲线，让有限的级数更多地分给人眼敏感的暗部；二是相机传感器的每个格子其实只感一种颜色，另外两种是从邻居那里猜出来的。</p>
+    <p class="take" data-i18n-html="ch6.limit">这个模型只做“量化”：把 0 到 255 的值重新分到 2ⁿ 级。它没有处理真实图像里的两件事：一是 8 位的值和亮度不是正比关系，中间有一条“伽马”曲线，让有限的级数更多地分给人眼敏感的暗部；二是相机传感器的每个格子其实只感一种颜色，另外两种是从邻居那里猜出来的。织进布里的图案，也是一格一格记下来的，见<a href="../../../arts/craft/how-knitting-and-weaving-work/#ch9">《针织和梭织有什么区别》第 9 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch7">
@@ -511,12 +511,13 @@
   <div class="wrap">
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.bl.1"><a href="../../../arts/music/how-vinyl-records-work/">黑胶唱片原理：唱片为什么能发出声音？</a>：<a href="../../../arts/music/how-vinyl-records-work/#ch9">该文第 9 章</a> → <a href="#ch7">本页第 7 章</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../from-truth-tables-to-an-alu/">从一张真值表到一台运算器</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../../language/writing/how-braille-works/">盲文怎么读？盲文是全世界通用的吗？</a>：<a href="../../../language/writing/how-braille-works/#ch2">该文第 2 章</a> → <a href="#ch1">本页第 1 章</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../../../signal/sampling/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href="../../../signal/sampling/sampling/#step8">该课第 8 步</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../../../signal/transforms/how-jpeg-shrinks-a-photo/">JPG 为什么这么小？图片为什么越传越模糊？</a>：<a href="../../../signal/transforms/how-jpeg-shrinks-a-photo/#ch1">该文第 1 章</a> → <a href="#ch6">本页第 6 章</a>；<a href="../../../signal/transforms/how-jpeg-shrinks-a-photo/#ch6">该文第 6 章</a> → <a href="#ch1">本页第 1 章</a>、<a href="#ch9">本页第 9 章</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../../../tech/devices/how-qr-codes-work/">二维码原理：为什么脏了一块还能扫出来</a>：<a href="../../../tech/devices/how-qr-codes-work/#ch4">该文第 4 章</a> → <a href="#ch5">本页第 5 章</a>、<a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.1"><a href="../../../arts/craft/how-knitting-and-weaving-work/">针织和梭织有什么区别？T 恤为什么能拉长</a>：<a href="../../../arts/craft/how-knitting-and-weaving-work/#ch9">该文第 9 章</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../arts/music/how-vinyl-records-work/">黑胶唱片原理：唱片为什么能发出声音？</a>：<a href="../../../arts/music/how-vinyl-records-work/#ch9">该文第 9 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../from-truth-tables-to-an-alu/">从一张真值表到一台运算器</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../language/writing/how-braille-works/">盲文怎么读？盲文是全世界通用的吗？</a>：<a href="../../../language/writing/how-braille-works/#ch2">该文第 2 章</a> → <a href="#ch1">本页第 1 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../signal/sampling/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href="../../../signal/sampling/sampling/#step8">该课第 8 步</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../signal/transforms/how-jpeg-shrinks-a-photo/">JPG 为什么这么小？图片为什么越传越模糊？</a>：<a href="../../../signal/transforms/how-jpeg-shrinks-a-photo/#ch1">该文第 1 章</a> → <a href="#ch6">本页第 6 章</a>；<a href="../../../signal/transforms/how-jpeg-shrinks-a-photo/#ch6">该文第 6 章</a> → <a href="#ch1">本页第 1 章</a>、<a href="#ch9">本页第 9 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../../tech/devices/how-qr-codes-work/">二维码原理：为什么脏了一块还能扫出来</a>：<a href="../../../tech/devices/how-qr-codes-work/#ch4">该文第 4 章</a> → <a href="#ch5">本页第 5 章</a>、<a href="#ch6">本页第 6 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -532,8 +533,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>C. E. Shannon，A Mathematical Theory of Communication，Bell System Technical Journal 27，1948。ASA X3.4-1963 及 USAS X3.4-1967（ASCII）。GB 2312-1980《信息交换用汉字编码字符集 基本集》；《汉字内码扩展规范（GBK）》1.0 版，1995；GB 18030-2022《信息技术 中文编码字符集》。The Unicode Standard（Unicode Consortium，各版本说明）。F. Yergeau，UTF-8, a transformation format of ISO 10646，RFC 3629，2003。IEEE 754-2019，Standard for Floating-Point Arithmetic。WHATWG Encoding Standard（浏览器里 GBK、Windows-1252 和 UTF-16 的解码表）。W3C/IETF，PNG (Portable Network Graphics) Specification（RFC 2083，1997）。Microsoft，BMP 文件格式文档（BITMAPINFOHEADER）。Microsoft/IBM，RIFF WAVE 格式。IEC 60908（CD 数字音频，“红皮书”）。ITU-T G.711（电话的 64 kbit/s 脉冲编码调制）。W3Techs，Usage statistics of character encodings for websites。Python PEP 686。来源清单和每条事实的核对情况见本页目录下的 BRIEF.md。</p><p><strong>模型。</strong>第 1 章：对半查找，每一步问“是否 ≥ 中点”。第 2 章：任意整数按 2ᵂ 取模存入 W 位，再分别按无符号和补码读出。第 5 章：UTF-8 按 RFC 3629 手写；GBK、Windows-1252、UTF-16 用浏览器的 TextDecoder，GBK 和 Windows-1252 的写入由解码表反查得到。第 6 章：把 0–255 的值重新量化到 2ⁿ 级。第 7 章：中升型均匀量化器，信噪比对满幅正弦波的 20 万个样本实测。第 8 章：五个文件按 PNG、BMP、WAV 规范逐字节生成，PNG 的 CRC 和 Adler-32 校验由页面计算。这篇文章由 Claude（Anthropic 的 AI）写成，尚未经过人工评审。</p></div></footer>
 
 <script src="models.js?v=47ac7ed2"></script>
-<script src="copy.zh.js?v=74f90d41"></script>
-<script src="copy.en.js?v=837c3658" onerror="void 0"></script>
+<script src="copy.zh.js?v=7eb48177"></script>
+<script src="copy.en.js?v=9ac57112" onerror="void 0"></script>
 <script src="app.js?v=5377f905"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

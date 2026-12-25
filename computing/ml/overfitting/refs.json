@@ -39,6 +39,15 @@
    ]
   },
   {
+   "from": "how-a-young-brain-grows",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "decision-trees",
    "links": [
     {

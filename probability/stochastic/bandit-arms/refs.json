@@ -8,6 +8,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "s1e",
+   "to": "why-play-is-learning",
+   "anchor": "ch5"
+  },
+  {
    "from": "s2e",
    "to": "will-anyone-want-it",
    "anchor": "ch7"
@@ -19,6 +24,15 @@
    "links": [
     {
      "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-play-is-learning",
+   "links": [
+    {
+     "from": "ch5",
      "to": "step1"
     }
    ]

@@ -63,11 +63,54 @@
    "anchor": "step2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-concrete-hardens",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-tap-water-reaches-you",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "where-wastewater-goes",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-tap-water-reaches-you",
-  "where-wastewater-goes",
-  "how-the-pyramids-were-built",
   "how-fluids-flow"
  ],
  "bindings": [

@@ -93,18 +93,69 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "can-children-wait",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-children-melt-down",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-we-cannot-remember-being-babies",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-the-brain-divides-its-work",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
   "neuroscience-basics",
   "overfitting",
-  "how-the-brain-divides-its-work",
   "action-potential",
-  "how-children-learn-to-talk",
   "why-learning-a-language-is-hard",
   "eye-vision",
-  "can-children-wait",
-  "how-to-read-a-medical-study",
-  "why-children-melt-down"
+  "how-to-read-a-medical-study"
  ],
  "bindings": [
   "ch3.first",

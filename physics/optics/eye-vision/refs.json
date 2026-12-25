@@ -81,6 +81,15 @@
    ]
   },
   {
+   "from": "how-a-young-brain-grows",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "what-newborns-can-see",
    "links": [
     {

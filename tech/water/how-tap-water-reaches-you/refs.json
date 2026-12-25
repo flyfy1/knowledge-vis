@@ -68,6 +68,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-roman-aqueducts-worked",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch9.p5",
    "to": "membrane-transport",
    "anchor": null
@@ -116,6 +121,15 @@
    ]
   },
   {
+   "from": "how-canal-locks-work",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-cooking-times-vary",
    "links": [
     {
@@ -139,6 +153,15 @@
     {
      "from": "ch4",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-roman-aqueducts-worked",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
     }
    ]
   },

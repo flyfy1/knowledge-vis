@@ -58,6 +58,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch6.limit",
+   "to": "why-concert-halls-sound-good",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch7.p2",
    "to": "convolution",
    "anchor": "step2"
@@ -76,9 +81,27 @@
    "from": "ch7.limit",
    "to": "why-rhythm-moves-us",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "why-concert-halls-sound-good",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
+  {
+   "from": "why-concert-halls-sound-good",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch8"
+    },
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
   {
    "from": "why-rhythm-moves-us",
    "links": [

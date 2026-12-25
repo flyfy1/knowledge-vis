@@ -101,6 +101,11 @@
    "from": "ch7.p5",
    "to": "why-we-choose-badly",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "does-praise-help-children",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
@@ -128,6 +133,33 @@
     {
      "from": "ch9",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-play-is-learning",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-a-young-brain-grows",
+   "links": [
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "does-praise-help-children",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
     }
    ]
   },
@@ -172,6 +204,15 @@
    ]
   },
   {
+   "from": "why-hair-turns-grey",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
    "from": "why-teeth-decay",
    "links": [
     {
@@ -207,6 +248,15 @@
    "links": [
     {
      "from": "ch9",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "do-job-interviews-predict-performance",
+   "links": [
+    {
+     "from": "ch5",
      "to": "ch7"
     }
    ]

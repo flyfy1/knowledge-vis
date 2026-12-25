@@ -103,6 +103,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-roman-aqueducts-worked",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch5.p1",
    "to": "similarity-scaling",
    "anchor": "step2"
@@ -283,6 +288,15 @@
    ]
   },
   {
+   "from": "how-canal-locks-work",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "why-ships-float",
    "links": [
     {
@@ -322,6 +336,15 @@
    "links": [
     {
      "from": "ch3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-roman-aqueducts-worked",
+   "links": [
+    {
+     "from": "ch5",
      "to": "ch4"
     }
    ]

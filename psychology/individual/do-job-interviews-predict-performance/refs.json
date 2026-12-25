@@ -68,16 +68,53 @@
    "anchor": "ch7"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-tests-measure",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-courts-decide",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-performance-ratings-go-wrong",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    },
+    {
+     "from": "ch8",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "what-tests-measure",
   "how-to-read-a-medical-study",
   "numbers-lie",
   "regression-correlation",
-  "why-performance-ratings-go-wrong",
   "bayes-updating",
-  "how-courts-decide",
-  "when-crowds-are-wise",
   "why-we-believe-wrong-things",
   "how-we-know-what-causes-what"
  ],

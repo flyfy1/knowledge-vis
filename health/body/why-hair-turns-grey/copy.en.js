@@ -295,10 +295,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Health & the Body",
   "site.crumb.sub": "The Body",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch7\">its chapter 7</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.2": "<a href=\"../../../biology/cells/how-genes-become-traits/\">How Genes Become Traits</a>: <a href=\"../../../biology/cells/how-genes-become-traits/#ch7\">its chapter 7</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.3": "<a href=\"../why-we-age/\">Why We Age</a>: <a href=\"../why-we-age/#ch6\">its chapter 6</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.4": "<a href=\"../../../psychology/emotion/what-stress-does/\">What Stress Does to Your Body and Brain</a>: <a href=\"../../../psychology/emotion/what-stress-does/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>; <a href=\"../../../psychology/emotion/what-stress-does/#ch10\">its chapter 10</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>",
-  "site.rel.2": "<a href=\"../../../biology/cells/how-cells-divide/\">How Cells Divide</a>",
-  "site.rel.3": "<a href=\"../why-we-age/\">Why We Age</a>",
-  "site.rel.4": "<a href=\"../../../psychology/emotion/what-stress-does/\">What Stress Does to Your Body and Brain</a>",
-  "site.rel.5": "<a href=\"../../evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>"
+  "site.rel.1": "<a href=\"../../../biology/cells/how-cells-divide/\">How Cells Divide</a>",
+  "site.rel.2": "<a href=\"../../evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>"
 };

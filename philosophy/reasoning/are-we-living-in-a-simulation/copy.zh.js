@@ -297,7 +297,7 @@ window.ESSAY_COPY.zh = {
   "dg.four.d": "模拟论证",
   "dg.four.d2": "这样的头脑多不多？",
   "ch7.p6": "前三个都只要“有可能”。模拟论证多要了一样东西：它试着给出理由，说这种情形可能很常见。博斯特罗姆因此强调，它不是一个怀疑论的论证：它相信我们关于计算机和物理的知识，从那里开始推。",
-  "ch7.limit": "这里也有一个别扭：如果我们真在模拟里，我们对计算机的了解就只来自模拟内部，凭什么用来推断外面？博斯特罗姆的回答是分情况：要是我们不在模拟里，这些知识就可靠，论证照样能走；要是在，那第三句已经是真的了。",
+  "ch7.limit": "这里也有一个别扭：如果我们真在模拟里，我们对计算机的了解就只来自模拟内部，凭什么用来推断外面？博斯特罗姆的回答是分情况：要是我们不在模拟里，这些知识就可靠，论证照样能走；要是在，那第三句已经是真的了。如果排除不了自己受骗，是不是连“我有手”也不算知道，见<a href=\"../when-is-a-true-belief-knowledge/#ch6\">《什么才算“知道”》第 6 章</a>。",
   "ch8.title": "有人说，“我是缸中之脑”这句话自己就不成立？",
   "toc.ch8": "普特南：这句话自己不成立",
   "ch8.law": "如果你一直在缸里，你说的“缸”就从来没有指过真正的缸。所以这句话由你说出来，总是错的。",
@@ -381,5 +381,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../how-arguments-work/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.6": "<a href=\"../is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../is-math-invented-or-discovered/#ch11\">该文第 11 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.7": "<a href=\"../what-is-newcombs-paradox/\">纽科姆悖论：拿一个盒子，还是两个都拿？</a>：<a href=\"../what-is-newcombs-paradox/#ch11\">该文第 11 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.8": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step1\">该课第 1 步</a> → <a href=\"#ch4\">本页第 4 章</a>"
+  "site.bl.8": "<a href=\"../when-is-a-true-belief-knowledge/\">停了的钟也有对的时候：什么才算“知道”</a>：<a href=\"../when-is-a-true-belief-knowledge/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.9": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step1\">该课第 1 步</a> → <a href=\"#ch4\">本页第 4 章</a>"
 };

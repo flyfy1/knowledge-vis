@@ -413,9 +413,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Philosophy & Reasoning",
   "site.crumb.sub": "Reasoning",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../ethics/what-is-the-trolley-problem/\">The Trolley Problem Explained: Utilitarianism, Rules and What People Choose</a>: <a href=\"../../ethics/what-is-the-trolley-problem/#ch9\">its chapter 9</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.2": "<a href=\"../are-we-living-in-a-simulation/\">Are We Living in a Simulation? What the Argument Really Says</a>: <a href=\"../are-we-living-in-a-simulation/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.3": "<a href=\"../how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>: <a href=\"../how-arguments-work/#ch2\">its chapter 2</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.4": "<a href=\"../what-is-the-raven-paradox/\">What Is the Raven Paradox? Meaning, Example and Solutions</a>: <a href=\"../what-is-the-raven-paradox/#ch5\">its chapter 5</a> → <a href=\"#ch11\">this page chapter 11</a>",
+  "site.bl.5": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step2\">its step 2</a> → <a href=\"#ch11\">this page chapter 11</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../are-we-living-in-a-simulation/\">Are We Living in a Simulation? What the Argument Really Says</a>",
-  "site.rel.2": "<a href=\"../how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/probability-frequency/\">Probability & Frequency · The More Spins, the Closer to the Probability</a>",
-  "site.rel.4": "<a href=\"../../ethics/what-is-the-trolley-problem/\">The Trolley Problem Explained: Utilitarianism, Rules and What People Choose</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/probability-frequency/\">Probability & Frequency · The More Spins, the Closer to the Probability</a>"
 };

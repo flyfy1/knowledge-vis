@@ -314,11 +314,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "工程与控制",
   "site.crumb.sub": "船舶",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../machines/how-elevators-work/\">电梯会突然坠落吗？</a>：<a href=\"../../machines/how-elevators-work/#ch2\">该文第 2 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.2": "<a href=\"../why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：<a href=\"../why-ships-float/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.3": "<a href=\"../../tunnels/how-tunnels-are-built-underwater/\">海底隧道是怎么建的，水为什么不灌进来</a>：<a href=\"../../tunnels/how-tunnels-are-built-underwater/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.4": "<a href=\"../../../history/technology/how-roman-aqueducts-worked/\">古罗马水渠是怎么把水引进城的？</a>：<a href=\"../../../history/technology/how-roman-aqueducts-worked/#ch6\">该文第 6 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.5": "<a href=\"../../../physics/matter/buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../../../physics/matter/buoyancy-archimedes/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../physics/matter/buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>",
-  "site.rel.2": "<a href=\"../why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
-  "site.rel.4": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>",
-  "site.rel.5": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>",
-  "site.rel.6": "<a href=\"../../machines/how-elevators-work/\">电梯会突然坠落吗？</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
+  "site.rel.2": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>",
+  "site.rel.3": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>"
 };

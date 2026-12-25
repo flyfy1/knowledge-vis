@@ -48,6 +48,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch4.limit",
+   "to": "do-job-interviews-predict-performance",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch5.p6",
    "to": "why-some-things-go-viral",
    "anchor": "ch4"
@@ -128,6 +133,15 @@
     {
      "from": "step4",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "do-job-interviews-predict-performance",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
     }
    ]
   },

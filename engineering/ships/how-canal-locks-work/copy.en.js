@@ -314,11 +314,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Engineering & Control",
   "site.crumb.sub": "Ships",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../machines/how-elevators-work/\">Can an Elevator Fall?</a>: <a href=\"../../machines/how-elevators-work/#ch2\">its chapter 2</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.2": "<a href=\"../why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: <a href=\"../why-ships-float/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.3": "<a href=\"../../tunnels/how-tunnels-are-built-underwater/\">How Are Underwater Tunnels Built, and Why Don't They Flood?</a>: <a href=\"../../tunnels/how-tunnels-are-built-underwater/#ch6\">its chapter 6</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.4": "<a href=\"../../../history/technology/how-roman-aqueducts-worked/\">How Did Roman Aqueducts Work?</a>: <a href=\"../../../history/technology/how-roman-aqueducts-worked/#ch6\">its chapter 6</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.5": "<a href=\"../../../physics/matter/buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../../../physics/matter/buoyancy-archimedes/#step1\">its step 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../physics/matter/buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>",
-  "site.rel.2": "<a href=\"../why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",
-  "site.rel.4": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>",
-  "site.rel.5": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>",
-  "site.rel.6": "<a href=\"../../machines/how-elevators-work/\">Can an Elevator Fall?</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",
+  "site.rel.2": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>",
+  "site.rel.3": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>"
 };

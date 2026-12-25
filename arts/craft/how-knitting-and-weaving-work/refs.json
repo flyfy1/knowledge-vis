@@ -53,16 +53,49 @@
    "anchor": "ch4"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "which-shapes-tile-a-floor",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-plastic-is",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-everything-becomes-bits",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-the-industrial-revolution-started-in-britain",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch10"
+    }
+   ]
+  }
+ ],
  "related": [
-  "which-shapes-tile-a-floor",
   "symmetry-rotation",
   "materials-science",
   "how-paper-folds",
-  "what-plastic-is",
-  "switches-that-compute",
-  "how-everything-becomes-bits",
-  "why-the-industrial-revolution-started-in-britain"
+  "switches-that-compute"
  ],
  "bindings": [
   "ch4.max",

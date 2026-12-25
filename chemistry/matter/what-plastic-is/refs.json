@@ -18,6 +18,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-knitting-and-weaving-work",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch3.p2",
    "to": "why-atoms-stick-together",
    "anchor": "ch7"
@@ -94,6 +99,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-knitting-and-weaving-work",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch2"
+    }
+   ]
+  },
   {
    "from": "how-porcelain-is-made",
    "links": [

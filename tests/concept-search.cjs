@@ -2691,6 +2691,114 @@ chapters.push(
   ['绿蓝悖论', 'grue paradox', RAVEN + '#ch9'],
   ['乌鸦悖论 解决', 'raven paradox solution', RAVEN + '#ch10'],
 );
+// does-praise-help-children (2026-12-24, childhood/parenting).
+const PRAISE = 'childhood/parenting/does-praise-help-children/';
+chapters.push(
+  ['夸孩子聪明', 'praise experiment', PRAISE + '#ch2'],
+  ['成长型思维', 'growth mindset', PRAISE + '#ch3'],
+  ['教育干预的效果有多大', 'small effects in education', PRAISE + '#ch5'],
+  ['效果因人而异', 'treatment effect heterogeneity', PRAISE + '#ch6'],
+  ['过程表扬', 'process praise', PRAISE + '#ch7'],
+  ['预测区间', 'prediction interval', PRAISE + '#ch8'],
+  ['成长型思维的争议', 'growth mindset controversy', PRAISE + '#ch10'],
+);
+// why-concert-halls-sound-good (2026-12-24, arts/architecture).
+const CONCERTHALL = 'arts/architecture/why-concert-halls-sound-good/';
+chapters.push(
+  ['早期反射', 'early reflections', CONCERTHALL + '#ch1'],
+  ['混响时间', 'reverberation time', CONCERTHALL + '#ch3'],
+  ['艾林公式', 'Eyring reverberation formula', CONCERTHALL + '#ch3'],
+  ['侧向反射', 'lateral reflections', CONCERTHALL + '#ch6'],
+  ['音乐厅盲听', 'concert hall listening test', CONCERTHALL + '#ch7'],
+  ['吸声系数', 'absorption coefficient', CONCERTHALL + '#ch8'],
+  ['葡萄园形之争', 'vineyard versus shoebox debate', CONCERTHALL + '#ch10'],
+);
+// why-hair-turns-grey (2026-12-24, health/body).
+const GREYHAIR = 'health/body/why-hair-turns-grey/';
+chapters.push(
+  ['头发的颜色怎么来的', 'where does hair colour come from', GREYHAIR + '#ch1'],
+  ['毛发周期', 'hair cycle', GREYHAIR + '#ch3'],
+  ['黑素干细胞', 'melanocyte stem cells', GREYHAIR + '#ch3'],
+  ['压力白发', 'does stress cause grey hair', GREYHAIR + '#ch5'],
+  ['一夜白头', 'hair turn white overnight', GREYHAIR + '#ch6'],
+  ['双色头发', 'two-coloured hair', GREYHAIR + '#ch7'],
+  ['白发研究前沿', 'grey hair research 2026', GREYHAIR + '#ch10'],
+);
+// how-knitting-and-weaving-work (2026-12-24, arts/craft).
+const KNITTING = 'arts/craft/how-knitting-and-weaving-work/';
+chapters.push(
+  ['平纹和斜纹的区别', 'twill vs satin weave', KNITTING + '#ch3'],
+  ['斜裁是什么意思', 'bias cut', KNITTING + '#ch4'],
+  ['针织面料为什么有弹性', 'why do knits stretch', KNITTING + '#ch6'],
+  ['丝袜抽丝', 'run in stockings', KNITTING + '#ch7'],
+  ['针织布卷边', 'why does knitting curl', KNITTING + '#ch8'],
+  ['提花机原理', 'was the Jacquard loom a computer', KNITTING + '#ch9'],
+  ['织物逆向设计', 'inverse design of knitted fabric', KNITTING + '#ch11'],
+);
+// do-job-interviews-predict-performance (2026-12-24, psychology/individual).
+const INTERVIEW = 'psychology/individual/do-job-interviews-predict-performance/';
+chapters.push(
+  ['结构化面试', 'structured interview', INTERVIEW + '#ch3'],
+  ['面试效度', 'interview validity', INTERVIEW + '#ch5'],
+  ['全距限制', 'range restriction', INTERVIEW + '#ch6'],
+  ['小组面试', 'panel interview', INTERVIEW + '#ch7'],
+  ['面试偏见', 'interview bias', INTERVIEW + '#ch8'],
+  ['机械合并 临床判断', 'mechanical versus clinical', INTERVIEW + '#ch9'],
+  ['AI 面试', 'AI job interview', INTERVIEW + '#ch10'],
+);
+// how-canal-locks-work (2026-12-24, engineering/ships).
+const LOCKS = 'engineering/ships/how-canal-locks-work/';
+chapters.push(
+  ['船闸', 'canal lock', LOCKS + '#ch1'],
+  ['船闸用水量', 'panama canal water per transit', LOCKS + '#ch2'],
+  ['人字门', 'mitre gate', LOCKS + '#ch4'],
+  ['三峡船闸', 'panama canal locks', LOCKS + '#ch6'],
+  ['省水船闸', 'water saving basin', LOCKS + '#ch7'],
+  ['三峡升船机', 'falkirk wheel', LOCKS + '#ch9'],
+  ['平陆运河', 'pinglu canal', LOCKS + '#ch10'],
+);
+// how-roman-aqueducts-worked (2026-12-24, history/technology).
+const AQUEDUCT = 'history/technology/how-roman-aqueducts-worked/';
+chapters.push(
+  ['水渠坡度', 'aqueduct gradient', AQUEDUCT + '#ch2'],
+  ['罗马水准仪', 'chorobates', AQUEDUCT + '#ch3'],
+  ['加尔桥', 'pont du gard', AQUEDUCT + '#ch5'],
+  ['倒虹吸管', 'roman siphon', AQUEDUCT + '#ch6'],
+  ['奎纳里亚', 'quinaria', AQUEDUCT + '#ch7'],
+  ['水渠结垢', 'aqueduct sinter', AQUEDUCT + '#ch8'],
+  ['罗马 铅中毒', 'roman lead poisoning', AQUEDUCT + '#ch9'],
+);
+// when-is-a-true-belief-knowledge (2026-12-24, philosophy/reasoning).
+const GETTIER = 'philosophy/reasoning/when-is-a-true-belief-knowledge/';
+chapters.push(
+  ['JTB', 'justified true belief', GETTIER + '#ch1'],
+  ['盖梯尔反例', 'gettier case', GETTIER + '#ch3'],
+  ['无假前提条件', 'no false lemmas', GETTIER + '#ch4'],
+  ['假谷仓', 'fake barn case', GETTIER + '#ch5'],
+  ['知识的安全性条件', 'safety condition epistemology', GETTIER + '#ch6'],
+  ['知识与赌注', 'pragmatic encroachment', GETTIER + '#ch10'],
+);
+// how-a-young-brain-grows (2026-12-24, childhood/mind).
+const YOUNGBRAIN = 'childhood/mind/how-a-young-brain-grows/';
+chapters.push(
+  ['突触修剪', 'synaptic pruning', YOUNGBRAIN + '#ch2'],
+  ['大脑发育到几岁', 'when is the brain fully developed', YOUNGBRAIN + '#ch3'],
+  ['关键期和敏感期的区别', 'critical period vs sensitive period', YOUNGBRAIN + '#ch4'],
+  ['单眼剥夺实验', 'ocular dominance', YOUNGBRAIN + '#ch5'],
+  ['赫克曼曲线', 'heckman curve', YOUNGBRAIN + '#ch7'],
+  ['莫扎特效应', 'mozart effect', YOUNGBRAIN + '#ch8'],
+  ['青春期大脑', 'teenage brain', YOUNGBRAIN + '#ch9'],
+);
+// why-play-is-learning (2026-12-24, childhood/learning).
+const PLAY = 'childhood/learning/why-play-is-learning/';
+chapters.push(
+  ['孩子像科学家', 'children as scientists', PLAY + '#ch2'],
+  ['教学的双刃剑', 'double-edged sword of pedagogy', PLAY + '#ch3'],
+  ['布利克特实验', 'blicket detector', PLAY + '#ch4'],
+  ['学习陷阱', 'learning trap', PLAY + '#ch5'],
+  ['过家家', 'pretend play', PLAY + '#ch7'],
+  ['引导式游戏', 'guided play', PLAY + '#ch8'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -3337,6 +3445,56 @@ for (const q of ['悬念', 'suspense', '悬念是怎么造出来的', 'what make
 for (const q of ['乌鸦悖论', 'raven paradox', '亨佩尔悖论', 'paradox of confirmation']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === RAVEN, `"${q}" opens the page ${RAVEN} itself (got ${hit && hit.href})`);
+}
+// does-praise-help-children: the question of the whole page opens the page itself.
+for (const q of ['夸孩子', 'praise', '夸孩子有用吗', 'does praise help children']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PRAISE, `"${q}" opens the page ${PRAISE} itself (got ${hit && hit.href})`);
+}
+// why-concert-halls-sound-good: the question of the whole page opens the page itself.
+for (const q of ['混响', 'reverb', '音乐厅声学', 'concert hall acoustics', '混响和回声的区别', 'echo vs reverberation', '鞋盒式音乐厅', 'shoebox concert hall', '葡萄园式音乐厅', 'vineyard concert hall', '音乐厅的声音为什么好听', 'why do concert halls sound good']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === CONCERTHALL, `"${q}" opens the page ${CONCERTHALL} itself (got ${hit && hit.href})`);
+}
+// why-hair-turns-grey: the question of the whole page opens the page itself.
+for (const q of ['白头发', 'grey hair', 'gray hair', '头发为什么会变白', 'why does hair turn grey']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === GREYHAIR, `"${q}" opens the page ${GREYHAIR} itself (got ${hit && hit.href})`);
+}
+// how-knitting-and-weaving-work: the question of the whole page opens the page itself.
+for (const q of ['针织和梭织的区别', 'knitting vs weaving', '编织', '针织起源', 'origin of knitting']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === KNITTING, `"${q}" opens the page ${KNITTING} itself (got ${hit && hit.href})`);
+}
+// do-job-interviews-predict-performance: the question of the whole page opens the page itself.
+for (const q of ['面试准不准', 'do interviews predict job performance', '面试靠谱吗']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === INTERVIEW, `"${q}" opens the page ${INTERVIEW} itself (got ${hit && hit.href})`);
+}
+// how-canal-locks-work: the question of the whole page opens the page itself.
+for (const q of ['船闸是怎么工作的', 'how do canal locks work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === LOCKS, `"${q}" opens the page ${LOCKS} itself (got ${hit && hit.href})`);
+}
+// how-roman-aqueducts-worked: the question of the whole page opens the page itself.
+for (const q of ['罗马水道', 'roman aqueduct', '罗马引水渠', 'how did roman aqueducts work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === AQUEDUCT, `"${q}" opens the page ${AQUEDUCT} itself (got ${hit && hit.href})`);
+}
+// when-is-a-true-belief-knowledge: the question of the whole page opens the page itself.
+for (const q of ['盖梯尔问题', 'gettier problem', '葛梯尔问题', '什么是知识', 'what is knowledge', '知识论', 'epistemology']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === GETTIER, `"${q}" opens the page ${GETTIER} itself (got ${hit && hit.href})`);
+}
+// how-a-young-brain-grows: the question of the whole page opens the page itself.
+for (const q of ['大脑发育', 'brain development']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === YOUNGBRAIN, `"${q}" opens the page ${YOUNGBRAIN} itself (got ${hit && hit.href})`);
+}
+// why-play-is-learning: the question of the whole page opens the page itself.
+for (const q of ['玩中学', 'learning through play', '玩是学习吗', 'is play learning']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PLAY, `"${q}" opens the page ${PLAY} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

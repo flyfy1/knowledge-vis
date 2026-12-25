@@ -66,6 +66,11 @@
    "from": "ch7.p3",
    "to": "why-children-melt-down",
    "anchor": "ch6"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "why-hair-turns-grey",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
@@ -146,6 +151,19 @@
     {
      "from": "ch6",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-hair-turns-grey",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    },
+    {
+     "from": "ch8",
+     "to": "ch5"
     }
    ]
   },

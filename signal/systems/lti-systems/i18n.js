@@ -180,7 +180,7 @@ const STR = {
     s6formula: "y[n] = x[n] + 2r·cosθ · y[n−1] − r² · y[n−2]",
     s6thLab: "θ · 摆动快慢（刚度）",
     s6rLab: "r · 余韵长短（阻尼，越贴近 1 振得越久）",
-    s6note: "口径交代：h 不是拿闭式画出来的，是把 δ[n] 送进差分方程数值录下的；预测那一路只用这份录好的 h 与输入做叠加，方程本身在预测时已经被「忘掉」了。它还能分毫不差地复现输出，靠的就是第 2、3 步验过的那套：指纹 + 两条公理。",
+    s6note: "口径交代：h 不是拿闭式画出来的，是把 δ[n] 送进差分方程数值录下的；预测那一路只用这份录好的 h 与输入做叠加，方程本身在预测时已经被「忘掉」了。它还能分毫不差地复现输出，靠的就是第 2、3 步验过的那套：指纹 + 两条公理。音乐厅也可以这样录：录下一声短响留下的尾巴，就能让别处的录音听起来像在那个厅里，见<a href=\"../../../arts/architecture/why-concert-halls-sound-good/#ch9\">《音乐厅的声音为什么好听》第 9 章</a>。",
     s6card1T: "房间混响",
     s6card1: "录一次房间的 h（在房间里放一记脉冲声、录下回声），就能把任意声音「搬进」这个房间：拿声音与这份 h 做叠加，耳机里就是那个房间的混响。录音软件里的混响插件，装的就是一份份录好的 h。",
     s6card2T: "信道均衡",
@@ -201,10 +201,11 @@ const STR = {
     "site.crumb.cat": "信号与系统",
     "site.crumb.sub": "系统",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../../control/inverted-pendulum/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../control/inverted-pendulum/#step6\">该课第 7 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../convolution/\">卷积 · 一步一交互</a>：<a href=\"../convolution/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../convolution/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../frequency-response/#step8\">该课第 8 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../frequency-response/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/architecture/why-concert-halls-sound-good/\">音乐厅的声音为什么好听？混响、侧墙和鞋盒</a>：<a href=\"../../../arts/architecture/why-concert-halls-sound-good/#ch9\">该文第 9 章</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.2": "<a href=\"../../control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../../control/inverted-pendulum/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../control/inverted-pendulum/#step6\">该课第 7 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.3": "<a href=\"../convolution/\">卷积 · 一步一交互</a>：<a href=\"../convolution/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../convolution/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../frequency-response/#step8\">该课第 8 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../frequency-response/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -378,7 +379,7 @@ const STR = {
     s6formula: "y[n] = x[n] + 2r·cosθ · y[n−1] − r² · y[n−2]",
     s6thLab: "θ · swing speed (stiffness)",
     s6rLab: "r · ring length (damping — closer to 1 rings longer)",
-    s6note: "Method, stated plainly: h is not drawn from a closed form — it is recorded by feeding δ[n] into the difference equation numerically. The prediction route uses only that recorded h and the input (a stacking, i.e. convolution); by prediction time the equation itself has been “forgotten”. That it still reproduces the output to the last bit of dust rests entirely on what steps 2 and 3 verified: the fingerprint, plus the two axioms.",
+    s6note: "Method, stated plainly: h is not drawn from a closed form — it is recorded by feeding δ[n] into the difference equation numerically. The prediction route uses only that recorded h and the input (a stacking, i.e. convolution); by prediction time the equation itself has been “forgotten”. That it still reproduces the output to the last bit of dust rests entirely on what steps 2 and 3 verified: the fingerprint, plus the two axioms. A concert hall can be recorded in the same way: from the tail that one short bang leaves, any dry recording can be made to sound as if it had been played there; see <a href=\"../../../arts/architecture/why-concert-halls-sound-good/#ch9\">Why Do Concert Halls Sound Good?, chapter 9</a>.",
     s6card1T: "Room reverb",
     s6card1: "Record a room’s h once (fire a pulse in the room, capture the echo), and you can move any sound “into” that room: stack the sound with this h and your headphones play that room’s reverb. The reverb plug-ins in audio software ship exactly this: libraries of recorded h’s.",
     s6card2T: "Channel equalization",
@@ -399,10 +400,11 @@ const STR = {
     "site.crumb.cat": "Signals & Systems",
     "site.crumb.sub": "Systems",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../../control/inverted-pendulum/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../control/inverted-pendulum/#step6\">its step 7</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../convolution/\">Convolution · One Interaction at a Time</a>: <a href=\"../convolution/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../convolution/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../frequency-response/#step8\">its step 8</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../frequency-response/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../../../arts/architecture/why-concert-halls-sound-good/\">Why Do Concert Halls Sound Good? Reverberation and Side Walls</a>: <a href=\"../../../arts/architecture/why-concert-halls-sound-good/#ch9\">its chapter 9</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.2": "<a href=\"../../control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../../control/inverted-pendulum/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../control/inverted-pendulum/#step6\">its step 7</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.3": "<a href=\"../convolution/\">Convolution · One Interaction at a Time</a>: <a href=\"../convolution/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../convolution/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../frequency-response/#step8\">its step 8</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../frequency-response/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 

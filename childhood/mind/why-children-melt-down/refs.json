@@ -34,6 +34,11 @@
   },
   {
    "from": "ch3.p6",
+   "to": "how-a-young-brain-grows",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch3.p6",
    "to": "memory-attention",
    "anchor": "step0"
   },

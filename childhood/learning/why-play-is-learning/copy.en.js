@@ -366,12 +366,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Childhood & Parenting",
   "site.crumb.sub": "Language, Drawing and Play",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../why-children-draw-that-way/\">Why Do Children Draw That Way?</a>: <a href=\"../why-children-draw-that-way/#ch4\">its chapter 4</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.2": "<a href=\"../../mind/can-children-wait/\">The Marshmallow Test and Self-Control: Can Children Learn to Wait?</a>: <a href=\"../../mind/can-children-wait/#ch6\">its chapter 6</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.3": "<a href=\"../../mind/why-babies-love-peekaboo/\">Why Do Babies Like Peekaboo? Object Permanence Explained</a>: <a href=\"../../mind/why-babies-love-peekaboo/#ch8\">its chapter 8</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.4": "<a href=\"../../../probability/stochastic/bandit-arms/\">Multi-Armed Bandits · Explore or Exploit</a>: <a href=\"../../../probability/stochastic/bandit-arms/#step1\">its step 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.5": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">Intrinsic vs Extrinsic Motivation: Where Motivation Comes From</a>: <a href=\"../../../psychology/motivation/what-keeps-us-going/#ch1\">its chapter 1</a> → <a href=\"#ch11\">this page chapter 11</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/bandit-arms/\">Multi-Armed Bandits · Explore or Exploit</a>",
-  "site.rel.3": "<a href=\"../../mind/can-children-wait/\">The Marshmallow Test and Self-Control: Can Children Learn to Wait?</a>",
-  "site.rel.4": "<a href=\"../why-children-draw-that-way/\">Why Do Children Draw That Way?</a>",
-  "site.rel.5": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
-  "site.rel.6": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>",
-  "site.rel.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>"
+  "site.rel.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
+  "site.rel.3": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>",
+  "site.rel.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>"
 };

@@ -18,6 +18,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch2.limit",
+   "to": "when-is-a-true-belief-knowledge",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch3.p3",
    "to": "switches-that-compute",
    "anchor": "ch1"
@@ -189,6 +194,19 @@
     {
      "from": "ch1",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "when-is-a-true-belief-knowledge",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch11",
+     "to": "ch6"
     }
    ]
   },

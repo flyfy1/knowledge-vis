@@ -338,13 +338,16 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "儿童成长与养育",
   "site.crumb.sub": "养育与管教",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../learning/why-play-is-learning/\">玩真的是在学习吗？没人教的时候，孩子学到什么</a>：<a href=\"../../learning/why-play-is-learning/#ch8\">该文第 8 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.2": "<a href=\"../../mind/can-children-wait/\">棉花糖之后：孩子的自控力从哪来</a>：<a href=\"../../mind/can-children-wait/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.3": "<a href=\"../../mind/how-a-young-brain-grows/\">小孩的大脑是怎么长的？</a>：<a href=\"../../mind/how-a-young-brain-grows/#ch8\">该文第 8 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.4": "<a href=\"../discipline-that-works/\">管教：什么真的管用</a>：<a href=\"../discipline-that-works/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.5": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>：<a href=\"../../../health/evidence/how-to-read-a-medical-study/#ch7\">该文第 7 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.6": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>：<a href=\"../../../psychology/motivation/what-keeps-us-going/#ch6\">该文第 6 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
   "site.rel.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
-  "site.rel.3": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>",
-  "site.rel.4": "<a href=\"../../mind/can-children-wait/\">棉花糖之后：孩子的自控力从哪来</a>",
-  "site.rel.5": "<a href=\"../discipline-that-works/\">管教：什么真的管用</a>",
-  "site.rel.6": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>",
-  "site.rel.7": "<a href=\"../../learning/why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>",
-  "site.rel.8": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"
+  "site.rel.3": "<a href=\"../../learning/why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>",
+  "site.rel.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"
 };

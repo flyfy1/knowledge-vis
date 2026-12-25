@@ -267,6 +267,15 @@
    ]
   },
   {
+   "from": "when-is-a-true-belief-knowledge",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "why-achilles-catches-the-tortoise",
    "links": [
     {

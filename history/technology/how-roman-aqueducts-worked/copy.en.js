@@ -351,9 +351,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "History",
   "site.crumb.sub": "Technology",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">Why Does Concrete Harden, and Why Does It Crack?</a>: <a href=\"../../../engineering/materials/why-concrete-hardens/#ch9\">its chapter 9</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.2": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.3": "<a href=\"../how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../how-the-pyramids-were-built/#ch8\">its chapter 8</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.4": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch6\">its chapter 6</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.5": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch2\">its chapter 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>",
-  "site.rel.2": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>",
-  "site.rel.3": "<a href=\"../how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>",
-  "site.rel.4": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>"
+  "site.rel.1": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>"
 };

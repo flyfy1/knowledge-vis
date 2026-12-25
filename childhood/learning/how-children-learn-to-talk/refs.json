@@ -128,6 +128,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch8.p5",
+   "to": "how-a-young-brain-grows",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch8.limit",
    "to": "how-a-home-language-gets-lost",
    "anchor": "ch4"
@@ -211,6 +216,19 @@
     {
      "from": "ch10",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-a-young-brain-grows",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch8"
+    },
+    {
+     "from": "ch4",
+     "to": "ch6"
     }
    ]
   },

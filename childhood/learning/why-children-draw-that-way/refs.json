@@ -48,6 +48,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch4.limit",
+   "to": "why-play-is-learning",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch5.p5",
    "to": "memory-attention",
    "anchor": "step0"
@@ -131,6 +136,15 @@
    ]
   },
   {
+   "from": "why-play-is-learning",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-children-read-minds",
    "links": [
     {
@@ -158,6 +172,15 @@
     {
      "from": "ch7",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "does-praise-help-children",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch10"
     }
    ]
   },

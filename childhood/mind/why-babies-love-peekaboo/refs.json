@@ -68,6 +68,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch8.limit",
+   "to": "why-play-is-learning",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch9.p3",
    "to": "how-attachment-works",
    "anchor": "ch5"
@@ -112,6 +117,15 @@
     {
      "from": "ch5",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-play-is-learning",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
     }
    ]
   },

@@ -3,6 +3,11 @@
  "page": "what-keeps-us-going",
  "refs": [
   {
+   "from": "ch1.limit",
+   "to": "why-play-is-learning",
+   "anchor": "ch11"
+  },
+  {
    "from": "ch2.p2",
    "to": "how-habits-form",
    "anchor": "ch2"
@@ -26,6 +31,11 @@
    "from": "ch6.p4",
    "to": "discipline-that-works",
    "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "does-praise-help-children",
+   "anchor": "ch7"
   },
   {
    "from": "ch6.p9",
@@ -80,10 +90,28 @@
  ],
  "backlinks": [
   {
+   "from": "why-play-is-learning",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "discipline-that-works",
    "links": [
     {
      "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "does-praise-help-children",
+   "links": [
+    {
+     "from": "ch7",
      "to": "ch6"
     }
    ]

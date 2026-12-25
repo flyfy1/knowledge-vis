@@ -17,6 +17,7 @@ Apparent motion and flicker fusion
 Closed timelike curves: paths into your own past
 Three cones, three numbers: trichromacy and colour blindness
 The Doppler effect
+Direct sound and early reflections
 The equivalence principle
 The exposure triangle: trading aperture, shutter and ISO in stops
 Groove modulation: all the sound in one groove
@@ -43,10 +44,12 @@ Tessellation and the 360° condition
 The 12 principles of animation
 Van Meegeren’s fake Vermeers
 Viscosity and shear stress
+Plain weave, twill and satin
 Work & energy changes
 Conservation of angular momentum
 Depth of field: how small a disc counts as sharp
 Bernoulli's principle and its conditions
+Bias: why cloth stretches diagonally
 Chroma key and colour difference
 The chromaticity diagram and colour spaces: why magenta is not in the rainbow
 The chronology protection conjecture
@@ -60,6 +63,7 @@ Mixing purple: it takes a bluish red
 Pentagons that tile: 15 families
 Plucked strings and the Karplus–Strong loop
 Rayleigh's 1/λ⁴ law
+Reverberation time and Sabine's formula
 Simple ratios share harmonics
 The 45/45 stereo groove
 Surprise as a jump in belief
@@ -79,10 +83,12 @@ Flat folding at a point: Kawasaki’s and Maekawa’s theorems
 The grandfather paradox
 Green spill
 Poiseuille's law: flow and the fourth power of radius
+Knit stretch: loops bend, yarn does not
 Beliefs as a martingale with a fixed budget
 One-, two- and three-point perspective: one projection
 How a piano makes sound
 Polyrhythm
+Where Sabine's formula fails
 Shutter speed and motion blur
 The skylight spectrum peaks in the ultraviolet
 Curved spacetime
@@ -101,6 +107,8 @@ Edit blindness and change blindness
 Einstein’s field equation
 How a flute makes sound
 ISO is gain, not sensitivity
+Runs and ladders in knits
+Side reflections and spaciousness
 Follow through and overlapping action
 Handscrolls and parallel projection: no single viewpoint
 Why porcelain is translucent
@@ -121,6 +129,7 @@ What Bell’s theorem leaves open
 Gamma and perceived lightness: why mid-grey reflects only 18 percent
 Glaze fit and crazing
 Why a spinning top does not fall: precession
+Testing which hall people prefer
 Keyframes and in-betweening
 The two halves of light bending
 Open questions about Florence's dome (2026)
@@ -132,10 +141,12 @@ Penrose tilings
 Record pressing and off-centre records
 Tapping in time: prediction and error correction
 Experiments on spoilers
+Why jersey curls at the edges
 Why sunsets are red: air mass
 Timbre decides which intervals are smooth
 Triangulation matting
 Kármán vortex street and Strouhal number
+How audience and seats absorb sound
 Average shot length
 The bootstrap paradox
 Boundary layer and drag
@@ -143,6 +154,7 @@ Colour temperature and colour constancy: why one dress has two colours
 Computational photography: merged bursts and synthetic blur
 How a drumhead vibrates
 Using entanglement: keys and teleportation
+Pattern control: from shafts to punched cards
 Open questions about keying
 Kiln air and glaze colour
 Mercury’s extra 43 arcseconds
@@ -166,6 +178,7 @@ Open questions about porcelain
 The entanglement frontier (2026)
 Open questions about film editing
 The limits of general relativity (2026)
+Frontier: what hall acousticians still debate
 Mie scattering: why clouds are white
 Open questions about mixing paint
 When is a photo still a record: rules and the frontier (2026)
@@ -173,6 +186,7 @@ From pictures back to three dimensions: the frontier (2026)
 Pigment and structural colour: absorption or interference
 Open questions about rhythm, and how to count a song
 The frontier of rotation: why pulsars glitch
+Open questions about textiles
 The time travel frontier (2026)
 Frontier: turbulence and the Navier–Stokes problem
 Frontier: what is changing in vinyl (2026)

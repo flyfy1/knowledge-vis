@@ -183,6 +183,15 @@
    ]
   },
   {
+   "from": "when-is-a-true-belief-knowledge",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {
@@ -228,6 +237,15 @@
     {
      "from": "ch7",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "do-job-interviews-predict-performance",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
     }
    ]
   },

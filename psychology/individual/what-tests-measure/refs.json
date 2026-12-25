@@ -58,6 +58,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch7.limit",
+   "to": "do-job-interviews-predict-performance",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch8.n3",
    "to": "why-we-choose-badly",
    "anchor": "ch7"
@@ -147,6 +152,19 @@
     {
      "from": "step1",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "do-job-interviews-predict-performance",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch3"
+    },
+    {
+     "from": "ch10",
+     "to": "ch7"
     }
    ]
   },

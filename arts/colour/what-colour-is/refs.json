@@ -181,6 +181,11 @@
    "from": "ch7.limit",
    "to": "how-fake-paintings-are-caught",
    "anchor": "ch6"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "why-hair-turns-grey",
+   "anchor": "ch1"
   }
  ],
  "backlinks": [
@@ -243,6 +248,15 @@
     {
      "from": "ch4",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-hair-turns-grey",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch7"
     }
    ]
   },

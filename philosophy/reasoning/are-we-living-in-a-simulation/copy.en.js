@@ -297,7 +297,7 @@ window.ESSAY_COPY.en = {
   "dg.four.d": "The simulation argument",
   "dg.four.d2": "How many such minds are there?",
   "ch7.p6": "The first three only need the case to be possible. The simulation argument needs more: it tries to give a reason to think the case might be common. That’s why Bostrom insists that his is not a skeptical argument. It trusts what we know about computers and physics, and starts from there.",
-  "ch7.limit": "There is something awkward in that. If we are in a simulation, everything we know about computers comes from inside it. Why should it tell us about the outside? Bostrom’s answer splits the cases. If we aren’t in a simulation, our knowledge is sound and the argument goes through. If we are, (3) is already true.",
+  "ch7.limit": "There is something awkward in that. If we are in a simulation, everything we know about computers comes from inside it. Why should it tell us about the outside? Bostrom’s answer splits the cases. If we aren’t in a simulation, our knowledge is sound and the argument goes through. If we are, (3) is already true. If you can’t rule out being fooled, do you still know that you have hands? See <a href=\"../when-is-a-true-belief-knowledge/#ch6\">When Is a True Belief Knowledge?, chapter 6</a>.",
   "ch8.title": "Does “I am a brain in a vat” refute itself?",
   "toc.ch8": "Putnam: a sentence that defeats itself",
   "ch8.law": "If you have always been in a vat, your word “vat” has never once referred to a real vat. So whenever you say the sentence, it’s false.",
@@ -381,5 +381,6 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>: <a href=\"../how-arguments-work/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.6": "<a href=\"../is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../is-math-invented-or-discovered/#ch11\">its chapter 11</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.7": "<a href=\"../what-is-newcombs-paradox/\">Newcomb’s Paradox Explained: One Box or Two?</a>: <a href=\"../what-is-newcombs-paradox/#ch11\">its chapter 11</a> → <a href=\"#ch4\">this page chapter 4</a>",
-  "site.bl.8": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step1\">its step 1</a> → <a href=\"#ch4\">this page chapter 4</a>"
+  "site.bl.8": "<a href=\"../when-is-a-true-belief-knowledge/\">When Is a True Belief Knowledge? The Gettier Problem Explained</a>: <a href=\"../when-is-a-true-belief-knowledge/#ch1\">its chapter 1</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.9": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step1\">its step 1</a> → <a href=\"#ch4\">this page chapter 4</a>"
 };

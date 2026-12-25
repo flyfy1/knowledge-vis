@@ -18,6 +18,7 @@ Estimation & uncertainty
 Falsifiability: say what would prove it wrong
 The hard problem of consciousness: why is anything felt?
 The imitation game: Turing's question of 1950
+Justified true belief: three conditions for knowing
 Meiosis and gamete diversity
 Mendelian inheritance as probability · the Punnett square
 The Monty Hall problem: switching wins 2/3
@@ -41,6 +42,7 @@ The bland principle of indifference: from “most” to “me”
 Four conditional inferences: two valid, two invalid
 Two meanings of “chicken egg”
 Dominance reasoning, and how you divide up the possibilities
+Gettier cases: ten coins and Barcelona
 Hilbert’s hotel: a full hotel that takes more guests
 Infinite expected value: the coin toss ties
 How the news reached you: does the host know?
@@ -65,6 +67,7 @@ Global workspace, ignition and its rivals
 Independent statements: neither provable nor refutable
 The many-gods objection
 Means or side effect: double effect and never merely using people
+No false lemmas
 No first chicken: a population shifts
 Proportional vs envy-free
 The Sleeping Beauty problem
@@ -78,6 +81,7 @@ The brain in a vat
 Where chickens came from: red junglefowl and disputed dates
 Choosing when a hidden cause is at work: the tickle defence
 Envy-free rent
+Fake barns: luck in the surroundings
 The Ship of Theseus: the same thing after change?
 Common logical fallacies, and when they are not mistakes
 Integrated information theory and Φ
@@ -102,11 +106,13 @@ Paradigm shift: Kuhn and Lakatos
 Pascal’s mugging: how far to trust a huge promise
 Death in Damascus: choices that undermine themselves
 Putnam’s reply: a sentence that refutes itself
+Sensitivity and safety
 Shapley value
 Simpson's paradox and confounding
 Sizes of infinity, and other things called infinity
 Straw man and steelman
 Are thought experiments any use?
+Frontier: can knowing be defined, and what is still disputed (December 2026)
 Base-rate neglect
 Chicken and egg: what is still open (December 2026)
 Open questions about common knowledge

@@ -227,14 +227,15 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "波与声",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/music/how-instruments-make-sound/\">乐器发声原理：琴弦、笛子和鼓怎么发出声音</a>：<a href=\"../../../arts/music/how-instruments-make-sound/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../arts/music/how-instruments-make-sound/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">该文第 10 章</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch5\">该文第 5 章</a>",
-    "site.bl.5": "<a href=\"../interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../interference/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../resonance/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.7": "<a href=\"../sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>：<a href=\"../sound-vibration/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.8": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/architecture/why-concert-halls-sound-good/\">音乐厅的声音为什么好听？混响、侧墙和鞋盒</a>：<a href=\"../../../arts/architecture/why-concert-halls-sound-good/#ch3\">该文第 3 章</a>",
+    "site.bl.2": "<a href=\"../../../arts/music/how-instruments-make-sound/\">乐器发声原理：琴弦、笛子和鼓怎么发出声音</a>：<a href=\"../../../arts/music/how-instruments-make-sound/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../arts/music/how-instruments-make-sound/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.3": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">该文第 10 章</a>",
+    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../electromagnetism/what-travels-through-empty-space/#ch5\">该文第 5 章</a>",
+    "site.bl.6": "<a href=\"../interference/\">波的干涉：加强与抵消的条件、公式和算例</a>：<a href=\"../interference/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../resonance/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.8": "<a href=\"../sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>：<a href=\"../sound-vibration/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.9": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step2\">该课第 2 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -462,14 +463,15 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Waves & Sound",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/music/how-instruments-make-sound/\">How Do Instruments Make Sound? Strings, Pipes and Drums</a>: <a href=\"../../../arts/music/how-instruments-make-sound/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../arts/music/how-instruments-make-sound/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">its chapter 10</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch5\">its chapter 5</a>",
-    "site.bl.5": "<a href=\"../interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../interference/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../resonance/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.7": "<a href=\"../sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>: <a href=\"../sound-vibration/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.8": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.1": "<a href=\"../../../arts/architecture/why-concert-halls-sound-good/\">Why Do Concert Halls Sound Good? Reverberation and Side Walls</a>: <a href=\"../../../arts/architecture/why-concert-halls-sound-good/#ch3\">its chapter 3</a>",
+    "site.bl.2": "<a href=\"../../../arts/music/how-instruments-make-sound/\">How Do Instruments Make Sound? Strings, Pipes and Drums</a>: <a href=\"../../../arts/music/how-instruments-make-sound/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../arts/music/how-instruments-make-sound/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.3": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../arts/music/why-notes-sound-good-together/#ch10\">its chapter 10</a>",
+    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../../electromagnetism/what-travels-through-empty-space/#ch5\">its chapter 5</a>",
+    "site.bl.6": "<a href=\"../interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>: <a href=\"../interference/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../resonance/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.8": "<a href=\"../sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>: <a href=\"../sound-vibration/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.9": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step2\">its step 2</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

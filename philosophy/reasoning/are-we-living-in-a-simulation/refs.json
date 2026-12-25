@@ -43,6 +43,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch7.limit",
+   "to": "when-is-a-true-belief-knowledge",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch10.f1",
    "to": "what-consciousness-is",
    "anchor": "ch2"
@@ -119,6 +124,15 @@
     {
      "from": "ch11",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "when-is-a-true-belief-knowledge",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch7"
     }
    ]
   },

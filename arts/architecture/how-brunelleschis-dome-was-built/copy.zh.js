@@ -300,8 +300,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>：<a href=\"../../../engineering/materials/why-concrete-hardens/#ch9\">该文第 9 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">该文第 4 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.4": "<a href=\"../../../engineering/structures/why-the-tower-of-pisa-leans/\">比萨斜塔为什么是斜的，却不倒？</a>：<a href=\"../../../engineering/structures/why-the-tower-of-pisa-leans/#ch10\">该文第 10 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
-  "site.bl.5": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.6": "<a href=\"../../../physics/mechanics/lever-pulley/\">杠杆与滑轮 · 支点挪一挪，省力见分晓</a>：<a href=\"../../../physics/mechanics/lever-pulley/#step2\">该课第 2 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.5": "<a href=\"../../../history/technology/how-roman-aqueducts-worked/\">古罗马水渠是怎么把水引进城的？</a>：<a href=\"../../../history/technology/how-roman-aqueducts-worked/#ch5\">该文第 5 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.6": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.7": "<a href=\"../../../physics/mechanics/lever-pulley/\">杠杆与滑轮 · 支点挪一挪，省力见分晓</a>：<a href=\"../../../physics/mechanics/lever-pulley/#step2\">该课第 2 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/\">高楼怎么抗震？</a>"
 };

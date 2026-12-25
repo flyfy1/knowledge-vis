@@ -26,6 +26,7 @@ The Old Regime's fiscal crisis: war loans, interest and blocked taxes
 Foraging Return Rates
 The Gini coefficient: meaning and calculation
 Explanations of the Great Depression
+Hydraulic gradient
 Hypothetical bias: stated price and paid price
 The rater effect: part of the rating is the rater
 The imperial examination system (keju)
@@ -59,6 +60,7 @@ Vowel space · formants F1 and F2
 Willingness to pay
 Zipf's law: the second is half the first
 Who it pays for: hybrid corn and the tractor
+Levelling in antiquity
 The level-payment (annuity) formula
 Anonymous marking
 The pattern in the braille alphabet: ten shapes plus dots
@@ -107,6 +109,7 @@ Latitude sailing and star wayfinding
 Word alignment from sentence pairs
 Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
+Aqueduct bridges
 Bank runs and deposit insurance
 Why bundling can earn more
 Calibration plateaus and multiple date ranges
@@ -181,6 +184,7 @@ Gresham's Law
 Induced demand and Braess's paradox
 Language shift across three generations
 The gold standard between the wars
+Inverted siphon
 Isonymy: the chance that two strangers share a surname
 Redundancy and entropy rate of language
 The marine chronometer
@@ -232,6 +236,7 @@ Metrical substitution, and how metrists disagree
 Prepaying: shorten the term or lower the payment
 American Crops and Population Growth
 The oldest language: writing is not age
+Open-channel flow
 The Farming Ratchet
 Reading a price as a probability
 How much pro-natal policies achieve
@@ -253,6 +258,7 @@ Monkeys typing obey Zipf too: what counts as an explanation
 What ad tracking is worth, and who pays
 The illusion in 'adoption is getting faster'
 Frontier: can AI translate animals? (December 2026)
+Limescale in aqueducts
 Hidden limits: why good deals break down
 The bomb pulse
 Frontier: multi-line displays and eBraille (December 2026)
@@ -324,12 +330,14 @@ The frontier of project forecasting: what is not known
 What is still unknown about the pyramids (2026)
 Radiocarbon dating: open questions (2026)
 Open Questions About Religion and Society
+Roman lead pipes
 Learning a language with apps and AI: what is unknown
 Frontier: machine translation of signing (December 2026)
 Redefining the second (2026)
 Frontier: machine verse in metre (December 2026)
 Recommendation systems and spread: what is public (2026)
 Apportionment and the Alabama paradox
+Open questions about Roman aqueducts (2026)
 Inflation, the real rate and the opportunity cost of prepaying
 Monetary transmission and its lags
 Gerrymandering and the efficiency gap

@@ -316,13 +316,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
+  "site.crumb.sub": "Craft",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../visual/which-shapes-tile-a-floor/#ch5\">its chapter 5</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.2": "<a href=\"../../../chemistry/matter/what-plastic-is/\">What Is Plastic Made Of, and What Do the Recycling Numbers Mean?</a>: <a href=\"../../../chemistry/matter/what-plastic-is/#ch2\">its chapter 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.3": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">How Everything Becomes Zeros and Ones</a>: <a href=\"../../../computing/foundations/how-everything-becomes-bits/#ch6\">its chapter 6</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">Why the Industrial Revolution Began in Britain</a>: <a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/#ch9\">its chapter 9</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/symmetry-rotation/\">Symmetry & Rotation · Folding and Turning</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
-  "site.rel.4": "<a href=\"../../visual/how-paper-folds/\">How Many Times Can You Fold a Piece of Paper? The Math of Origami</a>",
-  "site.rel.5": "<a href=\"../../../chemistry/matter/what-plastic-is/\">What Is Plastic Made Of, and What Do the Recycling Numbers Mean?</a>",
-  "site.rel.6": "<a href=\"../../../computing/systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>",
-  "site.rel.7": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">How Everything Becomes Zeros and Ones</a>",
-  "site.rel.8": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">Why the Industrial Revolution Began in Britain</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/symmetry-rotation/\">Symmetry & Rotation · Folding and Turning</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
+  "site.rel.3": "<a href=\"../../visual/how-paper-folds/\">How Many Times Can You Fold a Piece of Paper? The Math of Origami</a>",
+  "site.rel.4": "<a href=\"../../../computing/systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>"
 };

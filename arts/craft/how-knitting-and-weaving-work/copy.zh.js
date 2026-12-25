@@ -316,13 +316,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "艺术",
+  "site.crumb.sub": "工艺",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../visual/which-shapes-tile-a-floor/#ch5\">该文第 5 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.2": "<a href=\"../../../chemistry/matter/what-plastic-is/\">塑料是什么做的，瓶底的数字是什么意思</a>：<a href=\"../../../chemistry/matter/what-plastic-is/#ch2\">该文第 2 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.3": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">一切是怎么变成 0 和 1 的</a>：<a href=\"../../../computing/foundations/how-everything-becomes-bits/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.4": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">工业革命为什么先在英国发生</a>：<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/#ch9\">该文第 9 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/symmetry-rotation/\">对称与旋转 · 对折与转圈</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
-  "site.rel.4": "<a href=\"../../visual/how-paper-folds/\">一张纸最多能对折几次：折纸里的数学</a>",
-  "site.rel.5": "<a href=\"../../../chemistry/matter/what-plastic-is/\">塑料是什么做的，瓶底的数字是什么意思</a>",
-  "site.rel.6": "<a href=\"../../../computing/systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>",
-  "site.rel.7": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">一切是怎么变成 0 和 1 的</a>",
-  "site.rel.8": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">工业革命为什么先在英国发生</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/symmetry-rotation/\">对称与旋转 · 对折与转圈</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
+  "site.rel.3": "<a href=\"../../visual/how-paper-folds/\">一张纸最多能对折几次：折纸里的数学</a>",
+  "site.rel.4": "<a href=\"../../../computing/systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>"
 };

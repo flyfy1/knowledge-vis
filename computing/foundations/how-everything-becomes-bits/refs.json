@@ -73,6 +73,11 @@
    "anchor": null
   },
   {
+   "from": "ch6.limit",
+   "to": "how-knitting-and-weaving-work",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch7.p2",
    "to": "sampling",
    "anchor": "step3"
@@ -124,6 +129,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-knitting-and-weaving-work",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
   {
    "from": "how-vinyl-records-work",
    "links": [

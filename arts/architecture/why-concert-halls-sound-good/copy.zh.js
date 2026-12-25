@@ -335,12 +335,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "艺术",
   "site.crumb.sub": "建筑",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../music/how-instruments-make-sound/\">乐器发声原理：琴弦、笛子和鼓怎么发出声音</a>：<a href=\"../../music/how-instruments-make-sound/#ch4\">该文第 4 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.2": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step4\">该课第 4 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.3": "<a href=\"../../../signal/systems/lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../../../signal/systems/lti-systems/#step6\">该课第 6 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.4": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../../../tech/home/how-noise-cancelling-works/#ch8\">该文第 8 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>",
-  "site.rel.2": "<a href=\"../../../physics/waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/lti-systems/\">冲激与 LTI · 给系统一巴掌</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/monte-carlo/\">蒙特卡洛 · 撒豆子算 π</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>",
-  "site.rel.7": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>"
+  "site.rel.1": "<a href=\"../../../physics/waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/monte-carlo/\">蒙特卡洛 · 撒豆子算 π</a>",
+  "site.rel.4": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>"
 };

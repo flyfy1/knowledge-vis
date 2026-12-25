@@ -53,12 +53,55 @@
    "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-is-the-trolley-problem",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "are-we-living-in-a-simulation",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-arguments-work",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-is-the-raven-paradox",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch11"
+    }
+   ]
+  }
+ ],
  "related": [
-  "are-we-living-in-a-simulation",
-  "how-arguments-work",
-  "probability-frequency",
-  "what-is-the-trolley-problem"
+  "probability-frequency"
  ],
  "bindings": [
   "ch2.expect",

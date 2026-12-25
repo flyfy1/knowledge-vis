@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2591,
-    "edges": 4411,
+    "nodes": 2662,
+    "edges": 4522,
     "trails": 14,
     "questions": 124,
-    "fragments": 478
+    "fragments": 488
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -961,6 +961,152 @@
       ]
     },
     {
+      "concept": "interview-structure",
+      "page": "what-tests-measure",
+      "taughtBy": [
+        "iq-score-norms",
+        "test-reliability-validity",
+        "g-factor",
+        "flynn-effect",
+        "big-five-personality",
+        "mbti-type-cutoffs",
+        "psychological-testing-frontier"
+      ]
+    },
+    {
+      "concept": "validity-shrinkage-correction",
+      "page": "what-tests-measure",
+      "taughtBy": [
+        "iq-score-norms",
+        "test-reliability-validity",
+        "g-factor",
+        "flynn-effect",
+        "big-five-personality",
+        "mbti-type-cutoffs",
+        "psychological-testing-frontier"
+      ]
+    },
+    {
+      "concept": "validity-shrinkage-correction",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "range-restriction-in-hiring",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "range-restriction-in-hiring",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "rater-habit-in-interviews",
+      "page": "why-performance-ratings-go-wrong",
+      "taughtBy": [
+        "idiosyncratic-rater-effect",
+        "halo-effect",
+        "interrater-reliability-ratings",
+        "performance-bell-or-long-tail",
+        "forced-distribution-ranking",
+        "peter-principle",
+        "performance-appraisal-frontier"
+      ]
+    },
+    {
+      "concept": "rater-habit-in-interviews",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "rater-habit-in-interviews",
+      "page": "how-courts-decide",
+      "taughtBy": [
+        "burden-of-proof",
+        "standard-of-proof",
+        "prosecutors-fallacy",
+        "common-law-civil-law",
+        "settlement-and-pleas",
+        "judicial-consistency",
+        "courts-frontier"
+      ]
+    },
+    {
+      "concept": "rater-habit-in-interviews",
+      "page": "when-crowds-are-wise",
+      "taughtBy": [
+        "error-cancellation-in-averages",
+        "correlated-errors-limit",
+        "social-influence-on-estimates",
+        "surprisingly-popular-answer",
+        "price-as-forecast",
+        "collective-judgement-frontier"
+      ]
+    },
+    {
+      "concept": "small-bias-many-rounds",
+      "page": "why-performance-ratings-go-wrong",
+      "taughtBy": [
+        "idiosyncratic-rater-effect",
+        "halo-effect",
+        "interrater-reliability-ratings",
+        "performance-bell-or-long-tail",
+        "forced-distribution-ranking",
+        "peter-principle",
+        "performance-appraisal-frontier"
+      ]
+    },
+    {
+      "concept": "formula-vs-judgement",
+      "page": "why-we-believe-wrong-things",
+      "taughtBy": [
+        "confirmation-bias",
+        "motivated-reasoning",
+        "illusory-truth-effect",
+        "hindsight-bias",
+        "dunning-kruger-effect",
+        "backfire-effect",
+        "misinformation-frontier"
+      ]
+    },
+    {
+      "concept": "selection-evidence-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
       "concept": "birth-order-effect",
       "page": "what-tests-measure",
       "taughtBy": [
@@ -1055,6 +1201,163 @@
     },
     {
       "concept": "birth-order-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "repeat-of-praise-experiment",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "repeat-of-praise-experiment",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "growth-mindset-evidence",
+      "page": "what-keeps-us-going",
+      "taughtBy": [
+        "intrinsic-extrinsic-motivation",
+        "effort-opportunity-cost-of-time",
+        "temporal-motivation-procrastination",
+        "goal-gradient-middle-slump",
+        "overjustification-crowding-out",
+        "goal-setting-effects",
+        "motivation-research-frontier"
+      ]
+    },
+    {
+      "concept": "growth-mindset-evidence",
+      "page": "can-children-wait",
+      "taughtBy": [
+        "delay-of-gratification-task",
+        "marshmallow-replication",
+        "rational-waiting-trust",
+        "executive-function-components",
+        "self-control-culture",
+        "executive-function-training-transfer",
+        "self-control-frontier"
+      ]
+    },
+    {
+      "concept": "small-average-effect",
+      "page": "discipline-that-works",
+      "taughtBy": [
+        "matching-law-behaviour",
+        "coercion-cycle",
+        "partial-reinforcement-extinction-burst",
+        "effect-size-overlap",
+        "physical-punishment-evidence",
+        "authoritative-parenting-culture",
+        "discipline-frontier"
+      ]
+    },
+    {
+      "concept": "small-average-effect",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "who-benefits-heterogeneity",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "who-benefits-heterogeneity",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "person-vs-process-praise",
+      "page": "why-children-draw-that-way",
+      "taughtBy": [
+        "scribble-to-shape",
+        "tadpole-figure",
+        "intellectual-visual-realism",
+        "dual-representation-symbols",
+        "hand-and-planning-drawing",
+        "drawing-as-test-validity",
+        "drawing-development-frontier"
+      ]
+    },
+    {
+      "concept": "person-vs-process-praise",
+      "page": "discipline-that-works",
+      "taughtBy": [
+        "matching-law-behaviour",
+        "coercion-cycle",
+        "partial-reinforcement-extinction-burst",
+        "effect-size-overlap",
+        "physical-punishment-evidence",
+        "authoritative-parenting-culture",
+        "discipline-frontier"
+      ]
+    },
+    {
+      "concept": "average-vs-prediction-interval",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "praise-research-frontier",
       "page": "how-science-decides",
       "taughtBy": [
         "falsifiability",
@@ -3241,6 +3544,138 @@
       ]
     },
     {
+      "concept": "synapse-overproduction-pruning",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
+      "concept": "synapse-overproduction-pruning",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "regional-brain-timetables",
+      "page": "how-the-brain-divides-its-work",
+      "taughtBy": [
+        "brain-regions-overview",
+        "lesion-double-dissociation",
+        "cortical-maps-plasticity",
+        "hemisphere-lateralisation",
+        "fmri-bold-signal",
+        "distributed-brain-networks",
+        "brain-mapping-frontier"
+      ]
+    },
+    {
+      "concept": "regional-brain-timetables",
+      "page": "action-potential",
+      "taughtBy": [
+        "action-potential"
+      ]
+    },
+    {
+      "concept": "critical-vs-sensitive-period",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "critical-vs-sensitive-period",
+      "page": "why-learning-a-language-is-hard",
+      "taughtBy": [
+        "language-distance-hours",
+        "foreign-accent-perception",
+        "second-language-critical-period",
+        "vocabulary-coverage-comprehension",
+        "explicit-implicit-grammar",
+        "comprehensible-input-output",
+        "second-language-frontier"
+      ]
+    },
+    {
+      "concept": "ocular-dominance-competition",
+      "page": "how-the-brain-divides-its-work",
+      "taughtBy": [
+        "brain-regions-overview",
+        "lesion-double-dissociation",
+        "cortical-maps-plasticity",
+        "hemisphere-lateralisation",
+        "fmri-bold-signal",
+        "distributed-brain-networks",
+        "brain-mapping-frontier"
+      ]
+    },
+    {
+      "concept": "ocular-dominance-competition",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "early-intervention-fadeout",
+      "page": "can-children-wait",
+      "taughtBy": [
+        "delay-of-gratification-task",
+        "marshmallow-replication",
+        "rational-waiting-trust",
+        "executive-function-components",
+        "self-control-culture",
+        "executive-function-training-transfer",
+        "self-control-frontier"
+      ]
+    },
+    {
+      "concept": "early-intervention-fadeout",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "adolescent-brain-debate",
+      "page": "why-children-melt-down",
+      "taughtBy": [
+        "tantrum-anger-distress",
+        "tantrum-duration-distribution",
+        "emotion-regulation-development",
+        "co-regulation-mismatch-repair",
+        "temperament-goodness-of-fit",
+        "emotion-coaching-evidence",
+        "emotion-development-frontier"
+      ]
+    },
+    {
+      "concept": "brain-development-frontier",
+      "page": "how-the-brain-divides-its-work",
+      "taughtBy": [
+        "brain-regions-overview",
+        "lesion-double-dissociation",
+        "cortical-maps-plasticity",
+        "hemisphere-lateralisation",
+        "fmri-bold-signal",
+        "distributed-brain-networks",
+        "brain-mapping-frontier"
+      ]
+    },
+    {
       "concept": "gdp-three-ways",
       "page": "where-money-comes-from",
       "taughtBy": [
@@ -4628,6 +5063,105 @@
       "page": "moon-phases",
       "taughtBy": [
         "moon-phases"
+      ]
+    },
+    {
+      "concept": "lock-chamber-cycle",
+      "page": "buoyancy-archimedes",
+      "taughtBy": [
+        "buoyancy-archimedes"
+      ]
+    },
+    {
+      "concept": "lock-chamber-cycle",
+      "page": "why-ships-float",
+      "taughtBy": [
+        "displacement-draught",
+        "metacentric-height",
+        "righting-arm-curve",
+        "free-surface-effect",
+        "watertight-subdivision",
+        "progressive-flooding",
+        "ship-stability-frontier"
+      ]
+    },
+    {
+      "concept": "water-per-lockage",
+      "page": "why-ships-float",
+      "taughtBy": [
+        "displacement-draught",
+        "metacentric-height",
+        "righting-arm-curve",
+        "free-surface-effect",
+        "watertight-subdivision",
+        "progressive-flooding",
+        "ship-stability-frontier"
+      ]
+    },
+    {
+      "concept": "mitre-gate-force",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "mitre-gate-force",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "water-saving-basins",
+      "page": "how-tap-water-reaches-you",
+      "taughtBy": [
+        "coagulation-flocculation",
+        "settling-velocity-stokes",
+        "disinfection-ct-value",
+        "residual-chlorine",
+        "water-tower-pressure-head",
+        "pipe-network-leakage",
+        "drinking-water-frontier"
+      ]
+    },
+    {
+      "concept": "ship-lift",
+      "page": "how-elevators-work",
+      "taughtBy": [
+        "elevator-counterweight",
+        "traction-sheave-capstan",
+        "overspeed-governor-safety-gear",
+        "hoist-rope-length-limit",
+        "elevator-dispatch",
+        "elevator-frontier"
+      ]
+    },
+    {
+      "concept": "ship-lift",
+      "page": "buoyancy-archimedes",
+      "taughtBy": [
+        "buoyancy-archimedes"
+      ]
+    },
+    {
+      "concept": "canal-frontier",
+      "page": "why-ships-float",
+      "taughtBy": [
+        "displacement-draught",
+        "metacentric-height",
+        "righting-arm-curve",
+        "free-surface-effect",
+        "watertight-subdivision",
+        "progressive-flooding",
+        "ship-stability-frontier"
       ]
     },
     {
@@ -8941,6 +9475,134 @@
         "diet-trials-low-carb-low-fat",
         "glp1-weight-loss-drugs",
         "weight-loss-frontier"
+      ]
+    },
+    {
+      "concept": "weave-structures",
+      "page": "which-shapes-tile-a-floor",
+      "taughtBy": [
+        "tessellation-angle-condition",
+        "pentagon-tilings",
+        "wallpaper-groups",
+        "crystallographic-restriction",
+        "penrose-tiling-aperiodic",
+        "quasicrystals-girih",
+        "aperiodic-monotile",
+        "tiling-frontier"
+      ]
+    },
+    {
+      "concept": "weave-structures",
+      "page": "symmetry-rotation",
+      "taughtBy": [
+        "symmetry"
+      ]
+    },
+    {
+      "concept": "bias-shear",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "bias-shear",
+      "page": "how-paper-folds",
+      "taughtBy": [
+        "paper-fold-length-loss",
+        "crease-plastic-memory",
+        "flat-fold-vertex-conditions",
+        "rigid-map-fold",
+        "origami-cubic-construction",
+        "origami-frontier"
+      ]
+    },
+    {
+      "concept": "knit-loop-mechanics",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "knit-loop-mechanics",
+      "page": "what-plastic-is",
+      "taughtBy": [
+        "polymerisation-chain-growth",
+        "glass-transition-crystallinity",
+        "resin-identification-code",
+        "plastic-persistence",
+        "microplastics-measurement-health",
+        "recycling-yield-downcycling",
+        "plastics-frontier"
+      ]
+    },
+    {
+      "concept": "ladder-unravelling",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "stockinette-curl",
+      "page": "how-paper-folds",
+      "taughtBy": [
+        "paper-fold-length-loss",
+        "crease-plastic-memory",
+        "flat-fold-vertex-conditions",
+        "rigid-map-fold",
+        "origami-cubic-construction",
+        "origami-frontier"
+      ]
+    },
+    {
+      "concept": "jacquard-pattern-control",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "jacquard-pattern-control",
+      "page": "how-everything-becomes-bits",
+      "taughtBy": [
+        "bits-name-things",
+        "hexadecimal-notation",
+        "character-encoding-mojibake",
+        "unicode-utf8",
+        "bitmap-pixels-channels",
+        "bits-need-interpretation",
+        "encoding-frontier-2026"
+      ]
+    },
+    {
+      "concept": "jacquard-pattern-control",
+      "page": "why-the-industrial-revolution-started-in-britain",
+      "taughtBy": [
+        "malthusian-trap",
+        "high-wage-induced-innovation",
+        "industrial-enlightenment",
+        "great-divergence-britain-china",
+        "steam-engine-duty-efficiency",
+        "industrial-revolution-explanations"
+      ]
+    },
+    {
+      "concept": "textile-frontier",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
       ]
     },
     {
@@ -13644,6 +14306,110 @@
       "page": "carbon-cycle",
       "taughtBy": [
         "carbon-cycle"
+      ]
+    },
+    {
+      "concept": "hydraulic-gradient",
+      "page": "how-tap-water-reaches-you",
+      "taughtBy": [
+        "coagulation-flocculation",
+        "settling-velocity-stokes",
+        "disinfection-ct-value",
+        "residual-chlorine",
+        "water-tower-pressure-head",
+        "pipe-network-leakage",
+        "drinking-water-frontier"
+      ]
+    },
+    {
+      "concept": "hydraulic-gradient",
+      "page": "where-wastewater-goes",
+      "taughtBy": [
+        "sewer-trap-gravity-flow",
+        "activated-sludge",
+        "nutrient-removal-eutrophication",
+        "river-oxygen-sag",
+        "septic-tank-sanitation",
+        "what-not-to-flush",
+        "wastewater-frontier"
+      ]
+    },
+    {
+      "concept": "ancient-levelling",
+      "page": "how-the-pyramids-were-built",
+      "taughtBy": [
+        "pyramid-river-logistics",
+        "sledge-wet-sand-friction",
+        "pyramid-ramp-designs",
+        "pyramid-alignment-levelling",
+        "pyramid-workforce-evidence",
+        "pyramid-labour-arithmetic",
+        "pyramid-frontier"
+      ]
+    },
+    {
+      "concept": "inverted-siphon",
+      "page": "how-tap-water-reaches-you",
+      "taughtBy": [
+        "coagulation-flocculation",
+        "settling-velocity-stokes",
+        "disinfection-ct-value",
+        "residual-chlorine",
+        "water-tower-pressure-head",
+        "pipe-network-leakage",
+        "drinking-water-frontier"
+      ]
+    },
+    {
+      "concept": "open-channel-flow",
+      "page": "where-wastewater-goes",
+      "taughtBy": [
+        "sewer-trap-gravity-flow",
+        "activated-sludge",
+        "nutrient-removal-eutrophication",
+        "river-oxygen-sag",
+        "septic-tank-sanitation",
+        "what-not-to-flush",
+        "wastewater-frontier"
+      ]
+    },
+    {
+      "concept": "open-channel-flow",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
+      ]
+    },
+    {
+      "concept": "aqueduct-carbonate",
+      "page": "how-tap-water-reaches-you",
+      "taughtBy": [
+        "coagulation-flocculation",
+        "settling-velocity-stokes",
+        "disinfection-ct-value",
+        "residual-chlorine",
+        "water-tower-pressure-head",
+        "pipe-network-leakage",
+        "drinking-water-frontier"
+      ]
+    },
+    {
+      "concept": "aqueduct-frontier",
+      "page": "how-the-pyramids-were-built",
+      "taughtBy": [
+        "pyramid-river-logistics",
+        "sledge-wet-sand-friction",
+        "pyramid-ramp-designs",
+        "pyramid-alignment-levelling",
+        "pyramid-workforce-evidence",
+        "pyramid-labour-arithmetic",
+        "pyramid-frontier"
       ]
     },
     {
@@ -25846,6 +26612,75 @@
       ]
     },
     {
+      "concept": "justified-true-belief",
+      "page": "are-we-living-in-a-simulation",
+      "taughtBy": [
+        "simulation-trilemma",
+        "bland-indifference",
+        "sleeping-beauty-problem",
+        "brain-in-a-vat",
+        "semantic-externalism-reply",
+        "simulation-frontier"
+      ]
+    },
+    {
+      "concept": "gettier-case",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "no-false-lemmas",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "fake-barn-luck",
+      "page": "probability-frequency",
+      "taughtBy": [
+        "probability-vs-frequency"
+      ]
+    },
+    {
+      "concept": "sensitivity-and-safety",
+      "page": "are-we-living-in-a-simulation",
+      "taughtBy": [
+        "simulation-trilemma",
+        "bland-indifference",
+        "sleeping-beauty-problem",
+        "brain-in-a-vat",
+        "semantic-externalism-reply",
+        "simulation-frontier"
+      ]
+    },
+    {
+      "concept": "analysis-of-knowledge-frontier",
+      "page": "what-is-the-trolley-problem",
+      "taughtBy": [
+        "trolley-problem-variants",
+        "act-rule-consequentialism",
+        "means-side-effect-distinction",
+        "moral-intuition-surveys",
+        "thought-experiment-method",
+        "ethics-of-machines-frontier"
+      ]
+    },
+    {
       "concept": "nominal-vs-effective-rate",
       "page": "compound-interest",
       "taughtBy": [
@@ -29167,6 +30002,62 @@
       ]
     },
     {
+      "concept": "early-reflections",
+      "page": "sound-waves",
+      "taughtBy": [
+        "sound-waves"
+      ]
+    },
+    {
+      "concept": "early-reflections",
+      "page": "interference",
+      "taughtBy": [
+        "interference"
+      ]
+    },
+    {
+      "concept": "reverberation-time",
+      "page": "lti-systems",
+      "taughtBy": [
+        "impulse",
+        "lti"
+      ]
+    },
+    {
+      "concept": "reverberation-time",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "sabine-eyring-limits",
+      "page": "monte-carlo",
+      "taughtBy": [
+        "montecarlo"
+      ]
+    },
+    {
+      "concept": "lateral-reflection-spaciousness",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "audience-absorption",
+      "page": "how-noise-cancelling-works",
+      "taughtBy": [
+        "active-noise-cancellation",
+        "cancellation-delay-limit",
+        "feedback-waterbed",
+        "adaptive-filter-lms",
+        "passive-isolation-voices",
+        "transparency-mode",
+        "noise-cancelling-frontier"
+      ]
+    },
+    {
       "concept": "cement-hydration",
       "page": "reaction-rates",
       "taughtBy": [
@@ -30325,6 +31216,107 @@
       "page": "carnot-cycle",
       "taughtBy": [
         "carnot-cycle"
+      ]
+    },
+    {
+      "concept": "hair-as-a-timeline",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "follicular-pigment-cycle",
+      "page": "how-cells-divide",
+      "taughtBy": [
+        "cell-cycle-phases",
+        "spindle-search-capture",
+        "spindle-checkpoint",
+        "mitosis-stages",
+        "cyclin-cdk-switch",
+        "tissue-renewal-balance",
+        "cell-division-frontier"
+      ]
+    },
+    {
+      "concept": "melanocyte-stem-cell-store",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "melanocyte-stem-cell-store",
+      "page": "how-cells-divide",
+      "taughtBy": [
+        "cell-cycle-phases",
+        "spindle-search-capture",
+        "spindle-checkpoint",
+        "mitosis-stages",
+        "cyclin-cdk-switch",
+        "tissue-renewal-balance",
+        "cell-division-frontier"
+      ]
+    },
+    {
+      "concept": "stress-and-pigment-loss",
+      "page": "what-stress-does",
+      "taughtBy": [
+        "hpa-axis-cortisol-feedback",
+        "arousal-performance-inverted-u",
+        "allostatic-load",
+        "controllability-learned-helplessness",
+        "challenge-threat-appraisal",
+        "social-gradient-health",
+        "stress-research-frontier"
+      ]
+    },
+    {
+      "concept": "overnight-white-hair",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "greying-reversal",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "hair-pigment-frontier",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
       ]
     },
     {
@@ -31874,6 +32866,127 @@
         "structural-dynamics-damping",
         "safety-factor-fatigue",
         "structures-frontier"
+      ]
+    },
+    {
+      "concept": "confounded-evidence-drives-play",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "instruction-narrows-exploration",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "unusual-rule-advantage",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "wide-search-in-childhood",
+      "page": "bandit-arms",
+      "taughtBy": [
+        "bandit-arms"
+      ]
+    },
+    {
+      "concept": "wide-search-in-childhood",
+      "page": "can-children-wait",
+      "taughtBy": [
+        "delay-of-gratification-task",
+        "marshmallow-replication",
+        "rational-waiting-trust",
+        "executive-function-components",
+        "self-control-culture",
+        "executive-function-training-transfer",
+        "self-control-frontier"
+      ]
+    },
+    {
+      "concept": "pretend-play-evidence",
+      "page": "why-children-draw-that-way",
+      "taughtBy": [
+        "scribble-to-shape",
+        "tadpole-figure",
+        "intellectual-visual-realism",
+        "dual-representation-symbols",
+        "hand-and-planning-drawing",
+        "drawing-as-test-validity",
+        "drawing-development-frontier"
+      ]
+    },
+    {
+      "concept": "pretend-play-evidence",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "guided-play-evidence",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "guided-play-evidence",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "play-research-frontier",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "play-research-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
       ]
     },
     {
@@ -35592,95 +36705,95 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 5177191,
+  "sizeBytes": 5297268,
   "questionsBytes": 173006,
-  "combinedBytes": 5350197,
-  "indexBytes": 100332,
+  "combinedBytes": 5470274,
+  "indexBytes": 102834,
   "chunkBytes": {
     "math.nodes": 81985,
     "math.edges": 243898,
     "math.questions": 36438,
-    "waves.nodes": 166934,
-    "waves.edges": 279861,
+    "waves.nodes": 175760,
+    "waves.edges": 293397,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 98418,
     "circuits.questions": 12351,
-    "systems.nodes": 95361,
-    "systems.edges": 194911,
+    "systems.nodes": 99838,
+    "systems.edges": 200485,
     "systems.questions": 21577,
-    "measurement.nodes": 125312,
-    "measurement.edges": 350600,
+    "measurement.nodes": 129004,
+    "measurement.edges": 362100,
     "measurement.questions": 30126,
     "matter.nodes": 132976,
-    "matter.edges": 151039,
+    "matter.edges": 151570,
     "matter.questions": 7898,
-    "life.nodes": 266592,
-    "life.edges": 270135,
+    "life.nodes": 291659,
+    "life.edges": 298187,
     "life.questions": 2806,
     "earth.nodes": 112655,
     "earth.edges": 161659,
     "earth.questions": 6822,
     "computing.nodes": 515624,
-    "computing.edges": 501797,
+    "computing.edges": 503096,
     "computing.questions": 2766,
-    "society.nodes": 504582,
-    "society.edges": 672187,
+    "society.nodes": 509711,
+    "society.edges": 679558,
     "society.questions": 3743,
     "tech.nodes": 90041,
-    "tech.edges": 153614,
+    "tech.edges": 155048,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3598,
-    "titles.zh.waves": 7037,
+    "titles.zh.waves": 7423,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 4294,
-    "titles.zh.measurement": 6783,
+    "titles.zh.systems": 4425,
+    "titles.zh.measurement": 7032,
     "titles.zh.matter": 6350,
-    "titles.zh.life": 13084,
+    "titles.zh.life": 14470,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 22968,
+    "titles.zh.society": 23118,
     "titles.zh.tech": 4325,
     "titles.en.math": 4262,
-    "titles.en.waves": 8316,
+    "titles.en.waves": 8807,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 5175,
-    "titles.en.measurement": 7562,
+    "titles.en.systems": 5324,
+    "titles.en.measurement": 7806,
     "titles.en.matter": 7629,
-    "titles.en.life": 15887,
+    "titles.en.life": 17481,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 26609,
+    "titles.en.society": 26786,
     "titles.en.tech": 5175
   },
   "titleBytes": {
     "titles.zh.math": 3598,
-    "titles.zh.waves": 7037,
+    "titles.zh.waves": 7423,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 4294,
-    "titles.zh.measurement": 6783,
+    "titles.zh.systems": 4425,
+    "titles.zh.measurement": 7032,
     "titles.zh.matter": 6350,
-    "titles.zh.life": 13084,
+    "titles.zh.life": 14470,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 22968,
+    "titles.zh.society": 23118,
     "titles.zh.tech": 4325,
     "titles.en.math": 4262,
-    "titles.en.waves": 8316,
+    "titles.en.waves": 8807,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 5175,
-    "titles.en.measurement": 7562,
+    "titles.en.systems": 5324,
+    "titles.en.measurement": 7806,
     "titles.en.matter": 7629,
-    "titles.en.life": 15887,
+    "titles.en.life": 17481,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 26609,
+    "titles.en.society": 26786,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 127787
+  "upfrontBytes": 130289
 }

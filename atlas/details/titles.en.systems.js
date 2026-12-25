@@ -16,6 +16,7 @@ Elevator counterweight: the motor lifts only the difference
 Enzymes: biological catalysts
 Gravity and orbits
 Two accounts of lift: pressure difference and downward momentum
+The lock cycle
 PID control · present, past and trend
 Pulse ranging: time the echo, get the distance
 The rocket equation and delta-v
@@ -37,6 +38,7 @@ Steering trail and fork angle
 The traction sheave and the capstan equation
 Face pressure in tunnelling
 The water–cement ratio: spare water turns into pores
+Water used per lockage
 Curing concrete: why it is kept wet
 Countersteering
 Euler buckling: slender struts bend before they crush
@@ -45,6 +47,7 @@ Gravity turn and ascent losses
 Immersed tubes and pressure-closed joints
 Why JPEG stores colour more coarsely
 Leaning instability
+Forces in a mitre gate
 Overspeed governor and safety gear: what stops a falling elevator
 Printed parts are weaker across layers
 Swept pulses, pulse compression and FMCW
@@ -57,6 +60,7 @@ Continuous welded rail
 Free surface effect
 How tall can an elevator be? A rope must hold itself first
 Lift-to-drag ratio, two kinds of drag and glide ratio
+Lock flights
 Far or fast: the Doppler dilemma
 Reinforced concrete: concrete takes the squeeze, steel the pull
 Righting a building by soil extraction
@@ -78,6 +82,7 @@ Open questions about the Tower of Pisa (2026)
 Self-weight and the limit on span: the square–cube law applied to bridges
 Track ballast and slab track
 Ground settlement above tunnels
+Water-saving basins
 Watertight compartments
 Front brake and pitchover
 The economics of reusable rockets
@@ -90,10 +95,12 @@ Magnetic levitation
 Progressive flooding: how the Titanic sank
 Resin and powder printing
 Roman concrete and lime clasts: can it heal itself?
+Ship lift
 Bridge vibration: damping, tuned mass dampers and negative damping
 Undersea tunnels under construction (2026)
 Open questions in 3D printing
 Open questions about bicycles (2026)
+Open questions about locks and canals (2026)
 The frontier of low-carbon cement (December 2026)
 The frontier of earthquake engineering (December 2026): usable right after
 The future of aircraft (2026)

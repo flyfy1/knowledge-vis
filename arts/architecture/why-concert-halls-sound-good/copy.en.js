@@ -335,12 +335,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
   "site.crumb.sub": "Architecture",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../music/how-instruments-make-sound/\">How Do Instruments Make Sound? Strings, Pipes and Drums</a>: <a href=\"../../music/how-instruments-make-sound/#ch4\">its chapter 4</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.2": "<a href=\"../../../physics/waves/sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../../../physics/waves/sound-waves/#step4\">its step 4</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.3": "<a href=\"../../../signal/systems/lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../../../signal/systems/lti-systems/#step6\">its step 6</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">its chapter 6</a> → <a href=\"#ch9\">this page chapter 9</a>; <a href=\"../../../tech/home/how-noise-cancelling-works/#ch8\">its chapter 8</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../physics/waves/sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>",
-  "site.rel.2": "<a href=\"../../../physics/waves/interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/lti-systems/\">Impulse & LTI · Slap the System</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/monte-carlo/\">Monte Carlo · Counting π with Scattered Beans</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>",
-  "site.rel.7": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>"
+  "site.rel.1": "<a href=\"../../../physics/waves/interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/monte-carlo/\">Monte Carlo · Counting π with Scattered Beans</a>",
+  "site.rel.4": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>"
 };

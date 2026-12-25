@@ -38,6 +38,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch5.limit",
+   "to": "how-knitting-and-weaving-work",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch6.p3",
    "to": "why-atoms-stick-together",
    "anchor": "ch4"
@@ -64,6 +69,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-knitting-and-weaving-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch5"
+    }
+   ]
+  },
   {
    "from": "how-paper-folds",
    "links": [

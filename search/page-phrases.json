@@ -52,5 +52,14 @@
   "health/evidence/why-people-are-taller-than-before/": ["为什么现在的人比以前高", "why are people taller than before", "荷兰人为什么那么高", "古人身高一般多少", "how tall were people in ancient times", "人会一直长高吗", "will humans keep getting taller"],
   "arts/film/how-green-screen-works/": ["抠像", "chroma key", "蓝幕", "blue screen", "钠黄光", "sodium vapor process", "LED虚拟拍摄", "virtual production LED wall"],
   "arts/story/what-makes-a-story-suspenseful/": ["悬念", "suspense", "悬念的悖论", "paradox of suspense"],
-  "philosophy/reasoning/what-is-the-raven-paradox/": ["亨佩尔悖论", "paradox of confirmation"]
+  "philosophy/reasoning/what-is-the-raven-paradox/": ["亨佩尔悖论", "paradox of confirmation"],
+  "arts/architecture/why-concert-halls-sound-good/": ["reverb", "音乐厅声学", "echo vs reverberation", "鞋盒式音乐厅", "shoebox concert hall", "葡萄园式音乐厅", "vineyard concert hall"],
+  "health/body/why-hair-turns-grey/": ["白头发", "grey hair", "gray hair"],
+  "arts/craft/how-knitting-and-weaving-work/": ["编织", "针织起源", "origin of knitting"],
+  "psychology/individual/do-job-interviews-predict-performance/": ["面试准不准", "面试靠谱吗"],
+  "engineering/ships/how-canal-locks-work/": ["how do canal locks work"],
+  "history/technology/how-roman-aqueducts-worked/": ["罗马水道", "roman aqueduct", "罗马引水渠"],
+  "philosophy/reasoning/when-is-a-true-belief-knowledge/": ["盖梯尔问题", "什么是知识", "what is knowledge", "epistemology"],
+  "childhood/mind/how-a-young-brain-grows/": ["大脑发育", "brain development"],
+  "childhood/learning/why-play-is-learning/": ["玩中学", "learning through play", "玩是学习吗"]
 }

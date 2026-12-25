@@ -6,9 +6,23 @@
    "from": "s2e",
    "to": "how-noise-cancelling-works",
    "anchor": "ch7"
+  },
+  {
+   "from": "s6note",
+   "to": "why-concert-halls-sound-good",
+   "anchor": "ch9"
   }
  ],
  "backlinks": [
+  {
+   "from": "why-concert-halls-sound-good",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step6"
+    }
+   ]
+  },
   {
    "from": "inverted-pendulum",
    "links": [

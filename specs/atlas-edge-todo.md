@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4727 linked page pairs · 2897 covered by an atlas edge · 151 with no concept on one side · **1679 to do**.
+4727 linked page pairs · 2981 covered by an atlas edge · 14 with no concept on one side · **1732 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1868,6 +1868,26 @@ anchor; a link to the page top has no anchor).
 
 - `how-brunelleschis-dome-was-built#ch10` → `how-buildings-survive-earthquakes#ch5`: masonry-dome-frontier → soft-storey-mechanism
 
+## 音乐厅的声音为什么好听？混响、侧墙和鞋盒 / Why Do Concert Halls Sound Good? Reverberation and Side Walls → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
+
+- `why-concert-halls-sound-good#ch1` → `interference#step1`: early-reflections → interference
+
+## 音乐厅的声音为什么好听？混响、侧墙和鞋盒 / Why Do Concert Halls Sound Good? Reverberation and Side Walls → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
+
+- `why-concert-halls-sound-good#ch2` → `convolution#step5`
+
+## 音乐厅的声音为什么好听？混响、侧墙和鞋盒 / Why Do Concert Halls Sound Good? Reverberation and Side Walls → 驻波：形成、波节与波腹、公式和常见例子 / Standing Waves: Nodes, Antinodes, Equations and Examples
+
+- `why-concert-halls-sound-good#ch3` → `standing-wave`: reverberation-time, sabine-eyring-limits → ?
+
+## 音乐厅的声音为什么好听？混响、侧墙和鞋盒 / Why Do Concert Halls Sound Good? Reverberation and Side Walls → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `why-concert-halls-sound-good#ch3` → `exponents-logarithms`: reverberation-time, sabine-eyring-limits → ?
+
+## 音乐厅的声音为什么好听？混响、侧墙和鞋盒 / Why Do Concert Halls Sound Good? Reverberation and Side Walls → 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums
+
+- `why-concert-halls-sound-good#ch6` → `how-instruments-make-sound#ch4`: lateral-reflection-spaciousness → piano-hammer-action
+
 ## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 一部手机里的十个道理 / Ten Ideas Inside One Phone
 
 - `how-paint-colours-mix#ch1` → `inside-a-phone#screen`: ? → metamerism-rgb-subpixels
@@ -1895,6 +1915,26 @@ anchor; a link to the page top has no anchor).
 ## 颜色到底是什么 / What Colour Is → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
 - `what-colour-is#ch7` → `reflection-refraction#step2`: pigment-structural-colour → ?
+
+## 针织和梭织有什么区别？T 恤为什么能拉长 / Knitting vs Weaving: Why T-Shirts Stretch and Jeans Don't → 对称与旋转 · 对折与转圈 / Symmetry & Rotation · Folding and Turning
+
+- `how-knitting-and-weaving-work#ch3` → `symmetry-rotation#step3`: weave-structures → ?
+
+## 针织和梭织有什么区别？T 恤为什么能拉长 / Knitting vs Weaving: Why T-Shirts Stretch and Jeans Don't → 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean?
+
+- `how-knitting-and-weaving-work#ch7` → `what-plastic-is#ch2`: ladder-unravelling → polymerisation-chain-growth
+
+## 针织和梭织有什么区别？T 恤为什么能拉长 / Knitting vs Weaving: Why T-Shirts Stretch and Jeans Don't → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+- `how-knitting-and-weaving-work#ch10` → `how-carbon-dating-works#ch1`: ? → radiocarbon-exchange-clock
+
+## 针织和梭织有什么区别？T 恤为什么能拉长 / Knitting vs Weaving: Why T-Shirts Stretch and Jeans Don't → 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
+
+- `how-knitting-and-weaving-work#ch10` → `why-the-industrial-revolution-started-in-britain#ch9`
+
+## 针织和梭织有什么区别？T 恤为什么能拉长 / Knitting vs Weaving: Why T-Shirts Stretch and Jeans Don't → 一张纸最多能对折几次：折纸里的数学 / How Many Times Can You Fold a Piece of Paper? The Math of Origami
+
+- `how-knitting-and-weaving-work#ch12` → `how-paper-folds#ch4`: ? → crease-plastic-memory
 
 ## 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
 
@@ -1944,6 +1984,10 @@ anchor; a link to the page top has no anchor).
 ## 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums → 黑胶唱片原理：唱片为什么能发出声音？ / How Do Vinyl Records Work? One Groove, a Whole Band
 
 - `how-instruments-make-sound#ch1` → `how-vinyl-records-work#ch2`: ? → groove-modulation
+
+## 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums → 音乐厅的声音为什么好听？混响、侧墙和鞋盒 / Why Do Concert Halls Sound Good? Reverberation and Side Walls
+
+- `how-instruments-make-sound#ch4` → `why-concert-halls-sound-good#ch6`: piano-hammer-action → lateral-reflection-spaciousness
 
 ## 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums → 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
 
@@ -2176,6 +2220,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-genes-become-traits#ch7` → `how-evolution-works#ch1`: heritability → ?
 
+## 基因是怎么决定性状的 / How Genes Become Traits → 头发为什么会变白？能不能变回去 / Why Does Hair Turn Grey, and Can It Turn Back?
+
+- `how-genes-become-traits#ch7` → `why-hair-turns-grey#ch8`: heritability → ?
+
 ## 进化是怎么发生的 / How Evolution Works → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
 
 - `how-evolution-works` → `dna-replication#step1`
@@ -2256,6 +2304,10 @@ anchor; a link to the page top has no anchor).
 ## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → VSEPR 模型与分子的空间构型：形状表、键角与判断方法 / Molecular Geometry: VSEPR Chart, Shapes and Bond Angles
 
 - `what-plastic-is#ch1` → `molecular-shapes#step0`: ? → molecular-shapes
+
+## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → 针织和梭织有什么区别？T 恤为什么能拉长 / Knitting vs Weaving: Why T-Shirts Stretch and Jeans Don't
+
+- `what-plastic-is#ch2` → `how-knitting-and-weaving-work#ch7`: polymerisation-chain-growth → ladder-unravelling
 
 ## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → 随机游走与布朗运动 / Random Walks and Brownian Motion
 
@@ -2469,6 +2521,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-children-learn-to-talk#ch7` → `how-children-learn-to-read#ch6`: ? → learning-chinese-characters
 
+## 孩子是怎么学会说话的 / How Children Learn to Talk → 小孩的大脑是怎么长的？ / How Does a Young Brain Grow?
+
+- `how-children-learn-to-talk#ch8` → `how-a-young-brain-grows#ch4`: ? → critical-vs-sensitive-period
+
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
 
 - `how-children-learn-to-talk#ch8` → `how-attachment-works#ch7`: ? → attachment-stability-prototype
@@ -2495,6 +2551,14 @@ anchor; a link to the page top has no anchor).
 ## 孩子的画为什么是那个样子？ / Why Do Children Draw That Way? → 管教：什么真的管用 / Discipline: What Actually Works
 
 - `why-children-draw-that-way#ch10` → `discipline-that-works#ch8`
+
+## 玩真的是在学习吗？没人教的时候，孩子学到什么 / Is Play Really Learning? What Children Find Out When Nobody Teaches Them → 夸孩子有用吗？大试验之后的表扬和成长型思维 / Does Praise Help Children? The Growth Mindset After the Big Trials
+
+- `why-play-is-learning#ch8` → `does-praise-help-children#ch10`: guided-play-evidence → praise-research-frontier
+
+## 玩真的是在学习吗？没人教的时候，孩子学到什么 / Is Play Really Learning? What Children Find Out When Nobody Teaches Them → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
+
+- `why-play-is-learning#ch11` → `what-keeps-us-going#ch1`: ? → intrinsic-extrinsic-motivation
 
 ## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
 
@@ -2526,6 +2590,10 @@ anchor; a link to the page top has no anchor).
 
 - `can-children-wait#ch5` → `how-attachment-works#ch3`: rational-waiting-trust → strange-situation-patterns
 
+## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 玩真的是在学习吗？没人教的时候，孩子学到什么 / Is Play Really Learning? What Children Find Out When Nobody Teaches Them
+
+- `can-children-wait#ch6` → `why-play-is-learning#ch7`: executive-function-components → pretend-play-evidence
+
 ## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
 
 - `can-children-wait#ch7` → `why-we-go-along`: self-control-culture → ?
@@ -2550,6 +2618,43 @@ anchor; a link to the page top has no anchor).
 
 - `does-birth-order-shape-personality#ch8` → `how-children-read-minds#ch9`: only-child-stereotype → ?
 
+## 小孩的大脑是怎么长的？ / How Does a Young Brain Grow? → 过拟合 / Overfitting
+
+- `how-a-young-brain-grows#ch2` → `overfitting#step0`: synapse-overproduction-pruning → ?
+
+## 小孩的大脑是怎么长的？ / How Does a Young Brain Grow? → 孩子是怎么学会说话的 / How Children Learn to Talk
+
+- `how-a-young-brain-grows#ch4` → `how-children-learn-to-talk#ch8`: critical-vs-sensitive-period → ?
+- `how-a-young-brain-grows#ch4` → `how-children-learn-to-talk#ch6`: critical-vs-sensitive-period → bilingual-first-language-acquisition
+
+## 小孩的大脑是怎么长的？ / How Does a Young Brain Grow? → 孩子是怎么学会认字和阅读的？ / How Do Children Learn to Read?
+
+- `how-a-young-brain-grows#ch4` → `how-children-learn-to-read#ch1`: critical-vs-sensitive-period → phonemic-awareness
+
+## 小孩的大脑是怎么长的？ / How Does a Young Brain Grow? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
+
+- `how-a-young-brain-grows#ch5` → `eye-vision#step0`: ocular-dominance-competition → ?
+
+## 小孩的大脑是怎么长的？ / How Does a Young Brain Grow? → 新生儿能看见什么？ / What Can Newborns See?
+
+- `how-a-young-brain-grows#ch5` → `what-newborns-can-see#ch9`: ocular-dominance-competition → vision-maturation-age
+
+## 小孩的大脑是怎么长的？ / How Does a Young Brain Grow? → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
+
+- `how-a-young-brain-grows#ch6` → `how-attachment-works#ch8`
+
+## 小孩的大脑是怎么长的？ / How Does a Young Brain Grow? → 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained
+
+- `how-a-young-brain-grows#ch11` → `why-we-cannot-remember-being-babies#ch5`: ? → neurogenesis-forgetting
+
+## 小孩的大脑是怎么长的？ / How Does a Young Brain Grow? → 神经网络到底是什么 / What Is a Neural Network?
+
+- `how-a-young-brain-grows#ch11` → `what-a-neural-network-is#ch8`
+
+## 小孩的大脑是怎么长的？ / How Does a Young Brain Grow? → 一条健康新闻该信几分 / How to Read a Medical Study
+
+- `how-a-young-brain-grows#ch11` → `how-to-read-a-medical-study`
+
 ## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 反馈控制 · 先看差多少，再决定推多少 / Feedback Control · See the Error, Then Act
 
 - `how-attachment-works#ch2` → `pid-control#step1`: secure-base-control-loop → pid-controller
@@ -2569,6 +2674,10 @@ anchor; a link to the page top has no anchor).
 ## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained
 
 - `how-attachment-works#ch7` → `why-we-cannot-remember-being-babies#ch11`: attachment-stability-prototype → ?
+
+## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 小孩的大脑是怎么长的？ / How Does a Young Brain Grow?
+
+- `how-attachment-works#ch8` → `how-a-young-brain-grows#ch6`
 
 ## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 孩子是怎么学会说话的 / How Children Learn to Talk
 
@@ -2686,6 +2795,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-cannot-remember-being-babies#ch2` → `why-babies-love-peekaboo#ch4`: infant-episodic-encoding → ?
 
+## 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained → 小孩的大脑是怎么长的？ / How Does a Young Brain Grow?
+
+- `why-we-cannot-remember-being-babies#ch5` → `how-a-young-brain-grows#ch1`: neurogenesis-forgetting → ?
+
 ## 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
 
 - `why-we-cannot-remember-being-babies#ch11` → `how-attachment-works#ch8`
@@ -2702,6 +2815,14 @@ anchor; a link to the page top has no anchor).
 ## 管教：什么真的管用 / Discipline: What Actually Works → 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1?
 
 - `discipline-that-works#ch6` → `genetics-probability#step1`: physical-punishment-evidence → mendelian-inheritance
+
+## 夸孩子有用吗？大试验之后的表扬和成长型思维 / Does Praise Help Children? The Growth Mindset After the Big Trials → 孩子的画为什么是那个样子？ / Why Do Children Draw That Way?
+
+- `does-praise-help-children#ch7` → `why-children-draw-that-way#ch10`: person-vs-process-praise → ?
+
+## 夸孩子有用吗？大试验之后的表扬和成长型思维 / Does Praise Help Children? The Growth Mindset After the Big Trials → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
+
+- `does-praise-help-children#ch7` → `what-keeps-us-going#ch6`: person-vs-process-praise → overjustification-crowding-out
 
 ## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones
 
@@ -4097,6 +4218,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-concrete-hardens#ch8` → `why-salt-melts-ice#ch9`: concrete-carbonation-corrosion → ?
 
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 古罗马水渠是怎么把水引进城的？ / How Did Roman Aqueducts Work?
+
+- `why-concrete-hardens#ch9` → `how-roman-aqueducts-worked#ch4`: roman-concrete-lime-clasts → ?
+
 ## 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev → 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric
 
 - `how-trains-stay-on-track#ch3` → `how-an-engine-moves-a-car#ch4`: ? → gearbox-torque-wheel-force
@@ -4104,6 +4229,18 @@ anchor; a link to the page top has no anchor).
 ## 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
 
 - `how-trains-stay-on-track#ch5` → `resonance#step3`: hunting-oscillation → resonance
+
+## 船闸是怎么把船"抬"上去的？ / How Do Canal Locks Work? → 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood?
+
+- `how-canal-locks-work#ch4` → `how-tunnels-are-built-underwater#ch6`: mitre-gate-force → immersed-tube-joint
+
+## 船闸是怎么把船"抬"上去的？ / How Do Canal Locks Work? → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
+
+- `how-canal-locks-work#ch5` → `how-fluids-flow#ch3`: ? → bernoulli-principle
+
+## 船闸是怎么把船"抬"上去的？ / How Do Canal Locks Work? → 自来水是怎么来的，能直接喝吗 / How Water Treatment and Water Towers Work: From River to Tap
+
+- `how-canal-locks-work#ch6` → `how-tap-water-reaches-you#ch6`: lock-flight → water-tower-pressure-head
 
 ## 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink? → 压强 / Pressure
 
@@ -4172,6 +4309,10 @@ anchor; a link to the page top has no anchor).
 ## 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
 
 - `how-tunnels-are-built-underwater#ch5` → `why-concrete-hardens#ch5`: ? → concrete-curing
+
+## 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood? → 船闸是怎么把船"抬"上去的？ / How Do Canal Locks Work?
+
+- `how-tunnels-are-built-underwater#ch6` → `how-canal-locks-work#ch4`: immersed-tube-joint → mitre-gate-force
 
 ## 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt? → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -4655,6 +4796,24 @@ anchor; a link to the page top has no anchor).
 
 - `what-sleep-does#ch11` → `how-habits-form#ch8`: insomnia-cbt-evidence → ?
 
+## 头发为什么会变白？能不能变回去 / Why Does Hair Turn Grey, and Can It Turn Back? → 人为什么会变老 / Why We Age
+
+- `why-hair-turns-grey#ch3` → `why-we-age#ch6`: follicular-pigment-cycle, melanocyte-stem-cell-store → ?
+
+## 头发为什么会变白？能不能变回去 / Why Does Hair Turn Grey, and Can It Turn Back? → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `why-hair-turns-grey#ch7` → `how-we-know-what-causes-what#ch1`: greying-reversal → confounding-causal-diagram
+- `why-hair-turns-grey#ch11` → `how-we-know-what-causes-what#ch6`: ? → statistical-power-replication
+
+## 头发为什么会变白？能不能变回去 / Why Does Hair Turn Grey, and Can It Turn Back? → 基因是怎么决定性状的 / How Genes Become Traits
+
+- `why-hair-turns-grey#ch8` → `how-genes-become-traits#ch7`: ? → heritability
+- `why-hair-turns-grey#ch8` → `how-genes-become-traits#ch5`: ? → polygenic-trait-bell-curve
+
+## 头发为什么会变白？能不能变回去 / Why Does Hair Turn Grey, and Can It Turn Back? → 一条健康新闻该信几分 / How to Read a Medical Study
+
+- `why-hair-turns-grey#ch11` → `how-to-read-a-medical-study#ch11`
+
 ## 蛀牙是怎么形成的：糖、酸和一直在修补的牙 / What Causes Cavities? How Teeth Dissolve and Repair Themselves → 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained
 
 - `why-teeth-decay#ch3` → `what-blood-pressure-means#ch9`: sugar-frequency-vs-amount → ?
@@ -4688,6 +4847,10 @@ anchor; a link to the page top has no anchor).
 ## 人为什么会变老 / Why We Age → 细胞是怎么分裂的 / How Cells Divide
 
 - `why-we-age#ch5` → `how-cells-divide#ch10`: ? → tissue-renewal-balance
+
+## 人为什么会变老 / Why We Age → 头发为什么会变白？能不能变回去 / Why Does Hair Turn Grey, and Can It Turn Back?
+
+- `why-we-age#ch6` → `why-hair-turns-grey#ch3`: ? → follicular-pigment-cycle, melanocyte-stem-cell-store
 
 ## 人为什么会变老 / Why We Age → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
@@ -4947,6 +5110,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-the-industrial-revolution-started-in-britain#ch7` → `thermodynamics#step3`: steam-engine-duty-efficiency → ?
 
+## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 针织和梭织有什么区别？T 恤为什么能拉长 / Knitting vs Weaving: Why T-Shirts Stretch and Jeans Don't
+
+- `why-the-industrial-revolution-started-in-britain#ch9` → `how-knitting-and-weaving-work#ch10`
+
 ## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
 
 - `how-carbon-dating-works#ch2` → `atomic-structure`
@@ -5019,6 +5186,18 @@ anchor; a link to the page top has no anchor).
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes
 
 - `why-dynasties-cycle#ch10` → `why-volcanoes-erupt#ch9`: state-collapse-frontier-2026 → ?
+
+## 古罗马水渠是怎么把水引进城的？ / How Did Roman Aqueducts Work? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `how-roman-aqueducts-worked#ch4` → `why-concrete-hardens#ch9`: ? → roman-concrete-lime-clasts
+
+## 古罗马水渠是怎么把水引进城的？ / How Did Roman Aqueducts Work? → 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built?
+
+- `how-roman-aqueducts-worked#ch5` → `how-brunelleschis-dome-was-built#ch2`: aqueduct-arcade → ?
+
+## 古罗马水渠是怎么把水引进城的？ / How Did Roman Aqueducts Work? → 船闸是怎么把船"抬"上去的？ / How Do Canal Locks Work?
+
+- `how-roman-aqueducts-worked#ch6` → `how-canal-locks-work#ch1`: inverted-siphon → lock-chamber-cycle
 
 ## 没有 GPS，古代水手怎么知道自己在哪里？纬度、经度和海上的钟 / How Did Sailors Find Longitude? Navigating Before GPS → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
@@ -5953,6 +6132,14 @@ anchor; a link to the page top has no anchor).
 
 - `what-is-the-raven-paradox#ch7` → `hypothesis-testing#step3`
 
+## 停了的钟也有对的时候：什么才算“知道” / When Is a True Belief Knowledge? The Gettier Problem Explained → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
+
+- `when-is-a-true-belief-knowledge#ch11` → `why-we-believe-wrong-things#ch5`: ? → illusory-truth-effect
+
+## 停了的钟也有对的时候：什么才算“知道” / When Is a True Belief Knowledge? The Gettier Problem Explained → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+- `when-is-a-true-belief-knowledge#ch11` → `how-science-decides#ch8`
+
 ## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
 - `which-came-first-chicken-or-egg#ch3` → `how-arguments-work#ch9`: definition-dependent-answer → ?
@@ -6519,6 +6706,22 @@ anchor; a link to the page top has no anchor).
 
 - `what-stress-does#ch10` → `what-a-smartwatch-can-measure#ch7`: stress-research-frontier → ?
 
+## 面试能看出一个人行不行吗？结构化面试改变了什么 / Do Job Interviews Predict Performance? What Structured Interviews Change → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
+
+- `do-job-interviews-predict-performance#ch2` → `why-we-believe-wrong-things#ch1`: ? → confirmation-bias
+
+## 面试能看出一个人行不行吗？结构化面试改变了什么 / Do Job Interviews Predict Performance? What Structured Interviews Change → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
+
+- `do-job-interviews-predict-performance#ch2` → `hypothesis-testing#step4`
+
+## 面试能看出一个人行不行吗？结构化面试改变了什么 / Do Job Interviews Predict Performance? What Structured Interviews Change → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `do-job-interviews-predict-performance#ch7` → `bayes-updating#step3`: rater-habit-in-interviews → ?
+
+## 面试能看出一个人行不行吗？结构化面试改变了什么 / Do Job Interviews Predict Performance? What Structured Interviews Change → 法院怎么判案：疑罪从无，以及两大法系的区别 / Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law
+
+- `do-job-interviews-predict-performance#ch7` → `how-courts-decide#ch7`: rater-habit-in-interviews → ?
+
 ## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
 
 - `what-tests-measure#ch1` → `what-standard-deviation-means#ch7`: iq-score-norms → ?
@@ -6555,6 +6758,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-tests-measure#ch11` → `what-a-frontier-model-takes#ch7`: psychological-testing-frontier → lora-finetuning, benchmark-noise
 
+## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 玩真的是在学习吗？没人教的时候，孩子学到什么 / Is Play Really Learning? What Children Find Out When Nobody Teaches Them
+
+- `what-keeps-us-going#ch1` → `why-play-is-learning#ch11`: intrinsic-extrinsic-motivation → ?
+
 ## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 钱能买到多少快乐 / How Much Happiness Money Buys
 
 - `what-keeps-us-going#ch5` → `what-makes-people-happy#ch5`: ? → hedonic-adaptation
@@ -6567,6 +6774,10 @@ anchor; a link to the page top has no anchor).
 ## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 管教：什么真的管用 / Discipline: What Actually Works
 
 - `what-keeps-us-going#ch6` → `discipline-that-works#ch5`: overjustification-crowding-out → effect-size-overlap
+
+## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 夸孩子有用吗？大试验之后的表扬和成长型思维 / Does Praise Help Children? The Growth Mindset After the Big Trials
+
+- `what-keeps-us-going#ch6` → `does-praise-help-children#ch7`: overjustification-crowding-out → person-vs-process-praise
 
 ## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention
 
@@ -6802,6 +7013,10 @@ anchor; a link to the page top has no anchor).
 ## 法院怎么判案：疑罪从无，以及两大法系的区别 / Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law → 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
 
 - `how-courts-decide#ch7` → `why-we-go-along`
+
+## 法院怎么判案：疑罪从无，以及两大法系的区别 / Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law → 面试能看出一个人行不行吗？结构化面试改变了什么 / Do Job Interviews Predict Performance? What Structured Interviews Change
+
+- `how-courts-decide#ch7` → `do-job-interviews-predict-performance#ch7`: ? → rater-habit-in-interviews
 
 ## 法院怎么判案：疑罪从无，以及两大法系的区别 / Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 

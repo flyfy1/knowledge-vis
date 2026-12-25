@@ -48,12 +48,55 @@
    "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-children-draw-that-way",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "can-children-wait",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-babies-love-peekaboo",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "bandit-arms",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-keeps-us-going",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch11"
+    }
+   ]
+  }
+ ],
  "related": [
   "bayes-updating",
-  "bandit-arms",
-  "can-children-wait",
-  "why-children-draw-that-way",
   "how-we-know-what-causes-what",
   "how-to-read-a-medical-study",
   "how-science-decides"

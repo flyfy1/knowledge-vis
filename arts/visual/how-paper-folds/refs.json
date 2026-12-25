@@ -45,6 +45,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-knitting-and-weaving-work",
+   "links": [
+    {
+     "from": "ch12",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "which-shapes-tile-a-floor",
    "links": [
     {

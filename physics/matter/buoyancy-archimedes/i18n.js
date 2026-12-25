@@ -61,7 +61,7 @@ const STR = {
     p2Slider: "浸入的部分",
     V2Slider: "物体体积（cm³）",
     clearRecords: "清空记录",
-    s2hint: "观察顺序：先只选铝，把体积从 50 拖到 400，点排成一条过原点的直线；再换成铁、铜、石块重复。铁块比同样大的铝块重了将近 3 倍，可它的点落在同一条线上：浮力只看排开了多少水，跟物体本身多重、是什么做的无关。再把「浸入的部分」调到 50%：排开的水少一半，浮力也少一半，点仍在线上。这就是<strong>阿基米德原理</strong>：浸在液体里的物体受到向上的浮力，大小等于它排开的液体受到的重力，F<sub>浮</sub> = ρ<sub>液</sub> g V<sub>排</sub>。",
+    s2hint: "观察顺序：先只选铝，把体积从 50 拖到 400，点排成一条过原点的直线；再换成铁、铜、石块重复。铁块比同样大的铝块重了将近 3 倍，可它的点落在同一条线上：浮力只看排开了多少水，跟物体本身多重、是什么做的无关。再把「浸入的部分」调到 50%：排开的水少一半，浮力也少一半，点仍在线上。这就是<strong>阿基米德原理</strong>：浸在液体里的物体受到向上的浮力，大小等于它排开的液体受到的重力，F<sub>浮</sub> = ρ<sub>液</sub> g V<sub>排</sub>。几万吨的船不用吊车也能升高，靠的就是这个力，见<a href=\"../../../engineering/ships/how-canal-locks-work/#ch1\">《船闸是怎么把船“抬”上去的》第 1 章</a>。",
     s2lgLine: "排开的水受的重力",
     s2lgPts: "每个点：一次测量的浮力（颜色 = 材料）",
     s2part: "{mat} {V} cm³，只浸入 {p}%：排开 {Vs} cm³ 水，弹簧秤从 {W} N 减到 {read} N，浮力 {Fb} N；流进小烧杯的水 {sm} g，受重力 {sw} N。两者相等。",
@@ -166,9 +166,10 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../chemistry/reactions/mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../../../chemistry/reactions/mass-conservation/#step7\">该课第 7 步</a>",
     "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../earth/climate/how-weather-is-forecast/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../engineering/ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../engineering/ships/why-ships-float/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../density/\">密度是什么？公式、单位换算与常见物质密度表</a>：<a href=\"../density/#step3\">该课第 3 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../density/#step8\">该课第 8 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../density/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.3": "<a href=\"../../../engineering/ships/how-canal-locks-work/\">船闸是怎么把船\"抬\"上去的？</a>：<a href=\"../../../engineering/ships/how-canal-locks-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../../engineering/ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../engineering/ships/why-ships-float/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../density/\">密度是什么？公式、单位换算与常见物质密度表</a>：<a href=\"../density/#step3\">该课第 3 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../density/#step8\">该课第 8 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../density/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -230,7 +231,7 @@ const STR = {
     p2Slider: "Part under water",
     V2Slider: "Volume of the object (cm³)",
     clearRecords: "Clear records",
-    s2hint: "What to watch: start with aluminium and drag the volume from 50 to 400 — the dots fall on a straight line through the origin. Repeat with iron, copper and stone. An iron block weighs nearly three times as much as an aluminium block of the same size, yet its dots land on the same line: the buoyant force cares only about how much water is pushed aside, not about how heavy the object is or what it is made of. Then set “Part under water” to 50%: half the water is pushed out, the force is halved, and the dot is still on the line. That is <strong>Archimedes’ principle</strong>: an object in a liquid feels an upward force equal to the weight of the liquid it displaces, F<sub>b</sub> = ρ<sub>liquid</sub> g V<sub>displaced</sub>.",
+    s2hint: "What to watch: start with aluminium and drag the volume from 50 to 400 — the dots fall on a straight line through the origin. Repeat with iron, copper and stone. An iron block weighs nearly three times as much as an aluminium block of the same size, yet its dots land on the same line: the buoyant force cares only about how much water is pushed aside, not about how heavy the object is or what it is made of. Then set “Part under water” to 50%: half the water is pushed out, the force is halved, and the dot is still on the line. That is <strong>Archimedes’ principle</strong>: an object in a liquid feels an upward force equal to the weight of the liquid it displaces, F<sub>b</sub> = ρ<sub>liquid</sub> g V<sub>displaced</sub>. This force is how a ship of tens of thousands of tonnes can be raised without a crane; see <a href=\"../../../engineering/ships/how-canal-locks-work/#ch1\">How Do Canal Locks Work?, chapter 1</a>.",
     s2lgLine: "weight of the displaced water",
     s2lgPts: "each dot: one measured buoyant force (colour = material)",
     s2part: "{mat}, {V} cm³, only {p}% under water: it pushes out {Vs} cm³ of water. The scale drops from {W} N to {read} N, so the buoyant force is {Fb} N; {sm} g of water ran into the beaker, weighing {sw} N. The two match.",
@@ -335,9 +336,10 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../chemistry/reactions/mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../../../chemistry/reactions/mass-conservation/#step7\">its step 7</a>",
     "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../earth/climate/how-weather-is-forecast/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../engineering/ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../engineering/ships/why-ships-float/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../density/\">Density: Formula, Units, Table and How to Calculate It</a>: <a href=\"../density/#step3\">its step 3</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../density/#step8\">its step 8</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../density/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.3": "<a href=\"../../../engineering/ships/how-canal-locks-work/\">How Do Canal Locks Work?</a>: <a href=\"../../../engineering/ships/how-canal-locks-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../../engineering/ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../engineering/ships/why-ships-float/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../density/\">Density: Formula, Units, Table and How to Calculate It</a>: <a href=\"../density/#step3\">its step 3</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../density/#step8\">its step 8</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../density/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

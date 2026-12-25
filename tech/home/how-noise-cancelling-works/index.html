@@ -421,7 +421,7 @@
     <p data-i18n-html="ch6.p5">默认设定下，100 Hz 安静了 19 dB。比刚才算的 26 dB 少，是因为放大倍数从我选的 50 Hz 起就往下降，到 100 Hz 只剩约 9 倍。同时，2 kHz 附近响了 5 dB。这不是没调好。只要环路和它的每个零件都稳定，里面又有延迟，就躲不掉：把频率从零一直数到无穷高，纵轴用对数，<strong>沉下去的面积和鼓起来的面积一样大。</strong>（上图只画到 6,000 Hz，所以两块看上去不必正好相等。）像水床，这边按下去，那边一定鼓起来，工程师就管它叫<strong>水床效应</strong>。没有延迟、放大倍数又降得很缓的理想环路可以例外，真实的耳机没有这种好事。前馈不绕圈，不受这条规则管。好设计能做的，是让鼓起来的部分又宽又矮，落在耳罩本来就挡得住、或者人不在意的频率上。这也解释了一件小事：有的耳机一开降噪，会多出一点轻微的“沙沙”底噪；除了麦克风自己的噪声，这也可能是一个来源。</p>
     <p data-i18n-html="ch6.p6">延迟的代价也很清楚。绕一圈 100 微秒，这个模型最多能推 51 倍；200 微秒，只剩 26 倍。</p>
     <p data-i18n-html="ch6.p7">真正的耳机还得给意外留余地。德国亚琛工业大学的研究者给 35 个人戴同一种头戴式耳机，测“喇叭到内麦”这条路：300 到 1,000 Hz 之间，人和人差 3 到 5 dB，更低的频率差 10 dB 以上。头型、耳形、戴得松还是紧，都算。余地留多了，降噪就弱；留少了，换个人戴就啸叫。</p>
-    <p class="take" data-i18n-html="ch6.limit">模型只用了一个最简单的低通和一段纯延迟，数值是我挑的。真实的环路还有喇叭和耳腔的共振，要更复杂的滤波器去伺候（反馈为什么会晃，也可以看<a href="../../../signal/control/inverted-pendulum/#step3">《反馈与控制》第 3 步</a>）。</p>
+    <p class="take" data-i18n-html="ch6.limit">模型只用了一个最简单的低通和一段纯延迟，数值是我挑的。真实的环路还有喇叭和耳腔的共振，要更复杂的滤波器去伺候（反馈为什么会晃，也可以看<a href="../../../signal/control/inverted-pendulum/#step3">《反馈与控制》第 3 步</a>）。有的音乐厅用话筒和喇叭让声音多留一会儿，同样要防啸叫，见<a href="../../../arts/architecture/why-concert-halls-sound-good/#ch9">《音乐厅的声音为什么好听》第 9 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch7">
@@ -478,7 +478,7 @@
   <div class="wrap">
     <p data-i18n-html="ch8.p4">在这组设定里，打开降噪，机舱声多减了 15 dB，说话声只多减了 11 dB。结果是人声相对轰鸣抬高了 4 dB。这就是“开了降噪，反而听清邻座在聊什么”的由来：人声也变轻了，但盖住它的东西变轻得更多。人耳对几百到几千赫兹又特别灵敏，大脑还会主动去找话音。</p>
     <p data-i18n-html="ch8.p5">想让人声也变小，靠的是墙：戴严、耳塞大小合适，或者自己放一点声音去盖住它。漏一道缝，低音和人声都会回来，因为被动和主动两部分同时变弱了。</p>
-    <p class="take" data-i18n-html="ch8.limit">外壳的数值、声音的频谱、漏缝的影响都是我自己取的示意值，只为看清形状，不代表任何产品。主动部分用的是第 3 章的式子：晚 100 微秒，大小取 90%，漏缝时取 65%。模型还假设设计者在主动部分帮倒忙的频率把它关掉。dBA 是按人耳对各频率的灵敏度加权后的总响度。</p>
+    <p class="take" data-i18n-html="ch8.limit">外壳的数值、声音的频谱、漏缝的影响都是我自己取的示意值，只为看清形状，不代表任何产品。主动部分用的是第 3 章的式子：晚 100 微秒，大小取 90%，漏缝时取 65%。模型还假设设计者在主动部分帮倒忙的频率把它关掉。dBA 是按人耳对各频率的灵敏度加权后的总响度。吸声材料能让屋里不那么吵，却挡不住邻居，见<a href="../../../arts/architecture/why-concert-halls-sound-good/#ch8">《音乐厅的声音为什么好听》第 8 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch9">
@@ -555,15 +555,16 @@
   <div class="wrap">
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.bl.1"><a href="../../../arts/music/why-rhythm-moves-us/">节奏和节拍有什么区别：为什么听了想动</a>：<a href="../../../arts/music/why-rhythm-moves-us/#ch7">该文第 7 章</a> → <a href="#ch7">本页第 7 章</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../../computing/ml/gradient-descent/">梯度下降 · 摸黑下山</a>：<a href="../../../computing/ml/gradient-descent/#step4">该课第 4 步</a> → <a href="#ch7">本页第 7 章</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../../engineering/control/pid-control/">反馈控制 · 先看差多少，再决定推多少</a>：<a href="../../../engineering/control/pid-control/#step4">该课第 4 步</a> → <a href="#ch6">本页第 6 章</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../../../physics/waves/interference/">波的干涉：加强与抵消的条件、公式和算例</a>：<a href="../../../physics/waves/interference/#step7">该课第 7 步</a> → <a href="#ch1">本页第 1 章</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../../../physics/waves/sound-waves/">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href="../../../physics/waves/sound-waves/#step2">该课第 2 步</a> → <a href="#ch3">本页第 3 章</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../../../signal/systems/convolution/">卷积 · 一步一交互</a>：<a href="../../../signal/systems/convolution/#step5">该课第 5 步</a> → <a href="#ch7">本页第 7 章</a></li>
-      <li data-i18n-html="site.bl.7"><a href="../../../signal/systems/frequency-response/">频率响应与滤波 · 按频率挑食的盒子</a>：<a href="../../../signal/systems/frequency-response/#step4">该课第 4 步</a> → <a href="#ch3">本页第 3 章</a></li>
-      <li data-i18n-html="site.bl.8"><a href="../../../signal/systems/how-radar-works/">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href="../../../signal/systems/how-radar-works/#ch11">该文第 11 章</a> → <a href="#ch1">本页第 1 章</a></li>
-      <li data-i18n-html="site.bl.9"><a href="../../../signal/systems/lti-systems/">冲激与 LTI · 给系统一巴掌</a>：<a href="../../../signal/systems/lti-systems/#step2">该课第 2 步</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.1"><a href="../../../arts/architecture/why-concert-halls-sound-good/">音乐厅的声音为什么好听？混响、侧墙和鞋盒</a>：<a href="../../../arts/architecture/why-concert-halls-sound-good/#ch8">该文第 8 章</a> → <a href="#ch8">本页第 8 章</a>；<a href="../../../arts/architecture/why-concert-halls-sound-good/#ch9">该文第 9 章</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../arts/music/why-rhythm-moves-us/">节奏和节拍有什么区别：为什么听了想动</a>：<a href="../../../arts/music/why-rhythm-moves-us/#ch7">该文第 7 章</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../computing/ml/gradient-descent/">梯度下降 · 摸黑下山</a>：<a href="../../../computing/ml/gradient-descent/#step4">该课第 4 步</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../engineering/control/pid-control/">反馈控制 · 先看差多少，再决定推多少</a>：<a href="../../../engineering/control/pid-control/#step4">该课第 4 步</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../physics/waves/interference/">波的干涉：加强与抵消的条件、公式和算例</a>：<a href="../../../physics/waves/interference/#step7">该课第 7 步</a> → <a href="#ch1">本页第 1 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../physics/waves/sound-waves/">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href="../../../physics/waves/sound-waves/#step2">该课第 2 步</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../../../signal/systems/convolution/">卷积 · 一步一交互</a>：<a href="../../../signal/systems/convolution/#step5">该课第 5 步</a> → <a href="#ch7">本页第 7 章</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../../signal/systems/frequency-response/">频率响应与滤波 · 按频率挑食的盒子</a>：<a href="../../../signal/systems/frequency-response/#step4">该课第 4 步</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.9"><a href="../../../signal/systems/how-radar-works/">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href="../../../signal/systems/how-radar-works/#ch11">该文第 11 章</a> → <a href="#ch1">本页第 1 章</a></li>
+      <li data-i18n-html="site.bl.10"><a href="../../../signal/systems/lti-systems/">冲激与 LTI · 给系统一巴掌</a>：<a href="../../../signal/systems/lti-systems/#step2">该课第 2 步</a> → <a href="#ch7">本页第 7 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -576,8 +577,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>实测数据</strong>：Zatorska, Łuczyński, Bartnik，<a href="https://www.mdpi.com/2624-599X/6/4/60" rel="noopener"><em>Acoustics</em> 6(4), 2024</a>（第 3 章的圆点，表 1–3；第 7 章的稳定时间；数据按 <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a> 使用，重新画成图）；Chong-White, Mejia, Edwards，<a href="https://hearingreview.com/inside-hearing/research/evaluating-apple-airpods-pro-2-for-hearing-protection-and-listening" rel="noopener"><em>The Hearing Review</em>, 2023</a>（第 8、9 章的入耳式耳机）；Zhang, Qiu，<a href="https://opus.lib.uts.edu.au/handle/10453/118176" rel="noopener">前馈耳机的因果性研究</a>（第 5 章；第 7 章的模型也用它的公式检验）；Hilgemann, Chatzimoustafa, Jax，<a href="https://arxiv.org/abs/2509.15864" rel="noopener"><em>J. Audio Eng. Soc.</em> 72(12), 2024</a>（第 5、6、11 章）；Shen 等，<a href="https://courses.grainger.illinois.edu/CS598WSI/sp2021/Papers%5CMUTE_SIGCOMM18.pdf" rel="noopener">MUTE, SIGCOMM 2018</a>（第 11 章）；Chatterjee 等，<a href="https://arxiv.org/abs/2206.13611" rel="noopener">ClearBuds, 2022</a>（第 9 章的通话降噪）。</p><p><strong>理论</strong>：Elliott, Joseph, Nelson, Johnson，<a href="https://doi.org/10.1121/1.402054" rel="noopener"><em>J. Acoust. Soc. Am.</em> 90, 1991</a>（第 4 章的能量，读的是摘要）；Elliott, Joseph, Bullmore, Nelson，<a href="https://doi.org/10.1016/0022-460X(88)90343-4" rel="noopener"><em>J. Sound Vib.</em> 120, 1988</a>（第 4 章的静区大小，转引自后来的论文）；Emami-Naeini, de Roover，<a href="https://arxiv.org/abs/1902.11302" rel="noopener">水床效应重访, 2019</a>，有延迟的情形见 Freudenberg, Looze，<a href="https://doi.org/10.1109/TAC.1987.1104547" rel="noopener"><em>IEEE Trans. Autom. Control</em> 32, 1987</a>（第 6 章）；Kuo, Morgan，<a href="https://doi.org/10.1109/5.763310" rel="noopener"><em>Proc. IEEE</em> 87, 1999</a>（第 7 章，主动降噪与 FxLMS 的教程）。</p><p><strong>安全与历史</strong>：<a href="https://www.who.int/news-room/questions-and-answers/item/deafness-and-hearing-loss-safe-listening" rel="noopener">世界卫生组织：安全聆听</a>；NIOSH <a href="https://www.cdc.gov/niosh/noise/about/noise.html" rel="noopener">噪声限值</a>与<a href="https://www.cdc.gov/niosh/noise/prevent/ppe.html" rel="noopener">听力防护</a>；<a href="https://www.osha.gov/laws-regs/standardinterpretations/2023-03-06" rel="noopener">OSHA 2023 年 3 月 6 日解释信</a>；Lichenstein 等，<a href="https://doi.org/10.1136/injuryprev-2011-040161" rel="noopener">行人与耳机，<em>Injury Prevention</em> 18, 2012</a>（读的是摘要）；<a href="https://soundstagesolo.com/index.php/features/178-eardrum-suck-the-mystery-solved" rel="noopener">Butterworth 2019 年的耳压测试</a>；<a href="https://aes.org/publications/elibrary-page/?id=22946" rel="noopener">降噪敏感的会议论文（2025，只见摘要）</a>；<a href="https://patents.google.com/patent/US2043416A/en" rel="noopener">吕格的专利 US 2,043,416</a>。</p><p><strong>模型</strong>：第 2、3 章是两列正弦波相加的精确式；第 6 章是一阶低通加纯延迟的反馈环路；第 7 章是归一化 LMS，每秒 16,000 拍、16 个权重；第 8 章的外壳和频谱是自拟的示意值。声速取 343 米/秒。</p></div></footer>
 
 <script src="models.js?v=a7c62c68"></script>
-<script src="copy.zh.js?v=b235dbff"></script>
-<script src="copy.en.js?v=7499849d" onerror="void 0"></script>
+<script src="copy.zh.js?v=6fcbb19e"></script>
+<script src="copy.en.js?v=9e92ee66" onerror="void 0"></script>
 <script src="app.js?v=31d946f8"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

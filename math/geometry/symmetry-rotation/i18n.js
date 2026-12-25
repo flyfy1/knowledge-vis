@@ -150,13 +150,14 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">一张纸最多能对折几次：折纸里的数学</a>：<a href=\"../../../arts/visual/how-paper-folds/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../circle-angles/\">圆周角定理：定义、证明、推论和算例</a>：<a href=\"../circle-angles/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../circle-intro/\">圆的认识 · 圆规、半径与 π</a>：<a href=\"../circle-intro/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../clock-angles/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../polygon-angles/#step9\">该课第 9 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../three-views/\">三视图 · 三张影子拼回立体</a>：<a href=\"../three-views/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/craft/how-knitting-and-weaving-work/\">针织和梭织有什么区别？T 恤为什么能拉长</a>：<a href=\"../../../arts/craft/how-knitting-and-weaving-work/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.2": "<a href=\"../../../arts/visual/how-paper-folds/\">一张纸最多能对折几次：折纸里的数学</a>：<a href=\"../../../arts/visual/how-paper-folds/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../circle-angles/\">圆周角定理：定义、证明、推论和算例</a>：<a href=\"../circle-angles/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.5": "<a href=\"../circle-intro/\">圆的认识 · 圆规、半径与 π</a>：<a href=\"../circle-intro/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../clock-angles/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../polygon-angles/#step9\">该课第 9 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.8": "<a href=\"../three-views/\">三视图 · 三张影子拼回立体</a>：<a href=\"../three-views/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Symmetry & Rotation · Flip It, Spin It — One Interaction at a Time",
@@ -300,13 +301,14 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">How Many Times Can You Fold a Piece of Paper? The Math of Origami</a>: <a href=\"../../../arts/visual/how-paper-folds/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../circle-angles/\">Inscribed Angle Theorem: Definition, Proof and Examples</a>: <a href=\"../circle-angles/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../circle-intro/\">The Circle · Compass, Radius and π</a>: <a href=\"../circle-intro/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../clock-angles/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../polygon-angles/#step9\">its step 9</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../three-views/\">Three Views · Three Shadows Rebuild a Solid</a>: <a href=\"../three-views/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.1": "<a href=\"../../../arts/craft/how-knitting-and-weaving-work/\">Knitting vs Weaving: Why T-Shirts Stretch and Jeans Don't</a>: <a href=\"../../../arts/craft/how-knitting-and-weaving-work/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.2": "<a href=\"../../../arts/visual/how-paper-folds/\">How Many Times Can You Fold a Piece of Paper? The Math of Origami</a>: <a href=\"../../../arts/visual/how-paper-folds/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../circle-angles/\">Inscribed Angle Theorem: Definition, Proof and Examples</a>: <a href=\"../circle-angles/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.5": "<a href=\"../circle-intro/\">The Circle · Compass, Radius and π</a>: <a href=\"../circle-intro/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../clock-angles/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../polygon-angles/#step9\">its step 9</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.8": "<a href=\"../three-views/\">Three Views · Three Shadows Rebuild a Solid</a>: <a href=\"../three-views/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 

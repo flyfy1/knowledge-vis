@@ -13,6 +13,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-canal-locks-work",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.p2",
    "to": "why-bridges-stand",
    "anchor": "ch7"
@@ -65,6 +70,15 @@
     {
      "from": "ch5",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-canal-locks-work",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch2"
     }
    ]
   },

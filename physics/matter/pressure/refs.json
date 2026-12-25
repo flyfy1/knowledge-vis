@@ -83,6 +83,15 @@
    ]
   },
   {
+   "from": "how-canal-locks-work",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-ships-float",
    "links": [
     {
@@ -136,6 +145,15 @@
    "links": [
     {
      "from": "ch1",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-roman-aqueducts-worked",
+   "links": [
+    {
+     "from": "ch6",
      "to": "step0"
     }
    ]

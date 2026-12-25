@@ -266,6 +266,15 @@
    ]
   },
   {
+   "from": "why-play-is-learning",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "can-children-wait",
    "links": [
     {
@@ -369,6 +378,15 @@
    ]
   },
   {
+   "from": "does-praise-help-children",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "how-search-engines-rank-pages",
    "links": [
     {
@@ -457,6 +475,19 @@
     {
      "from": "ch9",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-hair-turns-grey",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    },
+    {
+     "from": "ch11",
+     "to": "ch6"
     }
    ]
   },

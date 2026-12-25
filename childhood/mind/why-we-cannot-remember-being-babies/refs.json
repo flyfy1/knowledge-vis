@@ -43,6 +43,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch5.limit",
+   "to": "how-a-young-brain-grows",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch6.p3",
    "to": "how-children-learn-to-talk",
    "anchor": "ch3"
@@ -80,6 +85,15 @@
     {
      "from": "ch3",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-a-young-brain-grows",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch5"
     }
    ]
   },

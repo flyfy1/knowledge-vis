@@ -119,7 +119,8 @@ const STR = {
     "site.bl.15": "<a href=\"../../statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../statistics/what-standard-deviation-means/#ch8\">该文第 8 章</a>",
     "site.bl.16": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step3\">本页第 3 步</a>",
     "site.bl.17": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.18": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch9\">该文第 9 章</a>"
+    "site.bl.18": "<a href=\"../../../psychology/cognition/why-we-forget/\">背过的东西为什么会忘，怎样才记得住</a>：<a href=\"../../../psychology/cognition/why-we-forget/#ch9\">该文第 9 章</a>",
+    "site.bl.19": "<a href=\"../../../psychology/individual/do-job-interviews-predict-performance/\">面试能看出一个人行不行吗？结构化面试改变了什么</a>：<a href=\"../../../psychology/individual/do-job-interviews-predict-performance/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -239,7 +240,8 @@ const STR = {
     "site.bl.15": "<a href=\"../../statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>: <a href=\"../../statistics/what-standard-deviation-means/#ch8\">its chapter 8</a>",
     "site.bl.16": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step3\">this page step 3</a>",
     "site.bl.17": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things</a>: <a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.18": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch9\">its chapter 9</a>"
+    "site.bl.18": "<a href=\"../../../psychology/cognition/why-we-forget/\">Why We Forget What We Studied, and What Makes It Stick</a>: <a href=\"../../../psychology/cognition/why-we-forget/#ch9\">its chapter 9</a>",
+    "site.bl.19": "<a href=\"../../../psychology/individual/do-job-interviews-predict-performance/\">Do Job Interviews Predict Performance? What Structured Interviews Change</a>: <a href=\"../../../psychology/individual/do-job-interviews-predict-performance/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = 'en';

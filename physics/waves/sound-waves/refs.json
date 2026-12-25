@@ -48,6 +48,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "s5e",
+   "to": "why-concert-halls-sound-good",
+   "anchor": "ch2"
+  },
+  {
    "from": "thp",
    "to": "how-lightning-forms",
    "anchor": "ch6"
@@ -64,6 +69,19 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "why-concert-halls-sound-good",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step4"
+    },
+    {
+     "from": "ch4",
+     "to": "step7"
+    }
+   ]
+  },
   {
    "from": "how-vinyl-records-work",
    "links": [

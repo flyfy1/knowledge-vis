@@ -35,6 +35,15 @@
  ],
  "backlinks": [
   {
+   "from": "why-concert-halls-sound-good",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-instruments-make-sound",
    "links": [
     {

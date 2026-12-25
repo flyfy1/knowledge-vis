@@ -452,8 +452,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../how-arguments-work/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.8": "<a href=\"../how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../how-science-decides/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.9": "<a href=\"../is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../is-math-invented-or-discovered/#ch8\">该文第 8 章</a>",
-  "site.bl.10": "<a href=\"../which-came-first-chicken-or-egg/\">先有鸡还是先有蛋？科学怎么回答</a>：<a href=\"../which-came-first-chicken-or-egg/#ch5\">该文第 5 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.11": "<a href=\"../../../physics/modern/is-time-travel-possible/\">时间旅行可能吗：祖父悖论怎么破解</a>：<a href=\"../../../physics/modern/is-time-travel-possible/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../../physics/modern/is-time-travel-possible/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.10": "<a href=\"../when-is-a-true-belief-knowledge/\">停了的钟也有对的时候：什么才算“知道”</a>：<a href=\"../when-is-a-true-belief-knowledge/#ch9\">该文第 9 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.11": "<a href=\"../which-came-first-chicken-or-egg/\">先有鸡还是先有蛋？科学怎么回答</a>：<a href=\"../which-came-first-chicken-or-egg/#ch5\">该文第 5 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.12": "<a href=\"../../../physics/modern/is-time-travel-possible/\">时间旅行可能吗：祖父悖论怎么破解</a>：<a href=\"../../../physics/modern/is-time-travel-possible/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../../physics/modern/is-time-travel-possible/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../mind/what-consciousness-is/\">意识是什么：几种理论，以及人工智能会不会有意识</a>"
 };

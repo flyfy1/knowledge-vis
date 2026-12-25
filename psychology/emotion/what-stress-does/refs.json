@@ -13,6 +13,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-hair-turns-grey",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch2.p1",
    "to": "inverted-pendulum",
    "anchor": "step2"
@@ -66,6 +71,11 @@
    "from": "ch10.p1",
    "to": "why-we-choose-badly",
    "anchor": "ch7"
+  },
+  {
+   "from": "ch10.c2",
+   "to": "why-hair-turns-grey",
+   "anchor": "ch1"
   },
   {
    "from": "ch10.limit",
@@ -125,6 +135,19 @@
     {
      "from": "ch9",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-hair-turns-grey",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch10"
+    },
+    {
+     "from": "ch5",
+     "to": "ch1"
     }
    ]
   },

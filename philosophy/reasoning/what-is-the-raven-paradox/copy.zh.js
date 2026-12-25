@@ -169,7 +169,7 @@ window.ESSAY_COPY.zh = {
   "ch5.p4": "如果只从乌鸦里抽，或者只从不黑的东西里抽，就用不着做这个选择。不管别的东西是什么颜色，上一章那一点都成立：合规则的发现不会算反对。从所有东西里抽的时候，才由你怎么想象另一个世界来决定。",
   "ch5.p5": "通常的贝叶斯解法用的是第二种假定。彼得·弗拉纳斯 2004 年指出，几乎没有人为它辩护过，而少了它，“苹果算一丁点支持”就推不出来。这不是计算出了错，是想象世界的方式不同，光看苹果看不出该用哪一种。",
   "ch5.p6": "“消息是怎么来的”会改变答案，这件事不止这里有。三门问题里，主持人知不知道车在哪儿，答案就不一样，见<a href=\"../../../probability/basics/why-probability-fools-us/#ch2\">三门问题和生日悖论：概率为什么总骗人</a>；三个箱子的谜题也差不多，见<a href=\"../../../probability/basics/why-probability-fools-us/#ch4\">伯特兰箱子悖论</a>。只看得见“回来的那些”会怎样骗人，见<a href=\"../../../probability/everyday/numbers-lie/#c3\">幸存者偏差</a>。",
-  "ch5.limit": "实验里的果盘有一个前提：里面装什么，和乌鸦的颜色毫无关系。我觉得这很合理，但它也是假定，不是算出来的。另外，撞不上反例的找法也不一定毫无用处。假如你只从<strong>黑的</strong>东西里抽，抽到一只乌鸦：别的都一样的话，规则对时黑乌鸦多几只，所以这个发现算支持，分量和实验 1 里的差不多。总归管用的，还是第 4 章那个问题：在两个世界里，这个发现各有多大机会出现？",
+  "ch5.limit": "实验里的果盘有一个前提：里面装什么，和乌鸦的颜色毫无关系。我觉得这很合理，但它也是假定，不是算出来的。另外，撞不上反例的找法也不一定毫无用处。假如你只从<strong>黑的</strong>东西里抽，抽到一只乌鸦：别的都一样的话，规则对时黑乌鸦多几只，所以这个发现算支持，分量和实验 1 里的差不多。总归管用的，还是第 4 章那个问题：在两个世界里，这个发现各有多大机会出现？拿差不多的问题去问日常听来的消息，见<a href=\"../when-is-a-true-belief-knowledge/#ch11\">《什么才算“知道”》第 11 章</a>。",
   "ch6.title": "黑乌鸦会不会反过来说明规则是错的？",
   "toc.ch6": "黑乌鸦也会算反对",
   "ch6.law": "会。如果“乌鸦很多”正好和“乌鸦里混着白的”连在一起，那么碰见一只黑乌鸦，规则反而更可疑。",
@@ -323,9 +323,10 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../how-arguments-work/#ch3\">该文第 3 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.2": "<a href=\"../how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../how-science-decides/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.3": "<a href=\"../../../probability/basics/why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../../../probability/basics/why-probability-fools-us/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch2\">该文第 2 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.3": "<a href=\"../when-is-a-true-belief-knowledge/\">停了的钟也有对的时候：什么才算“知道”</a>：<a href=\"../when-is-a-true-belief-knowledge/#ch11\">该文第 11 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.4": "<a href=\"../../../probability/basics/why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../../../probability/basics/why-probability-fools-us/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.5": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.6": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch2\">该文第 2 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>"
 };

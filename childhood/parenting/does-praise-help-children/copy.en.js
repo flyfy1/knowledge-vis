@@ -338,13 +338,16 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Childhood & Parenting",
   "site.crumb.sub": "Raising and Teaching",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../learning/why-play-is-learning/\">Is Play Really Learning? What Children Find Out When Nobody Teaches Them</a>: <a href=\"../../learning/why-play-is-learning/#ch8\">its chapter 8</a> → <a href=\"#ch10\">this page chapter 10</a>",
+  "site.bl.2": "<a href=\"../../mind/can-children-wait/\">The Marshmallow Test and Self-Control: Can Children Learn to Wait?</a>: <a href=\"../../mind/can-children-wait/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.3": "<a href=\"../../mind/how-a-young-brain-grows/\">How Does a Young Brain Grow?</a>: <a href=\"../../mind/how-a-young-brain-grows/#ch8\">its chapter 8</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.4": "<a href=\"../discipline-that-works/\">Discipline: What Actually Works</a>: <a href=\"../discipline-that-works/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.5": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>: <a href=\"../../../health/evidence/how-to-read-a-medical-study/#ch7\">its chapter 7</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.6": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">Intrinsic vs Extrinsic Motivation: Where Motivation Comes From</a>: <a href=\"../../../psychology/motivation/what-keeps-us-going/#ch6\">its chapter 6</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
   "site.rel.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
-  "site.rel.3": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">Intrinsic vs Extrinsic Motivation: Where Motivation Comes From</a>",
-  "site.rel.4": "<a href=\"../../mind/can-children-wait/\">The Marshmallow Test and Self-Control: Can Children Learn to Wait?</a>",
-  "site.rel.5": "<a href=\"../discipline-that-works/\">Discipline: What Actually Works</a>",
-  "site.rel.6": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>",
-  "site.rel.7": "<a href=\"../../learning/why-children-draw-that-way/\">Why Do Children Draw That Way?</a>",
-  "site.rel.8": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>"
+  "site.rel.3": "<a href=\"../../learning/why-children-draw-that-way/\">Why Do Children Draw That Way?</a>",
+  "site.rel.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>"
 };

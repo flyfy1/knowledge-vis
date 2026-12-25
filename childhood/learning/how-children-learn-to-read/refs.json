@@ -93,6 +93,15 @@
    ]
   },
   {
+   "from": "how-a-young-brain-grows",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-chinese-characters-work",
    "links": [
     {

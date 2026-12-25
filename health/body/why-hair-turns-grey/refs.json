@@ -53,12 +53,50 @@
    "anchor": "ch11"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-we-age",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-stress-does",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    },
+    {
+     "from": "ch10",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
-  "what-colour-is",
   "how-cells-divide",
-  "why-we-age",
-  "what-stress-does",
   "how-to-read-a-medical-study"
  ],
  "bindings": [

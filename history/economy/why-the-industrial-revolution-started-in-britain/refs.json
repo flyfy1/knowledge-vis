@@ -86,9 +86,23 @@
    "from": "ch9.p2",
    "to": "why-people-are-taller-than-before",
    "anchor": "ch8"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-knitting-and-weaving-work",
+   "anchor": "ch10"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-knitting-and-weaving-work",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch9"
+    }
+   ]
+  },
   {
    "from": "why-people-are-taller-than-before",
    "links": [

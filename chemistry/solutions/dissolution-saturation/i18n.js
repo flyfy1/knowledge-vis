@@ -125,7 +125,8 @@ const STR = {
     "site.bl.10": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
     "site.bl.11": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">该文第 4 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
     "site.bl.12": "<a href=\"../../../health/body/why-teeth-decay/\">蛀牙是怎么形成的：糖、酸和一直在修补的牙</a>：<a href=\"../../../health/body/why-teeth-decay/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.13": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch6\">该文第 6 章</a>"
+    "site.bl.13": "<a href=\"../../../history/technology/how-roman-aqueducts-worked/\">古罗马水渠是怎么把水引进城的？</a>：<a href=\"../../../history/technology/how-roman-aqueducts-worked/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.14": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch6\">该文第 6 章</a>"
   },
   en: {
     languageLabel: "Language",
@@ -251,7 +252,8 @@ const STR = {
     "site.bl.10": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
     "site.bl.11": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">its chapter 4</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
     "site.bl.12": "<a href=\"../../../health/body/why-teeth-decay/\">What Causes Cavities? How Teeth Dissolve and Repair Themselves</a>: <a href=\"../../../health/body/why-teeth-decay/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.13": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch6\">its chapter 6</a>"
+    "site.bl.13": "<a href=\"../../../history/technology/how-roman-aqueducts-worked/\">How Did Roman Aqueducts Work?</a>: <a href=\"../../../history/technology/how-roman-aqueducts-worked/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.14": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch6\">its chapter 6</a>"
   }
 };
 let currentLang = null;

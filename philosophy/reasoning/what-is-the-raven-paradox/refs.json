@@ -28,6 +28,11 @@
    "anchor": "c3"
   },
   {
+   "from": "ch5.limit",
+   "to": "when-is-a-true-belief-knowledge",
+   "anchor": "ch11"
+  },
+  {
    "from": "ch7.p5",
    "to": "why-we-believe-wrong-things",
    "anchor": "ch2"
@@ -64,6 +69,15 @@
     {
      "from": "ch2",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "when-is-a-true-belief-knowledge",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch5"
     }
    ]
   },

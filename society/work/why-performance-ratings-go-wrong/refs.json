@@ -23,6 +23,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch3.limit",
+   "to": "do-job-interviews-predict-performance",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch4.p2",
    "to": "numbers-lie",
    "anchor": "c1"
@@ -60,6 +65,11 @@
   {
    "from": "ch8.limit",
    "to": "how-negotiation-works",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "do-job-interviews-predict-performance",
    "anchor": "ch8"
   },
   {
@@ -134,6 +144,23 @@
     {
      "from": "ch1",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "do-job-interviews-predict-performance",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    },
+    {
+     "from": "ch7",
+     "to": "ch3"
+    },
+    {
+     "from": "ch8",
+     "to": "ch8"
     }
    ]
   },

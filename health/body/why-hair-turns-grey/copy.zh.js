@@ -295,10 +295,12 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "健康与身体",
   "site.crumb.sub": "身体",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch7\">该文第 7 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../../../biology/cells/how-genes-become-traits/\">基因是怎么决定性状的</a>：<a href=\"../../../biology/cells/how-genes-become-traits/#ch7\">该文第 7 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.3": "<a href=\"../why-we-age/\">人为什么会变老</a>：<a href=\"../why-we-age/#ch6\">该文第 6 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.4": "<a href=\"../../../psychology/emotion/what-stress-does/\">压力对身体和脑做了什么</a>：<a href=\"../../../psychology/emotion/what-stress-does/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../../../psychology/emotion/what-stress-does/#ch10\">该文第 10 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>",
-  "site.rel.2": "<a href=\"../../../biology/cells/how-cells-divide/\">细胞是怎么分裂的</a>",
-  "site.rel.3": "<a href=\"../why-we-age/\">人为什么会变老</a>",
-  "site.rel.4": "<a href=\"../../../psychology/emotion/what-stress-does/\">压力对身体和脑做了什么</a>",
-  "site.rel.5": "<a href=\"../../evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>"
+  "site.rel.1": "<a href=\"../../../biology/cells/how-cells-divide/\">细胞是怎么分裂的</a>",
+  "site.rel.2": "<a href=\"../../evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>"
 };

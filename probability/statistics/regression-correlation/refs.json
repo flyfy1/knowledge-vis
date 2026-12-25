@@ -20,6 +20,15 @@
  ],
  "backlinks": [
   {
+   "from": "why-concert-halls-sound-good",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "why-children-draw-that-way",
    "links": [
     {
@@ -177,6 +186,15 @@
     {
      "from": "ch2",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "do-job-interviews-predict-performance",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
     }
    ]
   },
