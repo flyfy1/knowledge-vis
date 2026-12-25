@@ -101,6 +101,11 @@ const shot = async name => { if (SHOTS) await page.screenshot({path: SHOTS + '/'
     assert.match(await page.locator('#packTitle').innerText(), /全部存好了，可以离线使用/); assert.match(await page.locator('#packText').innerText(), /上次核对/);
     const total = new Set(listA.files.map(f => f[2])).size;
     assert.equal(await page.evaluate(async () => (await (await caches.open('visual-pack-v1')).keys()).length), total + 1, 'every file, one list, nothing else');
+    // The compact copy (?pack=2) is off unless a reader switches it on.
+    assert.deepEqual(await page.evaluate(async () => {
+      const active = await (await caches.match('/__pack/active', {cacheName: 'visual-pack-v1'})).json();
+      return {form: JSON.parse(localStorage.getItem('kg-pack')).form || 0, compressed: await caches.has('visual-pack-gz-v1'), languages: active.langs || 0, sources: Object.keys(active.files).filter(p => p.startsWith('/offline-src/')).length};
+    }), {form: 0, compressed: false, languages: 0, sources: 0}, 'without ?pack=2 the copy is the complete one');
 
     /* 2. An update fetches only what changed, and the old version answers until then. */
     publish('release-c', {[essay]: fs.readFileSync(path.join(DIR, essay, 'index.html'), 'utf8').replace('</title>', ' (C)</title>'), '/site-nav.css': '/* c */' + fs.readFileSync(path.join(DIR, 'site-nav.css'), 'utf8')});
