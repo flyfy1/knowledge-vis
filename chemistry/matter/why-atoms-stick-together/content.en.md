@@ -53,6 +53,10 @@ A guitar string gets higher in pitch as it gets shorter. Pinning the middle of t
 
 h is Planck's constant, m is the electron mass, and n is the number of half-waves in the box. The key is the L² in the denominator: halve the box and every energy level becomes four times as large. An electron in a box {=ch1.L} nm wide (roughly the diameter of a small atom) has a lowest kinetic energy of {=ch1.e1} eV. This energy is the cost of confinement itself, even if no force acts inside the box.
 
+{.work}
+- **How the formula is put together, in three steps.** First, n half-waves fit in the box, so the wavelength is λ = 2L/n. Second, a shorter wave has a larger momentum, the relation de Broglie proposed in 1924: momentum p = h/λ = nh/(2L). Third, kinetic energy is p²/(2m), and putting p in gives n²h²/(8mL²). Kinetic energy squares the momentum, so both n and L come out squared. {#ch1.k1}
+- **With numbers.** h = 6.626×10⁻³⁴ joule-seconds and m = 9.109×10⁻³¹ kg; in electronvolts and nanometres, h²/(8m) is 0.376 eV·nm² (1 eV, an electronvolt, is the energy one electron gains across 1 volt). For L = 0.2 nm: 0.376 ÷ 0.2² = 0.376 ÷ 0.04 ≈ 9.40 eV. For L = 0.4 nm: 0.376 ÷ 0.16 ≈ 2.35 eV, exactly a quarter. The level n = 2 is 4 times as high. {#ch1.k2}
+
 ::: diagram dg-box keys=dg.box
 cap: Figure 1: two narrow boxes, and one wide box after the wall between them is removed. The gold curve is the wave of the electron's lowest state, drawn from the formula. Doubling the width doubles the wavelength and cuts the kinetic energy to a quarter.
 aria: Diagram: on the left, two narrow boxes of width L, each with a bulging wave; on the right, one box of width 2L, with a flatter wave whose kinetic energy is a quarter of the original
@@ -65,6 +69,8 @@ e2: kinetic energy per electron E/4
 :::
 
 Now imagine two such boxes side by side, each holding one electron, and remove the wall between them. Each electron's range grows from L to 2L, and its lowest kinetic energy falls from {=ch1.e1} eV to {=ch1.e2} eV, saving {=ch1.drop} eV, or {=ch1.kj} kJ per mole. An ordinary chemical bond is worth a few hundred kJ/mol (the hydrogen molecule is {=ch3.h2kj} kJ/mol): the order of magnitude matches.
+
+To go from electronvolts to kilojoules per mole, multiply by 96.5 (there are 6.022×10²³ in a mole): 7.05 × 96.5 ≈ 680 kJ/mol. This conversion will come up again and again. {#ch1.k3 .work}
 
 ::: lab ch1-model
 model.title: One electron in a box
@@ -115,6 +121,12 @@ This method is called the **linear combination of atomic orbitals** (LCAO). Comp
 
 Put these in, add the repulsion 1/R between the two protons, and you get two energy curves: E₊ for the added combination and E₋ for the subtracted one.
 
+{.work}
+- **What an "integral" is here.** Cut space into many small cells, work out one contribution per cell, and add them all up. For these three the answers are known: they are the three expressions above. The minus sign in front of the second and third means attraction, a lower energy. Energies are in hartree, the atomic unit; 1 hartree = 27.21 eV. {#ch2.k1}
+- **How they make the curves.** Take "one hydrogen atom and a proton far away" as zero. Then E₊ = 1/R + (Coulomb + exchange) / (1 + S) and E₋ = 1/R + (Coulomb − exchange) / (1 − S). The only difference between adding and subtracting the waves is the sign in front of the exchange integral and of S. The division by 1 ± S is there because the two waves partly overlap: after combining them, their size has to be readjusted so that the chance of the electron being somewhere is still 1. {#ch2.k2}
+- **Worked at the lowest point, R = 2.49.** S = 0.4607, Coulomb −0.3920, exchange −0.2894, and the repulsion of the protons 1/R = 0.4016. Added: 0.4016 − 0.6813 ÷ 1.4607 ≈ −0.0648 hartree, times 27.21 about −1.76 eV, lower than when apart: a bond. Subtracted: 0.4016 − 0.1026 ÷ 0.5393 ≈ +0.211 hartree, about +5.75 eV, higher than when apart: they push each other away. {#ch2.k3}
+- **What happens as R changes.** At large R, S and the exchange integral die away quickly with e<sup>−R</sup>, the Coulomb integral cancels 1/R, and both curves return to 0. At small R, 1/R shoots up and beats everything. The lowest point lies in between. {#ch2.k4}
+
 ::: lab ch2-model
 model.title: Bring the two protons together: energy curves of H₂⁺
 model.how: Drag the internuclear distance R. The gold line is the energy of the bonding state, the red line the antibonding state, both measured from "one hydrogen atom plus a distant proton" as zero. The purple circle is the exact answer for this molecule. Tick "let the orbital contract" to see how the curve approaches the exact answer, and how much the kinetic and potential energy each change.
@@ -159,6 +171,8 @@ The previous chapter gave two orbitals: the lower bonding orbital σ and the hig
 
 Half the difference between the number of bonding electrons and the number of antibonding electrons is called the **bond order**. It matches the measured bond energies:
 
+Half, because an ordinary single bond uses two electrons. One by one: H₂⁺ is (1 − 0) ÷ 2 = ½; H₂ is (2 − 0) ÷ 2 = 1; He₂⁺ is (2 − 1) ÷ 2 = ½; He₂ is (2 − 2) ÷ 2 = 0. {#ch3.k1 .work}
+
 ::: diagram dg-mo keys=dg.mo
 cap: Figure 3: how one to four electrons fill the orbitals. Purple is the measured bond energy (the energy needed to pull the molecule apart); a higher bond order goes with a larger bond energy. He₂ has bond order 0 and in practice does not bond.
 aria: Diagram: the number of electrons in the σ and σ* orbitals for H₂⁺, H₂, He₂⁺ and He₂, with bond orders one half, one, one half and zero
@@ -172,6 +186,10 @@ none: no bond
 The bond energy of H₂ ({=ch3.h2ev} eV, {=ch3.h2kj} kJ/mol) is less than twice that of H₂⁺, because the two electrons in the same orbital also repel each other. This model does not calculate that term; the numbers in the figure are measured values.
 
 The same method works for much larger molecules. When carbon atoms link into a chain or a ring, each carbon contributes one p orbital, perpendicular to the plane of the molecule, which overlaps side by side with the p orbitals of its neighbours. These electrons are called π electrons. In 1931 Hückel gave an extremely simple method that needs only two numbers: α is the energy of an electron sitting on one carbon, and β is the energy from its hopping between two neighbouring carbons (β is negative, so hopping lowers the energy). Write the molecule as a table: α on the diagonal, β between neighbouring carbons, and 0 elsewhere. The **eigenvalues** of this table (matrix) are the energies of the π orbitals ([[eigenvectors]] explains what eigenvalues are).
+
+{.work}
+- **The smallest case first: two carbons (ethylene).** The table has two rows and two columns: α twice on the diagonal and β in the other two places. When the electron is equally on both carbons and the waves point the same way, each carbon collects its own α and its neighbour's β, and the energy is α + β; when they point opposite ways, the neighbour's share carries a minus sign and the energy is α − β. These two numbers are the eigenvalues of the table. β is negative, so α + β is the lower one, and both π electrons sit there. {#ch3.k2}
+- **Four carbons (butadiene).** The same method gives four levels: α ± 1.618β and α ± 0.618β. The four π electrons fill the lower two, α + 1.618β and α + 0.618β. Chapter 5 has a ready formula for where these numbers come from. {#ch3.k3}
 
 ::: lab ch3-model
 model.title: Build a conjugated molecule and look at its energy levels
@@ -199,9 +217,13 @@ The model gives three things here.
 
 **Delocalisation energy.** The π electrons of butadiene (a four-carbon chain) are lowered by a further {=ch3.butDel} |β| compared with two isolated double bonds; those of benzene (a six-carbon ring) by a further {=ch3.benDel} |β|, more than four times as much as butadiene. The six bonds of benzene are all the same thickness, each with bond order {=ch3.benBo}: neither single nor double. It does not undergo addition the way an ordinary double bond does, and the reason lies in this extra energy gained.
 
+**How the two numbers are worked out.** Butadiene: two filled orbitals with two electrons each are lowered by 2 × 1.618 + 2 × 0.618 ≈ 4.47 |β| in all; in two isolated double bonds four electrons are lowered by 1 each, 4 |β|; the extra is 0.47 |β|. Benzene: its six orbitals are α ± 2β, two at α + β and two at α − β, so six electrons are lowered by 2 × 2 + 4 × 1 = 8 |β|; three isolated double bonds give 6 |β|; the extra is 2 |β|. {#ch3.k4 .work}
+
 **4n + 2.** Drag the ring size from 3 to 12: the 6- and 10-carbon rings have large delocalisation energies and wide gaps, while the 4- and 8-carbon rings have a gap of 0. This is Hückel's rule, a pattern that falls straight out of the eigenvalues: apart from the lowest level, the levels of a ring come in pairs of equal energy, so filling them completely takes 2, 6, 10, 14… electrons.
 
 **Colour.** A molecule absorbs light by moving an electron from the highest occupied orbital (HOMO) to the lowest empty orbital (LUMO). The smaller the gap, the longer the wavelength absorbed. Ethylene absorbs ultraviolet light at {=ch3.l2exp} nm, which we cannot see; carotene has 22 conjugated carbons and absorbs blue light at {=ch3.l22exp} nm, so carrots look orange. In the model, |β| is set to {=ch3.beta} eV so that butadiene matches the measured {=ch3.l4exp} nm exactly (this value is tuned, not calculated). Then check the others: ethylene comes out at {=ch3.l2} nm (measured {=ch3.l2exp}), hexatriene at {=ch3.l6} nm (measured {=ch3.l6exp}), and carotene at {=ch3.l22} nm (measured {=ch3.l22exp}). The trend is right, longer chains absorb at longer wavelengths, but the model shrinks the gap too fast.
+
+**From gap to colour.** The energy of a photon is hc ÷ wavelength, with h Planck's constant and c the speed of light. In handy units: energy (eV) = 1240 ÷ wavelength (nm). The division says that a shorter wave means a more energetic photon. Butadiene's gap is 0.618 + 0.618 = 1.236 |β|, and the measured 217 nm is 1240 ÷ 217 ≈ 5.71 eV, so |β| = 5.71 ÷ 1.236 ≈ 4.62 eV. Now use it for ethylene: the gap is 2 |β| = 9.24 eV, and the wavelength 1240 ÷ 9.24 ≈ 134 nm. {#ch3.k5 .work}
 
 The reason is that the Hückel model treats all bonds as the same length and leaves out the repulsion between electrons altogether. In a long real chain, single and double bonds alternate in length, and beyond a point the gap stops shrinking. It is a model that cares only about what is connected to what: it gets right what the connection pattern determines (the order of the levels, 4n + 2, which bonds are thicker), but the actual energy values need the far more expensive methods of chapter 10. {.take}
 
@@ -220,6 +242,19 @@ Changing one number in the two-orbital model of the previous chapter shows this.
 **½ [1 + (Δ/2) / √((Δ/2)² + β²)]**
 
 At Δ = 0 the split is half and half; when Δ is much larger than β, the share approaches 100%.
+
+{.work}
+- **How to read it.** Δ is the energy difference between the two atoms and β the hopping term; both are in eV and the unit cancels in the division, so only the ratio of Δ to |β| matters. Draw a right triangle with legs Δ/2 and |β|; by Pythagoras the hypotenuse is √((Δ/2)² + β²). The share is then: start from one half, and add half of "how large Δ/2 is compared with the hypotenuse". {#ch4.k1}
+- **What the hypotenuse is, and where the share comes from.** The hypotenuse is an energy too. Measured from halfway between the two atoms, the bonding orbital lies one hypotenuse lower and the antibonding orbital one hypotenuse higher. At Δ = 0 the hypotenuse is just |β|, which is the α ± β of chapter 3. The share, in outline: write the electron's shares on the two atoms as cos²θ and sin²θ, which always add up to 1. The θ with the lowest energy is the one for which 2θ is the angle between Δ/2 and the hypotenuse in the triangle. And cos²θ = ½(1 + cos 2θ), where cos 2θ is exactly "how large Δ/2 is compared with the hypotenuse". {#ch4.k2}
+- **With numbers.** Δ = |β|: 0.5 ÷ √(0.25 + 1) ≈ 0.447, and the share is ½ × 1.447 ≈ 72%. Δ = 2 |β|: 1 ÷ √2 ≈ 0.707, about 85% (Figure 3b). Δ = 4 |β|: about 95%. Δ = 8 |β|: about 99%. The further you go, the less each bit of Δ adds, because a leg can never be longer than the hypotenuse. {#ch4.k3}
+
+::: diagram dg-share keys=dg.share
+cap: Figure 3b: The triangle in the share formula, drawn for Δ = 2 |β|. The two legs are equal, and Δ/2 is 0.707 of the hypotenuse; one half plus half of 0.707 is about 85%. The larger Δ, the taller and thinner the triangle, and the closer the share is to 100%.
+aria: Diagram: on the left a right triangle whose legs are Δ/2 and the size of β and whose hypotenuse is the square root of the sum of their squares; on the right a horizontal bar filled past the halfway mark up to 85%
+hyp: hypotenuse
+half: one half
+share: share on the lower atom: 85%
+:::
 
 ::: lab ch4-model
 model.title: Two atoms compete for a pair of electrons
@@ -243,7 +278,11 @@ say.ion: <em>{w}</em> of the electron pair sits on B: almost the whole pair belo
 
 Where real molecules fall on this scale can be measured. Measure a molecule's electric dipole moment and divide it by "one electron's charge times the bond length", and you get the fraction by which the electron has actually shifted. For HCl it is {=ch4.hcl}, for HF {=ch4.hf}, and for the gaseous NaCl molecule {=ch4.nacl}. None is 0, and none is 100%.
 
+HCl, worked through. A dipole moment is "charge × distance", usually given in debye (D); one electron's charge moved by 1 Å (0.1 nanometre) is 4.803 D. The bond in HCl is 1.275 Å long, so if the electron had gone over completely the dipole moment would be 4.803 × 1.275 ≈ 6.12 D. The measured value is 1.109 D, and the quotient is about 18%. {#ch4.k4 .work}
+
 Once ions form, electrostatics holds them together. A pair of Na⁺ and Cl⁻ a distance r apart has attraction energy −e²/(4πε₀r). But table salt is not a pair of ions; it is a whole crystal. Each Na⁺ is surrounded first by 6 Cl⁻, then outside those by 12 Na⁺ (repulsive), then 8 Cl⁻ further out... attractions and repulsions alternate and go on all the way to the surface of the crystal.
+
+This is Coulomb's law written as an energy: e is the charge of one electron and ε₀ the vacuum permittivity, a fixed constant. Put together, e²/(4πε₀) = 14.40 eV·Å. At r = 2.82 Å, the distance in salt, the energy is −14.40 ÷ 2.82 ≈ −5.11 eV. The minus sign means lower than when far apart; r is in the denominator, so twice the distance means half the attraction energy. {#ch4.k5 .work}
 
 ::: diagram dg-nacl keys=dg.nacl
 cap: Figure 4: one layer of a salt crystal. Seen from the central Na⁺, rings of attraction and repulsion alternate; the layers above and below have the same arrangement. Schematic; ion sizes are not to scale.
@@ -283,6 +322,10 @@ With M in hand, we can work out the **lattice energy** of salt: the energy relea
 
 For salt, the nearest Na⁺ and Cl⁻ are a distance r₀ = {=ch4.r0} pm apart, n is taken as {=ch4.bn} (the conventional empirical value in textbooks), and the calculation gives U = {=ch4.bl} kJ/mol.
 
+{.work}
+- **Term by term.** N<sub>A</sub> = 6.022×10²³ is the number in a mole and turns "one pair" into "one mole of pairs": 5.106 eV × 96.485 ≈ 492.7 kJ/mol. Times M = 1.7476 (how many times one pair the whole crystal is worth) gives 861.0. Times 1 − 1/8 = 0.875 gives about 753 kJ/mol. The minus sign in front means that the energy goes down. {#ch4.k6}
+- **Where (1 − 1/n) comes from.** This is Born and Landé's argument: at the resting distance the pull and the push are equally strong. The attraction energy goes as 1/r and the repulsion energy as 1/rⁿ, which is much steeper: for the same amount of energy it gives n times the force. So for the forces to balance, the repulsion energy need only be 1/n of the attraction energy. With n = 8, one eighth of the attraction is cancelled. The larger n, the more the ions behave like hard balls, and the less is lost. {#ch4.k7}
+
 Can this number be trusted? Lattice energy cannot be measured directly, but it can be reached by a detour:
 
 ::: diagram dg-bh keys=dg.bh
@@ -297,6 +340,8 @@ s6: ⑥ Formation (measured)
 :::
 
 The lattice energy worked out from measured values is {=ch4.bh} kJ/mol; the purely electrostatic model gives {=ch4.bl} kJ/mol, which is off by only {=ch4.blErr}. So treating salt as charged spheres held together by electrostatics is roughly right. Figure 5 also shows something worth noticing: sodium needs {=ch4.ie} kJ/mol to lose its electron, and chlorine gives back only {=ch4.ea} kJ/mol when it gains one; taken alone, that step loses energy. What makes salt stable is not that "chlorine wants electrons", but the large electrostatic energy released when the ions pack into a crystal.
+
+**The sum around the detour (kJ/mol).** Making salt directly from sodium metal and chlorine gas releases 411.2. The other route has to pay first: turning sodium into gas 107.3, splitting half a chlorine molecule 121.3, taking the electron from sodium 495.8; chlorine gives back 348.6 when it takes the electron. In all, 107.3 + 121.3 + 495.8 − 348.6 = 375.8. Both routes start and end at the same place, so their totals must agree, and the last step has to release 411.2 + 375.8 = 787.0. That is 34 more than 753, about 4%. {#ch4.k8 .work}
 
 Ionic bonds have no direction: each ion only wants as many oppositely charged neighbours as it can get, as close as possible. Covalent bonds have direction: electron clouds overlap only along particular directions. This difference becomes, in chapter 8, the contrast between "salt shatters when struck" and "diamond is the hardest".
 
@@ -322,6 +367,8 @@ empty: grey: empty
 
 This row of atoms still uses Hückel's table, which solid-state physics calls the **tight-binding model**: an electron on one atom has energy α, and hopping to the neighbouring atom contributes β. For a chain of N atoms the levels are exactly α + 2β cos(kπ/(N+1)), k = 1…N. However large N is, they all crowd between α ± 2|β|: **the bandwidth is set by the overlap β between neighbouring atoms, and the number of levels in the band is set by the number of atoms.**
 
+**Checked with small N.** k numbers the levels, and π here simply means 180°. N = 2: for k = 1, cos 60° = 0.5 gives α + β, and for k = 2, cos 120° = −0.5 gives α − β, which is ethylene. N = 4: cos 36° ≈ 0.809 and cos 72° ≈ 0.309, and twice that is 1.618 and 0.618, which is butadiene. A cosine always lies between −1 and 1, so however many atoms there are, the levels never leave α ± 2|β|; they only crowd closer together. {#ch5.k1 .work}
+
 ::: lab ch5-model
 model.title: A row of atoms: from levels to a band
 model.how: First drag the number of atoms N and watch the levels crowd into a band; see how much gap is left between the highest gold line and the lowest grey line. Then drag the site-energy difference Δ between the two kinds of atom: this makes the atoms along the chain alternate high and low, like Na and Cl in salt, or Ga and As in gallium arsenide.
@@ -343,7 +390,11 @@ With Δ = 0, the band is half full, and right above the filled levels lie empty 
 
 When Δ is not zero, the band splits into two right through the middle, and a stretch appears with no levels at all: the **band gap**. For an infinitely long chain the band gap is exactly Δ. The lower band (the valence band) is full, the upper one (the conduction band) is empty, and for electrons to move they must first jump the gap. When the gap is E<sub>g</sub>, the fraction of electrons that can jump up at room temperature is roughly e<sup>−E<sub>g</sub>/2kT</sup> (where this exponential factor comes from is derived in [[which-way-reactions-go#ch3|“Which Way a Reaction Goes”, chapter 3]]; the 2 is there because each jump makes two carriers, an electron and the hole it leaves). At room temperature kT is only {=ch5.kt} eV, so a gap a few times wider changes this fraction by tens of orders of magnitude: silicon's gap is {=ch5.si} eV, giving a fraction of {=ch5.siF}; diamond's is {=ch5.dia} eV, giving {=ch5.diaF}. The former is a semiconductor, the latter an insulator; the difference lies only in the width of the gap.
 
+**With numbers, at 300 K.** kT = 0.02585 eV, so 2kT = 0.0517 eV. Silicon: 1.12 ÷ 0.0517 ≈ 21.7, and e<sup>−21.7</sup> ≈ 4×10⁻¹⁰, about one in 2.5 billion. Diamond: 5.47 ÷ 0.0517 ≈ 105.8, and e<sup>−105.8</sup> ≈ 1×10⁻⁴⁶. The gap is only 4.9 times as wide, but it sits in an exponent, so the results are more than 36 orders of magnitude apart. {#ch5.k2 .work}
+
 The band gap also decides colour and the conversion of light into electricity: photons with less energy than the gap are not absorbed and pass straight through. Diamond and table salt have gaps wider than the energy of visible photons, so they are transparent; silicon's gap is smaller than the energy of visible light, so it is opaque, and that is why it can make solar cells.
+
+Again 1240 ÷ wavelength: visible light runs from 700 nm (red) to 400 nm (violet), so its photons carry about 1.8 to 3.1 eV. Diamond's 5.47 eV lies above that, silicon's 1.12 eV below. {#ch5.k3 .work}
 
 This chapter is the foundation for two essays. [[why-chips-are-hard#ch1|“Why Chips Are Getting Harder to Make”]] goes from the band gap to doping and transistors; [[how-a-solar-cell-works|the essay on solar cells]] goes from the band gap to how much electricity one photon can yield.
 
@@ -399,6 +450,11 @@ tet: tetrahedron
 
 Hybridisation is not a step that an atom takes first; it is a bookkeeping method. The molecule's electron cloud already has its shape, and we choose a set of orbitals pointing along each bond to describe it. The formula cos θ = −1/n shows this, and it can be run in reverse. The measured bond angle of water is {=ch6.h2o}°; putting that in gives n = {=ch6.h2oN}: water's two bonding orbitals are closer to sp⁴ than to the sp³ that textbooks often name. Hydrogen sulfide's bond angle is only {=ch6.h2s}°, giving n = {=ch6.h2sN}: nearly pure p orbitals, with an s share of just {=ch6.h2sS}. Drag the slider to these two angles to read them off.
 
+{.work}
+- **How to read the formula.** θ is the angle between two of the orbitals. n is how many parts of p are mixed with one part of s; it is the n in spⁿ and need not be a whole number. The share of s is 1 ÷ (1 + n). {#ch6.k1}
+- **Why −1/n (Coulson's argument).** Two orbitals on the same atom have to be independent: multiply the two waves at every point, add everything up, and plus and minus must cancel to exactly 0. An s orbital is the same all round, so s times s contributes +1; p orbitals have a direction, and n parts of p contribute n·cos θ. So 1 + n·cos θ = 0, so cos θ = −1/n. The more p there is, the smaller the negative value needed, and the closer the angle is to 90°. {#ch6.k2}
+- **With numbers.** n = 1: cos θ = −1, 180°. n = 2: −0.5, 120°. n = 3: −0.333, 109.5°. In reverse, water: cos 104.5° ≈ −0.250, n = 1 ÷ 0.250 ≈ 4.0, and s makes up 1 ÷ 5 = 20%. Hydrogen sulfide: cos 92.1° ≈ −0.0366, n ≈ 27, and s makes up 1 ÷ 28 ≈ 3.5%. {#ch6.k3}
+
 This is also where the repulsion rule reaches its limit. It explains water as "lone pairs are fatter and squeeze the two bonds a little closer" (from 109.5° down to {=ch6.h2o}°), but hydrogen sulfide, in the same group, is {=ch6.h2s}°, and phosphine is {=ch6.ph3}°, far from 109.5°, so "squeezed a little" does not work. The usual explanation is that the s orbitals of sulfur and phosphorus lie low in energy and take little part in bonding. The rule also often guesses wrong for transition-metal complexes and for molecules with delocalised electrons.
 
 Points on a sphere are not electron pairs: real electron pairs have size, lone pairs and bonding pairs differ, and the model cannot tell which pairs are bonded to atoms. It answers only one question: how a few mutually repelling things arranged around a centre can sit with the least energy. To get the shape of a particular molecule right, you need to solve its electronic structure (chapter 10). {.take}
@@ -451,6 +507,11 @@ far: 2–3 σ out: barely felt
 
 −(σ/r)⁶ is the dispersion attraction; this sixth power can be derived from quantum mechanics. (σ/r)¹² is the repulsion when electron clouds overlap; the twelfth power is there for convenience (it is the square of the sixth power) and has no deeper justification. The lowest point is at r = 2<sup>1/6</sup>σ ≈ {=ch7.rmin} σ, and its depth is exactly ε.
 
+{.work}
+- **Symbol by symbol.** V is the potential energy between two atoms and r their distance; σ is the distance at which the curve crosses 0, roughly the diameter of an atom, and ε is the energy it takes to pull the two apart from the lowest point. For argon σ ≈ 3.41 Å and ε ≈ 1.0 kJ/mol. {#ch7.k1}
+- **A few distances.** r = σ: 1 − 1 = 0. r = 1.12σ: (σ/r)⁶ = ½, so ¼ − ½ = −¼, and times 4ε that is exactly −ε; the 4 in front was put there for this. r = 1.5σ: −0.32ε. r = 2σ: −0.06ε, almost let go. Pushed in to 0.9σ: +6.6ε, like hitting a wall. {#ch7.k2}
+- **Why the sixth power, in outline.** The influence of a momentary dipole fades with distance as 1/r³, and the dipole it draws out of its neighbour is therefore also as 1/r³. The attraction energy is the product of the two, so 1/r⁶. {#ch7.k3}
+
 With this curve we can do something concrete: put a few dozen atoms in, let them move according to Newton's laws, and compute the forces between every pair of atoms at each small step. This is called **molecular dynamics**. It is one of the main tools for studying materials and proteins today, and here is its smallest version.
 
 ::: lab ch7-model
@@ -473,6 +534,8 @@ say.gas: "Temperature {T}: the average number of neighbours is only <em>{nb}</em
 :::
 
 The model has no "melting point" parameter. There is only one potential curve and Newton's second law, and the three phases emerge by themselves: when the temperature (the average kinetic energy) is well below ε, the atoms are trapped in one another's potential wells; at around three or four tenths of ε they can climb out and swap places; higher still, they fly off one by one. [[particles-states]] describes this in pictures; here is the algorithm behind it. Each step uses the "velocity Verlet" algorithm, with a time step of 0.01. With the thermostat off the total energy should be conserved: in the tests, 5,000 steps starting from a crystal at 0.3 ε/k drift by a few parts in ten thousand; in a gas at 1 ε/k the atoms collide harder and the drift reaches a few parts in a thousand.
+
+ε/k reads an energy as a temperature: divided by the Boltzmann constant k, its unit becomes kelvin. For argon ε/k is about 120 K, so 0.3 ε/k in the model is about 36 K. {#ch7.k4 .work}
 
 This also explains a pattern on the periodic table: among hydrides in the same group, the heavier the molecule (the more electrons, and so the stronger the dispersion), the higher the boiling point. There are three exceptions.
 
@@ -544,6 +607,8 @@ say: A chain of {N} segments, straightened, is {N} segments long; coiled at rand
 
 The average distance between the two ends is √N·b, not N·b. A chain of {=ch8.N1} segments is on average only {=ch8.r1} segments across, and one of {=ch8.N2} segments is {=ch8.r2} segments across. Straightening it does not stretch any bond; it only drives the chain from "countless coilings" to "the one straight arrangement", and as soon as you let go it springs back. This is where the elasticity of rubber comes from: it is not a spring of energy but a spring of entropy, which is why a stretched rubber band shrinks when it is warmed. As with the hydrophobic effect in chapter 7, what matters here is "how many arrangements there are".
 
+**Why a square root.** Each segment points in its own random direction, so steps to the left and steps to the right mostly cancel. In the square of the distance only each segment's own b² survives; N segments add up to N·b², and the square root of that is √N·b ([[random-walks#ch2|the same account for random walks]]). 100 segments: √100 = 10. 1,000 segments: √1,000 ≈ 32. The chain is 10 times as long, the coil only about 3 times as wide. {#ch8.k1 .work}
+
 If each segment of the chain is different, some liking water, some avoiding it, some charged, it will no longer coil at random. The next chapter covers that kind of chain.
 
 The freely jointed chain lets the chain pass through itself, and it ignores the bond angles between neighbouring segments. Real chains are stiffer and coil out larger (in a good solvent they scale as N<sup>0.59</sup>, not N<sup>0.5</sup>). The lab is two-dimensional; the conclusion √N holds equally in three dimensions. Whether magma cools fast or slowly turns the same atoms into large crystals, small ones or glass; see [[how-rocks-form#ch3|The Rock Cycle, chapter 3]]. For why longer chains make a stronger plastic, see [[what-plastic-is#ch3|What Is Plastic Made Of?, chapter 3]]. {.take}
@@ -568,7 +633,11 @@ The forces that hold the shape are the ones from chapter 7:
 
 Each of these is worth only a few kT. In total, a folded protein is only a few tens of kJ/mol more stable than the unfolded state, about the energy of a few hydrogen bonds.
 
+At room temperature kT is 2.5 kJ/mol, counted per mole; it is the yardstick of thermal motion (chapter 7). {#ch9.k1 .work}
+
 The question is how it finds that shape. In 1969 Levinthal did the arithmetic: a chain of {=ch9.n} amino acids, even if each has only {=ch9.s} possible states, has {=ch9.conf} conformations in all. Trying 10¹³ of them a second (the speed of molecular vibration), trying them all would take {=ch9.years} years, which is {=ch9.age} times the age of the universe. Yet real proteins fold within milliseconds to seconds. This is called **Levinthal's paradox**. The answer is that the protein is not trying at random: each favourable local contact lowers the energy a little, and the search narrows behind it, like rolling down a funnel.
+
+**How the arithmetic goes.** With 3 states per amino acid, two of them have 3 × 3 = 9, and 100 of them have 3 multiplied by itself 100 times, 3¹⁰⁰ ≈ 5×10⁴⁷. Divide by 10¹³ a second and you get 5×10³⁴ seconds; a year is about 3.16×10⁷ seconds, so that is about 1.6×10²⁷ years. The universe is about 1.4×10¹⁰ years old, which makes it about 10¹⁷ times that. {#ch9.k2 .work}
 
 This can be tried by hand in a model small enough to enumerate exhaustively. The **HP model** (Lau and Dill, 1989) keeps only the main term, the hydrophobic effect. Amino acids come in two kinds, H (hydrophobic) and P (hydrophilic); the chain must run along the points of a square grid and cannot overlap itself; and each time two H residues that are not neighbours in the chain touch, the energy drops by one unit.
 
@@ -652,6 +721,8 @@ say.x: Scaled up {x} times: the 1 minute of DFT becomes <em>{dft}</em>, and the 
 
 Doubling the system makes DFT take {=ch10.dft2} times as long and CCSD(T) {=ch10.cc2} times as long; with a computer 1000 times faster, CCSD(T) can handle a system only {=ch10.g} times bigger. So the field has three real measures: **how accurate** (how far off it is from experiment or from CCSD(T), in kJ/mol), **how large** (how many atoms), and **how long** (how long a time it can simulate). Any news item can be asked what it scores on each of these three.
 
+**How these numbers are worked out.** The cost grows as a power of N, and N becomes 2 times as large: N³ becomes 2³ = 8 times, N⁷ becomes 2⁷ = 128 times. In reverse, how much larger can N be with a computer 1000 times faster? Ask "what number to the 7th power is 1000": seven factors of 2.7 multiply to about 1000, so 2.7 times. For DFT with N³, 10 × 10 × 10 = 1000, so 10 times. {#ch10.k1 .work}
+
 Each item below is dated. I checked these sources on 18 November 2026; models, records and rankings go out of date.
 
 ### Established {#h.est .sub3}
@@ -664,16 +735,16 @@ Each item below is dated. I checked these sources on 18 November 2026; models, r
 
 - **Protein structure prediction.** AlphaFold 2 (DeepMind; the paper appeared in Nature in July 2021) first reached near-experimental accuracy in the CASP14 blind test of 2020. It solves no equations; it learns from over a hundred thousand known experimental structures and a large number of sequences. AlphaFold 3 (May 2024, Nature) extended the scope to complexes of proteins with nucleic acids and small molecules. {#d1}
 - **Its limits, as the authors themselves wrote.** The AlphaFold 3 paper lists several: on one standard test set, 4.4% of the results get the molecule's handedness (chirality) wrong; atoms occasionally overlap; in regions that have no fixed structure to begin with, it "hallucinates" tidy structures; and it gives a static structure, not the motion of molecules in solution, and not necessarily the one conformation that applies under given conditions. The CASP16 summary (November 2025) also notes that for RNA, deep-learning methods are "notably unsuccessful at present" and no better than traditional ones; and for a molecule with several conformations, without a template, the results are usually poor. {#d2}
-- **Machine-learned interatomic potentials.** The idea: first compute the energies and forces of tens of millions to hundreds of millions of small systems with DFT, train a neural network to fit them, then use it in place of DFT to run molecular dynamics like that of chapter 7; the cost then grows only linearly with the number of atoms. Meta's OMol25 dataset (May 2025) contains more than 100 million DFT calculations, with systems of up to 350 atoms; the same team's UMA model (June 2025) was trained on about 500 million structures. On the public Matbench Discovery leaderboard (which judges whether hypothetical crystals are stable), when I looked, the model ranked first by the leaderboard's combined score had been added on 31 October 2026, with an F1 score of 0.935, and 49 models were listed; in the first version of the leaderboard's paper, in August 2023, the best few models scored about 0.6. {#d3}
-- **Two-dimensional materials.** In January 2024 a team from Georgia Tech and Tianjin University reported in Nature semiconducting graphene grown on silicon carbide, with a band gap of 0.6 eV (chapter 5 said that ordinary graphene has no band gap, so it cannot be used as a switch). In April 2025 a team from Fudan University reported in Nature a 32-bit RISC-V processor built from 5,900 single-layer molybdenum disulfide transistors. This is the most highly integrated two-dimensional semiconductor processor I could verify; for comparison, a silicon chip has about ten billion transistors. {#d4}
-- **High-entropy alloys.** Traditional alloys have one main element with a little of others; a high-entropy alloy has three to five elements in roughly equal proportions, randomly occupying one and the same lattice. One measurement, published in Science in December 2022: the CrCoNi alloy (three elements only; the paper calls it a medium-entropy alloy) reached a fracture toughness of 459 MPa·m<sup>½</sup> at 20 K (−253 °C), one of the highest values on record. Most materials become more brittle as they get colder; this one gets tougher. {#d5}
+- **Machine-learned interatomic potentials.** The idea: first compute the energies and forces of tens of millions to hundreds of millions of small systems with DFT, train a neural network to fit them, then use it in place of DFT to run molecular dynamics like that of chapter 7; the cost then grows only linearly with the number of atoms. Meta's OMol25 dataset (May 2025) contains more than 100 million DFT calculations, with systems of up to 350 atoms; the same team's UMA model (June 2025) was trained on about 500 million structures. On the public Matbench Discovery leaderboard (which judges whether hypothetical crystals are stable), when I looked, the model ranked first by the leaderboard's combined score had been added on 31 October 2026, with an F1 score of 0.935, and 49 models were listed; in the first version of the leaderboard's paper, in August 2023, the best few models scored about 0.6. F1 is one mark that combines "how many of those called stable really are" with "how many of the stable ones were found"; 1 is perfect. {#d3}
+- **Two-dimensional materials.** In January 2024 a team from Georgia Tech and Tianjin University reported in Nature semiconducting graphene grown on silicon carbide, with a band gap of 0.6 eV (ordinary graphene has no band gap of the kind described in chapter 5, so it cannot be used as a switch). In April 2025 a team from Fudan University reported in Nature a 32-bit RISC-V processor built from 5,900 single-layer molybdenum disulfide transistors. This is the most highly integrated two-dimensional semiconductor processor I could verify; for comparison, a silicon chip has about ten billion transistors. {#d4}
+- **High-entropy alloys.** Traditional alloys have one main element with a little of others; a high-entropy alloy has three to five elements in roughly equal proportions, randomly occupying one and the same lattice. One measurement, published in Science in December 2022: the CrCoNi alloy (three elements only; the paper calls it a medium-entropy alloy) reached a fracture toughness of 459 MPa·m<sup>½</sup> at 20 K (−253 °C), one of the highest values on record. Most materials become more brittle as they get colder; this one gets tougher. Fracture toughness says how hard a material with a crack in it must be pulled before it breaks; the unit is "pressure × square root of crack length", because the longer the crack, the smaller the pull it can take. {#d5}
 
 ### Claimed, and disputed {#h.claim .sub3}
 
 - <span class="tag m">Claim and criticism</span>**"AI found 2.2 million new materials."** DeepMind's GNoME (November 2023, Nature) used a neural network plus DFT to identify 2.2 million computationally stable crystal structures, of which 381,000 lie on the updated stability boundary; the paper says 736 of them have been independently synthesised by other laboratories. Criticism came from solid-state chemists: after reviewing it, Cheetham and Seshadri (April 2024, Chemistry of Materials) wrote that they found "scant evidence" for compounds that are novel, credible and useful. What must be kept apart: these 2.2 million are "energetically stable" as calculated by DFT at zero temperature; this does not mean they can be synthesised, still less that they are useful. {#c1}
 - <span class="tag m">Claim and criticism</span>**"An automated lab synthesised 41 new materials in 17 days."** The A-Lab paper published the same day (Berkeley, Nature) reports that a robotic laboratory synthesised 41 of 58 targets in 17 days. Leeman and colleagues at Princeton and University College London (March 2024, PRX Energy) reanalysed the data and concluded that "no new materials have been discovered in that work": about two-thirds of the "successful" products were probably known compounds with disordered composition, taken for the predicted ordered structures. The disagreement centres on whether the automatic analysis of powder diffraction data is reliable enough, and on what "new" means. The original authors later published a correction in Nature (19 January 2026): it says their intention was that the materials were "new to the prediction platform, not necessarily new to science"; after re-analysing the diffraction patterns by hand, they hold that 36 of the originally reported successes were correctly concluded and 4 cannot be settled from diffraction alone, so the count of compounds made is reduced accordingly; and one compound was removed from the discussion because it had mistakenly been in the training data. The critics' finding that about two-thirds were known disordered compounds and the correction's statement that 36 conclusions were right still do not agree: on this point the two positions stand side by side. {#c2}
 - <span class="tag m">The authors' own result</span>**Generative design.** Microsoft's MatterGen (January 2025, Nature) does not screen; it generates crystal structures directly from specified properties. The paper includes one experimental check: TaCr₂O₆, generated for a target bulk modulus of 200 GPa, was synthesised and measured at 169 GPa, less than 20% off, and its structure has disordered Ta and Cr (these figures are from Microsoft Research's account of the paper). This is one example, not a statistic. {#c3}
-- <span class="tag m">Preprint</span>**A learned functional.** Microsoft's Skala (preprint first posted June 2025, updated April 2026) uses deep learning to fit the unknown exchange–correlation functional in DFT. The authors report an error of 2.8 kcal/mol on the GMTKN55 test set for main-group molecules, better than the best traditional hybrid functionals, at a cost comparable to cheap functionals. This is the authors' own test result; to see how it does on transition metals and solids, one must wait for others' checks. {#c4}
+- <span class="tag m">Preprint</span>**A learned functional.** Microsoft's Skala (preprint first posted June 2025, updated April 2026) uses deep learning to fit the unknown exchange–correlation functional in DFT. The authors report an error of 2.8 kcal/mol (1 kcal = 4.184 kJ, so 11.7 kJ/mol) on the GMTKN55 test set for main-group molecules, better than the best traditional hybrid functionals, at a cost comparable to cheap functionals. This is the authors' own test result; to see how it does on transition metals and solids, one must wait for others' checks. {#c4}
 - <span class="tag m">Leaderboard</span>Rankings on leaderboards such as Matbench Discovery change every few months (in February 2026 an EPFL news release said its PET-OAM-XL model had taken the top position; by November the top spot had gone to another model), and every entrant is scored on the same public test. A high ranking shows that a model fits DFT well; it inherits all of DFT's errors (see "Established", item 2). {#c5}
 
 ### Unsolved {#h.open .sub3}

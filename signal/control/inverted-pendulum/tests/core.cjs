@@ -369,4 +369,23 @@ const ok = (cond, what) => { assert.ok(cond, what); checks++; };
   }
 }
 
+/* ── the worked examples in the text (2026-12-25): each quoted value is recomputed, in both languages ── */
+{
+  const zhT = fs.readFileSync(path.join(dir, 'content.zh.md'), 'utf8'), enT = fs.readFileSync(path.join(dir, 'content.en.md'), 'utf8');
+  const passage = (src, key) => src.split('\n').find(l => l.startsWith(key + ':') || l.includes('{#' + key + ' '));
+  const says = (key, v, d) => { const s = (v < 0 ? '−' : '') + Math.abs(v).toFixed(d); for (const t of [zhT, enT]) ok(passage(t, key).includes(s), key + ' quotes ' + s); };
+  const tau = Math.sqrt(L / G), LK = 4 * L * (25 - G);
+  says('s1tw', L / G, 4); says('s1tw', tau, 3); says('s1tx', Math.LN2 * tau, 2); says('s1tx', Math.acosh(2), 3); says('s1tx', Math.acosh(2) * tau, 2); says('s2w', 26 * 5 * D2R, 1);
+  says('s3w', (G - 8) / L, 1); says('s3w', (G - 20) / L, 1); says('s3w', Math.sqrt((20 - G) / L), 2); says('s3w', 2 * Math.PI / Math.sqrt((20 - G) / L), 2); says('s3w', Math.sqrt((70 - G) / L), 2); says('s3w', 2 * Math.PI / Math.sqrt((70 - G) / L), 2);
+  says('s4pw', LK, 1); says('s4pw', Math.sqrt(LK - 4), 2); says('s4pw', 2 * Math.PI / Math.sqrt(LK - 4), 2); says('s4pw', Math.log(50) / 2, 2); says('s4px', -7 - Math.sqrt(49 - LK), 2); says('s4px', -7 + Math.sqrt(49 - LK), 2); says('s4px', Math.sqrt(LK), 2); says('s4px', 2 / Math.sqrt(LK), 2);
+  says('s5w', G * 3 / (30 - G), 2); says('s5fw', 30 * 2 * D2R, 2); says('s5fw', 6 * 2 * D2R * .5, 2); says('s5fw', 6 * 10 * D2R + 30 * 2 * D2R + 6 * 2 * D2R * .5, 2);
+  const q = 3, kx = q ** 4 * L / G, kv = 4 * q ** 3 * L / G; says('s7g', kx, 1); says('s7g', kv, 1); says('s7g', 6 * q * q * L + G + L * kx, 1); says('s7g', 4 * q * L + L * kv, 1); says('s7u', .7 * 2 * L * Math.sqrt(G / L), 1);
+  /* the four coefficients of the closed loop against (s + p)^4, at an arbitrary s */
+  { const kp = 6 * q * q * L + G + L * kx, kd = 4 * q * L + L * kv, s = 1.7; near(s ** 4 + (kd - L * kv) / L * s ** 3 + (kp - G - L * kx) / L * s * s + G * kv / L * s + G * kx / L, (s + q) ** 4, 1e-9, 'pole placement'); checks++; }
+  /* the quartic, built from the two equations of motion instead of copied: at a chosen s, x = 1 gives θ, and the law must return s² exactly where the polynomial is 0 */
+  { const K = { kp: 21, kd: 3.3, kx: 2, kv: 1.7 }; for (const s of [.7, 1.9, 6]) { const D = L * s * s - G, th = -s * s / D, law = K.kp * th + K.kd * s * th + K.kx + K.kv * s; near((s * s - law) * D / L, s ** 4 + (K.kd - L * K.kv) / L * s ** 3 + (K.kp - G - L * K.kx) / L * s * s + G * K.kv / L * s + G * K.kx / L, 1e-9, 'closed loop from the equations of motion'); checks++; } }
+  near(tau / L, 1 / (G * tau), 1e-12, 'what the motor takes off z'); checks++;
+  says('s6bw', 4 / (G * tau), 2); says('s6bw', 4 / (G * tau) / D2R, 0); says('s6bw', 4 * tau, 2); says('s6bv', Math.hypot(G, 4), 3); says('s6bv', Math.sqrt(2 * (Math.hypot(G, 4) - G) / L), 2);
+}
+
 console.log(`PASS inverted-pendulum core: ${checks} checks · the fall law, the poles, the shove bound and the position loop`);

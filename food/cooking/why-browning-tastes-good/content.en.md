@@ -433,8 +433,8 @@ High-heat browning also pushes amino acids and sugars down side pathways into ne
 
 In 2002, Swedish food-safety researchers found elevated **acrylamide** (an IARC Group 2A probable human carcinogen) in fried potatoes, crisps, toast and roasted coffee.
 
-It forms via a Maillard branch between **free asparagine** (abundant in potatoes and grains) and **reducing sugars** above ~120 °C in low-moisture conditions. Two practical details stand out:
-- **Never refrigerate raw potatoes**: storage near 4 °C triggers "cold sweetening", enzymatically turning starch into glucose and fructose so fried potatoes brown faster and form far more acrylamide. {#l1}
+It forms via a Maillard branch between **free asparagine** (abundant in potatoes and grains) and **reducing sugars** above ~120 °C in low-moisture conditions. Two details stand out:
+- **Chilled raw potatoes brown faster**: storage near 4 °C triggers "cold sweetening", enzymatically turning starch into glucose and fructose so fried potatoes brown faster and form far more acrylamide. {#l1}
 - **Acrylamide peaks around 160–180 °C**: hotter oil/ovens partially degrade acrylamide, yet by 200 °C the food slides rapidly into bitter char. {#l2}
 
 In **meat**, which has little asparagine, the main high-heat hazards are **heterocyclic amines (HCAs)** (from creatine and amino acids seared long above 150 °C) and **polycyclic aromatic hydrocarbons (PAHs)** (when dripping fat burns on charcoal and smokes back onto the meat).

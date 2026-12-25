@@ -107,3 +107,9 @@ active-noise-cancellation. The comment on the measured data in models.js now als
 the numbers; the footer credit is unchanged. Back-links added on interference (question 3, where headphones were already mentioned), sound-waves (step 5),
 frequency-response (step 4), pid-control (step 4), convolution (step 5), lti-systems (step 2) and gradient-descent (step 4).
 There was no draft check in the tests to flip.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The advice on ear trouble is gone; the page says that it cannot tell the causes apart.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

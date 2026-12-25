@@ -571,7 +571,7 @@ People who can ride a bicycle cannot say how they stay up, yet they ride. Counti
 
 - **Where does the beat in the brain come from?** One camp thinks brain activity is like a swing: sound sets it going and the two lock together. Another stresses that the brain actively predicts and keeps correcting itself. Both explain a good deal, and they may be two sides of one thing. {#q1}
 - **Why are some people more accurate?** A 2022 genetic study of 606,825 people found 69 places in the genome linked to clapping in time with a beat. Common genetic differences together account for about 13% to 16%. Each place has a tiny effect, so there is no "rhythm gene", and most people only answered whether they could do it; they were not tested. {#q2}
-- **Can rhythm help patients?** In a small study from 1996, people with Parkinson's disease who practised walking to a beat for three weeks walked faster and with longer steps (15 people trained, with two comparison groups; abstract). Therapists do use this method, but the study was very small. If it concerns you, please ask a doctor. {#q3}
+- **Can rhythm help patients?** In a small study from 1996, people with Parkinson's disease who practised walking to a beat for three weeks walked faster and with longer steps (15 people trained, with two comparison groups; abstract). Therapists do use this method, but the study was very small. {#q3}
 
 **Counting a song, in four steps.**
 

@@ -28,7 +28,7 @@ u.now: at once
 kicker: Food · Drinks · A hands-on essay
 :::
 
-**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+**This is popular science, not medical advice; an AI wrote it, and no doctor has checked it.** It explains how things work and cannot judge anyone's own case. {#nodoc .note}
 
 The same bag of beans.<br>Why is it sour one day, bitter the next, and now and then just right? {.sub}
 
@@ -350,11 +350,11 @@ Why don't they agree? The beans, ratios and times all differed. Strength may be 
 
 Put together: “cold brew tastes gentler” has experimental support. “Cold brew has less acid” depends on how you measure and on whether the strengths were matched. Cold brew isn't acid-free either: in both studies its pH was within about 0.3 of hot coffee's.
 
-### Safety: don't keep it too long, don't drink it too hot {#h.safe .sub3}
+### Too cold and too hot: two findings about health {#h.safe .sub3}
 
-Cold brew is never heated, so bacteria can grow in it. Guidance from the state of Wisconsin tells food businesses to brew, store and serve it at or below 5 °C (41 °F) and to keep it no longer than seven days. A small German survey bought 23 cold brews from coffee shops, found raised bacterial counts in two, and advised drinking it the day it is made. At home, do the same: brew it in the fridge and finish it soon. {#cold}
+Cold brew is never heated, so bacteria can grow in it. Guidance from the state of Wisconsin tells food businesses to brew, store and serve it at or below 5 °C (41 °F) and to keep it no longer than seven days. A small German survey bought 23 cold brews from coffee shops, found raised bacterial counts in two, and advised drinking it the day it is made. {#cold}
 
-At the other end of the scale, in 2016 the International Agency for Research on Cancer (IARC), part of the World Health Organization, classed **drinking beverages hotter than 65 °C (149 °F)** as “probably carcinogenic” (Group 2A, for cancer of the oesophagus). That is about heat, not coffee; the evidence on coffee itself was judged insufficient to classify it. The grade also describes how strong the evidence is, not how large the risk is. Letting the cup stand for a few minutes takes care of it. {#hot65}
+At the other end of the scale, in 2016 the International Agency for Research on Cancer (IARC), part of the World Health Organization, classed **drinking beverages hotter than 65 °C (149 °F)** as “probably carcinogenic” (Group 2A, for cancer of the oesophagus). That is about heat, not coffee; the evidence on coffee itself was judged insufficient to classify it. The grade also describes how strong the evidence is, not how large the risk is. {#hot65}
 
 Each of the two cold-brew studies used its own beans and recipe, and neither looked at whether cold brew is easier on the stomach. {.take}
 
@@ -490,13 +490,13 @@ Even one shop isn't consistent. In 2003 researchers bought the same coffee from 
 
 ### Reference figures from public agencies {#h.limits .sub3}
 
-These are what public agencies say about people in general. They are not advice for you in particular. If you are pregnant, have a heart condition or anxiety, or take medicines, ask a doctor.
+These are what public agencies say about people in general.
 
 {.ex}
 - **Adults**: the European Food Safety Authority (EFSA, 2015) found that up to 200 mg at one time and up to 400 mg over a day raise no safety concerns for healthy adults. The FDA (2024) also cites 400 mg a day, and adds that people vary widely. {#l1}
-- **Pregnancy and breastfeeding**: EFSA's figure is up to 200 mg a day from all sources. For pregnancy, the UK's National Health Service (NHS, page reviewed June 2026) also says no more than 200 mg a day. The World Health Organization (WHO, page updated August 2023) recommends that pregnant women who take more than 300 mg a day cut down. The FDA suggests talking to your own health care provider. {#l2}
+- **Pregnancy and breastfeeding**: EFSA's figure is up to 200 mg a day from all sources. For pregnancy, the UK's National Health Service (NHS, page reviewed June 2026) also says no more than 200 mg a day. The World Health Organization (WHO, page updated August 2023) recommends that pregnant women who take more than 300 mg a day cut down. {#l2}
 - **Children and teenagers**: EFSA uses 3 mg per kilogram of body weight a day (about 1.4 mg per pound) as a reference, a figure carried over from adults. The NHS (page reviewed in 2022) says tea and coffee are not suitable for babies or young children. The FDA says medical experts advise against energy drinks for them, and that children under two should avoid caffeinated drinks. {#l3}
-- **Pure caffeine powder and concentrated liquid are dangerous.** The FDA says that about 1,200 mg taken quickly can bring on toxic effects such as seizures, and that less than half a teaspoon of pure caffeine holds that much. If someone has taken too much and has a seizure, confusion, trouble breathing or an irregular heartbeat, call the emergency number (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China), and do not make them vomit. {#l4}
+- **Pure caffeine powder and concentrated liquid are dangerous.** The FDA, on its <a href="https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much" rel="noopener">page on caffeine</a> (28 August 2024), says that about 1,200 mg taken quickly can bring on toxic effects such as seizures, and that less than half a teaspoon of pure caffeine holds that much. Such poisoning is an emergency; the numbers are 911 in the US, 999 in the UK, 112 in the EU and 120 in mainland China. {#l4}
 
 ### How long it stays: the half-life {#h.half .sub3}
 

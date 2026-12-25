@@ -549,7 +549,7 @@ Change the situation first, then ask something of the child. Each point below sa
 
 **Please don't test your child with a marshmallow at home.** A single result shifts with hunger, tiredness, trust, and whether the child understood. Averages over hundreds of children in research predict little, and one try by one child tells you far less. There is no pass mark, and it should not turn into the sentence "my child has no self-control". {#test}
 
-If you keep worrying that your child cannot sit still, acts on impulse or is falling behind, and it is the same at home and at nursery, you can write down what happens for a few weeks and take the notes to a paediatrician. That judgement needs someone who sees the child. An essay cannot make it. {#pro}
+Why one child cannot sit still, acts on impulse or falls behind is not something this essay can judge. That takes someone who sees the child. {#pro}
 
 In one sentence: waiting is not a score a child carries around, but what happens when a child, a reward, a stretch of time and an adult meet; and the easiest of the four to change is often not the child. {#sum .sum}
 

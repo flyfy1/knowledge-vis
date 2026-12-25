@@ -152,3 +152,9 @@ About ten of the 42 rows needed a correction, which is over the one-fifth line i
 Still on abstracts or press accounts, and marked so in the page's source list: rows 1, 3, 10, 16 to 19, 21, 23, 25 to 27, 29 to 31, 34, 35, 38 to 41, 46, 47.
 
 Verified-By: Claude Code (claude-opus-5-6), separate session from the writer: main claims against the papers, models, zh and en text, browser at 1280, 390 and 320, all labs at 320 px
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Ch11: "take notes to a paediatrician" became a statement of what the essay cannot judge.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

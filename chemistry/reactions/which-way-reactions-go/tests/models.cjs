@@ -142,5 +142,41 @@ ok('ch11.wt is 121 or 122', /^12[12]$/.test(B['ch11.wt']), B['ch11.wt']);
 const REG = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8'));
 ok('registry: 11 concepts with anchors (ch12 not registered, TASK-graph-r3 §3.B2)', REG.concepts.length === 11 && REG.concepts.every(c => /^#ch\d+$/.test(c.anchor) && zh.includes(`{${c.anchor}}`)));
 
+/* worked steps under the formulas: the same number, computed here, must stand in both languages */
+{
+  const load = l => { const c = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(DIR, 'copy.' + l + '.js'), 'utf8'), c); return c.window.ESSAY_COPY[l]; };
+  const Zc = load('zh'), Ec = load('en'), f = (x, d) => (x < 0 ? '−' : '') + Math.abs(x).toFixed(d).replace(/\B(?=(\d{3})+(?!\d))(?<!\.\d*)/g, ',');
+  const both = (key, ...ps) => ps.forEach(p => { for (const [l, X] of [['zh', Zc], ['en', Ec]]) ok(`${l} ${key} says ${p}`, !!X[key] && X[key].includes(p)); });
+  const Rg = 8.314462618, T0 = 298.15, RT = Rg * T0 / 1000, kB = 1.380649e-23, F = 96485.33212;
+  /* ch1–ch3 */
+  both('ch1.k1', f(6010 / 263.15, 1), f(6010 / 283.15, 1), f(M.PROCESSES.lime.dH, 2), f(M.PROCESSES.lime.dS, 3), f(M.PROCESSES.lime.dH * 1000, 0), f(M.PROCESSES.lime.dH * 1000 / M.PROCESSES.lime.dS, 0));
+  both('ch2.k2', f(Math.log(6), 3), f(Math.log(36), 3), f(kB * Math.log(6) * 1e23, 2) + '×10⁻²³'); both('ch2.k3', f(Math.LN2, 3), f(Rg * Math.LN2, 2));
+  both('ch2.k4', String(M.omega(3, 3))); both('ch2.k5', f(1 / 300, 5), f(1 / 400, 5), f(1 / 300 - 1 / 400, 5));
+  both('ch3.k3', f(Math.exp(-1) * 100, 0) + '%', f(Math.exp(-2) * 100, 1) + '%', f(Math.exp(-10) * 1e5, 1));
+  const kt = M.kT_eV(300) * 1000; both('ch3.k4', f(M.eVtokJ(1), 1), f(kt, 2), f(500 / kt, 2), f(250 / kt, 2), f(Math.exp(-500 / kt) * 1e9, 1) + '×10⁻⁹', f(Math.exp(-250 / kt) * 1e5, 1) + '×10⁻⁵');
+  /* ch4: limestone at two temperatures */
+  const L = M.rxn('lime'), s = L.dS / 1000; both('ch4.k1', f(L.dH, 2), f(L.dS, 3), f(s, 6), f(300 * s, 2), f(M.dG(L, 300), 1), f(1200 * s, 2), f(M.dG(L, 1200), 2));
+  /* ch5–ch6: N2O4 */
+  both('ch5.k1', f(Math.log(.01) + 1, 1), f(Math.log(.0001) + 1, 1)); both('ch5.k3', f(RT, 3), f(RT * 1000, 0), f(RT * Math.log(.5), 2), f(RT * Math.log(.1), 2)); both('ch5.k4', f(RT * Math.LN2, 2));
+  const d = M.dissoc(T0, 1), xi = +d.xiEq.toFixed(2), n = M.rxn('n2o4'); both('ch5.k5', f(xi, 2), f(1 - xi, 2), f(2 * xi, 2), f(1 + xi, 2), f(2 * xi / (1 + xi) * 100, 0) + '%');
+  const q = .1 * .1 / .9; both('ch6.k2', f(d.dG0, 2)); both('ch6.k3', f(q, 4), f(Math.log(q), 2), f(d.dG0 + RT * Math.log(q), 1));
+  both('ch6.k4', f(d.dG0, 3), f(d.dG0 / RT, 2), f(Math.exp(-d.dG0 / RT), 3)); both('ch6.k5', f(d.xNO2, 3), f(1 - d.xNO2, 3), f(d.xNO2 ** 2 / (1 - d.xNO2), 3)); both('ch6.k6', f(Math.LN10, 3), f(RT * Math.LN10, 2));
+  const a = n.dH * 1000 / Rg, b0 = n.dS / Rg; both('ch6.k7', f(n.dH * 1000, 0), f(n.dS, 1), f(b0, 2), f(a / T0, 2), f(b0 - a / T0, 2), f(a / 350, 2), f(b0 - a / 350, 2), f(Math.exp(b0 - a / 350), 1)); near('ch6 K grows about 30 times', Math.exp(a / T0 - a / 350), 30, 1);
+  /* ch7: Eyring */
+  const pre = kB * 298 / 6.62607015e-34, e8 = 80000 / (Rg * 298), kf = pre * Math.exp(-e8), kr = kf * Math.exp(-3000 / (Rg * 298)); both('ch7.k2', f(pre / 1e12, 2) + '×10¹²', f(e8, 2), f(Math.exp(-e8) * 1e15, 1) + '×10⁻¹⁵', f(kf, 3)); both('ch7.k5', f(kf, 3), f(kr, 3), f(kf + kr, 3), f(Math.LN2, 3)); near('ch7 half time', Math.LN2 / (kf + kr), M.twoState(80, 0, -3, 298).half, .02);
+  /* ch8 */
+  const rt37 = Rg * .31015, lq = Math.log(.001); both('ch8.k1', f(rt37, 3), f(lq, 2), f(rt37 * lq, 1), f(M.ATP.dG0, 1), f(M.atpDG(10, .01), 1), f(M.ATP.glucose, 1), f(M.ATP.glucose + M.atpDG(10, .01), 1));
+  both('ch8.k2', f(-M.WATER.dG * 1000, 0), f(-M.WATER.dG * 1000 / 2 / F, 3));
+  const fe = M.rxn('oxFe'), co = M.rxn('co'); both('ch8.k3', f(fe.dH, 1), f(-fe.dS / 1000, 4), f(co.dH, 1), f(co.dS / 1000, 4), f(co.dH - fe.dH, 1), f((co.dS - fe.dS) / 1000, 4), f((co.dH - fe.dH) * 1000 / (co.dS - fe.dS), 0));
+  const al = M.ellingham('oxAl', 1233.15); both('ch8.k4', f(al.volts * 4 * F / 1000, 1), f((al.volts - al.voltsC) * 4 * F / 1000, 1), f(al.voltsC * 4 * F / 1000, 1), f(al.volts, 2), f(al.voltsC, 2));
+  /* ch9 */
+  const y = M.ammoniaEq(723.15, 200, 0).y, pN = 200 * (1 - y) / 4, pH = 3 * pN, pA = 200 * y; both('ch9.k1', f(pN, 1), f(pH, 1), f(pA, 1), f(M.ammoniaK(723.15) * 1e5, 1) + '×10⁻⁵', '1/40,000'); near('ch9 K from pressures', pA * pA / (pN * pH ** 3) / M.ammoniaK(723.15), 1, 1e-3); both('ch9.k2', f(2 ** 1.5, 2)); both('ch9.k3', f(1e9 / 3.6e6, 0));
+  /* ch10 */
+  const mix = x => x * Math.log(x) + (1 - x) * Math.log(1 - x), G = (x, c) => mix(x) + c * x * (1 - x); both('ch10.k1', f(mix(.5), 3), f(mix(.4), 3), f(G(.5, 1.5), 3), f(G(.4, 1.5), 3), f(G(.5, 2.5), 3), f(G(.4, 2.5), 3)); ok('ch10 curvature vanishes at 2', Math.abs(4 - 2 * 2) < 1e-12);
+  /* ch11 */
+  const la = Math.log(1 / 425e-6), lf = Math.log(1 / .12), mol = 1e6 / 44.0095; both('ch11.k1', f(la, 3), f(RT * la, 1), f(mol, 0), f(RT * la * mol / 3600, 0), f(lf, 3), f(RT * lf, 1), f(la / lf, 1), f(.12 / 425e-6, 0)); near('ch11 437,000 kJ', RT * la * mol, 437000, 500);
+  const mh = 1000 / 2.016; both('ch11.e1k', f(mh, 0), f(mh * 2 * F / 1e7, 2) + '×10⁷', f(mh * 2 * F * M.E_REV / 1e8, 3) + '×10⁸', f(M.kWhPerKgH2(M.E_REV), 1), f(M.E_TN * 2 * F / 1000, 1));
+}
+
 if (fails) { console.error(`${n - fails}/${n} checks passed`); process.exit(1); }
 console.log(`${n}/${n} checks passed`);

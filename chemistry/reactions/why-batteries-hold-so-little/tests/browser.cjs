@@ -62,7 +62,7 @@ function diagramCheck() {
   }
   return out;
 }
-const DIAGRAMS = ['cell', 'stack', 'host', 'particle', 'volt', 'temps', 'sei'];
+const DIAGRAMS = ['cell', 'stack', 'host', 'particle', 'volt', 'mv', 'temps', 'sei'];
 
 (async () => {
   const browser = await chromium.launch();

@@ -93,3 +93,9 @@ Draft complete in both languages; not registered. Checks and open points are in 
 READY. Main corrections: Heyman and Slep read in full (survey respondents, no recorded arguments, no follow-up; 21% at a 16% divorce rate replaces our own 26%); the tuned preset labelled; lab 7 lets the reader choose the direction of mislabelling; the 1998 and 2000 Gottman studies described more exactly, with the exchange of 2000; 12338 and three more help lines added from official pages. Opened only as abstracts: see above.
 
 Verified-By: Claude Code (claude-opus-5-6), independent reviewer session, not the writer; scope: both languages, key sources, models recomputed with separate code, help lines, browser and canvas checks; no human expert
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Ch10: the evidence on couples therapy is reported, without "first step".
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

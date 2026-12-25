@@ -309,7 +309,7 @@ const SI = { h: 6.62607015e-34, e: 1.602176634e-19, me: 9.1093837015e-31, kB: 1.
   ok('no Chinese in models.js', !CJK.test(fs.readFileSync(path.join(DIR, 'models.js'), 'utf8')));
   for (const f of fs.readdirSync(path.join(DIR, 'figures'))) ok(`no Chinese in figures/${f}`, !CJK.test(fs.readFileSync(path.join(DIR, 'figures', f), 'utf8')));
   // literal text in the diagram partials is language-neutral: formulas, digits, units, symbols
-  const NEUTRAL = /^[\dA-Za-z₀-₉⁰-⁹¹²³⁺⁻½①-⑥σεβ∞→√°%·.,\s+\-−=/()|…]+$/;
+  const NEUTRAL = /^[\dA-Za-z₀-₉⁰-⁹¹²³⁺⁻½①-⑥Δσεβ∞→√°%·.,\s+\-−=/()|…]+$/;
   for (const f of fs.readdirSync(path.join(DIR, 'figures')).filter(f => f.startsWith('dg-'))) {
     const src = fs.readFileSync(path.join(DIR, 'figures', f), 'utf8');
     for (const m of src.matchAll(/<text\b[^>]*>([^<]+)<\/text>/g)) ok(`${f}: literal label "${m[1]}" is language-neutral`, NEUTRAL.test(m[1]) && !/[a-z]{4,}/.test(m[1].replace(/kJ\/mol/, '')));
@@ -321,7 +321,7 @@ const SI = { h: 6.62607015e-34, e: 1.602176634e-19, me: 9.1093837015e-31, kB: 1.
   const stray = bare.replace(/<title>[^<]*<\/title>|<meta name="description"[^>]*>|aria-label="[^"]*"/g, '').replace(/>中</g, '><').match(new RegExp(CJK.source + '.{0,12}', 'g')) || [];
   const strayOwn = stray.filter(s => !/site-nav|首页|化学|物质/.test(s));
   ok('index.html holds no hand-written Chinese outside the generated chrome', strayOwn.length <= 6, strayOwn.slice(0, 6).join(' | '));
-  check('diagrams in the page', (html.match(/<figure class="dia"/g) || []).length, 12);
+  check('diagrams in the page', (html.match(/<figure class="dia"/g) || []).length, 13);
   check('models in the page', (html.match(/<figure class="lab"/g) || []).length, 11);
   check('chapters', (html.match(/<section[^>]*id="ch\d+"/g) || []).length, 11);
   ok('each live sentence is an aria-live region', (html.match(/class="say"[^>]*aria-live="polite"/g) || []).length === 12);
@@ -361,6 +361,31 @@ const SI = { h: 6.62607015e-34, e: 1.602176634e-19, me: 9.1093837015e-31, kB: 1.
   }
   ok('every chapter has a concept', Array.from({ length: 11 }, (_, i) => '#ch' + (i + 1)).every(a => R.concepts.some(c => c.anchor === a)));
   ok('question-form aliases present', R.concepts.filter(c => c.aliases.zh.some(a => /为什么|是什么|怎么/.test(a))).length >= 10);
+}
+
+/* worked steps under the formulas: the same number, computed here, must stand in both languages */
+{
+  const load = l => { const c = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(DIR, 'copy.' + l + '.js'), 'utf8'), c); return c.window.ESSAY_COPY[l]; };
+  const Zc = load('zh'), Ec = load('en'), f = (x, d) => (x < 0 ? '−' : '') + Math.abs(x).toFixed(d).replace(/\B(?=(\d{3})+(?!\d))(?<!\.\d*)/g, ',');
+  const both = (key, ...ps) => ps.forEach(p => { for (const [l, X] of [['zh', Zc], ['en', Ec]]) ok(`${l} ${key} says ${p}`, !!X[key] && X[key].includes(p)); });
+  const hart = 27.2114, c = x => Math.cos(x * Math.PI / 180);
+  /* ch1–ch2 */
+  const h2m = 6.62607015e-34 ** 2 / (8 * 9.1093837e-31) / 1.602176634e-19 * 1e18; both('ch1.k2', f(h2m, 3), f(h2m / .04, 2), f(h2m / .16, 2)); both('ch1.k3', f(h2m / .04 - h2m / .16, 2), f((h2m / .04 - h2m / .16) * 96.485, 0));
+  const r = 2.49, S = Math.exp(-r) * (1 + r + r * r / 3), J = (1 - (1 + r) * Math.exp(-2 * r)) / r, X = (1 + r) * Math.exp(-r), Ep = 1 / r - (J + X) / (1 + S), Em = 1 / r - (J - X) / (1 - S);
+  both('ch2.k3', f(S, 4), f(-J, 4), f(-X, 4), f(1 / r, 4), f(J + X, 4), f(1 + S, 4), f(Ep, 4), f(Ep * hart, 2), f(J - X, 4), f(1 - S, 4), f(Em, 3), f(Em * hart, 2));
+  /* ch3 */
+  const lv = [2 * c(36), 2 * c(72)]; both('ch3.k3', f(lv[0], 3), f(lv[1], 3)); both('ch3.k4', f(2 * (lv[0] + lv[1]), 2), f(2 * (lv[0] + lv[1]) - 4, 2)); both('ch3.k5', f(2 * lv[1], 3), f(1240 / 217, 2), f(1240 / 217 / (2 * lv[1]), 2), f(2 * +(1240 / 217 / (2 * lv[1])).toFixed(2), 2), f(1240 / (2 * (1240 / 217 / (2 * lv[1]))), 0));
+  /* ch4 */
+  const sh = D => .5 * (1 + D / 2 / Math.hypot(D / 2, 1)); both('ch4.k3', ...[1, 2, 4, 8].map(D => f(sh(D) * 100, 0) + '%'), f(.5 / Math.sqrt(1.25), 3), f(Math.SQRT1_2, 3)); both('dg.share.share', f(sh(2) * 100, 0) + '%');
+  both('ch4.k4', f(4.80320 * 1.275, 2), f(1.109 / (4.80320 * 1.275) * 100, 0) + '%'); both('ch4.k5', f(14.39964, 2), f(-14.39964 / 2.82, 2));
+  const pair = 14.39964 / 2.82 * 96.485; both('ch4.k6', f(14.39964 / 2.82, 3), f(pair, 1), f(pair * 1.7476, 1), f(pair * 1.7476 * 7 / 8, 0));
+  const pay = 107.3 + 121.3 + 495.8 - 348.6; both('ch4.k8', f(pay, 1), f(411.2 + pay, 1), f(411.2 + pay - pair * 1.7476 * 7 / 8, 0));
+  /* ch5–ch6 */
+  both('ch5.k1', f(c(36), 3), f(c(72), 3), f(lv[0], 3), f(lv[1], 3)); const kt2 = 2 * M.K.kBev * 300; both('ch5.k2', f(kt2 / 2, 5), f(kt2, 4), f(M.GAPS.si / kt2, 1), f(M.GAPS.diamond / kt2, 1), f(M.GAPS.diamond / M.GAPS.si, 1)); near('ch5 orders of magnitude', (M.GAPS.diamond - M.GAPS.si) / kt2 / Math.LN10, 36.5, .5); both('ch5.k3', f(1240 / 700, 1), f(1240 / 400, 1));
+  const hn = a => -1 / c(a); both('ch6.k3', f(c(104.5), 3), f(hn(104.5), 1), f(100 / (1 + hn(104.5)), 0) + '%', f(c(92.1), 4), f(hn(92.1), 0), f(100 / (1 + hn(92.1)), 1) + '%');
+  /* ch7–ch10 */
+  const V = x => 4 * (x ** -12 - x ** -6); both('ch7.k1', f(Math.round(M.LJ.argonSigmaA * 100 + 1e-6) / 100, 2), f(M.LJ.argonEpsKj, 1)); both('ch7.k2', f(V(1.5), 2) + 'ε', f(V(2), 2) + 'ε', f(V(.9), 1) + 'ε'); near('ch7 bottom', V(2 ** (1 / 6)), -1, 1e-12); near('ch7 argon ε/k ≈ 120 K, 0.3 of it ≈ 36 K', M.LJ.argonEpsKj * 1000 / 8.314462618, 120, 1);
+  both('ch8.k1', f(Math.sqrt(1000), 0)); both('ch9.k1', f(M.kT(298.15), 1)); near('ch9 years', 3 ** 100 / 1e13 / 3.156e7 / 1e27, 1.6, .05); near('ch9 seconds', 3 ** 100 / 1e13 / 1e34, 5, .2); both('ch10.k1', f(1000 ** (1 / 7), 1), '128'); near('kcal', 2.8 * 4.184, 11.7, .05);
 }
 
 if (fails) { console.error(`${fails} of ${n} checks failed`); process.exit(1); }

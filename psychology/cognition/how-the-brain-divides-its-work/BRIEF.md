@@ -138,3 +138,9 @@ Registered as psychology/cognition, stage senior. The reviewer had not assessed 
 of 11. Left out: randomised-controlled-trial > cortical-maps-plasticity, because ch4 compares stimulation with observation and nothing there is
 randomised (the text link to how-we-know-what-causes-what stays). Back-links added on neuroscience-basics (step 3), memory-attention (step 0),
 how-habits-form (ch2), how-we-see-inside-the-body (ch5), numbers-lie (c4) and convolution (step 5).
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Ch2: the signs of stroke stay in official words, now linked in the text; our own instructions are gone.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

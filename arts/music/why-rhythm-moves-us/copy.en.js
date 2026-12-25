@@ -370,7 +370,7 @@ window.ESSAY_COPY.en = {
   "ch11.p2": "<strong>Three open questions.</strong>",
   "ch11.q1": "<strong>Where does the beat in the brain come from?</strong> One camp thinks brain activity is like a swing: sound sets it going and the two lock together. Another stresses that the brain actively predicts and keeps correcting itself. Both explain a good deal, and they may be two sides of one thing.",
   "ch11.q2": "<strong>Why are some people more accurate?</strong> A 2022 genetic study of 606,825 people found 69 places in the genome linked to clapping in time with a beat. Common genetic differences together account for about 13% to 16%. Each place has a tiny effect, so there is no \"rhythm gene\", and most people only answered whether they could do it; they were not tested.",
-  "ch11.q3": "<strong>Can rhythm help patients?</strong> In a small study from 1996, people with Parkinson's disease who practised walking to a beat for three weeks walked faster and with longer steps (15 people trained, with two comparison groups; abstract). Therapists do use this method, but the study was very small. If it concerns you, please ask a doctor.",
+  "ch11.q3": "<strong>Can rhythm help patients?</strong> In a small study from 1996, people with Parkinson's disease who practised walking to a beat for three weeks walked faster and with longer steps (15 people trained, with two comparison groups; abstract). Therapists do use this method, but the study was very small.",
   "ch11.p3": "<strong>Counting a song, in four steps.</strong>",
   "dg.count.cap": "Figure 10: Start with the body. The numbers come last.",
   "dg.count.aria": "Diagram: four connected boxes from top to bottom: find the pulse, find the first beat, see how each beat splits, find what is off the beat",

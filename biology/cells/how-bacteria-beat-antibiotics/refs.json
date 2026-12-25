@@ -78,9 +78,14 @@
    "anchor": null
   },
   {
+   "from": "ch11.q2",
+   "to": "body-in-balance",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch11.q4",
    "to": "how-the-immune-system-decides",
-   "anchor": "ch7"
+   "anchor": "ch8"
   }
  ],
  "backlinks": [

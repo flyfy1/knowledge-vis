@@ -183,3 +183,9 @@ Checks 2026-12-10 after the edits:
 - `tests/browser.cjs` (ESSAY_PORT=18912) → `61/61 checks passed` (needs `NODE_PATH=~/fast/integ-life/integ-games/node_modules`; server closed by the test)
 
 Left for the lead or registrar: ch4 (paired d and the correlation slider) and the ch6 twin lab are the heaviest parts for a parent reader; they are correct, so I left them. Brumariu 2025, Finlay-Jones 2024 and Wiggins 2023 figures are outside what I can confirm from memory. The four plain-text sibling mentions still need converting at registration, plus the new one in ch11 q2.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The cut-offs are reported as research; "take notes to a doctor" is gone.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

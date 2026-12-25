@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 /* Writes the static diagrams figures/dg-*.html (inline SVG, labels by data-i18n key; strings live in content.*.md).
-   dg-svd, dg-spectrum, dg-pca and dg-mp are drawn from models.js (their captions say so); dg-outer, dg-proj, dg-factor
+   dg-svd, dg-layers, dg-spectrum, dg-pca, dg-three and dg-mp are drawn from models.js (their captions say so); dg-outer, dg-proj, dg-factor
    and dg-rsvd are schematic (their captions say 示意). Run: node tools/diagrams.cjs */
 const fs = require('fs'), path = require('path');
 const M = require('../models.js');
@@ -103,6 +103,29 @@ const D = M.DEFAULTS;
   b += T(k + '.b', bb[0] + 10, bb[1] + 4); b += T(k + '.p', p[0] + 16, p[1] + 18, { c: 'g' }); b += T(k + '.r', bb[0] + 10, 114, { c: 'r' });
   b += T(k + '.plane', 40, 236, { c: 'c', fs: 12 });
   files['dg-proj'] = svg('dg-proj', 248, b);
+}
+
+/* dg-layers (ch1): the default matrix as the sum of its two rank-1 layers, from the model */
+{
+  const k = 'dg.layers', m = D.ch1, s = M.svd2(m.a, m.b, m.c, m.d), cs = 44, y0 = 16;
+  const lay = (sg, u, v) => u.map(x => v.map(y => sg * x * y)), A = [[m.a, m.b], [m.c, m.d]], L1 = lay(s.s1, s.u1, s.v1), L2 = lay(s.s2, s.u2, s.v2);
+  const lab = x => { const r = Math.round(x * 100) / 100; return (r < 0 ? '−' : '') + Math.abs(r); };
+  const grid = (x0, G) => G.map((row, i) => row.map((x, j) => rect(x0 + j * cs, y0 + i * cs, cs - 2, cs - 2, x < 0 ? C.red : C.gold, { op: r1(0.08 + 0.6 * Math.abs(x) / 5) }) + N(lab(x), x0 + j * cs + cs / 2 - 1, y0 + i * cs + cs / 2 + 4, { a: 'middle', fs: 14 })).join('')).join('');
+  let b = grid(10, A) + N('=', 116, y0 + cs + 5, { a: 'middle', fs: 18 }) + grid(134, L1) + N('+', 240, y0 + cs + 5, { a: 'middle', fs: 18 }) + grid(258, L2);
+  b += T(k + '.a', 53, 124, { a: 'middle', c: 'm', fs: 12 }) + T(k + '.l1', 177, 124, { a: 'middle', c: 'g', fs: 12 }) + T(k + '.l2', 301, 124, { a: 'middle', c: 'm', fs: 12 });
+  files['dg-layers'] = svg('dg-layers', 134, b);
+}
+
+/* dg-three (ch4): three points, their least-squares line and the residuals, from the model */
+{
+  const k = 'dg.three', P = [[0, 1], [1, 1], [2, 4]], F = M.lineFit(P), X = scale(0, 2, 86, 298), Y = scale(0, 4.4, 180, 14), f = x => F.a + F.b * x;
+  let b = ln(40, 180, 330, 180, C.line) + ln(40, 180, 40, 10, C.line);
+  [0, 1, 2].forEach(v => { b += N(String(v), X(v), 197, { a: 'middle', c: 'm', fs: 12 }); });
+  [1, 2, 3, 4].forEach(v => { b += N(String(v), 32, Y(v) + 4, { a: 'end', c: 'm', fs: 12 }); });
+  b += ln(X(-0.15), Y(f(-0.15)), X(2.2), Y(f(2.2)), C.gold, { w: 2.4 });
+  P.forEach((p, i) => { b += ln(X(p[0]), Y(p[1]), X(p[0]), Y(f(p[0])), C.red, { w: 3 }) + circ(X(p[0]), Y(p[1]), 5, C.ink) + N(M.fmt(Math.abs(F.r[i]), i === 1 ? 0 : 1), X(p[0]) + (i === 1 ? 9 : -9), (Y(p[1]) + Y(f(p[0]))) / 2 + 4, { c: 'r', fs: 13, a: i === 1 ? 'start' : 'end' }); });
+  b += T(k + '.line', 60, 40, { c: 'g' });
+  files['dg-three'] = svg('dg-three', 204, b);
 }
 
 /* dg-factor (ch5): R (m × n, mostly blank) ≈ U (m × k) × Vᵀ (k × n) (schematic) */
