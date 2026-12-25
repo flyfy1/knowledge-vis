@@ -3,6 +3,11 @@
  "page": "how-science-decides",
  "refs": [
   {
+   "from": "ch1.limit",
+   "to": "does-birth-order-shape-personality",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.p3",
    "to": "how-arguments-work",
    "anchor": "ch5"
@@ -36,6 +41,11 @@
    "from": "ch5.p4",
    "to": "overfitting",
    "anchor": "step1"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "is-math-invented-or-discovered",
+   "anchor": "ch10"
   },
   {
    "from": "ch6.limit",
@@ -109,6 +119,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "does-birth-order-shape-personality",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  },
   {
    "from": "overfitting",
    "links": [
@@ -184,6 +203,15 @@
     },
     {
      "from": "ch11",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "is-math-invented-or-discovered",
+   "links": [
+    {
+     "from": "ch10",
      "to": "ch5"
     }
    ]

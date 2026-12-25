@@ -23,6 +23,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-brunelleschis-dome-was-built",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch4.p7",
    "to": "linear-transform",
    "anchor": "step0"
@@ -69,6 +74,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-brunelleschis-dome-was-built",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
   {
    "from": "how-animation-works",
    "links": [

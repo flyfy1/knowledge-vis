@@ -6,6 +6,7 @@ Clocks & Angles · A Race Between Two Hands
 Density
 Mean, Median, Mode · Three “Averages”, Three Stories
 Probability & frequency · the law of large numbers
+Axioms are chosen, consequences are not
 Binomial to normal
 How to calculate standard deviation
 Eggs are far older than chickens
@@ -40,12 +41,14 @@ Neural correlates of consciousness: rivalry, masking and blindsight
 What a pass rate is compared with
 The problem of induction: why theories cannot be proved
 Small samples swing more
+Triangle angles in three geometries
 Supertasks: can infinitely many things be finished?
 Auxiliary hypotheses: when a prediction fails, what is wrong?
 Bertrand’s box paradox
 The ELIZA effect: the listener supplies the meaning
 The 68–95–99.7 rule and Chebyshev's inequality
 Global workspace, ignition and its rivals
+Independent statements: neither provable nor refutable
 The many-gods objection
 Means or side effect: double effect and never merely using people
 No first chicken: a population shifts
@@ -61,10 +64,12 @@ The Ship of Theseus: the same thing after change?
 Common logical fallacies, and when they are not mistakes
 Integrated information theory and Φ
 The answer book: is looking things up intelligence?
+Do numbers exist? Platonism and four rivals
 What people choose: surveys of moral intuitions
 Many comparisons
 Standard deviation vs standard error
 Simplicity: fitting the past is not predicting the future
+How can we know about numbers? Benacerraf’s problem
 The birthday paradox: 23 people are enough
 The Chinese room: right answers without understanding
 How circular dependence gets started
@@ -80,6 +85,7 @@ Are thought experiments any use?
 Base-rate neglect
 Chicken and egg: what is still open (December 2026)
 The demarcation problem: science vs pseudoscience
+Why math works, and when it doesn’t
 Frontier: who writes the rules for machines (December 2026)
 The law of truly large numbers: why coincidences are common
 Are animals or AI conscious? The criteria and why they disagree
@@ -92,6 +98,7 @@ Frontier: infinite values and tiny chances (December 2026)
 Machines and arguments: the frontier (December 2026)
 The frontier: rival theories tested together (December 2026)
 Paradoxes: what is still open (December 2026)
+Computer proofs and the open questions about math
 How science works: the frontier (December 2026)
 Are people bad at probability? (2026)
 Relative versus absolute risk

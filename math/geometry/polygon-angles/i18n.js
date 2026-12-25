@@ -88,7 +88,7 @@ const STR = {
     nav6: "证明",
     k6: "证明",
     x6p1: "量出来的 180° 可能有误差，也只量了几个三角形。过一个顶点作对边的平行线，就能证明每个三角形都是这样。",
-    s1e: "过顶点 C 画一条和底边 AB <strong>平行</strong>的直线 ℓ（平行：在同一平面里永不相交的两条直线）。要用一个学过的事实：两条平行线被第三条直线斜着穿过时，形成「Z」字形两端的两个角相等，这一对角叫<strong>内错角</strong>。线段 CA 就是这样一条斜穿的线：它在 C 处和 ℓ 夹出的角，等于它在 A 处和 AB 夹出的 α（三角形在 A 处的内角）。CB 同理给出 β。于是 C 处沿直线 ℓ 并排放着三个角 α、γ、β，拼成 ℓ 上的一个平角，也就是 180°。按「下一笔」一笔一笔画出来。",
+    s1e: "过顶点 C 画一条和底边 AB <strong>平行</strong>的直线 ℓ（平行：在同一平面里永不相交的两条直线）。要用一个学过的事实：两条平行线被第三条直线斜着穿过时，形成「Z」字形两端的两个角相等，这一对角叫<strong>内错角</strong>。线段 CA 就是这样一条斜穿的线：它在 C 处和 ℓ 夹出的角，等于它在 A 处和 AB 夹出的 α（三角形在 A 处的内角）。CB 同理给出 β。于是 C 处沿直线 ℓ 并排放着三个角 α、γ、β，拼成 ℓ 上的一个平角，也就是 180°。按「下一笔」一笔一笔画出来。如果不在平面上，这条平行线就画不出来了，见<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch4\">《数学是发明的还是发现的》第 4 章</a>。",
     c1a: "过 C 作 AB 的平行线 ℓ",
     next: "下一笔",
     restart: "从头画",
@@ -188,7 +188,8 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">一张纸最多能对折几次：折纸里的数学</a>：<a href=\"../../../arts/visual/how-paper-folds/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.2": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch1\">该文第 1 章</a> → <a href=\"#step7\">本页第 7 步</a>；<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.3": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch4\">该文第 4 章</a> → <a href=\"#step6\">本页第 6 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -277,7 +278,7 @@ const STR = {
     nav6: "Proof",
     k6: "Proof",
     x6p1: "Measuring can be off, and it only covers the triangles you tried. A line through one corner, parallel to the opposite side, proves it for every triangle.",
-    s1e: "Draw the line ℓ through corner C <strong>parallel</strong> to the base AB (parallel: two lines in a plane that never meet). We use one fact you have met before: when a third line cuts across two parallel lines, the two angles at the ends of the “Z” it makes are equal. They are called <strong>alternate angles</strong>. Side CA is such a crossing line, so the angle it makes with ℓ at C equals the angle it makes with AB at A — that is α, the triangle’s angle at A. Side CB gives β the same way. So at C, along the line ℓ, three angles sit side by side: α, γ, β. Together they fill a straight angle on ℓ: 180°. Press “Next stroke” to draw it one stroke at a time.",
+    s1e: "Draw the line ℓ through corner C <strong>parallel</strong> to the base AB (parallel: two lines in a plane that never meet). We use one fact you have met before: when a third line cuts across two parallel lines, the two angles at the ends of the “Z” it makes are equal. They are called <strong>alternate angles</strong>. Side CA is such a crossing line, so the angle it makes with ℓ at C equals the angle it makes with AB at A — that is α, the triangle’s angle at A. Side CB gives β the same way. So at C, along the line ℓ, three angles sit side by side: α, γ, β. Together they fill a straight angle on ℓ: 180°. Press “Next stroke” to draw it one stroke at a time. Off the flat plane this parallel line fails; see <a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch4\">Is Math Invented or Discovered?, chapter 4</a>.",
     c1a: "Line ℓ through C, parallel to AB",
     next: "Next stroke",
     restart: "Start over",
@@ -377,7 +378,8 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">How Many Times Can You Fold a Piece of Paper? The Math of Origami</a>: <a href=\"../../../arts/visual/how-paper-folds/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.2": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch1\">its chapter 1</a> → <a href=\"#step7\">this page step 7</a>; <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.3": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch4\">its chapter 4</a> → <a href=\"#step6\">this page step 6</a>"
   }
 };
 let currentLang = 'en';

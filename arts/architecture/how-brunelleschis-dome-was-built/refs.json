@@ -1,0 +1,128 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-brunelleschis-dome-was-built",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "how-perspective-works",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "why-bridges-stand",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "why-bridges-stand",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "why-bridges-stand",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "newton-laws",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "why-bridges-stand",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.c1",
+   "to": "why-concrete-hardens",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "materials-science",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "lever-pulley",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "how-the-pyramids-were-built",
+   "anchor": null
+  },
+  {
+   "from": "ch9.limit",
+   "to": "why-concrete-hardens",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "how-buildings-survive-earthquakes",
+   "anchor": "ch5"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-perspective-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-concrete-hardens",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-the-pyramids-were-built",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "lever-pulley",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "how-buildings-survive-earthquakes"
+ ],
+ "bindings": [
+  "g.corner",
+  "g.flats",
+  "g.arc",
+  "g.br",
+  "g.z30",
+  "g.lean30",
+  "g.grip",
+  "g.slip",
+  "g.top",
+  "h.turn"
+ ]
+}

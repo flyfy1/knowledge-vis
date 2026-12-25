@@ -160,7 +160,7 @@ k6: "Proof"
 
 Measuring can be off, and it only covers the triangles you tried. A line through one corner, parallel to the opposite side, proves it for every triangle. {#x6p1 .explain}
 
-Draw the line ℓ through corner C **parallel** to the base AB (parallel: two lines in a plane that never meet). We use one fact you have met before: when a third line cuts across two parallel lines, the two angles at the ends of the “Z” it makes are equal. They are called **alternate angles**. Side CA is such a crossing line, so the angle it makes with ℓ at C equals the angle it makes with AB at A — that is α, the triangle’s angle at A. Side CB gives β the same way. So at C, along the line ℓ, three angles sit side by side: α, γ, β. Together they fill a straight angle on ℓ: 180°. Press “Next stroke” to draw it one stroke at a time. {#s1e .explain}
+Draw the line ℓ through corner C **parallel** to the base AB (parallel: two lines in a plane that never meet). We use one fact you have met before: when a third line cuts across two parallel lines, the two angles at the ends of the “Z” it makes are equal. They are called **alternate angles**. Side CA is such a crossing line, so the angle it makes with ℓ at C equals the angle it makes with AB at A — that is α, the triangle’s angle at A. Side CB gives β the same way. So at C, along the line ℓ, three angles sit side by side: α, γ, β. Together they fill a straight angle on ℓ: 180°. Press “Next stroke” to draw it one stroke at a time. Off the flat plane this parallel line fails; see [[is-math-invented-or-discovered#ch4|Is Math Invented or Discovered?, chapter 4]]. {#s1e .explain}
 
 ::: html step6-2
 c1a: "Line ℓ through C, parallel to AB"

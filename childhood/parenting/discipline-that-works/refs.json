@@ -58,6 +58,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch5.limit",
+   "to": "does-birth-order-shape-personality",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch6.p5",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch1"
@@ -95,6 +100,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-children-learn-to-count",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "how-children-learn-to-talk",
    "links": [
     {
@@ -130,6 +144,15 @@
     {
      "from": "ch11",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "does-birth-order-shape-personality",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
     }
    ]
   },

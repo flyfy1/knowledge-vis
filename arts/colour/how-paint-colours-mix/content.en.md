@@ -146,7 +146,7 @@ av: Averaging the light
 
 The model misses by {=ch2.lo} to {=ch2.hi} and averaging by {=ch2.alo} to {=ch2.ahi}. These are **colour differences**: the distance between two colours on a scale where, by my own cut-offs, below 2 is hard to see and below 5 is close.
 
-There are weak spots. **Ultramarine** fits worst: its pure film is {=ch2.ultra} away from the model, and the team itself found no conclusive explanation for that paint's odd behaviour. And no film in the set mixes two coloured pigments. The step from “colour plus white” to “yellow plus blue” rests on a theory in common use for paint, not on this data. I found no test of stirred pairs of coloured paints that I could open (chapter 10), so read those colours as predictions. The model also ignores gloss, brush marks and drying. {.take}
+There are weak spots. **Ultramarine** fits worst: its pure film is {=ch2.ultra} away from the model, and the team itself found no conclusive explanation for that paint's odd behaviour. And no film in the set mixes two coloured pigments. The step from “colour plus white” to “yellow plus blue” rests on a theory in common use for paint, not on this data. I found no test of stirred pairs of coloured paints that I could open (chapter 10), so read those colours as predictions. The model also ignores gloss, brush marks and drying. The green, red and blue on porcelain come about differently; see [[how-porcelain-is-made#ch9|How Is Porcelain Made?, chapter 9]]. {.take}
 
 ## What colours make purple? {#ch3}
 

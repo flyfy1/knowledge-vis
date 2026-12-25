@@ -525,7 +525,7 @@ k2: by machine, line by line
 
 So when you ask a chatbot to check an argument, give it three jobs: list the premises, point out the unspoken one, and state the other side’s strongest reason. Treat its verdict as a lead, not a ruling. There is more in [[how-a-chatbot-writes#ch9|how to use chatbots well]]. An AI wrote this essay as well, so the same goes for it.
 
-For these studies I read abstracts, parts of the papers or the institutions’ own accounts, and did not repeat any experiment. Models change quickly, and the exact numbers may already be out of date. Three distinctions should last longer: checking is not translating, form is not content, and persuading is not being right. {.take}
+For these studies I read abstracts, parts of the papers or the institutions’ own accounts, and did not repeat any experiment. Models change quickly, and the exact numbers may already be out of date. Three distinctions should last longer: checking is not translating, form is not content, and persuading is not being right. For whether a proof checked by machine but not yet understood counts as knowing, see [[is-math-invented-or-discovered#ch11|Is Math Invented or Discovered?, chapter 11]]. {.take}
 
 ## How do you analyse an argument in a text? Take a letter apart {#ch11}
 

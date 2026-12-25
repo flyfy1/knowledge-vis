@@ -13,6 +13,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-porcelain-is-made",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch3.p4",
    "to": "reaction-rates",
    "anchor": "step0"
@@ -63,12 +68,39 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch9.limit",
+   "to": "how-brunelleschis-dome-was-built",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch10.o2",
    "to": "what-carbon-should-cost",
    "anchor": "ch3"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-brunelleschis-dome-was-built",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch9"
+    },
+    {
+     "from": "ch9",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "how-porcelain-is-made",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    }
+   ]
+  },
   {
    "from": "mass-conservation",
    "links": [

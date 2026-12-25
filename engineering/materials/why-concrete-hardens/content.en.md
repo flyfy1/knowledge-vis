@@ -88,7 +88,7 @@ cement: cement
 
 Today's cement was not one person's invention. People had burned lime for thousands of years. The English engineer John Smeaton, building the Eddystone lighthouse between 1755 and 1759, studied which kinds of lime harden under water. On 21 October 1824 Joseph Aspdin, a bricklayer in Leeds, was granted a patent for a material he called "Portland cement", because it looked like the stone from Portland. The American Cement Association says he burned it on his kitchen stove. Hotter kilns, turning kilns and the gypsum were added step by step by many others.
 
-**Limits of this chapter.** This is only the most common kind of cement. Many cements also contain slag, fly ash, ground limestone or calcined clay. Chapter 10 explains why. {.take}
+**Limits of this chapter.** This is only the most common kind of cement. Many cements also contain slag, fly ash, ground limestone or calcined clay. Chapter 10 explains why. For what happens to clay in a porcelain kiln, see [[how-porcelain-is-made#ch4|How Is Porcelain Made?, chapter 4]]. {.take}
 
 ## What happens when cement meets water? {#ch3}
 
@@ -458,7 +458,7 @@ A fair summary is this. Lumps of lime can make **newly made** mortar close crack
 
 Nor is it a ready-made answer for the climate. A study of 2025 (Martinez and colleagues) estimates that, made with today's average technology, a cubic metre of concrete to a Roman recipe would cause about 29 to 110% more greenhouse gas than a modern one, depending on the share of lime. Only the recipe with the least lime, burned with renewable electricity, comes out lower, by about 12%. The authors add that Roman buildings had no steel and that perhaps only the most durable ones survive, so direct comparisons need care.
 
-**Limits of this chapter.** Nobody queues to see the Roman buildings that fell down. What still stands had good materials, a good shape, a kind climate, and people who went on using and repairing it. Comparing that with average modern concrete was never fair. {.take}
+**Limits of this chapter.** Nobody queues to see the Roman buildings that fell down. What still stands had good materials, a good shape, a kind climate, and people who went on using and repairing it. Comparing that with average modern concrete was never fair. For why the brick dome in Florence has two shells, see [[how-brunelleschis-dome-was-built#ch6|How Was Brunelleschi’s Dome Built?, chapter 6]]. {.take}
 
 ## How can cement give off less carbon? (as of December 2026) {#ch10}
 
