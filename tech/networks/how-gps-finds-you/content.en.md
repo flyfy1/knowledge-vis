@@ -527,7 +527,7 @@ Aviation is hit harder. The airline association IATA said in 2025 that cases of 
 
 For the rest of us the most useful defence is to compare. If your position suddenly jumps to an airport tens of kilometres away, and the time goes wrong with it, don't believe it. Read the road signs.
 
-This chapter says what has happened, not how it is done. Rules differ from country to country, and this is not legal advice. {.take}
+This chapter says what has happened, not how it is done. Rules differ from country to country, and this is not legal advice. For the old methods that ships still keep for when the satellites fail, see [[how-sailors-found-longitude#ch10|How Did Sailors Find Longitude?, chapter 10]]. {.take}
 
 ## How do BeiDou, Galileo and GLONASS differ from GPS, and can they get better? (December 2026) {#ch10}
 

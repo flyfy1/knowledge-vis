@@ -512,6 +512,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-blood-pressure-means",
   "why-teeth-decay",
   "why-we-change-the-clocks",
+  "how-sailors-found-longitude",
   "scarcity-moves"
 ];
 
@@ -3454,6 +3455,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一个运转了两百年的国家，是被外面打垮的，还是自己先空了？从 64 个政权的寿命讲起，逐个检验人口与财政、土地逃税、精英过剩、复杂性、团结消退、气候瘟疫和外敌这几种解释，再认真看一遍对“王朝周期”本身的反驳。六个可以动手的模型，九张示意图。", en: "Was a two-hundred-year-old state broken from outside, or already hollow? The dynastic cycle tested against 64 regimes, money, elites, climate and war." },
     tags: [{ zh: "中国历史", en: "Chinese History" }, { zh: "国家兴衰", en: "Rise and Fall of States" }, { zh: "王朝周期", en: "Dynastic Cycle" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/why-dynasties-cycle/", created: "2026-12-23"
+  },
+  {
+    slug: "how-sailors-found-longitude",
+    title: { zh: "没有 GPS，古代水手怎么知道自己在哪里？纬度、经度和海上的钟", en: "How Did Sailors Find Longitude? Navigating Before GPS" },
+    desc: { zh: "没有 GPS，古代水手靠什么知道船在哪里？纬度看星星和太阳，经度要比较两地的时间。讲清经度奖金到底付给了谁、哈里森的表和月亮测距法各起了什么作用、1707 年沉船的传说，还有太平洋、阿拉伯和中国的航海者怎样认路，配五个能动手的模型。", en: "How did sailors navigate before GPS? Latitude came from the sky, longitude from comparing two clocks. Harrison, the Moon method and who got the prize money." },
+    tags: [{ zh: "航海", en: "Navigation" }, { zh: "经度", en: "Longitude" }, { zh: "计时", en: "Timekeeping" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/how-sailors-found-longitude/", created: "2026-12-24"
   },
   {
     slug: "how-the-pyramids-were-built",

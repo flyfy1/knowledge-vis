@@ -6963,6 +6963,21 @@
       "path": "society/cooperation/why-we-change-the-clocks/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-sailors-found-longitude": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-sailors-found-longitude-20261224",
+      "kind": "original",
+      "sourceRevision": "30d9f1027568ad9c40ff82edf9bf1382c2d2dd92",
+      "previousSourceRevision": "30d9f1027568ad9c40ff82edf9bf1382c2d2dd92",
+      "scope": {
+        "zh": "整篇长文从零编写：没有 GPS 的时候，水手靠什么知道船在哪？；纬度为什么容易，经度为什么难？；估着走，误差会长多快？；太平洋、阿拉伯和中国的水手怎样找路？；经度奖金要求多准？是因为一场沉船吗？；为什么摆钟一上船就不准了？；哈里森的表好在哪里？；能不能拿月亮当钟？；奖金给了谁？为什么最后是钟赢了？；截至 2026 年 12 月，没有 GPS 还能航行吗？；怎样用一根棍子和手机算出自己的经度？",
+        "en": "Whole essay written from scratch: How did sailors navigate before GPS?; Why is latitude easy to find and longitude hard?; How far wrong does dead reckoning go?; How did Pacific, Arab and Chinese sailors navigate?; How accurate did the Longitude Prize ask you to be, and did a shipwreck cause it?; Why didn’t pendulum clocks work at sea?; What was so good about Harrison’s H4?; Can you tell the time by the Moon?; Who got the longitude prize, and why did clocks win in the end?; Can ships still navigate without GPS? December 2026; How do you find your own longitude with a stick and a phone?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/technology/how-sailors-found-longitude/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

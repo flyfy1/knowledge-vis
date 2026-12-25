@@ -44,14 +44,11 @@
       },
       "aliases": {
         "zh": [
-          "古代航海如何确定自己位置",
           "怎样测经度",
           "四分钟一度",
           "经度为什么难测"
         ],
         "en": [
-          "how did sailors navigate before GPS",
-          "how did sailors find longitude",
           "why was longitude hard to find",
           "four minutes per degree"
         ]
@@ -200,7 +197,6 @@
       "aliases": {
         "zh": [
           "天文导航",
-          "没有 GPS 怎么导航",
           "陆基无线电导航"
         ],
         "en": [

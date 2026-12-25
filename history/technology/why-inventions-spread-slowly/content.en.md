@@ -71,7 +71,7 @@ A few tags in the text say what a claim rests on: {#tagp}
 - <span class="ev t">calculated</span> From a model or my own arithmetic, and true only if the assumptions are. {#t3}
 - <span class="ev l">abstract only</span> I could not read the full paper. {#t4}
 
-"Spread" can be measured in several ways: how many countries have it, how many homes, or how much of the output is made with it. Chapter 11 has an example: in one country, 18% of firms had taken up AI, but 41% of workers. Before comparing speeds, ask what the share is a share of. {.take}
+"Spread" can be measured in several ways: how many countries have it, how many homes, or how much of the output is made with it. Chapter 11 has an example: in one country, 18% of firms had taken up AI, but 41% of workers. Before comparing speeds, ask what the share is a share of. The marine chronometer, too, took decades to spread after it was shown to work; see [[how-sailors-found-longitude#ch9|How Did Sailors Find Longitude?, chapter 9]]. {.take}
 
 ## Everyone has heard of it, so why does no one use it? {#ch2}
 
