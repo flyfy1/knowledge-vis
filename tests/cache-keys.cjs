@@ -37,11 +37,25 @@ const pages = [];
   }
 })('');
 
-let exact = 0, present = 0, bad = 0, built = 0;
+// page-provenance.css lives at the repo root, and a page links it with ../ steps, so OWN does not see it.
+// A page this build owns must carry its content key too; a page built elsewhere is not required to.
+const ROOT_SHARED = /\bhref="(?:\.\.\/)+(page-provenance\.css)(\?[^"#]*)?"/g;
+const rootKey = f => fs.existsSync(path.join(root, f)) ? key(fs.readFileSync(path.join(root, f))) : null;
+
+let exact = 0, present = 0, bad = 0, built = 0, shared = 0;
 for (const p of pages) {
   const html = fs.readFileSync(path.join(root, p, 'index.html'), 'utf8');
   const ours = fs.existsSync(path.join(root, p, 'content.zh.md'));
   if (ours) built++;
+  for (const m of html.matchAll(ROOT_SHARED)) {
+    const [, file, query] = m;
+    const want = rootKey(file);
+    if (!want) continue;
+    const got = query && (query.match(/[?&]v=([^&]*)/) || [])[1];
+    if (ours && !got) { console.error(`FAIL ${p}: ${file} is loaded without a cache key (should be ?v=${want})`); bad++; }
+    else if (ours && got !== want) { console.error(`FAIL ${p}: ${file} carries ?v=${got}, but its content gives ?v=${want}; rebuild the page`); bad++; }
+    else if (ours) shared++;
+  }
   for (const m of html.matchAll(OWN)) {
     const [, file, query] = m;
     const f = path.join(root, p, file);
@@ -55,4 +69,4 @@ for (const p of pages) {
   }
 }
 if (bad) { console.error(`\n${bad} reference(s) on ${pages.length} pages have a missing or stale cache key`); process.exit(1); }
-console.log(`PASS cache keys: ${exact} own files on ${built} built pages carry the key their content gives; ${present} on the ${pages.length - built} pages built elsewhere carry a key of their own`);
+console.log(`PASS cache keys: ${exact} own files on ${built} built pages carry the key their content gives, and ${shared} of those pages key the shared page-provenance.css as well; ${present} files on the ${pages.length - built} pages built elsewhere carry a key of their own`);

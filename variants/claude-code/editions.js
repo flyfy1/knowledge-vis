@@ -21,11 +21,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "inverted-pendulum",
-  "original": "inverted-pendulum",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "monte-carlo",
   "original": "monte-carlo",
   "model": "claude-opus-5-5"
@@ -288,11 +283,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "neuroscience-basics",
   "original": "neuroscience-basics",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "cosmology-expansion",
-  "original": "cosmology-expansion",
   "model": "claude-opus-5-5"
  },
  {

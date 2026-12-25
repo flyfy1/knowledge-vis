@@ -70,6 +70,15 @@
  ],
  "backlinks": [
   {
+   "from": "cosmology-expansion",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
    "from": "gravitational-lensing",
    "links": [
     {
@@ -127,7 +136,6 @@
  "related": [
   "what-is-a-black-hole",
   "gravity-orbits",
-  "cosmology-expansion",
   "poisson-process",
   "hypothesis-testing"
  ],

@@ -191,14 +191,15 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "波与声",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../earth/astronomy/what-dark-matter-is/\">暗物质是什么，和暗能量有什么区别</a>：<a href=\"../../../earth/astronomy/what-dark-matter-is/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../modern/how-gravity-bends-time/#ch3\">该文第 3 章</a>",
-    "site.bl.4": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../../signal/systems/how-radar-works/\">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href=\"../../../signal/systems/how-radar-works/#ch5\">该文第 5 章</a> → <a href=\"#step7\">本页第 7 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">该文第 3 章</a>"
+    "site.bl.1": "<a href=\"../../../earth/astronomy/cosmology-expansion/\">宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算</a>：<a href=\"../../../earth/astronomy/cosmology-expansion/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../earth/astronomy/cosmology-expansion/#step9\">该课第 9 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../earth/astronomy/cosmology-expansion/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../../../earth/astronomy/what-dark-matter-is/\">暗物质是什么，和暗能量有什么区别</a>：<a href=\"../../../earth/astronomy/what-dark-matter-is/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.4": "<a href=\"../../modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../modern/how-gravity-bends-time/#ch3\">该文第 3 章</a>",
+    "site.bl.5": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step1\">该课第 1 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../sound-waves/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../../signal/systems/how-radar-works/\">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href=\"../../../signal/systems/how-radar-works/#ch5\">该文第 5 章</a> → <a href=\"#step7\">本页第 7 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.9": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">该文第 3 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -390,14 +391,15 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Waves & Sound",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../earth/astronomy/what-dark-matter-is/\">What Is Dark Matter? Dark Matter vs Dark Energy</a>: <a href=\"../../../earth/astronomy/what-dark-matter-is/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../modern/how-gravity-bends-time/#ch3\">its chapter 3</a>",
-    "site.bl.4": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../../signal/systems/how-radar-works/\">How Does Radar Work? Echoes, Range, Speed and Rain</a>: <a href=\"../../../signal/systems/how-radar-works/#ch5\">its chapter 5</a> → <a href=\"#step7\">this page step 7</a>",
-    "site.bl.7": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">its chapter 3</a>"
+    "site.bl.1": "<a href=\"../../../earth/astronomy/cosmology-expansion/\">Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe</a>: <a href=\"../../../earth/astronomy/cosmology-expansion/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../earth/astronomy/cosmology-expansion/#step9\">its step 9</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../earth/astronomy/cosmology-expansion/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../../../earth/astronomy/what-dark-matter-is/\">What Is Dark Matter? Dark Matter vs Dark Energy</a>: <a href=\"../../../earth/astronomy/what-dark-matter-is/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.4": "<a href=\"../../modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../modern/how-gravity-bends-time/#ch3\">its chapter 3</a>",
+    "site.bl.5": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step1\">its step 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../sound-waves/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../../signal/systems/how-radar-works/\">How Does Radar Work? Echoes, Range, Speed and Rain</a>: <a href=\"../../../signal/systems/how-radar-works/#ch5\">its chapter 5</a> → <a href=\"#step7\">this page step 7</a>",
+    "site.bl.8": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.9": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">its chapter 3</a>"
   }
 };
 let currentLang = 'en';

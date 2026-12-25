@@ -351,7 +351,7 @@ window.ESSAY_COPY.en = {
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",
   "site.rel.2": "<a href=\"../../../physics/circuits/power-converters/\">Buck & Boost · Follow the Energy</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
+  "site.rel.3": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
   "site.rel.4": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
   "site.rel.5": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>",
   "site.rel.6": "<a href=\"../../medicine/how-drugs-work/\">How Drugs Work</a>"

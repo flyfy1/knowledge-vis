@@ -5,7 +5,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const crypto = require('node:crypto');
 const {omitted} = require('./lib/publish-omit.cjs');
-const TAG = /<script\b[^>]*\bsrc=["'][^"']*\/google-analytics\.js(?:\?[^"']*)?["'][^>]*>\s*<\/script>\s*/gi;
+const P = require('./lib/publish-page.cjs');
 function inject(root) {
   root = path.resolve(root);
   if (fs.existsSync(path.join(root, '.git'))) throw new Error('Refusing to mutate a Git checkout; use an exported publication package.');
@@ -23,14 +23,9 @@ function inject(root) {
       if (entry.isDirectory()) { walk(file); continue; }
       if (!entry.isFile() || !entry.name.endsWith('.html')) continue;
       let html = fs.readFileSync(file, 'utf8');
-      // Redirect-only documents do not represent an additional page view.
-      if (!/<head\b/i.test(html) || /<meta\b[^>]*http-equiv=["']refresh["']/i.test(html)) continue;
       const relative = path.relative(root, file).split(path.sep).join('/');
-      if (!/^[a-zA-Z0-9/_\.\-]+$/.test(relative)) throw new Error('Unsupported public path: ' + relative);
-      const route = '/' + relative.replace(/index\.html$/, '');
-      const tag = '<script defer src="/google-analytics.js?v=' + version + '" data-page="' + route + '"></script>\n';
-      html = html.replace(TAG, '').replace(/<\/head\s*>/i, tag + '</head>');
-      if (!html.includes(tag)) throw new Error('Missing head end: ' + relative);
+      html = P.analytics(html, relative, version);
+      if (html == null) continue;
       fs.writeFileSync(file, html);
       count++;
     }

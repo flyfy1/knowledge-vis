@@ -1,0 +1,11 @@
+{
+  "_about": "Registered pages the page renderer (scripts/lib/render.cjs) cannot make, each with the reason. tests/render-pages.cjs: this list may only shrink, and no page newer than \"closed\" may join it.",
+  "closed": "2026-12-24",
+  "pages": {
+    "atlas/": "A tool: index.html is its own source, the content is drawn from the atlas data files by its scripts.",
+    "investment/atlas/": "A tool: index.html is its own source, the content is drawn by the scripts of atlas/ from its data files.",
+    "leetcode/": "The index of the LeetCode set: made from leetcode/problems.config.js by its scripts and by inject-seo.cjs.",
+    "demos/fable-flight/": "A full-screen demo without running text: index.html is its own source.",
+    "demos/scarcity-moves/": "An essay whose text still sits in copy.zh.js and copy.en.js: to be converted to Markdown."
+  }
+}

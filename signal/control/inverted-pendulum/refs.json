@@ -18,6 +18,16 @@
    "anchor": "ch6"
   },
   {
+   "from": "s4pn",
+   "to": "step-response",
+   "anchor": "step4"
+  },
+  {
+   "from": "s4pn",
+   "to": "pid-control",
+   "anchor": "step3"
+  },
+  {
    "from": "s5e",
    "to": "how-trains-stay-on-track",
    "anchor": "ch9"

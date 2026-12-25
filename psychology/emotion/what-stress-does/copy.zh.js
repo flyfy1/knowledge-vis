@@ -359,7 +359,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.10": "<a href=\"../../social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../social/what-couples-arguments-predict/#ch8\">该文第 8 章</a> → <a href=\"#ch5\">本页第 5 章</a>；<a href=\"../../social/what-couples-arguments-predict/#ch9\">该文第 9 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.11": "<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/\">智能手表准吗：心率、血压、睡眠和卡路里是怎么测的</a>：<a href=\"../../../tech/devices/what-a-smartwatch-can-measure/#ch7\">该文第 7 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
+  "site.rel.1": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>",
   "site.rel.3": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>"
 };

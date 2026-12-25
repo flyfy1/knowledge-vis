@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4276 linked page pairs · 2704 covered by an atlas edge · 14 with no concept on one side · **1558 to do**.
+4284 linked page pairs · 2708 covered by an atlas edge · 14 with no concept on one side · **1562 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -403,6 +403,10 @@ anchor; a link to the page top has no anchor).
 
 - `inverted-pendulum#step2` → `lti-systems#step2`: feedback → impulse
 - `inverted-pendulum#step6` → `lti-systems#step3`: ? → lti
+
+## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 阶跃响应 · 阻尼比决定冲多远，固有频率决定多快 / Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed
+
+- `inverted-pendulum#step4` → `step-response#step4`
 
 ## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
 
@@ -803,6 +807,19 @@ anchor; a link to the page top has no anchor).
 ## 缓冲溶液：原理、pH 计算公式和算例 / Buffer Solutions: How They Work, pH Formula and Examples → 化学平衡 · 人数不变，人还在跑 / Chemical Equilibrium · Still Moving at Balance
 
 - `buffer-capacity#step4` → `chemical-equilibrium#step2`
+
+## 宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算 / Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
+
+- `cosmology-expansion#step2` → `regression-correlation#step1`: ? → regression-correlation
+- `cosmology-expansion#step6` → `regression-correlation#step1`: ? → regression-correlation
+
+## 宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算 / Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe → 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens
+
+- `cosmology-expansion#step6` → `gravitational-lensing#step2`: ? → gravitational-lensing
+
+## 宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算 / Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
+
+- `cosmology-expansion#step6` → `relativity#step0`
 
 ## 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes” → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
@@ -1545,7 +1562,7 @@ anchor; a link to the page top has no anchor).
 - `gravitational-lensing#step7` → `lens#step0`
 - `gravitational-lensing#step5` → `lens#step2`: ? → convex-lens
 
-## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 宇宙膨胀 · 空间本身在变大 / Cosmic Expansion · Space Itself Gets Larger
+## 引力透镜 · 宇宙里的凸透镜 / Gravitational Lensing · A Cosmic Convex Lens → 宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算 / Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe
 
 - `gravitational-lensing#step5` → `cosmology-expansion#step0`
 
@@ -1558,7 +1575,7 @@ anchor; a link to the page top has no anchor).
 
 - `gravity-orbits#step5` → `seasons-orbit#step1`
 
-## 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape → 宇宙膨胀 · 空间本身在变大 / Cosmic Expansion · Space Itself Gets Larger
+## 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape → 宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算 / Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe
 
 - `gravity-orbits#step5` → `cosmology-expansion#step0`
 
@@ -5716,7 +5733,7 @@ anchor; a link to the page top has no anchor).
 
 - `is-time-travel-possible#ch2` → `how-gps-finds-you#ch7`
 
-## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 宇宙膨胀 · 空间本身在变大 / Cosmic Expansion · Space Itself Gets Larger
+## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算 / Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe
 
 - `is-time-travel-possible#ch3` → `cosmology-expansion#step1`: closed-timelike-curve → cosmic-expansion
 

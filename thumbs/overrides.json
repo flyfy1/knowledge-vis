@@ -1,7 +1,12 @@
 { "how-money-changed-shape": { "selector": "#dg-silver svg" },
   "how-tap-water-reaches-you": { "selector": "#dg-head svg" },
+  "do-animals-have-language": { "selector": "#dg-dance svg" },
   "how-a-home-language-gets-lost": { "selector": "#dg-alba svg" },
   "why-planes-fly": { "selector": "#dg-forces svg" },
   "how-the-solar-system-formed": { "selector": "#dg-rings svg" },
-  "how-rockets-reach-orbit": { "selector": "#dg-stage svg" }
+  "how-rockets-reach-orbit": { "selector": "#dg-stage svg" },
+  "how-qr-codes-work": { "selector": "#dg-parts svg" },
+  "why-oil-and-water-dont-mix": { "selector": "#dg-yolk svg" },
+  "how-the-pyramids-were-built": { "selector": "#dg-evol svg" },
+  "what-entanglement-is": { "selector": "#dg-angles svg" }
 }

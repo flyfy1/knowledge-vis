@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 /* Cache keys of the reader accounts code (specs/reader-accounts.md). READER in family-bar.js is a hash of reader/, and
-   VERSION in inject-family-bar.cjs a hash of family-bar.js and family-bar.css, so a change can never go out under an
+   FAMILY_BAR_VERSION in lib/publish-page.cjs a hash of family-bar.js and family-bar.css, so a change can never go out under an
    old key.
      node scripts/reader-key.cjs           # write both
      node scripts/reader-key.cjs --check   # fail when either is stale (tests/reader-core.cjs) */
@@ -10,7 +10,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 
 const ROOT = path.join(__dirname, '..');
-const BAR = path.join(ROOT, 'family-bar.js'), INJECT = path.join(__dirname, 'inject-family-bar.cjs');
+const BAR = path.join(ROOT, 'family-bar.js'), INJECT = path.join(__dirname, 'lib', 'publish-page.cjs');
 const hash = parts => crypto.createHash('sha256').update(parts.join('\0')).digest('hex').slice(0, 10);
 const read = f => fs.readFileSync(f, 'utf8');
 const swap = (text, re, value, name) => {
@@ -23,7 +23,7 @@ function keys() {
   const reader = 'rd-' + hash(files.flatMap(f => [f, read(path.join(dir, f))]));
   const bar = swap(read(BAR), /(const READER = ')([^']*)(')/, reader, 'READER');
   const version = 'fb-' + hash([bar, read(path.join(ROOT, 'family-bar.css'))]);
-  return {reader, version, bar, inject: swap(read(INJECT), /(const VERSION = ')([^']*)(')/, version, 'VERSION')};
+  return {reader, version, bar, inject: swap(read(INJECT), /(const FAMILY_BAR_VERSION = ')([^']*)(')/, version, 'FAMILY_BAR_VERSION')};
 }
 module.exports = {keys};
 

@@ -374,7 +374,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../how-containers-isolate-a-process/\">容器是如何把一个进程关进沙盒的</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/distributed-systems/\">分布式系统 · 多个副本如何像一个值</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
+  "site.rel.3": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
   "site.rel.4": "<a href=\"../how-react-updates-the-dom/\">React 如何更新网页</a>",
   "site.rel.5": "<a href=\"../how-nginx-handles-ten-thousand-connections/\">Nginx 如何扛住上万并发</a>"
 };

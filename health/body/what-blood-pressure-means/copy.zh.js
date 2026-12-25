@@ -351,7 +351,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
   "site.rel.2": "<a href=\"../../../physics/circuits/power-converters/\">升压与降压 · 能量去哪了？</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
+  "site.rel.3": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
   "site.rel.4": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
   "site.rel.5": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>",
   "site.rel.6": "<a href=\"../../medicine/how-drugs-work/\">药是怎么起作用的</a>"
