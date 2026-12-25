@@ -132,10 +132,28 @@
    ]
   },
   {
+   "from": "why-soda-fizzes",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-soy-sauce-gets-its-flavor",
    "links": [
     {
      "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-food-goes-bad",
+   "links": [
+    {
+     "from": "ch5",
      "to": "ch6"
     }
    ]

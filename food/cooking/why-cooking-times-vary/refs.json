@@ -101,6 +101,11 @@
    "from": "ch9.limit",
    "to": "how-tap-water-reaches-you",
    "anchor": "ch4"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "why-food-goes-bad",
+   "anchor": "ch3"
   }
  ],
  "backlinks": [
@@ -166,6 +171,19 @@
    "links": [
     {
      "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-food-goes-bad",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    },
+    {
+     "from": "ch9",
      "to": "ch2"
     }
    ]

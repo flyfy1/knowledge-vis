@@ -43,6 +43,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-children-learn-to-read",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch8.limit2",
    "to": "how-chinese-characters-work",
    "anchor": "ch3"
@@ -64,6 +69,23 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-children-learn-to-read",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    },
+    {
+     "from": "ch4",
+     "to": "ch8"
+    },
+    {
+     "from": "ch6",
+     "to": "ch8"
+    }
+   ]
+  },
   {
    "from": "how-languages-change",
    "links": [

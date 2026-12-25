@@ -58,16 +58,65 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-probability-fools-us",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-fewer-babies",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-a-few-words-do-most-of-the-work",
   "why-cities-grow",
-  "how-chinese-characters-work",
-  "why-some-things-go-viral",
-  "how-evolution-works",
-  "natural-selection",
-  "why-probability-fools-us",
-  "why-fewer-babies"
+  "how-chinese-characters-work"
  ],
  "bindings": [
   "ch1.us1",

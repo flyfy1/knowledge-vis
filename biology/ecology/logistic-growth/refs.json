@@ -56,6 +56,11 @@
    "from": "x9p8",
    "to": "how-bread-rises",
    "anchor": "ch4"
+  },
+  {
+   "from": "x9p8",
+   "to": "why-food-goes-bad",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
@@ -101,6 +106,15 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-food-goes-bad",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
     }
    ]
   },

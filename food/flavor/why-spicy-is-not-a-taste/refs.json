@@ -28,6 +28,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-soda-fizzes",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.p2",
    "to": "signal-detection",
    "anchor": "step2"
@@ -84,6 +89,15 @@
     {
      "from": "ch8",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-soda-fizzes",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
     }
    ]
   },

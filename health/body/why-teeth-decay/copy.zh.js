@@ -358,13 +358,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "健康与身体",
   "site.crumb.sub": "身体",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../chemistry/solutions/buffer-capacity/\">缓冲溶液：原理、pH 计算公式和算例</a>：<a href=\"../../../chemistry/solutions/buffer-capacity/#step4\">该课第 4 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.2": "<a href=\"../../../chemistry/solutions/dissolution-saturation/\">溶解与饱和</a>：<a href=\"../../../chemistry/solutions/dissolution-saturation/#step2\">该课第 2 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.3": "<a href=\"../../../chemistry/solutions/ph-scale/\">pH 标度</a>：<a href=\"../../../chemistry/solutions/ph-scale/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.4": "<a href=\"../../evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>：<a href=\"../../evidence/how-to-read-a-medical-study/#ch4\">该文第 4 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.5": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch10\">该文第 10 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/ph-scale/\">pH 标度</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/dissolution-saturation/\">溶解与饱和</a>",
-  "site.rel.3": "<a href=\"../../../biology/cells/enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>",
-  "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
-  "site.rel.5": "<a href=\"../../evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>",
-  "site.rel.6": "<a href=\"../../../chemistry/solutions/buffer-capacity/\">缓冲溶液：原理、pH 计算公式和算例</a>",
-  "site.rel.7": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>",
-  "site.rel.8": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>"
+  "site.rel.1": "<a href=\"../../../biology/cells/enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>",
+  "site.rel.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
+  "site.rel.3": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>",
+  "site.rel.4": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>"
 };

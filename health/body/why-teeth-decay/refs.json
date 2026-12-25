@@ -58,14 +58,56 @@
    "anchor": "ch4"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "buffer-capacity",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "dissolution-saturation",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "ph-scale",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-a-medical-study",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-tap-water-reaches-you",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
-  "ph-scale",
-  "dissolution-saturation",
   "enzymes",
   "how-we-know-what-causes-what",
-  "how-to-read-a-medical-study",
-  "buffer-capacity",
   "body-in-balance",
   "numbers-lie"
  ],

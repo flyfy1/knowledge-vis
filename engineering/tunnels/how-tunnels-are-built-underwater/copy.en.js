@@ -246,7 +246,7 @@ window.ESSAY_COPY.en = {
   "ch8.p3": "The default is a tunnel 8 metres wide and 20 metres deep that loses 1% of its volume, or 0.5 cubic metres for every metre of tunnel. The ground right above sinks 20 millimetres. The steepest place is 10 metres from the middle.",
   "ch8.p4": "Make the tunnel twice as deep and the middle sinks only half as much, 10 millimetres, but the dip becomes twice as wide. The same ground is lost, only spread out. Now look at the house. Right in the middle it sinks most, yet stands level. At the steepest place it sinks less but leans, by about 1 in 822. Cracks in walls mostly come from this kind of uneven sinking.",
   "ch8.p5": "On one part of London's Crossrail, in Whitechapel, the contract said that no more than 1.25% could be lost. Engineers set up measuring points along the route and checked them as the work went on.",
-  "ch8.limit": "This curve covers only the sinking just after digging, and assumes open ground that is the same everywhere. Water slowly squeezes out of clay, so the ground can go on sinking for years. That Crossrail report says the later settlement was larger than expected.",
+  "ch8.limit": "This curve covers only the sinking just after digging, and assumes open ground that is the same everywhere. Water slowly squeezes out of clay, so the ground can go on sinking for years. That Crossrail report says the later settlement was larger than expected. Clay that grew firmer in this way once saved a tower; see <a href=\"../../structures/why-the-tower-of-pisa-leans/#ch3\">Why Does the Leaning Tower of Pisa Lean?, chapter 3</a>.",
   "ch9.title": "Why are some tunnels sunk, others bored and others blasted?",
   "toc.ch9": "Why the choice differs",
   "ch9.law": "The deeper a tunnel goes, the longer its slopes at both ends. In shallow water a sunken tube can hug the sea bed, which makes the shortest route. Where the water is deep and the rock is good, the only way is down, by boring or blasting.",
@@ -322,8 +322,9 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: <a href=\"../../ships/why-ships-float/#ch2\">its chapter 2</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.3": "<a href=\"../../structures/how-buildings-survive-earthquakes/\">How Do Buildings Withstand Earthquakes?</a>: <a href=\"../../structures/how-buildings-survive-earthquakes/#ch6\">its chapter 6</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.4": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../structures/why-bridges-stand/#ch4\">its chapter 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.5": "<a href=\"../../../physics/matter/pressure/\">Pressure</a>: <a href=\"../../../physics/matter/pressure/#step2\">its step 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
-  "site.bl.6": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.5": "<a href=\"../../structures/why-the-tower-of-pisa-leans/\">Why Does the Leaning Tower of Pisa Lean, and Why Hasn't It Fallen?</a>: <a href=\"../../structures/why-the-tower-of-pisa-leans/#ch2\">its chapter 2</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.6": "<a href=\"../../../physics/matter/pressure/\">Pressure</a>: <a href=\"../../../physics/matter/pressure/#step2\">its step 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.7": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/binomial-normal/\">Binomial to Normal · The Bell Curve Growing on a Pegboard</a>"
 };

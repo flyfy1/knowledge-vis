@@ -218,7 +218,7 @@
 </figure>
     <p data-i18n-html="ch2.p4">这就是本章的答案：<strong>一张表里有多少信息，看它的奇异值掉得多快。</strong>掉得快，说明表里的行彼此高度相似，几层就够；平的，说明每一层都同样重要，没有捷径。读数里的“有效秩”是把这件事压成一个数：把奇异值归一化成一组比例，算它的熵，再取指数（罗伊和韦特利 2007 年的定义）。画的有效秩是 12.8，噪点是 41.6，满分是 64。</p>
     <p data-i18n-html="ch2.p5">一个容易误会的地方：JPEG 压图片用的不是 SVD，而是把小方块换到余弦基底上（固定的基，不必为每张图另算），再把人眼不敏感的高频系数存得很粗；屏幕链路上的 DSC 和 4:2:0 也是“换个基、扔掉不敏感的部分”（<a href="../../../computing/systems/how-pixels-reach-a-screen/#ch7">《像素是怎么到屏幕上的》第 7 章</a>）。SVD 给出的是“对这一张表最好的基”，代价是基本身也要存下来。手机里的压缩还有另一条路：先猜，只存猜错的部分（<a href="../../../tech/devices/inside-a-phone/#compress">《一部手机里的十个道理》</a>）。几种办法的共同点是：真实世界的表都有结构，结构就是可以少存的东西。</p>
-    <p class="take" data-i18n-html="ch2.limit">模型的边界：误差用格子差的平方和量，它和人眼觉得“像不像”不是一回事（人眼对边缘比对大片亮度敏感）。图只有 96 × 64，大图的奇异值掉得一般更慢，但曲线的形状相似。随机噪点用的是均匀分布、固定的随机种子。</p>
+    <p class="take" data-i18n-html="ch2.limit">模型的边界：误差用格子差的平方和量，它和人眼觉得“像不像”不是一回事（人眼对边缘比对大片亮度敏感）。图只有 96 × 64，大图的奇异值掉得一般更慢，但曲线的形状相似。随机噪点用的是均匀分布、固定的随机种子。JPEG 不给每张图另算花纹，所有图共用固定的 64 种，见<a href="../../../signal/transforms/how-jpeg-shrinks-a-photo/#ch3">《JPG 为什么这么小》第 3 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch3">
@@ -398,7 +398,8 @@
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../../calculus/the-best-under-constraints/">有限制的时候，怎么找到最好的</a>：<a href="../../calculus/the-best-under-constraints/#ch1">该文第 1 章</a> → <a href="#ch4">本页第 4 章</a></li>
       <li data-i18n-html="site.bl.2"><a href="../linear-transform/">线性变换（线性映射）：矩阵、行列式与算例</a>：<a href="../linear-transform/#step6">该课第 6 步</a> → <a href="#ch1">本页第 1 章</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../../tech/networks/how-gps-finds-you/">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href="../../../tech/networks/how-gps-finds-you/#ch2">该文第 2 章</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../signal/transforms/how-jpeg-shrinks-a-photo/">JPG 为什么这么小？图片为什么越传越模糊？</a>：<a href="../../../signal/transforms/how-jpeg-shrinks-a-photo/#ch3">该文第 3 章</a> → <a href="#ch2">本页第 2 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../tech/networks/how-gps-finds-you/">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href="../../../tech/networks/how-gps-finds-you/#ch2">该文第 2 章</a> → <a href="#ch4">本页第 4 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -422,8 +423,8 @@
 <footer><div class="wrap"><p data-i18n-html="footer.sources"><strong>模型与出处。</strong>奇异值分解：Beltrami 1873、Jordan 1874；稳定算法：Golub & Kahan, <em>SIAM J. Numer. Anal.</em> 1965；本页用单边雅可比旋转计算（Hestenes 1958；Demmel & Veselić 1992）。最佳低秩近似：Eckart & Young, “The approximation of one matrix by another of lower rank”, <em>Psychometrika</em> 1936。主成分：Pearson 1901、Hotelling 1933。最小二乘：Legendre 1805、Gauss 1809；伪逆：Moore 1920、Penrose 1955。矩阵分解推荐：Koren, Bell & Volinsky, “Matrix factorization techniques for recommender systems”, <em>IEEE Computer</em> 2009；精确补全：Candès & Recht, <em>Foundations of Computational Mathematics</em> 2009。随机矩阵：Marchenko & Pastur 1967；Baik, Ben Arous & Péché, <em>Annals of Probability</em> 2005；Paul, <em>Statistica Sinica</em> 2007；Laloux, Cizeau, Bouchaud & Potters, <em>Physical Review Letters</em> 83, 1467 (1999)。随机化 SVD：Halko, Martinsson & Tropp, “Finding structure with randomness”, <em>SIAM Review</em> 2011。有效秩：Roy & Vetterli 2007。奈飞大赛的数字取自维基百科“Netflix Prize”条目（核对于 2026 年 12 月 2 日）。</p><p data-i18n-html="footer.img"><strong>图片。</strong>第 2、7 章的图是达·芬奇《蒙娜丽莎》，公有领域，维基共享资源文件“Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg”，缩成 96 × 64 的灰度表。</p><p data-i18n-html="footer.ai"><strong>关于这一页。</strong>本文由 AI 写成。所有模型都在浏览器里实时计算，数字由页面上的模型代码算出并经测试核对。第 6 章只讲估计误差的机制，不构成投资建议。</p></div></footer>
 
 <script src="models.js?v=50196488"></script>
-<script src="copy.zh.js?v=69d9c843"></script>
-<script src="copy.en.js?v=b1bfc00e" onerror="void 0"></script>
+<script src="copy.zh.js?v=7c27359b"></script>
+<script src="copy.en.js?v=08f5fe9d" onerror="void 0"></script>
 <script src="app.js?v=3a05dd4a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

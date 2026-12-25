@@ -73,6 +73,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-the-tower-of-pisa-leans",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch4.p2",
    "to": "parabola",
    "anchor": "step2"
@@ -300,6 +305,15 @@
     {
      "from": "ch9",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-the-tower-of-pisa-leans",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
     }
    ]
   },

@@ -58,18 +58,59 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "logistic-growth",
+   "links": [
+    {
+     "from": "step9",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-fermented-tofu-tastes-good",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-a-heat-pump-moves-heat",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-bacteria-beat-antibiotics",
   "enzymes",
-  "why-fermented-tofu-tastes-good",
   "activation-energy",
-  "logistic-growth",
-  "how-a-heat-pump-moves-heat",
   "ph-scale",
   "how-soy-sauce-gets-its-flavor",
   "how-bread-rises",
-  "why-cooking-times-vary",
   "central-limit-theorem",
   "how-science-decides"
  ],

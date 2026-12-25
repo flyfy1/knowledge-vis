@@ -90,7 +90,7 @@ stat: Stationary
 lim: Spoilage level 10⁷
 :::
 
-The curve has three parts. **Lag**: the cells have just arrived in a new place and are repairing and retooling; numbers barely move. **Exponential**: doubling at a fixed interval, a straight line on a log axis whose slope is the growth rate. **Stationary**: nutrients run short and waste builds up, and growth stops — exactly the logistic curve described in [[logistic-growth#step2|The S-Curve, step 2]], which this page does not repeat.
+The curve has three parts. **Lag**: the cells have just arrived in a new place and are repairing and retooling; numbers barely move. **Exponential**: doubling at a fixed interval, a straight line on a log axis whose slope is the growth rate. **Stationary**: nutrients run short and waste builds up, and growth stops — exactly the logistic curve described in [[logistic-growth#step2|the lesson on logistic growth]], which this page does not repeat.
 
 One counter-intuitive part: **how long the lag lasts depends on what the cells went through before.** The chicken model used below (Tsaloumi et al., 2022) reports that in most of their trials the pseudomonads showed almost no lag — spoilage bacteria in the chill chain are already adapted to cold and start growing the moment they reach your fridge. Lag is the least certain part of every model on this page.
 

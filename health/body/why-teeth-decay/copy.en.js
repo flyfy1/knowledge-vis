@@ -358,13 +358,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Health & the Body",
   "site.crumb.sub": "The Body",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../chemistry/solutions/buffer-capacity/\">Buffer Solutions: How They Work, pH Formula and Examples</a>: <a href=\"../../../chemistry/solutions/buffer-capacity/#step4\">its step 4</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.2": "<a href=\"../../../chemistry/solutions/dissolution-saturation/\">Dissolution & Saturation</a>: <a href=\"../../../chemistry/solutions/dissolution-saturation/#step2\">its step 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.3": "<a href=\"../../../chemistry/solutions/ph-scale/\">The pH Scale</a>: <a href=\"../../../chemistry/solutions/ph-scale/#step1\">its step 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.4": "<a href=\"../../evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>: <a href=\"../../evidence/how-to-read-a-medical-study/#ch4\">its chapter 4</a> → <a href=\"#ch10\">this page chapter 10</a>",
+  "site.bl.5": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch10\">its chapter 10</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/ph-scale/\">The pH Scale</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/dissolution-saturation/\">Dissolution & Saturation</a>",
-  "site.rel.3": "<a href=\"../../../biology/cells/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>",
-  "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
-  "site.rel.5": "<a href=\"../../evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>",
-  "site.rel.6": "<a href=\"../../../chemistry/solutions/buffer-capacity/\">Buffer Solutions: How They Work, pH Formula and Examples</a>",
-  "site.rel.7": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",
-  "site.rel.8": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>"
+  "site.rel.1": "<a href=\"../../../biology/cells/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>",
+  "site.rel.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
+  "site.rel.3": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",
+  "site.rel.4": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>"
 };

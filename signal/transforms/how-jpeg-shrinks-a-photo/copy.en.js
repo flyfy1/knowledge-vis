@@ -342,11 +342,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Signals & Systems",
   "site.crumb.sub": "Transforms",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.2": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">How Everything Becomes Zeros and Ones</a>: <a href=\"../../../computing/foundations/how-everything-becomes-bits/#ch9\">its chapter 9</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.3": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>: <a href=\"../../../computing/systems/how-pixels-reach-a-screen/#ch7\">its chapter 7</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.4": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch2\">its chapter 2</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.5": "<a href=\"../fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../fourier/#step6\">its step 6</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.6": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch2\">its chapter 2</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/fourier/\">The Fourier Transform · One Interaction at a Time</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/wavelets/\">Wavelets · Windows That Stretch With Frequency</a>",
-  "site.rel.3": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>",
-  "site.rel.4": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>",
-  "site.rel.5": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>",
-  "site.rel.6": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">How Everything Becomes Zeros and Ones</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/wavelets/\">Wavelets · Windows That Stretch With Frequency</a>"
 };

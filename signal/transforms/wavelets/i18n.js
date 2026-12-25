@@ -105,7 +105,8 @@ const STR = {
     "site.crumb.cat": "信号与系统",
     "site.crumb.sub": "变换",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../../../arts/music/why-notes-sound-good-together/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../how-jpeg-shrinks-a-photo/\">JPG 为什么这么小？图片为什么越传越模糊？</a>：<a href=\"../how-jpeg-shrinks-a-photo/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     docTitle: "Wavelets · Windows That Stretch With Frequency",
@@ -212,7 +213,8 @@ const STR = {
     "site.crumb.cat": "Signals & Systems",
     "site.crumb.sub": "Transforms",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.1": "<a href=\"../../../arts/music/why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../../../arts/music/why-notes-sound-good-together/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../how-jpeg-shrinks-a-photo/\">How Does JPEG Compression Work, and Why Do Photos Lose Quality?</a>: <a href=\"../how-jpeg-shrinks-a-photo/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = 'en';

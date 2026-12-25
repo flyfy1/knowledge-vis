@@ -73,15 +73,67 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-count",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-chinese-characters-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-english-spelling-is-strange",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-the-brain-divides-its-work",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-english-spelling-is-strange",
   "discipline-that-works",
   "how-to-read-a-medical-study",
   "why-a-few-words-do-most-of-the-work",
-  "memory-attention",
-  "how-chinese-characters-work",
-  "how-children-learn-to-talk"
+  "memory-attention"
  ],
  "bindings": [
   "ch2.four",

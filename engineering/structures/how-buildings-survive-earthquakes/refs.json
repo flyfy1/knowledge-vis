@@ -28,6 +28,11 @@
    "anchor": "step5"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-the-tower-of-pisa-leans",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.p1",
    "to": "materials-science",
    "anchor": "step1"
@@ -130,6 +135,15 @@
     {
      "from": "ch6",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-the-tower-of-pisa-leans",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch2"
     }
    ]
   },

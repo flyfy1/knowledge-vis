@@ -302,10 +302,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "工程与控制",
   "site.crumb.sub": "结构工程",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../arts/architecture/how-brunelleschis-dome-was-built/\">圣母百花大教堂的穹顶是怎么建成的？</a>：<a href=\"../../../arts/architecture/how-brunelleschis-dome-was-built/#ch9\">该文第 9 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.2": "<a href=\"../../ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：<a href=\"../../ships/why-ships-float/#ch3\">该文第 3 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.3": "<a href=\"../how-buildings-survive-earthquakes/\">高楼怎么抗震？</a>：<a href=\"../how-buildings-survive-earthquakes/#ch2\">该文第 2 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.4": "<a href=\"../why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../why-bridges-stand/#ch3\">该文第 3 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.5": "<a href=\"../../tunnels/how-tunnels-are-built-underwater/\">海底隧道是怎么建的，水为什么不灌进来</a>：<a href=\"../../tunnels/how-tunnels-are-built-underwater/#ch8\">该文第 8 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.6": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../../../signal/control/inverted-pendulum/#step1\">该课第 1 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
-  "site.rel.3": "<a href=\"../why-bridges-stand/\">桥为什么不塌</a>",
-  "site.rel.4": "<a href=\"../../ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>",
-  "site.rel.5": "<a href=\"../how-buildings-survive-earthquakes/\">高楼怎么抗震？</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>"
 };

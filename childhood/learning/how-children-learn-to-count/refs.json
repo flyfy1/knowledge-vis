@@ -13,6 +13,11 @@
    "anchor": null
   },
   {
+   "from": "ch1.limit",
+   "to": "how-children-learn-to-read",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch3.p4",
    "to": "binomial-normal",
    "anchor": "step3"
@@ -79,6 +84,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-children-learn-to-read",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    }
+   ]
+  },
   {
    "from": "how-children-learn-to-talk",
    "links": [

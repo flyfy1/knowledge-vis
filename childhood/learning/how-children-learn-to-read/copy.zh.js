@@ -362,12 +362,16 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "儿童成长与养育",
   "site.crumb.sub": "语言、画画与玩",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../how-children-learn-to-count/\">孩子是怎么学会数数的？</a>：<a href=\"../how-children-learn-to-count/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../how-children-learn-to-talk/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.3": "<a href=\"../../../language/writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../../../language/writing/how-chinese-characters-work/#ch3\">该文第 3 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.4": "<a href=\"../../../language/writing/how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../../../language/writing/how-lost-scripts-are-read/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../../../language/writing/why-english-spelling-is-strange/\">英语单词为什么不按发音拼写</a>：<a href=\"../../../language/writing/why-english-spelling-is-strange/#ch8\">该文第 8 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.6": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">该文第 11 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../language/writing/why-english-spelling-is-strange/\">英语单词为什么不按发音拼写</a>",
-  "site.rel.2": "<a href=\"../../parenting/discipline-that-works/\">管教：什么真的管用</a>",
-  "site.rel.3": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>",
-  "site.rel.4": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>",
-  "site.rel.6": "<a href=\"../../../language/writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>",
-  "site.rel.7": "<a href=\"../how-children-learn-to-talk/\">孩子是怎么学会说话的</a>"
+  "site.rel.1": "<a href=\"../../parenting/discipline-that-works/\">管教：什么真的管用</a>",
+  "site.rel.2": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>",
+  "site.rel.3": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>",
+  "site.rel.4": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>"
 };

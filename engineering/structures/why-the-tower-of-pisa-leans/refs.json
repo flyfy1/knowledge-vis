@@ -48,13 +48,65 @@
    "anchor": "ch11"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-brunelleschis-dome-was-built",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-buildings-survive-earthquakes",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-tunnels-are-built-underwater",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "inverted-pendulum",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
   "why-concrete-hardens",
-  "pressure",
-  "why-bridges-stand",
-  "why-ships-float",
-  "how-buildings-survive-earthquakes"
+  "pressure"
  ],
  "bindings": [
   "a.now",

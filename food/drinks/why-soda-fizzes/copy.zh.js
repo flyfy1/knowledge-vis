@@ -295,11 +295,15 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "饮食与风味",
   "site.crumb.sub": "饮品",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../chemistry/solutions/dissolution-saturation/\">溶解与饱和</a>：<a href=\"../../../chemistry/solutions/dissolution-saturation/#step1\">该课第 1 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../../../earth/geo/why-volcanoes-erupt/\">火山为什么会喷发，为什么有的流、有的炸</a>：<a href=\"../../../earth/geo/why-volcanoes-erupt/#ch2\">该文第 2 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.3": "<a href=\"../../cooking/how-cheese-is-made/\">奶酪是怎么做的，为什么有的会拉丝</a>：<a href=\"../../cooking/how-cheese-is-made/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.4": "<a href=\"../../cooking/why-popcorn-pops/\">爆米花为什么会爆开：一粒玉米里的高压锅</a>：<a href=\"../../cooking/why-popcorn-pops/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../../flavor/why-spicy-is-not-a-taste/\">辣为什么不是一种味道</a>：<a href=\"../../flavor/why-spicy-is-not-a-taste/#ch3\">该文第 3 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/dissolution-saturation/\">溶解与饱和</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>",
-  "site.rel.3": "<a href=\"../../cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>",
-  "site.rel.4": "<a href=\"../../cooking/how-cheese-is-made/\">奶酪是怎么做的，为什么有的会拉丝</a>",
-  "site.rel.5": "<a href=\"../../cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/ph-scale/\">pH 标度</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>",
+  "site.rel.2": "<a href=\"../../cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>",
+  "site.rel.3": "<a href=\"../../cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>",
+  "site.rel.4": "<a href=\"../../../variants/claude-code/ph-scale/\">pH 标度</a>"
 };

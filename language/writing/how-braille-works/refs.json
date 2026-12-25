@@ -53,15 +53,56 @@
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-everything-becomes-bits",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-chinese-characters-work",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-the-brain-divides-its-work",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-everything-becomes-bits",
   "switches-that-compute",
-  "how-lost-scripts-are-read",
-  "how-the-brain-divides-its-work",
-  "why-a-few-words-do-most-of-the-work",
-  "how-much-a-wire-can-carry",
-  "how-chinese-characters-work"
+  "how-much-a-wire-can-carry"
  ],
  "bindings": [
   "z.full",

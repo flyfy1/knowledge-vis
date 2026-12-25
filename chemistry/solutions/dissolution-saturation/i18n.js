@@ -26,7 +26,7 @@ const STR = {
     s1t: "温度升高，能溶解的更多吗？",
     nav1: "1 热了多化",
     s1k: "第 1 步 · 热了多化",
-    s1e: "这一步要回答：同样 60 g 溶质放进 100 g 水里，温度改变，溶解度和沉底的量怎么变？左图是溶解度曲线（横轴温度，纵轴 100 g 水最多溶解的克数），右图是烧杯。拖温度，再换一种物质比较：有的受温度影响很大，有的几乎没变。",
+    s1e: "这一步要回答：同样 60 g 溶质放进 100 g 水里，温度改变，溶解度和沉底的量怎么变？左图是溶解度曲线（横轴温度，纵轴 100 g 水最多溶解的克数），右图是烧杯。拖温度，再换一种物质比较：有的受温度影响很大，有的几乎没变。气体和大多数固体相反，水越冷溶得越多，见<a href=\"../../../food/drinks/why-soda-fizzes/#ch2\">《可乐为什么会冒泡》第 2 章</a>。",
     s1stage: "溶解度曲线：横轴温度（℃），纵轴溶解度（g / 100 g 水）；橙点是当前温度；烧杯里放了 60 g 溶质、100 g 水",
     s1canvas: "两种物质的溶解度曲线与烧杯：硝酸钾随温度陡升，食盐几乎不变",
     s1sol: "溶质",
@@ -36,7 +36,7 @@ const STR = {
     s2t: "饱和以后，溶解停了吗？",
     nav2: "2 动态平衡",
     s2k: "第 2 步 · 动态平衡",
-    s2e: "这一步要回答：杯底还有固体、溶液已饱和时，溶解真的停了吗？模型：固体表面不断往水里溶解（速率 kd，g/s），溶液里的颗粒也不断回到固体表面结晶（速率与浓度成正比）。<strong>动态平衡</strong>指两个相反的过程速率相等，宏观上不再变化。按「开始」，看两条速率线靠拢，以及杯里的量停止变化。泡咖啡时多半还没到饱和就停了，溶出来多少看的是快慢，见<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">《咖啡和茶是怎么泡出味道的》第 2 章</a>。0 °C 的冰水里，冰也在一边化一边冻，见<a href=\"../why-salt-melts-ice/#ch1\">《盐为什么能融化冰》第 1 章</a>。",
+    s2e: "这一步要回答：杯底还有固体、溶液已饱和时，溶解真的停了吗？模型：固体表面不断往水里溶解（速率 kd，g/s），溶液里的颗粒也不断回到固体表面结晶（速率与浓度成正比）。<strong>动态平衡</strong>指两个相反的过程速率相等，宏观上不再变化。按「开始」，看两条速率线靠拢，以及杯里的量停止变化。泡咖啡时多半还没到饱和就停了，溶出来多少看的是快慢，见<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">《咖啡和茶是怎么泡出味道的》第 2 章</a>。0 °C 的冰水里，冰也在一边化一边冻，见<a href=\"../why-salt-melts-ice/#ch1\">《盐为什么能融化冰》第 1 章</a>。牙齿表面也一直在溶，也一直有矿物长回来，见<a href=\"../../../health/body/why-teeth-decay/#ch1\">《蛀牙是怎么形成的》第 1 章</a>。",
     s2stage: "上：两条速率线（溶解 / 结晶，g/s）随时间靠拢；下：溶解量与剩余固体量（g）随时间的变化",
     s2canvas: "随时间展开的曲线：溶解速率和结晶速率靠拢到相等，溶解量趋于定值",
     s2m: "放入的固体总量",
@@ -120,9 +120,11 @@ const STR = {
     "site.bl.5": "<a href=\"../../../earth/geo/why-volcanoes-erupt/\">火山为什么会喷发，为什么有的流、有的炸</a>：<a href=\"../../../earth/geo/why-volcanoes-erupt/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.6": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>：<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.7": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>：<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.9": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">该文第 4 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
-    "site.bl.10": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch6\">该文第 6 章</a>"
+    "site.bl.8": "<a href=\"../../../food/drinks/why-soda-fizzes/\">可乐为什么会冒泡？摇了为什么会喷？</a>：<a href=\"../../../food/drinks/why-soda-fizzes/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../food/drinks/why-soda-fizzes/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.9": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.10": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">该文第 4 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.11": "<a href=\"../../../health/body/why-teeth-decay/\">蛀牙是怎么形成的：糖、酸和一直在修补的牙</a>：<a href=\"../../../health/body/why-teeth-decay/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.12": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch6\">该文第 6 章</a>"
   },
   en: {
     languageLabel: "Language",
@@ -149,7 +151,7 @@ const STR = {
     s1t: "Does a higher temperature dissolve more?",
     nav1: "1 Hotter, more",
     s1k: "Step 1 · Hotter, more",
-    s1e: "This step asks: put the same 60 g of solute in 100 g of water — how do solubility and the amount on the bottom change with temperature? The left chart is the solubility curve (x: temperature, y: most grams that 100 g of water dissolves); the right is the beaker. Drag the temperature, then switch substances: some depend strongly on temperature, some hardly at all.",
+    s1e: "This step asks: put the same 60 g of solute in 100 g of water — how do solubility and the amount on the bottom change with temperature? The left chart is the solubility curve (x: temperature, y: most grams that 100 g of water dissolves); the right is the beaker. Drag the temperature, then switch substances: some depend strongly on temperature, some hardly at all. Unlike most solids, gases dissolve better in cold water; see <a href=\"../../../food/drinks/why-soda-fizzes/#ch2\">Why Does Soda Fizz?, chapter 2</a>.",
     s1stage: "Solubility curves: x temperature (°C), y solubility (g per 100 g water); the orange dot is the current temperature; the beaker holds 60 g solute and 100 g water",
     s1canvas: "Solubility curves for two substances and a beaker: potassium nitrate climbs steeply, table salt barely changes",
     s1sol: "Solute",
@@ -159,7 +161,7 @@ const STR = {
     s2t: "Once saturated, has dissolving stopped?",
     nav2: "2 Dynamic balance",
     s2k: "Step 2 · Dynamic balance",
-    s2e: "This step asks: with solid on the bottom and a saturated solution, has dissolving really stopped? Model: the solid’s surface keeps dissolving into the water (rate kd, g/s), and particles in the water keep returning to the solid surface (rate proportional to concentration). <strong>Dynamic equilibrium</strong> means two opposite processes run at equal rates, so nothing changes on the large scale. Press “Start” and watch the two rate lines close in while the amounts level off. Coffee is usually stopped well before saturation, so what matters is how fast things dissolve; see <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">How Coffee and Tea Give Up Their Flavour, chapter 2</a>. In ice water at 0 °C, ice melts and freezes at once in the same way; see <a href=\"../why-salt-melts-ice/#ch1\">Why Does Salt Melt Ice?, chapter 1</a>.",
+    s2e: "This step asks: with solid on the bottom and a saturated solution, has dissolving really stopped? Model: the solid’s surface keeps dissolving into the water (rate kd, g/s), and particles in the water keep returning to the solid surface (rate proportional to concentration). <strong>Dynamic equilibrium</strong> means two opposite processes run at equal rates, so nothing changes on the large scale. Press “Start” and watch the two rate lines close in while the amounts level off. Coffee is usually stopped well before saturation, so what matters is how fast things dissolve; see <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">How Coffee and Tea Give Up Their Flavour, chapter 2</a>. In ice water at 0 °C, ice melts and freezes at once in the same way; see <a href=\"../why-salt-melts-ice/#ch1\">Why Does Salt Melt Ice?, chapter 1</a>. The surface of a tooth, too, keeps losing mineral and regaining it; see <a href=\"../../../health/body/why-teeth-decay/#ch1\">What Causes Cavities?, chapter 1</a>.",
     s2stage: "Top: two rate lines (dissolving / crystallising, g/s) closing in over time; bottom: dissolved amount and remaining solid (g) over time",
     s2canvas: "Time curves: dissolving and crystallising rates converge to equal and the dissolved amount levels off",
     s2m: "Total solid put in",
@@ -243,9 +245,11 @@ const STR = {
     "site.bl.5": "<a href=\"../../../earth/geo/why-volcanoes-erupt/\">Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes</a>: <a href=\"../../../earth/geo/why-volcanoes-erupt/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.6": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>: <a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.7": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>: <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.9": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">its chapter 4</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
-    "site.bl.10": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch6\">its chapter 6</a>"
+    "site.bl.8": "<a href=\"../../../food/drinks/why-soda-fizzes/\">Why Does Soda Fizz, and Why Does It Explode When You Shake It?</a>: <a href=\"../../../food/drinks/why-soda-fizzes/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../food/drinks/why-soda-fizzes/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.9": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.10": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">its chapter 4</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.11": "<a href=\"../../../health/body/why-teeth-decay/\">What Causes Cavities? How Teeth Dissolve and Repair Themselves</a>: <a href=\"../../../health/body/why-teeth-decay/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.12": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch6\">its chapter 6</a>"
   }
 };
 let currentLang = null;

@@ -33,6 +33,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-braille-works",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.p1",
    "to": "switches-that-compute",
    "anchor": "ch3"
@@ -111,6 +116,11 @@
    "from": "ch9.limit",
    "to": "how-qr-codes-work",
    "anchor": "ch5"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-jpeg-shrinks-a-photo",
+   "anchor": "ch4"
   }
  ],
  "backlinks": [
@@ -133,11 +143,37 @@
    ]
   },
   {
+   "from": "how-braille-works",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "sampling",
    "links": [
     {
      "from": "step8",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-jpeg-shrinks-a-photo",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    },
+    {
+     "from": "ch6",
+     "to": "ch1"
+    },
+    {
+     "from": "ch6",
+     "to": "ch9"
     }
    ]
   },

@@ -302,12 +302,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Language & Linguistics",
   "site.crumb.sub": "Writing",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">How Everything Becomes Zeros and Ones</a>: <a href=\"../../../computing/foundations/how-everything-becomes-bits/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">its chapter 3</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.3": "<a href=\"../how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>: <a href=\"../how-chinese-characters-work/#ch9\">its chapter 9</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.4": "<a href=\"../how-lost-scripts-are-read/\">How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read</a>: <a href=\"../how-lost-scripts-are-read/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">How Everything Becomes Zeros and Ones</a>",
-  "site.rel.2": "<a href=\"../../../computing/systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>",
-  "site.rel.3": "<a href=\"../how-lost-scripts-are-read/\">How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read</a>",
-  "site.rel.4": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>",
-  "site.rel.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>",
-  "site.rel.6": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>",
-  "site.rel.7": "<a href=\"../how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>"
+  "site.rel.1": "<a href=\"../../../computing/systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>",
+  "site.rel.2": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>"
 };

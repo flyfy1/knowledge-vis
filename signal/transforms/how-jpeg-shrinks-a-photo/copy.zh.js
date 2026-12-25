@@ -342,11 +342,13 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "信号与系统",
   "site.crumb.sub": "变换",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.2": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">一切是怎么变成 0 和 1 的</a>：<a href=\"../../../computing/foundations/how-everything-becomes-bits/#ch9\">该文第 9 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.3": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>：<a href=\"../../../computing/systems/how-pixels-reach-a-screen/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.4": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch2\">该文第 2 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.5": "<a href=\"../fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../fourier/#step6\">该课第 6 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.6": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch2\">该文第 2 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/fourier/\">傅里叶变换 · 一步一交互</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/wavelets/\">小波 · 让窗口随频率伸缩</a>",
-  "site.rel.3": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>",
-  "site.rel.4": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>",
-  "site.rel.5": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>",
-  "site.rel.6": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">一切是怎么变成 0 和 1 的</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/wavelets/\">小波 · 让窗口随频率伸缩</a>"
 };

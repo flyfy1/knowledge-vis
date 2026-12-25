@@ -58,6 +58,11 @@
    "anchor": "ch11"
   },
   {
+   "from": "ch9.limit",
+   "to": "why-the-tower-of-pisa-leans",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch10.p3",
    "to": "how-buildings-survive-earthquakes",
    "anchor": "ch5"
@@ -88,6 +93,15 @@
     {
      "from": "ch4",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-the-tower-of-pisa-leans",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch9"
     }
    ]
   },

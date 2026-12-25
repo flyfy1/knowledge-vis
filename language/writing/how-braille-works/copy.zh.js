@@ -302,12 +302,13 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "语言与语言学",
   "site.crumb.sub": "文字",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">一切是怎么变成 0 和 1 的</a>：<a href=\"../../../computing/foundations/how-everything-becomes-bits/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/#ch3\">该文第 3 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.3": "<a href=\"../how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>：<a href=\"../how-chinese-characters-work/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.4": "<a href=\"../how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>：<a href=\"../how-lost-scripts-are-read/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">一切是怎么变成 0 和 1 的</a>",
-  "site.rel.2": "<a href=\"../../../computing/systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>",
-  "site.rel.3": "<a href=\"../how-lost-scripts-are-read/\">古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字</a>",
-  "site.rel.4": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>",
-  "site.rel.5": "<a href=\"../../statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>",
-  "site.rel.6": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>",
-  "site.rel.7": "<a href=\"../how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>"
+  "site.rel.1": "<a href=\"../../../computing/systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>",
+  "site.rel.2": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>"
 };

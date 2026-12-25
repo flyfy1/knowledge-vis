@@ -295,11 +295,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Food & Flavor",
   "site.crumb.sub": "Drinks",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../chemistry/solutions/dissolution-saturation/\">Dissolution & Saturation</a>: <a href=\"../../../chemistry/solutions/dissolution-saturation/#step1\">its step 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../../../earth/geo/why-volcanoes-erupt/\">Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes</a>: <a href=\"../../../earth/geo/why-volcanoes-erupt/#ch2\">its chapter 2</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.3": "<a href=\"../../cooking/how-cheese-is-made/\">How Is Cheese Made, and Why Does It Melt?</a>: <a href=\"../../cooking/how-cheese-is-made/#ch7\">its chapter 7</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.4": "<a href=\"../../cooking/why-popcorn-pops/\">Why Does Popcorn Pop? A Pressure Cooker in Every Kernel</a>: <a href=\"../../cooking/why-popcorn-pops/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../../flavor/why-spicy-is-not-a-taste/\">Why Spicy Is Not a Taste</a>: <a href=\"../../flavor/why-spicy-is-not-a-taste/#ch3\">its chapter 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/dissolution-saturation/\">Dissolution & Saturation</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>",
-  "site.rel.3": "<a href=\"../../cooking/how-bread-rises/\">How Dough Becomes Bread</a>",
-  "site.rel.4": "<a href=\"../../cooking/how-cheese-is-made/\">How Is Cheese Made, and Why Does It Melt?</a>",
-  "site.rel.5": "<a href=\"../../cooking/why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/ph-scale/\">The pH Scale</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>",
+  "site.rel.2": "<a href=\"../../cooking/how-bread-rises/\">How Dough Becomes Bread</a>",
+  "site.rel.3": "<a href=\"../../cooking/why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>",
+  "site.rel.4": "<a href=\"../../../variants/claude-code/ph-scale/\">The pH Scale</a>"
 };

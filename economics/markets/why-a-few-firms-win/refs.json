@@ -38,6 +38,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch6.limit",
+   "to": "why-some-countries-drive-on-the-left",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch7.limit",
    "to": "how-search-engines-rank-pages",
    "anchor": "ch10"
@@ -197,6 +202,15 @@
    ]
   },
   {
+   "from": "how-braille-works",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-english-spelling-is-strange",
    "links": [
     {
@@ -229,6 +243,15 @@
     {
      "from": "ch2",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-some-countries-drive-on-the-left",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
     }
    ]
   },

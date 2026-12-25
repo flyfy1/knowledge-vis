@@ -65,13 +65,14 @@ const STR={
     "site.bl.7": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">3D 打印是怎么打出来的，又为什么会失败</a>：<a href=\"../../../engineering/making/why-3d-prints-fail/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.8": "<a href=\"../../../food/cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../../../food/cooking/how-bread-rises/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.9": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.10": "<a href=\"../../mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../mechanics/how-fluids-flow/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.11": "<a href=\"../../modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../modern/blackbody-radiation/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../modern/blackbody-radiation/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.12": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>",
-    "site.bl.13": "<a href=\"../carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../carnot-cycle/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.14": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch3\">该文第 3 章</a>",
-    "site.bl.15": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.16": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch1\">该文第 1 章</a>"
+    "site.bl.10": "<a href=\"../../../food/drinks/why-soda-fizzes/\">可乐为什么会冒泡？摇了为什么会喷？</a>：<a href=\"../../../food/drinks/why-soda-fizzes/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.11": "<a href=\"../../mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../mechanics/how-fluids-flow/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.12": "<a href=\"../../modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../modern/blackbody-radiation/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../modern/blackbody-radiation/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.13": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>",
+    "site.bl.14": "<a href=\"../carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../carnot-cycle/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.15": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch3\">该文第 3 章</a>",
+    "site.bl.16": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.17": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch1\">该文第 1 章</a>"
   },
   en: {
     pageTitle: "The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits",
@@ -138,13 +139,14 @@ const STR={
     "site.bl.7": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">How 3D Printing Works, and Why Prints Fail</a>: <a href=\"../../../engineering/making/why-3d-prints-fail/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.8": "<a href=\"../../../food/cooking/how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../../../food/cooking/how-bread-rises/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.9": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.10": "<a href=\"../../mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../mechanics/how-fluids-flow/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.11": "<a href=\"../../modern/blackbody-radiation/\">Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve</a>: <a href=\"../../modern/blackbody-radiation/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../modern/blackbody-radiation/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.12": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>",
-    "site.bl.13": "<a href=\"../carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../carnot-cycle/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.14": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch3\">its chapter 3</a>",
-    "site.bl.15": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.16": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch1\">its chapter 1</a>"
+    "site.bl.10": "<a href=\"../../../food/drinks/why-soda-fizzes/\">Why Does Soda Fizz, and Why Does It Explode When You Shake It?</a>: <a href=\"../../../food/drinks/why-soda-fizzes/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.11": "<a href=\"../../mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../mechanics/how-fluids-flow/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.12": "<a href=\"../../modern/blackbody-radiation/\">Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve</a>: <a href=\"../../modern/blackbody-radiation/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../modern/blackbody-radiation/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.13": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>",
+    "site.bl.14": "<a href=\"../carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../carnot-cycle/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.15": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch3\">its chapter 3</a>",
+    "site.bl.16": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.17": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch1\">its chapter 1</a>"
   }
 };
 

@@ -108,17 +108,68 @@
    "anchor": "ch8"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "blood-circulation",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-exercise-changes",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-teeth-decay",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-a-medical-study",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-fluids-flow",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-a-smartwatch-can-measure",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "blood-circulation",
   "pressure",
   "power-converters",
-  "how-fluids-flow",
   "body-in-balance",
   "inverted-pendulum",
   "numbers-lie",
-  "what-a-smartwatch-can-measure",
-  "how-to-read-a-medical-study",
   "how-science-decides",
   "how-drugs-work"
  ],

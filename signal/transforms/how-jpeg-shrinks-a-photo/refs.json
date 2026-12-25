@@ -68,14 +68,64 @@
    "anchor": "ch13"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-everything-becomes-bits",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-pixels-reach-a-screen",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "fourier",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-much-a-wire-can-carry",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "fourier",
-  "wavelets",
-  "what-colour-is",
-  "how-pixels-reach-a-screen",
-  "how-much-a-wire-can-carry",
-  "how-everything-becomes-bits"
+  "wavelets"
  ],
  "bindings": [
   "ch1.nums",

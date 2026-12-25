@@ -302,10 +302,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Engineering & Control",
   "site.crumb.sub": "Structural Engineering",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../arts/architecture/how-brunelleschis-dome-was-built/\">How Was Brunelleschi's Dome Built?</a>: <a href=\"../../../arts/architecture/how-brunelleschis-dome-was-built/#ch9\">its chapter 9</a> → <a href=\"#ch10\">this page chapter 10</a>",
+  "site.bl.2": "<a href=\"../../ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: <a href=\"../../ships/why-ships-float/#ch3\">its chapter 3</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.3": "<a href=\"../how-buildings-survive-earthquakes/\">How Do Buildings Withstand Earthquakes?</a>: <a href=\"../how-buildings-survive-earthquakes/#ch2\">its chapter 2</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../why-bridges-stand/#ch3\">its chapter 3</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.5": "<a href=\"../../tunnels/how-tunnels-are-built-underwater/\">How Are Underwater Tunnels Built, and Why Don't They Flood?</a>: <a href=\"../../tunnels/how-tunnels-are-built-underwater/#ch8\">its chapter 8</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.6": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../../../signal/control/inverted-pendulum/#step1\">its step 1</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../materials/why-concrete-hardens/\">Why Does Concrete Harden, and Why Does It Crack?</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",
-  "site.rel.3": "<a href=\"../why-bridges-stand/\">Why Bridges Stand</a>",
-  "site.rel.4": "<a href=\"../../ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>",
-  "site.rel.5": "<a href=\"../how-buildings-survive-earthquakes/\">How Do Buildings Withstand Earthquakes?</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>"
 };

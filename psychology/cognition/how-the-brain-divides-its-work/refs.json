@@ -38,6 +38,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch5.p.blind",
+   "to": "how-braille-works",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch7.limit",
    "to": "what-consciousness-is",
    "anchor": "ch4"
@@ -71,6 +76,11 @@
    "from": "ch11.limit",
    "to": "why-rhythm-moves-us",
    "anchor": "ch8"
+  },
+  {
+   "from": "ch11.limit",
+   "to": "how-children-learn-to-read",
+   "anchor": "ch9"
   }
  ],
  "backlinks": [
@@ -84,6 +94,15 @@
    ]
   },
   {
+   "from": "how-children-learn-to-read",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "why-we-cannot-remember-being-babies",
    "links": [
     {
@@ -93,6 +112,15 @@
     {
      "from": "ch2",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-braille-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
     }
    ]
   },

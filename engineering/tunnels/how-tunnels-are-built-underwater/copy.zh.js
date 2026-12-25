@@ -246,7 +246,7 @@ window.ESSAY_COPY.zh = {
   "ch8.p3": "默认是直径 8 米、深 20 米、丢掉 1% 的土，也就是隧道每延伸 1 米，丢掉 0.5 立方米。正上方沉 20 毫米，离中间 10 米的地方最陡。",
   "ch8.p4": "把隧道挖深一倍，中间的沉降减半，变成 10 毫米，沟却宽了一倍。丢掉的土没变，只是摊开了。再看房子：放在正中间，它沉得最多，却是平的；移到最陡的地方，它沉得少些，却是斜的，坡度约 1 : 822。墙上的裂缝多半来自这种不均匀。",
   "ch8.p5": "伦敦横贯线（Crossrail）在白教堂的一段，合同规定丢掉的土不能超过 1.25%。工程师沿路装上测点，边挖边量。",
-  "ch8.limit": "这条曲线只算刚挖完时的沉降，而且假设地面空着、土处处一样。黏土里的水慢慢挤走，之后几年还可能接着沉；Crossrail 那份报告说，后来的沉降比预计的大。",
+  "ch8.limit": "这条曲线只算刚挖完时的沉降，而且假设地面空着、土处处一样。黏土里的水慢慢挤走，之后几年还可能接着沉；Crossrail 那份报告说，后来的沉降比预计的大。黏土这样慢慢变硬，还救过一座塔，见<a href=\"../../structures/why-the-tower-of-pisa-leans/#ch3\">《比萨斜塔为什么是斜的，却不倒》第 3 章</a>。",
   "ch9.title": "为什么有的选沉管，有的选盾构，有的炸石头？",
   "toc.ch9": "为什么选得不一样",
   "ch9.law": "隧道越深，两头的坡就越长。水浅就沉管，贴着海床走，路最短；水深、石头好，就只能往下钻或炸。",
@@ -322,8 +322,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：<a href=\"../../ships/why-ships-float/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.3": "<a href=\"../../structures/how-buildings-survive-earthquakes/\">高楼怎么抗震？</a>：<a href=\"../../structures/how-buildings-survive-earthquakes/#ch6\">该文第 6 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.4": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../structures/why-bridges-stand/#ch4\">该文第 4 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.5": "<a href=\"../../../physics/matter/pressure/\">压强</a>：<a href=\"../../../physics/matter/pressure/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.6": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.5": "<a href=\"../../structures/why-the-tower-of-pisa-leans/\">比萨斜塔为什么是斜的，却不倒？</a>：<a href=\"../../structures/why-the-tower-of-pisa-leans/#ch2\">该文第 2 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.6": "<a href=\"../../../physics/matter/pressure/\">压强</a>：<a href=\"../../../physics/matter/pressure/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.7": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>"
 };

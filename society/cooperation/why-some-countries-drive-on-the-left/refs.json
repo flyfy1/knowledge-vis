@@ -53,16 +53,57 @@
    "anchor": "ch11"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-a-few-firms-win",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-banks-run",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "prisoners-dilemma",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-strangers-cooperate",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-strangers-cooperate",
   "why-we-go-along",
   "game-theory",
-  "prisoners-dilemma",
-  "why-banks-run",
-  "how-small-choices-become-big-patterns",
-  "why-inventions-spread-slowly",
-  "why-a-few-firms-win"
+  "why-inventions-spread-slowly"
  ],
  "bindings": [
   "ch1.n",

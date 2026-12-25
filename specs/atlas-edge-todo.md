@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4274 linked page pairs · 2608 covered by an atlas edge · 163 with no concept on one side · **1503 to do**.
+4274 linked page pairs · 2703 covered by an atlas edge · 14 with no concept on one side · **1557 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -390,6 +390,10 @@ anchor; a link to the page top has no anchor).
 ## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
 
 - `inverted-pendulum#step1` → `why-ships-float#ch3`: ? → metacentric-height
+
+## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 比萨斜塔为什么是斜的，却不倒？ / Why Does the Leaning Tower of Pisa Lean, and Why Hasn't It Fallen?
+
+- `inverted-pendulum#step1` → `why-the-tower-of-pisa-leans#ch6`: ? → leaning-instability
 
 ## 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls → 冲激与 LTI · 给系统一巴掌 / Impulse & LTI · Slap the System
 
@@ -1030,6 +1034,10 @@ anchor; a link to the page top has no anchor).
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
 
 - `natural-selection#step3` → `how-bacteria-beat-antibiotics#ch6`
+
+## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 为什么姓王的人那么多？姓氏会消失吗 / Why Do So Many People Share a Surname?
+
+- `natural-selection#step4` → `why-so-many-people-share-a-surname#ch3`: ? → surname-extinction
 
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
 
@@ -1807,6 +1815,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-brunelleschis-dome-was-built#ch8` → `how-the-pyramids-were-built`
 
+## 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built? → 比萨斜塔为什么是斜的，却不倒？ / Why Does the Leaning Tower of Pisa Lean, and Why Hasn't It Fallen?
+
+- `how-brunelleschis-dome-was-built#ch9` → `why-the-tower-of-pisa-leans#ch10`: ? → soil-structure-frontier
+
 ## 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built? → 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes?
 
 - `how-brunelleschis-dome-was-built#ch10` → `how-buildings-survive-earthquakes#ch5`: masonry-dome-frontier → soft-storey-mechanism
@@ -1830,6 +1842,10 @@ anchor; a link to the page top has no anchor).
 ## 颜色到底是什么 / What Colour Is → 为什么有些音放在一起好听 / Why Some Notes Sound Good Together
 
 - `what-colour-is#ch1` → `why-notes-sound-good-together#ch1`: cone-response-trichromacy → harmonics-and-timbre
+
+## 颜色到底是什么 / What Colour Is → JPG 为什么这么小？图片为什么越传越模糊？ / How Does JPEG Compression Work, and Why Do Photos Lose Quality?
+
+- `what-colour-is#ch1` → `how-jpeg-shrinks-a-photo#ch5`: cone-response-trichromacy → jpeg-coarse-colour
 
 ## 颜色到底是什么 / What Colour Is → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -2008,6 +2024,10 @@ anchor; a link to the page top has no anchor).
 ## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 细胞是怎么分裂的 / How Cells Divide
 
 - `how-bacteria-beat-antibiotics#ch1` → `how-cells-divide#ch2`: bacterial-cell-vs-virus → cell-cycle-phases
+
+## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 食物为什么会变质，保质期说的又是什么 / Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does
+
+- `how-bacteria-beat-antibiotics#ch1` → `why-food-goes-bad#ch2`: bacterial-cell-vs-virus → ?
 
 ## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
 
@@ -2297,6 +2317,10 @@ anchor; a link to the page top has no anchor).
 - `how-children-learn-to-count` → `how-children-learn-to-talk`
 - `how-children-learn-to-count#ch4` → `how-children-learn-to-talk#ch3`: give-n-knower-levels → vocabulary-explosion-model
 
+## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 孩子是怎么学会认字和阅读的？ / How Do Children Learn to Read?
+
+- `how-children-learn-to-count#ch1` → `how-children-learn-to-read#ch2`
+
 ## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `how-children-learn-to-count#ch3` → `how-we-know-what-causes-what#ch1`: approximate-number-sense → confounding-causal-diagram
@@ -2313,6 +2337,23 @@ anchor; a link to the page top has no anchor).
 ## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
 - `how-children-learn-to-count#ch9` → `exponents-logarithms`
+
+## 孩子是怎么学会认字和阅读的？ / How Do Children Learn to Read? → 孩子是怎么学会说话的 / How Children Learn to Talk
+
+- `how-children-learn-to-read` → `how-children-learn-to-talk`
+- `how-children-learn-to-read#ch1` → `how-children-learn-to-talk#ch1`: phonemic-awareness → statistical-word-segmentation
+
+## 孩子是怎么学会认字和阅读的？ / How Do Children Learn to Read? → 孩子是怎么学会数数的？ / How Do Children Learn to Count?
+
+- `how-children-learn-to-read` → `how-children-learn-to-count`
+
+## 孩子是怎么学会认字和阅读的？ / How Do Children Learn to Read? → 管教：什么真的管用 / Discipline: What Actually Works
+
+- `how-children-learn-to-read#ch3` → `discipline-that-works#ch5`: letter-sound-decoding → effect-size-overlap
+
+## 孩子是怎么学会认字和阅读的？ / How Do Children Learn to Read? → 大脑是怎么分工的 / Parts of the Brain and What They Do
+
+- `how-children-learn-to-read#ch9` → `how-the-brain-divides-its-work`
 
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
 
@@ -2333,6 +2374,10 @@ anchor; a link to the page top has no anchor).
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子是怎么学会数数的？ / How Do Children Learn to Count?
 
 - `how-children-learn-to-talk#ch7` → `how-children-learn-to-count#ch6`: ? → number-word-regularity
+
+## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子是怎么学会认字和阅读的？ / How Do Children Learn to Read?
+
+- `how-children-learn-to-talk#ch7` → `how-children-learn-to-read#ch6`: ? → learning-chinese-characters
 
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
 
@@ -2583,6 +2628,10 @@ anchor; a link to the page top has no anchor).
 ## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 黑胶唱片原理：唱片为什么能发出声音？ / How Do Vinyl Records Work? One Groove, a Whole Band
 
 - `how-everything-becomes-bits#ch7` → `how-vinyl-records-work#ch9`: ? → vinyl-versus-digital
+
+## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → JPG 为什么这么小？图片为什么越传越模糊？ / How Does JPEG Compression Work, and Why Do Photos Lose Quality?
+
+- `how-everything-becomes-bits#ch9` → `how-jpeg-shrinks-a-photo#ch4`: ? → quantisation-table
 
 ## 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
 
@@ -3918,6 +3967,18 @@ anchor; a link to the page top has no anchor).
 
 - `why-bridges-stand#ch6` → `mechanical-energy`: structural-dynamics-damping → ?
 
+## 比萨斜塔为什么是斜的，却不倒？ / Why Does the Leaning Tower of Pisa Lean, and Why Hasn't It Fallen? → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
+
+- `why-the-tower-of-pisa-leans#ch6` → `inverted-pendulum#step1`: leaning-instability → ?
+
+## 比萨斜塔为什么是斜的，却不倒？ / Why Does the Leaning Tower of Pisa Lean, and Why Hasn't It Fallen? → 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built?
+
+- `why-the-tower-of-pisa-leans#ch10` → `how-brunelleschis-dome-was-built#ch9`: soil-structure-frontier → ?
+
+## 比萨斜塔为什么是斜的，却不倒？ / Why Does the Leaning Tower of Pisa Lean, and Why Hasn't It Fallen? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `why-the-tower-of-pisa-leans#ch11` → `why-concrete-hardens#ch11`
+
 ## 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
 
 - `how-tunnels-are-built-underwater#ch5` → `why-concrete-hardens#ch5`: ? → concrete-curing
@@ -4106,9 +4167,29 @@ anchor; a link to the page top has no anchor).
 
 - `how-coffee-and-tea-extract#ch9` → `what-sleep-does`: caffeine-half-life → ?
 
+## 可乐为什么会冒泡？摇了为什么会喷？ / Why Does Soda Fizz, and Why Does It Explode When You Shake It? → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
+
+- `why-soda-fizzes#ch1` → `kinetic-theory#step0`: ? → kinetic-theory
+
+## 可乐为什么会冒泡？摇了为什么会喷？ / Why Does Soda Fizz, and Why Does It Explode When You Shake It? → 面团是怎么变成面包和馒头的 / How Dough Becomes Bread
+
+- `why-soda-fizzes#ch4` → `how-bread-rises#ch4`: bubble-nucleation-site, critical-bubble-radius → yeast-dough-fermentation
+
+## 可乐为什么会冒泡？摇了为什么会喷？ / Why Does Soda Fizz, and Why Does It Explode When You Shake It? → pH 标度 / The pH Scale
+
+- `why-soda-fizzes#ch8` → `ph-scale#step0`: soda-geyser → ?
+
+## 可乐为什么会冒泡？摇了为什么会喷？ / Why Does Soda Fizz, and Why Does It Explode When You Shake It? → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `why-soda-fizzes#ch9` → `why-spicy-is-not-a-taste#ch3`: ? → sichuan-pepper-tingle
+
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
 
 - `why-spicy-is-not-a-taste#ch3` → `why-onions-make-you-cry#ch3`: sichuan-pepper-tingle → onion-lachrymatory-factor
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 可乐为什么会冒泡？摇了为什么会喷？ / Why Does Soda Fizz, and Why Does It Explode When You Shake It?
+
+- `why-spicy-is-not-a-taste#ch3` → `why-soda-fizzes#ch9`: sichuan-pepper-tingle → ?
 
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt?
 
@@ -4138,6 +4219,18 @@ anchor; a link to the page top has no anchor).
 
 - `why-spicy-is-not-a-taste#ch11` → `how-soy-sauce-gets-its-flavor#ch6`: ? → soy-sauce-aroma-sources
 
+## 食物为什么会变质，保质期说的又是什么 / Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
+
+- `why-food-goes-bad#ch1` → `why-browning-tastes-good#ch1`: spoilage-vs-pathogen → maillard-vs-caramelisation
+
+## 食物为什么会变质，保质期说的又是什么 / Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
+
+- `why-food-goes-bad#ch2` → `how-bacteria-beat-antibiotics#ch1`: ? → bacterial-cell-vs-virus
+
+## 食物为什么会变质，保质期说的又是什么 / Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does → 面团是怎么变成面包和馒头的 / How Dough Becomes Bread
+
+- `why-food-goes-bad#ch5` → `how-bread-rises#ch6`: hurdle-preservation → sourdough-yeast-lab-balance
+
 ## 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
 
 - `how-the-immune-system-decides#ch1` → `how-bacteria-beat-antibiotics#ch1`: innate-vs-adaptive-immunity → bacterial-cell-vs-virus
@@ -4145,6 +4238,51 @@ anchor; a link to the page top has no anchor).
 ## 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe → 药是怎么起作用的 / How Drugs Work
 
 - `how-the-immune-system-decides#ch7` → `how-drugs-work#ch7`: ? → antibiotics-vs-viruses-trials
+
+## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 压强 / Pressure
+
+- `what-blood-pressure-means#ch1` → `pressure#step0`: systolic-diastolic-waveform → pressure
+
+## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 欧姆定律 · 电流是调出来的 / Ohm’s Law · Current You Tune by Hand
+
+- `what-blood-pressure-means#ch2` → `ohms-law#step0`: arterial-stiffness-windkessel → ohms-law
+
+## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 身体是怎么稳住的 / How the Body Keeps Things Steady
+
+- `what-blood-pressure-means#ch2` → `body-in-balance#ch7`: arterial-stiffness-windkessel → cardiac-output-budget
+
+## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `what-blood-pressure-means#ch3` → `what-stress-does`: blood-pressure-regulation → ?
+
+## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 人为什么会变老 / Why We Age
+
+- `what-blood-pressure-means#ch4` → `why-we-age#ch1`: ? → gompertz-makeham-mortality
+
+## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess
+
+- `what-blood-pressure-means#ch6` → `what-a-smartwatch-can-measure#ch8`: white-coat-masked-hypertension → ?
+- `what-blood-pressure-means#ch10` → `what-a-smartwatch-can-measure#ch8`: cardiovascular-frontier → ?
+
+## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”
+
+- `what-blood-pressure-means#ch6` → `signal-detection#step3`: white-coat-masked-hypertension → signal-detection-theory
+
+## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+- `what-blood-pressure-means#ch7` → `how-science-decides#ch8`: blood-pressure-thresholds-trials → ?
+
+## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 药是怎么起作用的 / How Drugs Work
+
+- `what-blood-pressure-means#ch8` → `how-drugs-work#ch11`
+
+## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 体重为什么难减 / Why Weight Is Hard to Lose
+
+- `what-blood-pressure-means#ch9` → `why-weight-is-hard-to-lose#ch9`
+
+## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 运动到底改变了身体什么 / What Exercise Changes in the Body
+
+- `what-blood-pressure-means#ch9` → `what-exercise-changes#ch8`: ? → exercise-dose-response
 
 ## 运动到底改变了身体什么 / What Exercise Changes in the Body → 身体是怎么稳住的 / How the Body Keeps Things Steady
 
@@ -4181,6 +4319,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-exercise-changes#ch8` → `what-stress-does#ch9`: exercise-dose-response → ?
 
+## 运动到底改变了身体什么 / What Exercise Changes in the Body → 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained
+
+- `what-exercise-changes#ch8` → `what-blood-pressure-means#ch9`: exercise-dose-response → ?
+
 ## 运动到底改变了身体什么 / What Exercise Changes in the Body → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
 
 - `what-exercise-changes#ch11` → `inverted-pendulum#step2`: ? → feedback
@@ -4212,6 +4354,14 @@ anchor; a link to the page top has no anchor).
 ## 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do → 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
 
 - `what-sleep-does#ch11` → `how-habits-form#ch8`: insomnia-cbt-evidence → ?
+
+## 蛀牙是怎么形成的：糖、酸和一直在修补的牙 / What Causes Cavities? How Teeth Dissolve and Repair Themselves → 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained
+
+- `why-teeth-decay#ch3` → `what-blood-pressure-means#ch9`: sugar-frequency-vs-amount → ?
+
+## 蛀牙是怎么形成的：糖、酸和一直在修补的牙 / What Causes Cavities? How Teeth Dissolve and Repair Themselves → 身体是怎么稳住的 / How the Body Keeps Things Steady
+
+- `why-teeth-decay#ch4` → `body-in-balance#ch1`: demineralisation-balance → steady-state-set-point
 
 ## 人为什么会变老 / Why We Age → 身体是怎么稳住的 / How the Body Keeps Things Steady
 
@@ -5058,6 +5208,18 @@ anchor; a link to the page top has no anchor).
 
 - `why-a-few-words-do-most-of-the-work#ch6` → `embeddings#step1`: ? → embeddings
 
+## 盲文怎么读？盲文是全世界通用的吗？ / How Does Braille Work? Is It the Same in Every Language? → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
+
+- `how-braille-works#ch2` → `switches-that-compute#ch3`: braille-cell → binary-numbers
+
+## 盲文怎么读？盲文是全世界通用的吗？ / How Does Braille Work? Is It the Same in Every Language? → 二维码原理：为什么脏了一块还能扫出来 / How Do QR Codes Work, and How Much Can Be Damaged?
+
+- `how-braille-works#ch2` → `how-qr-codes-work#ch5`: braille-cell → ?
+
+## 盲文怎么读？盲文是全世界通用的吗？ / How Does Braille Work? Is It the Same in Every Language? → 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets?
+
+- `how-braille-works#ch9` → `why-a-few-firms-win#ch6`: ? → lock-in-switching-costs
+
 ## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 孩子是怎么学会说话的 / How Children Learn to Talk
 
 - `how-chinese-characters-work` → `how-children-learn-to-talk#ch1`: ? → statistical-word-segmentation
@@ -5593,6 +5755,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-fusion-is-hard#ch11` → `activation-energy`: fusion-thirty-years → ?
 
+## 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us → 为什么姓王的人那么多？姓氏会消失吗 / Why Do So Many People Share a Surname?
+
+- `why-probability-fools-us#ch6` → `why-so-many-people-share-a-surname#ch7`: birthday-problem → isonymy
+
 ## 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us → 随机游走与布朗运动 / Random Walks and Brownian Motion
 
 - `why-probability-fools-us#ch9` → `random-walks#ch1`
@@ -5742,6 +5908,10 @@ anchor; a link to the page top has no anchor).
 ## 大脑是怎么分工的 / Parts of the Brain and What They Do → 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
 
 - `how-the-brain-divides-its-work#ch11` → `why-rhythm-moves-us#ch8`
+
+## 大脑是怎么分工的 / Parts of the Brain and What They Do → 孩子是怎么学会认字和阅读的？ / How Do Children Learn to Read?
+
+- `how-the-brain-divides-its-work#ch11` → `how-children-learn-to-read#ch9`
 
 ## 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention → 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works
 
@@ -6036,6 +6206,20 @@ anchor; a link to the page top has no anchor).
 
 - `how-radar-works#ch11` → `how-hurricanes-form#ch9`: radar-frontier → storm-surge-setup
 
+## JPG 为什么这么小？图片为什么越传越模糊？ / How Does JPEG Compression Work, and Why Do Photos Lose Quality? → 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones
+
+- `how-jpeg-shrinks-a-photo#ch1` → `how-everything-becomes-bits#ch6`: ? → bitmap-pixels-channels
+- `how-jpeg-shrinks-a-photo#ch6` → `how-everything-becomes-bits#ch1`: zigzag-run-length → bits-name-things
+- `how-jpeg-shrinks-a-photo#ch6` → `how-everything-becomes-bits#ch9`: zigzag-run-length → ?
+
+## JPG 为什么这么小？图片为什么越传越模糊？ / How Does JPEG Compression Work, and Why Do Photos Lose Quality? → 颜色到底是什么 / What Colour Is
+
+- `how-jpeg-shrinks-a-photo#ch5` → `what-colour-is#ch1`: jpeg-coarse-colour → cone-response-trichromacy
+
+## JPG 为什么这么小？图片为什么越传越模糊？ / How Does JPEG Compression Work, and Why Do Photos Lose Quality? → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
+
+- `how-jpeg-shrinks-a-photo#ch6` → `entropy#step2`: zigzag-run-length → information-entropy
+
 ## 城市为什么越来越大，为什么会莫名堵车 / Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason? → 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
 
 - `why-cities-grow#ch5` → `why-the-rich-get-richer#ch5`: city-size-rank-rule → yard-sale-wealth-condensation
@@ -6052,9 +6236,26 @@ anchor; a link to the page top has no anchor).
 
 - `why-cities-grow#ch10` → `what-the-black-death-changed#ch6`: cities-after-remote-work-frontier → labour-scarcity-real-wages
 
+## 为什么有的国家靠左行驶，有的靠右？ / Why Do Some Countries Drive on the Left? → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `why-some-countries-drive-on-the-left#ch5` → `why-strangers-cooperate#ch1`: equal-coordination-game → ?
+- `why-some-countries-drive-on-the-left#ch11` → `why-strangers-cooperate#ch11`
+
+## 为什么有的国家靠左行驶，有的靠右？ / Why Do Some Countries Drive on the Left? → 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly
+
+- `why-some-countries-drive-on-the-left#ch5` → `why-inventions-spread-slowly#ch8`: equal-coordination-game → ?
+
+## 为什么有的国家靠左行驶，有的靠右？ / Why Do Some Countries Drive on the Left? → 汇率是谁定的 / What Sets an Exchange Rate
+
+- `why-some-countries-drive-on-the-left#ch11` → `what-sets-an-exchange-rate#ch11`: ? → reserve-currency-dollar
+
 ## 陌生人为什么能合作 / Why Strangers Cooperate → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
 
 - `why-strangers-cooperate#ch1` → `game-theory`
+
+## 陌生人为什么能合作 / Why Strangers Cooperate → 为什么有的国家靠左行驶，有的靠右？ / Why Do Some Countries Drive on the Left?
+
+- `why-strangers-cooperate#ch1` → `why-some-countries-drive-on-the-left#ch5`: ? → equal-coordination-game
 
 ## 陌生人为什么能合作 / Why Strangers Cooperate → 进化是怎么发生的 / How Evolution Works
 
@@ -6158,6 +6359,18 @@ anchor; a link to the page top has no anchor).
 - `why-fewer-babies#ch8` → `why-some-countries-got-rich#ch8`: ? → demographics-dependency-growth, institutions-growth-evidence
 - `why-fewer-babies#ch10` → `why-some-countries-got-rich#ch8`: population-frontier-2026 → demographics-dependency-growth, institutions-growth-evidence
 
+## 为什么姓王的人那么多？姓氏会消失吗 / Why Do So Many People Share a Surname? → 城市为什么越来越大，为什么会莫名堵车 / Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?
+
+- `why-so-many-people-share-a-surname#ch1` → `why-cities-grow#ch5`: surname-rank-share → city-size-rank-rule
+
+## 为什么姓王的人那么多？姓氏会消失吗 / Why Do So Many People Share a Surname? → 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour
+
+- `why-so-many-people-share-a-surname#ch3` → `natural-selection#step4`: surname-extinction → ?
+
+## 为什么姓王的人那么多？姓氏会消失吗 / Why Do So Many People Share a Surname? → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
+
+- `why-so-many-people-share-a-surname#ch7` → `why-probability-fools-us#ch6`: isonymy → birthday-problem
+
 ## 世界主要宗教是怎么传开的，各有多少人 / Major World Religions: How They Spread, and How Many Follow Each → 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
 
 - `how-religions-spread#ch4` → `how-small-choices-become-big-patterns#ch6`: ? → network-contagion-threshold
@@ -6202,6 +6415,10 @@ anchor; a link to the page top has no anchor).
 ## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `what-a-smartwatch-can-measure#ch7` → `what-stress-does#ch10`: ? → stress-research-frontier
+
+## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained
+
+- `what-a-smartwatch-can-measure#ch8` → `what-blood-pressure-means#ch6`: ? → white-coat-masked-hypertension
 
 ## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
 
@@ -6443,6 +6660,10 @@ anchor; a link to the page top has no anchor).
 ## 自来水是怎么来的，能直接喝吗 / How Water Treatment and Water Towers Work: From River to Tap → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
 
 - `how-tap-water-reaches-you#ch4` → `how-vaccines-work`: disinfection-ct-value → ?
+
+## 自来水是怎么来的，能直接喝吗 / How Water Treatment and Water Towers Work: From River to Tap → 蛀牙是怎么形成的：糖、酸和一直在修补的牙 / What Causes Cavities? How Teeth Dissolve and Repair Themselves
+
+- `how-tap-water-reaches-you#ch10` → `why-teeth-decay#ch7`: drinking-water-frontier → ?
 
 ## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 

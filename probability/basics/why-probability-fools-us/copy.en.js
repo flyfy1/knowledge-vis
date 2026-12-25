@@ -241,7 +241,7 @@ window.ESSAY_COPY.en = {
   "ch6.say.hit": " The room drawn above <em>has a match</em>: look for the tall gold line.",
   "ch6.say.miss": " The room drawn above has no match.",
   "ch6.p6": "For the same sum written as a formula with permutations, see <a href=\"../counting-permutations/#step5\">step 5 of “Permutations & Combinations”</a>. For why the same sum decides how long a digital fingerprint must be, see <a href=\"../../../computing/algorithms/hashing/#step3\">step 3 of “Hashing”</a>.",
-  "ch6.limit": "“More likely than not” does not mean “certain”. In almost half of all rooms of 23, nobody matches. If you try it on one class and find no match, the calculation is not refuted. Try several classes.",
+  "ch6.limit": "“More likely than not” does not mean “certain”. In almost half of all rooms of 23, nobody matches. If you try it on one class and find no match, the calculation is not refuted. Try several classes. The chance that two strangers share a surname can be worked out too; see <a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch7\">Why Do So Many People Share a Surname?, chapter 7</a>.",
   "ch7.title": "Real birthdays are not spread evenly. Is it still 23?",
   "toc.ch7": "Uneven real birthdays",
   "ch7.law": "Uneven birthdays can only make a match more likely. With 15 years of real US births, the number needed to pass a half is still 23.",
@@ -376,6 +376,7 @@ window.ESSAY_COPY.en = {
   "site.bl.9": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things</a>: <a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.10": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../../psychology/decision/why-we-choose-badly/#ch6\">its chapter 6</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.bl.11": "<a href=\"../../../society/law/how-courts-decide/\">Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law</a>: <a href=\"../../../society/law/how-courts-decide/#ch5\">its chapter 5</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.12": "<a href=\"../../../society/population/why-so-many-people-share-a-surname/\">Why Do So Many People Share a Surname?</a>: <a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>",
   "site.rel.2": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>"

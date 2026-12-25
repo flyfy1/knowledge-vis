@@ -28,6 +28,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "s4e",
+   "to": "why-so-many-people-share-a-surname",
+   "anchor": "ch3"
+  },
+  {
    "from": "s5e",
    "to": "how-rocks-form",
    "anchor": "ch9"
@@ -168,6 +173,15 @@
    "links": [
     {
      "from": "step4",
+     "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "why-so-many-people-share-a-surname",
+   "links": [
+    {
+     "from": "ch3",
      "to": "step4"
     }
    ]

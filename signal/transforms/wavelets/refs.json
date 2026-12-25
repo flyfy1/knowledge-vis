@@ -11,6 +11,15 @@
      "to": "step2"
     }
    ]
+  },
+  {
+   "from": "how-jpeg-shrinks-a-photo",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step4"
+    }
+   ]
   }
  ],
  "related": [],
