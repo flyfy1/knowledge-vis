@@ -2,8 +2,12 @@
 """Publish a clean, pushed main revision with site-wide GA injection.
 
 --indexnow-all: after publishing, submit every sitemap URL to IndexNow (default: only pages whose directory
-changed since the live revision; all of them when the live revision is unknown)."""
+changed since the live revision; all of them when the live revision is unknown).
+--check: only run the full checks and note that they passed on this commit; publishes nothing.
+--full-checks: publish, and run the full checks even when that note is there."""
+import hashlib
 import json
+import os
 import pathlib
 import re
 import subprocess
@@ -127,11 +131,98 @@ def build_package(directory, revision):
     # Hashes of the finished files for "save everything" (specs/offline.md "The pack"): nothing may change after this.
     run('node', 'scripts/build-offline-pack.cjs', directory)
 
+# Everything that must pass before a publication, on the committed files.
+CHECKS = [
+    ('scripts/build-pages.cjs', '--all', '--check'),
+    ('scripts/build-registry.cjs', '--check'),
+    # atlas/data.js, the atlas page's files and the 3D galaxy's subject files (specs/atlas-galaxy.md)
+    ('scripts/build-atlas-data.cjs', '--check'),
+    ('atlas/galaxy/tests/core.cjs',),
+    ('scripts/build-pagefind-index.cjs', '--check'),
+    ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',), ('tests/site-meta.cjs',),
+    ('tests/seo.cjs',), ('tests/lang-pages.cjs',), ('tests/offline.cjs',), ('tests/family-bar.cjs',),
+    ('tests/reader-core.cjs',), ('tests/reader-anchor.cjs',),
+    ('tests/framed.cjs',), ('tests/markdown-sources.cjs',), ('tests/head-tags.cjs',),
+    # Every file a page loads from its own folder carries ?v=<content key> (specs/site-template.md
+    # 「缓存键」). Without one, the edge pairs an old script with a new table: molecules-atoms threw
+    # a script error in Chinese on 2026-12-24 for four hours.
+    ('tests/cache-keys.cjs',),
+    # A block with an emergency number is listed in page.json "urgent", so no button floats over it.
+    ('tests/urgent-signs.cjs',),
+]
+
+# "All checks passed on commit X": written by full_checks() and by nothing else, kept inside .git, so it can't be committed or
+# published. `deploy-pi.py --check` before the push and the deploy after it then run the checks once. It counts only for the
+# same commit in the same folder with a clean tree, the same check scripts and node, and for two hours from the start of the run.
+RECORD_AGE = 2 * 3600
+# Ignored files that no check reads. Any other ignored file might be a page or a source that git status doesn't show.
+HARMLESS = re.compile(r'(^|/)__pycache__/|\.py[cod]$|^\.(agent|runs)/|^authorship/inventory\.json$|(^|/)\.DS_Store$')
+
+def record_file():
+    return ROOT / output('git', 'rev-parse', '--git-path', 'checks-passed.json')
+
+def unclean():
+    """Why the working tree isn't exactly the commit, or None. Untracked files count: the checks read them."""
+    for line in output('git', '-c', 'core.quotePath=false', 'status', '--porcelain', '--untracked-files=all', '--ignored=traditional').split('\n'):
+        if line and not (line.startswith('!! ') and HARMLESS.search(line[3:])):
+            return 'the tree is not clean: ' + line.strip()
+    for line in output('git', 'ls-files', '-v').split('\n'):
+        if line and (line[0].islower() or line[0] == 'S'):
+            return 'git was told to ignore changes of ' + line[2:]
+    return None
+
+def checks_version():
+    """Hash of the list of checks, of every script in scripts/, tests/ and the atlas tests, and of the node version."""
+    digest = hashlib.sha256(json.dumps([CHECKS, output('node', '--version')]).encode())
+    for folder in ('scripts', 'tests', 'atlas/galaxy/tests'):
+        for file in sorted(pathlib.Path(ROOT, folder).rglob('*')):
+            if file.suffix in ('.cjs', '.mjs', '.js', '.py', '.json') and file.is_file():
+                digest.update(('\0' + str(file.relative_to(ROOT)) + '\0').encode() + file.read_bytes())
+    return digest.hexdigest()
+
+def refusal(revision):
+    """Why the checks must run now, or None when the record shows that they passed on exactly this state."""
+    try:
+        record = json.loads(record_file().read_text())
+        started, commit, folder, version = record['started'], record['commit'], record['folder'], record['checks']
+        age = time.time() - started
+    except FileNotFoundError:
+        return 'there is no record of an earlier run'
+    except Exception as error:
+        return 'the record of the earlier run is unreadable (' + str(error) + ')'
+    if commit != revision:
+        return 'the record is about commit ' + str(commit)
+    if folder != str(ROOT):
+        return 'the record is about ' + str(folder)
+    if not 0 <= age <= RECORD_AGE:
+        return 'the record is %d minutes old' % (age // 60)
+    if version != checks_version():
+        return 'the check scripts, their list or node have changed since the record'
+    return unclean()
+
+def full_checks(revision):
+    """Run every check; stops at the first failure. Leaves the record only when nothing moved during the run."""
+    file, started = record_file(), time.time()
+    file.unlink(missing_ok=True)
+    version, dirty = checks_version(), unclean()
+    for args in CHECKS:
+        run('node', *args)
+    dirty = dirty or unclean()
+    if dirty or output('git', 'rev-parse', 'HEAD') != revision or checks_version() != version:
+        print('All checks passed; no record kept: ' + (dirty or 'the commit or the check scripts changed during the run'), flush=True)
+        return
+    new = file.with_name(file.name + '.%d' % os.getpid())
+    new.write_text(json.dumps({'commit': revision, 'folder': str(ROOT), 'started': started, 'checks': version}) + '\n')
+    os.replace(new, file)
+    print('All checks passed on ' + revision, flush=True)
+
 def main():
     if sys.argv[1:2] == ['--package']:
         if len(sys.argv) != 3 or not pathlib.Path(sys.argv[2]).is_dir() or any(pathlib.Path(sys.argv[2]).iterdir()):
             raise SystemExit('usage: deploy-pi.py --package EMPTY_DIR')
         return build_package(sys.argv[2], output('git', 'rev-parse', 'HEAD'))
+    if sys.argv[1:] == ['--check']:
+        return full_checks(output('git', 'rev-parse', 'HEAD'))
     everything = '--indexnow-all' in sys.argv[1:]
     if output('git', 'status', '--porcelain', '--untracked-files=no'):
         raise SystemExit('Commit tracked changes before publishing.')
@@ -139,23 +230,12 @@ def main():
     revision = output('git', 'rev-parse', 'HEAD')
     if revision != output('git', 'rev-parse', 'origin/main'):
         raise SystemExit('Publish only the current pushed origin/main revision.')
-    for args in [('scripts/build-pages.cjs', '--all', '--check'),
-                 ('scripts/build-registry.cjs', '--check'),
-                 # atlas/data.js, the atlas page's files and the 3D galaxy's subject files (specs/atlas-galaxy.md)
-                 ('scripts/build-atlas-data.cjs', '--check'),
-                 ('atlas/galaxy/tests/core.cjs',),
-                 ('scripts/build-pagefind-index.cjs', '--check'),
-                 ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',), ('tests/site-meta.cjs',),
-                 ('tests/seo.cjs',), ('tests/lang-pages.cjs',), ('tests/offline.cjs',), ('tests/family-bar.cjs',),
-                 ('tests/reader-core.cjs',), ('tests/reader-anchor.cjs',),
-                 ('tests/framed.cjs',), ('tests/markdown-sources.cjs',), ('tests/head-tags.cjs',),
-                 # Every file a page loads from its own folder carries ?v=<content key> (specs/site-template.md
-                 # 「缓存键」). Without one, the edge pairs an old script with a new table: molecules-atoms threw
-                 # a script error in Chinese on 2026-12-24 for four hours.
-                 ('tests/cache-keys.cjs',),
-                 # A block with an emergency number is listed in page.json "urgent", so no button floats over it.
-                 ('tests/urgent-signs.cjs',)]:
-        run('node', *args)
+    reason = 'asked for (--full-checks)' if '--full-checks' in sys.argv[1:] else refusal(revision)
+    if reason:
+        print('Full checks: ' + reason, flush=True)
+        full_checks(revision)
+    else:
+        print('All checks passed on ' + revision + ' less than two hours ago (' + str(record_file()) + '); not repeated.', flush=True)
     # Home page data (specs/home.md): a warning, never a stop. A registration that did not re-run build-home.cjs still
     # publishes; the home page then shows the fallback picture for the new page and slightly older map numbers.
     if subprocess.run(['node', 'scripts/build-home.cjs', '--check'], cwd=ROOT).returncode != 0:
