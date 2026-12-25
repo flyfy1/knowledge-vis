@@ -51,6 +51,12 @@ const at = (...p) => path.join(root, ...p);
 const read = p => fs.readFileSync(at(p), 'utf8');
 const write = (p, s) => { fs.mkdirSync(path.dirname(at(p)), { recursive: true }); fs.writeFileSync(at(p), s); };
 const git = (...a) => execFileSync('git', ['-C', root, ...a], { encoding: 'utf8', maxBuffer: 1 << 29 });
+// A folder that goes is taken out of the index and moved out of the tree, not deleted.
+const setAside = dir => {
+  const files = git('ls-files', '-z', '--', dir).split('\0').filter(Boolean);
+  if (files.length) git('update-index', '--force-remove', '--', ...files);
+  if (fs.existsSync(at(dir))) fs.renameSync(at(dir), path.join(fs.mkdtempSync(path.join(require('os').tmpdir(), 'kg-aside-')), 'dir'));
+};
 const registry = JSON.parse(read('site-registry.json')).pages;
 const moved = s => fs.existsSync(at('variants/claude-code', s, 'index.html')) && /http-equiv="refresh"/.test(read(`variants/claude-code/${s}/index.html`));
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -87,7 +93,7 @@ function adopt(slug) {
   html = html.replace(/(<meta name="viewport"[^>]*>)/, (m) => `${m}\n  <meta name="description" content="${esc(old.desc.zh)}">`);
 
   // no comparison, no "parallel edition"
-  html = html.replace(/\s*<p class="compare">[\s\S]*?<\/p>/, '');
+  html = html.replace(/\s*<p\b[^>]*>(?:(?!<\/p>)[\s\S])*?data-i18n="compare"(?:(?!<\/p>)[\s\S])*<\/p>/, '');
   for (const l of ['zh', 'en']) delete tables[l].compare;
   const foot = html.match(/\s*<footer class="site-foot" data-i18n="foot"><\/footer>/);
   if (foot) {
@@ -101,7 +107,7 @@ function adopt(slug) {
   const label = html.match(/<details class="page-provenance"[\s\S]*?<\/details>/) || fail(slug + ': no provenance label');
   const attr = n => (label[0].match(new RegExp(`data-${n}="([^"]*)"`)) || [])[1] || fail(slug + ': label lacks data-' + n);
   const entry = {
-    ...ppf.pages[slug], developer: attr('developer'), edition: attr('edition'), kind: 'original', sourceRevision: attr('source-revision'),
+    path: orig + 'index.html', developer: attr('developer'), edition: attr('edition'), kind: 'original', sourceRevision: attr('source-revision'),
     scope: {
       zh: `整课由 Claude Code 从零编写，2026-12-25 起取代本地址上的原版`,
       en: `Whole lesson written from scratch by Claude Code; since 2026-12-25 it replaces the earlier lesson at this address`,
@@ -110,15 +116,10 @@ function adopt(slug) {
   entry.originalAuthorship = `written from scratch by Claude Code; at this address since 2026-12-25`;
   ppf.pages[slug] = entry;
   write('page-provenance.json', JSON.stringify(ppf, null, 2) + '\n');
-  const template = old.legacyLayout && old.legacyLayout.label;
-  if (template) {
-    const values = { sourceRevision: entry.sourceRevision, edition: entry.edition, developer: entry.developer, 'scope.zh': entry.scope.zh, 'scope.en': entry.scope.en,
-      'kind.zh': '原创版本', 'kind.en': 'Original edition', short: entry.sourceRevision.slice(0, 8) };
-    // only the label's frame is taken over; what it said about the old page goes
-    const fresh = template.replace(/<p><span class="provenance-zh"[^>]*>(?:(?!<\/p>).)*?<\/span><span class="provenance-en"[^>]*>(?:(?!<\/p>).)*?<\/span><\/p>(?=<p><span class="provenance-zh" lang="zh-CN">范围)/, '')
-      .replace(/\{\{([\w.]+)\}\}/g, (m, k) => (k in values ? values[k] : fail(slug + ': label slot ' + k)));
-    html = html.replace(label[0], () => fresh);
-  }
+  const scope = /<p><span class="provenance-zh" lang="zh-CN">(?:改进)?范围(?:(?!<\/p>)[\s\S])*<\/p>/;
+  if (!scope.test(label[0])) fail(slug + ': the label has no scope paragraph');
+  const fresh = label[0].replace(scope, () => `<p><span class="provenance-zh" lang="zh-CN">范围：${entry.scope.zh}。</span><span class="provenance-en" lang="en">Scope: ${entry.scope.en}.</span></p>`);
+  html = html.replace(label[0], () => fresh);
 
   const nav = includeLines(orig);
   html = html.replace(/\s*<link rel="stylesheet" href="[^"]*site-nav\.css[^"]*">/g, '').replace(/\s*<script defer src="[^"]*site-nav\.js[^"]*"><\/script>/g, '');
@@ -134,9 +135,10 @@ function adopt(slug) {
   }
   const shell = read(ed + 'i18n.shell.js');
   const literal = `{\n  zh: ${JSON.stringify(tables.zh, null, 2)},\n  en: ${JSON.stringify(tables.en, null, 2)}\n}`;
-  git('rm', '-r', '-q', '--', orig, ed);
-  fs.rmSync(at(orig), { recursive: true, force: true });
-  fs.rmSync(at(ed), { recursive: true, force: true });
+  setAside(orig);
+  setAside(ed);
+  // tests that pin the replaced original's own code to the commit that wrote it: that lesson is no longer here
+  for (const f of ({ 'bayes-updating': ['atlas/tests/bayes-evidence-identity-core.cjs', 'atlas/tests/bayes-measurement-core.cjs'] })[slug] || []) setAside(f);
   for (const [rel, data] of Object.entries(keep)) {
     const text = /\.(js|cjs|mjs|html|css|md|json)$/.test(rel);
     let out = text ? data.toString('utf8') : data;
@@ -144,16 +146,18 @@ function adopt(slug) {
       out = siblings(out, slug);
       // the edition's own tests read their files by the old place
       out = out.split(ed).join(orig).split(`'variants', 'claude-code', '${slug}'`).join(orig.split('/').filter(Boolean).map(s => `'${s}'`).join(', '));
+      if (rel === 'tests/core.cjs') out = require('./lib/drop-foot-checks.cjs')(out);
     }
     write(orig + rel, out);
   }
   write(orig + 'i18n.js', siblings(shell.split('/*@i18n-table@*/').join(literal), slug));
   write(orig + 'index.html', html);
   const meta = { ...old };
-  for (const k of ['layout', 'legacyLayout', 'version', 'titleKey', 'defaultEdition', 'keyOrder', 'runtimeKeys', 'missingKeys']) delete meta[k];
+  for (const k of ['layout', 'legacyLayout', 'version', 'titleKey', 'defaultEdition', 'keyOrder', 'runtimeKeys', 'missingKeys', 'enCjk', 'placeholderRepeats', 'placeholderDiffers', 'standalone']) delete meta[k];
   meta.adoptedFrom = ed;
   write(orig + 'page.json', JSON.stringify(meta, null, 2) + '\n');
-  L.convertLesson(at(orig), { root });
+  const conv = L.convertLesson(at(orig), { root });
+  if (!conv.ok) fail(slug + ": not converted at its new address: " + conv.problems.slice(0, 4).join(" | ").slice(0, 900));
 
   /* ── links ── */
   rewriteLinks(slug, orig, map);
@@ -165,8 +169,7 @@ function adopt(slug) {
 function retire(slug, orig, ed) {
   const meta = JSON.parse(read(orig + 'page.json'));
   if (meta.defaultEdition) { delete meta.defaultEdition; write(orig + 'page.json', JSON.stringify(meta, null, 2) + '\n'); }
-  git('rm', '-r', '-q', '--', ed);
-  fs.rmSync(at(ed), { recursive: true, force: true });
+  setAside(ed);
   rewriteLinks(slug, orig, {});
   tidyLabels(slug, orig);
   forward(slug, ed);
@@ -214,11 +217,55 @@ function tidyLabels(slug, orig) {
 }
 
 function forward(slug, ed) {
+  const list = 'variants/claude-code/editions.js';
+  const text = read(list), start = text.indexOf('['), end = text.lastIndexOf(']') + 1;
+  const left = JSON.parse(text.slice(start, end)).filter(e => e.slug !== slug);
+  write(list, text.slice(0, start) + JSON.stringify(left, null, 1) + text.slice(end));
+  const prov = JSON.parse(read('page-provenance.json'));
+  delete prov.pages['cc-' + slug];
+  write('page-provenance.json', JSON.stringify(prov, null, 2) + '\n');
   /* ── the old address forwards ── */
   const table = 'scripts/lib/retired-editions.cjs';
   write(table, read(table).replace(/  RETIRED: \{\n/, m => `${m}    '${slug}': SAME,\n`));
   fs.mkdirSync(at(ed), { recursive: true });
   execFileSync('node', [at('scripts/retire-edition.cjs'), slug], { stdio: 'pipe' });
+}
+
+// atlas/graph/links: "at" names a step of the page one end of a relation lives on, with no address beside it.
+function relinkAt(orig, target) {
+  const dir = 'atlas/graph/links';
+  if (!fs.existsSync(at(dir))) return 0;
+  const home = {}; // concept id -> the address its source names
+  const walk = o => {
+    if (!o || typeof o !== 'object') return;
+    const id = o.conceptId || o.id;
+    if (typeof id === 'string' && typeof o.source === 'string') home[id] = o.source.replace(/^\.\.\//, '').split('#')[0];
+    Object.values(o).forEach(walk);
+  };
+  for (const f of ['atlas/graph/core.json', ...fs.readdirSync(at('atlas/graph/lessons')).map(x => 'atlas/graph/lessons/' + x)]) {
+    if (f.endsWith('.json')) walk(JSON.parse(read(f)));
+  }
+  let changed = 0;
+  for (const name of fs.readdirSync(at(dir)).filter(x => x.endsWith('.json'))) {
+    let s = read(`${dir}/${name}`);
+    const before = s;
+    for (const link of JSON.parse(s).links || []) {
+      if (link.ed === 'claude') continue; // written for the edition: its steps are the new page's already
+      for (const [side, step] of Object.entries(link.at || {})) {
+        const concept = link.edge.split(':')[side === 'from' ? 0 : 1];
+        if (home[concept] === undefined) { console.log(`  AT unknown concept ${concept} (${name})`); continue; }
+        if (home[concept] !== orig) continue;
+        const next = target(step, JSON.stringify((link.say || {})[side] || ''));
+        if (next === step) continue;
+        if (!next) { console.log(`  AT names a step that is gone: ${name} ${link.edge} ${side} ${step}`); continue; }
+        const from = s.indexOf(`"${link.edge}"`), i = s.indexOf('"at"', from), end = s.indexOf('}', i);
+        if (from < 0 || i < 0 || end < 0) fail(`${name}: cannot find "at" of ${link.edge}`);
+        s = s.slice(0, i) + s.slice(i, end).replace(new RegExp(`("${side}"\\s*:\\s*)"${step}"`), `$1"${next}"`) + s.slice(end);
+      }
+    }
+    if (s !== before) { write(`${dir}/${name}`, s); changed++; console.log(`  "at" re-aimed in ${name}`); }
+  }
+  return changed;
 }
 
 function rewriteLinks(slug, orig, map) {
@@ -260,6 +307,8 @@ function rewriteLinks(slug, orig, map) {
     const own = `${slug}(?:/(?:index\\.html)?)?#([A-Za-z]\\w*)`;
     const keeps = url => url.includes('claude-code/') || (f.startsWith('variants/') && new RegExp(`^\\.\\./${slug}/`).test(url));
     // 1. the labels of links written for the original's sections, then the links
+    s = s.replace(new RegExp(`\\[\\[${slug}#([A-Za-z]\\w*)\\|([^\\]\\n]*)\\]\\]`, 'g'), (m, a, label, i, all) =>
+      `[[${slug}#${a}|${relabel(label, a, around(all, i, m.length, f), f)}]]`);
     s = s.replace(new RegExp(`\\[([^\\]\\n]*)\\]\\(([^)\\s]*${own})\\)`, 'g'), (m, label, url, a, i, all) =>
       (keeps(url) ? m : `[${relabel(label, a, around(all, i, m.length, f), f)}](${url})`));
     s = s.replace(new RegExp(`(href=\\\\?["']([^"'\\n]*${own})\\\\?["'][^>\\n]*>)([^<\\n]*)`, 'g'), (m, open, url, a, label, i, all) =>
@@ -283,6 +332,7 @@ function rewriteLinks(slug, orig, map) {
     }
     if (s !== before) { write(f, s); changed++; }
   }
+  changed += relinkAt(orig, target);
   console.log(`  links rewritten in ${changed} files`);
 }
 
