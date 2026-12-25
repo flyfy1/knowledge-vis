@@ -80,6 +80,7 @@ let checks=0;function ok(v,m){assert.ok(v,m);checks++;}
    }
   }
   for(const lang of ['en','zh'])for(const width of [320,390,768,1512]){
+   await p.evaluate(()=>sessionStorage.removeItem('atlas-open')); // the tab remembers opened fold-outs; every round starts with none
    await p.setViewportSize({width,height:1000});await p.goto(base+'/atlas/');await p.locator(`[data-lang=${lang}]`).click();
    ok(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'no page overflow '+width+' '+lang);
    if(width<700)ok(await p.locator('#listView').isVisible(),'mobile default list');
