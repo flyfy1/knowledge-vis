@@ -1,0 +1,30 @@
+{
+  "slug": "what-makes-a-story-suspenseful",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "category": "arts",
+  "subtopic": "story",
+  "stage": "senior",
+  "path": "arts/story/what-makes-a-story-suspenseful/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261225a",
+  "dynamicKeys": {
+    "ch5.say": ["first", "last", "clues", "even", "jolts"],
+    "ch6.cv": ["end", "how"],
+    "ch6.say": ["noise", "end", "sure", "both", "all"],
+    "ch7.say": ["never", "start", "mid", "doom"],
+    "ch8.say": ["even", "same", "moved"]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": ["figures/dg-*.html"]
+    }
+  ]
+}

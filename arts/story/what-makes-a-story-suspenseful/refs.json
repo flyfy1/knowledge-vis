@@ -1,0 +1,85 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-makes-a-story-suspenseful",
+ "refs": [
+  {
+   "from": "ch2.p2",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "entropy",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "why-babies-love-peekaboo",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "how-film-editing-works",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "how-film-editing-works",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.p6",
+   "to": "how-poems-keep-time",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch11.p7",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "bayes-updating",
+  "what-standard-deviation-means",
+  "entropy",
+  "random-walks",
+  "how-film-editing-works",
+  "how-we-know-what-causes-what",
+  "how-science-decides"
+ ],
+ "bindings": [
+  "ch2.u",
+  "ch2.d",
+  "ch2.s",
+  "ch4.half",
+  "ch4.ten",
+  "ch5.one",
+  "ch5.clues",
+  "ch5.even",
+  "ch5.t2",
+  "ch5.j2",
+  "ch5.t6",
+  "ch5.j6",
+  "ch6.k90",
+  "ch6.k70",
+  "ch7.told",
+  "ch7.toldj",
+  "ch7.un",
+  "ch7.unj",
+  "ch7.best",
+  "ch8.a",
+  "ch8.b",
+  "ch8.all"
+ ]
+}

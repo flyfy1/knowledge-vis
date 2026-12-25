@@ -1,0 +1,194 @@
+{
+  "slug": "what-makes-a-story-suspenseful",
+  "path": "arts/story/what-makes-a-story-suspenseful/",
+  "category": "arts",
+  "subtopic": "story",
+  "stage": "senior",
+  "title": {
+    "zh": "悬念是怎么造出来的？剧透会毁掉故事吗",
+    "en": "What Makes a Story Suspenseful, and Do Spoilers Ruin It?"
+  },
+  "desc": {
+    "zh": "悬念是什么意思？它不等于“不知道”，而是心里的判断马上就要动了。这篇讲悬念和惊讶的区别、桌子底下的炸弹、“且听下回分解”，以及剧透实验到底发现了什么。五个可以动手的模型。",
+    "en": "What makes a story suspenseful? Not ignorance, but a belief about to move. Try five models, and see what experiments found when readers were given spoilers."
+  },
+  "tags": [
+    {
+      "zh": "故事",
+      "en": "Storytelling"
+    },
+    {
+      "zh": "写作",
+      "en": "Writing"
+    },
+    {
+      "zh": "概率",
+      "en": "Probability"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "suspense-as-belief-variance",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "悬念：判断将要摆动多少",
+        "en": "Suspense as the variance of beliefs to come"
+      },
+      "desc": {
+        "zh": "2015 年的一种定义：下一刻的估计方差越大，悬念越大；朝前看，只要一边不可能，悬念就是零。",
+        "en": "A definition of 2015: the greater the variance of the next belief, the more suspense. It looks ahead, and is zero if one side is impossible."
+      },
+      "aliases": {
+        "zh": [
+          "悬念",
+          "悬念是什么意思",
+          "悬念的定义"
+        ],
+        "en": [
+          "suspense",
+          "suspense definition",
+          "what is suspense"
+        ]
+      },
+      "relatedPages": [
+        "bayes-updating",
+        "what-standard-deviation-means"
+      ]
+    },
+    {
+      "id": "surprise-as-belief-jump",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "惊讶：判断刚才动了多少",
+        "en": "Surprise as a jump in belief"
+      },
+      "desc": {
+        "zh": "惊讶朝后看，是现在的估计离上一刻多远；和悬念、好奇一样，可以靠改变讲述次序得到。",
+        "en": "Surprise looks back: how far belief just moved. Like suspense and curiosity, it can be had by changing the order of telling."
+      },
+      "aliases": {
+        "zh": [
+          "悬念和惊讶的区别",
+          "惊讶与悬念"
+        ],
+        "en": [
+          "suspense vs surprise",
+          "difference between suspense and surprise"
+        ]
+      },
+      "relatedPages": [
+        "entropy"
+      ]
+    },
+    {
+      "id": "martingale-of-beliefs",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "估计是一个鞅，摆动的总账固定",
+        "en": "Beliefs as a martingale with a fixed budget"
+      },
+      "desc": {
+        "zh": "今天的估计等于明天估计的平均，所以一个问题能给的方差总和固定；早说晚说只改变怎么花。",
+        "en": "Today's belief is the average of tomorrow's, so the total variance a question can give is fixed; timing only changes how it is spent."
+      },
+      "aliases": {
+        "zh": [
+          "信念的鞅",
+          "反转放在哪里"
+        ],
+        "en": [
+          "martingale of beliefs",
+          "where to put a plot twist",
+          "plot twist"
+        ]
+      },
+      "relatedPages": [
+        "random-walks",
+        "bayes-updating"
+      ]
+    },
+    {
+      "id": "dramatic-irony-two-beliefs",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "桌子底下的炸弹：观众知道，人物不知道",
+        "en": "The bomb under the table: dramatic irony"
+      },
+      "desc": {
+        "zh": "观众比人物多知道一件事，同一段闲话就有了悬念；要有一条真能走通的出路，悬念才不会是零。",
+        "en": "When the audience knows more than the characters, idle chat becomes suspense, provided there is a way out that could really work."
+      },
+      "aliases": {
+        "zh": [
+          "桌子底下的炸弹",
+          "希区柯克的炸弹",
+          "戏剧性反讽"
+        ],
+        "en": [
+          "bomb under the table",
+          "hitchcock bomb theory",
+          "dramatic irony"
+        ]
+      },
+      "relatedPages": [
+        "how-film-editing-works"
+      ]
+    },
+    {
+      "id": "spoiler-experiments",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "剧透实验",
+        "en": "Experiments on spoilers"
+      },
+      "desc": {
+        "zh": "2011 年一项实验里剧透略微加分，后来多数研究看不出差别或略微减分；至今没有独立重复出来。",
+        "en": "In one experiment of 2011 spoilers helped a little; most later ones found no difference or a small loss, and it has not been independently replicated."
+      },
+      "aliases": {
+        "zh": [
+          "剧透",
+          "剧透意思",
+          "剧透会毁掉故事吗"
+        ],
+        "en": [
+          "do spoilers ruin stories",
+          "do spoilers ruin the experience",
+          "spoiler paradox"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what"
+      ]
+    },
+    {
+      "id": "story-structure-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "悬念研究的前沿（2026）",
+        "en": "The frontier of suspense research (2026)"
+      },
+      "desc": {
+        "zh": "悬念要不要不确定、方差是不是对的尺子、机器能不能读出起伏：截至 2026 年 12 月还没有答案。",
+        "en": "Whether suspense needs uncertainty, whether variance is the right ruler, and whether machines can follow its rise and fall: open in December 2026."
+      },
+      "aliases": {
+        "zh": [
+          "悬念研究前沿",
+          "悬念的悖论"
+        ],
+        "en": [
+          "suspense research 2026",
+          "paradox of suspense"
+        ]
+      },
+      "relatedPages": [
+        "how-science-decides"
+      ]
+    }
+  ]
+}
