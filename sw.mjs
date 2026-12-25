@@ -107,12 +107,13 @@ async function fromPack(which, url, referrer) {
   for (const again of [false, true]) {
     const p = (await packs(again))[which], hash = inPack(p, packKey(url));
     if (!hash) return p && p.langs ? rendered(p, url, referrer).catch(() => null) : null;
-    const hit = await inflate(await caches.match(PACK_AT + hash, {cacheName: PACK}));
+    const hit = await inflate(await entry(hash));
     if (hit) return hit; // else: the list in memory may be older than the store
   }
   return null;
 }
-// Text of the source pack is stored compressed.
+// Text of the source pack is stored compressed, as <hash>.gz.
+const entry = async hash => (await caches.match(PACK_AT + hash, {cacheName: PACK})) || caches.match(PACK_AT + hash + '.gz', {cacheName: PACK});
 function inflate(res) {
   if (!res || !res.headers || !res.headers.get('X-Gz')) return res;
   return new Response(res.body.pipeThrough(new DecompressionStream('gzip')), {headers: {'Content-Type': res.headers.get('Content-Type') || ''}});
@@ -121,7 +122,7 @@ function inflate(res) {
 // ---------- The source pack (specs/offline.md): pages are made here from their Markdown, by the site's own renderer ----------
 // The renderer, its facts and the sources come from one list, so they always belong together.
 let maker = null;
-const stored = async hash => { const r = await inflate(await caches.match(PACK_AT + hash, {cacheName: PACK})); if (!r) throw new Error('not stored'); return r; };
+const stored = async hash => { const r = await inflate(await entry(hash)); if (!r) throw new Error('not stored'); return r; };
 function makerOf(p) {
   const id = p.files['/offline-src/renderer.js'] + p.files['/offline-src/site.json'];
   if (!maker || maker.id !== id) {

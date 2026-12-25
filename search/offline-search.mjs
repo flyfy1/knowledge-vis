@@ -5,7 +5,7 @@ import {plain, prepare, search as find} from '/search/text-search.mjs';
 
 const PACK = 'visual-pack-v1', AT = '/__pack/';
 const open = async (h, gz) => { // gz: the file itself is one, as published
-  const r = await caches.match(AT + h, {cacheName: PACK});
+  const r = (await caches.match(AT + h, {cacheName: PACK})) || await caches.match(AT + h + '.gz', {cacheName: PACK});
   if (!r) throw new Error('missing in the pack: ' + h);
   return gz || r.headers.get('X-Gz') ? new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).json() : r.json();
 };

@@ -310,14 +310,18 @@ in Chromium instead of 262. **Switch**: `?pack=2` on any page turns it on for th
   `offline-src/<lang>/<page>.json.gz` (specs/page-renderer.md). `offline-pack.<lang>.json` (schema 2, `build-offline-pack.cjs`)
   lists them with everything a page loads: `[path, size, hash, size as stored]`. Left out: generated pages and string tables,
   figure files (they are in the sources), Pagefind, the other language's pages and thumbnails, files no page loads.
-- **Stored** in the same cache, under hashes of the published bytes. Text is compressed on the device (`X-Gz: 1`); a check
-  unpacks before it hashes. Renderer, facts and sources stand in one list, so versions never mix.
+- **Stored** in the same cache, under hashes of the published bytes. Text is compressed on the device, as `/__pack/<hash>.gz` with
+  `X-Gz: 1`: a worker from before the source pack never finds it and so never answers with compressed bytes. A check unpacks
+  before it hashes. Renderer, facts and sources stand in one list, so versions never mix.
 - **The worker** (`rendered` in `sw.mjs`) makes a page, `copy.*.js` or `i18n.js` when it is asked for, a few milliseconds
   each, and keeps nothing. The bytes are the published ones, so notes stay on their words.
 - **The other language**: online it comes from the network, together with its files (never mixed with the pack's version);
   offline the worker says that the page isn't saved in that language and links the stored one. `/offline/` offers to save both.
 - **Moving** from the pack of finished files: what both lists have is kept, the rest is fetched, and the old pack answers until
-  the new one is complete and checked. Then its files go. Notes and progress are in IndexedDB and are not touched.
+  the new one is complete and checked. Then its files go. Notes and progress are in IndexedDB and are not touched. `?pack=1`
+  goes back the same way (files that both have stay, compressed or not).
+- **A rollback of the site** to a version before the source pack: its worker finds its list out of date and saves the finished files
+  again; until that is done, a device with the source pack has no pages offline. A device that never used the switch keeps its copy.
 
 ### Search without an index
 
@@ -325,4 +329,5 @@ The list's `alias` lets the worker answer `/pagefind/pagefind.js` with `search/o
 `search/text-search.mjs` over the text of the stored content files. 26 of 30 test queries give the same first page as Pagefind.
 
 Check: `PACK_DIR=<package> PACK_PROFILE=<empty dir> node tests/offline-source-browser.cjs` (`PACK_LANG=en`, `PACK_FROM=old` for the
-move with notes in it, `PACK_MBIT=10` for a slow line, `PACK_ALL=1` opens every essay).
+move with notes in it, `PACK_MBIT=10` for a slow line, `PACK_ALL=1` opens every essay). `tests/offline-switch-browser.cjs` takes one
+reader with unsent notes through the update, the switch, the way back and a rollback.

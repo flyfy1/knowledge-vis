@@ -1,0 +1,125 @@
+'use strict';
+/* One reader's device through every change of the offline copy (specs/offline.md "The source pack"), in Chromium:
+   old site with everything saved -> update with the switch off -> ?pack=2 -> ?pack=1 -> ?pack=2 -> the old site again (a rollback).
+   The reader has notes and progress that were never sent; they must survive every step and reach the server at the end.
+   Every download is cut off halfway once: until the new copy is complete, the last one must go on answering.
+     OLD_DIR=<package of main> PACK_DIR=<package of the branch> PACK_PROFILE=<empty directory> node tests/offline-switch-browser.cjs
+   Needs the API (KAPI_NOTES=shared) on 18990 and integ-auth in demo mode on 18991, as in specs/reader-accounts.md. Invented reader
+   only; an outage touches only this file's own server and the test browser. */
+const fs = require('node:fs'), path = require('node:path'), http = require('node:http'), zlib = require('node:zlib');
+const {SITE, API, assert, chromium, open, prepare, login, ready, sent} = require('./reader-lib.cjs');
+const OLD = process.env.OLD_DIR, NEW = process.env.PACK_DIR, PROFILE = process.env.PACK_PROFILE;
+if (!OLD || !NEW || !PROFILE) throw new Error('OLD_DIR, PACK_DIR and PACK_PROFILE are needed');
+const TYPES = {html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', json: 'application/json', svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg', webmanifest: 'application/manifest+json', txt: 'text/plain'};
+let dir = OLD, up = true, files = 0, bytes = 0, cutAfter = 0, held = false; const sockets = new Set(), zipped = new Map();
+const cut = () => { up = false; for (const s of sockets) s.destroy(); };
+const server = http.createServer((req, res) => {
+  const url = new URL(req.url, SITE), p = url.pathname, file = path.join(dir, decodeURIComponent(p), p.endsWith('/') ? 'index.html' : '');
+  if (!file.startsWith(dir) || !fs.existsSync(file) || !fs.statSync(file).isFile()) { res.writeHead(404); return res.end('no'); }
+  const type = TYPES[p.endsWith('/') ? 'html' : p.split('.').pop()] || 'application/octet-stream', text = !/octet|png|jpeg/.test(type);
+  if (text && !zipped.has(file)) zipped.set(file, zlib.gzipSync(fs.readFileSync(file), {level: 1}));
+  const body = text ? zipped.get(file) : fs.readFileSync(file);
+  if (url.searchParams.has('kgpack') && !/offline-pack/.test(p)) { files++; bytes += body.length; if (cutAfter && files >= cutAfter) { cutAfter = 0; return cut(); } }
+  res.writeHead(200, {'Content-Type': type, 'Cache-Control': 'no-cache', ...(text ? {'Content-Encoding': 'gzip'} : {})}); res.end(body);
+});
+server.on('connection', s => { sockets.add(s); s.on('close', () => sockets.delete(s)); if (!up) s.destroy(); });
+
+const ESSAY = '/physics/circuits/ohms-law/', FRAMED = '/math/calculus/what-is-eulers-number/', ALSO = '/computing/systems/how-pcie-works/';
+const releaseOf = d => JSON.parse(fs.readFileSync(path.join(d, 'offline-pack.json'), 'utf8')).release;
+let ctx, page;
+async function launch() {
+  ctx = await chromium.launchPersistentContext(PROFILE, {viewport: {width: 1280, height: 800}, locale: 'zh-CN'});
+  await prepare(ctx);
+  await ctx.route(API + '/**', r => held ? r.abort() : r.continue());
+  page = ctx.pages()[0] || await ctx.newPage();
+}
+async function restart() { await ctx.close(); await launch(); }
+const state = () => page.evaluate(() => window.KGPack ? window.KGPack.state() : null).catch(() => null); // null while the page reloads
+// The notes and progress as the device holds them, with the mark of what was not sent yet.
+const kept = () => page.evaluate(async () => {
+  const s = window.KGReader.store, all = n => new Promise((ok, no) => { const r = s.db.transaction([n]).objectStore(n).getAll(); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
+  const notes = (await all('notes')).map(n => ({id: n.id, page: n.page, body: n.body, sel: n.sel, waits: !!n.dirty})).sort((a, b) => a.id < b.id ? -1 : 1);
+  const read = (await all('progress')).filter(p => p.read && p.read.length).map(p => ({page: p.page, read: [...p.read].sort(), waits: !!p.dirty})).sort((a, b) => a.page < b.page ? -1 : 1);
+  return {notes, read};
+});
+const reading = async p => { await page.goto(SITE + p, {waitUntil: 'load'}); await page.waitForFunction(() => window.KGReader && window.KGReader.notes && window.KGReader.store, null, {timeout: 20000}); await page.waitForTimeout(800); };
+async function note(p, k, text) {
+  await reading(p);
+  await page.evaluate(k => { const n = [...document.querySelectorAll('main p, .step p, article p')].filter(e => e.getClientRects().length && !e.closest('output,[aria-live]')).map(e => [...e.childNodes].find(c => c.nodeType === 3 && c.data.trim().length > 20)).filter(Boolean)[k]; n.parentElement.scrollIntoView({block: 'center', behavior: 'instant'}); const r = document.createRange(), a = n.data.search(/\S/); r.setStart(n, a); r.setEnd(n, a + 14); getSelection().removeAllRanges(); getSelection().addRange(r); }, k);
+  await page.locator('kg-reader .tools').waitFor(); await page.locator('kg-reader .tools button').nth(1).click();
+  await page.locator('kg-reader textarea').fill(text); await page.locator('kg-reader form button[type=submit]').click(); await page.waitForTimeout(600);
+  await page.evaluate(() => { const t = window.KGReader.tracker, all = t.sections.map(x => x.id); return window.KGReader.store.addProgress({page: t.page, all, read: all.slice(0, 2), pos: {section: all[1], frac: 0, lang: 'zh', at: Date.now()}}); });
+}
+// The page as fetched is the published one of that version.
+async function answers(d, what) {
+  for (const p of ['/', ESSAY, FRAMED, ALSO]) {
+    const got = await page.evaluate(async u => { const r = await fetch(u).catch(() => null); return r && r.text(); }, p);
+    assert.ok(got === fs.readFileSync(path.join(d, p, 'index.html'), 'utf8'), what + ': ' + p);
+  }
+}
+async function until(release, langs, ms = 600000) {
+  for (const end = Date.now() + ms; ;) {
+    const s = await state(), a = s && s.active;
+    if (a && s.phase === 'done' && !s.newer && a.release === release && String(a.langs || '') === langs) return s;
+    if (!up) return s;
+    if (Date.now() > end) throw new Error('not there: ' + JSON.stringify({...s, missing: s && s.missing && s.missing.slice(0, 4)}));
+    if (s && s.phase === 'done' && a && a.release !== release) { await page.waitForTimeout(3000); await page.goto(SITE + '/offline/', {waitUntil: 'load'}).catch(() => {}); } // the new worker took over
+    await page.waitForTimeout(300);
+  }
+}
+// One change: cut off after some files; the copy of `was` answers; then to the end, then offline with everything in place.
+async function change(name, {query = '', serve, was, langs, after = 25}) {
+  const before = await kept(); dir = serve; files = bytes = 0; cutAfter = after;
+  const release = releaseOf(serve);
+  await page.goto(SITE + '/offline/' + query, {waitUntil: 'load'});
+  await until(release, langs);
+  let halfway = 'not cut, fewer files needed';
+  if (!up) {
+    await ctx.setOffline(true); await page.goto(SITE + ESSAY, {waitUntil: 'load'}); await answers(was, name + ', halfway'); halfway = 'last copy answered';
+    await ctx.setOffline(false); up = true; await page.goto(SITE + '/offline/', {waitUntil: 'load'});
+  }
+  cutAfter = 0; const s = await until(release, langs); await page.waitForTimeout(2500);
+  cut(); await ctx.setOffline(true); await restart(); await ctx.setOffline(true);
+  await reading(ESSAY); await answers(serve, name);
+  assert.deepEqual(await kept(), before, name + ': notes, progress and what waits are the same');
+  const placed = {}; for (const p of [ESSAY, FRAMED]) { await reading(p); placed[p] = await page.evaluate(() => window.KGReader.notes.placed().size); }
+  for (const p of [ESSAY, FRAMED]) assert.equal(placed[p], before.notes.filter(n => ('/' + n.page + '/').replace(/\/+/g, '/') === p).length, name + ': notes stand on their words ' + p);
+  const raw = await page.evaluate(async () => { const c = await caches.open('visual-pack-v1'), k = (await c.keys()).map(r => r.url); return {entries: k.length, gz: k.filter(u => u.endsWith('.gz')).length}; });
+  console.log(name + ':', JSON.stringify({files, MB: +(bytes / 1e6).toFixed(1), halfway, listed: s.active.count, ...raw, notes: before.notes.length, waiting: before.notes.filter(n => n.waits).length + before.read.filter(n => n.waits).length}));
+}
+const online = async () => { await ctx.setOffline(false); up = true; };
+
+(async () => {
+  await new Promise((ok, no) => server.listen(18951, '127.0.0.1', ok).on('error', no));
+  try {
+    await launch();
+    await page.goto(SITE + ESSAY, {waitUntil: 'load'}); await login(page, 'pilot@example.test');
+    await note(ESSAY, 0, 'sent before'); await page.evaluate(() => window.KGReader.store.sync()); await sent(page);
+    await page.goto(SITE + '/offline/', {waitUntil: 'load'}); await page.waitForFunction(() => window.KGPack); await page.evaluate(() => { window.KGPack.start(); });
+    await until(releaseOf(OLD), ''); console.log('old copy saved');
+    // From here the server of the notes can't be reached, also when the site can: nothing may be sent by accident.
+    held = true; cut(); await ctx.setOffline(true);
+    await note(ESSAY, 1, 'written offline, old copy'); await note(FRAMED, 0, 'written offline, second page');
+    const first = await kept(); assert.equal(first.notes.length, 3); assert.equal(first.notes.filter(n => n.waits).length, 2); assert.ok(first.read.some(p => p.waits));
+
+    await online(); await change('update, switch off', {serve: NEW, was: OLD, langs: '', after: 5});
+    await online(); await change('?pack=2', {query: '?pack=2', serve: NEW, was: NEW, langs: 'zh'});
+    await note(FRAMED, 1, 'written offline, source pack');
+    await online(); await change('?pack=1', {query: '?pack=1', serve: NEW, was: NEW, langs: ''});
+    await online(); await change('?pack=2 again', {query: '?pack=2', serve: NEW, was: NEW, langs: 'zh'});
+    // A rollback: the old worker does not know the source pack and saves its own copy again.
+    await online(); dir = OLD; const before = await kept();
+    await page.goto(SITE + '/offline/', {waitUntil: 'load'}); await until(releaseOf(OLD), ''); await page.waitForTimeout(2500);
+    cut(); await ctx.setOffline(true); await restart(); await ctx.setOffline(true); await reading(ESSAY); await answers(OLD, 'rollback');
+    assert.deepEqual(await kept(), before, 'rollback: notes and progress'); console.log('rollback to the old site: its copy is complete again and opens offline');
+
+    // Back online: what waited arrives, and another device of the same reader gets it.
+    held = false; await online(); await reading(ESSAY); await page.evaluate(() => window.KGReader.store.sync()); await sent(page, 20000);
+    const mine = await kept(); assert.equal(mine.notes.length, 4); assert.ok(mine.notes.every(n => !n.waits) && mine.read.every(n => !n.waits));
+    const b = await open(), second = await b.newPage(); await second.goto(SITE + ESSAY, {waitUntil: 'load'}); await login(second, 'pilot@example.test'); await ready(second);
+    const there = page; page = second; const got = await kept(); page = there;
+    assert.deepEqual(got.notes.map(n => [n.id, n.body]), mine.notes.map(n => [n.id, n.body])); assert.deepEqual(got.read.map(r => [r.page, r.read]), mine.read.map(r => [r.page, r.read]));
+    await b.browser().close(); assert.deepEqual(ctx.errors, []);
+    console.log('PASS every change of the offline copy; all notes arrived on a second device');
+  } finally { if (ctx) await ctx.close().catch(() => {}); server.close(); for (const s of sockets) s.destroy(); }
+})().catch(e => { console.error('FAIL', e.stack || e); process.exit(1); });

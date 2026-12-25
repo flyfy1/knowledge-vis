@@ -34,8 +34,12 @@
   const bytesOf = r => r.headers.get('X-Gz') ? new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer() : r.arrayBuffer();
   const store = async (cache, h, buf, type) => {
     const z = small() && TEXT.test(type) ? await zip(buf) : null, gz = z && z.byteLength < buf.byteLength;
-    await cache.put(AT + h, new Response(gz ? z : buf, {headers: {'Content-Type': type, ...(gz ? {'X-Gz': '1'} : {})}}));
+    await cache.put(AT + h + (gz ? '.gz' : ''), new Response(gz ? z : buf, {headers: {'Content-Type': type, ...(gz ? {'X-Gz': '1'} : {})}}));
+    return gz;
   };
+  // Compressed text has a name of its own, so a worker from before the source pack never takes it for the file itself.
+  const entry = async (cache, h) => (await cache.match(AT + h)) || cache.match(AT + h + '.gz');
+  const drop = (cache, h) => Promise.all([cache.delete(AT + h), cache.delete(AT + h + '.gz')]);
 
   // phase: idle, ask (mobile data), list, load, wait (no network), check, done, missing, space, paused, old (unsupported
   // worker), elsewhere (another tab is at it)
@@ -64,7 +68,7 @@
   const writeList = (cache, name, data) => cache.put(AT + name, new Response(JSON.stringify(data), {headers: {'Content-Type': 'application/json'}}));
   async function storedHashes(cache) {
     const out = new Set();
-    for (const r of await cache.keys()) out.add(r.url.slice(AT.length));
+    for (const r of await cache.keys()) out.add(r.url.slice(AT.length).replace(/\.gz$/, ''));
     out.delete('active'); out.delete('draft');
     return out;
   }
@@ -151,7 +155,7 @@
       await writeList(cache, 'active', {release, files, bytes, ...kept, checked: Date.now()});
       await cache.delete(AT + 'draft');
       await askWorker({type: 'pack-changed'});
-      for (const h of await storedHashes(cache)) if (!need.has(h)) await cache.delete(AT + h);
+      for (const h of await storedHashes(cache)) if (!need.has(h)) await drop(cache, h);
       if (list.langs) await squeeze(cache, need);
       // Copies collected page by page before are older now, and not needed.
       await Promise.all(['visual-pages-v1', 'visual-assets-v1'].map(n => caches.delete(n)));
@@ -200,7 +204,7 @@
   async function squeeze(cache, need) {
     for (const h of need.keys()) {
       const r = await cache.match(AT + h), type = r && r.headers.get('Content-Type') || '';
-      if (r && !r.headers.get('X-Gz') && TEXT.test(type)) await store(cache, h, await r.arrayBuffer(), type);
+      if (r && TEXT.test(type) && await store(cache, h, await r.arrayBuffer(), type)) await cache.delete(AT + h);
     }
   }
   async function check(cache, need, whole) {
@@ -210,8 +214,8 @@
     set({phase: 'check', files: 0, total: list.length});
     const lane = async () => {
       while (list.length && !halted()) {
-        const f = list.pop(), r = have.has(f.h) ? await cache.match(AT + f.h) : null;
-        if (!r || (await hash(await bytesOf(r).catch(() => new ArrayBuffer(0)))) !== f.h) { bad.push(f); if (r) await cache.delete(AT + f.h); }
+        const f = list.pop(), r = have.has(f.h) ? await entry(cache, f.h) : null;
+        if (!r || (await hash(await bytesOf(r).catch(() => new ArrayBuffer(0)))) !== f.h) { bad.push(f); if (r) await drop(cache, f.h); }
         set({files: ++n}, true);
       }
     };
