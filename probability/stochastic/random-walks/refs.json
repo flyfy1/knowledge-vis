@@ -13,6 +13,11 @@
    "anchor": null
   },
   {
+   "from": "ch2.var",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch2.p3",
    "to": "binomial-normal",
    "anchor": null
@@ -83,6 +88,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch4.exp",
+   "to": "what-is-eulers-number",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch4.p6",
    "to": "risk-return",
    "anchor": null
@@ -146,6 +156,11 @@
    "from": "ch7.p1",
    "to": "a-fair-price-for-a-bet",
    "anchor": "ch8"
+  },
+  {
+   "from": "ch7.ddwhy",
+   "to": "noise-into-pictures",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
@@ -185,6 +200,15 @@
    "links": [
     {
      "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-atoms-stick-together",
+   "links": [
+    {
+     "from": "ch8",
      "to": "ch2"
     }
    ]

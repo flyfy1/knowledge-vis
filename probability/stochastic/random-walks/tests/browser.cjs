@@ -1,6 +1,6 @@
 'use strict';
 /* NODE_PATH=~/fast/integ-life/integ-games/node_modules node probability/stochastic/random-walks/tests/browser.cjs [shotDir]
-   Starts its own static server on 127.0.0.1 (random free port), loads the page at 1280 and 390 px in zh and en,
+   Starts its own static server on 127.0.0.1 (random free port), loads the page at 1280, 390 and 320 px in zh and en,
    checks: no console errors or page errors, every readout filled, no CJK visible in English, no horizontal overflow,
    every control at least 48 px. Optional screenshots into shotDir. Closes the server and browser itself. */
 const http = require('http'), fs = require('fs'), path = require('path');
@@ -21,7 +21,7 @@ const server = http.createServer((req, res) => {
   const browser = await chromium.launch();
   const fails = [];
   try {
-    for (const [w, h] of [[1280, 900], [390, 844]]) {
+    for (const [w, h] of [[1280, 900], [390, 844], [320, 700]]) {
       for (const lang of ['zh', 'en']) {
         const ctx = await browser.newContext({ viewport: { width: w, height: h }, deviceScaleFactor: 1 });
         await ctx.addInitScript(l => { try { localStorage.setItem('knowledge-lang', l); } catch (e) {} }, lang);
@@ -66,5 +66,5 @@ const server = http.createServer((req, res) => {
     }
   } finally { await browser.close(); server.close(); }
   if (fails.length) { console.error('FAIL\n' + fails.join('\n')); process.exit(1); }
-  console.log('random-walks tests/browser.cjs: 1280 and 390, zh and en: no errors, readouts filled, no overflow, targets >= 48 px');
+  console.log('random-walks tests/browser.cjs: 1280, 390 and 320, zh and en: no errors, readouts filled, no overflow, targets >= 48 px');
 })();
