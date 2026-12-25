@@ -230,7 +230,7 @@
     const heading=make('h3','relation-heading',`${t('relatedTitle')} · ${edges.length}`);d.append(heading);
     // Grouped by what a relation is for the reader (specs/links.md); the investment map has no such words yet.
     const words=D.words||null,shows={foundation:'first',application:'used',representation:'same'};
-    const kind=e=>{const s=e.show||shows[e.type];return !words||!s?'related':s==='same'||s==='contrast'?s:s+(e.to===n.id?'.to':'.from');};
+    const kind=e=>{const s=e.show||shows[e.type];return !words||!s?'related':s==='same'||s==='contrast'?s:s==='uses'?'used'+(e.from===n.id?'.to':'.from'):s+(e.to===n.id?'.to':'.from');};
     if(words){
       for(const key of Object.keys(words)){
         const group=edges.filter(e=>kind(e)===key).sort((a,b)=>!!b.say-!!a.say);if(!group.length)continue;

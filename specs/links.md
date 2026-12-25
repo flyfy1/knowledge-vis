@@ -14,9 +14,11 @@ A relation in the atlas has a type, a label and a reason. The reason explains a 
 ```
 
 - `edge`: `<from id>:<to id>` of an atlas relation. A relation the atlas lacks also has `"new": { "type", "label": { "zh", "en" } }`, where the type is one of `atlas/graph/types.json`.
-- `show`: `first` (`to` can't be followed without `from`), `used` (`from` is used in `to`), `same` (the same idea in another subject), `contrast` (easily confused, or opposite).
+- `show`: `first` (`to` can't be followed without `from`), `used` (`from` is used in `to`), `uses` (the reverse: `from` uses `to`, for a relation the atlas stores the other way round), `same` (the same idea in another subject), `contrast` (easily confused, or opposite).
 - `say.from` is read on the page of `from`, `say.to` on the page of `to`. "There" is always the linked page, "here" the page the reader is on.
 - `at`: another chapter of the concept's own page, when its own anchor isn't the best place.
+
+`direction.json` lists, under `"uses"`, relations whose direction was checked and is the reverse, before anyone has written their sentences.
 
 ## Rules the build enforces
 

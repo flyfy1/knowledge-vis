@@ -27,7 +27,10 @@ ok(!waits.errors.length && !waits.links.length && waits.pending.length === 1, 'w
 fs.rmSync(dir, { recursive: true });
 
 // The word a reader sees depends on the end.
+const byIdEarly = id => { const b = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(root, 'atlas/data.js'), 'utf8'), b); return b.window.ATLAS.edges.find(e => e.id === id).show; };
 ok(L.wordKey({ from: 'a', to: 'b', type: 'connection', show: 'first' }, 'b') === 'first.to' && L.wordKey({ from: 'a', to: 'b', type: 'foundation' }, 'a') === 'first.from', 'word by end');
+ok(L.wordKey({ from: 'a', to: 'b', type: 'application', show: 'uses' }, 'a') === 'used.to', 'uses is the reverse of used');
+ok(byIdEarly('float-sink:net-force') === 'uses', 'a checked direction reaches the atlas');
 ok(L.wordKey({ from: 'a', to: 'b', type: 'connection' }, 'a') === 'related', 'an unwritten connection claims nothing more');
 
 // The built atlas.

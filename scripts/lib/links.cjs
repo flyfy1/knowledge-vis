@@ -3,16 +3,18 @@
  * reader sees, one sentence for each end, or writes a new relation. One file per package, so that several people can write at
  * the same time.
  *
- *   { "edge": "<from>:<to>", "show": "first" | "used" | "same" | "contrast",
+ *   { "edge": "<from>:<to>", "show": "first" | "used" | "uses" | "same" | "contrast",
  *     "say": { "from": { "zh", "en" }, "to": { "zh", "en" } },     read on the page of that end
  *     "at":  { "from": "step2", "to": "ch3" },                     optional: another chapter of the concept's own page
  *     "new": { "type", "label": { "zh", "en" } } }                 only when the atlas has no such relation yet
  *
- * first: `to` can't be followed without `from`. used: `from` is used in `to`. same / contrast: no direction for the reader.
+ * first: `to` can't be followed without `from`. used: `from` is used in `to`. uses: `from` uses `to`, for a relation the atlas
+ * stores the other way round. same / contrast: no direction for the reader.
+ * A file may also hold "uses": ["<from>:<to>", …]: only the direction, no sentence yet (direction.json).
  */
 const fs = require('node:fs'), path = require('node:path');
 
-const SHOW = ['first', 'used', 'same', 'contrast'];
+const SHOW = ['first', 'used', 'uses', 'same', 'contrast'];
 // The word above a row, by what the row is and which end the reader stands on.
 const WORDS = {
   'first.to': { zh: '先看懂这个', en: 'Start with this' },
@@ -29,6 +31,7 @@ const TYPE_SHOW = { foundation: 'first', application: 'used', representation: 's
 function wordKey(e, id) {
   const show = e.show || TYPE_SHOW[e.type];
   if (!show) return 'related';
+  if (show === 'uses') return e.from === id ? 'used.to' : 'used.from';
   return show === 'same' || show === 'contrast' ? show : show + (e.to === id ? '.to' : '.from');
 }
 
@@ -38,11 +41,12 @@ const BARE = { zh: /^第 ?\d+ ?[章步]|(?:^|[^》」])第 ?\d+ ?[章步]/, en: 
 
 /* Reads every package. Returns { links, errors, pending }: pending = links left out because a sentence has no English yet. */
 function loadLinks(root) {
-  const dir = path.join(root, 'atlas/graph/links'), links = [], errors = [], pending = [], seen = new Map();
-  if (!fs.existsSync(dir)) return { links, errors, pending };
+  const dir = path.join(root, 'atlas/graph/links'), links = [], errors = [], pending = [], uses = [], seen = new Map();
+  if (!fs.existsSync(dir)) return { links, errors, pending, uses };
   for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
     let data;
     try { data = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); } catch (e) { errors.push(`${f}: ${e.message}`); continue; }
+    for (const id of data.uses || []) uses.push({ edge: id, package: f });
     for (const l of data.links || []) {
       const bad = m => errors.push(`${f}: ${l.edge}: ${m}`);
       if (!/^[^:\s]+:[^:\s]+$/.test(l.edge || '')) { bad('edge must be "<from>:<to>"'); continue; }
@@ -69,7 +73,7 @@ function loadLinks(root) {
       links.push({ ...l, package: f });
     }
   }
-  return { links, errors, pending };
+  return { links, errors, pending, uses };
 }
 
 /* "第 8 章：…" means chapter 8 of the page that gave the reason. Read from the other concept that is the wrong page, so the

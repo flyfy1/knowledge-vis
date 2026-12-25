@@ -37,7 +37,7 @@ const loadCluster=id=>once('cluster.'+id,async()=>{
 // Explanations and reasons are the atlas page's own detail files (atlas/details/<subject>.<kind>.js).
 // The same words as on the atlas page (specs/links.md), in the same order. `show` arrives with the reasons.
 const SHOWS={foundation:'first',application:'used',representation:'same'};
-const kindOf=(e,id)=>{const s=reasons.get(e.id)?.show||SHOWS[e.type];return !s?'related':s==='same'||s==='contrast'?s:s+(e.to===id?'.to':'.from');};
+const kindOf=(e,id)=>{const s=reasons.get(e.id)?.show||SHOWS[e.type];return !s?'related':s==='same'||s==='contrast'?s:s==='uses'?'used'+(e.from===id?'.to':'.from'):s+(e.to===id?'.to':'.from');};
 const byKind=n=>{const order=Object.keys(O.words),place=e=>order.indexOf(kindOf(e,n.id))*2+(reasons.get(e.id)?.say?0:1);return [...n.relations].sort((a,b)=>place(a)-place(b));};
 window.ATLAS={addDetails(id,parts){for(const [k,v]of Object.entries(parts.nodes||{}))texts.set(k,v);for(const [k,v]of Object.entries(parts.edges||{}))reasons.set(k,v);}};
 const loadText=(group,kind)=>once(group+'.'+kind,()=>new Promise((done,fail)=>{const key=group+'.'+kind;if(!O.details[key])return done();const s=document.createElement('script');s.src=new URL('../../details/'+key+'.js?v='+O.details[key],overviewURL);s.onload=()=>{s.remove();done();};s.onerror=()=>{s.remove();fail(new Error(key));};document.head.append(s);}));

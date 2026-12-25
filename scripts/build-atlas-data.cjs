@@ -313,6 +313,10 @@ if (!graphArg) {
     const e = prev || { id, from, to, type: l.new.type, label: l.new.label, reason: l.say.to, source: nodesById.get(to).source, owner: 'links' };
     edgesById.set(id, { ...e, show: l.show, say: l.say, ...(l.at ? { at: l.at } : {}) });
   }
+  for (const { edge, package: file } of written.uses) {
+    const id = edge.split(':').map(rewrite).join(':'), e = edgesById.get(id);
+    if (!e) written.errors.push(`${file}: ${edge}: the atlas has no such relation`); else if (!e.show) edgesById.set(id, { ...e, show: 'uses' });
+  }
   if (written.errors.length) { console.error('ERROR: atlas/graph/links:\n  ' + written.errors.join('\n  ')); process.exit(1); }
   if (written.pending.length) {
     console.log(`WAITING for English, left out: ${written.pending.length} relations (${written.pending.slice(0, 5).join('; ')}${written.pending.length > 5 ? '; …' : ''})`);
