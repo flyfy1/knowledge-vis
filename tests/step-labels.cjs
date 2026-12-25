@@ -12,8 +12,8 @@
  *   - the page prints no number there, only a heading and a menu entry, and the label quotes that entry:
  *     "该课「两波相加」", "its “Adding two waves”". A number would name something that is not on the page.
  *
- * This test reads both sides out of the sources and fails on a label that names a number its target does not
- * print, in either language.
+ * This test reads the labels and their targets out of the built pages and fails on a label that names a number
+ * its target does not print, in either language. Run it after a rebuild.
  */
 const assert = require('node:assert/strict');
 const fs = require('fs'), path = require('path'), vm = require('vm');
