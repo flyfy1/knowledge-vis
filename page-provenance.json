@@ -2741,7 +2741,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-chatbot-writes-20261118",
       "kind": "original",
-      "sourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2",
+      "sourceRevision": "c783f018a273a596b5244701384c857cd7acda8b",
       "scope": {
         "zh": "整篇长文从零编写：把字切成 token、只看前一个 token 的计数、多看几个 token、词向量、注意力、温度与截断采样、用梯度下降训练、把各部分串成生成循环并对比真实模型的规模、用聊天 AI 时的三个问题",
         "en": "Whole essay written from scratch: cutting text into tokens, counting with one previous token, looking at more tokens, word vectors, attention, temperature and truncated sampling, training by gradient descent, the generation loop and the scale of real models, three questions for using a chat AI"
@@ -2749,7 +2749,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished on 2026-11-18; the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-opus-5-5) and revised accordingly, with the review completed by a third session (same model; cross-model review pending). See the page BRIEF.md and specs/reviews/how-a-chatbot-writes-review-20261118.md.",
       "path": "computing/ml/how-a-chatbot-writes/index.html",
       "originalSourceRevision": "5f65e9f30759267d9ea380bf8d4beb56fdee3d6a",
-      "previousSourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645"
+      "previousSourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2"
     },
     "what-a-frontier-model-takes": {
       "developer": "Claude Code",

@@ -5617,6 +5617,34 @@
     "ch11": "0d6cf80e"
    }
   },
+  "food/cooking/why-jam-sets/": {
+   "zh": {
+    "ch1": "84800112",
+    "ch2": "a7cc6b44",
+    "ch3": "1e563fe5",
+    "ch4": "a8ca44c7",
+    "ch5": "c9e7bfa1",
+    "ch6": "e50d314b",
+    "ch7": "cb86e29a",
+    "ch8": "a6a64c7a",
+    "ch9": "bec4361e",
+    "ch10": "e1569e83",
+    "ch11": "7d72c8f0"
+   },
+   "en": {
+    "ch1": "bfb4329b",
+    "ch2": "97c90f68",
+    "ch3": "2d4dfc1d",
+    "ch4": "8870cc09",
+    "ch5": "697cca48",
+    "ch6": "be8cae65",
+    "ch7": "e77d8f92",
+    "ch8": "e195c48f",
+    "ch9": "332e62b3",
+    "ch10": "15fb9ee4",
+    "ch11": "1d4a64ad"
+   }
+  },
   "food/cooking/why-oil-and-water-dont-mix/": {
    "zh": {
     "ch1": "9ebe0707",
@@ -5861,6 +5889,62 @@
     "ch9": "fd4bf01a",
     "ch10": "12b80d06",
     "ch11": "cc4843dc"
+   }
+  },
+  "health/body/how-digestion-works/": {
+   "zh": {
+    "ch1": "f4350fe2",
+    "ch2": "23035b73",
+    "ch3": "cd3f46c8",
+    "ch4": "23f9887f",
+    "ch5": "7b7eaa7c",
+    "ch6": "62877708",
+    "ch7": "35afd519",
+    "ch8": "1b753ff0",
+    "ch9": "c0d0805a",
+    "ch10": "ab918fb9",
+    "ch11": "968df676"
+   },
+   "en": {
+    "ch1": "f2f3f49b",
+    "ch2": "1cf007dc",
+    "ch3": "24b1fbf9",
+    "ch4": "ef49e4b2",
+    "ch5": "53a145ad",
+    "ch6": "1da65ee4",
+    "ch7": "4b4fd356",
+    "ch8": "45db82e1",
+    "ch9": "4a0bd26a",
+    "ch10": "70d30e90",
+    "ch11": "5906e6cf"
+   }
+  },
+  "health/body/how-kidneys-clean-blood/": {
+   "zh": {
+    "ch1": "374f0129",
+    "ch2": "ebdca689",
+    "ch3": "c276d381",
+    "ch4": "083d059c",
+    "ch5": "b0e430e1",
+    "ch6": "31eba25b",
+    "ch7": "d15f6eeb",
+    "ch8": "4125769f",
+    "ch9": "0321c45f",
+    "ch10": "afa75b7e",
+    "ch11": "ac5a3bb9"
+   },
+   "en": {
+    "ch1": "6456c514",
+    "ch2": "32c71a91",
+    "ch3": "51c39491",
+    "ch4": "93854f63",
+    "ch5": "1ddadc49",
+    "ch6": "4423e778",
+    "ch7": "15df7b6a",
+    "ch8": "07c66448",
+    "ch9": "776df7c9",
+    "ch10": "01f087b3",
+    "ch11": "0f4247cc"
    }
   },
   "health/body/how-the-immune-system-decides/": {
@@ -6395,6 +6479,34 @@
     "ch9": "b7c2b438",
     "ch10": "35dac933",
     "ch11": "8fb8bd71"
+   }
+  },
+  "history/technology/how-sailors-found-longitude/": {
+   "zh": {
+    "ch1": "ef264669",
+    "ch2": "1660d407",
+    "ch3": "38c77063",
+    "ch4": "04ca21b4",
+    "ch5": "391cee74",
+    "ch6": "1962e0f1",
+    "ch7": "87d61c89",
+    "ch8": "26975329",
+    "ch9": "e9d35e75",
+    "ch10": "cb31b614",
+    "ch11": "cc56e155"
+   },
+   "en": {
+    "ch1": "c8031141",
+    "ch2": "84bf2f63",
+    "ch3": "07686871",
+    "ch4": "3e755ae6",
+    "ch5": "dcf0aa2a",
+    "ch6": "a97593ce",
+    "ch7": "25aa70f5",
+    "ch8": "824696c8",
+    "ch9": "bb7ebbcd",
+    "ch10": "33c61afb",
+    "ch11": "1c8326f6"
    }
   },
   "history/technology/how-the-pyramids-were-built/": {
@@ -8307,6 +8419,34 @@
     "step5": "2a359713"
    }
   },
+  "philosophy/ethics/how-to-split-things-fairly/": {
+   "zh": {
+    "ch1": "8450a264",
+    "ch2": "ea4c8347",
+    "ch3": "d2925b7c",
+    "ch4": "f584f2d5",
+    "ch5": "bee3846f",
+    "ch6": "4d356629",
+    "ch7": "0c6a11d5",
+    "ch8": "93a0ae08",
+    "ch9": "03def713",
+    "ch10": "f32b6601",
+    "ch11": "34117036"
+   },
+   "en": {
+    "ch1": "f8e2b56c",
+    "ch2": "9c9d939e",
+    "ch3": "8a1ecc8f",
+    "ch4": "3e0e107c",
+    "ch5": "60e5a67f",
+    "ch6": "a5f9d05e",
+    "ch7": "c11b886f",
+    "ch8": "dd699170",
+    "ch9": "7524e8a6",
+    "ch10": "820b49cb",
+    "ch11": "7b08178e"
+   }
+  },
   "philosophy/ethics/is-pascals-wager-a-good-bet/": {
    "zh": {
     "ch1": "9eeaca33",
@@ -8421,6 +8561,34 @@
     "ch11": "da1064ea"
    }
   },
+  "philosophy/reasoning/are-some-infinities-bigger/": {
+   "zh": {
+    "ch1": "6bacfb4b",
+    "ch2": "51fe59da",
+    "ch3": "33e6c17f",
+    "ch4": "7708eb7a",
+    "ch5": "ca1f4dd3",
+    "ch6": "f2836512",
+    "ch7": "4ab8404a",
+    "ch8": "b3c407d5",
+    "ch9": "88c911eb",
+    "ch10": "2f1f413f",
+    "ch11": "f8a841c6"
+   },
+   "en": {
+    "ch1": "1019ead4",
+    "ch2": "84c66593",
+    "ch3": "d381ddfe",
+    "ch4": "5b15efcf",
+    "ch5": "6746f321",
+    "ch6": "83c88077",
+    "ch7": "8be7bc44",
+    "ch8": "ad85ba3d",
+    "ch9": "305fc436",
+    "ch10": "c6ca1aaf",
+    "ch11": "572e07d5"
+   }
+  },
   "philosophy/reasoning/are-we-living-in-a-simulation/": {
    "zh": {
     "ch1": "e9d3cd6f",
@@ -8533,6 +8701,62 @@
     "ch10": "b9d66bc6",
     "ch11": "9c18bff2",
     "ch12": "ad1281de"
+   }
+  },
+  "philosophy/reasoning/what-is-common-knowledge/": {
+   "zh": {
+    "ch1": "2d394ca7",
+    "ch2": "8592008c",
+    "ch3": "d1e6f311",
+    "ch4": "211099a2",
+    "ch5": "15cd0bdd",
+    "ch6": "8fad63d4",
+    "ch7": "2ce0c0a8",
+    "ch8": "6462a15d",
+    "ch9": "87a687e7",
+    "ch10": "ef704df6",
+    "ch11": "49d0e892"
+   },
+   "en": {
+    "ch1": "4700d563",
+    "ch2": "6f647539",
+    "ch3": "de2b340c",
+    "ch4": "c67af4a5",
+    "ch5": "9a116f04",
+    "ch6": "80f5dbf8",
+    "ch7": "1fb67134",
+    "ch8": "0ca73a67",
+    "ch9": "1ef7e91c",
+    "ch10": "03a0dc23",
+    "ch11": "1e9dc6cb"
+   }
+  },
+  "philosophy/reasoning/what-is-newcombs-paradox/": {
+   "zh": {
+    "ch1": "13e8d9e6",
+    "ch2": "dbba7817",
+    "ch3": "a7c3f5f8",
+    "ch4": "60a80eda",
+    "ch5": "e9c013c4",
+    "ch6": "a2ee28ba",
+    "ch7": "eee92573",
+    "ch8": "9db7fc7d",
+    "ch9": "9c06118c",
+    "ch10": "ca86afc0",
+    "ch11": "8d703f21"
+   },
+   "en": {
+    "ch1": "e85c63ed",
+    "ch2": "69d8a737",
+    "ch3": "b60db67c",
+    "ch4": "1a31d2c3",
+    "ch5": "9d93834d",
+    "ch6": "28069c71",
+    "ch7": "3cc650f8",
+    "ch8": "4ca0434b",
+    "ch9": "addb9bb4",
+    "ch10": "7b04b9f6",
+    "ch11": "920afbe2"
    }
   },
   "philosophy/reasoning/which-came-first-chicken-or-egg/": {
@@ -10565,6 +10789,34 @@
     "ch10": "0a46db8e"
    }
   },
+  "society/cooperation/when-crowds-are-wise/": {
+   "zh": {
+    "ch1": "f601ea9c",
+    "ch2": "d45d70dd",
+    "ch3": "c783e67e",
+    "ch4": "6dca54e4",
+    "ch5": "f36052d6",
+    "ch6": "65f3f96d",
+    "ch7": "f287ca8f",
+    "ch8": "0324a173",
+    "ch9": "78941b83",
+    "ch10": "1dcdee1e",
+    "ch11": "61bb4e31"
+   },
+   "en": {
+    "ch1": "4cccf6fe",
+    "ch2": "40d1ca89",
+    "ch3": "68bac353",
+    "ch4": "b3600dc8",
+    "ch5": "db150139",
+    "ch6": "d75f5ebf",
+    "ch7": "28ed5cee",
+    "ch8": "86a108c5",
+    "ch9": "2550e722",
+    "ch10": "0e93b31f",
+    "ch11": "7807033b"
+   }
+  },
   "society/cooperation/why-some-countries-drive-on-the-left/": {
    "zh": {
     "ch1": "49985018",
@@ -10619,6 +10871,34 @@
     "ch9": "fe9c407a",
     "ch10": "45ffea5d",
     "ch11": "52ae7c4e"
+   }
+  },
+  "society/cooperation/why-we-change-the-clocks/": {
+   "zh": {
+    "ch1": "e2616a5c",
+    "ch2": "83d3a064",
+    "ch3": "a9ae84d6",
+    "ch4": "e1420850",
+    "ch5": "a4fac233",
+    "ch6": "70723947",
+    "ch7": "de479262",
+    "ch8": "c71a6338",
+    "ch9": "9fcede58",
+    "ch10": "6431ec4f",
+    "ch11": "b3bc1018"
+   },
+   "en": {
+    "ch1": "d4359657",
+    "ch2": "49d3deb9",
+    "ch3": "37418019",
+    "ch4": "12a307e7",
+    "ch5": "707a575d",
+    "ch6": "d0ee0295",
+    "ch7": "7b9a38a1",
+    "ch8": "c70b87f5",
+    "ch9": "a84a20ad",
+    "ch10": "ae3d70dc",
+    "ch11": "1d2e47bd"
    }
   },
   "society/inequality/why-the-rich-get-richer/": {
