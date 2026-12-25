@@ -1,0 +1,71 @@
+{
+  "slug": "how-braille-works",
+  "path": "language/writing/how-braille-works/",
+  "category": "language",
+  "subtopic": "writing",
+  "stage": "senior",
+  "title": {
+    "zh": "盲文怎么读？盲文是全世界通用的吗？",
+    "en": "How Does Braille Work? Is It the Same in Every Language?"
+  },
+  "desc": {
+    "zh": "盲文怎么读？每一方有六个点位，凸起的点不同，读音就不同。全世界共用这六个点，但各国读法不一样：中文盲文写的是拼音和声调，不是汉字。五个可以动手的模型，每个图形都注明点位。",
+    "en": "How does braille work? Six dot positions make 64 patterns, read by touch. Every language shares the dots, but not what they mean. Letters, numbers and Chinese."
+  },
+  "tags": [
+    { "zh": "盲文", "en": "Braille" },
+    { "zh": "文字系统", "en": "Writing Systems" },
+    { "zh": "触觉", "en": "Touch" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "braille-cell",
+      "anchor": "#ch2",
+      "title": { "zh": "一方盲文：六个点位，64 种图形", "en": "The braille cell: six dots, 64 patterns" },
+      "desc": { "zh": "六个点位各有凸和平两种状态，共 64 种；同一方在不同位置读法不同。", "en": "Six positions, raised or flat, give 64 patterns, and one pattern can have several readings." },
+      "aliases": { "zh": ["盲文有多少种符号", "盲文为什么是六个点", "盲文点位"], "en": ["braille cell", "why does braille have six dots", "how many braille characters are there", "braille dot numbers"] },
+      "relatedPages": ["how-everything-becomes-bits", "switches-that-compute", "how-lost-scripts-are-read"]
+    },
+    {
+      "id": "braille-decades",
+      "anchor": "#ch3",
+      "title": { "zh": "盲文字母表的规律：十个图形加点", "en": "The pattern in the braille alphabet: ten shapes plus dots" },
+      "desc": { "zh": "a 到 j 十个图形，加点 3 得 k 到 t，再加点 6 得 u、v、x、y、z；w 是 j 加点 6。", "en": "Ten shapes for a to j; add dot 3 for k to t, dots 3 and 6 for u, v, x, y, z; w is j plus dot 6." },
+      "aliases": { "zh": ["盲文字母表", "英文盲文字母"], "en": ["braille alphabet", "braille alphabet pattern", "why is w different in braille"] },
+      "relatedPages": []
+    },
+    {
+      "id": "tactile-dot-spacing",
+      "anchor": "#ch5",
+      "title": { "zh": "盲文点的大小和间距", "en": "Size and spacing of braille dots" },
+      "desc": { "zh": "点距约 2.3 毫米，两方相距约 6 毫米，一行约 10 毫米，不随字号放大。", "en": "Dots about 2.3 mm apart, cells about 6 mm, lines about 10 mm, whatever the size of the print." },
+      "aliases": { "zh": ["盲文点距", "盲文尺寸", "盲人的触觉更灵敏吗"], "en": ["braille dot size", "braille dot spacing", "do blind people have a better sense of touch"] },
+      "relatedPages": ["how-the-brain-divides-its-work"]
+    },
+    {
+      "id": "braille-contractions",
+      "anchor": "#ch7",
+      "title": { "zh": "缩写盲文（二级盲文）", "en": "Contracted braille (grade 2)" },
+      "desc": { "zh": "常用词和字母组合只占一两方，省地方也省时间。", "en": "Common words and letter groups take one or two cells, which saves room and reading time." },
+      "aliases": { "zh": ["二级盲文", "一级盲文和二级盲文的区别", "盲文缩写"], "en": ["grade 2 braille", "grade 1 vs grade 2 braille", "braille contractions", "uncontracted braille"] },
+      "relatedPages": ["why-a-few-words-do-most-of-the-work", "how-much-a-wire-can-carry"]
+    },
+    {
+      "id": "chinese-braille",
+      "anchor": "#ch8",
+      "title": { "zh": "中文盲文：声母、韵母、声调", "en": "Chinese braille: consonant, ending, tone" },
+      "desc": { "zh": "中文盲文写音不写字；2018 年的通用盲文规定原则上每个音节标调，再按声母省写。", "en": "Chinese braille writes sounds; the 2018 rules mark every tone in principle and drop some by consonant." },
+      "aliases": { "zh": ["汉语盲文", "国家通用盲文", "现行盲文", "中文盲文怎么写", "盲文声调省写规则"], "en": ["Mandarin braille", "how does Chinese braille work", "National Common Braille"] },
+      "relatedPages": ["how-chinese-characters-work"]
+    },
+    {
+      "id": "braille-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "前沿：多行点显器和 eBraille（2026 年 12 月）", "en": "Frontier: multi-line displays and eBraille (December 2026)" },
+      "desc": { "zh": "点显器从一行变多行；读盲文的人数和就业的说法都缺可靠数据。", "en": "Displays grow from one line to several; figures on readers and jobs are weaker than they sound." },
+      "aliases": { "zh": ["盲文点显器", "盲文会被淘汰吗", "多少盲人会读盲文"], "en": ["refreshable braille display", "is braille becoming obsolete", "how many blind people read braille", "eBraille"] },
+      "relatedPages": []
+    }
+  ]
+}
