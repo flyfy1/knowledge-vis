@@ -1,0 +1,210 @@
+{
+  "slug": "how-to-split-things-fairly",
+  "path": "philosophy/ethics/how-to-split-things-fairly/",
+  "category": "philosophy",
+  "subtopic": "ethics",
+  "stage": "senior",
+  "title": {
+    "zh": "怎样分才公平？分蛋糕、分房租和夏普利值",
+    "en": "How to Split Things Fairly: Cake, Rent and Shapley Values Explained"
+  },
+  "desc": {
+    "zh": "分蛋糕怎样才公平？合租的房租、同路的车费怎么分？本文讲清“够分”“不眼红”“一样满意”“不浪费”四种公平的确切意思，它们什么时候打架，以及你切我选、夏普利值和塔木德的分法各守住了哪一条。",
+    "en": "How do you split a cake, the rent or a taxi fare fairly? Four exact meanings of fair, where they clash, and what cut and choose and the Shapley value guarantee."
+  },
+  "tags": [
+    {
+      "zh": "公平分配",
+      "en": "Fair Division"
+    },
+    {
+      "zh": "伦理学",
+      "en": "Ethics"
+    },
+    {
+      "zh": "博弈论",
+      "en": "Game Theory"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "cut-and-choose",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "你切我选",
+        "en": "Cut and choose"
+      },
+      "desc": {
+        "zh": "切的人按自己的口味切成两半，对方先挑。两个人都能担保一半；知道对方口味的切蛋糕者还能多拿。",
+        "en": "One person makes two halves by their own taste, the other picks first. Both can secure half, and a cutter who knows the other’s taste can get more."
+      },
+      "aliases": {
+        "zh": [
+          "一人切一人选",
+          "分割选择法"
+        ],
+        "en": [
+          "divide and choose",
+          "I cut you choose"
+        ]
+      },
+      "relatedPages": [
+        "game-theory"
+      ]
+    },
+    {
+      "id": "last-diminisher",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "最后削减者：任意人数都够分",
+        "en": "Last diminisher: enough for any number of people"
+      },
+      "desc": {
+        "zh": "每个人都可以把切下的一块削小，最后动刀的人拿走。每人至少得 n 分之一，但仍可能眼红。",
+        "en": "Everyone may trim the slice, and the last to trim takes it. Each gets at least one nth, but there may still be envy."
+      },
+      "aliases": {
+        "zh": [
+          "巴拿赫克纳斯特分法",
+          "三个人分蛋糕"
+        ],
+        "en": [
+          "Banach–Knaster procedure",
+          "fair cake-cutting",
+          "how to divide a cake among three people"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "proportional-vs-envy-free",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "够分和不眼红：成比例与无嫉妒",
+        "en": "Proportional vs envy-free"
+      },
+      "desc": {
+        "zh": "两个人时是一回事，三个人起不眼红更严。塞尔弗里奇和康威的办法让三个人都不眼红。",
+        "en": "The same for two people; from three on, no envy asks for more. Selfridge–Conway achieves it for three."
+      },
+      "aliases": {
+        "zh": [
+          "无嫉妒分配",
+          "公平分配问题",
+          "塞尔弗里奇康威"
+        ],
+        "en": [
+          "envy-free division",
+          "proportional division",
+          "Selfridge–Conway procedure",
+          "fair division"
+        ]
+      },
+      "relatedPages": [
+        "same-votes-different-winner"
+      ]
+    },
+    {
+      "id": "envy-free-rent",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "不眼红的房租",
+        "en": "Envy-free rent"
+      },
+      "desc": {
+        "zh": "给每间房定价，让每个人最想要的房间各不相同。苏 1999 年证明这样的价钱在三个条件下总存在。",
+        "en": "Price the rooms so that everyone prefers a different one. Su proved in 1999 that such prices always exist under three conditions."
+      },
+      "aliases": {
+        "zh": [
+          "合租怎么分房租",
+          "房租分摊"
+        ],
+        "en": [
+          "how to split rent",
+          "rental harmony",
+          "rent division"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "shapley-value",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "夏普利值",
+        "en": "Shapley value"
+      },
+      "desc": {
+        "zh": "让大家按所有次序加入，把各自带来的部分取平均。它是满足四个条件的唯一分法。",
+        "en": "Let people join in every order and average what each adds. It is the only division that meets four conditions."
+      },
+      "aliases": {
+        "zh": [
+          "沙普利值",
+          "夏普利值计算",
+          "车费分摊"
+        ],
+        "en": [
+          "Shapley values",
+          "Shapley values explained",
+          "airport game",
+          "marginal contribution"
+        ]
+      },
+      "relatedPages": [
+        "how-negotiation-works"
+      ]
+    },
+    {
+      "id": "contested-garment-rule",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "争衣服的规则：塔木德的破产分法",
+        "en": "The contested garment rule: the Talmud on a shortfall"
+      },
+      "desc": {
+        "zh": "争的部分平分，不争的归对方。同一条规则解释了塔木德里三组看似矛盾的数字。",
+        "en": "Split what is contested, concede the rest. One rule explains three sets of numbers in the Talmud that seem to contradict each other."
+      },
+      "aliases": {
+        "zh": [
+          "塔木德破产问题",
+          "破产问题"
+        ],
+        "en": [
+          "Talmud bankruptcy problem",
+          "bankruptcy problem",
+          "contested garment"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "fair-division-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "前沿：公平分配还没解决的（2026 年 12 月）",
+        "en": "Frontier: open questions in fair division (December 2026)"
+      },
+      "desc": {
+        "zh": "不眼红地分蛋糕，2026 年 11 月的预印本宣布了一种办法，提问次数只按人数的某次方增长；切不开的东西，四个人以上仍没有答案。",
+        "en": "A preprint of November 2026 announces a way to cut a cake without envy whose questions grow only as a power of the number of people. For things that can’t be cut, four people or more remain open."
+      },
+      "aliases": {
+        "zh": [
+          "EFX 分配"
+        ],
+        "en": [
+          "EFX allocation",
+          "envy-free cake cutting algorithm"
+        ]
+      },
+      "relatedPages": []
+    }
+  ]
+}

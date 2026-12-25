@@ -1,0 +1,75 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-to-split-things-fairly",
+ "refs": [
+  {
+   "from": "ch1.p5",
+   "to": "game-theory",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p6",
+   "to": "how-negotiation-works",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "mechanism-design",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p7",
+   "to": "veil-of-ignorance",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "same-votes-different-winner",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "what-is-the-trolley-problem",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "ethics-decisions",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "game-theory",
+  "same-votes-different-winner",
+  "how-negotiation-works"
+ ],
+ "bindings": [
+  "ch1.gain",
+  "ch2.a",
+  "ch2.b",
+  "ch2.c",
+  "ch2.e",
+  "ch2.n",
+  "ch2.envy",
+  "ch3.e",
+  "ch3.own",
+  "ch3.cuts",
+  "ch4.homes",
+  "ch4.none",
+  "ch4.allfour",
+  "ch7.helper",
+  "ch7.key",
+  "ch9.honest",
+  "ch9.say",
+  "ch9.price",
+  "ch9.gain",
+  "ch9.lose",
+  "ch9.people"
+ ]
+}
