@@ -1,0 +1,110 @@
+{
+  "slug": "how-a-young-brain-grows",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "path": "childhood/mind/how-a-young-brain-grows/",
+  "tags": [
+    {
+      "zh": "大脑",
+      "en": "Brain"
+    },
+    {
+      "zh": "儿童发展",
+      "en": "Child Development"
+    },
+    {
+      "zh": "发展心理学",
+      "en": "Developmental Psychology"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261225a",
+  "generators": [
+    {
+      "run": "tools/figures.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（多数只读到摘要，见 BRIEF.md），五个模型有自动测试。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (most only in abstract, see BRIEF.md) and the five models have automated tests."
+  },
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "mo",
+      "mo1",
+      "yr",
+      "wk",
+      "day",
+      "span"
+    ],
+    "ch2": [
+      "none",
+      "never"
+    ],
+    "ch2.tk": [
+      "birth",
+      "m6",
+      "y1",
+      "y2",
+      "y5",
+      "y10",
+      "y20"
+    ],
+    "ch2.say": [
+      "std",
+      "hid",
+      "flat",
+      "stay"
+    ],
+    "ch3.tk": [
+      "m1",
+      "m3",
+      "y1",
+      "y4",
+      "y16"
+    ],
+    "ch3.say": [
+      "twoyes",
+      "twono",
+      "oneyes",
+      "oneno"
+    ],
+    "ch5.say": [
+      "none",
+      "big",
+      "back",
+      "part",
+      "tiny",
+      "late"
+    ],
+    "ch6.say": [
+      "unclear",
+      "clear",
+      "zero",
+      "fluke",
+      "wrong"
+    ],
+    "ch7.say": [
+      "fade",
+      "keep",
+      "grow"
+    ]
+  }
+}

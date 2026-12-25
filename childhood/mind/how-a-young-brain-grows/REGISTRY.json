@@ -1,0 +1,225 @@
+{
+  "slug": "how-a-young-brain-grows",
+  "path": "childhood/mind/how-a-young-brain-grows/",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "title": {
+    "zh": "小孩的大脑是怎么长的？",
+    "en": "How Does a Young Brain Grow?"
+  },
+  "desc": {
+    "zh": "大脑到三岁约有最大体积的八成，但体积长得快，不等于窗口三岁就关。突触修剪、关键期、孤儿院研究、早教效果的消退和青春期的大脑，用五个可动手的模型讲清楚。",
+    "en": "A brain reaches about 80% of its full volume by age three, but no door shuts then. Synaptic pruning, critical periods, orphanage studies and the teenage brain."
+  },
+  "tags": [
+    {
+      "zh": "大脑",
+      "en": "Brain"
+    },
+    {
+      "zh": "儿童发展",
+      "en": "Child Development"
+    },
+    {
+      "zh": "发展心理学",
+      "en": "Developmental Psychology"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "synapse-overproduction-pruning",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "突触修剪",
+        "en": "Synaptic pruning"
+      },
+      "desc": {
+        "zh": "大脑先造出比成年时更多的突触，再在多年里删减；造和拆一直同时进行，看到的总数是两者的差。",
+        "en": "The brain builds more synapses than an adult has, then removes some over years; building and removal always run together."
+      },
+      "aliases": {
+        "zh": [
+          "突触修剪",
+          "突触修剪是什么",
+          "大脑突触过度生长"
+        ],
+        "en": [
+          "synaptic pruning",
+          "synaptic pruning definition",
+          "what is synaptic pruning"
+        ]
+      },
+      "relatedPages": [
+        "neuroscience-basics",
+        "overfitting"
+      ]
+    },
+    {
+      "id": "regional-brain-timetables",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "大脑各区的发育时间表",
+        "en": "Regional timetables of brain growth"
+      },
+      "desc": {
+        "zh": "人的听觉皮层突触约 3 个月最密，前额要到 15 个月以后；猴子各区却几乎同步，仍有争论。",
+        "en": "In humans, hearing cortex peaks at about 3 months and frontal cortex after 15; monkey regions rise together, so it is still debated."
+      },
+      "aliases": {
+        "zh": [
+          "大脑发育到几岁",
+          "大脑发育黄金期",
+          "髓鞘化"
+        ],
+        "en": [
+          "when is the brain fully developed",
+          "brain development timeline by region",
+          "when does myelination end"
+        ]
+      },
+      "relatedPages": [
+        "how-the-brain-divides-its-work",
+        "action-potential"
+      ]
+    },
+    {
+      "id": "critical-vs-sensitive-period",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "关键期与敏感期",
+        "en": "Critical and sensitive periods"
+      },
+      "desc": {
+        "zh": "关键期过后经验几乎不再起作用；敏感期过后仍有用，只是更慢更难。真正会关的门已知很少。",
+        "en": "After a critical period experience does almost nothing; after a sensitive period it still works, more slowly. Few real doors are known."
+      },
+      "aliases": {
+        "zh": [
+          "关键期和敏感期的区别",
+          "三岁定终身",
+          "三岁看大七岁看老"
+        ],
+        "en": [
+          "critical period vs sensitive period",
+          "are the first three years critical",
+          "experience-expectant"
+        ]
+      },
+      "relatedPages": [
+        "how-children-learn-to-talk",
+        "why-learning-a-language-is-hard"
+      ]
+    },
+    {
+      "id": "ocular-dominance-competition",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "一只眼睛的剥夺实验",
+        "en": "One-eye deprivation"
+      },
+      "desc": {
+        "zh": "在敏感时期遮住小猫一只眼，几天内另一只眼就占去它在皮层里的位置；成年后遮一年也测不出变化。",
+        "en": "Cover one eye of a kitten in its sensitive weeks and the other takes over its cortex within days; in an adult cat a year has no detectable effect."
+      },
+      "aliases": {
+        "zh": [
+          "单眼剥夺实验",
+          "休伯尔 维瑟尔 小猫实验"
+        ],
+        "en": [
+          "monocular deprivation",
+          "hubel and wiesel kitten experiment",
+          "ocular dominance"
+        ]
+      },
+      "relatedPages": [
+        "how-the-brain-divides-its-work",
+        "eye-vision"
+      ]
+    },
+    {
+      "id": "early-intervention-fadeout",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "早期干预效果的消退",
+        "en": "Fadeout of early programmes"
+      },
+      "desc": {
+        "zh": "67 个学前项目结束时平均领先 0.23 个标准差，一年内剩 0.10；一种解释是别的孩子追了上来。",
+        "en": "Across 67 programmes an average lead of 0.23 standard deviations was 0.10 within a year; one explanation is that others catch up."
+      },
+      "aliases": {
+        "zh": [
+          "早教效果消退",
+          "早期干预有用吗",
+          "赫克曼曲线"
+        ],
+        "en": [
+          "preschool fadeout",
+          "do early childhood programs work",
+          "heckman curve"
+        ]
+      },
+      "relatedPages": [
+        "can-children-wait",
+        "how-to-read-a-medical-study"
+      ]
+    },
+    {
+      "id": "adolescent-brain-debate",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "青春期大脑与双系统模型",
+        "en": "The teenage brain and the dual systems model"
+      },
+      "desc": {
+        "zh": "前额等区域到二十多岁还在变，但“刹车没装好”解释不了全部行为，“25 岁成熟”也没有公认定义。",
+        "en": "Frontal areas change into the twenties, but an unfinished brake doesn't explain all behaviour, and mature at 25 has no agreed meaning."
+      },
+      "aliases": {
+        "zh": [
+          "青春期大脑",
+          "前额叶几岁发育成熟",
+          "大脑25岁成熟"
+        ],
+        "en": [
+          "teenage brain",
+          "is the brain fully developed at 25",
+          "synaptic pruning in adolescence"
+        ]
+      },
+      "relatedPages": [
+        "why-children-melt-down"
+      ]
+    },
+    {
+      "id": "brain-development-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "儿童大脑发育研究的前沿",
+        "en": "Open questions in brain development"
+      },
+      "desc": {
+        "zh": "2026 年的白质曲线、2025 年的转折点研究；一条突触为何留下，在活着的孩子身上还看不到。",
+        "en": "White-matter charts of 2026 and turning points of 2025; why one synapse stays still can't be seen in a living child."
+      },
+      "aliases": {
+        "zh": [
+          "大脑白质发育曲线"
+        ],
+        "en": [
+          "brain charts",
+          "brain turning points 9 32 66 83"
+        ]
+      },
+      "relatedPages": [
+        "how-the-brain-divides-its-work"
+      ]
+    }
+  ]
+}

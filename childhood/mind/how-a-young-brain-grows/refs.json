@@ -1,0 +1,117 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-a-young-brain-grows",
+ "refs": [
+  {
+   "from": "ch1.p5",
+   "to": "neuroscience-basics",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "overfitting",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch3.p6",
+   "to": "action-potential",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "why-learning-a-language-is-hard",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-children-learn-to-read",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "eye-vision",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "how-the-brain-divides-its-work",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "what-newborns-can-see",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "how-attachment-works",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-the-brain-divides-its-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "how-the-brain-divides-its-work",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p7",
+   "to": "can-children-wait",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p8",
+   "to": "does-praise-help-children",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "why-we-cannot-remember-being-babies",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "what-a-neural-network-is",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "how-to-read-a-medical-study",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "neuroscience-basics",
+  "overfitting",
+  "how-the-brain-divides-its-work",
+  "action-potential",
+  "how-children-learn-to-talk",
+  "why-learning-a-language-is-hard",
+  "eye-vision",
+  "can-children-wait",
+  "how-to-read-a-medical-study",
+  "why-children-melt-down"
+ ],
+ "bindings": [
+  "ch3.first",
+  "ch5.a",
+  "ch6.win",
+  "ch7.a1",
+  "ch7.a2",
+  "ch7.p3"
+ ]
+}
