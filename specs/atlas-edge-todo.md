@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4290 linked page pairs · 2712 covered by an atlas edge · 14 with no concept on one side · **1564 to do**.
+4298 linked page pairs · 2716 covered by an atlas edge · 14 with no concept on one side · **1568 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -2304,6 +2304,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-batteries-hold-so-little#ch5` → `ohms-law#step4`: cc-cv-fast-charging → ?
 - `why-batteries-hold-so-little#ch10` → `ohms-law`
+
+## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
+
+- `why-batteries-hold-so-little#ch6` → `blackbody-radiation`: thermal-runaway → ?
 
 ## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 反应速率 · 数一数成功碰撞 / Reaction Rates · Counting Successful Collisions
 
@@ -5339,6 +5343,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-you-cannot-divide-by-zero#ch9` → `sequences-series#step3`: repeating-nines-equal-one → ?
 
+## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity
+
+- `the-best-under-constraints#ch1` → `what-is-eulers-number#ch3`: convexity-local-global → exponential-own-derivative
+
 ## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
 
 - `the-best-under-constraints#ch1` → `regression-correlation#step1`: convexity-local-global → regression-correlation
@@ -5372,6 +5380,10 @@ anchor; a link to the page top has no anchor).
 ## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
 
 - `what-is-eulers-number#ch10` → `is-the-golden-ratio-real#ch2`: e-pi-transcendence-frontier → ?
+
+## 一张大表里到底有多少信息 / How Much Is Really in a Big Table? → 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity
+
+- `how-much-is-in-a-table#ch2` → `what-is-eulers-number#ch4`: low-rank-approximation → natural-logarithm
 
 ## 一张大表里到底有多少信息 / How Much Is Really in a Big Table? → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
 
@@ -5856,6 +5868,10 @@ anchor; a link to the page top has no anchor).
 ## 随机游走与布朗运动 / Random Walks and Brownian Motion → 多少风险值得冒 / How Much Risk Is Worth Taking
 
 - `random-walks#ch4` → `how-much-risk-is-worth-taking#ch7`: ? → volatility-drag-geometric-return
+
+## 随机游走与布朗运动 / Random Walks and Brownian Motion → 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity
+
+- `random-walks#ch4` → `what-is-eulers-number#ch4`: ? → natural-logarithm
 
 ## 随机游走与布朗运动 / Random Walks and Brownian Motion → 风险与回报 · 为什么风险大承诺回报高 / Risk & Return · Why Do Riskier Things Usually Promise More
 

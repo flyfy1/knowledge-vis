@@ -238,6 +238,19 @@
    ]
   },
   {
+   "from": "why-batteries-hold-so-little",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch4"
+    },
+    {
+     "from": "ch3",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
    "from": "why-salt-melts-ice",
    "links": [
     {
@@ -322,7 +335,6 @@
   "reaction-rates",
   "enzymes",
   "electrochemistry",
-  "why-batteries-hold-so-little",
   "photosynthesis",
   "carbon-cycle"
  ],

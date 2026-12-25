@@ -113,7 +113,7 @@ const STR = {
     "site.bl.8": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step9\">该课「小结」</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.9": "<a href=\"../space-diagonal/\">空间对角线 · 3D 里的两次勾股</a>：<a href=\"../space-diagonal/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../space-diagonal/#step2\">该课第 2 步</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step2\">本页第 2 步</a>",
     "site.bl.10": "<a href=\"../trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../trigonometry/#step1\">该课「sin 与 cos」</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../trigonometry/#step7\">该课「小结」</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.11": "<a href=\"../../linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../linear-algebra/how-much-is-in-a-table/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.11": "<a href=\"../../linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../linear-algebra/how-much-is-in-a-table/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../linear-algebra/how-much-is-in-a-table/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.12": "<a href=\"../../../physics/electromagnetism/magnets/\">磁铁 · 铁屑显出看不见的线</a>：<a href=\"../../../physics/electromagnetism/magnets/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.13": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch2\">该文第 2 章</a>"
   },
@@ -229,7 +229,7 @@ const STR = {
     "site.bl.8": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step9\">its “Summary”</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.9": "<a href=\"../space-diagonal/\">The Space Diagonal · Pythagoras Twice, in 3D</a>: <a href=\"../space-diagonal/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../space-diagonal/#step2\">its step 2</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step2\">this page step 2</a>",
     "site.bl.10": "<a href=\"../trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../trigonometry/#step1\">its “Sin and cos”</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../trigonometry/#step7\">its “Summary”</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.11": "<a href=\"../../linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../linear-algebra/how-much-is-in-a-table/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.11": "<a href=\"../../linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../linear-algebra/how-much-is-in-a-table/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../linear-algebra/how-much-is-in-a-table/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.12": "<a href=\"../../../physics/electromagnetism/magnets/\">Magnets · Iron Filings Reveal Unseen Lines</a>: <a href=\"../../../physics/electromagnetism/magnets/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.13": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch2\">its chapter 2</a>"
   }

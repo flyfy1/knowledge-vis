@@ -187,11 +187,11 @@ Kd is not “the bigger the better” either: it is hypersensitive to change, an
 
 What Kd really changes: two poles moving across the complex plane {#s4pt .sub-h tag=h3 i18n=text}
 
-Write the small-angle closed loop as an equation: L·θ″ + Kd·θ′ + (Kp − g)·θ = 0. {#s4pe .explain}
+Write the small-angle closed loop as an equation: L·θ″ + Kd·θ′ + (Kp − g)·θ = 0. {#s4pe2 .explain}
 
 This is the formula of step 3 with a braking term added, Kd·θ′: θ′ is the angular velocity, and this term always works against the current turning, harder the faster it turns. Everything has been moved to one side; that the three add up to 0 means that the angular acceleration θ″ is settled by the other two. How do you find a θ that fits? Try θ = e<sup>st</sup>, with s a number still to be found. Its rate of change is itself times s; take the rate of change again and it is itself times s². Put that in and all three terms carry the same e<sup>st</sup>. It is never 0, so it cancels, and only a quadratic equation is left. {#s4pa .explain}
 
-Its solutions are built from e^(st), where s must satisfy L·s² + Kd·s + (Kp − g) = 0; the two roots are the system's **poles**. The real part is how fast the motion decays (further left, faster), the imaginary part is how fast it swings. The undamped frequency is ωn = √((Kp − g)/L), and the **damping ratio is ζ = Kd / (2L·ωn)**. With Kd = 0 both poles sit exactly on the imaginary axis — that is step 3's swing that never dies. Raise Kd and they slide left along a circle of radius ωn, meet on the real axis at ζ = 1, and then split: one runs further left while the other crawls back towards the origin, which is why heavy damping settles *slowly*. The table uses this step's default Kp = 25 (ωn = 5.51 rad/s, undamped period 1.14 s): {#s4pe2 .explain}
+Its solutions are built from e^(st), where s must satisfy L·s² + Kd·s + (Kp − g) = 0; the two roots are the system's **poles**. The real part is how fast the motion decays (further left, faster), the imaginary part is how fast it swings. The undamped frequency is ωn = √((Kp − g)/L), and the **damping ratio is ζ = Kd / (2L·ωn)**. With Kd = 0 both poles sit exactly on the imaginary axis — that is step 3's swing that never dies. Raise Kd and they slide left along a circle of radius ωn, meet on the real axis at ζ = 1, and then split: one runs further left while the other crawls back towards the origin, which is why heavy damping settles *slowly*. The table uses this step's default Kp = 25 (ωn = 5.51 rad/s, undamped period 1.14 s): {#s4pe .explain}
 
 ::: html step4-2
 pbZeta: Damping ratio ζ

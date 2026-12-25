@@ -400,7 +400,7 @@ Chapter 2's noise already gave a hint: for a random table, the singular values f
 
 Take an n × p table in which each cell is an independent [[central-limit-theorem#step2|standard normal]] random number, and compute the sample covariance S = XᵀX / n. The true covariance is the identity matrix, so every direction has variance 1 and the eigenvalues of S "should" all be near 1. But when p and n are of the same order, that is not what happens. In 1967 Marchenko and Pastur proved that as n and p grow together with γ = p/n fixed, the distribution of eigenvalues converges to a definite curve:
 
-λ± = (1 ± √γ)² {#eq .formula}
+λ± = (1 ± √γ)² {#eq2 .formula}
 
 **The symbols.** This line is really two formulas: with the minus sign it gives λ₋, the left end of the band, with the plus sign λ₊, the right end. In this chapter λ is an eigenvalue, the variance estimated along some direction; it has nothing to do with the weight λ of the last chapter. γ (gamma) = p/n is the number of variables divided by the number of observations. The division here is by n and not n − 1, because the mean is known to be 0 and need not be estimated. {#read}
 
@@ -421,7 +421,7 @@ x: eigenvalue →
 
 The formula of the two arches is written here; you can skip it without losing the thread: {#dens}
 
-Density ρ(x) = √((λ₊ − x)(x − λ₋)) / (2πγx), for x between λ₋ and λ₊ {#eq2 .formula}
+Density ρ(x) = √((λ₊ − x)(x − λ₋)) / (2πγx), for x between λ₋ and λ₊ {#eq .formula}
 
 ρ (rho) says how crowded the eigenvalues are near x. The two brackets make it fall to exactly 0 at both ends of the band; the 2πγ below the line makes the area under the whole curve equal to 1; and the division by x pushes the arch to the left. For γ = 0.25 and x = 1: √(1.25 × 0.75) / (2π × 0.25 × 1) = 0.968 / 1.571 = 0.62. A strip of width 0.1 around 1 therefore holds about 6% of the eigenvalues, some 5 out of 80. {#densread}
 
