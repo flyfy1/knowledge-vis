@@ -333,6 +333,12 @@ function rewriteLinks(slug, orig, map) {
     if (s !== before) { write(f, s); changed++; }
   }
   changed += relinkAt(orig, target);
+  // other pages' tests list the links they must keep ('slug#stepN'): the list follows the link
+  for (const f of git('ls-files', '--', '*/tests/models.cjs').split('\n').filter(f => f && !f.startsWith(orig) && fs.existsSync(at(f)))) {
+    const s = read(f);
+    const out = s.replace(new RegExp(`(['"])${slug}#(step\\d+)\\1`, 'g'), (m, q, a) => (target(a) ? `${q}${slug}#${target(a)}${q}` : m));
+    if (out !== s) { write(f, out); changed++; console.log(`  required link re-aimed in ${f}`); }
+  }
   console.log(`  links rewritten in ${changed} files`);
 }
 
