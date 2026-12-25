@@ -48,7 +48,8 @@ async function launch(offline) {
   // The installed app: what the pages can see of it.
   await ctx.addInitScript(() => { const real = matchMedia.bind(window); window.matchMedia = q => /display-mode:\s*standalone/.test(q) ? {matches: !!localStorage.getItem('test-installed'), media: q, addEventListener() {}, removeEventListener() {}, addListener() {}} : real(q); });
   failed = [];
-  ctx.on('requestfailed', r => { if (r.url().startsWith(SITE) && !/google-analytics|integ-gtm|sw\.mjs/.test(r.url()) && !/ERR_ABORTED/.test((r.failure() || {}).errorText || '')) failed.push(r.url()); });
+  // The worker itself asks the network for the updater first (sw.mjs); the page then gets the saved one, checked below.
+  ctx.on('requestfailed', r => { if (r.url().startsWith(SITE) && !(r.serviceWorker() && r.url() === SITE + '/offline-pack.mjs') && !/google-analytics|integ-gtm|sw\.mjs/.test(r.url()) && !/ERR_ABORTED/.test((r.failure() || {}).errorText || '')) failed.push(r.url()); });
   if (offline) await ctx.setOffline(true);
   page = ctx.pages()[0] || await ctx.newPage();
 }
@@ -126,6 +127,7 @@ const shot = async name => { if (SHOTS) await page.screenshot({path: SHOTS + '/'
     }
     out.pagesOffline = sample.length; out.slowestMs = slowest;
     assert.deepEqual([...new Set(failed)], [], 'no file missing offline');
+    assert.equal(await page.evaluate(() => typeof window.KGPack), 'object', 'the saved updater runs offline');
     // A lab reacts, the atlas opens a node's details, search finds and opens.
     await page.goto(SITE + '/computing/ml/what-a-frontier-model-takes/', {waitUntil: 'load'});
     const slider = page.locator('input[type=range]:visible').first(); await slider.scrollIntoViewIfNeeded(); await slider.focus();
