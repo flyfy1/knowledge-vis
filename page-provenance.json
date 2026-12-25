@@ -6911,6 +6911,21 @@
       "path": "food/keeping/why-food-goes-bad/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-blood-pressure-means": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-blood-pressure-means-20261224",
+      "kind": "original",
+      "sourceRevision": "9e7caf0b6040862849bb39a1e3b67fc586491585",
+      "previousSourceRevision": "9e7caf0b6040862849bb39a1e3b67fc586491585",
+      "scope": {
+        "zh": "整篇长文从零编写：血压的两个数字是什么意思？；心脏两次跳动之间，血压为什么不会降到零？；高血压是怎么引起的？；年纪大了，为什么高压升、低压反而降？；动脉是怎么堵住的？；为什么医院量的和家里量的不一样？；血压多少算正常，多少算高？；降压有多大好处，又有什么坏处？；少盐、减重、运动、少喝酒，各能降多少？；前沿：新药、基因和还没弄清的事；什么会让家里量的血压不准？",
+        "en": "Whole essay written from scratch: What do the two blood pressure numbers mean?; Why doesn't blood pressure fall to zero between heartbeats?; What causes high blood pressure?; Why does systolic pressure rise with age while diastolic falls?; How do arteries get clogged?; Why is blood pressure different at the doctor's and at home?; What is normal blood pressure, and what counts as high?; Does lowering blood pressure help, and what are the harms?; How much do salt, weight, exercise and alcohol change blood pressure?; The frontier: new drugs, genes and open questions; What throws off a blood pressure reading at home?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "health/body/what-blood-pressure-means/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

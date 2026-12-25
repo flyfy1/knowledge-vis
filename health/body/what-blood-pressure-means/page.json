@@ -1,6 +1,18 @@
 {
   "slug": "what-blood-pressure-means",
   "kind": "essay",
+  "created": "2026-12-24",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "status": "live",
+  "path": "health/body/what-blood-pressure-means/",
+  "tags": [
+    { "zh": "血压", "en": "Blood pressure" },
+    { "zh": "血管", "en": "Arteries" },
+    { "zh": "临床试验", "en": "Clinical trials" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": [
     "models.js",

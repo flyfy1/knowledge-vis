@@ -22,8 +22,8 @@
       "title": { "zh": "收缩压与舒张压", "en": "Systolic and diastolic pressure" },
       "desc": { "zh": "收缩压是一次心跳里动脉压力的最高点，舒张压是最低点；它们是同一条波的顶和底，平均压力更靠近低的那个。", "en": "Systolic pressure is the highest arterial pressure in a heartbeat and diastolic the lowest: the top and bottom of one wave, with the mean nearer the bottom." },
       "aliases": {
-        "zh": ["高压和低压", "收缩压", "舒张压", "高压低压是什么意思", "血压的两个数字", "柯氏音"],
-        "en": ["systolic pressure", "diastolic pressure", "systolic vs diastolic", "what do blood pressure numbers mean", "Korotkoff sounds"]
+        "zh": ["收缩压", "舒张压", "柯氏音"],
+        "en": ["systolic pressure", "diastolic pressure", "systolic vs diastolic", "Korotkoff sounds"]
       },
       "relatedPages": ["blood-circulation", "pressure"]
     },
@@ -34,7 +34,7 @@
       "desc": { "zh": "有弹性的大动脉在射血时存血、休息时放血，让血流不断。动脉变硬后平均压力不变，但高压升、低压降。", "en": "Elastic arteries store blood during the beat and release it between beats. When they stiffen the mean can stay the same while systolic rises and diastolic falls." },
       "aliases": {
         "zh": ["动脉变硬", "弹性贮器", "脉压", "单纯收缩期高血压"],
-        "en": ["arterial stiffness", "windkessel", "pulse pressure", "isolated systolic hypertension", "why does systolic pressure rise with age"]
+        "en": ["arterial stiffness", "windkessel", "pulse pressure", "isolated systolic hypertension"]
       },
       "relatedPages": ["power-converters", "blood-circulation"]
     },
