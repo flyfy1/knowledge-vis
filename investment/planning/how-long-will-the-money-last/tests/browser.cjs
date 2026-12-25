@@ -3,7 +3,7 @@
 // the page in zh at 1280 and 390 wide, fails on console/page errors or horizontal overflow, checks that every readout
 // and live sentence fills and that the untouched labs show the prose's numbers, drives a few controls, and writes
 // screenshots to SHOT_DIR.
-// Run: NODE_PATH=/Users/songyy/fast/integ-life/integ-games/node_modules node investment/planning/how-long-will-the-money-last/tests/browser.cjs
+// Run: NODE_PATH=~/fast/integ-life/integ-games/node_modules node investment/planning/how-long-will-the-money-last/tests/browser.cjs
 const http = require('http'), fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const root = path.join(__dirname, '../../../..'), rel = 'investment/planning/how-long-will-the-money-last/';

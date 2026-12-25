@@ -336,10 +336,10 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../computing/quantum/what-quantum-computers-do/\">量子计算机到底能做什么</a>：<a href=\"../../../computing/quantum/what-quantum-computers-do/#ch3\">该文第 3 章</a> → <a href=\"#ch9\">本页第 9 章</a>、<a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.2": "<a href=\"../../../computing/systems/a-secret-in-public/\">当着所有人的面约定一个秘密</a>：<a href=\"../../../computing/systems/a-secret-in-public/#ch9\">该文第 9 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.3": "<a href=\"../is-time-travel-possible/\">时间旅行可能吗：祖父悖论怎么破解</a>：<a href=\"../is-time-travel-possible/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../is-time-travel-possible/#ch9\">该文第 9 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
-  "site.bl.4": "<a href=\"../relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../relativity/#step4\">该课「速度相加」</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.5": "<a href=\"../../../probability/inference/hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>：<a href=\"../../../probability/inference/hypothesis-testing/#step0\">该课第 0 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.4": "<a href=\"../quantum-basics/\">量子基础 · 可能性先于结果</a>：<a href=\"../quantum-basics/#step3\">该课第 3 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.5": "<a href=\"../relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../relativity/#step4\">该课「速度相加」</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.6": "<a href=\"../../../probability/inference/hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>：<a href=\"../../../probability/inference/hypothesis-testing/#step0\">该课第 0 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/quantum-basics/\">量子基础 · 可能性先于结果</a>",
-  "site.rel.2": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>"
+  "site.rel.1": "<a href=\"../../electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>"
 };

@@ -70,7 +70,7 @@ toc: How layers stick together
 
 A new layer is hot enough for only a second or two, and in that time molecular chains from each side have to work their way into the other. {.law}
 
-Plastic is made of very long molecules, tangled like cooked noodles. [[why-atoms-stick-together#ch8|Only fairly weak forces hold one chain to the next]], so when heated they can slide past each other. The hotter it is, [[kinetic-theory#step3|the harder the molecules move on average]]. Below a certain temperature the chains can barely move and the plastic goes hard. This is the **glass transition temperature**, which I will call the softening point. It is really a narrow range, and different test methods give answers a few degrees apart.
+Plastic is made of very long molecules, tangled like cooked noodles. [[why-atoms-stick-together#ch8|Only fairly weak forces hold one chain to the next]], so when heated they can slide past each other. The hotter it is, [[kinetic-theory#step1|the harder the molecules move on average]]. Below a certain temperature the chains can barely move and the plastic goes hard. This is the **glass transition temperature**, which I will call the softening point. It is really a narrow range, and different test methods give answers a few degrees apart.
 
 {.ex}
 - **ABS** (used for toy bricks): one printing filament measured 106.4 °C by calorimetry (DSC; Seppala and Migler, 2016). Another study built an optical-fibre sensor into the printed part and read about 92 °C (Matsika-Klossa et al., 2024). {#m1}

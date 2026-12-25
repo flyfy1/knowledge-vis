@@ -25,7 +25,7 @@
   {
    "from": "ch1.p4",
    "to": "combustion-triangle",
-   "anchor": "step3"
+   "anchor": "step0"
   },
   {
    "from": "ch2.p2",
@@ -75,7 +75,7 @@
   {
    "from": "ch7.p4",
    "to": "kepler-orbits",
-   "anchor": "step2"
+   "anchor": "step1"
   },
   {
    "from": "ch8.p1",
@@ -140,6 +140,15 @@
    ]
   },
   {
+   "from": "momentum-collision",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "newton-laws",
    "links": [
     {
@@ -177,7 +186,6 @@
   }
  ],
  "related": [
-  "momentum-collision",
   "thermodynamics",
   "kinetic-theory",
   "mechanical-energy",

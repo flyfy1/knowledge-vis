@@ -90,12 +90,12 @@
   {
    "from": "ch3.p5",
    "to": "embeddings",
-   "anchor": "step1"
+   "anchor": "step0"
   },
   {
    "from": "ch3.p5",
    "to": "kalman",
-   "anchor": "step2"
+   "anchor": "step5"
   },
   {
    "from": "ch4.p3",

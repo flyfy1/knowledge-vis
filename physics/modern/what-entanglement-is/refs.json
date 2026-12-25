@@ -105,6 +105,15 @@
    ]
   },
   {
+   "from": "quantum-basics",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "relativity",
    "links": [
     {
@@ -124,7 +133,6 @@
   }
  ],
  "related": [
-  "quantum-basics",
   "what-travels-through-empty-space",
   "binomial-normal"
  ],

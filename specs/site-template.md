@@ -122,6 +122,11 @@ slugs and orders are unique; title, desc, tags are bilingual. Not scanned: `.git
 used 10 × the old position); a page without one goes after every ordered page, by path. So a new registration leaves
 `order` out.
 
+**Anchors are recorded.** A page that concepts, edges or atlas questions point into has its sections in
+`atlas/graph/anchors.lock.json`. After registering a page, run `node tests/concept-anchors.cjs --add` (it records what is
+new and changes nothing else) and commit the file; an unrecorded anchor fails the test (since 2026-12-25). When a recorded
+section was renamed or moved, check by hand where each concept lands, then `--update <page>/`.
+
 **Hand edits.** `--check` compares the block with what the page.json files give and says what happened: a row with
 no page.json (pasted by hand: "write page.json, or run --adopt"), a field that differs from its page.json, a
 page.json not yet in the block, or `KNOWLEDGE_PAGES` changed outside the fence. `--adopt` moves rows that have no

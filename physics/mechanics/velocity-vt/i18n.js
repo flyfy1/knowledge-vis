@@ -228,7 +228,7 @@ const STR = {
     "site.bl.4": "<a href=\"../../../math/calculus/integral/\">定积分 · 把小条加回整体</a>：<a href=\"../../../math/calculus/integral/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页「切成窄条」</a>；<a href=\"../../../math/calculus/integral/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页「切成窄条」</a>",
     "site.bl.5": "<a href=\"../mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>：<a href=\"../mechanical-energy/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页「公交车例题」</a>",
     "site.bl.6": "<a href=\"../newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../newton-laws/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页「怎么看」</a>；<a href=\"../newton-laws/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页「怎么看」</a>",
-    "site.bl.7": "<a href=\"../projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../projectile-circular/#step0\">该课第 0 步</a> → <a href=\"#step3\">本页「公交车例题」</a>；<a href=\"../projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页「公交车例题」</a>",
+    "site.bl.7": "<a href=\"../projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../projectile-circular/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页「切成窄条」</a>；<a href=\"../projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页「公交车例题」</a>",
     "site.bl.8": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step1\">该课「时空图」</a> → <a href=\"#step0\">本页「x-t 图」</a>；<a href=\"../../modern/relativity/#step7\">该课「小结」</a> → <a href=\"#step0\">本页「x-t 图」</a>"
   },
   en: {
@@ -458,7 +458,7 @@ const STR = {
     "site.bl.4": "<a href=\"../../../math/calculus/integral/\">The Definite Integral · Adding the Strips Back Up</a>: <a href=\"../../../math/calculus/integral/#step2\">its step 2</a> → <a href=\"#step2\">this page’s “Thin strips”</a>; <a href=\"../../../math/calculus/integral/#step5\">its step 5</a> → <a href=\"#step2\">this page’s “Thin strips”</a>",
     "site.bl.5": "<a href=\"../mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>: <a href=\"../mechanical-energy/#step5\">its step 5</a> → <a href=\"#step3\">this page’s “Bus example”</a>",
     "site.bl.6": "<a href=\"../newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>: <a href=\"../newton-laws/#step0\">its step 0</a> → <a href=\"#step1\">this page’s “How to read it”</a>; <a href=\"../newton-laws/#step5\">its step 5</a> → <a href=\"#step1\">this page’s “How to read it”</a>",
-    "site.bl.7": "<a href=\"../projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../projectile-circular/#step0\">its step 0</a> → <a href=\"#step3\">this page’s “Bus example”</a>; <a href=\"../projectile-circular/#step5\">its step 5</a> → <a href=\"#step3\">this page’s “Bus example”</a>",
+    "site.bl.7": "<a href=\"../projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../projectile-circular/#step0\">its step 0</a> → <a href=\"#step2\">this page’s “Thin strips”</a>; <a href=\"../projectile-circular/#step5\">its step 5</a> → <a href=\"#step3\">this page’s “Bus example”</a>",
     "site.bl.8": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step1\">its “Spacetime”</a> → <a href=\"#step0\">this page’s “x–t graph”</a>; <a href=\"../../modern/relativity/#step7\">its “Summary”</a> → <a href=\"#step0\">this page’s “x–t graph”</a>"
   }
 };

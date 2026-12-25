@@ -158,11 +158,11 @@ function gauss(R) { const u = Math.max(1e-12, R()), v = R(); return Math.sqrt(-2
 
 /* links, aliases and copy hygiene */
 {
-  const must = ['externalities#step3', 'supply-demand#step0', 'scarcity-moves#c6', 'scarcity-moves#c5', 'scarcity-moves#c4', 'where-taxes-fall#ch2', 'where-taxes-fall#ch4',
+  const must = ['externalities#step1', 'supply-demand#step0', 'scarcity-moves#c6', 'scarcity-moves#c5', 'scarcity-moves#c4', 'where-taxes-fall#ch2', 'where-taxes-fall#ch4',
     'why-the-planet-warms#ch4', 'why-the-planet-warms#ch5', 'why-the-planet-warms#ch6', 'why-the-planet-warms#ch7', 'carbon-cycle#step2', 'why-the-planet-warms#ch1',
     'random-walks#ch5', 'expected-value#step1', 'when-buyers-cant-see-quality#ch1', 'where-money-comes-from#ch6', 'why-one-rate-moves-everything#ch11', 'why-one-rate-moves-everything#ch1',
     'how-electricity-is-priced#ch2', 'how-electricity-is-priced#ch10', 'why-some-countries-got-rich#ch7', 'who-pays-a-tariff#ch2', 'who-pays-a-tariff#ch3',
-    'auction-basics#step2', 'mechanism-design', 'prisoners-dilemma#step3', 'game-theory#step0', 'veil-of-ignorance'];
+    'auction-basics#step1', 'mechanism-design', 'prisoners-dilemma#step3', 'game-theory#step0', 'veil-of-ignorance'];
   const missing = must.filter(m => !zh.includes('[[' + m));
   ok('all 29 must-links are in content.zh.md', missing.length === 0 && must.length === 29, missing.join());
   const reg = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8'));

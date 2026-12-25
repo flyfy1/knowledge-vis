@@ -55,7 +55,7 @@
   {
    "from": "ch5.p3",
    "to": "resonance",
-   "anchor": "step1"
+   "anchor": "step3"
   },
   {
    "from": "ch5.p3",
@@ -75,7 +75,7 @@
   {
    "from": "ch7.p6",
    "to": "magnetic-force",
-   "anchor": "step1"
+   "anchor": "step8"
   },
   {
    "from": "ch8.p3",

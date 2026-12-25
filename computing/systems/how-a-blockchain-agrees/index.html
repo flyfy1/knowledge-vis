@@ -276,7 +276,7 @@
 <text x="195" y="24" font-size="14" text-anchor="middle" class="c" data-i18n="dg.fork.win">累计工作量更多的链</text>
 <text x="152" y="162" font-size="14" class="r" data-i18n="dg.fork.orph">孤块（被放弃）</text>
 <text x="170" y="206" font-size="14" text-anchor="middle" class="m" data-i18n="dg.fork.gap">两个块几乎同时挖出</text></svg><figcaption data-i18n-html="dg.fork.cap">图 3　分叉。两个矿工几乎同时挖出了第 101 块，网络暂时分成两半；谁的那一半先接上第 102 块，那条链累计的工作量更多，所有节点都转到它上面，另一个第 101 块就成了“孤块”，里面的交易回到待确认的队列。示意。</figcaption></figure>
-    <p data-i18n-html="ch3.p3">因为每次尝试都独立，块的到达是一个<strong>泊松过程</strong>（见<a href="../../../probability/stochastic/poisson-process/#step2">《泊松过程》</a>）：间隔服从指数分布，平均 10 分钟，但长短很不均匀。下一块在 10 分钟内出现的概率只有 63%，1 分钟内就出现的概率有 9.5%；一个小时都不出块的概率是 e⁻⁶，约 0.25%，一年 52,560 块里大约会碰上 130 次。</p>
+    <p data-i18n-html="ch3.p3">因为每次尝试都独立，块的到达是一个<strong>泊松过程</strong>（见<a href="../../../probability/stochastic/poisson-process/#step1">《泊松过程》</a>）：间隔服从指数分布，平均 10 分钟，但长短很不均匀。下一块在 10 分钟内出现的概率只有 63%，1 分钟内就出现的概率有 9.5%；一个小时都不出块的概率是 e⁻⁶，约 0.25%，一年 52,560 块里大约会碰上 130 次。</p>
     <p data-i18n-html="ch3.p4">两个矿工有时会几乎同时挖出一块，网络暂时<strong>分叉</strong>。规则是：每个节点都跟随<strong>累计工作量最多</strong>的那条链（通常就是最长的那条）。下一块接在哪边，哪边就赢，另一边的块被放弃。一块从挖出到传遍全网要几秒，这段时间里别人再挖出一块的概率约等于传播时间除以出块间隔：传播 10 秒、出块 10 分钟时约 1.7%；出块间隔缩到 1 分钟，就变成 15%；缩到 12 秒，达到 57%，大部分算力都浪费在会被放弃的块上。所以出块间隔不能随意缩短：间隔越短，浪费在分叉上的算力越多，追赶的赛跑（第 4 章）也越容易被网络延迟左右。</p>
   </div>
   <div class="wide"><figure class="lab" id="lab3">
@@ -547,8 +547,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>S. Nakamoto，Bitcoin: A Peer-to-Peer Electronic Cash System（2008）：第 4 节工作量证明，第 8 节简化支付验证，第 11 节追赶概率和结果表（https://bitcoin.org/bitcoin.pdf，2026 年 12 月 2 日读取）。Bitcoin Core 源代码 src/kernel/chainparams.cpp（两周目标、10 分钟间隔、210,000 块减半）与 src/pow.cpp（4 倍上下限）。L. Lamport、R. Shostak、M. Pease，The Byzantine Generals Problem，ACM TOPLAS 4(3)，382–401，1982。M. Fischer、N. Lynch、M. Paterson，Impossibility of Distributed Consensus with One Faulty Process，J. ACM 32(2)，374–382，1985。M. Castro、B. Liskov，Practical Byzantine Fault Tolerance，OSDI 1999。R. Merkle，Secrecy, Authentication, and Public Key Systems（博士论文，斯坦福，1979）。I. Eyal、E. G. Sirer，Majority is not Enough: Bitcoin Mining is Vulnerable，Financial Cryptography 2014（arXiv 1311.0243）。C. Grunspan、R. Pérez-Marco，Double spend races，IJTAF 21(8)，2018（arXiv 1702.02867）。E. Budish，The Economic Limits of Bitcoin and the Blockchain，NBER w24717，2018；发表版 Trust at Scale，QJE 140，2025。V. Buterin、V. Griffith，Casper the Friendly Finality Gadget（arXiv 1710.09437，2017）；V. Buterin 等，Combining GHOST and Casper（arXiv 2003.03052，2020）。以太坊共识规范（github.com/ethereum/consensus-specs：phase0 与 electra 的 beacon-chain.md），ethereum.org 的权益证明、合并、Pectra、单时隙最终性和 Glamsterdam 页面，以太坊基金会博客（Pectra 2025 年 4 月 23 日、Fusaka 2025 年 11 月 6 日公告），EIP-1559、EIP-7251、EIP-7732、EIP-7782。剑桥大学贾奇商学院：2025 年 4 月 28 日比特币挖矿报告、2026 年 7 月 10 日以太坊气候足迹报告；The Energy Mag 2026 年 7 月 25 日报道；Decrypt 2022 年 9 月 15 日关于 CCRI 报告的报道。FBI IC3 公告 I-022625-PSA（2025 年 2 月 26 日）。BIP-360（github.com/bitcoin/bips）。实测数字：blockchain.com、Blockscout、mempool.space、ETHBEAT 和公共以太坊节点，均为 2026 年 12 月 2 日读取。</p><p><strong>模型。</strong>第 1 章：真 SHA-256（FIPS 180-4），块头为“序号|前一块哈希|交易|随机数”，难度为哈希开头的十六进制 0 的个数，随机数从 0 开始逐个试。第 2 章：单次 SHA-256 的默克尔树，奇数层复制最后一个。第 3 章：指数分布的块间隔（固定种子的伪随机数），每 2016 块按实际用时调整难度，上下限 4 倍；分叉率 1 − e^(−d/T)。第 4 章：中本聪的泊松近似和 Grunspan–Pérez-Marco 的负二项精确公式，以及逐块的蒙特卡洛赛跑（落后 60 块即判失败）。第 5 章：一轮投票，诚实者平分两边、坏人两边都投的最坏情况。第 6 章：Eyal–Sirer 的自私挖矿收益公式（第 8 式）与逐块模拟；攻击成本按“诚实算力每个出块间隔花一份区块奖励”计，赛跑时间用动态规划精确求期望。第 7 章：乘积恒定的兑换池，手续费 0.3%，池子 1,000 A 和 1,000 B。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
 <script src="models.js?v=1819a31b"></script>
-<script src="copy.zh.js?v=eb93fe27"></script>
-<script src="copy.en.js?v=0decaeca" onerror="void 0"></script>
+<script src="copy.zh.js?v=581a1bb9"></script>
+<script src="copy.en.js?v=4ef8f619" onerror="void 0"></script>
 <script src="app.js?v=ced4af8b"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

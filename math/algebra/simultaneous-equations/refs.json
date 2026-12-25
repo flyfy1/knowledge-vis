@@ -17,11 +17,11 @@
    "links": [
     {
      "from": null,
-     "to": "step4"
+     "to": "step1"
     },
     {
      "from": "ch4",
-     "to": "step4"
+     "to": "step2"
     }
    ]
   },

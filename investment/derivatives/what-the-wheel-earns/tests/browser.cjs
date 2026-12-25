@@ -5,11 +5,11 @@
 // overflow, empty readouts or live sentences, untouched labs that disagree with the prose, small targets, controls
 // whose children leave the control, and diagram labels that leave their SVG, overlap or render below 11 px. Drives the
 // step buttons and radios and writes screenshots to SHOT_DIR.
-// Run: NODE_PATH=/Users/songyy/fast/integ-life/integ-games/node_modules node investment/derivatives/what-the-wheel-earns/tests/browser.cjs
+// Run: NODE_PATH=~/fast/integ-life/integ-games/node_modules node investment/derivatives/what-the-wheel-earns/tests/browser.cjs
 const fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const BASE = (process.env.BASE_URL || 'http://127.0.0.1:18893/').replace(/\/?$/, '/'), rel = 'investment/derivatives/what-the-wheel-earns/';
-const shots = process.env.SHOT_DIR || '/Users/songyy/fast/knowledge-vis/.agent/investment-move/writer/shots';
+const shots = process.env.SHOT_DIR || path.join(__dirname, '../../../../.agent/investment-move/writer/shots');
 let fails = 0; const fail = m => { fails++; console.error('FAIL ' + m); };
 (async () => {
   fs.mkdirSync(shots, { recursive: true });

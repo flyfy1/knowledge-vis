@@ -94,6 +94,14 @@
    "from": "how-hybrid-attention-remembers",
    "links": [
     {
+     "from": "ch1",
+     "to": "step0"
+    },
+    {
+     "from": "ch2",
+     "to": "step2"
+    },
+    {
      "from": null,
      "to": "step0"
     }

@@ -193,8 +193,8 @@ const STR = {
     "site.bl.2": "<a href=\"../electromagnetic-induction/\">电磁感应 · 磁通量一变，电压就来</a>：<a href=\"../electromagnetic-induction/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页「公式与方向」</a>",
     "site.bl.3": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch1\">该文第 1 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>",
     "site.bl.4": "<a href=\"../../modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../modern/why-fusion-is-hard/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页「半径」</a>；<a href=\"../../modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>",
-    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页「半径」</a>",
-    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页「半径」</a>",
+    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step8\">本页「问答」</a>",
+    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch7\">该文第 7 章</a> → <a href=\"#step8\">本页「问答」</a>",
     "site.bl.7": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页「公式与方向」</a>"
   },
   en: {
@@ -389,8 +389,8 @@ const STR = {
     "site.bl.2": "<a href=\"../electromagnetic-induction/\">Electromagnetic Induction · Change the Flux, Get a Voltage</a>: <a href=\"../electromagnetic-induction/#step5\">its step 5</a> → <a href=\"#step0\">this page’s “Direction”</a>",
     "site.bl.3": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch1\">its chapter 1</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>",
     "site.bl.4": "<a href=\"../../modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../modern/why-fusion-is-hard/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page’s “Radius”</a>; <a href=\"../../modern/why-fusion-is-hard/#ch11\">its chapter 11</a>",
-    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page’s “Radius”</a>",
-    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page’s “Radius”</a>",
+    "site.bl.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step8\">this page’s “Q&A”</a>",
+    "site.bl.6": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch7\">its chapter 7</a> → <a href=\"#step8\">this page’s “Q&A”</a>",
     "site.bl.7": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page’s “Direction”</a>"
   }
 };

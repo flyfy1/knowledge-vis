@@ -258,7 +258,7 @@ c1: Treat pages as nodes and links as arrows, and PageRank is the λ = 1 eigenve
 c2h: Vibration modes: eigenfrequencies
 c2: In the vibration equations of bridges and buildings, eigenvectors are the **mode shapes** (relative sway of each part) and eigenvalues give the **natural frequencies**. Resonance avoidance and seismic design are, at bottom, eigenvalue problems.
 c3h: Stability: back to the unit circle
-c3: A discrete system x ← Ax is stable ⟺ every eigenvalue satisfies |λ| < 1 — the same sentence as the Z-Transform page’s “poles inside the unit circle”: the system matrix’s eigenvalues ARE the poles. Link: <a class="fourier-link" href="../../../signal/transforms/z-transform/#step3">The Z-Transform</a>.
+c3: A discrete system x ← Ax is stable ⟺ every eigenvalue satisfies |λ| < 1 — the same sentence as the Z-Transform page’s “poles inside the unit circle”: the system matrix’s eigenvalues ARE the poles. Link: <a class="fourier-link" href="../../../signal/transforms/z-transform/#step4">The Z-Transform</a>.
 s6fin: From the circle-squeezing machine to Google’s ranking, there is only one question in between: **“which direction refuses to be turned?”** Eigenvectors are a matrix’s skeleton — once you see the skeleton, stretching, rotation, vibration, the shape of data and the steady state of a network are all the same story told in different accents.
 s6lkGd: The canyon itself: the condition number sets the zig-zag →
 s6lkKal: Covariance’s principal directions: Kalman’s 2-D step →

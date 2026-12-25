@@ -73,7 +73,7 @@
    "links": [
     {
      "from": "ch2",
-     "to": "step2"
+     "to": "step1"
     }
    ]
   },
@@ -91,7 +91,7 @@
    "links": [
     {
      "from": "ch5",
-     "to": "step2"
+     "to": "step1"
     }
    ]
   },

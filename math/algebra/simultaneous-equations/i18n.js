@@ -101,7 +101,7 @@ const STR = {
     "site.crumb.sub": "代数与函数",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">该文第 1 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.2": "<a href=\"../../calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：→ <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../calculus/the-best-under-constraints/#ch4\">该文第 4 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.2": "<a href=\"../../calculus/the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../calculus/the-best-under-constraints/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.3": "<a href=\"../../linear-algebra/linear-transform/\">线性变换（线性映射）：矩阵、行列式与算例</a>：<a href=\"../../linear-algebra/linear-transform/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
@@ -204,7 +204,7 @@ const STR = {
     "site.crumb.sub": "Algebra & Functions",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch1\">its chapter 1</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.2": "<a href=\"../../calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: → <a href=\"#step4\">this page step 4</a>; <a href=\"../../calculus/the-best-under-constraints/#ch4\">its chapter 4</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.2": "<a href=\"../../calculus/the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../calculus/the-best-under-constraints/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.3": "<a href=\"../../linear-algebra/linear-transform/\">Linear Map (Linear Transformation): Matrix and Examples</a>: <a href=\"../../linear-algebra/linear-transform/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };

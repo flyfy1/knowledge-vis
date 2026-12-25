@@ -20,12 +20,12 @@
   {
    "from": "ch1.p4",
    "to": "electric-fields",
-   "anchor": "step1"
+   "anchor": "step0"
   },
   {
    "from": "ch2.p1",
    "to": "simple-circuits",
-   "anchor": "step3"
+   "anchor": "step1"
   },
   {
    "from": "ch2.p4",

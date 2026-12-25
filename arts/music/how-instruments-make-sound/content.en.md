@@ -376,7 +376,7 @@ A string's partials stand at 1, 2, 3, 4, and the ear hears them as one note. A r
 
 Ask people to hum along with a piano note: easy. Ask ten people to hum along with a snare drum and you may get ten notes.
 
-A string is a line and can divide only into lengths. A skin is a surface. It can divide by circles, by lines across, or both at once, and each way has its own speed. The drumhead in [[sound-vibration#step2|Sound Begins with Vibration]] has just one simple motion. Strike a real one and many start together.
+A string is a line and can divide only into lengths. A skin is a surface. It can divide by circles, by lines across, or both at once, and each way has its own speed. The drumhead in [[sound-vibration#step0|Sound Begins with Vibration]] has just one simple motion. Strike a real one and many start together.
 
 ::: diagram dg-modes keys=dg.modes
 cap: Figure 8: The six slowest ways an ideal round skin can move. Gold and cyan areas move in opposite directions, and the lines between them stay still. Each number is the speed compared with the first, computed by this page from the zeros of Bessel functions.

@@ -44,6 +44,10 @@
    "from": "how-hybrid-attention-remembers",
    "links": [
     {
+     "from": "ch3",
+     "to": "step1"
+    },
+    {
      "from": null,
      "to": "step1"
     }
@@ -125,7 +129,7 @@
    "links": [
     {
      "from": "ch3",
-     "to": "step1"
+     "to": "step0"
     }
    ]
   }

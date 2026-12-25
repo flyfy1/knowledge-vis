@@ -130,6 +130,15 @@
    ]
   },
   {
+   "from": "mechanism-design",
+   "links": [
+    {
+     "from": null,
+     "to": "ch11"
+    }
+   ]
+  },
+  {
    "from": "prisoners-dilemma",
    "links": [
     {
@@ -231,7 +240,6 @@
  "related": [
   "game-theory",
   "how-small-choices-become-big-patterns",
-  "mechanism-design",
   "logistic-growth"
  ],
  "bindings": [

@@ -21,13 +21,24 @@ import publish_filter  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ORIGIN = 'https://knowledge.integ.life'
-PI_HOST = 'songyy-pi'
-PI_DIR = '/home/songyy/projects/visual-site'
+PI_DIR = 'projects/visual-site'  # under the home directory of the account that ssh logs in to
+HOST_FILE = pathlib.Path.home() / '.config' / 'knowledge-vis' / 'deploy-host'
 # Files that tell a visitor, a crawler or the offline worker about new addresses (rsync patterns; a leading / means
 # the site root). They are copied last, so a new page is never announced before its scripts and styles are there.
 ANNOUNCING = ('*.html', '/sitemap.xml', '/offline-pages.json', '/pages.config.js', '/home-data.js',
               '/site-nav-data.js', '/llms.txt', '/pagefind/pagefind-entry.json', '/analytics-release.json')
 LAST = ('/sw.mjs', '/offline-pack.json')
+
+def deploy_host():
+    """The ssh alias of the web server: KG_DEPLOY_HOST, else the one line in HOST_FILE. It is not written in the
+    repository, because the alias names an account."""
+    host = os.environ.get('KG_DEPLOY_HOST', '').strip()
+    if not host and HOST_FILE.is_file():
+        host = HOST_FILE.read_text().strip()
+    if not re.fullmatch(r'[A-Za-z0-9][A-Za-z0-9._@-]*', host):
+        raise SystemExit('No deploy host: set KG_DEPLOY_HOST, or write the ssh alias of the web server as the only line of '
+                         + str(HOST_FILE) + '. Nothing was published.')
+    return host
 
 def run(*args, **kwargs):
     return subprocess.run(args, cwd=ROOT, check=True, **kwargs)
@@ -238,6 +249,7 @@ def main():
     if sys.argv[1:] == ['--check']:
         return full_checks(output('git', 'rev-parse', 'HEAD'))
     everything = '--indexnow-all' in sys.argv[1:]
+    host = deploy_host()  # first, so that a missing one stops everything before the checks
     if output('git', 'status', '--porcelain', '--untracked-files=no'):
         raise SystemExit('Commit tracked changes before publishing.')
     run('git', 'fetch', 'origin', 'main')
@@ -263,10 +275,10 @@ def main():
         run(sys.executable, 'tests/publish-package.py', directory)
         # Preserve independently managed assets: no --delete. Old copies of internal files (from before they were
         # excluded) are removed by the same rules as the package instead (scripts/publish_filter.py).
-        for command in copy_passes(directory, PI_HOST + ':' + PI_DIR):
+        for command in copy_passes(directory, host + ':' + PI_DIR):
             run(*command)
         with open(ROOT / 'scripts' / 'publish_filter.py', 'rb') as rules:
-            run('ssh', PI_HOST, 'python3', '-', PI_DIR, '--apply', stdin=rules, stdout=subprocess.DEVNULL)
+            run('ssh', host, 'python3', '-', PI_DIR, '--apply', stdin=rules, stdout=subprocess.DEVNULL)
         print('Published knowledge.integ.life at ' + revision)
         indexnow(directory, previous, everything)
 

@@ -130,6 +130,15 @@
    ]
   },
   {
+   "from": "memory-attention",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "signal-detection",
    "links": [
     {
@@ -140,7 +149,6 @@
   }
  ],
  "related": [
-  "memory-attention",
   "eye-vision"
  ],
  "bindings": [

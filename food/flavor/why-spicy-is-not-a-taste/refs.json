@@ -75,6 +75,15 @@
  ],
  "backlinks": [
   {
+   "from": "action-potential",
+   "links": [
+    {
+     "from": null,
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "why-onions-make-you-cry",
    "links": [
     {
@@ -157,7 +166,6 @@
   }
  ],
  "related": [
-  "action-potential",
   "neuroscience-basics",
   "signal-detection",
   "what-makes-people-happy",

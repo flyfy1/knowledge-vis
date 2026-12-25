@@ -198,7 +198,7 @@
    "from": "probability-distribution",
    "links": [
     {
-     "from": null,
+     "from": "step2",
      "to": "ch4"
     }
    ]

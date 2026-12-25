@@ -60,7 +60,7 @@ speech or independent learning outcomes.
 - Implementation commit: `295e8349` (`Clarify LTI audio fallback`).
 - Provenance commit: `7000e70c` (`Refresh LTI fallback provenance`); pushed to `origin/main`
   without force-push. The remote `main` tip is `7000e70c` at the time of deployment.
-- Deployment target: `songyy-pi:~/projects/visual-site/`, served by the active
+- Deployment target: `HOST:~/projects/visual-site/`, served by the active
   `visual-site.service`. An explicit, no-`--delete` rsync transferred only
   `lti/index.html`, `lti/app.js`, `lti/audio.js`, `lti/audio-model.js`, `lti/i18n.js` and
   `lti/style.css`. Local and remote SHA-256 values matched for all six files.

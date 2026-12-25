@@ -407,8 +407,8 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../reasoning/what-is-newcombs-paradox/\">纽科姆悖论：拿一个盒子，还是两个都拿？</a>：<a href=\"../../reasoning/what-is-newcombs-paradox/#ch11\">该文第 11 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.6": "<a href=\"../../../physics/mechanics/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>：<a href=\"../../../physics/mechanics/mechanical-energy/#step5\">该课第 5 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.7": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../../psychology/decision/why-we-choose-badly/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.8": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">该课第 1 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.8": "<a href=\"../../../psychology/ethics/ethics-decisions/\">伦理决策 · 把取舍说清楚</a>：<a href=\"../../../psychology/ethics/ethics-decisions/#step0\">该课第 0 步</a> → <a href=\"#ch2\">本页第 2 章</a>、<a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.9": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">该课第 1 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/ethics-decisions/\">伦理决策 · 把取舍说清楚</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>"
 };

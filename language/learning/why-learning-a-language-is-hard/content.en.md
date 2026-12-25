@@ -82,7 +82,7 @@ Nothing is wrong with your ear. It has learned to ignore differences that don't 
 
 Some people can't tell *right* from *light*. Others hear the four Mandarin syllables mā, má, mǎ, mà as one. Babies start out able to hear most such contrasts, and by about their first birthday are keeping mainly the useful ones ([[how-children-learn-to-talk#ch2|How Children Learn to Talk, chapter 2]]; on what counts as “the same sound”, see [[phonemes#step1|Phonemes]]).
 
-What separates r from l? Your mouth works like a few joined bottles and makes some frequencies ring louder. These are **formants**, numbered from the bottom up (see [[vowel-space#step1|Vowel Space]]). English r and l differ mostly in the third: r starts low, l starts high.
+What separates r from l? Your mouth works like a few joined bottles and makes some frequencies ring louder. These are **formants**, numbered from the bottom up (see [[vowel-space#step0|Vowel Space]]). English r and l differ mostly in the third: r starts low, l starts high.
 
 ::: diagram dg-tracks keys=dg.tracks
 cap: Figure 3. The two ends of a synthetic series from ra to la (to scale). The first two formants are identical; only the start of the third differs. Frequencies from Ingvalson and colleagues, 2012.

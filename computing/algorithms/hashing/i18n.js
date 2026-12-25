@@ -117,7 +117,7 @@ const STR = {
     "site.bl.8": "<a href=\"../../systems/rsa-encryption/\">RSA 公钥加密 · 乘起来容易，拆开来难</a>：<a href=\"../../systems/rsa-encryption/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.9": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../systems/switches-that-compute/#ch11\">该文第 11 章</a>",
     "site.bl.10": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">稳定币、数字人民币和“新钱”</a>：<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch3\">该文第 3 章</a>",
-    "site.bl.11": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.11": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.12": "<a href=\"../../../probability/basics/why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../../../probability/basics/why-probability-fools-us/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
@@ -237,7 +237,7 @@ const STR = {
     "site.bl.8": "<a href=\"../../systems/rsa-encryption/\">RSA Public-Key Encryption · Easy to Multiply, Hard to Split</a>: <a href=\"../../systems/rsa-encryption/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.9": "<a href=\"../../systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../systems/switches-that-compute/#ch11\">its chapter 11</a>",
     "site.bl.10": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">Stablecoins, CBDCs and New Kinds of Money</a>: <a href=\"../../../economics/money/what-makes-a-stablecoin-stable/#ch3\">its chapter 3</a>",
-    "site.bl.11": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.11": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.12": "<a href=\"../../../probability/basics/why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../../../probability/basics/why-probability-fools-us/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };

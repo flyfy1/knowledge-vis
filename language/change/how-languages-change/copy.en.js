@@ -180,7 +180,7 @@ window.ESSAY_COPY.en = {
   "ch5.title": "Do new forms win because they are better, or by luck?",
   "toc.ch5": "Preference or luck",
   "ch5.law": "Copying alone makes proportions wander at random, and a random walk that hits the bottom is the end of a form. So winning does not prove that a form is better. First ask whether luck could have done it.",
-  "ch5.p1": "Biologists met this problem long ago. A gene may become common because it helps, or because its carriers happened to leave more offspring. The second is called drift, and <a href=\"../../../biology/ecology/natural-selection/#step2\">the natural selection lesson</a> shows both. In language, reproduction is speech: each time somebody picks up a form, it has one more descendant.",
+  "ch5.p1": "Biologists met this problem long ago. A gene may become common because it helps, or because its carriers happened to leave more offspring. The second is called drift, and <a href=\"../../../biology/ecology/natural-selection/#step4\">the natural selection lesson</a> shows both. In language, reproduction is speech: each time somebody picks up a form, it has one more descendant.",
   "ch5.p2": "The model is chapter 4's, run in 200 separate communities at once. Each has 60 people, 3 of whom start with the new form.",
   "ch5.model.title": "200 communities, each on its own path",
   "ch5.model.how": "Each thin line is the share of the new form in one community (24 are drawn). Start with r = 1.00: nobody prefers anything, and still some communities switch completely. Then move r to 1.10, and make the communities larger or smaller.",

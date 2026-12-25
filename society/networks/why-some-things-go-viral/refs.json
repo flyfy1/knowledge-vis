@@ -109,6 +109,15 @@
    ]
   },
   {
+   "from": "public-health",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-search-engines-rank-pages",
    "links": [
     {
@@ -194,7 +203,6 @@
   }
  ],
  "related": [
-  "public-health",
   "how-a-reactor-stays-critical",
   "why-markets-go-mad",
   "how-we-know-what-causes-what"

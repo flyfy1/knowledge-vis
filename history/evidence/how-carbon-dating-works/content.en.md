@@ -95,7 +95,7 @@ Cosmic rays keep making carbon-14 high in the air. It turns into carbon dioxide,
 
 Carbon-14 is short-lived and the Earth is very old, so it should all have gone long ago. It is still here because something keeps topping it up.
 
-Cosmic rays strike the upper air and knock out neutrons. A neutron hits a nitrogen atom and turns it into carbon-14 (why the extra neutrons make a nucleus unstable is explained in [[atomic-structure]]). The carbon-14 soon joins with oxygen to make carbon dioxide, mixes with the ordinary kind, is taken up by plants and eaten by animals, and most of it ends up dissolved in the sea ([[carbon-cycle#step2|how carbon moves between its stores]]).
+Cosmic rays strike the upper air and knock out neutrons. A neutron hits a nitrogen atom and turns it into carbon-14 (why the extra neutrons make a nucleus unstable is explained in [[atomic-structure]]). The carbon-14 soon joins with oxygen to make carbon dioxide, mixes with the ordinary kind, is taken up by plants and eaten by animals, and most of it ends up dissolved in the sea ([[carbon-cycle#step0|how carbon moves between its stores]]).
 
 ::: diagram dg-make keys=dg.make
 cap: Figure 3. The life of carbon-14: made high up, turned into carbon dioxide, taken into plants, animals and the sea. After death its atoms turn back into nitrogen one by one.

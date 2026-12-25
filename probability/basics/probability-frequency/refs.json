@@ -10,6 +10,24 @@
  ],
  "backlinks": [
   {
+   "from": "which-way-reactions-go",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "what-a-neural-network-is",
+   "links": [
+    {
+     "from": null,
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "what-quantum-computers-do",
    "links": [
     {
@@ -23,6 +41,15 @@
    "links": [
     {
      "from": "ch6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch1",
      "to": "step1"
     }
    ]
@@ -95,6 +122,15 @@
     {
      "from": "step8",
      "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step0"
     }
    ]
   }

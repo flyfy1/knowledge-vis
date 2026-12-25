@@ -85,6 +85,15 @@
  ],
  "backlinks": [
   {
+   "from": "public-health",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
    "from": "membrane-transport",
    "links": [
     {
@@ -152,8 +161,7 @@
   "pressure",
   "enzymes",
   "carbon-cycle",
-  "density",
-  "public-health"
+  "density"
  ],
  "bindings": [
   "ch1.food",

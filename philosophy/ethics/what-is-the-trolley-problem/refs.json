@@ -113,6 +113,19 @@
    ]
   },
   {
+   "from": "ethics-decisions",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch2"
+    },
+    {
+     "from": "step0",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "veil-of-ignorance",
    "links": [
     {
@@ -123,7 +136,6 @@
   }
  ],
  "related": [
-  "ethics-decisions",
   "expected-value"
  ],
  "bindings": [

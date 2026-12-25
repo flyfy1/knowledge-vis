@@ -60,7 +60,7 @@ go: rocket goes
 
 A common mistake is to think that the exhaust pushes against the air. If that were so, a rocket would be useless in space. In fact air only gets in the way. The pressure outside the nozzle cancels part of the thrust, so the same engine pushes harder in a vacuum (Chapter 6). It is a plane’s jet engine that needs air, because it takes in outside air and speeds it up backwards ([[why-planes-fly#ch8|Why planes fly, Chapter 8]]).
 
-How, then, does a rocket burn anything without oxygen? It brings its own. The [[combustion-triangle#step3|oxidiser that burning needs]] rides in a second tank, often as liquid oxygen. That is one reason rockets are so heavy.
+How, then, does a rocket burn anything without oxygen? It brings its own. The [[combustion-triangle#step0|oxidiser that burning needs]] rides in a second tank, often as liquid oxygen. That is one reason rockets are so heavy.
 
 Does it matter whether you throw everything in one go or in many small pieces? Try it.
 
@@ -400,7 +400,7 @@ say.line: It goes from {a} km/s to {b}, coasts uphill, and arrives with only <em
 
 Geostationary orbit, 35,786 kilometres up and in step with the Earth’s rotation, takes {=ch7.d1} plus {=ch7.d2}, a total of {=ch7.sum} km/s, and {=ch7.hr} hours of travel. Even a hydrogen upper stage has to burn {=ch7.fuel}% of the mass that reached low orbit. That is why the same rocket delivers much less to a high orbit. The Long March 5 can take 25 tonnes to low orbit but 14 to a geostationary transfer orbit (first burn only; the satellite does the second itself).
 
-One result looks backwards. Both burns speed the craft up, yet it ends up slower, going from {=ch7.v1} to {=ch7.v2} km/s. The added energy, and some of the original kinetic energy too, went into the climb. Where the craft is fast and where it is slow along the way follows [[kepler-orbits#step2|Kepler’s second law]].
+One result looks backwards. Both burns speed the craft up, yet it ends up slower, going from {=ch7.v1} to {=ch7.v2} km/s. The added energy, and some of the original kinetic energy too, went into the climb. Where the craft is fast and where it is slow along the way follows [[kepler-orbits#step1|Kepler’s second law]].
 
 The first burn for the Moon is not much bigger than the one for geostationary orbit. At the height where Apollo 11’s second burn ended, 321 kilometres, the model says a craft needs {=ch7.tli} km/s to reach the Moon’s distance. The flight report’s measured speed is 10.84 km/s. They are almost the same, and nothing was tuned for this test. The window is narrow: at that height, {=ch7.half} km/s gets you only half-way to the Moon, and {=ch7.esc} leaves the Earth for good.
 
