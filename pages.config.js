@@ -146,7 +146,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   "food": [
     { id: "flavor", name: { zh: "味道从哪来", en: "Where Flavor Comes From" } },
     { id: "cooking", name: { zh: "烹饪的物理", en: "The Physics of Cooking" } },
-    { id: "drinks", name: { zh: "饮品", en: "Drinks" } }
+    { id: "drinks", name: { zh: "饮品", en: "Drinks" } },
+    { id: "keeping", name: { zh: "保存", en: "Keeping Food" } }
   ],
   "society": [
     { id: "civics", name: { zh: "投票与规则", en: "Voting & Rules" } },
@@ -507,6 +508,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-the-tower-of-pisa-leans",
   "why-soda-fizzes",
   "how-braille-works",
+  "why-food-goes-bad",
   "scarcity-moves"
 ];
 
@@ -3311,6 +3313,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "辣不是味道，是辣椒素骗了嘴里感觉烫的神经。从辣椒素、史高维尔辣度单位讲到花椒的麻、喝牛奶管不管用、能不能越吃越能吃，以及吃辣对身体好不好。", en: "Spicy is not a taste: capsaicin tricks nerves that sense heat. What Scoville units measure, whether milk helps, and if tolerance can be built." },
     tags: [{ zh: "风味", en: "Flavor" }, { zh: "食品科学", en: "Food Science" }, { zh: "感觉", en: "Senses" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "flavor", stage: "senior", status: "live", path: "food/flavor/why-spicy-is-not-a-taste/", created: "2026-12-23"
+  },
+  {
+    slug: "why-food-goes-bad",
+    title: { zh: "食物为什么会变质，保质期说的又是什么", en: "Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does" },
+    desc: { zh: "冰箱没有杀菌，只是把细菌按了慢放。这篇讲清腐败和食物中毒是两件事、温度怎么决定细菌长多快、盐糖酸和干燥在拦什么、冷冻停住了什么，以及各国的保质期和「此日期前食用」分别是什么意思，带四个可以拖动的模型。", en: "A fridge kills nothing; it only slows microbes down. Spoilage versus food poisoning, how temperature sets growth rate, what salt, sugar, acid and drying take away, what freezing pauses, and what best before and use by mean in the UK, EU, US and China. Four models you can drag." },
+    tags: [{ zh: "食品安全", en: "Food safety" }, { zh: "保存", en: "Food preservation" }, { zh: "微生物", en: "Microbes" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "keeping", stage: "senior", status: "live", path: "food/keeping/why-food-goes-bad/", created: "2026-12-24"
   },
   {
     slug: "how-the-immune-system-decides",

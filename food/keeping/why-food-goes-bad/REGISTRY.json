@@ -29,7 +29,7 @@
       },
       "aliases": {
         "zh": ["食物变质的原因", "食物坏了是什么意思", "腐败菌和致病菌", "为什么食物中毒闻不出来"],
-        "en": ["why does food spoil", "spoilage bacteria vs pathogens", "does spoiled food make you sick", "can you smell food poisoning"]
+        "en": ["spoilage bacteria vs pathogens", "can you smell food poisoning"]
       },
       "relatedPages": ["how-bacteria-beat-antibiotics", "enzymes", "why-fermented-tofu-tastes-good"]
     },
@@ -99,7 +99,7 @@
       },
       "aliases": {
         "zh": ["室温下细菌长得多快"],
-        "en": ["bacteria growth at room temperature", "bacteria in leftover rice"]
+        "en": ["bacteria growth at room temperature"]
       },
       "relatedPages": ["why-cooking-times-vary", "how-a-heat-pump-moves-heat"]
     },
