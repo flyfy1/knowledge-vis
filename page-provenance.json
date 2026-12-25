@@ -7329,8 +7329,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-canal-locks-work-20261225",
       "kind": "original",
-      "sourceRevision": "20207ec6190f4e7b3d27eeb1ac060444bd24414c",
-      "previousSourceRevision": "26cf81a735f3336fdcfe0dd3fe7d1ddde558f41a",
+      "sourceRevision": "aa04198b7ff3c053cc6b4430328605e5e84d716e",
+      "previousSourceRevision": "20207ec6190f4e7b3d27eeb1ac060444bd24414c",
       "scope": {
         "zh": "整篇长文从零编写：船为什么会跟着水一起升？；过一次闸要用多少水？船大是不是更费水？；船闸是谁发明的？；船闸的门为什么是人字形，尖头朝着高水？；水是怎么放进去的，为什么不会把船晃翻？；巴拿马和三峡的船闸，为什么要分好几级？；省水池能省下多少水？；巴拿马运河为什么会缺水？；能不能不用水，直接把船吊上去？；现在还有哪些事没有定论？（截至 2026 年 12 月）；站在船闸边，能看出什么？",
         "en": "Whole essay written from scratch: Why does the ship rise with the water?; How much water does one passage use, and does a bigger ship use more?; Who invented the canal lock?; Why are lock gates V-shaped, and why do they point upstream?; How is the water let in without tossing the ship about?; How does the Panama Canal work step by step, and why have steps at all?; How much water do water-saving basins save?; Why does the Panama Canal run short of water?; Can you lift a ship without using up the water?; What is still open? (as of December 2026); What can you see for yourself beside a lock?"
@@ -7344,8 +7344,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-roman-aqueducts-worked-20261225",
       "kind": "original",
-      "sourceRevision": "df04b44ed3c9ed5a6ff6f7ba82af05b03c157d90",
-      "previousSourceRevision": "4dac493b2ff22f3538d3ddd21e4fab7481e9de9d",
+      "sourceRevision": "00dd7082d600f1813aa9b4c39a020669ce2db861",
+      "previousSourceRevision": "df04b44ed3c9ed5a6ff6f7ba82af05b03c157d90",
       "scope": {
         "zh": "整篇长文从零编写：没有水泵，水怎么走几十公里？；坡度要多小，才刚刚好？；没有激光，怎么量这么小的坡？；为什么大部分水渠在地下？；什么时候才需要拱桥？；水能往上走吗？；一天能送多少水？；水垢怎样慢慢堵住水渠？；铅管让罗马人中毒了吗？；截至 2026 年 12 月，还有什么在争？；今天哪里还能看到，还在用吗？",
         "en": "Whole essay written from scratch: How can water travel dozens of kilometres without a pump?; How steep is just steep enough?; How do you measure so small a slope without a laser?; Why is most of an aqueduct underground?; When do you need arches?; Can water flow uphill?; How much water came in a day?; How does limescale slowly choke a channel?; Did lead pipes poison the Romans?; What is still argued about? (as of December 2026); Where can you see one today, and are any still working?"
