@@ -38,7 +38,7 @@
     return gz;
   };
   // Compressed text has a name of its own, so a worker from before the source pack never takes it for the file itself.
-  const entry = async (cache, h) => (await cache.match(AT + h)) || cache.match(AT + h + '.gz');
+  const inStore = async (cache, h) => (await cache.match(AT + h)) || cache.match(AT + h + '.gz');
   const drop = (cache, h) => Promise.all([cache.delete(AT + h), cache.delete(AT + h + '.gz')]);
 
   // phase: idle, ask (mobile data), list, load, wait (no network), check, done, missing, space, paused, old (unsupported
@@ -214,7 +214,7 @@
     set({phase: 'check', files: 0, total: list.length});
     const lane = async () => {
       while (list.length && !halted()) {
-        const f = list.pop(), r = have.has(f.h) ? await entry(cache, f.h) : null;
+        const f = list.pop(), r = have.has(f.h) ? await inStore(cache, f.h) : null;
         if (!r || (await hash(await bytesOf(r).catch(() => new ArrayBuffer(0)))) !== f.h) { bad.push(f); if (r) await drop(cache, f.h); }
         set({files: ++n}, true);
       }
