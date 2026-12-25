@@ -50,7 +50,7 @@
         "zh": "共振、频率响应与稳态边界说明",
         "en": "Resonance, frequency response and steady-state boundaries"
       },
-      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to how-noise-cancelling-works added by a Claude Code registrar session on 2026-12-23 (commit 8de1e78a7); one sentence that links to how-buildings-survive-earthquakes added by a Claude Code registrar session on 2026-12-24 (commit 85bd1ec79); one sentence that links to how-vinyl-records-work added by a Claude Code registrar session on 2026-12-25 (commit c0b0f9605)",
+      "originalAuthorship": "not asserted; prior contributions retained; one sentence that links to how-noise-cancelling-works added by a Claude Code registrar session on 2026-12-23 (commit 8de1e78a7); one sentence that links to how-buildings-survive-earthquakes added by a Claude Code registrar session on 2026-12-24 (commit 85bd1ec79); one sentence that links to how-vinyl-records-work added by a Claude Code registrar session on 2026-12-25 (commit c0b0f9605); symbols, the chord derivation and worked numbers added by a Claude Code session on 2026-12-25 and reviewed by a separate one (commit c05b565c6)",
       "path": "signal/systems/frequency-response/index.html",
       "previousSourceRevision": "fb580dc3de868b48a73a6dc1d2333c8e6bea5103",
       "provenanceEvidence": "specs/reviews/frequency-response-search-rewrite-20261223.md",
@@ -1312,25 +1312,27 @@
       "developer": "Claude Code",
       "edition": "claude-code-laplace-20261109",
       "kind": "original",
-      "sourceRevision": "ddca6c23bd02aca24455b2e35098bffb6e17318a",
+      "sourceRevision": "8fe0643a626831ae94f8d6863ddfedbc5916b5e7",
       "scope": {
         "zh": "整课由 claude-opus-5-5 从零编写，是原版《拉普拉斯与 ROC · 给频率配一个寿命》的平行版本",
         "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Laplace Transform & ROC · Giving Frequencies a Lifespan"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/laplace/index.html"
+      "path": "variants/claude-code/laplace/index.html",
+      "previousSourceRevision": "ddca6c23bd02aca24455b2e35098bffb6e17318a"
     },
     "cc-z-transform": {
       "developer": "Claude Code",
       "edition": "claude-code-z-transform-20261109",
       "kind": "original",
-      "sourceRevision": "ddca6c23bd02aca24455b2e35098bffb6e17318a",
+      "sourceRevision": "c3bc6f29061390e2b65f84959c8af72de666dbb8",
       "scope": {
         "zh": "整课由 claude-opus-5-5 从零编写，是原版《Z 变换 · 把 s 平面卷成单位圆》的平行版本",
         "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson The Z-Transform · Rolling the s-Plane into the Unit Circle"
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/z-transform/index.html"
+      "path": "variants/claude-code/z-transform/index.html",
+      "previousSourceRevision": "ddca6c23bd02aca24455b2e35098bffb6e17318a"
     },
     "cc-fourier": {
       "developer": "Claude Code",
@@ -2795,8 +2797,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-chips-are-hard-20261118",
       "kind": "original",
-      "sourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
-      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7",
+      "sourceRevision": "4f85e7be90cf41679f92f199cc033c577f20b8af",
+      "previousSourceRevision": "355eeab40801c8129fee0cbc5e6141c28dae5b6b",
       "scope": {
         "zh": "整篇长文从零编写：硅什么时候导电、pn 结、晶体管与亚阈值摆幅、登纳德缩放的终结、光刻分辨率、EUV、“3 纳米”的含义、FinFET 与全环绕栅、导线与 RC 延迟、良率与成本、截至 2026 年 11 月的前沿、怎么读芯片新闻",
         "en": "Whole essay written from scratch: when silicon conducts, the pn junction, the transistor and subthreshold swing, the end of Dennard scaling, lithographic resolution, EUV, what “3 nm” means, FinFET and gate-all-around, wires and RC delay, yield and cost, the frontier as of November 2026, how to read chip news"
@@ -2822,7 +2824,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-batteries-hold-so-little-20261118",
       "kind": "original",
-      "sourceRevision": "ca7197ff999a1d4336ea992a8f8375d9fc2c58bf",
+      "sourceRevision": "cbc38d84d1890b2aa48af8ed8aad249f6252d312",
       "scope": {
         "zh": "整篇长文从零编写：半反应与电池电压、为什么是锂与电芯里不干活的质量、电压曲线、固相扩散、快充为什么最后 20% 慢、热失控、衰老、成本学习曲线、截至 2026 年 11 月的前沿、读电池新闻的问题",
         "en": "Whole essay written from scratch: half-reactions and cell voltage, why lithium and the mass in a cell that does no work, voltage curves, solid-state diffusion, why the last 20% of a fast charge is slow, thermal runaway, ageing, the cost learning curve, the frontier as of November 2026, questions for battery news"
@@ -2830,7 +2832,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) and finished on 2026-11-18 by a Claude Code sub-agent (model not recorded); the English copy was translated by Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-fable-5-2), with the review completed and its fixes applied by a third session. See the page BRIEF.md and specs/reviews/why-batteries-hold-so-little-review-20261118.md.",
       "path": "chemistry/reactions/why-batteries-hold-so-little/index.html",
       "originalSourceRevision": "b60bb4cd9adf165d65fff2e0fc616b4a2d0a2b59",
-      "previousSourceRevision": "3a4bbfb6a0d201c57955cc86febd79e3d70229e7"
+      "previousSourceRevision": "ca7197ff999a1d4336ea992a8f8375d9fc2c58bf"
     },
     "why-one-rate-moves-everything": {
       "developer": "Claude Code",
@@ -2850,7 +2852,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-atoms-stick-together-20261118",
       "kind": "original",
-      "sourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248",
+      "sourceRevision": "43e5d65f6a791afbfe72ee3ac5da1cca4ff81be2",
       "scope": {
         "zh": "整篇长文从零编写：箱中粒子与动能、H₂⁺ 化学键、往轨道里填电子与休克尔方法、从共价到离子与马德隆常数、能带、分子形状、分子间的弱力与分子动力学、结构决定性质、蛋白质折叠、2026 年 11 月的前沿、看到一样东西时问的四件事",
         "en": "Whole essay written from scratch: a particle in a box and kinetic energy, the H₂⁺ bond, filling orbitals and the Hückel method, from covalent to ionic and the Madelung constant, energy bands, molecular shape, weak forces between molecules and molecular dynamics, structure deciding properties, protein folding, the frontier in November 2026, four questions to ask of a material"
@@ -2858,7 +2860,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-fable-5-2) directly in the Markdown site template; the English text was translated by claude-haiku-5-5; reviewed independently on 2026-11-18 by a second Claude Code instance (claude-fable-5-2). See the page BRIEF.md and specs/reviews/why-atoms-stick-together-review-20261119.md.",
       "path": "chemistry/matter/why-atoms-stick-together/index.html",
       "originalSourceRevision": "351003c0230ce2ca5f99d400317319bc1c8ca8af",
-      "previousSourceRevision": "5e8a4b158d18e24bc63150b62f0646d0de2a66c8"
+      "previousSourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248"
     },
     "what-quantum-computers-do": {
       "developer": "Claude Code",
@@ -3095,8 +3097,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-random-walks-20261202",
       "kind": "original",
-      "sourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
-      "previousSourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
+      "sourceRevision": "05925a5918f66ed60a0cdfe07e5a20d35575a1d8",
+      "previousSourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
       "scope": {
         "zh": "整篇长文从零编写：醉汉走路与平方根距离、方差相加与 √t 定律、布朗运动与扩散（爱因斯坦、佩兰、巴舍利耶）、几何布朗运动与年化波动率、真实指数的肥尾与波动率聚集、赌徒破产与首次到达、期权与 AI 扩散模型、2026 年 11 月的前沿",
         "en": "Whole essay written from scratch: the drunkard's walk and square-root distance, variances adding and the √t law, Brownian motion and diffusion (Einstein, Perrin, Bachelier), geometric Brownian motion and annualised volatility, fat tails and volatility clustering in a real index, gambler's ruin and first passage, options and AI diffusion models, the frontier in November 2026"
@@ -3410,8 +3412,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-which-way-reactions-go-20261202",
       "kind": "original",
-      "sourceRevision": "1899c13792bb9f4db0c434a7c5cbee00b25f2165",
-      "previousSourceRevision": "8163f8a028aa0fe6f0adf85f617f0f0bce8641e3",
+      "sourceRevision": "289a5aa6b4ab174489e4a224bb6cb58fec6c11e1",
+      "previousSourceRevision": "1899c13792bb9f4db0c434a7c5cbee00b25f2165",
       "scope": {
         "zh": "整篇长文从零编写：能量不是裁判；熵是在数排法；向周围借能量要付多少：玻尔兹曼因子；把总熵换成只看系统：吉布斯自由能；每种物质的那一份：化学势；Q、K 和平衡往哪边挪；多快是另一回事；把上坡的反应拖上去：耦合；合成氨：两头都不讨好；混还是不混：相分离；前沿在哪（2026 年 11 月）；收尾：看到一个反应，先问四件事",
         "en": "Whole essay written from scratch: Energy is not the judge; Entropy is counting arrangements; The cost of borrowing energy from the surroundings: the Boltzmann factor; Turning total entropy into a system-only quantity: Gibbs free energy ΔG; Each substance's share: chemical potential; Q, K and which way equilibrium shifts; How fast is a separate question; Pulling uphill reactions along: coupling; Ammonia synthesis: neither hot nor cold works; To mix or not: phase separation; Where the frontier is (November 2026); Closing: four questions to ask about any reaction"
@@ -3500,8 +3502,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-much-is-in-a-table-20261202",
       "kind": "original",
-      "sourceRevision": "592765af236a5d9ee594546ab7a0945b0dbe4d27",
-      "previousSourceRevision": "93c9f569394e2dc5ae0019e7af96fd4bfc16af26",
+      "sourceRevision": "d0373a21a3ff3a97c108d3c24b6b040b05b7a8f5",
+      "previousSourceRevision": "592765af236a5d9ee594546ab7a0945b0dbe4d27",
       "scope": {
         "zh": "整篇长文从零编写：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸：最好的低秩近似；数据的主方向；方程比未知数多的时候；给一张填不满的表补空；噪声自己也有奇异值；前沿在哪：2026 年 12 月",
         "en": "Whole essay written from scratch: Every Matrix Is a Rotation, a Stretch and a Rotation; Cut the Small Stretches: The Best Low-Rank Approximation; The Principal Directions of Data; When There Are More Equations Than Unknowns; Filling In a Table That Is Mostly Blank; Noise Has Singular Values Too; Where the Frontier Is: December 2026"
@@ -3650,8 +3652,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-the-best-under-constraints-20261202",
       "kind": "original",
-      "sourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
-      "previousSourceRevision": "323181ae6f69c7fc504e102364b1deeb5b8b87d4",
+      "sourceRevision": "f65ac0924230defbecd62364262e10c4d5d53361",
+      "previousSourceRevision": "585b481a33eec406b10f05e80a2866226632b0ae",
       "scope": {
         "zh": "整篇长文从零编写：碗和山地：为什么凸的问题好解；等高线和约束相切；不等式约束：哪条在起作用；线性规划：答案在角上；每个问题都有一个影子问题；只看一小批数据也能下山；整数一进来就难了；前沿在哪：求解器的规模、内点法、学习出来的启发式（2026）",
         "en": "Whole essay written from scratch: Bowls and hills: why convex problems are easy; Contours and tangent constraints; Inequality constraints: which ones bind; Linear programming: the answer is at a corner; Every problem has a shadow problem; Walking downhill with a small batch of data; Once the answers must be integers, it gets hard; The frontier: solver scale, interior-point methods, learned heuristics (2026)"
@@ -6927,7 +6929,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-inverted-pendulum-20261224",
       "kind": "revised",
-      "sourceRevision": "50024305e760997964389d638b9d14d65ff3db8a",
+      "sourceRevision": "d49e8fd883477679c4e5f4ee24e8e156a5517385",
       "scope": {
         "zh": "2026-12-24 由 claude-opus-5-6 并入已退役的 Claude Code 平行版（claude-opus-5-5，2026-11-09）：第 1 步的 τ = √(L/g)、翻倍时间与杆长平方根定律，第 4 步的特征方程、极点与阻尼比表，第 7 步电机极限的硬边界，以及新增的第 6 步「车也要回家」（位置回路、极点配置、非最小相位）；平行版的 model.js 改名 analysis.js 留在本页。原版七个实验与其余行文不在此列，作者未记录",
         "en": "Merged on 2026-12-24 by claude-opus-5-6 from the retired Claude Code parallel edition (claude-opus-5-5, 2026-11-09): the time constant and doubling times in step 1, the characteristic equation with the pole and damping tables in step 4, the hard motor-limit bound in step 7, and the new step 6 on the cart running away (position loop, pole placement, non-minimum phase); the parallel edition’s model.js stayed as analysis.js. The original seven labs and the rest of the prose are not covered here, and their author is not recorded"
@@ -6935,7 +6937,8 @@
       "originalAuthorship": "not asserted for the original lesson; prior contributions retained. The sections listed above were written from scratch by Claude Code (claude-opus-5-5) as a parallel edition and rewritten for this page by Claude Code (claude-opus-5-6), which recomputed every number with this page’s g = 9.8 and its own two engines; see that page’s BRIEF.md and specs/claude-code-editions.md",
       "path": "signal/control/inverted-pendulum/index.html",
       "model": "claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5)",
-      "thinking": "on, effort unavailable"
+      "thinking": "on, effort unavailable",
+      "previousSourceRevision": "50024305e760997964389d638b9d14d65ff3db8a"
     },
     "cosmology-expansion": {
       "developer": "Claude Code",

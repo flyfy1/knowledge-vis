@@ -42,8 +42,8 @@ const sci = (x, d) => { const e = Math.floor(Math.log10(x)); return (x / 10 ** e
   const dbl = M.bisect(T => C.ni(T) - 2 * ni, 300, 330) - 300;
   check('ch1 ni doubles every ~9 K', Math.round(dbl), 9); says('ch1.p4', '每升高约 9 K，本征浓度就翻一倍');
   check('ch1 Eg(300)', f(C.Eg(300), 2), '1.12'); says('ch1.p1', '1.12 电子伏特');
-  check('ch1 kT at 300 K', f(M.vth(300), 3), '0.026'); says('ch1.p2', 'kT 只有 0.026 电子伏特');
-  check('ch1 half gap in kT', f(C.Eg(300) / 2 / M.vth(300), 0), '22'); says('ch1.p2', '约 22 个 kT');
+  check('ch1 kT at 300 K', f(M.vth(300), 3), '0.026'); says('ch1.count.p3', 'kT 只有 0.026 电子伏特'); saysEn('ch1.count.p3', 'kT is only 0.026 electron volts');
+  check('ch1 half gap in kT', f(C.Eg(300) / 2 / M.vth(300), 0), '22'); says('ch1.count.p3', '约 22 个 kT'); saysEn('ch1.count.p3', 'about 22 kT');
   // the limits paragraph: the page's Nc, Nv pair (Sze & Lee, 3rd ed.), how far the formula lands from that book's tabulated
   // ni (9.65e9), and what the Ioffe database's pair (3.2e19, 1.8e19) gives in the same formula
   check('ch1 Nc Nv', [C.NC300, C.NV300].map(v => sci(v, 2)).join(','), '2.86×10¹⁹,2.66×10¹⁹'); says('ch1.limit', '2.86×10¹⁹ 和 2.66×10¹⁹'); saysEn('ch1.limit', '2.86×10¹⁹ and 2.66×10¹⁹');
@@ -280,17 +280,78 @@ const sci = (x, d) => { const e = Math.floor(Math.log10(x)); return (x / 10 ** e
   check('placeholders identical', kz.filter(k => k in E_ && ph(Z[k]) !== ph(E_[k])).join(','), '');
 }
 
+/* ── the worked steps: every number in them, recomputed (both languages) ── */
+{
+  const both = (key, zh, en) => { says(key, zh); saysEn(key, en === undefined ? zh : en); };
+  const K = 8.617333e-5, Q = 1.602177e-19, kT = M.vth(300), C = M.carriers, J = M.junction, F = M.mosfet, L = M.litho, T = L.TOOLS, E = M.euv;
+  // tools
+  check('kT at 300 K', f(K * 300, 5), '0.02585'); both('tools.l3', '0.02585'); check('kT in the model', f(kT, 5), '0.02585');
+  check('ln 10, ln 100', [f(Math.log(10), 3), f(Math.log(100), 3)].join(), '2.303,4.605'); both('tools.l5', 'ln 100 = ln 10 + ln 10 = 4.605'); check('e^-20.7', f(Math.exp(-20.7) * 1e9, 0), '1');
+  // ch1: occupation
+  check('f at 0, 1, 3, 5 kT', [0, 1, 3, 5].map(x => f(C.fermi(x * kT, 0, 300) * 100, x === 5 ? 2 : x === 3 ? 1 : 0)).join(), '50,27,4.7,0.67'); both('ch1.count.p2', '0.67%');
+  const half = C.Eg(300) / 2, x = half / kT;
+  check('half gap', [f(C.Eg(300), 4), f(half, 3), f(x, 2), f(Math.exp(-x) * 1e10, 3), f(Math.exp(x) / 1e9, 1)].join(), '1.1245,0.562,21.75,3.585,2.8'); both('ch1.count.p3', '1.1245 ÷ 2 = 0.562'); both('ch1.count.p3', '= 21.75'); both('ch1.count.p3', '约 28 亿个', '2.8 billion');
+  check('√(NcNv)', sci(Math.sqrt(C.NC300 * C.NV300), 2), '2.76×10¹⁹'); both('ch1.two.p3', '= 2.76×10¹⁹'); both('ch1.two.p3', '3.585×10⁻¹⁰');
+  check('rounded inputs give', sci(Math.sqrt(C.NC300 * C.NV300) * Math.exp(-1.12 / 0.052), 1), '1.2×10¹⁰'); both('ch1.rho.p4', '1.2×10¹⁰');
+  const ni = C.densities(300, 0, 'n').ni; check('minority at 1e16', sci(ni * ni / 1e16, 1), '9.8×10³'); both('ch1.dope.p2', '9.8×10³');
+  check('ni at 309 K', sci(C.densities(309, 0, 'n').ni, 1), '2.0×10¹⁰'); both('ch1.rho.p3', '2.0×10¹⁰');
+  check('649 K', [f(Math.pow(649 / 300, 1.5), 1), f(C.Eg(649), 3), f(K * 649, 4), f(C.Eg(649) / (2 * K * 649), 2), sci(C.densities(649, 0, 'n').ni, 1)].join(), '3.2,1.015,0.0559,9.07,1.0×10¹⁶'); both('ch1.rho.p3', '1.015'); both('ch1.rho.p3', '9.07'); both('ch1.rho.p3', '1.0×10¹⁶');
+  check('mobilities reproduce both resistivities', [sci(1 / (Q * ni * (1330 + 495)), 1), f(1 / (Q * 1e16 * 1107), 2)].join(), '3.5×10⁵,0.56'); both('ch1.rho.p2', '1107');
+  // ch2: wall height, diode, width
+  const r = 1e33 / (ni * ni); check('ni², ratio, ln', [sci(ni * ni, 2), f(r / 1e13, 3), f(Math.log(r), 2), f(Math.log(r) * kT, 3), f(ni * ni / 1e17 / 10, 0) + '0'].join(), '9.78×10¹⁹,1.023,29.96,0.774,980'); both('ch2.wall.c4', '29.96'); both('ch2.wall.c5', '29.96 × 0.02585 = 0.774'); both('ch2.wall.p1', '980');
+  check('forward 0.6 V', [f(0.6 / kT, 1), sci(Math.exp(0.6 / kT), 1), f(J.current(1e17, 1e16, 0.6) * 1e6, 1), sci(-J.current(1e17, 1e16, -2), 1)].join(), '23.2,1.2×10¹⁰,6.9,5.7×10⁻¹⁶'); both('ch2.diode.p1', '6.9×10⁻⁶'); both('ch2.diode.s4', '5.7×10⁻¹⁶');
+  const eps = 11.7 * 8.854188e-14, Vb = J.vbi(1e17, 1e16), a1 = 2 * eps * Vb, a2 = 1.1e17 / (Q * 1e33); check('width steps', [sci(a1, 2), f(a2, 1), sci(a1 * a2, 2), sci(Math.sqrt(a1 * a2), 2), f((Vb + 2) / Vb, 2), f(Math.sqrt((Vb + 2) / Vb), 2)].join(), '1.60×10⁻¹²,686.6,1.10×10⁻⁹,3.32×10⁻⁵,3.58,1.89'); both('ch2.calc.c1', '1.60×10⁻¹²'); both('ch2.calc.c2', '686.6'); both('ch2.calc.c4', '√3.58 = 1.89');
+  check('peak field', f(J.emax(1e17, 1e16, 0) / 1000, 0), '47'); both('ch2.calc.p4', '47 kV/cm');
+  // ch3
+  const S = n => n * kT * 1000 * Math.log(10); check('swings', [f(S(1.2), 1), f(S(1), 1)].join(), '71.4,59.5'); both('ch3.swing.p2', '71.4'); both('ch3.swing.p2', '59.5');
+  const pre = n => 2 * n * 0.01 * kT * kT * 1e6; check('straight line at threshold', [f(pre(1.2), 0), f(pre(1), 1), f(Math.log10(pre(1.2) * 1e3), 1), f(Math.log10(pre(1) * 1e3), 2)].join(), '16,13.4,4.2,4.13'); both('ch3.calc.p2', '13.4'); both('ch3.calc.p2', '4.13');
+  check('square law', [f(0.01 * 0.45 * 0.45 / 2.4 * 1e6, 0), f(0.01 * 0.15 * 0.15 / 2.4 * 1e6, 0), f(Math.pow(0.45 / 0.75, 2), 2), f(Math.pow(10, 100 / S(1.2)), 0)].join(), '844,94,0.36,25'); both('ch3.calc.s2', '844'); both('ch3.calc.s2', '94'); both('ch3.calc.s5', '25');
+  // ch4
+  const kp = M.dennard.kappa(5), vt5 = 0.75 / kp; check('generation 5 threshold', [f(kp, 2), f(vt5, 2), f(0.75 - vt5, 2), f(S(1.4), 0), f((0.75 - vt5) * 1000 / S(1.4), 1), f(Math.pow(10, (0.75 - vt5) * 1000 / S(1.4)) / 1e6, 0)].join(), '5.66,0.13,0.62,83,7.4,26'); both('ch4.calc.p1', '7.4');
+  const r8 = M.dennard.rel(8, 'real', true), r8n = M.dennard.rel(8, 'real', false); check('generation 8, held at 1 V', [f(r8.dyn, 2), Math.abs(r8.tot - r8.dyn - 0.43) < 0.006, f(r8.tot, 1), f(r8n.dyn, 2), Math.abs(r8n.tot - 1.07) < 0.006].join(), '10.24,true,10.7,0.64,true'); both('ch4.calc.p2', '10.24');
+  // ch5
+  check('orders at 193 nm', [[400, 1], [400, 2], [250, 1]].map(([p, o]) => f(L.orderSin(193, p, o), 3) + '/' + f(L.orderAngle(193, p, o), 0)).join(), '0.482/29,0.965/75,0.772/51'); check('orders that do not exist', [[400, 3], [250, 2], [150, 1]].every(([p, o]) => L.orderAngle(193, p, o) === null), true); both('ch5.ord.c1', '193 ÷ 400 = 0.48'); both('ch5.ord.c2', '193 ÷ 250 = 0.77');
+  const deg = s => f(Math.asin(s) * 180 / Math.PI, 0); check('lens angles', [0.33, 0.93, 1.35 / 1.44].map(deg).join(), '19,68,70'); check('wavelength in water', f(193 / 1.44, 0), '134'); both('ch5.na.p2', '134');
+  check('floors', [T.arfi, T.euv, T.hna].map(t => f(0.25 * t.lam / t.na, 1)).join(), '35.7,10.2,6.1'); both('ch5.floor.p3', '10.2'); both('ch5.floor.p3', '6.1');
+  check('conventional k1 in the model', f(L.k1(L.printLimit(T.arfi.lam, T.arfi.na, 'conv') / 2, T.arfi.lam, T.arfi.na), 2), '0.35'); both('ch5.floor.s3', '0.35');
+  const sp = L.orderSpan(193, 1.35, 80, 'dipole', -1), im = L.image(193, 1.35, 80, 'dipole', 400).map(q => q[1]), hi = Math.max(...im), lo = Math.min(...im);
+  check('the default 80 nm period', [f(193 / 80, 2), f(sp.lo, 2), f(sp.hi, 2), f(sp.share * 100, 0), f(hi, 3), f(lo, 3), f((hi - lo) / (hi + lo), 2)].join(), '2.41,-1.47,-1.13,65,0.523,0.109,0.66'); both('ch5.calc.p1', '65%'); both('ch5.calc.p1', '0.414 ÷ 0.632 = 0.66');
+  // the drawn share of a caught order goes to zero where the model stops collecting it
+  for (const [k, mode] of [['arfi', 'dipole'], ['euv', 'conv']]) for (const p of [8, 15, 30, 60, 72, 90, 150]) { const s = L.orderSpan(T[k].lam, T[k].na, p, mode, -1).share + L.orderSpan(T[k].lam, T[k].na, p, mode, 1).share, c = L.contrast(T[k].lam, T[k].na, p, mode); check(`lens plot agrees with the image: ${k} ${mode} ${p}`, s > 0.01, c > 1e-6); }
+  // the ionisation energies behind "less than 25 electron volts": helium's, NIST Atomic Spectra Database
+  check('helium', f(24.587389, 1), '24.6'); both('ch6.photon.p3', '24.6');
+  // ch6
+  const h = 6.62607e-34, c = 2.99792e8; check('photon steps', [sci(c / 13.5e-9, 2), sci(h * c / 13.5e-9, 3), f(h * c / 13.5e-9 / Q, 1), f(h * c / Q * 1e9, 1), f(E.photonEV(550), 2)].join(), '2.22×10¹⁶,1.471×10⁻¹⁷,91.8,1239.8,2.25'); both('ch6.photon.c2', '1.471×10⁻¹⁷'); both('ch6.photon.c3', '91.8'); both('ch6.photon.p2', '1239.8 ÷ 13.5 = 91.8');
+  check('pair thickness and stack', [f(13.5 / 2, 2), f(50 * 6.75 / 1000, 2)].join(), '6.75,0.34'); both('ch6.mirror.p1', '6.75');
+  const tr = Math.pow(0.7, 11), area = Math.PI * 225; check('exposure steps', [f(tr, 4), f(250 * tr, 2), f(area, 0), f(area * 0.02, 1), f(area * 0.02 / (250 * tr), 2), f(Math.pow(0.65, 11) * 100, 1)].join(), '0.0198,4.94,707,14.1,2.86,0.9'); both('ch6.calc.c3', '14.1'); both('ch6.calc.c4', '2.86');
+  const n1 = E.photons(30, 13, 13.5), n2 = E.photons(30, 38, 193); check('photon counting', [sci(169e-14 * 1e0, 2), sci(169e-14 * 0.03, 2), f(Math.sqrt(3446), 1), f(38 * 38 / 169, 1), f(n2 / n1, 0), f(100 / Math.sqrt(n2), 2)].join(), '1.69×10⁻¹²,5.07×10⁻¹⁴,58.7,8.5,122,0.15'); both('ch6.calc.d3', '58.7'); both('ch6.calc.p4', '122');
+  // ch7
+  check('NAND steps', [144 * 144, 20736 / 4, Math.sqrt(5184), f(1e12 / 5184 / 1e6, 1), 162 * 272, f(4e12 / 44064 / 1e6, 1), f(8e12 / 9600 / 1e6, 0)].join(), '20736,5184,72,192.9,44064,90.8,833'); both('ch7.dens.c1', '20,736'); both('ch7.dens.p4', '44,064');
+  // ch8
+  const pl = M.electro.device('planar', 20, 10, 1.0), fi = M.electro.device('finfet', 16, 6, 0.9), ga = M.electro.device('gaa', 12, 5, 0.9), th = (LL, l) => [Math.exp(-LL / 2 / l), 2 * Math.exp(-LL / l)];
+  check('natural lengths', [pl, fi, ga].map(d => f(d.lam, 1)).join(), '5.5,2.3,1.8'); both('ch8.nat.c3', '√3.375 = 1.8');
+  check('planar steps', [f(20 / 2 / pl.lam, 2), ...th(20, pl.lam).map(v => f(v, 3)), f(pl.dibl / 1000, 3), f(pl.dibl * 0.75, 0), f(1.3 * S(1), 1), f(1 - 2 * pl.dibl / 1000, 3), f(300 / (1.3 * S(1)), 2), f((300 - pl.dibl * 0.75) / pl.swing, 2)].join(), '1.83,0.161,0.052,0.213,160,77.4,0.574,3.88,1.04'); both('ch8.calc.c1', '0.213'); both('ch8.calc.c3', '77.4'); both('ch8.calc.c4', '2.84');
+  check('fin steps', [f(16 / 2 / fi.lam, 2), ...th(16, fi.lam).map(v => f(v, 3)), f(fi.dibl / 1000, 3)].join(), '3.44,0.032,0.002,0.034'); both('ch8.calc.p2', '3.44');
+  // ch9
+  const W = M.wires, cu = W.rPerUm('cu', 24, 2), ru = W.rPerUm('ru', 24, 2); check('wire steps', [f(1.68e-6 * 1e-4 / (176e-14), 0), f(cu * 176e-14 / 1e-4 * 1e6, 1), f(cu * 176e-14 / 1e-4 / 1.68e-6, 1), f(ru * 288e-14 / 1e-4 * 1e6, 1), f(ru * 288e-14 / 1e-4 / 7.1e-6, 1), sci(cu * 100 * 20e-15, 2), f(W.delayPs('cu', 24, 5, 2), 1)].join(), '95,14.4,8.6,13.4,1.9,1.63×10⁻⁹,1.6'); both('ch9.calc.c2', '14.4'); both('ch9.calc.c4', '1.63×10⁻⁹');
+  // ch10
+  const Y = (A, D) => Math.exp(-A * D), wafer = Math.PI * 150 * 150; check('yield steps', [f(Y(6, 0.1), 3), f(Y(12, 0.1), 3), f((1 - Y(6, 0.1)) / 0.6, 3), f(M.fab.murphy(600, 0.1) * 100, 1)].join(), '0.549,0.301,0.752,56.5'); both('ch10.yield.p3', '56.5%');
+  check('gross steps', [g(wafer), f(wafer / 600, 1), f(Math.PI * 300, 0), f(Math.sqrt(1200), 1), f(Math.PI * 300 / Math.sqrt(1200), 1)].join(' '), '70,686 117.8 942 34.6 27.2'); both('ch10.gross.c3', '117.8 − 27.2 = 90.6');
+  const G = A => M.fab.gross(A), u = 16988 / (G(220) * Y(2.2, 0.2)); check('chiplet steps', [f(G(600) * Y(6, 0.1), 1), f(G(220), 1), f(Y(2.2, 0.2) * 100, 1), f(u, 1), f(4 * u, 0), f(Math.pow(0.99, 4) * 100, 1), f(G(800), 1), f(Y(8, 0.2) * 100, 1), f(G(800) * Y(8, 0.2), 0)].join(), '49.7,276.4,64.4,95.4,382,96.1,64.8,20.2,13'); both('ch10.calc.c1', '276.4'); both('ch10.calc.p3', '64.8');
+}
+
 /* ── diagrams and language-awareness ── */
 {
   const html = fs.readFileSync(path.join(__dirname, '..', 'index.html'), 'utf8'), app = fs.readFileSync(path.join(__dirname, '..', 'app.js'), 'utf8');
   const names = [...html.matchAll(/<figure class="dia" data-dg="(\w+)">/g)].map(m => m[1]);
-  check('diagrams in the page', names.join(','), 'lattice,junction,mosfet,scaling,abbe,euvpath,cell,shapes,wires,package,bspdn');
+  check('diagrams in the page', names.join(','), 'hole,seats,lattice,junction,mosfet,hill,scaling,orders,abbe,mirror,euvpath,cell,shapes,wires,package,bspdn');
   for (const nm of names) {
     check('diagram ' + nm + ' caption', typeof Z['dg.' + nm + '.cap'] === 'string' && /^图 \d+　/.test(Z['dg.' + nm + '.cap']), true);
     check('diagram ' + nm + ' aria', typeof Z['dg.' + nm + '.aria'] === 'string' && Z['dg.' + nm + '.aria'].length > 20, true);
     check('diagram ' + nm + ' drawn by app.js', app.includes('DG.' + nm + ' = '), true);
   }
-  // captions are numbered in page order
+  // captions are numbered in page order, in both languages
+  check('diagram numbering (en)', names.map(nm => +(E_['dg.' + nm + '.cap'].match(/^Figure (\d+)/) || [])[1]).join(','), names.map((_, i) => i + 1).join(','));
   check('diagram numbering', names.map(nm => +Z['dg.' + nm + '.cap'].match(/^图 (\d+)/)[1]).join(','), names.map((_, i) => i + 1).join(','));
   // every dg.* key the code asks for exists, and no Chinese is produced in code or markup outside the static <title>/<meta>
   const asked = [...app.matchAll(/'(dg\.[a-z0-9.]+)'/g)].map(m => m[1]), all = Object.keys(Z);

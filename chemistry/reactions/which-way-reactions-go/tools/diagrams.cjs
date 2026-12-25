@@ -150,9 +150,9 @@ figure('barrier', (g, wide) => {
   const hill = top => `M${r1(x(0))},${yR} L${r1(x(22))},${yR} C${r1(x(36))},${yR} ${r1(x(40))},${top} ${r1(x(50))},${top} C${r1(x(60))},${top} ${r1(x(64))},${yP} ${r1(x(78))},${yP} L${r1(x(100))},${yP}`;
   g.path(hill(yC), C.violet, { sw: 2, dash: '6 5' });
   g.path(hill(yT), C.red, { sw: 2.2 });
-  g.t(x(11), yR - 16, 'react', { a: 'middle', c: 'g' }); g.t(x(89), yP - 16, 'prod', { a: 'middle', c: 'c' });
+  g.t(x(11), yR - 16, 'react', { a: 'middle', c: 'g' }); g.t(x(89), yP + 15, 'prod', { a: 'middle', c: 'c' });
   g.t(x(50), yT - 16, 'ts', { a: 'middle', c: 'r' });
-  g.t(x(50), yC + 20, 'cat', { a: 'middle', c: 'v' });
+  g.t(x(46), yR + 22, 'cat', { a: 'middle', c: 'v' });
   // ΔG‡ arrow on the left of the hill, ΔG° arrow on the right
   g.line(x(27), yR - 4, x(27), yT + 4, C.red, { arrow: true, sw: 1.4 }); g.t(x(27) - 6, (yR + yT) / 2 - 10, { raw: 'ΔG‡' }, { a: 'end', c: 'r', mono: true });
   g.line(x(70), yR, x(98), yR, C.mute, { sw: 1, dash: '3 3' });

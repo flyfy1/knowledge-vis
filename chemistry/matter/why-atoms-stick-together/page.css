@@ -48,6 +48,8 @@
   .ch ul, .ch ol { padding-left:1.3em; margin:0 0 1.2em; color:var(--body); }
   .ch li { margin:.45em 0; }
   .take { color:var(--mute) !important; font-size:15.5px; }
+  .ch .work { font-size:15.5px; line-height:1.75; border-left:2px solid var(--line); padding-left:14px; }
+  .ch ul.work { padding-left:calc(14px + 1.2em); }
   .sub3 { font:600 18px/1.5 var(--sans); color:var(--ink); margin:1.8em 0 .6em; }
   .tag { display:inline-block; font:600 12px/1 var(--sans); padding:5px 8px; border-radius:6px; margin-right:6px; vertical-align:2px; white-space:nowrap; }
   .tag.h { background:rgba(122,214,160,.16); color:var(--green); } .tag.m { background:rgba(233,185,73,.16); color:var(--gold); } .tag.l { background:rgba(240,122,109,.16); color:var(--red); }

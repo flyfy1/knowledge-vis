@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 'use strict';
 /* Writes the static diagrams figures/dg-*.html (inline SVG, labels by data-i18n key; strings live in content.*.md).
-   dg-tangent, dg-vertex and dg-bnb are drawn from models.js (their captions say so); dg-chord, dg-kkt, dg-dual and
+   dg-tangent, dg-push, dg-vertex and dg-bnb are drawn from models.js (their captions say so); dg-chord, dg-kkt, dg-dual and
    dg-noise are schematic (their captions say 示意). Run: node tools/diagrams.cjs */
 const fs = require('fs'), path = require('path');
 const M = require('../models.js');
@@ -156,6 +156,16 @@ const D = M.DEFAULTS;
   b += ln(60, yl - 9, 70, yl + 1, C.mute, { w: 2 }) + ln(60, yl + 1, 70, yl - 9, C.mute, { w: 2 }) + T(k + '.cut', 78, yl, { c: 'm', fs: 12 });
   b += circ(205, yl - 4, 6, C.gold) + T(k + '.best', 217, yl, { c: 'g', fs: 12 }) + N(M.fmt(tr.best, 0), 217 + 50, yl, { c: 'g' });
   files['dg-bnb'] = svg('dg-bnb', yl + 12, b);
+}
+
+/* dg-push (ch3): the two binding constraints add up to the gradient of output, from the model */
+{
+  const k = 'dg.push', p = Object.assign({}, D.ch2, D.ch3), r = M.capOpt(p), g = M.prodGrad(p, r.x, r.y), sc = 62, X = v => 40 + v * sc, Y = v => 206 - v * sc;
+  const red = '<defs><marker id="ahpushr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="' + C.red + '"/></marker></defs>';
+  let b = red + ln(X(0), Y(0), 340, Y(0), C.line) + ln(X(0), Y(0), X(0), 12, C.line);
+  b += ln(X(0), Y(0), X(g[0]), Y(g[1]), C.gold, { w: 2.6, arrow: 'pushg' }) + ln(X(0), Y(0), X(r.lam * p.px), Y(r.lam * p.py), C.cyan, { w: 2.2, arrow: 'pushc' }) + ln(X(r.lam * p.px), Y(r.lam * p.py), X(g[0]), Y(g[1]) + 5, C.red, { w: 2.2, arrow: 'pushr' });
+  b += T(k + '.gq', X(g[0]) - 4, Y(g[1]) - 10, { a: 'middle', c: 'g', fs: 12 }) + T(k + '.bud', X(1.35), Y(0.42), { c: 'c', fs: 12 }) + T(k + '.mac', X(g[0]) + 8, (Y(g[1]) + Y(r.lam * p.py)) / 2 + 4, { c: 'r', fs: 12 }) + T(k + '.x', 340, 224, { a: 'end', c: 'm', fs: 12 });
+  files['dg-push'] = svg('dg-push', 232, b);
 }
 
 for (const [name, html] of Object.entries(files)) fs.writeFileSync(path.join(OUT, name + '.html'), html);

@@ -43,6 +43,11 @@
    "anchor": "step5"
   },
   {
+   "from": "ch1.bowl",
+   "to": "what-is-eulers-number",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch1.p6",
    "to": "regression-correlation",
    "anchor": "step1"

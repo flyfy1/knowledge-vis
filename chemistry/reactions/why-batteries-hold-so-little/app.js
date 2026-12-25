@@ -238,6 +238,31 @@ DG.volt = L => {
   } };
 };
 
+// ch5: the terminal voltage of the model cell at 35 % charge, taken apart at 1C and 2C, to scale from 3.5 V (models.js ccParts)
+DG.mv = L => {
+  const wide = L === 'w', W = wide ? 720 : 340, H = wide ? 218 : 262;
+  return { W, H, draw(g) {
+    const x0 = wide ? 20 : 8, x1 = W - (wide ? 20 : 8), V0 = 3.5, V1 = 4.25, X = v => x0 + (x1 - x0) * (v - V0) / (V1 - V0), mv = v => fmt(Math.round(v * 1000)).replace(/,/g, '');
+    [1, 2].forEach((c, i) => {
+      const p = M.ccParts(c, 0.35), y = 26 + i * 68;
+      g.text(x0, y - 8, c === 1 ? 'dg.mv.row1' : 'dg.mv.row2', { c: 'm', vars: { v: mv(p.V) } });
+      let a = V0;
+      [[p.rest, C.gold, 'g'], [p.surface, C.cyan, 'c'], [p.etaP + p.etaN, C.violet, 'v'], [p.ir, C.green, 'n']].forEach(([v, col, cls], j) => {
+        const b = j ? a + v : v;
+        g.box(X(a), y + 6, X(b) - X(a), 30, col, { rx: 0, sw: 1, a: 0.25 });
+        g.text((X(a) + X(b)) / 2, y + 21, { raw: mv(v) }, { a: 'middle', c: cls, weight: 600 });
+        a = b;
+      });
+    });
+    g.line(X(M.SPM.Vmax), 22, X(M.SPM.Vmax), 138, C.red, { dash: '5 4', sw: 1.8 });
+    g.text(wide ? X(M.SPM.Vmax) : x1, 152, 'dg.mv.max', { a: wide ? 'middle' : 'end', c: 'r', vars: { v: fmt(M.SPM.Vmax, 1) } });
+    [['dg.mv.rest', C.gold], ['dg.mv.surface', C.cyan], ['dg.mv.eta', C.violet], ['dg.mv.ir', C.green]].forEach(([k, col], j) => {
+      const lx = wide ? x0 + (j % 2) * 340 : x0, ly = wide ? 180 + Math.floor(j / 2) * 24 : 178 + j * 22;
+      g.box(lx, ly - 6, 14, 12, col, { rx: 2, sw: 1, a: 0.25 }); g.text(lx + 22, ly, k, { c: 'm' });
+    });
+  } };
+};
+
 // ch6: three temperatures of fully charged NMC and LFP 21700 cells, on a temperature axis to scale (Ohneseit et al. 2023)
 DG.temps = L => {
   const wide = L === 'w', W = wide ? 720 : 340, H = wide ? 238 : 290;

@@ -113,7 +113,7 @@
   }
 
 
-  .cv.mid { height:230px; } .cv.sq { height:420px; }
+  .cv.mid { height:230px; } .cv.sq { height:420px; } .cv.lens { height:160px; }
   .ctl .seg { flex:1 1 100%; }
   .scale-note { font-size:13px; color:var(--mute); margin:6px 0 0; }
   .fr { list-style:none; padding:0 !important; margin:18px 0 0 !important; }
@@ -127,6 +127,21 @@
   .fom { list-style:none; padding:0 !important; }
   .fom li { border-left:3px solid var(--cyan); padding:4px 0 4px 14px; margin:0 0 14px !important; }
   sub, sup { line-height:0; }
+  /* worked formulas: sub-heading, display formula, symbol list, numbered steps */
+  .sub3 { font:600 clamp(18px,2.4vw,21px)/1.5 var(--sans); color:var(--ink); margin:2em 0 .6em; }
+  .ch p.eq { margin:.2em 0 1.2em; padding:14px 16px; background:var(--card); border:1px solid var(--line); border-radius:12px; color:var(--ink); font:400 clamp(17px,2.4vw,20px)/2 var(--serif); text-align:center; overflow-wrap:break-word; }
+  .ch ul.sym { list-style:none; padding:2px 0 2px 16px; border-left:2px solid var(--line); }
+  .ch ol.steps { padding-left:1.5em; }
+  .ch ol.steps li::marker { color:var(--gold); font-variant-numeric:tabular-nums; }
+  /* closed parts with the full sum: optional reading, so the page can be read straight through */
+  details.work { margin:1.4em 0; border:1px solid var(--line); border-radius:12px; background:var(--card); padding:0 16px; }
+  details.work > summary { cursor:pointer; min-height:48px; padding:12px 0; box-sizing:border-box; color:var(--cyan); font:500 16px/1.5 var(--sans); overflow-wrap:anywhere; }
+  details.work > summary:focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
+  details.work[open] > summary { border-bottom:1px solid var(--line); margin-bottom:14px; }
+  .tools { margin-top:56px; }
+  .tools h2 { font:400 clamp(22px,3.2vw,28px)/1.4 var(--serif); margin:0 0 .6em; }
+  .tools p { color:var(--body); margin:0 0 1.15em; } .tools ul { list-style:none; margin:0; padding:0; color:var(--body); }
+  .tools li { margin:0 0 .8em; } .tools strong { color:var(--ink); font-weight:600; }
   @media (max-width:640px) { .cv.mid { height:210px; } .cv.sq { height:340px; } }
   figure.dia { margin:30px 0 26px; padding:0; }
   figure.dia .svg svg { display:block; width:100%; height:auto; margin:0 auto; }
@@ -158,11 +173,34 @@
 </nav>
 
 <main>
+<section class="tools" id="tools">
+  <div class="wrap">
+    <h2 data-i18n="tools.title"></h2>
+    {{prose:tools}}
+    <details class="work"><summary data-i18n="tools.open"></summary>
+    {{prose:tools-list}}
+    </details>
+  </div>
+</section>
 <section class="ch" id="ch1">
   <div class="wrap">
     <div class="num">01</div>
     <h2 data-i18n="ch1.title"></h2>
-    {{prose:ch1}}{{prose:ch1-2:joined}}
+    {{prose:ch1}}
+    <div id="ch1-holes">
+    {{prose:ch1-hole}}
+    </div>
+    <figure class="dia" data-dg="hole"><div class="svg"></div><figcaption data-i18n-html="dg.hole.cap"></figcaption></figure>
+    <div id="ch1-counting">
+    {{prose:ch1-2}}
+    </div>
+    <figure class="dia" data-dg="seats"><div class="svg"></div><figcaption data-i18n-html="dg.seats.cap"></figcaption></figure>
+    <div id="ch1-why-2">
+    {{prose:ch1-two}}
+    </div>
+    <div id="ch1-doping">
+    {{prose:ch1-dope}}
+    </div>
     <figure class="dia" data-dg="lattice"><div class="svg"></div><figcaption data-i18n-html="dg.lattice.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
@@ -177,6 +215,9 @@
   </figure></div>
   <div class="wrap">
     {{prose:ch1-4:joined}}
+    <details class="work"><summary data-i18n="ch1.work"></summary>
+    {{prose:ch1-work}}
+    </details>
     {{prose:ch1-5}}
   </div>
 </section>
@@ -184,8 +225,12 @@
   <div class="wrap">
     <div class="num">02</div>
     <h2 data-i18n="ch2.title"></h2>
-    {{prose:ch2}}{{prose:ch2-2:joined}}
+    {{prose:ch2}}
     <figure class="dia" data-dg="junction"><div class="svg"></div><figcaption data-i18n-html="dg.junction.cap"></figcaption></figure>
+    <div id="ch2-wall">
+    {{prose:ch2-wall}}
+    </div>
+    {{prose:ch2-2}}
   </div>
   <div class="wide"><figure class="lab">
     {{prose:ch2-3}}
@@ -198,6 +243,9 @@
   </figure></div>
   <div class="wrap">
     {{prose:ch2-4:joined}}
+    <details class="work"><summary data-i18n="ch2.work"></summary>
+    {{prose:ch2-work}}
+    </details>
     {{prose:ch2-5}}
   </div>
 </section>
@@ -205,8 +253,12 @@
   <div class="wrap">
     <div class="num">03</div>
     <h2 data-i18n="ch3.title"></h2>
-    {{prose:ch3}}{{prose:ch3-2:joined}}
+    {{prose:ch3}}
     <figure class="dia" data-dg="mosfet"><div class="svg"></div><figcaption data-i18n-html="dg.mosfet.cap"></figcaption></figure>
+    <div id="ch3-swing">
+    {{prose:ch3-2}}
+    </div>
+    <figure class="dia" data-dg="hill"><div class="svg"></div><figcaption data-i18n-html="dg.hill.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
     {{prose:ch3-3}}
@@ -218,6 +270,9 @@
   </figure></div>
   <div class="wrap">
     {{prose:ch3-4:joined}}
+    <details class="work"><summary data-i18n="ch3.work"></summary>
+    {{prose:ch3-work}}
+    </details>
     {{prose:ch3-5}}
   </div>
 </section>
@@ -242,6 +297,9 @@
   </figure></div>
   <div class="wrap">
     {{prose:ch4-4:joined}}
+    <details class="work"><summary data-i18n="ch4.work"></summary>
+    {{prose:ch4-work}}
+    </details>
     {{prose:ch4-5}}
   </div>
 </section>
@@ -249,12 +307,23 @@
   <div class="wrap">
     <div class="num">05</div>
     <h2 data-i18n="ch5.title"></h2>
-    {{prose:ch5}}{{prose:ch5-2:joined}}
+    {{prose:ch5}}
+    <div id="ch5-orders">
+    {{prose:ch5-orders}}
+    </div>
+    <figure class="dia" data-dg="orders"><div class="svg"></div><figcaption data-i18n-html="dg.orders.cap"></figcaption></figure>
+    <div id="ch5-aperture">
+    {{prose:ch5-2}}
+    </div>
     <figure class="dia" data-dg="abbe"><div class="svg"></div><figcaption data-i18n-html="dg.abbe.cap"></figcaption></figure>
+    <div id="ch5-floor">
+    {{prose:ch5-floor}}
+    </div>
   </div>
   <div class="wide"><figure class="lab">
     {{prose:ch5-3}}
-    <canvas class="cv mid" id="c5Cv" role="img" data-i18n-aria="ch5.model.aria"></canvas>
+    <canvas class="cv lens" id="c5Cv0" role="img" data-i18n-aria="ch5.model.aria"></canvas>
+    <canvas class="cv mid" id="c5Cv" role="img" data-i18n-aria="ch5.model.aria" style="margin-top:10px"></canvas>
     <canvas class="cv short" id="c5Cv2" role="img" data-i18n-aria="ch5.model.aria"></canvas>
     <div class="ctl"><div class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.tool"><span class="lbl" data-i18n="ch5.ctl.tool"></span><label><input type="radio" name="c5Tool" value="krf"><span data-i18n-html="ch5.tool.krf"></span></label><label><input type="radio" name="c5Tool" value="arf"><span data-i18n-html="ch5.tool.arf"></span></label><label><input type="radio" name="c5Tool" value="arfi" checked><span data-i18n-html="ch5.tool.arfi"></span></label><label><input type="radio" name="c5Tool" value="euv"><span data-i18n-html="ch5.tool.euv"></span></label><label><input type="radio" name="c5Tool" value="hna"><span data-i18n-html="ch5.tool.hna"></span></label></div></div>
     <div class="ctl"><div class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.illum"><span class="lbl" data-i18n="ch5.ctl.illum"></span><label><input type="radio" name="c5Ill" value="on"><span data-i18n-html="ch5.illum.on"></span></label><label><input type="radio" name="c5Ill" value="dipole" checked><span data-i18n-html="ch5.illum.dipole"></span></label></div><div class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.split"><span class="lbl" data-i18n="ch5.ctl.split"></span><label><input type="radio" name="c5Split" value="1" checked><span data-i18n-html="ch5.split.1"></span></label><label><input type="radio" name="c5Split" value="2"><span data-i18n-html="ch5.split.2"></span></label><label><input type="radio" name="c5Split" value="4"><span data-i18n-html="ch5.split.4"></span></label></div></div>
@@ -264,6 +333,9 @@
   </figure></div>
   <div class="wrap">
     {{prose:ch5-4:joined}}
+    <details class="work"><summary data-i18n="ch5.work"></summary>
+    {{prose:ch5-work}}
+    </details>
     {{prose:ch5-5}}
   </div>
 </section>
@@ -271,7 +343,9 @@
   <div class="wrap">
     <div class="num">06</div>
     <h2 data-i18n="ch6.title"></h2>
-    {{prose:ch6}}{{prose:ch6-2:joined}}
+    {{prose:ch6}}
+    <figure class="dia" data-dg="mirror"><div class="svg"></div><figcaption data-i18n-html="dg.mirror.cap"></figcaption></figure>
+    {{prose:ch6-2}}
     <figure class="dia" data-dg="euvpath"><div class="svg"></div><figcaption data-i18n-html="dg.euvpath.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
@@ -287,6 +361,9 @@
   </figure></div>
   <div class="wrap">
     {{prose:ch6-4:joined}}
+    <details class="work"><summary data-i18n="ch6.work"></summary>
+    {{prose:ch6-work}}
+    </details>
     {{prose:ch6-5}}
   </div>
 </section>
@@ -308,6 +385,9 @@
   </figure></div>
   <div class="wrap">
     {{prose:ch7-4:joined}}
+    <details class="work"><summary data-i18n="ch7.work"></summary>
+    {{prose:ch7-work}}
+    </details>
     {{prose:ch7-5}}
   </div>
 </section>
@@ -331,6 +411,9 @@
   </figure></div>
   <div class="wrap">
     {{prose:ch8-4:joined}}
+    <details class="work"><summary data-i18n="ch8.work"></summary>
+    {{prose:ch8-work}}
+    </details>
     {{prose:ch8-5}}
   </div>
 </section>
@@ -353,6 +436,9 @@
   </figure></div>
   <div class="wrap">
     {{prose:ch9-4:joined}}
+    <details class="work"><summary data-i18n="ch9.work"></summary>
+    {{prose:ch9-work}}
+    </details>
     {{prose:ch9-5}}
   </div>
 </section>
@@ -375,6 +461,9 @@
   </figure></div>
   <div class="wrap">
     {{prose:ch10-4:joined}}
+    <details class="work"><summary data-i18n="ch10.work"></summary>
+    {{prose:ch10-work}}
+    </details>
     {{prose:ch10-5}}
   </div>
 </section>
@@ -400,10 +489,10 @@
 
 <footer>{{prose:footer:joined}}</footer>
 
-<script src="models.js?v=20261118"></script>
-<script src="copy.zh.js?v=20261118"></script>
-<script src="copy.en.js?v=20261118" onerror="void 0"></script>
-<script src="app.js?v=20261118"></script>
+<script src="models.js?v=20261225"></script>
+<script src="copy.zh.js?v=20261225"></script>
+<script src="copy.en.js?v=20261225" onerror="void 0"></script>
+<script src="app.js?v=20261225"></script>
 {{siteNavJs}}
 </body>
 </html>
