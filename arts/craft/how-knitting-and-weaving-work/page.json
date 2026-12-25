@@ -1,0 +1,97 @@
+{
+  "slug": "how-knitting-and-weaving-work",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "category": "arts",
+  "subtopic": "craft",
+  "stage": "senior",
+  "path": "arts/craft/how-knitting-and-weaving-work/",
+  "tags": [
+    {
+      "zh": "纺织",
+      "en": "Textiles"
+    },
+    {
+      "zh": "工艺",
+      "en": "Craft"
+    },
+    {
+      "zh": "材料",
+      "en": "Materials"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261225a",
+  "generators": [
+    {
+      "run": "tools/figures.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分只读到摘要，见 BRIEF.md）。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some only in abstract, see BRIEF.md)."
+  },
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "deg",
+      "n",
+      "cross"
+    ],
+    "ch3.k": [
+      "plain",
+      "twill",
+      "satin",
+      "loose",
+      "other",
+      "denim"
+    ],
+    "ch3.say": [
+      "plain",
+      "twill",
+      "satin",
+      "loose",
+      "other"
+    ],
+    "ch4.say": [
+      "rest",
+      "straight",
+      "bias",
+      "between"
+    ],
+    "ch6.p": [
+      "stockinette",
+      "garter",
+      "seed",
+      "rib"
+    ],
+    "ch6.say": [
+      "rest",
+      "soft",
+      "stiff"
+    ],
+    "ch7.say": [
+      "cut",
+      "one",
+      "both",
+      "woven"
+    ],
+    "ch9.say": [
+      "ok",
+      "loose"
+    ]
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "slug": "how-knitting-and-weaving-work",
+  "path": "arts/craft/how-knitting-and-weaving-work/",
+  "category": "arts",
+  "subtopic": "craft",
+  "stage": "senior",
+  "title": {
+    "zh": "针织和梭织有什么区别？T 恤为什么能拉长",
+    "en": "Knitting vs Weaving: Why T-Shirts Stretch and Jeans Don't"
+  },
+  "desc": {
+    "zh": "梭织布的线几乎是直的，一拉就没有余量；针织布由线圈串成，拉它只是让线圈变形。从织布机、斜纹和缎纹讲到脱丝、卷边和打孔卡，附五个可以动手的模型。",
+    "en": "Woven threads run almost straight, so there is little to give. A knit is made of loops, and pulling only changes their shape. Five labs to try."
+  },
+  "tags": [
+    {
+      "zh": "纺织",
+      "en": "Textiles"
+    },
+    {
+      "zh": "工艺",
+      "en": "Craft"
+    },
+    {
+      "zh": "材料",
+      "en": "Materials"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "weave-structures",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "平纹、斜纹、缎纹",
+        "en": "Plain weave, twill and satin"
+      },
+      "desc": {
+        "zh": "线隔多久换一次上下，决定布是结实、有斜纹还是发亮；规则的缎纹至少要五根线。",
+        "en": "How often threads change sides makes a cloth firm, ribbed or glossy. A regular satin needs at least five threads."
+      },
+      "aliases": {
+        "zh": [
+          "平纹和斜纹的区别",
+          "缎纹组织",
+          "牛仔布是什么织法",
+          "浮长"
+        ],
+        "en": [
+          "twill vs satin weave",
+          "types of weave",
+          "denim weave",
+          "what is a float in weaving"
+        ]
+      },
+      "relatedPages": [
+        "which-shapes-tile-a-floor",
+        "symmetry-rotation"
+      ]
+    },
+    {
+      "id": "bias-shear",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "斜裁：布斜着拉会变长",
+        "en": "Bias: why cloth stretches diagonally"
+      },
+      "desc": {
+        "zh": "斜着拉时线不变长，只是转角度；沿 45° 的几何极限是长 41%。",
+        "en": "Pulled diagonally, threads turn instead of stretching. The geometric limit at 45° is 41% longer."
+      },
+      "aliases": {
+        "zh": [
+          "斜裁是什么意思",
+          "布为什么斜着能拉长",
+          "布纹方向"
+        ],
+        "en": [
+          "what is the bias of fabric",
+          "bias cut",
+          "why does fabric stretch diagonally"
+        ]
+      },
+      "relatedPages": [
+        "materials-science",
+        "how-paper-folds"
+      ]
+    },
+    {
+      "id": "knit-loop-mechanics",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "线圈的弹性：弯而不伸",
+        "en": "Knit stretch: loops bend, yarn does not"
+      },
+      "desc": {
+        "zh": "拉针织布主要是把线圈弯成别的形状，等弯用完了，力才陡然上升。",
+        "en": "Pulling a knit mostly bends its loops into another shape; the force shoots up once the bend is used up."
+      },
+      "aliases": {
+        "zh": [
+          "针织面料为什么有弹性",
+          "T 恤为什么能拉长",
+          "罗纹为什么弹性好",
+          "毛衣为什么会松"
+        ],
+        "en": [
+          "why do knits stretch",
+          "why is ribbing stretchy",
+          "why do sweaters get baggy"
+        ]
+      },
+      "relatedPages": [
+        "materials-science",
+        "what-plastic-is"
+      ]
+    },
+    {
+      "id": "ladder-unravelling",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "脱丝：线圈一个接一个松开",
+        "en": "Runs and ladders in knits"
+      },
+      "desc": {
+        "zh": "每个线圈只靠邻居挂着，断一处，只要拉力够大就会顺着一列松开。",
+        "en": "Each loop is held only by its neighbour, so with enough tension a break runs along a column."
+      },
+      "aliases": {
+        "zh": [
+          "丝袜为什么会脱丝",
+          "丝袜抽丝",
+          "毛衣掉针"
+        ],
+        "en": [
+          "why do tights ladder",
+          "run in stockings",
+          "dropped stitch"
+        ]
+      },
+      "relatedPages": [
+        "materials-science"
+      ]
+    },
+    {
+      "id": "stockinette-curl",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "汗布卷边",
+        "en": "Why jersey curls at the edges"
+      },
+      "desc": {
+        "zh": "正反两面的线走向不同，都想伸直：左右往背面卷，上下往正面卷。",
+        "en": "Bent yarn runs in different directions on the two faces, so sides roll to the back and top and bottom to the front."
+      },
+      "aliases": {
+        "zh": [
+          "T 恤下摆为什么会卷",
+          "平针为什么卷边",
+          "针织布卷边"
+        ],
+        "en": [
+          "why does stockinette curl",
+          "why do t-shirt edges roll"
+        ]
+      },
+      "relatedPages": [
+        "how-paper-folds"
+      ]
+    },
+    {
+      "id": "jacquard-pattern-control",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "提花：从综框到打孔卡",
+        "en": "Pattern control: from shafts to punched cards"
+      },
+      "desc": {
+        "zh": "花纹是一长串“提或不提”，先后存在综框、线绳和打孔卡里；雅卡尔合并了前人的办法。",
+        "en": "A pattern is a long list of lift or do not lift, kept in shafts, then cords, then cards. Jacquard combined earlier inventions."
+      },
+      "aliases": {
+        "zh": [
+          "雅卡尔织机",
+          "提花机原理",
+          "花楼机",
+          "老官山织机",
+          "结花本"
+        ],
+        "en": [
+          "Jacquard loom punched cards",
+          "drawloom",
+          "was the Jacquard loom a computer",
+          "Laoguanshan loom models"
+        ]
+      },
+      "relatedPages": [
+        "switches-that-compute",
+        "how-everything-becomes-bits",
+        "why-the-industrial-revolution-started-in-britain"
+      ]
+    },
+    {
+      "id": "textile-frontier",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "织物研究的前沿",
+        "en": "Open questions about textiles"
+      },
+      "desc": {
+        "zh": "怎样从衣服倒推针法，布怎样记得被拉过，脱丝何时停，针织起源在哪里。",
+        "en": "Designing stitches backwards from a garment, how cloth remembers pulls, when runs stop, and where knitting began."
+      },
+      "aliases": {
+        "zh": [
+          "针织起源",
+          "织物逆向设计",
+          "马山楚墓 针织"
+        ],
+        "en": [
+          "origin of knitting",
+          "inverse design of knitted fabric",
+          "programmable textiles"
+        ]
+      },
+      "relatedPages": [
+        "materials-science"
+      ]
+    }
+  ]
+}

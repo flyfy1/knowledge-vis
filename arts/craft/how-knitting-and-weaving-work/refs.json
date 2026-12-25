@@ -1,0 +1,77 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-knitting-and-weaving-work",
+ "refs": [
+  {
+   "from": "ch3.p2",
+   "to": "symmetry-rotation",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "which-shapes-tile-a-floor",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "materials-science",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "what-plastic-is",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "switches-that-compute",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-everything-becomes-bits",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "switches-that-compute",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "how-carbon-dating-works",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.p5",
+   "to": "why-the-industrial-revolution-started-in-britain",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch12.limit",
+   "to": "how-paper-folds",
+   "anchor": "ch4"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "which-shapes-tile-a-floor",
+  "symmetry-rotation",
+  "materials-science",
+  "how-paper-folds",
+  "what-plastic-is",
+  "switches-that-compute",
+  "how-everything-becomes-bits",
+  "why-the-industrial-revolution-started-in-britain"
+ ],
+ "bindings": [
+  "ch4.max",
+  "ch4.half",
+  "ch4.halfl",
+  "ch6.x",
+  "ch6.y",
+  "ch6.rx",
+  "ch6.gy",
+  "ch9.n"
+ ]
+}
