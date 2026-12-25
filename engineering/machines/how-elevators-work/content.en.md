@@ -121,7 +121,7 @@ One result goes against intuition: **left to itself, an empty car goes up.** It 
 
 A single [[lever-pulley#step3|fixed pulley]] saves no force; it only changes direction. What helps here is the weight hanging on the other side.
 
-**Limits of this chapter.** The counterweight saves the force needed to lift. Speeding both sides up still takes force, and with a counterweight there is more mass to speed up. {.take}
+**Limits of this chapter.** The counterweight saves the force needed to lift. Speeding both sides up still takes force, and with a counterweight there is more mass to speed up. In a ship lift the tank weighs the same with a ship in it or without, so its counterweight always fits; see [[how-canal-locks-work#ch9|How Do Canal Locks Work?, chapter 9]]. {.take}
 
 ## Why don't elevator ropes slip on the wheel? {#ch3}
 

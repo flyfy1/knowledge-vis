@@ -280,7 +280,7 @@ The rubber is also the delicate part. On 13 November 2026 the Fehmarnbelt builde
 
 **What about earthquakes?** The Marmaray tunnel lies about 20 kilometres from the North Anatolian Fault. Its deepest elements were set down about 60 metres below the water's surface, by the contractor's own figure. In a strong earthquake, loose sand in the sea bed can start to behave like thin porridge ([[how-buildings-survive-earthquakes#ch6|liquefaction]]), so the sand was first strengthened by injecting grout. The joints between its sunken elements are rigid. Special joints that can give sit in the bored parts at either end.
 
-The model lets the sea push on the whole end of the tube. What really counts is the area inside the rubber ring, which is a little smaller. It leaves out currents, friction on the gravel, and pieces that are not lined up, and it ignores that rubber hardens and loses some of its push over the decades. A real design has to allow for all of these. {.take}
+The model lets the sea push on the whole end of the tube. What really counts is the area inside the rubber ring, which is a little smaller. It leaves out currents, friction on the gravel, and pieces that are not lined up, and it ignores that rubber hardens and loses some of its push over the decades. A real design has to allow for all of these. The gates of a canal lock are pressed shut by water too, and the harder it pushes, the tighter they close; see [[how-canal-locks-work#ch4|How Do Canal Locks Work?, chapter 4]]. {.take}
 
 ## How do undersea tunnels get rid of the water that leaks in? {#ch7}
 

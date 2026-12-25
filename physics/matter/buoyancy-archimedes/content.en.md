@@ -94,7 +94,7 @@ V2Slider: "Volume of the object (cm³)"
 clearRecords: "Clear records"
 :::
 
-What to watch: start with aluminium and drag the volume from 50 to 400 — the dots fall on a straight line through the origin. Repeat with iron, copper and stone. An iron block weighs nearly three times as much as an aluminium block of the same size, yet its dots land on the same line: the buoyant force cares only about how much water is pushed aside, not about how heavy the object is or what it is made of. Then set “Part under water” to 50%: half the water is pushed out, the force is halved, and the dot is still on the line. That is **Archimedes’ principle**: an object in a liquid feels an upward force equal to the weight of the liquid it displaces, F<sub>b</sub> = ρ<sub>liquid</sub> g V<sub>displaced</sub>. {#s2hint .hint}
+What to watch: start with aluminium and drag the volume from 50 to 400 — the dots fall on a straight line through the origin. Repeat with iron, copper and stone. An iron block weighs nearly three times as much as an aluminium block of the same size, yet its dots land on the same line: the buoyant force cares only about how much water is pushed aside, not about how heavy the object is or what it is made of. Then set “Part under water” to 50%: half the water is pushed out, the force is halved, and the dot is still on the line. That is **Archimedes’ principle**: an object in a liquid feels an upward force equal to the weight of the liquid it displaces, F<sub>b</sub> = ρ<sub>liquid</sub> g V<sub>displaced</sub>. This force is how a ship of tens of thousands of tonnes can be raised without a crane; see [[how-canal-locks-work#ch1|How Do Canal Locks Work?, chapter 1]]. {#s2hint .hint}
 
 ::: strings
 s2lgLine: "weight of the displaced water"

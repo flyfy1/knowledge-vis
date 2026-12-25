@@ -1,6 +1,7 @@
 {
   "slug": "how-canal-locks-work",
   "kind": "essay",
+  "status": "live",
   "category": "engineering",
   "subtopic": "ships",
   "stage": "senior",
@@ -31,7 +32,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261225a",
+  "version": "20261225b",
   "dynamicKeys": {
     "u": [
       "m",

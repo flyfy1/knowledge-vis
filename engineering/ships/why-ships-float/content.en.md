@@ -118,7 +118,7 @@ down: load less
 
 Large ships carry cargo more cheaply. Double the length, width and height, and the ship pushes aside 8 times as much water with only 4 times as much hull surface. But the forces in the structure change too; [[concept:square-cube-structural-scaling|the square–cube law]] troubles ships as it does bridges. The plating has to be thicker, which is not counted here.
 
-The full-load mark in the model is at 9 metres, my choice for an invented ship; a real one is worked out rule by rule from the convention. The model also assumes the cargo is spread evenly, and it ignores one thing altogether: how high the cargo is stacked. That is the next chapter. In [[float-sink#step3|the lesson on floating and sinking]] you can load a small boat until it goes down. A piece of tunnel can be floated out like a ship and then sunk with water; see [[how-tunnels-are-built-underwater#ch5|How Are Underwater Tunnels Built?, chapter 5]]. {.take}
+The full-load mark in the model is at 9 metres, my choice for an invented ship; a real one is worked out rule by rule from the convention. The model also assumes the cargo is spread evenly, and it ignores one thing altogether: how high the cargo is stacked. That is the next chapter. In [[float-sink#step3|the lesson on floating and sinking]] you can load a small boat until it goes down. A piece of tunnel can be floated out like a ship and then sunk with water; see [[how-tunnels-are-built-underwater#ch5|How Are Underwater Tunnels Built?, chapter 5]]. In a canal lock the water rises and the ship rises with it, while her draught stays the same; see [[how-canal-locks-work#ch1|How Do Canal Locks Work?, chapter 1]]. {.take}
 
 ## Why don't ships tip over? Gravity, buoyancy and the metacentre {#ch3}
 

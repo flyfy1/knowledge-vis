@@ -7324,6 +7324,21 @@
       "path": "psychology/individual/do-job-interviews-predict-performance/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-canal-locks-work": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-canal-locks-work-20261225",
+      "kind": "original",
+      "sourceRevision": "26cf81a735f3336fdcfe0dd3fe7d1ddde558f41a",
+      "previousSourceRevision": "26cf81a735f3336fdcfe0dd3fe7d1ddde558f41a",
+      "scope": {
+        "zh": "整篇长文从零编写：船为什么会跟着水一起升？；过一次闸要用多少水？船大是不是更费水？；船闸是谁发明的？；船闸的门为什么是人字形，尖头朝着高水？；水是怎么放进去的，为什么不会把船晃翻？；巴拿马和三峡的船闸，为什么要分好几级？；省水池能省下多少水？；巴拿马运河为什么会缺水？；能不能不用水，直接把船吊上去？；现在还有哪些事没有定论？（截至 2026 年 12 月）；站在船闸边，能看出什么？",
+        "en": "Whole essay written from scratch: Why does the ship rise with the water?; How much water does one passage use, and does a bigger ship use more?; Who invented the canal lock?; Why are lock gates V-shaped, and why do they point upstream?; How is the water let in without tossing the ship about?; How does the Panama Canal work step by step, and why have steps at all?; How much water do water-saving basins save?; Why does the Panama Canal run short of water?; Can you lift a ship without using up the water?; What is still open? (as of December 2026); What can you see for yourself beside a lock?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "engineering/ships/how-canal-locks-work/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

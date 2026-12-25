@@ -44,6 +44,7 @@
       },
       "aliases": {
         "zh": [
+          "船闸",
           "船闸原理",
           "闸室",
           "厢式船闸"
@@ -51,8 +52,7 @@
         "en": [
           "pound lock",
           "canal lock",
-          "lock chamber",
-          "how locks work"
+          "lock chamber"
         ]
       },
       "relatedPages": [
@@ -113,6 +113,30 @@
         "pressure",
         "why-bridges-stand"
       ]
+    },
+    {
+      "id": "lock-flight",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "多级船闸",
+        "en": "Lock flights"
+      },
+      "desc": {
+        "zh": "把一大段高差分成几级，每扇门少受力，一箱水可以一级一级往下用；船排着队朝同一方向走才省水。",
+        "en": "A big climb split into steps: less load on each gate, and a boxful of water is used again lower down. It saves water only if ships follow each other the same way."
+      },
+      "aliases": {
+        "zh": [
+          "三峡船闸",
+          "五级船闸",
+          "巴拿马运河船闸"
+        ],
+        "en": [
+          "panama canal locks",
+          "three gorges locks",
+          "flight of locks"
+        ]
+      }
     },
     {
       "id": "water-saving-basins",

@@ -537,6 +537,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-hair-turns-grey",
   "how-knitting-and-weaving-work",
   "do-job-interviews-predict-performance",
+  "how-canal-locks-work",
   "scarcity-moves"
 ];
 
@@ -3290,6 +3291,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "火车不是靠轮缘卡在铁轨上的。车轮有一点斜，两个轮子固定在一根轴上，偏了会自己滚回来。这篇讲清火车怎么转弯、为什么会晃、什么情况会脱轨、铁轨为什么有缝隙、下面为什么铺石子，以及磁悬浮的原理。", en: "Train wheels are slightly cone-shaped, so they steer themselves. How trains turn, why they sway or derail, why tracks have gaps and rocks, and how maglev works." },
     tags: [{ zh: "铁路", en: "Railways" }, { zh: "高铁", en: "High-speed Rail" }, { zh: "磁悬浮", en: "Maglev" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "rail", stage: "senior", status: "live", path: "engineering/rail/how-trains-stay-on-track/", created: "2026-12-24"
+  },
+  {
+    slug: "how-canal-locks-work",
+    title: { zh: "船闸是怎么把船\"抬\"上去的？", en: "How Do Canal Locks Work?" },
+    desc: { zh: "船闸的原理：把船关进一个水箱，从高处放水进来，船就浮着升上去，一台水泵也不用。从人字门、省水池讲到三峡船闸、巴拿马运河船闸和升船机，五个可以动手的模型。", en: "How do canal locks work? Shut a ship in a box, let water in from above, and she floats up with no pump. Diagrams, Panama, Three Gorges and five models to try." },
+    tags: [{ zh: "船闸", en: "Canal Locks" }, { zh: "水利工程", en: "Water Engineering" }, { zh: "船舶", en: "Ships" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "ships", stage: "senior", status: "live", path: "engineering/ships/how-canal-locks-work/", created: "2026-12-25"
   },
   {
     slug: "why-ships-float",
