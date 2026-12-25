@@ -1,0 +1,113 @@
+{
+  "slug": "what-is-common-knowledge",
+  "kind": "essay",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "path": "philosophy/reasoning/what-is-common-knowledge/",
+  "tags": [
+    {
+      "zh": "公共知识",
+      "en": "Common Knowledge"
+    },
+    {
+      "zh": "哲学",
+      "en": "Philosophy"
+    },
+    {
+      "zh": "博弈论",
+      "en": "Game Theory"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "created": "2026-12-25",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261225a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；引文、定义和实验数字对照过公开来源，清单见 BRIEF.md，转引和只读过摘要的在文中注明；模型逐个列出可能世界，结果在测试里用另一套程序重算过。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Quotations, definitions and experimental figures were checked against published sources, listed in BRIEF.md; the text says where a source is second-hand or only its abstract was read. The models list every possible world and are recomputed in tests with separate code. No human expert has reviewed it."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    },
+    {
+      "run": "tools/labs.cjs",
+      "writes": [
+        "figures/ch*-model.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "tiny"
+    ],
+    "ch2": [
+      "nobody"
+    ],
+    "ch2.say": [
+      "start",
+      "quiet",
+      "know",
+      "only",
+      "one",
+      "left",
+      "hush",
+      "dull"
+    ],
+    "ch3": [
+      "night",
+      "never",
+      "endless"
+    ],
+    "ch3.say": [
+      "silent",
+      "silent1",
+      "private",
+      "private1",
+      "doubt",
+      "doubt1",
+      "aloud",
+      "aloud1"
+    ],
+    "ch5.say": [
+      "zero",
+      "onea",
+      "a",
+      "b",
+      "stay",
+      "go",
+      "tie"
+    ],
+    "ch7.say": [
+      "start",
+      "ann",
+      "bo",
+      "cut",
+      "none",
+      "end",
+      "same",
+      "miss"
+    ],
+    "ch8.say": [
+      "all",
+      "part",
+      "wrong",
+      "none",
+      "enough"
+    ]
+  }
+}

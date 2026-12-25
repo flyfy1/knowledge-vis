@@ -1,0 +1,203 @@
+{
+  "slug": "what-is-common-knowledge",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "path": "philosophy/reasoning/what-is-common-knowledge/",
+  "title": {
+    "zh": "公共知识是什么？从蓝眼睛谜题说起",
+    "en": "What Is Common Knowledge? The Blue Eyes Puzzle Explained"
+  },
+  "desc": {
+    "zh": "公共知识和共有知识差在哪？蓝眼睛谜题里，大家早就知道的一句话，当众说出来为什么会改变一切？亲手划掉一个个可能的世界，看人人知道和人人知道人人知道的区别。",
+    "en": "The blue eyes puzzle explained step by step. Why does saying aloud what everybody already knows change what they do? Common vs mutual knowledge, with models."
+  },
+  "tags": [
+    {
+      "zh": "公共知识",
+      "en": "Common Knowledge"
+    },
+    {
+      "zh": "哲学",
+      "en": "Philosophy"
+    },
+    {
+      "zh": "博弈论",
+      "en": "Game Theory"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "blue-eyes-induction",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "蓝眼睛谜题的解法",
+        "en": "Solving the blue eyes puzzle"
+      },
+      "desc": {
+        "zh": "k 个蓝眼睛的人在第 k 晚一起离开：每个安静的夜晚都划掉一批可能的世界。",
+        "en": "With k blue-eyed people, all leave on night k: each quiet night crosses out some possible worlds."
+      },
+      "aliases": {
+        "zh": [
+          "蓝眼睛谜题",
+          "红眼睛蓝眼睛问题",
+          "红眼睛和蓝眼睛",
+          "泥孩子谜题",
+          "脏脸谜题"
+        ],
+        "en": [
+          "blue eyes puzzle solution",
+          "blue eyes riddle",
+          "blue eyes logic puzzle",
+          "muddy children puzzle",
+          "green eyes riddle"
+        ]
+      },
+      "relatedPages": [
+        "how-arguments-work"
+      ]
+    },
+    {
+      "id": "public-announcement",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "当众的一句话多说了什么",
+        "en": "What a public announcement adds"
+      },
+      "desc": {
+        "zh": "人人早就知道的一句话，当众说出来，仍然补上了“人人知道人人知道”的每一层；私下逐个说则补不上。",
+        "en": "Said in public, even a fact everyone knew supplies every layer of “everyone knows that everyone knows”. Told in private, it does not."
+      },
+      "aliases": {
+        "zh": [
+          "公开宣告",
+          "长老说了什么新信息",
+          "当众说和私下说的区别"
+        ],
+        "en": [
+          "what did the guru tell them",
+          "public announcement logic",
+          "what new information does the guru give"
+        ]
+      },
+      "relatedPages": [
+        "how-machines-agree"
+      ]
+    },
+    {
+      "id": "common-vs-mutual-knowledge",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "公共知识和共有知识",
+        "en": "Common knowledge vs mutual knowledge"
+      },
+      "desc": {
+        "zh": "共有知识是人人知道；公共知识是每一层“人人知道人人知道……”都成立。",
+        "en": "Mutual knowledge: everyone knows. Common knowledge: every layer of “everyone knows that everyone knows…” holds."
+      },
+      "aliases": {
+        "zh": [
+          "公共知识和共有知识的区别",
+          "共有知识",
+          "共同知识博弈论",
+          "互有知识"
+        ],
+        "en": [
+          "common knowledge vs mutual knowledge",
+          "common knowledge game theory",
+          "mutual knowledge",
+          "everyone knows that everyone knows"
+        ]
+      },
+      "relatedPages": [
+        "game-theory",
+        "why-we-go-along"
+      ]
+    },
+    {
+      "id": "agreement-theorem",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "奥曼的一致定理：不能各持己见",
+        "en": "Aumann’s agreement theorem"
+      },
+      "desc": {
+        "zh": "出发点相同的两个理性人，如果各自的判断已是公共知识，两个判断必定相等；轮流说出数字就足以走到一致。",
+        "en": "If two rational people share a starting point and their opinions are common knowledge, the opinions are equal. Taking turns to state a number is enough to get there."
+      },
+      "aliases": {
+        "zh": [
+          "奥曼一致定理",
+          "同意有分歧",
+          "保留分歧定理"
+        ],
+        "en": [
+          "agree to disagree theorem",
+          "agreeing to disagree",
+          "Aumann agreement theorem",
+          "common prior"
+        ]
+      },
+      "relatedPages": [
+        "bayes-updating"
+      ]
+    },
+    {
+      "id": "limited-depth-reasoning",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "真人能推几层",
+        "en": "How many layers people reason"
+      },
+      "desc": {
+        "zh": "第一步不难，到第二步就有许多人跟不上；推得深又以为别人同样深的人，反而会推错。",
+        "en": "The first step comes easily and the second loses many people. A deep reasoner who assumes that all others are just as deep goes wrong."
+      },
+      "aliases": {
+        "zh": [
+          "脏脸博弈",
+          "我知道你知道我知道",
+          "有限层推理"
+        ],
+        "en": [
+          "dirty faces game",
+          "I know that you know that I know",
+          "levels of reasoning",
+          "recursive mentalizing"
+        ]
+      },
+      "relatedPages": [
+        "why-we-go-along"
+      ]
+    },
+    {
+      "id": "common-knowledge-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "公共知识：还没有定论的问题",
+        "en": "Open questions about common knowledge"
+      },
+      "desc": {
+        "zh": "真人到底能不能达到公共知识，没有它又怎么协调，仍有争论（截至 2026 年 12 月）。",
+        "en": "Whether real people can have common knowledge, and whether they need it to coordinate, is still argued (December 2026)."
+      },
+      "aliases": {
+        "zh": [
+          "公共知识能否达到"
+        ],
+        "en": [
+          "is common knowledge possible",
+          "uncommon knowledge"
+        ]
+      },
+      "relatedPages": [
+        "how-machines-agree"
+      ]
+    }
+  ]
+}
