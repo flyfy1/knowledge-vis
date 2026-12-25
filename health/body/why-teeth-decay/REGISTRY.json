@@ -1,0 +1,76 @@
+{
+  "slug": "why-teeth-decay",
+  "path": "health/body/why-teeth-decay/",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "title": { "zh": "蛀牙是怎么形成的：糖、酸和一直在修补的牙", "en": "What Causes Cavities? How Teeth Dissolve and Repair Themselves" },
+  "desc": {
+    "zh": "蛀牙是细菌把糖变成酸、酸把牙溶掉，唾液又来不及补回的结果。讲清吃糖后一小时发生什么、次数和总量哪个要紧、氟的好处和争议，以及各种防蛀办法的证据有多硬，带五个模型。",
+    "en": "Bacteria turn sugar into acid, acid dissolves the tooth, and saliva can't always keep up. How often or how much, what fluoride does, and how solid the evidence is."
+  },
+  "tags": [
+    { "zh": "牙齿", "en": "Teeth" },
+    { "zh": "糖", "en": "Sugar" },
+    { "zh": "氟", "en": "Fluoride" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "critical-ph-enamel",
+      "anchor": "#ch1",
+      "title": { "zh": "牙釉质的临界 pH", "en": "Critical pH of enamel" },
+      "desc": { "zh": "水里的钙、磷酸根和氢氧根刚好够让牙的矿物不溶的那个 pH。它不是固定的 5.5，钙和磷越少，它越高。", "en": "The pH at which the water holds just enough calcium, phosphate and hydroxide to keep tooth mineral from dissolving. It is not fixed at 5.5: less calcium and phosphate raise it." },
+      "aliases": { "zh": ["临界 pH", "羟基磷灰石", "牙釉质为什么会溶"], "en": ["critical pH", "hydroxyapatite", "enamel demineralisation pH"] },
+      "relatedPages": ["ph-scale", "dissolution-saturation"]
+    },
+    {
+      "id": "plaque-acid-curve",
+      "anchor": "#ch2",
+      "title": { "zh": "吃糖后的酸曲线（Stephan 曲线）", "en": "The acid dip after sugar (Stephan curve)" },
+      "desc": { "zh": "吃糖后牙菌斑的 pH 几分钟内下降，再用半小时到一小时回来。深浅和快慢因人、因牙的位置而异。", "en": "After sugar the pH of plaque falls within minutes and returns in half an hour to an hour. Depth and speed vary with the person and the spot." },
+      "aliases": { "zh": ["Stephan 曲线", "牙菌斑 pH", "蛀牙是怎么形成的"], "en": ["Stephan curve", "plaque pH", "what causes cavities"] },
+      "relatedPages": ["enzymes", "ph-scale"]
+    },
+    {
+      "id": "sugar-frequency-vs-amount",
+      "anchor": "#ch3",
+      "title": { "zh": "吃糖：次数还是总量", "en": "Sugar and decay: how often or how much" },
+      "desc": { "zh": "小实验支持次数，人群调查更支持总量；两者一起变，还没有干净地分开。", "en": "Small experiments support frequency and population studies lean towards the amount; the two move together and have not been cleanly separated." },
+      "aliases": { "zh": ["吃糖次数", "维佩霍尔姆实验", "吃糖会蛀牙吗"], "en": ["sugar frequency", "Vipeholm experiment", "does sugar cause cavities"] },
+      "relatedPages": ["how-we-know-what-causes-what", "how-to-read-a-medical-study"]
+    },
+    {
+      "id": "demineralisation-balance",
+      "anchor": "#ch4",
+      "title": { "zh": "脱矿与再矿化的平衡", "en": "Demineralisation and remineralisation" },
+      "desc": { "zh": "牙每天都在溶掉一点、补回一点。白斑阶段还能停住，表面塌成洞就补不回原样。", "en": "Teeth lose and regain mineral every day. A white spot can still stop; once the surface collapses into a hole the shape cannot be rebuilt." },
+      "aliases": { "zh": ["再矿化", "唾液的作用"], "en": ["remineralisation", "remineralization"] },
+      "relatedPages": ["buffer-capacity", "body-in-balance"]
+    },
+    {
+      "id": "fluoride-remineralisation",
+      "anchor": "#ch5",
+      "title": { "zh": "氟怎样保护牙齿", "en": "How fluoride protects teeth" },
+      "desc": { "zh": "牙周围有一点氟时，矿物一边溶，更难溶的氟磷灰石一边长。氟主要在牙表面起作用；太多会在牙发育时留下氟斑。", "en": "With a trace of fluoride around the tooth, less soluble fluorapatite can grow while mineral dissolves. It acts mainly at the surface; too much while teeth form causes fluorosis." },
+      "aliases": { "zh": ["含氟牙膏", "氟斑牙", "氟磷灰石", "自来水加氟"], "en": ["fluoride toothpaste", "dental fluorosis", "fluorapatite", "water fluoridation"] },
+      "relatedPages": ["numbers-lie", "how-to-read-a-medical-study"]
+    },
+    {
+      "id": "dental-erosion-vs-caries",
+      "anchor": "#ch8",
+      "title": { "zh": "牙酸蚀与蛀牙", "en": "Dental erosion and decay" },
+      "desc": { "zh": "酸蚀的酸直接来自饮料或胃，把大片表面磨薄；蛀牙的酸来自菌斑，从表面下开始。", "en": "In erosion acid comes straight from drinks or the stomach and thins a wide surface; in decay it comes from plaque and starts beneath the surface." },
+      "aliases": { "zh": ["牙酸蚀", "牙齿酸腐蚀是什么原因", "汽水伤牙"], "en": ["dental erosion", "acid erosion teeth", "what causes cavities besides sugar"] },
+      "relatedPages": ["ph-scale"]
+    },
+    {
+      "id": "tooth-repair-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "前沿：牙能不能长回来", "en": "The frontier: can teeth grow back?" },
+      "desc": { "zh": "截至 2026 年 12 月，没有获批的办法能让洞长回真牙釉质；长新牙的抗体刚开始在天生缺牙的人身上试。", "en": "As of December 2026 no approved method regrows enamel in a cavity; an antibody for growing new teeth is only starting to be tried in people born with missing teeth." },
+      "aliases": { "zh": ["牙齿再生", "牙釉质再生"], "en": ["tooth regrowth", "enamel regeneration"] },
+      "relatedPages": ["how-to-read-a-medical-study"]
+    }
+  ]
+}
