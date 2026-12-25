@@ -1,0 +1,21 @@
+{
+ "schema": 1,
+ "package": "direction",
+ "about": "Relations stored as application whose first concept uses the second one, not the other way round. Without a sentence yet.",
+ "uses": [
+  "auctions:game-theory",
+  "binomial-normal:variance",
+  "boost:feedback",
+  "clock-angles:unit-circle",
+  "doppler-effect:spectrum",
+  "float-sink:net-force",
+  "moon-phases:unit-circle",
+  "ohms-law:work-energy",
+  "recursion-divide:exp-log",
+  "regression-correlation:slope",
+  "sound-vibration:oscillation",
+  "water-cycle:feedback",
+  "net-force:vectors",
+  "oscillation:net-force"
+ ]
+}

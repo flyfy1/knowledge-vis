@@ -6,6 +6,7 @@
 //   map.json         which subject holds a concept, plus every relation (direct links, path tracing)
 //   search.json      titles and aliases of every concept (loaded on the first search)
 const crypto = require('node:crypto');
+const { WORDS } = require('./links.cjs');
 
 const hash32 = s => { let h = 2166136261; for (let i = 0; i < s.length; i++) h = Math.imul(h ^ s.charCodeAt(i), 16777619); return h >>> 0; };
 const round = v => { const r = Math.round(v * 10) / 10; return r === 0 ? 0 : r; };
@@ -129,7 +130,7 @@ function buildGalaxy({ groups, types, nodes, edges, trails, detailHashes, pageOf
   const sha = text => crypto.createHash('sha1').update(text).digest('hex').slice(0, 10);
   const signal = trails.find(t => t.id === 'signal' && Array.isArray(t.stationTasks));
   put('overview', {
-    counts: { nodes: nodes.length, edges: edges.length }, types, subjects, links,
+    counts: { nodes: nodes.length, edges: edges.length }, types, words: WORDS, subjects, links,
     files: Object.fromEntries([...files].map(([name, text]) => [name, sha(text)])),
     details: Object.fromEntries(Object.entries(detailHashes).filter(([k]) => /\.(nodes|edges)$/.test(k))),
     signal: signal ? { title: signal.title, nodes: signal.stationTasks.map(t => t.node).filter(id => signal.nodes.includes(id)) } : null,

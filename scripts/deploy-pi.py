@@ -149,6 +149,7 @@ CHECKS = [
     # atlas/data.js, the atlas page's files and the 3D galaxy's subject files (specs/atlas-galaxy.md)
     ('scripts/build-atlas-data.cjs', '--check'),
     ('atlas/galaxy/tests/core.cjs',),
+    ('tests/links.cjs',),
     ('scripts/build-pagefind-index.cjs', '--check'),
     ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',), ('tests/site-meta.cjs',),
     ('tests/seo.cjs',), ('tests/lang-pages.cjs',), ('tests/offline.cjs',), ('tests/family-bar.cjs',),
