@@ -1,0 +1,112 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-concert-halls-sound-good",
+ "refs": [
+  {
+   "from": "ch1.limit",
+   "to": "interference",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "convolution",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "sound-waves",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch3.p10",
+   "to": "standing-wave",
+   "anchor": null
+  },
+  {
+   "from": "ch3.limit",
+   "to": "monte-carlo",
+   "anchor": null
+  },
+  {
+   "from": "ch3.limit",
+   "to": "exponents-logarithms",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p7",
+   "to": "sound-waves",
+   "anchor": "step7"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "regression-correlation",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p6",
+   "to": "how-instruments-make-sound",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "how-noise-cancelling-works",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-noise-cancelling-works",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "lti-systems",
+   "anchor": "step6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "sound-waves",
+  "interference",
+  "lti-systems",
+  "exponents-logarithms",
+  "monte-carlo",
+  "regression-correlation",
+  "how-noise-cancelling-works"
+ ],
+ "bindings": [
+  "ch1.gap",
+  "ch1.gap0",
+  "ch1.w18",
+  "ch1.w8",
+  "ch3.k",
+  "ch3.a2",
+  "ch3.mfp",
+  "ch3.box",
+  "ch3.s25",
+  "ch3.e25",
+  "ch3.t25",
+  "ch3.s80",
+  "ch3.e80",
+  "ch3.t80",
+  "ch3.fa",
+  "ch3.fs",
+  "ch3.fe",
+  "ch3.ft",
+  "ch4.l2",
+  "ch4.l6",
+  "ch4.l24",
+  "ch4.c2",
+  "ch4.need",
+  "ch4.fall",
+  "ch6.us",
+  "ch6.v60",
+  "ch8.sza",
+  "ch8.szb",
+  "ch8.per",
+  "ch8.full",
+  "ch8.empty",
+  "ch8.wood",
+  "ch8.heads",
+  "ch8.a42"
+ ]
+}

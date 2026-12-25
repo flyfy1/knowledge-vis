@@ -1,0 +1,90 @@
+{
+  "slug": "why-concert-halls-sound-good",
+  "path": "arts/architecture/why-concert-halls-sound-good/",
+  "category": "arts",
+  "subtopic": "architecture",
+  "stage": "senior",
+  "title": {
+    "zh": "音乐厅的声音为什么好听？混响、侧墙和鞋盒",
+    "en": "Why Do Concert Halls Sound Good? Reverberation and Side Walls"
+  },
+  "desc": {
+    "zh": "混响是什么，混响时间怎么算，教堂和音乐厅各要多长？同一支乐队在不同的厅里为什么差这么多？从侧墙的反射、赛宾公式、坐满的观众讲到柏林、深圳和埃皮达鲁斯，五个可以动手的模型。",
+    "en": "Concert hall acoustics: why one hall sounds alive and another dead. How reverb works, Sabine's formula and its limits, side walls, and five models to try."
+  },
+  "tags": [
+    { "zh": "建筑声学", "en": "Architectural Acoustics" },
+    { "zh": "混响", "en": "Reverberation" },
+    { "zh": "音乐厅", "en": "Concert Halls" },
+    { "zh": "声学", "en": "Acoustics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "early-reflections",
+      "anchor": "#ch1",
+      "title": { "zh": "直达声与早期反射", "en": "Direct sound and early reflections" },
+      "desc": { "zh": "直达声先到，墙和天花板的头几次反射在几十毫秒内跟来；厅的宽和高决定谁先到、晚多少。", "en": "The direct sound arrives first and the first few reflections follow within hundredths of a second; the width and height of the hall decide which comes first and how late." },
+      "aliases": { "zh": ["早期反射", "初始时延间隙", "音乐厅声学", "直达声"], "en": ["early reflections", "initial time delay gap", "concert hall acoustics", "room acoustics"] },
+      "relatedPages": ["sound-waves", "interference"]
+    },
+    {
+      "id": "reverberation-time",
+      "anchor": "#ch3",
+      "title": { "zh": "混响时间与赛宾公式", "en": "Reverberation time and Sabine's formula" },
+      "desc": { "zh": "声音降低 60 分贝所用的时间，约等于 0.161 × 体积 ÷ 吸声量。", "en": "The time sound takes to fall by 60 dB, about 0.161 × volume ÷ absorption." },
+      "aliases": { "zh": ["混响", "混响是什么", "混响时间", "混响时间怎么算", "赛宾公式", "混响和回声的区别"], "en": ["reverberation", "reverb", "RT60", "T60", "Sabine equation", "echo vs reverberation"] },
+      "relatedPages": ["lti-systems", "exponents-logarithms"]
+    },
+    {
+      "id": "sabine-eyring-limits",
+      "anchor": "#ch3",
+      "title": { "zh": "赛宾公式在哪里失灵", "en": "Where Sabine's formula fails" },
+      "desc": { "zh": "吸声很强的房间，赛宾算得太长，艾林公式更接近；吸声只在一面、墙又平行光滑时，两个都不准。", "en": "In very absorbing rooms Sabine's value is too long and Eyring's is closer; when one surface does all the absorbing and the walls are smooth and parallel, both fail." },
+      "aliases": { "zh": ["艾林公式", "平均自由程 声学", "强吸声房间"], "en": ["Eyring reverberation formula", "Norris-Eyring", "dead room acoustics", "mean free path in a room"] },
+      "relatedPages": ["monte-carlo"]
+    },
+    {
+      "id": "lateral-reflection-spaciousness",
+      "anchor": "#ch6",
+      "title": { "zh": "侧向反射与宽阔感", "en": "Side reflections and spaciousness" },
+      "desc": { "zh": "侧面来的反射让两只耳朵听到的不一样，声音因此变宽；头顶来的只让它变响。", "en": "Reflections from the side make the two ears hear different things and the sound grow broad; those from overhead only make it louder." },
+      "aliases": { "zh": ["侧向反射", "双耳互相关", "声音的包围感", "视在声源宽度"], "en": ["lateral reflections", "IACC", "interaural cross-correlation", "apparent source width", "listener envelopment"] },
+      "relatedPages": ["regression-correlation"]
+    },
+    {
+      "id": "hall-preference-tests",
+      "anchor": "#ch7",
+      "title": { "zh": "怎么测哪个厅好听", "en": "Testing which hall people prefer" },
+      "desc": { "zh": "把同一场演奏搬进不同的厅，在实验室里两两比较；有两项实验里，听众分成偏好不同的两群。", "en": "Play one performance in many halls and compare in pairs in a laboratory; in two such experiments the listeners split into two groups with different preferences." },
+      "aliases": { "zh": ["音乐厅盲听", "音乐厅排名", "葡萄园式音乐厅", "鞋盒式音乐厅"], "en": ["best sounding concert halls", "shoebox concert hall", "vineyard concert hall", "concert hall listening test"] },
+      "relatedPages": []
+    },
+    {
+      "id": "audience-absorption",
+      "anchor": "#ch8",
+      "title": { "zh": "观众和座椅的吸声", "en": "How audience and seats absorb sound" },
+      "desc": { "zh": "观众是厅里最大的吸声体，要按所占面积算；软座椅让空场和满座听起来接近。", "en": "The audience absorbs more than anything else in a hall and must be counted by area; soft seats keep the empty hall close to the full one." },
+      "aliases": { "zh": ["吸声材料", "吸声系数", "吸声和隔声的区别"], "en": ["absorption coefficient", "sound absorption", "absorption vs soundproofing"] },
+      "relatedPages": ["how-noise-cancelling-works"]
+    },
+    {
+      "id": "hall-acoustics-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "前沿：音乐厅声学还在争什么", "en": "Frontier: what hall acousticians still debate" },
+      "desc": { "zh": "葡萄园形行不行、看见怎样影响听见、该量什么；截至 2026 年 12 月。", "en": "Whether vineyard halls work, how seeing changes hearing, and what to measure; as of December 2026." },
+      "aliases": { "zh": ["葡萄园形之争"], "en": ["vineyard versus shoebox debate"] },
+      "relatedPages": []
+    }
+  ],
+  "edges": [
+    "sound-waves>early-reflections:foundation",
+    "early-reflections>reverberation-time:foundation",
+    "reverberation-time>sabine-eyring-limits:foundation",
+    "early-reflections>lateral-reflection-spaciousness:foundation",
+    "lateral-reflection-spaciousness>hall-preference-tests:connection",
+    "reverberation-time>audience-absorption:foundation",
+    "audience-absorption>passive-isolation-voices:connection",
+    "hall-preference-tests>hall-acoustics-frontier:foundation"
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "why-concert-halls-sound-good",
+  "kind": "essay",
+  "category": "arts",
+  "subtopic": "architecture",
+  "stage": "senior",
+  "path": "arts/architecture/why-concert-halls-sound-good/",
+  "tags": [
+    { "zh": "建筑声学", "en": "Architectural Acoustics" },
+    { "zh": "混响", "en": "Reverberation" },
+    { "zh": "音乐厅", "en": "Concert Halls" },
+    { "zh": "声学", "en": "Acoustics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-25",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261225a",
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写；外部事实逐条打开来源核对（不少论文只读到摘要，文中或文末注明），模型数字由页面代码算出并有测试钉住；所有声音都由浏览器合成。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6); outside facts were checked against sources that were opened (for many papers only the abstract, as noted in the text or at the end), model numbers come from the page's own code and are pinned by tests, and every sound is synthesised in the browser."
+  },
+  "dynamicKeys": {
+    "ch1.val": ["side", "ceil", "other", "direct"],
+    "ch1.say": ["side", "ceil", "other", "late"],
+    "ch3.cv": ["ray", "sab", "eyr"],
+    "ch3.say": ["fit", "long", "short", "hang", "cap"],
+    "ch4.say": ["dry", "clear", "blend", "mud"],
+    "ch6.say": ["top", "near", "side"],
+    "ch8.say": ["wood", "soft", "same", "less", "more"]
+  }
+}
