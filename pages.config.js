@@ -518,6 +518,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-jam-sets",
   "when-crowds-are-wise",
   "are-some-infinities-bigger",
+  "what-is-common-knowledge",
   "scarcity-moves"
 ];
 
@@ -3782,6 +3783,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "数学是发明还是发现？符号、定义和公理是人选的，选定之后的结果却由不得人。动手定几条规则，看它们逼出什么，再听柏拉图主义、形式主义等五种立场各自最强的理由。", en: "Is math invented or discovered? We choose the axioms, but not what follows from them. Set some rules, see what they force, and weigh five serious answers." },
     tags: [{ zh: "发明还是发现", en: "Invented or Discovered" }, { zh: "哲学", en: "Philosophy" }, { zh: "数学", en: "Mathematics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/is-math-invented-or-discovered/", created: "2026-12-24"
+  },
+  {
+    slug: "what-is-common-knowledge",
+    title: { zh: "公共知识是什么？从蓝眼睛谜题说起", en: "What Is Common Knowledge? The Blue Eyes Puzzle Explained" },
+    desc: { zh: "公共知识和共有知识差在哪？蓝眼睛谜题里，大家早就知道的一句话，当众说出来为什么会改变一切？亲手划掉一个个可能的世界，看人人知道和人人知道人人知道的区别。", en: "The blue eyes puzzle explained step by step. Why does saying aloud what everybody already knows change what they do? Common vs mutual knowledge, with models." },
+    tags: [{ zh: "公共知识", en: "Common Knowledge" }, { zh: "哲学", en: "Philosophy" }, { zh: "博弈论", en: "Game Theory" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/what-is-common-knowledge/", created: "2026-12-25"
   },
   {
     slug: "what-is-newcombs-paradox",

@@ -1,6 +1,7 @@
 {
   "slug": "what-is-common-knowledge",
   "kind": "essay",
+  "status": "live",
   "category": "philosophy",
   "subtopic": "reasoning",
   "stage": "senior",
@@ -31,7 +32,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261225a",
+  "version": "20261225b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；引文、定义和实验数字对照过公开来源，清单见 BRIEF.md，转引和只读过摘要的在文中注明；模型逐个列出可能世界，结果在测试里用另一套程序重算过。没有经过真人专家审阅。",
     "en": "Written by Claude Code (claude-opus-5-6). Quotations, definitions and experimental figures were checked against published sources, listed in BRIEF.md; the text says where a source is second-hand or only its abstract was read. The models list every possible world and are recomputed in tests with separate code. No human expert has reviewed it."

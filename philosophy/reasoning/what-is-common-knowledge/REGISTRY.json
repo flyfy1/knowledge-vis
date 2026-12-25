@@ -51,6 +51,7 @@
           "脏脸谜题"
         ],
         "en": [
+          "blue eyes puzzle",
           "blue eyes puzzle solution",
           "blue eyes riddle",
           "blue eyes logic puzzle",
@@ -179,7 +180,7 @@
       "id": "common-knowledge-frontier",
       "anchor": "#ch10",
       "title": {
-        "zh": "公共知识：还没有定论的问题",
+        "zh": "公共知识还没有定论的问题",
         "en": "Open questions about common knowledge"
       },
       "desc": {

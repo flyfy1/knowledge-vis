@@ -326,7 +326,7 @@ What can’t a predictor be?
 
 {.pc}
 - **It can’t beat a fair coin that it can’t foresee.** If you let such a coin decide, the best any predictor can do is 50%. If a loaded coin says “one box” 80% of the time, the best is 80%. Nozick saw this and added a rule: anyone predicted to use a coin finds the box empty. {#w1}
-- **It can’t tell you its guess and always be right.** Someone who has decided to do the opposite of whatever is announced can’t be correctly told. That is no limit on secret guesses, only on announced ones. {#w2}
+- **It can’t tell you its guess and always be right.** Someone who has decided to do the opposite of whatever is announced can’t be correctly told. That is no limit on secret guesses, only on announced ones. For why saying a thing aloud changes what people do, see [[what-is-common-knowledge#ch6|What Is Common Knowledge?, chapter 6]]. {#w2}
 - **It can’t simply look into the future, if this is to be the same puzzle.** If your choice reaches back to the guess, taking one box really does bring about the million. Nozick wrote that then there is no problem at all: you take one box. For loops of that kind, see [[is-time-travel-possible#ch7]]. {#w3}
 
 ::: diagram dg-loop keys=dg.loop

@@ -68,7 +68,7 @@ Here is the strange part. Before the Guru spoke, everyone could already see at l
 
 The same puzzle appears in other clothes: children with mud on their foreheads, diners with sauce on their faces. The mathematician J. E. Littlewood printed a version in 1953 and noted that it was already well known (according to the Stanford Encyclopedia of Philosophy).
 
-This is a puzzle about ideal reasoners and not a forecast about people. Real people come on stage in Chapter 8. {.take}
+This is a puzzle about ideal reasoners and not a forecast about people. Real people come on stage in Chapter 8. In another puzzle, somebody has already predicted what you will choose; see [[what-is-newcombs-paradox#ch1|Newcomb’s Paradox Explained, chapter 1]]. {.take}
 
 ## What happens with one, two or three blue-eyed people? {#ch2}
 

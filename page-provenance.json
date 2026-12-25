@@ -7053,6 +7053,21 @@
       "path": "philosophy/reasoning/are-some-infinities-bigger/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-is-common-knowledge": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-is-common-knowledge-20261225",
+      "kind": "original",
+      "sourceRevision": "217a87267f149c71928b7ee2535c0755070810cf",
+      "previousSourceRevision": "217a87267f149c71928b7ee2535c0755070810cf",
+      "scope": {
+        "zh": "整篇长文从零编写：蓝眼睛谜题说的是什么？；只有一个、两个、三个蓝眼睛时会怎样？；大家本来就知道，那句话多说了什么？；公共知识和共有知识差在哪？；发一封确认邮件，够不够？；为什么当众说和私下说效果不同？；两个理性的人能一直各持己见吗？；真人能想到第几层？；皇帝的新衣、广告和开会；截至 2026 年 12 月还不清楚的；什么时候该当众说，什么时候不该？",
+        "en": "Whole essay written from scratch: What is the blue eyes puzzle?; What happens with one, two or three blue-eyed people?; What did the Guru tell them that they didn’t know?; What is the difference between common and mutual knowledge?; Is a confirmation email enough?; Why does saying it in public work differently?; Can two rational people agree to disagree?; How many layers can real people think through?; The emperor’s new clothes, and your next meeting; What is still unclear, as of December 2026?; When should you say it in public, and when not?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/reasoning/what-is-common-knowledge/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {
