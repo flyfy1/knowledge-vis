@@ -29,7 +29,7 @@
       },
       "aliases": {
         "zh": ["食物是怎么消化的全过程", "消化系统图解", "消化系统的组成", "食物消化的过程", "消化道"],
-        "en": ["how does digestion work", "digestive system diagram labeled", "stages of digestion", "digestive system in order", "path of food through the body"]
+        "en": ["digestive system diagram labeled", "stages of digestion", "digestive system in order", "path of food through the body"]
       },
       "relatedPages": ["enzymes", "membrane-transport"]
     },
@@ -56,8 +56,8 @@
         "en": "The stomach is at pH 1.0 to 2.5 and the upper small intestine near 6.6; the change of surroundings changes the enzymes on duty, and mucus with base protects the stomach wall."
       },
       "aliases": {
-        "zh": ["胃酸的作用", "胃酸的 pH 是多少", "胃为什么不会消化自己", "胃蛋白酶", "圣马丁与博蒙特"],
-        "en": ["what does stomach acid do", "pH of stomach acid", "why doesn't the stomach digest itself", "pepsin", "Alexis St. Martin and William Beaumont"]
+        "zh": ["胃酸的作用", "胃酸的 pH 是多少", "胃蛋白酶", "圣马丁与博蒙特"],
+        "en": ["what does stomach acid do", "pH of stomach acid", "pepsin", "Alexis St. Martin and William Beaumont"]
       },
       "relatedPages": ["enzymes", "ph-scale", "buffer-capacity"]
     },

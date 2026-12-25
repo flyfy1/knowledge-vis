@@ -7083,6 +7083,21 @@
       "path": "health/body/how-kidneys-clean-blood/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-digestion-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-digestion-works-20261224",
+      "kind": "original",
+      "sourceRevision": "b22e030087762d8b1f3bd4e52e9ac8cf340547c3",
+      "previousSourceRevision": "b22e030087762d8b1f3bd4e52e9ac8cf340547c3",
+      "scope": {
+        "zh": "整篇长文从零编写：食物是怎么消化的？先把全程走一遍；食物是怎么往下走的？肠子为什么自己会动？；胃酸是干什么用的？；胃为什么不会把自己消化掉？；食物消化需要多久？饭后多久胃里就空了？；小肠里发生了什么？为什么有人喝牛奶会不舒服？；脂肪是怎么消化的？胆汁有什么用？；小肠的面积真有一个网球场大吗？；水是怎么收回来的？腹泻为什么危险？；大肠和肠道细菌在做什么？（2026 年 12 月）；“宿便”“排毒”这些话站得住吗？",
+        "en": "Whole essay written from scratch: How does the digestive system work, step by step?; How does food move through the digestive system?; What does stomach acid do?; Why doesn’t the stomach digest itself?; How long does it take to digest food?; What happens in the small intestine, and why does milk upset some people?; How is fat digested, and what does bile do?; Is the small intestine really the size of a tennis court?; How does the gut take water back, and why is diarrhoea dangerous?; What do the large intestine and gut bacteria do? (December 2026); Do \"detox\" and other claims about the gut hold up?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "health/body/how-digestion-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

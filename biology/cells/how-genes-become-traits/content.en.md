@@ -177,7 +177,7 @@ In the default setting the signal is brief and the state stays. With teamwork of
 
 Switches can also be used as treatment. In late 2023 the United States approved a gene therapy for sickle cell disease that does not repair the wrong letter from chapter 1. It breaks the switch of another gene, one whose job is to shut off the haemoglobin we use before birth. With that gene quiet, the fetal haemoglobin starts up again and fills the gap. In one trial, 29 of the 30 people followed for long enough had no severe pain crisis for at least 12 months.
 
-In a real cell the switches form a web of dozens or hundreds of proteins, and they jitter at random, so now and then a cell flips by itself. The model also leaves out how DNA is wound up and chemically marked. Chapter 8 comes to the marks. {.take}
+In a real cell the switches form a web of dozens or hundreds of proteins, and they jitter at random, so now and then a cell flips by itself. The model also leaves out how DNA is wound up and chemically marked. Chapter 8 comes to the marks. For what happens to lactose that isn’t split when lactase is short, see [[how-digestion-works#ch6|How Does Digestion Work?, chapter 6]]. {.take}
 
 ## Is eye colour controlled by one gene? What about tongue rolling? {#ch4}
 

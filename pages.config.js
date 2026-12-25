@@ -520,6 +520,7 @@ window.KNOWLEDGE_ESSAYS = [
   "are-some-infinities-bigger",
   "what-is-common-knowledge",
   "how-kidneys-clean-blood",
+  "how-digestion-works",
   "scarcity-moves"
 ];
 
@@ -3336,6 +3337,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "冰箱没有杀菌，只是把细菌按了慢放。这篇讲清腐败和食物中毒是两件事、温度怎么决定细菌长多快、盐糖酸和干燥在拦什么、冷冻停住了什么，以及各国的保质期和「此日期前食用」分别是什么意思，带四个可以拖动的模型。", en: "A fridge kills nothing; it only slows microbes down. Spoilage versus food poisoning, how temperature sets growth rate, what salt, sugar, acid and drying take away, what freezing pauses, and what best before and use by mean in the UK, EU, US and China. Four models you can drag." },
     tags: [{ zh: "食品安全", en: "Food safety" }, { zh: "保存", en: "Food preservation" }, { zh: "微生物", en: "Microbes" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "keeping", stage: "senior", status: "live", path: "food/keeping/why-food-goes-bad/", created: "2026-12-24"
+  },
+  {
+    slug: "how-digestion-works",
+    title: { zh: "食物是怎么消化的：从一口饭到血里要走多久", en: "How Does Digestion Work? The Stages, and How Long Each One Takes" },
+    desc: { zh: "一口饭在胃里停几小时，在小肠和大肠里各走多久？用图和四个模型讲清消化的全过程：胃酸、胆汁、小肠面积、吸收糖的泵、收回水分、肠道细菌，以及“宿便”“排毒”站不站得住。", en: "How digestion works, stage by stage: how long food stays in the stomach and gut, what acid, bile and enzymes do, and whether \"detox\" claims hold up. Four models." },
+    tags: [{ zh: "消化系统", en: "Digestive System" }, { zh: "人体", en: "Human Body" }, { zh: "生理学", en: "Physiology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/how-digestion-works/", created: "2026-12-24"
   },
   {
     slug: "how-kidneys-clean-blood",

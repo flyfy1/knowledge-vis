@@ -388,7 +388,7 @@ k10: "Cotransport"
 
 After a meal the small intestine should take up every last bit of sugar, even when there is already more glucose inside its cells than in the gut. Its protein **SGLT1** couples two journeys: 2 Na⁺ run downhill into the cell and drag 1 glucose uphill with them. The protein itself uses no ATP; the energy comes from the sodium difference. This is **secondary active transport**, or **cotransport**. The kidney uses the same trick to take glucose back out of what becomes urine, mostly with **SGLT2**, which takes 1 Na⁺ per glucose. For how the kidney takes back filtered sugar this way, see [[how-kidneys-clean-blood#ch3|How Do Kidneys Work?, chapter 3]]. {#x10p1 .explain}
 
-Two things pull sodium in: it is scarcer inside, and the inside of the cell is electrically negative, by some tens of millivolts (mV), which attracts a positive ion. Added up, they set a ceiling for how much glucose can be piled up. {#x10p2 .explain}
+Two things pull sodium in: it is scarcer inside, and the inside of the cell is electrically negative, by some tens of millivolts (mV), which attracts a positive ion. Added up, they set a ceiling for how much glucose can be piled up. For how sodium and sugar together bring water back into the body in cholera, see [[how-digestion-works#ch9|How Does Digestion Work?, chapter 9]]. {#x10p2 .explain}
 
 ::: html step10-2
 s10lgConc: "Paid by the concentration difference of Na⁺"
