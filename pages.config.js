@@ -533,6 +533,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-makes-a-story-suspenseful",
   "what-is-the-raven-paradox",
   "does-praise-help-children",
+  "why-concert-halls-sound-good",
   "scarcity-moves"
 ];
 
@@ -2446,6 +2447,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "四十多米的大口，没有从地面搭起的木拱架，布鲁内莱斯基的穹顶怎么一圈圈砌到顶？鱼骨纹、双层壳、牛拉吊机和裂缝，文书写了什么，哪些只是后人推想。五个可以动手的模型。", en: "How was Brunelleschi's dome built with no timber frame from the ground? Rings, herringbone brick, two shells and an ox hoist: what is documented, what is theory." },
     tags: [{ zh: "建筑", en: "Architecture" }, { zh: "穹顶", en: "Domes" }, { zh: "文艺复兴", en: "Renaissance" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "architecture", stage: "senior", status: "live", path: "arts/architecture/how-brunelleschis-dome-was-built/", created: "2026-12-24"
+  },
+  {
+    slug: "why-concert-halls-sound-good",
+    title: { zh: "音乐厅的声音为什么好听？混响、侧墙和鞋盒", en: "Why Do Concert Halls Sound Good? Reverberation and Side Walls" },
+    desc: { zh: "混响是什么，混响时间怎么算，教堂和音乐厅各要多长？同一支乐队在不同的厅里为什么差这么多？从侧墙的反射、赛宾公式、坐满的观众讲到柏林、深圳和埃皮达鲁斯，五个可以动手的模型。", en: "Concert hall acoustics: why one hall sounds alive and another dead. How reverb works, Sabine's formula and its limits, side walls, and five models to try." },
+    tags: [{ zh: "建筑声学", en: "Architectural Acoustics" }, { zh: "混响", en: "Reverberation" }, { zh: "音乐厅", en: "Concert Halls" }, { zh: "声学", en: "Acoustics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "architecture", stage: "senior", status: "live", path: "arts/architecture/why-concert-halls-sound-good/", created: "2026-12-25"
   },
   {
     slug: "how-paint-colours-mix",

@@ -229,7 +229,7 @@ gap: 1–3 mm
 
 So is a pianist's "touch" a myth? In one experiment musicians heard single notes in which the hammer moved at the same speed and only the touch differed. They could tell whether a finger had pressed the key or struck it. But when the small sound of finger meeting key was removed, the difference vanished (Goebl and colleagues, 2014, abstract). That is about one note at a time. In real playing, length, balance and pedal are all in the pianist's hands.
 
-The lectures begin with an admission: every piece of felt and wood is different, and none of these steps could be fully calculated. That was 1990. Models have improved a great deal, but there is still no formula for building a good piano. {.take}
+The lectures begin with an admission: every piece of felt and wood is different, and none of these steps could be fully calculated. That was 1990. Models have improved a great deal, but there is still no formula for building a good piano. Played louder, a piano also sounds brighter, and the side walls of a hall may enlarge that change; see [[why-concert-halls-sound-good#ch6|Why Do Concert Halls Sound Good?, chapter 6]]. {.take}
 
 ## What vibrates inside a flute? {#ch5}
 

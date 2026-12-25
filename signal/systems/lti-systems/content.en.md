@@ -276,7 +276,7 @@ s6thLab: θ · swing speed (stiffness)
 s6rLab: r · ring length (damping — closer to 1 rings longer)
 :::
 
-Method, stated plainly: h is not drawn from a closed form — it is recorded by feeding δ[n] into the difference equation numerically. The prediction route uses only that recorded h and the input (a stacking, i.e. convolution); by prediction time the equation itself has been “forgotten”. That it still reproduces the output to the last bit of dust rests entirely on what steps 2 and 3 verified: the fingerprint, plus the two axioms. {#s6note .hint}
+Method, stated plainly: h is not drawn from a closed form — it is recorded by feeding δ[n] into the difference equation numerically. The prediction route uses only that recorded h and the input (a stacking, i.e. convolution); by prediction time the equation itself has been “forgotten”. That it still reproduces the output to the last bit of dust rests entirely on what steps 2 and 3 verified: the fingerprint, plus the two axioms. A concert hall can be recorded in the same way: from the tail that one short bang leaves, any dry recording can be made to sound as if it had been played there; see [[why-concert-halls-sound-good#ch9|Why Do Concert Halls Sound Good?, chapter 9]]. {#s6note .hint}
 
 ::: html step6-2
 s6card1T: Room reverb

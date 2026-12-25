@@ -290,7 +290,7 @@ The cost of delay is just as clear. If a trip round the loop takes 100 microseco
 
 Real headphones must also leave room for surprises. Researchers at RWTH Aachen University put the same type of over-ear headphones on 35 people and measured the path from speaker to inner microphone. People differed by 3 to 5 dB between 300 and 1,000 Hz, and by more than 10 dB lower down. Head shape, ear shape and a loose or tight fit all count. Leave too much room and the cancelling is weak; leave too little and it howls on someone else's head.
 
-The model uses the simplest possible low-pass filter plus a pure delay, with values I chose. A real loop also has resonances in the speaker and ear cavity and needs more elaborate filters. (For why feedback starts to swing, see also [[inverted-pendulum#step3|Feedback & Control, step 3]].) {.take}
+The model uses the simplest possible low-pass filter plus a pure delay, with values I chose. A real loop also has resonances in the speaker and ear cavity and needs more elaborate filters. (For why feedback starts to swing, see also [[inverted-pendulum#step3|Feedback & Control, step 3]].) Some halls use microphones and loudspeakers to make sound last longer, and they have to avoid the same howl; see [[why-concert-halls-sound-good#ch9|Why Do Concert Halls Sound Good?, chapter 9]]. {.take}
 
 ## Why is a steady hum easy and a sudden noise hard? {#ch7}
 
@@ -391,7 +391,7 @@ With these settings, switching cancelling on takes another {=ch8.cab} dB off the
 
 To make voices quieter as well, you need the wall: a good seal, the right size of ear tip, or some sound of your own to cover them. A leak brings back both the bass and the voices, because it weakens the active and the passive part together.
 
-The shell values, the sound spectra and the effect of a leak are my own illustration, chosen to show the shape, and stand for no product. The active part uses Chapter 3's formula, 100 microseconds late, with a size of 90%, or 65% when leaky. The model also assumes that the designer switches the active part off wherever it would do harm. dBA is an overall level weighted by how sensitive the ear is at each frequency. {.take}
+The shell values, the sound spectra and the effect of a leak are my own illustration, chosen to show the shape, and stand for no product. The active part uses Chapter 3's formula, 100 microseconds late, with a size of 90%, or 65% when leaky. The model also assumes that the designer switches the active part off wherever it would do harm. dBA is an overall level weighted by how sensitive the ear is at each frequency. Absorbing material makes a room less loud but won't stop the neighbours; see [[why-concert-halls-sound-good#ch8|Why Do Concert Halls Sound Good?, chapter 8]]. {.take}
 
 ## How does transparency mode work? {#ch9}
 

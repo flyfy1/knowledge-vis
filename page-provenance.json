@@ -7264,6 +7264,21 @@
       "path": "childhood/parenting/does-praise-help-children/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-concert-halls-sound-good": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-concert-halls-sound-good-20261225",
+      "kind": "original",
+      "sourceRevision": "6cf53d21180a18abfdef8f7751683e7b38b46e21",
+      "previousSourceRevision": "6cf53d21180a18abfdef8f7751683e7b38b46e21",
+      "scope": {
+        "zh": "整篇长文从零编写：在音乐厅里，你听到的是几种声音？；混响和回声有什么区别？；混响时间怎么算？赛宾公式和它的边界；混响多长才合适？教堂、音乐厅和录音棚；为什么“鞋盒形”的音乐厅名声最好？；为什么声音从侧面来很重要？；哪个厅更好听，怎么测？；坐满观众，声音差多少？；能不能用电子设备改变混响？；前沿：截至 2026 年 12 月还在争什么？；音乐厅坐哪里声音好？",
+        "en": "Whole essay written from scratch: What do you actually hear in a concert hall?; What is the difference between echo and reverberation?; How is reverberation time calculated? Sabine's formula and its limits; What is a good reverberation time? Churches, halls and studios; Why are shoebox concert halls so highly rated?; Why does sound from the side matter?; How do you test which concert hall sounds best?; How much does a full audience change the sound?; Can electronics change a hall's reverberation?; What is still debated about concert hall acoustics? (December 2026); Where should you sit in a concert hall?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/architecture/why-concert-halls-sound-good/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

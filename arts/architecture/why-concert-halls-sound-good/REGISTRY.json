@@ -25,7 +25,7 @@
       "anchor": "#ch1",
       "title": { "zh": "直达声与早期反射", "en": "Direct sound and early reflections" },
       "desc": { "zh": "直达声先到，墙和天花板的头几次反射在几十毫秒内跟来；厅的宽和高决定谁先到、晚多少。", "en": "The direct sound arrives first and the first few reflections follow within hundredths of a second; the width and height of the hall decide which comes first and how late." },
-      "aliases": { "zh": ["早期反射", "初始时延间隙", "音乐厅声学", "直达声"], "en": ["early reflections", "initial time delay gap", "concert hall acoustics", "room acoustics"] },
+      "aliases": { "zh": ["早期反射", "初始时延间隙", "直达声"], "en": ["early reflections", "initial time delay gap", "room acoustics"] },
       "relatedPages": ["sound-waves", "interference"]
     },
     {
@@ -33,7 +33,7 @@
       "anchor": "#ch3",
       "title": { "zh": "混响时间与赛宾公式", "en": "Reverberation time and Sabine's formula" },
       "desc": { "zh": "声音降低 60 分贝所用的时间，约等于 0.161 × 体积 ÷ 吸声量。", "en": "The time sound takes to fall by 60 dB, about 0.161 × volume ÷ absorption." },
-      "aliases": { "zh": ["混响", "混响是什么", "混响时间", "混响时间怎么算", "赛宾公式", "混响和回声的区别"], "en": ["reverberation", "reverb", "RT60", "T60", "Sabine equation", "echo vs reverberation"] },
+      "aliases": { "zh": ["混响时间", "混响时间怎么算", "赛宾公式"], "en": ["reverberation time", "RT60", "T60", "Sabine equation"] },
       "relatedPages": ["lti-systems", "exponents-logarithms"]
     },
     {
@@ -57,7 +57,7 @@
       "anchor": "#ch7",
       "title": { "zh": "怎么测哪个厅好听", "en": "Testing which hall people prefer" },
       "desc": { "zh": "把同一场演奏搬进不同的厅，在实验室里两两比较；有两项实验里，听众分成偏好不同的两群。", "en": "Play one performance in many halls and compare in pairs in a laboratory; in two such experiments the listeners split into two groups with different preferences." },
-      "aliases": { "zh": ["音乐厅盲听", "音乐厅排名", "葡萄园式音乐厅", "鞋盒式音乐厅"], "en": ["best sounding concert halls", "shoebox concert hall", "vineyard concert hall", "concert hall listening test"] },
+      "aliases": { "zh": ["音乐厅盲听", "音乐厅排名"], "en": ["best sounding concert halls", "concert hall listening test"] },
       "relatedPages": []
     },
     {
