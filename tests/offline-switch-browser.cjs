@@ -111,6 +111,9 @@ const online = async () => { await ctx.setOffline(false); up = true; };
     const first = await kept(); assert.equal(first.notes.length, 3); assert.equal(first.notes.filter(n => n.waits).length, 2); assert.ok(first.read.some(p => p.waits));
 
     await online(); await change('update, switch off', {serve: NEW, was: OLD, langs: '', after: 5});
+    // A rollback of the site for a reader who never used the switch, and the update once more.
+    await online(); await change('rollback, switch never used', {serve: OLD, was: NEW, langs: '', after: 5});
+    await online(); await change('update again', {serve: NEW, was: OLD, langs: '', after: 5});
     await online(); await change('?pack=2', {query: '?pack=2', serve: NEW, was: NEW, langs: 'zh'});
     await note(FRAMED, 1, 'written offline, source pack');
     await online(); await change('?pack=1', {query: '?pack=1', serve: NEW, was: NEW, langs: ''});
