@@ -102,6 +102,15 @@
    ]
   },
   {
+   "from": "central-limit-theorem",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "regression-correlation",
    "links": [
     {
@@ -167,7 +176,6 @@
  ],
  "related": [
   "why-we-choose-badly",
-  "central-limit-theorem",
   "random-walks"
  ],
  "bindings": [

@@ -163,6 +163,15 @@
    ]
   },
   {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "statistical-inference",
    "links": [
     {

@@ -319,12 +319,13 @@
       "developer": "Claude Code",
       "edition": "claude-code-bayes-updating-20261109",
       "kind": "original",
-      "sourceRevision": "4b806203cb012d0ceb70eec49c0e5d7016af23e0",
+      "sourceRevision": "a63149f9a25a7bc769168c28e30bfb9cf6ec2429",
       "scope": {
         "zh": "整课由 Claude Code 从零编写，2026-12-25 起取代本地址上的原版",
         "en": "Whole lesson written from scratch by Claude Code; since 2026-12-25 it replaces the earlier lesson at this address"
       },
-      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25"
+      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25",
+      "previousSourceRevision": "4b806203cb012d0ceb70eec49c0e5d7016af23e0"
     },
     "interference": {
       "developer": "Codex",
@@ -7046,48 +7047,52 @@
       "developer": "Claude Code",
       "edition": "claude-code-exponents-logarithms-20261109",
       "kind": "original",
-      "sourceRevision": "4b806203cb012d0ceb70eec49c0e5d7016af23e0",
+      "sourceRevision": "a63149f9a25a7bc769168c28e30bfb9cf6ec2429",
       "scope": {
         "zh": "整课由 Claude Code 从零编写，2026-12-25 起取代本地址上的原版",
         "en": "Whole lesson written from scratch by Claude Code; since 2026-12-25 it replaces the earlier lesson at this address"
       },
-      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25"
+      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25",
+      "previousSourceRevision": "4b806203cb012d0ceb70eec49c0e5d7016af23e0"
     },
     "central-limit-theorem": {
       "path": "probability/statistics/central-limit-theorem/index.html",
       "developer": "Claude Code",
       "edition": "claude-code-central-limit-theorem-20261109",
       "kind": "original",
-      "sourceRevision": "4b806203cb012d0ceb70eec49c0e5d7016af23e0",
+      "sourceRevision": "a63149f9a25a7bc769168c28e30bfb9cf6ec2429",
       "scope": {
         "zh": "整课由 Claude Code 从零编写，2026-12-25 起取代本地址上的原版",
         "en": "Whole lesson written from scratch by Claude Code; since 2026-12-25 it replaces the earlier lesson at this address"
       },
-      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25"
+      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25",
+      "previousSourceRevision": "4b806203cb012d0ceb70eec49c0e5d7016af23e0"
     },
     "resonance": {
       "path": "physics/waves/resonance/index.html",
       "developer": "Claude Code",
       "edition": "claude-code-resonance-20261109",
       "kind": "original",
-      "sourceRevision": "4b806203cb012d0ceb70eec49c0e5d7016af23e0",
+      "sourceRevision": "a63149f9a25a7bc769168c28e30bfb9cf6ec2429",
       "scope": {
         "zh": "整课由 Claude Code 从零编写，2026-12-25 起取代本地址上的原版",
         "en": "Whole lesson written from scratch by Claude Code; since 2026-12-25 it replaces the earlier lesson at this address"
       },
-      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25"
+      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25",
+      "previousSourceRevision": "4b806203cb012d0ceb70eec49c0e5d7016af23e0"
     },
     "natural-selection": {
       "path": "biology/ecology/natural-selection/index.html",
       "developer": "Claude Code",
       "edition": "claude-code-natural-selection-20261109",
       "kind": "original",
-      "sourceRevision": "4b806203cb012d0ceb70eec49c0e5d7016af23e0",
+      "sourceRevision": "a63149f9a25a7bc769168c28e30bfb9cf6ec2429",
       "scope": {
         "zh": "整课由 Claude Code 从零编写，2026-12-25 起取代本地址上的原版",
         "en": "Whole lesson written from scratch by Claude Code; since 2026-12-25 it replaces the earlier lesson at this address"
       },
-      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25"
+      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25",
+      "previousSourceRevision": "4b806203cb012d0ceb70eec49c0e5d7016af23e0"
     }
   },
   "exceptions": {

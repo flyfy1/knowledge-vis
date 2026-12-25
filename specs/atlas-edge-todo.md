@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4476 linked page pairs · 3172 covered by an atlas edge · 14 with no concept on one side · **1290 to do**.
+4504 linked page pairs · 3192 covered by an atlas edge · 14 with no concept on one side · **1298 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -391,6 +391,14 @@ anchor; a link to the page top has no anchor).
 ## 拉普拉斯与 ROC · 给频率配一个寿命 / Laplace Transform & ROC · Giving Frequencies a Lifespan → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `laplace#step6` → `sampling#step4`
+
+## 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
+
+- `bayes-updating#step6` → `central-limit-theorem#step0`
+
+## 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
+
+- `bayes-updating#step6` → `monte-carlo#step1`
 
 ## Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle → 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs
 
@@ -1002,6 +1010,18 @@ anchor; a link to the page top has no anchor).
 - `natural-selection#step0` → `dna-replication#step4`
 - `natural-selection#step5` → `dna-replication#step4`
 
+## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
+
+- `natural-selection#step3` → `how-bacteria-beat-antibiotics#ch6`
+
+## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 为什么姓王的人那么多？姓氏会消失吗 / Why Do So Many People Share a Surname?
+
+- `natural-selection#step4` → `why-so-many-people-share-a-surname#ch3`: ? → surname-extinction
+
+## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
+
+- `natural-selection#step5` → `how-rocks-form#ch9`: ? → geological-time-scale
+
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 减数分裂：过程图解、各时期特点、与有丝分裂的区别 / Meiosis: Stages, Diagram and How It Differs from Mitosis
 
 - `natural-selection#step5` → `meiosis#step2`: ? → meiosis
@@ -1061,6 +1081,18 @@ anchor; a link to the page top has no anchor).
 
 - `resonance#step0` → `newton-laws#step0`
 - `resonance#step5` → `newton-laws#step0`
+
+## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail
+
+- `resonance#step1` → `why-3d-prints-fail#ch8`
+
+## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out
+
+- `resonance#step1` → `how-animation-works#ch6`: ? → overlapping-action
+
+## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
+
+- `resonance#step5` → `interference#step3`
 
 ## 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons → 气候能量账本 · 太阳光如何变成温度 / Climate Energy Ledger · How Sunlight Becomes Temperature
 

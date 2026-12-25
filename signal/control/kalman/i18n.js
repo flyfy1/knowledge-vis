@@ -200,9 +200,10 @@ const STR = {
     "site.bl.1": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页「预测与更新」</a>、<a href=\"#step5\">本页「估计速度」</a>",
     "site.bl.2": "<a href=\"../../../math/linear-algebra/eigenvectors/\">特征值与特征向量 · 矩阵不转的那些方向</a>：<a href=\"../../../math/linear-algebra/eigenvectors/#step5\">该课第 5 步</a> → <a href=\"#step5\">本页「估计速度」</a>；<a href=\"../../../math/linear-algebra/eigenvectors/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页「估计速度」</a>",
     "site.bl.3": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页「估计速度」</a>；<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页「预测与更新」</a>",
-    "site.bl.4": "<a href=\"../inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../inverted-pendulum/#step6\">该课第 7 步</a> → <a href=\"#step6\">本页「小结与公式」</a>",
-    "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页「预测与更新」</a>",
-    "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">该文第 8 章</a>"
+    "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页「预测与更新」</a>",
+    "site.bl.5": "<a href=\"../inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../inverted-pendulum/#step6\">该课第 7 步</a> → <a href=\"#step6\">本页「小结与公式」</a>",
+    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页「预测与更新」</a>",
+    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">该文第 8 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -403,9 +404,10 @@ const STR = {
     "site.bl.1": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page’s “Predict”</a>, <a href=\"#step5\">this page’s “Velocity”</a>",
     "site.bl.2": "<a href=\"../../../math/linear-algebra/eigenvectors/\">Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn</a>: <a href=\"../../../math/linear-algebra/eigenvectors/#step5\">its step 5</a> → <a href=\"#step5\">this page’s “Velocity”</a>; <a href=\"../../../math/linear-algebra/eigenvectors/#step6\">its step 6</a> → <a href=\"#step5\">this page’s “Velocity”</a>",
     "site.bl.3": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page’s “Velocity”</a>; <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page’s “Predict”</a>",
-    "site.bl.4": "<a href=\"../inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../inverted-pendulum/#step6\">its step 7</a> → <a href=\"#step6\">this page’s “Equations”</a>",
-    "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page’s “Predict”</a>",
-    "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">its chapter 8</a>"
+    "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step6\">its step 6</a> → <a href=\"#step2\">this page’s “Predict”</a>",
+    "site.bl.5": "<a href=\"../inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../inverted-pendulum/#step6\">its step 7</a> → <a href=\"#step6\">this page’s “Equations”</a>",
+    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page’s “Predict”</a>",
+    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">its chapter 8</a>"
   }
 };
 let currentLang = 'en';

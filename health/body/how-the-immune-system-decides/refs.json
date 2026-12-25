@@ -91,6 +91,15 @@
    ]
   },
   {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "how-digestion-works",
    "links": [
     {
@@ -145,7 +154,6 @@
   }
  ],
  "related": [
-  "natural-selection",
   "bayes-diagnostics",
   "why-we-age"
  ],

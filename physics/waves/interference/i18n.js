@@ -182,12 +182,13 @@ const STR = {
     "site.bl.9": "<a href=\"../../optics/why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../../optics/why-the-sky-is-blue/#ch7\">该文第 7 章</a>；<a href=\"../../optics/why-the-sky-is-blue/#ch10\">该文第 10 章</a>",
     "site.bl.10": "<a href=\"../../thermal/frozen-bubble/\">冰冻泡泡怎么做，为什么会结出冰花</a>：<a href=\"../../thermal/frozen-bubble/#step2\">该课「03 理解颜色」</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.11": "<a href=\"../doppler-effect/\">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href=\"../doppler-effect/#step5\">该课「小结与测验」</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.12": "<a href=\"../sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>：<a href=\"../sound-vibration/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.13": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step2\">该课「拍」</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.14": "<a href=\"../standing-wave/\">驻波：形成、波节与波腹、公式和常见例子</a>：<a href=\"../standing-wave/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../standing-wave/#step6\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.15": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/home/how-noise-cancelling-works/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/home/how-noise-cancelling-works/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.16": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.17": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">该文第 5 章</a>"
+    "site.bl.12": "<a href=\"../resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../resonance/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.13": "<a href=\"../sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>：<a href=\"../sound-vibration/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.14": "<a href=\"../sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../sound-waves/#step2\">该课「拍」</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.15": "<a href=\"../standing-wave/\">驻波：形成、波节与波腹、公式和常见例子</a>：<a href=\"../standing-wave/#step0\">该课第 0 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../standing-wave/#step6\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.16": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/home/how-noise-cancelling-works/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../tech/home/how-noise-cancelling-works/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.17": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.18": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">芯片为什么越来越难做</a>：<a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">该文第 5 章</a>"
   },
   en: {
     docTitle: "Wave Interference: Constructive vs Destructive, with Examples",
@@ -370,12 +371,13 @@ const STR = {
     "site.bl.9": "<a href=\"../../optics/why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../../optics/why-the-sky-is-blue/#ch7\">its chapter 7</a>; <a href=\"../../optics/why-the-sky-is-blue/#ch10\">its chapter 10</a>",
     "site.bl.10": "<a href=\"../../thermal/frozen-bubble/\">How to Make Frozen Soap Bubbles, and Why They Freeze</a>: <a href=\"../../thermal/frozen-bubble/#step2\">its “03 Explain color”</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.11": "<a href=\"../doppler-effect/\">Doppler Effect: Formula, Examples and Why Sirens Drop</a>: <a href=\"../doppler-effect/#step5\">its “Summary and quiz”</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.12": "<a href=\"../sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>: <a href=\"../sound-vibration/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.13": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step2\">its “Beats”</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.14": "<a href=\"../standing-wave/\">Standing Waves: Nodes, Antinodes, Equations and Examples</a>: <a href=\"../standing-wave/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../standing-wave/#step6\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.15": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/home/how-noise-cancelling-works/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/home/how-noise-cancelling-works/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.16": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.17": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">its chapter 5</a>"
+    "site.bl.12": "<a href=\"../resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../resonance/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.13": "<a href=\"../sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>: <a href=\"../sound-vibration/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.14": "<a href=\"../sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../sound-waves/#step2\">its “Beats”</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.15": "<a href=\"../standing-wave/\">Standing Waves: Nodes, Antinodes, Equations and Examples</a>: <a href=\"../standing-wave/#step0\">its step 0</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../standing-wave/#step6\">its step 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.16": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/home/how-noise-cancelling-works/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../tech/home/how-noise-cancelling-works/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.17": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.18": "<a href=\"../../../tech/semiconductors/why-chips-are-hard/\">Why Chips Are Getting Harder to Make</a>: <a href=\"../../../tech/semiconductors/why-chips-are-hard/#ch5\">its chapter 5</a>"
   }
 };
 let _lang = null;

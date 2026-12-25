@@ -84,11 +84,18 @@
      "to": "ch3"
     }
    ]
+  },
+  {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch6"
+    }
+   ]
   }
  ],
- "related": [
-  "resonance"
- ],
+ "related": [],
  "bindings": [
   "ch1.t",
   "ch3.p1",

@@ -301,12 +301,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Population & Family",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../biology/ecology/how-evolution-works/\">How Evolution Works</a>: <a href=\"../../../biology/ecology/how-evolution-works/#ch4\">its chapter 4</a> → <a href=\"#ch4\">this page chapter 4</a>",
-  "site.bl.2": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
-  "site.bl.3": "<a href=\"../../../probability/basics/why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../../../probability/basics/why-probability-fools-us/#ch6\">its chapter 6</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.4": "<a href=\"../../networks/why-some-things-go-viral/\">Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts</a>: <a href=\"../../networks/why-some-things-go-viral/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.5": "<a href=\"../why-fewer-babies/\">Why Populations Shrink and Age</a>: <a href=\"../why-fewer-babies/#ch4\">its chapter 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.2": "<a href=\"../../../biology/ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../../biology/ecology/natural-selection/#step4\">its step 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.3": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.4": "<a href=\"../../../probability/basics/why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../../../probability/basics/why-probability-fools-us/#ch6\">its chapter 6</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.5": "<a href=\"../../networks/why-some-things-go-viral/\">Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts</a>: <a href=\"../../networks/why-some-things-go-viral/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.6": "<a href=\"../why-fewer-babies/\">Why Populations Shrink and Age</a>: <a href=\"../why-fewer-babies/#ch4\">its chapter 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../cities/why-cities-grow/\">Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?</a>",
-  "site.rel.2": "<a href=\"../../../language/writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>",
-  "site.rel.3": "<a href=\"../../../biology/ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>"
+  "site.rel.2": "<a href=\"../../../language/writing/how-chinese-characters-work/\">How Chinese Characters Are Built and Read</a>"
 };

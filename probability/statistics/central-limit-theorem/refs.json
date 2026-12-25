@@ -97,6 +97,15 @@
    ]
   },
   {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "statistical-inference",
    "links": [
     {

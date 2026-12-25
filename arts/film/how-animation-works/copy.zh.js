@@ -360,6 +360,5 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">Three.js 是怎么把一个场景画出来的</a>：<a href=\"../../../computing/software/how-threejs-draws-a-scene/#ch12\">该文第 12 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.3": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>：<a href=\"../../../computing/systems/how-pixels-reach-a-screen/#ch9\">该文第 9 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.4": "<a href=\"../../../physics/mechanics/projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../../../physics/mechanics/projectile-circular/#step0\">该课第 0 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>"
+  "site.bl.5": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step1\">该课第 1 步</a> → <a href=\"#ch6\">本页第 6 章</a>"
 };

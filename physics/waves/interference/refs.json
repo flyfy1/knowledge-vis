@@ -150,6 +150,15 @@
    ]
   },
   {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "sound-vibration",
    "links": [
     {

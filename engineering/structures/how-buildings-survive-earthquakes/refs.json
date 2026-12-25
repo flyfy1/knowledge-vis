@@ -166,6 +166,15 @@
    ]
   },
   {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "frequency-response",
    "links": [
     {

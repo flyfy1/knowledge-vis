@@ -248,6 +248,15 @@
    ]
   },
   {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-we-know-what-causes-what",
    "links": [
     {
@@ -276,7 +285,6 @@
   }
  ],
  "related": [
-  "bayes-updating",
   "kepler-orbits",
   "why-we-choose-badly"
  ],

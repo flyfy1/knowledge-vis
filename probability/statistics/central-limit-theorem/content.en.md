@@ -28,7 +28,7 @@ srcD_rare: Defect flag: an item is defective (recorded as 1) with probability 10
 
 STEP 0 · RAW MATERIAL {#s0k .step-kicker i18n=text}
 
-This step asks: we have a random source that produces one number at a time. Average n independently produced numbers and the average is itself random — what does its distribution look like? Start with the raw material. The four buttons below are four sources; each bar is the probability of one value. Two numbers summarise a source: the **mean μ** (the probability-weighted average, what you get in the long run) and the **standard deviation σ** (the typical distance of a value from μ: take the probability-weighted average of squared differences from μ, then the square root). **Independent** means each number has no influence on the others. {#s0e .explain}
+This step asks: we have a random source that produces one number at a time. Average n independently produced numbers and the average is itself random — what does its distribution look like? Start with the raw material. The four buttons below are four sources; each bar is the probability of one value. Two numbers summarise a source: the **mean μ** (the probability-weighted average, what you get in the long run) and the **standard deviation σ** (the typical distance of a value from μ: take the probability-weighted average of squared differences from μ, then the square root). **Independent** means each number has no influence on the others. For what a standard deviation means and how to work it out, see <a class="xlink" href="../../../probability/statistics/what-standard-deviation-means/#ch1">Standard Deviation vs Variance, chapter 1</a>. {#s0e .explain}
 
 ::: html step0-1
 c0aria: Probability distribution of the current source, with its mean and one standard deviation either side
@@ -107,7 +107,7 @@ s2readout: n = {n}: KS distance {ks}. This source is below 0.05 from n = {first}
 
 STEP 3 · PRECISION IS PRICED BY √n {#s3k .step-kicker i18n=text}
 
-This step asks: how does the wobble of the average shrink with n? The standard deviation of the average (also called the **standard error**) is **σ/√n**: the variance (the square of the standard deviation) of a sum of n independent numbers is nσ²; dividing by n leaves σ²/n, and the square root is σ/√n. This needs only independence and a finite σ, not a bell shape. The top chart overlays the exact distributions for n and 4n, with the raw material (n = 1) in grey; the bottom chart puts n across (log scale) with the curve σ/√n, and the green line is the target standard deviation you set. {#s3e .explain}
+This step asks: how does the wobble of the average shrink with n? The standard deviation of the average (also called the **standard error**) is **σ/√n**: the variance (the square of the standard deviation) of a sum of n independent numbers is nσ²; dividing by n leaves σ²/n, and the square root is σ/√n. This needs only independence and a finite σ, not a bell shape. The top chart overlays the exact distributions for n and 4n, with the raw material (n = 1) in grey; the bottom chart puts n across (log scale) with the curve σ/√n, and the green line is the target standard deviation you set. Do not mix up the standard error of a mean with the standard deviation of the data; see <a class="xlink" href="../../../probability/statistics/what-standard-deviation-means/#ch8">Standard Deviation vs Variance, chapter 8</a>. {#s3e .explain}
 
 ::: html step3-1
 c3aria: Exact distributions of the average for n and 4n, and the standard deviation falling with n
@@ -156,7 +156,7 @@ s4cleared: (p or n changed, so the earlier polls were cleared.)
 
 STEP 5 · WHEN THE THEOREM FAILS {#s5k .step-kicker i18n=text}
 
-This step asks: what happens if we drop the theorem’s condition that σ is finite? The **Cauchy distribution** is a counterexample. It looks like a narrow bell, but its tails are so heavy that it occasionally throws out enormous numbers — so enormous that its mean and standard deviation do not exist (the integrals diverge). The two charts below plot the “average of the first n numbers” against n, called the **running average**, with n on a log scale. The top chart uses die rolls, the bottom one the Cauchy distribution; each has 4 lines, each from a different stream of random numbers. {#s5e .explain}
+This step asks: what happens if we drop the theorem’s condition that σ is finite? The **Cauchy distribution** is a counterexample. It looks like a narrow bell, but its tails are so heavy that it occasionally throws out enormous numbers — so enormous that its mean and standard deviation do not exist (the integrals diverge). The two charts below plot the “average of the first n numbers” against n, called the **running average**, with n on a log scale. The top chart uses die rolls, the bottom one the Cauchy distribution; each has 4 lines, each from a different stream of random numbers. Whether real data look like a bell or have a long tail is often disputed too; for employees’ output, see <a class="xlink" href="../../../society/work/why-performance-ratings-go-wrong/#ch5">Why Performance Reviews Go Wrong, chapter 5</a>. {#s5e .explain}
 
 ::: html step5-1
 c5aria: Running averages of die rolls and of Cauchy draws against n

@@ -346,5 +346,6 @@ window.ESSAY_COPY.en = {
   "site.bl.6": "<a href=\"../why-the-tower-of-pisa-leans/\">Why Does the Leaning Tower of Pisa Lean, and Why Hasn't It Fallen?</a>: <a href=\"../why-the-tower-of-pisa-leans/#ch9\">its chapter 9</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.7": "<a href=\"../../tunnels/how-tunnels-are-built-underwater/\">How Are Underwater Tunnels Built, and Why Don't They Flood?</a>: <a href=\"../../tunnels/how-tunnels-are-built-underwater/#ch6\">its chapter 6</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.8": "<a href=\"../../../physics/matter/materials-science/\">Materials Science · When Stress Becomes Fracture</a>: <a href=\"../../../physics/matter/materials-science/#step1\">its step 1</a> → <a href=\"#ch4\">this page chapter 4</a>",
-  "site.bl.9": "<a href=\"../../../signal/systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../../../signal/systems/frequency-response/#step5\">its step 5</a> → <a href=\"#ch3\">this page chapter 3</a>"
+  "site.bl.9": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step3\">its step 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.10": "<a href=\"../../../signal/systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../../../signal/systems/frequency-response/#step5\">its step 5</a> → <a href=\"#ch3\">this page chapter 3</a>"
 };

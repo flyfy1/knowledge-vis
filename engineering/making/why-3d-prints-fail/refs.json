@@ -142,6 +142,15 @@
    ]
   },
   {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "random-walks",
    "links": [
     {

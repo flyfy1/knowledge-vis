@@ -367,9 +367,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../computing/systems/how-machines-agree/\">几台随时会坏的机器怎么说出同一个答案</a>：<a href=\"../../../computing/systems/how-machines-agree/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.2": "<a href=\"../../../history/states/what-caused-the-french-revolution/\">法国大革命的原因：债务、面包和一张选票</a>：<a href=\"../../../history/states/what-caused-the-french-revolution/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.3": "<a href=\"../what-is-newcombs-paradox/\">纽科姆悖论：拿一个盒子，还是两个都拿？</a>：<a href=\"../what-is-newcombs-paradox/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.4": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>：<a href=\"../../../psychology/social/why-we-go-along/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step5\">该课第 5 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.5": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>：<a href=\"../../../psychology/social/why-we-go-along/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>",
-  "site.rel.3": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>"
 };

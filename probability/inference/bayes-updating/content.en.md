@@ -75,7 +75,7 @@ s1readout: a = P(flag | spam) = {a} reads vertically: how much of the orange str
 
 STEP 2 · SWITCH TO ODDS {#s2k .step-kicker i18n=text}
 
-This step asks: can we separate “the prior” from “the strength of the evidence”, so that evidence acts as one fixed amount? The trick is to trade probability for **odds**: odds = P ÷ (1 − P), the ratio of “yes” to “no”; 1% is odds of 1 : 99. Evidence strength is the **likelihood ratio** LR = P(evidence | yes) ÷ P(evidence | no); the filter of step 0 has LR = 0.9 ÷ 0.1 = 9. In odds, Bayes’ rule is a single multiplication: **posterior odds = prior odds × LR** (split step 1’s πa ÷ (1 − π)b and that is what you get). Take logs and the multiplication becomes addition: on a “log-odds” axis the same evidence always pushes you right by the same distance, log₁₀ LR. The top axis is log-odds, labelled with the matching probabilities; the bottom chart has the prior across and the posterior up, for the current LR. {#s2e .explain}
+This step asks: can we separate “the prior” from “the strength of the evidence”, so that evidence acts as one fixed amount? The trick is to trade probability for **odds**: odds = P ÷ (1 − P), the ratio of “yes” to “no”; 1% is odds of 1 : 99. Evidence strength is the **likelihood ratio** LR = P(evidence | yes) ÷ P(evidence | no); the filter of step 0 has LR = 0.9 ÷ 0.1 = 9. In odds, Bayes’ rule is a single multiplication: **posterior odds = prior odds × LR** (split step 1’s πa ÷ (1 − π)b and that is what you get). Take logs and the multiplication becomes addition: on a “log-odds” axis the same evidence always pushes you right by the same distance, log₁₀ LR. The top axis is log-odds, labelled with the matching probabilities; the bottom chart has the prior across and the posterior up, for the current LR. In the Monty Hall problem, whether the host knows where the car is changes exactly this ratio; see <a class="xlink" href="../../../probability/basics/why-probability-fools-us/#ch2">Monty Hall Problem and Birthday Paradox, chapter 2</a>. In everyday arguments the weight of a reason is worked out the same way; see <a class="xlink" href="../../../philosophy/reasoning/how-arguments-work/#ch5">Logical Fallacies and Valid vs Sound Arguments, chapter 5</a>. Two scientific theories can be compared the same way too; for which one the 1919 eclipse favoured, see <a class="xlink" href="../../../philosophy/reasoning/how-science-decides/#ch4">What Is Falsifiability?, chapter 4</a>. {#s2e .explain}
 
 ::: html step2-1
 c2aria: Prior and posterior on a log-odds axis, and the posterior as a function of the prior
@@ -162,7 +162,7 @@ s4full: All 400 simulated visitors used.
 
 STEP 5 · HOW MUCH THE PRIOR MATTERS {#s5k .step-kicker i18n=text}
 
-This step asks: the prior is a choice — does its influence on the conclusion last forever? Two people watch the same stream of visitors (the 400 from step 4). The orange one expects most visitors to click, so their prior is concentrated near 0.7. For the cyan one you can pick between two priors: one expects few clicks, concentrated near 0.1; the other is more extreme and insists θ cannot exceed 0.2, giving zero prior weight to everything above 0.2. Both update with step 4’s method. Dashed curves are their priors; solid curves are their **posteriors** after n visitors. {#s5e .explain}
+This step asks: the prior is a choice — does its influence on the conclusion last forever? Two people watch the same stream of visitors (the 400 from step 4). The orange one expects most visitors to click, so their prior is concentrated near 0.7. For the cyan one you can pick between two priors: one expects few clicks, concentrated near 0.1; the other is more extreme and insists θ cannot exceed 0.2, giving zero prior weight to everything above 0.2. Both update with step 4’s method. Dashed curves are their priors; solid curves are their **posteriors** after n visitors. For whether two people also end up agreeing when they share only conclusions and not evidence, see <a class="xlink" href="../../../philosophy/reasoning/what-is-common-knowledge/#ch7">What Is Common Knowledge?, chapter 7</a>. Even a fair coin can start a dispute: for how far Sleeping Beauty should believe in heads when she wakes, see <a class="xlink" href="../../../philosophy/reasoning/are-we-living-in-a-simulation/#ch4">Are We Living in a Simulation?, chapter 4</a>. {#s5e .explain}
 
 ::: html step5-1
 c5aria: Posteriors under two priors on the same data, and the paths of their posterior means
@@ -198,4 +198,8 @@ lk1: Genetics probability, step 3: infer the genotype from a dominant trait (the
 lk2: Hypothesis testing, step 2: the false-alarm risk of p ≤ 0.05 answers the other direction of conditioning →
 lk3: Statistical inference, step 4: frequentist confidence intervals, to set beside this page’s credible intervals →
 lk4: Probability as frequency, step 1: the more spins, the steadier the frequency →
+lk5: Central limit theorem, step 0: average many numbers, and the average takes on a bell shape →
+lk6: Kalman filter, step 2: this round’s posterior is the next round’s prior, and the estimate is updated again and again →
+lk7: Monte Carlo, step 1: with enough throws, the frequency shows the probability →
+lk8: Knowledge map: what Bayesian updating is connected to →
 :::
