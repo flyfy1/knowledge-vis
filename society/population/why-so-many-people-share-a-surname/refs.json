@@ -69,6 +69,15 @@
    ]
   },
   {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "why-a-few-words-do-most-of-the-work",
    "links": [
     {
@@ -107,8 +116,7 @@
  ],
  "related": [
   "why-cities-grow",
-  "how-chinese-characters-work",
-  "natural-selection"
+  "how-chinese-characters-work"
  ],
  "bindings": [
   "ch1.us1",

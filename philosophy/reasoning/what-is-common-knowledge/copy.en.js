@@ -367,9 +367,9 @@ window.ESSAY_COPY.en = {
   "site.bl.1": "<a href=\"../../../computing/systems/how-machines-agree/\">How Machines That Can Fail Agree on One Answer</a>: <a href=\"../../../computing/systems/how-machines-agree/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.2": "<a href=\"../../../history/states/what-caused-the-french-revolution/\">What Caused the French Revolution? Debt, Bread and How Votes Were Counted</a>: <a href=\"../../../history/states/what-caused-the-french-revolution/#ch8\">its chapter 8</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.3": "<a href=\"../what-is-newcombs-paradox/\">Newcomb’s Paradox Explained: One Box or Two?</a>: <a href=\"../what-is-newcombs-paradox/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
-  "site.bl.4": "<a href=\"../../../psychology/social/why-we-go-along/\">Why We Go Along with Others</a>: <a href=\"../../../psychology/social/why-we-go-along/#ch6\">its chapter 6</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step5\">its step 5</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.5": "<a href=\"../../../psychology/social/why-we-go-along/\">Why We Go Along with Others</a>: <a href=\"../../../psychology/social/why-we-go-along/#ch6\">its chapter 6</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">Game Theory · Look at the Other Choice First</a>",
-  "site.rel.3": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">Game Theory · Look at the Other Choice First</a>"
 };

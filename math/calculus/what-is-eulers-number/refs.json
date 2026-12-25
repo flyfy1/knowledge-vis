@@ -147,6 +147,15 @@
    ]
   },
   {
+   "from": "exponents-logarithms",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "taylor-series",
    "links": [
     {
@@ -195,7 +204,6 @@
  "related": [
   "limits-epsilon",
   "derivative",
-  "exponents-logarithms",
   "integral",
   "counting-permutations",
   "expected-value",

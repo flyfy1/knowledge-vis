@@ -205,6 +205,15 @@
      "to": "ch8"
     }
    ]
+  },
+  {
+   "from": "resonance",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch6"
+    }
+   ]
   }
  ],
  "related": [
@@ -214,7 +223,6 @@
   "particles-states",
   "momentum-collision",
   "chaos-threebody",
-  "resonance",
   "moon-phases",
   "seismic-waves",
   "plate-tectonics"

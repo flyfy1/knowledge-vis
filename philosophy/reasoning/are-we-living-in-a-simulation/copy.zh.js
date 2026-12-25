@@ -381,6 +381,5 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../how-arguments-work/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.6": "<a href=\"../is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../is-math-invented-or-discovered/#ch11\">该文第 11 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.7": "<a href=\"../what-is-newcombs-paradox/\">纽科姆悖论：拿一个盒子，还是两个都拿？</a>：<a href=\"../what-is-newcombs-paradox/#ch11\">该文第 11 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>"
+  "site.bl.8": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step5\">该课第 5 步</a> → <a href=\"#ch4\">本页第 4 章</a>"
 };

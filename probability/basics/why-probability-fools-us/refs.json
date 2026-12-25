@@ -128,6 +128,15 @@
    ]
   },
   {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-standard-deviation-means",
    "links": [
     {
@@ -174,7 +183,6 @@
   }
  ],
  "related": [
-  "bayes-updating",
   "bayes-diagnostics",
   "random-walks"
  ],

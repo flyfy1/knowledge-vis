@@ -401,9 +401,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../why-notes-sound-good-together/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.3": "<a href=\"../../../language/poetry/how-poems-keep-time/\">平仄怎么分：格律诗和英文诗的节奏是怎么来的</a>：<a href=\"../../../language/poetry/how-poems-keep-time/#ch1\">该文第 1 章</a> → <a href=\"#ch3\">本页第 3 章</a>、<a href=\"#ch1\">本页第 1 章</a>；<a href=\"../../../language/poetry/how-poems-keep-time/#ch2\">该文第 2 章</a> → <a href=\"#ch10\">本页第 10 章</a>；<a href=\"../../../language/poetry/how-poems-keep-time/#ch9\">该文第 9 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.4": "<a href=\"../../../math/arithmetic/number-combinatorics/\">数论与组合 · 把结构算出来</a>：<a href=\"../../../math/arithmetic/number-combinatorics/#step1\">该课第 1 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.5": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">该文第 11 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.6": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.5": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.6": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">该文第 11 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.7": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>",
-  "site.rel.2": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>"
+  "site.rel.1": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>"
 };
