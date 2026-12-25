@@ -1,0 +1,152 @@
+{
+  "slug": "is-sign-language-universal",
+  "kind": "essay",
+  "category": "language",
+  "subtopic": "change",
+  "stage": "senior",
+  "path": "language/change/is-sign-language-universal/",
+  "tags": [
+    {
+      "zh": "手语",
+      "en": "Sign Language"
+    },
+    {
+      "zh": "聋人历史",
+      "en": "Deaf History"
+    },
+    {
+      "zh": "语言结构",
+      "en": "Structure of Language"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "created": "2026-12-25",
+  "layout": "essay",
+  "scripts": [
+    "data.js",
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261225a",
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "places",
+      "deg",
+      "kinds",
+      "signs",
+      "talks"
+    ],
+    "ch3.o": [
+      "tree",
+      "wave",
+      "tall",
+      "wind",
+      "coffee",
+      "rope",
+      "fight",
+      "button",
+      "cat",
+      "smile",
+      "flute",
+      "stretch",
+      "cracker",
+      "telephone",
+      "elbow",
+      "toothache",
+      "flower",
+      "cold",
+      "stink",
+      "secret",
+      "meat",
+      "wait",
+      "wash",
+      "polite",
+      "deer",
+      "surprise",
+      "surrender",
+      "headache",
+      "apple",
+      "toothbrush",
+      "think",
+      "whisper"
+    ],
+    "ch3.alt": [
+      "tree",
+      "coffee",
+      "cat",
+      "cracker",
+      "flower",
+      "meat",
+      "deer",
+      "apple"
+    ],
+    "ch3.why": [
+      "tree",
+      "coffee",
+      "cat",
+      "cracker",
+      "flower",
+      "meat",
+      "deer",
+      "apple"
+    ],
+    "ch3.say": [
+      "start",
+      "next",
+      "yes",
+      "no",
+      "end"
+    ],
+    "ch4.say": [
+      "all",
+      "few",
+      "most"
+    ],
+    "ch4.cv": [
+      "cat",
+      "tree",
+      "guitar"
+    ],
+    "ch6.p": [
+      "banzsl",
+      "asllsf",
+      "lsmlsf",
+      "lsmlse",
+      "aslbsl",
+      "lsmjsl"
+    ],
+    "ch6.say": [
+      "zero",
+      "low",
+      "jsl",
+      "mid",
+      "high",
+      "over"
+    ],
+    "ch7.say": [
+      "clear",
+      "slip",
+      "lost"
+    ],
+    "ch8.say": [
+      "zero",
+      "many",
+      "one",
+      "apart"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}

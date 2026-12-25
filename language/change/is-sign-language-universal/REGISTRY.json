@@ -1,0 +1,240 @@
+{
+  "slug": "is-sign-language-universal",
+  "path": "language/change/is-sign-language-universal/",
+  "category": "language",
+  "subtopic": "change",
+  "stage": "senior",
+  "title": {
+    "zh": "手语是世界通用的吗？",
+    "en": "Is Sign Language Universal?"
+  },
+  "desc": {
+    "zh": "手语是世界通用的吗？不是。目录里列着两百多种手语，美国聋人看不懂英国手语。猜一猜真实的手语照片，看看手语像在哪里、又为什么猜不到，还有中国手语统不统一。",
+    "en": "Is sign language universal? No. Catalogues list more than 200, and American signers do not follow British ones. Guess real signs and see why."
+  },
+  "tags": [
+    {
+      "zh": "手语",
+      "en": "Sign Language"
+    },
+    {
+      "zh": "聋人历史",
+      "en": "Deaf History"
+    },
+    {
+      "zh": "语言结构",
+      "en": "Structure of Language"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "sign-iconicity-transparency",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "手语的象似性和透明度",
+        "en": "Iconicity and transparency in signs"
+      },
+      "desc": {
+        "zh": "像它的意思，不等于看得出它的意思：打分很高的词，多数外人还是猜不到。",
+        "en": "Looking like the meaning is not giving it away: most highly rated signs still cannot be guessed."
+      },
+      "aliases": {
+        "zh": [
+          "手语象似性",
+          "手语能猜出来吗",
+          "手语像图画吗"
+        ],
+        "en": [
+          "sign language iconicity",
+          "transparent signs",
+          "can you guess signs",
+          "are signs pictures"
+        ]
+      },
+      "relatedPages": [
+        "do-animals-have-language",
+        "signal-detection"
+      ]
+    },
+    {
+      "id": "sign-parameters",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "手语词的部件：手形、位置、动作",
+        "en": "The parameters of a sign: handshape, place, movement"
+      },
+      "desc": {
+        "zh": "手语词由少数本身没有意思的部件组成，换掉一个就成了另一个词。",
+        "en": "Signs are built from a few meaningless parts; change one and you have another sign."
+      },
+      "aliases": {
+        "zh": [
+          "手语音系学",
+          "斯多基",
+          "手语的手形",
+          "手语最小对立"
+        ],
+        "en": [
+          "sign language phonology",
+          "Stokoe",
+          "handshape location movement",
+          "minimal pairs in ASL"
+        ]
+      },
+      "relatedPages": [
+        "phonemes",
+        "how-children-learn-to-talk"
+      ]
+    },
+    {
+      "id": "sign-language-families",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "手语的亲缘：跟着学校走",
+        "en": "Sign language families: relations that follow schools"
+      },
+      "desc": {
+        "zh": "美国手语更近法国手语；扣掉巧合才看得出共同历史，能不能画家谱还有争议。",
+        "en": "ASL is nearer to French signing; shared history shows once coincidence is taken off, and whether trees fit is disputed."
+      },
+      "aliases": {
+        "zh": [
+          "美国手语和英国手语",
+          "法国手语",
+          "手语语系",
+          "克莱尔"
+        ],
+        "en": [
+          "ASL and BSL difference",
+          "ASL vs BSL",
+          "French Sign Language",
+          "Laurent Clerc",
+          "BANZSL"
+        ]
+      },
+      "relatedPages": [
+        "how-languages-change",
+        "how-many-languages-are-there"
+      ]
+    },
+    {
+      "id": "spatial-grammar",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "空间语法：谁对谁做了什么",
+        "en": "Spatial grammar: who did what to whom"
+      },
+      "desc": {
+        "zh": "把人安放在空间里，动词从一点移到另一点；位置越多，越容易认错。",
+        "en": "People are given places and a verb moves between them; the more places, the more mix-ups."
+      },
+      "aliases": {
+        "zh": [
+          "手语语法",
+          "手语有语法吗",
+          "手语语序"
+        ],
+        "en": [
+          "sign language grammar",
+          "does sign language have grammar",
+          "use of space in signing",
+          "agreement verbs"
+        ]
+      },
+      "relatedPages": [
+        "signal-detection"
+      ]
+    },
+    {
+      "id": "emerging-sign-languages",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "新生的手语：尼加拉瓜和村庄手语",
+        "en": "Emerging sign languages: Nicaragua and the villages"
+      },
+      "desc": {
+        "zh": "聋人能经常见面，手语就会出现；要多久、主要靠谁，还有争议。",
+        "en": "When deaf people can meet regularly, a sign language appears; how fast and thanks to whom is disputed."
+      },
+      "aliases": {
+        "zh": [
+          "尼加拉瓜手语",
+          "村庄手语",
+          "家庭手势",
+          "命名游戏"
+        ],
+        "en": [
+          "Nicaraguan Sign Language",
+          "village sign languages",
+          "home sign",
+          "naming game",
+          "Al-Sayyid Bedouin Sign Language"
+        ]
+      },
+      "relatedPages": [
+        "how-children-learn-to-talk",
+        "how-many-languages-are-there"
+      ]
+    },
+    {
+      "id": "international-sign-standardisation",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "国际手语和国家通用手语",
+        "en": "International Sign and national standards"
+      },
+      "desc": {
+        "zh": "国际手语是见面时互相迁就的办法；中国有通用手语词表，世界聋联更看重由聋人来决定。",
+        "en": "International Sign is a way of meeting halfway; China has a common word list, and the WFD asks who decides."
+      },
+      "aliases": {
+        "zh": [
+          "国际手语",
+          "国家通用手语",
+          "中国手语统一吗",
+          "上海手语"
+        ],
+        "en": [
+          "International Sign",
+          "Gestuno",
+          "Chinese Sign Language",
+          "standard sign language"
+        ]
+      },
+      "relatedPages": [
+        "how-many-languages-are-there"
+      ]
+    },
+    {
+      "id": "sign-language-frontier",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "前沿：机器翻译手语（2026 年 12 月）",
+        "en": "Frontier: machine translation of signing (December 2026)"
+      },
+      "desc": {
+        "zh": "窄测试里的分数不等于能翻译日常手语；数据太少，聋人要求参与每个环节。",
+        "en": "Scores on narrow tests are not everyday translation; data are few, and deaf people ask for a part in every step."
+      },
+      "aliases": {
+        "zh": [
+          "手语翻译 AI",
+          "手语识别",
+          "手语手套"
+        ],
+        "en": [
+          "sign language translation AI",
+          "sign language recognition",
+          "sign language gloves"
+        ]
+      },
+      "relatedPages": [
+        "how-machine-translation-works"
+      ]
+    }
+  ]
+}

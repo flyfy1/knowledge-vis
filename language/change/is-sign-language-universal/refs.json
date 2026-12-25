@@ -1,0 +1,65 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "is-sign-language-universal",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "how-many-languages-are-there",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "phonemes",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-languages-change",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "signal-detection",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch11.p3",
+   "to": "how-machine-translation-works",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "do-animals-have-language",
+  "signal-detection",
+  "phonemes",
+  "how-children-learn-to-talk",
+  "how-languages-change",
+  "how-many-languages-are-there",
+  "how-machine-translation-works"
+ ],
+ "bindings": [
+  "d.n",
+  "d.half",
+  "d.n5",
+  "d.p5",
+  "d.z5",
+  "k.lsf",
+  "k.lsf33",
+  "k.bsl",
+  "s.k3",
+  "s.k8",
+  "s.p8",
+  "n.half20"
+ ]
+}
