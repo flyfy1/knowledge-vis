@@ -47,7 +47,9 @@ async function note(p, k, text) {
   await reading(p);
   await page.evaluate(k => { const n = [...document.querySelectorAll('main p, .step p, article p')].filter(e => e.getClientRects().length && !e.closest('output,[aria-live]')).map(e => [...e.childNodes].find(c => c.nodeType === 3 && c.data.trim().length > 20)).filter(Boolean)[k]; n.parentElement.scrollIntoView({block: 'center', behavior: 'instant'}); const r = document.createRange(), a = n.data.search(/\S/); r.setStart(n, a); r.setEnd(n, a + 14); getSelection().removeAllRanges(); getSelection().addRange(r); }, k);
   await page.locator('kg-reader .tools').waitFor(); await page.locator('kg-reader .tools button').nth(1).click();
-  await page.locator('kg-reader textarea').fill(text); await page.locator('kg-reader form button[type=submit]').click(); await page.waitForTimeout(600);
+  await page.locator('kg-reader form input[name=kg-see][value=private]').evaluate(i => i.closest('label').click()); // a public one would first ask for a name
+  const n = (await kept()).notes.length; await page.locator('kg-reader textarea').fill(text); await page.locator('kg-reader form button[type=submit]').click(); await page.waitForTimeout(600);
+  assert.equal((await kept()).notes.length, n + 1, 'saved: ' + text);
   await page.evaluate(() => { const t = window.KGReader.tracker, all = t.sections.map(x => x.id); return window.KGReader.store.addProgress({page: t.page, all, read: all.slice(0, 2), pos: {section: all[1], frac: 0, lang: 'zh', at: Date.now()}}); });
 }
 // The page as fetched is the published one of that version.
