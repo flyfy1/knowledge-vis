@@ -1,0 +1,11 @@
+<figure class="lab" id="lab8">
+    <h3 data-i18n="ch8.model.title"></h3>
+    <p class="how" data-i18n="ch8.model.how"></p>
+    <div class="ctl">
+      <div class="seg" role="radiogroup" data-i18n-aria="ch8.ctl.pre"><span class="lbl" data-i18n="ch8.ctl.pre"></span><label><input type="radio" name="c8x" value="mb" checked><span data-i18n="ch8.pre.mb"></span></label><label><input type="radio" name="c8x" value="bu"><span data-i18n="ch8.pre.bu"></span></label><label><input type="radio" name="c8x" value="ti"><span data-i18n="ch8.pre.ti"></span></label></div><label class="rng"><span data-i18n="ch8.ctl.mu"></span><input type="range" id="c8M" min="-0.1" max="0.4" step="0.005" value="0.05"><output id="c8Mo" for="c8M"></output></label><label class="rng"><span data-i18n="ch8.ctl.tau"></span><input type="range" id="c8T" min="0" max="0.3" step="0.005" value="0.07"><output id="c8To" for="c8T"></output></label><label class="rng"><span data-i18n="ch8.ctl.n"></span><input type="range" id="c8N" min="100" max="2000" step="50" value="500"><output id="c8No" for="c8N"></output></label>
+    </div>
+    <div class="btns"><button class="btn" type="button" id="c8New" data-i18n="ch8.btn.new"></button></div>
+    <canvas class="cv tall" id="c8Cv" role="img" data-i18n-aria="ch8.cv.aria"></canvas>
+    <div class="read"><div><span data-i18n="ch8.read.avg"></span><b id="c8A" class="g"></b></div><div><span data-i18n="ch8.read.range"></span><b id="c8R" class="c"></b></div><div><span data-i18n="ch8.read.real"></span><b id="c8S"></b></div><div><span data-i18n="ch8.read.pos"></span><b id="c8P" class="n"></b></div></div>
+    <p class="say" id="c8Say" aria-live="polite"></p>
+  </figure>

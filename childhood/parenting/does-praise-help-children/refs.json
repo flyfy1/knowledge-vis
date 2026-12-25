@@ -1,0 +1,80 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "does-praise-help-children",
+ "refs": [
+  {
+   "from": "ch2.p2",
+   "to": "numbers-lie",
+   "anchor": "c4"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "discipline-that-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "why-children-draw-that-way",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "what-keeps-us-going",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "discipline-that-works",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "how-to-read-a-medical-study",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch10.w2",
+   "to": "can-children-wait",
+   "anchor": "ch3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "numbers-lie",
+  "how-we-know-what-causes-what",
+  "what-keeps-us-going",
+  "can-children-wait",
+  "discipline-that-works",
+  "how-to-read-a-medical-study",
+  "why-children-draw-that-way",
+  "how-science-decides"
+ ],
+ "bindings": [
+  "ch2.any",
+  "ch2.first",
+  "ch2.flo",
+  "ch2.top",
+  "ch2.p2",
+  "ch2.t2",
+  "ch2.t0",
+  "ch3.h2",
+  "ch5.p",
+  "ch5.n",
+  "ch6.avg",
+  "ch6.pow",
+  "ch6.pow1",
+  "ch6.luck",
+  "ch8.real",
+  "ch8.pos"
+ ]
+}

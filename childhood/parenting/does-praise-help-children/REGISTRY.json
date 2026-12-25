@@ -1,0 +1,97 @@
+{
+  "slug": "does-praise-help-children",
+  "path": "childhood/parenting/does-praise-help-children/",
+  "category": "childhood",
+  "subtopic": "parenting",
+  "stage": "senior",
+  "title": { "zh": "夸孩子有用吗？大试验之后的表扬和成长型思维", "en": "Does Praise Help Children? The Growth Mindset After the Big Trials" },
+  "desc": {
+    "zh": "夸孩子聪明真的有害吗？成长型思维能提高成绩吗？这篇讲 1998 年的表扬实验、在中国的几次重做、美国和英国的大规模试验，两篇综述为什么吵起来，效果有多大、对谁有。",
+    "en": "Is praising a child for being clever harmful? Does a growth mindset raise grades? What the experiments and the big trials found, how large it is, and for whom."
+  },
+  "tags": [
+    { "zh": "表扬", "en": "Praise" },
+    { "zh": "成长型思维", "en": "Growth Mindset" },
+    { "zh": "育儿", "en": "Parenting" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "repeat-of-praise-experiment",
+      "anchor": "#ch2",
+      "title": { "zh": "夸聪明的实验，重做以后", "en": "The clever-praise experiment, repeated" },
+      "desc": { "zh": "1998 年，夸聪明的孩子在失败后成绩退步；中国的几次重做里，差别有大有小，时有时无。", "en": "In 1998 children praised as clever scored lower after a failure; in repeats in China the difference was sometimes there and sometimes not, and mostly much smaller." },
+      "aliases": {
+        "zh": ["夸孩子聪明", "夸努力还是夸聪明", "表扬实验"],
+        "en": ["praise for intelligence", "praising effort vs intelligence", "praise experiment"]
+      },
+      "relatedPages": ["numbers-lie", "how-we-know-what-causes-what"]
+    },
+    {
+      "id": "growth-mindset-evidence",
+      "anchor": "#ch3",
+      "title": { "zh": "成长型思维：它说了什么，没说什么", "en": "Growth mindset: what it says and doesn't" },
+      "desc": { "zh": "相信能力可以发展的看法，和固定型思维相对；它不等于夸努力，也不保证成绩会涨。", "en": "The belief that abilities can be developed, as opposed to a fixed mindset; it isn't the same as praising effort and doesn't promise better grades." },
+      "aliases": {
+        "zh": ["成长型思维", "固定型思维", "成长型心态"],
+        "en": ["growth mindset", "fixed mindset", "growth mindset vs fixed mindset", "false growth mindset"]
+      },
+      "relatedPages": ["what-keeps-us-going", "can-children-wait"]
+    },
+    {
+      "id": "small-average-effect",
+      "anchor": "#ch5",
+      "title": { "zh": "0.1 个标准差：一所学校看不见的效果", "en": "A tenth of a standard deviation: an effect no single school can see" },
+      "desc": { "zh": "对一个孩子看不见，对很多孩子可能值得；没有用的办法，也有一半学校会看到上涨。", "en": "Invisible for one child, perhaps worth having for very many; and with a method that does nothing, half of all schools still see a rise." },
+      "aliases": {
+        "zh": ["小效果", "教育干预的效果有多大"],
+        "en": ["small effects in education", "how big is a small effect"]
+      },
+      "relatedPages": ["discipline-that-works", "how-we-know-what-causes-what"]
+    },
+    {
+      "id": "who-benefits-heterogeneity",
+      "anchor": "#ch6",
+      "title": { "zh": "平均数里藏着谁：对谁有用", "en": "Who is hiding in the average: for whom does it work?" },
+      "desc": { "zh": "平均效果可以由得益的一群和不得益的一群拼成；要看清两群不同，需要的人比看清平均多得多。", "en": "An average effect can be made of a group that gains and one that doesn't; showing that they differ takes far more people than measuring the average." },
+      "aliases": {
+        "zh": ["亚组分析", "效果因人而异", "对谁有用"],
+        "en": ["subgroup analysis", "treatment effect heterogeneity", "for whom does it work"]
+      },
+      "relatedPages": ["how-we-know-what-causes-what", "how-to-read-a-medical-study"]
+    },
+    {
+      "id": "person-vs-process-praise",
+      "anchor": "#ch7",
+      "title": { "zh": "过程表扬和人身表扬", "en": "Process praise and person praise" },
+      "desc": { "zh": "夸做了什么，还是夸是什么样的人；两项跟踪家庭的研究得到恰好相反的结果。", "en": "Praise for what a child did or for what a child is; two studies that followed families found exactly opposite patterns." },
+      "aliases": {
+        "zh": ["过程表扬", "人身表扬", "过度表扬"],
+        "en": ["process praise", "person praise", "inflated praise"]
+      },
+      "relatedPages": ["why-children-draw-that-way", "discipline-that-works"]
+    },
+    {
+      "id": "average-vs-prediction-interval",
+      "anchor": "#ch8",
+      "title": { "zh": "平均数的区间和真正效果的范围", "en": "The interval for the average and the range of true effects" },
+      "desc": { "zh": "同一堆研究，平均可以接近零，而不少研究的真正效果是正的；两篇综述的争论有一半在这里。", "en": "In one pile of studies the average can be near zero while many true effects are positive; half of the dispute between two reviews is about this." },
+      "aliases": {
+        "zh": ["预测区间", "随机效应模型"],
+        "en": ["prediction interval", "random-effects model"]
+      },
+      "relatedPages": ["how-to-read-a-medical-study"]
+    },
+    {
+      "id": "praise-research-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "表扬和成长型思维研究的前沿（2026 年 12 月）", "en": "Praise and mindset research: the frontier (December 2026)" },
+      "desc": { "zh": "哪些站住了，哪些还在争：夸法的差别能否稳定重做，高质量研究里还剩多少，对谁有用能否事先说准。", "en": "What held up and what is disputed: whether the praise effect repeats, how much is left in the best studies, and whether we can say in advance who gains." },
+      "aliases": {
+        "zh": ["成长型思维的争议", "成长型思维有用吗"],
+        "en": ["growth mindset controversy", "does growth mindset work"]
+      },
+      "relatedPages": ["how-science-decides"]
+    }
+  ]
+}
