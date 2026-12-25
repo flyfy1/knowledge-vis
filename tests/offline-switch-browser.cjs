@@ -79,7 +79,7 @@ async function answers(d, what, t = false) {
   }
 }
 async function until(release, langs, ms = 720000) {
-  let seen = Date.now(), idle = Date.now(), timed = false;
+  let seen = Date.now(), idle = Date.now(), timed = false, noted = false;
   for (const end = Date.now() + ms; ;) {
     const s = await state(), a = s && s.active;
     if (a && s.phase === 'done' && !s.newer && a.release === release && String(a.langs || '') === langs) return s;
@@ -95,7 +95,10 @@ async function until(release, langs, ms = 720000) {
     }
     if (!s || s.phase !== 'idle') idle = Date.now();
     if (s && (/done|missing/.test(s.phase) || Date.now() - idle > 60000) && a && a.release !== release) {
-      idle = Date.now(); await page.waitForTimeout(3000); await page.goto(SITE + '/offline/', {waitUntil: 'load'}).catch(() => {}); } // the new worker took over
+      await page.waitForTimeout(3000);
+      const now = await state(); // an update that has begun by itself is left alone: closing the page while it clears away leaves files until the next one
+      if (now && (/list|load|check|wait/.test(now.phase) || now.newer) && Date.now() - idle < 120000) { if (!noted) { noted = true; console.log('   an update runs by itself:', now.phase); } continue; }
+      idle = Date.now(); await page.goto(SITE + '/offline/', {waitUntil: 'load'}).catch(() => {}); } // the new worker took over
     await page.waitForTimeout(300);
   }
 }
