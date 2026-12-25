@@ -275,7 +275,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch3.p4">默认的点云里，第一主成分朝 26.7°，解释了 88.2% 的方差；只把横坐标乘以 10，它就转到 2.4°，“解释”了 99.8%，可数据并没有变，变的只是单位。两列先标准化，结果是 45.0° 和 84.5%。把任意一个点往外拖远，主方向会被它拽过去：方差是平方，离中心远十倍的点，在方差里的分量就是一百倍。</p>
-    <p data-i18n-html="ch3.p5">这两件事是 PCA 的两个常见陷阱。真实世界里的应用，一类是“几个方向说清很多变量”：几十个期限的利率每天一起动，前三个主成分（水平、斜率、曲率）就解释了绝大部分变动，见<a href="../../../investment/rates/what-the-yield-curve-says/#ch8">《收益率曲线在说什么》第 8 章</a>；股票收益里第一个主成分差不多就是“整个市场”，因子模型从这里出发（<a href="../../../investment/basics/what-a-stock-is-worth/#ch7">《一只股票值多少钱》第 7 章</a>）。另一类是“画出来看”：把几百维的<a href="../../../computing/ml/embeddings/#step1">词向量</a>投到前两个主成分上，就能在纸上看见哪些词扎堆。在每个点都有几百维的时候，前几个主方向常常占了方差的一大半，这就是“降维”：用少数几个坐标代替原来的几百个。<a href="../../../signal/control/kalman/#step2">卡尔曼滤波</a>里的误差椭圆，也是一个协方差矩阵的主方向。</p>
+    <p data-i18n-html="ch3.p5">这两件事是 PCA 的两个常见陷阱。真实世界里的应用，一类是“几个方向说清很多变量”：几十个期限的利率每天一起动，前三个主成分（水平、斜率、曲率）就解释了绝大部分变动，见<a href="../../../investment/rates/what-the-yield-curve-says/#ch8">《收益率曲线在说什么》第 8 章</a>；股票收益里第一个主成分差不多就是“整个市场”，因子模型从这里出发（<a href="../../../investment/basics/what-a-stock-is-worth/#ch7">《一只股票值多少钱》第 7 章</a>）。另一类是“画出来看”：把几百维的<a href="../../../computing/ml/embeddings/#step0">词向量</a>投到前两个主成分上，就能在纸上看见哪些词扎堆。在每个点都有几百维的时候，前几个主方向常常占了方差的一大半，这就是“降维”：用少数几个坐标代替原来的几百个。<a href="../../../signal/control/kalman/#step5">卡尔曼滤波</a>里的误差椭圆，也是一个协方差矩阵的主方向。</p>
     <p class="take" data-i18n-html="ch3.limit">模型的边界：只有两维，所以“降维”只是从两个数降到一个。PCA 找的是方差最大的直线方向；数据如果沿一条弯曲的线铺开，它会用好几个方向去凑。它也只看方差，不看哪个方向对你要预测的东西有用。</p>
   </div>
 </section>
@@ -485,8 +485,8 @@
 <footer><div class="wrap"><p data-i18n-html="footer.sources"><strong>模型与出处。</strong>奇异值分解：Beltrami 1873、Jordan 1874；稳定算法：Golub & Kahan, <em>SIAM J. Numer. Anal.</em> 1965；本页用单边雅可比旋转计算（Hestenes 1958；Demmel & Veselić 1992）。最佳低秩近似：Eckart & Young, “The approximation of one matrix by another of lower rank”, <em>Psychometrika</em> 1936。主成分：Pearson 1901、Hotelling 1933。最小二乘：Legendre 1805、Gauss 1809；伪逆：Moore 1920、Penrose 1955。矩阵分解推荐：Koren, Bell & Volinsky, “Matrix factorization techniques for recommender systems”, <em>IEEE Computer</em> 2009；精确补全：Candès & Recht, <em>Foundations of Computational Mathematics</em> 2009。随机矩阵：Marchenko & Pastur 1967；Baik, Ben Arous & Péché, <em>Annals of Probability</em> 2005；Paul, <em>Statistica Sinica</em> 2007；Laloux, Cizeau, Bouchaud & Potters, <em>Physical Review Letters</em> 83, 1467 (1999)。随机化 SVD：Halko, Martinsson & Tropp, “Finding structure with randomness”, <em>SIAM Review</em> 2011。有效秩：Roy & Vetterli 2007。奈飞大赛的数字取自维基百科“Netflix Prize”条目（核对于 2026 年 12 月 2 日）。</p><p data-i18n-html="footer.img"><strong>图片。</strong>第 2、7 章的图是达·芬奇《蒙娜丽莎》，公有领域，维基共享资源文件“Mona Lisa, by Leonardo da Vinci, from C2RMF retouched.jpg”，缩成 96 × 64 的灰度表。</p><p data-i18n-html="footer.ai"><strong>关于这一页。</strong>本文由 AI 写成。所有模型都在浏览器里实时计算，数字由页面上的模型代码算出并经测试核对。第 6 章只讲估计误差的机制，不构成投资建议。</p></div></footer>
 
 <script src="models.js?v=50196488"></script>
-<script src="copy.zh.js?v=82838f68"></script>
-<script src="copy.en.js?v=ea6f9ad4" onerror="void 0"></script>
+<script src="copy.zh.js?v=69c70c77"></script>
+<script src="copy.en.js?v=0b6dbd91" onerror="void 0"></script>
 <script src="app.js?v=3a05dd4a"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
