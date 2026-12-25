@@ -425,7 +425,7 @@ Why did wages lag? Allen's explanation uses Chapter 3's logic: the new technolog
 
 The "pause" ended around the 1840s. From then on real wages grew along with output, and urban sanitation, laws on working hours and legal trade unions followed in turn. So the honest answer to "better or worse" is this: for two generations, hardly better, and in some respects worse; in the long run, the sustained rise in ordinary living standards began with the Industrial Revolution. Both statements are true, on different time scales.
 
-The accounting here is only an identity: it says that the gap between wages and output has to be filled by a change in labour's share, not what caused the share to fall. Real wages also depend on the price index used to deflate them (food was the largest part of workers' spending, so grain prices weigh heavily), and Allen's two numbers may be uncertain by several percentage points. {.take}
+The accounting here is only an identity: it says that the gap between wages and output has to be filled by a change in labour's share, not what caused the share to fall. Real wages also depend on the price index used to deflate them (food was the largest part of workers' spending, so grain prices weigh heavily), and Allen's two numbers may be uncertain by several percentage points. For what the Luddites, who broke stocking frames from 1811 on, were really against, see [[how-knitting-and-weaving-work#ch10|Knitting vs Weaving, chapter 10]]. {.take}
 
 ## What each explanation cannot explain, and the frontier {#ch10}
 

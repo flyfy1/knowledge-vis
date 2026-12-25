@@ -349,7 +349,7 @@ Sometimes a pixel has more than three channels. Semi-transparent icons, or one p
 
 Besides bitmaps there is another way to store a picture: **vector graphics**. Instead of the colour of every square, it records "draw a line from here to there and fill it with this colour". Fonts and icons are mostly stored this way, and they never turn jagged however far you zoom in. The diagrams in this essay are vector graphics (SVG), which are really text: a list of drawing instructions.
 
-This model only quantises: it redistributes the values 0 to 255 over 2ⁿ levels. It leaves out two things real images do: an 8-bit value is not proportional to brightness, because a "gamma" curve gives more of the limited levels to the dark tones the eye is sensitive to; and each square of a camera sensor actually senses only one colour, with the other two guessed from its neighbours. {.take}
+This model only quantises: it redistributes the values 0 to 255 over 2ⁿ levels. It leaves out two things real images do: an 8-bit value is not proportional to brightness, because a "gamma" curve gives more of the limited levels to the dark tones the eye is sensitive to; and each square of a camera sensor actually senses only one colour, with the other two guessed from its neighbours. A picture woven into cloth is stored square by square too; see [[how-knitting-and-weaving-work#ch9|Knitting vs Weaving, chapter 9]]. {.take}
 
 ## Sound: forty-four thousand numbers a second {#ch7}
 

@@ -132,13 +132,11 @@
       "aliases": {
         "zh": [
           "丝袜为什么会脱丝",
-          "丝袜抽丝",
-          "毛衣掉针"
+          "丝袜抽丝"
         ],
         "en": [
           "why do tights ladder",
-          "run in stockings",
-          "dropped stitch"
+          "run in stockings"
         ]
       },
       "relatedPages": [
@@ -163,6 +161,7 @@
           "针织布卷边"
         ],
         "en": [
+          "why does knitting curl",
           "why does stockinette curl",
           "why do t-shirt edges roll"
         ]
@@ -216,12 +215,9 @@
       },
       "aliases": {
         "zh": [
-          "针织起源",
-          "织物逆向设计",
-          "马山楚墓 针织"
+          "织物逆向设计"
         ],
         "en": [
-          "origin of knitting",
           "inverse design of knitted fabric",
           "programmable textiles"
         ]

@@ -280,7 +280,7 @@ You will often read that the craftsmen of the Alhambra, the Moorish palace in Gr
 
 They differ mostly over what counts. Does colour matter, or only the outline? May a pattern on one tile, or on the back of a chair, stand for a wall? Is a damaged corner enough? Grünbaum wrote in 2006 that no count can be agreed without stated rules. He also doubted that the number means anything, since symmetry groups "had no relevance to artists and artisans who decorated the Alhambra". The idea is from the nineteenth century. They were after beauty and variety, and nobody was ticking off a list.
 
-If your stroke happens to be symmetric itself, the finished drawing can have more symmetry than the group you picked. That is why the model says "copied by" a group, not "the group of this drawing is". {.take}
+If your stroke happens to be symmetric itself, the finished drawing can have more symmetry than the group you picked. That is why the model says "copied by" a group, not "the group of this drawing is". A weave also repeats one small piece in two directions; see [[how-knitting-and-weaving-work#ch3|Knitting vs Weaving, chapter 3]]. {.take}
 
 ## Why can't a repeating floor have fivefold symmetry? {#ch6}
 

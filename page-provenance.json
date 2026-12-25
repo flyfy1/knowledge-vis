@@ -7294,6 +7294,21 @@
       "path": "health/body/why-hair-turns-grey/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-knitting-and-weaving-work": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-knitting-and-weaving-work-20261225",
+      "kind": "original",
+      "sourceRevision": "18167fa96bb2b7e890f4fd6291df39a59b160a47",
+      "previousSourceRevision": "18167fa96bb2b7e890f4fd6291df39a59b160a47",
+      "scope": {
+        "zh": "整篇长文从零编写：把 T 恤和牛仔裤放大，会看到什么？；织布机是怎么织布的？；平纹、牛仔布和缎子差在哪？；斜着拉，布为什么会变软？；一根线怎么变成一件毛衣？；线圈为什么能拉长又弹回来？；丝袜为什么会脱丝？；T 恤的边为什么会卷？；花纹怎么变成一张打孔卡？；谁最早织布？活又是谁干的？；关于布，研究者还在弄清什么？；买衣服时，怎样看出是针织还是梭织？",
+        "en": "Whole essay written from scratch: What do a T-shirt and jeans look like up close?; How does a loom work, step by step?; What is the difference between plain weave, denim and satin?; Why does woven cloth stretch diagonally?; How does one thread become a sweater?; Why does a knit stretch and spring back?; Why do tights get a run or ladder?; Why do the edges of a T-shirt curl?; How did patterns become punched cards?; Who wove and knitted first, and who did the work?; What are researchers still working out about fabric?; How can you tell woven from knitted when you buy clothes?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/craft/how-knitting-and-weaving-work/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -535,6 +535,7 @@ window.KNOWLEDGE_ESSAYS = [
   "does-praise-help-children",
   "why-concert-halls-sound-good",
   "why-hair-turns-grey",
+  "how-knitting-and-weaving-work",
   "scarcity-moves"
 ];
 
@@ -2469,6 +2470,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "光只有波长，可“品红”没有对应的波长，那它是什么？这篇从眼睛里的三种视锥讲起：一整条光谱怎样被压成三个数，所有颜色怎样画进一张图，光为什么越加越亮、颜料为什么越混越暗，屏幕和打印机各能显示多少，亮度为什么不是线性的，同一条裙子为什么有人看成白金、有人看成蓝黑，以及颜料和肥皂泡的颜色从哪来。七个可以动手的模型，最后是广色域显示、色觉矫正和量子点的前沿。", en: "Light has only wavelengths, yet magenta has no wavelength of its own, so what is it? This essay starts from the three kinds of cone cell in the eye: how a whole spectrum is squeezed into three numbers, how every colour fits on one chart, why lights get brighter as you add them while paints get darker, how much a screen or a printer can show, why brightness is not linear, why the same dress looks white and gold to some people and blue and black to others, and where the colours of pigments and soap bubbles come from. Seven hands-on models, ending with the frontier: wide-gamut displays, correcting colour blindness and quantum dots." },
     tags: [{ zh: "色彩", en: "Colour" }, { zh: "色觉", en: "Colour Vision" }, { zh: "色度学", en: "Colorimetry" }, { zh: "显示与印刷", en: "Displays & Print" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "colour", stage: "senior", status: "live", path: "arts/colour/what-colour-is/", created: "2026-12-02"
+  },
+  {
+    slug: "how-knitting-and-weaving-work",
+    title: { zh: "针织和梭织有什么区别？T 恤为什么能拉长", en: "Knitting vs Weaving: Why T-Shirts Stretch and Jeans Don't" },
+    desc: { zh: "梭织布的线几乎是直的，一拉就没有余量；针织布由线圈串成，拉它只是让线圈变形。从织布机、斜纹和缎纹讲到脱丝、卷边和打孔卡，附五个可以动手的模型。", en: "Woven threads run almost straight, so there is little to give. A knit is made of loops, and pulling only changes their shape. Five labs to try." },
+    tags: [{ zh: "纺织", en: "Textiles" }, { zh: "工艺", en: "Craft" }, { zh: "材料", en: "Materials" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "craft", stage: "senior", status: "live", path: "arts/craft/how-knitting-and-weaving-work/", created: "2026-12-25"
   },
   {
     slug: "how-porcelain-is-made",

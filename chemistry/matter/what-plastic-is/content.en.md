@@ -98,7 +98,7 @@ Wherever you drag it, the shape is much the same: short chains win on number, lo
 
 There is a second route, **step growth**, used for the PET in bottles and the nylon in tights. Each part has a clip at both ends and any two can join. This route gives long chains only if almost every clip closes. With 98% closed, the average is just {=ch2.c98} links; with 99%, it is {=ch2.c99}.
 
-The model knows only “go on” and “stop”. In real production chains also branch or pass their reactive end to another chain, and makers use different catalysts to get more even lengths. This page does not explain how to make plastic; that is work for a plant. {.take}
+The model knows only “go on” and “stop”. In real production chains also branch or pass their reactive end to another chain, and makers use different catalysts to get more even lengths. This page does not explain how to make plastic; that is work for a plant. For why a small hole in nylon tights turns into a long run, see [[how-knitting-and-weaving-work#ch7|Knitting vs Weaving, chapter 7]]. {.take}
 
 ## Why does a longer chain make a stronger plastic? {#ch3}
 

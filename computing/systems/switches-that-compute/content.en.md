@@ -453,7 +453,7 @@ ch8.say.logic: Computing bitwise “{op}”: each column works on its own, with 
 ::: prose ch9
 An instruction is also just a number stored in memory. The machine repeats three steps: fetch a number from an address, read it as an instruction, and carry it out. {#ch9.law .law}
 
-A knitter follows a pattern one row at a time; a player piano strikes one key for each hole in the paper roll. The paper roll is the program, and the machine only needs to know where it is reading right now. Our machine has a 4-bit **program counter**, which records the address of the next instruction; after each instruction is fetched, it adds 1. This +1 uses the adder from Chapter 4, just four columns wide. {#ch9.p1}
+A knitter follows a pattern one row at a time; a player piano strikes one key for each hole in the paper roll. The paper roll is the program, and the machine only needs to know where it is reading right now. Our machine has a 4-bit **program counter**, which records the address of the next instruction; after each instruction is fetched, it adds 1. This +1 uses the adder from Chapter 4, just four columns wide. There really was a loom that wove patterns from punched cards; for whether it was a computer, see [[how-knitting-and-weaving-work#ch9|Knitting vs Weaving, chapter 9]]. {#ch9.p1}
 
 Memory has 16 cells, each 8 bits. One instruction occupies one cell: the top 4 bits say what to do, and the bottom 4 bits give an address. The machine also has an 8-bit register called A, which holds the number being worked on. All arithmetic goes through the ALU from the previous chapter. Seven instructions: {#ch9.p2}
 :::
