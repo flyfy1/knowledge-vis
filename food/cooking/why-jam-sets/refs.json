@@ -1,0 +1,138 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-jam-sets",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "what-plastic-is",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "why-oil-and-water-dont-mix",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "why-atoms-stick-together",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "why-fermented-tofu-tastes-good",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "ph-scale",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "why-salt-melts-ice",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "why-cooking-times-vary",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "why-jam-sets",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.g3",
+   "to": "dissolution-saturation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "why-cooking-times-vary",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "why-chocolate-turns-white",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "enzymes",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "why-onions-make-you-cry",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "activation-energy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "enzymes",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch9.w1",
+   "to": "how-bread-rises",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.w2",
+   "to": "why-cooking-times-vary",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.w3",
+   "to": "how-cheese-is-made",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.w4",
+   "to": "why-jam-sets",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "why-oil-and-water-dont-mix",
+   "anchor": "ch5"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "what-plastic-is",
+  "how-small-choices-become-big-patterns",
+  "how-cheese-is-made",
+  "why-atoms-stick-together",
+  "why-fermented-tofu-tastes-good",
+  "why-cooking-times-vary",
+  "why-chocolate-turns-white",
+  "enzymes",
+  "activation-energy"
+ ],
+ "bindings": [
+  "ch3.aw55",
+  "ch3.aw65",
+  "ch5.law65",
+  "ch5.real60",
+  "ch5.real65",
+  "ch5.real70",
+  "ch5.share",
+  "ch5.lo",
+  "ch5.hi",
+  "ch5.lhasaW",
+  "ch5.lhasa",
+  "ch5.sea",
+  "ch8.fall"
+ ]
+}

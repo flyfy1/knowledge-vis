@@ -1,0 +1,35 @@
+{
+  "slug": "why-jam-sets",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "path": "food/cooking/why-jam-sets/",
+  "tags": [
+    { "zh": "食品科学", "en": "Food Science" },
+    { "zh": "果酱", "en": "Jam" },
+    { "zh": "凝胶", "en": "Gels" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261225a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分只读到摘要，见 BRIEF.md），模型的设定和检验也写在那里。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some in abstract only, see BRIEF.md), which also records the models' settings and tests."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "c", "m", "part", "min", "h"],
+    "ch1.say": ["none", "loose", "holds"],
+    "ch4.say": ["good", "weak", "hard", "split", "no", "calcium", "lm", "open"],
+    "ch4.res": ["good", "weak", "hard", "split", "no"],
+    "ch4.why": ["good", "sugar", "acid", "both", "calcium", "lm", "open"],
+    "ch4.cv": ["good", "weak", "hard", "split", "no"],
+    "ch5.say": ["thin", "near", "jam", "over"],
+    "ch7.say": ["none", "all", "agar", "mixed"],
+    "ch7.st": ["liquid", "gel", "maybe"],
+    "ch7.read": ["mammal", "fish", "agar"],
+    "ch8.say": ["start", "hold", "fall", "dead", "plant"]
+  }
+}
