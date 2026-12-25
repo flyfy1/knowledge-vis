@@ -258,11 +258,14 @@ const f = (x, d) => x.toFixed(d);
   for (const m of app.matchAll(/\bt\('([\w.]+)'/g)) if (/^[\w]+\.[\w.]*\w$/.test(m[1])) keys.add(m[1]);
   for (const k of ['cold', 'hot', 'ok']) keys.add('ch5.feel.' + k);
   for (const k of keys) { n++; if (Z[k] == null) { fails++; console.error('FAIL missing zh key ' + k); } }
-  // no Chinese text outside copy.zh.js except comments
+  // no Chinese text outside copy.zh.js except comments; index.html carries the Chinese copy as pre-filled text
+  // (scripts/build-pages.cjs), so that is taken out first and only hand-typed text is left to find
+  const { unprefill } = require(path.join(__dirname, '..', '..', '..', '..', 'scripts', 'lib', 'prefill.cjs'));
   for (const file of ['index.html', 'app.js', 'models.js']) {
     // The site's static provenance label (specs/visual-page-provenance.md) is bilingual by contract, not essay copy;
     // it is removed first because its commit URL would otherwise be cut by the // comment rule.
-    const src = fs.readFileSync(path.join(__dirname, '..', file), 'utf8').replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '')
+    const raw = fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
+    const src = (file === 'index.html' ? unprefill(raw, Z).replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta[^>]*>/g, '') : raw).replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '')
       .replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '').replace(/<!--[\s\S]*?-->/g, '');
     n++;
     // only the 中 toggle label may remain in index.html (the old check stopped at the first hit when it was 中)

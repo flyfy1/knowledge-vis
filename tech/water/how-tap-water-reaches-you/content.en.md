@@ -531,7 +531,7 @@ Look at the latest test report, then at the last stretch in your own building. I
 
 China’s standard GB 5749-2022, in force since 1 April 2023, applies to water **at the user’s tap**, not only at the plant. Utilities publish their results. Here are the ranges that Beijing’s water company reported for water leaving its city plants in the second quarter of 2026, next to the national limits. Reports elsewhere list much the same items.
 
-- **Coliforms and *E. coli*:** none may be detected, and none were. They are sentinels: finding them means faecal contamination is possible. {#r1}
+- <strong>Coliforms and <em>E. coli</em>:</strong> none may be detected, and none were. They are sentinels: finding them means faecal contamination is possible. {#r1}
 - **Turbidity (cloudiness):** limit 1 NTU (3 for small supplies that cannot do better), reported 0.07 to 0.23. {#r2}
 - **Free chlorine:** at least 0.3 mg/L at the plant, reported 0.35 to 0.70. {#r3}
 - **Lead:** limit 0.01 mg/L, all reported below 0.001. This is water leaving the plant, so it says nothing about your own pipes. {#r4}

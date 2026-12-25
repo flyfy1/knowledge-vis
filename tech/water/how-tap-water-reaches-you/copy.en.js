@@ -342,7 +342,7 @@ window.ESSAY_COPY.en = {
   "ch9.law": "Look at the latest test report, then at the last stretch in your own building. If both are in order, drink it straight or boiled, as you like. If there has been an outage, a notice or a doubt, follow the local advice.",
   "ch9.h.report": "Which numbers should I look at?",
   "ch9.p1": "China’s standard GB 5749-2022, in force since 1 April 2023, applies to water <strong>at the user’s tap</strong>, not only at the plant. Utilities publish their results. Here are the ranges that Beijing’s water company reported for water leaving its city plants in the second quarter of 2026, next to the national limits. Reports elsewhere list much the same items.",
-  "ch9.r1": "**Coliforms and <em>E. coli</em>:** none may be detected, and none were. They are sentinels: finding them means faecal contamination is possible.",
+  "ch9.r1": "<strong>Coliforms and <em>E. coli</em>:</strong> none may be detected, and none were. They are sentinels: finding them means faecal contamination is possible.",
   "ch9.r2": "<strong>Turbidity (cloudiness):</strong> limit 1 NTU (3 for small supplies that cannot do better), reported 0.07 to 0.23.",
   "ch9.r3": "<strong>Free chlorine:</strong> at least 0.3 mg/L at the plant, reported 0.35 to 0.70.",
   "ch9.r4": "<strong>Lead:</strong> limit 0.01 mg/L, all reported below 0.001. This is water leaving the plant, so it says nothing about your own pipes.",
