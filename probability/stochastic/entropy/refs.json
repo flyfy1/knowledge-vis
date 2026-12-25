@@ -170,6 +170,15 @@
    ]
   },
   {
+   "from": "how-jpeg-shrinks-a-photo",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-qr-codes-work",
    "links": [
     {

@@ -336,7 +336,7 @@ It looked like a J for the first half of the 20th century; since the 1960s the g
 
 Where else do S-curves appear? {#x9h7 .sub tag=h3 i18n=text}
 
-Wherever things spread faster the more there are, and slower the less is left: a new word catching on ([[how-languages-change#ch4|why languages change]]), yeast in dough ([[how-bread-rises#ch4|how dough becomes bread]]), a new product being adopted. {#x9p8 .explain}
+Wherever things spread faster the more there are, and slower the less is left: a new word catching on ([[how-languages-change#ch4|why languages change]]), yeast in dough ([[how-bread-rises#ch4|how dough becomes bread]]), a new product being adopted. Bacteria on meat follow this curve too; see [[why-food-goes-bad#ch2|Why Does Food Spoil?, chapter 2]]. {#x9p8 .explain}
 
 ## Summary {#step5 h2=h5t pre=1}
 

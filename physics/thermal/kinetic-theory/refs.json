@@ -93,6 +93,15 @@
    ]
   },
   {
+   "from": "why-soda-fizzes",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "how-fluids-flow",
    "links": [
     {

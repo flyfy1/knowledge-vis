@@ -135,7 +135,7 @@ note: Starts on the right; the gap is the end
 
 Wherever the writer ran out of text, or ran out of room and squeezed the signs together, is the end of the line. Hieroglyphs mostly run from right to left. Maya texts are read in pairs of columns, left to right and top to bottom. Word breaks leave clues too. Some scripts put a dot or a short stroke between words. If yours doesn't, look for strings of signs that keep coming back.
 
-Counting has a weak spot. You must decide whether two shapes are two signs or one sign written by two hands, and scholars can argue over that for decades. {.take}
+Counting has a weak spot. You must decide whether two shapes are two signs or one sign written by two hands, and scholars can argue over that for decades. Children learning to read also have to find out which piece of sound each sign stands for; see [[how-children-learn-to-read#ch2|How Do Children Learn to Read?, chapter 2]]. Counting signs fails with braille: whatever the language, it has at most 63 signs; see [[how-braille-works#ch2|How Does Braille Work?, chapter 2]]. {.take}
 
 ## What does the Rosetta Stone say, and how did it help? {#ch3}
 

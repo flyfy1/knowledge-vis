@@ -91,7 +91,8 @@ function frame(w, h, m, x0, x1, y0, y1) {
 function axes(c, f, xLab, yLab) {
   c.strokeStyle = C.line; c.lineWidth = 1; c.beginPath(); c.moveTo(f.L, f.T); c.lineTo(f.L, f.B); c.lineTo(f.R, f.B); c.stroke();
   c.fillStyle = C.mute; c.font = FONT;
-  if (yLab) { c.textAlign = 'left'; c.fillText(yLab, f.L + 6, f.T - 12); }
+  // the vertical-axis title starts at the axis; when it is too long for a narrow canvas it moves left, over the tick column
+  if (yLab) { c.textAlign = 'left'; c.fillText(yLab, Math.max(4, Math.min(f.L + 6, f.R - tw(c, yLab))), f.T - 12); }
   if (xLab) { c.textAlign = 'right'; c.fillText(xLab, f.R, f.B + 26); }
 }
 function xTicks(c, f, vals, fmtv, minGap = 34) {
@@ -106,6 +107,12 @@ function path(c, pts, X, Y, col, lw = 2.2) { c.strokeStyle = col; c.lineWidth = 
 function dot(c, x, y, col, r = 4.5) { c.fillStyle = col; c.beginPath(); c.arc(x, y, r, 0, 6.283); c.fill(); }
 function label(c, s, x, y, col, align = 'left') { c.fillStyle = col; c.textAlign = align; c.fillText(s, x, y); }
 const tw = (c, s) => c.measureText(s).width;
+// break a label at spaces so that every line is at most maxW wide
+function wrap(c, s, maxW) {
+  const lines = []; let cur = '';
+  for (const word of s.split(' ')) { const next = cur ? cur + ' ' + word : word; if (cur && tw(c, next) > maxW) { lines.push(cur); cur = word; } else cur = next; }
+  return lines.concat(cur);
+}
 
 /* ───────── 01 one block ───────── */
 (() => {
@@ -139,14 +146,14 @@ const tw = (c, s) => c.measureText(s).width;
       c.fillStyle = s.phase === 'slip' ? 'rgba(233,185,73,.85)' : '#3a4254'; c.fillRect(bx, gy - bh, bw, bh);
       label(c, t('ch1.cv.block'), bx + bw / 2, gy - bh / 2, s.phase === 'slip' ? '#14161c' : C.ink, 'center');
       // spring: stretch grows with force above the floor
-      const floor = B.FS - 6, stretch = (s.F - floor) / (B.FS - floor), sx0 = bx + bw, sx1 = sx0 + 40 + stretch * Math.max(60, w * 0.3);
+      const floor = B.FS - 6, stretch = (s.F - floor) / (B.FS - floor), sx0 = bx + bw, sx1 = sx0 + 40 + stretch * Math.min(Math.max(60, w * 0.3), w - sx0 - 54); // the plate bar stays on the canvas
       c.strokeStyle = C.cyan; c.lineWidth = 1.6; c.beginPath(); c.moveTo(sx0, gy - bh / 2);
       const coils = 12; for (let i = 1; i <= coils; i++) c.lineTo(sx0 + (sx1 - sx0) * i / coils, gy - bh / 2 + (i % 2 ? -7 : 7) * (i < coils ? 1 : 0));
       c.stroke();
       c.fillStyle = C.mute; c.fillRect(sx1, gy - bh - 8, 6, bh + 8);
       const pl = t('ch1.cv.plate'), pw = tw(c, pl); label(c, pl, clamp(sx1 + 3 - pw / 2, 6, w - pw - 6), gy - bh - 16, C.mute);
       const mode = s.phase === 'slip' ? t('ch1.cv.slow') : t('ch1.cv.ff');
-      if (!reduce) label(c, mode, 8, 14, s.phase === 'slip' ? C.gold : C.mute);
+      if (!reduce) wrap(c, mode, w - 16).forEach((ln, i) => label(c, ln, 8, 14 + i * 15, s.phase === 'slip' ? C.gold : C.mute));
       // ── force trace
       const x0 = Math.max(0, s.t - SPAN), f = frame(w, h, [top + 22, 12, 34, 44], x0, x0 + SPAN, floor - 0.4, B.FS + 0.6);
       axes(c, f, t('ch1.cv.time'), t('ch1.cv.force'));
@@ -213,10 +220,10 @@ const tw = (c, s) => c.measureText(s).width;
       for (let m = 3; m <= 10; m++) { const x = f.X(Math.log10(G.energy(m))); if (x < mlw || x > f.R || x - lastX < 22) continue; lastX = x; c.strokeStyle = C.dim; c.beginPath(); c.moveTo(x, ay - 10); c.lineTo(x, ay); c.stroke(); label(c, fmt(m), x, ay - 18, C.mute, 'center'); }
       // references below the axis, staggered into rows so labels never collide
       const refs = [['ch2.cv.tnt', G.REF.tnt], ['ch2.cv.hiro', G.REF.hiroshima], ['ch2.cv.world', G.REF.world]];
-      let rowEnd = [-1e9, -1e9];
+      const rowEnd = [-1e9, -1e9, -1e9];
       refs.forEach(([key, e]) => {
         const x = f.X(Math.log10(e)), s = t(key), wd = tw(c, s);
-        let lx = clamp(x - wd / 2, 8, w - wd - 10), row = lx > rowEnd[0] + 8 ? 0 : 1;
+        const lx = clamp(x - wd / 2, 8, w - wd - 10), free = rowEnd.findIndex(end => lx > end + 8), row = free < 0 ? 2 : free;
         rowEnd[row] = lx + wd;
         c.strokeStyle = C.violet; c.beginPath(); c.moveTo(x, ay); c.lineTo(x, ay + 12 + row * 16); c.stroke();
         label(c, s, lx, ay + 20 + row * 16, C.violet);
@@ -561,16 +568,18 @@ const catalogue = () => (CAT || (CAT = Q.sheet.catalogue(SHEET_SEED, 20000)));
       const { c, w, h } = fit(cv), p = P(), X1 = xmax(p), strip = 56;
       const r0 = Math.log10(A.rate(X1, p.Mm, p.M)), r1 = Math.log10(A.rate(0, p.Mm, p.M));
       const y0 = Math.floor(r0) - 0.2, y1 = Math.ceil(Math.min(r1, r0 + 7)) + 0.2;
-      const f = frame(w, h, [30, 14, strip + 40, 54], 0, X1, y0, y1);
+      const tick = e => e >= 0 ? fmt(Math.pow(10, e)) : fmt(Math.pow(10, e), -e);
+      const left = Math.max(54, Math.ceil(Math.max(tw(c, t('ch7.cv.mag')), tw(c, tick(Math.ceil(y0))))) + 10); // room for the strip's title and the longest tick label
+      const f = frame(w, h, [30, 14, strip + 40, left], 0, X1, y0, y1);
       c.fillStyle = 'rgba(233,185,73,.16)'; c.fillRect(f.X(p.S), f.T, f.X(Math.min(p.S + p.T, X1)) - f.X(p.S), h - 34 - f.T);
       const yt = []; for (let e = Math.ceil(y0); e <= Math.floor(y1); e++) yt.push(e);
       const step = Math.max(1, Math.ceil(yt.length / 5));
-      yTicks(c, f, yt.filter((e, i) => i % step === 0), e => e >= 0 ? fmt(Math.pow(10, e)) : fmt(Math.pow(10, e), Math.min(4, -e)));
+      yTicks(c, f, yt.filter((e, i) => i % step === 0), tick);
       axes(c, f, '', t('ch7.cv.y'));
       const pts = []; for (let i = 0; i <= 300; i++) { const x = X1 * Math.pow(i / 300, 2); pts.push([x, Math.log10(A.rate(x, p.Mm, p.M))]); }
       c.save(); c.beginPath(); c.rect(f.L, f.T, f.R - f.L, f.B - f.T); c.clip(); path(c, pts, f.X, f.Y, C.cyan); c.restore();
-      // event strip: magnitude between M and Mm
-      const g = frame(w, h, [h - strip - 34, 14, 34, 54], 0, X1, p.M, Math.max(p.Mm, p.M + 0.5));
+      // event strip: magnitude from M up to the mainshock, or to the largest event when one is bigger
+      const g = frame(w, h, [h - strip - 34, 14, 34, left], 0, X1, p.M, seq.reduce((m, e) => Math.max(m, e.M), Math.max(p.Mm, p.M + 0.5)));
       c.strokeStyle = C.line; c.beginPath(); c.moveTo(g.L, g.T); c.lineTo(g.L, g.B); c.lineTo(g.R, g.B); c.stroke();
       label(c, t('ch7.cv.mag'), g.L - 6, g.T + 6, C.mute, 'right');
       label(c, fmt(p.M, 1), g.L - 6, g.B - 4, C.mute, 'right');

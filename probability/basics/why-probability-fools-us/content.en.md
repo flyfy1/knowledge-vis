@@ -327,7 +327,7 @@ m2: 15 pairs
 m3: 253 pairs
 :::
 
-Where does intuition go wrong? On hearing the question, we quietly swap it for another: **does anyone share *my* birthday?** That chance really is small. In a room of 23, the chance that one of the other 22 has your birthday is only {=ch6.mine23}%. To pass a half you need 253 people besides yourself ({=ch6.mine254}%; with 252 it falls just short, at {=ch6.mine253}%).
+Where does intuition go wrong? On hearing the question, we quietly swap it for another: <strong>does anyone share *my* birthday?</strong> That chance really is small. In a room of 23, the chance that one of the other 22 has your birthday is only {=ch6.mine23}%. To pass a half you need 253 people besides yourself ({=ch6.mine254}%; with 252 it falls just short, at {=ch6.mine253}%).
 
 Did you notice the same 253? It is no accident. To hit your birthday, 253 people give 253 comparisons. Among themselves, 23 people give 23 × 22 ÷ 2 = 253 comparisons. **About the same number of comparisons gives about the same chance.** The 253 comparisons inside the room are not fully independent, which is why the exact value, {=ch6.exact}%, is slightly above {=ch6.mine254}%.
 
@@ -358,7 +358,7 @@ say.miss: " The room drawn above has no match."
 
 For the same sum written as a formula with permutations, see [[counting-permutations#step5|step 5 of “Permutations & Combinations”]]. For why the same sum decides how long a digital fingerprint must be, see [[hashing#step3|step 3 of “Hashing”]].
 
-“More likely than not” does not mean “certain”. In almost half of all rooms of 23, nobody matches. If you try it on one class and find no match, the calculation is not refuted. Try several classes. {.take}
+“More likely than not” does not mean “certain”. In almost half of all rooms of 23, nobody matches. If you try it on one class and find no match, the calculation is not refuted. Try several classes. The chance that two strangers share a surname can be worked out too; see [[why-so-many-people-share-a-surname#ch7|Why Do So Many People Share a Surname?, chapter 7]]. {.take}
 
 ## Real birthdays are not spread evenly. Is it still 23? {#ch7}
 

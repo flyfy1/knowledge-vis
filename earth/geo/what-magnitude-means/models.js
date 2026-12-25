@@ -46,7 +46,7 @@
     }
   };
 
-  /* ───────── 2 · Moment magnitude (Hanks & Kanamori 1979; the USGS form) ─────────
+  /* ───────── 2 · Moment magnitude (Kanamori 1977; the USGS form) ─────────
    * M0 = μ·A·D (N·m), Mw = (2/3)(log10 M0 − 9.1). μ = 32 GPa for crustal rock (USGS).
    * Radiated energy: log10 E = 1.5 Mw + 4.8 (J), the Gutenberg–Richter energy relation, which is the same as
    * E = M0 × 5×10⁻⁵ (Kanamori 1977). USGS also quotes log10 E = 5.24 + 1.44 Mw; both are given below. */
@@ -220,7 +220,7 @@
         if (t > days) break;
         // magnitude above M from the Gutenberg–Richter tail with slope b
         const mag = M - Math.log10(1 - R()) / P.b;
-        out.push({ t, M: Math.min(mag, Mm) });
+        out.push({ t, M: mag }); // not capped at the mainshock: a larger event is possible
       }
       return out;
     }

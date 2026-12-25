@@ -1,0 +1,126 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-soda-fizzes",
+ "refs": [
+  {
+   "from": "ch1.p3",
+   "to": "dissolution-saturation",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "kinetic-theory",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "dissolution-saturation",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "why-popcorn-pops",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p7",
+   "to": "how-cheese-is-made",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch4.p7",
+   "to": "how-bread-rises",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.p7",
+   "to": "why-volcanoes-erupt",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.p2",
+   "to": "ph-scale",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch9.s2",
+   "to": "why-spicy-is-not-a-taste",
+   "anchor": "ch3"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "dissolution-saturation",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-volcanoes-erupt",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-cheese-is-made",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-popcorn-pops",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-spicy-is-not-a-taste",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "kinetic-theory",
+  "how-bread-rises",
+  "why-oil-and-water-dont-mix",
+  "ph-scale"
+ ],
+ "bindings": [
+  "ch2.gl",
+  "ch2.cold",
+  "ch2.p4",
+  "ch2.p20",
+  "ch2.can35",
+  "ch2.can4",
+  "ch2.fr35",
+  "ch2.fr4",
+  "ch3.total",
+  "ch3.in",
+  "ch3.out",
+  "ch3.c",
+  "ch3.h",
+  "ch4.r4",
+  "ch4.r20",
+  "ch5.ratio",
+  "ch11.k4",
+  "ch11.k20",
+  "ch11.ch500",
+  "ch11.ch250"
+ ]
+}

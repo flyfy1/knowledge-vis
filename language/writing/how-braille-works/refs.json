@@ -1,0 +1,123 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-braille-works",
+ "refs": [
+  {
+   "from": "ch2.p1",
+   "to": "how-everything-becomes-bits",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "switches-that-compute",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "how-qr-codes-work",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "how-lost-scripts-are-read",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "how-the-brain-divides-its-work",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "how-chinese-characters-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p9",
+   "to": "how-chinese-characters-work",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-everything-becomes-bits",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-chinese-characters-work",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-the-brain-divides-its-work",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "switches-that-compute",
+  "how-much-a-wire-can-carry"
+ ],
+ "bindings": [
+  "z.full",
+  "z.rule",
+  "z.none",
+  "z.left",
+  "z.shi4",
+  "p.40",
+  "p.40s",
+  "p.cells",
+  "p.save",
+  "s.a",
+  "s.b",
+  "s.c",
+  "s.d",
+  "a.cell"
+ ]
+}

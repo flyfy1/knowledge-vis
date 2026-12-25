@@ -345,8 +345,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch1\">该文第 1 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.2": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">一切是怎么变成 0 和 1 的</a>：<a href=\"../../../computing/foundations/how-everything-becomes-bits/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.3": "<a href=\"../../../computing/software/how-web-login-works/\">点一下“登录”之后发生了什么</a>：<a href=\"../../../computing/software/how-web-login-works/#ch8\">该文第 8 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
-  "site.bl.4": "<a href=\"../inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.5": "<a href=\"../../networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../networks/how-much-a-wire-can-carry/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.4": "<a href=\"../../../language/writing/how-braille-works/\">盲文怎么读？盲文是全世界通用的吗？</a>：<a href=\"../../../language/writing/how-braille-works/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.5": "<a href=\"../inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.6": "<a href=\"../../networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../networks/how-much-a-wire-can-carry/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../math/linear-algebra/linear-transform/\">线性变换（线性映射）：矩阵、行列式与算例</a>",
   "site.rel.2": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>"

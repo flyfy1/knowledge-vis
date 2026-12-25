@@ -1,0 +1,121 @@
+{
+  "slug": "why-food-goes-bad",
+  "path": "food/keeping/why-food-goes-bad/",
+  "category": "food",
+  "subtopic": "keeping",
+  "stage": "senior",
+  "title": {
+    "zh": "食物为什么会变质，保质期说的又是什么",
+    "en": "Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does"
+  },
+  "desc": {
+    "zh": "冰箱没有杀菌，只是把细菌按了慢放。这篇讲清腐败和食物中毒是两件事、温度怎么决定细菌长多快、盐糖酸和干燥在拦什么、冷冻停住了什么，以及各国的保质期和「此日期前食用」分别是什么意思，带四个可以拖动的模型。",
+    "en": "A fridge kills nothing; it only slows microbes down. Spoilage versus food poisoning, how temperature sets growth rate, what salt, sugar, acid and drying take away, what freezing pauses, and what best before and use by mean in the UK, EU, US and China. Four models you can drag."
+  },
+  "tags": [
+    { "zh": "食品安全", "en": "Food safety" },
+    { "zh": "保存", "en": "Food preservation" },
+    { "zh": "微生物", "en": "Microbes" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "spoilage-vs-pathogen",
+      "anchor": "#ch1",
+      "title": { "zh": "腐败与食物中毒是两件事", "en": "Spoilage and food poisoning are two different things" },
+      "desc": {
+        "zh": "腐败菌把食物弄得难吃，通常闻得出来；致病菌和毒素可以少到不改变外观、气味和味道。感官能查品质，查不了安全。",
+        "en": "Spoilage microbes make food unpleasant and usually announce themselves; pathogens and their toxins can be present without changing how food looks, smells or tastes. Senses check quality, not safety."
+      },
+      "aliases": {
+        "zh": ["食物变质的原因", "食物坏了是什么意思", "腐败菌和致病菌", "为什么食物中毒闻不出来"],
+        "en": ["spoilage bacteria vs pathogens", "can you smell food poisoning"]
+      },
+      "relatedPages": ["how-bacteria-beat-antibiotics", "enzymes", "why-fermented-tofu-tastes-good"]
+    },
+    {
+      "id": "growth-rate-temperature",
+      "anchor": "#ch3",
+      "title": { "zh": "温度决定细菌长多快", "en": "Temperature sets how fast bacteria grow" },
+      "desc": {
+        "zh": "冷藏不杀菌，只压低生长速率；对冷藏食品上的腐败菌，速率的平方根与温度近似成正比，所以几度之差就能让时间差一倍以上。",
+        "en": "Chilling kills nothing and only lowers the growth rate. For chilled-food spoilage bacteria the square root of the rate is roughly proportional to temperature, so a few degrees can more than double the time."
+      },
+      "aliases": {
+        "zh": ["冰箱为什么能保鲜", "为什么天热食物坏得快", "冰箱杀菌吗", "细菌多久翻一倍"],
+        "en": ["why does food spoil faster in hot weather", "does a fridge kill bacteria", "how does a fridge keep food fresh", "square root model bacterial growth", "Ratkowsky model"]
+      },
+      "relatedPages": ["activation-energy", "logistic-growth", "how-a-heat-pump-moves-heat"]
+    },
+    {
+      "id": "hurdle-preservation",
+      "anchor": "#ch5",
+      "title": { "zh": "栅栏式保存：盐、糖、酸、干燥", "en": "Hurdle preservation: salt, sugar, acid and drying" },
+      "desc": {
+        "zh": "传统保存法各压一项：能用的水、酸度、温度。单独一项常常不够，几项叠起来才挡住微生物，而相互作用项正是模型里描述这件事的部分。",
+        "en": "Traditional methods each take away one thing: available water, tolerable acidity, workable temperature. One hurdle is often not enough; combined hurdles are, and models capture that with an interaction term."
+      },
+      "aliases": {
+        "zh": ["腌制为什么能保存食物", "糖渍 盐渍 原理", "栅栏技术", "几种保存方法叠加"],
+        "en": ["how does salting preserve food", "hurdle technology", "combined preservation hurdles", "why does sugar preserve jam"]
+      },
+      "relatedPages": ["why-fermented-tofu-tastes-good", "ph-scale", "how-soy-sauce-gets-its-flavor", "how-bread-rises"]
+    },
+    {
+      "id": "freezing-quality-loss",
+      "anchor": "#ch6",
+      "title": { "zh": "冷冻是暂停键", "en": "Freezing is a pause button" },
+      "desc": {
+        "zh": "冷冻停住了微生物的生长而没有杀死它们；冰晶大小决定解冻出水，冻伤和油脂氧化影响的是品质而不是安全。",
+        "en": "Freezing stops microbial growth without killing it. Ice-crystal size decides how much liquid is lost on thawing, and freezer burn and fat oxidation are quality, not safety."
+      },
+      "aliases": {
+        "zh": ["冷冻能杀死细菌吗", "冻伤 食物", "解冻以后为什么坏得快"],
+        "en": ["does freezing kill bacteria", "freezer burn", "what freezing does to meat", "why does thawed food spoil"]
+      },
+      "relatedPages": ["how-a-heat-pump-moves-heat", "why-cooking-times-vary"]
+    },
+    {
+      "id": "date-label-safety-quality",
+      "anchor": "#ch8",
+      "title": { "zh": "保质期、最佳食用日期与此日期前食用", "en": "Best before, use by and China's quality period" },
+      "desc": {
+        "zh": "一类日期讲品质（英国官方说过了 best before 通常仍可安全食用，只是品质可能不如从前）；一类讲安全，英国官方说过了就不再能安全食用。中文的「保质期」按定义讲品质，而英文的 use by 讲安全，各国定义并不互换。",
+        "en": "One kind of date is about quality and one is about safety, and the two are defined differently in each country: China's baozhiqi is defined as a quality period, while a use-by date is a safety date."
+      },
+      "aliases": {
+        "zh": ["保质期是什么意思", "最佳食用日期", "GB 7718-2025 消费保存期"],
+        "en": ["best before vs use by", "what does best before mean", "best before date explained", "expiration date meaning"]
+      },
+      "relatedPages": ["central-limit-theorem", "how-science-decides"]
+    },
+    {
+      "id": "time-temperature-history",
+      "anchor": "#ch9",
+      "title": { "zh": "时间和温度要一起算", "en": "Time and temperature count together" },
+      "desc": {
+        "zh": "细菌看到的是「在哪个温度待了多久」。把一段经历拆成几段、每段按自己的速率相加，就能看出室温的一小时相当于冷藏的多少小时。",
+        "en": "What matters to bacteria is how long at which temperature. Splitting a history into stretches and adding each at its own rate shows how many fridge hours one room-temperature hour is worth."
+      },
+      "aliases": {
+        "zh": ["室温下细菌长得多快"],
+        "en": ["bacteria growth at room temperature"]
+      },
+      "relatedPages": ["why-cooking-times-vary", "how-a-heat-pump-moves-heat"]
+    },
+    {
+      "id": "food-keeping-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "前沿：会变色的标签与预测微生物学", "en": "Frontier: time-temperature labels and predictive microbiology" },
+      "desc": {
+        "zh": "截至 2026 年 12 月：会随温度经历变色的标签和用模型评估货架期都已经在用，但都没有取代印在包装上的一个日期；迟滞期仍是模型里最差的一块。",
+        "en": "As of December 2026: time-temperature indicator labels and model-based shelf-life assessment both exist, but neither has replaced a single printed date, and lag time remains the worst-predicted part of the models."
+      },
+      "aliases": {
+        "zh": ["会变色的保质期标签", "智能标签 食品", "预测微生物学", "ComBase"],
+        "en": ["time temperature indicator label", "smart food labels", "predictive microbiology", "ComBase"]
+      },
+      "relatedPages": ["logistic-growth", "activation-energy"]
+    }
+  ]
+}

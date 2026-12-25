@@ -234,7 +234,7 @@ const grp = s => s.replace(/\B(?=(\d{3})+(?!\d))/g, ',');
   const anchors = R.concepts.map(c => c.anchor.slice(1));
   ok('REGISTRY anchors are chapters of this page', anchors.every(a => Z['toc.' + a] != null));
   const pj = JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8'));
-  ok('page.json is a draft (no status) with the essay layout', !pj.status && pj.layout === 'essay');
+  ok('page.json is live (registered) with the essay layout', pj.status === 'live' && pj.layout === 'essay');
 }
 
 console.log(`${n - fails}/${n} model checks passed`);

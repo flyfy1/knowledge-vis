@@ -11,6 +11,11 @@
    "from": "s1e",
    "to": "how-coffee-and-tea-extract",
    "anchor": "ch6"
+  },
+  {
+   "from": "s1e",
+   "to": "why-teeth-decay",
+   "anchor": "ch1"
   }
  ],
  "backlinks": [
@@ -82,6 +87,15 @@
    ]
   },
   {
+   "from": "why-soda-fizzes",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "how-soy-sauce-gets-its-flavor",
    "links": [
     {
@@ -100,6 +114,24 @@
     {
      "from": "ch9",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-food-goes-bad",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-teeth-decay",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
     }
    ]
   },

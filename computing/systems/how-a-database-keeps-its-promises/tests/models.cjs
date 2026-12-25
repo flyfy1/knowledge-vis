@@ -240,12 +240,15 @@ for (const lv of M.LEVELS.concat(['sifu'])) for (const sid of M.SCENARIO_IDS) {
   for (const c of R.concepts) ok(`${c.id}: anchor exists in zh`, zh.includes('{' + c.anchor + '}'));
   const reg = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8'));
   const taken = new Map();
+  const SLUG = path.basename(DIR), OWN_SOURCE = '"source":"../' + path.relative(ROOT, DIR) + '/';
   for (const [id, c] of Object.entries(reg.concepts)) {
+    if (c.page === SLUG) continue;
     for (const l of ['zh', 'en']) for (const a of ((c.aliases || {})[l] || [])) taken.set(a.toLowerCase(), id);
     for (const l of ['zh', 'en']) if (c.title && c.title[l]) taken.set(c.title[l].toLowerCase(), id);
   }
   const atlasSrc = fs.readFileSync(path.join(ROOT, 'atlas', 'data.js'), 'utf8');
   for (const m of atlasSrc.matchAll(/\{"id":"([^"]+)"[^\n]*?"aliases":\{"zh":\[([^\]]*)\],"en":\[([^\]]*)\]/g)) {
+    if (m[0].includes(OWN_SOURCE)) continue;
     try { for (const a of JSON.parse('[' + [m[2], m[3]].filter(Boolean).join(',') + ']')) taken.set(String(a).toLowerCase(), m[1]); } catch (e) { /* skip malformed */ }
   }
   // unregistered drafts in computing/ (other writers in this round)
@@ -254,7 +257,7 @@ for (const lv of M.LEVELS.concat(['sifu'])) for (const sid of M.SCENARIO_IDS) {
   const draftIds = new Set();
   for (const f of drafts) { try { const D = JSON.parse(fs.readFileSync(f, 'utf8')); for (const c of D.concepts || []) { draftIds.add(c.id); for (const l of ['zh', 'en']) for (const a of ((c.aliases || {})[l] || [])) if (!taken.has(a.toLowerCase())) taken.set(a.toLowerCase(), c.id); } } catch (e) { /* ignore */ } }
   for (const c of R.concepts) {
-    ok(`${c.id}: id is new`, !(c.id in reg.concepts) && !draftIds.has(c.id));
+    ok(`${c.id}: id is registered to this page and used by no other`, (reg.concepts[c.id] || {}).page === SLUG && !draftIds.has(c.id));
     for (const l of ['zh', 'en']) {
       ok(`${c.id}: ≤ 8 ${l} aliases`, c.aliases[l].length <= 8);
       for (const a of c.aliases[l]) ok(`${c.id}: alias "${a}" not taken`, !taken.has(a.toLowerCase()), taken.get(a.toLowerCase()));

@@ -216,6 +216,16 @@ says('footer', '1750 年与 2019 年');
 says('footer', '0.29'); says('footer', 'AR6'); says('hero.note', 'AR6');
 says('ch2.limit', '0.76');
 
+/* ── "《title》第 N 章" citations of other essays: the number is the linked chapter, the chapter exists, the title is the target's ── */
+for (const [key, v] of Object.entries(Z)) for (const m of String(v).matchAll(/<a href="\.\.\/([\w-]+)\/#ch(\d+)">《([^》]+)》第 (\d+) 章<\/a>/g)) {
+  const [, slug, anchor, title, num] = m, dirT = path.join(__dirname, '..', '..', slug), t = { window: {} };
+  vm.runInNewContext(fs.readFileSync(path.join(dirT, 'copy.zh.js'), 'utf8'), t);
+  check(`${key}: chapter number = linked chapter`, num, anchor);
+  ok(`${key}: ${slug} has #ch${anchor}`, fs.readFileSync(path.join(dirT, 'index.html'), 'utf8').includes(`id="ch${anchor}"`));
+  check(`${key}: cited title is ${slug}'s`, title, t.window.ESSAY_COPY.zh['hero.title'].split(/[：，]/)[0]);
+  says(key, `》第 ${num} 章`);
+}
+
 /* ── every number in prose-like keys is covered by a pin ── */
 {
   const skip = k => /\.say\.|\.unit\.|^doc\.|^common\./.test(k);
@@ -260,7 +270,10 @@ says('ch2.limit', '0.76');
   for (const k of keys) { n++; if (Z[k] == null) { fails++; console.error('FAIL missing zh key ' + k); } }
   for (const file of ['index.html', 'app.js', 'models.js']) {
     // The site's static provenance label (specs/visual-page-provenance.md) is bilingual by contract and not essay copy.
-    const src = fs.readFileSync(path.join(__dirname, '..', file), 'utf8').replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '').replace(/<!--[\s\S]*?-->/g, '');
+    let raw = fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
+    // the build pre-fills the zh copy and writes title/meta into index.html; anything else in Chinese is hand-typed
+    if (file === 'index.html') raw = require(path.join(__dirname, '../../../../scripts/lib/prefill.cjs')).unprefill(raw, Z).replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta[^>]*>/g, '');
+    const src = raw.replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '').replace(/<!--[\s\S]*?-->/g, '');
     const others = (src.match(/[㐀-鿿]+/g) || []).filter(x => !(file === 'index.html' && x === '中')); n++;
     if (others.length) { fails++; console.error(`FAIL Chinese text in ${file}: ${others.slice(0, 3).join(' ')}`); }
   }

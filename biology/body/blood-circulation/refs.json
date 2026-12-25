@@ -11,6 +11,11 @@
    "from": "s3e",
    "to": "how-fluids-flow",
    "anchor": "ch5"
+  },
+  {
+   "from": "s3e",
+   "to": "what-blood-pressure-means",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
@@ -46,6 +51,15 @@
     {
      "from": "step0",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-blood-pressure-means",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
     }
    ]
   },

@@ -66,7 +66,7 @@ Bacteria are not all bad, either. A typical man carries about 38 trillion of the
 
 The other thing to remember is that bacteria are fast. In the best laboratory conditions E. coli can divide about every 20 minutes. One becomes two, two become four, and after 10 hours and 30 doublings there are more than a billion ([[exponents-logarithms#step2|this is what doubling does]]). Everything that follows comes from these two facts: huge numbers and short generations.
 
-Twenty minutes is a laboratory best. In hard times the same species may take days to divide, and the tuberculosis bacterium normally needs 15 to 20 hours. As food runs short, growth [[logistic-growth#step2|slows and then stops]]. Human cells finish copying their DNA before they divide; see [[how-cells-divide#ch2|What Is Mitosis?, chapter 2]]. {.take}
+Twenty minutes is a laboratory best. In hard times the same species may take days to divide, and the tuberculosis bacterium normally needs 15 to 20 hours. As food runs short, growth [[logistic-growth#step2|slows and then stops]]. Human cells finish copying their DNA before they divide; see [[how-cells-divide#ch2|What Is Mitosis?, chapter 2]]. For how slowly spoilage bacteria double on chilled chicken, see [[why-food-goes-bad#ch2|Why Does Food Spoil?, chapter 2]]. {.take}
 
 ## What do antibiotics attack in bacteria? {#ch2}
 

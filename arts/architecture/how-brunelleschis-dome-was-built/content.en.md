@@ -404,7 +404,7 @@ Take that breathing away and a slow trend remains. One researcher puts it at 5.5
 
 Mechanical gauges have been in place since the 1950s. In 1987 and 1988 an automatic system was added, with 166 instruments for cracks, temperature, tilt and water level, read at least four times a day. The daily and yearly swing is much bigger than one year's trend. That is why it takes decades of measuring to tell the two apart.
 
-A crack doesn't mean the dome is about to fall. Once cracked, it is a set of slices leaning on each other, and that can still stand; it has stood that way for centuries. Some researchers do warn that a cracked dome is less stable than a whole one, and that nobody knows how it would take a strong earthquake. A crack that is still widening can't be ignored, and so it is measured. What a crack in a wall can and can't tell you is the subject of [[why-concrete-hardens#ch11|the essay on concrete, chapter 11]]. {.take}
+A crack doesn't mean the dome is about to fall. Once cracked, it is a set of slices leaning on each other, and that can still stand; it has stood that way for centuries. Some researchers do warn that a cracked dome is less stable than a whole one, and that nobody knows how it would take a strong earthquake. A crack that is still widening can't be ignored, and so it is measured. What a crack in a wall can and can't tell you is the subject of [[why-concrete-hardens#ch11|the essay on concrete, chapter 11]]. The Leaning Tower of Pisa is measured year after year as well; see [[why-the-tower-of-pisa-leans#ch10|Why Does the Leaning Tower of Pisa Lean?, chapter 10]]. {.take}
 
 ## What is still unsolved? (as of December 2026) {#ch10}
 

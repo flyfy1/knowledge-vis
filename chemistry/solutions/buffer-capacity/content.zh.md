@@ -144,7 +144,7 @@ nav4: 4 收束
 
 第 4 步 · 收束 {#s4k .step-kicker i18n=text}
 
-**比值**决定当前 pH；**pKa**描述酸的身份；**总浓度**决定能中和多少外来酸碱。缓冲在 pH ≈ pKa 附近最强，这时 HA 与 A⁻ 都有可观的库存。 {#s4e .explain}
+**比值**决定当前 pH；**pKa**描述酸的身份；**总浓度**决定能中和多少外来酸碱。缓冲在 pH ≈ pKa 附近最强，这时 HA 与 A⁻ 都有可观的库存。唾液里也有缓冲物质，见[[why-teeth-decay#ch4|《蛀牙是怎么形成的》第 4 章]]。 {#s4e .explain}
 
 ::: html step4-1
 modelTitle: 模型假设

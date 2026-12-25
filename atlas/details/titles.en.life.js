@@ -17,6 +17,7 @@ Same DNA, different cells
 The stages of cellular respiration
 Childhood amnesia (infantile amnesia)
 Confirmation bias: testing only what will say yes
+Critical pH of enamel
 The marshmallow test: how delay of gratification is measured
 Divorce prediction on new couples: why the 90% falls
 Drug targets and receptor occupancy
@@ -33,6 +34,7 @@ Life evaluation and experienced well-being: two ways to measure happiness
 Logistic growth · the S-shaped curve
 Reinforcement, punishment and the matching law: behaviour follows its consequences
 Membrane transport · diffusion, osmosis and pumps
+Phonemic awareness: taking speech apart into sounds
 Predators & prey · oscillations from delay
 Primary immune response: the race against the virus
 The resting potential · an ion-gradient ledger
@@ -44,12 +46,14 @@ Statistical learning and word segmentation: finding words in speech without spac
 Inflow, outflow and the set point
 Study designs and the healthy-user effect: why observational studies mislead
 Subitizing: seeing how many without counting
+Systolic and diastolic pressure
 The two parts of a tantrum: anger peaks first, distress lasts
 Task-switch cost: how much a change of rule slows you
 Working memory & attention
 Agonists, partial agonists, potency, and efficacy
 The approximate number system: ratios, not differences
 The inverted U: stress and performance, and how weak the evidence is
+Arterial stiffness and the windkessel
 Birth order and intelligence tests
 The coercion cycle: parent and child train each other
 Half-life and the dosing plateau
@@ -64,6 +68,7 @@ Income and well-being: the log curve and the plateau dispute
 Informational and normative influence: two kinds of conformity
 The iridium layer and the impact hypothesis
 Brain lesions and double dissociation: why it takes two patients
+Phonics: joining letters to sounds
 The Luria–Delbrück fluctuation test
 The marshmallow test replicated: how much prediction is left
 Metabolic adaptation: expenditure falls more than the lost tissue explains
@@ -71,6 +76,7 @@ Averaging exponentials gives a power law
 Motivated reasoning: welcome evidence gets better marks
 Number needed to treat: how many must be treated for one to benefit
 Perceptual narrowing: ears tuned to the home language
+The acid dip after sugar (Stephan curve)
 Present bias and hyperbolic discounting: inconsistent patience
 Deep sleep and REM sleep
 Secondary response and memory cells
@@ -88,6 +94,7 @@ Zero-order elimination of alcohol
 Allostatic load: the wear of chronic stress
 Antagonistic pleiotropy: early gain, late cost
 Appetite feedback: leptin, ghrelin and a body that defends its lower limit
+How blood pressure is controlled and why it runs high
 The Chicxulub crater
 Clonal selection: the virus picks the cells that fit
 Cortical maps and plasticity: a moved border is not new wiring
@@ -109,6 +116,7 @@ Protection against infection vs severe disease
 Intellectual and visual realism: drawing what you know or what you see
 Interruptions and sequence errors: losing your place
 Milgram's obedience studies and their rereading
+Regular spelling and a faster start in reading
 Partial reinforcement, extinction and the extinction burst
 To wait or not: expected delay and trust in the adult
 Four ways bacteria resist antibiotics
@@ -116,10 +124,12 @@ Sleep and memory consolidation
 The spacing effect
 The spindle checkpoint
 The Strange Situation and the four patterns
+Sugar and decay: how often or how much
 Surrogate endpoints: a better number is not a healthier person
 Temporal motivation theory and procrastination
 The vocabulary spurt: acceleration without a switch
 Affinity maturation: how antibodies improve
+Atherosclerosis and plaque rupture
 ATP synthase, a rotary motor
 The bystander effect and diffusion of responsibility
 The cardinal principle: the last number is the total
@@ -128,6 +138,7 @@ Co-regulation: the still face, mismatch and repair
 Controllability and learned helplessness: a conclusion rewritten
 Liver enzyme interactions, grapefruit juice, and prodrugs
 One chases, one retreats: the demand–withdraw pattern
+Demineralisation and remineralisation
 Low-fat versus low-carb: what the diet trials found
 Dual representation: being one thing and standing for another
 Effect size: how much two distributions overlap
@@ -149,6 +160,7 @@ The optimal gap between study sessions
 Polygenic traits and the bell curve
 Schedules of reinforcement: why variable rewards are the hardest to quit
 Reliability theory: machines that run out of redundancy
+The self-teaching hypothesis: each word read teaches a little
 Parental sensitivity and the transmission gap
 How new species form: reproductive isolation
 Strength training: nerves first, muscle later
@@ -168,12 +180,14 @@ The Dunning–Kruger effect: how much of the chart is statistics
 The dose curve of exercise and lifespan
 Fever as a raised set point
 The five mass extinctions
+How fluoride protects teeth
 What fMRI measures: blood flow and a statistical threshold
 Genome-wide association studies
 GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop
 Context and habit discontinuity: change the setting and the habit loosens
 Hand and planning: fine motor control in drawing
 Language input: child-directed speech, conversational turns and the word gap
+How children learn Chinese characters
 Why life expectancy soared while maximum lifespan barely moved
 Meta-analysis and the forest plot: pooling trials, including the ones in the drawer
 New neurons in the hippocampus and forgetting
@@ -190,6 +204,7 @@ Spaced repetition and expanding intervals
 Temperament and goodness of fit: inborn differences
 Repairing trust: promises are quick, deception lingers
 The vaccinated share of cases
+White-coat and masked hypertension
 The arithmetic of juggling: why everything finishes late
 The frontier of ageing research (2026)
 Why are there so few new antibiotics?
@@ -200,8 +215,10 @@ The backfire effect: do corrections make it worse?
 Background extinction rate and the sixth extinction
 Bilingual children: each language follows its share of input, total vocabulary keeps pace
 The frontier of birth order research (2026)
+Blood pressure thresholds and the trials behind them
 How complex organs evolve step by step: the eye
 The frontier of couples research: what is not known
+Dental erosion and decay
 Brain networks and reverse inference: a lit area is not a label
 Drawings as tests: weak for intelligence, no use for spotting abuse
 How adults respond to children's emotions: the evidence on emotion coaching
@@ -221,6 +238,7 @@ Pharmacology frontier: beyond small-molecule keys (2026)
 Memory is reconstructed
 Review workload and target retention
 Immune tolerance and autoimmune disease
+The simple view of reading: decoding times comprehension
 The Whitehall studies: the gradient between rank and health
 The frontier of conformity research: conformity online (2026)
 Dose–response and the therapeutic window
@@ -233,6 +251,7 @@ The frontier: switching in real work
 The replication record of behavioural science: what held up
 The frontier of brain mapping and brain–computer interfaces (2026)
 Cardiac output = heart rate × stroke volume
+Frontier: new blood pressure treatments and open questions
 The frontier of cell division (2026)
 Dinosaur extinction: open questions (2026)
 The frontier of discipline research (2026)
@@ -249,10 +268,12 @@ Where mitochondria came from, and open questions
 The frontier of motivation research (2026)
 What a polygenic risk score can and cannot say
 The frontier of psychological testing (2026)
+The frontier of research on learning to read (2026)
 The frontier of research on children's self-control (2026)
 Why we sleep: known, disputed and open (2026)
 Stress research: what held up, what fell, and the frontier (2026)
 The testing effect (retrieval practice)
+The frontier: can teeth grow back?
 Waning protection and boosters
 Antibiotics and selection for resistance
 The frontier of behavioural economics (2026)

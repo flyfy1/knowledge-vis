@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2398,
-    "edges": 4090,
+    "nodes": 2462,
+    "edges": 4195,
     "trails": 14,
     "questions": 124,
-    "fragments": 448
+    "fragments": 458
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -3937,6 +3937,105 @@
       ]
     },
     {
+      "concept": "braille-cell",
+      "page": "how-everything-becomes-bits",
+      "taughtBy": [
+        "bits-name-things",
+        "hexadecimal-notation",
+        "character-encoding-mojibake",
+        "unicode-utf8",
+        "bitmap-pixels-channels",
+        "bits-need-interpretation",
+        "encoding-frontier-2026"
+      ]
+    },
+    {
+      "concept": "braille-cell",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "braille-cell",
+      "page": "how-lost-scripts-are-read",
+      "taughtBy": [
+        "sign-inventory-script-type",
+        "proper-name-crib",
+        "mixed-logographic-phonetic-script",
+        "decipherment-grid-method",
+        "unicity-distance-decipherment",
+        "undeciphered-scripts",
+        "decipherment-frontier"
+      ]
+    },
+    {
+      "concept": "tactile-dot-spacing",
+      "page": "how-the-brain-divides-its-work",
+      "taughtBy": [
+        "brain-regions-overview",
+        "lesion-double-dissociation",
+        "cortical-maps-plasticity",
+        "hemisphere-lateralisation",
+        "fmri-bold-signal",
+        "distributed-brain-networks",
+        "brain-mapping-frontier"
+      ]
+    },
+    {
+      "concept": "braille-contractions",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "braille-contractions",
+      "page": "how-much-a-wire-can-carry",
+      "taughtBy": [
+        "information-entropy",
+        "hamming-code",
+        "source-coding-huffman-arithmetic",
+        "compression-is-prediction",
+        "binary-symmetric-channel-capacity",
+        "shannon-hartley",
+        "noisy-channel-coding-theorem",
+        "reed-solomon",
+        "ldpc-belief-propagation",
+        "polar-codes",
+        "qam-adaptive-modulation",
+        "mimo-capacity",
+        "capacity-frontier"
+      ]
+    },
+    {
+      "concept": "chinese-braille",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
       "concept": "gluten-network",
       "page": "enzymes",
       "taughtBy": [
@@ -4915,6 +5014,99 @@
         "physical-punishment-evidence",
         "authoritative-parenting-culture",
         "discipline-frontier"
+      ]
+    },
+    {
+      "concept": "phonemic-awareness",
+      "page": "why-english-spelling-is-strange",
+      "taughtBy": [
+        "silent-letters",
+        "great-vowel-shift",
+        "etymological-respelling",
+        "deep-orthography",
+        "spelling-reform-tradeoff",
+        "english-spelling-frontier"
+      ]
+    },
+    {
+      "concept": "letter-sound-decoding",
+      "page": "discipline-that-works",
+      "taughtBy": [
+        "matching-law-behaviour",
+        "coercion-cycle",
+        "partial-reinforcement-extinction-burst",
+        "effect-size-overlap",
+        "physical-punishment-evidence",
+        "authoritative-parenting-culture",
+        "discipline-frontier"
+      ]
+    },
+    {
+      "concept": "letter-sound-decoding",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "orthographic-depth-reading",
+      "page": "why-english-spelling-is-strange",
+      "taughtBy": [
+        "silent-letters",
+        "great-vowel-shift",
+        "etymological-respelling",
+        "deep-orthography",
+        "spelling-reform-tradeoff",
+        "english-spelling-frontier"
+      ]
+    },
+    {
+      "concept": "self-teaching-hypothesis",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "self-teaching-hypothesis",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "learning-chinese-characters",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "simple-view-of-reading",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
       ]
     },
     {
@@ -7712,6 +7904,87 @@
         "fourier",
         "spectrum",
         "superposition"
+      ]
+    },
+    {
+      "concept": "block-cosine-transform",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "block-cosine-transform",
+      "page": "wavelets",
+      "taughtBy": [
+        "wavelets"
+      ]
+    },
+    {
+      "concept": "jpeg-coarse-colour",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "jpeg-coarse-colour",
+      "page": "how-pixels-reach-a-screen",
+      "taughtBy": [
+        "framebuffer",
+        "pixel-clock",
+        "tearing-vsync",
+        "variable-refresh",
+        "display-engine",
+        "display-link",
+        "dsc-chroma",
+        "panel-rows",
+        "motion-blur",
+        "hdr-pq",
+        "display-latency",
+        "display-frontier",
+        "display-troubleshoot"
+      ]
+    },
+    {
+      "concept": "zigzag-run-length",
+      "page": "how-much-a-wire-can-carry",
+      "taughtBy": [
+        "information-entropy",
+        "hamming-code",
+        "source-coding-huffman-arithmetic",
+        "compression-is-prediction",
+        "binary-symmetric-channel-capacity",
+        "shannon-hartley",
+        "noisy-channel-coding-theorem",
+        "reed-solomon",
+        "ldpc-belief-propagation",
+        "polar-codes",
+        "qam-adaptive-modulation",
+        "mimo-capacity",
+        "capacity-frontier"
+      ]
+    },
+    {
+      "concept": "image-coding-frontier",
+      "page": "how-everything-becomes-bits",
+      "taughtBy": [
+        "bits-name-things",
+        "hexadecimal-notation",
+        "character-encoding-mojibake",
+        "unicode-utf8",
+        "bitmap-pixels-channels",
+        "bits-need-interpretation",
+        "encoding-frontier-2026"
       ]
     },
     {
@@ -18220,6 +18493,183 @@
       ]
     },
     {
+      "concept": "systolic-diastolic-waveform",
+      "page": "blood-circulation",
+      "taughtBy": [
+        "blood-circulation"
+      ]
+    },
+    {
+      "concept": "systolic-diastolic-waveform",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "arterial-stiffness-windkessel",
+      "page": "power-converters",
+      "taughtBy": [
+        "boost",
+        "buck",
+        "capacitor",
+        "inductor",
+        "power",
+        "pwm",
+        "switch-diode"
+      ]
+    },
+    {
+      "concept": "arterial-stiffness-windkessel",
+      "page": "blood-circulation",
+      "taughtBy": [
+        "blood-circulation"
+      ]
+    },
+    {
+      "concept": "blood-pressure-regulation",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
+      ]
+    },
+    {
+      "concept": "blood-pressure-regulation",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "blood-pressure-regulation",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "atherosclerosis-plaque-rupture",
+      "page": "how-fluids-flow",
+      "taughtBy": [
+        "viscosity-shear-stress",
+        "bernoulli-principle",
+        "hagen-poiseuille-law",
+        "reynolds-number",
+        "vortex-shedding",
+        "boundary-layer-drag",
+        "turbulence-navier-stokes-frontier"
+      ]
+    },
+    {
+      "concept": "white-coat-masked-hypertension",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "white-coat-masked-hypertension",
+      "page": "what-a-smartwatch-can-measure",
+      "taughtBy": [
+        "photoplethysmography",
+        "motion-artefact-cadence-lock",
+        "heart-rate-variability-rmssd",
+        "pulse-oximetry-two-colours",
+        "energy-expenditure-estimate-error",
+        "wearable-alert-predictive-value",
+        "wearable-frontier"
+      ]
+    },
+    {
+      "concept": "blood-pressure-thresholds-trials",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "blood-pressure-thresholds-trials",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "blood-pressure-thresholds-trials",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "cardiovascular-frontier",
+      "page": "what-a-smartwatch-can-measure",
+      "taughtBy": [
+        "photoplethysmography",
+        "motion-artefact-cadence-lock",
+        "heart-rate-variability-rmssd",
+        "pulse-oximetry-two-colours",
+        "energy-expenditure-estimate-error",
+        "wearable-alert-predictive-value",
+        "wearable-frontier"
+      ]
+    },
+    {
+      "concept": "cardiovascular-frontier",
+      "page": "how-drugs-work",
+      "taughtBy": [
+        "drug-targets-occupancy",
+        "agonist-potency-efficacy",
+        "first-pass-bioavailability",
+        "cyp-drug-interactions",
+        "antibiotics-vs-viruses-trials",
+        "pharmacology-frontier"
+      ]
+    },
+    {
       "concept": "pigouvian-carbon-tax",
       "page": "externalities",
       "taughtBy": [
@@ -27772,6 +28222,203 @@
       ]
     },
     {
+      "concept": "spoilage-vs-pathogen",
+      "page": "how-bacteria-beat-antibiotics",
+      "taughtBy": [
+        "bacterial-cell-vs-virus",
+        "luria-delbruck-fluctuation",
+        "resistance-mechanisms",
+        "horizontal-gene-transfer-plasmid",
+        "course-length-evidence",
+        "antibiotic-pipeline-economics",
+        "antimicrobial-resistance-frontier"
+      ]
+    },
+    {
+      "concept": "spoilage-vs-pathogen",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "spoilage-vs-pathogen",
+      "page": "why-fermented-tofu-tastes-good",
+      "taughtBy": [
+        "protein-hydrolysis-taste",
+        "endo-exo-peptidase",
+        "umami-synergy",
+        "salt-water-activity",
+        "odour-activity-value",
+        "century-egg-alkali",
+        "fermented-food-family",
+        "why-stinky-smells",
+        "fermented-tofu-safety"
+      ]
+    },
+    {
+      "concept": "growth-rate-temperature",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
+      "concept": "growth-rate-temperature",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "growth-rate-temperature",
+      "page": "how-a-heat-pump-moves-heat",
+      "taughtBy": [
+        "latent-heat-refrigerant",
+        "vapour-compression-cycle",
+        "cop-carnot-limit",
+        "heat-pump-cold-climate",
+        "building-heat-loss",
+        "refrigerant-gwp",
+        "heat-pump-frontier"
+      ]
+    },
+    {
+      "concept": "hurdle-preservation",
+      "page": "why-fermented-tofu-tastes-good",
+      "taughtBy": [
+        "protein-hydrolysis-taste",
+        "endo-exo-peptidase",
+        "umami-synergy",
+        "salt-water-activity",
+        "odour-activity-value",
+        "century-egg-alkali",
+        "fermented-food-family",
+        "why-stinky-smells",
+        "fermented-tofu-safety"
+      ]
+    },
+    {
+      "concept": "hurdle-preservation",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
+      ]
+    },
+    {
+      "concept": "hurdle-preservation",
+      "page": "how-soy-sauce-gets-its-flavor",
+      "taughtBy": [
+        "soy-sauce-process-timeline",
+        "koji-making-heat",
+        "soybean-wheat-ratio",
+        "moromi-microbial-relay",
+        "soy-sauce-browning",
+        "soy-sauce-aroma-sources",
+        "amino-acid-nitrogen-label",
+        "brewed-vs-hydrolysed-soy-sauce",
+        "soy-sauce-sodium"
+      ]
+    },
+    {
+      "concept": "hurdle-preservation",
+      "page": "how-bread-rises",
+      "taughtBy": [
+        "gluten-network",
+        "bakers-percentage-hydration",
+        "yeast-dough-fermentation",
+        "sourdough-yeast-lab-balance",
+        "oven-spring",
+        "starch-gelatinisation-crumb-set",
+        "bread-frontier"
+      ]
+    },
+    {
+      "concept": "freezing-quality-loss",
+      "page": "how-a-heat-pump-moves-heat",
+      "taughtBy": [
+        "latent-heat-refrigerant",
+        "vapour-compression-cycle",
+        "cop-carnot-limit",
+        "heat-pump-cold-climate",
+        "building-heat-loss",
+        "refrigerant-gwp",
+        "heat-pump-frontier"
+      ]
+    },
+    {
+      "concept": "freezing-quality-loss",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "date-label-safety-quality",
+      "page": "central-limit-theorem",
+      "taughtBy": [
+        "variance",
+        "gaussian"
+      ]
+    },
+    {
+      "concept": "date-label-safety-quality",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "time-temperature-history",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "time-temperature-history",
+      "page": "how-a-heat-pump-moves-heat",
+      "taughtBy": [
+        "latent-heat-refrigerant",
+        "vapour-compression-cycle",
+        "cop-carnot-limit",
+        "heat-pump-cold-climate",
+        "building-heat-loss",
+        "refrigerant-gwp",
+        "heat-pump-frontier"
+      ]
+    },
+    {
+      "concept": "food-keeping-frontier",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "food-keeping-frontier",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
       "concept": "binding-energy-fusion-yield",
       "page": "relativity",
       "taughtBy": [
@@ -29860,6 +30507,300 @@
       ]
     },
     {
+      "concept": "surname-rank-share",
+      "page": "why-a-few-words-do-most-of-the-work",
+      "taughtBy": [
+        "zipf-law",
+        "heaps-law-vocabulary-growth",
+        "word-length-efficient-coding",
+        "language-redundancy-entropy-rate",
+        "zipf-explanations",
+        "language-statistics-frontier"
+      ]
+    },
+    {
+      "concept": "surname-rank-share",
+      "page": "why-cities-grow",
+      "taughtBy": [
+        "agglomeration-economies",
+        "urban-scaling-laws",
+        "city-size-rank-rule",
+        "induced-traffic-demand",
+        "congestion-pricing",
+        "phantom-traffic-jams",
+        "cities-after-remote-work-frontier"
+      ]
+    },
+    {
+      "concept": "hereditary-surname",
+      "page": "how-chinese-characters-work",
+      "taughtBy": [
+        "morphosyllabic-writing",
+        "six-categories-of-characters",
+        "phono-semantic-compounds",
+        "character-frequency-coverage",
+        "chinese-input-unicode",
+        "chinese-characters-frontier"
+      ]
+    },
+    {
+      "concept": "surname-extinction",
+      "page": "why-some-things-go-viral",
+      "taughtBy": [
+        "branching-process-extinction",
+        "structural-virality",
+        "cultural-market-luck",
+        "emotion-and-sharing",
+        "false-news-spread",
+        "cascade-predictability-limit",
+        "virality-frontier"
+      ]
+    },
+    {
+      "concept": "surname-extinction",
+      "page": "how-evolution-works",
+      "taughtBy": [
+        "sources-of-genetic-variation",
+        "selection-coefficient-fixation",
+        "genetic-drift",
+        "speciation-reproductive-isolation",
+        "common-ancestry-phylogeny",
+        "complex-trait-stepwise-evolution",
+        "evolution-frontier"
+      ]
+    },
+    {
+      "concept": "surname-extinction",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "isonymy",
+      "page": "why-probability-fools-us",
+      "taughtBy": [
+        "monty-hall-problem",
+        "information-protocol",
+        "bertrands-box-paradox",
+        "boy-or-girl-paradox",
+        "birthday-problem",
+        "law-of-truly-large-numbers",
+        "probability-intuition-frontier"
+      ]
+    },
+    {
+      "concept": "surname-inheritance-rule",
+      "page": "why-fewer-babies",
+      "taughtBy": [
+        "total-fertility-replacement",
+        "fertility-tempo-effect",
+        "population-momentum",
+        "demographic-transition",
+        "pronatal-policy-effects",
+        "population-frontier-2026"
+      ]
+    },
+    {
+      "concept": "surname-frontier",
+      "page": "why-fewer-babies",
+      "taughtBy": [
+        "total-fertility-replacement",
+        "fertility-tempo-effect",
+        "population-momentum",
+        "demographic-transition",
+        "pronatal-policy-effects",
+        "population-frontier-2026"
+      ]
+    },
+    {
+      "concept": "henrys-law-carbonation",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "henrys-law-carbonation",
+      "page": "kinetic-theory",
+      "taughtBy": [
+        "kinetic-theory"
+      ]
+    },
+    {
+      "concept": "henrys-law-carbonation",
+      "page": "how-bread-rises",
+      "taughtBy": [
+        "gluten-network",
+        "bakers-percentage-hydration",
+        "yeast-dough-fermentation",
+        "sourdough-yeast-lab-balance",
+        "oven-spring",
+        "starch-gelatinisation-crumb-set",
+        "bread-frontier"
+      ]
+    },
+    {
+      "concept": "bubble-nucleation-site",
+      "page": "how-cheese-is-made",
+      "taughtBy": [
+        "casein-micelle",
+        "rennet-clotting",
+        "cheese-yield-balance",
+        "cheese-stretch-calcium",
+        "cheese-eye-formation",
+        "cheese-frontier"
+      ]
+    },
+    {
+      "concept": "bubble-nucleation-site",
+      "page": "how-bread-rises",
+      "taughtBy": [
+        "gluten-network",
+        "bakers-percentage-hydration",
+        "yeast-dough-fermentation",
+        "sourdough-yeast-lab-balance",
+        "oven-spring",
+        "starch-gelatinisation-crumb-set",
+        "bread-frontier"
+      ]
+    },
+    {
+      "concept": "critical-bubble-radius",
+      "page": "why-oil-and-water-dont-mix",
+      "taughtBy": [
+        "droplet-creaming-coalescence",
+        "hydrophobic-hydration-cost",
+        "emulsion-droplet-surface-area",
+        "emulsifier-film",
+        "mayonnaise-droplet-packing",
+        "soap-micelle",
+        "emulsion-frontier"
+      ]
+    },
+    {
+      "concept": "soda-geyser",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
+      ]
+    },
+    {
+      "concept": "going-flat",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "left-driving-countries",
+      "page": "why-strangers-cooperate",
+      "taughtBy": [
+        "direct-reciprocity-tit-for-tat",
+        "reciprocity-with-errors",
+        "indirect-reciprocity",
+        "public-goods-game",
+        "costly-punishment",
+        "commons-governance",
+        "cooperation-frontier"
+      ]
+    },
+    {
+      "concept": "self-enforcing-convention",
+      "page": "why-we-go-along",
+      "taughtBy": [
+        "asch-conformity",
+        "informational-normative-influence",
+        "obedience-authority-milgram",
+        "bystander-diffusion-responsibility",
+        "pluralistic-ignorance",
+        "social-influence-frontier"
+      ]
+    },
+    {
+      "concept": "self-enforcing-convention",
+      "page": "why-strangers-cooperate",
+      "taughtBy": [
+        "direct-reciprocity-tit-for-tat",
+        "reciprocity-with-errors",
+        "indirect-reciprocity",
+        "public-goods-game",
+        "costly-punishment",
+        "commons-governance",
+        "cooperation-frontier"
+      ]
+    },
+    {
+      "concept": "equal-coordination-game",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "equal-coordination-game",
+      "page": "prisoners-dilemma",
+      "taughtBy": [
+        "prisoners-dilemma"
+      ]
+    },
+    {
+      "concept": "equal-coordination-game",
+      "page": "why-banks-run",
+      "taughtBy": [
+        "maturity-liquidity-transformation",
+        "leverage-balance-sheet",
+        "bank-run-diamond-dybvig",
+        "interest-rate-risk-banking-book",
+        "capital-requirements-lender-of-last-resort",
+        "bank-runs-frontier-2026"
+      ]
+    },
+    {
+      "concept": "coordinated-switch",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "steering-wheel-side",
+      "page": "why-inventions-spread-slowly",
+      "taughtBy": [
+        "bass-diffusion-model",
+        "adoption-depends-on-payoff",
+        "woodblock-versus-movable-type",
+        "factory-electrification-j-curve",
+        "s-curve-ceiling-problem",
+        "adoption-speed-right-censoring",
+        "adoption-without-results"
+      ]
+    },
+    {
+      "concept": "driving-side-frontier",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
       "concept": "solow-steady-state-convergence",
       "page": "how-an-economy-is-measured",
       "taughtBy": [
@@ -30415,6 +31356,128 @@
       ]
     },
     {
+      "concept": "critical-ph-enamel",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
+      ]
+    },
+    {
+      "concept": "critical-ph-enamel",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "plaque-acid-curve",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "plaque-acid-curve",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
+      ]
+    },
+    {
+      "concept": "sugar-frequency-vs-amount",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "sugar-frequency-vs-amount",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "demineralisation-balance",
+      "page": "buffer-capacity",
+      "taughtBy": [
+        "buffer-solution"
+      ]
+    },
+    {
+      "concept": "demineralisation-balance",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "fluoride-remineralisation",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "fluoride-remineralisation",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "dental-erosion-vs-caries",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
+      ]
+    },
+    {
+      "concept": "tooth-repair-frontier",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
       "concept": "malthusian-trap",
       "page": "logistic-growth",
       "taughtBy": [
@@ -30794,6 +31857,79 @@
       "page": "climate-energy",
       "taughtBy": [
         "climate-energy"
+      ]
+    },
+    {
+      "concept": "differential-settlement",
+      "page": "why-concrete-hardens",
+      "taughtBy": [
+        "cement-hydration",
+        "water-cement-ratio",
+        "concrete-curing",
+        "reinforced-concrete-section",
+        "concrete-carbonation-corrosion",
+        "roman-concrete-lime-clasts",
+        "concrete-frontier"
+      ]
+    },
+    {
+      "concept": "clay-consolidation",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "leaning-instability",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "leaning-instability",
+      "page": "why-ships-float",
+      "taughtBy": [
+        "displacement-draught",
+        "metacentric-height",
+        "righting-arm-curve",
+        "free-surface-effect",
+        "watertight-subdivision",
+        "progressive-flooding",
+        "ship-stability-frontier"
+      ]
+    },
+    {
+      "concept": "soil-extraction-righting",
+      "page": "how-buildings-survive-earthquakes",
+      "taughtBy": [
+        "earthquake-response-spectrum",
+        "ductility-energy-dissipation",
+        "soft-storey-mechanism",
+        "soil-liquefaction-amplification",
+        "base-isolation",
+        "damper-wind-vs-earthquake",
+        "earthquake-engineering-frontier"
+      ]
+    },
+    {
+      "concept": "soil-structure-frontier",
+      "page": "how-buildings-survive-earthquakes",
+      "taughtBy": [
+        "earthquake-response-spectrum",
+        "ductility-energy-dissipation",
+        "soft-storey-mechanism",
+        "soil-liquefaction-amplification",
+        "base-isolation",
+        "damper-wind-vs-earthquake",
+        "earthquake-engineering-frontier"
       ]
     },
     {
@@ -32264,95 +33400,95 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4853935,
+  "sizeBytes": 4959086,
   "questionsBytes": 173006,
-  "combinedBytes": 5026941,
-  "indexBytes": 93454,
+  "combinedBytes": 5132092,
+  "indexBytes": 95719,
   "chunkBytes": {
     "math.nodes": 81985,
-    "math.edges": 240962,
+    "math.edges": 241390,
     "math.questions": 36438,
     "waves.nodes": 159517,
-    "waves.edges": 265541,
+    "waves.edges": 268434,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
-    "circuits.edges": 98039,
+    "circuits.edges": 98456,
     "circuits.questions": 12351,
-    "systems.nodes": 87436,
-    "systems.edges": 180363,
+    "systems.nodes": 95361,
+    "systems.edges": 191435,
     "systems.questions": 21577,
     "measurement.nodes": 103512,
-    "measurement.edges": 313950,
+    "measurement.edges": 315698,
     "measurement.questions": 30126,
-    "matter.nodes": 119030,
-    "matter.edges": 135539,
+    "matter.nodes": 128881,
+    "matter.edges": 145682,
     "matter.questions": 7898,
-    "life.nodes": 215258,
-    "life.edges": 213843,
+    "life.nodes": 229948,
+    "life.edges": 228379,
     "life.questions": 2806,
     "earth.nodes": 112655,
-    "earth.edges": 159543,
+    "earth.edges": 159939,
     "earth.questions": 6822,
-    "computing.nodes": 515667,
-    "computing.edges": 499668,
+    "computing.nodes": 515624,
+    "computing.edges": 500473,
     "computing.questions": 2766,
-    "society.nodes": 475074,
-    "society.edges": 633258,
+    "society.nodes": 487363,
+    "society.edges": 647940,
     "society.questions": 3743,
     "tech.nodes": 90041,
-    "tech.edges": 150544,
+    "tech.edges": 152280,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3598,
     "titles.zh.waves": 6739,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3986,
+    "titles.zh.systems": 4294,
     "titles.zh.measurement": 5457,
-    "titles.zh.matter": 5782,
-    "titles.zh.life": 10802,
+    "titles.zh.matter": 6173,
+    "titles.zh.life": 11528,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 21514,
+    "titles.zh.society": 22194,
     "titles.zh.tech": 4325,
     "titles.en.math": 4262,
     "titles.en.waves": 7959,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 4808,
+    "titles.en.systems": 5175,
     "titles.en.measurement": 6040,
-    "titles.en.matter": 6954,
-    "titles.en.life": 13061,
+    "titles.en.matter": 7437,
+    "titles.en.life": 13938,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 24864,
+    "titles.en.society": 25660,
     "titles.en.tech": 5175
   },
   "titleBytes": {
     "titles.zh.math": 3598,
     "titles.zh.waves": 6739,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3986,
+    "titles.zh.systems": 4294,
     "titles.zh.measurement": 5457,
-    "titles.zh.matter": 5782,
-    "titles.zh.life": 10802,
+    "titles.zh.matter": 6173,
+    "titles.zh.life": 11528,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 21514,
+    "titles.zh.society": 22194,
     "titles.zh.tech": 4325,
     "titles.en.math": 4262,
     "titles.en.waves": 7959,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 4808,
+    "titles.en.systems": 5175,
     "titles.en.measurement": 6040,
-    "titles.en.matter": 6954,
-    "titles.en.life": 13061,
+    "titles.en.matter": 7437,
+    "titles.en.life": 13938,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 24864,
+    "titles.en.society": 25660,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 120909
+  "upfrontBytes": 123174
 }

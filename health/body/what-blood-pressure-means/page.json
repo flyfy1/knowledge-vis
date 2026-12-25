@@ -1,0 +1,40 @@
+{
+  "slug": "what-blood-pressure-means",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "status": "live",
+  "path": "health/body/what-blood-pressure-means/",
+  "tags": [
+    { "zh": "血压", "en": "Blood pressure" },
+    { "zh": "血管", "en": "Arteries" },
+    { "zh": "临床试验", "en": "Clinical trials" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成，未经医生审阅。指南、试验和历史在 2026-12-23 和 24 日打开来源核对，只读了摘要的在文中写明。模型数字由页面代码算出并有测试钉住。",
+    "en": "Written by Claude Code (claude-opus-5-6) and not reviewed by a doctor. Guidelines, trials and history were checked against opened sources on 23 and 24 December 2026; where only an abstract was read, the text says so. Model numbers come from the page's own code and are pinned by tests."
+  },
+  "dynamicKeys": {
+    "u": ["mmhg", "pct", "flow", "x", "days"],
+    "ch1.say": ["ok", "big", "slow"],
+    "ch2.say": ["base", "stiff", "soft", "narrow", "wide", "fast", "slow", "mix", "out"],
+    "ch5.say": ["none", "mid", "late", "short"],
+    "ch6.say": ["edge", "near", "far", "lift"],
+    "ch8.say": ["sprint", "step", "esprit", "bproad", "accord"],
+    "ch8.cv": ["less", "unsure"],
+    "ch8.harm": ["sprint", "step", "esprit", "bproad", "accord"]
+  },
+  "urgent": ["ch11.em", "ch11.em1", "ch11.em2", "ch11.em3"]
+}

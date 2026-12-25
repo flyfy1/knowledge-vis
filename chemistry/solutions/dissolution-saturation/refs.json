@@ -3,6 +3,11 @@
  "page": "dissolution-saturation",
  "refs": [
   {
+   "from": "s1e",
+   "to": "why-soda-fizzes",
+   "anchor": "ch2"
+  },
+  {
    "from": "s2e",
    "to": "how-coffee-and-tea-extract",
    "anchor": "ch2"
@@ -10,6 +15,11 @@
   {
    "from": "s2e",
    "to": "why-salt-melts-ice",
+   "anchor": "ch1"
+  },
+  {
+   "from": "s2e",
+   "to": "why-teeth-decay",
    "anchor": "ch1"
   },
   {
@@ -83,6 +93,19 @@
    ]
   },
   {
+   "from": "why-soda-fizzes",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    },
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-soy-sauce-gets-its-flavor",
    "links": [
     {
@@ -101,6 +124,15 @@
     {
      "from": "ch9",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-teeth-decay",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
     }
    ]
   },

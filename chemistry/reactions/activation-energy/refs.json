@@ -190,6 +190,15 @@
    ]
   },
   {
+   "from": "why-food-goes-bad",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-fusion-is-hard",
    "links": [
     {

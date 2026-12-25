@@ -209,7 +209,7 @@ Real columns are never perfectly straight. The model gives the column an initial
 
 In 1907, the Quebec Bridge in Canada collapsed during construction. The royal commission of inquiry concluded that the direct cause was the buckling of a huge compression member in the lower chord, which had been designed with formulas that did not adequately capture how such built-up compression members behave. From then on, stability of compression members became one of the most closely checked items in steel design.
 
-The model considers only overall bending in one plane. Real columns can also buckle by twisting, thin-walled sections can wrinkle locally (the web of Chapter 2 is one example), and residual stresses from welding can make a column yield early. Pinned and fixed ends are both idealisations; real connections lie somewhere between them. Rails heated by the sun can bow out suddenly in the same way; see [[how-trains-stay-on-track#ch7|How Do Trains Stay on the Track?, chapter 7]]. {.take}
+The model considers only overall bending in one plane. Real columns can also buckle by twisting, thin-walled sections can wrinkle locally (the web of Chapter 2 is one example), and residual stresses from welding can make a column yield early. Pinned and fixed ends are both idealisations; real connections lie somewhere between them. Rails heated by the sun can bow out suddenly in the same way; see [[how-trains-stay-on-track#ch7|How Do Trains Stay on the Track?, chapter 7]]. On soft ground, a tower built past a certain height can’t stay up either; see [[why-the-tower-of-pisa-leans#ch6|Why Does the Leaning Tower of Pisa Lean?, chapter 6]]. {.take}
 
 ## Arches, cables and cable-stays: keeping material in tension or compression {#ch4}
 

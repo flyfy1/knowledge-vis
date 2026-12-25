@@ -53,6 +53,11 @@
    "anchor": "compress"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-jpeg-shrinks-a-photo",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch3.p1",
    "to": "eigenvectors",
    "anchor": "step5"
@@ -164,6 +169,15 @@
     {
      "from": "step6",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-jpeg-shrinks-a-photo",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
     }
    ]
   },

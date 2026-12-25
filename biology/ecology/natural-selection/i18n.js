@@ -35,7 +35,7 @@ const STR={
     r3: "第 {g} 代：树皮 b = {b}，深色蛾比例 {p}%；树皮在第 {bu} 代升过 0.5、第 {bd} 代降到 0.5 以下；深色蛾比例在第 {up} 代升过 50%、第 {dn} 代降到 50% 以下。",
     s4t: "偶然 vs 选择：小种群里，没有选择也会“漂变”",
     nav4: "4 偶然 vs 选择",
-    s4e: "这一步要回答：颜色比例的变化一定是选择造成的吗？不一定。每代从上一代随机抽 N 个后代，即使两种颜色同样适应（没有选择，起始各 50%），比例也会随机涨落，这叫<strong>遗传漂变</strong>；种群越小，涨落越大，甚至一种颜色会完全消失（<strong>固定</strong>）。单代抽样的方差是 p(1 − p)/N。图中是 5 个互相独立的种群 100 代的轨迹。读数用 40 个重复统计第 100 代时比例的标准差，并与理论值对比。有人在一百多瓶果蝇里真的数过这种漂变，见<a href=\"../how-evolution-works/#ch4\">《进化是怎么发生的》第 4 章</a>。",
+    s4e: "这一步要回答：颜色比例的变化一定是选择造成的吗？不一定。每代从上一代随机抽 N 个后代，即使两种颜色同样适应（没有选择，起始各 50%），比例也会随机涨落，这叫<strong>遗传漂变</strong>；种群越小，涨落越大，甚至一种颜色会完全消失（<strong>固定</strong>）。单代抽样的方差是 p(1 − p)/N。图中是 5 个互相独立的种群 100 代的轨迹。读数用 40 个重复统计第 100 代时比例的标准差，并与理论值对比。有人在一百多瓶果蝇里真的数过这种漂变，见<a href=\"../how-evolution-works/#ch4\">《进化是怎么发生的》第 4 章</a>。一个村子里的姓越来越少，也是这个道理，见<a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch3\">《为什么姓王的人那么多》第 3 章</a>。",
     s4o: "把 N 从 10 增大到 1000：轨迹从剧烈乱窜到几乎一条水平线；统计里“已固定”的个数减少；点“再随机跑 5 个群体”换一批轨迹，比较。",
     lLogN: "种群大小 N = 10^x",
     bNewPops: "再随机跑 5 个群体",
@@ -73,7 +73,8 @@ const STR={
     "site.bl.11": "<a href=\"../../../language/origins/do-animals-have-language/\">动物有语言吗：从蜜蜂的舞蹈说起</a>：<a href=\"../../../language/origins/do-animals-have-language/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.12": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.13": "<a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/\">先有鸡还是先有蛋？科学怎么回答</a>：<a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.14": "<a href=\"../../../probability/basics/genetics-probability/\">孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）</a>：<a href=\"../../../probability/basics/genetics-probability/#step4\">该课「自测与小结」</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.14": "<a href=\"../../../probability/basics/genetics-probability/\">孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）</a>：<a href=\"../../../probability/basics/genetics-probability/#step4\">该课「自测与小结」</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.15": "<a href=\"../../../society/population/why-so-many-people-share-a-surname/\">为什么姓王的人那么多？姓氏会消失吗</a>：<a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch3\">该文第 3 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     pageTitle: "Natural Selection · Why the Peppered Moth Flipped Colour",
@@ -110,7 +111,7 @@ const STR={
     r3: "Generation {g}: bark b = {b}, dark share {p}%; the bark rises past 0.5 at generation {bu} and falls below it at {bd}; the dark share rises past 50% at generation {up} and falls below it at {dn}.",
     s4t: "Chance vs selection: in small populations the ratio drifts even with no selection",
     nav4: "4 Chance vs selection",
-    s4e: "This step answers: is a change in the colour ratio always caused by selection? No. Each generation draws N offspring at random from the previous one; even when both colours are equally fit (no selection, 50% each at the start) the ratio fluctuates by chance, which is <strong>genetic drift</strong>; the smaller the population the larger the fluctuation, and one colour can vanish altogether (<strong>fixation</strong>). The variance of one generation's sampling is p(1 − p)/N. The plot shows the 100-generation trajectories of 5 independent populations. The readout uses 40 repeats to find the standard deviation of the share at generation 100 and compares it with theory. Someone has counted this drift in bottles of real fruit flies; see <a href=\"../how-evolution-works/#ch4\">How Evolution Works, chapter 4</a>.",
+    s4e: "This step answers: is a change in the colour ratio always caused by selection? No. Each generation draws N offspring at random from the previous one; even when both colours are equally fit (no selection, 50% each at the start) the ratio fluctuates by chance, which is <strong>genetic drift</strong>; the smaller the population the larger the fluctuation, and one colour can vanish altogether (<strong>fixation</strong>). The variance of one generation's sampling is p(1 − p)/N. The plot shows the 100-generation trajectories of 5 independent populations. The readout uses 40 repeats to find the standard deviation of the share at generation 100 and compares it with theory. Someone has counted this drift in bottles of real fruit flies; see <a href=\"../how-evolution-works/#ch4\">How Evolution Works, chapter 4</a>. The number of surnames in a village shrinks for the same reason; see <a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch3\">Why Do So Many People Share a Surname?, chapter 3</a>.",
     s4o: "Increase N from 10 to 1000: the paths go from wild to almost flat; the number \"fixed\" in the statistics falls; press \"run 5 new random populations\" for a fresh batch and compare.",
     lLogN: "Population size N = 10^x",
     bNewPops: "Run 5 new random populations",
@@ -148,7 +149,8 @@ const STR={
     "site.bl.11": "<a href=\"../../../language/origins/do-animals-have-language/\">Do Animals Have Language? What Bees, Birds and Whales Can Say</a>: <a href=\"../../../language/origins/do-animals-have-language/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.12": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.13": "<a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/\">Which Came First, the Chicken or the Egg? The Scientific Answer</a>: <a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.14": "<a href=\"../../../probability/basics/genetics-probability/\">Punnett Squares and Probability: Why 3:1 and 9:3:3:1?</a>: <a href=\"../../../probability/basics/genetics-probability/#step4\">its “Check & summary”</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.14": "<a href=\"../../../probability/basics/genetics-probability/\">Punnett Squares and Probability: Why 3:1 and 9:3:3:1?</a>: <a href=\"../../../probability/basics/genetics-probability/#step4\">its “Check & summary”</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.15": "<a href=\"../../../society/population/why-so-many-people-share-a-surname/\">Why Do So Many People Share a Surname?</a>: <a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch3\">its chapter 3</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 

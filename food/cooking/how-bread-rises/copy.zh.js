@@ -367,7 +367,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../why-browning-tastes-good/#ch3\">该文第 3 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.6": "<a href=\"../why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.7": "<a href=\"../why-popcorn-pops/\">爆米花为什么会爆开：一粒玉米里的高压锅</a>：<a href=\"../why-popcorn-pops/#ch4\">该文第 4 章</a> → <a href=\"#ch8\">本页第 8 章</a>、<a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.8": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/#ch4\">该文第 4 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.8": "<a href=\"../../drinks/why-soda-fizzes/\">可乐为什么会冒泡？摇了为什么会喷？</a>：<a href=\"../../drinks/why-soda-fizzes/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.9": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/#ch4\">该文第 4 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.10": "<a href=\"../../keeping/why-food-goes-bad/\">食物为什么会变质，保质期说的又是什么</a>：<a href=\"../../keeping/why-food-goes-bad/#ch5\">该文第 5 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/ph-scale/\">pH 标度</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/kinetic-theory/\">气体压强的微观图景 · 撞墙的账本</a>"

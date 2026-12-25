@@ -5,8 +5,10 @@ The energy pyramid and trophic levels
 Conservation of mechanical energy
 Activation energy and the Arrhenius law
 Bicycle self-stability
+The discrete cosine transform (DCT)
 Cement hydration: concrete hardens by reaction, not by drying
 Coned wheelsets and self-steering
+Differential settlement
 Displacement, draught and the load line
 DNA replication, transcription and translation
 Earthquake response spectrum: the force on every building period
@@ -23,10 +25,12 @@ Second-order step response · damping ratio and natural frequency
 Tunnelling shields and boring machines
 Bending moment, second moment of area and the I-beam
 Circulation and the Kutta condition: why the top is faster
+Consolidation of clay
 Ductility: why codes allow damage but not collapse
 Hunting oscillation and critical speed
 Layer bonding: chains cross the boundary
 Metacentre and metacentric height
+JPEG quantisation tables and "quality"
 The radar equation and the fourth-power law
 Rocket staging
 Steering trail and fork angle
@@ -39,6 +43,8 @@ Euler buckling: slender struts bend before they crush
 Derailment and Nadal's limit
 Gravity turn and ascent losses
 Immersed tubes and pressure-closed joints
+Why JPEG stores colour more coarsely
+Leaning instability
 Overspeed governor and safety gear: what stops a falling elevator
 Printed parts are weaker across layers
 Swept pulses, pulse compression and FMCW
@@ -53,18 +59,22 @@ How tall can an elevator be? A rope must hold itself first
 Lift-to-drag ratio, two kinds of drag and glide ratio
 Far or fast: the Doppler dilemma
 Reinforced concrete: concrete takes the squeeze, steel the pull
+Righting a building by soil extraction
 Soil liquefaction and soft ground: when the ground fails first
 Nozzles and specific impulse
 Cooling shrinkage and warping
 Water inflow and drainage in tunnels
+Zigzag scan and run-length coding
 Base isolation: a building on soft bearings
 Carbonation and rusting steel: how rust splits concrete
 Where cycling power goes
 Elevator dispatching: why the wait is so long
+Generation loss
 Induced drag, wingtip vortices and aspect ratio
 Melt flow limit
 How weather radar estimates rain, and why the beam climbs
 Re-entry heating and blunt bodies
+Open questions about the Tower of Pisa (2026)
 Self-weight and the limit on span: the square–cube law applied to bridges
 Track ballast and slab track
 Ground settlement above tunnels
@@ -75,6 +85,7 @@ The Breguet range equation
 The Taipei 101 damper: strong against wind, limited in earthquakes
 The elevator frontier (December 2026): supertall and ropeless
 Synthetic aperture radar and InSAR: measuring ground movement from space
+JPEG vs PNG
 Magnetic levitation
 Progressive flooding: how the Titanic sank
 Resin and powder printing
@@ -86,6 +97,7 @@ Open questions about bicycles (2026)
 The frontier of low-carbon cement (December 2026)
 The frontier of earthquake engineering (December 2026): usable right after
 The future of aircraft (2026)
+The image format frontier (December 2026)
 The radar frontier: phased arrays, new satellites, sensing networks (2026)
 The fastest trains (2026)
 Safety factors, probability of failure and metal fatigue
