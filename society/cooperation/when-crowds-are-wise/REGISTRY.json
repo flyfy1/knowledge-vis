@@ -24,7 +24,7 @@
       "anchor": "#ch2",
       "title": { "zh": "错误在平均数里抵消", "en": "How errors cancel in an average" },
       "desc": { "zh": "平均数的错误² 等于每人错误² 的平均减去意见的分散：它不大过各人平方错误的平均，但不保证胜过最好的人，也不保证胜过多数人。", "en": "The squared error of the average equals the average squared error minus the spread: never larger than the members’ average squared error, but not always better than the best member, or than most." },
-      "aliases": { "zh": ["群体智慧效应", "高尔顿猜牛", "猜牛的重量", "多样性预测定理", "为什么平均数更准"], "en": ["wisdom of crowds effect", "wisdom of the crowd", "wisdom of crowds theory", "Galton's ox", "Galton ox experiment", "diversity prediction theorem", "crowd error"] },
+      "aliases": { "zh": ["群体智慧", "群众的智慧", "群体智慧效应", "高尔顿猜牛", "猜牛的重量", "多样性预测定理", "为什么平均数更准"], "en": ["wisdom of crowds", "wisdom of crowds effect", "wisdom of the crowd", "wisdom of crowds theory", "Galton's ox", "Galton ox experiment", "diversity prediction theorem", "crowd error"] },
       "relatedPages": ["averaging-leveling", "what-standard-deviation-means"]
     },
     {

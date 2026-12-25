@@ -121,7 +121,7 @@ s4step: "Step 4 · "
 s4k: The part diversification cannot remove
 :::
 
-<b>This step answers: no — part of the risk is systematic.</b> Each asset's swing splits in two: idiosyncratic risk (that company's own business) and systematic risk (the whole market moving together). Idiosyncratic risk shrinks as 1/√n with the number of assets n; systematic risk is a floor that diversification cannot remove. Drag the asset count and watch the curve settle on the 10% floor and go no lower. {#s4e .explain}
+<b>This step answers: no — part of the risk is systematic.</b> Each asset's swing splits in two: idiosyncratic risk (that company's own business) and systematic risk (the whole market moving together). Idiosyncratic risk shrinks as 1/√n with the number of assets n; systematic risk is a floor that diversification cannot remove. Drag the asset count and watch the curve settle on the 10% floor and go no lower. When many people estimate the same number, there is a floor of this kind too; see [[when-crowds-are-wise#ch4|The Wisdom of Crowds, chapter 4]]. {#s4e .explain}
 
 ::: html step4-2
 s4cv: Portfolio volatility falls with asset count, settling on the 10% systematic floor

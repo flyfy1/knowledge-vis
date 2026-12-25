@@ -143,7 +143,7 @@ ea: Sherif's light
 eb: Asch's lines
 :::
 
-Informational influence is not stupid. When everyone in a group has a bit of information of their own, the majority view is often more reliable than your judgement alone; that is the logic of the "wisdom of crowds" ([[same-votes-different-winner#ch9|Condorcet's jury theorem]]). The catch is a condition the logic depends on: **each person's judgement has to be formed independently**. If the people later in line are just copying those earlier, ten voices may have a single source. The model below calculates this exactly.
+Informational influence is not stupid. When everyone in a group has a bit of information of their own, the majority view is often more reliable than your judgement alone; that is the logic of the [[when-crowds-are-wise#ch2|"wisdom of crowds"]] ([[same-votes-different-winner#ch9|Condorcet's jury theorem]]). The catch is a condition the logic depends on: **each person's judgement has to be formed independently**. If the people later in line are just copying those earlier, ten voices may have a single source. The model below calculates this exactly.
 
 ::: lab ch2-model
 model.title: A whole group disagrees with you: whom should you believe?

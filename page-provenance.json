@@ -7023,6 +7023,21 @@
       "path": "food/cooking/why-jam-sets/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "when-crowds-are-wise": {
+      "developer": "Claude Code",
+      "edition": "claude-code-when-crowds-are-wise-20261225",
+      "kind": "original",
+      "sourceRevision": "3d329e32c76efe6f3e38e902ec9e581f020e284b",
+      "previousSourceRevision": "3d329e32c76efe6f3e38e902ec9e581f020e284b",
+      "scope": {
+        "zh": "整篇长文从零编写：八百个人猜一头牛有多重，结果怎样？；错误是怎样互相抵消的？；该用平均数还是中位数？；人越多就越准吗？；先讨论再猜，会更准吗？；该不该听专家的？；多数人都错的时候，怎么找出对的人？；预测市场的价格是什么意思？；小组开会怎样不浪费大家的判断？；截至 2026 年 12 月，还在争什么？；收集意见时，先做哪一步？",
+        "en": "Whole essay written from scratch: What happened when 800 people guessed the weight of an ox?; Why do the errors cancel out?; Should you use the mean or the median?; Does a bigger crowd give a better answer?; Do people guess better after talking it over?; Should you ask an expert or a crowd?; What if most people are wrong?; How do prediction markets work, and what does the price mean?; How can a meeting use everyone’s judgement?; What is still disputed in December 2026?; What should you do first when you ask people for their estimates?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/cooperation/when-crowds-are-wise/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

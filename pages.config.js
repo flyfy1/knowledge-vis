@@ -516,6 +516,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-to-split-things-fairly",
   "what-is-newcombs-paradox",
   "why-jam-sets",
+  "when-crowds-are-wise",
   "scarcity-moves"
 ];
 
@@ -3983,6 +3984,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "大城市又贵又堵，人和公司为什么还往里挤？从共享、匹配、学习讲到城市规模的规律、修路为什么不解堵、拥堵费的实测效果，再亲手造一场没有原因的堵车。", en: "Why do cities keep growing when they are expensive and crowded? Zipf's law, induced demand, congestion pricing and phantom traffic jams, explained." },
     tags: [{ zh: "城市", en: "Cities" }, { zh: "堵车", en: "Traffic Jams" }, { zh: "城市经济学", en: "Urban Economics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "cities", stage: "senior", status: "live", path: "society/cities/why-cities-grow/", created: "2026-12-24"
+  },
+  {
+    slug: "when-crowds-are-wise",
+    title: { zh: "群体智慧什么时候可靠，什么时候一起错？", en: "The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails" },
+    desc: { zh: "为什么很多人猜错，平均起来却几乎猜对？从 1907 年高尔顿那头牛讲起：误差怎样抵消，人越多为什么不一定越准，先讨论再猜好不好，什么时候该听专家，预测市场的价格是什么意思，以及开会时怎样不浪费大家的判断。五个可以动手的模型。", en: "Why can the average of many wrong guesses be nearly right? The wisdom of crowds explained, from Galton's ox to prediction markets, with five models to try." },
+    tags: [{ zh: "群体智慧", en: "Wisdom of Crowds" }, { zh: "合作", en: "Cooperation" }, { zh: "统计", en: "Statistics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "cooperation", stage: "senior", status: "live", path: "society/cooperation/when-crowds-are-wise/", created: "2026-12-25"
   },
   {
     slug: "why-some-countries-drive-on-the-left",
