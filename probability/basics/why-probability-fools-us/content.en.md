@@ -159,7 +159,7 @@ say.void: With this setting he never opens door 3 and offers you a switch.
 
 The model hides a finer point. Suppose the host knows, but has a habit: when both other doors hide goats, he always opens door 3. Someone who always switches still wins 2/3. But in the rounds where he opened door 3, switching wins only 1/2, and in the rounds where he opened door 2, switching always wins. The two questions sound alike and are different. One asks how often the policy “always switch” wins. The other asks how often switching wins after seeing this particular door. Only because the standard puzzle has him choose evenly are both answers 2/3.
 
-Whatever his habit, a host who knows and always offers can never make switching worse than staying: the worst case is 1/2. A host who sets traps can. So if someone tells you only that “he opened a door and there was a goat”, and not what rule he followed, the puzzle has no single answer. {.take}
+Whatever his habit, a host who knows and always offers can never make switching worse than staying: the worst case is 1/2. A host who sets traps can. So if someone tells you only that “he opened a door and there was a goat”, and not what rule he followed, the puzzle has no single answer. The same find can count as evidence or not, depending on how it was found; see [[what-is-the-raven-paradox#ch5|What Is the Raven Paradox?, chapter 5]]. {.take}
 
 ## Why do so many people think it is 50/50? {#ch3}
 

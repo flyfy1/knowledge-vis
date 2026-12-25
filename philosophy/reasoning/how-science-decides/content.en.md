@@ -124,7 +124,7 @@ Popper’s answer was blunt: science does not need induction. Make bold guesses,
 
 His critics seized on one point. Suppose neither of two theories has been refuted. One has passed many hard tests, and I made the other up this morning. Which would you use to build a bridge? The first, of course. But if past success says nothing about the future, that choice has no reason behind it. So most philosophers think that passing tests must count as some kind of support. Chapter 4 puts numbers on how much.
 
-“Proof” here means proof as in mathematics, with no room left. When people say “it has been proved” in ordinary life, they often mean that the evidence is so strong that doubt is no longer reasonable. That is a fair use of the word. That the Earth goes round the Sun is proved in that sense. {.take}
+“Proof” here means proof as in mathematics, with no room left. When people say “it has been proved” in ordinary life, they often mean that the evidence is so strong that doubt is no longer reasonable. That is a fair use of the word. That the Earth goes round the Sun is proved in that sense. Whether seeing a white swan really supports “all swans are white” is harder to answer than it looks; see [[what-is-the-raven-paradox#ch1|What Is the Raven Paradox?, chapter 1]]. {.take}
 
 ## If a prediction fails, is the theory wrong? {#ch3}
 

@@ -531,6 +531,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-cancer-starts",
   "how-green-screen-works",
   "what-makes-a-story-suspenseful",
+  "what-is-the-raven-paradox",
   "scarcity-moves"
 ];
 
@@ -3886,6 +3887,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "纽科姆悖论是什么？一个很准的预测者先猜了你会怎么选，再往盒子里放钱。本文讲清只拿一个和两个都拿各自最有力的理由，预测要多准才算数，它和自由意志有什么关系，以及哲学家为什么到今天还没有谈拢。", en: "Newcomb’s paradox in plain words: why one box makes sense, why two boxes make sense, how accurate the predictor must be, and why philosophers still disagree." },
     tags: [{ zh: "纽科姆悖论", en: "Newcomb’s Paradox" }, { zh: "决策理论", en: "Decision Theory" }, { zh: "思想实验", en: "Thought Experiments" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/what-is-newcombs-paradox/", created: "2026-12-25"
+  },
+  {
+    slug: "what-is-the-raven-paradox",
+    title: { zh: "乌鸦悖论：看见一个绿苹果，能证明乌鸦是黑的吗？", en: "What Is the Raven Paradox? Meaning, Example and Solutions" },
+    desc: { zh: "乌鸦悖论是什么？“乌鸦都是黑的”和“不黑的都不是乌鸦”说的是一回事，那绿苹果也算证据吗？本文一步步画给你看，讲清亨佩尔、古德、奎因各自的回答，以及为什么东西是怎么找来的最要紧。", en: "The raven paradox in plain words: why a green apple seems to support “all ravens are black”, what Hempel, Good and Quine answered, and what is still disputed." },
+    tags: [{ zh: "乌鸦悖论", en: "Raven Paradox" }, { zh: "证据与归纳", en: "Evidence & Induction" }, { zh: "科学哲学", en: "Philosophy of Science" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/what-is-the-raven-paradox/", created: "2026-12-25"
   },
   {
     slug: "which-came-first-chicken-or-egg",

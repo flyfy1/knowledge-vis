@@ -105,7 +105,7 @@ s2lrPos: Preset: positive LR+ = 10
 s2lrNeg: Preset: negative LR− ≈ 0.11
 :::
 
-Log-odds has another name: the **weight of evidence**. LR = 10 weighs +1, LR = 100 weighs +2, LR = 0.1 weighs −1. For the first time, evidence can be weighed — and added up. Step 3 chains exactly this. {#s2hint .hint}
+Log-odds has another name: the **weight of evidence**. LR = 10 weighs +1, LR = 100 weighs +2, LR = 0.1 weighs −1. For the first time, evidence can be weighed — and added up. Step 3 chains exactly this. For how much a black raven and a green apple each weigh for “all ravens are black”, see [[what-is-the-raven-paradox#ch4|What Is the Raven Paradox?, chapter 4]]. {#s2hint .hint}
 
 ::: strings
 s2ro: Prior {p0} → odds <span>{o0}</span> (log₁₀ odds {l0}) · × LR {lr} → posterior odds <span>{o1}</span> (log₁₀ odds {l1}) → posterior probability <span>{p1}</span>
