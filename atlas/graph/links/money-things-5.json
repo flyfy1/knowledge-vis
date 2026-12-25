@@ -1510,8 +1510,8 @@
    },
    "say": {
     "from": {
-     "zh": "芯片上最常拿来量大小的，就是这种门：4 个晶体管，占三格宽。",
-     "en": "The gate most often used to measure chip size: four transistors, three grid widths wide."
+     "zh": "一块芯片能塞多少晶体管，就拿这种门当尺子：它有 4 个晶体管。那里用它的大小算密度。",
+     "en": "How many transistors fit on a chip is measured with this very gate, which has 4. There, its size gives the density."
     },
     "to": {
      "zh": "为什么拿与非门来算密度？因为只用这一种，就能拼出所有别的门，那里可以动手拼。",

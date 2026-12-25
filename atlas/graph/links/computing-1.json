@@ -396,8 +396,8 @@
    "show": "used",
    "say": {
     "from": {
-     "zh": "每个权重的斜率算出来，是为了走一步。那里调步子大小，看球何时飞出去。",
-     "en": "Each weight’s slope is worked out so we can take a step. There, adjust the step size and watch when the ball flies off."
+     "zh": "每个权重的斜率算出来，是为了走一步。那里调步子的大小，看步子太大会怎样。",
+     "en": "The slope of each weight is worked out in order to take a step. There, change the step size and see what too big a step does."
     },
     "to": {
      "zh": "坡度从哪里来？网络里权重很多，那里从后往前乘一遍，全部算出。",
@@ -410,12 +410,12 @@
    "show": "used",
    "say": {
     "from": {
-     "zh": "真的训练时，这本账每一步都要算。那里按一下就训练一个小网络。",
-     "en": "In real training, this bookkeeping is done at every step. There, one click trains a small network."
+     "zh": "真的训练时，每一步都要这样往回算一遍。那里按一下就训练一个小网络。",
+     "en": "In real training, every step works backward like this once. There, one press trains a small network."
     },
     "to": {
-     "zh": "每个参数该往哪边挪，怎么算？那里从损失出发往回乘，一步添一行账。",
-     "en": "How is the direction each parameter should move worked out? There, multiply backward from the loss and add one line of bookkeeping per step."
+     "zh": "每个参数该往哪边挪，怎么算？那里从损失出发，一步步往回算。",
+     "en": "How do you work out which way each parameter should move? There, it starts from the loss and works backward step by step."
     }
    }
   },
@@ -428,8 +428,8 @@
      "en": "If you nudge a weight a little, how much does the loss change? There, many such slopes are multiplied together in a chain."
     },
     "to": {
-     "zh": "账本里每一项都是一个斜率。那里拖动一个点，看曲线上每处的斜率怎么量。",
-     "en": "Each entry in the ledger is a slope. There, drag a point and see how the slope is measured at each spot on the curve."
+     "zh": "往回乘的每一项都是一个斜率。那里拖动一个点，看曲线上每处的斜率怎么量。",
+     "en": "Each factor on the way back is a slope. There, drag a point and see how the slope is measured at each spot on the curve."
     }
    }
   },
@@ -627,8 +627,8 @@
      "en": "Changing only the part that is off is one step downhill. There, use it to rewrite memory. Too big a step goes out of control too."
     },
     "to": {
-     "zh": "只把差值写回去，和小球下坡是一个道理。那里拖动步长，看它何时飞出谷底。",
-     "en": "Writing back only the difference is like a ball rolling downhill. There, drag the step size and see when it flies out of the valley."
+     "zh": "只把差值写回去，和走下坡是一个道理。那里拖动步长，看它何时越走越远。",
+     "en": "Writing back only the difference is the same as walking downhill. There, drag the step size and see when it moves ever further away."
     }
    }
   },
@@ -774,8 +774,8 @@
      "en": "The same dial is used to write whole sentences. There, see how a sentence goes from steady repetition to varied and sometimes off topic."
     },
     "to": {
-     "zh": "截断之后概率怎么分？那里把砍掉的词涂灰，留下的重新凑成 1。",
-     "en": "How are the probabilities shared after the cut? There, the cut words are shaded grey and the rest are scaled to add up to 1."
+     "zh": "截断之前，概率先被温度改过一遍。那里拧动温度，看份额怎样变尖、变平。",
+     "en": "Before any cut-off, temperature has already reshaped the chances. There, turn it and watch the shares sharpen or flatten."
     }
    }
   },
@@ -2352,8 +2352,8 @@
      "en": "Reverse the downhill, climb toward where the data is dense, and add some jitter. There, watch a cloud of points spread to where they belong."
     },
     "to": {
-     "zh": "去掉抖动、反过方向，就是小球下坡。那里拖动步长，看它停在谷底还是飞出去。",
-     "en": "Remove the jitter and reverse the direction, and it’s a ball rolling downhill. There, drag the step size and see if it stops or flies out."
+     "zh": "去掉抖动、反过方向，就是走下坡。那里拖动步长，看它走向谷底还是越走越远。",
+     "en": "Take away the jitter and turn around, and it is walking downhill. There, drag the step size: does it reach the bottom or move away?"
     }
    }
   },
@@ -2366,8 +2366,8 @@
      "en": "Working back from a result to its cause works this way, and so does denoising. There, look at a blurred dot and guess where it started."
     },
     "to": {
-     "zh": "从看到的反推原来的，要先问什么本来就多。那里用一张亮灯的卡片算给你看。",
-     "en": "To work back from what you see, first ask what was already likely. There, a lit card shows the calculation for you."
+     "zh": "从看到的反推原来的，要先问什么本来就多。那里用一个正方形的面积算给你看。",
+     "en": "To work back from what you see, first ask what was common to begin with. There, the areas in a square show the sum."
     }
    }
   },

@@ -77,8 +77,8 @@
    "show": "first",
    "say": {
     "from": {
-     "zh": "会读地址以后，一条直线上的点都满足同一个式子。那里点一个点就能验算。",
-     "en": "Once you can read addresses, every point on a line satisfies the same formula. Click a point there to check it."
+     "zh": "会读地址以后，一条直线上的点都满足同一个式子。那里代进去就能验算。",
+     "en": "Once you can read addresses, all points on a line fit one equation. There, put a point in and check it."
     },
     "to": {
      "zh": "把横坐标代进式子，得出纵坐标。哪个数在前、怎么数格子，那里从原点走给你看。",
@@ -95,8 +95,8 @@
      "en": "Turn this number line with negatives upright to get a second one, and every point on the plane gets an address."
     },
     "to": {
-     "zh": "横轴和纵轴都要往 0 的另一边走。负数怎样从 0 往左长出来，那里一格格看。",
-     "en": "Both axes must also run past 0 into the negatives. See there, cell by cell, how negatives grow left from 0."
+     "zh": "横轴和纵轴都要往 0 的另一边走。0 的另一边是些什么数，那里先讲。",
+     "en": "Both axes run on to the other side of 0. What numbers live on that side is explained first there."
     }
    }
   },
@@ -194,7 +194,7 @@
    "edge": "exp-log:ph-scale",
    "show": "used",
    "at": {
-    "from": "step5"
+    "from": "step4"
    },
    "say": {
     "from": {
@@ -202,8 +202,8 @@
      "en": "pH differs by 3, so acid concentration differs by 1,000 times. Each mark on this scale is a multiplication by 10."
     },
     "to": {
-     "zh": "对数问的是“乘了几次”。分贝和震级也靠它，把很大的跨度压进小小的刻度。",
-     "en": "A logarithm asks how many times something was multiplied. Decibels and earthquake magnitudes use it too, to fit huge ranges on small scales."
+     "zh": "对数问的是“乘了几次”。那里换一把这样的尺子，2 和 1600 万就能放进同一张图。",
+     "en": "A logarithm asks “multiplied how many times?” There, a ruler like this fits 2 and 16 million into one picture."
     }
    }
   },
@@ -755,8 +755,8 @@
    "show": "contrast",
    "say": {
     "from": {
-     "zh": "分剩下的还能切开再分。那里把一整块切成几等份，看取出几份是多大的数。",
-     "en": "What is left after sharing can still be cut and shared. There, cut a whole into equal parts and see what number a few of them make."
+     "zh": "分剩下的还能切开再分。那里把一整块切成几等份，看取出的几份算多大的数。",
+     "en": "What is left over can still be cut and shared. There, one whole is cut into equal parts, to see what number a few of them make."
     },
     "to": {
      "zh": "不许切开时，17 颗糖分给 3 个人总会剩下。怎样才算分完，那里拖着看。",
@@ -801,8 +801,8 @@
      "en": "Why is a negative times a negative positive? Change the rules yourself there and see how many times the old rule breaks."
     },
     "to": {
-     "zh": "负号说的是在 0 的哪一边。那里把数轴往左一格格长出来。",
-     "en": "A minus sign tells which side of 0 a number is on. There, grow the number line leftward one cell at a time."
+     "zh": "负号说的是在 0 的哪一边。那里先看 0 的另一边有什么。",
+     "en": "The minus sign says which side of 0 you are on. There, first see what lies on the other side of 0."
     }
    }
   },
@@ -978,8 +978,8 @@
      "en": "Slide down the tangent to the horizontal axis and repeat from there. A few steps solve the equation; the correct digits roughly double."
     },
     "to": {
-     "zh": "每一步都沿切线走，切线有多陡要靠导数。那里拖着点走，看横走 1、竖着要爬多少。",
-     "en": "Each step follows a tangent, and its steepness comes from the derivative. Move the point there and see how far up it climbs per step across."
+     "zh": "每一步都沿切线走，切线有多陡要靠导数。那里拖着点走，看切线怎样变陡变平。",
+     "en": "Every step follows the tangent, and the derivative says how steep it is. There, drag along and see the tangent steepen and flatten."
     }
    }
   },
@@ -1005,8 +1005,8 @@
    },
    "say": {
     "from": {
-     "zh": "一个数能说三件事：是增是减，有多陡，放进运动里就是这一刻的速度。那里一件件点开。",
-     "en": "One number can show whether it rises or falls, how steep it is, and in motion the speed at this instant. Open each one there."
+     "zh": "一个数能说三件事：是增是减，有多陡，放进运动里就是这一刻的速度。那里拖着看。",
+     "en": "One number says three things: rising or falling, how steep, and, for motion, the speed at this instant. Drag there to see it."
     },
     "to": {
      "zh": "跑步时，位置图的陡缓是速度，速度图的陡缓是加速度。那里三个人跑给你看。",
@@ -1320,22 +1320,25 @@
      "en": "A matrix does not move just one arrow; it carries the whole grid along. Drag four numbers there to see it."
     },
     "to": {
-     "zh": "整张网格由两根箭头决定。先看一根箭头怎样被矩阵变成另一根。",
-     "en": "The whole grid is set by two arrows. First watch how the matrix turns one arrow into another there."
+     "zh": "整张网格由两根箭头决定。一根箭头怎样写成两个数，那里先讲。",
+     "en": "The whole grid is set by two arrows. How one arrow is written as two numbers is explained first there."
     }
    }
   },
   {
    "edge": "vectors:chromaticity-diagram-colour-space",
    "show": "used",
+   "at": {
+    "from": "step1"
+   },
    "say": {
     "from": {
      "zh": "颜色也是箭头：两束光照在一起，就是两个箭头相加。那里用红光和绿光调出黄色。",
      "en": "Colours are arrows too: two lights shined together add as two arrows. Mix yellow from red and green light there."
     },
     "to": {
-     "zh": "一种颜色是三个数，也就是一个箭头。箭头怎样被矩阵改变，那里拖着看。",
-     "en": "A colour is three numbers, so one arrow. Drag there to see how a matrix changes that arrow."
+     "zh": "两束光照在一起，就像两根箭头接起来。箭头怎样相加，那里拖着看。",
+     "en": "Two lights shining together are like two arrows joined. Drag there to see how arrows add."
     }
    }
   },
@@ -1529,8 +1532,8 @@
      "en": "Minimising the sum of squared errors the same way lets you guess what score you would give a film you have not watched."
     },
     "to": {
-     "zh": "补空格时，每一步都在让误差的平方和最小。那里用十二个点和一条直线来练。",
-     "en": "When filling gaps, each step minimises the sum of squared errors. Practise with twelve points and a line there."
+     "zh": "补空格时，每一步都在让误差的平方和最小。那里先用一条直线来练。",
+     "en": "When filling the blanks, every step makes the sum of squared errors smallest. There, practise on a single straight line first."
     }
    }
   },
@@ -1606,8 +1609,8 @@
      "en": "The closest line has another view: drop a perpendicular from a point to the plane, and the foot is the answer."
     },
     "to": {
-     "zh": "“误差平方和”是什么？那里把误差画成方块，拖动直线，看总面积何时最小。",
-     "en": "What is the “sum of squared errors”? There, errors are drawn as squares: drag the line and see when the total area is smallest."
+     "zh": "“误差平方和”是什么？那里拖动一条直线，看它什么时候最小。",
+     "en": "What is the “sum of squared errors”? There, move a straight line and see when it is smallest."
     }
    }
   },
@@ -1926,8 +1929,8 @@
      "en": "A ball stops where the slope is zero. Whether the stopping point is the lowest depends on the terrain; scatter a hundred starts there."
     },
     "to": {
-     "zh": "球怎样一步步下坡？那里拖动步子的大小，看它什么时候会飞出去。",
-     "en": "How does a ball step down the hill? Drag the step size there and see when it flies out."
+     "zh": "怎样一步步走下坡？那里拖动步子的大小，看它什么时候越走越远。",
+     "en": "How do you walk downhill step by step? There, drag the step size and see when it moves ever further away."
     }
    }
   },
@@ -1982,8 +1985,8 @@
      "en": "Looking at all the data each step is too slow. Is a small batch enough? Yes, but in the valley it keeps jittering."
     },
     "to": {
-     "zh": "先看不带噪声的下山：一个球、一种步子，步子太大就飞出去。",
-     "en": "Look at descent without noise first: one ball and one step size, and a step that is too big flies out."
+     "zh": "先看不带噪声的下山：一个点、一种步子，步子太大就越走越远。",
+     "en": "First see the walk downhill without noise: one point, one step size, and too big a step takes it further away."
     }
    }
   },

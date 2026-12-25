@@ -19,10 +19,10 @@
     "to": { "zh": "一秒里数到几个衰变，每次都不同。那里讲这些个数怎样散开。", "en": "Count the decays in a second and the number changes every time. See how such counts spread out." } } },
   { "edge": "bayes:positive-predictive-value", "show": "used", "say": {
     "from": { "zh": "拿到阳性报告，真有病的机会多大？就是这里的算法，先验换成患病率。", "en": "A test comes back positive: how likely is the illness? The same calculation, with the share of people who have it as the prior." },
-    "to": { "zh": "“看到阳性之后”的概率，是一次贝叶斯更新。那里用亮灯的卡片，只改先验，看答案怎样变。", "en": "The chance after a positive result is one Bayesian update. There, with cards and a lamp, you change only the prior." } } },
+    "to": { "zh": "“看到阳性之后”的概率，是一次贝叶斯更新。那里只拖先验，看答案怎样变。", "en": "The chance “after a positive result” is one Bayesian update. There, drag only the prior and watch the answer change." } } },
   { "edge": "bayes:prosecutors-fallacy", "show": "used", "say": {
     "from": { "zh": "“无辜的人碰巧吻合”和“吻合的人是无辜的”，是两个方向的概率。法庭上有人把它们当成一个。", "en": "“An innocent person matches” and “a person who matches is innocent” are two different chances. In court they have been confused." },
-    "to": { "zh": "两个方向的概率为什么不一样？那里用一批亮灯的卡片，把它们分开来数。", "en": "Why do the two directions give different chances? A batch of cards and a lamp lets you count each one." } } },
+    "to": { "zh": "两个方向的概率为什么不一样？那里把同一个正方形竖着看、横着看，就分开了。", "en": "Why do the two directions give different chances? There, one square is read by column, then by row, and they come apart." } } },
   { "edge": "positive-predictive-value:base-rate-neglect", "show": "same", "say": {
     "from": { "zh": "同一笔账，换成一万个小格来数：病很少见时，阳性里大多是误报。", "en": "The same sum, counted on ten thousand squares: when an illness is rare, most positives are false alarms." },
     "to": { "zh": "那里用一千个圆点拆同一笔账，还能换到结果是阴性的那群人里去数。", "en": "The same sum with a thousand dots, where you can also count among the people who tested negative." } } },
@@ -45,7 +45,7 @@
     "from": { "zh": "每人判对六成，11 人投票，多数判对约七成五；101 人约九成八。算的就是这种分布。", "en": "If each person is right 60% of the time, a majority of 11 is right about 75% of the time, and of 101 about 98%." },
     "to": { "zh": "“多数判对”和抛很多次硬币是同一种算法。那里看人数一多，结果怎样挤到中间。", "en": "A majority being right works like many coin tosses. See how the results crowd together as the number grows." } } },
   { "edge": "variance:gaussian", "show": "first", "say": {
-    "from": { "zh": "求平均会让散布变小：每组人数变成四倍，平均值的散布减半。那里一次抽一万组给你看。", "en": "Averaging shrinks the spread: four times as many per group halves it. Ten thousand groups show it at once." },
+    "from": { "zh": "求平均会让散布变小：每组人数变成四倍，平均值的散布减半。那里反复抽样，看柱子怎样挤紧。", "en": "Averaging shrinks the spread: four times the group size halves it. There, sample again and again and watch the bars close in." },
     "to": { "zh": "钟形有多宽，由原来的标准差决定。标准差量的是什么，那里用看手机的时间讲清楚。", "en": "The bell’s width comes from the original standard deviation. What that measures is explained with hours of phone use." } } },
   { "edge": "variance:overfitting", "show": "used", "at": { "to": "step3" }, "say": {
     "from": { "zh": "换一批数据，拟合出的曲线就变一个样。这种晃动有多大，就用方差来量。", "en": "Refit a curve to fresh data and it comes out different. Variance measures how much it wobbles." },
@@ -73,7 +73,7 @@
     "to": { "zh": "a 是速度变化的快慢，也就是速度的导数。那里讲“此刻的快慢”怎么量。", "en": "a is how fast the velocity changes, the derivative of velocity. See how such a momentary rate is measured." } } },
   { "edge": "derivative:gradient-descent", "show": "first", "say": {
     "from": { "zh": "看不见谷底，只知道脚下的坡度，也能一步步走下去。机器就是这样学习的。", "en": "You can’t see the valley floor, only the slope under your feet, and still you can walk down. Machines learn this way." },
-    "to": { "zh": "f′(x) 是脚下的坡度。那里拖着一个点沿同一条 y = x² 走，量出坡度正好是 2x。", "en": "f′(x) is the slope under your feet. Drag a point along the same y = x² and measure that the slope is 2x." } } },
+    "to": { "zh": "f′(x) 是脚下的坡度。那里拖着一个点沿 y = x² 走，量出坡度正好是 2x。", "en": "f′(x) is the slope underfoot. There, drag a point along y = x² and measure that the slope is exactly 2x." } } },
   { "edge": "electromagnetic-induction:groove-modulation", "show": "used", "say": {
     "from": { "zh": "唱针的另一头是小磁铁或线圈。针尖晃得越快，电压越大，一支乐队就这样变成了电。", "en": "At the other end of a record needle is a tiny magnet or coil. The faster the tip moves, the higher the voltage." },
     "to": { "zh": "磁铁动得越快，电压越大，为什么？那里让磁铁来回穿过线圈，把两条曲线一起画出来。", "en": "Why does a faster magnet give more voltage? One moves back and forth through a coil there while both curves are drawn." } } },

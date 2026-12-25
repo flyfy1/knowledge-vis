@@ -24,6 +24,8 @@ A relation in the atlas has a type, a label and a reason. The reason explains a 
 
 At most 60 Chinese characters or 170 English ones; plain text; no bare chapter number; no relation in two packages; every id and anchor exists; `new` only when the atlas lacks the relation. A relation without English is left out and listed, and `--check` fails, so it can't be released.
 
+Not enforced, so check it by reading: while a page still has two editions, a sentence that points to it says only what is true of both (its question, what can be changed), not what one of them draws. When a concept moves to another page, read the sentences that point to it again.
+
 ## What a reader sees
 
 | `show` | on the page of `to` | on the page of `from` |
