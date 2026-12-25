@@ -306,6 +306,12 @@ The second form of "save everything": the device stores the Markdown and makes t
 in Chromium instead of 262. **Switch**: `?pack=2` on any page turns it on for this browser (`localStorage['kg-pack'].form`),
 `?pack=1` off. It needs `CompressionStream`; without it the pack of finished files stays.
 
+**Size** (478 essays, 2026-12-25; files, compressed, 1 MB = 10^6 bytes): 42.1 MB in Chinese, 41.9 in English. Text 11.3, labs 7.5,
+knowledge map 6.6, thumbnails 5.7, parallel editions 4.7, LeetCode 4.6, shared and search code 1.7. **One more essay adds about 50 kB
+per language**: text 22, its labs 16, thumbnail 12; so 100 essays add 5 MB. Nine in ten essays stay below 60 kB for text and
+labs together; the largest has 430 kB. `build-offline-pack.cjs` prints the total (`stored`) at every deploy. If it has to shrink:
+the parallel editions first, then smaller thumbnails; never the text.
+
 - **Published for it** (`scripts/build-offline-src.cjs`): `offline-src/renderer.js`, `offline-src/site.json`,
   `offline-src/<lang>/<page>.json.gz` (specs/page-renderer.md). `offline-pack.<lang>.json` (schema 2, `build-offline-pack.cjs`)
   lists them with everything a page loads: `[path, size, hash, size as stored]`. Left out: generated pages and string tables,

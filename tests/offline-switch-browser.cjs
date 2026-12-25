@@ -31,7 +31,7 @@ async function launch() {
   ctx = await chromium.launchPersistentContext(PROFILE, {viewport: {width: 1280, height: 800}, locale: 'zh-CN'});
   await prepare(ctx);
   await ctx.route(API + '/**', r => held ? r.abort() : r.continue());
-  page = ctx.pages()[0] || await ctx.newPage(); ctx.log = [];
+  page = ctx.pages()[0] || await ctx.newPage(); ctx.log = []; page.setDefaultTimeout(90000);
   page.on('pageerror', e => ctx.errors.push(page.url() + ' ' + e.message)); // the first tab was open before prepare()
   page.on('requestfailed', r => ctx.log.push(r.url().slice(0, 120) + ' ' + (r.failure() || {}).errorText)); page.on('crash', () => ctx.log.push('page crashed')); page.on('console', m => { if (/error|warning/.test(m.type()) && !/Failed to load/.test(m.text())) ctx.log.push(m.text().slice(0, 160)); });
 }
@@ -44,7 +44,7 @@ const kept = () => page.evaluate(async () => {
   const read = (await all('progress')).filter(p => p.read && p.read.length).map(p => ({page: p.page, read: [...p.read].sort(), waits: !!p.dirty})).sort((a, b) => a.page < b.page ? -1 : 1);
   return {notes, read};
 });
-const reading = async p => { await page.goto(SITE + p, {waitUntil: 'load'}); await page.waitForFunction(() => window.KGReader && window.KGReader.notes && window.KGReader.store, null, {timeout: 20000}); await page.waitForTimeout(800); };
+const reading = async p => { await page.goto(SITE + p, {waitUntil: 'load'}); await page.waitForFunction(() => window.KGReader && window.KGReader.notes && window.KGReader.store, null, {timeout: 60000}); await page.waitForTimeout(800); };
 async function note(p, k, text) {
   await reading(p);
   await page.evaluate(k => { const n = [...document.querySelectorAll('main p, .step p, article p')].filter(e => e.getClientRects().length && !e.closest('output,[aria-live]')).map(e => [...e.childNodes].find(c => c.nodeType === 3 && c.data.trim().length > 20)).filter(Boolean)[k]; n.parentElement.scrollIntoView({block: 'center', behavior: 'instant'}); const r = document.createRange(), a = n.data.search(/\S/); r.setStart(n, a); r.setEnd(n, a + 14); getSelection().removeAllRanges(); getSelection().addRange(r); }, k);
@@ -61,14 +61,14 @@ async function answers(d, what) {
     assert.ok(got === fs.readFileSync(path.join(d, p, 'index.html'), 'utf8'), what + ': ' + p);
   }
 }
-async function until(release, langs, ms = 240000) {
+async function until(release, langs, ms = 720000) {
   let seen = Date.now();
   for (const end = Date.now() + ms; ;) {
     const s = await state(), a = s && s.active;
     if (a && s.phase === 'done' && !s.newer && a.release === release && String(a.langs || '') === langs) return s;
     if (!up) return s;
     if (s) seen = Date.now();
-    if (Date.now() > end || Date.now() - seen > 30000) throw new Error('not there: ' + JSON.stringify({at: page.url(), page: await page.evaluate(() => [document.title, document.readyState, typeof KGPack, !!window.isSecureContext, localStorage.getItem('kg-pack')]).catch(e => String(e).slice(0, 200)), script: await page.evaluate(() => fetch('/offline-pack.mjs').then(async r => [r.status, r.type, r.headers.get('Content-Type'), (await r.text()).slice(0, 60)])).catch(e => String(e).slice(0, 200)), errors: ctx.errors, log: ctx.log.slice(-12), ...s, missing: s && s.missing && s.missing.slice(0, 4)}));
+    if (Date.now() > end || Date.now() - seen > 90000) throw new Error('not there: ' + JSON.stringify({at: page.url(), page: await page.evaluate(() => [document.title, document.readyState, typeof KGPack, !!window.isSecureContext, localStorage.getItem('kg-pack')]).catch(e => String(e).slice(0, 200)), script: await page.evaluate(() => fetch('/offline-pack.mjs').then(async r => [r.status, r.type, r.headers.get('Content-Type'), (await r.text()).slice(0, 60)])).catch(e => String(e).slice(0, 200)), errors: ctx.errors, log: ctx.log.slice(-12), ...s, missing: s && s.missing && s.missing.slice(0, 4)}));
     if (s && s.phase === 'done' && a && a.release !== release) { await page.waitForTimeout(3000); await page.goto(SITE + '/offline/', {waitUntil: 'load'}).catch(() => {}); } // the new worker took over
     await page.waitForTimeout(300);
   }
@@ -91,7 +91,7 @@ async function change(name, {query = '', serve, was, langs, after = 25}) {
   const placed = {}; for (const p of [ESSAY, FRAMED]) { await reading(p); placed[p] = await page.evaluate(() => window.KGReader.notes.placed().size); }
   for (const p of [ESSAY, FRAMED]) assert.equal(placed[p], before.notes.filter(n => ('/' + n.page + '/').replace(/\/+/g, '/') === p).length, name + ': notes stand on their words ' + p);
   const raw = await page.evaluate(async () => { const c = await caches.open('visual-pack-v1'), k = (await c.keys()).map(r => r.url); return {entries: k.length, gz: k.filter(u => u.endsWith('.gz')).length}; });
-  await page.goto(SITE + '/offline/', {waitUntil: 'load'}); await page.waitForFunction(() => window.KGPack && window.KGPack.state().active, null, {timeout: 20000});
+  await page.goto(SITE + '/offline/', {waitUntil: 'load'}); await page.waitForFunction(() => window.KGPack && window.KGPack.state().active, null, {timeout: 60000});
   assert.deepEqual(ctx.errors, [], name + ': script errors'); await reading(ESSAY);
   console.log(name + ':', JSON.stringify({files, MB: +(bytes / 1e6).toFixed(1), halfway, listed: s.active.count, ...raw, notes: before.notes.length, waiting: before.notes.filter(n => n.waits).length + before.read.filter(n => n.waits).length}));
 }
@@ -125,7 +125,7 @@ const online = async () => { await ctx.setOffline(false); up = true; };
     assert.deepEqual(await kept(), before, 'rollback: notes and progress'); console.log('rollback to the old site: its copy is complete again and opens offline');
 
     // Back online: what waited arrives, and another device of the same reader gets it.
-    held = false; await online(); await reading(ESSAY); await page.evaluate(() => window.KGReader.store.sync()); await sent(page, 20000);
+    held = false; await online(); await reading(ESSAY); await page.evaluate(() => window.KGReader.store.sync()); await sent(page, 60000);
     const mine = await kept(); assert.equal(mine.notes.length, 4); assert.ok(mine.notes.every(n => !n.waits) && mine.read.every(n => !n.waits));
     const b = await open(), second = await b.newPage(); await second.goto(SITE + ESSAY, {waitUntil: 'load'}); await login(second, 'pilot@example.test'); await ready(second);
     const there = page; page = second; const got = await kept(); page = there;

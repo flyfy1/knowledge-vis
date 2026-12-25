@@ -31,7 +31,7 @@ function write(pack, dates) {
     const z = zlib.gzipSync(JSON.stringify(one), { level: 9 });
     put(`${lang}/${p.replace(/\/$/, '')}.json.gz`, z); bytes += z.length;
   }
-  return { pages: pages.length, megabytes: +(bytes / 1048576).toFixed(1) };
+  return { pages: pages.length, megabytes: +(bytes / 1e6).toFixed(1) };
 }
 module.exports = { write };
 if (require.main === module) {

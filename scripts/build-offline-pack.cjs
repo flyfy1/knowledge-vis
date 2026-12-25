@@ -54,7 +54,7 @@ function build(root) {
   all.forEach(file);
   const files = [...pack.values()], bytes = files.reduce((a, f) => a + f[1], 0);
   fs.writeFileSync(path.join(root, 'offline-pack.json'), JSON.stringify({schema: 1, release: stamp('release'), bytes, files}));
-  const out = {files: files.length, megabytes: +(bytes / 1048576).toFixed(1)};
+  const out = {files: files.length, megabytes: +(bytes / 1e6).toFixed(1)};
   if (fs.existsSync(path.join(root, 'offline-src'))) for (const lang of ['zh', 'en']) out[lang] = sources(root, lang, stamp('release'), files);
   return out;
 }
@@ -97,7 +97,7 @@ function sources(root, lang, release, all) {
   rest.filter(p => !early(p)).forEach(p => add(p, fileOf(p)));
   const bytes = files.reduce((a, f) => a + f[1], 0), stored = [...seen.values()].reduce((a, b) => a + b, 0);
   fs.writeFileSync(path.join(root, `offline-pack.${lang}.json`), JSON.stringify({schema: 2, release, lang, bytes, stored, alias: {'/pagefind/pagefind.js': '/search/offline-search.mjs'}, files}));
-  return {files: files.length, megabytes: +(bytes / 1048576).toFixed(1), stored: +(stored / 1048576).toFixed(1)};
+  return {files: files.length, megabytes: +(bytes / 1e6).toFixed(1), stored: +(stored / 1e6).toFixed(1)};
 }
 module.exports = {build};
 if (require.main === module) {
