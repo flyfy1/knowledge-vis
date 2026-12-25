@@ -13,6 +13,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-vinyl-records-work",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.p4",
    "to": "frequency-response",
    "anchor": "step5"

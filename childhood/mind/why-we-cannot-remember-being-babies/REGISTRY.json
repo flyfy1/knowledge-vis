@@ -1,0 +1,227 @@
+{
+  "slug": "why-we-cannot-remember-being-babies",
+  "path": "childhood/mind/why-we-cannot-remember-being-babies/",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "title": {
+    "zh": "为什么人不记得三岁以前的事？",
+    "en": "Why Can't We Remember Being Babies? Childhood Amnesia Explained"
+  },
+  "desc": {
+    "zh": "为什么不记得三岁以前的事？婴儿其实会记，小孩也记得去年的事，可是三岁时的事，到八九岁大半讲不出来了。这篇讲最早的记忆是几岁、怎么量、海马体在做什么、语言和文化的影响，以及记忆是没了还是找不到了。五个可以动手的模型。",
+    "en": "Why can't we remember being a baby? Babies do form memories, and small children recall last year. When recall fades, why, and what is still unknown."
+  },
+  "tags": [
+    {
+      "zh": "儿童发展",
+      "en": "Child Development"
+    },
+    {
+      "zh": "记忆",
+      "en": "Memory"
+    },
+    {
+      "zh": "大脑",
+      "en": "Brain"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "childhood-amnesia",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "童年失忆（婴儿期遗忘）",
+        "en": "Childhood amnesia (infantile amnesia)"
+      },
+      "desc": {
+        "zh": "大人想不起头几年的事，小孩却还讲得出一些；三岁时的事，到八九岁大半讲不出来。",
+        "en": "Adults recall almost nothing of their first years, yet small children can still tell some of it; by eight or nine most events from age three can no longer be told."
+      },
+      "aliases": {
+        "zh": [
+          "童年失忆",
+          "婴儿期遗忘",
+          "童年期遗忘",
+          "小孩记得去年的事吗"
+        ],
+        "en": [
+          "childhood amnesia",
+          "infantile amnesia",
+          "childhood forgetting"
+        ]
+      },
+      "relatedPages": [
+        "why-we-forget",
+        "how-attachment-works"
+      ]
+    },
+    {
+      "id": "earliest-memory-dating",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "最早的记忆是几岁，怎么量",
+        "en": "The age of the earliest memory, and how it is dated"
+      },
+      "desc": {
+        "zh": "平均三岁半左右，但年龄是自己估的；请孩子隔几年再估同一件事，会估得更晚。",
+        "en": "About three and a half on average, but the age is an estimate, and children asked again years later give a later one."
+      },
+      "aliases": {
+        "zh": [
+          "最早的记忆",
+          "最早的记忆是几岁",
+          "人几岁开始记事",
+          "时间的望远镜效应"
+        ],
+        "en": [
+          "earliest memory",
+          "age of first memory",
+          "earliest childhood memory",
+          "telescoping effect"
+        ]
+      },
+      "relatedPages": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "id": "infant-episodic-encoding",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "婴儿有记忆吗：海马体与存入",
+        "en": "Do babies have memories? Encoding in the infant hippocampus"
+      },
+      "desc": {
+        "zh": "几个月大就能记住东西；2025 年的一项扫描显示，一岁左右起海马体可能参与存入，但只测了约一分钟。",
+        "en": "Babies remember from a few months old; a 2025 scanning study suggests the hippocampus helps store pictures from about one year, over about a minute."
+      },
+      "aliases": {
+        "zh": [
+          "婴儿有记忆吗",
+          "婴儿的记忆",
+          "婴儿情景记忆",
+          "婴儿的海马体"
+        ],
+        "en": [
+          "do babies have memories",
+          "infant memory",
+          "infant episodic memory",
+          "infant hippocampus"
+        ]
+      },
+      "relatedPages": [
+        "how-the-brain-divides-its-work"
+      ]
+    },
+    {
+      "id": "forgetting-rate-in-childhood",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "孩子忘得更快：空白不需要开关",
+        "en": "Faster forgetting in childhood: a blank without a switch"
+      },
+      "desc": {
+        "zh": "早年记忆忘得快一些，长大后就有一段空白；只问大人，分不开“忘得快”和“没存进去”。",
+        "en": "If early memories fade faster, a blank follows; asking adults alone cannot separate fast fading from never storing."
+      },
+      "aliases": {
+        "zh": [
+          "孩子忘得快",
+          "记忆什么时候丢的",
+          "几岁以前的事会忘"
+        ],
+        "en": [
+          "forgetting in children",
+          "when do we lose our baby memories",
+          "accelerated forgetting in infancy"
+        ]
+      },
+      "relatedPages": [
+        "why-we-forget"
+      ]
+    },
+    {
+      "id": "neurogenesis-forgetting",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "海马体新生细胞与遗忘",
+        "en": "New neurons in the hippocampus and forgetting"
+      },
+      "desc": {
+        "zh": "小鼠幼年海马体不断长新细胞，看来会改写旧连接，忘得更快；大鼠的结果不一，在人身上未获证明。",
+        "en": "In mice, new cells in the young hippocampus seem to rewrite old connections and speed forgetting; results in rats are mixed, and it is unproven in people."
+      },
+      "aliases": {
+        "zh": [
+          "海马体神经发生",
+          "新生神经元与遗忘",
+          "海马体新细胞"
+        ],
+        "en": [
+          "hippocampal neurogenesis",
+          "new neurons and forgetting"
+        ]
+      },
+      "relatedPages": [
+        "neuroscience-basics"
+      ]
+    },
+    {
+      "id": "reconstructed-first-memory",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "记忆是重新拼出来的",
+        "en": "Memory is reconstructed"
+      },
+      "desc": {
+        "zh": "家常往事的回忆由当时留下的、照片、家人讲述和后来的知识拼成；单凭这一点，说明不了真假。",
+        "en": "Everyday childhood memories combine what was left at the time with photographs, family stories and later knowledge; that alone says nothing about whether one is true."
+      },
+      "aliases": {
+        "zh": [
+          "记忆重构",
+          "真的记得还是听来的",
+          "家里人讲的往事"
+        ],
+        "en": [
+          "reconstructive memory",
+          "remembering or being told",
+          "family stories and memory"
+        ]
+      },
+      "relatedPages": [
+        "memory-attention"
+      ]
+    },
+    {
+      "id": "infant-memory-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "婴儿记忆研究的前沿（2026）",
+        "en": "The frontier of infant memory research (2026)"
+      },
+      "desc": {
+        "zh": "记忆是没了还是找不到了：幼儿的半年追踪、小鼠的光刺激实验，以及还没有答案的问题。",
+        "en": "Gone or out of reach: toddlers followed for six months, light experiments in mice, and the questions still open."
+      },
+      "aliases": {
+        "zh": [
+          "婴儿记忆研究前沿",
+          "童年失忆 最新研究"
+        ],
+        "en": [
+          "infant memory research 2026",
+          "infantile amnesia new research"
+        ]
+      },
+      "relatedPages": [
+        "what-sleep-does"
+      ]
+    }
+  ]
+}

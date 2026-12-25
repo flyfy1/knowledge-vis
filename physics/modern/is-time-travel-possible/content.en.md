@@ -536,7 +536,7 @@ If the book is a real object, there is a further problem. Each time round it get
 
 Loops of information have an oddity of their own: they do your homework. Agree on a rule: “When an answer arrives, check it. If it is right, send it back unchanged. If it is wrong, send a different one.” The only consistent history is one in which the right answer arrives, although nobody ever worked it out. In 2008 Scott Aaronson and John Watrous proved that under Deutsch’s rule a computer with such a loop could solve a huge class of extremely hard problems, and that ordinary and quantum computers would then be equally powerful (abstract). Some take this as a reason to think that nature won’t allow such loops. But that is taste, not proof.
 
-You met this kind of book in chapter 7. It is the photocopy setting: many answers are consistent, and nothing decides between them. {.take}
+You met this kind of book in chapter 7. It is the photocopy setting: many answers are consistent, and nothing decides between them. The chicken and the egg depend on each other too, yet they had a beginning; see [[which-came-first-chicken-or-egg#ch8|Which Came First, the Chicken or the Egg?, chapter 8]]. {.take}
 
 ## What is still unsolved? (December 2026) {#ch11}
 

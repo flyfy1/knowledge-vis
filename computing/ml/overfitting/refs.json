@@ -30,6 +30,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-fake-paintings-are-caught",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "decision-trees",
    "links": [
     {

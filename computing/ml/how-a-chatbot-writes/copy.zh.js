@@ -63,7 +63,7 @@ window.ESSAY_COPY.zh = {
   "ch2.read.top": "最常见的下一个 token",
   "ch2.read.pairs": "整张表记下的相邻对数",
   "ch2.p3": "以「{ctx}」为例：它在语料里出现在别的 token 前面 {ctxN} 次，后面接过 {ctxK} 种 token，出现最多的也只有 {top1c} 次，而且有 {top1ties} 个并列。按这张表写出的句子，每两个相邻的 token 都在语料里真的挨着出现过，可整句常常不通：它只记得上一步，转眼就忘了自己在说谁。",
-  "ch2.p4": "这叫<strong>二元模型</strong>（bigram）。“猜下一个 token”这件事，到真正的聊天 AI 也没有变：它每一步输出的，也是一张“下一个 token 是谁”的概率表。变的是这张表怎么算出来。早先的翻译软件也这样数词，用来挑出最通顺的一句，见<a href=\"../../../language/statistics/how-machine-translation-works/#ch4\">《机器翻译的原理》第 4 章</a>。",
+  "ch2.p4": "这叫<strong>二元模型</strong>（bigram）。“猜下一个 token”这件事，到真正的聊天 AI 也没有变：它每一步输出的，也是一张“下一个 token 是谁”的概率表。变的是这张表怎么算出来。早先的翻译软件也这样数词，用来挑出最通顺的一句，见<a href=\"../../../language/statistics/how-machine-translation-works/#ch4\">《机器翻译的原理》第 4 章</a>。六十年代的聊天程序不猜词，只套规则，见<a href=\"../../../philosophy/mind/what-the-turing-test-shows/#ch6\">《图灵测试是什么》第 6 章</a>。",
   "ch2.limit": "这张表只是数出来的频率。整张表一共只记了 {pairs} 对相邻的 token，语料里没出现过的搭配，概率就是零，很多正常的说法都会被它判成“不可能”。下一章会看到这个问题有多严重。",
   "ch2.unit.c": "{c} 次",
   "ch2.unit.c1": "{c} 次",

@@ -1,0 +1,227 @@
+{
+  "slug": "how-fake-paintings-are-caught",
+  "path": "arts/visual/how-fake-paintings-are-caught/",
+  "category": "arts",
+  "subtopic": "visual",
+  "stage": "senior",
+  "title": {
+    "zh": "名画造假是怎么被识破的？",
+    "en": "How Are Fake Paintings Caught?"
+  },
+  "desc": {
+    "zh": "几粒颜料怎么证明一幅画比它的签名年轻？从梅赫伦（van Meegeren）的假维米尔讲起：铅 210、核试验留下的碳 14、不该出现的颜料、X 射线和裂纹，中国书画的临摹与印章，还有 AI。配六个能动手的模型。",
+    "en": "How can a few grains of paint show that a painting is younger than its signature? Van Meegeren’s fake Vermeers, lead-210, bomb carbon, pigments, X-rays and AI."
+  },
+  "tags": [
+    {
+      "zh": "艺术品鉴定",
+      "en": "Art authentication"
+    },
+    {
+      "zh": "赝品",
+      "en": "Forgery"
+    },
+    {
+      "zh": "断代",
+      "en": "Dating methods"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "van-meegeren-vermeers",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "梅赫伦的假维米尔",
+        "en": "Van Meegeren’s fake Vermeers"
+      },
+      "desc": {
+        "zh": "一幅正好填上学者期待的假画，靠供认、材料检验和铅的衰变才查清。",
+        "en": "A fake that filled the gap scholars expected, settled by a confession, tests of the materials and the decay of lead."
+      },
+      "aliases": {
+        "zh": [
+          "范梅赫伦",
+          "以马忤斯的晚餐",
+          "维米尔赝品"
+        ],
+        "en": [
+          "Han van Meegeren",
+          "Supper at Emmaus forgery",
+          "fake Vermeer"
+        ]
+      },
+      "relatedPages": [
+        "how-perspective-works",
+        "how-a-camera-makes-a-picture"
+      ]
+    },
+    {
+      "id": "lead-210-dating",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "铅 210 测铅白",
+        "en": "Lead-210 dating of lead white"
+      },
+      "desc": {
+        "zh": "炼铅去掉了镭，铅 210 只减不补；它比镭多多少，说明铅最多有多老。",
+        "en": "Smelting removes radium, so lead-210 only decays; its excess over radium limits how old the lead can be."
+      },
+      "aliases": {
+        "zh": [
+          "铅 210 定年",
+          "铅白测年",
+          "钋 210 与镭 226"
+        ],
+        "en": [
+          "lead-210 method",
+          "lead white dating",
+          "polonium-210 radium-226 ratio"
+        ]
+      },
+      "relatedPages": [
+        "how-a-reactor-stays-critical",
+        "how-carbon-dating-works"
+      ]
+    },
+    {
+      "id": "terminus-post-quem",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "“不早于”：断代的下限",
+        "en": "Terminus post quem"
+      },
+      "desc": {
+        "zh": "画里最年轻的东西决定它最早能在哪一年完成；旧木板旧画布只给下限。",
+        "en": "The youngest thing in an object sets the earliest date it can have been made; an old panel or canvas gives only a lower limit."
+      },
+      "aliases": {
+        "zh": [
+          "断代下限",
+          "最早可能的年代",
+          "旧画布"
+        ],
+        "en": [
+          "earliest possible date",
+          "tree-ring dating of panels",
+          "old canvas new paint"
+        ]
+      },
+      "relatedPages": [
+        "how-carbon-dating-works",
+        "how-we-see-inside-the-body"
+      ]
+    },
+    {
+      "id": "anachronistic-pigment",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "不该出现的颜料",
+        "en": "Anachronistic pigments"
+      },
+      "desc": {
+        "zh": "合成颜料有造出来的年份，原来的颜料层里有它，画就不可能更早。",
+        "en": "Synthetic pigments have a first year; found in the original paint, they rule out anything earlier."
+      },
+      "aliases": {
+        "zh": [
+          "钛白鉴定",
+          "颜料断代",
+          "普鲁士蓝年代"
+        ],
+        "en": [
+          "titanium white forgery",
+          "pigment dating",
+          "when was titanium white invented"
+        ]
+      },
+      "relatedPages": [
+        "what-colour-is"
+      ]
+    },
+    {
+      "id": "combined-evidence-attribution",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "合起来判断是谁画的",
+        "en": "Attribution from combined evidence"
+      },
+      "desc": {
+        "zh": "每项检测划掉一些来历；大师和同画室的学生，材料分不开。",
+        "en": "Each test crosses off some histories; materials cannot separate a master from a pupil in the same studio."
+      },
+      "aliases": {
+        "zh": [
+          "归属鉴定",
+          "持长笛的女孩",
+          "画室作品"
+        ],
+        "en": [
+          "art attribution",
+          "Girl with a Flute",
+          "studio of Vermeer"
+        ]
+      },
+      "relatedPages": [
+        "bayes-updating",
+        "bayes-diagnostics"
+      ]
+    },
+    {
+      "id": "seals-and-colophons",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "临摹、印章与题跋",
+        "en": "Copies, seals and colophons"
+      },
+      "desc": {
+        "zh": "中国书画的临本用来学习和保存；题跋、印章、著录是证据，也要核对。",
+        "en": "Copies in China taught and preserved; colophons, seals and catalogues are evidence that must itself be checked."
+      },
+      "aliases": {
+        "zh": [
+          "书画鉴定",
+          "兰亭序摹本",
+          "收藏印"
+        ],
+        "en": [
+          "Chinese painting connoisseurship",
+          "Lanting xu copies",
+          "collectors’ seals"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "attribution-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "AI 鉴画：还没有答案的（2026）",
+        "en": "AI authentication: open questions (2026)"
+      },
+      "desc": {
+        "zh": "反例选什么，决定分类器会不会认仿品；还缺独立盲测。",
+        "en": "Which counter-examples are shown decides whether a classifier can spot imitations; independent blind trials are missing."
+      },
+      "aliases": {
+        "zh": [
+          "AI 鉴定名画",
+          "人工智能鉴画",
+          "波洛克分形"
+        ],
+        "en": [
+          "AI art authentication",
+          "can AI detect fake art",
+          "Pollock fractals"
+        ]
+      },
+      "relatedPages": [
+        "overfitting",
+        "bayes-diagnostics"
+      ]
+    }
+  ]
+}

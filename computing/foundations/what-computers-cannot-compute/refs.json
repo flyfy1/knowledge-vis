@@ -23,6 +23,11 @@
    "anchor": "step4"
   },
   {
+   "from": "ch1.limit",
+   "to": "what-the-turing-test-shows",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p5",
    "to": "switches-that-compute",
    "anchor": "ch9"
@@ -100,6 +105,15 @@
     {
      "from": "ch4",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-the-turing-test-shows",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
     }
    ]
   },

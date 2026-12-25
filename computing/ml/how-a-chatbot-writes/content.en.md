@@ -123,7 +123,7 @@ ch2.read.pairs: Neighboring pairs recorded in the whole table
 ::: prose ch2-3
 Take “{ctx}” as an example: it appears before other tokens {ctxN} times in the corpus, and it is followed by {ctxK} different tokens. The most common of these, “{top1}”, occurs only {top1c} times. A sentence written from this table has every pair of neighboring tokens really adjacent somewhere in the corpus, yet the whole sentence often does not make sense: the model remembers only the last step, and forgets whom it was talking about. {#ch2.p3}
 
-This is called a **bigram** model. Real chat AI has not changed this either: at each step it outputs a table of “which token comes next” probabilities. What changed is how the table is computed. Earlier translation software counted words in the same way, to pick the sentence that reads best; see [[how-machine-translation-works#ch4|How Does Google Translate Work?, chapter 4]]. {#ch2.p4}
+This is called a **bigram** model. Real chat AI has not changed this either: at each step it outputs a table of “which token comes next” probabilities. What changed is how the table is computed. Earlier translation software counted words in the same way, to pick the sentence that reads best; see [[how-machine-translation-works#ch4|How Does Google Translate Work?, chapter 4]]. A chat program of the 1960s guessed no words and only applied rules; see [[what-the-turing-test-shows#ch6|Has Any AI Passed the Turing Test?, chapter 6]]. {#ch2.p4}
 
 This table holds only the frequencies it counted. It records {pairs} pairs of neighboring tokens in all. Any pairing that never appears in the corpus gets probability zero, so many perfectly normal phrasings are judged “impossible”. The next chapter shows how serious this is. {#ch2.limit .take}
 :::

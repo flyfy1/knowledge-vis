@@ -88,6 +88,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch7.limit",
+   "to": "why-we-cannot-remember-being-babies",
+   "anchor": "ch11"
+  },
+  {
    "from": "ch10.m2",
    "to": "how-children-learn-to-talk",
    "anchor": null
@@ -128,6 +133,19 @@
     {
      "from": null,
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-we-cannot-remember-being-babies",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch8"
+    },
+    {
+     "from": "ch11",
+     "to": "ch7"
     }
    ]
   },

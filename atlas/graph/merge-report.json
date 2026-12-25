@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2332,
-    "edges": 3990,
+    "nodes": 2366,
+    "edges": 4042,
     "trails": 14,
     "questions": 124,
-    "fragments": 438
+    "fragments": 443
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -6278,6 +6278,127 @@
         "reliability-theory-ageing",
         "life-expectancy-vs-lifespan",
         "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "van-meegeren-vermeers",
+      "page": "how-perspective-works",
+      "taughtBy": [
+        "picture-plane-projection",
+        "vanishing-point-horizon",
+        "one-two-three-point-perspective",
+        "parallel-projection-scroll",
+        "camera-distance-perspective",
+        "size-constancy-anamorphosis",
+        "picture-to-3d-frontier"
+      ]
+    },
+    {
+      "concept": "van-meegeren-vermeers",
+      "page": "how-a-camera-makes-a-picture",
+      "taughtBy": [
+        "exposure-stops",
+        "aperture-depth-of-field",
+        "shutter-motion-blur",
+        "iso-gain-noise",
+        "bayer-demosaicing",
+        "computational-photography",
+        "photography-frontier"
+      ]
+    },
+    {
+      "concept": "lead-210-dating",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "lead-210-dating",
+      "page": "how-carbon-dating-works",
+      "taughtBy": [
+        "radiocarbon-exchange-clock",
+        "radiocarbon-calibration",
+        "calibration-plateau-ambiguity",
+        "reservoir-effect",
+        "carbon-contamination-limit",
+        "bomb-carbon-pulse",
+        "radiocarbon-frontier"
+      ]
+    },
+    {
+      "concept": "terminus-post-quem",
+      "page": "how-carbon-dating-works",
+      "taughtBy": [
+        "radiocarbon-exchange-clock",
+        "radiocarbon-calibration",
+        "calibration-plateau-ambiguity",
+        "reservoir-effect",
+        "carbon-contamination-limit",
+        "bomb-carbon-pulse",
+        "radiocarbon-frontier"
+      ]
+    },
+    {
+      "concept": "terminus-post-quem",
+      "page": "how-we-see-inside-the-body",
+      "taughtBy": [
+        "xray-attenuation",
+        "ct-filtered-back-projection",
+        "ultrasound-echo-doppler",
+        "mri-spin-k-space",
+        "radiation-dose-sievert",
+        "medical-imaging-frontier"
+      ]
+    },
+    {
+      "concept": "anachronistic-pigment",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "combined-evidence-attribution",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "combined-evidence-attribution",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "attribution-frontier",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "attribution-frontier",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
       ]
     },
     {
@@ -14744,6 +14865,86 @@
       ]
     },
     {
+      "concept": "groove-modulation",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "groove-modulation",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "stereo-groove-45-45",
+      "page": "how-instruments-make-sound",
+      "taughtBy": [
+        "instrument-body-radiation",
+        "plucked-string-model",
+        "piano-hammer-action",
+        "flute-air-jet",
+        "open-closed-pipe",
+        "drum-membrane-modes",
+        "attack-transient-recognition",
+        "instrument-frontier"
+      ]
+    },
+    {
+      "concept": "constant-angular-velocity",
+      "page": "projectile-circular",
+      "taughtBy": [
+        "projectile-circular"
+      ]
+    },
+    {
+      "concept": "riaa-equalisation",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "record-pressing",
+      "page": "why-notes-sound-good-together",
+      "taughtBy": [
+        "harmonics-and-timbre",
+        "simple-ratios-shared-harmonics",
+        "beats-and-roughness",
+        "dissonance-curve",
+        "timbre-moves-consonance",
+        "pythagorean-tuning-comma",
+        "why-twelve-notes",
+        "equal-temperament",
+        "consonance-culture"
+      ]
+    },
+    {
+      "concept": "vinyl-versus-digital",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "vinyl-versus-digital",
+      "page": "how-everything-becomes-bits",
+      "taughtBy": [
+        "bits-name-things",
+        "hexadecimal-notation",
+        "character-encoding-mojibake",
+        "unicode-utf8",
+        "bitmap-pixels-channels",
+        "bits-need-interpretation",
+        "encoding-frontier-2026"
+      ]
+    },
+    {
       "concept": "confounding-causal-diagram",
       "page": "numbers-lie",
       "taughtBy": [
@@ -21919,6 +22120,137 @@
       ]
     },
     {
+      "concept": "imitation-game",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "imitation-game",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
+      "concept": "pass-rate-against-chance",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "pass-rate-against-chance",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "eliza-effect",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "lookup-table-mind",
+      "page": "how-pretraining-works",
+      "taughtBy": [
+        "pretraining-data-pipeline",
+        "prediction-is-compression",
+        "distributed-training-parallelism",
+        "mlp-key-value-memory",
+        "long-tail-knowledge-cutoff",
+        "adding-knowledge-to-llm",
+        "pretraining-frontier"
+      ]
+    },
+    {
+      "concept": "chinese-room",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
+      "concept": "systems-reply",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
+      "concept": "systems-reply",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "turing-test-frontier",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
+      "concept": "turing-test-frontier",
+      "page": "do-animals-have-language",
+      "taughtBy": [
+        "design-features-of-language",
+        "waggle-dance-code",
+        "referential-alarm-calls",
+        "animal-syntax-evidence",
+        "recursion-in-language",
+        "animal-communication-frontier"
+      ]
+    },
+    {
       "concept": "wheel-options-strategy",
       "page": "a-fair-price-for-a-bet",
       "taughtBy": [
@@ -23489,6 +23821,128 @@
       "page": "water-cycle",
       "taughtBy": [
         "water-cycle"
+      ]
+    },
+    {
+      "concept": "chicken-or-egg",
+      "page": "what-killed-the-dinosaurs",
+      "taughtBy": [
+        "signor-lipps-effect",
+        "iridium-layer",
+        "chicxulub-impact",
+        "impact-winter",
+        "five-mass-extinctions",
+        "background-extinction-rate",
+        "dinosaur-extinction-frontier"
+      ]
+    },
+    {
+      "concept": "definition-dependent-answer",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "no-first-member",
+      "page": "how-evolution-works",
+      "taughtBy": [
+        "sources-of-genetic-variation",
+        "selection-coefficient-fixation",
+        "genetic-drift",
+        "speciation-reproductive-isolation",
+        "common-ancestry-phylogeny",
+        "complex-trait-stepwise-evolution",
+        "evolution-frontier"
+      ]
+    },
+    {
+      "concept": "no-first-member",
+      "page": "why-achilles-catches-the-tortoise",
+      "taughtBy": [
+        "zeno-dichotomy-achilles",
+        "supertask",
+        "sorites-vagueness",
+        "identity-over-time",
+        "liar-self-reference",
+        "paradox-resolution-cost",
+        "paradox-frontier"
+      ]
+    },
+    {
+      "concept": "chicken-domestication",
+      "page": "why-farming-began",
+      "taughtBy": [
+        "foraging-return-rates",
+        "domestication-syndrome",
+        "independent-origins-agriculture",
+        "neolithic-health-cost",
+        "population-ratchet-farming",
+        "farming-spread-wave",
+        "agriculture-origins-frontier"
+      ]
+    },
+    {
+      "concept": "chicken-domestication",
+      "page": "how-carbon-dating-works",
+      "taughtBy": [
+        "radiocarbon-exchange-clock",
+        "radiocarbon-calibration",
+        "calibration-plateau-ambiguity",
+        "reservoir-effect",
+        "carbon-contamination-limit",
+        "bomb-carbon-pulse",
+        "radiocarbon-frontier"
+      ]
+    },
+    {
+      "concept": "circular-dependence",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "circular-dependence",
+      "page": "why-inventions-spread-slowly",
+      "taughtBy": [
+        "bass-diffusion-model",
+        "adoption-depends-on-payoff",
+        "woodblock-versus-movable-type",
+        "factory-electrification-j-curve",
+        "s-curve-ceiling-problem",
+        "adoption-speed-right-censoring",
+        "adoption-without-results"
+      ]
+    },
+    {
+      "concept": "chicken-origin-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
       ]
     },
     {
@@ -30427,6 +30881,95 @@
       ]
     },
     {
+      "concept": "childhood-amnesia",
+      "page": "why-we-forget",
+      "taughtBy": [
+        "forgetting-curve",
+        "mixture-of-exponentials",
+        "spacing-effect",
+        "optimal-review-gap",
+        "spaced-repetition-schedule",
+        "review-workload",
+        "testing-effect",
+        "illusion-of-learning"
+      ]
+    },
+    {
+      "concept": "childhood-amnesia",
+      "page": "how-attachment-works",
+      "taughtBy": [
+        "attachment-behavioural-system",
+        "secure-base-control-loop",
+        "strange-situation-patterns",
+        "sensitivity-transmission-gap",
+        "attachment-outcome-effect-sizes",
+        "attachment-stability-prototype",
+        "attachment-frontier"
+      ]
+    },
+    {
+      "concept": "earliest-memory-dating",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "infant-episodic-encoding",
+      "page": "how-the-brain-divides-its-work",
+      "taughtBy": [
+        "brain-regions-overview",
+        "lesion-double-dissociation",
+        "cortical-maps-plasticity",
+        "hemisphere-lateralisation",
+        "fmri-bold-signal",
+        "distributed-brain-networks",
+        "brain-mapping-frontier"
+      ]
+    },
+    {
+      "concept": "forgetting-rate-in-childhood",
+      "page": "why-we-forget",
+      "taughtBy": [
+        "forgetting-curve",
+        "mixture-of-exponentials",
+        "spacing-effect",
+        "optimal-review-gap",
+        "spaced-repetition-schedule",
+        "review-workload",
+        "testing-effect",
+        "illusion-of-learning"
+      ]
+    },
+    {
+      "concept": "neurogenesis-forgetting",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
+      "concept": "reconstructed-first-memory",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "infant-memory-frontier",
+      "page": "what-sleep-does",
+      "taughtBy": [
+        "sleep-stages-cycle",
+        "rem-vs-deep-sleep",
+        "sleep-memory-consolidation",
+        "chronic-sleep-restriction",
+        "sleep-duration-need",
+        "insomnia-cbt-evidence",
+        "sleep-function-frontier"
+      ]
+    },
+    {
       "concept": "anchoring-adjustment",
       "page": "why-markets-go-mad",
       "taughtBy": [
@@ -31225,63 +31768,63 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4756184,
+  "sizeBytes": 4806300,
   "questionsBytes": 173006,
-  "combinedBytes": 4929190,
-  "indexBytes": 91148,
+  "combinedBytes": 4979306,
+  "indexBytes": 92313,
   "chunkBytes": {
     "math.nodes": 81985,
     "math.edges": 238973,
     "math.questions": 36438,
-    "waves.nodes": 143363,
-    "waves.edges": 249428,
+    "waves.nodes": 152179,
+    "waves.edges": 258092,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
-    "circuits.edges": 97283,
+    "circuits.edges": 98001,
     "circuits.questions": 12351,
     "systems.nodes": 87436,
-    "systems.edges": 178543,
+    "systems.edges": 178918,
     "systems.questions": 21577,
-    "measurement.nodes": 89886,
-    "measurement.edges": 299339,
+    "measurement.nodes": 98247,
+    "measurement.edges": 307542,
     "measurement.questions": 30126,
     "matter.nodes": 119030,
     "matter.edges": 134809,
     "matter.questions": 7898,
-    "life.nodes": 201642,
-    "life.edges": 202537,
+    "life.nodes": 206634,
+    "life.edges": 206682,
     "life.questions": 2806,
     "earth.nodes": 112655,
     "earth.edges": 159158,
     "earth.questions": 6822,
     "computing.nodes": 515667,
-    "computing.edges": 498569,
+    "computing.edges": 499316,
     "computing.questions": 2766,
     "society.nodes": 475074,
-    "society.edges": 631694,
+    "society.edges": 633258,
     "society.questions": 3743,
     "tech.nodes": 90041,
-    "tech.edges": 150210,
+    "tech.edges": 150544,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3598,
-    "titles.zh.waves": 5965,
+    "titles.zh.waves": 6360,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3986,
-    "titles.zh.measurement": 4645,
+    "titles.zh.measurement": 5147,
     "titles.zh.matter": 5782,
-    "titles.zh.life": 10109,
+    "titles.zh.life": 10360,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
     "titles.zh.society": 21514,
     "titles.zh.tech": 4325,
     "titles.en.math": 4262,
-    "titles.en.waves": 7106,
+    "titles.en.waves": 7559,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4808,
-    "titles.en.measurement": 5166,
+    "titles.en.measurement": 5723,
     "titles.en.matter": 6954,
-    "titles.en.life": 12210,
+    "titles.en.life": 12533,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
     "titles.en.society": 24864,
@@ -31289,23 +31832,23 @@
   },
   "titleBytes": {
     "titles.zh.math": 3598,
-    "titles.zh.waves": 5965,
+    "titles.zh.waves": 6360,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 3986,
-    "titles.zh.measurement": 4645,
+    "titles.zh.measurement": 5147,
     "titles.zh.matter": 5782,
-    "titles.zh.life": 10109,
+    "titles.zh.life": 10360,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
     "titles.zh.society": 21514,
     "titles.zh.tech": 4325,
     "titles.en.math": 4262,
-    "titles.en.waves": 7106,
+    "titles.en.waves": 7559,
     "titles.en.circuits": 1871,
     "titles.en.systems": 4808,
-    "titles.en.measurement": 5166,
+    "titles.en.measurement": 5723,
     "titles.en.matter": 6954,
-    "titles.en.life": 12210,
+    "titles.en.life": 12533,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
     "titles.en.society": 24864,
@@ -31315,5 +31858,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 118603
+  "upfrontBytes": 119768
 }

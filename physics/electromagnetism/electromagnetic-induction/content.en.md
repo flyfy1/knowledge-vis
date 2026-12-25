@@ -36,7 +36,7 @@ nav1: 1 Rate of change = voltage
 ::: html step1-1
 :::
 
-This step answers: where does the voltage across the coil come from? **Faraday's law**: the induced emf is ε = −N dΦ/dt (N is the number of turns, here N = 1), the rate of change of flux; if Φ is steady there is no voltage. The magnet swings through the coil as z = 3 sin ωt. Press play: cyan is Φ(t), orange is ε(t), and the curves build up on the right as time passes. This voltage is also why an electric motor loses pull at high speed; see [[how-an-engine-moves-a-car#ch5|How Car Engines and Electric Motors Work, chapter 5]]. {#s1e .explain}
+This step answers: where does the voltage across the coil come from? **Faraday's law**: the induced emf is ε = −N dΦ/dt (N is the number of turns, here N = 1), the rate of change of flux; if Φ is steady there is no voltage. The magnet swings through the coil as z = 3 sin ωt. Press play: cyan is Φ(t), orange is ε(t), and the curves build up on the right as time passes. This voltage is also why an electric motor loses pull at high speed; see [[how-an-engine-moves-a-car#ch5|How Car Engines and Electric Motors Work, chapter 5]]. The wobble of a record needle becomes a voltage in the same way; see [[how-vinyl-records-work#ch2|How Do Vinyl Records Work?, chapter 2]]. {#s1e .explain}
 
 ::: html step1-2
 s1o: After playing, notice ε = 0 where Φ peaks (magnet at the centre) and ε is largest where Φ changes fastest; double ω and replay: by what factor does the peak of ε change?

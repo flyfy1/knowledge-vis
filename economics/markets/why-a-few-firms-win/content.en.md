@@ -395,7 +395,7 @@ Antitrust faces an immediate consequence: **looking at one side's price alone mi
 
 Armstrong also analysed a widespread pattern called a **competitive bottleneck**: one side single-homes (most people keep one delivery app) while the other multi-homes (restaurants list on every app). Platforms fight tooth and nail—even subsidising—to win single-homing users, then act as sole gatekeepers to those users when pricing the multi-homing side, extracting near-monopoly commissions. High merchant fees alongside consumer coupons follow straight from that logic (omitted from the chart to keep formulas tidy).
 
-Participation is linear in price with illustrative standalone values (0.5 and 1) and service cost 0.2; duopoly uses Armstrong's Hotelling setup with differentiation t = 1 and an equal split. Real platforms also price-discriminate within each side. For what happens to the two sides of a search platform when AI gives the answer directly, see [[how-search-engines-rank-pages#ch10|How Search Engines Rank Pages, chapter 10]]. {.take}
+Participation is linear in price with illustrative standalone values (0.5 and 1) and service cost 0.2; duopoly uses Armstrong's Hotelling setup with differentiation t = 1 and an equal split. Real platforms also price-discriminate within each side. For what happens to the two sides of a search platform when AI gives the answer directly, see [[how-search-engines-rank-pages#ch10|How Search Engines Rank Pages, chapter 10]]. For how things get going when each side waits for the other, see [[which-came-first-chicken-or-egg#ch8|Which Came First, the Chicken or the Egg?, chapter 8]]. {.take}
 
 ## Data and Learning: Does Getting Better Always Make You Bigger? {#ch8}
 

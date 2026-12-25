@@ -97,6 +97,15 @@
    ]
   },
   {
+   "from": "which-came-first-chicken-or-egg",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {

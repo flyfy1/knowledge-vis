@@ -8,6 +8,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "s1e",
+   "to": "how-vinyl-records-work",
+   "anchor": "ch2"
+  },
+  {
    "from": "s2e",
    "to": "how-an-engine-moves-a-car",
    "anchor": "ch7"
@@ -19,6 +24,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-vinyl-records-work",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "what-causes-the-northern-lights",
    "links": [

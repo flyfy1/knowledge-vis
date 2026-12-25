@@ -32,6 +32,15 @@
    ]
   },
   {
+   "from": "how-vinyl-records-work",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-notes-sound-good-together",
    "links": [
     {

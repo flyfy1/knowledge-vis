@@ -74,7 +74,7 @@ nb: {=ch1.cbN}%
 
 This is a good place for a famous claim: that we use only 10% of our brains. It is wrong, and several unrelated lines of evidence show it. First, the brain is about 2% of body weight and uses about 20% of the body’s energy, an absurd price for an organ that is nine-tenths idle. Second, that price is paid almost all the time: during a mental task, local blood flow often changes by 5% or less, and the brain’s total consumption hardly moves. Third, if nine-tenths did nothing, most brain injuries would have no effect, and that is not what happens. One small part of the claim is true. At any given instant, not all neurons are firing together. If they did, something would be badly wrong.
 
-Lobes are geography, like “the north” or “the south-east”. They are not departments. A 2016 map that combined structure, function and connections split the cortex on each side into 180 areas. {.take}
+Lobes are geography, like “the north” or “the south-east”. They are not departments. A 2016 map that combined structure, function and connections split the cortex on each side into 180 areas. For whether a baby’s hippocampus stores anything, see [[why-we-cannot-remember-being-babies#ch2|Why Can’t We Remember Being Babies?, chapter 2]]. {.take}
 
 ## Why does brain damage take away one particular ability? {#ch2}
 

@@ -53,6 +53,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-fake-paintings-are-caught",
+   "anchor": "ch11"
+  },
+  {
    "from": "ch4.p5",
    "to": "veil-of-ignorance",
    "anchor": "step0"
@@ -159,6 +164,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-fake-paintings-are-caught",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch3"
+    }
+   ]
+  },
   {
    "from": "where-wages-come-from",
    "links": [

@@ -11,9 +11,9 @@
   <link rel="stylesheet" href="style.css?v=0ab068f6">
   <link rel="stylesheet" href="galaxy/entry.css?v=de5a24a2">
   <!-- Up-front index only; details/<region>.*.js load on demand (specs/atlas-search-index.md). data.js/questions.js are the complete graph for the galaxy and tools. -->
-  <script defer src="atlas-index.js?v=49537520"></script>
+  <script defer src="atlas-index.js?v=f3868254"></script>
   <!-- Titles of the default concept's region in the reader's language, ordered right after the index (format v5). A link to another concept (?node=, ?lesson=, ?trail=) lets app.js load the regions it shows. Region and hashes are written by scripts/build-atlas-data.cjs. Language precedence as app.js: ?lang=, then localStorage, then navigator.language. -->
-  <script>(function(){var h=/*atlas-title-hashes*/{"region":"waves","zh":"12a1b657b2","en":"b3d2a82621"},l=null,p=null,q=null;try{q=new URLSearchParams(location.search);p=q.get('lang')}catch(e){}if(q&&(q.get('node')||q.get('lesson')||q.get('trail')))return;try{l=localStorage.getItem('knowledge-lang')}catch(e){}if(p==='zh'||p==='en')l=p;if(l!=='zh'&&l!=='en')l=(navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'en';document.write('<script defer src="details/titles.'+l+'.'+h.region+'.js?v='+h[l]+'"><\/script>')})();</script>
+  <script>(function(){var h=/*atlas-title-hashes*/{"region":"waves","zh":"fdf40562d3","en":"aee4d5d2e2"},l=null,p=null,q=null;try{q=new URLSearchParams(location.search);p=q.get('lang')}catch(e){}if(q&&(q.get('node')||q.get('lesson')||q.get('trail')))return;try{l=localStorage.getItem('knowledge-lang')}catch(e){}if(p==='zh'||p==='en')l=p;if(l!=='zh'&&l!=='en')l=(navigator.language||'').toLowerCase().indexOf('zh')===0?'zh':'en';document.write('<script defer src="details/titles.'+l+'.'+h.region+'.js?v='+h[l]+'"><\/script>')})();</script>
   <script defer src="../search/concept-search.js?v=20261225-84149d3a1"></script>
   <link rel="stylesheet" href="motion-bridge.css?v=65b0ac7f">
   <script defer src="motion-model.js?v=66539b3b"></script>

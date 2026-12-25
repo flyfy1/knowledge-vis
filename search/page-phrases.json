@@ -21,5 +21,9 @@
   "philosophy/reasoning/are-we-living-in-a-simulation/": ["我们活在模拟世界里吗"],
   "chemistry/solutions/why-salt-melts-ice/": ["why does salt melt ice and make it colder"],
   "math/arithmetic/why-you-cannot-divide-by-zero/": ["为什么0不能做除数"],
-  "philosophy/ethics/is-pascals-wager-a-good-bet/": ["what is pascal's wager"]
+  "philosophy/ethics/is-pascals-wager-a-good-bet/": ["what is pascal's wager"],
+  "philosophy/mind/what-the-turing-test-shows/": ["图灵测试是什么", "what is the turing test", "AI通过图灵测试了吗"],
+  "arts/music/how-vinyl-records-work/": ["黑胶唱片是怎么发声的"],
+  "childhood/mind/why-we-cannot-remember-being-babies/": ["为什么记不得小时候的事", "why don't we remember being babies"],
+  "arts/visual/how-fake-paintings-are-caught/": ["假画是怎么鉴定出来的", "how are art forgeries detected"]
 }
