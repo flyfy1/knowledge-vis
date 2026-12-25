@@ -6882,8 +6882,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-food-goes-bad-20261224",
       "kind": "original",
-      "sourceRevision": "7388200dc173f9278ce40acce3ccad6ea544895a",
-      "previousSourceRevision": "75cdab3bf5891aa03a7c603de27fc121fa46667c",
+      "sourceRevision": "6a90853c72e1905459dc335ba0b120459e4659d2",
+      "previousSourceRevision": "7388200dc173f9278ce40acce3ccad6ea544895a",
       "scope": {
         "zh": "整篇长文从零编写：食物「坏了」，到底是什么在发生？；细菌是怎么从几百个长到几千万个的？；冰箱为什么能多放几天，它杀菌了吗？；为什么最危险的那一类看不出、闻不到？；盐、糖、酸、晒干是怎么保存食物的？；冷冻能保存多久，冻过的东西还会坏吗？；真空包装和气调包装改变了什么？；「保质期」和「此日期前食用」是一回事吗？；停电、解冻、放在室温：时间和温度怎么一起算？；前沿：会变色的标签，和能算日期的模型；各国机构的规则为什么那样写？",
         "en": "Whole essay written from scratch: What is actually happening when food \"goes bad\"?; How do bacteria get from a few hundred to tens of millions?; Why does a fridge buy days, and does it kill anything?; Why is the dangerous kind the one you cannot see or smell?; How do salt, sugar, acid and drying preserve food?; How long does freezing keep food, and can frozen food still go bad?; What does vacuum or modified-atmosphere packing change?; Are \"best before\" and \"use by\" the same thing?; Power cuts, thawing and the counter: how do time and temperature count together?; Frontier: labels that change colour, and models that set dates; Why are the agencies' food rules written the way they are?"
