@@ -101,7 +101,7 @@ for (const C of [Z, E]) ok('no link to a held page', !/how-cancer-starts|why-tee
   const used = [...app.matchAll(/\bt\('([a-z0-9.]+)'[,)]/gi)].map(m => m[1]).filter(k => !k.endsWith('.')), miss = [...new Set(used)].filter(k => Z[k] == null);
   ok('every literal key exists', miss.length === 0, miss.join());
   for (const [pre, keys] of Object.entries(PJ.dynamicKeys)) for (const k of keys) ok(`dynamic key ${pre}.${k}`, Z[pre + '.' + k] != null);
-  ok('page.json: essay layout, not registered yet', PJ.layout === 'essay' && PJ.status === undefined);
+  ok('page.json: essay layout, page is live', PJ.layout === 'essay' && PJ.status === 'live');
   const REG = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8')), SR = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8'));
   ok('at most 6 concepts plus the frontier', REG.concepts.length <= 7);
   for (const [l, C] of [['zh', Z], ['en', E]]) { ok(`${l} title matches the page`, Object.values(C).includes(REG.title[l])); ok(`${l} desc matches the page`, C['doc.desc'] === REG.desc[l]); }

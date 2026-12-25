@@ -6806,6 +6806,21 @@
       "path": "society/population/why-so-many-people-share-a-surname/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-children-learn-to-read": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-children-learn-to-read-20261224",
+      "kind": "original",
+      "sourceRevision": "53547575da3692cc33d2e8a2a1bf78a4588973a2",
+      "previousSourceRevision": "53547575da3692cc33d2e8a2a1bf78a4588973a2",
+      "scope": {
+        "zh": "整篇长文从零编写：为什么说话不用教，阅读要教？；字母和声音是怎么连上的？；自然拼读是什么？真的有用吗？；为什么有的语言学阅读更难？；没见过的词，孩子怎么读出来？；学汉字和学英文，走的是同一条路吗？；拼音在中间帮了什么忙？先认字还是先学拼音？；读得出来就读得懂吗？；熟练以后，眼睛和大脑在做什么？；关于孩子学阅读，还有什么在争？（截至 2026 年 12 月）；陪孩子读书时可以做什么？",
+        "en": "Whole essay written from scratch: Why does reading have to be taught when talking doesn't?; How do letters get connected to sounds?; What is phonics, and does it work?; Why is learning to read harder in some languages?; How do children read words they have never seen?; Is learning to read Chinese different from learning to read English?; What does pinyin do? Should characters or pinyin come first?; If a child can read the words, do they understand them?; What happens in the eyes and brain when we read?; What do researchers still argue about? (as of December 2026); How can you help a child learn to read at home?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/learning/how-children-learn-to-read/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

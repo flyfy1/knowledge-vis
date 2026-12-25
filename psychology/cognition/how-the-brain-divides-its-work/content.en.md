@@ -559,7 +559,7 @@ A claim is solid when all three point to the same place. Keep the table in mind 
 
 Try these on “the brain’s love centre”, “the lying area” or “right-brain training”, and most of the headlines shrink.
 
-Poldrack’s numbers come from a 2005 database, and a cube of another size would give other results. They illustrate the logic. They are not today’s exact figures for Broca’s area. For what studies of the brain listening to music can and cannot say, see [[why-rhythm-moves-us#ch8|Rhythm, Time Signatures and Syncopation, chapter 8]]. {.take}
+Poldrack’s numbers come from a 2005 database, and a cube of another size would give other results. They illustrate the logic. They are not today’s exact figures for Broca’s area. For what studies of the brain listening to music can and cannot say, see [[why-rhythm-moves-us#ch8|Rhythm, Time Signatures and Syncopation, chapter 8]]. As people learn to read, one small patch of the brain comes to respond more strongly to print; see [[how-children-learn-to-read#ch9|How Do Children Learn to Read?, chapter 9]]. {.take}
 
 In one sentence: the brain does divide its work, but what it divides up is computations, not nouns; to learn what a place does, see what fails when it is damaged, what changes when it is stimulated, and when else it is busy. {#sum .sum}
 

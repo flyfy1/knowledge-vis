@@ -501,6 +501,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-brunelleschis-dome-was-built",
   "is-math-invented-or-discovered",
   "why-so-many-people-share-a-surname",
+  "how-children-learn-to-read",
   "scarcity-moves"
 ];
 
@@ -2598,6 +2599,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "会背“一二三”为什么还拿不准三块积木？这篇讲孩子怎样学会数数：一眼认出三个以内，听懂“给我三个”，明白最后一个数就是总数，数手指有没有用，中文数词是不是更好学，以及哪些数数游戏真的有人试过。", en: "How do children learn to count? Why reciting to ten isn't counting, what \"give me three\" shows, whether finger counting helps, and which games were tested." },
     tags: [{ zh: "数感", en: "Number Sense" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "育儿", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/how-children-learn-to-count/", created: "2026-12-24"
+  },
+  {
+    slug: "how-children-learn-to-read",
+    title: { zh: "孩子是怎么学会认字和阅读的？", en: "How Do Children Learn to Read?" },
+    desc: { zh: "说话差不多自己就会，阅读为什么非教不可？这篇讲孩子怎样学会认字和阅读：字母怎么连上声音，自然拼读管不管用，学汉字走不走同一条路，拼音帮了什么忙，读得出为什么不等于读得懂，以及陪孩子读书有哪些做法真的有人试过。", en: "How do children learn to read, and why must reading be taught? What phonics is and what trials found, how Chinese characters are learnt, and what helps at home." },
+    tags: [{ zh: "阅读", en: "Reading" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "育儿", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/how-children-learn-to-read/", created: "2026-12-24"
   },
   {
     slug: "how-children-learn-to-talk",

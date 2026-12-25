@@ -316,7 +316,7 @@ All seven rules together get {=r.n} of the 200. I wrote them with this list in f
 
 Why are common words odder? One reasonable explanation is that a word used every day can keep its old form through memory alone; see also [[why-a-few-words-do-most-of-the-work#ch3|Why a Few Words Do Most of the Work]].
 
-Two choices affect the score. *Th* is always read as in *thin*, so *this* and *that* count as wrong. Any American reading in the dictionary counts as right, though, and /ɑ/ and /ɔ/ are not told apart. This is not a teaching method. I have read nothing that would let me say how children should be taught to read, so I give no advice on it. {.take}
+Two choices affect the score. *Th* is always read as in *thin*, so *this* and *that* count as wrong. Any American reading in the dictionary counts as right, though, and /ɑ/ and /ɔ/ are not told apart. This is not a teaching method. I have read nothing that would let me say how children should be taught to read, so I give no advice on it. For what experiments on teaching phonics have found, see [[how-children-learn-to-read#ch3|How Do Children Learn to Read?, chapter 3]]. {.take}
 
 What about the other direction, from sound to spelling? In 1966 Paul Hanna and colleagues in the United States ran a large calculation on {=h.n} words.
 
