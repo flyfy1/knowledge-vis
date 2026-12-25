@@ -41,7 +41,7 @@ ch9.title: Where the Frontier Is (Nov 2026) & Four Questions for Any Model
 ::: prose ch1
 Standard softmax attention stores a full Key and Value vector for every past token, scaling memory as *O(L)*; a hybrid model keeps that verbatim ledger on only a minority of layers and compresses the rest into a fixed *O(1)* state matrix. {#ch1.law .law}
 
-Start with the memory ledger of a standard transformer (see <a href="../attention-mechanism/#step1">Attention · Queries, Keys, and Dot Products</a>). Each time the model reads a **token** (the smallest text unit it processes), every attention layer computes a **Key vector K** (an address label) and a **Value vector V** (its payload) and appends them to the **KV cache**—the running table of past keys and values used to score every future token. {#ch1.p1}
+Start with the memory ledger of a standard transformer (see <a href="../attention-mechanism/#step0">Attention · Queries, Keys, and Dot Products</a>). Each time the model reads a **token** (the smallest text unit it processes), every attention layer computes a **Key vector K** (an address label) and a **Value vector V** (its payload) and appends them to the **KV cache**—the running table of past keys and values used to score every future token. {#ch1.p1}
 
 Because every past token stays in that table, doubling context length *L* doubles the KV cache. Take a 32-layer, 9-billion-parameter Q4_K_M local model (roughly 5.2 GB of LLM weights, or ~6.1 GB with a vision projector): under <code>Q8_0</code> KV quantization at 64K (<code>65,536</code>) tokens, pure full attention spends **{ch1FullKvMiB} MiB** on KV cache alone—and swells to **{ch1Full256KvGiB} GiB** at 256K. Switch to a **3:1 hybrid** (8 full-attention layers plus 24 fixed-state linear layers) and the 64K KV cache drops to **{ch1HybKvMiB} MiB** (a **{ch1KvSavingsPct}%** cut), while all 24 recurrent layers together occupy a constant **{ch1HybRecMiB} MiB**—totaling **{ch1HybTotalSeqMiB} MiB** at 64K and only **{ch1Hyb256SeqGiB} GiB** at 256K. {#ch1.p2}
 :::
@@ -86,7 +86,7 @@ ch1.sayWarn: exceeds 24 GB RAM by {over} — triggers SSD swap!
 ::: prose ch2
 Remove the nonlinear softmax and <em>(Q K<sup>T</sup>) V</em> rearranges by matrix associativity into <em>Q (K<sup>T</sup> V)</em>: instead of building an *L × L* table of all past pairs, you fold every token into one running *d × d* matrix. {#ch2.law .law}
 
-In standard attention (<a href="../attention-mechanism/#step2">Attention Weights and Softmax</a>), given query **Q**, key **K**, and value **V** matrices of length *L* and head dimension *d*, the model scores every pair and passes the scores through <code>softmax(Q K<sup>T</sup>)</code>. Because <code>exp(·)</code> sits inside softmax, you must materialize all *L × L* pairwise interactions before multiplying by *V*—forcing <em>O(L<sup>2</sup> d)</em> compute and forcing you to retain every past K and V. {#ch2.p1}
+In standard attention (<a href="../attention-mechanism/#step1">Attention Weights and Softmax</a>), given query **Q**, key **K**, and value **V** matrices of length *L* and head dimension *d*, the model scores every pair and passes the scores through <code>softmax(Q K<sup>T</sup>)</code>. Because <code>exp(·)</code> sits inside softmax, you must materialize all *L × L* pairwise interactions before multiplying by *V*—forcing <em>O(L<sup>2</sup> d)</em> compute and forcing you to retain every past K and V. {#ch2.p1}
 :::
 
 ::: strings

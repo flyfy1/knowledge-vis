@@ -1822,10 +1822,10 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "attention-mechanism",
     title: { zh: "注意力机制 · 每个词决定看谁", en: "Attention · Every Word Decides Where to Look" },
-    desc: { zh: "从「查询与键的点积」到 softmax 权重、加权求和，再到整句的注意力矩阵：每个词怎样决定「看谁多一点」。", en: "From the dot product of query and key, through softmax weights and a weighted sum, to a whole-sentence attention matrix: how each word decides whom to look at." },
+    desc: { zh: "句子里的「它」指谁？用很小的数，一步一步手算注意力：查询、键和值，softmax，为什么除以 √d，因果遮罩，以及多个注意力头。", en: "What does “it” point to? Attention worked out by hand with small numbers: query, key and value, softmax, why divide by √d, the causal mask and several heads." },
     tags: [{ zh: "计算与智能", en: "Computing & AI" }],
     category: "computing", subtopic: "ml", stage: "university", status: "live", path: "computing/ml/attention-mechanism/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/attention-mechanism/" }
+    editions: { "claude-code": "variants/claude-code/attention-mechanism/" }, defaultEdition: "original"
   },
   {
     slug: "averaging-leveling",

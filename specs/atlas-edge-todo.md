@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4443 linked page pairs · 2806 covered by an atlas edge · 14 with no concept on one side · **1623 to do**.
+4450 linked page pairs · 2808 covered by an atlas edge · 14 with no concept on one side · **1628 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -1169,17 +1169,40 @@ anchor; a link to the page top has no anchor).
 
 - `attention-mechanism#step1` → `what-a-neural-network-is#ch5`: ? → softmax-loss
 
-## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
 
-- `attention-mechanism#step5` → `entropy#step1`
+- `attention-mechanism#step1` → `gradient-descent#step0`: ? → gradient-descent
+- `attention-mechanism#step7` → `gradient-descent#step0`: ? → gradient-descent
 
 ## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 线性变换（线性映射）：矩阵、行列式与算例 / Linear Map (Linear Transformation): Matrix and Examples
 
-- `attention-mechanism#step5` → `linear-transform#step1`
+- `attention-mechanism#step2` → `linear-transform#step0`: attention-mechanism → matrix-transform
+- `attention-mechanism#step7` → `linear-transform#step1`
 
-## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It?
 
-- `attention-mechanism#step5` → `gradient-descent#step0`: ? → gradient-descent
+- `attention-mechanism#step3` → `how-machine-translation-works#ch5`
+
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 混合注意力是怎么“记住”长文的 / How Hybrid Attention Models Remember
+
+- `attention-mechanism#step3` → `how-hybrid-attention-remembers`
+
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 反向传播 · 误差沿网络回流 / Backpropagation · Error Flows Back Through the Network
+
+- `attention-mechanism#step4` → `backpropagation#step4`
+- `attention-mechanism#step7` → `backpropagation#step0`
+
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
+
+- `attention-mechanism#step6` → `how-a-chatbot-writes#ch5`: ? → attention-head
+
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model
+
+- `attention-mechanism#step7` → `what-a-frontier-model-takes#ch1`: ? → transformer-block, induction-head
+
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
+
+- `attention-mechanism#step7` → `entropy#step1`
 
 ## 平均数 · 移多补少 / Averages · Level by Pouring → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
