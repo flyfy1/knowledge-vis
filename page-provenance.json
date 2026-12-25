@@ -399,7 +399,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-signal-detection-20261108",
       "kind": "original",
-      "sourceRevision": "5aa96ebe3f9b9e428b14f0bd25cabef54146526d",
+      "sourceRevision": "32679aeebdf24498da673e305142e8fdc9926cb8",
       "scope": {
         "zh": "整课从零编写：证据分布、判断标准、敏感度 d'、ROC 曲线与代价最优",
         "en": "Whole lesson written from scratch: evidence distributions, criterion, sensitivity d', ROC curve and cost-optimal criterion"
@@ -407,7 +407,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "psychology/cognition/signal-detection/index.html",
       "originalSourceRevision": "f04007b5c827cbb15cf7fd6f16bff0e0e747902e",
-      "previousSourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2"
+      "previousSourceRevision": "5aa96ebe3f9b9e428b14f0bd25cabef54146526d"
     },
     "veil-of-ignorance": {
       "developer": "Claude Code",
@@ -2656,7 +2656,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-pixels-reach-a-screen-20261115",
       "kind": "original",
-      "sourceRevision": "592765af236a5d9ee594546ab7a0945b0dbe4d27",
+      "sourceRevision": "992a88368b49e306c46b9ed1e916f2295576d623",
       "scope": {
         "zh": "整篇长文从零编写：帧缓冲、像素时钟与消隐、撕裂与垂直同步、可变刷新率与低帧率补偿、显示引擎与合成器和颜色管线、DisplayPort 与 HDMI 链路、DSC 与 4:2:0、时序控制器与一行的充电时间、LCD 与 OLED 和运动模糊、HDR 与 PQ 曲线、从点击到屏幕的延迟、显示前沿",
         "en": "Whole essay written from scratch: the framebuffer, pixel clock and blanking, tearing and vsync, variable refresh and low framerate compensation, the display engine, compositor and colour pipeline, DisplayPort and HDMI links, DSC and 4:2:0, the timing controller and row time, LCD, OLED and motion blur, HDR and the PQ curve, click-to-photon latency, the display frontier"
@@ -2664,7 +2664,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); English copy drafted by Claude Code (claude-haiku-5-5); independently reviewed 2026-11-15 by a separate Claude Code session (same model), see the page BRIEF.md and specs/reviews/how-pixels-reach-a-screen-review-20261115.md; cross-model review pending",
       "path": "computing/systems/how-pixels-reach-a-screen/index.html",
       "originalSourceRevision": "3e6bf23d4915087961f4098abf08f7a2b518d589",
-      "previousSourceRevision": "e2608bddab686f42b1ebc08ec812ec260c6b6c98"
+      "previousSourceRevision": "592765af236a5d9ee594546ab7a0945b0dbe4d27"
     },
     "how-power-reaches-the-cpu": {
       "developer": "Claude Code",
@@ -3093,8 +3093,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-random-walks-20261202",
       "kind": "original",
-      "sourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
-      "previousSourceRevision": "0836bf565f0c032a1b68cdf077decba81cccaeb4",
+      "sourceRevision": "e5a91a0a310c13df2f752969b04f4f58b7535e0a",
+      "previousSourceRevision": "70b87727949b671137857e5f12f0e04ab4926c48",
       "scope": {
         "zh": "整篇长文从零编写：醉汉走路与平方根距离、方差相加与 √t 定律、布朗运动与扩散（爱因斯坦、佩兰、巴舍利耶）、几何布朗运动与年化波动率、真实指数的肥尾与波动率聚集、赌徒破产与首次到达、期权与 AI 扩散模型、2026 年 11 月的前沿",
         "en": "Whole essay written from scratch: the drunkard's walk and square-root distance, variances adding and the √t law, Brownian motion and diffusion (Einstein, Perrin, Bachelier), geometric Brownian motion and annualised volatility, fat tails and volatility clustering in a real index, gambler's ruin and first passage, options and AI diffusion models, the frontier in November 2026"
@@ -3633,8 +3633,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-colour-is-20261202",
       "kind": "original",
-      "sourceRevision": "592765af236a5d9ee594546ab7a0945b0dbe4d27",
-      "previousSourceRevision": "71feb1f706c81341e016bd60389bdbad6d9c7f44",
+      "sourceRevision": "992a88368b49e306c46b9ed1e916f2295576d623",
+      "previousSourceRevision": "592765af236a5d9ee594546ab7a0945b0dbe4d27",
       "scope": {
         "zh": "整篇长文从零编写：三种视锥，三个数；把所有颜色画在一张图上；光相加，颜料相减；屏幕、打印机各能显示多少；亮度不是线性的；同一条裙子，两种颜色：大脑在猜光源；颜料和结构色从哪来；前沿在哪（2026 年 12 月）：广色域、色觉缺陷矫正、量子点",
         "en": "Whole essay written from scratch: Three cones, three numbers; Plotting every colour on one chart; Adding light, subtracting paint; Screens and printers: how much they can show; Brightness is not linear; The same dress, two colours: the brain is guessing the light; Where pigment and structural colour come from; Where the frontier is (December 2026): wide gamuts, correcting colour blindness, quantum dots"
@@ -4004,7 +4004,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-the-industrial-revolution-started-in-britain-20261210",
       "kind": "original",
-      "sourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06",
+      "sourceRevision": "5f646d562cfdb3312edde99b071182df75bcfc51",
       "scope": {
         "zh": "整篇长文从零编写：工业革命为什么先在英国发生",
         "en": "Whole essay written from scratch: Why the Industrial Revolution Began in Britain"
@@ -4013,7 +4013,7 @@
       "path": "history/economy/why-the-industrial-revolution-started-in-britain/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "2da1a2e1736d3261ef66be929f926874166662fa"
+      "previousSourceRevision": "58dc74996194f75f90e9af00e2cc8042a6907a06"
     },
     "how-chinese-characters-work": {
       "developer": "Claude Code",
@@ -4049,7 +4049,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-to-read-a-medical-study-20261210",
       "kind": "original",
-      "sourceRevision": "5b85b93513b4d5457d376da023bae9b1f32f6cf2",
+      "sourceRevision": "01f2d9903d1ffb67e368c892656e44514ca341a6",
       "scope": {
         "zh": "整篇长文从零编写：一条健康新闻该信几分",
         "en": "Whole essay written from scratch: How to Read a Medical Study"
@@ -4058,7 +4058,7 @@
       "path": "health/evidence/how-to-read-a-medical-study/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "36660f2a956f876b387dbf51406171f8d812e9e1"
+      "previousSourceRevision": "5b85b93513b4d5457d376da023bae9b1f32f6cf2"
     },
     "how-we-see-inside-the-body": {
       "developer": "Claude Code",
@@ -4359,8 +4359,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-languages-change-20261223",
       "kind": "original",
-      "sourceRevision": "0d3360ea55f00668f52f066560f48b58854d7f41",
-      "previousSourceRevision": "742dc7b574a10d0bbb4be1c208e3359abc13a82b",
+      "sourceRevision": "70b85a5a75a5e34b5b13eefccaa927a1b2f10714",
+      "previousSourceRevision": "0d3360ea55f00668f52f066560f48b58854d7f41",
       "scope": {
         "zh": "整篇长文从零编写：唐诗用今天的音为什么不押韵？；发音变化是乱变的吗？；没有录音，怎么知道古人怎么说话？；一个新说法是怎么传开的？；新说法赢了，是因为更好，还是因为运气？；语法词是从哪里来的？；声调是怎么长出来的？；方言和语言的界线在哪里？；能用词汇算出两种语言哪年分家吗？；网络和 AI 会让语言变得更快吗？（2026 年 12 月）；怎样听出两种话之间的对应规律？",
         "en": "Whole essay written from scratch: Why don't old poems rhyme any more?; Is sound change random?; How do we know how people spoke before recordings?; How does a new word or pronunciation spread?; Do new forms win because they are better, or by luck?; Where do grammar words come from?; How do languages get tones?; What is the difference between a language and a dialect?; Can words tell us when two languages split?; Are the internet and AI changing language faster? (December 2026); How can you hear the patterns between two languages?"
@@ -4389,8 +4389,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-brain-divides-its-work-20261223",
       "kind": "original",
-      "sourceRevision": "87e37b0bd0bef3a242af6ebe40057c0c18655bbe",
-      "previousSourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
+      "sourceRevision": "32679aeebdf24498da673e305142e8fdc9926cb8",
+      "previousSourceRevision": "87e37b0bd0bef3a242af6ebe40057c0c18655bbe",
       "scope": {
         "zh": "整篇长文从零编写：大脑各个区域分别管什么？；大脑受伤，为什么会丢掉某一样本事？；怎样才能证明两件事归两处管？；大脑里真的有一张身体地图吗？；大脑地图会改吗？失去一根手指以后；左脑管逻辑，右脑管创意，是真的吗？；切断左右脑的连接，会变成两个人吗？；彩色脑图上的亮点，量的到底是什么？；拿起一杯水，要动用大脑的多少地方？；前沿：连接图谱和脑机接口（2026）；看到“科学家发现大脑某区管某事”，该怎么读？",
         "en": "Whole essay written from scratch: What are the main parts of the brain and their functions?; Why does brain damage take away one particular ability?; How can you prove that two abilities depend on different parts of the brain?; Is there really a map of the body in the brain?; Can the brain rewire itself? What happens after losing a finger; Left brain vs right brain: is the difference real?; What happens if you cut the connection between left and right brain?; How does fMRI work, and what do the coloured spots measure?; How many parts of the brain does it take to pick up a glass of water?; The frontier: connectomes and brain–computer interfaces (2026); “Scientists find the brain area for X”: how should you read that?"
@@ -4434,8 +4434,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-evolution-works-20261223",
       "kind": "original",
-      "sourceRevision": "cef4ebfa80e91e3b0e13cc6ea0e9b6a6960e1a46",
-      "previousSourceRevision": "71d41f9cfde9943a06a8b76649606a0ad7f68a72",
+      "sourceRevision": "01f2d9903d1ffb67e368c892656e44514ca341a6",
+      "previousSourceRevision": "cef4ebfa80e91e3b0e13cc6ea0e9b6a6960e1a46",
       "scope": {
         "zh": "整篇长文从零编写：进化需要什么才会发生？；变异从哪里来？；一点点优势要多少代才能传开？；没有选择，也会进化吗？；一个物种怎么变成两个？；人是猴子变的吗？；眼睛这么复杂，怎么一步步来？；有什么证据证明进化？；关于进化，最常见的五个误解；生物学家还在争什么？；听到“为了……而进化”，怎么改写？",
         "en": "Whole essay written from scratch: What does evolution need in order to happen?; Where do new genetic differences come from?; How long does a small advantage take to spread?; Genetic drift vs natural selection: can evolution happen without selection?; What is speciation? How one species becomes two; Did humans evolve from monkeys?; How could something as complex as the eye evolve?; What is the evidence for evolution?; Five common misconceptions about evolution; What do biologists still disagree about?; How to rewrite “it evolved in order to…”"
@@ -4509,8 +4509,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-arguments-work-20261223",
       "kind": "original",
-      "sourceRevision": "cd80ce25b2783001249d141aa64585fe0fbd2850",
-      "previousSourceRevision": "71d41f9cfde9943a06a8b76649606a0ad7f68a72",
+      "sourceRevision": "3cc790670db9c38e3780b68512fb78ef3a74446c",
+      "previousSourceRevision": "cd80ce25b2783001249d141aa64585fe0fbd2850",
       "scope": {
         "zh": "整篇长文从零编写：什么是论证？前提、结论，和中间那一步；有效、真、可靠，有什么区别？；“如果……那么……”的四种用法，哪两种靠不住？；所有、有些、没有：怎么用三个圆圈检查？；演绎和归纳有什么区别？大多数论证是在加分；常见的逻辑谬误有哪些？什么时候它们不算错？；稻草人谬误是什么？先把对方的话说强；滑坡谬误是什么？什么时候真的会滑下去？；偷换概念和循环论证错在哪里？；机器会检查论证吗？2026 年的前沿；怎样分析一篇文章的论证？拆一份倡议书",
         "en": "Whole essay written from scratch: What is an argument? Premises, a conclusion, and the step between; Valid vs sound: what is the difference?; Which “if … then” arguments are valid?; All, some, none: how do you test a syllogism with a Venn diagram?; Deductive vs inductive: what if an argument only makes things likely?; What are the most common logical fallacies, and when are they not mistakes?; What is a straw man argument, and what is steelmanning?; Slippery slope fallacy: when does the slope really slip?; What is equivocation, and what is wrong with circular reasoning?; Can AI check an argument? The frontier in 2026; How do you analyse an argument in a text? Take a letter apart"
@@ -4524,8 +4524,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-probability-fools-us-20261223",
       "kind": "original",
-      "sourceRevision": "44f1902c2171e2be90711f7d31e8c0b994a98fc6",
-      "previousSourceRevision": "ae4c4ff0f54f1f28099d5a2b868f4d2cf4af3568",
+      "sourceRevision": "3cc790670db9c38e3780b68512fb78ef3a74446c",
+      "previousSourceRevision": "44f1902c2171e2be90711f7d31e8c0b994a98fc6",
       "scope": {
         "zh": "整篇长文从零编写：三门问题：为什么换门更好？；如果主持人不知道车在哪，还该换吗？；为什么那么多人觉得是一半一半？；伯特兰的箱子：看见一枚金币，另一枚也是金的吗？；男孩女孩悖论：两个孩子都是男孩的机会有多大？；生日悖论：为什么只要 23 个人？；真实的生日并不均匀，23 还对吗？；百万分之一的巧合，为什么天天发生？；随机的结果，为什么看起来不随机？；人真的不擅长概率吗？2026 年还在争什么；遇到一道新的概率题，该怎么想？",
         "en": "Whole essay written from scratch: Monty Hall problem explained: why is it better to switch?; What if Monty Hall doesn’t know where the car is?; Why do so many people think it is 50/50?; Bertrand’s box paradox: you see a gold coin. Is the other one gold?; Boy or girl paradox: what is the chance that both children are boys?; Birthday paradox explained: why are 23 people enough?; Real birthdays are not spread evenly. Is it still 23?; Why do one-in-a-million coincidences happen every day?; Why do random results look streaky?; Are people really bad at probability? What is still disputed in 2026; How do you solve a new probability puzzle? Five steps"
@@ -4689,8 +4689,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-farming-began-20261223",
       "kind": "original",
-      "sourceRevision": "71d41f9cfde9943a06a8b76649606a0ad7f68a72",
-      "previousSourceRevision": "742dc7b574a10d0bbb4be1c208e3359abc13a82b",
+      "sourceRevision": "5f646d562cfdb3312edde99b071182df75bcfc51",
+      "previousSourceRevision": "71d41f9cfde9943a06a8b76649606a0ad7f68a72",
       "scope": {
         "zh": "整篇长文从零编写：人类什么时候开始种地，我们又怎么知道？；种地比采集更轻松吗？；是气候变化让人开始种地的吗？；野草是怎么变成庄稼的？；为什么只有少数动植物被驯化？；水稻起源于哪里，农业又在哪些地方独立出现？；农业是不是一个错误：它让人更不健康了吗？；既然不一定更好，为什么不回头？；农业是怎么传开的：人走过去，还是主意传过去？；新石器革命的原因：五种解释，各差哪一块？；还有什么没有答案？",
         "en": "Whole essay written from scratch: When Did Humans Start Farming, and How Do We Know?; Was Farming Easier Than Hunting and Gathering?; Did Climate Change Cause Farming?; How Did Wild Plants Become Crops?; Why Were So Few Plants and Animals Domesticated?; Where Did Farming Begin, and Where Does Rice Come From?; Was Agriculture a Mistake? Did Farming Make People Less Healthy?; Why Didn't People Go Back to Foraging?; How Did Farming Spread: Did Farmers Move, or Ideas?; What Caused the Neolithic Revolution? Five Explanations; What Do We Still Not Know About the Origins of Agriculture?"
@@ -4704,8 +4704,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-believe-wrong-things-20261223",
       "kind": "original",
-      "sourceRevision": "218157208ab22362f864c419a9e1ccd636a2bcfd",
-      "previousSourceRevision": "7554a37f89c3aa2973c66e20a6d95b4144f5c378",
+      "sourceRevision": "3cc790670db9c38e3780b68512fb78ef3a74446c",
+      "previousSourceRevision": "218157208ab22362f864c419a9e1ccd636a2bcfd",
       "scope": {
         "zh": "整篇长文从零编写：确认偏误是什么？先玩一局 2-4-6；四张卡片：为什么想不到去翻那张能推翻的？；面对同一份证据，两边为什么还是谈不拢？；聪明人是不是更会骗自己？；为什么听多了就觉得是真的？；为什么事后总觉得“我早就知道”？；达克效应是什么？原论文里没有那座“愚昧之山”；达克效应是真的吗，还是统计造成的？；纠正错误信息，会适得其反吗？；能不能提前打预防针？AI 又带来了什么？；怎样克服确认偏误？什么办法有用，有多大用？",
         "en": "Whole essay written from scratch: What is confirmation bias? Start with a round of 2-4-6; The Wason card task: why don’t we turn the card that could prove us wrong?; Why do two sides read the same evidence and still disagree?; Are smart people better at fooling themselves?; Why does hearing something often make it feel true?; Hindsight bias: why does it feel as if we knew it all along?; What is the Dunning–Kruger effect? There is no “Mount Stupid” in the paper; Is the Dunning–Kruger effect real, or a statistical artifact?; Does correcting misinformation backfire?; Can prebunking protect us, and which side is AI on?; How to overcome confirmation bias: what works, and by how much?"
@@ -4719,8 +4719,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-science-decides-20261223",
       "kind": "original",
-      "sourceRevision": "cd80ce25b2783001249d141aa64585fe0fbd2850",
-      "previousSourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
+      "sourceRevision": "3cc790670db9c38e3780b68512fb78ef3a74446c",
+      "previousSourceRevision": "cd80ce25b2783001249d141aa64585fe0fbd2850",
       "scope": {
         "zh": "整篇长文从零编写：可证伪性是什么意思？；理论为什么永远不能被证明？；预测错了，理论就该扔掉吗？；为什么冒险的预测说对了更有分量？；简单的理论更可能是对的吗？；什么是范式转移？；科学和伪科学怎么区分？；科学共识算不算证据？；科学家为什么会错很久？；重复危机之后，科学在怎么改？；听到一个新说法，该问哪五个问题？",
         "en": "Whole essay written from scratch: What does falsifiability mean?; Why can a theory never be proved?; If a prediction fails, is the theory wrong?; Why is a risky prediction worth more?; Is a simpler theory more likely to be true?; What is a paradigm shift?; Science vs pseudoscience: where is the line?; Does scientific consensus count as evidence?; Why can scientists be wrong for so long?; What has changed since the replication crisis?; What five questions should you ask about a new claim?"
@@ -4854,8 +4854,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-children-draw-that-way-20261223",
       "kind": "original",
-      "sourceRevision": "5aa96ebe3f9b9e428b14f0bd25cabef54146526d",
-      "previousSourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
+      "sourceRevision": "319dbd151d5dc63e51e3068fa5a9fe8152243cea",
+      "previousSourceRevision": "5aa96ebe3f9b9e428b14f0bd25cabef54146526d",
       "scope": {
         "zh": "整篇长文从零编写：孩子画画分几个阶段，各在几岁？；为什么孩子画人，是一个头长出两条腿？；孩子画的是知道的，还是看到的？；孩子什么时候明白，画是在代表别的东西？；是手跟不上，还是脑子没想好？；文化和教法会改变孩子的画吗？；从画里能看出孩子聪明不聪明吗？；从画里能看出情绪、心理问题或者虐待吗？；哪些说法站住了，哪些还不知道？（截至 2026 年 12 月）；孩子拿画给你看，该怎么说？",
         "en": "Whole essay written from scratch: What are the stages of children's drawing, and at what age?; Why do children draw people as a head with legs?; Do children draw what they know, or what they see?; When does a child understand that a picture stands for something?; Is it the hand that can't keep up, or the head?; How do culture and teaching change children's drawings?; Can a drawing show how clever a child is?; Can a drawing reveal feelings, problems or abuse?; Which claims held up, and what is still unknown? (as of December 2026); What should you say about a child's drawing?"
@@ -4869,8 +4869,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-can-children-wait-20261223",
       "kind": "original",
-      "sourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
-      "previousSourceRevision": "e1c9a89fcfab0f3af801e62821648f86525c4299",
+      "sourceRevision": "319dbd151d5dc63e51e3068fa5a9fe8152243cea",
+      "previousSourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
       "scope": {
         "zh": "整篇长文从零编写：棉花糖实验本来在测什么？；棉花糖实验真的预测了人生吗？；更大的研究发现了什么？；什么时候不等下去才合理？；孩子信不信大人，有多要紧？；孩子几岁才会等？；为什么有的孩子等得久？；自控力能练出来吗？；关于自控力，哪些说法站住了？；研究的前沿在哪？；在家里能做什么？",
         "en": "Whole essay written from scratch: What was the marshmallow test really testing?; Does the marshmallow test predict success in life?; What did the bigger marshmallow study find?; When does it make sense not to wait?; Does a child's trust in the adult matter?; At what age can children wait?; Why can some children wait longer than others?; Can self-control be trained?; Which claims about self-control held up?; Where is the research going?; How can you help a child wait?"
@@ -5004,8 +5004,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-genes-become-traits-20261223",
       "kind": "original",
-      "sourceRevision": "ef39f04f97a99b201d734f5363a99e4eaab13692",
-      "previousSourceRevision": "4f4e0805d7c3a3ff94250ecf1226bc4aebb37279",
+      "sourceRevision": "5f646d562cfdb3312edde99b071182df75bcfc51",
+      "previousSourceRevision": "ef39f04f97a99b201d734f5363a99e4eaab13692",
       "scope": {
         "zh": "整篇长文从零编写：从 DNA 到性状，中间经过什么？；每个细胞的 DNA 都一样，为什么长得不同？；基因是怎么打开和关上的？；眼睛颜色、卷舌头，是一个基因决定的吗？；为什么身高是一条钟形曲线，而不是几个档次？；全基因组关联分析找到了什么，找不到什么？；遗传率 80% 是什么意思？身高有多少由遗传决定？；环境能改变基因吗？表观遗传会传给孩子吗？；基因检测准吗？风险分说明什么？；还有哪些不知道？；“科学家发现了某某基因”，这种新闻怎么读？",
         "en": "Whole essay written from scratch: How do genes determine traits? From DNA to RNA to protein; What is gene expression, and why do cells with the same DNA look different?; How are genes turned on and off?; Is eye colour controlled by one gene? What about tongue rolling?; What is a polygenic trait, and why is height a bell curve?; What is a GWAS, and what can it find?; What does heritability mean, and how much of height is genetic?; Can your environment change your genes? Is epigenetics inherited?; Are genetic tests accurate? What a polygenic risk score means; What do we still not know?; How to read a headline that says “scientists find the gene for…”"
@@ -5212,8 +5212,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-attachment-works-20261223",
       "kind": "original",
-      "sourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
-      "previousSourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
+      "sourceRevision": "4197ad9833822e74ae46b2fad14a4ce9038d66e7",
+      "previousSourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
       "scope": {
         "zh": "整篇长文从零编写：孩子为什么总要黏着大人？；黏人和独立，是反着来的吗？；陌生情境到底测的是什么？；不同国家的孩子，依恋不一样吗？；父母要多敏感，孩子才会安全？；依恋能预测孩子的将来吗？；小时候的依恋，会跟一辈子吗？；没有固定的人照顾，会怎样？；托班、老人带、哭着睡，会伤到依恋吗？；关于依恋，哪些说法站住了？；在家里，这意味着什么？",
         "en": "Whole essay written from scratch: Why do young children cling to their parents?; Are clinginess and independence opposites?; What does the Strange Situation measure?; Is attachment different in different countries?; How sensitive do parents need to be?; Does attachment predict a child's future?; Does early attachment last a lifetime?; What happens when nobody stays?; Do day care, grandparents or sleep training harm attachment?; Which claims about attachment hold up?; What does this mean at home?"
@@ -5563,8 +5563,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-bacteria-beat-antibiotics-20261224",
       "kind": "original",
-      "sourceRevision": "ef39f04f97a99b201d734f5363a99e4eaab13692",
-      "previousSourceRevision": "7388200dc173f9278ce40acce3ccad6ea544895a",
+      "sourceRevision": "01f2d9903d1ffb67e368c892656e44514ca341a6",
+      "previousSourceRevision": "ef39f04f97a99b201d734f5363a99e4eaab13692",
       "scope": {
         "zh": "整篇长文从零编写：细菌是什么，和病毒差在哪？；抗生素打的是细菌的哪几个地方？；耐药是用了药才产生的吗？；细菌靠什么躲过抗生素？；耐药基因怎么在细菌之间传？；为什么用药越多，耐药越多？；抗生素一定要吃完一个疗程吗？；医院、农场和河流，各占多少责任？；为什么新的抗生素这么少？；噬菌体能代替抗生素吗？还有哪些新办法？；拿到一张抗生素处方，该问什么？",
         "en": "Whole essay written from scratch: What is the difference between bacteria and viruses?; What do antibiotics attack in bacteria?; Do antibiotics cause resistance, or was it there before?; How do bacteria resist antibiotics? Four ways; How do resistance genes spread between bacteria?; Why does using antibiotics more lead to more resistance?; Do you have to finish a course of antibiotics?; How do hospitals, farms and rivers spread resistance?; Why are there so few new antibiotics?; Can phages replace antibiotics? What else is being tried?; What should you ask when you are prescribed antibiotics?"
@@ -5683,8 +5683,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-rhythm-moves-us-20261224",
       "kind": "original",
-      "sourceRevision": "852481852b499207633f629933936f04a9f87379",
-      "previousSourceRevision": "5149b3eac87f19fde17e1f4ebb3425e6e15d7a52",
+      "sourceRevision": "4197ad9833822e74ae46b2fad14a4ce9038d66e7",
+      "previousSourceRevision": "852481852b499207633f629933936f04a9f87379",
       "scope": {
         "zh": "整篇长文从零编写：节奏和节拍有什么区别？；多快的拍子最舒服？；拍号是什么意思？3/4 和 6/8 差在哪里？；什么是切分音？；复节奏是怎么算出来的？；摇摆是什么？机器打的鼓为什么听着硬？；你跟拍子能跟多准？；为什么有的音乐让人特别想动？；一起动为什么会亲近？动物也会打拍子吗？；世界各地都是这样数拍子的吗？；还有什么没弄清？怎么给一首歌数拍子？",
         "en": "Whole essay written from scratch: What is the difference between rhythm and beat?; What tempo feels most natural?; What does a time signature mean, and how do 3/4 and 6/8 differ?; What is syncopation?; How does a polyrhythm work?; What is swing, and why can drum machines sound stiff?; How accurately can you tap to a beat?; Why does some music make you want to move so much?; Why does moving together bring people closer, and can animals keep a beat?; Does everyone in the world count beats this way?; What is still unknown, and how do you count a song?"
@@ -5713,8 +5713,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-a-camera-makes-a-picture-20261224",
       "kind": "original",
-      "sourceRevision": "2d1b42bd0c746879f8753fbab9abfe140f4210d2",
-      "previousSourceRevision": "cf7d70e3672dead9e2754dc549663eee2ca9977a",
+      "sourceRevision": "992a88368b49e306c46b9ed1e916f2295576d623",
+      "previousSourceRevision": "2d1b42bd0c746879f8753fbab9abfe140f4210d2",
       "scope": {
         "zh": "整篇长文从零编写：一个小孔为什么能成像？；镜头比小孔多做了什么？光圈值又是什么意思？；景深是什么？光圈怎么让背景变糊？；快门速度怎么冻住动作，又怎么拍出拖影？；照片为什么有噪点？像素越多越好吗？；ISO 是什么？它真的让传感器更敏感吗？；曝光三要素怎么配合？光圈、快门、ISO 一起动；相机怎么看见颜色？白平衡在平衡什么？；手机没有大镜头，靠什么拍夜景和虚化？；算出来的照片还算照片吗？（截至 2026 年 12 月）；拍照时先动哪个旋钮？五种场面",
         "en": "Whole essay written from scratch: Why does a small hole make an image?; What does a lens add, and what is an f-number?; What is depth of field, and why does a wide aperture blur the background?; How does shutter speed freeze or smear motion?; Why are photos noisy, and are more megapixels better?; What is ISO, and does it make the sensor more sensitive?; How do aperture, shutter speed and ISO work together?; How does a camera see colour, and what does white balance do?; How do phones manage night shots and blurred backgrounds without a big lens?; Is a computed photo still a photo? (as of December 2026); Which setting should you change first? Five situations"
@@ -5773,8 +5773,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-film-editing-works-20261224",
       "kind": "original",
-      "sourceRevision": "e2608bddab686f42b1ebc08ec812ec260c6b6c98",
-      "previousSourceRevision": "0902d36cc2c1687655c00770068341ba55a0cf9b",
+      "sourceRevision": "e5a91a0a310c13df2f752969b04f4f58b7535e0a",
+      "previousSourceRevision": "e2608bddab686f42b1ebc08ec812ec260c6b6c98",
       "scope": {
         "zh": "整篇长文从零编写：静止的画为什么会动？；放电影的灯一亮一灭，为什么不觉得闪？；剪辑有哪几种？；180 度轴线是什么？越了轴会怎样？；为什么要在动作中间剪？；看电影时，大家的眼睛在看哪？；专门去数，还会漏掉多少剪辑？；蒙太奇是什么？库里肖夫效应是真的吗？；一百年来，镜头真的越来越短吗？；前沿：短视频和头戴设备改变了什么？；怎样看懂一场戏的剪辑？",
         "en": "Whole essay written from scratch: How do still pictures seem to move?; Why doesn't a film flicker?; What are the main types of cuts?; What is the 180-degree rule, and what happens if you break it?; What is a match on action, and why cut in the middle of a movement?; Where do people look when they watch a film?; How many cuts do you miss, even when you are counting?; What is montage, and is the Kuleshov effect real?; Have shots really been getting shorter for a hundred years?; What are short videos and headsets changing?; How do you analyse the editing of a scene?"
@@ -5968,7 +5968,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-eye-vision-20261224",
       "kind": "original",
-      "sourceRevision": "030b4615ded625bd3155a5b64ebc7c65d36af17e",
+      "sourceRevision": "32679aeebdf24498da673e305142e8fdc9926cb8",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；近视、远视、老花对照表、瞳孔大小（原版主题，新图与新模型）、度数算例与验光单、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of myopia, hyperopia and presbyopia, pupil size (a subject of the earlier lesson, with a new figure and model), the prescription examples and the questions are new, by claude-opus-5-6"
@@ -5977,7 +5977,7 @@
       "path": "physics/optics/eye-vision/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
-      "previousSourceRevision": "ee4fcde5e897abcc352d3884a7de8739d9d6372d"
+      "previousSourceRevision": "030b4615ded625bd3155a5b64ebc7c65d36af17e"
     },
     "activation-energy": {
       "developer": "Claude Code",
@@ -6041,8 +6041,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-poems-keep-time-20261224",
       "kind": "original",
-      "sourceRevision": "5149b3eac87f19fde17e1f4ebb3425e6e15d7a52",
-      "previousSourceRevision": "11cd0a18967c502b6b833a4fd75caa3976885378",
+      "sourceRevision": "e5a91a0a310c13df2f752969b04f4f58b7535e0a",
+      "previousSourceRevision": "5149b3eac87f19fde17e1f4ebb3425e6e15d7a52",
       "scope": {
         "zh": "整篇长文从零编写：遮住意思，怎么听出一行是诗？；平仄怎么分，英文诗又在数什么？；什么是五步抑扬格？；四种句式怎么拼成一首律诗？；“一三五不论”对不对？；唐诗用普通话念，平仄为什么对不上？；好诗人为什么故意破格？；随便一句话，碰巧合格律的机会有多大？；念出声的时候，拍子真的一样长吗？；机器会写格律诗吗？（2026 年 12 月）；怎样自己量一首诗？",
         "en": "Whole essay written from scratch: How can you hear that a line is verse without its meaning?; What does English verse count, and what does Chinese verse count?; What is iambic pentameter?; How do four line types make a Chinese regulated poem?; Which syllables are really free?; Why do Tang poems sound wrong in Mandarin?; Why do good poets break the metre?; How often does ordinary speech fall into metre by accident?; Is the beat really even when a poem is read aloud?; Can AI write poetry in metre? (December 2026); How do you scan a poem for meter?"
@@ -6206,8 +6206,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-cells-divide-20261224",
       "kind": "original",
-      "sourceRevision": "4f4e0805d7c3a3ff94250ecf1226bc4aebb37279",
-      "previousSourceRevision": "958c4ca7a550c771b28464f047188a0595f6bf63",
+      "sourceRevision": "01f2d9903d1ffb67e368c892656e44514ca341a6",
+      "previousSourceRevision": "4f4e0805d7c3a3ff94250ecf1226bc4aebb37279",
       "scope": {
         "zh": "整篇长文从零编写：细胞为什么要分裂，而不是一直长大？；细胞周期分为哪几个时期？为什么要先复制？；染色体怎样平均分到两个细胞？；纺锤丝怎么找到每一条染色体？；还差一条没挂上，细胞怎么知道要等？；有丝分裂的几个时期，各有什么特点？；细胞质怎么分开？动物、植物和细菌有什么不同？；谁说“可以开始了”？；减数分裂为什么会分错？和妈妈的年龄有什么关系？；身体每天换掉几千亿个细胞，为什么没有越长越大？；前沿在哪里？怎么在显微镜下认出各个时期？",
         "en": "Whole essay written from scratch: Why do cells divide instead of growing larger?; What are the phases of the cell cycle, and why copy first?; How are chromosomes shared equally between two cells?; How does the spindle find every chromosome?; How does a cell know to wait for the last chromosome?; What are the stages of mitosis in order?; How do animal, plant and bacterial cells split in two?; Who tells a cell to start dividing?; Why does meiosis go wrong, and why does the mother's age matter?; Why don't we grow, if hundreds of billions of cells are replaced a day?; What is still unknown, and how do you spot each stage under a microscope?"
@@ -6326,8 +6326,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-many-languages-are-there-20261224",
       "kind": "original",
-      "sourceRevision": "4f907c3901c4648c13c4aa48d70a09515db9c15f",
-      "previousSourceRevision": "742dc7b574a10d0bbb4be1c208e3359abc13a82b",
+      "sourceRevision": "70b85a5a75a5e34b5b13eefccaa927a1b2f10714",
+      "previousSourceRevision": "4f907c3901c4648c13c4aa48d70a09515db9c15f",
       "scope": {
         "zh": "整篇长文从零编写：世界上一共有多少种语言？；为什么两本权威目录的数字不一样？；语言和方言怎么分？；为什么一个岛上能有几百种语言？；语言是怎么越分越多的？；一半的人只说几种语言？；世界上最古老的语言是哪一种？；语言消失得有多快？；还有多少语言没有被数到？；记录和复兴走到哪一步了？（2026 年 12 月）；看到“有多少种语言”，先问什么？",
         "en": "Whole essay written from scratch: How many languages are there in the world?; Why do the two main catalogues give different numbers?; What is the difference between a language and a dialect?; Why are there so many languages, and so many in one place?; How does one language become many?; Do half the world's people speak only a few languages?; What is the oldest language in the world?; How fast are languages disappearing?; How many languages have never been counted?; Can AI and revival projects keep languages in use? (December 2026); What should you ask when someone says how many languages there are?"
@@ -6341,8 +6341,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-bicycles-stay-upright-20261224",
       "kind": "original",
-      "sourceRevision": "1254b7e5b002634ca53cfce3517d593290b99612",
-      "previousSourceRevision": "7111c131c95fa971ed21c0a69c5c07188f5a05d9",
+      "sourceRevision": "91c523694265d55fe97c69fe9e4331d693271e34",
+      "previousSourceRevision": "1254b7e5b002634ca53cfce3517d593290b99612",
       "scope": {
         "zh": "整篇长文从零编写：没人骑的自行车为什么也能自己走一段？；自行车不倒，是陀螺效应吗？；自行车的前叉为什么是斜的？；往右拐，为什么要先往左一点？；骑多快才稳？；骑车的人在做什么？；自行车变速是怎么省力的？；骑车时，力气都花在哪里了？；刹前轮会翻过去吗？；前沿：还没解决的问题（2026 年 12 月）；学骑车时，这些知识有用吗？",
         "en": "Whole essay written from scratch: Why can a bicycle with no rider keep going?; Do bikes stay up because of the gyroscopic effect?; Why is a bicycle’s front fork tilted?; What is countersteering, and why steer left to turn right?; How fast does a bicycle have to go to stay upright?; How do people balance on a bicycle?; How do bike gears work?; Where does your energy go when cycling?; Will the front brake flip you over?; What is still unknown about bicycles? (December 2026); Does knowing this help you learn to ride?"
@@ -6371,8 +6371,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-do-animals-have-language-20261224",
       "kind": "original",
-      "sourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2",
-      "previousSourceRevision": "4f907c3901c4648c13c4aa48d70a09515db9c15f",
+      "sourceRevision": "70b85a5a75a5e34b5b13eefccaa927a1b2f10714",
+      "previousSourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2",
       "scope": {
         "zh": "整篇长文从零编写：动物有语言吗？先看怎么定义；蜜蜂是怎么说出花在哪里的？；同伴真的看懂蜜蜂的舞蹈了吗？；猴子的叫声是词吗？；鸟会造句吗？；鲸怎么隔着大海交流？；海豚和大象会叫名字吗？；教猿猴手语，教出了什么？；人类的语言有什么特点？；AI 能翻译动物的语言吗？（2026 年 12 月）；看到“科学家破译了动物语言”，先问什么？",
         "en": "Whole essay written from scratch: Do animals have language? It depends what you mean; How do bees communicate the location of food?; Do other bees understand the waggle dance?; Are monkey alarm calls words?; Can birds make sentences?; How do whales communicate over long distances?; Do dolphins and elephants call each other by name?; What did teaching sign language to apes show?; What makes human language different?; Can AI translate animal language? (December 2026); \"Scientists decode animal language\": what should you ask first?"
@@ -6491,8 +6491,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-machine-translation-works-20261224",
       "kind": "original",
-      "sourceRevision": "4f907c3901c4648c13c4aa48d70a09515db9c15f",
-      "previousSourceRevision": "16ad876e782d13c66dfc5f7731f193b73e5fdfe0",
+      "sourceRevision": "70b85a5a75a5e34b5b13eefccaa927a1b2f10714",
+      "previousSourceRevision": "4f907c3901c4648c13c4aa48d70a09515db9c15f",
       "scope": {
         "zh": "整篇长文从零编写：为什么不能一个词一个词地换？；机器翻译走过哪三个阶段？；只看成对的句子，机器怎么猜出词的意思？；词都对了，顺序怎么排？；神经网络翻译换了什么做法？；译文好不好，机器怎么打分？；原文没说是“他”还是“她”，译文怎么办？；为什么有的语言翻得好，有的很差？；整篇文章为什么比单句难？；机器翻译现在有多准，会取代人工翻译吗？（2026 年 12 月）；看不懂的译文，怎么检查？",
         "en": "Whole essay written from scratch: Why can't a computer translate word for word?; How did Google Translate work before AI? Three stages of machine translation; How can a machine learn what words mean from pairs of sentences?; The words are right. What order do they go in?; What does neural machine translation do differently?; What is a BLEU score, and what does it miss?; Why does machine translation get \"he\" and \"she\" wrong?; Why is machine translation worse for some languages?; Why is a whole document harder than a sentence?; How accurate is machine translation in 2026? Will it replace human translators?; How do you check a translation you can't read?"
@@ -6671,8 +6671,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-cannot-remember-being-babies-20261224",
       "kind": "original",
-      "sourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
-      "previousSourceRevision": "7e0fb11f6e49a862e214c0efc64b771b2cb3fc0e",
+      "sourceRevision": "4197ad9833822e74ae46b2fad14a4ce9038d66e7",
+      "previousSourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
       "scope": {
         "zh": "整篇长文从零编写：人最早的记忆是几岁？；婴儿有记忆吗？；小孩记得去年的事吗？；三岁以前的记忆是什么时候丢的？；小时候，大脑里的海马体在做什么？；不会说话的时候，能存下一件事吗？；为什么有些文化里的人记得更早？；你的最早记忆，是真的记得还是听来的？；早年的记忆是没了，还是找不到了？；截至 2026 年 12 月，科学家还在争什么？；怎样帮孩子留住今天？",
         "en": "Whole essay written from scratch: How old are our earliest memories?; Do babies have memories?; Can small children remember last year?; At what age do we lose our baby memories?; What is the hippocampus doing in early childhood?; Can you remember something from before you could talk?; Why do people in some cultures remember earlier?; Do you really remember it, or were you told?; Are baby memories gone, or just out of reach?; What do scientists still disagree about? (December 2026); How can you help a child hold on to today?"
@@ -6701,8 +6701,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-does-birth-order-shape-personality-20261224",
       "kind": "original",
-      "sourceRevision": "218157208ab22362f864c419a9e1ccd636a2bcfd",
-      "previousSourceRevision": "9ceb414f0829ad51e6a838a9ee9faccc54c5f215",
+      "sourceRevision": "319dbd151d5dc63e51e3068fa5a9fe8152243cea",
+      "previousSourceRevision": "218157208ab22362f864c419a9e1ccd636a2bcfd",
       "scope": {
         "zh": "整篇长文从零编写：出生顺序的说法是从哪来的？；为什么在自己家里看着特别准？；老大总是比老二大，这会骗到我们吗？；为什么不能拿别人家的老大比？；几万人的研究发现了什么？；智力上的小差别有多小？；差别是生出来的，还是排位带来的？；独生子女真的不一样吗？；为什么这个说法怎么也打不死？；截至 2026 年 12 月，还有什么在争？；听到“老大就是这样”，可以怎么想？",
         "en": "Whole essay written from scratch: Where does birth order theory come from?; Why do birth order stereotypes seem so accurate?; Are firstborns more responsible, or just older?; Why can't you compare firstborns from different families?; What do the big birth order studies show?; Does birth order affect intelligence?; Is it being born first, or being raised first?; Are only children really different?; Why won't the birth order myth die?; What is still debated about birth order in December 2026?; What should you make of “typical firstborn”?"
@@ -6731,8 +6731,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-children-learn-to-count-20261224",
       "kind": "original",
-      "sourceRevision": "80cff63999d3074ca7a5378d44faa18dc06849ff",
-      "previousSourceRevision": "5aa96ebe3f9b9e428b14f0bd25cabef54146526d",
+      "sourceRevision": "91c523694265d55fe97c69fe9e4331d693271e34",
+      "previousSourceRevision": "80cff63999d3074ca7a5378d44faa18dc06849ff",
       "scope": {
         "zh": "整篇长文从零编写：会背“一二三”算会数数吗？；为什么三个以内一眼就看得出来？；婴儿分得清多和少吗？；“给我三个”为什么这么难？；孩子怎样突然明白“最后一个数就是总数”？；中文的数词更好学吗？；数手指在帮什么忙？；从数数到加法，中间多了什么？；没有数词的语言里，人怎么数？；截至 2026 年 12 月，还有什么没弄清？；怎么教孩子数数？在家里可以玩什么？",
         "en": "Whole essay written from scratch: Is reciting numbers the same as counting?; Why can we see three things without counting?; Can babies tell more from less?; Why is \"give me three\" so hard?; How do children learn that the last number is the total?; Are Chinese number words easier to learn?; Does counting on fingers help?; How do children get from counting to adding?; How do people count in languages without number words?; What is still unknown about how children learn to count? (as of December 2026); How do you teach a child to count? Games to play at home"
@@ -6821,8 +6821,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-jpeg-shrinks-a-photo-20261224",
       "kind": "original",
-      "sourceRevision": "592765af236a5d9ee594546ab7a0945b0dbe4d27",
-      "previousSourceRevision": "34c30f1d62a65c24c9bd80041076b3fabea2c9b8",
+      "sourceRevision": "992a88368b49e306c46b9ed1e916f2295576d623",
+      "previousSourceRevision": "592765af236a5d9ee594546ab7a0945b0dbe4d27",
       "scope": {
         "zh": "整篇长文从零编写：一张照片原本有多大？；为什么要先切成小方块？；一个方块怎么变成 64 种花纹？；到底扔掉了什么？；为什么颜色可以比明暗更粗？；剩下的一串零怎么收起来？；为什么文字边上会有“蚊子”？；图片为什么越传越模糊？；JPG 和 PNG 有什么区别，该用哪个？；截至 2026 年 12 月，新格式好在哪里？；发照片前可以做哪一步？",
         "en": "Whole essay written from scratch: How big is a photo before compression?; Why does JPEG cut a picture into 8×8 blocks?; How does a block turn into 64 patterns?; What does JPEG actually throw away?; Why can colour be coarser than brightness?; How are all those zeros packed up?; Why does text get fuzzy specks around it?; Why do photos lose quality when they are sent on?; JPEG vs PNG: which should you use?; What do WebP, AVIF, HEIC and JPEG XL do better? (December 2026); How do you send a photo without losing quality?"
@@ -6866,8 +6866,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-braille-works-20261224",
       "kind": "original",
-      "sourceRevision": "87e37b0bd0bef3a242af6ebe40057c0c18655bbe",
-      "previousSourceRevision": "1f35d0621a2efad32e70e8e4fe933b11cf83f3f0",
+      "sourceRevision": "70b85a5a75a5e34b5b13eefccaa927a1b2f10714",
+      "previousSourceRevision": "87e37b0bd0bef3a242af6ebe40057c0c18655bbe",
       "scope": {
         "zh": "整篇长文从零编写：盲文是谁发明的？为什么是六个点？；六个点能组成多少种图形？；盲文字母表有什么规律？；盲文怎么写数字和大写？；盲文的点有多大？可以放大吗？；盲文书为什么那么厚？；英文盲文的缩写怎么省地方？；中文没有字母，盲文怎么写？；盲文是全世界通用的吗？；截至 2026 年 12 月，屏幕和语音会代替盲文吗？；电梯按钮上的盲文写了什么？",
         "en": "Whole essay written from scratch: Who invented braille, and why six dots?; How many patterns can six dots make?; What is the pattern in the braille alphabet?; How does braille write numbers and capital letters?; How big are braille dots, and can they be enlarged?; Why are braille books so thick?; What is contracted braille?; How does Chinese braille work without an alphabet?; Is braille the same in every language?; Will screens and speech replace braille? As of December 2026; What does the braille on a lift button say?"
@@ -7059,8 +7059,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-is-common-knowledge-20261225",
       "kind": "original",
-      "sourceRevision": "9e7f4abc9b1bc8887b9e1684bf4d24d7551391dc",
-      "previousSourceRevision": "217a87267f149c71928b7ee2535c0755070810cf",
+      "sourceRevision": "319dbd151d5dc63e51e3068fa5a9fe8152243cea",
+      "previousSourceRevision": "9e7f4abc9b1bc8887b9e1684bf4d24d7551391dc",
       "scope": {
         "zh": "整篇长文从零编写：蓝眼睛谜题说的是什么？；只有一个、两个、三个蓝眼睛时会怎样？；大家本来就知道，那句话多说了什么？；公共知识和共有知识差在哪？；发一封确认邮件，够不够？；为什么当众说和私下说效果不同？；两个理性的人能一直各持己见吗？；真人能想到第几层？；皇帝的新衣、广告和开会；截至 2026 年 12 月还不清楚的；什么时候该当众说，什么时候不该？",
         "en": "Whole essay written from scratch: What is the blue eyes puzzle?; What happens with one, two or three blue-eyed people?; What did the Guru tell them that they didn’t know?; What is the difference between common and mutual knowledge?; Is a confirmation email enough?; Why does saying it in public work differently?; Can two rational people agree to disagree?; How many layers can real people think through?; The emperor’s new clothes, and your next meeting; What is still unclear, as of December 2026?; When should you say it in public, and when not?"
@@ -7104,7 +7104,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-newborns-can-see-20261225",
       "kind": "original",
-      "sourceRevision": "d4d86ecedf2bae4500b80cc4fd5ed3d8a74681ca",
+      "sourceRevision": "32679aeebdf24498da673e305142e8fdc9926cb8",
       "previousSourceRevision": "d4d86ecedf2bae4500b80cc4fd5ed3d8a74681ca",
       "scope": {
         "zh": "整篇长文从零编写：没法问他，怎么知道他看见了什么？；新生儿看得有多清楚？；为什么先看见边界和大块明暗？；婴儿看得见颜色吗？；刚出生就认得脸吗？；新生儿会模仿大人的表情吗？；模糊是眼睛的问题，还是大脑的问题？；黑白卡片有用吗？；视力要长到什么时候？；截至 2026 年 12 月，还有什么不清楚？；怎样看懂一张“宝宝眼中的世界”图片？",
@@ -7119,7 +7119,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-babies-love-peekaboo-20261225",
       "kind": "original",
-      "sourceRevision": "37fd32d290e72334442c1e5bfbb9ca88e54d2795",
+      "sourceRevision": "4197ad9833822e74ae46b2fad14a4ce9038d66e7",
       "previousSourceRevision": "37fd32d290e72334442c1e5bfbb9ca88e54d2795",
       "scope": {
         "zh": "整篇长文从零编写：躲猫猫好笑在哪里？；藏起来就等于没了吗？；为什么会到老地方去找？；看得久，说明什么？；三个多月就懂了吗？；也许只是没看够？；手跟不上眼睛？；意外为什么让人想学？；全世界都玩躲猫猫吗？；截至 2026 年 12 月，还在争什么？；玩的时候可以看什么？",
@@ -7134,7 +7134,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-babies-learn-to-walk-20261225",
       "kind": "original",
-      "sourceRevision": "dee396bc4426e6f31ff8d965c7e7a2d6c8b38490",
+      "sourceRevision": "91c523694265d55fe97c69fe9e4331d693271e34",
       "previousSourceRevision": "dee396bc4426e6f31ff8d965c7e7a2d6c8b38490",
       "scope": {
         "zh": "整篇长文从零编写：宝宝一天要练多少步？；摔跤是失败，还是练习的一部分？；会爬了，为什么还要站起来走？；学会走了，就什么路面都会走吗？；身体一直在长，平衡怎么办？；为什么新生儿就会“踏步”，后来又不会了？；抱着、按摩、绑在摇篮里，会影响走路吗？；宝宝多大会走？怎样才算会走？；看不见的孩子怎么学走路？；截至 2026 年 12 月，还有什么不清楚？；在家里可以看出什么？",
@@ -7149,7 +7149,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-children-read-minds-20261225",
       "kind": "original",
-      "sourceRevision": "b0d9473207b6546830f96171a8dfeab04bc271c3",
+      "sourceRevision": "319dbd151d5dc63e51e3068fa5a9fe8152243cea",
       "previousSourceRevision": "b0d9473207b6546830f96171a8dfeab04bc271c3",
       "scope": {
         "zh": "整篇长文从零编写：巧克力在哪儿？错误信念测验问的是什么；多大的孩子能答对？一百多项研究的一条曲线；心理理论分哪几级？中国孩子和西方孩子的顺序一样吗；婴儿是不是早就懂了？；孩子怎样改掉一个错的想法？；小孩为什么撒谎？偷看了却说没看；会撒谎，说明孩子聪明吗？；懂得别人的想法，就会更公平吗？；聊天、语言和兄弟姐妹有帮助吗？；哪些说法站住了，还在争什么？（截至 2026 年 12 月）；下次听到“孩子会读心了”，可以问什么？",
@@ -7164,7 +7164,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-people-are-taller-than-before-20261225",
       "kind": "original",
-      "sourceRevision": "39ecd1586c7a8883f4c6f738dc686b47a2c17682",
+      "sourceRevision": "5f646d562cfdb3312edde99b071182df75bcfc51",
       "previousSourceRevision": "39ecd1586c7a8883f4c6f738dc686b47a2c17682",
       "scope": {
         "zh": "整篇长文从零编写：一百年里，人长高了多少？；身高不是遗传的吗？；为什么一个人矮说明不了什么，一群人矮却能说明问题？；是吃得好，还是病得少？；荷兰人为什么那么高？；古人到底有多高？“八尺”是多高？；没有尺子，怎么知道古人的身高？；为什么有的地方后来又变矮了？；人会一直长高吗？；截至 2026 年 12 月，还在争什么？；看到“某国人最高”的排名，先查哪三件事？",
@@ -7179,7 +7179,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-is-sign-language-universal-20261225",
       "kind": "original",
-      "sourceRevision": "7a211202335a2cde1925fe209854227dcaad87e2",
+      "sourceRevision": "70b85a5a75a5e34b5b13eefccaa927a1b2f10714",
       "previousSourceRevision": "7a211202335a2cde1925fe209854227dcaad87e2",
       "scope": {
         "zh": "整篇长文从零编写：手语是世界通用的吗？一共有多少种？；手语是把口语比画出来吗？；手语词既然像它的意思，为什么还是猜不到？；那么手语到底是不是图画？；一个手语词由哪几部分组成？；为什么美国手语更像法国的，不像英国的？；手语怎样说清“谁对谁做了什么”？；没有人教，手语会自己出现吗？；学校当年为什么不让打手语？；能不能统一成一种？国际手语和中国手语；截至 2026 年 12 月，机器能翻译手语吗？；遇到聋人，怎样开始交流？",
@@ -7194,7 +7194,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-cancer-starts-20261224",
       "kind": "original",
-      "sourceRevision": "ab972e482dd62d9d83f6916438781e7a6b3c243d",
+      "sourceRevision": "01f2d9903d1ffb67e368c892656e44514ca341a6",
       "previousSourceRevision": "ab972e482dd62d9d83f6916438781e7a6b3c243d",
       "scope": {
         "zh": "整篇长文从零编写：癌症到底是什么？；油门和刹车：为什么要坏两次？；为什么年纪越大越常见？；正常的组织里，早就有突变的克隆；从一个细胞到摸得到，要多久？；运气、遗传、环境各占多少？；哪些原因是确定的？“致癌物”是什么意思；癌为什么会转移？；筛查：好处和坏处都要用绝对数；治疗在做什么，为什么会复发？；症状能说明什么？哪些是定论，哪些还早",
@@ -7209,7 +7209,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-green-screen-works-20261225",
       "kind": "original",
-      "sourceRevision": "25d98db3b694d0a530b553dcf9141a2e2e7e69cb",
+      "sourceRevision": "992a88368b49e306c46b9ed1e916f2295576d623",
       "previousSourceRevision": "25d98db3b694d0a530b553dcf9141a2e2e7e69cb",
       "scope": {
         "zh": "整篇长文从零编写：天气预报员身后是什么？；一个像素里，怎么会有两样东西？；为什么是绿色？什么时候用蓝色？；头发、玻璃和影子，为什么最难抠？；脸上怎么会沾上绿光？；为什么压缩过的视频抠不干净？；没有电脑的时候，电影怎么换背景？；多拍一份，是不是就不用猜了？；LED 大屏会取代绿幕吗？；抠像走到了哪一步？（2026 年 12 月）；自己拍的时候，先改哪三件事？",
@@ -7224,7 +7224,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-makes-a-story-suspenseful-20261225",
       "kind": "original",
-      "sourceRevision": "c2cfe064e3218f72a4c0d6fde23348ddf03c4bb7",
+      "sourceRevision": "e5a91a0a310c13df2f752969b04f4f58b7535e0a",
       "previousSourceRevision": "c2cfe064e3218f72a4c0d6fde23348ddf03c4bb7",
       "scope": {
         "zh": "整篇长文从零编写：悬念和惊讶有什么区别？；“还不知道”能写成一个数吗？；知道结局了，为什么还会紧张？；胜负五五开时最有悬念吗？；反转该放在哪儿？；剧透会毁掉故事吗？；定时炸弹：该告诉观众，还是瞒着？；为什么每回都断在最要紧的地方？；比赛为什么好看？；截至 2026 年 12 月，还有什么不清楚？；自己写一段，怎么检查有没有悬念？",
@@ -7239,7 +7239,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-is-the-raven-paradox-20261225",
       "kind": "original",
-      "sourceRevision": "02a998ca68e0623305610623f420191664cb5766",
+      "sourceRevision": "3cc790670db9c38e3780b68512fb78ef3a74446c",
       "previousSourceRevision": "02a998ca68e0623305610623f420191664cb5766",
       "scope": {
         "zh": "整篇长文从零编写：乌鸦悖论是什么？；三步推理，哪一步可疑？；亨佩尔为什么说这根本不是悖论？；一只黑乌鸦值多少，一个绿苹果又值多少？；同一个苹果，来路不同，还一样吗？；黑乌鸦会不会反过来说明规则是错的？；什么时候查“不黑的东西”反而更聪明？；一只白乌鸦就够了吗？；同样的绿宝石，为什么不预言它明天变蓝？；乌鸦悖论有公认的解答吗？（2026 年 12 月）；下次听到“有证据支持”，先问什么？",
