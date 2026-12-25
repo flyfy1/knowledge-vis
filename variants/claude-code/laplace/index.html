@@ -7,9 +7,9 @@
   <meta name="stage" content="university">
   <meta name="author" content="Claude Code (claude-opus-5-5)">
   <title>拉普拉斯变换 · 给每个频率配一个增长率</title>
-  <link rel="stylesheet" href="style.css?v=7c79f353">
+  <link rel="stylesheet" href="style.css?v=7d948869">
   <script src="model.js?v=d3e4a00c"></script>
-  <script src="i18n.js?v=a3bf9862"></script>
+  <script src="i18n.js?v=6125a7bd"></script>
   <link rel="stylesheet" href="../../../page-provenance.css">
 </head>
 <body>
@@ -34,6 +34,9 @@
   <main>
     <section class="step" id="step0" data-step="0"><div class="step-inner">
       <p class="step-kicker" data-i18n="s0k"></p><h2 data-i18n="s0t"></h2><p class="explain" data-i18n-html="s0e"></p>
+      <p class="explain" data-i18n-html="s0j"></p>
+      <p class="explain" data-i18n-html="s0e2"></p>
+      <p class="explain work" data-i18n-html="s0w"></p>
       <div class="stage twin"><canvas id="c0" height="300" role="img" data-i18n-aria="c0a"></canvas><canvas id="c0b" height="300" role="img" data-i18n-aria="c0b"></canvas></div>
       <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s0lgPt"></span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s0lgTrail"></span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s0lgWave"></span></span><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="s0lgEnv"></span></span></p>
       <div class="controls">
@@ -45,6 +48,18 @@
 
     <section class="step" id="step1" data-step="1"><div class="step-inner">
       <p class="step-kicker" data-i18n="s1k"></p><h2 data-i18n="s1t"></h2><p class="explain" data-i18n-html="s1e"></p>
+      <p class="explain" data-i18n-html="s1m"></p>
+      <p class="explain" data-i18n-html="s1e2"></p>
+      <p class="explain work" data-i18n-html="s1w"></p>
+      <figure class="fig-static"><svg viewBox="0 0 320 186" role="img" aria-labelledby="f1t"><title id="f1t" data-i18n="f1t"></title>
+        <g fill="#67d7f9" fill-opacity=".22" stroke="#67d7f9" stroke-opacity=".6"><rect x="30" y="56.5" width="22.5" height="93.5"/><rect x="52.5" y="93.3" width="22.5" height="56.7"/><rect x="75" y="115.6" width="22.5" height="34.4"/><rect x="97.5" y="129.1" width="22.5" height="20.9"/><rect x="120" y="137.4" width="22.5" height="12.6"/><rect x="142.5" y="142.3" width="22.5" height="7.7"/><rect x="165" y="145.3" width="22.5" height="4.7"/><rect x="187.5" y="147.2" width="22.5" height="2.8"/><rect x="210" y="148.3" width="22.5" height="1.7"/><rect x="232.5" y="149" width="22.5" height="1"/><rect x="255" y="149.4" width="22.5" height="0.6"/><rect x="277.5" y="149.6" width="22.5" height="0.4"/></g>
+        <path d="M30 30L35.6 44.1L41.3 56.5L46.9 67.5L52.5 77.2L58.1 85.8L63.8 93.3L69.4 100L75 105.9L80.6 111L86.3 115.6L91.9 119.7L97.5 123.2L103.1 126.4L108.8 129.1L114.4 131.6L120 133.8L125.6 135.7L131.3 137.4L136.9 138.8L142.5 140.1L148.1 141.3L153.8 142.3L159.4 143.2L165 144L170.6 144.7L176.3 145.3L181.9 145.9L187.5 146.4L193.1 146.8L198.8 147.2L204.4 147.5L210 147.8L215.6 148.1L221.3 148.3L226.9 148.5L232.5 148.7L238.1 148.8L243.8 149L249.4 149.1L255 149.2L260.6 149.3L266.3 149.4L271.9 149.4L277.5 149.5L283.1 149.6L288.8 149.6L294.4 149.7L300 149.7" stroke="#ffb454" stroke-width="2.4" fill="none"/><path d="M30 14V150H308" stroke="#4a5f78" fill="none"/>
+        <g font-size="12" fill="#9aaabd"><text x="24" y="34" text-anchor="end">1</text><text x="24" y="154" text-anchor="end">0</text></g>
+        <g font-size="12" fill="#9aaabd" text-anchor="middle"><text x="75" y="168">1</text><text x="120" y="168">2</text><text x="165" y="168">3</text><text x="210" y="168">4</text><text x="255" y="168">5</text><text x="300" y="168">6 s</text></g>
+        <text x="78" y="72" font-size="14" fill="#ffb454">e<tspan dy="-5" font-size="10">−t</tspan></text></svg>
+        <figcaption data-i18n="f1c"></figcaption></figure>
+      <p class="explain work" data-i18n-html="s1w2"></p>
+      <p class="explain work" data-i18n-html="s1x"></p>
       <div class="stage"><canvas id="c1" height="470" role="img" data-i18n-aria="c1b"></canvas></div>
       <p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s1lgInt"></span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s1lgRun"></span></span><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="s1lgLim"></span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="s1lgOk"></span></span><span class="lg"><span class="sw sw-pink"></span><span data-i18n="s1lgBad"></span></span><span class="lg"><span class="sw sw-band"></span><span data-i18n="s1lgRoc"></span></span></p>
       <div class="controls">
@@ -56,6 +71,9 @@
 
     <section class="step" id="step2" data-step="2"><div class="step-inner">
       <p class="step-kicker" data-i18n="s2k"></p><h2 data-i18n="s2t"></h2><p class="explain" data-i18n-html="s2e"></p>
+      <p class="explain work" data-i18n-html="s2m"></p>
+      <p class="explain" data-i18n-html="s2e2"></p>
+      <p class="explain work" data-i18n-html="s2w"></p>
       <div class="stage"><canvas id="c2" height="480" role="img" data-i18n-aria="c2a"></canvas></div>
       <p class="legend"><span class="lg"><span class="sw sw-map"></span><span data-i18n="s2lgMap"></span></span><span class="lg"><span class="sw sw-x">×</span><span data-i18n="s2lgPole"></span></span><span class="lg"><span class="sw sw-dim"></span><span data-i18n="s2lgRoc"></span></span><span class="lg"><span class="sw sw-white"></span><span data-i18n="s2lgCut"></span></span><span class="lg"><span class="sw sw-dash"></span><span data-i18n="s2lgOut"></span></span></p>
       <div class="controls">
@@ -68,6 +86,9 @@
 
     <section class="step" id="step3" data-step="3"><div class="step-inner">
       <p class="step-kicker" data-i18n="s3k"></p><h2 data-i18n="s3t"></h2><p class="explain" data-i18n-html="s3e"></p>
+      <p class="explain work" data-i18n-html="s3w"></p>
+      <p class="explain" data-i18n-html="s3e2"></p>
+      <p class="explain work" data-i18n-html="s3s"></p>
       <div class="stage twin even"><canvas id="c3" height="300" role="img" data-i18n-aria="c3a"></canvas><canvas id="c3b" height="300" role="img" data-i18n-aria="c3b"></canvas></div>
       <p class="legend"><span class="lg"><span class="sw sw-band"></span><span data-i18n="s3lgRoc"></span></span><span class="lg"><span class="sw sw-x">×</span><span data-i18n="s3lgPole"></span></span><span class="lg"><span class="sw sw-white"></span><span data-i18n="s3lgAxis"></span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s3lgSig"></span></span></p>
       <div class="controls"><label><span data-i18n="aSlider3"></span><output id="a3v"></output><input id="a3" data-step="3" type="range" min="-1.5" max="1.5" step="0.1" value="-0.8"></label></div>
@@ -78,6 +99,7 @@
 
     <section class="step" id="step4" data-step="4"><div class="step-inner">
       <p class="step-kicker" data-i18n="s4k"></p><h2 data-i18n="s4t"></h2><p class="explain" data-i18n-html="s4e"></p>
+      <p class="explain work" data-i18n-html="s4w"></p>
       <div class="stage twin even"><canvas id="c4" height="320" role="img" data-i18n-aria="c4a"></canvas><canvas id="c4b" height="320" role="img" data-i18n-aria="c4b"></canvas></div>
       <p class="legend"><span class="lg"><span class="sw sw-x">×</span><span data-i18n="s4lgPole"></span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="s4lgSt"></span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s4lgMg"></span></span><span class="lg"><span class="sw sw-pink"></span><span data-i18n="s4lgUn"></span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s4lgH"></span></span><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="s4lgEnv"></span></span></p>
       <div class="controls">
@@ -89,6 +111,8 @@
 
     <section class="step" id="step5" data-step="5"><div class="step-inner">
       <p class="step-kicker" data-i18n="s5k"></p><h2 data-i18n="s5t"></h2><p class="explain" data-i18n-html="s5e"></p>
+      <p class="explain work" data-i18n-html="s5w"></p>
+      <p class="explain work" data-i18n-html="s5p"></p>
       <div class="stage twin even"><canvas id="c5" height="320" role="img" data-i18n-aria="c5a"></canvas><canvas id="c5b" height="320" role="img" data-i18n-aria="c5b"></canvas></div>
       <p class="legend"><span class="lg"><span class="sw sw-x">×</span><span data-i18n="s5lgPole"></span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="s5lgD1"></span></span><span class="lg"><span class="sw sw-green"></span><span data-i18n="s5lgD2"></span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="s5lgPt"></span></span><span class="lg"><span class="sw sw-white"></span><span data-i18n="s5lgCurve"></span></span><span class="lg"><span class="sw sw-dot"></span><span data-i18n="s5lgDot"></span></span></p>
       <div class="controls">
@@ -101,7 +125,7 @@
 
     <section class="step" id="step6" data-step="6"><div class="step-inner">
       <p class="step-kicker" data-i18n="s6k"></p><h2 data-i18n="s6t"></h2>
-      <div class="finale"><p data-i18n-html="s6fin"></p><p class="formula" data-i18n="formula"></p><p data-i18n="boundary"></p>
+      <div class="finale"><p data-i18n-html="s6fin"></p><p class="formula" data-i18n="formula"></p><p data-i18n="formulaKey"></p><p data-i18n="boundary"></p>
         <p class="links-title" data-i18n="linksTitle"></p>
         <a class="xlink" href="../../../engineering/control/step-response/#step4" data-i18n="lk1"></a>
         <a class="xlink" href="../../../signal/systems/frequency-response/#step2" data-i18n="lk2"></a>
