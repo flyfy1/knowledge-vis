@@ -51,15 +51,13 @@
           "DCT",
           "离散余弦变换",
           "DCT 变换",
-          "8×8 分块",
           "二维余弦变换"
         ],
         "en": [
           "DCT",
           "discrete cosine transform",
           "8x8 block DCT",
-          "2D DCT",
-          "why JPEG uses 8x8 blocks"
+          "2D DCT"
         ]
       },
       "relatedPages": [

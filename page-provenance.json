@@ -6836,6 +6836,21 @@
       "path": "society/cooperation/why-some-countries-drive-on-the-left/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-jpeg-shrinks-a-photo": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-jpeg-shrinks-a-photo-20261224",
+      "kind": "original",
+      "sourceRevision": "34c30f1d62a65c24c9bd80041076b3fabea2c9b8",
+      "previousSourceRevision": "34c30f1d62a65c24c9bd80041076b3fabea2c9b8",
+      "scope": {
+        "zh": "整篇长文从零编写：一张照片原本有多大？；为什么要先切成小方块？；一个方块怎么变成 64 种花纹？；到底扔掉了什么？；为什么颜色可以比明暗更粗？；剩下的一串零怎么收起来？；为什么文字边上会有“蚊子”？；图片为什么越传越模糊？；JPG 和 PNG 有什么区别，该用哪个？；截至 2026 年 12 月，新格式好在哪里？；发照片前可以做哪一步？",
+        "en": "Whole essay written from scratch: How big is a photo before compression?; Why does JPEG cut a picture into 8×8 blocks?; How does a block turn into 64 patterns?; What does JPEG actually throw away?; Why can colour be coarser than brightness?; How are all those zeros packed up?; Why does text get fuzzy specks around it?; Why do photos lose quality when they are sent on?; JPEG vs PNG: which should you use?; What do WebP, AVIF, HEIC and JPEG XL do better? (December 2026); How do you send a photo without losing quality?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "signal/transforms/how-jpeg-shrinks-a-photo/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

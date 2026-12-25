@@ -503,6 +503,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-so-many-people-share-a-surname",
   "how-children-learn-to-read",
   "why-some-countries-drive-on-the-left",
+  "how-jpeg-shrinks-a-photo",
   "scarcity-moves"
 ];
 
@@ -3888,6 +3889,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "雷达发出一小段无线电波，再听回波：回来得多晚说明多远，音调变了多少说明多快。从雨量雷达、汽车跟车到卫星测地面，六个能动手的模型讲清雷达工作原理和它会错在哪里。", en: "Radar sends a short burst of radio waves and listens. The delay gives distance, the change in pitch gives speed. Weather, car and satellite radar, with 6 labs." },
     tags: [{ zh: "雷达", en: "Radar" }, { zh: "信号处理", en: "Signal Processing" }, { zh: "天气", en: "Weather" }, { zh: "长文", en: "Long-form Essay" }],
     category: "signal", subtopic: "systems", stage: "senior", status: "live", path: "signal/systems/how-radar-works/", created: "2026-12-24"
+  },
+  {
+    slug: "how-jpeg-shrinks-a-photo",
+    title: { zh: "JPG 为什么这么小？图片为什么越传越模糊？", en: "How Does JPEG Compression Work, and Why Do Photos Lose Quality?" },
+    desc: { zh: "一张照片原本有 36 MB，存成 JPG 只剩两三 MB，扔掉的是什么？亲手拆开一个 8×8 的小方块：换成花纹、除一除、四舍五入、收起一串零。再看图片为什么越传越模糊，JPG 和 PNG 有什么区别、该用哪个。", en: "Take one 8×8 block of a photo apart and see what JPEG throws away. Then see why photos lose quality when uploaded again and again, and when PNG is better." },
+    tags: [{ zh: "JPEG", en: "JPEG" }, { zh: "图片压缩", en: "Image Compression" }, { zh: "离散余弦变换", en: "Discrete Cosine Transform" }, { zh: "图片格式", en: "Image Formats" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "signal", subtopic: "transforms", stage: "senior", status: "live", path: "signal/transforms/how-jpeg-shrinks-a-photo/", created: "2026-12-24"
   },
   {
     slug: "why-cities-grow",
