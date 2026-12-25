@@ -1,0 +1,189 @@
+{
+  "slug": "when-is-a-true-belief-knowledge",
+  "path": "philosophy/reasoning/when-is-a-true-belief-knowledge/",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "title": {
+    "zh": "停了的钟也有对的时候：什么才算“知道”",
+    "en": "When Is a True Belief Knowledge? The Gettier Problem Explained"
+  },
+  "desc": {
+    "zh": "葛梯尔问题是什么？你相信一件事，理由充分，它也是真的，这就算“知道”吗？本文用停了的钟、口袋里的十枚硬币和假谷仓讲清楚，每个例子都演得出来，再看六十年来的补法各自卡在哪里，不同地方的人又怎么看。",
+    "en": "The Gettier problem explained simply: a stopped clock, ten coins and fake barns, why each fix meets a new counterexample, and what people around the world say."
+  },
+  "tags": [
+    {
+      "zh": "葛梯尔问题",
+      "en": "Gettier Problem"
+    },
+    {
+      "zh": "知识论",
+      "en": "Theory of Knowledge"
+    },
+    {
+      "zh": "思想实验",
+      "en": "Thought Experiments"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "justified-true-belief",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "得到辩护的真信念：“知道”的三个条件",
+        "en": "Justified true belief: three conditions for knowing"
+      },
+      "desc": {
+        "zh": "事情是真的，你相信它，你有像样的理由。课本里的老答案说，三条齐了就算知道。",
+        "en": "It is true, you believe it, and you have a decent reason. The textbook answer says that together these make knowledge."
+      },
+      "aliases": {
+        "zh": [
+          "JTB",
+          "被证成的真信念",
+          "有理由的真信念"
+        ],
+        "en": [
+          "jtb",
+          "jtb theory of knowledge",
+          "tripartite definition of knowledge"
+        ]
+      },
+      "relatedPages": [
+        "are-we-living-in-a-simulation"
+      ]
+    },
+    {
+      "id": "gettier-case",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "葛梯尔的例子：十枚硬币和巴塞罗那",
+        "en": "Gettier cases: ten coins and Barcelona"
+      },
+      "desc": {
+        "zh": "从有理由的假信念出发，规规矩矩推出一个碰巧为真的结论：三条都齐，却不像知道。",
+        "en": "Careful reasoning from a well-supported false belief to a conclusion true by luck: all three conditions hold, yet it doesn’t look like knowing."
+      },
+      "aliases": {
+        "zh": [
+          "盖梯尔问题",
+          "盖梯尔反例",
+          "葛梯尔反例"
+        ],
+        "en": [
+          "gettier case",
+          "gettier counterexamples",
+          "smith and jones ten coins"
+        ]
+      },
+      "relatedPages": [
+        "how-arguments-work"
+      ]
+    },
+    {
+      "id": "no-false-lemmas",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "不许用假前提",
+        "en": "No false lemmas"
+      },
+      "desc": {
+        "zh": "结论不能靠假的中间步骤得来。挡得住葛梯尔的两个例子，挡不住机器狗。",
+        "en": "The conclusion mustn’t rest on a false step. That stops Gettier’s two cases but not the robot dog."
+      },
+      "aliases": {
+        "zh": [
+          "无假前提条件"
+        ],
+        "en": [
+          "no false lemmas",
+          "no false premises"
+        ]
+      },
+      "relatedPages": [
+        "how-arguments-work"
+      ]
+    },
+    {
+      "id": "fake-barn-luck",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "假谷仓：周围的运气",
+        "en": "Fake barns: luck in the surroundings"
+      },
+      "desc": {
+        "zh": "看见的是真谷仓，周围全是假墙。看得清楚，也没有推理，算不算知道却有争论。",
+        "en": "The barn is real, but everything around it is a front. Seen clearly and without reasoning, and still disputed."
+      },
+      "aliases": {
+        "zh": [
+          "假谷仓",
+          "环境运气"
+        ],
+        "en": [
+          "fake barn case",
+          "barn county",
+          "environmental luck"
+        ]
+      },
+      "relatedPages": [
+        "probability-frequency"
+      ]
+    },
+    {
+      "id": "sensitivity-and-safety",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "敏感性和安全性",
+        "en": "Sensitivity and safety"
+      },
+      "desc": {
+        "zh": "一个问：要是不真，你还信吗？一个问：在差不多的情形里，这样信会不会错？",
+        "en": "One asks whether you’d still believe it if it were false, the other whether believing it could easily have gone wrong."
+      },
+      "aliases": {
+        "zh": [
+          "知识的敏感性条件",
+          "知识的安全性条件"
+        ],
+        "en": [
+          "safety condition epistemology",
+          "sensitivity condition epistemology",
+          "nozick tracking theory"
+        ]
+      },
+      "relatedPages": [
+        "are-we-living-in-a-simulation"
+      ]
+    },
+    {
+      "id": "analysis-of-knowledge-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "前沿：“知道”能不能定义，还在争什么（2026 年 12 月）",
+        "en": "Frontier: can knowing be defined, and what is still disputed (December 2026)"
+      },
+      "desc": {
+        "zh": "赌注、两种运气、孩子的判断、老答案是不是真的老，都还没有定论。",
+        "en": "Stakes, two kinds of luck, what children say, and whether the old answer is really old: all still open."
+      },
+      "aliases": {
+        "zh": [
+          "知识与赌注"
+        ],
+        "en": [
+          "pragmatic encroachment",
+          "stakes and knowledge"
+        ]
+      },
+      "relatedPages": [
+        "what-is-the-trolley-problem"
+      ]
+    }
+  ]
+}

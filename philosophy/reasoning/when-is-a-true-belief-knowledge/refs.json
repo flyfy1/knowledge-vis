@@ -1,0 +1,75 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "when-is-a-true-belief-knowledge",
+ "refs": [
+  {
+   "from": "ch1.p3",
+   "to": "are-we-living-in-a-simulation",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "how-arguments-work",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "what-is-the-trolley-problem",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "what-is-the-trolley-problem",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "bayes-updating",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "how-arguments-work",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "what-is-the-raven-paradox",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "how-science-decides",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "are-we-living-in-a-simulation",
+  "how-arguments-work",
+  "probability-frequency",
+  "what-is-the-trolley-problem"
+ ],
+ "bindings": [
+  "ch2.expect",
+  "ch8.west",
+  "ch8.east",
+  "ch8.south",
+  "ch8.all1",
+  "ch8.all2",
+  "ch8.all3",
+  "ch8.barn",
+  "ch9.sourced",
+  "ch9.own"
+ ]
+}

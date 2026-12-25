@@ -1,0 +1,186 @@
+{
+  "slug": "when-is-a-true-belief-knowledge",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "path": "philosophy/reasoning/when-is-a-true-belief-knowledge/",
+  "tags": [
+    {
+      "zh": "葛梯尔问题",
+      "en": "Gettier Problem"
+    },
+    {
+      "zh": "知识论",
+      "en": "Theory of Knowledge"
+    },
+    {
+      "zh": "思想实验",
+      "en": "Thought Experiments"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261225a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；葛梯尔的论文、罗素的两处例子和各项问卷研究读的是原文，多数哲学家的观点是通过《斯坦福哲学百科全书》了解的，清单见 BRIEF.md，只读到摘要或转述的都有标明；模型由页面代码计算，并另行核对。本页不判断哪种补法对。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Gettier’s paper, Russell’s examples and the main survey studies were read in the original; most philosophers’ views are given as the Stanford Encyclopedia of Philosophy reports them. BRIEF.md lists the sources and says where only an abstract or a second-hand account was read. The models are computed by the page’s own code and checked separately. The page does not say which repair is right. No human expert has reviewed it."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "pct"
+    ],
+    "ch1.name": [
+      "k000",
+      "k001",
+      "k010",
+      "k011",
+      "k100",
+      "k101",
+      "k110",
+      "k111"
+    ],
+    "ch1.say": [
+      "k000",
+      "k001",
+      "k010",
+      "k011",
+      "k100",
+      "k101",
+      "k110",
+      "k111"
+    ],
+    "ch1.v": [
+      "yes",
+      "no"
+    ],
+    "ch1.cv": [
+      "true",
+      "believed",
+      "reason"
+    ],
+    "ch2.v": [
+      "right",
+      "wrong"
+    ],
+    "ch2.say": [
+      "lucky",
+      "wrong",
+      "going"
+    ],
+    "ch5.say": [
+      "none",
+      "one",
+      "field",
+      "county"
+    ],
+    "ch6.desc": [
+      "cup",
+      "mirage",
+      "barn",
+      "rock",
+      "demon",
+      "party"
+    ],
+    "ch6.v": [
+      "yes",
+      "no"
+    ],
+    "ch6.u": [
+      "yes",
+      "no"
+    ],
+    "ch6.say": [
+      "a0",
+      "a1",
+      "b0",
+      "b1",
+      "same",
+      "part"
+    ],
+    "ch9.rule": [
+      "jtb",
+      "lemma",
+      "cause",
+      "rely",
+      "sens",
+      "safe",
+      "skill"
+    ],
+    "ch9.case": [
+      "sight",
+      "clock",
+      "coins",
+      "dog",
+      "barn",
+      "norman",
+      "demon",
+      "party",
+      "visitor"
+    ],
+    "ch9.mark": [
+      "ok",
+      "clash",
+      "open"
+    ],
+    "ch9.line": [
+      "yy",
+      "nn",
+      "yn",
+      "ny",
+      "yd",
+      "nd"
+    ],
+    "ch9.why": [
+      "jtb-clock",
+      "jtb-coins",
+      "jtb-dog",
+      "jtb-barn",
+      "lemma-clock",
+      "lemma-dog",
+      "lemma-barn",
+      "cause-barn",
+      "cause-norman",
+      "cause-demon",
+      "rely-clock",
+      "rely-coins",
+      "rely-dog",
+      "rely-barn",
+      "rely-norman",
+      "rely-demon",
+      "sens-barn",
+      "sens-norman",
+      "sens-demon",
+      "sens-party",
+      "safe-norman",
+      "safe-party",
+      "skill-barn",
+      "skill-norman",
+      "skill-demon",
+      "skill-party",
+      "skill-visitor"
+    ],
+    "ch9.say": [
+      "clean",
+      "mixed"
+    ]
+  }
+}
