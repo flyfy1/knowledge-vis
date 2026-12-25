@@ -114,7 +114,7 @@
   }
 
 
-  .cv.mid { height:230px; } .cv.sq { height:420px; }
+  .cv.mid { height:230px; } .cv.sq { height:420px; } .cv.lens { height:160px; }
   .ctl .seg { flex:1 1 100%; }
   .scale-note { font-size:13px; color:var(--mute); margin:6px 0 0; }
   .fr { list-style:none; padding:0 !important; margin:18px 0 0 !important; }
@@ -128,6 +128,21 @@
   .fom { list-style:none; padding:0 !important; }
   .fom li { border-left:3px solid var(--cyan); padding:4px 0 4px 14px; margin:0 0 14px !important; }
   sub, sup { line-height:0; }
+  /* worked formulas: sub-heading, display formula, symbol list, numbered steps */
+  .sub3 { font:600 clamp(18px,2.4vw,21px)/1.5 var(--sans); color:var(--ink); margin:2em 0 .6em; }
+  .ch p.eq { margin:.2em 0 1.2em; padding:14px 16px; background:var(--card); border:1px solid var(--line); border-radius:12px; color:var(--ink); font:400 clamp(17px,2.4vw,20px)/2 var(--serif); text-align:center; overflow-wrap:break-word; }
+  .ch ul.sym { list-style:none; padding:2px 0 2px 16px; border-left:2px solid var(--line); }
+  .ch ol.steps { padding-left:1.5em; }
+  .ch ol.steps li::marker { color:var(--gold); font-variant-numeric:tabular-nums; }
+  /* closed parts with the full sum: optional reading, so the page can be read straight through */
+  details.work { margin:1.4em 0; border:1px solid var(--line); border-radius:12px; background:var(--card); padding:0 16px; }
+  details.work > summary { cursor:pointer; min-height:48px; padding:12px 0; box-sizing:border-box; color:var(--cyan); font:500 16px/1.5 var(--sans); overflow-wrap:anywhere; }
+  details.work > summary:focus-visible { outline:2px solid var(--gold); outline-offset:3px; }
+  details.work[open] > summary { border-bottom:1px solid var(--line); margin-bottom:14px; }
+  .tools { margin-top:56px; }
+  .tools h2 { font:400 clamp(22px,3.2vw,28px)/1.4 var(--serif); margin:0 0 .6em; }
+  .tools p { color:var(--body); margin:0 0 1.15em; } .tools ul { list-style:none; margin:0; padding:0; color:var(--body); }
+  .tools li { margin:0 0 .8em; } .tools strong { color:var(--ink); font-weight:600; }
   @media (max-width:640px) { .cv.mid { height:210px; } .cv.sq { height:340px; } }
   figure.dia { margin:30px 0 26px; padding:0; }
   figure.dia .svg svg { display:block; width:100%; height:auto; margin:0 auto; }
@@ -152,7 +167,7 @@
     <p class="sub" data-i18n-html="hero.sub"></p>
     <p class="lead" data-i18n-html="hero.lead"></p>
     <p class="note" data-i18n-html="hero.note"></p>
-    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-why-chips-are-hard-20261118" data-source-revision="355eeab40801c8129fee0cbc5e6141c28dae5b6b"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写，由 Claude Code（claude-fable-5-2）收尾；英文稿由 Claude Code（claude-haiku-5-5）翻译；2026-11-18 经另一个 Claude Code 会话（claude-fable-5-2）独立评审，2026-11-19 由第三个会话补完评审并按评审修订。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5) and finished with Claude Code (claude-fable-5-2); the English copy was translated with Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-fable-5-2), with the review completed and its fixes applied by a third session on 2026-11-19.</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：硅什么时候导电、pn 结、晶体管与亚阈值摆幅、登纳德缩放的终结、光刻分辨率、EUV、“3 纳米”的含义、FinFET 与全环绕栅、导线与 RC 延迟、良率与成本、截至 2026 年 11 月的前沿、怎么读芯片新闻。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: when silicon conducts, the pn junction, the transistor and subthreshold swing, the end of Dennard scaling, lithographic resolution, EUV, what “3 nm” means, FinFET and gate-all-around, wires and RC delay, yield and cost, the frontier as of November 2026, how to read chip news.</span></p><p>claude-code-why-chips-are-hard-20261118 · <a href="https://github.com/flyfy1/knowledge-vis/commit/355eeab40801c8129fee0cbc5e6141c28dae5b6b"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 355eeab4</a></p></details>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-why-chips-are-hard-20261118" data-source-revision="4f85e7be90cf41679f92f199cc033c577f20b8af"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 原创版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Original edition</span></summary><p><span class="provenance-zh" lang="zh-CN">本文由 Claude Code（claude-opus-5-5）从零编写，由 Claude Code（claude-fable-5-2）收尾；英文稿由 Claude Code（claude-haiku-5-5）翻译；2026-11-18 经另一个 Claude Code 会话（claude-fable-5-2）独立评审，2026-11-19 由第三个会话补完评审并按评审修订。</span><span class="provenance-en" lang="en">This essay was written from scratch with Claude Code (claude-opus-5-5) and finished with Claude Code (claude-fable-5-2); the English copy was translated with Claude Code (claude-haiku-5-5); independently reviewed on 2026-11-18 by a separate Claude Code session (claude-fable-5-2), with the review completed and its fixes applied by a third session on 2026-11-19.</span></p><p><span class="provenance-zh" lang="zh-CN">范围：整篇长文从零编写：硅什么时候导电、pn 结、晶体管与亚阈值摆幅、登纳德缩放的终结、光刻分辨率、EUV、“3 纳米”的含义、FinFET 与全环绕栅、导线与 RC 延迟、良率与成本、截至 2026 年 11 月的前沿、怎么读芯片新闻。</span><span class="provenance-en" lang="en">Scope: Whole essay written from scratch: when silicon conducts, the pn junction, the transistor and subthreshold swing, the end of Dennard scaling, lithographic resolution, EUV, what “3 nm” means, FinFET and gate-all-around, wires and RC delay, yield and cost, the frontier as of November 2026, how to read chip news.</span></p><p>claude-code-why-chips-are-hard-20261118 · <a href="https://github.com/flyfy1/knowledge-vis/commit/4f85e7be90cf41679f92f199cc033c577f20b8af"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 4f85e7be</a></p></details>
   </div>
 </header>
 
@@ -162,17 +177,62 @@
 </nav>
 
 <main>
+<section class="tools" id="tools">
+  <div class="wrap">
+    <h2 data-i18n="tools.title"></h2>
+    <p data-i18n-html="tools.p0"></p>
+    <details class="work"><summary data-i18n="tools.open"></summary>
+    <ul class="sym"><li data-i18n-html="tools.l1"></li><li data-i18n-html="tools.l2"></li><li data-i18n-html="tools.l3"></li><li data-i18n-html="tools.l4"></li><li data-i18n-html="tools.l5"></li></ul>
+    </details>
+  </div>
+</section>
 <section class="ch" id="ch1">
   <div class="wrap">
     <div class="num">01</div>
     <h2 data-i18n="ch1.title"></h2>
     <p class="law" data-i18n-html="ch1.law"></p>
-    <p data-i18n-html="ch1.p1"></p><p data-i18n-html="ch1.p2"></p>
+    <p data-i18n-html="ch1.p1"></p>
+    <p data-i18n-html="ch1.ev"></p>
+    <div id="ch1-holes">
+    <h3 class="sub3" data-i18n="ch1.hole.t"></h3>
+    <p data-i18n-html="ch1.hole.p1"></p>
+    <p data-i18n-html="ch1.hole.p2"></p>
+    <p data-i18n-html="ch1.hole.p3"></p>
+    </div>
+    <figure class="dia" data-dg="hole"><div class="svg"></div><figcaption data-i18n-html="dg.hole.cap"></figcaption></figure>
+    <div id="ch1-counting">
+    <h3 class="sub3" data-i18n="ch1.count.t"></h3>
+    <p data-i18n-html="ch1.count.p1"></p>
+    <p data-i18n-html="ch1.p2"></p>
+    <p class="eq" data-i18n-html="ch1.count.eq1"></p>
+    <ul class="sym"><li data-i18n-html="ch1.count.s1"></li><li data-i18n-html="ch1.count.s2"></li><li data-i18n-html="ch1.count.s3"></li><li data-i18n-html="ch1.count.s4"></li><li data-i18n-html="ch1.count.s5"></li></ul>
+    <p data-i18n-html="ch1.count.p2"></p>
+    <p data-i18n-html="ch1.count.p3"></p>
+    <p data-i18n-html="ch1.count.p4"></p>
+    <p class="eq" data-i18n-html="ch1.count.eq2"></p>
+    <p data-i18n-html="ch1.count.p5"></p>
+    </div>
+    <figure class="dia" data-dg="seats"><div class="svg"></div><figcaption data-i18n-html="dg.seats.cap"></figcaption></figure>
+    <div id="ch1-why-2">
+    <h3 class="sub3" data-i18n="ch1.two.t"></h3>
+    <p data-i18n-html="ch1.two.p1"></p>
+    <ol class="plain steps"><li data-i18n-html="ch1.two.s1"></li><li data-i18n-html="ch1.two.s2"></li><li data-i18n-html="ch1.two.s3"></li></ol>
+    <p class="eq" data-i18n-html="ch1.two.eq"></p>
+    <p data-i18n-html="ch1.two.p2"></p>
+    <p data-i18n-html="ch1.two.p3"></p>
+    <p data-i18n-html="ch1.two.p4"></p>
+    </div>
+    <div id="ch1-doping">
+    <h3 class="sub3" data-i18n="ch1.dope.t"></h3>
+    <p data-i18n-html="ch1.dope.p1"></p>
+    <p data-i18n-html="ch1.dope.p2"></p>
+    </div>
     <figure class="dia" data-dg="lattice"><div class="svg"></div><figcaption data-i18n-html="dg.lattice.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
     <h3 data-i18n="ch1.model.title"></h3>
     <p class="how" data-i18n-html="ch1.model.how"></p>
+    <p class="how" data-i18n-html="ch1.model.how2"></p>
     <canvas class="cv mid" id="c1Cv" role="img" data-i18n-aria="ch1.model.aria"></canvas>
     <canvas class="cv" id="c1Cv2" role="img" data-i18n-aria="ch1.model.aria" style="margin-top:10px"></canvas>
     <div class="legend"><span><i style="background:var(--cyan)"></i><span data-i18n="ch1.leg.n"></span></span><span><i style="background:var(--red)"></i><span data-i18n="ch1.leg.p"></span></span><span style="color:var(--mute)"><i class="dash" style="background:var(--mute)"></i><span data-i18n="ch1.leg.ni"></span></span></div>
@@ -182,8 +242,16 @@
     <p class="say" id="c1Say" aria-live="polite"></p>
   </figure></div>
   <div class="wrap">
-    <p data-i18n-html="ch1.p3"></p><p data-i18n-html="ch1.p4"></p>
+    <p data-i18n-html="ch1.p3"></p><p data-i18n-html="ch1.rho.p0"></p><p data-i18n-html="ch1.p4"></p>
+    <details class="work"><summary data-i18n="ch1.work"></summary>
+    <p data-i18n-html="ch1.rho.p1"></p>
+    <p class="eq" data-i18n-html="ch1.rho.eq"></p>
+    <p data-i18n-html="ch1.rho.p2"></p>
+    <p data-i18n-html="ch1.rho.p3"></p>
+    <p data-i18n-html="ch1.rho.p4"></p>
+    </details>
     <p class="take" data-i18n-html="ch1.limit"></p>
+    <p class="take" data-i18n-html="ch1.gloss"></p>
   </div>
 </section>
 <section class="ch" id="ch2">
@@ -191,8 +259,23 @@
     <div class="num">02</div>
     <h2 data-i18n="ch2.title"></h2>
     <p class="law" data-i18n-html="ch2.law"></p>
-    <p data-i18n-html="ch2.p1"></p><p data-i18n-html="ch2.p2"></p>
+    <p data-i18n-html="ch2.p1"></p>
+    <p data-i18n-html="ch2.diff"></p>
     <figure class="dia" data-dg="junction"><div class="svg"></div><figcaption data-i18n-html="dg.junction.cap"></figcaption></figure>
+    <div id="ch2-wall">
+    <h3 class="sub3" data-i18n="ch2.wall.t"></h3>
+    <p data-i18n-html="ch2.wall.p1"></p>
+    <p data-i18n-html="ch2.wall.p2"></p>
+    <p class="eq" data-i18n-html="ch2.wall.eq"></p>
+    <ul class="sym"><li data-i18n-html="ch2.wall.s1"></li><li data-i18n-html="ch2.wall.s2"></li><li data-i18n-html="ch2.wall.s3"></li><li data-i18n-html="ch2.wall.s4"></li><li data-i18n-html="ch2.wall.s5"></li></ul>
+    <p data-i18n-html="ch2.wall.p3"></p>
+    <ol class="plain steps"><li data-i18n-html="ch2.wall.c1"></li><li data-i18n-html="ch2.wall.c2"></li><li data-i18n-html="ch2.wall.c3"></li><li data-i18n-html="ch2.wall.c4"></li><li data-i18n-html="ch2.wall.c5"></li></ol>
+    <p data-i18n-html="ch2.wall.p4"></p>
+    </div>
+    <h3 class="sub3" data-i18n="ch2.diode.t"></h3>
+    <p data-i18n-html="ch2.p2"></p>
+    <ul class="sym"><li data-i18n-html="ch2.diode.s1"></li><li data-i18n-html="ch2.diode.s2"></li><li data-i18n-html="ch2.diode.s3"></li><li data-i18n-html="ch2.diode.s4"></li></ul>
+    <p data-i18n-html="ch2.diode.p1"></p>
   </div>
   <div class="wide"><figure class="lab">
     <h3 data-i18n="ch2.model.title"></h3>
@@ -205,8 +288,16 @@
     <p class="say" id="c2Say" aria-live="polite"></p>
   </figure></div>
   <div class="wrap">
-    <p data-i18n-html="ch2.p3"></p><p data-i18n-html="ch2.p4"></p>
+    <p data-i18n-html="ch2.p3"></p><h3 class="sub3" data-i18n="ch2.calc.t"></h3><p data-i18n-html="ch2.calc.p1"></p><p data-i18n-html="ch2.p4"></p>
+    <details class="work"><summary data-i18n="ch2.work"></summary>
+    <p data-i18n-html="ch2.calc.p2"></p>
+    <p class="eq" data-i18n-html="ch2.calc.eq"></p>
+    <p data-i18n-html="ch2.calc.p3"></p>
+    <ol class="plain steps"><li data-i18n-html="ch2.calc.c1"></li><li data-i18n-html="ch2.calc.c2"></li><li data-i18n-html="ch2.calc.c3"></li><li data-i18n-html="ch2.calc.c4"></li></ol>
+    <p data-i18n-html="ch2.calc.p4"></p>
+    </details>
     <p class="take" data-i18n-html="ch2.limit"></p>
+    <p class="take" data-i18n-html="ch2.gloss"></p>
   </div>
 </section>
 <section class="ch" id="ch3">
@@ -214,8 +305,17 @@
     <div class="num">03</div>
     <h2 data-i18n="ch3.title"></h2>
     <p class="law" data-i18n-html="ch3.law"></p>
-    <p data-i18n-html="ch3.p1"></p><p data-i18n-html="ch3.p2"></p>
+    <p data-i18n-html="ch3.p1"></p>
+    <p data-i18n-html="ch3.gate"></p>
     <figure class="dia" data-dg="mosfet"><div class="svg"></div><figcaption data-i18n-html="dg.mosfet.cap"></figcaption></figure>
+    <div id="ch3-swing">
+    <h3 class="sub3" data-i18n="ch3.swing.t"></h3>
+    <p data-i18n-html="ch3.p2"></p>
+    <p data-i18n-html="ch3.swing.p1"></p>
+    <ul class="sym"><li data-i18n-html="ch3.swing.s1"></li><li data-i18n-html="ch3.swing.s2"></li><li data-i18n-html="ch3.swing.s3"></li></ul>
+    <p data-i18n-html="ch3.swing.p2"></p>
+    </div>
+    <figure class="dia" data-dg="hill"><div class="svg"></div><figcaption data-i18n-html="dg.hill.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
     <h3 data-i18n="ch3.model.title"></h3>
@@ -227,8 +327,13 @@
     <p class="say" id="c3Say" aria-live="polite"></p>
   </figure></div>
   <div class="wrap">
-    <p data-i18n-html="ch3.p3"></p><p data-i18n-html="ch3.p4"></p>
+    <p data-i18n-html="ch3.calc.p1"></p><p data-i18n-html="ch3.p3"></p><p data-i18n-html="ch3.p4"></p>
+    <details class="work"><summary data-i18n="ch3.work"></summary>
+    <ul class="sym"><li data-i18n-html="ch3.calc.s1"></li><li data-i18n-html="ch3.calc.s2"></li><li data-i18n-html="ch3.calc.s3"></li><li data-i18n-html="ch3.calc.s4"></li><li data-i18n-html="ch3.calc.s5"></li></ul>
+    <p data-i18n-html="ch3.calc.p2"></p>
+    </details>
     <p class="take" data-i18n-html="ch3.limit"></p>
+    <p class="take" data-i18n-html="ch3.gloss"></p>
   </div>
 </section>
 <section class="ch" id="ch4">
@@ -236,7 +341,10 @@
     <div class="num">04</div>
     <h2 data-i18n="ch4.title"></h2>
     <p class="law" data-i18n-html="ch4.law"></p>
-    <p data-i18n-html="ch4.p1"></p><p data-i18n-html="ch4.p2"></p>
+    <p data-i18n-html="ch4.p1"></p>
+    <p data-i18n-html="ch4.table.p1"></p>
+    <ul class="sym"><li data-i18n-html="ch4.table.s1"></li><li data-i18n-html="ch4.table.s2"></li><li data-i18n-html="ch4.table.s3"></li><li data-i18n-html="ch4.table.s4"></li><li data-i18n-html="ch4.table.s5"></li></ul>
+    <p data-i18n-html="ch4.table.p2"></p><p data-i18n-html="ch4.p2"></p>
     <figure class="dia" data-dg="scaling"><div class="svg"></div><figcaption data-i18n-html="dg.scaling.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
@@ -254,7 +362,12 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch4.p3"></p><p data-i18n-html="ch4.p4"></p>
+    <details class="work"><summary data-i18n="ch4.work"></summary>
+    <p data-i18n-html="ch4.calc.p1"></p>
+    <p data-i18n-html="ch4.calc.p2"></p>
+    </details>
     <p class="take" data-i18n-html="ch4.limit"></p>
+    <p class="take" data-i18n-html="ch4.gloss"></p>
   </div>
 </section>
 <section class="ch" id="ch5">
@@ -262,13 +375,43 @@
     <div class="num">05</div>
     <h2 data-i18n="ch5.title"></h2>
     <p class="law" data-i18n-html="ch5.law"></p>
-    <p data-i18n-html="ch5.p1"></p><p data-i18n-html="ch5.p2"></p>
+    <p data-i18n-html="ch5.p1"></p>
+    <div id="ch5-orders">
+    <h3 class="sub3" data-i18n="ch5.ord.t"></h3>
+    <p data-i18n-html="ch5.ord.p1"></p>
+    <p class="eq" data-i18n-html="ch5.ord.eq"></p>
+    <ul class="sym"><li data-i18n-html="ch5.ord.s1"></li><li data-i18n-html="ch5.ord.s2"></li><li data-i18n-html="ch5.ord.s3"></li><li data-i18n-html="ch5.ord.s4"></li></ul>
+    <p data-i18n-html="ch5.ord.p2"></p>
+    <ol class="plain steps"><li data-i18n-html="ch5.ord.c1"></li><li data-i18n-html="ch5.ord.c2"></li><li data-i18n-html="ch5.ord.c3"></li></ol>
+    <p data-i18n-html="ch5.ord.p3"></p>
+    </div>
+    <figure class="dia" data-dg="orders"><div class="svg"></div><figcaption data-i18n-html="dg.orders.cap"></figcaption></figure>
+    <div id="ch5-aperture">
+    <h3 class="sub3" data-i18n="ch5.na.t"></h3>
+    <p data-i18n-html="ch5.na.p1"></p>
+    <p class="eq" data-i18n-html="ch5.na.eq"></p>
+    <p data-i18n-html="ch5.na.p2"></p>
+    <p data-i18n-html="ch5.p2"></p>
+    <p data-i18n-html="ch5.na.p3"></p>
+    </div>
     <figure class="dia" data-dg="abbe"><div class="svg"></div><figcaption data-i18n-html="dg.abbe.cap"></figcaption></figure>
+    <div id="ch5-floor">
+    <h3 class="sub3" data-i18n="ch5.floor.t"></h3>
+    <p data-i18n-html="ch5.floor.p1"></p>
+    <ol class="plain steps"><li data-i18n-html="ch5.floor.c1"></li><li data-i18n-html="ch5.floor.c2"></li><li data-i18n-html="ch5.floor.c3"></li></ol>
+    <p data-i18n-html="ch5.floor.p2"></p>
+    <p class="eq" data-i18n-html="ch5.floor.eq"></p>
+    <ul class="sym"><li data-i18n-html="ch5.floor.s1"></li><li data-i18n-html="ch5.floor.s2"></li><li data-i18n-html="ch5.floor.s3"></li></ul>
+    <p data-i18n-html="ch5.floor.p3"></p>
+    </div>
   </div>
   <div class="wide"><figure class="lab">
     <h3 data-i18n="ch5.model.title"></h3>
     <p class="how" data-i18n-html="ch5.model.how"></p>
-    <canvas class="cv mid" id="c5Cv" role="img" data-i18n-aria="ch5.model.aria"></canvas>
+    <p class="how" data-i18n-html="ch5.model.how2"></p>
+    <p class="how" data-i18n-html="ch5.model.how3"></p>
+    <canvas class="cv lens" id="c5Cv0" role="img" data-i18n-aria="ch5.model.aria"></canvas>
+    <canvas class="cv mid" id="c5Cv" role="img" data-i18n-aria="ch5.model.aria" style="margin-top:10px"></canvas>
     <canvas class="cv short" id="c5Cv2" role="img" data-i18n-aria="ch5.model.aria"></canvas>
     <div class="ctl"><div class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.tool"><span class="lbl" data-i18n="ch5.ctl.tool"></span><label><input type="radio" name="c5Tool" value="krf"><span data-i18n-html="ch5.tool.krf"></span></label><label><input type="radio" name="c5Tool" value="arf"><span data-i18n-html="ch5.tool.arf"></span></label><label><input type="radio" name="c5Tool" value="arfi" checked><span data-i18n-html="ch5.tool.arfi"></span></label><label><input type="radio" name="c5Tool" value="euv"><span data-i18n-html="ch5.tool.euv"></span></label><label><input type="radio" name="c5Tool" value="hna"><span data-i18n-html="ch5.tool.hna"></span></label></div></div>
     <div class="ctl"><div class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.illum"><span class="lbl" data-i18n="ch5.ctl.illum"></span><label><input type="radio" name="c5Ill" value="on"><span data-i18n-html="ch5.illum.on"></span></label><label><input type="radio" name="c5Ill" value="dipole" checked><span data-i18n-html="ch5.illum.dipole"></span></label></div><div class="seg" role="radiogroup" data-i18n-aria="ch5.ctl.split"><span class="lbl" data-i18n="ch5.ctl.split"></span><label><input type="radio" name="c5Split" value="1" checked><span data-i18n-html="ch5.split.1"></span></label><label><input type="radio" name="c5Split" value="2"><span data-i18n-html="ch5.split.2"></span></label><label><input type="radio" name="c5Split" value="4"><span data-i18n-html="ch5.split.4"></span></label></div></div>
@@ -277,8 +420,12 @@
     <p class="say" id="c5Say" aria-live="polite"></p>
   </figure></div>
   <div class="wrap">
-    <p data-i18n-html="ch5.p3"></p><p data-i18n-html="ch5.p4"></p>
+    <p data-i18n-html="ch5.p3"></p><p data-i18n-html="ch5.sigma"></p><p data-i18n-html="ch5.p4"></p><p data-i18n-html="ch5.calc.p2"></p><p data-i18n-html="ch5.calc.p3"></p>
+    <details class="work"><summary data-i18n="ch5.work"></summary>
+    <p data-i18n-html="ch5.calc.p1"></p>
+    </details>
     <p class="take" data-i18n-html="ch5.limit"></p>
+    <p class="take" data-i18n-html="ch5.gloss"></p>
   </div>
 </section>
 <section class="ch" id="ch6">
@@ -286,7 +433,18 @@
     <div class="num">06</div>
     <h2 data-i18n="ch6.title"></h2>
     <p class="law" data-i18n-html="ch6.law"></p>
-    <p data-i18n-html="ch6.p1"></p><p data-i18n-html="ch6.p2"></p>
+    <h3 class="sub3" data-i18n="ch6.photon.t"></h3>
+    <p data-i18n-html="ch6.photon.p1"></p>
+    <p class="eq" data-i18n-html="ch6.photon.eq"></p>
+    <ul class="sym"><li data-i18n-html="ch6.photon.s1"></li><li data-i18n-html="ch6.photon.s2"></li><li data-i18n-html="ch6.photon.s3"></li><li data-i18n-html="ch6.photon.s4"></li></ul>
+    <ol class="plain steps"><li data-i18n-html="ch6.photon.c1"></li><li data-i18n-html="ch6.photon.c2"></li><li data-i18n-html="ch6.photon.c3"></li></ol>
+    <p data-i18n-html="ch6.photon.p2"></p>
+    <p data-i18n-html="ch6.photon.p3"></p>
+    <p data-i18n-html="ch6.p1"></p>
+    <h3 class="sub3" data-i18n="ch6.mirror.t"></h3>
+    <p data-i18n-html="ch6.mirror.p1"></p>
+    <figure class="dia" data-dg="mirror"><div class="svg"></div><figcaption data-i18n-html="dg.mirror.cap"></figcaption></figure>
+    <p data-i18n-html="ch6.p2"></p>
     <figure class="dia" data-dg="euvpath"><div class="svg"></div><figcaption data-i18n-html="dg.euvpath.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
@@ -302,8 +460,16 @@
     <p class="say" id="c6Say" aria-live="polite"></p>
   </figure></div>
   <div class="wrap">
-    <p data-i18n-html="ch6.p3"></p><p data-i18n-html="ch6.p4"></p>
+    <p data-i18n-html="ch6.p3"></p><p data-i18n-html="ch6.calc.p2"></p><p data-i18n-html="ch6.p4"></p>
+    <details class="work"><summary data-i18n="ch6.work"></summary>
+    <p data-i18n-html="ch6.calc.p1"></p>
+    <ol class="plain steps"><li data-i18n-html="ch6.calc.c1"></li><li data-i18n-html="ch6.calc.c2"></li><li data-i18n-html="ch6.calc.c3"></li><li data-i18n-html="ch6.calc.c4"></li></ol>
+    <p data-i18n-html="ch6.calc.p3"></p>
+    <ol class="plain steps"><li data-i18n-html="ch6.calc.d1"></li><li data-i18n-html="ch6.calc.d2"></li><li data-i18n-html="ch6.calc.d3"></li></ol>
+    <p data-i18n-html="ch6.calc.p4"></p>
+    </details>
     <p class="take" data-i18n-html="ch6.limit"></p>
+    <p class="take" data-i18n-html="ch6.gloss"></p>
   </div>
 </section>
 <section class="ch" id="ch7">
@@ -311,7 +477,8 @@
     <div class="num">07</div>
     <h2 data-i18n="ch7.title"></h2>
     <p class="law" data-i18n-html="ch7.law"></p>
-    <p data-i18n-html="ch7.p1"></p><p data-i18n-html="ch7.p2"></p>
+    <p data-i18n-html="ch7.p1"></p>
+    <p data-i18n-html="ch7.pitch"></p><p data-i18n-html="ch7.p2"></p><p data-i18n-html="ch7.dens.p1"></p><p class="eq" data-i18n-html="ch7.dens.eq"></p><p data-i18n-html="ch7.dens.p2"></p><ol class="plain steps"><li data-i18n-html="ch7.dens.c1"></li><li data-i18n-html="ch7.dens.c2"></li><li data-i18n-html="ch7.dens.c3"></li></ol><p data-i18n-html="ch7.dens.p3"></p>
     <figure class="dia" data-dg="cell"><div class="svg"></div><figcaption data-i18n-html="dg.cell.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
@@ -326,7 +493,11 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch7.p3"></p><p data-i18n-html="ch7.p4"></p>
+    <details class="work"><summary data-i18n="ch7.work"></summary>
+    <p data-i18n-html="ch7.dens.p4"></p>
+    </details>
     <p class="take" data-i18n-html="ch7.limit"></p>
+    <p class="take" data-i18n-html="ch7.gloss"></p>
   </div>
 </section>
 <section class="ch" id="ch8">
@@ -334,7 +505,7 @@
     <div class="num">08</div>
     <h2 data-i18n="ch8.title"></h2>
     <p class="law" data-i18n-html="ch8.law"></p>
-    <p data-i18n-html="ch8.p1"></p><p data-i18n-html="ch8.p2"></p>
+    <p data-i18n-html="ch8.p1"></p><p data-i18n-html="ch8.p2"></p><h3 class="sub3" data-i18n="ch8.nat.t"></h3><p data-i18n-html="ch8.nat.p1"></p><ul class="sym"><li data-i18n-html="ch8.nat.s1"></li><li data-i18n-html="ch8.nat.s2"></li><li data-i18n-html="ch8.nat.s3"></li><li data-i18n-html="ch8.nat.s4"></li></ul><p data-i18n-html="ch8.nat.p2"></p><ol class="plain steps"><li data-i18n-html="ch8.nat.c1"></li><li data-i18n-html="ch8.nat.c2"></li><li data-i18n-html="ch8.nat.c3"></li></ol><p data-i18n-html="ch8.nat.p3"></p>
     <figure class="dia" data-dg="shapes"><div class="svg"></div><figcaption data-i18n-html="dg.shapes.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
@@ -351,7 +522,13 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch8.p3"></p><p data-i18n-html="ch8.p4"></p>
+    <details class="work"><summary data-i18n="ch8.work"></summary>
+    <p data-i18n-html="ch8.calc.p1"></p>
+    <ol class="plain steps"><li data-i18n-html="ch8.calc.c1"></li><li data-i18n-html="ch8.calc.c2"></li><li data-i18n-html="ch8.calc.c3"></li><li data-i18n-html="ch8.calc.c4"></li></ol>
+    <p data-i18n-html="ch8.calc.p2"></p>
+    </details>
     <p class="take" data-i18n-html="ch8.limit"></p>
+    <p class="take" data-i18n-html="ch8.gloss"></p>
   </div>
 </section>
 <section class="ch" id="ch9">
@@ -359,7 +536,9 @@
     <div class="num">09</div>
     <h2 data-i18n="ch9.title"></h2>
     <p class="law" data-i18n-html="ch9.law"></p>
-    <p data-i18n-html="ch9.p1"></p><p data-i18n-html="ch9.p2"></p>
+    <p data-i18n-html="ch9.p1"></p>
+    <p data-i18n-html="ch9.sym.p1"></p>
+    <ul class="sym"><li data-i18n-html="ch9.sym.s1"></li><li data-i18n-html="ch9.sym.s2"></li><li data-i18n-html="ch9.sym.s3"></li><li data-i18n-html="ch9.sym.s4"></li><li data-i18n-html="ch9.sym.s5"></li></ul><p data-i18n-html="ch9.p2"></p>
     <figure class="dia" data-dg="wires"><div class="svg"></div><figcaption data-i18n-html="dg.wires.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
@@ -374,8 +553,13 @@
     <p class="say" id="c9Say" aria-live="polite"></p>
   </figure></div>
   <div class="wrap">
-    <p data-i18n-html="ch9.p3"></p><p data-i18n-html="ch9.p4"></p>
+    <p data-i18n-html="ch9.p3"></p><p data-i18n-html="ch9.calc.p2"></p><p data-i18n-html="ch9.p4"></p>
+    <details class="work"><summary data-i18n="ch9.work"></summary>
+    <p data-i18n-html="ch9.calc.p1"></p>
+    <ol class="plain steps"><li data-i18n-html="ch9.calc.c1"></li><li data-i18n-html="ch9.calc.c2"></li><li data-i18n-html="ch9.calc.c3"></li><li data-i18n-html="ch9.calc.c4"></li></ol>
+    </details>
     <p class="take" data-i18n-html="ch9.limit"></p>
+    <p class="take" data-i18n-html="ch9.gloss"></p>
   </div>
 </section>
 <section class="ch" id="ch10">
@@ -383,7 +567,11 @@
     <div class="num">10</div>
     <h2 data-i18n="ch10.title"></h2>
     <p class="law" data-i18n-html="ch10.law"></p>
-    <p data-i18n-html="ch10.p1"></p><p data-i18n-html="ch10.p2"></p>
+    <p data-i18n-html="ch10.p1"></p>
+    <h3 class="sub3" data-i18n="ch10.yield.t"></h3>
+    <p data-i18n-html="ch10.yield.p1"></p>
+    <p data-i18n-html="ch10.yield.p2"></p>
+    <p data-i18n-html="ch10.yield.p3"></p><p data-i18n-html="ch10.p2"></p><p data-i18n-html="ch10.gross.p1"></p><ol class="plain steps"><li data-i18n-html="ch10.gross.c1"></li><li data-i18n-html="ch10.gross.c2"></li><li data-i18n-html="ch10.gross.c3"></li></ol><p data-i18n-html="ch10.gross.p2"></p><p class="eq" data-i18n-html="ch10.gross.eq"></p><p data-i18n-html="ch10.gross.p3"></p>
     <figure class="dia" data-dg="package"><div class="svg"></div><figcaption data-i18n-html="dg.package.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
@@ -399,7 +587,14 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch10.p3"></p><p data-i18n-html="ch10.p4"></p>
+    <details class="work"><summary data-i18n="ch10.work"></summary>
+    <p data-i18n-html="ch10.calc.p1"></p>
+    <p data-i18n-html="ch10.calc.p2"></p>
+    <ol class="plain steps"><li data-i18n-html="ch10.calc.c1"></li><li data-i18n-html="ch10.calc.c2"></li><li data-i18n-html="ch10.calc.c3"></li><li data-i18n-html="ch10.calc.c4"></li></ol>
+    <p data-i18n-html="ch10.calc.p3"></p>
+    </details>
     <p class="take" data-i18n-html="ch10.limit"></p>
+    <p class="take" data-i18n-html="ch10.gloss"></p>
   </div>
 </section>
 <section class="ch" id="ch11">
@@ -408,6 +603,7 @@
     <h2 data-i18n="ch11.title"></h2>
     <p class="law" data-i18n-html="ch11.law"></p>
     <p data-i18n-html="ch11.p1"></p>
+    <p data-i18n-html="ch11.gloss"></p>
     <div class="ctl"><div class="seg" role="radiogroup" data-i18n-aria="ch11.filter"><span class="lbl" data-i18n="ch11.filter"></span><label><input type="radio" name="c11F" value="all" checked><span data-i18n-html="ch11.f.all"></span></label><label><input type="radio" name="c11F" value="prod"><span data-i18n-html="ch11.f.prod"></span></label><label><input type="radio" name="c11F" value="demo"><span data-i18n-html="ch11.f.demo"></span></label><label><input type="radio" name="c11F" value="claim"><span data-i18n-html="ch11.f.claim"></span></label></div></div>
     <ul class="fr" id="frList"></ul>
     <figure class="dia" data-dg="bspdn"><div class="svg"></div><figcaption data-i18n-html="dg.bspdn.cap"></figcaption></figure>
@@ -421,6 +617,7 @@
     <p class="law" data-i18n-html="ch12.law"></p>
     <p data-i18n-html="ch12.p1"></p>
     <ul class="fom"><li data-i18n-html="ch12.fom1"></li><li data-i18n-html="ch12.fom2"></li><li data-i18n-html="ch12.fom3"></li><li data-i18n-html="ch12.fom4"></li></ul>
+    <p data-i18n-html="ch12.sym"></p>
     <p data-i18n-html="ch12.p2"></p>
     <ol class="plain qs"><li data-i18n-html="ch12.q1"></li><li data-i18n-html="ch12.q2"></li><li data-i18n-html="ch12.q3"></li><li data-i18n-html="ch12.q4"></li></ol>
     <div class="sum" data-i18n-html="ch12.sum"></div>
@@ -431,10 +628,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"></div></footer>
 
-<script src="models.js?v=a3a6f9df"></script>
-<script src="copy.zh.js?v=2a25f381"></script>
-<script src="copy.en.js?v=c9491c86" onerror="void 0"></script>
-<script src="app.js?v=b8e5cccb"></script>
+<script src="models.js?v=1bcb4078"></script>
+<script src="copy.zh.js?v=d603d47c"></script>
+<script src="copy.en.js?v=ba749bb1" onerror="void 0"></script>
+<script src="app.js?v=2313f188"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

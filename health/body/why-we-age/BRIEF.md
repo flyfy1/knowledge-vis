@@ -64,3 +64,9 @@ How far each source was read is recorded in that essay's BRIEF.md.
 ## Safety reading, 2026-12-24
 
 No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`, the same sentence on every medical page).
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Ch11 reports what was found about five ordinary things instead of telling the reader to do them.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

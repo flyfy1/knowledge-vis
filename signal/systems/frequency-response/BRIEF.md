@@ -35,3 +35,11 @@ Recomputed and unchanged: all four worked examples and both tables.
 | Time constant, RLC circuit, link to sampling | restored in steps 1, 5 and 6 |
 | Three-band design task | covered by step 6 |
 | Tagline repeated the first paragraph; the puzzle in step 0 was answered above it; "zero frequencies" too early | rewritten |
+
+## Formulas explained (2026-12-25, claude-opus-5-6, self-check)
+
+Aim: school algebra is enough to follow every formula. Existing sentences stay; explanations are new paragraphs (`.work` = worked with numbers).
+
+- Step 0 names ω, |H|, φ, linear, time-invariant; the test-bench note (`s0engNote`) is now plain. Step 1 derives H = 1/(1 + jωRC) from the capacitor and a turning arrow, with a drawing, and links to step 7. Step 2 explains decibels, decade, asymptote. Step 3 shows M = 4 cancelling before the formula, with a drawing, and derives the formula from chords of a circle. Step 4 starts from a pure delay and measures one slope. Step 5 reads the bracket and derives f₀, bandwidth and f₁·f₂. Steps 6 and 7 show the sums behind the figures.
+- `tests/core.cjs` recomputes each quoted value in both languages.
+- Independent review (2026-12-25, claude-opus-5-6, not the writer): step 3 now says why each arrow spans the angle ω and why a chord is diameter × sin(half the angle), and the drawing shows the circle; multiplying arrows, “first-order” and “second-order” explained; units added.

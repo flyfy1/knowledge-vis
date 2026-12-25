@@ -123,3 +123,9 @@ Not registered, not committed. Waiting for review.
 - Not checked: how it sounds to a person, real phones, real Bluetooth delay.
 
 Verified-By: Claude Code (claude-opus-5-6), separate session from the writer: sources, models, zh/en text, recorded sound, browser at 1280, 390 and 320, canvas sweep
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. One "ask a doctor" is gone.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

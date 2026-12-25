@@ -181,3 +181,9 @@ Not confirmed: the devaluation method of Adams 1982 (lithium chloride) was seen 
 ## 2026-12-23 independent review of the corrected study figures (Claude Code, claude-opus-5-6; reviewer did not make the corrections)
 
 Written afterwards from commit 357b8905d. The shares in the diary studies (35% and 43%, Wood, Quinn and Kashy 2002) were confirmed in the text of the paper; the other corrected figures agree with abstracts and summaries, not with the full papers. One sentence in the note at the top was repaired. tests/models.cjs passed 227 of 227.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Three sentences that sent the reader to a doctor or dietitian are gone.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

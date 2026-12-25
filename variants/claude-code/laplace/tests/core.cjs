@@ -90,7 +90,24 @@ near(M.peakW(0.3, 2), 1.977, 1e-3, 's5hint: peak near ω ≈ 2'); both('s5hint',
 } }
 ok(M.geometry(1.5, 2, M.peakW(1.5, 2)).gain < 1.05, 'α = 1.5: almost flat (peak < 1.05 × DC)');
 
+// ---- worked examples in the text (2026-12-25): each quoted value is recomputed ----
+{
+  const says = (key, value, digits) => both(key, (value < 0 ? '−' : '') + Math.abs(value).toFixed(digits)); // the text quotes this recomputed value
+  const e0 = M.est(-.4, 4, .5); says('s0w', Math.exp(-.2), 3); says('s0w', Math.cos(2), 3); says('s0w', e0[0], 3); says('s0w', Math.LN2 / .4, 2);
+  const strip = i => Math.exp(-(i + .5) / 2); let four = 0, twelve = 0; for (let i = 0; i < 12; i++) { if (i < 4) { says('s1w', strip(i), 3); four += strip(i) / 2; } twelve += strip(i) / 2; } says('s1w', four, 3); says('f1c', twelve, 3);
+  says('s1w2', M.runningIntegral(.5, 1.5, 1), 3); says('s1w2', M.runningIntegral(.5, 1.5, 3), 3); says('s1w2', M.runningIntegral(.5, 0, 10), 1);
+  says('s1w2', Math.exp(-.01), 3); near((1 - Math.exp(-.01)) / .01, 1, .01, 'e^-t falls at its own height');
+  { const q = M.laplaceRightNumeric(.5, [1.5, 1]); near(q[0], .5, 1e-4, 'complex s, across'); near(q[1], -.5, 1e-4, 'complex s, height'); both('s1x', '0.5 − 0.5j'); }
+  says('s2m', 4.16 / 2, 2); const at = w => M.cabs(M.Hpair(.4, 2, [0, w])); near(at(0), 1, 1e-12, 'X(0)'); says('s2w', Math.hypot(.16, 1.6), 3); says('s2w', at(2), 2);
+  near(M.laplaceLeftNumeric(.8, [-.2, 0])[0], -1, 1e-4, 'left-sided at -0.2'); near(M.laplaceRightNumeric(.8, [1.8, 0])[0], 1, 1e-4, 'right-sided at 1.8'); says('s3s', 1 / .8, 2);
+  const p = M.poleCharacter(-.3, 3); says('s4w', Math.exp(-.3), 3); says('s4w', p.period, 2); says('s4w', p.settle, 1); says('s4w', Math.log(50), 2);
+  const a = M.geometry(.3, 2, 0), b = M.geometry(.3, 2, 1), c = M.geometry(.3, 2, 2); near(a.gain, 1, 1e-12, 'gain at 0'); says('s5w', a.d1, 3); says('s5w', b.d1, 3); says('s5w', b.d2, 3); says('s5w', b.d1 * b.d2, 3); says('s5w', b.gain, 2); says('s5w', c.d2, 3); says('s5w', c.d1 * c.d2, 3); says('s5w', c.gain, 2);
+  const wp = M.peakW(.3, 2), g = M.geometry(.3, 2, wp); says('s5p', wp, 3); near(g.d1 * g.d2, 1.2, 1e-12, 'product at the peak'); says('s5p', g.gain, 2); for (const w of [.4, 1.3, 2.7]) { const q = M.geometry(.3, 2, w); near((q.d1 * q.d2) ** 2, (w * w - 3.91) ** 2 + 4 * .09 * 4, 1e-9, 'the identity of step 5'); }
+}
+
 // ---- bilingual parity ----
+// a key written twice in one language would silently replace the first text
+for (const part of fs.readFileSync(path.join(dir, 'i18n.js'), 'utf8').split('\n  en: {')) { const seen = new Set(); for (const m of part.replace(/'(?:[^'\\]|\\.)*'/g, "''").matchAll(/([A-Za-z0-9_]+): ''/g)) { ok(!seen.has(m[1]), 'key written once: ' + m[1]); seen.add(m[1]); } }
 const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();

@@ -92,14 +92,14 @@
     {
       "id": "insomnia-cbt-evidence",
       "anchor": "#ch11",
-      "title": { "zh": "失眠：指南怎么说，何时看医生", "en": "Insomnia: what guidelines say and when to see a doctor" },
+      "title": { "zh": "失眠是什么，指南把什么放在首位", "en": "Insomnia: what it is and what guidelines put first" },
       "desc": {
-        "zh": "慢性失眠的指南把失眠认知行为疗法放在首位；列出英国国民保健署和美国疾控中心建议就医的情形。",
-        "en": "Guidelines for chronic insomnia put cognitive behavioural therapy first; lists when the NHS and CDC advise seeing a doctor."
+        "zh": "慢性失眠的指南把失眠认知行为疗法放在首位；失眠、睡眠呼吸暂停和睡着时的动作各是怎么回事。",
+        "en": "Guidelines for chronic insomnia put cognitive behavioural therapy first; what insomnia, sleep apnoea and moving in sleep are."
       },
       "aliases": {
-        "zh": ["失眠", "失眠认知行为疗法", "睡不着怎么办", "睡眠呼吸暂停", "睡眠卫生"],
-        "en": ["insomnia", "CBT-I", "cognitive behavioural therapy for insomnia", "sleep apnoea signs", "sleep hygiene"]
+        "zh": ["失眠", "失眠认知行为疗法", "失眠和没睡好的区别", "睡眠呼吸暂停", "睡眠卫生"],
+        "en": ["insomnia", "CBT-I", "cognitive behavioural therapy for insomnia", "sleep hygiene"]
       },
       "relatedPages": ["how-habits-form"]
     },

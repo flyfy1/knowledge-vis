@@ -104,3 +104,9 @@ Verdict: READY. Built and tested in a scratch clone of main cc11c66b6, copied he
 Open: the DMPE paper's full text, Stobbs 2024 and Bricknell and Hartel 1998 were not opened; the 30 °C point is read from a partly hidden marker.
 
 Verified-By: Claude Code (claude-opus-5-6), separate session from the writer: sources, models, zh and en text, links against live pages, browser at 1280, 390 and 320, labs at 320 px in zh and en, canvas sweep
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. "Do not eat it if you cannot tell" is gone; the page says that it cannot tell which one is on a given bar.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

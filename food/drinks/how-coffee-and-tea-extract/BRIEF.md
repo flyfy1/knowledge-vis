@@ -104,3 +104,9 @@ Status 2026-12-24 (writer): written, built and tested; not reviewed, not registe
 
 Status 2026-12-24 (reviewer): READY. Corrected: ch3 square law limited to stirred brews and the unstirred lab setting rebuilt; ch6 second cold-brew study (pH, not titratable acid, differed); ch8 rinse labelled as an estimate in the lab; ch9 limits from NHS and WHO, half-life figures for smoking and the pill, lab wording; ch7 GB/T 30766 and process terms, limits of the Liupao study; ch10 and ch11 acid claims. Not verified: Lockhart 1957, the texts of GB/T 30766 and ISO 20715, the full EFSA opinion, and the papers marked "abstract".
 Verified-By: independent review by a separate Claude Code session (claude-opus-5-6): sources opened as listed, models re-derived with separate code, English against Chinese, browser checks at 1280, 390 and 320 px
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Ch6 and ch9: advice to the reader is gone; the agencies' figures stay.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

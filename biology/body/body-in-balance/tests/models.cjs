@@ -236,7 +236,8 @@ const f = (x, d) => x.toFixed(d);
   const ce = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'copy.en.js'), 'utf8'), ce);
   const E = ce.window.ESSAY_COPY.en;
   n++; if (JSON.stringify(Object.keys(Z)) !== JSON.stringify(Object.keys(E))) { fails++; console.error('FAIL copy.en.js keys differ from copy.zh.js'); }
-  const nums = s => (s.replace(/<[^>]+>/g, '').match(/\d+(\.\d+)?/g) || []);
+  const MONTHS = 'January February March April May June July August September October November December'.split(' '); // zh writes months as numbers
+  const nums = s => (s.replace(/<[^>]+>/g, '').replace(/\d+ ([A-Z][a-z]+) (?=20\d\d)/g, (m, w) => m + (MONTHS.indexOf(w) + 1) + ' ').match(/\d+(\.\d+)?/g) || []);
   for (const k of Object.keys(Z)) {
     if (E[k] == null) continue;
     for (const x of nums(Z[k])) { n++; if (!nums(E[k]).includes(x)) { fails++; console.error(`FAIL en ${k} lacks the number ${x} that zh states`); } }
@@ -257,11 +258,14 @@ const f = (x, d) => x.toFixed(d);
   for (const m of app.matchAll(/\bt\('([\w.]+)'/g)) if (/^[\w]+\.[\w.]*\w$/.test(m[1])) keys.add(m[1]);
   for (const k of ['cold', 'hot', 'ok']) keys.add('ch5.feel.' + k);
   for (const k of keys) { n++; if (Z[k] == null) { fails++; console.error('FAIL missing zh key ' + k); } }
-  // no Chinese text outside copy.zh.js except comments
+  // no Chinese text outside copy.zh.js except comments; index.html carries the Chinese copy as pre-filled text
+  // (scripts/build-pages.cjs), so that is taken out first and only hand-typed text is left to find
+  const { unprefill } = require(path.join(__dirname, '..', '..', '..', '..', 'scripts', 'lib', 'prefill.cjs'));
   for (const file of ['index.html', 'app.js', 'models.js']) {
     // The site's static provenance label (specs/visual-page-provenance.md) is bilingual by contract, not essay copy;
     // it is removed first because its commit URL would otherwise be cut by the // comment rule.
-    const src = fs.readFileSync(path.join(__dirname, '..', file), 'utf8').replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '')
+    const raw = fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
+    const src = (file === 'index.html' ? unprefill(raw, Z).replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta[^>]*>/g, '') : raw).replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '')
       .replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '').replace(/<!--[\s\S]*?-->/g, '');
     n++;
     // only the 中 toggle label may remain in index.html (the old check stopped at the first hit when it was 中)

@@ -348,7 +348,7 @@ No, you have both. But a short-sighted eye is naturally focused close by, so man
 
 Can you slow short sight in children? {#x8h5 .sub tag=h3 i18n=text}
 
-Children who spend more time outdoors are less likely to become short-sighted, though nobody is sure why (<a class="xlink" href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/nearsightedness-myopia" rel="noopener">NEI</a>). Specially designed glasses and contact lenses may slow it down; an optometrist can advise. If a child struggles to read from a distance or sits close to screens, book an eye test (<a class="xlink" href="https://www.nhs.uk/conditions/short-sightedness/" rel="noopener">NHS</a>). {#x8p6 .explain}
+Children who spend more time outdoors are less likely to become short-sighted, though nobody is sure why (<a class="xlink" href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/nearsightedness-myopia" rel="noopener">NEI</a>). Specially designed glasses and contact lenses may slow it down. Struggling to read from a distance and sitting close to screens are common signs of it in children (<a class="xlink" href="https://www.nhs.uk/conditions/short-sightedness/" rel="noopener">NHS</a>). {#x8p6 .explain}
 
 What is astigmatism? {#x8h7 .sub tag=h3 i18n=text}
 
@@ -375,7 +375,7 @@ k5: "Summary"
 ::: html step5-2
 s5fin: "Seeing sharply means light meets on the retina. <strong>Short sight: the image point lands in front of it; use a concave (minus) lens.</strong> In this reduced eye each extra millimetre of length adds about 3 D. <strong>Long sight: the image point lands behind it; use a convex (plus) lens.</strong> <strong>Presbyopia: the lens has stiffened and cannot adjust enough for close work;</strong> a convex lens makes up the difference here too."
 formula: "1/v = 1/f − 1/u    (u object distance, v image distance)\nstrength = 1 ÷ focal length (m)    100 degrees = 1 D\nerror of an eye (D) = 1000 ÷ length (mm) − 58.8    minus = short-sighted, plus = long-sighted\nfar point of a short-sighted eye = 1 ÷ its error in D    e.g. 3.27 D → 0.31 m"
-boundary: "Scope: a reduced eye (one thin lens and one retina) with rays close to the axis only; its 17 mm is the distance from lens to retina, while a real adult eyeball is about 24 mm long, so the two cannot be compared directly; no astigmatism, aberrations, diffraction or pupil changes with brightness. The 0.012 mm sharpness limit and the age rule are teaching averages. Real eye tests also account for the gap between glasses and eye, how the two eyes work together, and how the person uses their eyes. This explains the principle and is not medical advice; if your sight changes, see an optometrist or eye doctor."
+boundary: "Scope: a reduced eye (one thin lens and one retina) with rays close to the axis only; its 17 mm is the distance from lens to retina, while a real adult eyeball is about 24 mm long, so the two cannot be compared directly; no astigmatism, aberrations, diffraction or pupil changes with brightness. The 0.012 mm sharpness limit and the age rule are teaching averages. Real eye tests also account for the gap between glasses and eye, how the two eyes work together, and how the person uses their eyes. This explains the principle and is not medical advice."
 linksTitle: "Where to go next"
 lk1: "→ Lens: parallel light enters and is gathered to the focus"
 lk2: "→ Lens: how the image moves and changes size as the object approaches"

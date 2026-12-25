@@ -121,3 +121,9 @@ Reviewed from the reviewer's own knowledge; no source was reopened, so the "Revi
 - **Checks.** build: `409 keys/lang, 11 chapters, 14 refs, 0 backlinking pages, 5 related, 32 bound numbers`; `--check`: `OK … outputs match the sources`; tests/models.cjs `204/204 checks passed`; tests/browser.cjs (ESSAY_PORT=18911, NODE_PATH as in the file header) `46/46 checks passed`.
 - `models.js.bak` is still in the directory for the lead to remove.
 - **Second pass (same day).** "No reliable evidence of long-term benefit" is now also in ch9 (prose and ledger c1), ch11 q4 and the REGISTRY spanking desc. Q3 states the evidence for each of the three kinds of 冷处理 instead of calling extinction "tested by research". The ch8 subheading no longer says praise "works". The footer uses the site's review line. Checks re-run after this pass with the same result lines.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Two sentences that sent parents to professionals now say what the essay does not answer.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

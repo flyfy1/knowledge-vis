@@ -380,7 +380,7 @@ AaBbCc × AaBbCc: all three genes homozygous recessive has probability (1/4)³ =
 
 Example 3: at least one {#x9h6 .sub tag=h3 i18n=text}
 
-A recessive condition shows only with two copies of a. Both parents are healthy but have one copy each (they are **carriers**), and they have two children. How likely is it that at least one is affected? First find the chance that neither is: (3/4)² = 9/16. Subtract from 1: **7/16**, about 44%. This is an exercise; for the risk in a real family, ask a doctor or a genetic counsellor. {#x9p7 .explain}
+A recessive condition shows only with two copies of a. Both parents are healthy but have one copy each (they are **carriers**), and they have two children. How likely is it that at least one is affected? First find the chance that neither is: (3/4)² = 9/16. Subtract from 1: **7/16**, about 44%. This is an exercise, not the risk of any real family. {#x9p7 .explain}
 
 Example 4: from the offspring to the parent {#x9h8 .sub tag=h3 i18n=text}
 
