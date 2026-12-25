@@ -103,7 +103,7 @@ const STR = {
     s2t: "正午的太阳为什么夏天高、冬天低？",
     nav2: "2 正午太阳多高",
     s2k: "第 2 步 · 太阳的高度",
-    s2e: "直射点在南北移动，对某个固定的地方意味着什么？<strong>正午太阳高度</strong> h 是正午时太阳离地平线的角度，90° 就是在头顶。它等于 90° 减去「当地纬度 φ 与直射点纬度 δ 之差」：h = 90° − |φ − δ|。太阳越低，同一束阳光斜着铺开，落在地面上的光斑越长，每平方米分到的阳光就越少；光斑长度是太阳在头顶时的 1/sin h 倍，每平方米的阳光是头顶时的 sin h 倍（sin h = 光束宽度 ÷ 光斑长度）（<a href=\"../../climate/climate-energy/#step0\">→ 气候能量账本第 0 步：入射角与能量</a>）。",
+    s2e: "直射点在南北移动，对某个固定的地方意味着什么？<strong>正午太阳高度</strong> h 是正午时太阳离地平线的角度，90° 就是在头顶。它等于 90° 减去「当地纬度 φ 与直射点纬度 δ 之差」：h = 90° − |φ − δ|。太阳越低，同一束阳光斜着铺开，落在地面上的光斑越长，每平方米分到的阳光就越少；光斑长度是太阳在头顶时的 1/sin h 倍，每平方米的阳光是头顶时的 sin h 倍（sin h = 光束宽度 ÷ 光斑长度）（<a href=\"../../climate/climate-energy/#step0\">→ 气候能量账本第 0 步：入射角与能量</a>）。以前的水手靠正午太阳的高度知道自己的纬度，见<a href=\"../../../history/technology/how-sailors-found-longitude/#ch2\">《古代水手怎么知道自己在哪里》第 2 章</a>。",
     c2a: "正午的阳光：一束光落在地面上多长",
     c2b: "这个纬度全年的正午太阳高度",
     s2lgBeam: "同样宽的一束阳光",
@@ -164,7 +164,7 @@ const STR = {
     dl7a: "33.9° S（悉尼）",
     dl7b: "9 小时 44 分",
     dl7c: "14 小时 16 分",
-    dlp: "这些是几何值。大气会把阳光稍微折弯，太阳又有一定大小，所以气象台公布的白天要长几分钟到十几分钟，越靠近极地多得越多。",
+    dlp: "这些是几何值。大气会把阳光稍微折弯，太阳又有一定大小，所以气象台公布的白天要长几分钟到十几分钟，越靠近极地多得越多。夏天早晨多出来的光，有的国家靠拨钟挪到傍晚，见<a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch1\">《为什么要实行夏令时》第 1 章</a>。",
     m3: "4月",
     s3readout: "{date}，{lat}：昼长 {len}，日出 {rise}、日落 {set}（地方太阳时）。",
     s3polarDay: "{date}，{lat}：极昼——太阳 24 小时都在地平线上。",
@@ -247,10 +247,12 @@ const STR = {
     "site.bl.9": "<a href=\"../../climate/what-causes-ice-ages/\">冰河时期是怎么来的：米兰科维奇循环</a>：<a href=\"../../climate/what-causes-ice-ages/#ch3\">该文第 3 章</a>",
     "site.bl.10": "<a href=\"../../climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../../climate/why-the-planet-warms/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.11": "<a href=\"../../geo/latitude-longitude/\">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href=\"../../geo/latitude-longitude/#step0\">该课「两个角度」</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../geo/latitude-longitude/#step5\">该课「小结」</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.12": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.13": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历</a>：<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.14": "<a href=\"../../../physics/mechanics/projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../../../physics/mechanics/projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.15": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.12": "<a href=\"../../../history/technology/how-sailors-found-longitude/\">没有 GPS，古代水手怎么知道自己在哪里？纬度、经度和海上的钟</a>：<a href=\"../../../history/technology/how-sailors-found-longitude/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.13": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.14": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历</a>：<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.15": "<a href=\"../../../physics/mechanics/projectile-circular/\">抛体与圆周 · 一直在掉，但总掉不到地上</a>：<a href=\"../../../physics/mechanics/projectile-circular/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.16": "<a href=\"../../../society/cooperation/why-we-change-the-clocks/\">为什么要实行夏令时？中国为什么取消了？</a>：<a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch1\">该文第 1 章</a>",
+    "site.bl.17": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -354,7 +356,7 @@ const STR = {
     s2t: "Why is the noon Sun higher in summer than in winter?",
     nav2: "2 Noon Sun height",
     s2k: "Step 2 · How high the Sun climbs",
-    s2e: "As the subsolar latitude moves north and south, what does it mean for one fixed place? The <strong>noon Sun height</strong> h is the Sun's angle above the horizon at noon; 90° means straight overhead. It equals 90° minus the gap between your latitude φ and the subsolar latitude δ: h = 90° − |φ − δ|. The lower the Sun, the more a beam of sunlight is smeared along the ground: the patch it lights is longer and each square metre gets less. The patch is 1/sin h times as long as with the Sun overhead, and each square metre gets sin h of the overhead amount (sin h = beam width ÷ patch length) (<a href=\"../../climate/climate-energy/#step0\">→ Climate energy budget, step 0: angle of incidence and energy</a>).",
+    s2e: "As the subsolar latitude moves north and south, what does it mean for one fixed place? The <strong>noon Sun height</strong> h is the Sun's angle above the horizon at noon; 90° means straight overhead. It equals 90° minus the gap between your latitude φ and the subsolar latitude δ: h = 90° − |φ − δ|. The lower the Sun, the more a beam of sunlight is smeared along the ground: the patch it lights is longer and each square metre gets less. The patch is 1/sin h times as long as with the Sun overhead, and each square metre gets sin h of the overhead amount (sin h = beam width ÷ patch length) (<a href=\"../../climate/climate-energy/#step0\">→ Climate energy budget, step 0: angle of incidence and energy</a>). Sailors once used the height of the noon Sun to know their latitude; see <a href=\"../../../history/technology/how-sailors-found-longitude/#ch2\">How Did Sailors Find Longitude?, chapter 2</a>.",
     c2a: "Noon sunlight: how long a patch one beam lights",
     c2b: "Noon Sun height through the year at this latitude",
     s2lgBeam: "a beam of fixed width",
@@ -415,7 +417,7 @@ const STR = {
     dl7a: "33.9° S (Sydney)",
     dl7b: "9 h 44 min",
     dl7c: "14 h 16 min",
-    dlp: "These are geometric values. The air bends sunlight a little and the Sun is not a point, so published day lengths are several minutes longer, and more than that near the poles.",
+    dlp: "These are geometric values. The air bends sunlight a little and the Sun is not a point, so published day lengths are several minutes longer, and more than that near the poles. Some countries move the extra light of summer mornings to the evening by changing the clock; see <a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch1\">Why Do We Change the Clocks?, chapter 1</a>.",
     m3: "Apr",
     s3readout: "{date}, {lat}: day length {len}; sunrise {rise}, sunset {set} (local solar time).",
     s3polarDay: "{date}, {lat}: polar day — the Sun stays above the horizon for all 24 hours.",
@@ -498,10 +500,12 @@ const STR = {
     "site.bl.9": "<a href=\"../../climate/what-causes-ice-ages/\">What Caused the Ice Ages? Milankovitch Cycles Explained</a>: <a href=\"../../climate/what-causes-ice-ages/#ch3\">its chapter 3</a>",
     "site.bl.10": "<a href=\"../../climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../../climate/why-the-planet-warms/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.11": "<a href=\"../../geo/latitude-longitude/\">Latitude and Longitude: How to Read and Write Coordinates</a>: <a href=\"../../geo/latitude-longitude/#step0\">its “Two angles”</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../geo/latitude-longitude/#step5\">its “Summary”</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.12": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.13": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero</a>: <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.14": "<a href=\"../../../physics/mechanics/projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../../../physics/mechanics/projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.15": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.12": "<a href=\"../../../history/technology/how-sailors-found-longitude/\">How Did Sailors Find Longitude? Navigating Before GPS</a>: <a href=\"../../../history/technology/how-sailors-found-longitude/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.13": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.14": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero</a>: <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.15": "<a href=\"../../../physics/mechanics/projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../../../physics/mechanics/projectile-circular/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.16": "<a href=\"../../../society/cooperation/why-we-change-the-clocks/\">Daylight Saving Time: Why Do We Change the Clocks?</a>: <a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch1\">its chapter 1</a>",
+    "site.bl.17": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

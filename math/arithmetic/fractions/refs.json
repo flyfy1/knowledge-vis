@@ -69,6 +69,15 @@
      "to": "step6"
     }
    ]
+  },
+  {
+   "from": "are-some-infinities-bigger",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
+    }
+   ]
   }
  ],
  "related": [],

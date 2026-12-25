@@ -28,6 +28,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-jam-sets",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch6.p3",
    "to": "why-cooking-times-vary",
    "anchor": "ch3"
@@ -54,6 +59,15 @@
    "links": [
     {
      "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-jam-sets",
+   "links": [
+    {
+     "from": "ch9",
      "to": "ch2"
     }
    ]

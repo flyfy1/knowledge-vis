@@ -8,6 +8,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-sailors-found-longitude",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch3.p5",
    "to": "why-the-industrial-revolution-started-in-britain",
    "anchor": "ch3"
@@ -87,6 +92,15 @@
   },
   {
    "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-sailors-found-longitude",
    "links": [
     {
      "from": "ch9",

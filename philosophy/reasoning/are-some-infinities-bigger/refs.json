@@ -1,0 +1,145 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "are-some-infinities-bigger",
+ "refs": [
+  {
+   "from": "ch2.p5",
+   "to": "number-combinatorics",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "fractions",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.o3",
+   "to": "why-you-cannot-divide-by-zero",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "real-number-line",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "limits-epsilon",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "why-you-cannot-divide-by-zero",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "is-pascals-wager-a-good-bet",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.h1",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "is-math-invented-or-discovered",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "what-computers-cannot-compute",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "real-number-line",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-you-cannot-divide-by-zero",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "is-math-invented-or-discovered",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-achilles-catches-the-tortoise",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "how-arguments-work",
+  "number-combinatorics",
+  "fractions",
+  "limits-epsilon"
+ ],
+ "bindings": [
+  "ch2.pow",
+  "ch4.cells",
+  "ch4.pos",
+  "ch4.far",
+  "ch5.w"
+ ]
+}

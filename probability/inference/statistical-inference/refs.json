@@ -124,6 +124,15 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    }
+   ]
   }
  ],
  "related": [],

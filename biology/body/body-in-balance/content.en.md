@@ -75,7 +75,7 @@ You should have noticed two things. First, the level settles at **inflow ÷ leak
 
 The time for the gap to halve is the **half-life** in the next chapter. The rule that the outflow is proportional to the amount stored is called **first-order kinetics**. It is the foundation of the whole essay: the drugs, alcohol, blood sugar and body temperature later on are all this same bucket with a little something added. {#ch1.p4}
 
-This bucket has only one store and one outlet. A real body has many connected “buckets” (blood, tissue, fat), and some outlets are actively regulated, as chapters 4 and 5 will cover. {#ch1.limit .take}
+This bucket has only one store and one outlet. A real body has many connected “buckets” (blood, tissue, fat), and some outlets are actively regulated, as chapters 4 and 5 will cover. The kidneys are one such outlet; for why they dump everything first and then take most of it back, see [[how-kidneys-clean-blood#ch1|How Do Kidneys Work?, chapter 1]]. {#ch1.limit .take}
 :::
 
 ::: strings
@@ -230,7 +230,7 @@ With the default settings, blood glucose peaks at 7.7 around minute 27 and is ba
 
 This is the difficulty every feedback controller shares: **gain** (how strong the response is) and **delay** (how late it comes). Strengthen the response without shortening the delay, and the system overshoots. Engineers tuning PID controllers face the same problem; <a href="../../../engineering/control/pid-control/#step1">step 1 of the Feedback Control page</a> shows overshoot when the gain is too large. {#ch4.p4}
 
-This is an illustrative model, similar in spirit to Bergman's “minimal model,” but its parameters are not fitted to any person. Real blood glucose control also involves gut hormones, sugar stored in the liver, exercise, and stress hormones. It cannot be used to judge whether anyone's blood glucose is normal; diagnosis relies on standardized tests. For how stress hormones are released and then switch themselves off, see <a href="../../../psychology/emotion/what-stress-does/#ch2">What Stress Does to Your Body and Brain, chapter 2</a>. {#ch4.limit .take}
+This is an illustrative model, similar in spirit to Bergman's “minimal model,” but its parameters are not fitted to any person. Real blood glucose control also involves gut hormones, sugar stored in the liver, exercise, and stress hormones. It cannot be used to judge whether anyone's blood glucose is normal; diagnosis relies on standardized tests. For how stress hormones are released and then switch themselves off, see <a href="../../../psychology/emotion/what-stress-does/#ch2">What Stress Does to Your Body and Brain, chapter 2</a>. For how long a meal takes to leave the stomach, and how soon its sugar reaches the blood, see [[how-digestion-works#ch5|How Does Digestion Work?, chapter 5]]. {#ch4.limit .take}
 :::
 
 ::: strings

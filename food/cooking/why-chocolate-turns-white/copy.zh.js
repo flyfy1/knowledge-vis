@@ -342,6 +342,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../../earth/climate/water-cycle/\">水循环：蒸发、凝结、降水、径流的过程和顺序</a>：<a href=\"../../../earth/climate/water-cycle/#step1\">该课「成云」</a> → <a href=\"#ch11\">本页第 11 章</a>",
   "site.bl.3": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../../earth/geo/how-rocks-form/#ch3\">该文第 3 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.4": "<a href=\"../why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../why-browning-tastes-good/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../why-jam-sets/\">果冻和果酱为什么会凝固？</a>：<a href=\"../why-jam-sets/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/particles-states/\">粒子与物态 · 热闹程度即温度</a>",
   "site.rel.2": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",

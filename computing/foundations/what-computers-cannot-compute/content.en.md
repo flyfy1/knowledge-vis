@@ -290,7 +290,7 @@ Put the two facts side by side and the conclusion follows. There are only counta
 
 Cantor first used the diagonal argument in 1891 to show that there are more real numbers than natural numbers (he had proved the same fact differently in 1874). It went on to become one of the most powerful tools in logic and computing: Gödel's incompleteness theorem and Turing's halting problem are diagonal arguments at heart. In the next chapter we use it to construct one specific, named problem that cannot be computed.
 
-The counting argument leaves something to be desired: it says uncomputable rules abound but does not point to a single one. Most of them cannot even be stated, since they have no finite description (otherwise the description itself would be in the list). What we really care about are problems that a finite sentence can state but no program can solve. The next chapter gives the first. {.take}
+The counting argument leaves something to be desired: it says uncomputable rules abound but does not point to a single one. Most of them cannot even be stated, since they have no finite description (otherwise the description itself would be in the list). What we really care about are problems that a finite sentence can state but no program can solve. The next chapter gives the first. There is also a proof without the diagonal that the decimals can’t be listed; see [[are-some-infinities-bigger#ch5|Are Some Infinities Bigger Than Others?, chapter 5]]. {.take}
 
 ## A specific thing no one can compute: the halting problem {#ch6}
 

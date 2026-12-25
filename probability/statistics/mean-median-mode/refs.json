@@ -3,6 +3,11 @@
  "page": "mean-median-mode",
  "refs": [
   {
+   "from": "s4e",
+   "to": "when-crowds-are-wise",
+   "anchor": "ch3"
+  },
+  {
    "from": "s5e",
    "to": "what-standard-deviation-means",
    "anchor": "ch1"
@@ -55,6 +60,15 @@
     {
      "from": null,
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step4"
     }
    ]
   }

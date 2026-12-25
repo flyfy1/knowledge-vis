@@ -131,6 +131,20 @@ for (const h of new Set(hrefs)) {
 }
 for (let i = 0; i <= 9; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);
 
+// ---- formula round 2026-12-25: the worked sums of the Chinese text (the English follows with the translation) ----
+{
+  const says = (k, ...s) => { for (const q of s) ok(STRINGS.zh[k].includes(q), k + ' should say ' + q); }, f = (x, d) => x.toFixed(d);
+  const w = M.weather(0.2, 0.4, 1, 2), g = w.map(x => x - 2 / 3); says('s7q', f(g[0], 3), f(g[1], 3), f(g[2], 3)); says('fnote', f(g[2], 3)); near(g[2], 0.4 ** 2 / 3, 1e-12, 'C = 1/3');
+  const e = M.evolve([1, 0, 0], M.P0, 2); near(e[2][0], 0.36, 1e-12, 'metro on day 2'); says('s1f', '0.36', String(Math.round(300 * e[2][0])) + ' 辆');
+  // the two mixtures of deviations that only shrink: metro +1, university −1, park 0 by 0.4 and +3, −2, −1 by 0.3
+  for (const [v, l] of [[[1, -1, 0], 0.4], [[3, -2, -1], 0.3]]) for (let j = 0; j < 3; j++) near(v.reduce((s, x, i) => s + x * M.P0[i][j], 0), l * v[j], 1e-12, 'deviation times ' + l);
+  says('s3f', '0.5 − 0.1 = 0.4', '0.3 − 0.7 = −0.4', '每站都乘 0.3');
+  // the hand solution of the steady state: 0.7z = 0.2, 0.6x = 1.3/7
+  near(0.2 / 0.7, pi[2], 1e-12, 'park by hand'); near(1.3 / 7 / 0.6, pi[0], 1e-12, 'metro by hand');
+  const r = 1.5; says('gw1', f(r ** 5, 3), f(r ** 10, 3)); says('gw2', f(r ** 10 - r ** 5, 3), f(r ** 10 - 1, 3), f(M.ruin(0.4, 5), 2)); says('gw4', f(r ** 5, 3), f(1 + r ** 5, 3)); near(M.ruin(0.4, 5) / (1 - M.ruin(0.4, 5)), r ** 5, 1e-9, 'ruin against target from the middle');
+  for (const p of [0.3, 0.4, 18 / 37, 0.6]) for (let i = 1; i < 10; i++) { const q = 1 - p, U = j => j === 0 ? 1 : j === 10 ? 0 : M.ruin(p, j); near(U(i), p * U(i + 1) + q * U(i - 1), 1e-12, 'one game'); near(U(i) - U(i + 1), (q / p) * (U(i - 1) - U(i)), 1e-12, 'steps grow by q/p'); }
+}
+
 // one run of weather: the share of sunny days closes in on b / (a + b)
 for (const [a, b] of [[0.2, 0.4], [0.5, 0.5], [1, 1], [0.05, 0.9]]) for (let k = 11; k < 21; k++) { const r = M.weatherRun(a, b, 20000, k); if (Math.abs(r.reduce((x, y) => x + y, 0) / r.length - b / (a + b)) > 0.03) throw new Error('weather run ' + a + ' ' + b); }
 for (let k = 11, w = 0; k < 211; k++) { const r = M.weatherRun(0.2, 0.4, 1000, k); w = Math.max(w, Math.abs(r.reduce((x, y) => x + y, 0) / 1000 - 2 / 3)); if (w > 0.1) throw new Error('1000 days'); }

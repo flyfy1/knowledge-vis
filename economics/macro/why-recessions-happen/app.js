@@ -67,6 +67,13 @@ function bind(ids, fn) {
   updaters.push(fn);
 }
 
+// tick text: above a hundred thousand as a power of ten (6×10²⁷), so that it stays short and readable
+const tick = (v, d, st) => {
+  if (Math.abs(v) < st * 1e-6) v = 0;
+  if (Math.abs(v) < 1e5) return fmt(v, d);
+  const e = Math.floor(Math.log10(Math.abs(v)) + 1e-9), m = Math.round(v / Math.pow(10, e) * 10) / 10;
+  return (m < 0 ? '−' : '') + (Math.abs(m) === 1 ? '' : Math.abs(m) + '×') + '10' + String(e).replace(/\d/g, q => '⁰¹²³⁴⁵⁶⁷⁸⁹'[+q]);
+};
 /* generic line chart: series = [{ys, color, dash, w}], x from 0 to n−1 */
 function chart(cv, series, opts) {
   const { c, w, h } = fit(cv);
@@ -75,13 +82,14 @@ function chart(cv, series, opts) {
   if (y1 - y0 < 1e-9) { y0 -= 1; y1 += 1; }
   const pad = (y1 - y0) * 0.08; y0 -= pad; y1 += pad;
   const n = Math.max(...series.map(s => s.ys.length));
-  const Lm = w < 420 ? 40 : 48, L = Lm, R = w - 14, T = 22, B = h - 26;
-  const X = i => L + (R - L) * i / Math.max(1, n - 1), Y = v => B - (B - T) * (v - y0) / (y1 - y0);
   const raw = (y1 - y0) / 4, p = Math.pow(10, Math.floor(Math.log10(raw))), f = raw / p;
-  const st = (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * p;
+  const st = (f < 1.5 ? 1 : f < 3 ? 2 : f < 7 ? 5 : 10) * p, ticks = [];
+  for (let k = Math.ceil(y0 / st); k * st <= y1 + 1e-9; k++) ticks.push([k * st, tick(k * st, st < 1 ? 1 : 0, st)]);
+  const L = Math.max(w < 420 ? 40 : 48, 10 + Math.max(...ticks.map(q => c.measureText(q[1]).width))), R = w - 14, T = 22, B = h - 26;
+  const X = i => L + (R - L) * i / Math.max(1, n - 1), Y = v => B - (B - T) * (v - y0) / (y1 - y0);
   c.strokeStyle = C.grid; c.lineWidth = 1; c.fillStyle = C.mute; c.textAlign = 'right';
-  for (let v = Math.ceil(y0 / st) * st; v <= y1 + 1e-9; v += st) {
-    const y = Y(v); c.beginPath(); c.moveTo(L, y); c.lineTo(R, y); c.stroke(); c.fillText(fmt(v, st < 1 ? 1 : 0), L - 6, y);
+  for (const [v, s] of ticks) {
+    const y = Y(v); c.beginPath(); c.moveTo(L, y); c.lineTo(R, y); c.stroke(); c.fillText(s, L - 6, y);
   }
   c.strokeStyle = C.axis; c.beginPath(); c.moveTo(L, T); c.lineTo(L, B); c.lineTo(R, B); c.stroke();
   c.save(); c.beginPath(); c.rect(L, T - 2, R - L, B - T + 4); c.clip();
@@ -149,7 +157,7 @@ function chart(cv, series, opts) {
     c.fillStyle = C.mute; c.textAlign = 'center'; c.textBaseline = 'top';
     [0, 1, 2, 3, 4].forEach(v => c.fillText(String(v), X(v), B + 4));
     c.textAlign = 'right'; c.textBaseline = 'middle'; c.fillText('1', L - 6, Y(1)); c.fillText('0', L - 6, Y(0));
-    c.textAlign = 'right'; c.textBaseline = 'bottom'; c.fillText('v', R, h - 2); c.textBaseline = 'middle';
+    c.textAlign = 'center'; c.textBaseline = 'top'; c.fillText('v', X(3.5), B + 4); c.textBaseline = 'middle'; // axis name between 3 and 4
   });
   const simC = reg(cv, () => st && chart(cv, [
     { ys: st.path.Y, color: C.gold }, { ys: st.path.Y.map(() => st.path.yNew), color: C.mute, dash: [6, 4], w: 1.4 }

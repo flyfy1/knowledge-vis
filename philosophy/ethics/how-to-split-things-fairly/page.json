@@ -1,0 +1,147 @@
+{
+  "slug": "how-to-split-things-fairly",
+  "kind": "essay",
+  "status": "live",
+  "created": "2026-12-25",
+  "category": "philosophy",
+  "subtopic": "ethics",
+  "stage": "senior",
+  "path": "philosophy/ethics/how-to-split-things-fairly/",
+  "tags": [
+    {
+      "zh": "公平分配",
+      "en": "Fair Division"
+    },
+    {
+      "zh": "伦理学",
+      "en": "Ethics"
+    },
+    {
+      "zh": "博弈论",
+      "en": "Game Theory"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261225b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；历史、定理和实验结果在写作时对照过公开论文，清单见 BRIEF.md，只读到摘要或转述的都有标明；人物、口味、估价和车费是编的；各实验由页面代码计算，并对小规模情形逐一验证。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). History, theorems and experimental results were checked against public papers while writing, listed in BRIEF.md, which says where only an abstract or a second-hand account was read. The people, tastes, values and fares are invented. The labs are computed by the page’s own code and verified on every small case. No human expert has reviewed it."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html",
+        "figures/ch8-table.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "eur",
+      "sep",
+      "and"
+    ],
+    "p": [
+      "0",
+      "1",
+      "2",
+      "all"
+    ],
+    "dg.half": [
+      "s",
+      "c",
+      "h",
+      "n"
+    ],
+    "ch1.cv": [
+      "you",
+      "they"
+    ],
+    "ch1.say": [
+      "safe",
+      "gain",
+      "loss",
+      "tie"
+    ],
+    "ch2.st": [
+      "start",
+      "cut",
+      "trim",
+      "pass",
+      "take",
+      "halve",
+      "choose",
+      "three",
+      "level",
+      "tie",
+      "pick",
+      "crumbs",
+      "last"
+    ],
+    "ch2.say": [
+      "enough",
+      "free",
+      "wait"
+    ],
+    "ch4.i": [
+      "0",
+      "1",
+      "2",
+      "3"
+    ],
+    "ch4.n": [
+      "enough",
+      "noenvy",
+      "equal",
+      "nowaste"
+    ],
+    "ch4.say": [
+      "nothing",
+      "some",
+      "zero",
+      "zero1"
+    ],
+    "ch5.r": [
+      "0",
+      "1",
+      "2"
+    ],
+    "ch5.say": [
+      "ok",
+      "clash",
+      "empty"
+    ],
+    "ch6.say": [
+      "ok",
+      "one",
+      "pair",
+      "tie"
+    ],
+    "ch8.g": [
+      "share",
+      "heads",
+      "garment"
+    ],
+    "ch8.say": [
+      "low",
+      "midlow",
+      "half",
+      "midhigh",
+      "high",
+      "full",
+      "zero"
+    ]
+  }
+}

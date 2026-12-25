@@ -1,0 +1,102 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-is-common-knowledge",
+ "refs": [
+  {
+   "from": "ch1.limit",
+   "to": "what-is-newcombs-paradox",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-machines-agree",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "game-theory",
+   "anchor": null
+  },
+  {
+   "from": "ch6.p2",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "bayes-updating",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p3",
+   "to": "why-we-go-along",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "what-caused-the-french-revolution",
+   "anchor": "ch8"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-machines-agree",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-caused-the-french-revolution",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-is-newcombs-paradox",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-we-go-along",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "how-arguments-work",
+  "game-theory"
+ ],
+ "bindings": [
+  "ch2.all",
+  "ch3.short",
+  "ch5.mean",
+  "ch5.ten",
+  "ch5.lost",
+  "ch5.edge",
+  "ch8.all",
+  "ch8.wrong"
+ ]
+}

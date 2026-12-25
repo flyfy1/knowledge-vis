@@ -508,5 +508,5 @@ window.ESSAY_COPY.en = {
   "site.rel.8": "<a href=\"../../../variants/claude-code/ode-phase-portraits/\">ODE Phase Portraits · Predators and Prey in a Loop</a>",
   "site.rel.9": "<a href=\"../../../variants/claude-code/llm-sampling/\">How an LLM Writes Word by Word</a>",
   "site.rel.10": "<a href=\"../../../variants/claude-code/overfitting/\">Overfitting</a>",
-  "site.rel.11": "<a href=\"../../../variants/claude-code/attention-mechanism/\">Attention · Every Word Decides Where to Look</a>"
+  "site.rel.11": "<a href=\"../attention-mechanism/\">Attention · Every Word Decides Where to Look</a>"
 };

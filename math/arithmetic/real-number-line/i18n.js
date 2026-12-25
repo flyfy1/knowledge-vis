@@ -31,7 +31,7 @@ const STR = {
     nav2: "2 小数不尽",
     s2step: "第 2 步 · ",
     s2k: "小数不尽",
-    s2e: "这一步要回答：不同的数写成小数有什么区别？1/4 = 0.25 到某位就结束；1/3 = 0.333… 一直重复；√2 = 1.41421356… 既不结束也不循环，这样的数叫<strong>无理数</strong>。选一个数，拖动“小数位数 k”：数轴上每次放大一位，夹住这个数的区间缩小到 10 的 −k 次方长。",
+    s2e: "这一步要回答：不同的数写成小数有什么区别？1/4 = 0.25 到某位就结束；1/3 = 0.333… 一直重复；√2 = 1.41421356… 既不结束也不循环，这样的数叫<strong>无理数</strong>。选一个数，拖动“小数位数 k”：数轴上每次放大一位，夹住这个数的区间缩小到 10 的 −k 次方长。为什么全部小数排不成一张清单，见<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/#ch5\">《无穷大有大小吗》第 5 章</a>。",
     s2cv: "逐位放大：夹住这个数的区间",
     which: "选择一个数",
     w2: "√2",
@@ -88,7 +88,8 @@ const STR = {
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../is-the-golden-ratio-real/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.2": "<a href=\"../why-you-cannot-divide-by-zero/\">0 为什么不能做除数，0.999… 等于 1 吗</a>：<a href=\"../why-you-cannot-divide-by-zero/#ch9\">该文第 9 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../calculus/what-is-eulers-number/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.3": "<a href=\"../../calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../calculus/what-is-eulers-number/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/\">无穷大有大小吗？希尔伯特旅馆讲清楚</a>：<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -120,7 +121,7 @@ const STR = {
     nav2: "2 Endless decimal",
     s2step: "STEP 2 · ",
     s2k: "ENDLESS DECIMAL",
-    s2e: "This step answers: how do different numbers differ as decimals? 1/4 = 0.25 stops; 1/3 = 0.333… repeats forever; √2 = 1.41421356… neither stops nor repeats, and such a number is called <strong>irrational</strong>. Pick a number and drag the number of decimal places k: each time the number line zooms in one digit, and the interval trapping the number shrinks to length 10 to the power −k.",
+    s2e: "This step answers: how do different numbers differ as decimals? 1/4 = 0.25 stops; 1/3 = 0.333… repeats forever; √2 = 1.41421356… neither stops nor repeats, and such a number is called <strong>irrational</strong>. Pick a number and drag the number of decimal places k: each time the number line zooms in one digit, and the interval trapping the number shrinks to length 10 to the power −k. For why no list can hold every decimal, see <a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/#ch5\">Are Some Infinities Bigger Than Others?, chapter 5</a>.",
     s2cv: "Zooming in digit by digit: the interval that traps the number",
     which: "Choose a number",
     w2: "√2",
@@ -177,7 +178,8 @@ const STR = {
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../is-the-golden-ratio-real/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.2": "<a href=\"../why-you-cannot-divide-by-zero/\">Why Can’t You Divide by Zero, and Does 0.999… Equal 1?</a>: <a href=\"../why-you-cannot-divide-by-zero/#ch9\">its chapter 9</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../calculus/what-is-eulers-number/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.3": "<a href=\"../../calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../calculus/what-is-eulers-number/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/\">Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained</a>: <a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

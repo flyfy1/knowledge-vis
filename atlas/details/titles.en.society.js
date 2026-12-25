@@ -14,9 +14,11 @@ What Was Exchanged in the Columbian Exchange
 Counting languages: what a catalogue includes
 Counting Religious Affiliation
 The critical path method and merge bias: why the path moves
+What daylight saving time changes
 Design features of language
 Tit for tat and direct reciprocity
 The dynastic cycle: a contested idea
+How errors cancel in an average
 Ethical frameworks · consequences, rights, fairness and consent
 Fees & compounding · what 1% really costs
 First language attrition: can you forget your native language?
@@ -30,6 +32,7 @@ The imperial examination system (keju)
 Interest rates & bond prices · rates up, prices down
 How many hours it takes to learn a language
 Countries that drive on the left
+Longitude from a time difference
 Three stages of machine translation
 The Malthusian Trap: Progress Turned into More People
 Money as an IOU everyone accepts
@@ -60,8 +63,10 @@ Anonymous marking
 The pattern in the braille alphabet: ten shapes plus dots
 The bread bill of 1789: wages, the price of a loaf and what was left
 The comparative method: reconstructing an ancestor
+Why alike errors cap a crowd's accuracy
 The demographic-fiscal model (Turchin)
 The Domestication Syndrome
+Who came up with daylight saving time
 The tempo effect: postponement lowers period fertility
 The First Coins
 Why Diseases Mostly Went One Way
@@ -96,6 +101,7 @@ Threshold models: how many must go first
 Urban scaling laws and their critics
 The waggle dance: angle for direction, time for distance
 The Wall Street crash of 1929
+Latitude sailing and star wayfinding
 Word alignment from sentence pairs
 Zone of possible agreement (ZOPA)
 The amortisation schedule: why early payments are mostly interest
@@ -106,6 +112,7 @@ The rank-size rule for cities
 Debasement: More Coins from the Same Silver
 How Many Indigenous People Died After 1492
 Luck in hits: the parallel-worlds music experiment
+Does daylight saving time save energy
 Duverger's tendency
 A coordination game with two equally good endings
 The Estates-General: voting by order or by head
@@ -118,6 +125,7 @@ The Industrial Enlightenment: Bridging Knowledge and Craft (Mokyr)
 Inter-rater reliability: how far two managers agree
 Labour Scarcity and Real Wages
 Where languages are densest
+The Longitude Prize of 1714
 Hieroglyphs: signs for sounds, words and kinds of word
 Nash bargaining solution: how to split the extra
 Statistical machine translation: meaning times fluency
@@ -132,6 +140,7 @@ Regulated verse: opposition and adhesion
 Seasonal hours
 Critical period for second language acquisition: cliff or slope?
 Small-world networks and six degrees
+Social influence on estimates
 How new forms spread: preference and drift
 Why surnames die out
 Size and spacing of braille dots
@@ -171,6 +180,7 @@ Language shift across three generations
 The gold standard between the wars
 Isonymy: the chance that two strangers share a surname
 Redundancy and entropy rate of language
+The marine chronometer
 The median voter theorem
 The Health Cost of Early Farming
 Peeking: stopping at the first win
@@ -182,13 +192,16 @@ Money growth and inflation
 r > g and the tail of the wealth distribution
 The reservoir effect
 Dynamic pricing and the last seats
+Living by the clock or by the sun
 Speakers by rank and share
 The Statute of Labourers: Capping Wages by Law
+The surprisingly popular answer
 Tonogenesis: where tones come from
 Vocabulary coverage: how many words you need to understand
 Brooks's law: adding people to a late project
 Contamination and the limit of radiocarbon
 China's silver standard in the 1930s
+China’s summer time, 1986 to 1991
 Chinese braille: consonant, ending, tone
 Pinyin input and Unicode: guessing characters, numbering them once
 Paper Money in Song, Yuan and Ming China
@@ -209,11 +222,13 @@ Intergenerational income mobility
 Charm pricing: the weight of the first digit
 The keju and social mobility debate
 Language competition model: must one language win?
+The lunar distance method
 Metrical substitution, and how metrists disagree
 Prepaying: shorten the term or lower the payment
 American Crops and Population Growth
 The oldest language: writing is not age
 The Farming Ratchet
+Reading a price as a probability
 How much pro-natal policies achieve
 From advertiser spend to page income
 Who built the pyramids
@@ -239,10 +254,12 @@ Frontier: multi-line displays and eBraille (December 2026)
 Can you predict what will go viral?
 Metre by accident
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
+The frontier of collective judgement (2026)
 The tragedy of the commons and how commons are governed
 Input and output: why you understand but can't speak
 Open questions about testing demand (2026)
 Will any other country change sides? (December 2026)
+Where each country stands (December 2026)
 Frontier: autocorrect and language models (December 2026)
 Epidemics and Scapegoats
 How Farming Spread
@@ -259,6 +276,7 @@ Keeping a home language: what has evidence, and what is unknown
 Frontier: bits per second, bits per character
 Why small languages are translated worse
 Monoculture Risk and the Irish Potato Famine
+Navigating without satellites (2026)
 Spreading on networks: thresholds, hubs and complex contagion
 The Peter principle: the best worker may not be the best manager
 Phantom traffic jams

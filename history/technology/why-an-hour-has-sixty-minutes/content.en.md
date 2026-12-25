@@ -279,7 +279,7 @@ Astronomers could not work that way. To predict when the Moon will rise you need
 
 Ordinary people went on using stretching hours for well over a thousand years more. Equal hours became common only after mechanical clocks appeared in Europe in the 14th century. A clock’s wheels turn evenly, and making them go slower in summer would have been extra work.
 
-The model makes three simplifications. It follows the centre of the Sun and ignores the bending of light by the air, so its days are shorter than an almanac’s, by about 9 minutes in Cairo and 14 in London. It treats the Earth’s orbit as a circle, which puts dates around the autumn equinox about three days out. And its times are local Sun time, with the Sun highest at noon. Your watch keeps the time of a whole zone, and the two can differ by more than an hour. {.take}
+The model makes three simplifications. It follows the centre of the Sun and ignores the bending of light by the air, so its days are shorter than an almanac’s, by about 9 minutes in Cairo and 14 in London. It treats the Earth’s orbit as a circle, which puts dates around the autumn equinox about three days out. And its times are local Sun time, with the Sun highest at noon. Your watch keeps the time of a whole zone, and the two can differ by more than an hour. Some countries today put the clock an hour ahead in summer; see [[why-we-change-the-clocks#ch1|Why Do We Change the Clocks?, chapter 1]]. {.take}
 
 ## How did ancient China divide the day? Twelve shichen and a hundred ke {#ch6}
 

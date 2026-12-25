@@ -83,7 +83,7 @@ Step 3 · Synthesis {#s3k .step-kicker i18n=text}
 ## Turn a matrix into a reusable rule {#s3t}
 
 ::: prose step3-2
-Fix the opponent, find best responses, then look for intersections. Game theory describes **interdependent choices**; it does not choose values for you. If the two sides can talk, how should they split the gain? Nash had a separate answer; see <a href="../../../society/work/how-negotiation-works/#ch3">How Negotiation Works, chapter 3</a>. {#s3e .explain}
+Fix the opponent, find best responses, then look for intersections. Game theory describes **interdependent choices**; it does not choose values for you. If the two sides can talk, how should they split the gain? Nash had a separate answer; see <a href="../../../society/work/how-negotiation-works/#ch3">How Negotiation Works, chapter 3</a>. One person cuts the cake and the other picks first: that is such a choice too; see [[how-to-split-things-fairly#ch1|How to Split Things Fairly, chapter 1]]. {#s3e .explain}
 :::
 
 ::: prose step3-3

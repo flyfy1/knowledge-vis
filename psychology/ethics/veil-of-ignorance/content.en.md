@@ -21,7 +21,7 @@ posLabel: position
 
 Step 0 · A thought experiment {#s0k .step-kicker i18n=text}
 
-This step asks: what kind of problem does choosing become when you do not know who you will be? The philosopher John Rawls (*A Theory of Justice*, 1971) imagines a **veil of ignorance**: whoever chooses the rules of society does not know their class, wealth or social status. Each of the three societies below has five equally sized **positions**; bar height is that position’s **well-being score** (an abstract unit invented for this page, not money). Pick a society, then press “Lift the veil” to land in a random position. {#s0e .explain}
+This step asks: what kind of problem does choosing become when you do not know who you will be? The philosopher John Rawls (*A Theory of Justice*, 1971) imagines a **veil of ignorance**: whoever chooses the rules of society does not know their class, wealth or social status. Each of the three societies below has five equally sized **positions**; bar height is that position’s **well-being score** (an abstract unit invented for this page, not money). Pick a society, then press “Lift the veil” to land in a random position. Even for sharing a flat you can settle the rule before settling who is who; see [[how-to-split-things-fairly#ch9|How to Split Things Fairly, chapter 9]]. {#s0e .explain}
 
 ::: html step0-1
 choose: I choose

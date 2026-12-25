@@ -129,6 +129,15 @@
    ]
   },
   {
+   "from": "how-digestion-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "how-to-read-a-medical-study",
    "links": [
     {

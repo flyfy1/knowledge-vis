@@ -96,7 +96,7 @@
       "id": "condorcet-jury-theorem",
       "title": { "zh": "孔多塞陪审团定理", "en": "Condorcet's jury theorem" },
       "desc": { "zh": "每人略好于抛硬币且独立判断时，多数越大越可靠；略差于硬币或互相跟风时，结论反过来。", "en": "If each voter is a little better than a coin and judges alone, bigger majorities are more reliable; if slightly worse or copying, it turns around." },
-      "aliases": { "zh": ["群体智慧", "群众的智慧", "陪审团定理", "跟风", "从众", "多数是不是更可能对"], "en": ["wisdom of crowds", "jury theorem", "herding", "correlated votes", "is the majority more likely right"] },
+      "aliases": { "zh": ["陪审团定理", "跟风", "从众", "多数是不是更可能对"], "en": ["jury theorem", "herding", "correlated votes", "is the majority more likely right"] },
       "anchor": "#ch9",
       "relatedPages": ["binomial-normal"]
     },

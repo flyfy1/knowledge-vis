@@ -189,6 +189,15 @@
    ]
   },
   {
+   "from": "how-digestion-works",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "why-we-age",
    "links": [
     {

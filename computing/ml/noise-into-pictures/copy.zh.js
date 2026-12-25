@@ -508,5 +508,5 @@ window.ESSAY_COPY.zh = {
   "site.rel.8": "<a href=\"../../../variants/claude-code/ode-phase-portraits/\">微分方程相图 · 捕食者与猎物的回路</a>",
   "site.rel.9": "<a href=\"../../../variants/claude-code/llm-sampling/\">大语言模型如何逐词生成</a>",
   "site.rel.10": "<a href=\"../../../variants/claude-code/overfitting/\">过拟合</a>",
-  "site.rel.11": "<a href=\"../../../variants/claude-code/attention-mechanism/\">注意力机制 · 每个词决定看谁</a>"
+  "site.rel.11": "<a href=\"../attention-mechanism/\">注意力机制 · 每个词决定看谁</a>"
 };

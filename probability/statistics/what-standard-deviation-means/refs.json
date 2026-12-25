@@ -251,6 +251,15 @@
      "to": "ch7"
     }
    ]
+  },
+  {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
   }
  ],
  "related": [

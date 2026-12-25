@@ -50,6 +50,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-to-split-things-fairly",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "is-pascals-wager-a-good-bet",
    "links": [
     {
@@ -73,6 +82,15 @@
     {
      "from": "ch8",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-is-newcombs-paradox",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
     }
    ]
   },

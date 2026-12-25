@@ -24,6 +24,11 @@
   },
   {
    "from": "ch2.p4",
+   "to": "when-crowds-are-wise",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.p4",
    "to": "same-votes-different-winner",
    "anchor": "ch9"
   },
@@ -46,6 +51,11 @@
    "from": "ch6.p4",
    "to": "how-small-choices-become-big-patterns",
    "anchor": "ch2"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "what-is-common-knowledge",
+   "anchor": "ch9"
   },
   {
    "from": "ch7.limit",
@@ -84,6 +94,15 @@
    ]
   },
   {
+   "from": "what-is-common-knowledge",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "why-we-believe-wrong-things",
    "links": [
     {
@@ -93,6 +112,19 @@
     {
      "from": "ch10",
      "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch7"
+    },
+    {
+     "from": "ch9",
+     "to": "ch11"
     }
    ]
   },

@@ -70,7 +70,7 @@ Step 2 · Read the payoff ledger {#s2k .kicker i18n=text}
 ## Winning is not the payoff; price connects the two {#s2t}
 
 ::: prose s2-2
-Winner utility is **v − p**; loser utility is 0. With two bidders, one item and independent private values, truthful bidding is the teaching intuition for weak dominance under the second-price rule. {#s2e .explain}
+Winner utility is **v − p**; loser utility is 0. With two bidders, one item and independent private values, truthful bidding is the teaching intuition for weak dominance under the second-price rule. For whether a rule for splitting rent can also make honesty the best choice, see [[how-to-split-things-fairly#ch9|How to Split Things Fairly, chapter 9]]. {#s2e .explain}
 :::
 
 ::: strings

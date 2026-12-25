@@ -91,7 +91,8 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "统计图表",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../probability/statistics/mean-median-mode/\">平均数、中位数、众数之争 · 三个“平均”三个故事</a>：<a href=\"../../../probability/statistics/mean-median-mode/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../../../probability/statistics/mean-median-mode/\">平均数、中位数、众数之争 · 三个“平均”三个故事</a>：<a href=\"../../../probability/statistics/mean-median-mode/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">群体智慧什么时候可靠，什么时候一起错？</a>：<a href=\"../../../society/cooperation/when-crowds-are-wise/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -183,7 +184,8 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Data & Charts",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../probability/statistics/mean-median-mode/\">Mean, Median, Mode · Three “Averages”, Three Stories</a>: <a href=\"../../../probability/statistics/mean-median-mode/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../../../probability/statistics/mean-median-mode/\">Mean, Median, Mode · Three “Averages”, Three Stories</a>: <a href=\"../../../probability/statistics/mean-median-mode/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails</a>: <a href=\"../../../society/cooperation/when-crowds-are-wise/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

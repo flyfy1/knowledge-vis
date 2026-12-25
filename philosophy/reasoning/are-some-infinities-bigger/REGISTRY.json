@@ -1,0 +1,238 @@
+{
+  "slug": "are-some-infinities-bigger",
+  "path": "philosophy/reasoning/are-some-infinities-bigger/",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "title": {
+    "zh": "无穷大有大小吗？希尔伯特旅馆讲清楚",
+    "en": "Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained"
+  },
+  "desc": {
+    "zh": "无穷大有大小之分吗？有：偶数、分数都能和自然数一一配对，一条线上的点却配不上。动手安排希尔伯特旅馆，走遍所有分数，再看“把漏掉的加进去”为什么没用，连续统假设又为什么定不下来。",
+    "en": "Are some infinities bigger than others? Yes. Run Hilbert’s hotel, number every fraction, and see why no list can hold every decimal, even if you add what’s missing."
+  },
+  "tags": [
+    {
+      "zh": "希尔伯特旅馆",
+      "en": "Hilbert’s Hotel"
+    },
+    {
+      "zh": "哲学",
+      "en": "Philosophy"
+    },
+    {
+      "zh": "数学",
+      "en": "Mathematics"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "one-to-one-pairing",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "一一对应：偶数和自然数一样多吗",
+        "en": "One-to-one pairing: are there as many evens as whole numbers?"
+      },
+      "desc": {
+        "zh": "“少”可以指是一部分，也可以指配对时配不满。到了无穷，两个意思分家；一条规则失败，不能说明配不上。",
+        "en": "“Fewer” can mean a part of, or runs out when paired. For infinite collections the two part ways, and one failed rule doesn’t show that no pairing exists."
+      },
+      "aliases": {
+        "zh": [
+          "一一对应",
+          "双射",
+          "伽利略悖论",
+          "偶数和自然数一样多吗",
+          "部分和整体一样多"
+        ],
+        "en": [
+          "one-to-one correspondence",
+          "bijection",
+          "Galileo's paradox",
+          "are there as many even numbers as whole numbers"
+        ]
+      },
+      "relatedPages": [
+        "how-arguments-work"
+      ]
+    },
+    {
+      "id": "hilberts-hotel",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "希尔伯特旅馆：客满了还能再住人",
+        "en": "Hilbert’s hotel: a full hotel that takes more guests"
+      },
+      "desc": {
+        "zh": "房间无穷多而且客满，只要大家挪一挪，就能住进一个人、一辆或者无穷多辆坐满无穷多人的大巴。",
+        "en": "With endlessly many rooms, all taken, everyone can move so that one guest, one endless coach or endlessly many of them fit in."
+      },
+      "aliases": {
+        "zh": [
+          "希尔伯特旅馆",
+          "希尔伯特旅馆悖论",
+          "无穷旅馆",
+          "无穷大加一"
+        ],
+        "en": [
+          "Hilbert's hotel",
+          "Hilbert's hotel paradox",
+          "Hilbert's hotel explained",
+          "infinity plus one",
+          "infinite hotel"
+        ]
+      },
+      "relatedPages": [
+        "why-achilles-catches-the-tortoise",
+        "number-combinatorics"
+      ]
+    },
+    {
+      "id": "countable-sets",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "可数：分数也能一个不漏地编号",
+        "en": "Countable: every fraction gets a number"
+      },
+      "desc": {
+        "zh": "沿斜线走，每个分数都轮得到。两份合起来、配成对、拼成有限长的文字，仍然可数。",
+        "en": "Along slanted lines every fraction gets its turn. Joining, pairing and finite texts stay countable."
+      },
+      "aliases": {
+        "zh": [
+          "分数可数",
+          "有理数可数",
+          "分数比整数多吗"
+        ],
+        "en": [
+          "are rational numbers countable",
+          "countably infinite",
+          "are there more fractions than whole numbers"
+        ]
+      },
+      "relatedPages": [
+        "fractions",
+        "what-computers-cannot-compute"
+      ]
+    },
+    {
+      "id": "uncountable-reals",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "小数数不过来：每份清单都漏",
+        "en": "The decimals are uncountable: every list misses one"
+      },
+      "desc": {
+        "zh": "每一步平分成三份，留下碰不到清单上那个数的一份。把漏掉的加进去，新清单又漏一个。",
+        "en": "At each step keep a third that the listed number doesn’t touch. Add the missing number and the new list misses another."
+      },
+      "aliases": {
+        "zh": [
+          "实数不可数",
+          "小数为什么数不过来",
+          "康托尔第一个证明"
+        ],
+        "en": [
+          "real numbers are uncountable",
+          "uncountably infinite",
+          "why can't you list all real numbers",
+          "nested intervals proof"
+        ]
+      },
+      "relatedPages": [
+        "what-computers-cannot-compute",
+        "why-you-cannot-divide-by-zero",
+        "real-number-line"
+      ]
+    },
+    {
+      "id": "sizes-of-infinity",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "无穷大的大小，和别的几种“无穷”",
+        "en": "Sizes of infinity, and other things called infinity"
+      },
+      "desc": {
+        "zh": "能配进一部分却配不完，才叫更大。极限里的 ∞ 和无穷远点说的不是有多少。",
+        "en": "Bigger means one can be paired with a part of the other but never with all of it. The ∞ of limits and points at infinity aren’t about how many."
+      },
+      "aliases": {
+        "zh": [
+          "无穷大和无穷大谁大",
+          "最大的无穷",
+          "基数"
+        ],
+        "en": [
+          "different sizes of infinity",
+          "is there a biggest infinity",
+          "cardinality"
+        ]
+      },
+      "relatedPages": [
+        "limits-epsilon",
+        "why-you-cannot-divide-by-zero",
+        "is-pascals-wager-a-good-bet"
+      ]
+    },
+    {
+      "id": "continuum-hypothesis",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "连续统假设：规则里没有答案",
+        "en": "The continuum hypothesis: the rules don’t say"
+      },
+      "desc": {
+        "zh": "能编号的和线上的点之间有没有别的大小？已经证明，通用公理只要没有矛盾，就既证不出有，也证不出没有。",
+        "en": "Is there a size between the whole numbers and the points on a line? It has been proved that the standard axioms, if free of contradiction, can prove neither yes nor no."
+      },
+      "aliases": {
+        "zh": [
+          "连续统假设",
+          "连续统假设解决了吗",
+          "连续统",
+          "希尔伯特第一问题"
+        ],
+        "en": [
+          "continuum hypothesis",
+          "has the continuum hypothesis been solved",
+          "is the continuum hypothesis true",
+          "Hilbert's first problem"
+        ]
+      },
+      "relatedPages": [
+        "what-computers-cannot-compute",
+        "is-math-invented-or-discovered"
+      ]
+    },
+    {
+      "id": "infinity-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "无穷还没有定论的事（2026 年 12 月）",
+        "en": "What is unsettled about infinity (December 2026)"
+      },
+      "desc": {
+        "zh": "该不该加新公理、“一样多”能不能另外定义、世界上有没有真正的无穷。",
+        "en": "Whether to add an axiom, whether size could be defined otherwise, and whether anything real is infinite."
+      },
+      "aliases": {
+        "zh": [
+          "数量度",
+          "真实世界有没有无穷"
+        ],
+        "en": [
+          "numerosity theory",
+          "does infinity exist in the real world"
+        ]
+      },
+      "relatedPages": [
+        "what-computers-cannot-compute"
+      ]
+    }
+  ]
+}

@@ -120,7 +120,7 @@ s4step: "STEP 4 · "
 s4k: WHICH ONE
 :::
 
-This step answers: how do we choose among the “averages”? Three situations: salaries (a few very high), shoe sizes (a shop stocking), exam scores (roughly symmetric). Pick the one you think suits best, then read the reasons the page gives and compare the three numbers. These reasons are common rules of thumb, not the only answer. {#s4e .explain}
+This step answers: how do we choose among the “averages”? Three situations: salaries (a few very high), shoe sizes (a shop stocking), exam scores (roughly symmetric). Pick the one you think suits best, then read the reasons the page gives and compare the three numbers. These reasons are common rules of thumb, not the only answer. For whether to use the mean or the median when you combine many people’s guesses, see [[when-crowds-are-wise#ch3|The Wisdom of Crowds, chapter 3]]. {#s4e .explain}
 
 ::: html step4-2
 s4cv: The data of three situations and their three “averages”

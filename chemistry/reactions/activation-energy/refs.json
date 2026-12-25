@@ -177,6 +177,15 @@
    ]
   },
   {
+   "from": "why-jam-sets",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-soy-sauce-gets-its-flavor",
    "links": [
     {

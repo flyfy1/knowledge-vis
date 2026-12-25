@@ -334,6 +334,15 @@
    ]
   },
   {
+   "from": "how-sailors-found-longitude",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-a-stock-is-worth",
    "links": [
     {

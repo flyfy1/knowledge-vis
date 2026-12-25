@@ -6,8 +6,8 @@
     "en": "Attention · Every Word Decides Where to Look"
   },
   "desc": {
-    "zh": "从「查询与键的点积」到 softmax 权重、加权求和，再到整句的注意力矩阵：每个词怎样决定「看谁多一点」。",
-    "en": "From the dot product of query and key, through softmax weights and a weighted sum, to a whole-sentence attention matrix: how each word decides whom to look at."
+    "zh": "句子里的「它」指谁？用很小的数，一步一步手算注意力：查询、键和值，softmax，为什么除以 √d，因果遮罩，以及多个注意力头。",
+    "en": "What does “it” point to? Attention worked out by hand with small numbers: query, key and value, softmax, why divide by √d, the causal mask and several heads."
   },
   "tags": [
     {
@@ -22,6 +22,7 @@
   "path": "computing/ml/attention-mechanism/",
   "created": "2026-10-30",
   "order": 1710,
+  "defaultEdition": "original",
   "layout": "lesson",
   "legacyLayout": {
     "_note": "Whitespace and markup of the hand-written lesson this page was converted from, so the conversion could be checked byte for byte (specs/site-template.md §3c).",
@@ -30,16 +31,9 @@
       "close": "</div></section>"
     },
     "indent": "",
-    "leads": {
-      "s0tokL": "\n",
-      "step1-1": "\n",
-      "step2-1": "\n",
-      "s3tokL": "\n",
-      "step4-1": "\n",
-      "step5-1": "\n",
-      "linksT": "\n"
-    },
     "mainGaps": [
+      "\n",
+      "\n",
       "\n",
       "\n",
       "\n",
@@ -53,5 +47,5 @@
       "end": ""
     }
   },
-  "version": "20261224a"
+  "version": "20261225a"
 }

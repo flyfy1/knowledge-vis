@@ -28,6 +28,11 @@
    "anchor": "step4"
   },
   {
+   "from": "ch4.limit",
+   "to": "are-some-infinities-bigger",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch5.p4",
    "to": "derivative",
    "anchor": "step0"
@@ -119,6 +124,19 @@
    "links": [
     {
      "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "are-some-infinities-bigger",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    },
+    {
+     "from": "ch8",
      "to": "ch2"
     }
    ]

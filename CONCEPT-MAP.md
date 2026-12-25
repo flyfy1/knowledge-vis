@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2462 个概念 · 4195 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2526 个概念 · 4302 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -3187,9 +3187,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概率与频率 · 大数定律 / Probability & frequency · the law of large numbers | ../probability/basics/probability-frequency/#step1 | probability-frequency#step1 |
 | 公理可以选，后果不能选 / Axioms are chosen, consequences are not | ../philosophy/reasoning/is-math-invented-or-discovered/#ch3 | is-math-invented-or-discovered |
 | 二项分布到正态 / Binomial to normal | ../probability/basics/binomial-normal/#step3 | binomial-normal#step3 |
+| 蓝眼睛谜题的解法 / Solving the blue eyes puzzle | ../philosophy/reasoning/what-is-common-knowledge/#ch2 | what-is-common-knowledge |
 | 标准差怎么算：六步 / How to calculate standard deviation | ../probability/statistics/what-standard-deviation-means/#ch2 | what-standard-deviation-means |
 | 蛋比鸡早几亿年 / Eggs are far older than chickens | ../philosophy/reasoning/which-came-first-chicken-or-egg/#ch2 | which-came-first-chicken-or-egg |
 | 置信区间与标准误 / Confidence intervals & standard error | ../probability/inference/statistical-inference/#step4 | statistical-inference#step4 |
+| 你切我选 / Cut and choose | ../philosophy/ethics/how-to-split-things-fairly/#ch1 | how-to-split-things-fairly |
 | 估计与不确定度 / Estimation & uncertainty | ../chemistry/solutions/titration-curves/#step4 | titration-curves#step4 |
 | 可证伪性：说清什么会证明它错 / Falsifiability: say what would prove it wrong | ../philosophy/reasoning/how-science-decides/#ch1 | how-science-decides |
 | 意识的难问题：为什么会有感受 / The hard problem of consciousness: why is anything felt? | ../philosophy/mind/what-consciousness-is/#ch2 | what-consciousness-is |
@@ -3198,6 +3200,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 孟德尔遗传的概率 · Punnett 方格 / Mendelian inheritance as probability · the Punnett square | ../probability/basics/genetics-probability/#step1 | genetics-probability#step1 |
 | 三门问题：换门赢 2/3 / The Monty Hall problem: switching wins 2/3 | ../probability/basics/why-probability-fools-us/#ch1 | why-probability-fools-us |
 | 自然选择 / Natural selection | ../biology/ecology/natural-selection/#step2 | natural-selection#step2 |
+| 纽科姆问题的设定：先预测，后选择 / The set-up of Newcomb’s problem: guess first, choice later | ../philosophy/reasoning/what-is-newcombs-paradox/#ch1 | what-is-newcombs-paradox |
+| 一一对应：偶数和自然数一样多吗 / One-to-one pairing: are there as many evens as whole numbers? | ../philosophy/reasoning/are-some-infinities-bigger/#ch3 | are-some-infinities-bigger |
 | 赌注的收益表和占优 / The wager as a decision table, and dominance | ../philosophy/ethics/is-pascals-wager-a-good-bet/#ch2 | is-pascals-wager-a-good-bet |
 | 阳性预测值 · 检测阳性说明什么 / Positive predictive value · what a positive test means | ../probability/inference/bayes-diagnostics/#step3 | bayes-diagnostics#step3, public-health#step1 |
 | 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape | ../probability/basics/probability-distribution/#step0 | probability-distribution#step0 |
@@ -3214,31 +3218,42 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 平淡的无差别原则：从“大多数”到“我” / The bland principle of indifference: from “most” to “me” | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch3 | are-we-living-in-a-simulation |
 | “如果……那么”的四种推理：两种有效，两种无效 / Four conditional inferences: two valid, two invalid | ../philosophy/reasoning/how-arguments-work/#ch3 | how-arguments-work |
 | “鸡蛋”的两个意思：答案跟着定义走 / Two meanings of “chicken egg” | ../philosophy/reasoning/which-came-first-chicken-or-egg/#ch3 | which-came-first-chicken-or-egg |
+| 占优推理和怎样划分各种可能 / Dominance reasoning, and how you divide up the possibilities | ../philosophy/reasoning/what-is-newcombs-paradox/#ch3 | what-is-newcombs-paradox |
+| 希尔伯特旅馆：客满了还能再住人 / Hilbert’s hotel: a full hotel that takes more guests | ../philosophy/reasoning/are-some-infinities-bigger/#ch2 | are-some-infinities-bigger |
 | 期望值无穷大：抛硬币也得满分 / Infinite expected value: the coin toss ties | ../philosophy/ethics/is-pascals-wager-a-good-bet/#ch5 | is-pascals-wager-a-good-bet |
 | 消息是怎么来的：主持人知不知道 / How the news reached you: does the host know? | ../probability/basics/why-probability-fools-us/#ch2 | why-probability-fools-us |
+| 最后削减者：任意人数都够分 / Last diminisher: enough for any number of people | ../philosophy/ethics/how-to-split-things-fairly/#ch2 | how-to-split-things-fairly |
 | 意识的神经相关物：双眼竞争、掩蔽和盲视 / Neural correlates of consciousness: rivalry, masking and blindsight | ../philosophy/mind/what-consciousness-is/#ch3 | what-consciousness-is |
 | 通过率要和什么比 / What a pass rate is compared with | ../philosophy/mind/what-the-turing-test-shows/#ch4 | what-the-turing-test-shows |
 | 归纳问题：理论为什么不能被证明 / The problem of induction: why theories cannot be proved | ../philosophy/reasoning/how-science-decides/#ch2 | how-science-decides |
+| 当众的一句话多说了什么 / What a public announcement adds | ../philosophy/reasoning/what-is-common-knowledge/#ch3 | what-is-common-knowledge |
 | 小样本波动更大 / Small samples swing more | ../probability/everyday/numbers-lie/#c2 | numbers-lie |
 | 三种几何里的三角形内角和 / Triangle angles in three geometries | ../philosophy/reasoning/is-math-invented-or-discovered/#ch4 | is-math-invented-or-discovered |
 | 超任务：无穷多件事能做完吗 / Supertasks: can infinitely many things be finished? | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch4 | why-achilles-catches-the-tortoise |
 | 辅助假设：预测错了，错在哪一环 / Auxiliary hypotheses: when a prediction fails, what is wrong? | ../philosophy/reasoning/how-science-decides/#ch3 | how-science-decides |
 | 伯特兰箱子悖论 / Bertrand’s box paradox | ../probability/basics/why-probability-fools-us/#ch4 | why-probability-fools-us |
+| 公共知识和共有知识 / Common knowledge vs mutual knowledge | ../philosophy/reasoning/what-is-common-knowledge/#ch4 | what-is-common-knowledge |
+| 可数：分数也能一个不漏地编号 / Countable: every fraction gets a number | ../philosophy/reasoning/are-some-infinities-bigger/#ch4 | are-some-infinities-bigger |
 | ELIZA 效应：意思是听的人补上的 / The ELIZA effect: the listener supplies the meaning | ../philosophy/mind/what-the-turing-test-shows/#ch6 | what-the-turing-test-shows |
 | 68–95–99.7 法则和切比雪夫不等式 / The 68–95–99.7 rule and Chebyshev's inequality | ../probability/statistics/what-standard-deviation-means/#ch6 | what-standard-deviation-means |
+| 证据决策论和因果决策论 / Evidential and causal decision theory | ../philosophy/reasoning/what-is-newcombs-paradox/#ch5 | what-is-newcombs-paradox |
 | 全局工作空间与点燃，以及和它竞争的理论 / Global workspace, ignition and its rivals | ../philosophy/mind/what-consciousness-is/#ch6 | what-consciousness-is |
 | 独立命题：证不出也推翻不了 / Independent statements: neither provable nor refutable | ../philosophy/reasoning/is-math-invented-or-discovered/#ch5 | is-math-invented-or-discovered |
 | 多神反驳：同样的推理也支持别的宗教 / The many-gods objection | ../philosophy/ethics/is-pascals-wager-a-good-bet/#ch6 | is-pascals-wager-a-good-bet |
 | 手段还是附带结果：双重效应和“不把人当工具” / Means or side effect: double effect and never merely using people | ../philosophy/ethics/what-is-the-trolley-problem/#ch3 | what-is-the-trolley-problem |
 | 没有“第一只鸡”：一群鸟慢慢变 / No first chicken: a population shifts | ../philosophy/reasoning/which-came-first-chicken-or-egg/#ch4 | which-came-first-chicken-or-egg |
+| 够分和不眼红：成比例与无嫉妒 / Proportional vs envy-free | ../philosophy/ethics/how-to-split-things-fairly/#ch3 | how-to-split-things-fairly |
 | 睡美人问题 / The Sleeping Beauty problem | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch4 | are-we-living-in-a-simulation |
 | 沙堆悖论与模糊：三种理论 / The sorites paradox and vagueness: three theories | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch6 | why-achilles-catches-the-tortoise |
 | 幸存者偏差 / Survivorship bias | ../probability/everyday/numbers-lie/#c3 | numbers-lie |
 | 用三个圆圈检查三段论 / Testing a syllogism with a Venn diagram | ../philosophy/reasoning/how-arguments-work/#ch4 | how-arguments-work |
+| 奥曼的一致定理：不能各持己见 / Aumann’s agreement theorem | ../philosophy/reasoning/what-is-common-knowledge/#ch7 | what-is-common-knowledge |
 | 人能不能决定自己信什么 / Can you choose what to believe? | ../philosophy/ethics/is-pascals-wager-a-good-bet/#ch7 | is-pascals-wager-a-good-bet |
 | 男孩女孩悖论 / The boy or girl paradox | ../probability/basics/why-probability-fools-us/#ch5 | why-probability-fools-us |
 | 缸中之脑 / The brain in a vat | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch7 | are-we-living-in-a-simulation |
 | 家鸡的来历：红原鸡、稻谷和有争议的年代 / Where chickens came from: red junglefowl and disputed dates | ../philosophy/reasoning/which-came-first-chicken-or-egg/#ch6 | which-came-first-chicken-or-egg |
+| 共同原因下的选择和“痒感辩护” / Choosing when a hidden cause is at work: the tickle defence | ../philosophy/reasoning/what-is-newcombs-paradox/#ch6 | what-is-newcombs-paradox |
+| 不眼红的房租 / Envy-free rent | ../philosophy/ethics/how-to-split-things-fairly/#ch5 | how-to-split-things-fairly |
 | 忒修斯之船：变了以后还是同一个吗 / The Ship of Theseus: the same thing after change? | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch7 | why-achilles-catches-the-tortoise |
 | 常见逻辑谬误，以及什么时候不算错 / Common logical fallacies, and when they are not mistakes | ../philosophy/reasoning/how-arguments-work/#ch6 | how-arguments-work |
 | 整合信息理论与 Φ / Integrated information theory and Φ | ../philosophy/mind/what-consciousness-is/#ch7 | what-consciousness-is |
@@ -3248,21 +3263,30 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 多重比较 / Many comparisons | ../probability/everyday/numbers-lie/#c4 | numbers-lie |
 | 标准差和标准误的区别 / Standard deviation vs standard error | ../probability/statistics/what-standard-deviation-means/#ch8 | what-standard-deviation-means |
 | 简单性：贴合过去不等于猜中将来 / Simplicity: fitting the past is not predicting the future | ../philosophy/reasoning/how-science-decides/#ch5 | how-science-decides |
+| 小数数不过来：每份清单都漏 / The decimals are uncountable: every list misses one | ../philosophy/reasoning/are-some-infinities-bigger/#ch5 | are-some-infinities-bigger |
 | 我们怎么会知道数：贝纳塞拉夫难题 / How can we know about numbers? Benacerraf’s problem | ../philosophy/reasoning/is-math-invented-or-discovered/#ch8 | is-math-invented-or-discovered |
 | 生日悖论：23 个人就过半 / The birthday paradox: 23 people are enough | ../probability/basics/why-probability-fools-us/#ch6 | why-probability-fools-us |
 | 中文房间：照规则答对，算不算懂 / The Chinese room: right answers without understanding | ../philosophy/mind/what-the-turing-test-shows/#ch8 | what-the-turing-test-shows |
 | 互相依赖怎样开始 / How circular dependence gets started | ../philosophy/reasoning/which-came-first-chicken-or-egg/#ch8 | which-came-first-chicken-or-egg |
 | 两份误差合起来：互不相干时按平方相加 / Combining two errors: squares add when they are unrelated | ../probability/statistics/what-standard-deviation-means/#ch9 | what-standard-deviation-means |
 | 说谎者悖论与互相指着的句子 / The liar paradox and sentences that point at each other | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch8 | why-achilles-catches-the-tortoise |
+| 真人能推几层 / How many layers people reason | ../philosophy/reasoning/what-is-common-knowledge/#ch8 | what-is-common-knowledge |
 | 身心问题：物理主义、二元论、泛心论和错觉论 / The mind–body problem: physicalism, dualism, panpsychism, illusionism | ../philosophy/mind/what-consciousness-is/#ch9 | what-consciousness-is |
 | 范式转移：库恩和拉卡托斯 / Paradigm shift: Kuhn and Lakatos | ../philosophy/reasoning/how-science-decides/#ch6 | how-science-decides |
 | 帕斯卡的打劫：许诺大到离谱时概率该给多少 / Pascal’s mugging: how far to trust a huge promise | ../philosophy/ethics/is-pascals-wager-a-good-bet/#ch8 | is-pascals-wager-a-good-bet |
+| 死神在大马士革：越倾向越不该选 / Death in Damascus: choices that undermine themselves | ../philosophy/reasoning/what-is-newcombs-paradox/#ch9 | what-is-newcombs-paradox |
 | 普特南的回答：这句话驳倒了自己 / Putnam’s reply: a sentence that refutes itself | ../philosophy/reasoning/are-we-living-in-a-simulation/#ch8 | are-we-living-in-a-simulation |
+| 夏普利值 / Shapley value | ../philosophy/ethics/how-to-split-things-fairly/#ch7 | how-to-split-things-fairly |
 | 辛普森悖论与混杂因素 / Simpson's paradox and confounding | ../probability/everyday/numbers-lie/#c5 | numbers-lie |
+| 无穷大的大小，和别的几种“无穷” / Sizes of infinity, and other things called infinity | ../philosophy/reasoning/are-some-infinities-bigger/#ch7 | are-some-infinities-bigger |
 | 稻草人与把对方说强 / Straw man and steelman | ../philosophy/reasoning/how-arguments-work/#ch7 | how-arguments-work |
 | 思想实验有没有用 / Are thought experiments any use? | ../philosophy/ethics/what-is-the-trolley-problem/#ch9 | what-is-the-trolley-problem |
 | 忽视基础比率 / Base-rate neglect | ../probability/everyday/numbers-lie/#c6 | numbers-lie |
 | 鸡与蛋：2026 年 12 月还不清楚的 / Chicken and egg: what is still open (December 2026) | ../philosophy/reasoning/which-came-first-chicken-or-egg/#ch10 | which-came-first-chicken-or-egg |
+| 公共知识还没有定论的问题 / Open questions about common knowledge | ../philosophy/reasoning/what-is-common-knowledge/#ch10 | what-is-common-knowledge |
+| 争衣服的规则：塔木德的破产分法 / The contested garment rule: the Talmud on a shortfall | ../philosophy/ethics/how-to-split-things-fairly/#ch8 | how-to-split-things-fairly |
+| 连续统假设：规则里没有答案 / The continuum hypothesis: the rules don’t say | ../philosophy/reasoning/are-some-infinities-bigger/#ch9 | are-some-infinities-bigger |
+| 前沿：纽科姆问题谁选哪个，还在争什么（2026 年 12 月） / Frontier: who takes which box, and what is still disputed (December 2026) | ../philosophy/reasoning/what-is-newcombs-paradox/#ch10 | what-is-newcombs-paradox |
 | 划界问题：科学和伪科学怎么区分 / The demarcation problem: science vs pseudoscience | ../philosophy/reasoning/how-science-decides/#ch7 | how-science-decides |
 | 数学为什么管用，又何时不管用 / Why math works, and when it doesn’t | ../philosophy/reasoning/is-math-invented-or-discovered/#ch9 | is-math-invented-or-discovered |
 | 前沿：谁来给机器定规则（2026 年 12 月） / Frontier: who writes the rules for machines (December 2026) | ../philosophy/ethics/what-is-the-trolley-problem/#ch10 | what-is-the-trolley-problem |
@@ -3276,6 +3300,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 前沿：无穷大和极小的机会该怎么算（2026 年 12 月） / Frontier: infinite values and tiny chances (December 2026) | ../philosophy/ethics/is-pascals-wager-a-good-bet/#ch10 | is-pascals-wager-a-good-bet |
 | 机器与论证的前沿（2026 年 12 月） / Machines and arguments: the frontier (December 2026) | ../philosophy/reasoning/how-arguments-work/#ch10 | how-arguments-work |
 | 意识研究的前沿：对手一起设计的实验（2026 年 12 月） / The frontier: rival theories tested together (December 2026) | ../philosophy/mind/what-consciousness-is/#ch8 | what-consciousness-is |
+| 前沿：公平分配还没解决的（2026 年 12 月） / Frontier: open questions in fair division (December 2026) | ../philosophy/ethics/how-to-split-things-fairly/#ch10 | how-to-split-things-fairly |
+| 无穷还没有定论的事（2026 年 12 月） / What is unsettled about infinity (December 2026) | ../philosophy/reasoning/are-some-infinities-bigger/#ch10 | are-some-infinities-bigger |
 | 悖论的前沿（2026 年 12 月） / Paradoxes: what is still open (December 2026) | ../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch10 | why-achilles-catches-the-tortoise |
 | 机器的证明，和数学哲学里没有定论的事 / Computer proofs and the open questions about math | ../philosophy/reasoning/is-math-invented-or-discovered/#ch11 | is-math-invented-or-discovered |
 | 科学方法的前沿（2026 年 12 月） / How science works: the frontier (December 2026) | ../philosophy/reasoning/how-science-decides/#ch10 | how-science-decides |
@@ -3339,6 +3365,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 化学平衡 · 动态平衡与勒夏特列原理 / Chemical equilibrium · dynamic balance and Le Chatelier | ../chemistry/reactions/chemical-equilibrium/#step1 | chemical-equilibrium#step1 |
 | 酶和原料分开放：切开才反应 / Enzyme and raw material kept apart until the cell is cut | ../food/cooking/why-onions-make-you-cry/#ch2 | why-onions-make-you-cry |
 | 凝固点降低 / Freezing-point depression | ../chemistry/solutions/why-salt-melts-ice/#ch3 | why-salt-melts-ice |
+| 凝胶：线连成网，把水兜住 / A gel: threads linked into a net that holds water | ../food/cooking/why-jam-sets/#ch1 | why-jam-sets |
 | 面筋：兜住气的网 / Gluten: the net that holds the gas | ../food/cooking/how-bread-rises/#ch2 | how-bread-rises |
 | 亨利定律和汽水 / Henry's law in a bottle of soda | ../food/drinks/why-soda-fizzes/#ch2 | why-soda-fizzes |
 | 美拉德反应与焦糖化：厨房里的两条褐变路线 / Maillard vs caramelisation: two browning routes | ../food/cooking/why-browning-tastes-good/#ch1 | why-browning-tastes-good |
@@ -3359,6 +3386,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 疏水的代价：小分子付熵，大界面付能量 / The cost of oil in water: entropy when small, energy when large | ../food/cooking/why-oil-and-water-dont-mix/#ch2 | why-oil-and-water-dont-mix |
 | 制曲：先养一批酶 / Koji: growing a batch of enzymes | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch2 | how-soy-sauce-gets-its-flavor |
 | 洋葱的催泪因子 / The onion's tear-making molecule | ../food/cooking/why-onions-make-you-cry/#ch3 | why-onions-make-you-cry |
+| 果胶：高酯和低酯 / Pectin: high-methoxyl and low-methoxyl | ../food/cooking/why-jam-sets/#ch2 | why-jam-sets |
 | 爆米花多少度爆开 / What temperature does popcorn pop at | ../food/cooking/why-popcorn-pops/#ch3 | why-popcorn-pops |
 | 鸡蛋和肉：蛋白质在几度凝固 / Eggs and meat: the temperatures at which proteins set | ../food/cooking/why-cooking-times-vary/#ch3 | why-cooking-times-vary |
 | 凝乳酶和酸：牛奶怎样凝住 / Rennet and acid: how milk sets | ../food/cooking/how-cheese-is-made/#ch2 | how-cheese-is-made |
@@ -3378,6 +3406,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 史高维尔辣度单位 / The Scoville scale | ../food/flavor/why-spicy-is-not-a-taste/#ch4 | why-spicy-is-not-a-taste |
 | 为什么酱油要加小麦 / Why soy sauce uses wheat | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch3 | how-soy-sauce-gets-its-flavor |
 | 淀粉泡沫：硬粒怎样变成白花 / Starch foam: from hard kernel to white flake | ../food/cooking/why-popcorn-pops/#ch4 | why-popcorn-pops |
+| 糖为什么能留住水 / How sugar ties up water | ../food/cooking/why-jam-sets/#ch3 | why-jam-sets |
 | 鲜味与鲜味相乘 / Umami and umami synergy | ../food/flavor/why-fermented-tofu-tastes-good/#ch3 | why-fermented-tofu-tastes-good |
 | 酵母发面：糖变成气 / How yeast makes dough rise | ../food/cooking/how-bread-rises/#ch4 | how-bread-rises |
 | 香气窗口：为什么火太大反而没那么香 / The aroma window: why too much heat burns aroma | ../food/cooking/why-browning-tastes-good/#ch6 | why-browning-tastes-good |
@@ -3395,6 +3424,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 可乐加曼妥思的喷泉 / The Mentos and Coke fountain | ../food/drinks/why-soda-fizzes/#ch8 | why-soda-fizzes |
 | 酸面种：酵母和乳酸菌谁长得快 / Sourdough: the balance of yeast and lactic bacteria | ../food/cooking/how-bread-rises/#ch6 | how-bread-rises |
 | 糖霜和露点：巧克力出冰箱为什么要先回温 / Sugar bloom and the dew point: why to warm chocolate before unwrapping | ../food/cooking/why-chocolate-turns-white/#ch11 | why-chocolate-turns-white |
+| 加热能化开的凝胶 / Gels that melt again | ../food/cooking/why-jam-sets/#ch7 | why-jam-sets |
 | 为什么有的玉米爆不开 / Why some kernels never pop | ../food/cooking/why-popcorn-pops/#ch6 | why-popcorn-pops |
 | 吃辣的敏化和脱敏 / Building tolerance to spicy food | ../food/flavor/why-spicy-is-not-a-taste/#ch7 | why-spicy-is-not-a-taste |
 | 瑞士奶酪的洞从哪里来 / Why Swiss cheese has holes | ../food/cooking/how-cheese-is-made/#ch7 | how-cheese-is-made |
@@ -3408,6 +3438,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 炉内膨胀：进炉后的最后一胀 / Oven spring | ../food/cooking/how-bread-rises/#ch7 | how-bread-rises |
 | 酶促褐变：苹果为什么变黄 / Enzymatic browning: why cut apples turn brown | ../food/cooking/why-onions-make-you-cry/#ch7 | why-onions-make-you-cry |
 | 爆米花玉米的含水量 / Popcorn moisture: too dry, too wet | ../food/cooking/why-popcorn-pops/#ch7 | why-popcorn-pops |
+| 鲜菠萝为什么会毁了果冻 / Why pineapple ruins jello | ../food/cooking/why-jam-sets/#ch8 | why-jam-sets |
 | “锁住肉汁”是错的；先煎还是后煎 / Searing does not seal in juices; reverse searing | ../food/cooking/why-browning-tastes-good/#ch7 | why-browning-tastes-good |
 | 酱油为什么是黑的 / Why soy sauce is brown | ../food/flavor/how-soy-sauce-gets-its-flavor/#ch5 | how-soy-sauce-gets-its-flavor |
 | 茶为什么会涩 / Why tea is astringent | ../food/drinks/how-coffee-and-tea-extract/#ch8 | how-coffee-and-tea-extract |
@@ -3421,6 +3452,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 不用调温的巧克力：前沿 / Chocolate without tempering: the frontier | ../food/cooking/why-chocolate-turns-white/#ch10 | why-chocolate-turns-white |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | ../food/cooking/why-cooking-times-vary/#ch10 | why-cooking-times-vary |
 | 路盐的替代品：前沿 / Alternatives to road salt: the frontier | ../chemistry/solutions/why-salt-melts-ice/#ch10 | why-salt-melts-ice |
+| 果胶凝胶：还没弄清的 / Pectin gels: what is still open | ../food/cooking/why-jam-sets/#ch10 | why-jam-sets |
 | 爆米花还没弄清的问题 / Open questions about popcorn | ../food/cooking/why-popcorn-pops/#ch10 | why-popcorn-pops |
 | 回收的逐圈损失和降级回收 / Recycling losses and downcycling | ../chemistry/matter/what-plastic-is/#ch10 | what-plastic-is |
 | 肥皂与胶束 / Soap and micelles | ../food/cooking/why-oil-and-water-dont-mix/#ch7 | why-oil-and-water-dont-mix |
@@ -3500,6 +3532,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 确认偏误：只试会说“对”的 / Confirmation bias: testing only what will say yes | ../psychology/cognition/why-we-believe-wrong-things/#ch1 | why-we-believe-wrong-things |
 | 牙釉质的临界 pH / Critical pH of enamel | ../health/body/why-teeth-decay/#ch1 | why-teeth-decay |
 | 棉花糖实验：延迟满足怎么测 / The marshmallow test: how delay of gratification is measured | ../childhood/mind/can-children-wait/#ch1 | can-children-wait |
+| 消化的全过程 / The stages of digestion | ../health/body/how-digestion-works/#ch1 | how-digestion-works |
 | 离婚预测换一批人就不灵：同一批人出题又阅卷 / Divorce prediction on new couples: why the 90% falls | ../psychology/social/what-couples-arguments-predict/#ch3 | what-couples-arguments-predict |
 | 药物靶点与受体占位曲线 / Drug targets and receptor occupancy | ../health/medicine/how-drugs-work/#ch2 | how-drugs-work |
 | 三条供能路与临界速度 / The three energy systems and critical speed | ../health/body/what-exercise-changes/#ch1 | what-exercise-changes |
@@ -3515,6 +3548,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 逻辑斯蒂增长 · S 形曲线 / Logistic growth · the S-shaped curve | ../biology/ecology/logistic-growth/#step2 | logistic-growth#step2, population-ecology#step1 |
 | 强化、惩罚与匹配律：行为跟着后果走 / Reinforcement, punishment and the matching law: behaviour follows its consequences | ../childhood/parenting/discipline-that-works/#ch2 | discipline-that-works |
 | 膜运输 · 扩散、渗透与泵 / Membrane transport · diffusion, osmosis and pumps | ../biology/cells/membrane-transport/ | membrane-transport |
+| 肾单位与肾小球滤过 / The nephron and glomerular filtration | ../health/body/how-kidneys-clean-blood/#ch2 | how-kidneys-clean-blood |
 | 音素意识：把话拆成一个个音 / Phonemic awareness: taking speech apart into sounds | ../childhood/learning/how-children-learn-to-read/#ch1 | how-children-learn-to-read |
 | 捕食者与猎物 · 延迟带来的起伏 / Predators & prey · oscillations from delay | ../biology/ecology/population-ecology/#step2 | population-ecology#step2 |
 | 初次免疫应答：和病毒赛跑 / Primary immune response: the race against the virus | ../biology/body/how-vaccines-work/#ch1 | how-vaccines-work |
@@ -3541,6 +3575,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 双任务干扰：两件事抢同一个环节 / Dual-task interference: two tasks, one bottleneck | ../psychology/cognition/what-switching-tasks-costs/#ch3 | what-switching-tasks-costs |
 | 最早的记忆是几岁，怎么量 / The age of the earliest memory, and how it is dated | ../childhood/mind/why-we-cannot-remember-being-babies/#ch1 | why-we-cannot-remember-being-babies |
 | 时间的机会成本与出力快慢 / Response vigour and the opportunity cost of time | ../psychology/motivation/what-keeps-us-going/#ch2 | what-keeps-us-going |
+| 胃多久排空 / Gastric emptying | ../health/body/how-digestion-works/#ch5 | how-digestion-works |
 | 基因开关：阻遏、激活与记忆 / Gene switches: repressors, activators and memory | ../biology/cells/how-genes-become-traits/#ch3 | how-genes-become-traits |
 | 糖酵解与三羧酸循环 / Glycolysis and the Krebs cycle | ../biology/cells/how-cells-make-energy/#ch3 | how-cells-make-energy |
 | 四骑士与五比一：平均差别，不是规则 / The four horsemen and the 5 to 1 ratio: averages, not rules | ../psychology/social/what-couples-arguments-predict/#ch2 | what-couples-arguments-predict |
@@ -3568,6 +3603,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 蝌蚪人：一个头直接长出腿 / The tadpole figure: a head with legs | ../childhood/learning/why-children-draw-that-way/#ch2 | why-children-draw-that-way |
 | 发脾气多长、多频繁算常见 / How long and how often tantrums usually are | ../childhood/mind/why-children-melt-down/#ch2 | why-children-melt-down |
 | 信度、效度和单个分数的误差 / Reliability, validity and the error on one score | ../psychology/individual/what-tests-measure/#ch2 | what-tests-measure |
+| 肾小管的重吸收与分泌 / Tubular reabsorption and secretion | ../health/body/how-kidneys-clean-blood/#ch3 | how-kidneys-clean-blood |
 | V(D)J 重组：一百多段基因拼出上亿种受体 / V(D)J recombination: billions of receptors from a few parts | ../health/body/how-the-immune-system-decides/#ch3 | how-the-immune-system-decides |
 | 最大摄氧量：一条供氧链的乘积 / VO2max: the product of an oxygen chain | ../health/body/what-exercise-changes/#ch2 | what-exercise-changes |
 | 年龄冒充排行 / Age posing as birth order | ../childhood/mind/does-birth-order-shape-personality/#ch3 | does-birth-order-shape-personality |
@@ -3579,8 +3615,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 希克苏鲁伯陨石坑 / The Chicxulub crater | ../biology/ecology/what-killed-the-dinosaurs/#ch4 | what-killed-the-dinosaurs |
 | 克隆选择：病毒挑出认得它的细胞 / Clonal selection: the virus picks the cells that fit | ../health/body/how-the-immune-system-decides/#ch5 | how-the-immune-system-decides |
 | 皮层地图与可塑性：地盘移动不等于重新布线 / Cortical maps and plasticity: a moved border is not new wiring | ../psychology/cognition/how-the-brain-divides-its-work/#ch5 | how-the-brain-divides-its-work |
+| 逆流倍增 / The countercurrent multiplier | ../health/body/how-kidneys-clean-blood/#ch5 | how-kidneys-clean-blood |
 | 争吵和满意度，谁影响谁 / Do arguments cause unhappiness, or the reverse? | ../psychology/social/what-couples-arguments-predict/#ch6 | what-couples-arguments-predict |
 | 默认选项与选择架构：不选也是一种选 / Defaults and choice architecture: not choosing is a choice | ../psychology/decision/why-we-choose-badly/#ch3 | why-we-choose-badly |
+| 胃酸与沿途的酸度 / Stomach acid and acidity along the gut | ../health/body/how-digestion-works/#ch3 | how-digestion-works |
 | 伊斯特林悖论与相对收入：和别人比 / The Easterlin paradox and relative income: comparing with others | ../psychology/emotion/what-makes-people-happy/#ch4 | what-makes-people-happy |
 | 电子传递链与质子梯度 / The electron transport chain and the proton gradient | ../biology/cells/how-cells-make-energy/#ch5 | how-cells-make-energy |
 | 情绪调节的发展：从靠大人到靠自己 / How emotion regulation develops: from the adult to the child | ../childhood/mind/why-children-melt-down/#ch3 | why-children-melt-down |
@@ -3634,6 +3672,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 质粒与基因的水平转移 / Plasmids and horizontal gene transfer | ../biology/cells/how-bacteria-beat-antibiotics/#ch5 | how-bacteria-beat-antibiotics |
 | 撞击冬天 / Impact winter | ../biology/ecology/what-killed-the-dinosaurs/#ch6 | what-killed-the-dinosaurs |
 | “23 分钟才能重新专心”与注意力残留 / The “23 minutes to refocus” claim and attention residue | ../psychology/cognition/what-switching-tasks-costs/#ch5 | what-switching-tasks-costs |
+| 小肠的面积与吸收 / Surface area of the small intestine | ../health/body/how-digestion-works/#ch8 | how-digestion-works |
 | 领先时间与过度诊断：筛查的错觉 / Lead time and overdiagnosis: the illusions of screening | ../health/evidence/how-to-read-a-medical-study/#ch5 | how-to-read-a-medical-study |
 | 心理账户：钱在心里分了账 / Mental accounting: money in separate mental jars | ../psychology/decision/why-we-choose-badly/#ch4 | why-we-choose-badly |
 | 有丝分裂的各个时期 / The stages of mitosis | ../biology/cells/how-cells-divide/#ch6 | how-cells-divide |
@@ -3647,6 +3686,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 力量训练：先是神经，后是肌肉 / Strength training: nerves first, muscle later | ../health/body/what-exercise-changes/#ch5 | what-exercise-changes |
 | 疫苗效力：相对风险降低 / Vaccine efficacy as relative risk reduction | ../biology/body/how-vaccines-work/#ch4 | how-vaccines-work |
 | 词汇量的分布与说话晚 / Vocabulary norms, variability and late talkers | ../childhood/learning/how-children-learn-to-talk/#ch4 | how-children-learn-to-talk |
+| 抗利尿激素与水通道 / Antidiuretic hormone and water channels | ../health/body/how-kidneys-clean-blood/#ch6 | how-kidneys-clean-blood |
 | 家庭之内的比较 / Comparing within families | ../childhood/mind/does-birth-order-shape-personality/#ch4 | does-birth-order-shape-personality |
 | 为什么会过敏：IgE 和肥大细胞 / What causes allergies: IgE and mast cells | ../health/body/how-the-immune-system-decides/#ch8 | how-the-immune-system-decides |
 | 抗生素为什么对病毒没用 / Why antibiotics do not work on viruses | ../health/medicine/how-drugs-work/#ch7 | how-drugs-work |
@@ -3665,12 +3705,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 功能核磁共振量的是什么：血流信号与统计门槛 / What fMRI measures: blood flow and a statistical threshold | ../psychology/cognition/how-the-brain-divides-its-work/#ch8 | how-the-brain-divides-its-work |
 | 全基因组关联分析 / Genome-wide association studies | ../biology/cells/how-genes-become-traits/#ch6 | how-genes-become-traits |
 | GLP-1 类减重药：改的是食欲回路，停药会回升 / GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop | ../health/body/why-weight-is-hard-to-lose/#ch8 | why-weight-is-hard-to-lose |
+| 肠道的水账与口服补液 / Water in the gut and oral rehydration | ../health/body/how-digestion-works/#ch9 | how-digestion-works |
 | 情境与习惯中断：换个地方，习惯就松了 / Context and habit discontinuity: change the setting and the habit loosens | ../psychology/behaviour/how-habits-form/#ch5 | how-habits-form |
 | 手和计划：画画时的精细动作 / Hand and planning: fine motor control in drawing | ../childhood/learning/why-children-draw-that-way/#ch5 | why-children-draw-that-way |
 | 语言输入：对孩子说的话、对话轮次与三千万词差距 / Language input: child-directed speech, conversational turns and the word gap | ../childhood/learning/how-children-learn-to-talk/#ch5 | how-children-learn-to-talk |
 | 孩子怎样学汉字：声旁、形旁和拼音 / How children learn Chinese characters | ../childhood/learning/how-children-learn-to-read/#ch6 | how-children-learn-to-read |
 | 预期寿命涨了，最长寿命为什么没怎么涨 / Why life expectancy soared while maximum lifespan barely moved | ../health/body/why-we-age/#ch8 | why-we-age |
 | 荟萃分析与森林图：把试验合起来，连同抽屉里的 / Meta-analysis and the forest plot: pooling trials, including the ones in the drawer | ../health/evidence/how-to-read-a-medical-study/#ch7 | how-to-read-a-medical-study |
+| 肾单位的储备与代偿 / Nephron reserve and hyperfiltration | ../health/body/how-kidneys-clean-blood/#ch9 | how-kidneys-clean-blood |
 | 海马体新生细胞与遗忘 / New neurons in the hippocampus and forgetting | ../childhood/mind/why-we-cannot-remember-being-babies/#ch5 | why-we-cannot-remember-being-babies |
 | 数词的规则性：十一和 eleven / Regular number words: ten-one and eleven | ../childhood/learning/how-children-learn-to-count/#ch6 | how-children-learn-to-count |
 | 独生子女的刻板印象 / The only-child stereotype | ../childhood/mind/does-birth-order-shape-personality/#ch8 | does-birth-order-shape-personality |
@@ -3700,6 +3742,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 复杂器官怎么一步步进化：眼睛 / How complex organs evolve step by step: the eye | ../biology/ecology/how-evolution-works/#ch7 | how-evolution-works |
 | 伴侣研究的前沿：还不知道什么 / The frontier of couples research: what is not known | ../psychology/social/what-couples-arguments-predict/#ch11 | what-couples-arguments-predict |
 | 牙酸蚀与蛀牙 / Dental erosion and decay | ../health/body/why-teeth-decay/#ch8 | why-teeth-decay |
+| 透析替代了什么 / What dialysis replaces | ../health/body/how-kidneys-clean-blood/#ch10 | how-kidneys-clean-blood |
 | 脑网络与反向推断：亮了不等于就在做这件事 / Brain networks and reverse inference: a lit area is not a label | ../psychology/cognition/how-the-brain-divides-its-work/#ch9 | how-the-brain-divides-its-work |
 | 拿画当测验：看不准智力，看不出虐待 / Drawings as tests: weak for intelligence, no use for spotting abuse | ../childhood/learning/why-children-draw-that-way/#ch7 | why-children-draw-that-way |
 | 大人怎么回应孩子的情绪：情绪引导的证据 / How adults respond to children's emotions: the evidence on emotion coaching | ../childhood/mind/why-children-melt-down/#ch7 | why-children-melt-down |
@@ -3708,6 +3751,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 发酵与乳酸：没有氧的时候 / Fermentation and lactate: life without oxygen | ../biology/cells/how-cells-make-energy/#ch8 | how-cells-make-energy |
 | 数手指：替脑子拿着数 / Finger counting: holding numbers for the mind | ../childhood/learning/how-children-learn-to-count/#ch7 | how-children-learn-to-count |
 | 目标设定的效果与副作用 / Goal setting: effects and side effects | ../psychology/motivation/what-keeps-us-going/#ch7 | what-keeps-us-going |
+| 大肠与细菌发酵 / The large intestine and fermentation | ../health/body/how-digestion-works/#ch10 | how-digestion-works |
 | 改习惯：摩擦、替代和“如果—那么”计划 / Changing a habit: friction, substitution and if-then plans | ../psychology/behaviour/how-habits-form/#ch6 | how-habits-form |
 | 幸福研究的前沿（2026） / The frontier of happiness research (2026) | ../psychology/emotion/what-makes-people-happy/#ch10 | what-makes-people-happy |
 | 遗传率：说什么，不说什么 / Heritability: what it does and does not say | ../biology/cells/how-genes-become-traits/#ch7 | how-genes-become-traits |
@@ -3734,6 +3778,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 心输出量 = 心率 × 每搏量 / Cardiac output = heart rate × stroke volume | ../biology/body/body-in-balance/#ch7 | body-in-balance |
 | 前沿：血压的新药与未解之问 / Frontier: new blood pressure treatments and open questions | ../health/body/what-blood-pressure-means/#ch10 | what-blood-pressure-means |
 | 细胞分裂的前沿（2026） / The frontier of cell division (2026) | ../biology/cells/how-cells-divide/#ch11 | how-cells-divide |
+| 消化研究的前沿 / Open questions about the gut | ../health/body/how-digestion-works/#ch10 | how-digestion-works |
 | 恐龙灭绝：还没有答案的（2026） / Dinosaur extinction: open questions (2026) | ../biology/ecology/what-killed-the-dinosaurs/#ch11 | what-killed-the-dinosaurs |
 | 管教研究的前沿（2026） / The frontier of discipline research (2026) | ../childhood/parenting/discipline-that-works/#ch10 | discipline-that-works |
 | 儿童画研究的前沿（2026） / The frontier of research on children's drawing (2026) | ../childhood/learning/why-children-draw-that-way/#ch9 | why-children-draw-that-way |
@@ -3743,6 +3788,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 习惯研究的前沿（2026） / The frontier of habit research (2026) | ../psychology/behaviour/how-habits-form/#ch9 | how-habits-form |
 | 免疫学的前沿（2026） / The frontier of immunology (2026) | ../health/body/how-the-immune-system-decides/#ch10 | how-the-immune-system-decides |
 | 婴儿记忆研究的前沿（2026） / The frontier of infant memory research (2026) | ../childhood/mind/why-we-cannot-remember-being-babies/#ch10 | why-we-cannot-remember-being-babies |
+| 肾脏研究的前沿 / The frontier in kidney medicine | ../health/body/how-kidneys-clean-blood/#ch10 | how-kidneys-clean-blood |
 | 儿童语言研究的前沿（2026） / The frontier of child language research (2026) | ../childhood/learning/how-children-learn-to-talk/#ch10 | how-children-learn-to-talk |
 | 预防针、眼力与 AI（2026） / Prebunking, discernment and AI (2026) | ../psychology/cognition/why-we-believe-wrong-things/#ch10 | why-we-believe-wrong-things |
 | 线粒体的起源与前沿 / Where mitochondria came from, and open questions | ../biology/cells/how-cells-make-energy/#ch10 | how-cells-make-energy |
@@ -4537,9 +4583,11 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 怎么数语言：目录的规矩 / Counting languages: what a catalogue includes | ../language/change/how-many-languages-are-there/#ch2 | how-many-languages-are-there |
 | 宗教人数怎么数 / Counting Religious Affiliation | ../society/religion/how-religions-spread/#ch1 | how-religions-spread |
 | 关键路径法与汇合偏差：最长的线会换人 / The critical path method and merge bias: why the path moves | ../society/work/why-projects-run-late/#ch3 | why-projects-run-late |
+| 夏令时改了什么 / What daylight saving time changes | ../society/cooperation/why-we-change-the-clocks/#ch1 | why-we-change-the-clocks |
 | 语言的设计特征：把“有没有语言”拆开 / Design features of language | ../language/origins/do-animals-have-language/#ch1 | do-animals-have-language |
 | 以牙还牙与直接回报 / Tit for tat and direct reciprocity | ../society/cooperation/why-strangers-cooperate/#ch3 | why-strangers-cooperate |
 | 王朝周期：一种有争议的说法 / The dynastic cycle: a contested idea | ../history/states/why-dynasties-cycle/#ch9 | why-dynasties-cycle |
+| 错误在平均数里抵消 / How errors cancel in an average | ../society/cooperation/when-crowds-are-wise/#ch2 | when-crowds-are-wise |
 | 伦理框架 · 后果、权利、公平与同意 / Ethical frameworks · consequences, rights, fairness and consent | ../psychology/ethics/ethics-decisions/#step0 | ethics-decisions#step0 |
 | 费率与复利 · 1% 吃掉多少 / Fees & compounding · what 1% really costs | ../investment/rates/fees-compounding/#step1 | fees-compounding#step1 |
 | 母语会忘吗：离开得越早，忘得越干净 / First language attrition: can you forget your native language? | ../language/change/how-a-home-language-gets-lost/#ch1 | how-a-home-language-gets-lost |
@@ -4553,6 +4601,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 利率与债券价格 · 利率升，债价跌 / Interest rates & bond prices · rates up, prices down | ../investment/rates/interest-rates-bonds/#step3 | interest-rates-bonds#step3 |
 | 学会一门外语要多少小时 / How many hours it takes to learn a language | ../language/learning/why-learning-a-language-is-hard/#ch1 | why-learning-a-language-is-hard |
 | 靠左行驶的国家 / Countries that drive on the left | ../society/cooperation/why-some-countries-drive-on-the-left/#ch1 | why-some-countries-drive-on-the-left |
+| 用时间差求经度 / Longitude from a time difference | ../history/technology/how-sailors-found-longitude/#ch2 | how-sailors-found-longitude |
 | 机器翻译的三个阶段 / Three stages of machine translation | ../language/statistics/how-machine-translation-works/#ch2 | how-machine-translation-works |
 | 马尔萨斯陷阱：技术进步变成了更多的人 / The Malthusian Trap: Progress Turned into More People | ../history/economy/why-the-industrial-revolution-started-in-britain/#ch1 | why-the-industrial-revolution-started-in-britain |
 | 钱是一张人人都收的欠条 / Money as an IOU everyone accepts | ../economics/money/where-money-comes-from/#ch1 | where-money-comes-from |
@@ -4583,8 +4632,10 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 盲文字母表的规律：十个图形加点 / The pattern in the braille alphabet: ten shapes plus dots | ../language/writing/how-braille-works/#ch3 | how-braille-works |
 | 1789 年的面包账：工钱、面包价和剩下的钱 / The bread bill of 1789: wages, the price of a loaf and what was left | ../history/states/what-caused-the-french-revolution/#ch4 | what-caused-the-french-revolution |
 | 比较法：倒推祖先语言 / The comparative method: reconstructing an ancestor | ../language/change/how-languages-change/#ch3 | how-languages-change |
+| 错误相像时，人再多也有上限 / Why alike errors cap a crowd's accuracy | ../society/cooperation/when-crowds-are-wise/#ch4 | when-crowds-are-wise |
 | 人口—财政模型（图尔钦） / The demographic-fiscal model (Turchin) | ../history/states/why-dynasties-cycle/#ch2 | why-dynasties-cycle |
 | 野草怎么变成庄稼 / The Domestication Syndrome | ../history/economy/why-farming-began/#ch4 | why-farming-began |
+| 夏令时是谁想出来的 / Who came up with daylight saving time | ../society/cooperation/why-we-change-the-clocks/#ch2 | why-we-change-the-clocks |
 | 进度效应：推迟生育让时期生育率偏低 / The tempo effect: postponement lowers period fertility | ../society/population/why-fewer-babies/#ch3 | why-fewer-babies |
 | 最早的铸币 / The First Coins | ../history/economy/how-money-changed-shape/#ch3 | how-money-changed-shape |
 | 为什么疾病主要传向美洲 / Why Diseases Mostly Went One Way | ../history/economy/what-the-columbian-exchange-changed/#ch3 | what-the-columbian-exchange-changed |
@@ -4619,6 +4670,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 城市标度律和它的批评者 / Urban scaling laws and their critics | ../society/cities/why-cities-grow/#ch4 | why-cities-grow |
 | 蜜蜂的 8 字舞：角度是方向，时间是距离 / The waggle dance: angle for direction, time for distance | ../language/origins/do-animals-have-language/#ch2 | do-animals-have-language |
 | 1929 年股市崩盘 / The Wall Street crash of 1929 | ../history/economy/what-caused-the-great-depression/#ch2 | what-caused-the-great-depression |
+| 沿纬度航行与星星认路 / Latitude sailing and star wayfinding | ../history/technology/how-sailors-found-longitude/#ch4 | how-sailors-found-longitude |
 | 词对齐：从成对的句子里猜词义 / Word alignment from sentence pairs | ../language/statistics/how-machine-translation-works/#ch3 | how-machine-translation-works |
 | 可能成交的区间（ZOPA） / Zone of possible agreement (ZOPA) | ../society/work/how-negotiation-works/#ch2 | how-negotiation-works |
 | 还款表：为什么前几年主要还利息 / The amortisation schedule: why early payments are mostly interest | ../economics/money/where-a-mortgage-payment-goes/#ch3 | where-a-mortgage-payment-goes |
@@ -4629,6 +4681,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 减成色：同样的银，更多的钱 / Debasement: More Coins from the Same Silver | ../history/economy/how-money-changed-shape/#ch4 | how-money-changed-shape |
 | 1492 年以后美洲原住民死了多少人 / How Many Indigenous People Died After 1492 | ../history/economy/what-the-columbian-exchange-changed/#ch4 | what-the-columbian-exchange-changed |
 | 走红里的运气：平行世界的音乐实验 / Luck in hits: the parallel-worlds music experiment | ../society/networks/why-some-things-go-viral/#ch5 | why-some-things-go-viral |
+| 夏令时省不省电 / Does daylight saving time save energy | ../society/cooperation/why-we-change-the-clocks/#ch4 | why-we-change-the-clocks |
 | 迪韦尔热倾向 / Duverger's tendency | ../society/civics/same-votes-different-winner/#ch2 | same-votes-different-winner |
 | 两个结局一样好的协调博弈 / A coordination game with two equally good endings | ../society/cooperation/why-some-countries-drive-on-the-left/#ch5 | why-some-countries-drive-on-the-left |
 | 三级会议：按等级投票还是按人头投票 / The Estates-General: voting by order or by head | ../history/states/what-caused-the-french-revolution/#ch6 | what-caused-the-french-revolution |
@@ -4641,6 +4694,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 评分者间信度：两个主管有多一致 / Inter-rater reliability: how far two managers agree | ../society/work/why-performance-ratings-go-wrong/#ch3 | why-performance-ratings-go-wrong |
 | 人少了，工资为什么涨 / Labour Scarcity and Real Wages | ../history/economy/what-the-black-death-changed/#ch6 | what-the-black-death-changed |
 | 语言密度的地理 / Where languages are densest | ../language/change/how-many-languages-are-there/#ch4 | how-many-languages-are-there |
+| 1714 年经度奖金 / The Longitude Prize of 1714 | ../history/technology/how-sailors-found-longitude/#ch5 | how-sailors-found-longitude |
 | 象形文字：记音、记词、提示类别 / Hieroglyphs: signs for sounds, words and kinds of word | ../language/writing/how-lost-scripts-are-read/#ch4 | how-lost-scripts-are-read |
 | 纳什讨价还价解：多出来的怎么分 / Nash bargaining solution: how to split the extra | ../society/work/how-negotiation-works/#ch3 | how-negotiation-works |
 | 统计机器翻译：意思分乘以通顺分 / Statistical machine translation: meaning times fluency | ../language/statistics/how-machine-translation-works/#ch4 | how-machine-translation-works |
@@ -4655,6 +4709,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 随季节伸缩的小时 / Seasonal hours | ../history/technology/why-an-hour-has-sixty-minutes/#ch5 | why-an-hour-has-sixty-minutes |
 | 第二语言的关键期：坎还是坡 / Critical period for second language acquisition: cliff or slope? | ../language/learning/why-learning-a-language-is-hard/#ch4 | why-learning-a-language-is-hard |
 | 小世界网络与六度分隔 / Small-world networks and six degrees | ../society/networks/how-small-choices-become-big-patterns/#ch3 | how-small-choices-become-big-patterns |
+| 先讨论再估计 / Social influence on estimates | ../society/cooperation/when-crowds-are-wise/#ch5 | when-crowds-are-wise |
 | 新说法怎样普及：偏好与漂变 / How new forms spread: preference and drift | ../language/change/how-languages-change/#ch4 | how-languages-change |
 | 姓氏为什么会消失 / Why surnames die out | ../society/population/why-so-many-people-share-a-surname/#ch3 | why-so-many-people-share-a-surname |
 | 盲文点的大小和间距 / Size and spacing of braille dots | ../language/writing/how-braille-works/#ch5 | how-braille-works |
@@ -4694,6 +4749,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 两次大战之间的金本位 / The gold standard between the wars | ../history/economy/what-caused-the-great-depression/#ch5 | what-caused-the-great-depression |
 | 同姓率：两个陌生人同姓的机会 / Isonymy: the chance that two strangers share a surname | ../society/population/why-so-many-people-share-a-surname/#ch7 | why-so-many-people-share-a-surname |
 | 语言的冗余度与熵率 / Redundancy and entropy rate of language | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch4 | why-a-few-words-do-most-of-the-work |
+| 航海天文钟 / The marine chronometer | ../history/technology/how-sailors-found-longitude/#ch7 | how-sailors-found-longitude |
 | 中位选民定理 / The median voter theorem | ../society/civics/same-votes-different-winner/#ch3 | same-votes-different-winner |
 | 农业的健康代价 / The Health Cost of Early Farming | ../history/economy/why-farming-began/#ch7 | why-farming-began |
 | 偷看结果：看到赢就停 / Peeking: stopping at the first win | ../economics/markets/will-anyone-want-it/#ch6 | will-anyone-want-it |
@@ -4705,13 +4761,16 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | r 大于 g 与财富的长尾 / r > g and the tail of the wealth distribution | ../society/inequality/why-the-rich-get-richer/#ch6 | why-the-rich-get-richer |
 | 储库效应 / The reservoir effect | ../history/evidence/how-carbon-dating-works/#ch7 | how-carbon-dating-works |
 | 浮动价与最后几个座位 / Dynamic pricing and the last seats | ../economics/markets/how-prices-are-chosen/#ch7 | how-prices-are-chosen |
+| 跟着钟，还是跟着太阳 / Living by the clock or by the sun | ../society/cooperation/why-we-change-the-clocks/#ch6 | why-we-change-the-clocks |
 | 说话人数的排名与份额 / Speakers by rank and share | ../language/change/how-many-languages-are-there/#ch6 | how-many-languages-are-there |
 | 《劳工法》：用法律压工资 / The Statute of Labourers: Capping Wages by Law | ../history/economy/what-the-black-death-changed/#ch7 | what-the-black-death-changed |
+| 出人意料地受欢迎的答案 / The surprisingly popular answer | ../society/cooperation/when-crowds-are-wise/#ch7 | when-crowds-are-wise |
 | 声调的产生 / Tonogenesis: where tones come from | ../language/change/how-languages-change/#ch7 | how-languages-change |
 | 多少词汇量才能看懂英文 / Vocabulary coverage: how many words you need to understand | ../language/learning/why-learning-a-language-is-hard/#ch5 | why-learning-a-language-is-hard |
 | 布鲁克斯定律：给延期的项目加人 / Brooks's law: adding people to a late project | ../society/work/why-projects-run-late/#ch8 | why-projects-run-late |
 | 碳 14 污染与测年上限 / Contamination and the limit of radiocarbon | ../history/evidence/how-carbon-dating-works/#ch8 | how-carbon-dating-works |
 | 中国的银本位与 1930 年代 / China's silver standard in the 1930s | ../history/economy/what-caused-the-great-depression/#ch8 | what-caused-the-great-depression |
+| 中国的夏时制，1986 到 1991 / China’s summer time, 1986 to 1991 | ../society/cooperation/why-we-change-the-clocks/#ch7 | why-we-change-the-clocks |
 | 中文盲文：声母、韵母、声调 / Chinese braille: consonant, ending, tone | ../language/writing/how-braille-works/#ch8 | how-braille-works |
 | 拼音输入法与 Unicode：猜字和统一编号 / Pinyin input and Unicode: guessing characters, numbering them once | ../language/writing/how-chinese-characters-work/#ch9 | how-chinese-characters-work |
 | 交子、会子和宝钞 / Paper Money in Song, Yuan and Ming China | ../history/economy/how-money-changed-shape/#ch6 | how-money-changed-shape |
@@ -4732,11 +4791,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 9.99 元：第一个数字的重量 / Charm pricing: the weight of the first digit | ../economics/markets/how-prices-are-chosen/#ch8 | how-prices-are-chosen |
 | 科举与社会流动之争 / The keju and social mobility debate | ../history/states/how-the-keju-selected-officials/#ch9 | how-the-keju-selected-officials |
 | 语言竞争模型：一定有一种会赢吗 / Language competition model: must one language win? | ../language/change/how-a-home-language-gets-lost/#ch9 | how-a-home-language-gets-lost |
+| 月距法 / The lunar distance method | ../history/technology/how-sailors-found-longitude/#ch8 | how-sailors-found-longitude |
 | 破格：替换与诗律学者的分歧 / Metrical substitution, and how metrists disagree | ../language/poetry/how-poems-keep-time/#ch7 | how-poems-keep-time |
 | 提前还款：缩短年限还是减少月供 / Prepaying: shorten the term or lower the payment | ../economics/money/where-a-mortgage-payment-goes/#ch5 | where-a-mortgage-payment-goes |
 | 美洲作物与人口增长 / American Crops and Population Growth | ../history/economy/what-the-columbian-exchange-changed/#ch8 | what-the-columbian-exchange-changed |
 | 最古老的语言：文字的年代不是话的年代 / The oldest language: writing is not age | ../language/change/how-many-languages-are-there/#ch7 | how-many-languages-are-there |
 | 种地的棘轮 / The Farming Ratchet | ../history/economy/why-farming-began/#ch8 | why-farming-began |
+| 把价格读成概率 / Reading a price as a probability | ../society/cooperation/when-crowds-are-wise/#ch8 | when-crowds-are-wise |
 | 鼓励生育的政策效果有多大 / How much pro-natal policies achieve | ../society/population/why-fewer-babies/#ch7 | why-fewer-babies |
 | 从广告主的钱到网站的收入 / From advertiser spend to page income | ../economics/markets/how-online-ads-pay-a-page/#ch7 | how-online-ads-pay-a-page |
 | 建金字塔的是什么人 / Who built the pyramids | ../history/technology/how-the-pyramids-were-built/#ch9 | how-the-pyramids-were-built |
@@ -4762,10 +4823,12 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 爆款能预测吗 / Can you predict what will go viral? | ../society/networks/why-some-things-go-viral/#ch9 | why-some-things-go-viral |
 | 碰巧合律的机会 / Metre by accident | ../language/poetry/how-poems-keep-time/#ch8 | how-poems-keep-time |
 | 前沿：释读甲骨文、收齐罕用字、书写在变 / Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting | ../language/writing/how-chinese-characters-work/#ch10 | how-chinese-characters-work |
+| 群体判断研究的前沿（2026） / The frontier of collective judgement (2026) | ../society/cooperation/when-crowds-are-wise/#ch10 | when-crowds-are-wise |
 | 公地悲剧与公地治理 / The tragedy of the commons and how commons are governed | ../society/cooperation/why-strangers-cooperate/#ch8 | why-strangers-cooperate |
 | 看得懂却说不出：输入和输出 / Input and output: why you understand but can't speak | ../language/learning/why-learning-a-language-is-hard/#ch8 | why-learning-a-language-is-hard |
 | 需求检验的未解问题（2026） / Open questions about testing demand (2026) | ../economics/markets/will-anyone-want-it/#ch10 | will-anyone-want-it |
 | 还有国家会换边吗（2026 年 12 月） / Will any other country change sides? (December 2026) | ../society/cooperation/why-some-countries-drive-on-the-left/#ch10 | why-some-countries-drive-on-the-left |
+| 各国改到哪一步了（2026 年 12 月） / Where each country stands (December 2026) | ../society/cooperation/why-we-change-the-clocks/#ch10 | why-we-change-the-clocks |
 | 前沿：自动改错和语言模型（2026 年 12 月） / Frontier: autocorrect and language models (December 2026) | ../language/writing/why-english-spelling-is-strange/#ch10 | why-english-spelling-is-strange |
 | 瘟疫与替罪羊 / Epidemics and Scapegoats | ../history/economy/what-the-black-death-changed/#ch9 | what-the-black-death-changed |
 | 农业怎么传开 / How Farming Spread | ../history/economy/why-farming-began/#ch9 | why-farming-began |
@@ -4782,6 +4845,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 前沿：每秒多少比特，每字多少比特 / Frontier: bits per second, bits per character | ../language/statistics/why-a-few-words-do-most-of-the-work/#ch7 | why-a-few-words-do-most-of-the-work |
 | 小语种为什么翻得差：句子少，还不干净 / Why small languages are translated worse | ../language/statistics/how-machine-translation-works/#ch8 | how-machine-translation-works |
 | 单一品种的风险与爱尔兰大饥荒 / Monoculture Risk and the Irish Potato Famine | ../history/economy/what-the-columbian-exchange-changed/#ch9 | what-the-columbian-exchange-changed |
+| 没有卫星的导航（2026） / Navigating without satellites (2026) | ../history/technology/how-sailors-found-longitude/#ch10 | how-sailors-found-longitude |
 | 网络上的传播：门槛、枢纽和复杂传染 / Spreading on networks: thresholds, hubs and complex contagion | ../society/networks/how-small-choices-become-big-patterns/#ch6 | how-small-choices-become-big-patterns |
 | 彼得原理：最好的员工不一定是好经理 / The Peter principle: the best worker may not be the best manager | ../society/work/why-performance-ratings-go-wrong/#ch9 | why-performance-ratings-go-wrong |
 | 幽灵堵车 / Phantom traffic jams | ../society/cities/why-cities-grow/#ch9 | why-cities-grow |
@@ -5229,7 +5293,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-487 个页面拥有 2459 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+497 个页面拥有 2523 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -9386,6 +9450,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 杀菌是温度乘时间：D 值和 z 值 / Killing bacteria is temperature times time: D and z values | `food/cooking/why-cooking-times-vary/#ch9` |
 | 烹饪物理的前沿：周期加热、射频烤箱和会预测的温度计 / The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers | `food/cooking/why-cooking-times-vary/#ch10` |
 
+### 果冻和果酱为什么会凝固？ / Why Does Jam Set?
+
+`food/cooking/why-jam-sets/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 凝胶：线连成网，把水兜住 / A gel: threads linked into a net that holds water | `food/cooking/why-jam-sets/#ch1` |
+| 果胶：高酯和低酯 / Pectin: high-methoxyl and low-methoxyl | `food/cooking/why-jam-sets/#ch2` |
+| 糖为什么能留住水 / How sugar ties up water | `food/cooking/why-jam-sets/#ch3` |
+| 加热能化开的凝胶 / Gels that melt again | `food/cooking/why-jam-sets/#ch7` |
+| 鲜菠萝为什么会毁了果冻 / Why pineapple ruins jello | `food/cooking/why-jam-sets/#ch8` |
+| 果胶凝胶：还没弄清的 / Pectin gels: what is still open | `food/cooking/why-jam-sets/#ch10` |
+
 ### 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
 `food/cooking/why-oil-and-water-dont-mix/` · essay
@@ -9481,6 +9558,34 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 保质期、最佳食用日期与此日期前食用 / Best before, use by and China's quality period | `food/keeping/why-food-goes-bad/#ch8` |
 | 时间和温度要一起算 / Time and temperature count together | `food/keeping/why-food-goes-bad/#ch9` |
 | 前沿：会变色的标签与预测微生物学 / Frontier: time-temperature labels and predictive microbiology | `food/keeping/why-food-goes-bad/#ch10` |
+
+### 食物是怎么消化的：从一口饭到血里要走多久 / How Does Digestion Work? The Stages, and How Long Each One Takes
+
+`health/body/how-digestion-works/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 消化的全过程 / The stages of digestion | `health/body/how-digestion-works/#ch1` |
+| 胃多久排空 / Gastric emptying | `health/body/how-digestion-works/#ch5` |
+| 胃酸与沿途的酸度 / Stomach acid and acidity along the gut | `health/body/how-digestion-works/#ch3` |
+| 小肠的面积与吸收 / Surface area of the small intestine | `health/body/how-digestion-works/#ch8` |
+| 肠道的水账与口服补液 / Water in the gut and oral rehydration | `health/body/how-digestion-works/#ch9` |
+| 大肠与细菌发酵 / The large intestine and fermentation | `health/body/how-digestion-works/#ch10` |
+| 消化研究的前沿 / Open questions about the gut | `health/body/how-digestion-works/#ch10` |
+
+### 肾脏是怎么工作的：先全倒掉，再捡回来 / How Do Kidneys Work? The Nephron, Step by Step
+
+`health/body/how-kidneys-clean-blood/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 肾单位与肾小球滤过 / The nephron and glomerular filtration | `health/body/how-kidneys-clean-blood/#ch2` |
+| 肾小管的重吸收与分泌 / Tubular reabsorption and secretion | `health/body/how-kidneys-clean-blood/#ch3` |
+| 逆流倍增 / The countercurrent multiplier | `health/body/how-kidneys-clean-blood/#ch5` |
+| 抗利尿激素与水通道 / Antidiuretic hormone and water channels | `health/body/how-kidneys-clean-blood/#ch6` |
+| 肾单位的储备与代偿 / Nephron reserve and hyperfiltration | `health/body/how-kidneys-clean-blood/#ch9` |
+| 透析替代了什么 / What dialysis replaces | `health/body/how-kidneys-clean-blood/#ch10` |
+| 肾脏研究的前沿 / The frontier in kidney medicine | `health/body/how-kidneys-clean-blood/#ch10` |
 
 ### 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
 
@@ -9739,6 +9844,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 精英过剩 / Elite overproduction | `history/states/why-dynasties-cycle/#ch4` |
 | 复杂性的回报递减（泰恩特） / Diminishing returns on complexity (Tainter) | `history/states/why-dynasties-cycle/#ch5` |
 | 国家兴亡研究的前沿（2026） / The frontier of research on state collapse (2026) | `history/states/why-dynasties-cycle/#ch10` |
+
+### 没有 GPS，古代水手怎么知道自己在哪里？纬度、经度和海上的钟 / How Did Sailors Find Longitude? Navigating Before GPS
+
+`history/technology/how-sailors-found-longitude/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 用时间差求经度 / Longitude from a time difference | `history/technology/how-sailors-found-longitude/#ch2` |
+| 沿纬度航行与星星认路 / Latitude sailing and star wayfinding | `history/technology/how-sailors-found-longitude/#ch4` |
+| 1714 年经度奖金 / The Longitude Prize of 1714 | `history/technology/how-sailors-found-longitude/#ch5` |
+| 航海天文钟 / The marine chronometer | `history/technology/how-sailors-found-longitude/#ch7` |
+| 月距法 / The lunar distance method | `history/technology/how-sailors-found-longitude/#ch8` |
+| 没有卫星的导航（2026） / Navigating without satellites (2026) | `history/technology/how-sailors-found-longitude/#ch10` |
 
 ### 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour
 
@@ -10223,6 +10341,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 噪声的奇异值：马尔琴科–帕斯图尔带 / The singular values of noise: the Marchenko–Pastur band | `math/linear-algebra/how-much-is-in-a-table/#ch6` |
 | 低秩的前沿：随机化 SVD、LoRA 的秩、嵌入的维数（2026） / The low-rank frontier: randomised SVD, LoRA rank, embedding dimension (2026) | `math/linear-algebra/how-much-is-in-a-table/#ch7` |
 
+### 怎样分才公平？分蛋糕、分房租和夏普利值 / How to Split Things Fairly: Cake, Rent and Shapley Values Explained
+
+`philosophy/ethics/how-to-split-things-fairly/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 你切我选 / Cut and choose | `philosophy/ethics/how-to-split-things-fairly/#ch1` |
+| 最后削减者：任意人数都够分 / Last diminisher: enough for any number of people | `philosophy/ethics/how-to-split-things-fairly/#ch2` |
+| 够分和不眼红：成比例与无嫉妒 / Proportional vs envy-free | `philosophy/ethics/how-to-split-things-fairly/#ch3` |
+| 不眼红的房租 / Envy-free rent | `philosophy/ethics/how-to-split-things-fairly/#ch5` |
+| 夏普利值 / Shapley value | `philosophy/ethics/how-to-split-things-fairly/#ch7` |
+| 争衣服的规则：塔木德的破产分法 / The contested garment rule: the Talmud on a shortfall | `philosophy/ethics/how-to-split-things-fairly/#ch8` |
+| 前沿：公平分配还没解决的（2026 年 12 月） / Frontier: open questions in fair division (December 2026) | `philosophy/ethics/how-to-split-things-fairly/#ch10` |
+
 ### 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet?
 
 `philosophy/ethics/is-pascals-wager-a-good-bet/` · essay
@@ -10276,6 +10408,20 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 中文房间：照规则答对，算不算懂 / The Chinese room: right answers without understanding | `philosophy/mind/what-the-turing-test-shows/#ch8` |
 | 对中文房间的反驳 / Replies to the Chinese room | `philosophy/mind/what-the-turing-test-shows/#ch9` |
 | 图灵测试里没定论的事 / Open Questions About the Turing Test | `philosophy/mind/what-the-turing-test-shows/#ch10` |
+
+### 无穷大有大小吗？希尔伯特旅馆讲清楚 / Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained
+
+`philosophy/reasoning/are-some-infinities-bigger/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 一一对应：偶数和自然数一样多吗 / One-to-one pairing: are there as many evens as whole numbers? | `philosophy/reasoning/are-some-infinities-bigger/#ch3` |
+| 希尔伯特旅馆：客满了还能再住人 / Hilbert’s hotel: a full hotel that takes more guests | `philosophy/reasoning/are-some-infinities-bigger/#ch2` |
+| 可数：分数也能一个不漏地编号 / Countable: every fraction gets a number | `philosophy/reasoning/are-some-infinities-bigger/#ch4` |
+| 小数数不过来：每份清单都漏 / The decimals are uncountable: every list misses one | `philosophy/reasoning/are-some-infinities-bigger/#ch5` |
+| 无穷大的大小，和别的几种“无穷” / Sizes of infinity, and other things called infinity | `philosophy/reasoning/are-some-infinities-bigger/#ch7` |
+| 连续统假设：规则里没有答案 / The continuum hypothesis: the rules don’t say | `philosophy/reasoning/are-some-infinities-bigger/#ch9` |
+| 无穷还没有定论的事（2026 年 12 月） / What is unsettled about infinity (December 2026) | `philosophy/reasoning/are-some-infinities-bigger/#ch10` |
 
 ### 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
 
@@ -10331,6 +10477,32 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 我们怎么会知道数：贝纳塞拉夫难题 / How can we know about numbers? Benacerraf’s problem | `philosophy/reasoning/is-math-invented-or-discovered/#ch8` |
 | 数学为什么管用，又何时不管用 / Why math works, and when it doesn’t | `philosophy/reasoning/is-math-invented-or-discovered/#ch9` |
 | 机器的证明，和数学哲学里没有定论的事 / Computer proofs and the open questions about math | `philosophy/reasoning/is-math-invented-or-discovered/#ch11` |
+
+### 公共知识是什么？从蓝眼睛谜题说起 / What Is Common Knowledge? The Blue Eyes Puzzle Explained
+
+`philosophy/reasoning/what-is-common-knowledge/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 蓝眼睛谜题的解法 / Solving the blue eyes puzzle | `philosophy/reasoning/what-is-common-knowledge/#ch2` |
+| 当众的一句话多说了什么 / What a public announcement adds | `philosophy/reasoning/what-is-common-knowledge/#ch3` |
+| 公共知识和共有知识 / Common knowledge vs mutual knowledge | `philosophy/reasoning/what-is-common-knowledge/#ch4` |
+| 奥曼的一致定理：不能各持己见 / Aumann’s agreement theorem | `philosophy/reasoning/what-is-common-knowledge/#ch7` |
+| 真人能推几层 / How many layers people reason | `philosophy/reasoning/what-is-common-knowledge/#ch8` |
+| 公共知识还没有定论的问题 / Open questions about common knowledge | `philosophy/reasoning/what-is-common-knowledge/#ch10` |
+
+### 纽科姆悖论：拿一个盒子，还是两个都拿？ / Newcomb’s Paradox Explained: One Box or Two?
+
+`philosophy/reasoning/what-is-newcombs-paradox/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 纽科姆问题的设定：先预测，后选择 / The set-up of Newcomb’s problem: guess first, choice later | `philosophy/reasoning/what-is-newcombs-paradox/#ch1` |
+| 占优推理和怎样划分各种可能 / Dominance reasoning, and how you divide up the possibilities | `philosophy/reasoning/what-is-newcombs-paradox/#ch3` |
+| 证据决策论和因果决策论 / Evidential and causal decision theory | `philosophy/reasoning/what-is-newcombs-paradox/#ch5` |
+| 共同原因下的选择和“痒感辩护” / Choosing when a hidden cause is at work: the tickle defence | `philosophy/reasoning/what-is-newcombs-paradox/#ch6` |
+| 死神在大马士革：越倾向越不该选 / Death in Damascus: choices that undermine themselves | `philosophy/reasoning/what-is-newcombs-paradox/#ch9` |
+| 前沿：纽科姆问题谁选哪个，还在争什么（2026 年 12 月） / Frontier: who takes which box, and what is still disputed (December 2026) | `philosophy/reasoning/what-is-newcombs-paradox/#ch10` |
 
 ### 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer
 
@@ -10744,6 +10916,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 幽灵堵车 / Phantom traffic jams | `society/cities/why-cities-grow/#ch9` |
 | 在家上班以后的城市（2026） / Cities after working from home (2026) | `society/cities/why-cities-grow/#ch10` |
 
+### 群体智慧什么时候可靠，什么时候一起错？ / The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails
+
+`society/cooperation/when-crowds-are-wise/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 错误在平均数里抵消 / How errors cancel in an average | `society/cooperation/when-crowds-are-wise/#ch2` |
+| 错误相像时，人再多也有上限 / Why alike errors cap a crowd's accuracy | `society/cooperation/when-crowds-are-wise/#ch4` |
+| 先讨论再估计 / Social influence on estimates | `society/cooperation/when-crowds-are-wise/#ch5` |
+| 出人意料地受欢迎的答案 / The surprisingly popular answer | `society/cooperation/when-crowds-are-wise/#ch7` |
+| 把价格读成概率 / Reading a price as a probability | `society/cooperation/when-crowds-are-wise/#ch8` |
+| 群体判断研究的前沿（2026） / The frontier of collective judgement (2026) | `society/cooperation/when-crowds-are-wise/#ch10` |
+
 ### 为什么有的国家靠左行驶，有的靠右？ / Why Do Some Countries Drive on the Left?
 
 `society/cooperation/why-some-countries-drive-on-the-left/` · essay
@@ -10770,6 +10955,19 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 花钱罚人：惩罚能不能保住合作 / Costly punishment and cooperation | `society/cooperation/why-strangers-cooperate/#ch7` |
 | 公地悲剧与公地治理 / The tragedy of the commons and how commons are governed | `society/cooperation/why-strangers-cooperate/#ch8` |
 | 合作研究的前沿（2026） / The frontier of cooperation research (2026) | `society/cooperation/why-strangers-cooperate/#ch10` |
+
+### 为什么要实行夏令时？中国为什么取消了？ / Daylight Saving Time: Why Do We Change the Clocks?
+
+`society/cooperation/why-we-change-the-clocks/` · essay
+
+| 概念 | 深链 |
+| --- | --- |
+| 夏令时改了什么 / What daylight saving time changes | `society/cooperation/why-we-change-the-clocks/#ch1` |
+| 夏令时是谁想出来的 / Who came up with daylight saving time | `society/cooperation/why-we-change-the-clocks/#ch2` |
+| 夏令时省不省电 / Does daylight saving time save energy | `society/cooperation/why-we-change-the-clocks/#ch4` |
+| 跟着钟，还是跟着太阳 / Living by the clock or by the sun | `society/cooperation/why-we-change-the-clocks/#ch6` |
+| 中国的夏时制，1986 到 1991 / China’s summer time, 1986 to 1991 | `society/cooperation/why-we-change-the-clocks/#ch7` |
+| 各国改到哪一步了（2026 年 12 月） / Where each country stands (December 2026) | `society/cooperation/why-we-change-the-clocks/#ch10` |
 
 ### 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
 

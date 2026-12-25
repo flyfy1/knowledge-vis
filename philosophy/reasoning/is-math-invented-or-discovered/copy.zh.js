@@ -187,7 +187,7 @@ window.ESSAY_COPY.zh = {
   "ch5.n1": "<strong>没有证明“有些真理永远没人能证”。</strong>定理说的是每一套规则各有缺口，换一套更强的规则，这一条可能就证出来了。",
   "ch5.n2": "<strong>没有证明数学是发明的。</strong>规则定不了的命题，也可以被看作“规则还没有抓全真相”。",
   "ch5.n3": "<strong>也没有证明数学是发现的。</strong>哥德尔本人相信数学对象客观存在，但据斯坦福哲学百科，他并不认为单凭不完备定理就能得出这一点。",
-  "ch5.p6": "最有名的独立命题是<strong>连续统假设</strong>。直线上的点比整数多，这是康托尔证明的。有没有一种大小正好夹在两者之间？假设说没有。哥德尔 1938 年、科恩 1963 年的结果合起来说明：今天通用的集合论公理（ZFC）只要没有矛盾，就定不了这件事。",
+  "ch5.p6": "最有名的独立命题是<strong>连续统假设</strong>。直线上的点比整数多，这是康托尔证明的。有没有一种大小正好夹在两者之间？假设说没有。哥德尔 1938 年、科恩 1963 年的结果合起来说明：今天通用的集合论公理（ZFC）只要没有矛盾，就定不了这件事。这个假设的来历和今天的争论，见<a href=\"../are-some-infinities-bigger/#ch9\">《无穷大有大小吗》第 9 章</a>。",
   "ch5.p7": "接下来怎么办，两派分得很清楚。一派认为这就是答案：有许多种集合的世界，有的里面它真，有的里面它假，和几何一样。另一派认为集合只有一个世界，公理不够用，应当去找更好的公理。前一派听起来像发明，后一派听起来像发现，但也不一定：前一派里有人主张，那许多种集合的世界个个都真的存在。数学事实两派都同意，分歧在于怎么看它。",
   "ch5.limit": "小世界的例子远比 ZFC 简单，它只示范“独立”是什么意思，没有示范哥德尔的证明。",
   "ch6.title": "互不相识的人，为什么会得到同样的结果？",
@@ -464,9 +464,10 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">什么是“计算”，有什么是永远算不出来的</a>：<a href=\"../../../computing/foundations/what-computers-cannot-compute/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>：<a href=\"../../../earth/astronomy/kepler-orbits/#step3\">该课「周期」</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.3": "<a href=\"../../../math/geometry/polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../../../math/geometry/polygon-angles/#step6\">该课「证明」</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.4": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../how-arguments-work/#ch10\">该文第 10 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
-  "site.bl.5": "<a href=\"../how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../how-science-decides/#ch5\">该文第 5 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
-  "site.bl.6": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.4": "<a href=\"../are-some-infinities-bigger/\">无穷大有大小吗？希尔伯特旅馆讲清楚</a>：<a href=\"../are-some-infinities-bigger/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.5": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../how-arguments-work/#ch10\">该文第 10 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
+  "site.bl.6": "<a href=\"../how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../how-science-decides/#ch5\">该文第 5 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.7": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>"
 };

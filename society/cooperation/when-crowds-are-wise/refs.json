@@ -1,0 +1,175 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "when-crowds-are-wise",
+ "refs": [
+  {
+   "from": "ch2.p4",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "numbers-lie",
+   "anchor": "c8"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "mean-median-mode",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "averaging-leveling",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "diversification",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "central-limit-theorem",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "statistical-inference",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p4",
+   "to": "same-votes-different-winner",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "how-courts-decide",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "why-some-things-go-viral",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "why-we-go-along",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "why-markets-go-mad",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "why-some-things-go-viral",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "numbers-lie",
+   "anchor": "c1"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "why-we-choose-badly",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "how-weather-is-forecast",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "why-markets-go-mad",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p6",
+   "to": "why-we-go-along",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch11.alone",
+   "to": "why-projects-run-late",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "diversification",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "mean-median-mode",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-we-go-along",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "same-votes-different-winner",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "averaging-leveling",
+  "what-standard-deviation-means",
+  "central-limit-theorem",
+  "statistical-inference",
+  "why-some-things-go-viral",
+  "how-weather-is-forecast",
+  "how-science-decides"
+ ],
+ "bindings": [
+  "ch1.lb",
+  "ch3.m19",
+  "ch4.n100",
+  "ch4.w100",
+  "ch4.cap",
+  "ch6.half",
+  "ch6.five",
+  "ch6.hund",
+  "ch8.rep",
+  "ch8.mkt",
+  "ch8.sur"
+ ]
+}

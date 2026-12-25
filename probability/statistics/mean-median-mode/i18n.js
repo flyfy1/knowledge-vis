@@ -54,7 +54,7 @@ const STR = {
     nav4: "4 选哪个",
     s4step: "第 4 步 · ",
     s4k: "选哪个",
-    s4e: "这一步要回答：怎样选哪个“平均”？三个情景：工资（少数人特别高）、鞋码（商店备货）、考试成绩（分布大致对称）。先选一个你认为最合适的，再看看页面给出的理由，并对照三个数字。这些理由是常见的经验，并非唯一答案。",
+    s4e: "这一步要回答：怎样选哪个“平均”？三个情景：工资（少数人特别高）、鞋码（商店备货）、考试成绩（分布大致对称）。先选一个你认为最合适的，再看看页面给出的理由，并对照三个数字。这些理由是常见的经验，并非唯一答案。把很多人的估计合成一个数，该用平均数还是中位数，见<a href=\"../../../society/cooperation/when-crowds-are-wise/#ch3\">《群体智慧什么时候可靠，什么时候一起错》第 3 章</a>。",
     s4cv: "三个情景的数据与三个“平均”",
     scSal: "工资",
     scShoe: "鞋码备货",
@@ -108,7 +108,8 @@ const STR = {
     "site.bl.2": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>：<a href=\"../../../economics/macro/how-an-economy-is-measured/#ch5\">该文第 5 章</a>",
     "site.bl.3": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>：<a href=\"../regression-correlation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>"
+    "site.bl.5": "<a href=\"../what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>",
+    "site.bl.6": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">群体智慧什么时候可靠，什么时候一起错？</a>：<a href=\"../../../society/cooperation/when-crowds-are-wise/#ch3\">该文第 3 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -163,7 +164,7 @@ const STR = {
     nav4: "4 Which one",
     s4step: "STEP 4 · ",
     s4k: "WHICH ONE",
-    s4e: "This step answers: how do we choose among the “averages”? Three situations: salaries (a few very high), shoe sizes (a shop stocking), exam scores (roughly symmetric). Pick the one you think suits best, then read the reasons the page gives and compare the three numbers. These reasons are common rules of thumb, not the only answer.",
+    s4e: "This step answers: how do we choose among the “averages”? Three situations: salaries (a few very high), shoe sizes (a shop stocking), exam scores (roughly symmetric). Pick the one you think suits best, then read the reasons the page gives and compare the three numbers. These reasons are common rules of thumb, not the only answer. For whether to use the mean or the median when you combine many people’s guesses, see <a href=\"../../../society/cooperation/when-crowds-are-wise/#ch3\">The Wisdom of Crowds, chapter 3</a>.",
     s4cv: "The data of three situations and their three “averages”",
     scSal: "Salaries",
     scShoe: "Shoe stocking",
@@ -217,7 +218,8 @@ const STR = {
     "site.bl.2": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">How an Economy Is Measured</a>: <a href=\"../../../economics/macro/how-an-economy-is-measured/#ch5\">its chapter 5</a>",
     "site.bl.3": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>: <a href=\"../regression-correlation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>"
+    "site.bl.5": "<a href=\"../what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>",
+    "site.bl.6": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails</a>: <a href=\"../../../society/cooperation/when-crowds-are-wise/#ch3\">its chapter 3</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 let currentLang = 'en';

@@ -11,6 +11,15 @@
      "to": "step1"
     }
    ]
+  },
+  {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
+    }
+   ]
   }
  ],
  "related": [],

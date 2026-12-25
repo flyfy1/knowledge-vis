@@ -185,6 +185,15 @@
  ],
  "backlinks": [
   {
+   "from": "why-jam-sets",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "what-the-black-death-changed",
    "links": [
     {

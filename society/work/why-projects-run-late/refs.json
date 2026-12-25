@@ -169,6 +169,15 @@
    ]
   },
   {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "why-performance-ratings-go-wrong",
    "links": [
     {

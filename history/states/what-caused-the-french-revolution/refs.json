@@ -43,6 +43,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch8.limit",
+   "to": "what-is-common-knowledge",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch10.p5",
    "to": "how-we-know-what-causes-what",
    "anchor": "ch1"
@@ -101,6 +106,15 @@
     {
      "from": "ch8",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-is-common-knowledge",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
     }
    ]
   },

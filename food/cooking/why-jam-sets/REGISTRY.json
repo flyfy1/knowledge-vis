@@ -1,0 +1,210 @@
+{
+  "slug": "why-jam-sets",
+  "path": "food/cooking/why-jam-sets/",
+  "category": "food",
+  "subtopic": "cooking",
+  "stage": "senior",
+  "title": {
+    "zh": "果冻和果酱为什么会凝固？",
+    "en": "Why Does Jam Set?"
+  },
+  "desc": {
+    "zh": "果酱凝固靠的不是煮干，是水果里的果胶连成一张网，把水兜住。糖和柠檬酸各起什么作用、煮到几度算够、果酱为什么不凝固、果冻为什么入口就化、鲜菠萝为什么让果冻变成水。配五个可以动手的模型。",
+    "en": "Jam sets because pectin links into a net that traps water. What sugar and lemon do, the setting temperature, why jam stays runny, and why jello melts."
+  },
+  "tags": [
+    {
+      "zh": "食品科学",
+      "en": "Food Science"
+    },
+    {
+      "zh": "果酱",
+      "en": "Jam"
+    },
+    {
+      "zh": "凝胶",
+      "en": "Gels"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "gel-network-percolation",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "凝胶：线连成网，把水兜住",
+        "en": "A gel: threads linked into a net that holds water"
+      },
+      "desc": {
+        "zh": "很少的长线在结上搭住，连成贯通的网，水就流不动了；从散线到成网是突然发生的，叫逾渗。",
+        "en": "A small amount of long thread, joined at knots into one connected net, stops a lot of water from flowing; the net appears suddenly, which is percolation."
+      },
+      "aliases": {
+        "zh": [
+          "凝胶是什么",
+          "凝胶化",
+          "逾渗门槛",
+          "渗流阈值",
+          "溶胶凝胶转变"
+        ],
+        "en": [
+          "what is a gel",
+          "gelation",
+          "percolation threshold",
+          "sol-gel transition",
+          "gel point"
+        ]
+      },
+      "relatedPages": [
+        "what-plastic-is",
+        "how-small-choices-become-big-patterns"
+      ]
+    },
+    {
+      "id": "pectin-gel",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "果胶：高酯和低酯",
+        "en": "Pectin: high-methoxyl and low-methoxyl"
+      },
+      "desc": {
+        "zh": "植物细胞壁里的长链。高酯果胶要大量的糖和酸才凝，低酯果胶靠钙搭桥，糖可以很少。",
+        "en": "A long chain from plant cell walls. High-methoxyl pectin gels with much sugar and acid; low-methoxyl pectin is bridged by calcium and needs little sugar."
+      },
+      "aliases": {
+        "zh": [
+          "果胶",
+          "高甲氧基果胶",
+          "低甲氧基果胶",
+          "蛋盒模型",
+          "哪些水果果胶多",
+          "山楂糕为什么能凝固"
+        ],
+        "en": [
+          "pectin",
+          "what is pectin",
+          "high methoxyl pectin",
+          "low methoxyl pectin",
+          "egg-box model",
+          "fruits high in pectin"
+        ]
+      },
+      "relatedPages": [
+        "how-cheese-is-made",
+        "why-atoms-stick-together"
+      ]
+    },
+    {
+      "id": "sugar-binds-water",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "糖为什么能留住水",
+        "en": "How sugar ties up water"
+      },
+      "desc": {
+        "zh": "糖拉住水，果胶的线才贴得近；同一件事也压低水分活度，让多数微生物难长，但挡不住所有的霉菌和酵母。",
+        "en": "Sugar holds water, so pectin threads can touch; the same effect lowers water activity and slows most microbes, though not every mold and yeast."
+      },
+      "aliases": {
+        "zh": [
+          "果酱为什么要放很多糖",
+          "糖水的水分活度"
+        ],
+        "en": [
+          "why does jam need sugar"
+        ]
+      },
+      "relatedPages": [
+        "why-fermented-tofu-tastes-good"
+      ]
+    },
+    {
+      "id": "thermoreversible-gel",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "加热能化开的凝胶",
+        "en": "Gels that melt again"
+      },
+      "desc": {
+        "zh": "明胶约 30 °C 化开，所以入口就化；琼脂在三四十度凝，却要 85 °C 以上才化，这叫滞后。",
+        "en": "Gelatin melts near 30 °C, so it melts in the mouth; agar sets at 32 to 43 °C but melts only at 85 °C or more, a gap called hysteresis."
+      },
+      "aliases": {
+        "zh": [
+          "果冻为什么会凝固",
+          "热可逆凝胶",
+          "明胶几度融化",
+          "琼脂几度凝固",
+          "明胶和琼脂的区别"
+        ],
+        "en": [
+          "why does jello set",
+          "thermoreversible gel",
+          "gelatin melting point",
+          "agar vs gelatin",
+          "agar melting temperature",
+          "why does jello melt in your mouth"
+        ]
+      },
+      "relatedPages": [
+        "why-cooking-times-vary",
+        "why-chocolate-turns-white"
+      ]
+    },
+    {
+      "id": "protease-breaks-gel",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "鲜菠萝为什么会毁了果冻",
+        "en": "Why pineapple ruins jello"
+      },
+      "desc": {
+        "zh": "菠萝蛋白酶剪断明胶这种蛋白质，网就垮了；罐头加过热，酶已失效；琼脂不是蛋白质，剪不动。",
+        "en": "Bromelain cuts gelatin, a protein, and the net falls apart. Canning heat destroys the enzyme, and agar is not a protein, so it can't be cut."
+      },
+      "aliases": {
+        "zh": [
+          "菠萝蛋白酶",
+          "菠萝果冻不凝固",
+          "猕猴桃果冻不凝固"
+        ],
+        "en": [
+          "bromelain",
+          "why can't you put pineapple in jello",
+          "kiwi in jello",
+          "fresh pineapple gelatin"
+        ]
+      },
+      "relatedPages": [
+        "enzymes",
+        "activation-energy"
+      ]
+    },
+    {
+      "id": "gel-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "果胶凝胶：还没弄清的",
+        "en": "Pectin gels: what is still open"
+      },
+      "desc": {
+        "zh": "高酯果胶的冻再加热能不能化，综述说法相反；有的低酯果胶不要糖也不要钙就能凝，两分法装不下。",
+        "en": "Reviews disagree on whether a high-methoxyl gel melts on reheating, and some low-methoxyl pectin gels without sugar or calcium, which the two-way sorting cannot place."
+      },
+      "aliases": {
+        "zh": [
+          "低糖果酱研究",
+          "果胶研究前沿"
+        ],
+        "en": [
+          "low-sugar jam research",
+          "pectin gelation research"
+        ]
+      },
+      "relatedPages": []
+    }
+  ]
+}

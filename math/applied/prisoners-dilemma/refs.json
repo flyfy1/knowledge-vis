@@ -13,6 +13,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "s0e",
+   "to": "what-is-newcombs-paradox",
+   "anchor": "ch6"
+  },
+  {
    "from": "s3e",
    "to": "why-cities-grow",
    "anchor": "ch7"
@@ -93,6 +98,15 @@
     {
      "from": "ch6",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "what-is-newcombs-paradox",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step0"
     }
    ]
   },

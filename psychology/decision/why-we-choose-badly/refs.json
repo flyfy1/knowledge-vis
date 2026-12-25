@@ -486,6 +486,15 @@
    ]
   },
   {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "how-courts-decide",
    "links": [
     {

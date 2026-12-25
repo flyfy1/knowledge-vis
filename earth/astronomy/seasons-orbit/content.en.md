@@ -148,7 +148,7 @@ nav2: "2 Noon Sun height"
 s2k: "Step 2 · How high the Sun climbs"
 :::
 
-As the subsolar latitude moves north and south, what does it mean for one fixed place? The **noon Sun height** h is the Sun's angle above the horizon at noon; 90° means straight overhead. It equals 90° minus the gap between your latitude φ and the subsolar latitude δ: h = 90° − |φ − δ|. The lower the Sun, the more a beam of sunlight is smeared along the ground: the patch it lights is longer and each square metre gets less. The patch is 1/sin h times as long as with the Sun overhead, and each square metre gets sin h of the overhead amount (sin h = beam width ÷ patch length) ([[climate-energy#step0|→ Climate energy budget, step 0: angle of incidence and energy]]). {#s2e .explain}
+As the subsolar latitude moves north and south, what does it mean for one fixed place? The **noon Sun height** h is the Sun's angle above the horizon at noon; 90° means straight overhead. It equals 90° minus the gap between your latitude φ and the subsolar latitude δ: h = 90° − |φ − δ|. The lower the Sun, the more a beam of sunlight is smeared along the ground: the patch it lights is longer and each square metre gets less. The patch is 1/sin h times as long as with the Sun overhead, and each square metre gets sin h of the overhead amount (sin h = beam width ÷ patch length) ([[climate-energy#step0|→ Climate energy budget, step 0: angle of incidence and energy]]). Sailors once used the height of the noon Sun to know their latitude; see [[how-sailors-found-longitude#ch2|How Did Sailors Find Longitude?, chapter 2]]. {#s2e .explain}
 
 ::: html step2-2
 c2a: "Noon sunlight: how long a patch one beam lights"
@@ -237,7 +237,7 @@ dl7b: "9 h 44 min"
 dl7c: "14 h 16 min"
 :::
 
-These are geometric values. The air bends sunlight a little and the Sun is not a point, so published day lengths are several minutes longer, and more than that near the poles. {#dlp .explain}
+These are geometric values. The air bends sunlight a little and the Sun is not a point, so published day lengths are several minutes longer, and more than that near the poles. Some countries move the extra light of summer mornings to the evening by changing the clock; see [[why-we-change-the-clocks#ch1|Why Do We Change the Clocks?, chapter 1]]. {#dlp .explain}
 
 ::: strings
 m3: "Apr"

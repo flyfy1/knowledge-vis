@@ -361,6 +361,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.8": "<a href=\"../../../psychology/cognition/what-switching-tasks-costs/\">一心多用真的行吗：切换任务要付多少代价</a>：<a href=\"../../../psychology/cognition/what-switching-tasks-costs/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.9": "<a href=\"../../../psychology/emotion/what-stress-does/\">压力对身体和脑做了什么</a>：<a href=\"../../../psychology/emotion/what-stress-does/#ch9\">该文第 9 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.10": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch9\">该文第 9 章</a>",
+  "site.bl.11": "<a href=\"../../../society/cooperation/why-we-change-the-clocks/\">为什么要实行夏令时？中国为什么取消了？</a>：<a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch6\">该文第 6 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
   "site.rel.2": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",

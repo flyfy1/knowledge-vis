@@ -3,6 +3,11 @@
  "page": "real-number-line",
  "refs": [
   {
+   "from": "s2e",
+   "to": "are-some-infinities-bigger",
+   "anchor": "ch5"
+  },
+  {
    "from": "s5e",
    "to": "is-the-golden-ratio-real",
    "anchor": "ch2"
@@ -33,6 +38,15 @@
     {
      "from": "ch10",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "are-some-infinities-bigger",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step2"
     }
    ]
   }

@@ -46,6 +46,12 @@ if (isMainThread && !dirs.length && !flag('--all')) {
 }
 dirs = [...new Set(dirs)];
 
+// Formulas without letters or origin (scripts/check-formulas.cjs): a hint on stderr, never an error.
+function formulaHints(dir) {
+  try { return require('./check-formulas.cjs').check(path.join(dir, 'content.zh.md')).rows.filter(x => x.level === 'WARN').map(x => `formula? ${x.text}`); }
+  catch (e) { return [`formula check skipped: ${e.message}`]; }
+}
+
 /* One page: its lines for stdout and stderr, and whether it failed. */
 function onePage(dir) {
   const lines = [], out = s => lines.push(['log', s]), err = s => lines.push(['error', s]), fail = s => { if (s != null) err(s); return { lines, failed: 1 }; };
@@ -66,6 +72,7 @@ function onePage(dir) {
     for (const [f, s] of Object.entries(res.outputs)) fs.writeFileSync(path.join(dir, f), s);
     const st = res.stats;
     out(`built ${rel}: ${st.keys} keys/lang, ${st.chapters} chapters, ${st.refs} refs, ${st.backlinks} backlinking pages, ${st.related} related${st.bindings ? ', ' + st.bindings + ' bound numbers' : ''}`);
+    if (!flag('--all')) for (const w of formulaHints(dir)) lines.push(['warn', w]);
   }
   return { lines, failed: 0 };
 }
@@ -119,7 +126,7 @@ function printBudgets(rel, dir, res) {
   for (const e of res.errors) console.error(`ERROR ${rel}: ${e}`);
 }
 // a page's own code that ends the process (process.exit in a model) must not look like a passed check
-if (isMainThread) process.on('exit', code => { if (!finished && !code) { console.error('ERROR the build ended before its last page'); process.exitCode = 1; } });
+if (isMainThread) process.on('exit', code => { if (!finished) { console.error(`ERROR the build ended before its last page (exit ${code}): the code of a page may have called process.exit`); if (!code) process.exitCode = 1; } });
 if (!isMainThread) parentPort.on('message', dir => { if (dir == null) parentPort.close(); else parentPort.postMessage(onePage(dir)); });
 else if (CHECK && !PRINT && THREADS > 1 && dirs.length > 8) inThreads(THREADS).then(finish, e => { finished = true; console.error('ERROR ' + (e.stack || e.message)); process.exit(1); });
 else finish(dirs.reduce((n, dir) => { const r = onePage(dir); print(r); return n + r.failed; }, 0));

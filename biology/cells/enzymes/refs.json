@@ -23,9 +23,19 @@
    "anchor": "ch7"
   },
   {
+   "from": "s2e",
+   "to": "why-jam-sets",
+   "anchor": "ch8"
+  },
+  {
    "from": "s3e",
    "to": "why-onions-make-you-cry",
    "anchor": "ch8"
+  },
+  {
+   "from": "s3e",
+   "to": "how-digestion-works",
+   "anchor": "ch3"
   }
  ],
  "backlinks": [
@@ -119,6 +129,19 @@
    ]
   },
   {
+   "from": "why-jam-sets",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step0"
+    },
+    {
+     "from": "ch8",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "why-onions-make-you-cry",
    "links": [
     {
@@ -167,6 +190,28 @@
    "links": [
     {
      "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-digestion-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    },
+    {
+     "from": "ch3",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-kidneys-clean-blood",
+   "links": [
+    {
+     "from": "ch3",
      "to": "step1"
     }
    ]

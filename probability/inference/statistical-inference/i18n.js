@@ -183,7 +183,8 @@ const STRINGS = {
     "site.bl.4": "<a href=\"../how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：→ <a href=\"#step4\">本页第 4 步</a>；<a href=\"../how-we-know-what-causes-what/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.5": "<a href=\"../hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>：<a href=\"../hypothesis-testing/#step5\">该课第 5 步</a> → <a href=\"#step7\">本页「先看答案」</a>",
     "site.bl.6": "<a href=\"../../statistics/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>：<a href=\"../../statistics/regression-correlation/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../statistics/what-standard-deviation-means/#ch8\">该文第 8 章</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../statistics/what-standard-deviation-means/#ch11\">该文第 11 章</a>"
+    "site.bl.7": "<a href=\"../../statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../statistics/what-standard-deviation-means/#ch8\">该文第 8 章</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../statistics/what-standard-deviation-means/#ch11\">该文第 11 章</a>",
+    "site.bl.8": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">群体智慧什么时候可靠，什么时候一起错？</a>：<a href=\"../../../society/cooperation/when-crowds-are-wise/#ch4\">该文第 4 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -364,7 +365,8 @@ const STRINGS = {
     "site.bl.4": "<a href=\"../how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: → <a href=\"#step4\">this page step 4</a>; <a href=\"../how-we-know-what-causes-what/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.5": "<a href=\"../hypothesis-testing/\">Hypothesis Testing & p-Values · A Courtroom for a Coin</a>: <a href=\"../hypothesis-testing/#step5\">its step 5</a> → <a href=\"#step7\">this page’s “The answer first”</a>",
     "site.bl.6": "<a href=\"../../statistics/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>: <a href=\"../../statistics/regression-correlation/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>: <a href=\"../../statistics/what-standard-deviation-means/#ch8\">its chapter 8</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../statistics/what-standard-deviation-means/#ch11\">its chapter 11</a>"
+    "site.bl.7": "<a href=\"../../statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>: <a href=\"../../statistics/what-standard-deviation-means/#ch8\">its chapter 8</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../statistics/what-standard-deviation-means/#ch11\">its chapter 11</a>",
+    "site.bl.8": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails</a>: <a href=\"../../../society/cooperation/when-crowds-are-wise/#ch4\">its chapter 4</a>"
   }
 };
 const STR = STRINGS;

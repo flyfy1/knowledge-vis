@@ -101,6 +101,19 @@
    ]
   },
   {
+   "from": "why-jam-sets",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    },
+    {
+     "from": "ch9",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "density",
    "links": [
     {

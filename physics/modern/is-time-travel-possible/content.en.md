@@ -413,7 +413,7 @@ say.only: Here it is the only one.
 
 I tried every position of the sliders on this table. Wherever ignoring the collision leads to a contradiction, at least one history works, and in places there are three. The ball is the same and so is the shot, yet what happens next isn’t settled.
 
-This isn’t the wormhole of that paper. It is a simplified table of my own: the door is a line, a ball that goes in comes out turned by a fixed angle, and I search only for histories with one knock and one trip. The fixed-point proof has limits too. The states must form one unbroken range that includes its ends. The proof promises an answer, not a single answer, nor that a small change in the set-up would leave the answer nearly the same. {.take}
+This isn’t the wormhole of that paper. It is a simplified table of my own: the door is a line, a ball that goes in comes out turned by a fixed angle, and I search only for histories with one knock and one trip. The fixed-point proof has limits too. The states must form one unbroken range that includes its ends. The proof promises an answer, not a single answer, nor that a small change in the set-up would leave the answer nearly the same. If a choice could reach back to an earlier guess, one famous puzzle would stop being a puzzle; see [[what-is-newcombs-paradox#ch7|Newcomb’s Paradox Explained, chapter 7]]. {.take}
 
 ## Can parallel worlds solve the grandfather paradox? {#ch8}
 

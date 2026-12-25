@@ -209,7 +209,7 @@ nav5: 5 Washout + Frequencies
 
 Step 5 · Prior Washout + Frequencies Revisited {#s5k .step-kicker i18n=text}
 
-Two priors — flat Beta(1, 1) and the strong opinion Beta(40, 10) — are fed the **same** flip sequence (same seed, θ\* = 0.65). Watch the two posterior curves and the gap between their means: at small n the opinion still rules; by a few hundred flips, the data has washed both curves together. **Washout is real, but data is the price** — the smaller the sample, the more the prior costs you. {#s5e .explain}
+Two priors — flat Beta(1, 1) and the strong opinion Beta(40, 10) — are fed the **same** flip sequence (same seed, θ\* = 0.65). Watch the two posterior curves and the gap between their means: at small n the opinion still rules; by a few hundred flips, the data has washed both curves together. **Washout is real, but data is the price** — the smaller the sample, the more the prior costs you. For whether two people also end up agreeing when they share only conclusions and not evidence, see [[what-is-common-knowledge#ch7|What Is Common Knowledge?, chapter 7]]. {#s5e .explain}
 
 ::: html step5-1
 w10: +10 more

@@ -511,6 +511,16 @@ window.KNOWLEDGE_ESSAYS = [
   "why-food-goes-bad",
   "what-blood-pressure-means",
   "why-teeth-decay",
+  "why-we-change-the-clocks",
+  "how-sailors-found-longitude",
+  "how-to-split-things-fairly",
+  "what-is-newcombs-paradox",
+  "why-jam-sets",
+  "when-crowds-are-wise",
+  "are-some-infinities-bigger",
+  "what-is-common-knowledge",
+  "how-kidneys-clean-blood",
+  "how-digestion-works",
   "scarcity-moves"
 ];
 
@@ -1811,10 +1821,10 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "attention-mechanism",
     title: { zh: "注意力机制 · 每个词决定看谁", en: "Attention · Every Word Decides Where to Look" },
-    desc: { zh: "从「查询与键的点积」到 softmax 权重、加权求和，再到整句的注意力矩阵：每个词怎样决定「看谁多一点」。", en: "From the dot product of query and key, through softmax weights and a weighted sum, to a whole-sentence attention matrix: how each word decides whom to look at." },
+    desc: { zh: "句子里的「它」指谁？用很小的数，一步一步手算注意力：查询、键和值，softmax，为什么除以 √d，因果遮罩，以及多个注意力头。", en: "What does “it” point to? Attention worked out by hand with small numbers: query, key and value, softmax, why divide by √d, the causal mask and several heads." },
     tags: [{ zh: "计算与智能", en: "Computing & AI" }],
     category: "computing", subtopic: "ml", stage: "university", status: "live", path: "computing/ml/attention-mechanism/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/attention-mechanism/" }
+    editions: { "claude-code": "variants/claude-code/attention-mechanism/" }, defaultEdition: "original"
   },
   {
     slug: "averaging-leveling",
@@ -3272,6 +3282,13 @@ window.KNOWLEDGE_PAGES = [
     category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-cooking-times-vary/", created: "2026-12-10"
   },
   {
+    slug: "why-jam-sets",
+    title: { zh: "果冻和果酱为什么会凝固？", en: "Why Does Jam Set?" },
+    desc: { zh: "果酱凝固靠的不是煮干，是水果里的果胶连成一张网，把水兜住。糖和柠檬酸各起什么作用、煮到几度算够、果酱为什么不凝固、果冻为什么入口就化、鲜菠萝为什么让果冻变成水。配五个可以动手的模型。", en: "Jam sets because pectin links into a net that traps water. What sugar and lemon do, the setting temperature, why jam stays runny, and why jello melts." },
+    tags: [{ zh: "食品科学", en: "Food Science" }, { zh: "果酱", en: "Jam" }, { zh: "凝胶", en: "Gels" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "cooking", stage: "senior", status: "live", path: "food/cooking/why-jam-sets/", created: "2026-12-25"
+  },
+  {
     slug: "why-oil-and-water-dont-mix",
     title: { zh: "油和水为什么不相溶", en: "Why Don't Oil and Water Mix?" },
     desc: { zh: "油和水并不互相排斥，只是水分子彼此拉得更紧。从这一点出发，讲清沙拉汁为什么分层、蛋黄酱怎么做和怎么救、肥皂怎么去油，以及溢油分散剂的得失，附可动手的模型。", en: "Oil and water don't repel each other; water holds on to water more tightly. What that explains about mayonnaise, soap, butter and oil spills, with labs." },
@@ -3319,6 +3336,20 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "冰箱没有杀菌，只是把细菌按了慢放。这篇讲清腐败和食物中毒是两件事、温度怎么决定细菌长多快、盐糖酸和干燥在拦什么、冷冻停住了什么，以及各国的保质期和「此日期前食用」分别是什么意思，带四个可以拖动的模型。", en: "A fridge kills nothing; it only slows microbes down. Spoilage versus food poisoning, how temperature sets growth rate, what salt, sugar, acid and drying take away, what freezing pauses, and what best before and use by mean in the UK, EU, US and China. Four models you can drag." },
     tags: [{ zh: "食品安全", en: "Food safety" }, { zh: "保存", en: "Food preservation" }, { zh: "微生物", en: "Microbes" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "keeping", stage: "senior", status: "live", path: "food/keeping/why-food-goes-bad/", created: "2026-12-24"
+  },
+  {
+    slug: "how-digestion-works",
+    title: { zh: "食物是怎么消化的：从一口饭到血里要走多久", en: "How Does Digestion Work? The Stages, and How Long Each One Takes" },
+    desc: { zh: "一口饭在胃里停几小时，在小肠和大肠里各走多久？用图和四个模型讲清消化的全过程：胃酸、胆汁、小肠面积、吸收糖的泵、收回水分、肠道细菌，以及“宿便”“排毒”站不站得住。", en: "How digestion works, stage by stage: how long food stays in the stomach and gut, what acid, bile and enzymes do, and whether \"detox\" claims hold up. Four models." },
+    tags: [{ zh: "消化系统", en: "Digestive System" }, { zh: "人体", en: "Human Body" }, { zh: "生理学", en: "Physiology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/how-digestion-works/", created: "2026-12-24"
+  },
+  {
+    slug: "how-kidneys-clean-blood",
+    title: { zh: "肾脏是怎么工作的：先全倒掉，再捡回来", en: "How Do Kidneys Work? The Nephron, Step by Step" },
+    desc: { zh: "肾脏一天滤出约 180 升液体，再把 99% 捡回来。讲清肾单位怎样过滤、重吸收、省水、管血压，肾病为什么常常没感觉，透析替代了什么，哪些伤肾和养肾的说法有根据，带六个模型。", en: "Kidneys filter about 180 litres a day and take 99% back. How the nephron works, why kidney disease is often silent, and which kidney claims hold up. Six models." },
+    tags: [{ zh: "肾脏", en: "Kidneys" }, { zh: "人体生理", en: "Physiology" }, { zh: "慢性肾病", en: "Chronic Kidney Disease" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/how-kidneys-clean-blood/", created: "2026-12-24"
   },
   {
     slug: "how-the-immune-system-decides",
@@ -3452,6 +3483,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一个运转了两百年的国家，是被外面打垮的，还是自己先空了？从 64 个政权的寿命讲起，逐个检验人口与财政、土地逃税、精英过剩、复杂性、团结消退、气候瘟疫和外敌这几种解释，再认真看一遍对“王朝周期”本身的反驳。六个可以动手的模型，九张示意图。", en: "Was a two-hundred-year-old state broken from outside, or already hollow? The dynastic cycle tested against 64 regimes, money, elites, climate and war." },
     tags: [{ zh: "中国历史", en: "Chinese History" }, { zh: "国家兴衰", en: "Rise and Fall of States" }, { zh: "王朝周期", en: "Dynastic Cycle" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/why-dynasties-cycle/", created: "2026-12-23"
+  },
+  {
+    slug: "how-sailors-found-longitude",
+    title: { zh: "没有 GPS，古代水手怎么知道自己在哪里？纬度、经度和海上的钟", en: "How Did Sailors Find Longitude? Navigating Before GPS" },
+    desc: { zh: "没有 GPS，古代水手靠什么知道船在哪里？纬度看星星和太阳，经度要比较两地的时间。讲清经度奖金到底付给了谁、哈里森的表和月亮测距法各起了什么作用、1707 年沉船的传说，还有太平洋、阿拉伯和中国的航海者怎样认路，配五个能动手的模型。", en: "How did sailors navigate before GPS? Latitude came from the sky, longitude from comparing two clocks. Harrison, the Moon method and who got the prize money." },
+    tags: [{ zh: "航海", en: "Navigation" }, { zh: "经度", en: "Longitude" }, { zh: "计时", en: "Timekeeping" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/how-sailors-found-longitude/", created: "2026-12-24"
   },
   {
     slug: "how-the-pyramids-were-built",
@@ -3692,6 +3730,13 @@ window.KNOWLEDGE_PAGES = [
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/how-much-is-in-a-table/", created: "2026-12-02"
   },
   {
+    slug: "how-to-split-things-fairly",
+    title: { zh: "怎样分才公平？分蛋糕、分房租和夏普利值", en: "How to Split Things Fairly: Cake, Rent and Shapley Values Explained" },
+    desc: { zh: "分蛋糕怎样才公平？合租的房租、同路的车费怎么分？本文讲清“够分”“不眼红”“一样满意”“不浪费”四种公平的确切意思，它们什么时候打架，以及你切我选、夏普利值和塔木德的分法各守住了哪一条。", en: "How do you split a cake, the rent or a taxi fare fairly? Four exact meanings of fair, where they clash, and what cut and choose and the Shapley value guarantee." },
+    tags: [{ zh: "公平分配", en: "Fair Division" }, { zh: "伦理学", en: "Ethics" }, { zh: "博弈论", en: "Game Theory" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "ethics", stage: "senior", status: "live", path: "philosophy/ethics/how-to-split-things-fairly/", created: "2026-12-25"
+  },
+  {
     slug: "is-pascals-wager-a-good-bet",
     title: { zh: "帕斯卡的赌注：赌上帝存在，划算吗？", en: "Pascal’s Wager Explained: Is It a Good Bet?" },
     desc: { zh: "帕斯卡的赌注是什么意思？他说，赌上帝存在，赢了得到一切，输了不失去什么。本文按他写下的顺序讲清几层论证，再看奖赏变成无穷大时哪一步出了问题、有很多种宗教时怎么办，以及人能不能决定自己信什么。", en: "Pascal’s Wager explained simply: his arguments in his own words and order, what infinity does to the table, the many-gods objection, and whether belief is a choice." },
@@ -3720,6 +3765,13 @@ window.KNOWLEDGE_PAGES = [
     category: "philosophy", subtopic: "mind", stage: "senior", status: "live", path: "philosophy/mind/what-the-turing-test-shows/", created: "2026-12-24"
   },
   {
+    slug: "are-some-infinities-bigger",
+    title: { zh: "无穷大有大小吗？希尔伯特旅馆讲清楚", en: "Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained" },
+    desc: { zh: "无穷大有大小之分吗？有：偶数、分数都能和自然数一一配对，一条线上的点却配不上。动手安排希尔伯特旅馆，走遍所有分数，再看“把漏掉的加进去”为什么没用，连续统假设又为什么定不下来。", en: "Are some infinities bigger than others? Yes. Run Hilbert’s hotel, number every fraction, and see why no list can hold every decimal, even if you add what’s missing." },
+    tags: [{ zh: "希尔伯特旅馆", en: "Hilbert’s Hotel" }, { zh: "哲学", en: "Philosophy" }, { zh: "数学", en: "Mathematics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/are-some-infinities-bigger/", created: "2026-12-25"
+  },
+  {
     slug: "are-we-living-in-a-simulation",
     title: { zh: "我们是不是活在模拟世界里：缸中之脑和睡美人", en: "Are We Living in a Simulation? What the Argument Really Says" },
     desc: { zh: "我们是不是活在模拟世界里？模拟世界理论目前没有证据，也没有人能否定。著名的模拟论证说的是三件事里至少有一件为真，不是“我们被模拟了”。讲清它的算式、前提、批评、检验方法，以及缸中之脑和睡美人问题。", en: "Are we living in a simulation? Nobody knows, and there is no evidence. What Bostrom’s argument claims, its critics, the tests, and the brain in a vat." },
@@ -3746,6 +3798,20 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "数学是发明还是发现？符号、定义和公理是人选的，选定之后的结果却由不得人。动手定几条规则，看它们逼出什么，再听柏拉图主义、形式主义等五种立场各自最强的理由。", en: "Is math invented or discovered? We choose the axioms, but not what follows from them. Set some rules, see what they force, and weigh five serious answers." },
     tags: [{ zh: "发明还是发现", en: "Invented or Discovered" }, { zh: "哲学", en: "Philosophy" }, { zh: "数学", en: "Mathematics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/is-math-invented-or-discovered/", created: "2026-12-24"
+  },
+  {
+    slug: "what-is-common-knowledge",
+    title: { zh: "公共知识是什么？从蓝眼睛谜题说起", en: "What Is Common Knowledge? The Blue Eyes Puzzle Explained" },
+    desc: { zh: "公共知识和共有知识差在哪？蓝眼睛谜题里，大家早就知道的一句话，当众说出来为什么会改变一切？亲手划掉一个个可能的世界，看人人知道和人人知道人人知道的区别。", en: "The blue eyes puzzle explained step by step. Why does saying aloud what everybody already knows change what they do? Common vs mutual knowledge, with models." },
+    tags: [{ zh: "公共知识", en: "Common Knowledge" }, { zh: "哲学", en: "Philosophy" }, { zh: "博弈论", en: "Game Theory" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/what-is-common-knowledge/", created: "2026-12-25"
+  },
+  {
+    slug: "what-is-newcombs-paradox",
+    title: { zh: "纽科姆悖论：拿一个盒子，还是两个都拿？", en: "Newcomb’s Paradox Explained: One Box or Two?" },
+    desc: { zh: "纽科姆悖论是什么？一个很准的预测者先猜了你会怎么选，再往盒子里放钱。本文讲清只拿一个和两个都拿各自最有力的理由，预测要多准才算数，它和自由意志有什么关系，以及哲学家为什么到今天还没有谈拢。", en: "Newcomb’s paradox in plain words: why one box makes sense, why two boxes make sense, how accurate the predictor must be, and why philosophers still disagree." },
+    tags: [{ zh: "纽科姆悖论", en: "Newcomb’s Paradox" }, { zh: "决策理论", en: "Decision Theory" }, { zh: "思想实验", en: "Thought Experiments" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/what-is-newcombs-paradox/", created: "2026-12-25"
   },
   {
     slug: "which-came-first-chicken-or-egg",
@@ -3951,6 +4017,13 @@ window.KNOWLEDGE_PAGES = [
     category: "society", subtopic: "cities", stage: "senior", status: "live", path: "society/cities/why-cities-grow/", created: "2026-12-24"
   },
   {
+    slug: "when-crowds-are-wise",
+    title: { zh: "群体智慧什么时候可靠，什么时候一起错？", en: "The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails" },
+    desc: { zh: "为什么很多人猜错，平均起来却几乎猜对？从 1907 年高尔顿那头牛讲起：误差怎样抵消，人越多为什么不一定越准，先讨论再猜好不好，什么时候该听专家，预测市场的价格是什么意思，以及开会时怎样不浪费大家的判断。五个可以动手的模型。", en: "Why can the average of many wrong guesses be nearly right? The wisdom of crowds explained, from Galton's ox to prediction markets, with five models to try." },
+    tags: [{ zh: "群体智慧", en: "Wisdom of Crowds" }, { zh: "合作", en: "Cooperation" }, { zh: "统计", en: "Statistics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "cooperation", stage: "senior", status: "live", path: "society/cooperation/when-crowds-are-wise/", created: "2026-12-25"
+  },
+  {
     slug: "why-some-countries-drive-on-the-left",
     title: { zh: "为什么有的国家靠左行驶，有的靠右？", en: "Why Do Some Countries Drive on the Left?" },
     desc: { zh: "为什么英国、日本靠左行驶，中国、美国靠右？拔剑和拿破仑的故事有没有证据，规矩怎样自己长出来，瑞典和中国为什么换过边，方向盘为什么有左有右，一篇讲清。", en: "Which countries drive on the left, whether the sword and Napoleon stories hold up, how a rule grows with nobody in charge, and why Sweden and China changed sides." },
@@ -3963,6 +4036,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "占便宜明明更划算，为什么多数人多数时候不这么做？从囚徒困境、以牙还牙讲到名声、公共品实验、惩罚和公地悲剧，配六个可以动手的模型，也说清哪些实验没能重复出来。", en: "Why do strangers cooperate when cheating pays? Tit for tat, reputation, public goods games, punishment and the tragedy of the commons, with six models to try." },
     tags: [{ zh: "社会", en: "Society" }, { zh: "合作", en: "Cooperation" }, { zh: "博弈论", en: "Game Theory" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "cooperation", stage: "senior", status: "live", path: "society/cooperation/why-strangers-cooperate/", created: "2026-12-23"
+  },
+  {
+    slug: "why-we-change-the-clocks",
+    title: { zh: "为什么要实行夏令时？中国为什么取消了？", en: "Daylight Saving Time: Why Do We Change the Clocks?" },
+    desc: { zh: "夏令时是什么意思，是不是富兰克林或农民想出来的，到底省不省电，中国 1986 年实行、1992 年停掉的原因，还有截至 2026 年 12 月各国改到哪一步，一篇讲清。", en: "Why we have daylight saving time, whether Franklin or farmers started it, if it saves electricity, why China stopped, and where each country stands in 2026." },
+    tags: [{ zh: "夏令时", en: "Daylight Saving Time" }, { zh: "时间", en: "Time" }, { zh: "公共政策", en: "Public Policy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "cooperation", stage: "senior", status: "live", path: "society/cooperation/why-we-change-the-clocks/", created: "2026-12-24"
   },
   {
     slug: "why-the-rich-get-richer",

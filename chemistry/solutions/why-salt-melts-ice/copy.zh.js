@@ -102,7 +102,7 @@ window.ESSAY_COPY.zh = {
   "dg.sea.brine": "更咸、更重的水往下沉",
   "dg.sea.water": "海水，约 −1.8 °C",
   "dg.sea.pocket": "困在冰里的浓盐水",
-  "ch3.limit": "食盐和氯化钙的测量值，5% 到 22% 这一段来自美国暖通工程师学会的手册，我是从一个工程计算网页上转引的；蔗糖的来自加拿大圭尔夫大学的讲义。食盐的点和《CRC 化学与物理手册》的表一致（经维基百科转引）。点和点之间的连线是本页画的；氯化钙过了 22%（约 28 克）就没有测量点，是我连到 −51 °C 的。厂家 OxyChem 的手册给自家产品的冰点，比这里低大约 1 到 3 °C，所以两条线在 17 克附近交叉，只能当个大概。氯化钙指不含水的；商店里的颗粒往往带水，同样一克没有这么强。",
+  "ch3.limit": "食盐和氯化钙的测量值，5% 到 22% 这一段来自美国暖通工程师学会的手册，我是从一个工程计算网页上转引的；蔗糖的来自加拿大圭尔夫大学的讲义。食盐的点和《CRC 化学与物理手册》的表一致（经维基百科转引）。点和点之间的连线是本页画的；氯化钙过了 22%（约 28 克）就没有测量点，是我连到 −51 °C 的。厂家 OxyChem 的手册给自家产品的冰点，比这里低大约 1 到 3 °C，所以两条线在 17 克附近交叉，只能当个大概。氯化钙指不含水的；商店里的颗粒往往带水，同样一克没有这么强。水里溶了糖，沸点也会变，见<a href=\"../../../food/cooking/why-jam-sets/#ch5\">《果冻和果酱为什么会凝固》第 5 章</a>。",
   "ch4.title": "冷到多少度，盐就没用了？",
   "toc.ch4": "冷到多少度盐就没用了",
   "ch4.law": "食盐的底线在 −21 °C 左右，再冷，盐和冰放在一起也不化。真正的路面上，早在 −9 °C 左右就慢得不实用了。",
@@ -333,7 +333,8 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../dissolution-saturation/\">溶解与饱和</a>：<a href=\"../dissolution-saturation/#step2\">该课第 2 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.4": "<a href=\"../../../earth/climate/how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../../../earth/climate/how-ocean-currents-work/#ch4\">该文第 4 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.5": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>：<a href=\"../../../engineering/materials/why-concrete-hardens/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
-  "site.bl.6": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>：<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.6": "<a href=\"../../../food/cooking/why-jam-sets/\">果冻和果酱为什么会凝固？</a>：<a href=\"../../../food/cooking/why-jam-sets/#ch5\">该文第 5 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.7": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>：<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>"
 };

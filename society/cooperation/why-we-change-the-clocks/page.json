@@ -1,0 +1,34 @@
+{
+  "slug": "why-we-change-the-clocks",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "society",
+  "subtopic": "cooperation",
+  "stage": "senior",
+  "status": "live",
+  "path": "society/cooperation/why-we-change-the-clocks/",
+  "tags": [
+    { "zh": "夏令时", "en": "Daylight Saving Time" },
+    { "zh": "时间", "en": "Time" },
+    { "zh": "公共政策", "en": "Public Policy" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；法规、表决、统计和研究在 2026-12-24 和 25 日打开来源核对，只读了摘要的和二手的在文中或文末注明。日出日落和各个模型由代码计算，与美国海军天文台和时区数据库核对。涉及健康的部分没有医生审阅，全文没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Laws, votes, statistics and studies were checked against opened sources on 2026-12-24 and 25; the text or the source list marks what was read only as an abstract or second-hand. Sunrise, sunset and the models are computed on the page and checked against the US Naval Observatory and the time zone database. No doctor has checked the parts on health and no human expert has reviewed the essay."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "deg", "h", "min", "hmin", "date", "w", "wc", "c", "kwh", "day", "week"],
+    "mon": ["1", "2", "3", "4", "5", "6", "7", "8", "9", "10", "11", "12", "s1", "s4", "s7", "s10"],
+    "ch1.say": ["zero", "moved", "none", "dark"],
+    "ch4.say": ["save", "cost", "even", "morn"],
+    "ch4.e.say": ["less", "more"],
+    "ch6.say": ["gain", "dark", "swap", "sun"],
+    "ch8.h": ["chg", "std", "sum"],
+    "ch11.town": ["london", "newyork", "beijing", "sydney", "seattle", "vancouver"]
+  }
+}

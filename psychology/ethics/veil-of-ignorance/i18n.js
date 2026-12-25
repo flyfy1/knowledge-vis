@@ -18,7 +18,7 @@ const STRINGS = {
     posLabel: "位置",
     s0t: "先选社会，再揭开幕布看自己是谁",
     s0k: "第 0 步 · 一个思想实验",
-    s0e: "这一步要回答：不知道自己会是谁时，选择会变成什么样的问题？哲学家罗尔斯（John Rawls，《正义论》，1971）设想一层<strong>无知之幕</strong>：选择社会规则的人不知道自己的阶层、财富、社会地位。下面三种社会各有 5 个人数相同的<strong>位置</strong>，柱子高度是该位置的<strong>福祉分</strong>（本页虚构的抽象单位，不是钱）。选一种社会，再按「揭开幕布」，随机落到一个位置。",
+    s0e: "这一步要回答：不知道自己会是谁时，选择会变成什么样的问题？哲学家罗尔斯（John Rawls，《正义论》，1971）设想一层<strong>无知之幕</strong>：选择社会规则的人不知道自己的阶层、财富、社会地位。下面三种社会各有 5 个人数相同的<strong>位置</strong>，柱子高度是该位置的<strong>福祉分</strong>（本页虚构的抽象单位，不是钱）。选一种社会，再按「揭开幕布」，随机落到一个位置。小到分一间房，也可以先定规则，再定谁是谁，见<a href=\"../../../philosophy/ethics/how-to-split-things-fairly/#ch9\">《怎样分才公平》第 9 章</a>。",
     choose: "我选",
     socA: "A · 人人一样",
     socB: "B · 高增长、差距大",
@@ -89,10 +89,11 @@ const STRINGS = {
     "site.bl.1": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>：<a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">该文第 4 章</a>",
     "site.bl.3": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">税和限价：写在谁头上，落在谁头上</a>：<a href=\"../../../economics/public-finance/where-taxes-fall/#ch3\">该文第 3 章</a>",
-    "site.bl.4": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">电车难题：为什么五比一还不够</a>：<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../decision/why-we-choose-badly/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.4": "<a href=\"../../../philosophy/ethics/how-to-split-things-fairly/\">怎样分才公平？分蛋糕、分房租和夏普利值</a>：<a href=\"../../../philosophy/ethics/how-to-split-things-fairly/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.5": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">电车难题：为什么五比一还不够</a>：<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../decision/why-we-choose-badly/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.8": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     pageTitle: "The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be",
@@ -109,7 +110,7 @@ const STRINGS = {
     posLabel: "position",
     s0t: "Choose a society, then lift the veil to see who you are",
     s0k: "Step 0 · A thought experiment",
-    s0e: "This step asks: what kind of problem does choosing become when you do not know who you will be? The philosopher John Rawls (<em>A Theory of Justice</em>, 1971) imagines a <strong>veil of ignorance</strong>: whoever chooses the rules of society does not know their class, wealth or social status. Each of the three societies below has five equally sized <strong>positions</strong>; bar height is that position’s <strong>well-being score</strong> (an abstract unit invented for this page, not money). Pick a society, then press “Lift the veil” to land in a random position.",
+    s0e: "This step asks: what kind of problem does choosing become when you do not know who you will be? The philosopher John Rawls (<em>A Theory of Justice</em>, 1971) imagines a <strong>veil of ignorance</strong>: whoever chooses the rules of society does not know their class, wealth or social status. Each of the three societies below has five equally sized <strong>positions</strong>; bar height is that position’s <strong>well-being score</strong> (an abstract unit invented for this page, not money). Pick a society, then press “Lift the veil” to land in a random position. Even for sharing a flat you can settle the rule before settling who is who; see <a href=\"../../../philosophy/ethics/how-to-split-things-fairly/#ch9\">How to Split Things Fairly, chapter 9</a>.",
     choose: "I choose",
     socA: "A · Everyone equal",
     socB: "B · High growth, wide gaps",
@@ -180,10 +181,11 @@ const STRINGS = {
     "site.bl.1": "<a href=\"../../../economics/markets/when-buyers-cant-see-quality/\">When Buyers Can't See Quality: Lemons and Insurance</a>: <a href=\"../../../economics/markets/when-buyers-cant-see-quality/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">What a Tonne of Carbon Should Cost</a>: <a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch4\">its chapter 4</a>",
     "site.bl.3": "<a href=\"../../../economics/public-finance/where-taxes-fall/\">Where Taxes and Price Caps Really Fall</a>: <a href=\"../../../economics/public-finance/where-taxes-fall/#ch3\">its chapter 3</a>",
-    "site.bl.4": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">The Trolley Problem Explained: Utilitarianism, Rules and What People Choose</a>: <a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../decision/why-we-choose-badly/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.4": "<a href=\"../../../philosophy/ethics/how-to-split-things-fairly/\">How to Split Things Fairly: Cake, Rent and Shapley Values Explained</a>: <a href=\"../../../philosophy/ethics/how-to-split-things-fairly/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.5": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">The Trolley Problem Explained: Utilitarianism, Rules and What People Choose</a>: <a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../decision/why-we-choose-badly/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.8": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

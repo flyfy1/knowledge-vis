@@ -21,6 +21,11 @@
    "from": "s2e",
    "to": "how-science-decides",
    "anchor": "ch4"
+  },
+  {
+   "from": "s5e",
+   "to": "what-is-common-knowledge",
+   "anchor": "ch7"
   }
  ],
  "backlinks": [
@@ -226,6 +231,15 @@
     {
      "from": "ch8",
      "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "what-is-common-knowledge",
+   "links": [
+    {
+     "from": "ch7",
+     "to": null
     }
    ]
   },

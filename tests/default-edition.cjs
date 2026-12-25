@@ -205,7 +205,7 @@ try {
   vm.runInNewContext(read(repo, 'variants/claude-code/editions.js'), listed);
   eq(JSON.parse(JSON.stringify(listed.window.CLAUDE_EDITIONS)).map(e => e.slug).sort(), variants.filter(d => !stub(d)).sort(), 'the editions index page lists exactly the editions that exist');
   const pinned = Object.fromEntries(withEd.filter(e => e.row.defaultEdition === 'original').map(e => [e.row.slug, e.pin]));
-  eq(pinned, { 'power-converters': 'page.json', 'acid-base-equilibrium': 'page.json', 'bayes-diagnostics': 'page.json', photosynthesis: 'page.json', }, 'the pinned pages');
+  eq(pinned, { 'power-converters': 'page.json', 'acid-base-equilibrium': 'page.json', 'bayes-diagnostics': 'page.json', photosynthesis: 'page.json', 'attention-mechanism': 'page.json' }, 'the pinned pages');
   for (const s of ['acid-base-equilibrium', 'bayes-diagnostics', 'photosynthesis']) {
     const e = entries.find(x => x.row.slug === s), meta = Object.assign({}, e.meta);
     delete meta.defaultEdition;

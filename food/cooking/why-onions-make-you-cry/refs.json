@@ -82,6 +82,15 @@
    ]
   },
   {
+   "from": "why-jam-sets",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-coffee-and-tea-extract",
    "links": [
     {

@@ -170,6 +170,15 @@
    ]
   },
   {
+   "from": "how-kidneys-clean-blood",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "what-blood-pressure-means",
    "links": [
     {

@@ -13,9 +13,19 @@
    "anchor": "step0"
   },
   {
+   "from": "s2e",
+   "to": "how-sailors-found-longitude",
+   "anchor": "ch2"
+  },
+  {
    "from": "s3e",
    "to": "day-night-rotation",
    "anchor": "step1"
+  },
+  {
+   "from": "dlp",
+   "to": "why-we-change-the-clocks",
+   "anchor": "ch1"
   },
   {
    "from": "plp",
@@ -162,6 +172,15 @@
    ]
   },
   {
+   "from": "how-sailors-found-longitude",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-the-pyramids-were-built",
    "links": [
     {
@@ -185,6 +204,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "why-we-change-the-clocks",
+   "links": [
+    {
+     "from": "ch1",
+     "to": null
     }
    ]
   },

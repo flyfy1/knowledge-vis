@@ -1,0 +1,100 @@
+{
+  "slug": "how-kidneys-clean-blood",
+  "kind": "essay",
+  "status": "live",
+  "created": "2026-12-24",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "path": "health/body/how-kidneys-clean-blood/",
+  "tags": [
+    {
+      "zh": "肾脏",
+      "en": "Kidneys"
+    },
+    {
+      "zh": "人体生理",
+      "en": "Physiology"
+    },
+    {
+      "zh": "慢性肾病",
+      "en": "Chronic Kidney Disease"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成，没有医生审阅过；数字在 2026-12-24 逐条查过来源（部分只读到摘要或转述，见 BRIEF.md），模型拿教科书和已发表的数值检验过。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; no doctor has reviewed it. Figures were checked against sources on 24 December 2026 (some only in abstract or second-hand, see BRIEF.md) and the models were tested against textbook and published values."
+  },
+  "dynamicKeys": {
+    "u": [
+      "l",
+      "ld",
+      "pct",
+      "kg",
+      "x",
+      "unit",
+      "osm",
+      "h",
+      "bat",
+      "na"
+    ],
+    "ch1.say": [
+      "pick",
+      "dump"
+    ],
+    "ch4.say": [
+      "zero",
+      "less",
+      "equal",
+      "more"
+    ],
+    "ch5.say": [
+      "zero",
+      "start",
+      "up",
+      "near"
+    ],
+    "ch6.say": [
+      "none",
+      "part",
+      "full"
+    ],
+    "ch9.say": [
+      "all",
+      "some",
+      "steep",
+      "last"
+    ],
+    "ch10.say": [
+      "one",
+      "week"
+    ],
+    "ch10.read": [
+      "g",
+      "r",
+      "m",
+      "kd"
+    ]
+  },
+  "urgent": ["ch11.em", "ch11.em1", "ch11.em2", "ch11.em3"]
+}

@@ -77,10 +77,16 @@ function frame(w, h, m, x0, x1, y0, y1) {
   const L = m[3], R = w - m[1], T = m[0], B = h - m[2];
   return { L, R, T, B, X: x => L + (R - L) * (x - x0) / (x1 - x0), Y: y => B - (B - T) * (y - y0) / (y1 - y0) };
 }
+// break a label at spaces so that every line is at most maxW wide
+function wrap(c, s, maxW) {
+  const lines = []; let cur = '';
+  for (const word of s.split(' ')) { const next = cur ? cur + ' ' + word : word; if (cur && c.measureText(next).width > maxW) { lines.push(cur); cur = word; } else cur = next; }
+  return lines.concat(cur);
+}
 function axes(c, f, xLab, yLab) {
   c.strokeStyle = C.line; c.lineWidth = 1; c.beginPath(); c.moveTo(f.L, f.T); c.lineTo(f.L, f.B); c.lineTo(f.R, f.B); c.stroke();
   c.fillStyle = C.mute; c.font = FONT;
-  if (yLab) { c.textAlign = 'left'; c.fillText(yLab, f.L + 6, f.T - 12); }
+  if (yLab) { c.textAlign = 'left'; c.fillText(yLab, Math.max(4, Math.min(f.L + 6, f.R - c.measureText(yLab).width)), f.T - 12); } // too long for a narrow canvas: move left, over the tick column
   if (xLab) { c.textAlign = 'right'; c.fillText(xLab, f.R, f.B + 26); }
 }
 function yTicks(c, f, vals, fmtv) {
@@ -88,11 +94,15 @@ function yTicks(c, f, vals, fmtv) {
   vals.forEach(v => { const y = f.Y(v); c.fillText(fmtv(v), f.L - 6, y); c.strokeStyle = C.grid; c.beginPath(); c.moveTo(f.L + 1, y); c.lineTo(f.R, y); c.stroke(); });
 }
 // x tick labels, dropping any that would collide with the previous one or the axis name
-function xTicks(c, f, ticks) {
+// a label without room is left out; with stagger (chart without a title under the axis) every second one moves to a lower row instead
+function xTicks(c, f, ticks, stagger) {
   c.fillStyle = C.mute; c.textAlign = 'center'; let lastR = -Infinity;
-  for (const [x, lab] of ticks) {
+  const wide = i => c.measureText(ticks[i][1]).width / 2;
+  const low = stagger && ticks.some((q, i) => i && f.X(q[0]) - wide(i) < f.X(ticks[i - 1][0]) + wide(i - 1) + 6);
+  for (const [i, [x, lab]] of ticks.entries()) {
     const px = f.X(x), wd = c.measureText(lab).width;
     c.strokeStyle = C.line; c.beginPath(); c.moveTo(px, f.B); c.lineTo(px, f.B + 3); c.stroke();
+    if (low) { c.fillText(lab, px, f.B + 11 + 14 * (i % 2)); continue; }
     if (px - wd / 2 < lastR + 6) continue;
     c.fillText(lab, px, f.B + 11); lastR = px + wd / 2;
   }
@@ -394,7 +404,7 @@ function hline(c, f, y, col, dash = [5, 4]) { c.strokeStyle = col; c.lineWidth =
       const { c, w, h } = fit(cv), f = frame(w, h, [30, 20, 40, 44], -0.3, 2.3, 0.3, 0.9), sel = +radioVal('rkDelay');
       c.fillStyle = 'rgba(233,185,73,.08)'; c.fillRect(f.X(sel - 0.28), f.T, f.X(sel + 0.28) - f.X(sel - 0.28), f.B - f.T);
       yTicks(c, f, [0.3, 0.5, 0.7, 0.9], v => fmt(v * 100) + '%'); axes(c, f, '', t('ch7.cv.y'));
-      xTicks(c, f, [[0, t('ch7.delay.5min')], [1, t('ch7.delay.2d')], [2, t('ch7.delay.1w')]]);
+      xTicks(c, f, [[0, t('ch7.delay.5min')], [1, t('ch7.delay.2d')], [2, t('ch7.delay.1w')]], true);
       series().forEach((s, i) => { const pts = s.x.map((x, j) => [x, s.v[j]]); path(c, pts, f.X, f.Y, COLS[i], 2.2); pts.forEach(q => dot(c, f.X(q[0]), f.Y(q[1]), COLS[i], 4.5)); });
     }
   });
@@ -424,7 +434,7 @@ function hline(c, f, y, col, dash = [5, 4]) { c.strokeStyle = col; c.lineWidth =
       const { c, w, h } = fit(cv);
       if (radioVal('jlStudy') === 'rk') {
         // slope chart: predicted (1–7) on the left, one-week recall on the right
-        const T = 44, B = h - 26, xl = Math.max(70, w * 0.22), xr = w - Math.max(70, w * 0.22);
+        const names = R.exp2.conds.map(k => wrap(c, t('ch7.cond.' + k), w / 3 - 8)), T = 44, B = h - 12 - 14 * Math.max(...names.map(n => n.length)), xl = Math.max(70, w * 0.22), xr = w - Math.max(70, w * 0.22);
         const yl = v => B - (B - T) * (v - 3.6) / (5.0 - 3.6), yr = v => B - (B - T) * (v - 0.30) / (0.70 - 0.30);
         c.strokeStyle = C.line; c.lineWidth = 1; [xl, xr].forEach(x => { c.beginPath(); c.moveTo(x, T - 6); c.lineTo(x, B + 6); c.stroke(); });
         c.fillStyle = C.mute; c.textAlign = 'left'; c.fillText(t('ch8.cv.pred'), 8, 16); c.textAlign = 'right'; c.fillText(t('ch8.cv.act'), w - 8, 16);
@@ -437,17 +447,17 @@ function hline(c, f, y, col, dash = [5, 4]) { c.strokeStyle = col; c.lineWidth =
         });
         // condition names under the chart, one per column
         c.textAlign = 'center'; const third = w / 3;
-        R.exp2.conds.forEach((k, i) => { c.fillStyle = COLS[i]; c.fillText(t('ch7.cond.' + k), third * (i + 0.5), h - 10); });
+        names.forEach((n, i) => { c.fillStyle = COLS[i]; n.forEach((ln, j) => c.fillText(ln, third * (i + 0.5), B + 16 + 14 * j)); });
       } else {
         // four horizontal bars, each with its own label line
         const rows = [[t('ch8.cv.spaced'), K.exp1a.spaced, C.gold], [t('ch8.cv.massed'), K.exp1a.massed, C.cyan], [t('ch8.cv.betterSpaced'), K.exp1a.betterSpaced / 100, C.gold], [t('ch8.cv.judgedMassed'), K.exp1a.judgedMassedOK / 100, C.cyan]];
         const L = 12, Rr = w - 56, rowH = (h - 16) / 4;
         rows.forEach(([lab, v, col], i) => {
-          const y0 = 10 + rowH * i;
-          c.fillStyle = C.mute; c.textAlign = 'left'; c.fillText(lab, L, y0 + 10);
-          c.fillStyle = '#232a38'; c.fillRect(L, y0 + 22, Rr - L, 16);
-          c.fillStyle = col; c.fillRect(L, y0 + 22, (Rr - L) * v, 16);
-          c.fillStyle = C.ink; c.fillText(i < 2 ? fmt(v, 2) : fmt(v * 100) + '%', Rr + 8, y0 + 30);
+          const lines = wrap(c, lab, w - 2 * L), y0 = 10 + rowH * i, by = y0 + 22 + 14 * (lines.length - 1); // by: top of the bar, below its label
+          c.fillStyle = C.mute; c.textAlign = 'left'; lines.forEach((ln, j) => c.fillText(ln, L, y0 + 10 + 14 * j));
+          c.fillStyle = '#232a38'; c.fillRect(L, by, Rr - L, 16);
+          c.fillStyle = col; c.fillRect(L, by, (Rr - L) * v, 16);
+          c.fillStyle = C.ink; c.fillText(i < 2 ? fmt(v, 2) : fmt(v * 100) + '%', Rr + 8, by + 8);
         });
       }
     }

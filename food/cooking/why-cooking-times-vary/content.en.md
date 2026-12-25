@@ -293,7 +293,7 @@ The curves also explain a common puzzle: a steak gets tougher the longer it cook
 
 Several Chinese slow-heat methods can be placed on the same chart. *Dun* (stewing) is a lot of liquid and a low flame, the meat sitting whole in water in the nineties, which is chapter 1's boiling-water model. *Men* (covered braising) uses a tight lid and little liquid; steam and liquid carry the heat together, and the temperature is still held below boiling by the water. *Lu* (master-stock braising) is long, gentle heating in a seasoned stock, so that while the collagen melts, salt and spices diffuse into the meat. Red-braised pork is first fried, then braised for over an hour with soy sauce and sugar: the frying is for the flavour of the surface (Maillard), the braising is for the collagen. The principle is the same each time: not too hot, and enough time.
 
-In the model, collagen melting depends only on temperature and time; it leaves out the difference between the inside and outside of a piece (conduction from chapters 1 and 2 has to heat the whole piece first), and the effects of acid, salt and enzymes. The two rule-of-thumb times are typical values; real meat varies a great deal with the cut, the animal's age and the breed. The water-loss curve is only an illustrative shape. {.take}
+In the model, collagen melting depends only on temperature and time; it leaves out the difference between the inside and outside of a piece (conduction from chapters 1 and 2 has to heat the whole piece first), and the effects of acid, salt and enzymes. The two rule-of-thumb times are typical values; real meat varies a great deal with the cut, the animal's age and the breed. The water-loss curve is only an illustrative shape. For why the gelatin sets again when it cools, see [[why-jam-sets#ch7|Why Does Jam Set?, chapter 7]]. {.take}
 
 ## Sous vide: separating temperature from time {#ch5}
 
@@ -399,7 +399,7 @@ A rice cooker on the plains is also working against the boiling point: a tempera
 
 The pressure itself does not "crush" the meat tender: one atmosphere is a small force for meat, and the water in it is almost incompressible. Only the temperature acts. For the same reason a pressure cooker is no use for steak: a steak wants a centre at 57 °C, and chasing it with 120 °C only toughens the outside more; it helps with things rich in collagen or needing long heating, such as brisket, trotters, dried beans and brown rice.
 
-The pressure is from the International Standard Atmosphere; real weather moves it by a per cent or two from day to day, and the boiling point by a few tenths of a degree; pressure-cooker valves vary by brand. The Antoine equation holds only for pure water; a broth with salt and sugar boils a little higher. A kernel of popcorn is a small pressure cooker of its own; see [[why-popcorn-pops#ch2|Why Does Popcorn Pop?, chapter 2]]. {.take}
+The pressure is from the International Standard Atmosphere; real weather moves it by a per cent or two from day to day, and the boiling point by a few tenths of a degree; pressure-cooker valves vary by brand. The Antoine equation holds only for pure water; a broth with salt and sugar boils a little higher. A kernel of popcorn is a small pressure cooker of its own; see [[why-popcorn-pops#ch2|Why Does Popcorn Pop?, chapter 2]]. The stronger a syrup is, the hotter it boils; see [[why-jam-sets#ch5|Why Does Jam Set?, chapter 5]]. {.take}
 
 ## Does a microwave heat from the inside? {#ch8}
 

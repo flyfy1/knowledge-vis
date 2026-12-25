@@ -114,6 +114,15 @@
    ]
   },
   {
+   "from": "what-is-newcombs-paradox",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "bayes-updating",
    "links": [
     {
