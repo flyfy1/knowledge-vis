@@ -241,7 +241,7 @@ This is the **multiple comparisons** problem. Each test on its own is fine. The 
 
 How can you tell? Ask: how many things were tested? What were the results that weren’t reported? The most reliable check is to test again on new data. Press “Redo the significant ones”: most of them stop being significant, because they were doing nothing to begin with. You can also tighten the threshold by the number of tests: tick the box and watch the dashed line rise. Step 2 of the site’s <a href="../../inference/hypothesis-testing/#step2">Hypothesis Testing &amp; p-Values</a> page covers thresholds and the risk of convicting the innocent. {#c4.a2}
 
-The model assumes everything tested is ineffective, and that the tests are independent of each other. In real research some things do work, and the problem is that from a single report you cannot tell which is which. Tightening the threshold has a cost too: things that really do work become harder to detect. {#c4.limit .limit}
+The model assumes everything tested is ineffective, and that the tests are independent of each other. In real research some things do work, and the problem is that from a single report you cannot tell which is which. Tightening the threshold has a cost too: things that really do work become harder to detect. How should you read nine outcomes of which one just crosses the line? For a real case, see [[does-praise-help-children#ch2|Does Praise Help Children?, chapter 2]]. {#c4.limit .limit}
 :::
 
 ::: strings

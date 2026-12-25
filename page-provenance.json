@@ -7249,6 +7249,21 @@
       "path": "philosophy/reasoning/what-is-the-raven-paradox/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "does-praise-help-children": {
+      "developer": "Claude Code",
+      "edition": "claude-code-does-praise-help-children-20261225",
+      "kind": "original",
+      "sourceRevision": "10fccd3b8b9fd2c9166b7380d39a7cac49313aa6",
+      "previousSourceRevision": "10fccd3b8b9fd2c9166b7380d39a7cac49313aa6",
+      "scope": {
+        "zh": "整篇长文从零编写：夸“聪明”的那个实验说了什么？；在中国的孩子身上重做，结果如何？；成长型思维是什么，不是什么？；一堂短课，能让成绩提高多少？；0.1 个标准差，算大还是小？；对谁有用？；过程表扬和人身表扬，在家里有区别吗？；同一堆研究，为什么得出两个结论？；换一个国家，表扬和“思维”还一样吗？；哪些站住了，还在争什么？（截至 2026 年 12 月）；在家里，这意味着什么？",
+        "en": "Whole essay written from scratch: What did the \"you must be clever\" experiment find?; What happened when it was repeated in China?; What is a growth mindset, and what isn't it?; How much can one short lesson raise grades?; Is 0.1 of a standard deviation big or small?; Who does it help?; Process praise or person praise: does it matter at home?; Why do two reviews of the same research disagree?; Do praise and mindset mean the same in another country?; What held up, and what is still disputed? (December 2026); What does this mean at home?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/parenting/does-praise-help-children/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

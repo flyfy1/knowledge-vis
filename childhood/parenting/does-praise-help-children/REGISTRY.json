@@ -22,7 +22,7 @@
       "title": { "zh": "夸聪明的实验，重做以后", "en": "The clever-praise experiment, repeated" },
       "desc": { "zh": "1998 年，夸聪明的孩子在失败后成绩退步；中国的几次重做里，差别有大有小，时有时无。", "en": "In 1998 children praised as clever scored lower after a failure; in repeats in China the difference was sometimes there and sometimes not, and mostly much smaller." },
       "aliases": {
-        "zh": ["夸孩子聪明", "夸努力还是夸聪明", "表扬实验"],
+        "zh": ["夸孩子聪明", "表扬实验"],
         "en": ["praise for intelligence", "praising effort vs intelligence", "praise experiment"]
       },
       "relatedPages": ["numbers-lie", "how-we-know-what-causes-what"]
@@ -77,8 +77,8 @@
       "title": { "zh": "平均数的区间和真正效果的范围", "en": "The interval for the average and the range of true effects" },
       "desc": { "zh": "同一堆研究，平均可以接近零，而不少研究的真正效果是正的；两篇综述的争论有一半在这里。", "en": "In one pile of studies the average can be near zero while many true effects are positive; half of the dispute between two reviews is about this." },
       "aliases": {
-        "zh": ["预测区间", "随机效应模型"],
-        "en": ["prediction interval", "random-effects model"]
+        "zh": ["预测区间"],
+        "en": ["prediction interval"]
       },
       "relatedPages": ["how-to-read-a-medical-study"]
     },

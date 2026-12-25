@@ -532,6 +532,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-green-screen-works",
   "what-makes-a-story-suspenseful",
   "what-is-the-raven-paradox",
+  "does-praise-help-children",
   "scarcity-moves"
 ];
 
@@ -2732,6 +2733,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "孩子打人、不听话的时候，罚、讲道理、奖励、冷处理，哪一种有证据，证据有多强？这篇从均值回归、匹配律、强制循环和消退讲起，再读懂“效应量”这把尺子，用它量打屁股和权威型教养的证据，看父母课程里哪些成分起作用，最后是体罚禁令之后发生了什么的前沿。", en: "When a small child hits or won't listen, which works: punishment, reasoning, rewards or ignoring, and how strong is the evidence? This essay starts from regression to the mean, the matching law, the coercion cycle and extinction, builds a ruler for reading effect sizes, uses it to weigh the evidence on spanking and on authoritative parenting, asks which parts of parenting programmes do the work, and ends at the frontier: what happened after countries banned corporal punishment." },
     tags: [{ zh: "儿童成长", en: "Child Development" }, { zh: "养育与管教", en: "Parenting and Discipline" }, { zh: "行为与学习", en: "Behaviour and Learning" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "parenting", stage: "senior", status: "live", path: "childhood/parenting/discipline-that-works/", created: "2026-12-10"
+  },
+  {
+    slug: "does-praise-help-children",
+    title: { zh: "夸孩子有用吗？大试验之后的表扬和成长型思维", en: "Does Praise Help Children? The Growth Mindset After the Big Trials" },
+    desc: { zh: "夸孩子聪明真的有害吗？成长型思维能提高成绩吗？这篇讲 1998 年的表扬实验、在中国的几次重做、美国和英国的大规模试验，两篇综述为什么吵起来，效果有多大、对谁有。", en: "Is praising a child for being clever harmful? Does a growth mindset raise grades? What the experiments and the big trials found, how large it is, and for whom." },
+    tags: [{ zh: "表扬", en: "Praise" }, { zh: "成长型思维", en: "Growth Mindset" }, { zh: "育儿", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "parenting", stage: "senior", status: "live", path: "childhood/parenting/does-praise-help-children/", created: "2026-12-25"
   },
   {
     slug: "from-truth-tables-to-an-alu",

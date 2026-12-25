@@ -187,7 +187,7 @@ The Stanford children have been followed into their late forties too. In 113 of 
 
 The same American data have also been analysed again, to a plan registered in advance. In 2020 Laura Michaelson and Yuko Munakata looked at five outcomes and found links with three, behaviour problems among them. But those links were better explained by the social support a child had than by self-control. Two teams read one data set differently, and that dispute is not over. What they share is that neither says those few minutes decide a life.
 
-The model squeezes dozens of measures of background and ability into a single number. Holding fixed what was measured is not holding everything fixed. All of these are correlational studies: nobody assigned children at random to be better at waiting. {.take}
+The model squeezes dozens of measures of background and ability into a single number. Holding fixed what was measured is not holding everything fixed. All of these are correlational studies: nobody assigned children at random to be better at waiting. The experiment on praising cleverness or effort also shrank a good deal when it was repeated; see [[does-praise-help-children#ch2|Does Praise Help Children?, chapter 2]]. {.take}
 
 ## When does it make sense not to wait? {#ch4}
 

@@ -1,10 +1,21 @@
 {
   "slug": "does-praise-help-children",
   "kind": "essay",
+  "category": "childhood",
+  "subtopic": "parenting",
+  "stage": "senior",
+  "status": "live",
+  "path": "childhood/parenting/does-praise-help-children/",
+  "tags": [
+    { "zh": "表扬", "en": "Praise" },
+    { "zh": "成长型思维", "en": "Growth Mindset" },
+    { "zh": "育儿", "en": "Parenting" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "created": "2026-12-25",
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261225a",
+  "version": "20261225b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成。出处在写作时打开核对，有几篇论文只读到摘要，逐条记录在 BRIEF.md；第 1、2 章的分数由另一个 AI 会话用作者公开的数据重算过；模型数字由页面代码算出并有测试钉住。没有心理学或教育学专业人员核对过。图都是为本页写的矢量图。",
     "en": "Written by Claude Code (claude-opus-5-6). Sources were opened while writing; several papers were read only as abstracts, and BRIEF.md says which. The scores in Chapters 1 and 2 were recalculated from the authors' public data, a second time by another AI session. Every model number comes from the page's own code and is pinned by tests. No psychologist or education researcher has checked the page. All drawings are vector art made for it."
