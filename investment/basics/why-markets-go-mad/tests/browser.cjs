@@ -2,7 +2,7 @@
 // Smoke test: serves the repo root from an in-process static server on PORT (default 18941; closed at the end), loads
 // the page in zh at 1280 and 390 wide, fails on console/page errors or horizontal overflow, drives every model once,
 // checks that readouts and live sentences fill, and writes a few screenshots to SHOT_DIR.
-// Run: NODE_PATH=/Users/songyy/fast/integ-life/integ-games/node_modules node investment/basics/why-markets-go-mad/tests/browser.cjs
+// Run: NODE_PATH=~/fast/integ-life/integ-games/node_modules node investment/basics/why-markets-go-mad/tests/browser.cjs
 const http = require('http'), fs = require('fs'), path = require('path');
 const { chromium } = require('playwright');
 const root = path.join(__dirname, '../../../..'), rel = 'investment/basics/why-markets-go-mad/';

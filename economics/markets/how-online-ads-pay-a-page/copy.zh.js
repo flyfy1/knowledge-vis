@@ -383,9 +383,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>：<a href=\"../why-a-few-firms-win/#ch12\">该文第 12 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.5": "<a href=\"../will-anyone-want-it/\">最小可行产品：做出来之前，怎么知道有没有人要</a>：<a href=\"../will-anyone-want-it/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.6": "<a href=\"../../../math/applied/auction-basics/\">维克里拍卖（第二价格拍卖）：为什么报真实价格最划算</a>：<a href=\"../../../math/applied/auction-basics/#step0\">该课「第一价格」</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.7": "<a href=\"../../../probability/basics/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>：<a href=\"../../../probability/basics/expected-value/#step3\">该课第 3 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.7": "<a href=\"../../../math/applied/mechanism-design/\">机制设计与拍卖 · 报价如何改变结果</a>：→ <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.8": "<a href=\"../../../probability/basics/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>：<a href=\"../../../probability/basics/expected-value/#step3\">该课第 3 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/mechanism-design/\">机制设计与拍卖 · 报价如何改变结果</a>",
-  "site.rel.2": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
-  "site.rel.3": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"
+  "site.rel.1": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
+  "site.rel.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"
 };

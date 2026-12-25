@@ -115,7 +115,7 @@ const STR = {
     "site.bl.6": "<a href=\"../what-is-a-black-hole/\">黑洞到底是什么</a>：<a href=\"../what-is-a-black-hole/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-is-a-black-hole/#ch10\">该文第 10 章</a>",
     "site.bl.7": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step2\">本页第 2 步</a>",
     "site.bl.8": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>：<a href=\"../../../math/geometry/conic-sections/#step2\">该课「钉子和绳」</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../math/geometry/conic-sections/#step5\">该课「小结」</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.9": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch1\">该文第 1 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.9": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.10": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.11": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">该文第 1 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
@@ -233,7 +233,7 @@ const STR = {
     "site.bl.6": "<a href=\"../what-is-a-black-hole/\">What Is a Black Hole, Really?</a>: <a href=\"../what-is-a-black-hole/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-is-a-black-hole/#ch10\">its chapter 10</a>",
     "site.bl.7": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step2\">this page step 2</a>",
     "site.bl.8": "<a href=\"../../../math/geometry/conic-sections/\">Conic Sections: Ellipse, Parabola, Hyperbola, Equations</a>: <a href=\"../../../math/geometry/conic-sections/#step2\">its “Pins and string”</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../math/geometry/conic-sections/#step5\">its “Summary”</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.9": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../../physics/modern/how-gravity-bends-time/#ch1\">its chapter 1</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.9": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../../physics/modern/how-gravity-bends-time/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.10": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step4\">this page step 4</a>",
     "site.bl.11": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">its chapter 1</a> → <a href=\"#step4\">this page step 4</a>"
   }

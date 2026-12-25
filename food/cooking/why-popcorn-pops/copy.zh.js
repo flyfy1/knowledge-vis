@@ -325,7 +325,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../how-bread-rises/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.3": "<a href=\"../why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../why-cooking-times-vary/#ch7\">该文第 7 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.4": "<a href=\"../../drinks/why-soda-fizzes/\">可乐为什么会冒泡？摇了为什么会喷？</a>：<a href=\"../../drinks/why-soda-fizzes/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../../../physics/matter/materials-science/\">材料科学 · 应力如何变成断裂</a>：<a href=\"../../../physics/matter/materials-science/#step1\">该课第 1 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>"
 };

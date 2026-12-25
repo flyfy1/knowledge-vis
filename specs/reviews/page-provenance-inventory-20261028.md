@@ -35,7 +35,7 @@ authoritative `page-provenance.json` contained 26 entries, and a repository scan
 
 - `a4735905` was pushed to `origin/main` without force-push.
 - The only site resource changed by this repair, `page-provenance.json`, was copied to
-  `songyy-pi:~/projects/visual-site/` with an explicit no-`--delete` rsync. The
+  `HOST:~/projects/visual-site/` with an explicit no-`--delete` rsync. The
   active `visual-site.service` remained healthy, and the local/Pi SHA-256 matched:
   `a64d4ae125da023f7f914c9067dfa7a7dce2446a70e02ced45d7d8afad3893c9`.
 - Production smoke passed at `https://visual.integ.life`: the site and inventory returned HTTP

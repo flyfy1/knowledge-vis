@@ -279,8 +279,8 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../../../math/geometry/conic-sections/\">Conic Sections: Ellipse, Parabola, Hyperbola, Equations</a>: <a href=\"../../../math/geometry/conic-sections/#step1\">its “Eccentricity”</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.4": "<a href=\"../../../math/geometry/polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../../../math/geometry/polygon-angles/#step2\">its “Sum formula”</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.5": "<a href=\"../../../math/geometry/symmetry-rotation/\">Symmetry & Rotation · Folding and Turning</a>: <a href=\"../../../math/geometry/symmetry-rotation/#step0\">its step 0</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.6": "<a href=\"../../../physics/matter/materials-science/\">Materials Science · When Stress Becomes Fracture</a>: <a href=\"../../../physics/matter/materials-science/#step1\">its step 1</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/sequences-series/\">Sequences & Series · Stacked Bricks and Chessboard Grains</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
-  "site.rel.3": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">What Computing Is, and What Can Never Be Computed</a>"
+  "site.rel.2": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">What Computing Is, and What Can Never Be Computed</a>"
 };

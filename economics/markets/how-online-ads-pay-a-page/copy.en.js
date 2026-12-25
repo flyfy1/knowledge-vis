@@ -383,9 +383,9 @@ window.ESSAY_COPY.en = {
   "site.bl.4": "<a href=\"../why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>: <a href=\"../why-a-few-firms-win/#ch12\">its chapter 12</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.5": "<a href=\"../will-anyone-want-it/\">Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea</a>: <a href=\"../will-anyone-want-it/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.6": "<a href=\"../../../math/applied/auction-basics/\">Vickrey Auction Explained: Second-Price vs First-Price Bids</a>: <a href=\"../../../math/applied/auction-basics/#step0\">its “First price”</a> → <a href=\"#ch4\">this page chapter 4</a>",
-  "site.bl.7": "<a href=\"../../../probability/basics/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>: <a href=\"../../../probability/basics/expected-value/#step3\">its step 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.7": "<a href=\"../../../math/applied/mechanism-design/\">Mechanism Design & Auctions · How Bids Change Outcomes</a>: → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.8": "<a href=\"../../../probability/basics/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>: <a href=\"../../../probability/basics/expected-value/#step3\">its step 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/mechanism-design/\">Mechanism Design & Auctions · How Bids Change Outcomes</a>",
-  "site.rel.2": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
-  "site.rel.3": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>"
+  "site.rel.1": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
+  "site.rel.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>"
 };

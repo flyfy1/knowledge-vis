@@ -88,11 +88,19 @@
      "to": "ch8"
     }
    ]
+  },
+  {
+   "from": "materials-science",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch4"
+    }
+   ]
   }
  ],
  "related": [
   "sequences-series",
-  "materials-science",
   "what-computers-cannot-compute"
  ],
  "bindings": [

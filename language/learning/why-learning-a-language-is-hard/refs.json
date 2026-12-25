@@ -35,7 +35,7 @@
   {
    "from": "ch2.p2",
    "to": "vowel-space",
-   "anchor": "step1"
+   "anchor": "step0"
   },
   {
    "from": "ch2.limit",

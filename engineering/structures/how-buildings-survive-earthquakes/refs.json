@@ -157,6 +157,15 @@
    ]
   },
   {
+   "from": "materials-science",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "resonance",
    "links": [
     {
@@ -175,9 +184,7 @@
    ]
   }
  ],
- "related": [
-  "materials-science"
- ],
+ "related": [],
  "bindings": [
   "ch2.pgak",
   "ch2.pga",

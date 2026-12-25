@@ -4,13 +4,13 @@
  "refs": [
   {
    "from": "ch1.p2",
-   "to": "bayes-updating",
-   "anchor": "step0"
+   "to": "probability-frequency",
+   "anchor": "step1"
   },
   {
    "from": "ch1.p3",
    "to": "exponents-logarithms",
-   "anchor": "step2"
+   "anchor": "step3"
   },
   {
    "from": "ch1.p5",
@@ -55,7 +55,7 @@
   {
    "from": "ch2.p2",
    "to": "hashing",
-   "anchor": "step0"
+   "anchor": "step2"
   },
   {
    "from": "ch2.p5",

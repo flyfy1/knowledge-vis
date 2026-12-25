@@ -1,5 +1,5 @@
 const fs=require('fs'),path=require('path'),assert=require('assert');
-let pw;try{pw=require('playwright')}catch(_){pw=require('/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright')}
+let pw;try{pw=require('playwright')}catch(_){pw=require(path.join(require('os').homedir(),'.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright'))}
 const root=path.resolve(__dirname,'..'),base=process.env.LESSON_URL||'http://127.0.0.1:18771/leetcode/51/';
 const out=process.env.LESSON_TEST_OUTPUT_DIR||path.join(root,'tests');fs.mkdirSync(out,{recursive:true});
 const report={checks:[],errors:[],contrast:[],screenshots:[]};

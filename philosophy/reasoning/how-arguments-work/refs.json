@@ -241,6 +241,15 @@
    ]
   },
   {
+   "from": "ethics-decisions",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
    "from": "how-courts-decide",
    "links": [
     {
@@ -252,7 +261,6 @@
  ],
  "related": [
   "why-we-go-along",
-  "ethics-decisions",
   "probability-frequency"
  ],
  "bindings": [

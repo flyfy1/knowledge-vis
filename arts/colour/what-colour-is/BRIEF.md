@@ -64,7 +64,7 @@ matrix (CIE 159:2004).
 - **Links written as [[refs]] (all live):** what-travels-through-empty-space#ch7, fourier#step5, why-notes-sound-good-together#ch1,
   eye-vision#step2, inside-a-phone#screen, genetics-probability#step1, eigenvectors#step1, why-the-sky-is-blue#ch2/#ch3/#ch4/#ch7,
   linear-transform#step0, exponents-logarithms#step2, how-soy-sauce-gets-its-flavor#ch5, how-pixels-reach-a-screen#ch1/#ch5/#ch6/#ch7/#ch10,
-  signal-detection#step3, how-threejs-draws-a-scene#ch7/#ch9, blackbody-radiation#step5, interference#step1,
+  signal-detection#step3, how-threejs-draws-a-scene#ch7/#ch9, blackbody-radiation#step2, interference#step1,
   why-atoms-stick-together#ch3, frozen-bubble#step0. Every must-link of the brief is covered (pinned in tests/models.cjs).
 - **Aliases:** taken from the brief's list: 颜色是什么, 色彩空间, 加色混合, 减色混合, CMYK, 色温, 伽马校正, 色彩恒常性, 结构色, 色盲原理,
   what is colour, colour space, additive and subtractive mixing, colour temperature, gamma correction, colour constancy,

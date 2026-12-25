@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>特征值与特征向量 · 矩阵不转的那些方向</title>
 <link rel="stylesheet" href="style.css?v=9cb81219">
-<script src="i18n.js?v=d7d71c00"></script>
+<script src="i18n.js?v=97990cbf"></script>
 <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
 <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31">
   <link rel="stylesheet" href="../../../edition-compare.css">
@@ -260,7 +260,7 @@
     <div class="cards">
       <div class="card"><h3 data-i18n="c1h">PageRank：稳态即排名</h3><p data-i18n-html="c1">把网页看成节点、链接看成箭头，PageRank 求的就是这张巨图的 λ = 1 特征向量：稳态分量最大的网页最重要。求法还是第 3 步的幂迭代——乘到不动为止。</p></div>
       <div class="card"><h3 data-i18n="c2h">振动模态：特征频率</h3><p data-i18n-html="c2">桥梁和建筑的振动方程里，特征向量是<strong>振型</strong>（各部位摆动的相对幅值），特征值给出<strong>固有频率</strong>。工程师避开共振、抗震设计，算的全是特征问题。</p></div>
-      <div class="card"><h3 data-i18n="c3h">稳定性：回到单位圆</h3><p data-i18n-html="c3">离散系统 x ← Ax 稳定 ⟺ A 的全部特征值 |λ| < 1 —— 与 Z 变换页里「极点在单位圆内才稳定」是同一句话：系统矩阵的特征值，就是极点的真身。链接：<a class="fourier-link" href="../../../signal/transforms/z-transform/#step3">Z 变换</a>。</p></div>
+      <div class="card"><h3 data-i18n="c3h">稳定性：回到单位圆</h3><p data-i18n-html="c3">离散系统 x ← Ax 稳定 ⟺ A 的全部特征值 |λ| < 1 —— 与 Z 变换页里「极点在单位圆内才稳定」是同一句话：系统矩阵的特征值，就是极点的真身。链接：<a class="fourier-link" href="../../../signal/transforms/z-transform/#step4">Z 变换</a>。</p></div>
     </div>
     <div class="finale">
       <p data-i18n-html="s6fin">从捏圆的机器到谷歌的排名，中间只隔一个问题：<strong>「哪个方向不会被转走？」</strong>特征向量是矩阵的骨架——看懂了骨架，拉伸、旋转、振动、数据的形状、网络的稳态，全都是同一件事的不同说法。</p>
@@ -295,7 +295,7 @@
       <li data-i18n-html="site.bl.16"><a href="../how-much-is-in-a-table/">一张大表里到底有多少信息</a>：→ <a href="#step1">本页第 1 步</a>；<a href="../how-much-is-in-a-table/#ch1">该文第 1 章</a> → <a href="#step1">本页第 1 步</a>；<a href="../how-much-is-in-a-table/#ch3">该文第 3 章</a> → <a href="#step5">本页第 5 步</a>；<a href="../how-much-is-in-a-table/#ch7">该文第 7 章</a> → <a href="#step3">本页第 3 步</a></li>
       <li data-i18n-html="site.bl.17"><a href="../linear-transform/">线性变换（线性映射）：矩阵、行列式与算例</a>：<a href="../linear-transform/#step4">该课第 4 步</a> → <a href="#step1">本页第 1 步</a></li>
       <li data-i18n-html="site.bl.18"><a href="../../../probability/stochastic/markov-chains/">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href="../../../probability/stochastic/markov-chains/#step1">该课「算例」</a> → <a href="#step6">本页第 6 步</a>；<a href="../../../probability/stochastic/markov-chains/#step2">该课「一整个车队」</a> → <a href="#step3">本页第 3 步</a>；<a href="../../../probability/stochastic/markov-chains/#step4">该课「忘得多快」</a> → <a href="#step6">本页第 6 步</a>；<a href="../../../probability/stochastic/markov-chains/#step8">该课「小结」</a> → <a href="#step6">本页第 6 步</a>、<a href="#step3">本页第 3 步</a></li>
-      <li data-i18n-html="site.bl.19"><a href="../../../psychology/individual/what-tests-measure/">智商测试和 MBTI 准吗：它们量的到底是什么</a>：<a href="../../../psychology/individual/what-tests-measure/#ch4">该文第 4 章</a> → <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.19"><a href="../../../psychology/individual/what-tests-measure/">智商测试和 MBTI 准吗：它们量的到底是什么</a>：<a href="../../../psychology/individual/what-tests-measure/#ch4">该文第 4 章</a> → <a href="#step5">本页第 5 步</a></li>
       <li data-i18n-html="site.bl.20"><a href="../../../signal/control/kalman/">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href="../../../signal/control/kalman/#step5">该课「估计速度」</a> → <a href="#step5">本页第 5 步</a>；<a href="../../../signal/control/kalman/#step6">该课「小结与公式」</a> → <a href="#step5">本页第 5 步</a></li>
       <li data-i18n-html="site.bl.21"><a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>：<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch12">该文第 12 章</a> → <a href="#step1">本页第 1 步</a>；<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch14">该文第 14 章</a></li>
     </ul>

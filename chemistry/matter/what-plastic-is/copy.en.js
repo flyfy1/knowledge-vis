@@ -34,7 +34,7 @@ window.ESSAY_COPY.en = {
   "dg.chain.a": "Ethylene: a gas, 2 carbons each",
   "dg.chain.b": "Paraffin: 20 to 40 carbons",
   "dg.chain.c": "Polyethylene: many thousands",
-  "ch1.p2": "The small repeated part is a <strong>monomer</strong>, and the long chain is a <strong>polymer</strong>. Change the monomer and you change the plastic: ethylene gives polyethylene, propylene gives polypropylene, styrene gives polystyrene. <a href=\"../molecules-atoms/#step2\">Atoms and Molecules</a> explains how atoms join up, and <a href=\"../molecular-shapes/#step0\">Molecular Shapes</a> why the zigzag keeps a fixed angle.",
+  "ch1.p2": "The small repeated part is a <strong>monomer</strong>, and the long chain is a <strong>polymer</strong>. Change the monomer and you change the plastic: ethylene gives polyethylene, propylene gives polypropylene, styrene gives polystyrene. <a href=\"../molecules-atoms/#step0\">Atoms and Molecules</a> explains how atoms join up, and <a href=\"../molecular-shapes/#step0\">Molecular Shapes</a> why the zigzag keeps a fixed angle.",
   "ch1.p3": "Today's monomers come mostly from oil and gas, but that is not what makes something a plastic. Polylactic acid (PLA) can be made from plants such as maize, and it is a plastic all the same.",
   "ch1.p4": "Nor is a plastic object pure polymer. Geyer and colleagues tallied world production in 2017 and found that plastics other than fibres average about 93% polymer and 7% <strong>additives</strong>. Those that soften, those that fill out the volume and those that slow burning make up about three quarters of the additives.",
   "ch1.p5": "The idea of a polymer is not very old. In the early 1920s the chemist Hermann Staudinger argued that these materials really are long joined-up chains, while many colleagues thought they were just small molecules clumped together. He received the 1953 Nobel Prize in Chemistry.",
@@ -372,9 +372,9 @@ window.ESSAY_COPY.en = {
   "site.bl.6": "<a href=\"../../../food/cooking/why-popcorn-pops/\">Why Does Popcorn Pop? A Pressure Cooker in Every Kernel</a>: <a href=\"../../../food/cooking/why-popcorn-pops/#ch4\">its chapter 4</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.7": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>: <a href=\"../../../health/evidence/how-to-read-a-medical-study/#ch1\">its chapter 1</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.8": "<a href=\"../../../math/applied/externalities/\">Externalities and Pigouvian Taxes · Who Pays the Bill</a>: <a href=\"../../../math/applied/externalities/#step3\">its step 3</a> → <a href=\"#ch12\">this page chapter 12</a>",
+  "site.bl.9": "<a href=\"../../../physics/matter/materials-science/\">Materials Science · When Stress Becomes Fracture</a>: <a href=\"../../../physics/matter/materials-science/#step1\">its step 1</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../molecules-atoms/\">Atoms and Molecules</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
-  "site.rel.3": "<a href=\"../../reactions/activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>",
-  "site.rel.4": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>"
+  "site.rel.2": "<a href=\"../../reactions/activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>",
+  "site.rel.3": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>"
 };

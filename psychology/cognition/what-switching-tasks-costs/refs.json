@@ -114,6 +114,15 @@
    ]
   },
   {
+   "from": "memory-attention",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "what-keeps-us-going",
    "links": [
     {
@@ -133,7 +142,6 @@
   }
  ],
  "related": [
-  "memory-attention",
   "how-to-read-a-medical-study"
  ],
  "bindings": [

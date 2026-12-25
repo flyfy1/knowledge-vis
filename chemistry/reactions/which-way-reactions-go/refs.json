@@ -44,7 +44,7 @@
   },
   {
    "from": "ch2.p1",
-   "to": "bayes-updating",
+   "to": "probability-frequency",
    "anchor": "step0"
   },
   {
@@ -65,7 +65,7 @@
   {
    "from": "ch2.p6",
    "to": "thermodynamics",
-   "anchor": "step1"
+   "anchor": "step3"
   },
   {
    "from": "ch2.p6",
@@ -85,7 +85,7 @@
   {
    "from": "ch3.p5",
    "to": "kinetic-theory",
-   "anchor": "step0"
+   "anchor": "step3"
   },
   {
    "from": "ch3.p5",

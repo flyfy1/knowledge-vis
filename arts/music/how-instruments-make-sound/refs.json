@@ -60,7 +60,7 @@
   {
    "from": "ch8.p2",
    "to": "sound-vibration",
-   "anchor": "step2"
+   "anchor": "step0"
   },
   {
    "from": "ch8.limit",

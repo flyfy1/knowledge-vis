@@ -1,6 +1,6 @@
 'use strict';
 // Browser smoke test for "What a drive is made of".
-// Usage: ESSAY_BASE_URL=http://127.0.0.1:18901 NODE_PATH=/Users/songyy/fast/integ-life/integ-games/node_modules \
+// Usage: ESSAY_BASE_URL=http://127.0.0.1:18901 NODE_PATH=~/fast/integ-life/integ-games/node_modules \
 //   node computing/systems/what-a-drive-is-made-of/tests/browser.cjs
 // (AGENTS.md names ~/Documents/integ-life/integ-games/node_modules; on this machine Playwright lives under ~/fast/.)
 // Optional SHOT_DIR=/tmp/... writes screenshots (never into the repo): full pages at each width, and each figure.

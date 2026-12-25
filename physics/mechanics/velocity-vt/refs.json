@@ -95,7 +95,7 @@
    "links": [
     {
      "from": "step0",
-     "to": "step3"
+     "to": "step2"
     },
     {
      "from": "step5",

@@ -338,11 +338,11 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>: <a href=\"../../../economics/markets/why-a-few-firms-win/#ch6\">its chapter 6</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.2": "<a href=\"../../../economics/money/why-banks-run/\">Why Banks Run</a>: <a href=\"../../../economics/money/why-banks-run/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>",
-  "site.bl.3": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step0\">its step 0</a> → <a href=\"#ch5\">this page chapter 5</a>",
-  "site.bl.4": "<a href=\"../why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../why-strangers-cooperate/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
-  "site.bl.5": "<a href=\"../../networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.3": "<a href=\"../../../math/applied/game-theory/\">Game Theory · Look at the Other Choice First</a>: <a href=\"../../../math/applied/game-theory/#step2\">its step 2</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.4": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step0\">its step 0</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.5": "<a href=\"../why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../why-strangers-cooperate/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.6": "<a href=\"../../networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../psychology/social/why-we-go-along/\">Why We Go Along with Others</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">Game Theory · Look at the Other Choice First</a>",
-  "site.rel.3": "<a href=\"../../../history/technology/why-inventions-spread-slowly/\">The Technology Adoption Curve: Why Good Inventions Spread Slowly</a>"
+  "site.rel.2": "<a href=\"../../../history/technology/why-inventions-spread-slowly/\">The Technology Adoption Curve: Why Good Inventions Spread Slowly</a>"
 };

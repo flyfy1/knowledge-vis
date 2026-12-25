@@ -1,6 +1,422 @@
 {
- "note": "Written by tests/concept-anchors.cjs --update. Each entry is the page a lesson file points into, with a short hash of every section's menu entry, zh and en. A mismatch means the page moved its sections and every concept anchor into it has to be looked at again.",
+ "note": "Written by tests/concept-anchors.cjs --add and --update. Each entry is a page the atlas points into, with a short hash of the heading of each of its sections, zh and en (in a lesson, of the menu entry and the heading). A mismatch means a section was rewritten or moved, and every concept anchor into it has to be looked at again.",
  "pages": {
+  "arts/architecture/how-brunelleschis-dome-was-built/": {
+   "zh": {
+    "ch1": "4ee4e2fe",
+    "ch2": "9534f73e",
+    "ch3": "28f6d0a5",
+    "ch4": "6d77d266",
+    "ch5": "14f96a83",
+    "ch6": "b89ca274",
+    "ch7": "31856b2b",
+    "ch8": "16274f53",
+    "ch9": "63801e52",
+    "ch10": "445f8b80",
+    "ch11": "e713a1da"
+   },
+   "en": {
+    "ch1": "01fca17d",
+    "ch2": "159ce8af",
+    "ch3": "95d7f764",
+    "ch4": "2ec45278",
+    "ch5": "075c0293",
+    "ch6": "35f899bc",
+    "ch7": "0a430202",
+    "ch8": "5dd2d29b",
+    "ch9": "bc1faa20",
+    "ch10": "7d1fb6cc",
+    "ch11": "867552e4"
+   }
+  },
+  "arts/colour/how-paint-colours-mix/": {
+   "zh": {
+    "ch1": "4e56068a",
+    "ch2": "27915b73",
+    "ch3": "84046055",
+    "ch4": "79b5b66d",
+    "ch5": "ccf44780",
+    "ch6": "978cac95",
+    "ch7": "4fd05734",
+    "ch8": "23f01432",
+    "ch9": "a52d4ca2",
+    "ch10": "06d65705",
+    "ch11": "ea442e7a"
+   },
+   "en": {
+    "ch1": "68d90609",
+    "ch2": "bf8afb9c",
+    "ch3": "a0ced03c",
+    "ch4": "d6f89c87",
+    "ch5": "83154399",
+    "ch6": "f027b291",
+    "ch7": "21635f94",
+    "ch8": "71233145",
+    "ch9": "09df432b",
+    "ch10": "0f14279c",
+    "ch11": "1375e83b"
+   }
+  },
+  "arts/colour/what-colour-is/": {
+   "zh": {
+    "ch1": "54f6c07b",
+    "ch2": "83fb371b",
+    "ch3": "46c7fa62",
+    "ch4": "296b4229",
+    "ch5": "2da2c48a",
+    "ch6": "2e987c95",
+    "ch7": "d6325b34",
+    "ch8": "eed60e47"
+   },
+   "en": {
+    "ch1": "6d823ea7",
+    "ch2": "35dcdffc",
+    "ch3": "6c88ffc5",
+    "ch4": "4a8919b4",
+    "ch5": "45e59af3",
+    "ch6": "45fe68ef",
+    "ch7": "1fc7b364",
+    "ch8": "5c9baa33"
+   }
+  },
+  "arts/craft/how-porcelain-is-made/": {
+   "zh": {
+    "ch1": "b11e3e0d",
+    "ch2": "8ad37ffa",
+    "ch3": "ad46a82c",
+    "ch4": "9bfb78ff",
+    "ch5": "a4eefa4c",
+    "ch6": "44fd86a0",
+    "ch7": "2b8427e2",
+    "ch8": "90c13881",
+    "ch9": "c1d3fffa",
+    "ch10": "cd1a57ef",
+    "ch11": "95a7293a",
+    "ch12": "8ef0312c",
+    "ch13": "a9b398a4"
+   },
+   "en": {
+    "ch1": "909a80a4",
+    "ch2": "e453a0fc",
+    "ch3": "8a8a842b",
+    "ch4": "f89b906d",
+    "ch5": "345facc4",
+    "ch6": "da12f05b",
+    "ch7": "90f6aa6a",
+    "ch8": "fe6e56bb",
+    "ch9": "ec3acbf1",
+    "ch10": "22bd0fa8",
+    "ch11": "81650f58",
+    "ch12": "8036d7bd",
+    "ch13": "bdc67c4c"
+   }
+  },
+  "arts/film/how-animation-works/": {
+   "zh": {
+    "ch1": "2ead2934",
+    "ch2": "45f0c11f",
+    "ch3": "2e627b41",
+    "ch4": "d9fe0d7a",
+    "ch5": "e4c7432f",
+    "ch6": "84065112",
+    "ch7": "dff559db",
+    "ch8": "ed9b57c1",
+    "ch9": "bf56d38e",
+    "ch10": "734d45c5",
+    "ch11": "c1188fc5"
+   },
+   "en": {
+    "ch1": "0918eb8b",
+    "ch2": "680c0b11",
+    "ch3": "94719d77",
+    "ch4": "d4dd25fc",
+    "ch5": "ab09b92b",
+    "ch6": "6000918d",
+    "ch7": "314f72ea",
+    "ch8": "f0ac07df",
+    "ch9": "c60927af",
+    "ch10": "cb04841f",
+    "ch11": "8779c57a"
+   }
+  },
+  "arts/film/how-film-editing-works/": {
+   "zh": {
+    "ch1": "2f5897ce",
+    "ch2": "9f3efc4a",
+    "ch3": "cbfd3173",
+    "ch4": "d01f0840",
+    "ch5": "ead972a7",
+    "ch6": "5ba55d91",
+    "ch7": "05323e10",
+    "ch8": "f0c34e9a",
+    "ch9": "7a6d5f38",
+    "ch10": "7db1c556",
+    "ch11": "7fb2d95b"
+   },
+   "en": {
+    "ch1": "32889aa3",
+    "ch2": "13a27988",
+    "ch3": "03f3a5e9",
+    "ch4": "9e945c68",
+    "ch5": "f93f79d7",
+    "ch6": "b585353d",
+    "ch7": "17e5c132",
+    "ch8": "9223fd43",
+    "ch9": "282becb0",
+    "ch10": "55c2a2f4",
+    "ch11": "3ca54e32"
+   }
+  },
+  "arts/music/how-instruments-make-sound/": {
+   "zh": {
+    "ch1": "6b18a1b3",
+    "ch2": "f6c08e56",
+    "ch3": "24dab8b8",
+    "ch4": "c7021ced",
+    "ch5": "3608e22f",
+    "ch6": "41cf0b6d",
+    "ch7": "74dbd084",
+    "ch8": "f45fbfab",
+    "ch9": "a9fcfc0b",
+    "ch10": "e984549a",
+    "ch11": "20ecd0cb"
+   },
+   "en": {
+    "ch1": "32061610",
+    "ch2": "5a0141b4",
+    "ch3": "940bd575",
+    "ch4": "63cb2d4d",
+    "ch5": "b669196b",
+    "ch6": "f7094681",
+    "ch7": "38487c68",
+    "ch8": "28a852fa",
+    "ch9": "90184440",
+    "ch10": "330bd007",
+    "ch11": "816b36da"
+   }
+  },
+  "arts/music/how-vinyl-records-work/": {
+   "zh": {
+    "ch1": "87d24dd1",
+    "ch2": "d1af4286",
+    "ch3": "2013b19c",
+    "ch4": "2aeefc82",
+    "ch5": "58cc3eaa",
+    "ch6": "a062bb31",
+    "ch7": "f62467e6",
+    "ch8": "a14900e9",
+    "ch9": "8b07e1f5",
+    "ch10": "b7878b86",
+    "ch11": "0c44b457"
+   },
+   "en": {
+    "ch1": "a78fbc1c",
+    "ch2": "93ac656a",
+    "ch3": "f1c971a2",
+    "ch4": "b18cb2c5",
+    "ch5": "436eaa04",
+    "ch6": "908d51a5",
+    "ch7": "69160958",
+    "ch8": "551eca82",
+    "ch9": "53b238a6",
+    "ch10": "96e877d2",
+    "ch11": "d1d84a33"
+   }
+  },
+  "arts/music/why-notes-sound-good-together/": {
+   "zh": {
+    "ch1": "81933365",
+    "ch2": "3387d274",
+    "ch3": "958972af",
+    "ch4": "9d5f2af2",
+    "ch5": "a1949719",
+    "ch6": "74ac8846",
+    "ch7": "a292af6c",
+    "ch8": "5259d530",
+    "ch9": "ee21ad18",
+    "ch10": "abcdc328"
+   },
+   "en": {
+    "ch1": "f54e99e7",
+    "ch2": "d4f31ba2",
+    "ch3": "03cb0e36",
+    "ch4": "f27f877d",
+    "ch5": "baec60fb",
+    "ch6": "d617036e",
+    "ch7": "93aa4639",
+    "ch8": "ce483f70",
+    "ch9": "88530eeb",
+    "ch10": "99a27713"
+   }
+  },
+  "arts/music/why-rhythm-moves-us/": {
+   "zh": {
+    "ch1": "04777d1a",
+    "ch2": "d1423622",
+    "ch3": "855ea802",
+    "ch4": "ad309b30",
+    "ch5": "c9e3828f",
+    "ch6": "a2542ec9",
+    "ch7": "8bd385e0",
+    "ch8": "a9dc499d",
+    "ch9": "7c8a61ca",
+    "ch10": "83303756",
+    "ch11": "8c271f57"
+   },
+   "en": {
+    "ch1": "87c5828d",
+    "ch2": "0dff9f7d",
+    "ch3": "7b2094bc",
+    "ch4": "451ecc32",
+    "ch5": "0f547428",
+    "ch6": "71e0c333",
+    "ch7": "9b81ae7d",
+    "ch8": "56fa394f",
+    "ch9": "97c22257",
+    "ch10": "cc7bc59f",
+    "ch11": "fb81db1b"
+   }
+  },
+  "arts/visual/how-a-camera-makes-a-picture/": {
+   "zh": {
+    "ch1": "6a2dc764",
+    "ch2": "d445b962",
+    "ch3": "d34c8e4b",
+    "ch4": "888c0153",
+    "ch5": "08f93ecd",
+    "ch6": "e6b40048",
+    "ch7": "c15825c4",
+    "ch8": "8d35bac3",
+    "ch9": "1a72d03d",
+    "ch10": "bddc8b4e",
+    "ch11": "35dbd1cf"
+   },
+   "en": {
+    "ch1": "2fd9c1e8",
+    "ch2": "521b9cc3",
+    "ch3": "06e9210a",
+    "ch4": "c9617cce",
+    "ch5": "7ee79886",
+    "ch6": "3c2a38f9",
+    "ch7": "c291c308",
+    "ch8": "997ff9da",
+    "ch9": "6ddcb2fa",
+    "ch10": "e0034e3a",
+    "ch11": "ba681855"
+   }
+  },
+  "arts/visual/how-fake-paintings-are-caught/": {
+   "zh": {
+    "ch1": "1af28de0",
+    "ch2": "1390c5d8",
+    "ch3": "c4020313",
+    "ch4": "9decb65e",
+    "ch5": "5473891a",
+    "ch6": "cf3e305e",
+    "ch7": "aabac1cf",
+    "ch8": "368fff77",
+    "ch9": "89f608ab",
+    "ch10": "586ae0e4",
+    "ch11": "50f773f3"
+   },
+   "en": {
+    "ch1": "6dfbd9ab",
+    "ch2": "1caafde9",
+    "ch3": "1b18f47f",
+    "ch4": "743c2593",
+    "ch5": "c514218e",
+    "ch6": "54b7b92c",
+    "ch7": "077c528a",
+    "ch8": "fa809c09",
+    "ch9": "c7c63a75",
+    "ch10": "4077b1d7",
+    "ch11": "cdd5cadd"
+   }
+  },
+  "arts/visual/how-paper-folds/": {
+   "zh": {
+    "ch1": "fba6935d",
+    "ch2": "0a6d010e",
+    "ch3": "2ae2455c",
+    "ch4": "edd0dd8b",
+    "ch5": "123e33f6",
+    "ch6": "bce32918",
+    "ch7": "29bb02ae",
+    "ch8": "1b3b9d4c",
+    "ch9": "bc372b35",
+    "ch10": "8a8f5f6c",
+    "ch11": "a383983e"
+   },
+   "en": {
+    "ch1": "8de03ccc",
+    "ch2": "28b1bf82",
+    "ch3": "052e3456",
+    "ch4": "2f8cc9cc",
+    "ch5": "43113fb1",
+    "ch6": "1337003a",
+    "ch7": "6f6c9a21",
+    "ch8": "f3124563",
+    "ch9": "67a78873",
+    "ch10": "19ae1342",
+    "ch11": "1c32d783"
+   }
+  },
+  "arts/visual/how-perspective-works/": {
+   "zh": {
+    "ch1": "f16b8867",
+    "ch2": "71fa8b1a",
+    "ch3": "8adbbc8d",
+    "ch4": "5e66be27",
+    "ch5": "5a2f1737",
+    "ch6": "d0254422",
+    "ch7": "adaaa01f",
+    "ch8": "14ed1165",
+    "ch9": "3edcc5ba",
+    "ch10": "872f0790",
+    "ch11": "ba5c45ec"
+   },
+   "en": {
+    "ch1": "ab218d65",
+    "ch2": "63cf5ffd",
+    "ch3": "ee0c4466",
+    "ch4": "4b1cb61f",
+    "ch5": "f2fdea7a",
+    "ch6": "881afb9b",
+    "ch7": "c7953f76",
+    "ch8": "cd9e18a0",
+    "ch9": "d0225f7c",
+    "ch10": "7d1fb6cc",
+    "ch11": "65efd456"
+   }
+  },
+  "arts/visual/which-shapes-tile-a-floor/": {
+   "zh": {
+    "ch1": "5424c680",
+    "ch2": "77a348bf",
+    "ch3": "cb42bc57",
+    "ch4": "d4f2f3bf",
+    "ch5": "1d3f9aa1",
+    "ch6": "b7be5047",
+    "ch7": "272061c3",
+    "ch8": "e30d3a69",
+    "ch9": "8f9a93f8",
+    "ch10": "53827a13",
+    "ch11": "97ef582f"
+   },
+   "en": {
+    "ch1": "eade0aea",
+    "ch2": "8a993915",
+    "ch3": "4054a432",
+    "ch4": "bb3b71ac",
+    "ch5": "bddc05a6",
+    "ch6": "614301f5",
+    "ch7": "ff206956",
+    "ch8": "f113d19c",
+    "ch9": "aadf8773",
+    "ch10": "3fdfb0ed",
+    "ch11": "25c83126"
+   }
+  },
   "biology/body/action-potential/": {
    "zh": {
     "step0": "c8baad5e",
@@ -31,6 +447,54 @@
     "step3": "65d5fa6e",
     "step4": "e11ce7ee",
     "step5": "20227106"
+   }
+  },
+  "biology/body/body-in-balance/": {
+   "zh": {
+    "ch1": "b48222a9",
+    "ch2": "dc2953ce",
+    "ch3": "94fa5e02",
+    "ch4": "d5e4963b",
+    "ch5": "5dacbdfc",
+    "ch6": "52faa13c",
+    "ch7": "fe638f5b",
+    "ch8": "426a5359",
+    "ch9": "b31e6254",
+    "ch10": "346f45ab"
+   },
+   "en": {
+    "ch1": "d32847fa",
+    "ch2": "c11ba066",
+    "ch3": "81e183b3",
+    "ch4": "2bedf1f5",
+    "ch5": "e5270524",
+    "ch6": "0797ade2",
+    "ch7": "71906b06",
+    "ch8": "9c4fe306",
+    "ch9": "107aa6fa",
+    "ch10": "9667f278"
+   }
+  },
+  "biology/body/how-vaccines-work/": {
+   "zh": {
+    "ch1": "779845b5",
+    "ch2": "ef989ddd",
+    "ch3": "7966e237",
+    "ch4": "fcb7c668",
+    "ch5": "6dbe3d82",
+    "ch6": "6d1b7a68",
+    "ch7": "e9929220",
+    "ch8": "67ece505"
+   },
+   "en": {
+    "ch1": "35c80e03",
+    "ch2": "ef278aac",
+    "ch3": "363d8b27",
+    "ch4": "7a0bdcc5",
+    "ch5": "e35ce932",
+    "ch6": "7664fa08",
+    "ch7": "d6444d69",
+    "ch8": "b1c2610a"
    }
   },
   "biology/body/neuroscience-basics/": {
@@ -117,6 +581,118 @@
     "step5": "33f6ced7"
    }
   },
+  "biology/cells/how-bacteria-beat-antibiotics/": {
+   "zh": {
+    "ch1": "c721571a",
+    "ch2": "30c9cd27",
+    "ch3": "81b33986",
+    "ch4": "23c24d6c",
+    "ch5": "21333523",
+    "ch6": "767ccb52",
+    "ch7": "054541b5",
+    "ch8": "071f6cbb",
+    "ch9": "c0174577",
+    "ch10": "ead52b23",
+    "ch11": "e051993e"
+   },
+   "en": {
+    "ch1": "8d264f0d",
+    "ch2": "fc640dfe",
+    "ch3": "9608b430",
+    "ch4": "32be2164",
+    "ch5": "02d2a2b7",
+    "ch6": "0ba34acc",
+    "ch7": "f2c025dd",
+    "ch8": "11833288",
+    "ch9": "c13c8b40",
+    "ch10": "edede777",
+    "ch11": "e050d484"
+   }
+  },
+  "biology/cells/how-cells-divide/": {
+   "zh": {
+    "ch1": "7227e747",
+    "ch2": "1a5a097e",
+    "ch3": "9571586f",
+    "ch4": "91da7a5a",
+    "ch5": "3e41040d",
+    "ch6": "968b031b",
+    "ch7": "b383a6b5",
+    "ch8": "af4e3100",
+    "ch9": "b191bdd1",
+    "ch10": "0b3c62f8",
+    "ch11": "2edd71d9"
+   },
+   "en": {
+    "ch1": "8d2311f7",
+    "ch2": "d6049d20",
+    "ch3": "72cbff51",
+    "ch4": "4b252ea1",
+    "ch5": "e1b23e86",
+    "ch6": "b20b1250",
+    "ch7": "baf51f58",
+    "ch8": "7169e1cc",
+    "ch9": "e4b38a0b",
+    "ch10": "30c34ae9",
+    "ch11": "0a83a011"
+   }
+  },
+  "biology/cells/how-cells-make-energy/": {
+   "zh": {
+    "ch1": "00e3787e",
+    "ch2": "04adfdfd",
+    "ch3": "ac5a976d",
+    "ch4": "84ec8282",
+    "ch5": "bb92b657",
+    "ch6": "e7e215ca",
+    "ch7": "5ad4a1d2",
+    "ch8": "478b4222",
+    "ch9": "9d68ad94",
+    "ch10": "573311fc",
+    "ch11": "0a7da7a9"
+   },
+   "en": {
+    "ch1": "8b4f328f",
+    "ch2": "6ada63d4",
+    "ch3": "3f087089",
+    "ch4": "d74a48c9",
+    "ch5": "f4537e1d",
+    "ch6": "875e0d52",
+    "ch7": "af245102",
+    "ch8": "9021e0c0",
+    "ch9": "cb38025b",
+    "ch10": "057f420d",
+    "ch11": "33f23726"
+   }
+  },
+  "biology/cells/how-genes-become-traits/": {
+   "zh": {
+    "ch1": "b4748a5c",
+    "ch2": "e24df14a",
+    "ch3": "fb59406a",
+    "ch4": "a51b7946",
+    "ch5": "69f29a00",
+    "ch6": "f328e3aa",
+    "ch7": "196a0783",
+    "ch8": "20e7bf24",
+    "ch9": "ee47e7e6",
+    "ch10": "bf19b5ab",
+    "ch11": "22978208"
+   },
+   "en": {
+    "ch1": "cf8e9069",
+    "ch2": "9f3503db",
+    "ch3": "2d5579ca",
+    "ch4": "052093d7",
+    "ch5": "d8c5d986",
+    "ch6": "c0ed2987",
+    "ch7": "5ff98eb8",
+    "ch8": "bb08568b",
+    "ch9": "e58eb416",
+    "ch10": "82bdddbb",
+    "ch11": "edb3c250"
+   }
+  },
   "biology/cells/meiosis/": {
    "zh": {
     "step0": "51393ea2",
@@ -183,6 +759,34 @@
     "step5": "fbff8abb"
    }
   },
+  "biology/ecology/how-evolution-works/": {
+   "zh": {
+    "ch1": "278d807c",
+    "ch2": "9d96878a",
+    "ch3": "2f2b51ac",
+    "ch4": "73e4a44b",
+    "ch5": "347767cf",
+    "ch6": "2f6c4d5f",
+    "ch7": "78b3f621",
+    "ch8": "fc47d1e4",
+    "ch9": "1664beda",
+    "ch10": "445c1be1",
+    "ch11": "1d5ffaca"
+   },
+   "en": {
+    "ch1": "9e6da808",
+    "ch2": "59e437eb",
+    "ch3": "fa595622",
+    "ch4": "e20761ea",
+    "ch5": "68cd6c7b",
+    "ch6": "e4920d3d",
+    "ch7": "bb7f2895",
+    "ch8": "0a488267",
+    "ch9": "ffedb983",
+    "ch10": "6ec58779",
+    "ch11": "7dd60482"
+   }
+  },
   "biology/ecology/logistic-growth/": {
    "zh": {
     "step8": "e1304a77",
@@ -239,6 +843,34 @@
     "step1": "52de20fb",
     "step2": "76784686",
     "step3": "9d5e9a5b"
+   }
+  },
+  "biology/ecology/what-killed-the-dinosaurs/": {
+   "zh": {
+    "ch1": "36cf52ff",
+    "ch2": "1ceeff64",
+    "ch3": "8c055937",
+    "ch4": "49e8dc25",
+    "ch5": "2e06c050",
+    "ch6": "a793167f",
+    "ch7": "19de3d85",
+    "ch8": "40aac5e2",
+    "ch9": "537ee134",
+    "ch10": "a583790e",
+    "ch11": "a00dbc12"
+   },
+   "en": {
+    "ch1": "8b4ae0dc",
+    "ch2": "1e7cd2d3",
+    "ch3": "c71a9e89",
+    "ch4": "ee3aefa0",
+    "ch5": "9dd9fd66",
+    "ch6": "221784ee",
+    "ch7": "c9e50dc3",
+    "ch8": "6958f216",
+    "ch9": "16ffaa17",
+    "ch10": "ff62bec2",
+    "ch11": "27199704"
    }
   },
   "chemistry/matter/atomic-structure/": {
@@ -353,6 +985,64 @@
     "step5": "33f6ced7",
     "step6": "744cc981",
     "step7": "fd3dfc61"
+   }
+  },
+  "chemistry/matter/what-plastic-is/": {
+   "zh": {
+    "ch1": "1c681043",
+    "ch2": "bbadb338",
+    "ch3": "8b00029c",
+    "ch4": "cbae9223",
+    "ch5": "a6714eb0",
+    "ch6": "c3c19651",
+    "ch7": "b002a2d6",
+    "ch8": "57cf9af5",
+    "ch9": "4b09d380",
+    "ch10": "943fc684",
+    "ch11": "8ec01f27",
+    "ch12": "ec329260"
+   },
+   "en": {
+    "ch1": "1e371f05",
+    "ch2": "692741a9",
+    "ch3": "70478516",
+    "ch4": "425059e6",
+    "ch5": "417ecac0",
+    "ch6": "2817ab17",
+    "ch7": "6f2c2a6b",
+    "ch8": "80abdf27",
+    "ch9": "49284874",
+    "ch10": "24740651",
+    "ch11": "4c5b4dcb",
+    "ch12": "391752b7"
+   }
+  },
+  "chemistry/matter/why-atoms-stick-together/": {
+   "zh": {
+    "ch1": "bc865fb2",
+    "ch2": "a4babc6d",
+    "ch3": "ca869dd9",
+    "ch4": "28c1d800",
+    "ch5": "72725651",
+    "ch6": "97210f71",
+    "ch7": "e5c977f2",
+    "ch8": "a80abd9a",
+    "ch9": "60323c04",
+    "ch10": "327e70c3",
+    "ch11": "04c7c006"
+   },
+   "en": {
+    "ch1": "adc2a06b",
+    "ch2": "30e7f795",
+    "ch3": "8ea56f23",
+    "ch4": "c724a1b5",
+    "ch5": "bc8a2875",
+    "ch6": "e2d1e3de",
+    "ch7": "53e32856",
+    "ch8": "2f1a5198",
+    "ch9": "231d399e",
+    "ch10": "8e334b2a",
+    "ch11": "a58f36f3"
    }
   },
   "chemistry/reactions/activation-energy/": {
@@ -501,6 +1191,62 @@
     "step5": "6b227707"
    }
   },
+  "chemistry/reactions/which-way-reactions-go/": {
+   "zh": {
+    "ch1": "ec0bbc72",
+    "ch2": "3954f5bc",
+    "ch3": "93899b3b",
+    "ch4": "f64ab962",
+    "ch5": "0d303668",
+    "ch6": "684fd3ea",
+    "ch7": "530771f4",
+    "ch8": "f798b27c",
+    "ch9": "91f69d0a",
+    "ch10": "679bb4e0",
+    "ch11": "327e70c3",
+    "ch12": "5d6b8cd2"
+   },
+   "en": {
+    "ch1": "05d8d837",
+    "ch2": "3293fc7b",
+    "ch3": "478133eb",
+    "ch4": "877f1bc7",
+    "ch5": "157024cb",
+    "ch6": "9f9eb409",
+    "ch7": "3963f331",
+    "ch8": "f192846c",
+    "ch9": "549ec0c1",
+    "ch10": "93ef765b",
+    "ch11": "6ca10b41",
+    "ch12": "ccef5414"
+   }
+  },
+  "chemistry/reactions/why-batteries-hold-so-little/": {
+   "zh": {
+    "ch1": "3a3d1b57",
+    "ch2": "1b9f231d",
+    "ch3": "0a1ce87d",
+    "ch4": "6f62d12f",
+    "ch5": "edd6c5c6",
+    "ch6": "c31db4f7",
+    "ch7": "40b2b839",
+    "ch8": "70760e18",
+    "ch9": "be897e90",
+    "ch10": "9514297f"
+   },
+   "en": {
+    "ch1": "4d007813",
+    "ch2": "990a1c71",
+    "ch3": "8effbd82",
+    "ch4": "f7c77bea",
+    "ch5": "e1a82429",
+    "ch6": "e0d26ca3",
+    "ch7": "ae71e4ee",
+    "ch8": "985f1774",
+    "ch9": "e8e971da",
+    "ch10": "f17c6f7f"
+   }
+  },
   "chemistry/solutions/acid-base-equilibrium/": {
    "zh": {
     "step0": "a78abffa",
@@ -599,6 +1345,312 @@
     "step5": "ec5193da"
    }
   },
+  "chemistry/solutions/why-salt-melts-ice/": {
+   "zh": {
+    "ch1": "c6b9ea57",
+    "ch2": "da4dae83",
+    "ch3": "a0207397",
+    "ch4": "41767494",
+    "ch5": "1536aa56",
+    "ch6": "968022c6",
+    "ch7": "b2ca2e22",
+    "ch8": "22cf1a2e",
+    "ch9": "4854f927",
+    "ch10": "a7fdc289",
+    "ch11": "dcd2f80d"
+   },
+   "en": {
+    "ch1": "15e730f1",
+    "ch2": "3d99edcf",
+    "ch3": "3a27f05c",
+    "ch4": "ad8e67ae",
+    "ch5": "33b73801",
+    "ch6": "29419aa5",
+    "ch7": "b14ba72b",
+    "ch8": "d7776290",
+    "ch9": "311149b4",
+    "ch10": "7e7ad534",
+    "ch11": "594efad5"
+   }
+  },
+  "childhood/learning/how-children-learn-to-count/": {
+   "zh": {
+    "ch1": "8065db2f",
+    "ch2": "30505ac1",
+    "ch3": "73e31df4",
+    "ch4": "ef57c28d",
+    "ch5": "26c5427b",
+    "ch6": "c8289652",
+    "ch7": "57ba6407",
+    "ch8": "62ca35f9",
+    "ch9": "c4591c97",
+    "ch10": "ac64fd31",
+    "ch11": "6e9cd07b"
+   },
+   "en": {
+    "ch1": "9be5f9a6",
+    "ch2": "d2a623b4",
+    "ch3": "631ee859",
+    "ch4": "d8b2e6d6",
+    "ch5": "6d681bc4",
+    "ch6": "fd8daf91",
+    "ch7": "f3fa70f1",
+    "ch8": "6b98fc75",
+    "ch9": "63f61be0",
+    "ch10": "f5dace29",
+    "ch11": "daa3a656"
+   }
+  },
+  "childhood/learning/how-children-learn-to-read/": {
+   "zh": {
+    "ch1": "f1e2e7d6",
+    "ch2": "cfb7174b",
+    "ch3": "671e6d9c",
+    "ch4": "a16abfcf",
+    "ch5": "d6126058",
+    "ch6": "a07b988a",
+    "ch7": "355cbe80",
+    "ch8": "0ad46a19",
+    "ch9": "279b4c84",
+    "ch10": "47d50b72",
+    "ch11": "821c2555"
+   },
+   "en": {
+    "ch1": "824c338b",
+    "ch2": "eb7c4795",
+    "ch3": "a0c2f778",
+    "ch4": "ccd32583",
+    "ch5": "83768c5e",
+    "ch6": "2e91d85a",
+    "ch7": "29589600",
+    "ch8": "58058789",
+    "ch9": "8ca0c4fa",
+    "ch10": "f5eab018",
+    "ch11": "68d01211"
+   }
+  },
+  "childhood/learning/how-children-learn-to-talk/": {
+   "zh": {
+    "ch1": "9aec8209",
+    "ch2": "99adc7bb",
+    "ch3": "bfda7a72",
+    "ch4": "4d4666e8",
+    "ch5": "ebd7accb",
+    "ch6": "cbef1a31",
+    "ch7": "b3a917c2",
+    "ch8": "5ac78cf7",
+    "ch9": "886544ff",
+    "ch10": "f67430ce",
+    "ch11": "feab2b4c"
+   },
+   "en": {
+    "ch1": "a7e2f083",
+    "ch2": "ea7e996b",
+    "ch3": "e9b07002",
+    "ch4": "668bab6c",
+    "ch5": "bc915a1e",
+    "ch6": "1c4106f8",
+    "ch7": "be17b92d",
+    "ch8": "86ad03f0",
+    "ch9": "5b272334",
+    "ch10": "7ab2a845",
+    "ch11": "604e1147"
+   }
+  },
+  "childhood/learning/why-children-draw-that-way/": {
+   "zh": {
+    "ch1": "95d81180",
+    "ch2": "edf4dfc8",
+    "ch3": "6a1900e1",
+    "ch4": "5c6011f9",
+    "ch5": "0cb13325",
+    "ch6": "1bb64f39",
+    "ch7": "589bfa7b",
+    "ch8": "1bfdf6af",
+    "ch9": "a4257e77",
+    "ch10": "bf0e978a"
+   },
+   "en": {
+    "ch1": "3f819df9",
+    "ch2": "41815187",
+    "ch3": "fef94086",
+    "ch4": "6cf3e48a",
+    "ch5": "fecffe47",
+    "ch6": "d0e4ec4a",
+    "ch7": "e49b4013",
+    "ch8": "15f525a2",
+    "ch9": "d09b5e7d",
+    "ch10": "f1890e98"
+   }
+  },
+  "childhood/mind/can-children-wait/": {
+   "zh": {
+    "ch1": "3d618085",
+    "ch2": "f75e6198",
+    "ch3": "d6ff425e",
+    "ch4": "47a17f06",
+    "ch5": "f5b57e1c",
+    "ch6": "8f44f1d9",
+    "ch7": "48af579b",
+    "ch8": "b835f7bd",
+    "ch9": "7053af82",
+    "ch10": "0059839c",
+    "ch11": "6907644f"
+   },
+   "en": {
+    "ch1": "920bc04f",
+    "ch2": "a686c6e5",
+    "ch3": "5268c0de",
+    "ch4": "838778f8",
+    "ch5": "116e569e",
+    "ch6": "bd1286f0",
+    "ch7": "83b71f97",
+    "ch8": "dd1dde46",
+    "ch9": "0c42d799",
+    "ch10": "5cd6e163",
+    "ch11": "2ac08021"
+   }
+  },
+  "childhood/mind/does-birth-order-shape-personality/": {
+   "zh": {
+    "ch1": "dfdf2773",
+    "ch2": "de1ea647",
+    "ch3": "e2e0305d",
+    "ch4": "f49f2bec",
+    "ch5": "63cad808",
+    "ch6": "0fe01a0c",
+    "ch7": "65663377",
+    "ch8": "8ef849e6",
+    "ch9": "236a2103",
+    "ch10": "5b62a33a",
+    "ch11": "39ea6179"
+   },
+   "en": {
+    "ch1": "6dd2b584",
+    "ch2": "18c29301",
+    "ch3": "c23e2871",
+    "ch4": "622c5263",
+    "ch5": "eb3a9f0b",
+    "ch6": "952700ac",
+    "ch7": "a38e5c35",
+    "ch8": "aae74bbe",
+    "ch9": "f98c075a",
+    "ch10": "97910109",
+    "ch11": "b0835b88"
+   }
+  },
+  "childhood/mind/how-attachment-works/": {
+   "zh": {
+    "ch1": "34eecbd2",
+    "ch2": "7abe1002",
+    "ch3": "660e4267",
+    "ch4": "ec5cd39f",
+    "ch5": "9d27f021",
+    "ch6": "62a4ef78",
+    "ch7": "f0ce7825",
+    "ch8": "a1fffc48",
+    "ch9": "3d9ec88f",
+    "ch10": "2f6a2f36",
+    "ch11": "0d546bd2"
+   },
+   "en": {
+    "ch1": "73922f06",
+    "ch2": "1b4fbf72",
+    "ch3": "02706ab3",
+    "ch4": "6c2b3341",
+    "ch5": "a4c1f15f",
+    "ch6": "834fbd68",
+    "ch7": "3926794d",
+    "ch8": "31c571de",
+    "ch9": "58e01fde",
+    "ch10": "5c0c6366",
+    "ch11": "2f481292"
+   }
+  },
+  "childhood/mind/why-children-melt-down/": {
+   "zh": {
+    "ch1": "c7a91982",
+    "ch2": "c97b98a1",
+    "ch3": "0f899f74",
+    "ch4": "c2350c55",
+    "ch5": "e1acd5e9",
+    "ch6": "4e0c0fcc",
+    "ch7": "77d60ca1",
+    "ch8": "3ec53abf",
+    "ch9": "886544ff",
+    "ch10": "f67430ce",
+    "ch11": "feab2b4c"
+   },
+   "en": {
+    "ch1": "1645b823",
+    "ch2": "84fb5a8f",
+    "ch3": "5f019a98",
+    "ch4": "e7102bc7",
+    "ch5": "4ebe0cf5",
+    "ch6": "9569f9b7",
+    "ch7": "2cb20afb",
+    "ch8": "d7d8d614",
+    "ch9": "c025a299",
+    "ch10": "fd6a3059",
+    "ch11": "c8fc838a"
+   }
+  },
+  "childhood/mind/why-we-cannot-remember-being-babies/": {
+   "zh": {
+    "ch1": "9db810dd",
+    "ch2": "d1ae0477",
+    "ch3": "d846a583",
+    "ch4": "6e56f751",
+    "ch5": "596b1e6c",
+    "ch6": "fcd3bf46",
+    "ch7": "802c06de",
+    "ch8": "beb4dd33",
+    "ch9": "59b88135",
+    "ch10": "af23b8b9",
+    "ch11": "f84bbd7b"
+   },
+   "en": {
+    "ch1": "6b4a0bbf",
+    "ch2": "64077554",
+    "ch3": "c77bbca9",
+    "ch4": "b32dc829",
+    "ch5": "af1f8fe3",
+    "ch6": "6f487dd5",
+    "ch7": "f4eb9129",
+    "ch8": "986133b5",
+    "ch9": "f57ca0ba",
+    "ch10": "272a2e1b",
+    "ch11": "db17e2f0"
+   }
+  },
+  "childhood/parenting/discipline-that-works/": {
+   "zh": {
+    "ch1": "53da4b4c",
+    "ch2": "d981d47a",
+    "ch3": "e7615480",
+    "ch4": "7bde7c0d",
+    "ch5": "bc8fd3e6",
+    "ch6": "f3937bb9",
+    "ch7": "b9aa2413",
+    "ch8": "c1e015e2",
+    "ch9": "886544ff",
+    "ch10": "f67430ce",
+    "ch11": "0c733e1d"
+   },
+   "en": {
+    "ch1": "658e09a9",
+    "ch2": "91bf7cf3",
+    "ch3": "ff727916",
+    "ch4": "f9952560",
+    "ch5": "353bdeaa",
+    "ch6": "bc2f7336",
+    "ch7": "0cb53c7e",
+    "ch8": "a110be69",
+    "ch9": "5b272334",
+    "ch10": "b6817639",
+    "ch11": "604e1147"
+   }
+  },
   "computing/algorithms/pagerank/": {
    "zh": {
     "step0": "4f28417d",
@@ -671,6 +1723,114 @@
     "step4": "a339e263",
     "step5": "b66b2de7",
     "step6": "e9e11f39"
+   }
+  },
+  "computing/foundations/from-truth-tables-to-an-alu/": {
+   "zh": {
+    "ch1": "85750dcb",
+    "ch2": "dda79564",
+    "ch3": "4d9e9a91",
+    "ch4": "394bc82e",
+    "ch5": "04a0a453",
+    "ch6": "65da3f7c",
+    "ch7": "d8a8cb7c",
+    "ch8": "e2600b52",
+    "ch9": "64d3455b",
+    "ch10": "0378fed8"
+   },
+   "en": {
+    "ch1": "5b8c8754",
+    "ch2": "6d2dc5f4",
+    "ch3": "75c97c29",
+    "ch4": "65d192f1",
+    "ch5": "2ac4b17f",
+    "ch6": "ec9b083e",
+    "ch7": "7cd9ecaf",
+    "ch8": "230b33ff",
+    "ch9": "6bf3fdf1",
+    "ch10": "ec4d695e"
+   }
+  },
+  "computing/foundations/how-a-transistor-becomes-a-gate/": {
+   "zh": {
+    "ch1": "c7d4610f",
+    "ch2": "8d7a6bb0",
+    "ch3": "047a69b0",
+    "ch4": "98b6826b",
+    "ch5": "43936979",
+    "ch6": "9d1f0470",
+    "ch7": "2b7bf458",
+    "ch8": "e2600b52",
+    "ch9": "64d3455b",
+    "ch10": "b5d2b281"
+   },
+   "en": {
+    "ch1": "e5eb2d7f",
+    "ch2": "afafcce6",
+    "ch3": "fee91d47",
+    "ch4": "a9b6a8c0",
+    "ch5": "06ab5a01",
+    "ch6": "7702789c",
+    "ch7": "80138d7d",
+    "ch8": "dfac6b22",
+    "ch9": "4d24de7f",
+    "ch10": "a6d185db"
+   }
+  },
+  "computing/foundations/how-everything-becomes-bits/": {
+   "zh": {
+    "ch1": "3e2c4588",
+    "ch2": "5665af1d",
+    "ch3": "b8f6934b",
+    "ch4": "c9689c52",
+    "ch5": "4f564032",
+    "ch6": "28187ffd",
+    "ch7": "3cc3620e",
+    "ch8": "8d64b3b7",
+    "ch9": "912c7824",
+    "ch10": "cdc154fe",
+    "ch11": "54bb5d98"
+   },
+   "en": {
+    "ch1": "853cbfba",
+    "ch2": "50d1a06f",
+    "ch3": "2d477e09",
+    "ch4": "3997b5c6",
+    "ch5": "01243cd2",
+    "ch6": "cd3f2a81",
+    "ch7": "af6813eb",
+    "ch8": "03af9563",
+    "ch9": "9ddf2909",
+    "ch10": "2d0eff1c",
+    "ch11": "2dbf8c11"
+   }
+  },
+  "computing/foundations/what-computers-cannot-compute/": {
+   "zh": {
+    "ch1": "9cc2469f",
+    "ch2": "6e6287eb",
+    "ch3": "d29bcfd3",
+    "ch4": "00d54e22",
+    "ch5": "0b4c2db1",
+    "ch6": "ff6a2633",
+    "ch7": "e57d4736",
+    "ch8": "d06ab09f",
+    "ch9": "2c71596e",
+    "ch10": "55361df3",
+    "ch11": "3b191785"
+   },
+   "en": {
+    "ch1": "64a736a3",
+    "ch2": "97acfd0a",
+    "ch3": "b697257f",
+    "ch4": "bba74a03",
+    "ch5": "c2cac084",
+    "ch6": "7b4f6631",
+    "ch7": "ce7b279f",
+    "ch8": "1949dd7c",
+    "ch9": "9ab6d4f6",
+    "ch10": "06dc5be6",
+    "ch11": "94791e93"
    }
   },
   "computing/graphics/computer-graphics/": {
@@ -799,6 +1959,82 @@
     "step5": "e04f9013"
    }
   },
+  "computing/ml/how-a-chatbot-writes/": {
+   "zh": {
+    "ch1": "d5f5a4a6",
+    "ch2": "a635b9db",
+    "ch3": "d102d928",
+    "ch4": "661e4b67",
+    "ch5": "e71cd84d",
+    "ch6": "423950c7",
+    "ch7": "53171e2a",
+    "ch8": "ac084458",
+    "ch9": "0c29ec5d"
+   },
+   "en": {
+    "ch1": "f43330f3",
+    "ch2": "ad9986c4",
+    "ch3": "ba35f84e",
+    "ch4": "e17c7267",
+    "ch5": "15569bf5",
+    "ch6": "700a90bd",
+    "ch7": "5a481204",
+    "ch8": "c148aded",
+    "ch9": "7b41ac00"
+   }
+  },
+  "computing/ml/how-hybrid-attention-remembers/": {
+   "zh": {
+    "ch1": "dbf29d2e",
+    "ch2": "95ad7662",
+    "ch3": "e2220c3a",
+    "ch4": "52e743db",
+    "ch5": "4474e7c2",
+    "ch6": "dae8f600",
+    "ch7": "80bd0abd",
+    "ch8": "dbc9669d",
+    "ch9": "fcc68f82"
+   },
+   "en": {
+    "ch1": "9726a9f6",
+    "ch2": "2a9dcf3b",
+    "ch3": "c53d3d55",
+    "ch4": "1a3123a5",
+    "ch5": "d0c41fde",
+    "ch6": "91059d45",
+    "ch7": "7ec75eb5",
+    "ch8": "7cb3790c",
+    "ch9": "0593a1a3"
+   }
+  },
+  "computing/ml/how-pretraining-works/": {
+   "zh": {
+    "ch1": "d349690e",
+    "ch2": "f3197f60",
+    "ch3": "001e7c02",
+    "ch4": "720cf44c",
+    "ch5": "807e0e4d",
+    "ch6": "ea3ebc67",
+    "ch7": "b129865a",
+    "ch8": "01fe665e",
+    "ch9": "08dedbf5",
+    "ch10": "fac86962",
+    "ch11": "8243ef71"
+   },
+   "en": {
+    "ch1": "a0b89fed",
+    "ch2": "ab2b68c6",
+    "ch3": "adc0cc8a",
+    "ch4": "51559559",
+    "ch5": "03e02e93",
+    "ch6": "9633b5f7",
+    "ch7": "308ca5e6",
+    "ch8": "332fa422",
+    "ch9": "cb6a401b",
+    "ch10": "72bd566a",
+    "ch11": "363831df"
+   }
+  },
   "computing/ml/llm-sampling/": {
    "zh": {
     "step0": "562dbb6f",
@@ -815,6 +2051,34 @@
     "step3": "938b3a28",
     "step4": "9c15ab9d",
     "step5": "78e896db"
+   }
+  },
+  "computing/ml/noise-into-pictures/": {
+   "zh": {
+    "ch1": "634a98f4",
+    "ch2": "f77aa5c3",
+    "ch3": "ccd9fcb9",
+    "ch4": "3a61c67c",
+    "ch5": "bc7a2ed6",
+    "ch6": "7d0f438f",
+    "ch7": "07bf7b7e",
+    "ch8": "677d49dd",
+    "ch9": "3061d21f",
+    "ch10": "be897e90",
+    "ch11": "631fe6d4"
+   },
+   "en": {
+    "ch1": "ab237fad",
+    "ch2": "de855058",
+    "ch3": "7c029306",
+    "ch4": "15b3e41e",
+    "ch5": "bd847da2",
+    "ch6": "c4d2a5ff",
+    "ch7": "234cc0f3",
+    "ch8": "56a65781",
+    "ch9": "5677a514",
+    "ch10": "1fc3cb83",
+    "ch11": "1245d89d"
    }
   },
   "computing/ml/overfitting/": {
@@ -835,6 +2099,612 @@
     "step5": "6f7e5f29"
    }
   },
+  "computing/ml/what-a-frontier-model-takes/": {
+   "zh": {
+    "ch1": "5dc87a69",
+    "ch2": "dd08e3bd",
+    "ch3": "98e1c5aa",
+    "ch4": "292afd4a",
+    "ch5": "25c8033d",
+    "ch6": "d3234bc3",
+    "ch7": "7516dd2d",
+    "ch8": "7dc0ba83",
+    "ch9": "1b267985",
+    "ch10": "b0653e5c",
+    "ch11": "5c2a0cda",
+    "ch12": "34177bed",
+    "ch13": "fc4187cf"
+   },
+   "en": {
+    "ch1": "ff693ee3",
+    "ch2": "1e3d2453",
+    "ch3": "9e6c9c8e",
+    "ch4": "230769ef",
+    "ch5": "f445e51f",
+    "ch6": "2ee3f31c",
+    "ch7": "5b1a9e8b",
+    "ch8": "b527060d",
+    "ch9": "0a8708c8",
+    "ch10": "1ce93ea9",
+    "ch11": "021af66b",
+    "ch12": "6ca10b41",
+    "ch13": "8a4bf32d"
+   }
+  },
+  "computing/ml/what-a-neural-network-is/": {
+   "zh": {
+    "ch1": "65cb4266",
+    "ch2": "aff69ac4",
+    "ch3": "34c7e7c8",
+    "ch4": "0a059d23",
+    "ch5": "83e7c567",
+    "ch6": "6049bc1c",
+    "ch7": "c0bd475d",
+    "ch8": "3e5e2415",
+    "ch9": "f4a2a704",
+    "ch10": "c70b6e69",
+    "ch11": "979cd4a1"
+   },
+   "en": {
+    "ch1": "6121ff76",
+    "ch2": "d086b356",
+    "ch3": "17e22b50",
+    "ch4": "d2a83ff3",
+    "ch5": "149fba58",
+    "ch6": "209d2c3e",
+    "ch7": "6754f493",
+    "ch8": "aeb8027d",
+    "ch9": "4da02268",
+    "ch10": "cd1985ca",
+    "ch11": "b212d359"
+   }
+  },
+  "computing/quantum/what-quantum-computers-do/": {
+   "zh": {
+    "ch1": "e02fff77",
+    "ch2": "1605c5ca",
+    "ch3": "d9326d20",
+    "ch4": "9d8f7215",
+    "ch5": "2465091e",
+    "ch6": "1e1f1c6d",
+    "ch7": "cdc1a5bf",
+    "ch8": "2ea3f1dd",
+    "ch9": "4e2d31cf",
+    "ch10": "25932cc4",
+    "ch11": "c0b372ea",
+    "ch12": "49aa87ec"
+   },
+   "en": {
+    "ch1": "946731c8",
+    "ch2": "986b12fd",
+    "ch3": "13c8b386",
+    "ch4": "9b71905a",
+    "ch5": "d3e003d7",
+    "ch6": "6bbae465",
+    "ch7": "51901576",
+    "ch8": "c6346f6f",
+    "ch9": "91b3d25f",
+    "ch10": "c4f85344",
+    "ch11": "b6817639",
+    "ch12": "d314b906"
+   }
+  },
+  "computing/software/how-chromium-renders-a-web-page/": {
+   "zh": {
+    "ch1": "77181ce3",
+    "ch2": "3615a2a4",
+    "ch3": "fcf3212a",
+    "ch4": "ab5eeaa3",
+    "ch5": "243eaf71",
+    "ch6": "3504a7c3",
+    "ch7": "b23dea05",
+    "ch8": "b21c1386",
+    "ch9": "9458c708",
+    "ch10": "333ac336",
+    "ch11": "9547cbeb"
+   },
+   "en": {
+    "ch1": "eaff68fb",
+    "ch2": "f853c3d1",
+    "ch3": "be2993dd",
+    "ch4": "6d05afd3",
+    "ch5": "c32905c9",
+    "ch6": "d28d0730",
+    "ch7": "d08b8297",
+    "ch8": "4e9e1c8f",
+    "ch9": "0da494da",
+    "ch10": "6ca10b41",
+    "ch11": "99c0e37f"
+   }
+  },
+  "computing/software/how-containers-isolate-a-process/": {
+   "zh": {
+    "ch1": "2e95cd95",
+    "ch2": "be85321f",
+    "ch3": "417c06bd",
+    "ch4": "ee3153a3",
+    "ch5": "9b5e855b",
+    "ch6": "71c7fb74",
+    "ch7": "31325eb3",
+    "ch8": "cd8aba71",
+    "ch9": "6f1955bf",
+    "ch10": "327e70c3",
+    "ch11": "30b4b927"
+   },
+   "en": {
+    "ch1": "9f4177a3",
+    "ch2": "4bf7559b",
+    "ch3": "b1a16b1d",
+    "ch4": "dd2857d4",
+    "ch5": "a3d682d2",
+    "ch6": "efa7c548",
+    "ch7": "fca3d0e5",
+    "ch8": "306bac3d",
+    "ch9": "b82ab9a5",
+    "ch10": "8e334b2a",
+    "ch11": "f5d8ce3c"
+   }
+  },
+  "computing/software/how-git-stores-history/": {
+   "zh": {
+    "ch1": "e978f826",
+    "ch2": "fc468636",
+    "ch3": "b33ced5e",
+    "ch4": "7a94468c",
+    "ch5": "437efb9c",
+    "ch6": "ff76b495",
+    "ch7": "fc5d6cb8",
+    "ch8": "d87d3927",
+    "ch9": "731dc91e",
+    "ch10": "0d6e1123",
+    "ch11": "e11e0931"
+   },
+   "en": {
+    "ch1": "5404e577",
+    "ch2": "536f05fa",
+    "ch3": "a70ec7f2",
+    "ch4": "a67ae1fd",
+    "ch5": "50f1913b",
+    "ch6": "7132101c",
+    "ch7": "4c06c1b3",
+    "ch8": "c1f73759",
+    "ch9": "5593c6e1",
+    "ch10": "599f3c25",
+    "ch11": "c954565f"
+   }
+  },
+  "computing/software/how-kafka-stores-a-stream/": {
+   "zh": {
+    "ch1": "b8511508",
+    "ch2": "ca005f87",
+    "ch3": "942f93b6",
+    "ch4": "61c8d538",
+    "ch5": "7f9eb72b",
+    "ch6": "cb2919ca",
+    "ch7": "ed62a6e4",
+    "ch8": "b3be24e8",
+    "ch9": "8cc7cb34",
+    "ch10": "625862bf",
+    "ch11": "491d8d03"
+   },
+   "en": {
+    "ch1": "6a8ec6e0",
+    "ch2": "2db082fe",
+    "ch3": "090b6d73",
+    "ch4": "c676c040",
+    "ch5": "b04261c8",
+    "ch6": "7b3fd51e",
+    "ch7": "b70609f1",
+    "ch8": "3e8778e3",
+    "ch9": "bad78453",
+    "ch10": "e11278f8",
+    "ch11": "663312fc"
+   }
+  },
+  "computing/software/how-kubernetes-keeps-a-cluster-running/": {
+   "zh": {
+    "ch1": "c01c1248",
+    "ch2": "11e2acc6",
+    "ch3": "41261ef1",
+    "ch4": "c0043720",
+    "ch5": "795f612f",
+    "ch6": "9cf2f45e",
+    "ch7": "0dcc3cb6",
+    "ch8": "e9d1dad1",
+    "ch9": "a29efabf",
+    "ch10": "63325391",
+    "ch11": "3c6feaed"
+   },
+   "en": {
+    "ch1": "fc3cab4a",
+    "ch2": "ea6eed4b",
+    "ch3": "29fb1b16",
+    "ch4": "1d332a3a",
+    "ch5": "053cfd27",
+    "ch6": "fa2cb580",
+    "ch7": "d417a841",
+    "ch8": "a3f1ece5",
+    "ch9": "ff7a643f",
+    "ch10": "996c0d8d",
+    "ch11": "bd27ab85"
+   }
+  },
+  "computing/software/how-llvm-compiles-your-code/": {
+   "zh": {
+    "ch1": "b316598c",
+    "ch2": "9ac5b199",
+    "ch3": "6b6305df",
+    "ch4": "798ceb69",
+    "ch5": "b0cf44b9",
+    "ch6": "74a29328",
+    "ch7": "7c98121d",
+    "ch8": "02394dba",
+    "ch9": "f9cfef85",
+    "ch10": "327e70c3",
+    "ch11": "eab7bea6"
+   },
+   "en": {
+    "ch1": "e6b14baf",
+    "ch2": "5794ea08",
+    "ch3": "769dc5f2",
+    "ch4": "7a3be02a",
+    "ch5": "3cef9125",
+    "ch6": "9deb2b23",
+    "ch7": "6da7dbbf",
+    "ch8": "1c8686b9",
+    "ch9": "d73ba413",
+    "ch10": "8e334b2a",
+    "ch11": "1a4c0db1"
+   }
+  },
+  "computing/software/how-nginx-handles-ten-thousand-connections/": {
+   "zh": {
+    "ch1": "038534fa",
+    "ch2": "99063695",
+    "ch3": "7f9f563c",
+    "ch4": "faa225e1",
+    "ch5": "36d3b41f",
+    "ch6": "1b1843a7",
+    "ch7": "967ce29a",
+    "ch8": "8a4e25f9",
+    "ch9": "3b90036e",
+    "ch10": "201eee02",
+    "ch11": "f8cc55ab"
+   },
+   "en": {
+    "ch1": "66dafc87",
+    "ch2": "0ab39f0b",
+    "ch3": "84013af2",
+    "ch4": "2c4db4d6",
+    "ch5": "60016364",
+    "ch6": "3264892b",
+    "ch7": "8d2f4daa",
+    "ch8": "0c86872c",
+    "ch9": "bd7b8750",
+    "ch10": "9db16e32",
+    "ch11": "c00945bf"
+   }
+  },
+  "computing/software/how-postgresql-runs-a-query/": {
+   "zh": {
+    "ch1": "d8c46efa",
+    "ch2": "9b6122a2",
+    "ch3": "5ba498bf",
+    "ch4": "e0b93b40",
+    "ch5": "fdd99abb",
+    "ch6": "76afd3b9",
+    "ch7": "ab83b373",
+    "ch8": "14209a0d",
+    "ch9": "57f8364e",
+    "ch10": "327e70c3",
+    "ch11": "ad5f1aea"
+   },
+   "en": {
+    "ch1": "40af4996",
+    "ch2": "36a031d1",
+    "ch3": "6fbf8d7f",
+    "ch4": "e9924797",
+    "ch5": "02b54029",
+    "ch6": "2485d729",
+    "ch7": "4118691d",
+    "ch8": "49ea7806",
+    "ch9": "9424f6e7",
+    "ch10": "6ca10b41",
+    "ch11": "f3323094"
+   }
+  },
+  "computing/software/how-react-updates-the-dom/": {
+   "zh": {
+    "ch1": "89985274",
+    "ch2": "90d1b5bb",
+    "ch3": "5378fc76",
+    "ch4": "8b377cea",
+    "ch5": "ffaf5e9d",
+    "ch6": "79838408",
+    "ch7": "167a60e2",
+    "ch8": "7757ab95",
+    "ch9": "9f4780c9",
+    "ch10": "327e70c3",
+    "ch11": "b20c02f8"
+   },
+   "en": {
+    "ch1": "8b633adb",
+    "ch2": "2696a0b4",
+    "ch3": "37f46671",
+    "ch4": "28743d25",
+    "ch5": "83cae95b",
+    "ch6": "40983dba",
+    "ch7": "1cbd8215",
+    "ch8": "1e7c0a2c",
+    "ch9": "59a6d429",
+    "ch10": "6ca10b41",
+    "ch11": "8bbbf4de"
+   }
+  },
+  "computing/software/how-redis-answers-in-microseconds/": {
+   "zh": {
+    "ch1": "758ef733",
+    "ch2": "cb1e0bd4",
+    "ch3": "54e84a86",
+    "ch4": "a11cd876",
+    "ch5": "d2123882",
+    "ch6": "8c678aa8",
+    "ch7": "b87fe675",
+    "ch8": "bec43e91",
+    "ch9": "a04d52f1",
+    "ch10": "56f8b855",
+    "ch11": "98a47411"
+   },
+   "en": {
+    "ch1": "e735260a",
+    "ch2": "597fe124",
+    "ch3": "08491f90",
+    "ch4": "8fd9cdcb",
+    "ch5": "e3119b9a",
+    "ch6": "361d9160",
+    "ch7": "b638fc3c",
+    "ch8": "7bda6461",
+    "ch9": "1b24d50e",
+    "ch10": "9153a193",
+    "ch11": "ab975661"
+   }
+  },
+  "computing/software/how-search-engines-rank-pages/": {
+   "zh": {
+    "ch1": "e54d69d4",
+    "ch2": "93e32545",
+    "ch3": "104723cd",
+    "ch4": "9c8d3f7a",
+    "ch5": "2c583660",
+    "ch6": "dbb29941",
+    "ch7": "d6e86707",
+    "ch8": "fbc8146e",
+    "ch9": "0213168e",
+    "ch10": "590d0189",
+    "ch11": "ef20c934"
+   },
+   "en": {
+    "ch1": "b2bd306c",
+    "ch2": "0a879d42",
+    "ch3": "412adfb3",
+    "ch4": "d4cb5b88",
+    "ch5": "8fc6f01d",
+    "ch6": "2ef41980",
+    "ch7": "e4cb96c4",
+    "ch8": "8d919481",
+    "ch9": "fdcf34ad",
+    "ch10": "90012a6b",
+    "ch11": "13147e63"
+   }
+  },
+  "computing/software/how-sqlite-fits-a-database-in-one-file/": {
+   "zh": {
+    "ch1": "11426385",
+    "ch2": "2a900b86",
+    "ch3": "5626a6e3",
+    "ch4": "77d94b85",
+    "ch5": "8876b787",
+    "ch6": "f2544d63",
+    "ch7": "93337731",
+    "ch8": "dfad7405",
+    "ch9": "f3ff2017",
+    "ch10": "64d3455b",
+    "ch11": "77010805"
+   },
+   "en": {
+    "ch1": "8765e60e",
+    "ch2": "4b1d4069",
+    "ch3": "8c83d2b2",
+    "ch4": "2bc1e304",
+    "ch5": "26c8d91e",
+    "ch6": "ee344b1e",
+    "ch7": "8da58c31",
+    "ch8": "28609503",
+    "ch9": "026ec891",
+    "ch10": "0e9cef00",
+    "ch11": "22381ca8"
+   }
+  },
+  "computing/software/how-threejs-draws-a-scene/": {
+   "zh": {
+    "ch1": "c45c45a7",
+    "ch2": "1838eefe",
+    "ch3": "297caad5",
+    "ch4": "bf0701eb",
+    "ch5": "221120b9",
+    "ch6": "80504bbd",
+    "ch7": "cdbaf3ff",
+    "ch8": "24cc8563",
+    "ch9": "f7968577",
+    "ch10": "e5410a00",
+    "ch11": "7c1e4fb4",
+    "ch12": "d5f9f8ee",
+    "ch13": "327e70c3",
+    "ch14": "92e4ba28"
+   },
+   "en": {
+    "ch1": "31eedb5a",
+    "ch2": "0dbd2dd5",
+    "ch3": "076728e8",
+    "ch4": "b2ae46c6",
+    "ch5": "1045132c",
+    "ch6": "a81c8df1",
+    "ch7": "143c5879",
+    "ch8": "49ac618a",
+    "ch9": "aa3227ff",
+    "ch10": "56136d90",
+    "ch11": "824e807c",
+    "ch12": "6aa18bd5",
+    "ch13": "6ca10b41",
+    "ch14": "03ca67fd"
+   }
+  },
+  "computing/software/how-tmux-keeps-sessions-alive/": {
+   "zh": {
+    "ch1": "2cfe9835",
+    "ch2": "a72059ee",
+    "ch3": "506cb6b6",
+    "ch4": "14b417c9",
+    "ch5": "80dc9a76",
+    "ch6": "4ccaedeb",
+    "ch7": "52c51d50",
+    "ch8": "5c2d5437",
+    "ch9": "2e74a6ea",
+    "ch10": "3b35dfd9",
+    "ch11": "81007664"
+   },
+   "en": {
+    "ch1": "d78cd1d0",
+    "ch2": "0c82848a",
+    "ch3": "d177bb54",
+    "ch4": "c20479fe",
+    "ch5": "b6ce3545",
+    "ch6": "7c54b9c2",
+    "ch7": "d923ff42",
+    "ch8": "4770d944",
+    "ch9": "0674093c",
+    "ch10": "e05b791c",
+    "ch11": "a3a093c7"
+   }
+  },
+  "computing/software/how-v8-runs-javascript/": {
+   "zh": {
+    "ch1": "6aa7bd70",
+    "ch2": "5eada679",
+    "ch3": "aa991d2b",
+    "ch4": "f64c2cb0",
+    "ch5": "b1d0664c",
+    "ch6": "22af74ef",
+    "ch7": "1bb7421e",
+    "ch8": "d84511de",
+    "ch9": "79fdeb1b",
+    "ch10": "327e70c3",
+    "ch11": "d849c4aa"
+   },
+   "en": {
+    "ch1": "11baf9d7",
+    "ch2": "e0f82f9c",
+    "ch3": "93a0f0b7",
+    "ch4": "f53c305b",
+    "ch5": "7670a97f",
+    "ch6": "b11d23e3",
+    "ch7": "b2e2d189",
+    "ch8": "eab2df56",
+    "ch9": "f66ee897",
+    "ch10": "6ca10b41",
+    "ch11": "b1dfe029"
+   }
+  },
+  "computing/software/how-web-login-works/": {
+   "zh": {
+    "ch1": "34bb52d3",
+    "ch2": "096917af",
+    "ch3": "d01ee484",
+    "ch4": "f504d9b2",
+    "ch5": "5ea369a5",
+    "ch6": "73bcd23b",
+    "ch7": "d4994b9c",
+    "ch8": "b00f1ae4",
+    "ch9": "a4a0db5b",
+    "ch10": "09f25585",
+    "ch11": "865b3d4f"
+   },
+   "en": {
+    "ch1": "24099b00",
+    "ch2": "4686c5c5",
+    "ch3": "18c44445",
+    "ch4": "c1705598",
+    "ch5": "732c06a7",
+    "ch6": "f8d94e82",
+    "ch7": "22fb3658",
+    "ch8": "7eaa225a",
+    "ch9": "eeab4d9e",
+    "ch10": "f05b4fef",
+    "ch11": "78d08995"
+   }
+  },
+  "computing/systems/a-secret-in-public/": {
+   "zh": {
+    "ch1": "17936e24",
+    "ch2": "721c0320",
+    "ch3": "4c49ad4a",
+    "ch4": "cc604243",
+    "ch5": "86e9fdcc",
+    "ch6": "d3c269de",
+    "ch7": "95af7d56",
+    "ch8": "54881083",
+    "ch9": "5bd27fbb",
+    "ch10": "be897e90",
+    "ch11": "475a39cd",
+    "mod": "4a8c6dcd"
+   },
+   "en": {
+    "ch1": "8adb16f5",
+    "ch2": "ae1cc7a9",
+    "ch3": "dced0eea",
+    "ch4": "314db641",
+    "ch5": "921e266c",
+    "ch6": "0f715318",
+    "ch7": "1c05d29c",
+    "ch8": "2339bee8",
+    "ch9": "62fe6421",
+    "ch10": "1fc3cb83",
+    "ch11": "2f96e4e6",
+    "mod": "7796ca20"
+   }
+  },
+  "computing/systems/coherent-interconnects/": {
+   "zh": {
+    "ch1": "bc5fc259",
+    "ch2": "c47cb0e4",
+    "ch3": "534aaf22",
+    "ch4": "9100fc5f",
+    "ch5": "07276aa5",
+    "ch6": "cf97d410",
+    "ch7": "e6f08e35",
+    "ch8": "ece5dce9",
+    "ch9": "f9ba460d",
+    "ch10": "68090837",
+    "ch11": "09aecac8",
+    "ch12": "327e70c3",
+    "ch13": "52ab412c"
+   },
+   "en": {
+    "ch1": "6316632c",
+    "ch2": "48560ee6",
+    "ch3": "9e45d231",
+    "ch4": "1e7196b3",
+    "ch5": "051b5c09",
+    "ch6": "7b70cd39",
+    "ch7": "5a94520e",
+    "ch8": "175fd9fe",
+    "ch9": "b823dba8",
+    "ch10": "3b358a2f",
+    "ch11": "17b2f5b4",
+    "ch12": "6ca10b41",
+    "ch13": "07ecf12e"
+   }
+  },
   "computing/systems/distributed-systems/": {
    "zh": {
     "step0": "6cb86840",
@@ -847,6 +2717,736 @@
     "step1": "758fe856",
     "step2": "4cac7de1",
     "step3": "6cd6b3d5"
+   }
+  },
+  "computing/systems/how-a-blockchain-agrees/": {
+   "zh": {
+    "ch1": "fcfd6ffc",
+    "ch2": "898aa151",
+    "ch3": "bc4c2afe",
+    "ch4": "f0065571",
+    "ch5": "b3850d6d",
+    "ch6": "748f1342",
+    "ch7": "6d0ca1b9",
+    "ch8": "1c7d9808"
+   },
+   "en": {
+    "ch1": "6ef8eaad",
+    "ch2": "232d2638",
+    "ch3": "214d96b7",
+    "ch4": "a9ec4bcc",
+    "ch5": "78de85df",
+    "ch6": "2c6296b6",
+    "ch7": "6f4fe8dd",
+    "ch8": "808a9498"
+   }
+  },
+  "computing/systems/how-a-computer-boots/": {
+   "zh": {
+    "ch1": "d2aba873",
+    "ch2": "bd7b4d15",
+    "ch3": "a85953f2",
+    "ch4": "aa8d0d94",
+    "ch5": "7c4ce387",
+    "ch6": "2575f161",
+    "ch7": "b6acad2d",
+    "ch8": "b2d3fc68",
+    "ch9": "45aa8f9a",
+    "ch10": "0ecda0ac",
+    "ch11": "32d7fb16",
+    "ch12": "958cb1eb",
+    "ch13": "555dd0a7",
+    "ch14": "3838d221"
+   },
+   "en": {
+    "ch1": "20c84de8",
+    "ch2": "9e59ee87",
+    "ch3": "aa4a2686",
+    "ch4": "829c4af9",
+    "ch5": "648ef43c",
+    "ch6": "b34178fa",
+    "ch7": "f97d4267",
+    "ch8": "54b72a63",
+    "ch9": "3e48e638",
+    "ch10": "7367df89",
+    "ch11": "f39f0b12",
+    "ch12": "a6e7785a",
+    "ch13": "e663d87e",
+    "ch14": "9906c506"
+   }
+  },
+  "computing/systems/how-a-computer-is-wired/": {
+   "zh": {
+    "ch1": "3a262631",
+    "ch2": "8183d232",
+    "ch3": "72e6a979",
+    "ch4": "03324552",
+    "ch5": "f5c05814",
+    "ch6": "89d62ca0",
+    "ch7": "60300dab",
+    "ch8": "001a0e7f",
+    "ch9": "be897e90",
+    "ch10": "40450c3d"
+   },
+   "en": {
+    "ch1": "8f9e415c",
+    "ch2": "74ec3093",
+    "ch3": "80b6d68b",
+    "ch4": "01812c78",
+    "ch5": "1560cfb2",
+    "ch6": "dd950593",
+    "ch7": "571f2a3c",
+    "ch8": "8662e406",
+    "ch9": "bb4d50b6",
+    "ch10": "b8fdc15f"
+   }
+  },
+  "computing/systems/how-a-cpu-does-math/": {
+   "zh": {
+    "ch1": "a17fb527",
+    "ch2": "81f353cb",
+    "ch3": "04c27ad0",
+    "ch4": "1ac2d814",
+    "ch5": "31e527be",
+    "ch6": "5860771c",
+    "ch7": "3b830348",
+    "ch8": "57209b4b",
+    "ch9": "0e52cec2",
+    "ch10": "1dd0f326",
+    "ch11": "52d53212",
+    "ch12": "3fc4fd26",
+    "ch13": "327e70c3",
+    "ch14": "5671994c"
+   },
+   "en": {
+    "ch1": "df327243",
+    "ch2": "8b2e6aec",
+    "ch3": "e6aaac9c",
+    "ch4": "7bbf4bf4",
+    "ch5": "ec075daa",
+    "ch6": "d01d0c07",
+    "ch7": "97ecd139",
+    "ch8": "102975e4",
+    "ch9": "1389dbe0",
+    "ch10": "3210eb3e",
+    "ch11": "9ca39546",
+    "ch12": "443291d3",
+    "ch13": "8e334b2a",
+    "ch14": "df0e5c52"
+   }
+  },
+  "computing/systems/how-a-cpu-guesses-ahead/": {
+   "zh": {
+    "ch1": "816812ae",
+    "ch2": "13b22568",
+    "ch3": "0674447b",
+    "ch4": "5742e67c",
+    "ch5": "8a9b5cef",
+    "ch6": "fcaeda9b",
+    "ch7": "e4b39c01",
+    "ch8": "0f7e8f06",
+    "ch9": "36a8850d",
+    "ch10": "f4dd70ed",
+    "ch11": "fdcdaa36",
+    "ch12": "d0418559"
+   },
+   "en": {
+    "ch1": "adaa32ad",
+    "ch2": "f3e5199b",
+    "ch3": "83ef34aa",
+    "ch4": "d7f5a7ad",
+    "ch5": "44b6b3c1",
+    "ch6": "494d173e",
+    "ch7": "cdc4e3de",
+    "ch8": "1de5d1f6",
+    "ch9": "6760e00d",
+    "ch10": "f735b23f",
+    "ch11": "1fc3cb83",
+    "ch12": "233c6f9f"
+   }
+  },
+  "computing/systems/how-a-cpu-runs-a-program/": {
+   "zh": {
+    "ch1": "e759630e",
+    "ch2": "9eb1685d",
+    "ch3": "294872db",
+    "ch4": "607c109a",
+    "ch5": "adc571ab",
+    "ch6": "d65de40e",
+    "ch7": "63b8c382",
+    "ch8": "af8ffe98",
+    "ch9": "ccf01a88",
+    "ch10": "0d0cb51a",
+    "ch11": "fdcdaa36",
+    "ch12": "3c8db9e4"
+   },
+   "en": {
+    "ch1": "6e03f23a",
+    "ch2": "859ba8c6",
+    "ch3": "4d0179c4",
+    "ch4": "6195ce28",
+    "ch5": "0a639c2e",
+    "ch6": "4f5db8e7",
+    "ch7": "45610ce6",
+    "ch8": "1f261a62",
+    "ch9": "a1467bfa",
+    "ch10": "a2102b05",
+    "ch11": "1fc3cb83",
+    "ch12": "1df18f75"
+   }
+  },
+  "computing/systems/how-a-database-keeps-its-promises/": {
+   "zh": {
+    "ch1": "f84ddaf7",
+    "ch2": "e5990985",
+    "ch3": "851b978f",
+    "ch4": "b20c35b5",
+    "ch5": "644ea941",
+    "ch6": "4f5f5783",
+    "ch7": "095a25b1",
+    "ch8": "d03de4d5",
+    "ch9": "39961654",
+    "ch10": "64d3455b",
+    "ch11": "3616db7a"
+   },
+   "en": {
+    "ch1": "cdcd8587",
+    "ch2": "a19f4c0f",
+    "ch3": "ce94edb0",
+    "ch4": "75bc6ce9",
+    "ch5": "f842ea85",
+    "ch6": "87abf81d",
+    "ch7": "640dfad5",
+    "ch8": "f8787e4c",
+    "ch9": "527fb538",
+    "ch10": "0e9cef00",
+    "ch11": "b08a18bf"
+   }
+  },
+  "computing/systems/how-a-gpu-computes/": {
+   "zh": {
+    "ch1": "cf2b5394",
+    "ch2": "d2a55589",
+    "ch3": "1db1497c",
+    "ch4": "758f5bad",
+    "ch5": "2264dbce",
+    "ch6": "f1c5186b",
+    "ch7": "e1b36888",
+    "ch8": "a5b69f5d",
+    "ch9": "e0382983",
+    "ch10": "2fda11d0",
+    "ch11": "327e70c3",
+    "ch12": "d3054971"
+   },
+   "en": {
+    "ch1": "608e4f70",
+    "ch2": "81d763b2",
+    "ch3": "8a27e081",
+    "ch4": "6bbdc12f",
+    "ch5": "6f0a4d87",
+    "ch6": "6756f362",
+    "ch7": "f1e8ace9",
+    "ch8": "ad67a956",
+    "ch9": "6bffde42",
+    "ch10": "f874504a",
+    "ch11": "6ca10b41",
+    "ch12": "602a6f56"
+   }
+  },
+  "computing/systems/how-a-nic-moves-packets/": {
+   "zh": {
+    "ch1": "320672ae",
+    "ch2": "67c5b876",
+    "ch3": "41b9d42a",
+    "ch4": "ff1c77a9",
+    "ch5": "b1dac19f",
+    "ch6": "f1b830b3",
+    "ch7": "18620b1c",
+    "ch8": "8759a43b",
+    "ch9": "8f632e67",
+    "ch10": "a3b3cb2a",
+    "ch11": "808b4bdc",
+    "ch12": "17ad877d",
+    "ch13": "327e70c3",
+    "ch14": "eb287290"
+   },
+   "en": {
+    "ch1": "c83a4829",
+    "ch2": "45f92f17",
+    "ch3": "468d1a6f",
+    "ch4": "c9cfd24a",
+    "ch5": "46c28fd6",
+    "ch6": "65a58461",
+    "ch7": "cfea68a7",
+    "ch8": "c8b0091f",
+    "ch9": "fba3a590",
+    "ch10": "39d6fb87",
+    "ch11": "f4549021",
+    "ch12": "b80b9393",
+    "ch13": "6ca10b41",
+    "ch14": "b60102bf"
+   }
+  },
+  "computing/systems/how-an-os-shares-a-cpu/": {
+   "zh": {
+    "ch1": "f5c87983",
+    "ch2": "793b5aaf",
+    "ch3": "76403f45",
+    "ch4": "f54fb0ba",
+    "ch5": "7e3ed222",
+    "ch6": "df9fc82b",
+    "ch7": "c6a941c3",
+    "ch8": "dd0f65d8",
+    "ch9": "64d3455b",
+    "ch10": "79a89ab0"
+   },
+   "en": {
+    "ch1": "6745cd09",
+    "ch2": "e76dad86",
+    "ch3": "f498e4cf",
+    "ch4": "e6191570",
+    "ch5": "ba33be08",
+    "ch6": "8c863ed7",
+    "ch7": "6032b172",
+    "ch8": "470127a6",
+    "ch9": "0e9cef00",
+    "ch10": "78e3eae4"
+   }
+  },
+  "computing/systems/how-cores-share-memory/": {
+   "zh": {
+    "ch1": "61d680c6",
+    "ch2": "b1e06d78",
+    "ch3": "0362724b",
+    "ch4": "02c71ee2",
+    "ch5": "59234016",
+    "ch6": "5252e631",
+    "ch7": "e402facd",
+    "ch8": "a5ee9c0a",
+    "ch9": "be014b9f",
+    "ch10": "e0ae6768",
+    "ch11": "327e70c3",
+    "ch12": "b4665fbe"
+   },
+   "en": {
+    "ch1": "ddb22e23",
+    "ch2": "f4d4dbea",
+    "ch3": "9c35a335",
+    "ch4": "89b68d50",
+    "ch5": "51a5a7f7",
+    "ch6": "dcb6bec4",
+    "ch7": "e9e2bc69",
+    "ch8": "840e217b",
+    "ch9": "8ebdf942",
+    "ch10": "1361aedc",
+    "ch11": "6ca10b41",
+    "ch12": "49a24fa8"
+   }
+  },
+  "computing/systems/how-cpu-caches-work/": {
+   "zh": {
+    "ch1": "3aa338f3",
+    "ch2": "b16febcf",
+    "ch3": "579f8870",
+    "ch4": "39937145",
+    "ch5": "a463dfb6",
+    "ch6": "d8495710",
+    "ch7": "3e19ea56",
+    "ch8": "cc112e64",
+    "ch9": "ce0354fe",
+    "ch10": "b025a274",
+    "ch11": "fdcdaa36",
+    "ch12": "24ce8062"
+   },
+   "en": {
+    "ch1": "f18e2e62",
+    "ch2": "4ead7342",
+    "ch3": "10d95476",
+    "ch4": "fde71d53",
+    "ch5": "5cf6cbef",
+    "ch6": "4a2250d6",
+    "ch7": "607f4ddc",
+    "ch8": "a344254a",
+    "ch9": "4575484a",
+    "ch10": "3898abae",
+    "ch11": "1fc3cb83",
+    "ch12": "8e2753cb"
+   }
+  },
+  "computing/systems/how-data-is-found-on-disk/": {
+   "zh": {
+    "ch1": "c6532586",
+    "ch2": "a3c61c2d",
+    "ch3": "a776237f",
+    "ch4": "4a581bad",
+    "ch5": "bee7e0e4",
+    "ch6": "44f6856d",
+    "ch7": "3cce306a",
+    "ch8": "1cda79eb",
+    "ch9": "43394f11",
+    "ch10": "732d1be3",
+    "ch11": "3fdc47ae"
+   },
+   "en": {
+    "ch1": "6e77573c",
+    "ch2": "e21153e9",
+    "ch3": "3a71b70a",
+    "ch4": "d7dc997f",
+    "ch5": "287d89cf",
+    "ch6": "fae41bcb",
+    "ch7": "d78c09bd",
+    "ch8": "04fc6b6d",
+    "ch9": "fb7e9a1f",
+    "ch10": "4a4edecf",
+    "ch11": "6f5c2315"
+   }
+  },
+  "computing/systems/how-machines-agree/": {
+   "zh": {
+    "ch1": "4409f9fd",
+    "ch2": "ddab883b",
+    "ch3": "eed01068",
+    "ch4": "6ad8dc73",
+    "ch5": "66ec38bc",
+    "ch6": "6f605685",
+    "ch7": "7096ff46",
+    "ch8": "b017ad88",
+    "ch9": "b9f2eae0",
+    "ch10": "64d3455b",
+    "ch11": "3616db7a"
+   },
+   "en": {
+    "ch1": "fefdd4bf",
+    "ch2": "4a11c0b4",
+    "ch3": "68f5442e",
+    "ch4": "35a3b61a",
+    "ch5": "966632ac",
+    "ch6": "6a9c583b",
+    "ch7": "eda06dde",
+    "ch8": "da8d6d8a",
+    "ch9": "c5b1b640",
+    "ch10": "0e9cef00",
+    "ch11": "cf2d98ca"
+   }
+  },
+  "computing/systems/how-memory-talks/": {
+   "zh": {
+    "ch1": "2aa5b529",
+    "ch2": "0c5d7034",
+    "ch3": "4fc2972b",
+    "ch4": "2c0ce699",
+    "ch5": "00908b58",
+    "ch6": "c579ebc6",
+    "ch7": "d34ecc97",
+    "ch8": "18db58a5",
+    "ch9": "c2065d72",
+    "ch10": "edcaf96a",
+    "ch11": "fdcdaa36",
+    "ch12": "0035b0e3"
+   },
+   "en": {
+    "ch1": "b7173fd5",
+    "ch2": "f2c5e935",
+    "ch3": "1118126f",
+    "ch4": "c7a684ba",
+    "ch5": "5d39c5c7",
+    "ch6": "7627524b",
+    "ch7": "644ed44a",
+    "ch8": "81dbf5e0",
+    "ch9": "d22d1774",
+    "ch10": "fb6954fb",
+    "ch11": "1fc3cb83",
+    "ch12": "07dde243"
+   }
+  },
+  "computing/systems/how-pcie-works/": {
+   "zh": {
+    "ch1": "c37514e1",
+    "ch2": "48e86ffc",
+    "ch3": "a0643493",
+    "ch4": "30538369",
+    "ch5": "846d09ab",
+    "ch6": "6f7db58e",
+    "ch7": "65962e16",
+    "ch8": "a8ff430b",
+    "ch9": "6f37a9dd",
+    "ch10": "e0a93df2",
+    "ch11": "fdcdaa36",
+    "ch12": "6cc84481"
+   },
+   "en": {
+    "ch1": "63a1bcfb",
+    "ch2": "a93bbb77",
+    "ch3": "27966d73",
+    "ch4": "dd5ff251",
+    "ch5": "56c2a21c",
+    "ch6": "48e41ec8",
+    "ch7": "115b2ff8",
+    "ch8": "41bd81e2",
+    "ch9": "142a0107",
+    "ch10": "b2349ffb",
+    "ch11": "1fc3cb83",
+    "ch12": "a2bcccd6"
+   }
+  },
+  "computing/systems/how-pixels-reach-a-screen/": {
+   "zh": {
+    "ch1": "2639df56",
+    "ch2": "b5f6e2c6",
+    "ch3": "edf8cdcb",
+    "ch4": "0a84c166",
+    "ch5": "eda2be4a",
+    "ch6": "aedf19c7",
+    "ch7": "995072f1",
+    "ch8": "c6a609ce",
+    "ch9": "77151bfc",
+    "ch10": "c6e773bd",
+    "ch11": "b9b9da15",
+    "ch12": "0fd4f638",
+    "ch13": "3ac5f546"
+   },
+   "en": {
+    "ch1": "9dd4a6ab",
+    "ch2": "d588d425",
+    "ch3": "86a0133d",
+    "ch4": "87e23607",
+    "ch5": "992b6e56",
+    "ch6": "95d15a8e",
+    "ch7": "bce7d122",
+    "ch8": "c4f9962a",
+    "ch9": "193bb853",
+    "ch10": "2cef1939",
+    "ch11": "21bb9026",
+    "ch12": "585be0f9",
+    "ch13": "fe973cc0"
+   }
+  },
+  "computing/systems/how-power-reaches-the-cpu/": {
+   "zh": {
+    "ch1": "d24e32a4",
+    "ch2": "fb29064c",
+    "ch3": "361608b8",
+    "ch4": "45e0d60f",
+    "ch5": "d5dd8b62",
+    "ch6": "219d970a",
+    "ch7": "22193653",
+    "ch8": "aacc4efc",
+    "ch9": "fdcda05c",
+    "ch10": "58b662ca",
+    "ch11": "327e70c3",
+    "ch12": "96a91333"
+   },
+   "en": {
+    "ch1": "c8afbb9b",
+    "ch2": "93814c0e",
+    "ch3": "5e40ae69",
+    "ch4": "02cd4b7a",
+    "ch5": "5b020edc",
+    "ch6": "27902dd2",
+    "ch7": "de1c330c",
+    "ch8": "be8329a4",
+    "ch9": "74381482",
+    "ch10": "79aa2b2c",
+    "ch11": "6ca10b41",
+    "ch12": "56874a55"
+   }
+  },
+  "computing/systems/how-sas-works/": {
+   "zh": {
+    "ch1": "e1e7cca6",
+    "ch2": "8e1a9228",
+    "ch3": "6d12d01f",
+    "ch4": "ad9a9b95",
+    "ch5": "eac469b4",
+    "ch6": "c002af0b",
+    "ch7": "76ae02a8",
+    "ch8": "800c1b64",
+    "ch9": "6402641c",
+    "ch10": "fdcdaa36",
+    "ch11": "aa68cd1e"
+   },
+   "en": {
+    "ch1": "f688f7a5",
+    "ch2": "0bdb2238",
+    "ch3": "aec6207c",
+    "ch4": "43f927fe",
+    "ch5": "ba1cf482",
+    "ch6": "40fd671d",
+    "ch7": "c0db9f56",
+    "ch8": "cde21bdd",
+    "ch9": "3367c326",
+    "ch10": "0d9e6d02",
+    "ch11": "51b97782"
+   }
+  },
+  "computing/systems/how-sata-works/": {
+   "zh": {
+    "ch1": "d0014c3d",
+    "ch2": "284db9a8",
+    "ch3": "52db5728",
+    "ch4": "b9ad1439",
+    "ch5": "8927e906",
+    "ch6": "b90889a7",
+    "ch7": "26144901",
+    "ch8": "f48ad886",
+    "ch9": "fdcdaa36",
+    "ch10": "896dadff"
+   },
+   "en": {
+    "ch1": "59584266",
+    "ch2": "225d97b4",
+    "ch3": "cded87c5",
+    "ch4": "0551ee6e",
+    "ch5": "e8991d9a",
+    "ch6": "d5ccb824",
+    "ch7": "1e48c50e",
+    "ch8": "b1b3ffe2",
+    "ch9": "669ef8cc",
+    "ch10": "70812cea"
+   }
+  },
+  "computing/systems/how-the-os-talks-to-hardware/": {
+   "zh": {
+    "ch1": "402c478b",
+    "ch2": "df6120d0",
+    "ch3": "f12f3f1c",
+    "ch4": "0b886fbf",
+    "ch5": "2b007329",
+    "ch6": "a4227a3c",
+    "ch7": "e952ffaa",
+    "ch8": "85909025",
+    "ch9": "7e217b3f",
+    "ch10": "05604598",
+    "ch11": "704a1c74",
+    "ch12": "4f2563b9",
+    "ch13": "327e70c3",
+    "ch14": "a05b85b2"
+   },
+   "en": {
+    "ch1": "318a04c0",
+    "ch2": "22f4221c",
+    "ch3": "033b03d9",
+    "ch4": "120ae9da",
+    "ch5": "773ac183",
+    "ch6": "e15b2136",
+    "ch7": "65b58c91",
+    "ch8": "2670bbe1",
+    "ch9": "5f6febc3",
+    "ch10": "5d4904e6",
+    "ch11": "5ed9b606",
+    "ch12": "87582732",
+    "ch13": "6ca10b41",
+    "ch14": "f873d230"
+   }
+  },
+  "computing/systems/how-thunderbolt-works/": {
+   "zh": {
+    "ch1": "25143991",
+    "ch2": "becdc736",
+    "ch3": "07ac73ba",
+    "ch4": "63934bbd",
+    "ch5": "3711f392",
+    "ch6": "1cac26a3",
+    "ch7": "a239f132",
+    "ch8": "816c0291",
+    "ch9": "e4abd6b8",
+    "ch10": "f67430ce",
+    "ch11": "82d6846c"
+   },
+   "en": {
+    "ch1": "13ff899c",
+    "ch2": "0334322b",
+    "ch3": "abaf7fcc",
+    "ch4": "b0232104",
+    "ch5": "fc42a130",
+    "ch6": "7cfe61b0",
+    "ch7": "f52e353c",
+    "ch8": "6b902470",
+    "ch9": "20311309",
+    "ch10": "fd6a3059",
+    "ch11": "664b07b2"
+   }
+  },
+  "computing/systems/how-to-crack-an-encrypted-image/": {
+   "zh": {
+    "ch1": "b93e6cf0",
+    "ch2": "483d849f",
+    "ch3": "2a84941d",
+    "ch4": "95ef1f0b",
+    "ch5": "da935cc0",
+    "ch6": "f0fa565e",
+    "ch7": "2887d12b",
+    "ch8": "143463a8"
+   },
+   "en": {
+    "ch1": "1b956556",
+    "ch2": "6616d7fa",
+    "ch3": "00be0e58",
+    "ch4": "3b8b7147",
+    "ch5": "832c984d",
+    "ch6": "dd900fb2",
+    "ch7": "3dd2620c",
+    "ch8": "00de571f"
+   }
+  },
+  "computing/systems/how-usb-drives-talk/": {
+   "zh": {
+    "ch1": "066e81ea",
+    "ch2": "a62f33bc",
+    "ch3": "b5556455",
+    "ch4": "f643791c",
+    "ch5": "44db3e3c",
+    "ch6": "c398fbea",
+    "ch7": "385d1774",
+    "ch8": "cf1d287b",
+    "ch9": "f65db65d",
+    "ch10": "fdcdaa36",
+    "ch11": "8d203d63"
+   },
+   "en": {
+    "ch1": "afd24ba9",
+    "ch2": "bed6777f",
+    "ch3": "b8bbb641",
+    "ch4": "2c7e3033",
+    "ch5": "7f472ec4",
+    "ch6": "f0e9c9c9",
+    "ch7": "10642c09",
+    "ch8": "7d8ce826",
+    "ch9": "b016036e",
+    "ch10": "1fc3cb83",
+    "ch11": "1ba360d0"
+   }
+  },
+  "computing/systems/how-virtual-memory-works/": {
+   "zh": {
+    "ch1": "f2a39c01",
+    "ch2": "eb26e8e7",
+    "ch3": "c4cbdf06",
+    "ch4": "5636fe58",
+    "ch5": "5fe2df37",
+    "ch6": "40f1e99f",
+    "ch7": "a3d472d8",
+    "ch8": "5d3549e6",
+    "ch9": "8ddaf987",
+    "ch10": "dead2256",
+    "ch11": "ca1f5fc0",
+    "ch12": "327e70c3",
+    "ch13": "dcaad054"
+   },
+   "en": {
+    "ch1": "5fdd4c2a",
+    "ch2": "1c9ffc74",
+    "ch3": "782d6940",
+    "ch4": "c94bed2a",
+    "ch5": "1059ebf4",
+    "ch6": "44f86f6a",
+    "ch7": "2d31ac52",
+    "ch8": "2cac9d33",
+    "ch9": "e517bc31",
+    "ch10": "9258e1d1",
+    "ch11": "d2d35555",
+    "ch12": "0ccf9620",
+    "ch13": "944cea5f"
    }
   },
   "computing/systems/rsa-encryption/": {
@@ -867,6 +3467,62 @@
     "step5": "8bd979ff"
    }
   },
+  "computing/systems/storage-over-a-network/": {
+   "zh": {
+    "ch1": "b78e9604",
+    "ch2": "0577562e",
+    "ch3": "7853aa98",
+    "ch4": "93ad4f79",
+    "ch5": "72add074",
+    "ch6": "a3042cb3",
+    "ch7": "f058674b",
+    "ch8": "cf72d10a",
+    "ch9": "651c044c",
+    "ch10": "fdcdaa36",
+    "ch11": "f2adf26f"
+   },
+   "en": {
+    "ch1": "e81491f0",
+    "ch2": "97137edd",
+    "ch3": "4452f80e",
+    "ch4": "d6f6b76e",
+    "ch5": "48e05f1d",
+    "ch6": "62a2475f",
+    "ch7": "a594e32b",
+    "ch8": "08bd38e8",
+    "ch9": "f6f0f566",
+    "ch10": "1fc3cb83",
+    "ch11": "10fe5e67"
+   }
+  },
+  "computing/systems/switches-that-compute/": {
+   "zh": {
+    "ch1": "a4c0d9b8",
+    "ch2": "05808a76",
+    "ch3": "a0152c3e",
+    "ch4": "02c10cf9",
+    "ch5": "3d563041",
+    "ch6": "539043eb",
+    "ch7": "e34e7777",
+    "ch8": "70b20820",
+    "ch9": "6fff345b",
+    "ch10": "7d8184ed",
+    "ch11": "f92c54e8"
+   },
+   "en": {
+    "ch1": "ff7f4de9",
+    "ch2": "15ea5bab",
+    "ch3": "6755e376",
+    "ch4": "8e8428e8",
+    "ch5": "e6959679",
+    "ch6": "72e49ed3",
+    "ch7": "ad76de74",
+    "ch8": "41963439",
+    "ch9": "b8c7abd5",
+    "ch10": "5c96387a",
+    "ch11": "76e4eaf0"
+   }
+  },
   "computing/systems/tcp-congestion/": {
    "zh": {
     "step0": "e8db1643",
@@ -883,6 +3539,142 @@
     "step3": "2d0f18c1",
     "step4": "a94c706f",
     "step5": "aa9aaf8f"
+   }
+  },
+  "computing/systems/what-a-drive-is-made-of/": {
+   "zh": {
+    "ch1": "f365692d",
+    "ch2": "1b8428fd",
+    "ch3": "5881db1b",
+    "ch4": "ecabcf34",
+    "ch5": "11f0b7c6",
+    "ch6": "383b89e0",
+    "ch7": "2928aaa3",
+    "ch8": "afa8b8f8",
+    "ch9": "fdcdaa36",
+    "ch10": "b8ed29ab"
+   },
+   "en": {
+    "ch1": "6fc79d70",
+    "ch2": "a67743b6",
+    "ch3": "5dfa6a8e",
+    "ch4": "05f27217",
+    "ch5": "044b135b",
+    "ch6": "2ff0c152",
+    "ch7": "27759505",
+    "ch8": "2343c8e5",
+    "ch9": "bb4d50b6",
+    "ch10": "f555aab4"
+   }
+  },
+  "computing/systems/why-compute-waits-for-memory/": {
+   "zh": {
+    "ch1": "ecb61fe8",
+    "ch2": "da44e3d1",
+    "ch3": "e7f3f32f",
+    "ch4": "ad444414",
+    "ch5": "3514e351",
+    "ch6": "0ed68272",
+    "ch7": "bf5f04ac",
+    "ch8": "54ab7f2b",
+    "ch9": "7154d853",
+    "ch10": "be897e90",
+    "ch11": "1ba048dd"
+   },
+   "en": {
+    "ch1": "5790c177",
+    "ch2": "187bc5fd",
+    "ch3": "08c58f52",
+    "ch4": "3da9220c",
+    "ch5": "89b4d233",
+    "ch6": "94ff3254",
+    "ch7": "5bfd928e",
+    "ch8": "9fe780d5",
+    "ch9": "8a592766",
+    "ch10": "791a971b",
+    "ch11": "f3ae9aae"
+   }
+  },
+  "computing/systems/why-concurrent-programs-break/": {
+   "zh": {
+    "ch1": "dafe15ef",
+    "ch2": "60237dd8",
+    "ch3": "ad095213",
+    "ch4": "7fedc48f",
+    "ch5": "6bbd8917",
+    "ch6": "65d8b3d4",
+    "ch7": "d8c2955e",
+    "ch8": "aebd6fb8",
+    "ch9": "64d3455b",
+    "ch10": "4b2e4309"
+   },
+   "en": {
+    "ch1": "02c9f375",
+    "ch2": "65e30209",
+    "ch3": "c6622d08",
+    "ch4": "16851cac",
+    "ch5": "ab9d8e84",
+    "ch6": "16334ad5",
+    "ch7": "f67b2001",
+    "ch8": "48a18459",
+    "ch9": "81f28cdc",
+    "ch10": "f73ae583"
+   }
+  },
+  "computing/systems/why-nvme-is-fast/": {
+   "zh": {
+    "ch1": "a2e4dcc7",
+    "ch2": "e9d5d834",
+    "ch3": "153b2b08",
+    "ch4": "ef1d4d02",
+    "ch5": "788e8464",
+    "ch6": "34552843",
+    "ch7": "bb647ffd",
+    "ch8": "f40c4e0b"
+   },
+   "en": {
+    "ch1": "4c2753bc",
+    "ch2": "aefe9a88",
+    "ch3": "bb7a36d8",
+    "ch4": "d723cef0",
+    "ch5": "96119832",
+    "ch6": "18d6d71d",
+    "ch7": "d3f154a4",
+    "ch8": "ef9b5fa9"
+   }
+  },
+  "demos/scarcity-moves/": {
+   "zh": {
+    "c6": "50f7b180",
+    "c5": "cb9b6146",
+    "c1": "8f83e548",
+    "c2": "d85b376b",
+    "c3": "1d81b287",
+    "c4": "9e1d43e9",
+    "c7": "75880247",
+    "c8": "7bfeb893",
+    "c9": "945cfd23",
+    "c10": "e83fadab",
+    "c11": "09187ad5",
+    "c12": "c7fa9826",
+    "c13": "c3bde640",
+    "c14": "cffa915c"
+   },
+   "en": {
+    "c6": "af1c3b23",
+    "c5": "061d876c",
+    "c1": "325aca09",
+    "c2": "b00fbebf",
+    "c3": "7f749b4b",
+    "c4": "a7339cd1",
+    "c7": "81a99928",
+    "c8": "fe639966",
+    "c9": "cadd67a9",
+    "c10": "366c2139",
+    "c11": "b1ef6b8f",
+    "c12": "f644fbcc",
+    "c13": "f5a2f92a",
+    "c14": "9744f22f"
    }
   },
   "earth/astronomy/cosmology-expansion/": {
@@ -975,6 +3767,90 @@
     "step5": "ca4e926a"
    }
   },
+  "earth/astronomy/how-calendars-keep-time/": {
+   "zh": {
+    "ch1": "2871b2ce",
+    "ch2": "feca4dac",
+    "ch3": "c9c54abd",
+    "ch4": "598f63c5",
+    "ch5": "0891ddca",
+    "ch6": "5703633f",
+    "ch7": "edc0d052",
+    "ch8": "1befec77",
+    "ch9": "74384db4",
+    "ch10": "4e122dd9",
+    "ch11": "dce9c589"
+   },
+   "en": {
+    "ch1": "50eb0eb4",
+    "ch2": "d9a8b88b",
+    "ch3": "89c22270",
+    "ch4": "62721c10",
+    "ch5": "5fc3cc21",
+    "ch6": "13bd4483",
+    "ch7": "790ba47a",
+    "ch8": "729cadcd",
+    "ch9": "d11780f2",
+    "ch10": "95fafa2f",
+    "ch11": "fc86a1c0"
+   }
+  },
+  "earth/astronomy/how-stars-live-and-die/": {
+   "zh": {
+    "ch1": "6c6352e3",
+    "ch2": "5c3921e3",
+    "ch3": "25fafbb6",
+    "ch4": "71a65546",
+    "ch5": "443d25ee",
+    "ch6": "3b121a93",
+    "ch7": "07284a47",
+    "ch8": "b84ac437",
+    "ch9": "35e6d47e",
+    "ch10": "b89b4551",
+    "ch11": "74d081c8"
+   },
+   "en": {
+    "ch1": "f03b10ce",
+    "ch2": "0e661ae3",
+    "ch3": "e36a3fb1",
+    "ch4": "3473221e",
+    "ch5": "30bed691",
+    "ch6": "d69876c4",
+    "ch7": "4c591844",
+    "ch8": "178a1d62",
+    "ch9": "5fa26325",
+    "ch10": "1856d2b5",
+    "ch11": "910e77f8"
+   }
+  },
+  "earth/astronomy/how-the-solar-system-formed/": {
+   "zh": {
+    "ch1": "af5061da",
+    "ch2": "6746dcf7",
+    "ch3": "3566baae",
+    "ch4": "39ef459d",
+    "ch5": "a5124a89",
+    "ch6": "ea3f0b67",
+    "ch7": "8f0dcf50",
+    "ch8": "ebb26f86",
+    "ch9": "945ef0a5",
+    "ch10": "b4b0941e",
+    "ch11": "f15ed645"
+   },
+   "en": {
+    "ch1": "afae40ff",
+    "ch2": "3e0d121a",
+    "ch3": "b0e090d8",
+    "ch4": "7bedada6",
+    "ch5": "a2ea3b1b",
+    "ch6": "6713d72c",
+    "ch7": "cf5e2401",
+    "ch8": "02d65e6d",
+    "ch9": "332ab7c1",
+    "ch10": "5621f277",
+    "ch11": "567d7011"
+   }
+  },
   "earth/astronomy/kepler-orbits/": {
    "zh": {
     "step7": "cbf1712b",
@@ -1047,6 +3923,146 @@
     "step5": "20540774"
    }
   },
+  "earth/astronomy/what-causes-the-northern-lights/": {
+   "zh": {
+    "ch1": "48385d7b",
+    "ch2": "6860c40e",
+    "ch3": "d3ed4767",
+    "ch4": "6022269d",
+    "ch5": "05e6665c",
+    "ch6": "dd389ffb",
+    "ch7": "3a38f6e1",
+    "ch8": "00ae41d2",
+    "ch9": "8c5a5a7b",
+    "ch10": "188e83e8",
+    "ch11": "297d44a6"
+   },
+   "en": {
+    "ch1": "8d7fd0db",
+    "ch2": "f04dd3a3",
+    "ch3": "82fbe98c",
+    "ch4": "9eaf6eee",
+    "ch5": "0ae96d81",
+    "ch6": "2e3b99be",
+    "ch7": "2d522d81",
+    "ch8": "82ba7d58",
+    "ch9": "db2f8f6b",
+    "ch10": "671d7b52",
+    "ch11": "76b038d3"
+   }
+  },
+  "earth/astronomy/what-causes-tides/": {
+   "zh": {
+    "ch1": "2ea6dd21",
+    "ch2": "ef762f66",
+    "ch3": "2080991b",
+    "ch4": "4f8b8dc9",
+    "ch5": "ec682566",
+    "ch6": "4e741db5",
+    "ch7": "b1421224",
+    "ch8": "f2fd9587",
+    "ch9": "7c72a8a4",
+    "ch10": "00012041",
+    "ch11": "5fc2bac7"
+   },
+   "en": {
+    "ch1": "99fbc52a",
+    "ch2": "7f659dae",
+    "ch3": "c885514f",
+    "ch4": "0e0c8a7f",
+    "ch5": "71b38b0d",
+    "ch6": "04e2203d",
+    "ch7": "3a04f4b2",
+    "ch8": "be1a5f0a",
+    "ch9": "7a967047",
+    "ch10": "75e0a30c",
+    "ch11": "3f06bfb2"
+   }
+  },
+  "earth/astronomy/what-dark-matter-is/": {
+   "zh": {
+    "ch1": "a183d8c0",
+    "ch2": "2ccb1707",
+    "ch3": "21fa5e38",
+    "ch4": "b43ab221",
+    "ch5": "7db8d81c",
+    "ch6": "6ac51523",
+    "ch7": "4a328f6a",
+    "ch8": "f5c1cb9f",
+    "ch9": "7469642c",
+    "ch10": "1a58bf56",
+    "ch11": "043e6613",
+    "ch12": "2c7017aa"
+   },
+   "en": {
+    "ch1": "95a10bf0",
+    "ch2": "dae2d3a3",
+    "ch3": "cdc4246a",
+    "ch4": "6a2d3128",
+    "ch5": "432f4ac0",
+    "ch6": "d8e9b32d",
+    "ch7": "08ac617f",
+    "ch8": "2c1c8b53",
+    "ch9": "362493f9",
+    "ch10": "76777234",
+    "ch11": "a219685e",
+    "ch12": "743c689d"
+   }
+  },
+  "earth/astronomy/what-is-a-black-hole/": {
+   "zh": {
+    "ch1": "ae466a45",
+    "ch2": "e04f4b43",
+    "ch3": "ce8372e8",
+    "ch4": "d9979f98",
+    "ch5": "926bce01",
+    "ch6": "c10500fb",
+    "ch7": "7d4e4d0d",
+    "ch8": "a7bb73a8",
+    "ch9": "397cce2b",
+    "ch10": "09e09ea4"
+   },
+   "en": {
+    "ch1": "b3fcd624",
+    "ch2": "9150875b",
+    "ch3": "0eae4a7f",
+    "ch4": "04072a91",
+    "ch5": "b2f3fc13",
+    "ch6": "fbeef93a",
+    "ch7": "887d0c0f",
+    "ch8": "13c7bdaa",
+    "ch9": "dfee06bd",
+    "ch10": "50015164"
+   }
+  },
+  "earth/astronomy/where-is-everybody/": {
+   "zh": {
+    "ch1": "69cbf523",
+    "ch2": "47c71c63",
+    "ch3": "4c1c0b63",
+    "ch4": "c1389d30",
+    "ch5": "cd07bf45",
+    "ch6": "e3dc81dd",
+    "ch7": "fe78bb9c",
+    "ch8": "e4588307",
+    "ch9": "5ad83f9f",
+    "ch10": "a57a3762",
+    "ch11": "a02acdd1"
+   },
+   "en": {
+    "ch1": "e19cf3da",
+    "ch2": "c689ad9e",
+    "ch3": "c2d3d79f",
+    "ch4": "3237237d",
+    "ch5": "955d8d92",
+    "ch6": "dce3ced1",
+    "ch7": "d4d2140e",
+    "ch8": "1c6061e2",
+    "ch9": "3031d38a",
+    "ch10": "a56119a6",
+    "ch11": "7a4067f8"
+   }
+  },
   "earth/climate/atmospheric-circulation/": {
    "zh": {
     "step0": "7bdbf206",
@@ -1105,6 +4121,112 @@
     "step3": "00e074a3"
    }
   },
+  "earth/climate/how-hurricanes-form/": {
+   "zh": {
+    "ch1": "779555bb",
+    "ch2": "24b8efb4",
+    "ch3": "79c491b3",
+    "ch4": "6cc61607",
+    "ch5": "a7c21646",
+    "ch6": "d02e614b",
+    "ch7": "10fe5460",
+    "ch8": "9d597570",
+    "ch9": "019a54c6",
+    "ch10": "0bef431f",
+    "ch11": "f291ae06"
+   },
+   "en": {
+    "ch1": "5b5dfb17",
+    "ch2": "9b61b734",
+    "ch3": "b2031d05",
+    "ch4": "2504ee72",
+    "ch5": "d1a38305",
+    "ch6": "ea13b4ae",
+    "ch7": "ca018452",
+    "ch8": "5f09f660",
+    "ch9": "d276545d",
+    "ch10": "42a45a1c",
+    "ch11": "b7d23f43"
+   }
+  },
+  "earth/climate/how-lightning-forms/": {
+   "zh": {
+    "ch1": "9504d203",
+    "ch2": "6bd87d36",
+    "ch3": "f626b22a",
+    "ch4": "d5c7d4c9",
+    "ch5": "a9cd5479",
+    "ch6": "9e387994",
+    "ch7": "0d292a46",
+    "ch8": "676444b0",
+    "ch9": "d14697de",
+    "ch10": "d345bcfd",
+    "ch11": "594ee6ab"
+   },
+   "en": {
+    "ch1": "7dc45491",
+    "ch2": "c301e6d6",
+    "ch3": "2f4d7183",
+    "ch4": "985d68da",
+    "ch5": "898bf925",
+    "ch6": "e4184e7b",
+    "ch7": "85ad16ee",
+    "ch8": "351b00d1",
+    "ch9": "ab8b8efe",
+    "ch10": "bc9e3156",
+    "ch11": "f6d7e1cb"
+   }
+  },
+  "earth/climate/how-ocean-currents-work/": {
+   "zh": {
+    "ch1": "264f6dc6",
+    "ch2": "b81e2891",
+    "ch3": "0934c4f8",
+    "ch4": "e4e4edd7",
+    "ch5": "576b6e40",
+    "ch6": "0f93b6f0",
+    "ch7": "fe261fbe",
+    "ch8": "20fdd5c1",
+    "ch9": "709629dd",
+    "ch10": "95164d95",
+    "ch11": "97c3db39"
+   },
+   "en": {
+    "ch1": "1a9f2a12",
+    "ch2": "fa3d17fb",
+    "ch3": "ff08592d",
+    "ch4": "94d6700f",
+    "ch5": "3ef765d3",
+    "ch6": "bfd66ac0",
+    "ch7": "b5a6382e",
+    "ch8": "0671b5c6",
+    "ch9": "db2a7167",
+    "ch10": "8db5b020",
+    "ch11": "60474c50"
+   }
+  },
+  "earth/climate/how-weather-is-forecast/": {
+   "zh": {
+    "ch1": "2ca68a2c",
+    "ch2": "02870ed7",
+    "ch3": "28363c62",
+    "ch4": "f2d57016",
+    "ch5": "0718c9d3",
+    "ch6": "9b018015",
+    "ch7": "94bb6e8d",
+    "ch8": "41f39a8a"
+   },
+   "en": {
+    "ch1": "90649e3d",
+    "ch2": "88851dc6",
+    "ch3": "6bd34786",
+    "ch4": "cef03ed9",
+    "ch5": "f158c304",
+    "ch6": "0c74b7fe",
+    "ch7": "b72172f0",
+    "ch8": "b0fdf9c5"
+   }
+  },
   "earth/climate/water-cycle/": {
    "zh": {
     "step0": "504dbebe",
@@ -1129,6 +4251,56 @@
     "step8": "cc34d175"
    }
   },
+  "earth/climate/what-causes-ice-ages/": {
+   "zh": {
+    "ch1": "84186a8b",
+    "ch2": "ed77d6d7",
+    "ch3": "afb1d151",
+    "ch4": "2d8ac640",
+    "ch5": "d82baf86",
+    "ch6": "7338eba4",
+    "ch7": "02e52db8",
+    "ch8": "7ba5f129",
+    "ch9": "3ecee25c",
+    "ch10": "2f8f9f7f",
+    "ch11": "ea5341c1"
+   },
+   "en": {
+    "ch1": "78a17c85",
+    "ch2": "b889de2c",
+    "ch3": "86a4b8ad",
+    "ch4": "e0ffee56",
+    "ch5": "9952817f",
+    "ch6": "5a063f64",
+    "ch7": "37358337",
+    "ch8": "9fa423b5",
+    "ch9": "5bfeee72",
+    "ch10": "c12c08f2",
+    "ch11": "9dfa97ad"
+   }
+  },
+  "earth/climate/why-the-planet-warms/": {
+   "zh": {
+    "ch1": "7fb34983",
+    "ch2": "dab63426",
+    "ch3": "6d885e61",
+    "ch4": "65a4c32b",
+    "ch5": "d401304b",
+    "ch6": "53326987",
+    "ch7": "daebe1b1",
+    "ch8": "88170a74"
+   },
+   "en": {
+    "ch1": "087c77a8",
+    "ch2": "a444493e",
+    "ch3": "e4a288cb",
+    "ch4": "cb1ddcf5",
+    "ch5": "587e4955",
+    "ch6": "31c774af",
+    "ch7": "33b102ce",
+    "ch8": "e904803c"
+   }
+  },
   "earth/geo/contour-lines/": {
    "zh": {
     "step0": "f1af4e29",
@@ -1149,6 +4321,34 @@
     "step5": "4c642030",
     "step6": "3411142f",
     "step7": "70b7be74"
+   }
+  },
+  "earth/geo/how-rocks-form/": {
+   "zh": {
+    "ch1": "89c7a463",
+    "ch2": "ee711f48",
+    "ch3": "334c7584",
+    "ch4": "1afbfabb",
+    "ch5": "b9d0c20d",
+    "ch6": "aa84d02b",
+    "ch7": "28179300",
+    "ch8": "4080ec4a",
+    "ch9": "0a17ba23",
+    "ch10": "68fdc5fc",
+    "ch11": "af9cca1b"
+   },
+   "en": {
+    "ch1": "cc39509b",
+    "ch2": "98393d94",
+    "ch3": "adb2cda0",
+    "ch4": "e8a5a93c",
+    "ch5": "a0bb8386",
+    "ch6": "28144c8a",
+    "ch7": "9b028e78",
+    "ch8": "a5af2cbb",
+    "ch9": "11bdab2b",
+    "ch10": "857ad3ea",
+    "ch11": "1b0ffe62"
    }
   },
   "earth/geo/latitude-longitude/": {
@@ -1217,6 +4417,692 @@
     "step8": "cc34d175"
    }
   },
+  "earth/geo/what-magnitude-means/": {
+   "zh": {
+    "ch1": "d595c192",
+    "ch2": "8ead4ec3",
+    "ch3": "79a530cc",
+    "ch4": "9b7ccde0",
+    "ch5": "fcd3a96c",
+    "ch6": "c898353f",
+    "ch7": "4109fdd3",
+    "ch8": "ab8563e8",
+    "ch9": "e3c05b08"
+   },
+   "en": {
+    "ch1": "d09631bb",
+    "ch2": "e8e2e075",
+    "ch3": "9f1a98c1",
+    "ch4": "32e4620c",
+    "ch5": "62d37f7e",
+    "ch6": "f165e96a",
+    "ch7": "d7c08be6",
+    "ch8": "4ab5f04c",
+    "ch9": "62b683ed"
+   }
+  },
+  "earth/geo/why-volcanoes-erupt/": {
+   "zh": {
+    "ch1": "4836db82",
+    "ch2": "56e9b472",
+    "ch3": "06849f07",
+    "ch4": "637e3ee8",
+    "ch5": "c598a37a",
+    "ch6": "93049eb9",
+    "ch7": "54fbbd67",
+    "ch8": "a6e8765d",
+    "ch9": "60b30fb7",
+    "ch10": "566e349a",
+    "ch11": "59df0e68"
+   },
+   "en": {
+    "ch1": "422b1bfb",
+    "ch2": "8e7c1337",
+    "ch3": "21abcd75",
+    "ch4": "0f78fa75",
+    "ch5": "36e63d29",
+    "ch6": "15feeb60",
+    "ch7": "d4d7d6d8",
+    "ch8": "3820bb11",
+    "ch9": "20f34ba7",
+    "ch10": "229d2098",
+    "ch11": "dc22250f"
+   }
+  },
+  "economics/growth/why-some-countries-got-rich/": {
+   "zh": {
+    "ch1": "393bb230",
+    "ch2": "27ffe9f3",
+    "ch3": "4af79cb8",
+    "ch4": "9f0a67f8",
+    "ch5": "af5071f6",
+    "ch6": "63661a77",
+    "ch7": "68fbfefe",
+    "ch8": "4acf8d58",
+    "ch9": "bf3b3a21",
+    "ch10": "79d4d167",
+    "ch11": "327e70c3",
+    "ch12": "2ad3f063"
+   },
+   "en": {
+    "ch1": "cf62c2ea",
+    "ch2": "155162e5",
+    "ch3": "ae7bc7a7",
+    "ch4": "11231d6b",
+    "ch5": "1ffda851",
+    "ch6": "0a8b8b07",
+    "ch7": "e2dc4546",
+    "ch8": "b4d2fb28",
+    "ch9": "70d3b42e",
+    "ch10": "6ea603f7",
+    "ch11": "6ca10b41",
+    "ch12": "a97ca6a1"
+   }
+  },
+  "economics/labour/where-wages-come-from/": {
+   "zh": {
+    "ch1": "45af82b4",
+    "ch2": "7786c6ad",
+    "ch3": "dadcd6e2",
+    "ch4": "899f5ba4",
+    "ch5": "80cfdfd1",
+    "ch6": "27a5e960",
+    "ch7": "b63e022b",
+    "ch8": "ac6394be",
+    "ch9": "0cd3935a",
+    "ch10": "327e70c3",
+    "ch11": "26986916"
+   },
+   "en": {
+    "ch1": "2ba531a6",
+    "ch2": "61bb7fe2",
+    "ch3": "9874d802",
+    "ch4": "2ef20b51",
+    "ch5": "76772101",
+    "ch6": "e78e35c0",
+    "ch7": "f7e76952",
+    "ch8": "9ba21ed4",
+    "ch9": "3207bbc0",
+    "ch10": "0ccf9620",
+    "ch11": "0658a87a"
+   }
+  },
+  "economics/macro/how-an-economy-is-measured/": {
+   "zh": {
+    "ch1": "71611f1c",
+    "ch2": "ae228cab",
+    "ch3": "3f34cd2c",
+    "ch4": "561e0fa0",
+    "ch5": "cfb89a71",
+    "ch6": "01d922ab",
+    "ch7": "d1973c7f",
+    "ch8": "b4f8c47e",
+    "ch9": "384b346b",
+    "ch10": "04a1e30d",
+    "ch11": "40c6a6ca"
+   },
+   "en": {
+    "ch1": "a14b9c7c",
+    "ch2": "263e69de",
+    "ch3": "a382edfd",
+    "ch4": "fa98b9f3",
+    "ch5": "74d8054f",
+    "ch6": "901f471c",
+    "ch7": "228635b7",
+    "ch8": "117f9cdb",
+    "ch9": "01725e2c",
+    "ch10": "2cd2e647",
+    "ch11": "6c744abe"
+   }
+  },
+  "economics/macro/what-makes-prices-rise/": {
+   "zh": {
+    "ch1": "bc9a0236",
+    "ch2": "7bbdf95b",
+    "ch3": "09b481ca",
+    "ch4": "d584b83c",
+    "ch5": "c1d5a326",
+    "ch6": "b74cfa89",
+    "ch7": "4baab4fe",
+    "ch8": "d92a6e34",
+    "ch9": "017e3159",
+    "ch10": "6ba89dd6",
+    "ch11": "48ff2093"
+   },
+   "en": {
+    "ch1": "a01b7aca",
+    "ch2": "78d3cc04",
+    "ch3": "90246d4f",
+    "ch4": "555c0457",
+    "ch5": "84ab598f",
+    "ch6": "deb6d780",
+    "ch7": "36a52a39",
+    "ch8": "ee9f65b3",
+    "ch9": "ccdd5a9a",
+    "ch10": "9b2cc28f",
+    "ch11": "f02c8aa2"
+   }
+  },
+  "economics/macro/why-recessions-happen/": {
+   "zh": {
+    "ch1": "aa836fba",
+    "ch2": "e8a353b5",
+    "ch3": "6b111938",
+    "ch4": "b41c5955",
+    "ch5": "f450ac60",
+    "ch6": "ec8e0f5f",
+    "ch7": "36b8d66c",
+    "ch8": "4dd72b7c",
+    "ch9": "7a4bdb6a",
+    "ch10": "b76d68ea"
+   },
+   "en": {
+    "ch1": "03b91834",
+    "ch2": "dfcc1e74",
+    "ch3": "d3b4c804",
+    "ch4": "dfed064d",
+    "ch5": "3a3bbc33",
+    "ch6": "3a2c3f7d",
+    "ch7": "8e96be5e",
+    "ch8": "def30026",
+    "ch9": "8411ee89",
+    "ch10": "c586d89a"
+   }
+  },
+  "economics/markets/how-electricity-is-priced/": {
+   "zh": {
+    "ch1": "cf3a7202",
+    "ch2": "4c82ee3d",
+    "ch3": "f1875b48",
+    "ch4": "a01468e8",
+    "ch5": "61a86a9e",
+    "ch6": "ae92850b",
+    "ch7": "9ffcb855",
+    "ch8": "7e5638b2",
+    "ch9": "8c7194d4",
+    "ch10": "39111680",
+    "ch11": "64d3455b",
+    "ch12": "fd390ea2"
+   },
+   "en": {
+    "ch1": "eac5149d",
+    "ch2": "1f0fd500",
+    "ch3": "c1c60940",
+    "ch4": "1475dd0f",
+    "ch5": "c7aa288f",
+    "ch6": "9a76a009",
+    "ch7": "a2511c76",
+    "ch8": "0369703e",
+    "ch9": "3f596199",
+    "ch10": "d96feff0",
+    "ch11": "0e9cef00",
+    "ch12": "588a8ee1"
+   }
+  },
+  "economics/markets/how-online-ads-pay-a-page/": {
+   "zh": {
+    "ch1": "39a9d795",
+    "ch2": "7a42349f",
+    "ch3": "b8408b89",
+    "ch4": "3d0dcddb",
+    "ch5": "c674d2cf",
+    "ch6": "eb6b79d1",
+    "ch7": "8f8cfb5a",
+    "ch8": "0d280661",
+    "ch9": "e9087958",
+    "ch10": "b8c04e15",
+    "ch11": "1a9f0aeb"
+   },
+   "en": {
+    "ch1": "2fb82e70",
+    "ch2": "480a1ed9",
+    "ch3": "fd71de94",
+    "ch4": "76186a0f",
+    "ch5": "46fc8b4d",
+    "ch6": "11ad1dc5",
+    "ch7": "78658f9b",
+    "ch8": "f648fe6b",
+    "ch9": "470a0bf7",
+    "ch10": "b11c00fe",
+    "ch11": "34c35c42"
+   }
+  },
+  "economics/markets/how-prices-are-chosen/": {
+   "zh": {
+    "ch1": "eeb0dc5d",
+    "ch2": "52274234",
+    "ch3": "5b81b7c0",
+    "ch4": "19b78f09",
+    "ch5": "fc935419",
+    "ch6": "a739b695",
+    "ch7": "b8bc7f4d",
+    "ch8": "08ab6802",
+    "ch9": "1c4a09b4",
+    "ch10": "812d3237",
+    "ch11": "684fd97f"
+   },
+   "en": {
+    "ch1": "306bb84c",
+    "ch2": "d749db43",
+    "ch3": "37ee3a35",
+    "ch4": "e55fb63b",
+    "ch5": "a431282b",
+    "ch6": "597b6538",
+    "ch7": "9754746e",
+    "ch8": "ff7e265e",
+    "ch9": "4ebd3013",
+    "ch10": "05668596",
+    "ch11": "6fbf7672"
+   }
+  },
+  "economics/markets/when-buyers-cant-see-quality/": {
+   "zh": {
+    "ch1": "8e798e54",
+    "ch2": "3cecdf26",
+    "ch3": "e1d963a0",
+    "ch4": "bc5c9c00",
+    "ch5": "ecd7985d",
+    "ch6": "cdf9d3a6",
+    "ch7": "5d512b94",
+    "ch8": "a7a732ac",
+    "ch9": "03dc05f0",
+    "ch10": "327e70c3",
+    "ch11": "246d19ca"
+   },
+   "en": {
+    "ch1": "28ca28f8",
+    "ch2": "e940570d",
+    "ch3": "20044684",
+    "ch4": "5d321529",
+    "ch5": "24fc2e99",
+    "ch6": "e1bd267b",
+    "ch7": "a4f99d94",
+    "ch8": "40ad085a",
+    "ch9": "b63f1c02",
+    "ch10": "6ca10b41",
+    "ch11": "fec38c3a"
+   }
+  },
+  "economics/markets/why-a-few-firms-win/": {
+   "zh": {
+    "ch1": "3b790e14",
+    "ch2": "962102c6",
+    "ch3": "aa0e5833",
+    "ch4": "d0bc4da9",
+    "ch5": "77f9d691",
+    "ch6": "dbbf3c09",
+    "ch7": "11dd9ef0",
+    "ch8": "437c904d",
+    "ch9": "d72bfa97",
+    "ch10": "6df5a7f1",
+    "ch11": "8033c553",
+    "ch12": "fc7b5b34",
+    "ch13": "61edad16"
+   },
+   "en": {
+    "ch1": "d55ee949",
+    "ch2": "577732cc",
+    "ch3": "410dce6c",
+    "ch4": "2e91f902",
+    "ch5": "0e419b11",
+    "ch6": "76618324",
+    "ch7": "b26d80ad",
+    "ch8": "56c8a8bb",
+    "ch9": "68055e80",
+    "ch10": "894f3581",
+    "ch11": "d9b1738e",
+    "ch12": "9dc8941e",
+    "ch13": "5bf759aa"
+   }
+  },
+  "economics/markets/why-housing-costs-so-much/": {
+   "zh": {
+    "ch1": "e9955d1e",
+    "ch2": "769efa5a",
+    "ch3": "2548a45b",
+    "ch4": "888bb8bd",
+    "ch5": "5870ecf1",
+    "ch6": "62291c37",
+    "ch7": "64d3455b",
+    "ch8": "030c0869"
+   },
+   "en": {
+    "ch1": "70c5e65b",
+    "ch2": "c2e33c49",
+    "ch3": "61b37087",
+    "ch4": "a29b468b",
+    "ch5": "a4be1c2f",
+    "ch6": "f8d6bc93",
+    "ch7": "c35d5507",
+    "ch8": "8c683a8d"
+   }
+  },
+  "economics/markets/will-anyone-want-it/": {
+   "zh": {
+    "ch1": "e7d878ff",
+    "ch2": "26898a4d",
+    "ch3": "8d3a4d72",
+    "ch4": "6f8bf04c",
+    "ch5": "3d16e91f",
+    "ch6": "d0fb5b4a",
+    "ch7": "ecb07686",
+    "ch8": "ec362d75",
+    "ch9": "9a2e7808",
+    "ch10": "d84edc01",
+    "ch11": "b720f5ff"
+   },
+   "en": {
+    "ch1": "a1678e25",
+    "ch2": "822efd8f",
+    "ch3": "dc68a8a1",
+    "ch4": "c64688bb",
+    "ch5": "58d2899c",
+    "ch6": "042ee866",
+    "ch7": "d637170d",
+    "ch8": "13d4a459",
+    "ch9": "0f30dc4a",
+    "ch10": "58abad77",
+    "ch11": "c4f3acf1"
+   }
+  },
+  "economics/money/how-a-crisis-spreads/": {
+   "zh": {
+    "ch1": "fed219df",
+    "ch2": "7c372dd1",
+    "ch3": "972c1d97",
+    "ch4": "b837762b",
+    "ch5": "94fd22a0",
+    "ch6": "a4ff2ce1",
+    "ch7": "ef74ec73",
+    "ch8": "b4ee7d9b",
+    "ch9": "1f29d45c",
+    "ch10": "f5ef4c0e",
+    "ch11": "64d3455b",
+    "ch12": "b625c7f0"
+   },
+   "en": {
+    "ch1": "4bb1b1d4",
+    "ch2": "fb057fae",
+    "ch3": "c10d71b5",
+    "ch4": "26bd7601",
+    "ch5": "9fd0eee2",
+    "ch6": "50db5da7",
+    "ch7": "9675953d",
+    "ch8": "daf8aede",
+    "ch9": "905b338d",
+    "ch10": "678514da",
+    "ch11": "4d24de7f",
+    "ch12": "da12cb15"
+   }
+  },
+  "economics/money/what-makes-a-stablecoin-stable/": {
+   "zh": {
+    "ch1": "c30907a5",
+    "ch2": "7216e8da",
+    "ch3": "b9838730",
+    "ch4": "96a454e8",
+    "ch5": "c8ef5d1f",
+    "ch6": "cd4d45c1",
+    "ch7": "e27ef2b5",
+    "ch8": "60a4bbb3",
+    "ch9": "224c16ce",
+    "ch10": "4194a198",
+    "ch11": "d9803041"
+   },
+   "en": {
+    "ch1": "83adbe80",
+    "ch2": "54599ca7",
+    "ch3": "b32927b9",
+    "ch4": "805804d6",
+    "ch5": "da4439ed",
+    "ch6": "0b34dcff",
+    "ch7": "e6eee072",
+    "ch8": "1292475b",
+    "ch9": "d721a54f",
+    "ch10": "8e4e617d",
+    "ch11": "991fdbd9"
+   }
+  },
+  "economics/money/what-sets-an-exchange-rate/": {
+   "zh": {
+    "ch1": "e573d580",
+    "ch2": "7b8c3486",
+    "ch3": "5c9e2cb5",
+    "ch4": "50952d26",
+    "ch5": "ac2a6498",
+    "ch6": "669d8aab",
+    "ch7": "011d6dd3",
+    "ch8": "a70612ba",
+    "ch9": "a54aa94f",
+    "ch10": "03593ba1",
+    "ch11": "8328a177",
+    "ch12": "3ad7c05c",
+    "ch13": "1d554614"
+   },
+   "en": {
+    "ch1": "1c525cea",
+    "ch2": "b89752e3",
+    "ch3": "1c5c05d0",
+    "ch4": "2c752792",
+    "ch5": "4698be51",
+    "ch6": "9088b3a0",
+    "ch7": "dee127f5",
+    "ch8": "25ab1201",
+    "ch9": "b28abf04",
+    "ch10": "d9f7013f",
+    "ch11": "5ef6664f",
+    "ch12": "7ee8baf0",
+    "ch13": "8a3c5bd1"
+   }
+  },
+  "economics/money/where-a-mortgage-payment-goes/": {
+   "zh": {
+    "ch1": "c8c91ca0",
+    "ch2": "6f916662",
+    "ch3": "55eda9ae",
+    "ch4": "6051c744",
+    "ch5": "714c291d",
+    "ch6": "9803e60e",
+    "ch7": "44e091f4",
+    "ch8": "eb191907",
+    "ch9": "71a3d98a"
+   },
+   "en": {
+    "ch1": "b5303e1e",
+    "ch2": "cae08248",
+    "ch3": "6fffd1d4",
+    "ch4": "677fa0bb",
+    "ch5": "a875622c",
+    "ch6": "efb36150",
+    "ch7": "630254e4",
+    "ch8": "fff5d5aa",
+    "ch9": "96502996"
+   }
+  },
+  "economics/money/where-money-comes-from/": {
+   "zh": {
+    "ch1": "1440fce7",
+    "ch2": "c51bda4b",
+    "ch3": "fc57c9aa",
+    "ch4": "cf1bd456",
+    "ch5": "9cf08303",
+    "ch6": "e089e114",
+    "ch7": "e85b436d",
+    "ch8": "5cbf95ff",
+    "ch9": "0866c72e",
+    "ch10": "b659ec9b"
+   },
+   "en": {
+    "ch1": "759e9d5e",
+    "ch2": "8f5fa0ea",
+    "ch3": "10277834",
+    "ch4": "c6dd2a0b",
+    "ch5": "e62cd589",
+    "ch6": "cf6f0e47",
+    "ch7": "66815105",
+    "ch8": "cbae06f9",
+    "ch9": "98f51695",
+    "ch10": "eb908e0e"
+   }
+  },
+  "economics/money/why-banks-run/": {
+   "zh": {
+    "ch1": "01ff8634",
+    "ch2": "bfc57a33",
+    "ch3": "a5917bfb",
+    "ch4": "ad75b9bb",
+    "ch5": "4cf9feb0",
+    "ch6": "2b57074b",
+    "ch7": "2710e4f3",
+    "ch8": "327e70c3",
+    "ch9": "4fb41638"
+   },
+   "en": {
+    "ch1": "889333b2",
+    "ch2": "f47ff46f",
+    "ch3": "15328bd6",
+    "ch4": "b27487f3",
+    "ch5": "c72714ab",
+    "ch6": "ea185bab",
+    "ch7": "6677638b",
+    "ch8": "8e334b2a",
+    "ch9": "4fbb0160"
+   }
+  },
+  "economics/money/why-one-rate-moves-everything/": {
+   "zh": {
+    "ch1": "160c7fd4",
+    "ch2": "3e4396dd",
+    "ch3": "cc40e64a",
+    "ch4": "8d6af041",
+    "ch5": "3e7f9dd7",
+    "ch6": "bff488da",
+    "ch7": "554222e2",
+    "ch8": "f16ac6ec",
+    "ch9": "c0828d4e",
+    "ch10": "2aecb204",
+    "ch11": "c0403478",
+    "ch12": "33c0d187",
+    "ch13": "d0959eff"
+   },
+   "en": {
+    "ch1": "2c3b3143",
+    "ch2": "0f6f3193",
+    "ch3": "d7bb5ebf",
+    "ch4": "ba761f0a",
+    "ch5": "05403788",
+    "ch6": "a129df30",
+    "ch7": "05e5944c",
+    "ch8": "4d3cfef5",
+    "ch9": "cc42f51f",
+    "ch10": "e153aa65",
+    "ch11": "e2b816c8",
+    "ch12": "c253ad72",
+    "ch13": "f34fb52f"
+   }
+  },
+  "economics/public-finance/can-a-country-go-bankrupt/": {
+   "zh": {
+    "ch1": "2e5eecea",
+    "ch2": "2b9cd5a1",
+    "ch3": "8bebb195",
+    "ch4": "ae3158f2",
+    "ch5": "9d1a5fbf",
+    "ch6": "c39a3950",
+    "ch7": "b405f1f1",
+    "ch8": "de586749",
+    "ch9": "327e70c3",
+    "ch10": "491814d7"
+   },
+   "en": {
+    "ch1": "b0656de5",
+    "ch2": "691c1f7b",
+    "ch3": "2421a9d7",
+    "ch4": "99f67d43",
+    "ch5": "c8892c25",
+    "ch6": "e056ee20",
+    "ch7": "d1fa6862",
+    "ch8": "bb2e4086",
+    "ch9": "6ca10b41",
+    "ch10": "60e3c5a1"
+   }
+  },
+  "economics/public-finance/what-carbon-should-cost/": {
+   "zh": {
+    "ch1": "e9ed1250",
+    "ch2": "683b8469",
+    "ch3": "33276d23",
+    "ch4": "a69d3aa8",
+    "ch5": "dd911250",
+    "ch6": "bd9d8795",
+    "ch7": "f5083c01",
+    "ch8": "c14f785e"
+   },
+   "en": {
+    "ch1": "bec5f5b3",
+    "ch2": "5eba9f40",
+    "ch3": "33e8ac41",
+    "ch4": "67650931",
+    "ch5": "83b97c90",
+    "ch6": "ca824fd9",
+    "ch7": "2c0a702e",
+    "ch8": "2940e9eb"
+   }
+  },
+  "economics/public-finance/where-taxes-fall/": {
+   "zh": {
+    "ch1": "9bef71dc",
+    "ch2": "2b08bd13",
+    "ch3": "a58f8ea8",
+    "ch4": "5d5dffcf",
+    "ch5": "eab332cb",
+    "ch6": "64dbdd5d",
+    "ch7": "c2b00a72",
+    "ch8": "83e38c11",
+    "ch9": "e078be08",
+    "ch10": "7bdb8f75",
+    "ch11": "64d3455b",
+    "ch12": "02740614"
+   },
+   "en": {
+    "ch1": "455d7aa0",
+    "ch2": "9f9e1427",
+    "ch3": "d6ed236f",
+    "ch4": "e6970cf7",
+    "ch5": "e84e62e8",
+    "ch6": "830f8d25",
+    "ch7": "a931e5eb",
+    "ch8": "b9714666",
+    "ch9": "1118d3d4",
+    "ch10": "0614d936",
+    "ch11": "4d24de7f",
+    "ch12": "1ca5a831"
+   }
+  },
+  "economics/trade/who-pays-a-tariff/": {
+   "zh": {
+    "ch2": "0cba433e",
+    "ch3": "774bc58d",
+    "ch4": "a73ee040",
+    "ch5": "0649ccf6",
+    "ch6": "8dfc54c7",
+    "ch7": "a5c76fa9",
+    "ch8": "d11c7889",
+    "ch9": "bd9deb49",
+    "ch10": "2a768dff"
+   },
+   "en": {
+    "ch2": "8c0cfbcd",
+    "ch3": "848098b9",
+    "ch4": "c7f4eb06",
+    "ch5": "52258d7b",
+    "ch6": "e379ba45",
+    "ch7": "e5e807d3",
+    "ch8": "e47b68bd",
+    "ch9": "02ea8219",
+    "ch10": "94145e3a"
+   }
+  },
   "engineering/control/pid-control/": {
    "zh": {
     "step0": "05d8b24c",
@@ -1255,6 +5141,1342 @@
     "step6": "ec5827bf"
    }
   },
+  "engineering/flight/how-rockets-reach-orbit/": {
+   "zh": {
+    "ch1": "6c1808d6",
+    "ch2": "8a775ec2",
+    "ch3": "f8412ab7",
+    "ch4": "5b8820d0",
+    "ch5": "3e1950ee",
+    "ch6": "6e83cc2b",
+    "ch7": "e65786fc",
+    "ch8": "57ad53d1",
+    "ch9": "31b5c8f1",
+    "ch10": "f452bbb4",
+    "ch11": "54117d05"
+   },
+   "en": {
+    "ch1": "0b45b3de",
+    "ch2": "bdc5a6cc",
+    "ch3": "032dc589",
+    "ch4": "a533dfb1",
+    "ch5": "bb387819",
+    "ch6": "5a065e55",
+    "ch7": "c5c90251",
+    "ch8": "c73ad9c0",
+    "ch9": "60fed820",
+    "ch10": "50d1ff09",
+    "ch11": "86ea24ac"
+   }
+  },
+  "engineering/flight/why-planes-fly/": {
+   "zh": {
+    "ch1": "174ba7e8",
+    "ch2": "a17ce74f",
+    "ch3": "7be764a3",
+    "ch4": "28893b0e",
+    "ch5": "e87e6b67",
+    "ch6": "d0f70c25",
+    "ch7": "1e633795",
+    "ch8": "879000c2",
+    "ch9": "840f1e45",
+    "ch10": "a9bc300b",
+    "ch11": "32ea1d2c"
+   },
+   "en": {
+    "ch1": "a0ec3f7d",
+    "ch2": "f20b8c0e",
+    "ch3": "6362795e",
+    "ch4": "9fa2437a",
+    "ch5": "095535de",
+    "ch6": "bf6f3cb3",
+    "ch7": "8f0789ac",
+    "ch8": "91a98fc3",
+    "ch9": "ac5c5d18",
+    "ch10": "7acdc394",
+    "ch11": "987cd462"
+   }
+  },
+  "engineering/machines/how-elevators-work/": {
+   "zh": {
+    "ch1": "f361fef0",
+    "ch2": "93eecb32",
+    "ch3": "79b8e544",
+    "ch4": "69009659",
+    "ch5": "7d28ca04",
+    "ch6": "935542f1",
+    "ch7": "b59c9104",
+    "ch8": "1697c02e",
+    "ch9": "799edfa5",
+    "ch10": "ec30a44c",
+    "ch11": "4418288e"
+   },
+   "en": {
+    "ch1": "04e1ac6f",
+    "ch2": "aa948ee5",
+    "ch3": "b97d0dd6",
+    "ch4": "80a15ad5",
+    "ch5": "ae5f9fe7",
+    "ch6": "0fe71883",
+    "ch7": "1421919f",
+    "ch8": "aaca9048",
+    "ch9": "6aab3676",
+    "ch10": "10b8db93",
+    "ch11": "b9cd79f4"
+   }
+  },
+  "engineering/machines/why-bicycles-stay-upright/": {
+   "zh": {
+    "ch1": "b62f0eda",
+    "ch2": "4a9bd701",
+    "ch3": "5d258f2a",
+    "ch4": "a1bf3c83",
+    "ch5": "24920a81",
+    "ch6": "a2b80cbc",
+    "ch7": "303106d3",
+    "ch8": "c2ce1b23",
+    "ch9": "ddce66eb",
+    "ch10": "52aac486",
+    "ch11": "c36c2127"
+   },
+   "en": {
+    "ch1": "479bf522",
+    "ch2": "7db10f55",
+    "ch3": "b7eb965e",
+    "ch4": "319d81b1",
+    "ch5": "505d70ff",
+    "ch6": "5bbfa273",
+    "ch7": "781ec645",
+    "ch8": "7f35cfcb",
+    "ch9": "cf6671c9",
+    "ch10": "7bcb302e",
+    "ch11": "1d53f5da"
+   }
+  },
+  "engineering/making/why-3d-prints-fail/": {
+   "zh": {
+    "ch1": "e4e2562d",
+    "ch2": "09b1ff07",
+    "ch3": "5df2ef89",
+    "ch4": "3769f30b",
+    "ch5": "3a718e2b",
+    "ch6": "d7e82f6a",
+    "ch7": "54bd5ca2",
+    "ch8": "28fbcad2",
+    "ch9": "e4729879",
+    "ch10": "2983318a",
+    "ch11": "80118f11",
+    "ch12": "a0c573ca"
+   },
+   "en": {
+    "ch1": "dfd208e4",
+    "ch2": "7dd8b72a",
+    "ch3": "82093562",
+    "ch4": "9c90770d",
+    "ch5": "4a84755a",
+    "ch6": "665dd1da",
+    "ch7": "71c29b45",
+    "ch8": "3601049c",
+    "ch9": "ee5946f1",
+    "ch10": "0cc82779",
+    "ch11": "6ff0a97a",
+    "ch12": "14ca3c05"
+   }
+  },
+  "engineering/materials/why-concrete-hardens/": {
+   "zh": {
+    "ch1": "1b873535",
+    "ch2": "63e08c3d",
+    "ch3": "91e4b23c",
+    "ch4": "27a721e0",
+    "ch5": "f81e84ee",
+    "ch6": "cbbf99a9",
+    "ch7": "fa58a284",
+    "ch8": "87d99b08",
+    "ch9": "af717353",
+    "ch10": "bc42272b",
+    "ch11": "817726a6"
+   },
+   "en": {
+    "ch1": "992eef8e",
+    "ch2": "5394e4f5",
+    "ch3": "63c7bec0",
+    "ch4": "2a6a2c91",
+    "ch5": "2ddb7f13",
+    "ch6": "280e0792",
+    "ch7": "16eb0755",
+    "ch8": "efa640e5",
+    "ch9": "3ab0b075",
+    "ch10": "f89bc81b",
+    "ch11": "57c818bc"
+   }
+  },
+  "engineering/rail/how-trains-stay-on-track/": {
+   "zh": {
+    "ch1": "851cd96d",
+    "ch2": "bccfc87b",
+    "ch3": "1c03f997",
+    "ch4": "d0dbd609",
+    "ch5": "766f0b48",
+    "ch6": "ed2e48fa",
+    "ch7": "d9c407a1",
+    "ch8": "14d328a8",
+    "ch9": "e12a614d",
+    "ch10": "dc863378",
+    "ch11": "0461ecc5"
+   },
+   "en": {
+    "ch1": "2cf62891",
+    "ch2": "a6403b79",
+    "ch3": "443d618e",
+    "ch4": "066c5e95",
+    "ch5": "db3f0fe7",
+    "ch6": "e9119ad1",
+    "ch7": "4dffe749",
+    "ch8": "f46e7b3c",
+    "ch9": "8b66f3f4",
+    "ch10": "60c0566e",
+    "ch11": "86fa85e0"
+   }
+  },
+  "engineering/ships/why-ships-float/": {
+   "zh": {
+    "ch1": "861103ce",
+    "ch2": "87fef62e",
+    "ch3": "abc84146",
+    "ch4": "07d22b31",
+    "ch5": "40928e84",
+    "ch6": "d030fbc8",
+    "ch7": "1e4187ec",
+    "ch8": "7fd29e66",
+    "ch9": "c2d6d2c6",
+    "ch10": "01fb48e0",
+    "ch11": "cd6004bd"
+   },
+   "en": {
+    "ch1": "f09a7870",
+    "ch2": "665d6e22",
+    "ch3": "c0a67ebb",
+    "ch4": "6222df1d",
+    "ch5": "9ea4bc37",
+    "ch6": "022be90a",
+    "ch7": "39b30869",
+    "ch8": "492dd67e",
+    "ch9": "11496ba9",
+    "ch10": "5321b2b1",
+    "ch11": "cf3d2a30"
+   }
+  },
+  "engineering/structures/how-buildings-survive-earthquakes/": {
+   "zh": {
+    "ch1": "8a289f82",
+    "ch2": "561a5a64",
+    "ch3": "9872b013",
+    "ch4": "9b091b29",
+    "ch5": "32755e97",
+    "ch6": "0c1f5e42",
+    "ch7": "1a73bb45",
+    "ch8": "8ee11a9c",
+    "ch9": "2bd11258",
+    "ch10": "bc87d3ec",
+    "ch11": "24485f5a"
+   },
+   "en": {
+    "ch1": "6614e6cd",
+    "ch2": "5bd6af69",
+    "ch3": "dfa570c8",
+    "ch4": "a4e82d34",
+    "ch5": "3161635b",
+    "ch6": "699df306",
+    "ch7": "d121e144",
+    "ch8": "5966abcc",
+    "ch9": "8a44ef1a",
+    "ch10": "32f7d769",
+    "ch11": "cf5d5cab"
+   }
+  },
+  "engineering/structures/why-bridges-stand/": {
+   "zh": {
+    "ch1": "64b525e5",
+    "ch2": "e679c4fc",
+    "ch3": "eb2669ce",
+    "ch4": "74c97ebb",
+    "ch5": "6d82509e",
+    "ch6": "6e215eef",
+    "ch7": "74542ffb",
+    "ch8": "5c24943b"
+   },
+   "en": {
+    "ch1": "1fa53711",
+    "ch2": "4053943c",
+    "ch3": "6c58b0f9",
+    "ch4": "ebc63a7e",
+    "ch5": "416588e8",
+    "ch6": "db259cb4",
+    "ch7": "79eb1884",
+    "ch8": "ec9d7b90"
+   }
+  },
+  "engineering/structures/why-the-tower-of-pisa-leans/": {
+   "zh": {
+    "ch1": "1b19d85a",
+    "ch2": "e9d1d3bd",
+    "ch3": "2e1de0bd",
+    "ch4": "1c4ce07b",
+    "ch5": "89e03847",
+    "ch6": "32d69e62",
+    "ch7": "bf78ba12",
+    "ch8": "784b98c1",
+    "ch9": "0b5e6ef5",
+    "ch10": "3aca1082",
+    "ch11": "a7d4ba92"
+   },
+   "en": {
+    "ch1": "bd67514f",
+    "ch2": "95ae9ed4",
+    "ch3": "33053d60",
+    "ch4": "40e03919",
+    "ch5": "03320ff4",
+    "ch6": "6a31dcf2",
+    "ch7": "418e55e6",
+    "ch8": "f5100dee",
+    "ch9": "ed6bb7db",
+    "ch10": "6cfbe279",
+    "ch11": "5688cb10"
+   }
+  },
+  "engineering/tunnels/how-tunnels-are-built-underwater/": {
+   "zh": {
+    "ch1": "d8ace1f6",
+    "ch2": "1224f87b",
+    "ch3": "61a33dcd",
+    "ch4": "1fbd6cf9",
+    "ch5": "60415666",
+    "ch6": "507404b7",
+    "ch7": "ce494853",
+    "ch8": "0d640a26",
+    "ch9": "feb35915",
+    "ch10": "aa0202c1",
+    "ch11": "c4579511"
+   },
+   "en": {
+    "ch1": "287d23f7",
+    "ch2": "3ad1e8f8",
+    "ch3": "6387a8bd",
+    "ch4": "349eba3b",
+    "ch5": "48504c6c",
+    "ch6": "dd62d5fb",
+    "ch7": "43804e21",
+    "ch8": "95fe92b9",
+    "ch9": "8fece423",
+    "ch10": "f6ec1fc6",
+    "ch11": "89149399"
+   }
+  },
+  "food/cooking/how-bread-rises/": {
+   "zh": {
+    "ch1": "f9f7f3f8",
+    "ch2": "d19658d2",
+    "ch3": "be801052",
+    "ch4": "fbff6ac9",
+    "ch5": "0a00d4e9",
+    "ch6": "39725d4d",
+    "ch7": "9daa6114",
+    "ch8": "aa637c56",
+    "ch9": "ed5ca973",
+    "ch10": "618b551e",
+    "ch11": "55e5b568"
+   },
+   "en": {
+    "ch1": "e72d2649",
+    "ch2": "f8d98ee5",
+    "ch3": "dd9c2ea2",
+    "ch4": "2205a7cd",
+    "ch5": "d5aa1e41",
+    "ch6": "ae2aa137",
+    "ch7": "53d71066",
+    "ch8": "69f5fb90",
+    "ch9": "f6b39548",
+    "ch10": "05d44037",
+    "ch11": "9f809387"
+   }
+  },
+  "food/cooking/how-cheese-is-made/": {
+   "zh": {
+    "ch1": "2ee1847e",
+    "ch2": "76feeea8",
+    "ch3": "884891bd",
+    "ch4": "e003baf7",
+    "ch5": "012ab06e",
+    "ch6": "2a8eefd5",
+    "ch7": "7ab16d88",
+    "ch8": "2ee7e112",
+    "ch9": "406d8cbb",
+    "ch10": "0c1b4dbc",
+    "ch11": "deb3b0c4"
+   },
+   "en": {
+    "ch1": "f5db9e7d",
+    "ch2": "cfa73ee1",
+    "ch3": "b44d92b3",
+    "ch4": "81057e37",
+    "ch5": "44ee7fdb",
+    "ch6": "48d59757",
+    "ch7": "80dcc737",
+    "ch8": "b346e346",
+    "ch9": "70214b8c",
+    "ch10": "bc992d0d",
+    "ch11": "aa8d1efe"
+   }
+  },
+  "food/cooking/why-browning-tastes-good/": {
+   "zh": {
+    "ch1": "b0021483",
+    "ch2": "ad698d30",
+    "ch3": "ba552059",
+    "ch4": "20376f8d",
+    "ch5": "7d6ebf5b",
+    "ch6": "d90d7b91",
+    "ch7": "903eca52",
+    "ch8": "840e5d5a",
+    "ch9": "ce273bed",
+    "ch10": "914f2455",
+    "ch11": "2d8203f3"
+   },
+   "en": {
+    "ch1": "75630d52",
+    "ch2": "ad604f27",
+    "ch3": "0d837abb",
+    "ch4": "54c84493",
+    "ch5": "6184744a",
+    "ch6": "3d5503f2",
+    "ch7": "42e2998a",
+    "ch8": "5272175b",
+    "ch9": "1b9d4f18",
+    "ch10": "7a16fad8",
+    "ch11": "78572472"
+   }
+  },
+  "food/cooking/why-chocolate-turns-white/": {
+   "zh": {
+    "ch1": "f80361ad",
+    "ch2": "5a39e264",
+    "ch3": "5e29a25e",
+    "ch4": "1392c5c9",
+    "ch5": "1270b985",
+    "ch6": "335b13e2",
+    "ch7": "5c29cea7",
+    "ch8": "80a480aa",
+    "ch9": "62a0ab67",
+    "ch10": "ece990f8",
+    "ch11": "5367ee5e"
+   },
+   "en": {
+    "ch1": "cbc64041",
+    "ch2": "0b25e3af",
+    "ch3": "b8258dd0",
+    "ch4": "af86c6bd",
+    "ch5": "8b122d76",
+    "ch6": "11028261",
+    "ch7": "1695befc",
+    "ch8": "4b71298b",
+    "ch9": "427b1124",
+    "ch10": "fb870100",
+    "ch11": "a35a645a"
+   }
+  },
+  "food/cooking/why-cooking-times-vary/": {
+   "zh": {
+    "ch1": "386a5ad4",
+    "ch2": "e60f0c3f",
+    "ch3": "a4ddc566",
+    "ch4": "7e17aca4",
+    "ch5": "dfee21b0",
+    "ch6": "f5b4a168",
+    "ch7": "47f3d113",
+    "ch8": "acbc8299",
+    "ch9": "b7ac8b48",
+    "ch10": "f42d972f",
+    "ch11": "bb618dfe"
+   },
+   "en": {
+    "ch1": "0115c1b2",
+    "ch2": "62172e02",
+    "ch3": "209bd46c",
+    "ch4": "7b4797b4",
+    "ch5": "6defa731",
+    "ch6": "164ae500",
+    "ch7": "b53c8896",
+    "ch8": "c487a558",
+    "ch9": "e1c99dde",
+    "ch10": "5f779e06",
+    "ch11": "0d6cf80e"
+   }
+  },
+  "food/cooking/why-oil-and-water-dont-mix/": {
+   "zh": {
+    "ch1": "9ebe0707",
+    "ch2": "c1cbf307",
+    "ch3": "f17ab89a",
+    "ch4": "b5263ea7",
+    "ch5": "fa1eb668",
+    "ch6": "8d548373",
+    "ch7": "e9add537",
+    "ch8": "02104802",
+    "ch9": "5ea3fe24",
+    "ch10": "88cdefc7",
+    "ch11": "999613af"
+   },
+   "en": {
+    "ch1": "3e5e27a6",
+    "ch2": "a0613bfd",
+    "ch3": "1a2b2ab3",
+    "ch4": "30d210d3",
+    "ch5": "610ebcfe",
+    "ch6": "0a97ffd4",
+    "ch7": "fa7efc62",
+    "ch8": "4f6f4547",
+    "ch9": "37d84721",
+    "ch10": "ac87a5cd",
+    "ch11": "1754b145"
+   }
+  },
+  "food/cooking/why-onions-make-you-cry/": {
+   "zh": {
+    "ch1": "cf660bfb",
+    "ch2": "5b1355a9",
+    "ch3": "c315b3ea",
+    "ch4": "d02ac848",
+    "ch5": "b1f9f43a",
+    "ch6": "75bbb82c",
+    "ch7": "73320172",
+    "ch8": "8c42f780",
+    "ch9": "37158288",
+    "ch10": "65d9ffba",
+    "ch11": "5b20ad66"
+   },
+   "en": {
+    "ch1": "e4f4bc36",
+    "ch2": "5711f31a",
+    "ch3": "fb141387",
+    "ch4": "26eacd4f",
+    "ch5": "f24d5d7f",
+    "ch6": "749a9fb0",
+    "ch7": "3a6f4e19",
+    "ch8": "18a7d2c4",
+    "ch9": "4de21540",
+    "ch10": "bb123bfc",
+    "ch11": "a6dd73e3"
+   }
+  },
+  "food/cooking/why-popcorn-pops/": {
+   "zh": {
+    "ch1": "7e1a2c07",
+    "ch2": "5a195dad",
+    "ch3": "b227d95d",
+    "ch4": "3d6c2cd2",
+    "ch5": "92c09b94",
+    "ch6": "ef16c38b",
+    "ch7": "8a8caf8f",
+    "ch8": "5c49fafa",
+    "ch9": "d52e75a1",
+    "ch10": "d4102aed",
+    "ch11": "171b6eec"
+   },
+   "en": {
+    "ch1": "7f1eef4c",
+    "ch2": "0204f852",
+    "ch3": "027f83dd",
+    "ch4": "ea64da01",
+    "ch5": "e5f2d363",
+    "ch6": "572fa3b5",
+    "ch7": "e77f81c2",
+    "ch8": "b9bdf412",
+    "ch9": "bb87fb16",
+    "ch10": "9af6652f",
+    "ch11": "2ccfa84b"
+   }
+  },
+  "food/drinks/how-coffee-and-tea-extract/": {
+   "zh": {
+    "ch1": "9a1884c9",
+    "ch2": "614e3472",
+    "ch3": "fff5fca9",
+    "ch4": "c4f731d0",
+    "ch5": "60d54cff",
+    "ch6": "53c187aa",
+    "ch7": "38060ded",
+    "ch8": "d5fd6127",
+    "ch9": "a82c0bed",
+    "ch10": "9bdce964",
+    "ch11": "9a178f4d"
+   },
+   "en": {
+    "ch1": "76900b44",
+    "ch2": "df0429ef",
+    "ch3": "34305ed9",
+    "ch4": "5ba229f4",
+    "ch5": "0649b64e",
+    "ch6": "73532de2",
+    "ch7": "adda9617",
+    "ch8": "30aa94cf",
+    "ch9": "6dbef92c",
+    "ch10": "4d60bd3c",
+    "ch11": "e0fdd40f"
+   }
+  },
+  "food/drinks/why-soda-fizzes/": {
+   "zh": {
+    "ch1": "dd1c2c5a",
+    "ch2": "bb71e7c7",
+    "ch3": "017d0dfa",
+    "ch4": "c2986829",
+    "ch5": "9bac9758",
+    "ch6": "d3bd39a6",
+    "ch7": "36b2a793",
+    "ch8": "35a73538",
+    "ch9": "cc941848",
+    "ch10": "d4102aed",
+    "ch11": "64dd54da"
+   },
+   "en": {
+    "ch1": "fa498a0f",
+    "ch2": "bdfc56dd",
+    "ch3": "4cf87205",
+    "ch4": "33e89cf3",
+    "ch5": "11dc5683",
+    "ch6": "f5724372",
+    "ch7": "fb57dcd8",
+    "ch8": "19b6ca3c",
+    "ch9": "8b0380a9",
+    "ch10": "88f3d93f",
+    "ch11": "b7df45bb"
+   }
+  },
+  "food/flavor/how-soy-sauce-gets-its-flavor/": {
+   "zh": {
+    "ch1": "885795bc",
+    "ch2": "0fddeb90",
+    "ch3": "43e177ea",
+    "ch4": "80f4fefa",
+    "ch5": "d3689be1",
+    "ch6": "8897e51e",
+    "ch7": "d28dbba1",
+    "ch8": "44ba2776",
+    "ch9": "1587c596",
+    "ch10": "5d1a3ac1"
+   },
+   "en": {
+    "ch1": "b6034035",
+    "ch2": "cc5623a9",
+    "ch3": "1b280663",
+    "ch4": "d54204a7",
+    "ch5": "ec93419d",
+    "ch6": "5dbca4a6",
+    "ch7": "99d951ad",
+    "ch8": "a84965b1",
+    "ch9": "887e31ed",
+    "ch10": "de249b73"
+   }
+  },
+  "food/flavor/why-fermented-tofu-tastes-good/": {
+   "zh": {
+    "ch1": "f6ad5071",
+    "ch2": "9fe20f34",
+    "ch3": "25cdc12e",
+    "ch4": "0d443706",
+    "ch5": "a28a07f6",
+    "ch6": "88d7be45",
+    "ch7": "3c968332",
+    "ch8": "9f4c0fcb",
+    "ch9": "2eeb9e50"
+   },
+   "en": {
+    "ch1": "5618efa5",
+    "ch2": "6e95a4c6",
+    "ch3": "845d1978",
+    "ch4": "503c3fb5",
+    "ch5": "5fa999a9",
+    "ch6": "4aa2b1de",
+    "ch7": "506954c2",
+    "ch8": "69038d94",
+    "ch9": "5239bf61"
+   }
+  },
+  "food/flavor/why-spicy-is-not-a-taste/": {
+   "zh": {
+    "ch1": "e67e8e72",
+    "ch2": "0a272848",
+    "ch3": "7199e9b1",
+    "ch4": "3c5b2c45",
+    "ch5": "88a76716",
+    "ch6": "e779c931",
+    "ch7": "751a768f",
+    "ch8": "ca8c82e1",
+    "ch9": "39e207fc",
+    "ch10": "8e452930",
+    "ch11": "e94dde28"
+   },
+   "en": {
+    "ch1": "a27f80f3",
+    "ch2": "5d16b4f3",
+    "ch3": "0bcbfbb2",
+    "ch4": "e81f2a81",
+    "ch5": "33553b7a",
+    "ch6": "5dff3e77",
+    "ch7": "63e747e5",
+    "ch8": "2d4691f1",
+    "ch9": "f73d8d4e",
+    "ch10": "0f389793",
+    "ch11": "1e71d2e0"
+   }
+  },
+  "food/keeping/why-food-goes-bad/": {
+   "zh": {
+    "ch1": "0378e841",
+    "ch2": "595a4b8d",
+    "ch3": "e6fc01fd",
+    "ch4": "2bf08214",
+    "ch5": "cb5dc831",
+    "ch6": "847edbd3",
+    "ch7": "0ca9aada",
+    "ch8": "56d9904e",
+    "ch9": "4ff26b97",
+    "ch10": "1cd5651f",
+    "ch11": "067c7026"
+   },
+   "en": {
+    "ch1": "2239c98a",
+    "ch2": "f357841c",
+    "ch3": "b0578769",
+    "ch4": "8b7c49c6",
+    "ch5": "0d7e0c10",
+    "ch6": "729d0eeb",
+    "ch7": "d3138dab",
+    "ch8": "728485d4",
+    "ch9": "fd4bf01a",
+    "ch10": "12b80d06",
+    "ch11": "cc4843dc"
+   }
+  },
+  "health/body/how-the-immune-system-decides/": {
+   "zh": {
+    "ch1": "c78fe247",
+    "ch2": "16ab1052",
+    "ch3": "64e6cb90",
+    "ch4": "4376cb57",
+    "ch5": "58aebc52",
+    "ch6": "517be940",
+    "ch7": "fe2932d4",
+    "ch8": "b8b34ea1",
+    "ch9": "a2b221e7",
+    "ch10": "e39c3be4",
+    "ch11": "6dce5513"
+   },
+   "en": {
+    "ch1": "e59bf621",
+    "ch2": "f466f2db",
+    "ch3": "bc6591fd",
+    "ch4": "2a1c8df9",
+    "ch5": "05dececb",
+    "ch6": "0af50284",
+    "ch7": "13d1d717",
+    "ch8": "0d0aca2a",
+    "ch9": "966543ee",
+    "ch10": "e97d23f5",
+    "ch11": "133e1498"
+   }
+  },
+  "health/body/what-blood-pressure-means/": {
+   "zh": {
+    "ch1": "9dde699e",
+    "ch2": "77f7798c",
+    "ch3": "92093b73",
+    "ch4": "760670f8",
+    "ch5": "39e2e2a2",
+    "ch6": "292066db",
+    "ch7": "e2af083e",
+    "ch8": "0e441d72",
+    "ch9": "6b41b728",
+    "ch10": "769c831d",
+    "ch11": "f77c1cb6"
+   },
+   "en": {
+    "ch1": "bced112d",
+    "ch2": "759e6dce",
+    "ch3": "06952a6a",
+    "ch4": "29598817",
+    "ch5": "5557b4bc",
+    "ch6": "04c67376",
+    "ch7": "b4a07ee4",
+    "ch8": "49f98351",
+    "ch9": "fc41cc17",
+    "ch10": "008aa7e4",
+    "ch11": "612116f7"
+   }
+  },
+  "health/body/what-exercise-changes/": {
+   "zh": {
+    "ch1": "4429d738",
+    "ch2": "06dac512",
+    "ch3": "0362c090",
+    "ch4": "b72da8b8",
+    "ch5": "4c3c9b69",
+    "ch6": "95e5f249",
+    "ch7": "a8ad7606",
+    "ch8": "929ddae8",
+    "ch9": "b7e298bd",
+    "ch10": "f67430ce",
+    "ch11": "c655848c"
+   },
+   "en": {
+    "ch1": "eb7cb29d",
+    "ch2": "da71fd04",
+    "ch3": "04c51275",
+    "ch4": "9eca78a4",
+    "ch5": "fe3249bd",
+    "ch6": "86fd054d",
+    "ch7": "d17c8cb3",
+    "ch8": "8cf6ba05",
+    "ch9": "ea1e7df5",
+    "ch10": "fd6a3059",
+    "ch11": "74b966ee"
+   }
+  },
+  "health/body/what-sleep-does/": {
+   "zh": {
+    "ch1": "dcd75730",
+    "ch2": "cb0aef06",
+    "ch3": "1506ad2e",
+    "ch4": "c817683c",
+    "ch5": "37c4c642",
+    "ch6": "71233cc0",
+    "ch7": "373e1111",
+    "ch8": "3202f1b2",
+    "ch9": "95108de2",
+    "ch10": "c82935b3",
+    "ch11": "ae58e194"
+   },
+   "en": {
+    "ch1": "9844b2d1",
+    "ch2": "0fed1b44",
+    "ch3": "003620eb",
+    "ch4": "e5591255",
+    "ch5": "4c1f7c00",
+    "ch6": "f3bd281b",
+    "ch7": "6bebd984",
+    "ch8": "390c727b",
+    "ch9": "d3a97aad",
+    "ch10": "29c141f3",
+    "ch11": "ea61cf4a"
+   }
+  },
+  "health/body/why-teeth-decay/": {
+   "zh": {
+    "ch1": "60cff8be",
+    "ch2": "01f93983",
+    "ch3": "060d8ec8",
+    "ch4": "b293d21d",
+    "ch5": "58614a07",
+    "ch6": "d7b26886",
+    "ch7": "f2e775db",
+    "ch8": "4feff81c",
+    "ch9": "eefa2f29",
+    "ch10": "58810654",
+    "ch11": "950c57b6"
+   },
+   "en": {
+    "ch1": "760f793a",
+    "ch2": "1fdc35c4",
+    "ch3": "2b4ca5c1",
+    "ch4": "ad489aa4",
+    "ch5": "fc106fc9",
+    "ch6": "26f453aa",
+    "ch7": "3fa32f1e",
+    "ch8": "3b88ee28",
+    "ch9": "3f60a568",
+    "ch10": "5e7da87d",
+    "ch11": "daa04082"
+   }
+  },
+  "health/body/why-we-age/": {
+   "zh": {
+    "ch1": "9fc95887",
+    "ch2": "750b1e29",
+    "ch3": "ebd3038a",
+    "ch4": "0612b9c7",
+    "ch5": "92eb5e4e",
+    "ch6": "5bd10937",
+    "ch7": "269567f0",
+    "ch8": "84d81225",
+    "ch9": "41ce3542",
+    "ch10": "b7686df0",
+    "ch11": "7baa203b"
+   },
+   "en": {
+    "ch1": "e8c53767",
+    "ch2": "81a36542",
+    "ch3": "ed3e0857",
+    "ch4": "2fec57bd",
+    "ch5": "c9ce86f9",
+    "ch6": "54003216",
+    "ch7": "0413c4c4",
+    "ch8": "c9dd04b4",
+    "ch9": "0e9670b7",
+    "ch10": "22acd7d2",
+    "ch11": "03deeb38"
+   }
+  },
+  "health/body/why-weight-is-hard-to-lose/": {
+   "zh": {
+    "ch1": "3052792c",
+    "ch2": "7a6417dc",
+    "ch3": "655fb9f2",
+    "ch4": "75250336",
+    "ch5": "aff5f52a",
+    "ch6": "524a416c",
+    "ch7": "e1ce5c20",
+    "ch8": "dfb5f23f",
+    "ch9": "4efd3166",
+    "ch10": "f67430ce",
+    "ch11": "2799973f"
+   },
+   "en": {
+    "ch1": "4301d308",
+    "ch2": "0d62feb0",
+    "ch3": "a2cf8aa2",
+    "ch4": "f95349e3",
+    "ch5": "8d5d5bde",
+    "ch6": "baf84260",
+    "ch7": "cfac9c48",
+    "ch8": "922cb539",
+    "ch9": "550d6d4d",
+    "ch10": "fd6a3059",
+    "ch11": "b23716c1"
+   }
+  },
+  "health/evidence/how-to-read-a-medical-study/": {
+   "zh": {
+    "ch1": "d5706000",
+    "ch2": "a69a415b",
+    "ch3": "ab0b5465",
+    "ch4": "a453b51c",
+    "ch5": "4e9a1020",
+    "ch6": "6776e754",
+    "ch7": "e76c32ce",
+    "ch8": "b68b4ea2",
+    "ch9": "264e76c3",
+    "ch10": "f67430ce",
+    "ch11": "1b81dc12"
+   },
+   "en": {
+    "ch1": "7f990b05",
+    "ch2": "5591f62b",
+    "ch3": "c08a4d1f",
+    "ch4": "d6a426f2",
+    "ch5": "271df99a",
+    "ch6": "5fbfc511",
+    "ch7": "9d1ee711",
+    "ch8": "472bd3da",
+    "ch9": "aac7f0f9",
+    "ch10": "fd6a3059",
+    "ch11": "a2a5ecac"
+   }
+  },
+  "health/medicine/how-drugs-work/": {
+   "zh": {
+    "ch1": "d69eb5a3",
+    "ch2": "02e9587c",
+    "ch3": "9696266a",
+    "ch4": "2ca64180",
+    "ch5": "2ea85ebf",
+    "ch6": "95f74c50",
+    "ch7": "39f5a245",
+    "ch8": "8f7820c7",
+    "ch9": "56185f23",
+    "ch10": "ce1e827f",
+    "ch11": "4e6afd4f"
+   },
+   "en": {
+    "ch1": "574af267",
+    "ch2": "26506fe4",
+    "ch3": "e3c71ee0",
+    "ch4": "a6d63c3a",
+    "ch5": "205edfe9",
+    "ch6": "07891c98",
+    "ch7": "1b892221",
+    "ch8": "074edd86",
+    "ch9": "a685e74d",
+    "ch10": "795b8b6b",
+    "ch11": "235e4eff"
+   }
+  },
+  "history/economy/how-money-changed-shape/": {
+   "zh": {
+    "ch1": "714e8847",
+    "ch2": "6c92d0d4",
+    "ch3": "474d1603",
+    "ch4": "130d755f",
+    "ch5": "07cb8ca7",
+    "ch6": "75adb848",
+    "ch7": "3004178b",
+    "ch8": "91e51cc7",
+    "ch9": "3265be68",
+    "ch10": "0f57ad11",
+    "ch11": "4f7926f6"
+   },
+   "en": {
+    "ch1": "7e915884",
+    "ch2": "98e36881",
+    "ch3": "89b0e395",
+    "ch4": "1a2ebe1b",
+    "ch5": "432eac32",
+    "ch6": "246c934e",
+    "ch7": "57cc3f5b",
+    "ch8": "07e0103f",
+    "ch9": "eef3c099",
+    "ch10": "09b8bc17",
+    "ch11": "f6689a25"
+   }
+  },
+  "history/economy/what-caused-the-great-depression/": {
+   "zh": {
+    "ch1": "1a8f5267",
+    "ch2": "f349c8f1",
+    "ch3": "c06f6774",
+    "ch4": "207055ca",
+    "ch5": "578a236b",
+    "ch6": "9bd68b8e",
+    "ch7": "da058d04",
+    "ch8": "a7bbd2e7",
+    "ch9": "519fbff7",
+    "ch10": "9b51570c",
+    "ch11": "6e3ff9b3",
+    "ch12": "2887134b"
+   },
+   "en": {
+    "ch1": "8f975d17",
+    "ch2": "fa73698b",
+    "ch3": "10b54521",
+    "ch4": "ee015c1a",
+    "ch5": "6b717396",
+    "ch6": "926afbe5",
+    "ch7": "385a2eef",
+    "ch8": "80ba8a0f",
+    "ch9": "a1d1e518",
+    "ch10": "e1f6e873",
+    "ch11": "a5a4f878",
+    "ch12": "3341ab96"
+   }
+  },
+  "history/economy/what-the-black-death-changed/": {
+   "zh": {
+    "ch1": "9452f495",
+    "ch2": "adb23ad9",
+    "ch3": "a5c400d0",
+    "ch4": "fdf1543b",
+    "ch5": "f8b83ade",
+    "ch6": "52308c48",
+    "ch7": "8ee5958a",
+    "ch8": "a9c5e8f2",
+    "ch9": "562a01bc",
+    "ch10": "177f1b63",
+    "ch11": "55bf67e7"
+   },
+   "en": {
+    "ch1": "a99b0eb9",
+    "ch2": "46849a4a",
+    "ch3": "6d52653c",
+    "ch4": "eaf01491",
+    "ch5": "c40b2535",
+    "ch6": "27c48337",
+    "ch7": "6ad6c801",
+    "ch8": "a1edb370",
+    "ch9": "1d8ec799",
+    "ch10": "227d8c66",
+    "ch11": "f78da46f"
+   }
+  },
+  "history/economy/what-the-columbian-exchange-changed/": {
+   "zh": {
+    "ch1": "4c20ef5c",
+    "ch2": "ff5e9578",
+    "ch3": "f359483a",
+    "ch4": "64dc2671",
+    "ch5": "e6306433",
+    "ch6": "9551e9ed",
+    "ch7": "2007bc5e",
+    "ch8": "704523ff",
+    "ch9": "fc41aa50",
+    "ch10": "7bae3691",
+    "ch11": "ccdce577"
+   },
+   "en": {
+    "ch1": "30db1e51",
+    "ch2": "fe503d44",
+    "ch3": "868ebb46",
+    "ch4": "14c62010",
+    "ch5": "e5d2e49d",
+    "ch6": "c9138bf3",
+    "ch7": "4c1693a6",
+    "ch8": "86133017",
+    "ch9": "423583aa",
+    "ch10": "55718b8f",
+    "ch11": "18ac992e"
+   }
+  },
+  "history/economy/why-farming-began/": {
+   "zh": {
+    "ch1": "68be900e",
+    "ch2": "491b3fa1",
+    "ch3": "09c3fe38",
+    "ch4": "54b318cb",
+    "ch5": "c748f030",
+    "ch6": "f8a04d3a",
+    "ch7": "a14fb363",
+    "ch8": "c4aded65",
+    "ch9": "943fb479",
+    "ch10": "02c14d9a",
+    "ch11": "70475c80"
+   },
+   "en": {
+    "ch1": "0edd8f20",
+    "ch2": "b8f00a4b",
+    "ch3": "a7080441",
+    "ch4": "bb175a7d",
+    "ch5": "72709dc4",
+    "ch6": "1f5eb609",
+    "ch7": "9967200c",
+    "ch8": "53a21753",
+    "ch9": "60eb3af2",
+    "ch10": "52b3dc2e",
+    "ch11": "97a83016"
+   }
+  },
+  "history/economy/why-the-industrial-revolution-started-in-britain/": {
+   "zh": {
+    "ch1": "eadab9f0",
+    "ch2": "5072e599",
+    "ch3": "70dcf62e",
+    "ch4": "869ab878",
+    "ch5": "3f322bbc",
+    "ch6": "04ef9098",
+    "ch7": "6adf3c4e",
+    "ch8": "5d27bcc7",
+    "ch9": "0007b086",
+    "ch10": "e189aee4",
+    "ch11": "bf6d0b88"
+   },
+   "en": {
+    "ch1": "a0fbf5be",
+    "ch2": "75a2aae4",
+    "ch3": "90b93fdf",
+    "ch4": "6f87bf01",
+    "ch5": "ad36be54",
+    "ch6": "3c4732fd",
+    "ch7": "68ce18a4",
+    "ch8": "9085e886",
+    "ch9": "9d91bf49",
+    "ch10": "39c69c27",
+    "ch11": "898ed8c3"
+   }
+  },
+  "history/evidence/how-carbon-dating-works/": {
+   "zh": {
+    "ch1": "fe4202a9",
+    "ch2": "2bb86966",
+    "ch3": "2c63fa75",
+    "ch4": "39245c79",
+    "ch5": "0a1fa698",
+    "ch6": "aa9bb090",
+    "ch7": "d2b6645b",
+    "ch8": "f2facb13",
+    "ch9": "3ca6cd13",
+    "ch10": "e76297e5",
+    "ch11": "f1edc337"
+   },
+   "en": {
+    "ch1": "d344bfe2",
+    "ch2": "9a74f973",
+    "ch3": "da34d128",
+    "ch4": "900b7db7",
+    "ch5": "977ad652",
+    "ch6": "097cb7ef",
+    "ch7": "d0856456",
+    "ch8": "83813c67",
+    "ch9": "e59b9c2a",
+    "ch10": "efa498f0",
+    "ch11": "2c2b1af5"
+   }
+  },
+  "history/states/how-the-keju-selected-officials/": {
+   "zh": {
+    "ch1": "33b6270e",
+    "ch2": "64017036",
+    "ch3": "da4cb089",
+    "ch4": "d8753c04",
+    "ch5": "c48485fc",
+    "ch6": "1479369e",
+    "ch7": "892c692e",
+    "ch8": "7457724b",
+    "ch9": "006d0979",
+    "ch10": "0a5a5c95",
+    "ch11": "c9f709db"
+   },
+   "en": {
+    "ch1": "43b2d953",
+    "ch2": "878b57ac",
+    "ch3": "386e51e9",
+    "ch4": "2c8fe09b",
+    "ch5": "a19ef0f6",
+    "ch6": "1c05669b",
+    "ch7": "31392192",
+    "ch8": "f7ed5c40",
+    "ch9": "f96f53b4",
+    "ch10": "15f625a3",
+    "ch11": "8b7f6d94"
+   }
+  },
+  "history/states/what-caused-the-french-revolution/": {
+   "zh": {
+    "ch1": "2f5ac163",
+    "ch2": "f7aff959",
+    "ch3": "e4df68de",
+    "ch4": "aa38e19f",
+    "ch5": "cebe1a0b",
+    "ch6": "cf08126f",
+    "ch7": "7834802b",
+    "ch8": "e21c5671",
+    "ch9": "2afd7cb2",
+    "ch10": "c9605280",
+    "ch11": "91dece80"
+   },
+   "en": {
+    "ch1": "a70d22fa",
+    "ch2": "f2d82ef6",
+    "ch3": "2401c39b",
+    "ch4": "f13a4fed",
+    "ch5": "a6d31c76",
+    "ch6": "0655b783",
+    "ch7": "aab0cad9",
+    "ch8": "8ea059fc",
+    "ch9": "6b8ef18c",
+    "ch10": "8c99f842",
+    "ch11": "2bffbec4"
+   }
+  },
+  "history/states/why-dynasties-cycle/": {
+   "zh": {
+    "ch1": "f74357b6",
+    "ch2": "b7f843f5",
+    "ch3": "4e84d983",
+    "ch4": "a0fd6c54",
+    "ch5": "b58ad0dd",
+    "ch6": "50b82c8e",
+    "ch7": "267e5e9a",
+    "ch8": "fa4341ea",
+    "ch9": "7c3177b1",
+    "ch10": "17d8bf33",
+    "ch11": "657e0551"
+   },
+   "en": {
+    "ch1": "f15605b4",
+    "ch2": "ff854294",
+    "ch3": "b3a9cec4",
+    "ch4": "d44d92ec",
+    "ch5": "a2a65cd0",
+    "ch6": "438fa16d",
+    "ch7": "29c8f0d0",
+    "ch8": "73423fdc",
+    "ch9": "b7c2b438",
+    "ch10": "35dac933",
+    "ch11": "8fb8bd71"
+   }
+  },
+  "history/technology/how-the-pyramids-were-built/": {
+   "zh": {
+    "ch1": "cab0e666",
+    "ch2": "2ad05750",
+    "ch3": "683b55ac",
+    "ch4": "cfd01018",
+    "ch5": "fdd45890",
+    "ch6": "19bb43e7",
+    "ch7": "c1deacb9",
+    "ch8": "1cde19c6",
+    "ch9": "ed93df11",
+    "ch10": "ab7f12ec",
+    "ch11": "3f432552"
+   },
+   "en": {
+    "ch1": "bc5c85cf",
+    "ch2": "3dea8229",
+    "ch3": "4c5c112f",
+    "ch4": "99de75ce",
+    "ch5": "3aecb28b",
+    "ch6": "17c8ec4d",
+    "ch7": "214dea66",
+    "ch8": "79d46cf9",
+    "ch9": "9af12887",
+    "ch10": "3e975d14",
+    "ch11": "19353ac6"
+   }
+  },
+  "history/technology/why-an-hour-has-sixty-minutes/": {
+   "zh": {
+    "ch1": "5b183ac3",
+    "ch2": "ebac2a62",
+    "ch3": "6c8ea45c",
+    "ch4": "d9fcfa31",
+    "ch5": "aab686a9",
+    "ch6": "19f2fad9",
+    "ch7": "d1257e44",
+    "ch8": "45a7f158",
+    "ch9": "538db631",
+    "ch10": "67870470",
+    "ch11": "57c88b77"
+   },
+   "en": {
+    "ch1": "37dab6a6",
+    "ch2": "a1a9c101",
+    "ch3": "ebc1f21f",
+    "ch4": "71c70ecf",
+    "ch5": "ab8bf153",
+    "ch6": "cd3dfdf1",
+    "ch7": "9fe9c4c6",
+    "ch8": "7b309b3d",
+    "ch9": "eb059752",
+    "ch10": "8e39488e",
+    "ch11": "31f927f8"
+   }
+  },
+  "history/technology/why-inventions-spread-slowly/": {
+   "zh": {
+    "ch1": "a9e47013",
+    "ch2": "5a519956",
+    "ch3": "4315a220",
+    "ch4": "61236954",
+    "ch5": "96eed03e",
+    "ch6": "3a3668c0",
+    "ch7": "a4d50c98",
+    "ch8": "f6aaa2aa",
+    "ch9": "16e1063b",
+    "ch10": "cb72ed67",
+    "ch11": "5a8eb4fa"
+   },
+   "en": {
+    "ch1": "719145ca",
+    "ch2": "44b99801",
+    "ch3": "0116e84c",
+    "ch4": "4443c4bb",
+    "ch5": "01215553",
+    "ch6": "0df5aa43",
+    "ch7": "ba3408c7",
+    "ch8": "e9cc4808",
+    "ch9": "6504f109",
+    "ch10": "a96fd077",
+    "ch11": "8a3092a6"
+   }
+  },
   "investment/basics/diversification/": {
    "zh": {
     "step0": "85e1eff6",
@@ -1271,6 +6493,90 @@
     "step3": "6a283340",
     "step4": "cd9293ad",
     "step5": "a83755d4"
+   }
+  },
+  "investment/basics/how-a-trade-gets-done/": {
+   "zh": {
+    "ch1": "29079cbd",
+    "ch2": "a8f9e8b5",
+    "ch3": "6a948b02",
+    "ch4": "e06d73ec",
+    "ch5": "140a060b",
+    "ch6": "2996350c",
+    "ch7": "61082566",
+    "ch8": "50e43283",
+    "ch9": "638f9732",
+    "ch10": "90ebe9c3",
+    "ch11": "85a05c07"
+   },
+   "en": {
+    "ch1": "23a81c97",
+    "ch2": "394f4268",
+    "ch3": "ccc58f33",
+    "ch4": "13e18559",
+    "ch5": "4bc3531f",
+    "ch6": "70bbbf1d",
+    "ch7": "71281a10",
+    "ch8": "440f73af",
+    "ch9": "549117d2",
+    "ch10": "3aaa0aa6",
+    "ch11": "0bf94f9a"
+   }
+  },
+  "investment/basics/how-to-read-financial-statements/": {
+   "zh": {
+    "ch1": "0c595710",
+    "ch2": "43380e9a",
+    "ch3": "f7c66bfc",
+    "ch4": "6d630b2c",
+    "ch5": "3d613e62",
+    "ch6": "64da2715",
+    "ch7": "3615ca0b",
+    "ch8": "f6daeeed",
+    "ch9": "e6afb059",
+    "ch10": "721c24c1",
+    "ch11": "c97b8c01"
+   },
+   "en": {
+    "ch1": "b3b590fa",
+    "ch2": "8156dee3",
+    "ch3": "f2026214",
+    "ch4": "2c067669",
+    "ch5": "9978a16e",
+    "ch6": "c7e67044",
+    "ch7": "57ca2603",
+    "ch8": "046d5072",
+    "ch9": "5d1a5d0a",
+    "ch10": "e93f4945",
+    "ch11": "4e602f8f"
+   }
+  },
+  "investment/basics/index-or-active/": {
+   "zh": {
+    "ch1": "f5fa85ed",
+    "ch2": "4138caf2",
+    "ch3": "850576bc",
+    "ch4": "148354b6",
+    "ch5": "fc9140b7",
+    "ch6": "5ddef298",
+    "ch7": "964eb2fa",
+    "ch8": "46229795",
+    "ch9": "c05aa41a",
+    "ch10": "463d2c4b",
+    "ch11": "0e19b941"
+   },
+   "en": {
+    "ch1": "e946ef29",
+    "ch2": "03e07ba6",
+    "ch3": "68012519",
+    "ch4": "926df746",
+    "ch5": "0b48087c",
+    "ch6": "3d0466e9",
+    "ch7": "8c91dba0",
+    "ch8": "1fb84d2d",
+    "ch9": "ad3f620c",
+    "ch10": "eee0cde7",
+    "ch11": "42fcd809"
    }
   },
   "investment/basics/risk-return/": {
@@ -1307,6 +6613,296 @@
     "step3": "bf2e83b4",
     "step4": "169e3e50",
     "step5": "89c2652f"
+   }
+  },
+  "investment/basics/what-a-stock-is-worth/": {
+   "zh": {
+    "ch1": "d5fdbd6b",
+    "ch2": "36841504",
+    "ch3": "836dbe7c",
+    "ch4": "b764d6c9",
+    "ch5": "45089ea6",
+    "ch6": "89b4d3d2",
+    "ch7": "19bfb8da",
+    "ch8": "02401a06",
+    "ch9": "e52c2a8f",
+    "ch10": "7b3d81a3",
+    "ch11": "4194a198",
+    "ch12": "0182dbe3"
+   },
+   "en": {
+    "ch1": "ee37e364",
+    "ch2": "ccf4d0b5",
+    "ch3": "dc610d14",
+    "ch4": "6b992a9e",
+    "ch5": "39a95338",
+    "ch6": "52a42d1d",
+    "ch7": "40be2283",
+    "ch8": "cec20c53",
+    "ch9": "1763e874",
+    "ch10": "baf88805",
+    "ch11": "65b4fe59",
+    "ch12": "7697af8e"
+   }
+  },
+  "investment/basics/why-markets-go-mad/": {
+   "zh": {
+    "ch1": "fde6aeef",
+    "ch2": "26b947a0",
+    "ch3": "36a4b171",
+    "ch4": "6ecf9d15",
+    "ch5": "699e565d",
+    "ch6": "979845ad",
+    "ch7": "df75e486",
+    "ch8": "17cb69e4",
+    "ch9": "cc933273",
+    "ch10": "67eacb66",
+    "ch11": "64d3455b",
+    "ch12": "58fe4822"
+   },
+   "en": {
+    "ch1": "c1d92039",
+    "ch2": "79bc0ad7",
+    "ch3": "41a1f5b0",
+    "ch4": "0d3e75e2",
+    "ch5": "97929321",
+    "ch6": "5bd4167f",
+    "ch7": "9716f697",
+    "ch8": "bab40005",
+    "ch9": "dd89599a",
+    "ch10": "683c1dee",
+    "ch11": "4d24de7f",
+    "ch12": "28b1b19f"
+   }
+  },
+  "investment/derivatives/a-fair-price-for-a-bet/": {
+   "zh": {
+    "ch1": "bfed7798",
+    "ch2": "81f9fed3",
+    "ch3": "5a1ec97e",
+    "ch4": "461257d8",
+    "ch5": "0a9a9ae5",
+    "ch6": "79951d70",
+    "ch7": "8d224592",
+    "ch8": "f000572b",
+    "ch9": "a49446a6",
+    "ch10": "0ebc6d00",
+    "ch11": "4194a198",
+    "ch12": "bf1c5bd4"
+   },
+   "en": {
+    "ch1": "f8d61207",
+    "ch2": "22f82377",
+    "ch3": "93cc0b06",
+    "ch4": "7cfa1c8d",
+    "ch5": "8a8e7c06",
+    "ch6": "aa6a9db8",
+    "ch7": "4bafa7e8",
+    "ch8": "2db1c6e1",
+    "ch9": "413cdf9a",
+    "ch10": "e75c01e9",
+    "ch11": "392e6072",
+    "ch12": "9ad15a6d"
+   }
+  },
+  "investment/derivatives/how-option-strategies-pay/": {
+   "zh": {
+    "ch1": "23283352",
+    "ch2": "7091a7d1",
+    "ch3": "99e32ca0",
+    "ch4": "208960f5",
+    "ch5": "e2e9a84e",
+    "ch6": "b279aca4",
+    "ch7": "be4f5e00",
+    "ch8": "6d24e2a1",
+    "ch9": "c1e5bc53",
+    "ch10": "64d3455b",
+    "ch11": "33fd67af"
+   },
+   "en": {
+    "ch1": "25c51a44",
+    "ch2": "f0125b69",
+    "ch3": "36ed85af",
+    "ch4": "556e17f0",
+    "ch5": "f5143815",
+    "ch6": "97056f2d",
+    "ch7": "a277b0b3",
+    "ch8": "2dc488a9",
+    "ch9": "8fe81c2e",
+    "ch10": "78282215",
+    "ch11": "ca27a587"
+   }
+  },
+  "investment/derivatives/what-the-greeks-measure/": {
+   "zh": {
+    "ch1": "3fbc372b",
+    "ch2": "1b97890b",
+    "ch3": "8b69a366",
+    "ch4": "15ea1bb4",
+    "ch5": "0cd19646",
+    "ch6": "6c28fab7",
+    "ch7": "d2327611",
+    "ch8": "f777a2ca",
+    "ch9": "18da0954",
+    "ch10": "64d3455b",
+    "ch11": "4abe8953"
+   },
+   "en": {
+    "ch1": "0b03d6a9",
+    "ch2": "1f9e3d00",
+    "ch3": "1c1d06e7",
+    "ch4": "080d49fc",
+    "ch5": "198254e9",
+    "ch6": "5e41108b",
+    "ch7": "d4fa5260",
+    "ch8": "b1935640",
+    "ch9": "0ae5d013",
+    "ch10": "4d24de7f",
+    "ch11": "40e9ac17"
+   }
+  },
+  "investment/derivatives/what-the-wheel-earns/": {
+   "zh": {
+    "ch1": "85e09a1e",
+    "ch2": "255b744b",
+    "ch3": "424633fc",
+    "ch4": "e1efd7ac",
+    "ch5": "b9ed734a",
+    "ch6": "bd7ca1fc",
+    "ch7": "a2fcd309",
+    "ch8": "529526fb",
+    "ch9": "84314254",
+    "ch10": "761ff37c",
+    "ch11": "64d3455b",
+    "ch12": "35d66bee"
+   },
+   "en": {
+    "ch1": "2972e127",
+    "ch2": "1f2024dc",
+    "ch3": "a46acc02",
+    "ch4": "bdcd2f74",
+    "ch5": "8aa20aa2",
+    "ch6": "0229df2e",
+    "ch7": "c8a969b1",
+    "ch8": "2fabc167",
+    "ch9": "1db0fe30",
+    "ch10": "4e0bf3ff",
+    "ch11": "4bbe4c3c",
+    "ch12": "0481c574"
+   }
+  },
+  "investment/derivatives/what-volatility-is/": {
+   "zh": {
+    "ch1": "d37a5eff",
+    "ch2": "c5a1dfd4",
+    "ch3": "8165e7c6",
+    "ch4": "845ea138",
+    "ch5": "20b75891",
+    "ch6": "cd92f97b",
+    "ch7": "eb0808c1",
+    "ch8": "a8af5ed3",
+    "ch9": "2d6a9a7f",
+    "ch10": "64d3455b",
+    "ch11": "f7e3c0c8"
+   },
+   "en": {
+    "ch1": "46fe7a11",
+    "ch2": "22dbdb88",
+    "ch3": "ee6a16dd",
+    "ch4": "1bd7e6ee",
+    "ch5": "1f951aaf",
+    "ch6": "2765c1ae",
+    "ch7": "bed18b52",
+    "ch8": "2b896e98",
+    "ch9": "c34a1ebe",
+    "ch10": "4d24de7f",
+    "ch11": "3047b4b5"
+   }
+  },
+  "investment/planning/how-long-will-the-money-last/": {
+   "zh": {
+    "ch1": "48a4ff52",
+    "ch2": "f9f47292",
+    "ch3": "1041ebf0",
+    "ch4": "c1591c87",
+    "ch5": "5e687dfe",
+    "ch6": "689e5183",
+    "ch7": "8a880b36",
+    "ch8": "52779721",
+    "ch9": "7c4c4113",
+    "ch10": "13c5a431",
+    "ch11": "64d3455b",
+    "ch12": "71edd6ec"
+   },
+   "en": {
+    "ch1": "397efb04",
+    "ch2": "c4d3ef67",
+    "ch3": "ab169745",
+    "ch4": "a949ded1",
+    "ch5": "3142a810",
+    "ch6": "08887546",
+    "ch7": "de24e207",
+    "ch8": "90ad631e",
+    "ch9": "37e7a56a",
+    "ch10": "fbde4527",
+    "ch11": "4d24de7f",
+    "ch12": "b26d62b1"
+   }
+  },
+  "investment/portfolio/how-leverage-cuts-both-ways/": {
+   "zh": {
+    "ch1": "48b3ce8c",
+    "ch2": "82e3a04f",
+    "ch3": "e5b7f366",
+    "ch4": "9741eb01",
+    "ch5": "d6157660",
+    "ch6": "b6241e43",
+    "ch7": "4bd2a01e",
+    "ch8": "0f9f1cfc",
+    "ch9": "94baf30f",
+    "ch10": "6e72f6cf",
+    "ch11": "6b4bace9"
+   },
+   "en": {
+    "ch1": "92c52162",
+    "ch2": "75d88c88",
+    "ch3": "11071976",
+    "ch4": "b00b37dd",
+    "ch5": "bd2848e9",
+    "ch6": "0c27b6af",
+    "ch7": "db39397a",
+    "ch8": "7d38a592",
+    "ch9": "2e73d341",
+    "ch10": "6cddfbf8",
+    "ch11": "4a5a218a"
+   }
+  },
+  "investment/portfolio/how-much-risk-is-worth-taking/": {
+   "zh": {
+    "ch1": "68e8e92d",
+    "ch2": "a43e14f7",
+    "ch3": "fb8bc7d8",
+    "ch4": "d0d77d8b",
+    "ch5": "562fe466",
+    "ch6": "7e31e66a",
+    "ch7": "c38fbcea",
+    "ch8": "a3affe4c",
+    "ch9": "4858612e",
+    "ch10": "4194a198",
+    "ch11": "034c3d01"
+   },
+   "en": {
+    "ch1": "81268e0b",
+    "ch2": "edd201f4",
+    "ch3": "8343abb4",
+    "ch4": "7ad99616",
+    "ch5": "c38f22b2",
+    "ch6": "ed4d4223",
+    "ch7": "dba22fef",
+    "ch8": "57f16f07",
+    "ch9": "924c9c2e",
+    "ch10": "47e38dc6",
+    "ch11": "aeb877b3"
    }
   },
   "investment/rates/compound-interest/": {
@@ -1367,6 +6963,178 @@
     "step5": "4cc06b45"
    }
   },
+  "investment/rates/what-the-yield-curve-says/": {
+   "zh": {
+    "ch1": "841e0045",
+    "ch2": "aa93c85d",
+    "ch3": "6ca7bf3d",
+    "ch4": "b88274e9",
+    "ch5": "50d759f4",
+    "ch6": "8593efc4",
+    "ch7": "adfbc120",
+    "ch8": "2e1371d6",
+    "ch9": "e5ca2185",
+    "ch10": "03ca7274",
+    "ch11": "18ab5078",
+    "ch12": "1d24b84e",
+    "ch13": "c0c0c258"
+   },
+   "en": {
+    "ch1": "4d8e3c90",
+    "ch2": "24e7578c",
+    "ch3": "5bed1c5c",
+    "ch4": "7dc1064b",
+    "ch5": "b0ccb308",
+    "ch6": "041ef36f",
+    "ch7": "e598dbdc",
+    "ch8": "fe72d707",
+    "ch9": "bb20d2f9",
+    "ch10": "0019728f",
+    "ch11": "b3a70efa",
+    "ch12": "de2fb07d",
+    "ch13": "67681ef6"
+   }
+  },
+  "language/change/how-a-home-language-gets-lost/": {
+   "zh": {
+    "ch1": "af2622d6",
+    "ch2": "40e1feec",
+    "ch3": "d839e080",
+    "ch4": "ac9c8409",
+    "ch5": "07015c10",
+    "ch6": "958e32c9",
+    "ch7": "5058528e",
+    "ch8": "12a1db27",
+    "ch9": "3c4adc8e",
+    "ch10": "9744f1ed",
+    "ch11": "7acab667"
+   },
+   "en": {
+    "ch1": "426df5ac",
+    "ch2": "adc73cab",
+    "ch3": "e462ab97",
+    "ch4": "aaa23ebc",
+    "ch5": "ca8d5c06",
+    "ch6": "4eace180",
+    "ch7": "749b15de",
+    "ch8": "725e487b",
+    "ch9": "aef3ea0e",
+    "ch10": "7abecfa1",
+    "ch11": "8c20b28f"
+   }
+  },
+  "language/change/how-languages-change/": {
+   "zh": {
+    "ch1": "c2f17107",
+    "ch2": "34fd9c61",
+    "ch3": "7cf87d02",
+    "ch4": "bb323b04",
+    "ch5": "f187898e",
+    "ch6": "025b1ff4",
+    "ch7": "867d9239",
+    "ch8": "5376f452",
+    "ch9": "a597cf10",
+    "ch10": "48468e1a",
+    "ch11": "85d2c523"
+   },
+   "en": {
+    "ch1": "6870f43e",
+    "ch2": "a33c1f26",
+    "ch3": "9b81dc39",
+    "ch4": "4e728208",
+    "ch5": "5f20572d",
+    "ch6": "628df1dd",
+    "ch7": "6046d553",
+    "ch8": "849949e7",
+    "ch9": "959e773f",
+    "ch10": "59c85071",
+    "ch11": "bc19bf72"
+   }
+  },
+  "language/change/how-many-languages-are-there/": {
+   "zh": {
+    "ch1": "9ec11f39",
+    "ch2": "541e8163",
+    "ch3": "e1eecd64",
+    "ch4": "bba63129",
+    "ch5": "84d9ecab",
+    "ch6": "9671c59d",
+    "ch7": "fe1701e9",
+    "ch8": "53d4c73f",
+    "ch9": "48e901e6",
+    "ch10": "cac78622",
+    "ch11": "1df7209f"
+   },
+   "en": {
+    "ch1": "2edb2018",
+    "ch2": "42fec15f",
+    "ch3": "849949e7",
+    "ch4": "78a644a6",
+    "ch5": "679bc07b",
+    "ch6": "7c37c25f",
+    "ch7": "e2fc107b",
+    "ch8": "2a070e6a",
+    "ch9": "af4dc75c",
+    "ch10": "d9ca7c1c",
+    "ch11": "ba02b481"
+   }
+  },
+  "language/learning/why-learning-a-language-is-hard/": {
+   "zh": {
+    "ch1": "821a11be",
+    "ch2": "4b809d5b",
+    "ch3": "aa4ca526",
+    "ch4": "f59e64ca",
+    "ch5": "643503ee",
+    "ch6": "d17db59f",
+    "ch7": "5ec05bf7",
+    "ch8": "b7ba01af",
+    "ch9": "c3db09b4",
+    "ch10": "a0cbd9b5",
+    "ch11": "d5cf49db"
+   },
+   "en": {
+    "ch1": "7ee00114",
+    "ch2": "dc922bf4",
+    "ch3": "1d014e17",
+    "ch4": "1ff08448",
+    "ch5": "21b9aabc",
+    "ch6": "92884a61",
+    "ch7": "42cf5ec8",
+    "ch8": "b29b3805",
+    "ch9": "992ac6c6",
+    "ch10": "d57a717d",
+    "ch11": "6b7ee21a"
+   }
+  },
+  "language/origins/do-animals-have-language/": {
+   "zh": {
+    "ch1": "56c8d78c",
+    "ch2": "2b84033f",
+    "ch3": "11ee9139",
+    "ch4": "4a276d92",
+    "ch5": "2901ffad",
+    "ch6": "2d1dcc60",
+    "ch7": "add29d78",
+    "ch8": "76869a6d",
+    "ch9": "4a9bea48",
+    "ch10": "4918b1f3",
+    "ch11": "9541aee7"
+   },
+   "en": {
+    "ch1": "cc341ebc",
+    "ch2": "65fe4f47",
+    "ch3": "187109ed",
+    "ch4": "f866ad88",
+    "ch5": "92474682",
+    "ch6": "854e5fad",
+    "ch7": "ad09c63c",
+    "ch8": "8170394c",
+    "ch9": "ee9542df",
+    "ch10": "1edf4526",
+    "ch11": "bf51189d"
+   }
+  },
   "language/phonology/phonemes/": {
    "zh": {
     "step0": "a1327058",
@@ -1399,6 +7167,196 @@
     "step3": "596d30bb",
     "step4": "3a1f862c",
     "step5": "660bbbc9"
+   }
+  },
+  "language/poetry/how-poems-keep-time/": {
+   "zh": {
+    "ch1": "641243c0",
+    "ch2": "2902762e",
+    "ch3": "d5e6aeab",
+    "ch4": "41a78608",
+    "ch5": "0c282593",
+    "ch6": "1d29f19c",
+    "ch7": "b6b611f2",
+    "ch8": "462e1d59",
+    "ch9": "2998a613",
+    "ch10": "84645e11",
+    "ch11": "1f115446"
+   },
+   "en": {
+    "ch1": "af585e10",
+    "ch2": "b3e679fb",
+    "ch3": "74032ae4",
+    "ch4": "92b7c3f1",
+    "ch5": "d61673ba",
+    "ch6": "bc0b894f",
+    "ch7": "dc3ebff1",
+    "ch8": "d45573b9",
+    "ch9": "274fbeee",
+    "ch10": "ea343f8c",
+    "ch11": "81ecff9c"
+   }
+  },
+  "language/statistics/how-machine-translation-works/": {
+   "zh": {
+    "ch1": "6c80a71e",
+    "ch2": "e12883ed",
+    "ch3": "27e05cc9",
+    "ch4": "04d1bf42",
+    "ch5": "148febc1",
+    "ch6": "7c3a818e",
+    "ch7": "088fcc47",
+    "ch8": "7394e746",
+    "ch9": "d9bf94de",
+    "ch10": "8dea9146",
+    "ch11": "3299bc88"
+   },
+   "en": {
+    "ch1": "68dadf65",
+    "ch2": "0e1c22c4",
+    "ch3": "e5d55e4e",
+    "ch4": "99ca1d3b",
+    "ch5": "f30e2835",
+    "ch6": "113eb9c9",
+    "ch7": "d341425f",
+    "ch8": "05185eb4",
+    "ch9": "314b7528",
+    "ch10": "1536b454",
+    "ch11": "6b95c84a"
+   }
+  },
+  "language/statistics/why-a-few-words-do-most-of-the-work/": {
+   "zh": {
+    "ch1": "d0d59288",
+    "ch2": "2363dedd",
+    "ch3": "cfb9ab4d",
+    "ch4": "9ddafd2c",
+    "ch5": "8d93b80c",
+    "ch6": "94f58b87",
+    "ch7": "f22fb513",
+    "ch8": "5a591609"
+   },
+   "en": {
+    "ch1": "92b15bef",
+    "ch2": "f0cd945c",
+    "ch3": "a94b226a",
+    "ch4": "331df32c",
+    "ch5": "e2fd03d5",
+    "ch6": "d07110a5",
+    "ch7": "cfd8948e",
+    "ch8": "b997ff02"
+   }
+  },
+  "language/writing/how-braille-works/": {
+   "zh": {
+    "ch1": "ed25fee1",
+    "ch2": "17cdaa9f",
+    "ch3": "5f96183a",
+    "ch4": "95873c7b",
+    "ch5": "f06a466e",
+    "ch6": "5cf0e4f8",
+    "ch7": "1e2a4941",
+    "ch8": "2f5f9107",
+    "ch9": "3c2da81a",
+    "ch10": "deb58e4c",
+    "ch11": "5e1f8b56"
+   },
+   "en": {
+    "ch1": "568f54af",
+    "ch2": "08571e1b",
+    "ch3": "d611e95b",
+    "ch4": "823d55af",
+    "ch5": "6ed44e6d",
+    "ch6": "bb1d825b",
+    "ch7": "4ff74eb8",
+    "ch8": "bd22a6e8",
+    "ch9": "97c75d66",
+    "ch10": "5584e7c7",
+    "ch11": "c6f78498"
+   }
+  },
+  "language/writing/how-chinese-characters-work/": {
+   "zh": {
+    "ch1": "3d3fd1ca",
+    "ch2": "ec9bd271",
+    "ch3": "69874e3b",
+    "ch4": "d6130683",
+    "ch5": "c32c421e",
+    "ch6": "8a56c67c",
+    "ch7": "0a457ae2",
+    "ch8": "365bbc2d",
+    "ch9": "78ba18dd",
+    "ch10": "625862bf",
+    "ch11": "4b8e504f"
+   },
+   "en": {
+    "ch1": "32cfb860",
+    "ch2": "e3cfae66",
+    "ch3": "3c652ff5",
+    "ch4": "a170fe71",
+    "ch5": "71c31ede",
+    "ch6": "b48eb6c2",
+    "ch7": "70e1e3ef",
+    "ch8": "9d0cf190",
+    "ch9": "07967400",
+    "ch10": "7584767c",
+    "ch11": "28ce00fe"
+   }
+  },
+  "language/writing/how-lost-scripts-are-read/": {
+   "zh": {
+    "ch1": "22f094ab",
+    "ch2": "f7e58e3c",
+    "ch3": "b3f2674f",
+    "ch4": "cb779b51",
+    "ch5": "6ec31a2c",
+    "ch6": "86fd99c5",
+    "ch7": "dd8fb267",
+    "ch8": "e8694039",
+    "ch9": "c004ba4a",
+    "ch10": "23d18ee0",
+    "ch11": "7acaab63"
+   },
+   "en": {
+    "ch1": "d0f994f7",
+    "ch2": "3cc1f868",
+    "ch3": "71de9dc4",
+    "ch4": "d1d23799",
+    "ch5": "d232120d",
+    "ch6": "e14b48b1",
+    "ch7": "cd422744",
+    "ch8": "2c671627",
+    "ch9": "dff9ec11",
+    "ch10": "b7fbb783",
+    "ch11": "ab96cb97"
+   }
+  },
+  "language/writing/why-english-spelling-is-strange/": {
+   "zh": {
+    "ch1": "b91c1ae9",
+    "ch2": "2ac08c7d",
+    "ch3": "15bb96cf",
+    "ch4": "d2f41da8",
+    "ch5": "62988603",
+    "ch6": "56205bcc",
+    "ch7": "1eefd178",
+    "ch8": "c87bce6d",
+    "ch9": "84283cba",
+    "ch10": "17bce2cb",
+    "ch11": "20fad145"
+   },
+   "en": {
+    "ch1": "f10f7948",
+    "ch2": "46eb8f06",
+    "ch3": "5ab24bec",
+    "ch4": "a2b70f33",
+    "ch5": "e531c0da",
+    "ch6": "32db7da6",
+    "ch7": "b0cb50e4",
+    "ch8": "6ff2df8d",
+    "ch9": "831b97a5",
+    "ch10": "43b47a4b",
+    "ch11": "d95e6807"
    }
   },
   "math/algebra/coordinate-plane/": {
@@ -1599,6 +7557,16 @@
     "step5": "b380da62"
    }
   },
+  "math/applied/mechanism-design/": {
+   "zh": {
+    "s1": "107ce72c",
+    "s0": "f41695a8"
+   },
+   "en": {
+    "s1": "77ad33bd",
+    "s0": "e43186ec"
+   }
+  },
   "math/applied/music-theory/": {
    "zh": {
     "step0": "23099373",
@@ -1735,6 +7703,34 @@
     "step5": "dd718d97"
    }
   },
+  "math/arithmetic/is-the-golden-ratio-real/": {
+   "zh": {
+    "ch1": "ad9f95f8",
+    "ch2": "a9bcc865",
+    "ch3": "5c936764",
+    "ch4": "ce1252e1",
+    "ch5": "15274972",
+    "ch6": "2b5901ce",
+    "ch7": "52bc6e78",
+    "ch8": "c812358d",
+    "ch9": "dc217854",
+    "ch10": "210f05ab",
+    "ch11": "3d92ac9c"
+   },
+   "en": {
+    "ch1": "1eaa0481",
+    "ch2": "2cffa747",
+    "ch3": "0595b9e5",
+    "ch4": "23d98193",
+    "ch5": "9ddeb0cd",
+    "ch6": "6a816d4e",
+    "ch7": "cbd736b1",
+    "ch8": "cfe544e1",
+    "ch9": "c584063d",
+    "ch10": "3bec89b9",
+    "ch11": "52e04be8"
+   }
+  },
   "math/arithmetic/negative-numbers/": {
    "zh": {
     "step0": "dbb2011e",
@@ -1801,6 +7797,34 @@
     "step3": "c622ff34",
     "step4": "a1723d93",
     "step5": "3d84bf64"
+   }
+  },
+  "math/arithmetic/why-you-cannot-divide-by-zero/": {
+   "zh": {
+    "ch1": "3d638624",
+    "ch2": "41578792",
+    "ch3": "d7651765",
+    "ch4": "46803489",
+    "ch5": "107f6a69",
+    "ch6": "8d3049ea",
+    "ch7": "2069cf9c",
+    "ch8": "052af6fd",
+    "ch9": "67d33e26",
+    "ch10": "d01b752f",
+    "ch11": "cdefb499"
+   },
+   "en": {
+    "ch1": "07c9ace6",
+    "ch2": "017b34c8",
+    "ch3": "42f638db",
+    "ch4": "1b454a81",
+    "ch5": "366a66e0",
+    "ch6": "147624b3",
+    "ch7": "ba756e71",
+    "ch8": "f8ed912c",
+    "ch9": "b25e7ecc",
+    "ch10": "d0ac7f3d",
+    "ch11": "3ac609ab"
    }
   },
   "math/calculus/limits-epsilon/": {
@@ -1901,6 +7925,56 @@
     "step5": "f3787bcb",
     "step8": "a8111d61",
     "step9": "f210d220"
+   }
+  },
+  "math/calculus/the-best-under-constraints/": {
+   "zh": {
+    "ch1": "5c57cf80",
+    "ch2": "3b3972b1",
+    "ch3": "8678b0ae",
+    "ch4": "2c47141a",
+    "ch5": "c5b9fbb6",
+    "ch6": "a6ad012d",
+    "ch7": "3eea05c9",
+    "ch8": "5dcd5f1b"
+   },
+   "en": {
+    "ch1": "0e3efad8",
+    "ch2": "63be8148",
+    "ch3": "fc348a53",
+    "ch4": "afc91095",
+    "ch5": "b648b972",
+    "ch6": "6bc0973b",
+    "ch7": "76be9701",
+    "ch8": "c31b666d"
+   }
+  },
+  "math/calculus/what-is-eulers-number/": {
+   "zh": {
+    "ch1": "34d7ec62",
+    "ch2": "09488549",
+    "ch3": "4f087d20",
+    "ch4": "1663e7a4",
+    "ch5": "8f54893b",
+    "ch6": "a9f56b54",
+    "ch7": "24d71daf",
+    "ch8": "ccde6557",
+    "ch9": "46ff5d74",
+    "ch10": "f3240c36",
+    "ch11": "1d089ef3"
+   },
+   "en": {
+    "ch1": "4cbe09a8",
+    "ch2": "21dc4488",
+    "ch3": "e2902b11",
+    "ch4": "ddc1e5e4",
+    "ch5": "225feb0b",
+    "ch6": "fbc5dbb0",
+    "ch7": "f24ea3ef",
+    "ch8": "a21262c7",
+    "ch9": "9addaf66",
+    "ch10": "14355269",
+    "ch11": "64a3afbb"
    }
   },
   "math/data/averaging-leveling/": {
@@ -2171,6 +8245,26 @@
     "step5": "91884024"
    }
   },
+  "math/linear-algebra/how-much-is-in-a-table/": {
+   "zh": {
+    "ch1": "f4aab7ba",
+    "ch2": "a14d9362",
+    "ch3": "d4cdc345",
+    "ch4": "b75a2a4f",
+    "ch5": "486a5efe",
+    "ch6": "662368f5",
+    "ch7": "9e59fded"
+   },
+   "en": {
+    "ch1": "488579e7",
+    "ch2": "5b7b5f60",
+    "ch3": "15144307",
+    "ch4": "1cc39d5c",
+    "ch5": "4841b635",
+    "ch6": "3aa6809d",
+    "ch7": "a817846f"
+   }
+  },
   "math/linear-algebra/linear-transform/": {
    "zh": {
     "step0": "8578d2e0",
@@ -2207,6 +8301,290 @@
     "step3": "64ca5633",
     "step4": "96f8ad72",
     "step5": "2a359713"
+   }
+  },
+  "philosophy/ethics/is-pascals-wager-a-good-bet/": {
+   "zh": {
+    "ch1": "9eeaca33",
+    "ch2": "a303aeab",
+    "ch3": "c45eb778",
+    "ch4": "6221b8ed",
+    "ch5": "665aeb30",
+    "ch6": "8aff5948",
+    "ch7": "666a4c4e",
+    "ch8": "b9505f66",
+    "ch9": "8d54b8e7",
+    "ch10": "1547f02f",
+    "ch11": "3a65ee3c"
+   },
+   "en": {
+    "ch1": "3af1b497",
+    "ch2": "ef924740",
+    "ch3": "cc29d55f",
+    "ch4": "1a61ef6e",
+    "ch5": "54342516",
+    "ch6": "15cd9688",
+    "ch7": "85f47173",
+    "ch8": "1bf3c1a4",
+    "ch9": "14464d92",
+    "ch10": "e455ac27",
+    "ch11": "78a57e26"
+   }
+  },
+  "philosophy/ethics/what-is-the-trolley-problem/": {
+   "zh": {
+    "ch1": "26ec941f",
+    "ch2": "fa320a39",
+    "ch3": "3f843f61",
+    "ch4": "21b36cbc",
+    "ch5": "17ef6190",
+    "ch6": "889bf173",
+    "ch7": "51c10a31",
+    "ch8": "d09ac988",
+    "ch9": "0893e38f",
+    "ch10": "554ef375",
+    "ch11": "d3588db4"
+   },
+   "en": {
+    "ch1": "9bdecdc7",
+    "ch2": "fbe204d2",
+    "ch3": "38af737d",
+    "ch4": "a5310ed0",
+    "ch5": "558806ec",
+    "ch6": "1199558e",
+    "ch7": "b0249c8a",
+    "ch8": "055f3cfd",
+    "ch9": "755be4cb",
+    "ch10": "26d54191",
+    "ch11": "4e86096a"
+   }
+  },
+  "philosophy/mind/what-consciousness-is/": {
+   "zh": {
+    "ch1": "5753b5cc",
+    "ch2": "42189978",
+    "ch3": "6cc4df1b",
+    "ch4": "f68a7db4",
+    "ch5": "ad36f778",
+    "ch6": "a1b355fe",
+    "ch7": "de0c43b0",
+    "ch8": "88cd4fa8",
+    "ch9": "15af9649",
+    "ch10": "74c6902a",
+    "ch11": "a541b9dd",
+    "ch12": "f7e3d3a4"
+   },
+   "en": {
+    "ch1": "623d4476",
+    "ch2": "ca9714d9",
+    "ch3": "6414e9e2",
+    "ch4": "5dcc932a",
+    "ch5": "d41211ef",
+    "ch6": "cdd95d1a",
+    "ch7": "e34eb7e5",
+    "ch8": "b6b59977",
+    "ch9": "0c856c49",
+    "ch10": "a9dc3783",
+    "ch11": "94bebe35",
+    "ch12": "28a76d5d"
+   }
+  },
+  "philosophy/mind/what-the-turing-test-shows/": {
+   "zh": {
+    "ch1": "f0f5c58c",
+    "ch2": "8cdc7cc6",
+    "ch3": "cbd02a88",
+    "ch4": "8d9bd847",
+    "ch5": "24677692",
+    "ch6": "7565a63c",
+    "ch7": "aafe66e7",
+    "ch8": "e8cefdad",
+    "ch9": "33b8e8a6",
+    "ch10": "5531ac45",
+    "ch11": "cfe2ea18"
+   },
+   "en": {
+    "ch1": "3c5489b4",
+    "ch2": "5dd5a5f8",
+    "ch3": "7be5b1d8",
+    "ch4": "49a7b11a",
+    "ch5": "8f985180",
+    "ch6": "9999c53d",
+    "ch7": "8169470a",
+    "ch8": "f120026a",
+    "ch9": "5a0eea5f",
+    "ch10": "d8f48025",
+    "ch11": "da1064ea"
+   }
+  },
+  "philosophy/reasoning/are-we-living-in-a-simulation/": {
+   "zh": {
+    "ch1": "e9d3cd6f",
+    "ch2": "8aa6f92d",
+    "ch3": "0fe32140",
+    "ch4": "e3cad26f",
+    "ch5": "910b550f",
+    "ch6": "0a97e4a1",
+    "ch7": "5b521e6a",
+    "ch8": "68ea6137",
+    "ch9": "c44faac0",
+    "ch10": "e5637921",
+    "ch11": "51e2f2ea"
+   },
+   "en": {
+    "ch1": "dcc85733",
+    "ch2": "3ecba620",
+    "ch3": "08991b20",
+    "ch4": "e0fb811a",
+    "ch5": "9d878839",
+    "ch6": "88951ed8",
+    "ch7": "f2987488",
+    "ch8": "8fabc5e4",
+    "ch9": "ee3d1d9a",
+    "ch10": "c9d966f9",
+    "ch11": "fd80f5a2"
+   }
+  },
+  "philosophy/reasoning/how-arguments-work/": {
+   "zh": {
+    "ch1": "75388f11",
+    "ch2": "31487e95",
+    "ch3": "d7ff5d08",
+    "ch4": "c689682d",
+    "ch5": "ec591a66",
+    "ch6": "0c0396c8",
+    "ch7": "ebccf04f",
+    "ch8": "3fb4853c",
+    "ch9": "d51bd136",
+    "ch10": "b9e40e46",
+    "ch11": "0fb2adb0"
+   },
+   "en": {
+    "ch1": "78b34980",
+    "ch2": "51d0c3cc",
+    "ch3": "d551e9e0",
+    "ch4": "6768215e",
+    "ch5": "1e62ed64",
+    "ch6": "8409fe49",
+    "ch7": "ae84819a",
+    "ch8": "bb769232",
+    "ch9": "7ba85478",
+    "ch10": "11787ffe",
+    "ch11": "6068865d"
+   }
+  },
+  "philosophy/reasoning/how-science-decides/": {
+   "zh": {
+    "ch1": "08ab5d98",
+    "ch2": "61660d3d",
+    "ch3": "c5feeb22",
+    "ch4": "23f0aa6f",
+    "ch5": "1edf91c8",
+    "ch6": "90c46e5a",
+    "ch7": "2b3e2316",
+    "ch8": "155cfd7b",
+    "ch9": "dbc1be69",
+    "ch10": "2fa1bfa1",
+    "ch11": "7ed7cdbc"
+   },
+   "en": {
+    "ch1": "bf5bbfe5",
+    "ch2": "9110d5e6",
+    "ch3": "f64265d5",
+    "ch4": "ff6f7394",
+    "ch5": "a2d98489",
+    "ch6": "61311b62",
+    "ch7": "5f73676e",
+    "ch8": "c3aa4410",
+    "ch9": "75165b84",
+    "ch10": "8fbfba98",
+    "ch11": "55dbe8e0"
+   }
+  },
+  "philosophy/reasoning/is-math-invented-or-discovered/": {
+   "zh": {
+    "ch1": "096926c7",
+    "ch2": "96737484",
+    "ch3": "812acf01",
+    "ch4": "794c2df4",
+    "ch5": "287f512d",
+    "ch6": "88634377",
+    "ch7": "b208b62b",
+    "ch8": "7d8fbdf5",
+    "ch9": "5a4172c8",
+    "ch10": "ed21a806",
+    "ch11": "91d00a73",
+    "ch12": "3a95696d"
+   },
+   "en": {
+    "ch1": "fff3d296",
+    "ch2": "fffe6dbe",
+    "ch3": "46c65baf",
+    "ch4": "f045d731",
+    "ch5": "61b875d2",
+    "ch6": "a10df764",
+    "ch7": "48c2ea8e",
+    "ch8": "645955b0",
+    "ch9": "6bb5bc6e",
+    "ch10": "b9d66bc6",
+    "ch11": "9c18bff2",
+    "ch12": "ad1281de"
+   }
+  },
+  "philosophy/reasoning/which-came-first-chicken-or-egg/": {
+   "zh": {
+    "ch1": "f11ab7e0",
+    "ch2": "90246bb5",
+    "ch3": "9fbb0958",
+    "ch4": "fb996f95",
+    "ch5": "7c79c0f8",
+    "ch6": "3342d44b",
+    "ch7": "2682290c",
+    "ch8": "c371859e",
+    "ch9": "3f7061a3",
+    "ch10": "e259b007",
+    "ch11": "ebaca410"
+   },
+   "en": {
+    "ch1": "bbdaa5ed",
+    "ch2": "aadb5da3",
+    "ch3": "bc1a9098",
+    "ch4": "aa68d503",
+    "ch5": "85d4b791",
+    "ch6": "6bba0a5c",
+    "ch7": "3ed86f3d",
+    "ch8": "dda69450",
+    "ch9": "d4f62482",
+    "ch10": "e084710c",
+    "ch11": "c43a205c"
+   }
+  },
+  "philosophy/reasoning/why-achilles-catches-the-tortoise/": {
+   "zh": {
+    "ch1": "a995662c",
+    "ch2": "cbf74f86",
+    "ch3": "63d1f06f",
+    "ch4": "7636acd1",
+    "ch5": "2aaea370",
+    "ch6": "950de7ba",
+    "ch7": "908cd01f",
+    "ch8": "b2efc11f",
+    "ch9": "715a4ea3",
+    "ch10": "72b7b95e",
+    "ch11": "80551c90"
+   },
+   "en": {
+    "ch1": "4ad86b73",
+    "ch2": "05278807",
+    "ch3": "98953bf9",
+    "ch4": "3ff4bb9f",
+    "ch5": "16c21990",
+    "ch6": "62208969",
+    "ch7": "d5127f0c",
+    "ch8": "5d45d541",
+    "ch9": "994d1ad8",
+    "ch10": "ee706888",
+    "ch11": "b1c95133"
    }
   },
   "physics/circuits/ohms-law/": {
@@ -2341,6 +8719,38 @@
     "step5": "a3bda81d"
    }
   },
+  "physics/electromagnetism/what-travels-through-empty-space/": {
+   "zh": {
+    "ch1": "fe528435",
+    "ch2": "121b0a5a",
+    "ch3": "767312dc",
+    "ch4": "c97ad802",
+    "ch5": "34313baf",
+    "ch6": "12bf3866",
+    "ch7": "3b9c6006",
+    "ch8": "1b1061cc",
+    "ch9": "20f62e3d",
+    "ch10": "0803a62b",
+    "ch11": "79be63cc",
+    "ch12": "327e70c3",
+    "ch13": "809d1071"
+   },
+   "en": {
+    "ch1": "5abecf44",
+    "ch2": "2c58b88c",
+    "ch3": "25d52bb9",
+    "ch4": "f45b12e1",
+    "ch5": "1b472c6c",
+    "ch6": "6c702c63",
+    "ch7": "e277c110",
+    "ch8": "5dac7f2f",
+    "ch9": "5588a939",
+    "ch10": "b9e99398",
+    "ch11": "d083a5c7",
+    "ch12": "8e334b2a",
+    "ch13": "06171cb0"
+   }
+  },
   "physics/matter/buoyancy-archimedes/": {
    "zh": {
     "step0": "31bbe01b",
@@ -2457,6 +8867,34 @@
     "step5": "1c28f332"
    }
   },
+  "physics/mechanics/how-fluids-flow/": {
+   "zh": {
+    "ch1": "f069b9a1",
+    "ch2": "8f52021d",
+    "ch3": "cc51fe1f",
+    "ch4": "99681be1",
+    "ch5": "fea0e3e0",
+    "ch6": "6f6f8628",
+    "ch7": "f01c065a",
+    "ch8": "fd570a34",
+    "ch9": "6dc08796",
+    "ch10": "e93c0b33",
+    "ch11": "67302e15"
+   },
+   "en": {
+    "ch1": "6888637c",
+    "ch2": "6add186e",
+    "ch3": "3e6cdec7",
+    "ch4": "04cf3b2c",
+    "ch5": "fd3c7e71",
+    "ch6": "b65eb85e",
+    "ch7": "aed2a78f",
+    "ch8": "201205fc",
+    "ch9": "c213b411",
+    "ch10": "4122e00b",
+    "ch11": "e5a0deaf"
+   }
+  },
   "physics/mechanics/lever-pulley/": {
    "zh": {
     "step0": "ede96c1f",
@@ -2545,6 +8983,36 @@
     "step5": "c196c74d"
    }
   },
+  "physics/mechanics/why-things-keep-spinning/": {
+   "zh": {
+    "ch1": "5d193fe6",
+    "ch2": "8807dfd1",
+    "ch3": "464c3623",
+    "ch4": "a5c435f6",
+    "ch5": "11b2e0df",
+    "ch6": "55574e21",
+    "ch7": "acb6206a",
+    "ch8": "7390a8fa",
+    "ch9": "ad59c627",
+    "ch10": "cc7b67a7",
+    "ch11": "8de2d5a7",
+    "ch12": "baa55f02"
+   },
+   "en": {
+    "ch1": "4a6924d6",
+    "ch2": "359960e2",
+    "ch3": "6497052a",
+    "ch4": "43aeab8e",
+    "ch5": "ca0e6d44",
+    "ch6": "35fbe0ef",
+    "ch7": "38fdbdd6",
+    "ch8": "65d2ebdb",
+    "ch9": "2bd587ee",
+    "ch10": "b26e3103",
+    "ch11": "0347cb12",
+    "ch12": "522250f1"
+   }
+  },
   "physics/modern/blackbody-radiation/": {
    "zh": {
     "step0": "4184d4ea",
@@ -2585,6 +9053,90 @@
     "step3": "0a90dcdf",
     "step4": "ed72a9d7",
     "step5": "eb4bab2e"
+   }
+  },
+  "physics/modern/how-a-reactor-stays-critical/": {
+   "zh": {
+    "ch1": "abac02fc",
+    "ch2": "56b6ce22",
+    "ch3": "c4c26491",
+    "ch4": "92813f23",
+    "ch5": "5144f3fa",
+    "ch6": "a313a786",
+    "ch7": "3e0a3f9f",
+    "ch8": "d8e53d76",
+    "ch9": "d21a4bdc"
+   },
+   "en": {
+    "ch1": "e0ca68b2",
+    "ch2": "1399eb74",
+    "ch3": "e44d8ec3",
+    "ch4": "0c023409",
+    "ch5": "8dd8ec1e",
+    "ch6": "edbfc8c9",
+    "ch7": "b5b88a79",
+    "ch8": "0ef1983d",
+    "ch9": "69a970a8"
+   }
+  },
+  "physics/modern/how-gravity-bends-time/": {
+   "zh": {
+    "ch1": "4d0f1c9e",
+    "ch2": "3148c67e",
+    "ch3": "27fbedbd",
+    "ch4": "02dbb7df",
+    "ch5": "9814c3a7",
+    "ch6": "5c0456e2",
+    "ch7": "eaec6fa0",
+    "ch8": "7aa72fa8",
+    "ch9": "6aefaca4",
+    "ch10": "da521d3d",
+    "ch11": "5fafa4b6",
+    "ch12": "c6a32756"
+   },
+   "en": {
+    "ch1": "7d8cffc9",
+    "ch2": "06ecc361",
+    "ch3": "ebaae110",
+    "ch4": "522b1eba",
+    "ch5": "ada4b211",
+    "ch6": "e13e48ae",
+    "ch7": "c421fb7f",
+    "ch8": "4e7c095e",
+    "ch9": "5a972e7c",
+    "ch10": "f8c25ef2",
+    "ch11": "5324b27d",
+    "ch12": "4b72cc57"
+   }
+  },
+  "physics/modern/is-time-travel-possible/": {
+   "zh": {
+    "ch1": "c6704acd",
+    "ch2": "33401587",
+    "ch3": "5da60868",
+    "ch4": "c789a604",
+    "ch5": "b25605e4",
+    "ch6": "c0903958",
+    "ch7": "8a878f29",
+    "ch8": "71fb5ae3",
+    "ch9": "aebc1f80",
+    "ch10": "50e33d05",
+    "ch11": "dd04e777",
+    "ch12": "3f4a3960"
+   },
+   "en": {
+    "ch1": "45d41dbf",
+    "ch2": "c622eb7f",
+    "ch3": "47e8b3cb",
+    "ch4": "09fc4516",
+    "ch5": "20aedf49",
+    "ch6": "ac2bab10",
+    "ch7": "6a962622",
+    "ch8": "2bc4bdf1",
+    "ch9": "632edfc6",
+    "ch10": "11c20ad5",
+    "ch11": "ee706888",
+    "ch12": "3e4bf1be"
    }
   },
   "physics/modern/photoelectric-effect/": {
@@ -2667,6 +9219,62 @@
     "step7": "cc34d175"
    }
   },
+  "physics/modern/what-entanglement-is/": {
+   "zh": {
+    "ch1": "b7795751",
+    "ch2": "7ebf9380",
+    "ch3": "c33eeeab",
+    "ch4": "c6bff7ec",
+    "ch5": "6960671b",
+    "ch6": "169c4096",
+    "ch7": "2f9caa8f",
+    "ch8": "896df136",
+    "ch9": "611bcbd8",
+    "ch10": "ea45e700",
+    "ch11": "cf940a9a"
+   },
+   "en": {
+    "ch1": "63a3b9db",
+    "ch2": "48d28f75",
+    "ch3": "7427743a",
+    "ch4": "399aa180",
+    "ch5": "69f02b36",
+    "ch6": "772f781a",
+    "ch7": "2e9c5a39",
+    "ch8": "5fb71f49",
+    "ch9": "f324b054",
+    "ch10": "ecb22e93",
+    "ch11": "6e68d040"
+   }
+  },
+  "physics/modern/why-fusion-is-hard/": {
+   "zh": {
+    "ch1": "73dc1516",
+    "ch2": "bc4337ca",
+    "ch3": "a36b0e4b",
+    "ch4": "ee29715e",
+    "ch5": "863374d6",
+    "ch6": "41f765a8",
+    "ch7": "41bf854b",
+    "ch8": "af9cb24f",
+    "ch9": "ae303076",
+    "ch10": "f67430ce",
+    "ch11": "66a18b50"
+   },
+   "en": {
+    "ch1": "44e18a55",
+    "ch2": "209e0202",
+    "ch3": "a3bdeb8d",
+    "ch4": "beb90d26",
+    "ch5": "76a9577d",
+    "ch6": "09ac5750",
+    "ch7": "1c3c3f4c",
+    "ch8": "84eef861",
+    "ch9": "368951c9",
+    "ch10": "4337b793",
+    "ch11": "de776b34"
+   }
+  },
   "physics/optics/eye-vision/": {
    "zh": {
     "step0": "3275f448",
@@ -2713,6 +9321,32 @@
     "step4": "2fb3d797",
     "step7": "dd62d09b",
     "step5": "d697d359"
+   }
+  },
+  "physics/optics/why-the-sky-is-blue/": {
+   "zh": {
+    "ch1": "5f06563c",
+    "ch2": "617ba790",
+    "ch3": "f9409be8",
+    "ch4": "16a68c9c",
+    "ch5": "f3fa7681",
+    "ch6": "b6fc2011",
+    "ch7": "e4c02e00",
+    "ch8": "00d429ce",
+    "ch9": "af15aae6",
+    "ch10": "724fba14"
+   },
+   "en": {
+    "ch1": "42f35166",
+    "ch2": "7cf713d1",
+    "ch3": "691044c9",
+    "ch4": "cd99f5a3",
+    "ch5": "0e665cc0",
+    "ch6": "7cd9fcb5",
+    "ch7": "faf85738",
+    "ch8": "93587373",
+    "ch9": "b3482a7a",
+    "ch10": "30fd49f0"
    }
   },
   "physics/thermal/carnot-cycle/": {
@@ -3007,6 +9641,60 @@
     "step5": "7f87fec7"
    }
   },
+  "probability/basics/why-probability-fools-us/": {
+   "zh": {
+    "ch1": "b7f556b7",
+    "ch2": "b595e4d7",
+    "ch3": "4c2f23ff",
+    "ch4": "d2afccd7",
+    "ch5": "410ff423",
+    "ch6": "3ddac4f6",
+    "ch7": "edf02c61",
+    "ch8": "cc293f10",
+    "ch9": "793ad328",
+    "ch10": "3e2be98b",
+    "ch11": "6a67272a"
+   },
+   "en": {
+    "ch1": "b438dfd9",
+    "ch2": "cc80498f",
+    "ch3": "77252ddc",
+    "ch4": "c152082a",
+    "ch5": "3dc67213",
+    "ch6": "51a80088",
+    "ch7": "1c649d8b",
+    "ch8": "ba291354",
+    "ch9": "79abb0ad",
+    "ch10": "fcdc5202",
+    "ch11": "ff759bb1"
+   }
+  },
+  "probability/everyday/numbers-lie/": {
+   "zh": {
+    "c1": "5848c31a",
+    "c2": "4494c3e9",
+    "c3": "9ba6b772",
+    "c4": "881618a9",
+    "c5": "46e20ee8",
+    "c6": "0a29f117",
+    "c7": "e0fd3787",
+    "c8": "8ec87f36",
+    "c9": "ccb54864",
+    "c10": "016c2ea8"
+   },
+   "en": {
+    "c1": "4f236276",
+    "c2": "d38b966c",
+    "c3": "886f6de5",
+    "c4": "11f092b0",
+    "c5": "99fa20b2",
+    "c6": "1a689fdd",
+    "c7": "35558676",
+    "c8": "c2647c29",
+    "c9": "c6676a72",
+    "c10": "09e13b04"
+   }
+  },
   "probability/inference/bayes-diagnostics/": {
    "zh": {
     "step0": "fd548daa",
@@ -3025,6 +9713,28 @@
     "step4": "79a0cdc6",
     "step5": "5c821b82",
     "step6": "4c40177e"
+   }
+  },
+  "probability/inference/how-we-know-what-causes-what/": {
+   "zh": {
+    "ch1": "cd8f1e43",
+    "ch2": "e50a908d",
+    "ch3": "a482b09e",
+    "ch4": "84b079e4",
+    "ch5": "3d45177d",
+    "ch6": "d490a324",
+    "ch7": "f67430ce",
+    "ch8": "89f16aeb"
+   },
+   "en": {
+    "ch1": "46278db4",
+    "ch2": "324df8f4",
+    "ch3": "fdd95924",
+    "ch4": "867d7b6b",
+    "ch5": "75e736d8",
+    "ch6": "c5315b26",
+    "ch7": "b6817639",
+    "ch8": "12a3c660"
    }
   },
   "probability/inference/hypothesis-testing/": {
@@ -3105,6 +9815,34 @@
     "step3": "a8e791e4",
     "step4": "1115a19c",
     "step5": "08303967"
+   }
+  },
+  "probability/statistics/what-standard-deviation-means/": {
+   "zh": {
+    "ch1": "0cb60865",
+    "ch2": "258de1ff",
+    "ch3": "5da83d9d",
+    "ch4": "7c7778a4",
+    "ch5": "81390cfb",
+    "ch6": "2d9c4e9b",
+    "ch7": "3374dd03",
+    "ch8": "37a492db",
+    "ch9": "ff4ef1fb",
+    "ch10": "5cfb5f63",
+    "ch11": "9de7ac67"
+   },
+   "en": {
+    "ch1": "e900e2a8",
+    "ch2": "14b4bd3a",
+    "ch3": "6d810c27",
+    "ch4": "2dbf6779",
+    "ch5": "496fcce5",
+    "ch6": "938cecdd",
+    "ch7": "ed0d304c",
+    "ch8": "b65d0215",
+    "ch9": "aeb2fa6e",
+    "ch10": "ca128866",
+    "ch11": "e8e42400"
    }
   },
   "probability/stochastic/bandit-arms/": {
@@ -3193,6 +9931,28 @@
     "step7": "b9b5c7cf"
    }
   },
+  "probability/stochastic/random-walks/": {
+   "zh": {
+    "ch1": "32ca6de5",
+    "ch2": "48892eb0",
+    "ch3": "e68740bb",
+    "ch4": "671461f6",
+    "ch5": "5f43958c",
+    "ch6": "e4f45967",
+    "ch7": "e4a947e9",
+    "ch8": "4194a198"
+   },
+   "en": {
+    "ch1": "542a4d1e",
+    "ch2": "7d3cada7",
+    "ch3": "698b5e10",
+    "ch4": "291f4f06",
+    "ch5": "63e207e7",
+    "ch6": "7b148d08",
+    "ch7": "c23e043f",
+    "ch8": "47e38dc6"
+   }
+  },
   "probability/stochastic/risk-pooling/": {
    "zh": {
     "step0": "ec1c6bc4",
@@ -3209,6 +9969,60 @@
     "step3": "51104940",
     "step4": "ad405061",
     "step5": "806d4f30"
+   }
+  },
+  "psychology/behaviour/how-habits-form/": {
+   "zh": {
+    "ch1": "5d835d6d",
+    "ch2": "23d5558a",
+    "ch3": "76f55177",
+    "ch4": "0d6b432b",
+    "ch5": "3e4d82a2",
+    "ch6": "4007df17",
+    "ch7": "8baeae41",
+    "ch8": "349e2e95",
+    "ch9": "f67430ce",
+    "ch10": "a8f9563e"
+   },
+   "en": {
+    "ch1": "17779b75",
+    "ch2": "8302fa19",
+    "ch3": "9402147b",
+    "ch4": "0bc2c8fb",
+    "ch5": "3cd8a61d",
+    "ch6": "6f52e788",
+    "ch7": "cfa77d2f",
+    "ch8": "2e718f7c",
+    "ch9": "fd6a3059",
+    "ch10": "702afbeb"
+   }
+  },
+  "psychology/cognition/how-the-brain-divides-its-work/": {
+   "zh": {
+    "ch1": "c65bd78a",
+    "ch2": "50e1f98f",
+    "ch3": "eddab105",
+    "ch4": "fd93fb77",
+    "ch5": "a941d9d2",
+    "ch6": "c24018c8",
+    "ch7": "51ea371c",
+    "ch8": "8910d4a0",
+    "ch9": "993524f6",
+    "ch10": "d14ebda8",
+    "ch11": "5a815bcc"
+   },
+   "en": {
+    "ch1": "d1f89b8b",
+    "ch2": "b18574e9",
+    "ch3": "c3bec256",
+    "ch4": "25438d70",
+    "ch5": "2711fdc2",
+    "ch6": "3a6b7494",
+    "ch7": "560f3c2c",
+    "ch8": "d56951a2",
+    "ch9": "de25d2ae",
+    "ch10": "79fc1891",
+    "ch11": "9c4e678a"
    }
   },
   "psychology/cognition/memory-attention/": {
@@ -3245,6 +10059,168 @@
     "step6": "1fed95ed"
    }
   },
+  "psychology/cognition/what-switching-tasks-costs/": {
+   "zh": {
+    "ch1": "e47671ff",
+    "ch2": "d3e1c435",
+    "ch3": "d2aa5947",
+    "ch4": "21a65af1",
+    "ch5": "0192e20e",
+    "ch6": "2a259f72",
+    "ch7": "ce76760b",
+    "ch8": "90ef52c3",
+    "ch9": "ba1d66ae",
+    "ch10": "07a538c3",
+    "ch11": "540df8b2"
+   },
+   "en": {
+    "ch1": "e21f3c72",
+    "ch2": "a682f9eb",
+    "ch3": "9ae2465c",
+    "ch4": "7e8ec2e7",
+    "ch5": "2d4a2e6a",
+    "ch6": "4906084e",
+    "ch7": "68d24a5c",
+    "ch8": "6b0993ac",
+    "ch9": "da826a0a",
+    "ch10": "81ef7fb6",
+    "ch11": "2ebef96a"
+   }
+  },
+  "psychology/cognition/why-we-believe-wrong-things/": {
+   "zh": {
+    "ch1": "35ef8870",
+    "ch2": "ea836598",
+    "ch3": "34844427",
+    "ch4": "c2af4781",
+    "ch5": "b903e443",
+    "ch6": "9ab0567b",
+    "ch7": "c0b0c280",
+    "ch8": "00f32411",
+    "ch9": "8af9b9f7",
+    "ch10": "19d3f85e",
+    "ch11": "01fbfec3"
+   },
+   "en": {
+    "ch1": "d015539b",
+    "ch2": "f77aa405",
+    "ch3": "fceae17b",
+    "ch4": "11e261d2",
+    "ch5": "d70d95b2",
+    "ch6": "f653cff0",
+    "ch7": "053d3ab5",
+    "ch8": "93982643",
+    "ch9": "58f0a6bb",
+    "ch10": "3ecf4b3a",
+    "ch11": "90f15a7f"
+   }
+  },
+  "psychology/cognition/why-we-forget/": {
+   "zh": {
+    "ch1": "3341b2b1",
+    "ch2": "53525d4d",
+    "ch3": "ff4b86dc",
+    "ch4": "70e91ba4",
+    "ch5": "0547377d",
+    "ch6": "a732b1c1",
+    "ch7": "fb83ec81",
+    "ch8": "8400d334",
+    "ch9": "a2e7edba",
+    "ch10": "f922bce1"
+   },
+   "en": {
+    "ch1": "86833503",
+    "ch2": "68304029",
+    "ch3": "729cf0e6",
+    "ch4": "c3bf1a0c",
+    "ch5": "581d7b2f",
+    "ch6": "42bce70d",
+    "ch7": "9dd869b3",
+    "ch8": "644f5d53",
+    "ch9": "1652fd6a",
+    "ch10": "2190a4f5"
+   }
+  },
+  "psychology/decision/why-we-choose-badly/": {
+   "zh": {
+    "ch1": "6eeac6db",
+    "ch2": "c6473ca0",
+    "ch3": "92a84a29",
+    "ch4": "6b82c5e3",
+    "ch5": "9c48fda1",
+    "ch6": "ee3126b9",
+    "ch7": "08e45a9a",
+    "ch8": "f67430ce",
+    "ch9": "f39a2468"
+   },
+   "en": {
+    "ch1": "59f38f55",
+    "ch2": "208c9949",
+    "ch3": "312569eb",
+    "ch4": "9514384f",
+    "ch5": "ade994ab",
+    "ch6": "d9388029",
+    "ch7": "1cd6c5d6",
+    "ch8": "fd6a3059",
+    "ch9": "8d78e89a"
+   }
+  },
+  "psychology/emotion/what-makes-people-happy/": {
+   "zh": {
+    "ch1": "6bf8a7ab",
+    "ch2": "0423d2bd",
+    "ch3": "551aa7b8",
+    "ch4": "62943f47",
+    "ch5": "a48e9ce5",
+    "ch6": "9f60639e",
+    "ch7": "d8f4591d",
+    "ch8": "2d5ef4b8",
+    "ch9": "6428a117",
+    "ch10": "f67430ce",
+    "ch11": "c9ea984e"
+   },
+   "en": {
+    "ch1": "5ab04cbf",
+    "ch2": "94aebe35",
+    "ch3": "39a6e6a1",
+    "ch4": "5e9499f5",
+    "ch5": "41fdac6c",
+    "ch6": "afbfadea",
+    "ch7": "5e137174",
+    "ch8": "5df4cae4",
+    "ch9": "d7eda3f2",
+    "ch10": "e6f8a915",
+    "ch11": "277982d7"
+   }
+  },
+  "psychology/emotion/what-stress-does/": {
+   "zh": {
+    "ch1": "44c67389",
+    "ch2": "20e0e639",
+    "ch3": "db2ac76e",
+    "ch4": "90d7c943",
+    "ch5": "7905debd",
+    "ch6": "56b398e4",
+    "ch7": "23a09a33",
+    "ch8": "d2741042",
+    "ch9": "bd57fbf4",
+    "ch10": "af079717",
+    "ch11": "220b44d7"
+   },
+   "en": {
+    "ch1": "d8f5fce1",
+    "ch2": "48a0e7be",
+    "ch3": "d95e081d",
+    "ch4": "0c74827c",
+    "ch5": "866fcac0",
+    "ch6": "8aea3b18",
+    "ch7": "0420ef94",
+    "ch8": "8a4db095",
+    "ch9": "a4ec5226",
+    "ch10": "fdc5e323",
+    "ch11": "72d9c362"
+   }
+  },
   "psychology/ethics/ethics-decisions/": {
    "zh": {
     "step0": "bf82ebe7",
@@ -3275,6 +10251,120 @@
     "step3": "0b238f0b",
     "step4": "6c9cd107",
     "step5": "0373e1fe"
+   }
+  },
+  "psychology/individual/what-tests-measure/": {
+   "zh": {
+    "ch1": "9eb44767",
+    "ch2": "093a53c0",
+    "ch3": "08c6d8fb",
+    "ch4": "b7060f0a",
+    "ch5": "ac7d52c5",
+    "ch6": "1a801cc9",
+    "ch7": "0218c1a5",
+    "ch8": "ebdb76f0",
+    "ch9": "f83018b6",
+    "ch10": "460d96b1",
+    "ch11": "4ac27f3d",
+    "ch12": "d4a47535"
+   },
+   "en": {
+    "ch1": "6efb7216",
+    "ch2": "7223ba93",
+    "ch3": "4ca457ea",
+    "ch4": "299628fe",
+    "ch5": "561e7725",
+    "ch6": "16abc588",
+    "ch7": "dd8bc6c6",
+    "ch8": "b52b48fc",
+    "ch9": "27213cc6",
+    "ch10": "5cf95450",
+    "ch11": "0fd016f8",
+    "ch12": "b3ef7d7c"
+   }
+  },
+  "psychology/motivation/what-keeps-us-going/": {
+   "zh": {
+    "ch1": "83cb260a",
+    "ch2": "53b2d22a",
+    "ch3": "66752039",
+    "ch4": "795e4df9",
+    "ch5": "56e75762",
+    "ch6": "92c3667b",
+    "ch7": "5399989d",
+    "ch8": "9d5a7509",
+    "ch9": "743e65aa",
+    "ch10": "65dcd78e",
+    "ch11": "dc65fc8e"
+   },
+   "en": {
+    "ch1": "6c7383c5",
+    "ch2": "b675a95d",
+    "ch3": "39f2ae9c",
+    "ch4": "fc180b44",
+    "ch5": "7699742a",
+    "ch6": "d8a4a850",
+    "ch7": "40c1f044",
+    "ch8": "c2ff0cbd",
+    "ch9": "451d27d4",
+    "ch10": "766c0e06",
+    "ch11": "d38d5de5"
+   }
+  },
+  "psychology/social/what-couples-arguments-predict/": {
+   "zh": {
+    "ch1": "db05e452",
+    "ch2": "12f47d05",
+    "ch3": "8b7c51c6",
+    "ch4": "a8c84431",
+    "ch5": "f4d1c441",
+    "ch6": "f943de07",
+    "ch7": "cf736c00",
+    "ch8": "d29f70c3",
+    "ch9": "2703644e",
+    "ch10": "7601f0a9",
+    "ch11": "07613b10"
+   },
+   "en": {
+    "ch1": "3b6d2d24",
+    "ch2": "b5ce1be7",
+    "ch3": "898fa8ea",
+    "ch4": "db3b18af",
+    "ch5": "b0b1c879",
+    "ch6": "147decf8",
+    "ch7": "e3aa6f15",
+    "ch8": "088763c8",
+    "ch9": "562c7b31",
+    "ch10": "fcd4ba3e",
+    "ch11": "02d73cf0"
+   }
+  },
+  "psychology/social/why-we-go-along/": {
+   "zh": {
+    "ch1": "ebe09b7d",
+    "ch2": "313c399f",
+    "ch3": "9bdb7174",
+    "ch4": "2eb2c80e",
+    "ch5": "204aba33",
+    "ch6": "b7e4b0a3",
+    "ch7": "90362ed9",
+    "ch8": "4810d90c",
+    "ch9": "a159e917",
+    "ch10": "f969573c",
+    "ch11": "785d0d23"
+   },
+   "en": {
+    "ch1": "d7c48d37",
+    "ch2": "dd501ff5",
+    "ch3": "3735fb01",
+    "ch4": "05e53ab5",
+    "ch5": "25b05c27",
+    "ch6": "832ec879",
+    "ch7": "2fb4a511",
+    "ch8": "0209e5e0",
+    "ch9": "7356ef71",
+    "ch10": "8998a906",
+    "ch11": "b11a7a71"
    }
   },
   "signal/sampling/modulation/": {
@@ -3323,6 +10413,62 @@
     "step6": "c3c98364"
    }
   },
+  "signal/systems/how-radar-works/": {
+   "zh": {
+    "ch1": "4452029c",
+    "ch2": "ff9a4cc4",
+    "ch3": "8ed999ef",
+    "ch4": "6f5bbd86",
+    "ch5": "bf5a0c08",
+    "ch6": "86b20ba8",
+    "ch7": "8ab34fb5",
+    "ch8": "788951dd",
+    "ch9": "0dfebe62",
+    "ch10": "4cab0792",
+    "ch11": "35523877"
+   },
+   "en": {
+    "ch1": "42d4e525",
+    "ch2": "a66b40a3",
+    "ch3": "62eff033",
+    "ch4": "be7f29ed",
+    "ch5": "048f0340",
+    "ch6": "6acb4ca0",
+    "ch7": "4df0bc53",
+    "ch8": "fe7d3e31",
+    "ch9": "91c095a6",
+    "ch10": "f69c09ac",
+    "ch11": "6e2e2705"
+   }
+  },
+  "signal/transforms/how-jpeg-shrinks-a-photo/": {
+   "zh": {
+    "ch1": "94aa5157",
+    "ch2": "660400eb",
+    "ch3": "2f3e0c49",
+    "ch4": "2cc195bf",
+    "ch5": "10386f75",
+    "ch6": "d11e42fc",
+    "ch7": "4f5e0978",
+    "ch8": "e1285626",
+    "ch9": "a4427d2e",
+    "ch10": "39fccadf",
+    "ch11": "6467a134"
+   },
+   "en": {
+    "ch1": "e51c4c61",
+    "ch2": "7b121dda",
+    "ch3": "e659894b",
+    "ch4": "89127564",
+    "ch5": "7715cf37",
+    "ch6": "075bde85",
+    "ch7": "fbd7bb61",
+    "ch8": "baf5182d",
+    "ch9": "f087d53b",
+    "ch10": "12b9ba09",
+    "ch11": "7f90ee96"
+   }
+  },
   "signal/transforms/wavelets/": {
    "zh": {
     "step0": "5efa8cf3",
@@ -3359,6 +10505,780 @@
     "step4": "4bd1ac71",
     "step5": "9ebb21c9",
     "step6": "2eeece18"
+   }
+  },
+  "society/cities/why-cities-grow/": {
+   "zh": {
+    "ch1": "1cb3b5b5",
+    "ch2": "8333c4e5",
+    "ch3": "2c10426b",
+    "ch4": "88447b2b",
+    "ch5": "9715cf80",
+    "ch6": "7ee98dc3",
+    "ch7": "2dd6fee0",
+    "ch8": "aff9fd10",
+    "ch9": "523bd6a6",
+    "ch10": "eb5345ca",
+    "ch11": "bbacf1ba"
+   },
+   "en": {
+    "ch1": "ddf67a15",
+    "ch2": "a78adc08",
+    "ch3": "697ac78d",
+    "ch4": "160209b5",
+    "ch5": "3ba27dbb",
+    "ch6": "313dc260",
+    "ch7": "02e040f3",
+    "ch8": "c87e1551",
+    "ch9": "cc7f8508",
+    "ch10": "41a2af93",
+    "ch11": "0e5618c1"
+   }
+  },
+  "society/civics/same-votes-different-winner/": {
+   "zh": {
+    "ch1": "57f438f6",
+    "ch2": "8680bfb4",
+    "ch3": "32c477de",
+    "ch4": "257518d8",
+    "ch5": "a365de9a",
+    "ch6": "7655a9f5",
+    "ch7": "6389eba7",
+    "ch8": "620a7da7",
+    "ch9": "aa9884c7",
+    "ch10": "44137a1e"
+   },
+   "en": {
+    "ch1": "ec5427d7",
+    "ch2": "d2220767",
+    "ch3": "0a272080",
+    "ch4": "8fbf7abe",
+    "ch5": "9c350c1a",
+    "ch6": "2ec8d911",
+    "ch7": "3489648b",
+    "ch8": "534f7e60",
+    "ch9": "63eaf383",
+    "ch10": "0a46db8e"
+   }
+  },
+  "society/cooperation/why-some-countries-drive-on-the-left/": {
+   "zh": {
+    "ch1": "49985018",
+    "ch2": "cdba982a",
+    "ch3": "d00f0a5a",
+    "ch4": "b6fde3ea",
+    "ch5": "eae78e61",
+    "ch6": "175f1fa0",
+    "ch7": "23da02a3",
+    "ch8": "c622a6e5",
+    "ch9": "63dd0cdf",
+    "ch10": "8f207554",
+    "ch11": "b74a4fab"
+   },
+   "en": {
+    "ch1": "8f762a91",
+    "ch2": "a607070d",
+    "ch3": "37ffed0d",
+    "ch4": "442e499a",
+    "ch5": "64a264e2",
+    "ch6": "94e4bcc1",
+    "ch7": "a475d8b3",
+    "ch8": "936f7613",
+    "ch9": "0e6e1be0",
+    "ch10": "c642772a",
+    "ch11": "83757c74"
+   }
+  },
+  "society/cooperation/why-strangers-cooperate/": {
+   "zh": {
+    "ch1": "f2ecb459",
+    "ch2": "b4b6532e",
+    "ch3": "208621f1",
+    "ch4": "21c6634c",
+    "ch5": "9e2e234e",
+    "ch6": "be258711",
+    "ch7": "38997125",
+    "ch8": "fa748552",
+    "ch9": "072ae170",
+    "ch10": "0d94fa26",
+    "ch11": "73ac0ffe"
+   },
+   "en": {
+    "ch1": "ba579cee",
+    "ch2": "2a36d22e",
+    "ch3": "5cb8c727",
+    "ch4": "63ebce26",
+    "ch5": "200d7773",
+    "ch6": "9dee9370",
+    "ch7": "d0237c3c",
+    "ch8": "6639e3b3",
+    "ch9": "fe9c407a",
+    "ch10": "45ffea5d",
+    "ch11": "52ae7c4e"
+   }
+  },
+  "society/inequality/why-the-rich-get-richer/": {
+   "zh": {
+    "ch1": "ecaaf521",
+    "ch2": "17819008",
+    "ch3": "d26cc24b",
+    "ch4": "3f0e48f9",
+    "ch5": "d44b859e",
+    "ch6": "997470c9",
+    "ch7": "2fc82f3f",
+    "ch8": "2e5dcfda",
+    "ch9": "25c7ed0d",
+    "ch10": "f55c1e23",
+    "ch11": "e893fd41"
+   },
+   "en": {
+    "ch1": "033768b0",
+    "ch2": "bec96653",
+    "ch3": "20f00134",
+    "ch4": "de0d0e40",
+    "ch5": "72634b54",
+    "ch6": "d50a3b2a",
+    "ch7": "7b94bb26",
+    "ch8": "dc17315c",
+    "ch9": "d440dd48",
+    "ch10": "057ca29c",
+    "ch11": "b847fcb7"
+   }
+  },
+  "society/law/how-courts-decide/": {
+   "zh": {
+    "ch1": "a7a80341",
+    "ch2": "572fdaad",
+    "ch3": "eaf053ad",
+    "ch4": "c2c19576",
+    "ch5": "4ec1d0a5",
+    "ch6": "c62e5036",
+    "ch7": "23f35c0e",
+    "ch8": "9562f36c",
+    "ch9": "3630ca4d",
+    "ch10": "f6664ce7",
+    "ch11": "9aeb5273"
+   },
+   "en": {
+    "ch1": "b8bbcabc",
+    "ch2": "52910a4a",
+    "ch3": "28a8f866",
+    "ch4": "4636f40e",
+    "ch5": "0a83a691",
+    "ch6": "edba06fd",
+    "ch7": "35b8738c",
+    "ch8": "8fc984a9",
+    "ch9": "a6970956",
+    "ch10": "26515f24",
+    "ch11": "19fbaff2"
+   }
+  },
+  "society/networks/how-small-choices-become-big-patterns/": {
+   "zh": {
+    "ch1": "863a2226",
+    "ch2": "3e5629bb",
+    "ch3": "28293e20",
+    "ch4": "5ce1803b",
+    "ch5": "d07db132",
+    "ch6": "d3a1336c",
+    "ch7": "0cb0d071",
+    "ch8": "d7a9e908"
+   },
+   "en": {
+    "ch1": "2fd8fdd8",
+    "ch2": "88444962",
+    "ch3": "79505dec",
+    "ch4": "2e627e10",
+    "ch5": "90f419e6",
+    "ch6": "a307e0b5",
+    "ch7": "77d2934f",
+    "ch8": "4adca4d8"
+   }
+  },
+  "society/networks/why-some-things-go-viral/": {
+   "zh": {
+    "ch1": "6ea7777e",
+    "ch2": "4b7002bf",
+    "ch3": "59d10d0d",
+    "ch4": "6a93fc9a",
+    "ch5": "1254bb7f",
+    "ch6": "793b7c74",
+    "ch7": "c64d3976",
+    "ch8": "fca2062f",
+    "ch9": "f827a5c7",
+    "ch10": "8f9e6914",
+    "ch11": "5360fa7a"
+   },
+   "en": {
+    "ch1": "d1b0276d",
+    "ch2": "da1fc476",
+    "ch3": "403b176b",
+    "ch4": "b4efd678",
+    "ch5": "e0f7b84b",
+    "ch6": "afae97c4",
+    "ch7": "970e0f47",
+    "ch8": "6003f541",
+    "ch9": "79ff299c",
+    "ch10": "b197b482",
+    "ch11": "f5cb7318"
+   }
+  },
+  "society/population/why-fewer-babies/": {
+   "zh": {
+    "ch1": "2bf946ae",
+    "ch2": "56ebf63c",
+    "ch3": "b8193076",
+    "ch4": "567f7981",
+    "ch5": "d183f52d",
+    "ch6": "e3850e4e",
+    "ch7": "3939c2cc",
+    "ch8": "d3906d47",
+    "ch9": "afea2e31",
+    "ch10": "64d3455b",
+    "ch11": "389a7049"
+   },
+   "en": {
+    "ch1": "55beea64",
+    "ch2": "78d4d584",
+    "ch3": "04751e39",
+    "ch4": "2305e95a",
+    "ch5": "66ff1042",
+    "ch6": "c9c82c18",
+    "ch7": "4871aa58",
+    "ch8": "20948910",
+    "ch9": "d989045b",
+    "ch10": "78282215",
+    "ch11": "8bd2df45"
+   }
+  },
+  "society/population/why-so-many-people-share-a-surname/": {
+   "zh": {
+    "ch1": "092e1fc8",
+    "ch2": "a336f399",
+    "ch3": "17aa1e39",
+    "ch4": "af792d90",
+    "ch5": "7b985d35",
+    "ch6": "38053098",
+    "ch7": "c5f2deb9",
+    "ch8": "07284497",
+    "ch9": "509ef9c3",
+    "ch10": "e259b007",
+    "ch11": "5f083054"
+   },
+   "en": {
+    "ch1": "31c364ce",
+    "ch2": "604f7ab2",
+    "ch3": "9f4f520f",
+    "ch4": "439144b8",
+    "ch5": "b3dcc333",
+    "ch6": "cd866f22",
+    "ch7": "2c5ca36c",
+    "ch8": "9a7bd705",
+    "ch9": "a0d51ea4",
+    "ch10": "d8f48025",
+    "ch11": "508c3ec0"
+   }
+  },
+  "society/religion/how-religions-spread/": {
+   "zh": {
+    "ch1": "1e912536",
+    "ch2": "49c36e30",
+    "ch3": "1cee2285",
+    "ch4": "a2e0ec88",
+    "ch5": "bc570b7a",
+    "ch6": "dfbf6d41",
+    "ch7": "c68364a5",
+    "ch8": "2030e291",
+    "ch9": "6d9978b8",
+    "ch10": "e6320592",
+    "ch11": "c8357d0c"
+   },
+   "en": {
+    "ch1": "2903a7b9",
+    "ch2": "64c68c2a",
+    "ch3": "acdeaf82",
+    "ch4": "2bae3725",
+    "ch5": "fea40beb",
+    "ch6": "b8072c8e",
+    "ch7": "8b8337b8",
+    "ch8": "7f6c2620",
+    "ch9": "9b8b5ba6",
+    "ch10": "f7c8a361",
+    "ch11": "c52129b1"
+   }
+  },
+  "society/work/how-negotiation-works/": {
+   "zh": {
+    "ch1": "3e62dce0",
+    "ch2": "e8a8d465",
+    "ch3": "bc3bc760",
+    "ch4": "15ecde07",
+    "ch5": "be2ac12a",
+    "ch6": "78763760",
+    "ch7": "0dfac899",
+    "ch8": "43a8fdb8",
+    "ch9": "21a75018",
+    "ch10": "6cf56a63",
+    "ch11": "26736523"
+   },
+   "en": {
+    "ch1": "edba0505",
+    "ch2": "8b41fbbb",
+    "ch3": "2444fcff",
+    "ch4": "d08c6bea",
+    "ch5": "c5deaa50",
+    "ch6": "feee9ca8",
+    "ch7": "037dbad4",
+    "ch8": "c05bb255",
+    "ch9": "06ae500f",
+    "ch10": "e5b7a8ab",
+    "ch11": "d15502c9"
+   }
+  },
+  "society/work/why-performance-ratings-go-wrong/": {
+   "zh": {
+    "ch1": "90ee6243",
+    "ch2": "786336eb",
+    "ch3": "347d0649",
+    "ch4": "27622276",
+    "ch5": "2aa350e5",
+    "ch6": "bc3af3fd",
+    "ch7": "20de6c8c",
+    "ch8": "cfa8433f",
+    "ch9": "fcdd4de0",
+    "ch10": "dcf4c5d2",
+    "ch11": "41c0aeac"
+   },
+   "en": {
+    "ch1": "108f8db2",
+    "ch2": "ccfbf0cd",
+    "ch3": "86b0cecc",
+    "ch4": "f96e870a",
+    "ch5": "8dae93c3",
+    "ch6": "ce349dfe",
+    "ch7": "ea07928c",
+    "ch8": "91dfcb06",
+    "ch9": "86cf7c28",
+    "ch10": "71a73b7e",
+    "ch11": "9ce7fdda"
+   }
+  },
+  "society/work/why-projects-run-late/": {
+   "zh": {
+    "ch1": "8d4b304c",
+    "ch2": "410d00ed",
+    "ch3": "19a29f60",
+    "ch4": "f925587f",
+    "ch5": "b415fc0a",
+    "ch6": "e015fa45",
+    "ch7": "409b79f3",
+    "ch8": "30a7fbc5",
+    "ch9": "72946737",
+    "ch10": "ed2b283d",
+    "ch11": "b4b771cb"
+   },
+   "en": {
+    "ch1": "2bc63680",
+    "ch2": "7520059f",
+    "ch3": "27beeccf",
+    "ch4": "be11e05d",
+    "ch5": "3499fe7f",
+    "ch6": "397cff08",
+    "ch7": "bce8bddb",
+    "ch8": "3a037610",
+    "ch9": "90daca4a",
+    "ch10": "97c5b5db",
+    "ch11": "fb3b2a3f"
+   }
+  },
+  "tech/devices/how-qr-codes-work/": {
+   "zh": {
+    "ch1": "2bad0a47",
+    "ch2": "b5ef569e",
+    "ch3": "a333a9ed",
+    "ch4": "4600e739",
+    "ch5": "afaca50e",
+    "ch6": "0f61977d",
+    "ch7": "54d033e7",
+    "ch8": "2be68758",
+    "ch9": "2ff3cfd1",
+    "ch10": "7f0eb965",
+    "ch11": "89301d1c",
+    "ch12": "7a85b1fe"
+   },
+   "en": {
+    "ch1": "4e28788b",
+    "ch2": "ffc8d145",
+    "ch3": "0f133994",
+    "ch4": "67dc3185",
+    "ch5": "671ca484",
+    "ch6": "cbbb2a29",
+    "ch7": "2bad6367",
+    "ch8": "052557a2",
+    "ch9": "39688d27",
+    "ch10": "9b3d8b72",
+    "ch11": "ed5d35d9",
+    "ch12": "cb5cd823"
+   }
+  },
+  "tech/devices/inside-a-phone/": {
+   "zh": {
+    "gps": "4a4569e8",
+    "accel": "6c40ae12",
+    "touch": "d827a16d",
+    "camera": "298bf9fe",
+    "screen": "2eacb253",
+    "compress": "8210ed30",
+    "radio": "b507007d",
+    "ecc": "44021732",
+    "handover": "21836b06",
+    "battery": "1b1ce979",
+    "method": "8e45fa19"
+   },
+   "en": {
+    "gps": "e3ad47df",
+    "accel": "8843eaf3",
+    "touch": "f42032c0",
+    "camera": "c599b2c6",
+    "screen": "21a693df",
+    "compress": "b8cd487c",
+    "radio": "abade1c7",
+    "ecc": "a22eca5f",
+    "handover": "c6844408",
+    "battery": "96df2c6b",
+    "method": "6c36e4b3"
+   }
+  },
+  "tech/devices/what-a-smartwatch-can-measure/": {
+   "zh": {
+    "ch1": "0469d31c",
+    "ch2": "81c1da01",
+    "ch3": "ef0d22cd",
+    "ch4": "d211ea0c",
+    "ch5": "e3559a56",
+    "ch6": "f4f61249",
+    "ch7": "e9dfc62d",
+    "ch8": "36e4ca89",
+    "ch9": "426cedc4",
+    "ch10": "3fed0b12",
+    "ch11": "882df005"
+   },
+   "en": {
+    "ch1": "2ed5de1a",
+    "ch2": "65c64028",
+    "ch3": "4ce32dd9",
+    "ch4": "c5e6c715",
+    "ch5": "31eba698",
+    "ch6": "ff659063",
+    "ch7": "039c101a",
+    "ch8": "25326023",
+    "ch9": "ca216e0a",
+    "ch10": "7e08dc26",
+    "ch11": "3f127410"
+   }
+  },
+  "tech/energy/how-a-solar-cell-works/": {
+   "zh": {
+    "ch1": "f6f6f736",
+    "ch2": "a108cd9a",
+    "ch3": "8bbd2179",
+    "ch4": "ef7bc708",
+    "ch5": "375cb805",
+    "ch6": "f4c78ff4",
+    "ch7": "8d0e234a",
+    "ch8": "43815152"
+   },
+   "en": {
+    "ch1": "cf03aa3f",
+    "ch2": "69fafebd",
+    "ch3": "1b2fa5ea",
+    "ch4": "c5b29da0",
+    "ch5": "4f0fda67",
+    "ch6": "d4817b25",
+    "ch7": "c6f13928",
+    "ch8": "aa63e4a2"
+   }
+  },
+  "tech/energy/how-electricity-reaches-you/": {
+   "zh": {
+    "ch1": "1f6b3399",
+    "ch2": "e1d3f37c",
+    "ch3": "6d9ef6a8",
+    "ch4": "561bf2a8",
+    "ch5": "afaef0aa",
+    "ch6": "8fe04f29",
+    "ch7": "46de7995",
+    "ch8": "1ee7c560",
+    "ch9": "601d77c7",
+    "ch10": "c2ce4cf1",
+    "ch11": "42c66e39"
+   },
+   "en": {
+    "ch1": "23196d43",
+    "ch2": "937b408a",
+    "ch3": "e9b3e96b",
+    "ch4": "2bc372ad",
+    "ch5": "a4b22666",
+    "ch6": "376db36a",
+    "ch7": "56ab33e2",
+    "ch8": "13644c4d",
+    "ch9": "3067418d",
+    "ch10": "4405527d",
+    "ch11": "fe0d8e85"
+   }
+  },
+  "tech/home/how-a-heat-pump-moves-heat/": {
+   "zh": {
+    "ch1": "5270df71",
+    "ch2": "7c5c9d81",
+    "ch3": "e69bc42e",
+    "ch4": "b7ded19a",
+    "ch5": "8efdf505",
+    "ch6": "ef390560",
+    "ch7": "1764c21a",
+    "ch8": "98d9ae78"
+   },
+   "en": {
+    "ch1": "8669d157",
+    "ch2": "72aa95e6",
+    "ch3": "7ae129b2",
+    "ch4": "4b890367",
+    "ch5": "5b823400",
+    "ch6": "250f8644",
+    "ch7": "f009f69b",
+    "ch8": "332b4025"
+   }
+  },
+  "tech/home/how-noise-cancelling-works/": {
+   "zh": {
+    "ch1": "3e594110",
+    "ch2": "abab77e3",
+    "ch3": "3dc2856b",
+    "ch4": "f2597070",
+    "ch5": "112fee74",
+    "ch6": "6489eab0",
+    "ch7": "61189e8a",
+    "ch8": "6c906a91",
+    "ch9": "1c6752a0",
+    "ch10": "696e5d72",
+    "ch11": "d3ed09ec"
+   },
+   "en": {
+    "ch1": "eeeaee59",
+    "ch2": "eca62f80",
+    "ch3": "81bc6a85",
+    "ch4": "060736c6",
+    "ch5": "46470098",
+    "ch6": "b5bc8921",
+    "ch7": "59efa9c6",
+    "ch8": "6b929ec6",
+    "ch9": "770390c7",
+    "ch10": "c67180f7",
+    "ch11": "65e8951e"
+   }
+  },
+  "tech/medical/how-we-see-inside-the-body/": {
+   "zh": {
+    "ch1": "4cf3c07b",
+    "ch2": "35f32b76",
+    "ch3": "3a8a4c16",
+    "ch4": "0ad93812",
+    "ch5": "acb04858",
+    "ch6": "6d2d70bf",
+    "ch7": "b1fd7ffd",
+    "ch8": "d73d3606",
+    "ch9": "231b60f9",
+    "ch10": "64d3455b",
+    "ch11": "c8e41589"
+   },
+   "en": {
+    "ch1": "24fcda1d",
+    "ch2": "ea320319",
+    "ch3": "78862384",
+    "ch4": "2b2ca736",
+    "ch5": "54b99637",
+    "ch6": "18f71751",
+    "ch7": "7b658943",
+    "ch8": "d13a263e",
+    "ch9": "beddfcdb",
+    "ch10": "78282215",
+    "ch11": "670cd69f"
+   }
+  },
+  "tech/networks/how-gps-finds-you/": {
+   "zh": {
+    "ch1": "92a11c21",
+    "ch2": "4bc739e2",
+    "ch3": "23e4ae08",
+    "ch4": "08615791",
+    "ch5": "b315a228",
+    "ch6": "6e800f80",
+    "ch7": "5ee3b808",
+    "ch8": "f7113d88",
+    "ch9": "8d6be837",
+    "ch10": "ac535bce",
+    "ch11": "3774d199"
+   },
+   "en": {
+    "ch1": "45671d9a",
+    "ch2": "b9278703",
+    "ch3": "28257738",
+    "ch4": "0c537798",
+    "ch5": "46da3ad9",
+    "ch6": "6bd0da65",
+    "ch7": "86cbacd4",
+    "ch8": "2e5e3804",
+    "ch9": "32756586",
+    "ch10": "93f41028",
+    "ch11": "c5f45949"
+   }
+  },
+  "tech/networks/how-much-a-wire-can-carry/": {
+   "zh": {
+    "ch1": "bade43e7",
+    "ch2": "84975626",
+    "ch3": "1128180d",
+    "ch4": "5797ad90",
+    "ch5": "f247c037",
+    "ch6": "0f084046",
+    "ch7": "b092f025",
+    "ch8": "6a05fc00",
+    "ch9": "592a0b7c",
+    "ch10": "3b05e919",
+    "ch11": "471a14eb",
+    "ch12": "d229b6a7",
+    "ch13": "c0b372ea",
+    "ch14": "766c26ec"
+   },
+   "en": {
+    "ch1": "ba65bf74",
+    "ch2": "72a40ade",
+    "ch3": "f76b5b31",
+    "ch4": "53bc6e63",
+    "ch5": "9b1a08f4",
+    "ch6": "6533d45e",
+    "ch7": "754e4568",
+    "ch8": "8526f271",
+    "ch9": "13bfbbc0",
+    "ch10": "572dab06",
+    "ch11": "cb9ddfa9",
+    "ch12": "c83720d2",
+    "ch13": "fd6a3059",
+    "ch14": "d545817e"
+   }
+  },
+  "tech/semiconductors/why-chips-are-hard/": {
+   "zh": {
+    "ch1": "b963414d",
+    "ch2": "fcaf05bf",
+    "ch3": "f3a60a4e",
+    "ch4": "a6d7aa43",
+    "ch5": "06c248f8",
+    "ch6": "073ab853",
+    "ch7": "45ce7aa8",
+    "ch8": "3e93ccc2",
+    "ch9": "779cba4a",
+    "ch10": "309a8c13",
+    "ch11": "be897e90",
+    "ch12": "494400d9"
+   },
+   "en": {
+    "ch1": "494dea69",
+    "ch2": "6d356e69",
+    "ch3": "51ae4766",
+    "ch4": "5a8b091a",
+    "ch5": "30b4546c",
+    "ch6": "2da4ea97",
+    "ch7": "4092d340",
+    "ch8": "e3c35ae3",
+    "ch9": "f7143798",
+    "ch10": "87ad80ae",
+    "ch11": "e8e971da",
+    "ch12": "49bfe0d6"
+   }
+  },
+  "tech/vehicles/how-an-engine-moves-a-car/": {
+   "zh": {
+    "ch1": "bcf6e0be",
+    "ch2": "215a231d",
+    "ch3": "0f68c138",
+    "ch4": "1a7c85b9",
+    "ch5": "acfcbdcf",
+    "ch6": "9a96d882",
+    "ch7": "c2e064fb",
+    "ch8": "6c77ccf6",
+    "ch9": "35e5832f",
+    "ch10": "7450f9da",
+    "ch11": "38aa3fe0"
+   },
+   "en": {
+    "ch1": "72e4f606",
+    "ch2": "c03e6b43",
+    "ch3": "e12d3e45",
+    "ch4": "8476af0d",
+    "ch5": "f64651be",
+    "ch6": "fb9ccdf1",
+    "ch7": "d17f20d1",
+    "ch8": "2fdb1e38",
+    "ch9": "1355b50f",
+    "ch10": "832d5eca",
+    "ch11": "291e77bf"
+   }
+  },
+  "tech/water/how-tap-water-reaches-you/": {
+   "zh": {
+    "ch1": "968036a3",
+    "ch2": "d1f9466c",
+    "ch3": "258b9b8a",
+    "ch4": "c58527c2",
+    "ch5": "79a5ff54",
+    "ch6": "ea1b3965",
+    "ch7": "60b507f9",
+    "ch8": "8d88ff72",
+    "ch9": "1c518034",
+    "ch10": "a15d0249",
+    "ch11": "4a8b9778"
+   },
+   "en": {
+    "ch1": "4b1424c8",
+    "ch2": "87cf173b",
+    "ch3": "bd740ba5",
+    "ch4": "397231c2",
+    "ch5": "c43b3c85",
+    "ch6": "e9a83e30",
+    "ch7": "2b4f9692",
+    "ch8": "f23ffc81",
+    "ch9": "5e4e85ac",
+    "ch10": "d1076ea1",
+    "ch11": "de660f7c"
+   }
+  },
+  "tech/water/where-wastewater-goes/": {
+   "zh": {
+    "ch1": "b68c55a0",
+    "ch2": "e1d41447",
+    "ch3": "4a4f4c22",
+    "ch4": "86366875",
+    "ch5": "aa0c2dcf",
+    "ch6": "432abd61",
+    "ch7": "8c7afb19",
+    "ch8": "27ec8bf1",
+    "ch9": "7847e5f0",
+    "ch10": "71a50dbe",
+    "ch11": "73ee79fd"
+   },
+   "en": {
+    "ch1": "6b3ae6c3",
+    "ch2": "7040e24b",
+    "ch3": "4ee64b19",
+    "ch4": "d40af438",
+    "ch5": "18a0b7d8",
+    "ch6": "fbfa89c3",
+    "ch7": "13057298",
+    "ch8": "80096eb7",
+    "ch9": "c357f80a",
+    "ch10": "b067f20c",
+    "ch11": "ef1b87ed"
    }
   }
  }
