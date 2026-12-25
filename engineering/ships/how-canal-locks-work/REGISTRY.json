@@ -1,0 +1,197 @@
+{
+  "slug": "how-canal-locks-work",
+  "path": "engineering/ships/how-canal-locks-work/",
+  "category": "engineering",
+  "subtopic": "ships",
+  "stage": "senior",
+  "title": {
+    "zh": "船闸是怎么把船\"抬\"上去的？",
+    "en": "How Do Canal Locks Work?"
+  },
+  "desc": {
+    "zh": "船闸的原理：把船关进一个水箱，从高处放水进来，船就浮着升上去，一台水泵也不用。从人字门、省水池讲到三峡船闸、巴拿马运河船闸和升船机，五个可以动手的模型。",
+    "en": "How do canal locks work? Shut a ship in a box, let water in from above, and she floats up with no pump. Diagrams, Panama, Three Gorges and five models to try."
+  },
+  "tags": [
+    {
+      "zh": "船闸",
+      "en": "Canal Locks"
+    },
+    {
+      "zh": "水利工程",
+      "en": "Water Engineering"
+    },
+    {
+      "zh": "船舶",
+      "en": "Ships"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "lock-chamber-cycle",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "船闸的工作原理",
+        "en": "The lock cycle"
+      },
+      "desc": {
+        "zh": "两道门围出一个闸室，轮流和低水、高水连通。船一直浮着，跟着水面升降，水靠重力流动。",
+        "en": "Two gates enclose a chamber that is joined to the low water and the high water in turn. The ship floats up or down with the level, and gravity moves the water."
+      },
+      "aliases": {
+        "zh": [
+          "船闸原理",
+          "闸室",
+          "厢式船闸"
+        ],
+        "en": [
+          "pound lock",
+          "canal lock",
+          "lock chamber",
+          "how locks work"
+        ]
+      },
+      "relatedPages": [
+        "buoyancy-archimedes",
+        "why-ships-float"
+      ]
+    },
+    {
+      "id": "water-per-lockage",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "过闸耗水量",
+        "en": "Water used per lockage"
+      },
+      "desc": {
+        "zh": "流过阀门的水等于闸室面积乘以升高的米数，跟船的大小无关。上游净少的水还要加减船的排水量。",
+        "en": "The water through the valves is the chamber's area times the rise, whatever the ship. The net loss from the upper side also adds or subtracts what the ship displaces."
+      },
+      "aliases": {
+        "zh": [
+          "船闸用水量",
+          "一次过闸的水"
+        ],
+        "en": [
+          "lockage water",
+          "water use of a lock",
+          "panama canal water per transit"
+        ]
+      },
+      "relatedPages": [
+        "why-ships-float"
+      ]
+    },
+    {
+      "id": "mitre-gate-force",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "人字门的受力",
+        "en": "Forces in a mitre gate"
+      },
+      "desc": {
+        "zh": "两扇门合成人字形，尖头朝高水，水把它们越推越紧。斜得越少，门之间的挤压力越大。",
+        "en": "Two leaves meet in a V that points at the high water, and the water presses them shut. The smaller their lean, the greater the squeeze between them."
+      },
+      "aliases": {
+        "zh": [
+          "人字门",
+          "人字闸门",
+          "船闸闸门"
+        ],
+        "en": [
+          "mitre gate",
+          "miter gate",
+          "lock gate force"
+        ]
+      },
+      "relatedPages": [
+        "pressure",
+        "why-bridges-stand"
+      ]
+    },
+    {
+      "id": "water-saving-basins",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "省水池",
+        "en": "Water-saving basins"
+      },
+      "desc": {
+        "zh": "放水时把上面几层存进旁边的池子，下次先用。池子和闸室一样大时，n 个池子省下 n ÷ (n + 2)。",
+        "en": "The top layers of the chamber are kept in ponds at the side and used first next time. With n basins the size of the chamber, n ÷ (n + 2) is saved."
+      },
+      "aliases": {
+        "zh": [
+          "省水船闸",
+          "节水池"
+        ],
+        "en": [
+          "water saving basin",
+          "side pond",
+          "water-saving lock"
+        ]
+      },
+      "relatedPages": [
+        "how-tap-water-reaches-you"
+      ]
+    },
+    {
+      "id": "ship-lift",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "升船机",
+        "en": "Ship lift"
+      },
+      "desc": {
+        "zh": "把船连同一箱水一起升降。只要水面停在同一高度，箱子有船没船一样重，平衡重总是合适。",
+        "en": "Raises a ship together with a tank of water. With the water at the same mark the tank weighs the same with or without a ship, so its counterweight always fits."
+      },
+      "aliases": {
+        "zh": [
+          "三峡升船机",
+          "福尔柯克轮"
+        ],
+        "en": [
+          "boat lift",
+          "falkirk wheel",
+          "three gorges ship lift"
+        ]
+      },
+      "relatedPages": [
+        "how-elevators-work",
+        "buoyancy-archimedes"
+      ]
+    },
+    {
+      "id": "canal-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "船闸与运河的未解问题（2026）",
+        "en": "Open questions about locks and canals (2026)"
+      },
+      "desc": {
+        "zh": "一级船闸能做多高、新的省水船闸实际省多少、巴拿马的水够不够，到 2026 年 12 月还没有定论。",
+        "en": "How high one lock can go, how much water new locks really save and whether Panama has enough are still open in December 2026."
+      },
+      "aliases": {
+        "zh": [
+          "平陆运河",
+          "三峡水运新通道"
+        ],
+        "en": [
+          "pinglu canal",
+          "panama canal drought",
+          "three gorges new channel"
+        ]
+      },
+      "relatedPages": [
+        "why-ships-float"
+      ]
+    }
+  ]
+}

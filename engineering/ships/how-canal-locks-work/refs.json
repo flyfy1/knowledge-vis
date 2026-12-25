@@ -1,0 +1,82 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-canal-locks-work",
+ "refs": [
+  {
+   "from": "ch1.p3",
+   "to": "buoyancy-archimedes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "why-ships-float",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "why-bridges-stand",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "how-tunnels-are-built-underwater",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "pressure",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p7",
+   "to": "why-ships-float",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "how-fluids-flow",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-tap-water-reaches-you",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "how-elevators-work",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "why-ships-float",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "buoyancy-archimedes",
+  "why-ships-float",
+  "pressure",
+  "why-bridges-stand",
+  "how-tap-water-reaches-you",
+  "how-elevators-work"
+ ],
+ "bindings": [
+  "one.gate",
+  "one.fill",
+  "pan.transit",
+  "pan.gallon",
+  "pan.step",
+  "pan.lake",
+  "gate.ten",
+  "gate.twenty",
+  "fill.tail",
+  "fill.push",
+  "gorge.step",
+  "pan.min",
+  "pan.basin",
+  "salt.v",
+  "tank.water"
+ ]
+}

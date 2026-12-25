@@ -1,0 +1,97 @@
+{
+  "slug": "how-canal-locks-work",
+  "kind": "essay",
+  "category": "engineering",
+  "subtopic": "ships",
+  "stage": "senior",
+  "path": "engineering/ships/how-canal-locks-work/",
+  "tags": [
+    {
+      "zh": "船闸",
+      "en": "Canal Locks"
+    },
+    {
+      "zh": "水利工程",
+      "en": "Water Engineering"
+    },
+    {
+      "zh": "船舶",
+      "en": "Ships"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "created": "2026-12-25",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261225a",
+  "dynamicKeys": {
+    "u": [
+      "m",
+      "cm",
+      "m2",
+      "m3",
+      "cms",
+      "t",
+      "min",
+      "sec",
+      "pct",
+      "deg",
+      "x"
+    ],
+    "ch1": [
+      "none"
+    ],
+    "ch1.say": [
+      "low",
+      "mid",
+      "high"
+    ],
+    "ch4": [
+      "none"
+    ],
+    "ch4.say": [
+      "level",
+      "wrong",
+      "flat",
+      "ok",
+      "steep"
+    ],
+    "ch5": [
+      "near0"
+    ],
+    "ch5.say": [
+      "end",
+      "floor"
+    ],
+    "ch6": [
+      "units"
+    ],
+    "ch6.say": [
+      "one",
+      "more",
+      "same",
+      "less"
+    ],
+    "ch7.say": [
+      "none",
+      "gain",
+      "tired"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}
