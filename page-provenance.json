@@ -7159,6 +7159,21 @@
       "path": "childhood/mind/how-children-read-minds/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-people-are-taller-than-before": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-people-are-taller-than-before-20261225",
+      "kind": "original",
+      "sourceRevision": "39ecd1586c7a8883f4c6f738dc686b47a2c17682",
+      "previousSourceRevision": "39ecd1586c7a8883f4c6f738dc686b47a2c17682",
+      "scope": {
+        "zh": "整篇长文从零编写：一百年里，人长高了多少？；身高不是遗传的吗？；为什么一个人矮说明不了什么，一群人矮却能说明问题？；是吃得好，还是病得少？；荷兰人为什么那么高？；古人到底有多高？“八尺”是多高？；没有尺子，怎么知道古人的身高？；为什么有的地方后来又变矮了？；人会一直长高吗？；截至 2026 年 12 月，还在争什么？；看到“某国人最高”的排名，先查哪三件事？",
+        "en": "Whole essay written from scratch: How much taller did people get in a century?; Isn't height genetic?; Why does one short person tell you nothing, and a short population something?; Is it better food or less illness?; Why are Dutch people so tall?; How tall were people in ancient times?; How do we know, with nobody left to measure?; Why did some populations get shorter again?; Will people keep getting taller?; What is still being argued about, as of December 2026?; \"The tallest people in the world\": what should you check first?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "health/evidence/why-people-are-taller-than-before/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

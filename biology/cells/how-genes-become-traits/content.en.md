@@ -324,7 +324,7 @@ It is a fraction, and both its top and its bottom can change. So there are four 
 {.qs}
 - **It is not “how genetic you are”.** If you are 170 cm tall, you cannot give 136 of them to your genes and 34 to your meals. How much of a rectangle's area comes from its length and how much from its width? For one rectangle the question has no answer. For a pile of rectangles, you can ask which of the two accounts for most of the differences. {#n1}
 - **It is not fixed.** The more alike everyone's environment is, the more the remaining differences come from genes, and the higher the heritability. Make environments less equal and it falls, without a single gene changing. {#n2}
-- **It does not mean “can't be changed”.** Phenylketonuria comes mainly from one gene. Left alone, it causes permanent intellectual disability. When it is found at birth and the baby is put on a diet low in phenylalanine straight away, the worst effects are avoided. South Korean women became about 20 cm taller on average within a century, far too quickly for their genes to have changed that much. {#n3}
+- **It does not mean “can't be changed”.** Phenylketonuria comes mainly from one gene. Left alone, it causes permanent intellectual disability. When it is found at birth and the baby is put on a diet low in phenylalanine straight away, the worst effects are avoided. South Korean women became about 20 cm taller on average within a century, far too quickly for their genes to have changed that much. For what makes a whole generation taller, see [[why-people-are-taller-than-before#ch4|Why Are People Taller Than in the Past?, chapter 4]]. {#n3}
 - **It does not explain differences between groups.** See Figure 6. {#n4}
 
 ::: diagram dg-pots keys=dg.pots

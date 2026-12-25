@@ -375,7 +375,7 @@ say.fine: Village B has {seen} scarred, and {hit} had been seriously ill, neithe
 
 The second trap matters as much. Early farming cemeteries hold many children, which was once read as "farmers died young". In the model the true lifespan is fixed at about {=ch7.e0} years, yet growth of 1 per cent a year brings the mean age in the cemetery down to about {=ch7.mean}. Researchers now use this the other way round: a jump in the share of children is a sign that the population was growing fast.
 
-My own judgement: that many early farmers had a narrower diet and more chances of infection is well supported. That people all over the world became less healthy because of farming is not. "Mistake" is a claim of another kind, since it assumes somebody saw the consequences and chose. Chapter 4 showed that nobody was in that position. {.take}
+My own judgement: that many early farmers had a narrower diet and more chances of infection is well supported. That people all over the world became less healthy because of farming is not. "Mistake" is a claim of another kind, since it assumes somebody saw the consequences and chose. Chapter 4 showed that nobody was in that position. For how height is worked out from bones alone, see [[why-people-are-taller-than-before#ch7|Why Are People Taller Than in the Past?, chapter 7]]. {.take}
 
 ## Why Didn't People Go Back to Foraging? {#ch8}
 

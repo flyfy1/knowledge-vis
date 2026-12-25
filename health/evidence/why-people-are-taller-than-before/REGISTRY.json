@@ -28,8 +28,8 @@
         "en": "Between people born in 1896 and in 1996 average height rose by a few to some fifteen centimetres in most countries; when it stopped differs, and in some it fell again."
       },
       "aliases": {
-        "zh": ["现在的人为什么比以前高", "平均身高变化", "人类为什么越来越高", "身高的长期趋势", "荷兰人为什么那么高"],
-        "en": ["why are people taller now", "why are people getting taller", "secular trend in height", "average height 100 years ago", "why are Dutch people so tall"]
+        "zh": ["平均身高变化", "人类为什么越来越高", "身高的长期趋势"],
+        "en": ["why are people getting taller", "secular trend in height", "average height 100 years ago"]
       },
       "relatedPages": ["how-genes-become-traits", "why-we-age"]
     },
@@ -56,8 +56,8 @@
         "en": "A regression formula turns bone length into height, give or take about 3.5 cm for one person; more bones cancel random error, not the bias of a wrong formula."
       },
       "aliases": {
-        "zh": ["古人身高一般多少", "古人身高怎么推算", "股骨推算身高", "八尺是多高"],
-        "en": ["how tall were people in ancient times", "stature estimation from femur", "height from bones"]
+        "zh": ["古人身高怎么推算", "股骨推算身高"],
+        "en": ["stature estimation from femur", "height from bones"]
       },
       "relatedPages": ["why-farming-began"]
     },
@@ -84,8 +84,8 @@
         "en": "How much was food and how much illness, how large the fall during industrialisation was, and whether the recent standstill is a ceiling: all open in December 2026."
       },
       "aliases": {
-        "zh": ["人类身高有极限吗", "人会一直长高吗"],
-        "en": ["will humans keep getting taller", "is there a limit to human height"]
+        "zh": ["人类身高有极限吗"],
+        "en": ["is there a limit to human height"]
       },
       "relatedPages": []
     }

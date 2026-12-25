@@ -525,6 +525,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-babies-love-peekaboo",
   "how-babies-learn-to-walk",
   "how-children-read-minds",
+  "why-people-are-taller-than-before",
   "scarcity-moves"
 ];
 
@@ -3439,6 +3440,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "“研究发现 X 降低 30% 风险”，这句话可能来自几个病例、几十万人的随访，或者一项随机试验；可能是从 5% 降到 3.5%，也可能是从千分之一降到千分之零点七；可能测的是死亡，也可能只是一个化验指标。这篇从研究设计讲起，看健康用户和反向因果怎样骗过观察研究，相对风险怎样变成需治人数，替代终点和五年生存率为什么会误导，置信区间、亚组和荟萃分析怎么读，抽屉里没发表的试验和新闻稿怎样放大结论，六个可以动手的模型，再看哪些医学结论被推翻了、前沿在哪，最后是读一条健康新闻时要问的七个问题。", en: "“Study finds X cuts the risk by 30%” may come from a few case reports, from hundreds of thousands of people followed for years, or from a randomised trial; it may mean a fall from 5% to 3.5% or from one in a thousand to 0.7 in a thousand; it may count deaths or only a lab value. Starting from study designs, this essay shows how healthy users and reverse causation fool observational studies, how a relative risk becomes a number needed to treat, why surrogate endpoints and five-year survival mislead, how to read confidence intervals, subgroups and meta-analyses, and how unpublished trials and press releases inflate a finding, with six hands-on models; then which medical findings were overturned, the frontier, and seven questions to ask of any health story." },
     tags: [{ zh: "循证医学", en: "Evidence-Based Medicine" }, { zh: "流行病学", en: "Epidemiology" }, { zh: "临床试验", en: "Clinical Trials" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "evidence", stage: "senior", status: "live", path: "health/evidence/how-to-read-a-medical-study/", created: "2026-12-10"
+  },
+  {
+    slug: "why-people-are-taller-than-before",
+    title: { zh: "现在的人为什么比以前高？", en: "Why Are People Taller Than in the Past?" },
+    desc: { zh: "一百年里，很多国家的人平均高了十厘米上下，基因却来不及变这么多。身高是遗传的，这话为什么也没错？是吃得好还是病得少？荷兰人为什么高，古人的“八尺”是多高，为什么有的地方又变矮了？配六个可以动手的模型。", en: "Why are people taller now than 100 years ago if height is genetic? Food, childhood illness, why the Dutch are so tall, and why some places got shorter again." },
+    tags: [{ zh: "身高", en: "Height" }, { zh: "遗传率", en: "Heritability" }, { zh: "生活水平", en: "Living Standards" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "evidence", stage: "senior", status: "live", path: "health/evidence/why-people-are-taller-than-before/", created: "2026-12-25"
   },
   {
     slug: "how-drugs-work",
