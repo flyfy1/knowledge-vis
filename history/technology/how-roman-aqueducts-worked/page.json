@@ -1,0 +1,31 @@
+{
+  "slug": "how-roman-aqueducts-worked",
+  "kind": "essay",
+  "category": "history",
+  "subtopic": "technology",
+  "stage": "senior",
+  "path": "history/technology/how-roman-aqueducts-worked/",
+  "tags": [
+    { "zh": "古罗马", "en": "Ancient Rome" },
+    { "zh": "水利工程", "en": "Water Engineering" },
+    { "zh": "考古", "en": "Archaeology" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "dynamicKeys": {
+    "u": ["m", "cm", "mm", "km", "cmkm", "day", "bar", "t", "yr", "ms", "pct"],
+    "ch2": ["none"],
+    "ch2.say": ["over", "stop", "thin", "ok"],
+    "ch3": ["up"],
+    "ch3.say": ["true", "turn", "flat", "back", "less"],
+    "ch5": ["times", "none"],
+    "ch5.say": ["same", "straight", "round"],
+    "ch6": ["none"],
+    "ch6.say": ["stop", "even", "run"],
+    "ch8.say": ["over", "near", "under"]
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+}
