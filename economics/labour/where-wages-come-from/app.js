@@ -82,7 +82,7 @@ function frame(w, h, m, x0, x1, y0, y1) {
 function axes(c, f, xLab, yLab) {
   c.strokeStyle = C.line; c.lineWidth = 1; c.beginPath(); c.moveTo(f.L, f.T); c.lineTo(f.L, f.B); c.lineTo(f.R, f.B); c.stroke();
   c.fillStyle = C.mute; c.font = FONT;
-  if (yLab) { c.textAlign = 'left'; c.fillText(yLab, f.L + 6, f.T - 12); }
+  if (yLab) { c.textAlign = 'left'; c.fillText(yLab, Math.max(4, Math.min(f.L + 6, c.canvas.clientWidth - 4 - c.measureText(yLab).width)), f.T - 12); } // a long title starts further left
   if (xLab) { c.textAlign = 'right'; c.fillText(xLab, f.R, f.B + 30); }
 }
 function xTicks(c, f, items) {
@@ -111,6 +111,12 @@ function label(c, s, x, y, color, placed, f, align) {
     if (!hit) break; ly = hit.y + (k % 2 ? -1 : 1) * (h + 2) * Math.ceil((k + 1) / 2); ly = Math.max(f.T + h / 2, Math.min(f.B - h / 2, ly));
   }
   placed.push({ x: lx, y: ly, w, h }); c.fillStyle = color; c.textAlign = 'left'; c.fillText(s, lx, ly);
+}
+// break a label at spaces (or before a full-width bracket) so that every line is at most maxW wide
+function wrap(c, s, maxW) {
+  const lines = []; let cur = '';
+  for (const part of s.split(/(?<=\s)|(?=（)/)) { if (cur && c.measureText((cur + part).trimEnd()).width > maxW) { lines.push(cur.trimEnd()); cur = part; } else cur += part; }
+  return lines.concat(cur);
 }
 const ticksBy = (a, b, step, fmtF) => { const out = []; for (let v = Math.ceil(a / step) * step; v <= b + 1e-9; v += step) out.push([v, fmtF(v)]); return out; };
 
@@ -296,12 +302,24 @@ function marketPlot(cv, e, opts) {
       const placed = [];
       label(c, t('ch6.cv.mk'), f.X(S.N - 1) + 4, sy - 12, C.cyan, placed, f);
       label(c, t('ch6.cv.lb'), f.X(S.N) - 4, sy - 12, C.ink, placed, f, 'right');
-      if (S.Is < S.N - 1e-6) label(c, t('ch6.cv.star'), f.X(S.Is), sy + sh + 16, C.gold, placed, f, 'center');
       c.fillStyle = C.mute; c.font = FONT; c.textAlign = 'center';
       [[S.N - 1, 'N−1'], [S.I, 'I'], [S.N, 'N']].forEach(([v, s]) => c.fillText(s, Math.max(f.L + 10, Math.min(f.R - 10, f.X(v))), sy + sh + (s === 'I' ? 34 : 16)));
+      if (S.Is < S.N - 1e-6) label(c, t('ch6.cv.star'), f.X(S.Is), sy + sh + 52, C.gold, placed, f, 'center'); // below the letters N−1, I and N
       // bars: productivity, displacement, reinstatement, total (log points)
       const bars = [[t('ch6.cv.prod'), S.d.prod, C.cyan], [t('ch6.cv.disp'), S.d.disp, C.red], [t('ch6.cv.rein'), S.d.rein, C.green], [t('ch6.cv.tot'), S.d.total, C.gold]];
-      const top = sy + sh + 56, bot = h - 18, lim = 0.8;
+      const top = sy + sh + 72, bot = h - 18, lim = 0.8;
+      c.font = FONT; const rows = bars.some(b => c.measureText(b[0]).width > (w - 32) / bars.length - 8); // names too long for columns: lying bars, each under its name
+      if (rows) {
+        const rh = (h - 4 - top) / bars.length, mid = w / 2, half = w / 2 - 58;
+        bars.forEach(([name, v, col], i) => {
+          const y = top + i * rh, vv = Math.max(-lim, Math.min(lim, v)), x = mid + half * vv / lim, by = y + 15, bh = Math.max(8, rh - 24);
+          c.fillStyle = C.mute; c.textAlign = 'left'; c.fillText(name, 16, y + 6);
+          c.fillStyle = col; c.globalAlpha = 0.85; c.fillRect(Math.min(mid, x), by, Math.abs(x - mid), bh); c.globalAlpha = 1;
+          c.fillStyle = C.ink; c.textAlign = v >= 0 ? 'left' : 'right'; c.fillText(signed(v * 100, 1), x + (v >= 0 ? 6 : -6), by + bh / 2);
+          line(c, [[mid, by - 2], [mid, by + bh + 2]], C.line, 1);
+        });
+        return;
+      }
       const g = frame(w, h, [top, 16, h - bot, 16], 0, bars.length, -lim, lim);
       line(c, [[g.L, g.Y(0)], [g.R, g.Y(0)]], C.line, 1);
       const bw = (g.R - g.L) / bars.length;
