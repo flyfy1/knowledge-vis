@@ -445,7 +445,7 @@ The tests that sort partners into “anxious” and “avoidant” ask how you f
 
 Do early years have anything to do with adult feelings? Yes, a little. A 2026 study followed 705 people from infancy to about 30. The relationship with their mothers, from infancy into the teens, accounted for a median of **3%** of the differences in how insecure they felt with partners, friends and others. Friendships in childhood and adolescence accounted for 9% to 11% in some respects. <span class="g g2">Demonstrated</span> The people you meet later count too.
 
-The dots come from different countries and methods. The adult interview listens to how someone tells their childhood, not to the childhood itself. And “close to zero” is an average over a group; it does not rule out that some people were deeply marked. Children will not remember these years, and that does not make them wasted; see [[why-we-cannot-remember-being-babies#ch11|Why Can’t We Remember Being Babies?, chapter 11]]. {.take}
+The dots come from different countries and methods. The adult interview listens to how someone tells their childhood, not to the childhood itself. And “close to zero” is an average over a group; it does not rule out that some people were deeply marked. Most adults remember nothing of their first years, which does not show that those years left nothing behind; see [[why-we-cannot-remember-being-babies#ch11|Why Can’t We Remember Being Babies?, chapter 11]]. {.take}
 
 ## What happens when nobody stays? {#ch8}
 
