@@ -57,6 +57,8 @@
   .ch ul, .ch ol.plain { padding-left:1.3em; margin:0 0 1.2em; color:var(--body); }
   .ch li { margin:.45em 0; }
   .take { color:var(--mute) !important; font-size:15.5px; }
+  .ch .work { font-size:15.5px; line-height:1.75; border-left:2px solid var(--line); padding-left:14px; }
+  .ch ul.work { padding-left:calc(14px + 1.2em); }
   .eq { display:block; margin:.2em 0 1.2em; padding:12px 16px; background:var(--card); border:1px solid var(--line); border-radius:10px; font:500 16px/1.7 var(--mono); color:var(--ink); overflow-x:auto; white-space:normal; }
   .tag { display:inline-block; font:600 12px/1 var(--sans); padding:5px 8px; border-radius:6px; margin-right:6px; vertical-align:2px; white-space:nowrap; }
   .tag.est { background:rgba(122,214,160,.16); color:var(--green); } .tag.demo { background:rgba(99,199,230,.16); color:var(--cyan); } .tag.claim { background:rgba(240,122,109,.16); color:var(--red); }
@@ -173,6 +175,11 @@
     <p data-i18n-html="ch1.p1"></p>
     <p data-i18n-html="ch1.p2"></p>
     <p class="eq" data-i18n-html="ch1.eq"></p>
+    <ul class="work">
+      <li data-i18n-html="ch1.k1"></li>
+      <li data-i18n-html="ch1.k2"></li>
+      <li data-i18n-html="ch1.k3"></li>
+    </ul>
     <figure class="dia" data-dg="cell"><div class="svg"></div><figcaption data-i18n-html="dg.cell.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
@@ -207,7 +214,13 @@
     <p class="law" data-i18n-html="ch2.law"></p>
     <p data-i18n-html="ch2.p1"></p>
     <p class="eq" data-i18n-html="ch2.eq"></p>
+    <ul class="work">
+      <li data-i18n-html="ch2.k1"></li>
+      <li data-i18n-html="ch2.k2"></li>
+      <li data-i18n-html="ch2.k3"></li>
+    </ul>
     <p data-i18n-html="ch2.p2"></p>
+    <p class="work" data-i18n-html="ch2.k4"></p>
     <figure class="dia" data-dg="stack"><div class="svg"></div><figcaption data-i18n-html="dg.stack.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
@@ -245,6 +258,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch2.p3"></p>
+    <p class="work" data-i18n-html="ch2.k5"></p>
     <p data-i18n-html="ch2.p4"></p>
     <p class="take" data-i18n-html="ch2.limit"></p>
   </div>
@@ -258,6 +272,13 @@
     <p class="law" data-i18n-html="ch3.law"></p>
     <p data-i18n-html="ch3.p1"></p>
     <p class="eq" data-i18n-html="ch3.eq"></p>
+    <ul class="work">
+      <li data-i18n-html="ch3.k1"></li>
+      <li data-i18n-html="ch3.k2"></li>
+      <li data-i18n-html="ch3.k3"></li>
+      <li data-i18n-html="ch3.k4"></li>
+      <li data-i18n-html="ch3.k5"></li>
+    </ul>
     <p data-i18n-html="ch3.p2"></p>
     <figure class="dia" data-dg="host"><div class="svg"></div><figcaption data-i18n-html="dg.host.cap"></figcaption></figure>
   </div>
@@ -295,6 +316,7 @@
   <div class="wrap">
     <p data-i18n-html="ch3.p3"></p>
     <p data-i18n-html="ch3.p4"></p>
+    <p class="work" data-i18n-html="ch3.k6"></p>
     <p class="take" data-i18n-html="ch3.limit"></p>
   </div>
 </section>
@@ -307,6 +329,16 @@
     <p class="law" data-i18n-html="ch4.law"></p>
     <p data-i18n-html="ch4.p1"></p>
     <p class="eq" data-i18n-html="ch4.eq"></p>
+    <ul class="work">
+      <li data-i18n-html="ch4.k1"></li>
+      <li data-i18n-html="ch4.k2"></li>
+    </ul>
+    <p data-i18n-html="ch4.k3"></p>
+    <p class="eq" data-i18n-html="ch4.eq2"></p>
+    <ul class="work">
+      <li data-i18n-html="ch4.k4"></li>
+      <li data-i18n-html="ch4.k5"></li>
+    </ul>
     <p data-i18n-html="ch4.p2"></p>
     <figure class="dia" data-dg="particle"><div class="svg"></div><figcaption data-i18n-html="dg.particle.cap"></figcaption></figure>
   </div>
@@ -337,6 +369,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch4.p3"></p>
+    <p class="work" data-i18n-html="ch4.k6"></p>
     <p data-i18n-html="ch4.p4"></p>
     <p class="take" data-i18n-html="ch4.limit"></p>
   </div>
@@ -350,8 +383,22 @@
     <p class="law" data-i18n-html="ch5.law"></p>
     <p data-i18n-html="ch5.p1"></p>
     <p class="eq" data-i18n-html="ch5.eq"></p>
+    <ul class="work">
+      <li data-i18n-html="ch5.k1"></li>
+      <li data-i18n-html="ch5.k2"></li>
+      <li data-i18n-html="ch5.k3"></li>
+      <li data-i18n-html="ch5.k4"></li>
+    </ul>
+    <p data-i18n-html="ch5.k5"></p>
+    <p class="eq" data-i18n-html="ch5.eq2"></p>
+    <ul class="work">
+      <li data-i18n-html="ch5.k6"></li>
+      <li data-i18n-html="ch5.k7"></li>
+      <li data-i18n-html="ch5.k8"></li>
+    </ul>
     <p data-i18n-html="ch5.p2"></p>
     <figure class="dia" data-dg="volt"><div class="svg"></div><figcaption data-i18n-html="dg.volt.cap"></figcaption></figure>
+    <figure class="dia" data-dg="mv"><div class="svg"></div><figcaption data-i18n-html="dg.mv.cap"></figcaption></figure>
   </div>
   <div class="wide"><figure class="lab">
     <h3 data-i18n="ch5.model.title"></h3>
@@ -390,6 +437,13 @@
     <p class="law" data-i18n-html="ch6.law"></p>
     <p data-i18n-html="ch6.p1"></p>
     <p class="eq" data-i18n-html="ch6.eq"></p>
+    <ul class="work">
+      <li data-i18n-html="ch6.k1"></li>
+      <li data-i18n-html="ch6.k2"></li>
+      <li data-i18n-html="ch6.k3"></li>
+      <li data-i18n-html="ch6.k4"></li>
+    </ul>
+    <p class="work" data-i18n-html="ch6.k5"></p>
     <p data-i18n-html="ch6.p2"></p>
     <figure class="dia" data-dg="temps"><div class="svg"></div><figcaption data-i18n-html="dg.temps.cap"></figcaption></figure>
   </div>
@@ -429,6 +483,11 @@
     <p class="law" data-i18n-html="ch7.law"></p>
     <p data-i18n-html="ch7.p1"></p>
     <p class="eq" data-i18n-html="ch7.eq"></p>
+    <ul class="work">
+      <li data-i18n-html="ch7.k1"></li>
+      <li data-i18n-html="ch7.k2"></li>
+      <li data-i18n-html="ch7.k3"></li>
+    </ul>
     <p data-i18n-html="ch7.p2"></p>
     <figure class="dia" data-dg="sei"><div class="svg"></div><figcaption data-i18n-html="dg.sei.cap"></figcaption></figure>
   </div>
@@ -455,6 +514,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch7.p3"></p>
+    <p class="work" data-i18n-html="ch7.k4"></p>
     <p data-i18n-html="ch7.p4"></p>
     <p class="take" data-i18n-html="ch7.limit"></p>
   </div>
@@ -468,6 +528,11 @@
     <p class="law" data-i18n-html="ch8.law"></p>
     <p data-i18n-html="ch8.p1"></p>
     <p class="eq" data-i18n-html="ch8.eq"></p>
+    <ul class="work">
+      <li data-i18n-html="ch8.k1"></li>
+      <li data-i18n-html="ch8.k2"></li>
+      <li data-i18n-html="ch8.k3"></li>
+    </ul>
   </div>
   <div class="wide"><figure class="lab">
     <h3 data-i18n="ch8.model.title"></h3>
@@ -488,6 +553,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch8.p2"></p>
+    <p class="work" data-i18n-html="ch8.k4"></p>
     <p data-i18n-html="ch8.p3"></p>
     <p class="take" data-i18n-html="ch8.limit"></p>
   </div>
@@ -564,10 +630,10 @@
 
 <footer><div class="wrap" data-i18n-html="footer"></div></footer>
 
-<script src="models.js?v=63abf845"></script>
-<script src="copy.zh.js?v=277ebf36"></script>
-<script src="copy.en.js?v=4dd75573" onerror="void 0"></script>
-<script src="app.js?v=fd530f98"></script>
+<script src="models.js?v=c4883a9d"></script>
+<script src="copy.zh.js?v=7eeaf4be"></script>
+<script src="copy.en.js?v=fa73dd42" onerror="void 0"></script>
+<script src="app.js?v=8fad2886"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>
 </html>

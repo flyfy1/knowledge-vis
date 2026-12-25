@@ -297,6 +297,15 @@
     return { ...out, tEnd: out.t[n - 1], socEnd: out.soc[n - 1], tSwitch, socSwitch, t80, minPhi, peakHeat, peakHeatAll, plating: minPhi < 0 };
   }
 
+  // the terminal voltage taken apart at one state of charge of a constant-current charge (volts): the voltage at rest, what
+  // the fuller surfaces add, the two overpotentials, the ohmic drop; they add up to V. Same stepping as ccCv.
+  function ccParts(Crate, soc, Tc = 25) {
+    const T = Tc + 273.15, I = Crate * SPM.Q, dt = 10 / Crate, st = spmCreate(20); let r = null;
+    while (st.q / SPM.Qwin < soc) { r = spmTrial(st, I, dt, T); st.cn = r.cn; st.cp = r.cp; st.t += dt; st.q += I * dt; }
+    const rest = Unmc(sphereMean(st.sp, st.cp)) - Ugr(sphereMean(st.sp, st.cn));
+    return { rest, surface: r.Up - r.Un - rest, etaP: r.etaP, etaN: r.etaN, ir: I * r.Rt, V: r.V, soc: st.q / SPM.Qwin };
+  }
+
   /* ───────── ch6 heating-induced thermal runaway (lumped, two Arrhenius stages) ───────── */
   // Chen H. et al., "A simplified mathematical model for heating-induced thermal runaway of lithium-ion batteries",
   // J. Electrochem. Soc. (2021); 21700 cell, 5 Ah, 3.63 V. Stage I = SEI + anode–electrolyte; stage II = cathode, electrolyte.
@@ -312,6 +321,11 @@
     return { q1: TR.m * TR.cp * TR.dT1 * r1, q2: TR.m * TR.cp * TR.dT2 * r2, r1, r2 };
   }
   function trLoss(T, Tamb, coolMul = 1) { return TR.A * (coolMul * hNat(T, Tamb) * (T - Tamb) + TR.eps * SIGMA * (T ** 4 - Tamb ** 4)); }
+  // the heat balance of a fresh cell in watts, term by term, at cell temperature Tc in an oven at TambC (°C)
+  function trParts(Tc, TambC) {
+    const T = Tc + 273.15, Ta = TambC + 273.15, g = trGen(T), rad = TR.A * TR.eps * SIGMA * (T ** 4 - Ta ** 4), air = trLoss(T, Ta) - rad;
+    return { q1: g.q1, q2: g.q2, gen: g.q1 + g.q2, air, rad, net: g.q1 + g.q2 - air - rad, mcp: TR.m * TR.cp };
+  }
   function trRun(TambC, opts = {}) {
     const Tamb = TambC + 273.15, coolMul = opts.cool || 1, Pext = opts.Pext || 0, tMax = opts.tMax || 6 * 3600;
     let T = (opts.T0C != null ? opts.T0C : 20) + 273.15, c = 1, alpha = 0, t = 0, dt = 0.5, Tpeak = T, tRun = null;
@@ -433,6 +447,6 @@
 
   return { F, R, A, molar, capacity, ocv, WIN, electrodes, WATER, cell, CATHODES, ANODES, STACK, BANDS, TEARDOWN, massShares, teardownShare, ladder, finalWhkg,
     latticeE, latticeEq, binodal, latticeSlopeMid, socError, makeSphere, sphereStep, sphereMean, sphereSurf, thomas,
-    PARTICLES, particleSim, particleCharge, SPM, spmCreate, spmVolt, ccCv, TR, trGen, trLoss, trRun, trCritical, hNat,
+    PARTICLES, particleSim, particleCharge, SPM, spmCreate, spmVolt, ccCv, ccParts, trParts, TR, trGen, trLoss, trRun, trCritical, hNat,
     say, AGE, ageV, ageRates, ageCapacity, ageDaysTo, seiSqrt, PRICE, CUM, wright, liPerKwh, liBoundTWh, FRONTIER, clamp, lerp };
 });

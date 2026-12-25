@@ -244,5 +244,46 @@ const near = (a, b, tol) => Math.abs(a - b) <= tol;
   check('dg.temps values ordered onset < runaway < maximum for both chemistries', ['nmc', 'lfp'].every(c => { const e = M.FRONTIER.find(x => x.id === 'lfpSafety'); return e[c + 'Onset'] < e[c + 'TR'] && e[c + 'TR'] < e[c + 'Max']; }));
 }
 
+/* ── worked steps under the formulas: the same computed number must stand in both languages ── */
+{
+  const cx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(__dirname, '..', 'copy.en.js'), 'utf8'), cx);
+  const N = cx.window.ESSAY_COPY.en;
+  const both = (key, ...ps) => ps.forEach(p => { n++; for (const [l, X] of [['zh', Z], ['en', N]]) if (!X[key] || !X[key].replace(/\u00a0/g, ' ').includes(p)) fail(`${l} ${key} should contain "${p}"`); });
+  const F = M.F, T0 = 298.15, rtf = M.R * T0 / F, round = (x, sig) => Number(x.toPrecision(sig));
+  // ch1: 5 Ah at 3.6 V
+  both('ch1.k1', f(F, 0).replace('96485', '96 485')); check('N_A e = F', near(1.602177e-19 * 6.02214e23, F, 2));
+  both('ch1.k3', f(M.SPM.Q * 3600, 0).replace('18000', '18 000'), f(M.SPM.Q * 3600 / F, 3), '65 000', f(M.SPM.Q * 3.6, 0) + ' Wh'); check('ch1 65 kJ', f(M.SPM.Q * 3600 * 3.6 / 1000, 0) === '65');
+  // ch2: masses per Ah, and the whole stack
+  const qn = M.capacity(1, M.molar.NMC811), qg = M.capacity(1, M.molar.C6), S = M.ladder("nmc", "graphite"), V = S[0].whkg * (1 / qn + 1 / qg);
+  both('ch2.k3', f(M.molar.Li, 2), f(M.capacity(1, M.molar.Li), 0), f(M.molar.C6, 2), f(qg, 0));
+  both('ch2.k4', f(qn, 1), f(1000 / qn, 3), f(qg, 1), f(1000 / qg, 3), f(1000 / qn + 1000 / qg, 3), f(V, 3), f(S[0].whkg, 0));
+  const gAh = S.map(s => V / s.whkg * 1000); both('ch2.k5', ...S.map((s, i) => [s.key, f(gAh[i], 2)]).filter(p => p[0] !== 'binder' && p[0] !== 'foils').map(p => p[1]), f(V, 3), f(S[S.length - 1].whkg, 0));
+  // ch3: lattice gas at x = 0.9 and the slopes at one half
+  const lat = (x, w) => -rtf * 1000 * (Math.log(x / (1 - x)) + w * (1 - 2 * x));
+  both('ch3.k1', f(rtf, 4), f(rtf * 1000, 1)); both('ch3.k3', f(Math.log(9), 3), f(-lat(.9, 0), 1)); both('ch3.k4', '−0.203', f(lat(.9, 3), 1)); check('ch3 bracket', f(Math.log(9) - 2.4, 3) === '-0.203');
+  both('ch3.k5', f(-M.latticeSlopeMid(0) * 100, 1)); check('ch3 w = 2 is flat', near(M.latticeSlopeMid(2), 0, 1e-9));
+  const s1 = M.ocv.slope('nmcCell', .5) * 10, s2 = M.ocv.slope('lfpCell', .5) * 10; both('ch3.k6', f(s1, 1), f(s2, 2), f(5 / s1, 1) + '%', f(5 / s2, 1) + '%');
+  // ch4: tau, half the radius, and the lead of the surface tau / (15 t)
+  const g = M.PARTICLES.graphite, tau = g.R * g.R / g.D, lead = tau / (15 * 360);
+  both('ch4.k5', f(g.R * 1e6, 2), f(tau, 0), f(tau / 240, 1)); both('ch4.k6', f(tau, 0), f(lead, 2), '15 = 3 × 5');
+  { const P = M.SPM, room = (1 - g.x1) / Math.abs(g.x1 - g.x0); both('ch4.k6', f(room * 100, 0) + '%', f(g.x1, 2)); check('ch4 lead − room ≈ what is missing at 10C', near(lead - room, 1 - M.particleCharge(g, g.R, 10).filled, .01), [lead, room].join()); }
+  // ch5: the voltage taken apart at 35 % charge
+  const mv = x => Math.round(x * 1000), a = M.ccParts(1, .35), b = M.ccParts(2, .35);
+  for (const p of [a, b]) check('ch5 parts add up', mv(p.rest) + mv(p.surface) + mv(p.etaP) + mv(p.etaN) + mv(p.ir) === mv(p.V) && near(p.rest + p.surface + p.etaP + p.etaN + p.ir, p.V, 1e-9));
+  both('ch5.k3', ...[a.rest, a.surface, a.etaP, a.etaN, a.ir, a.V, M.SPM.Vmax - a.V].map(x => String(mv(x)))); both('ch5.k4', String(mv(b.V)), String(mv(M.SPM.Vmax - b.V)));
+  const k = 2 * rtf * 1000, ra = Math.sinh(a.etaN * 1000 / k), rb = Math.sinh(b.etaN * 1000 / k); both('ch5.k6', f(k, 1)); both('ch5.k7', f(ra, 2), f(Math.asinh(ra), 2), f(rb, 2), f(Math.asinh(rb), 2), String(mv(b.etaN))); check('ch5 +40 %', near(b.etaN / a.etaN, 1.4, .02));
+  // ch6: the heat balance in watts at 140 and 150 °C in a 128 °C oven
+  const h = [140, 150].map(T => M.trParts(T, 128)); for (const p of h) both('ch6.k5', f(p.gen, 2), f(p.air, 2), f(p.rad, 2), f(p.net, 2), f(p.net * 60 / p.mcp, 1));
+  check('ch6 parts add up as printed', h.every(p => near(+f(p.gen, 2) - +f(p.air, 2) - +f(p.rad, 2), +f(p.net, 2), 1e-9))); both('ch6.k5', f(h[1].gen / h[0].gen, 1)); check('ch6 loss about twice', near((h[1].air + h[1].rad) / (h[0].air + h[0].rad), 2, .05));
+  both('ch6.k1', f(M.TR.m * 1000, 2), f(M.TR.cp, 0), f(h[0].mcp, 0)); both('ch6.k3', f(M.TR.A, 5)); check('ch6 h between 5 and 6.5', h.every((p, i) => { const c = p.air / (M.TR.A * [12, 22][i]); return c > 5 && c < 6.5; })); both('ch6.k5', f(h[0].q1, 2) + ' + ' + f(h[0].q2, 2)); both('ch6.k2', f(h[0].q1, 1), f(M.TR.m * M.TR.cp * M.TR.dT1, 0), '−39.33');
+  // ch7: ten years, step by step
+  const P7 = { meanSoc: .5, dod: .5, cyclesPerDay: 1, Tc: 25 }, r = M.ageRates(.5, .5, 25), c = M.ageCapacity(3650, P7), Ah = c.efc * 2 * 2.15;
+  both('ch7.k4', '0.000300', f(r.beta, 5), f(Math.pow(3650, .75), 0), f(Ah, 0), f(Math.sqrt(Ah), 1), f(c.cal * 100, 0) + '%', f(c.cyc * 100, 0) + '%', f(c.q * 100, 0) + '%'); check('ch7 alpha', f(r.alpha, 6) === '0.000300'); check('ch7 last year of 25', f(3 * (5 - Math.sqrt(24)), 1) === '0.3');
+  // ch8: one doubling, the fitted end points
+  const w1 = M.wright(1991), w8 = M.wright(1998); both('ch8.k3', f(-w1.b, 3), f(Math.pow(2, w1.b), 3)); both('ch8.k4', f((1 - w8.lr) * 100, 1) + '%', f(1 - w8.lr, 3), f(Math.pow(1 - w8.lr, w8.doublings) * 100, 1) + '%', f(w8.price(M.CUM[2023]), 0), String(M.PRICE[2023])); check('ch8 fit in 1998 ≈ 3500', round(w8.price(M.CUM[1998]), 2) === 3500);
+  // ch9: 70 g of lithium per kWh
+  both('ch9.model2.how', f(3.6e6 / 3.7 / F, 2), f(M.liPerKwh(3.7) * 1000, 0)); check('ch9 coulombs', round(3.6e6 / 3.7, 3) === 973000);
+}
+
 if (fails) { console.error(`${fails} of ${n} checks failed`); process.exit(1); }
 console.log(`PASS: ${n} model and prose checks (every prose number derived from models.js; every live-sentence branch evaluated)`);
