@@ -425,7 +425,7 @@ Kuleshov found something else. Making a film in 1918, he lacked shots of his act
 
 From here the word **montage** has two meanings. The wide one is simply editing. The narrow one belongs to the Soviet directors of the 1920s. They did not want to hide the join. They wanted two pictures to strike each other and give off a new meaning. In 1929 Sergei Eisenstein listed several kinds. The simplest looks only at **length**: shots are arranged in a fixed proportion and then made shorter, round after round, and tension rises whatever the pictures show. If you dragged all three shots shorter in chapter 3, you did the smallest possible version.
 
-Hollywood's continuity asks how to make people forget the cut. The Soviet directors asked how to make people feel it. Both are alive: the first in most conversations on screen, the second in title sequences, adverts and music videos. {.take}
+Hollywood's continuity asks how to make people forget the cut. The Soviet directors asked how to make people feel it. Both are alive: the first in most conversations on screen, the second in title sequences, adverts and music videos. For how two pictures were joined within one frame before computers, see [[how-green-screen-works#ch7|How Does Green Screen Work?, chapter 7]]. {.take}
 
 ## Have shots really been getting shorter for a hundred years? {#ch9}
 

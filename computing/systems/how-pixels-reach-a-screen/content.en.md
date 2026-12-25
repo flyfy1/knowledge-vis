@@ -379,7 +379,7 @@ Three things can be seen in the model. On an sRGB screen the three steps cancel 
 
 The third lesson is about the number of lookup table entries. A gamma table with 17 entries spaced evenly in linear light, run through a 256-level grey ramp, is off by up to {lut17} levels, and only {lut17lv} survive; with 1024 entries, all {lut1024lv} levels survive. The PQ curve of HDR is steeper: 17 entries are off by up to {lutPq17} levels. So hardware lookup tables are often not spaced evenly: entries are dense in the darks and sparse in the brights. This is also one source of the banding that appears in dark areas after a colour profile is installed.
 
-In the model, de-gamma is the exact formula; only the gamma table is quantised. Real hardware has finite entries in both tables, a fixed number of bits per entry, matrix coefficients in fixed point, and a dithering step that turns the extra precision into fine noise. How out-of-gamut colours are handled (clipping or compression) is not modelled here. {.take}
+In the model, de-gamma is the exact formula; only the gamma table is quantised. Real hardware has finite entries in both tables, a fixed number of bits per entry, matrix coefficients in fixed point, and a dithering step that turns the extra precision into fine noise. How out-of-gamut colours are handled (clipping or compression) is not modelled here. For how one pixel can be part foreground and part background, see [[how-green-screen-works#ch2|How Does Green Screen Work?, chapter 2]]. {.take}
 
 ## One cable: DisplayPort and HDMI {#ch6}
 

@@ -253,7 +253,7 @@ At quality 75, halving the lake's colour both ways halves the count of numbers, 
 
 Merging dots means sampling the colour less often. Any change finer than the new grid is not stored and cannot be put back (see the [[sampling#step3|sampling theorem]]). So coarse colour has one big weakness. In red letters on a blue ground, the edge of the colour is the edge of the letter, so the letter blurs. Screens and video use the same trick, under the name 4:2:0. See [[how-pixels-reach-a-screen#ch7|chapter 7 of "How Pixels Reach a Screen"]].
 
-People often say the JPEG standard halves the colour. It doesn't. T.81 says nothing about which colours to use, only how many layers there may be and how coarse each one is. The formulas for one brightness layer and two colour layers come from a separate short agreement called JFIF (1992), and the program that saves the picture decides whether to halve. When this page enlarges the colour again it simply repeats each value; many programs smooth it, which looks softer. {.take}
+People often say the JPEG standard halves the colour. It doesn't. T.81 says nothing about which colours to use, only how many layers there may be and how coarse each one is. The formulas for one brightness layer and two colour layers come from a separate short agreement called JFIF (1992), and the program that saves the picture decides whether to halve. When this page enlarges the colour again it simply repeats each value; many programs smooth it, which looks softer. For why coarse colour gives green-screen footage blocky edges, see [[how-green-screen-works#ch6|How Does Green Screen Work?, chapter 6]]. {.take}
 
 ## How are all those zeros packed up? {#ch6}
 

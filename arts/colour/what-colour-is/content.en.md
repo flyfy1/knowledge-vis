@@ -325,7 +325,7 @@ yg: 50% brightness
 
 HDR displays extend the brightness range to several thousand nits, and the gamma curve is no longer enough. That led to the PQ curve, designed around the eye's contrast sensitivity (see [[how-pixels-reach-a-screen#ch10|Chapter 10 of "How Pixels Reach a Screen"]]). The idea is the same as in this chapter: a limited set of code values is allocated by "visible difference" rather than by physical brightness.
 
-L\* is an average-case approximation. At very dark and very bright levels, the eye's resolving power also depends on surrounding brightness and adaptation state. The "a difference of 1 L\* is visible" rule is only a rough threshold: whether a real step is visible depends also on the width of the gradient, and on the dithering and noise of the screen itself. In the model, the "pure power function" encoding has no short straight segment in the darks as sRGB does. The larger the γ, the more codes go to the darks and the fewer to the lights. {.take}
+L\* is an average-case approximation. At very dark and very bright levels, the eye's resolving power also depends on surrounding brightness and adaptation state. The "a difference of 1 L\* is visible" rule is only a rough threshold: whether a real step is visible depends also on the width of the gradient, and on the dithering and noise of the screen itself. In the model, the "pure power function" encoding has no short straight segment in the darks as sRGB does. The larger the γ, the more codes go to the darks and the fewer to the lights. For why two pictures should be converted back to light before they are blended, see [[how-green-screen-works#ch2|How Does Green Screen Work?, chapter 2]]. {.take}
 
 ## The same dress, two colours: the brain is guessing the light {#ch6}
 

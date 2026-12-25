@@ -528,6 +528,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-people-are-taller-than-before",
   "is-sign-language-universal",
   "how-cancer-starts",
+  "how-green-screen-works",
   "scarcity-moves"
 ];
 
@@ -2476,6 +2477,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "电影几秒就换一次画面，观众却常常没注意到。从一秒 24 张静止的画讲到剪辑的种类、180 度轴线、动作中剪、库里肖夫效应和蒙太奇，再看镜头百年来怎样先变长、再变短。七个可以动手的模型。", en: "Films change picture every few seconds, yet we rarely notice. Try the types of cuts, the 180-degree rule, match on action, montage and the Kuleshov effect." },
     tags: [{ zh: "电影", en: "Film" }, { zh: "电影剪辑", en: "Film Editing" }, { zh: "蒙太奇", en: "Montage" }, { zh: "注意力", en: "Attention" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "film", stage: "senior", status: "live", path: "arts/film/how-film-editing-works/", created: "2026-12-24"
+  },
+  {
+    slug: "how-green-screen-works",
+    title: { zh: "绿幕抠图的原理：为什么是绿色，头发丝怎么办", en: "How Does Green Screen Work, and Why Is It Green?" },
+    desc: { zh: "绿幕怎样把人和背景分开？为什么用绿色，什么时候改用蓝色？头发丝、玻璃杯和脸上的绿光为什么难处理？六个模型在小画面上真的抠一遍，再讲没有电脑时电影怎么换背景，以及 LED 大屏和 AI 抠像走到了哪一步。", en: "How does a green screen separate a person from the wall? Try six working models of keying, hair, spill and LED walls, and see why green, and when blue." },
+    tags: [{ zh: "电影", en: "Film" }, { zh: "绿幕", en: "Green Screen" }, { zh: "合成", en: "Compositing" }, { zh: "图像处理", en: "Image Processing" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "film", stage: "senior", status: "live", path: "arts/film/how-green-screen-works/", created: "2026-12-24"
   },
   {
     slug: "how-instruments-make-sound",

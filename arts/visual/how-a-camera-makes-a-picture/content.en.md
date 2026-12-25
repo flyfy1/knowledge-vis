@@ -443,7 +443,7 @@ b: blue
 
 For the standard tungsten lamp, blue has to be multiplied by {=ch8.blue} and red by {=ch8.red}. Multiplying blue also multiplies the noise in blue, which is one reason why photos in warm light have blotchy blues. The estimate can be wrong as well: a yellow wall filling the frame and a white wall under a yellow lamp can give the camera the same numbers.
 
-The mosaic model has no lens blur and no noise, so it shows false colour more easily than a real camera, and real cameras use far more elaborate methods. The white-balance factors are worked out for a screen's primaries; real filters have other colours and need other factors. Two paint mixtures can match by day and differ under a lamp; see [[how-paint-colours-mix#ch3|How Paint Really Mixes, chapter 3]]. {.take}
+The mosaic model has no lens blur and no noise, so it shows false colour more easily than a real camera, and real cameras use far more elaborate methods. The white-balance factors are worked out for a screen's primaries; real filters have other colours and need other factors. Two paint mixtures can match by day and differ under a lamp; see [[how-paint-colours-mix#ch3|How Paint Really Mixes, chapter 3]]. Having twice as many green sites is also one reason why green screens are green; see [[how-green-screen-works#ch3|How Does Green Screen Work?, chapter 3]]. {.take}
 
 ## How do phones manage night shots and blurred backgrounds without a big lens? {#ch9}
 

@@ -77,16 +77,10 @@
       },
       "aliases": {
         "zh": [
-          "绿幕",
-          "蓝幕",
-          "抠像",
           "色度键",
           "为什么绿幕是绿色"
         ],
         "en": [
-          "green screen",
-          "blue screen",
-          "chroma key",
           "why is green screen green",
           "color difference key"
         ]
@@ -135,13 +129,11 @@
         "zh": [
           "活动遮罩",
           "遮片",
-          "钠黄光",
           "没有电脑怎么做特效"
         ],
         "en": [
           "travelling matte",
           "traveling matte",
-          "sodium vapor process",
           "film compositing history"
         ]
       },
@@ -185,13 +177,11 @@
       "aliases": {
         "zh": [
           "AI抠像",
-          "视频抠图",
-          "LED虚拟拍摄"
+          "视频抠图"
         ],
         "en": [
           "AI green screen",
-          "video matting",
-          "virtual production LED wall"
+          "video matting"
         ]
       },
       "relatedPages": [
