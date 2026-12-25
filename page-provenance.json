@@ -6866,6 +6866,21 @@
       "path": "engineering/structures/why-the-tower-of-pisa-leans/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-soda-fizzes": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-soda-fizzes-20261225",
+      "kind": "original",
+      "sourceRevision": "fe4302f8c70071662faf4b980dc95dc3008b846d",
+      "previousSourceRevision": "fe4302f8c70071662faf4b980dc95dc3008b846d",
+      "scope": {
+        "zh": "整篇长文从零编写：没开盖的时候，气泡在哪里？；一瓶可乐里有多少气？；开盖那一声“嗤”是什么？；气泡为什么总从同一个点冒出来？；气泡为什么越往上越大？；摇过的可乐为什么会喷？；敲敲罐子，真的就不喷了吗？；可乐加曼妥思，为什么会喷出来？；汽水为什么有点扎嘴？；还有什么没弄清？（2026 年 12 月）；摇过的可乐怎么开？喝剩的怎样少跑气？",
+        "en": "Whole essay written from scratch: Where are the bubbles before you open the bottle?; How much gas is in a bottle of cola?; What is the hiss when you open it?; Why do bubbles always come from the same spot?; Why do bubbles get bigger as they rise?; Why does soda explode when you shake it?; Does tapping the can really help?; Why do Mentos and Coke shoot up?; Why does soda sting your tongue?; What is still not known? (December 2026); How do you open a shaken soda, and keep the rest from going flat?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "food/drinks/why-soda-fizzes/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

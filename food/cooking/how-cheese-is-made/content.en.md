@@ -362,7 +362,7 @@ Is it the hay, or the air in it? In 2026 the same institute used man-made hollow
 
 More isn't better. If the gas comes too fast, the cheese fills with small holes, and with none at all it is called “blind”. Gruyère has no holes because its bacteria make very little of the gas.
 
-For the two Swiss studies I read the abstracts, a press release and the institute's own account, not the full papers. The model makes all holes the same size and puts all its gas into them. In a real cheese a good deal of the carbon dioxide stays dissolved or escapes, and that isn't counted here. The holes are placed at random. The 1.9 to 2.5 cm is that textbook's standard; the Swiss producers say their own holes are mostly 2 to 4 cm. {.take}
+For the two Swiss studies I read the abstracts, a press release and the institute's own account, not the full papers. The model makes all holes the same size and puts all its gas into them. In a real cheese a good deal of the carbon dioxide stays dissolved or escapes, and that isn't counted here. The holes are placed at random. The 1.9 to 2.5 cm is that textbook's standard; the Swiss producers say their own holes are mostly 2 to 4 cm. For why bubbles in soda also keep coming from the same spot, see [[why-soda-fizzes#ch4|Why Does Soda Fizz?, chapter 4]]. {.take}
 
 ## Where does the flavour of aged cheese come from? {#ch8}
 

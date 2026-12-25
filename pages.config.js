@@ -505,6 +505,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-some-countries-drive-on-the-left",
   "how-jpeg-shrinks-a-photo",
   "why-the-tower-of-pisa-leans",
+  "why-soda-fizzes",
   "scarcity-moves"
 ];
 
@@ -3295,6 +3296,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "同一包豆子，为什么有时酸、有时苦、有时刚好？从萃取率和浓度讲到研磨、水温、意式和冷萃，再到六大茶类、茶的涩和咖啡因，最后告诉你一杯不好喝时先调哪个。", en: "Why is the same coffee sour one day and bitter the next? Extraction yield, strength, grind, water, espresso, cold brew, tea and caffeine, explained." },
     tags: [{ zh: "咖啡", en: "Coffee" }, { zh: "茶", en: "Tea" }, { zh: "食品科学", en: "Food Science" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "drinks", stage: "senior", status: "live", path: "food/drinks/how-coffee-and-tea-extract/", created: "2026-12-24"
+  },
+  {
+    slug: "why-soda-fizzes",
+    title: { zh: "可乐为什么会冒泡？摇了为什么会喷？", en: "Why Does Soda Fizz, and Why Does It Explode When You Shake It?" },
+    desc: { zh: "汽水打开以后，溶着的气比它留得住的多，所以要冒泡。摇过的可乐为什么会喷、敲罐子有没有用、可乐加曼妥思为什么会喷出来、气为什么会跑光。配五个可以动手的模型。", en: "An open soda holds more gas than it can keep. Why bubbles need a starting point, why shaken cans spray, whether tapping helps, and what Mentos do." },
+    tags: [{ zh: "汽水", en: "Soda" }, { zh: "气泡", en: "Bubbles" }, { zh: "溶解", en: "Dissolving" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "drinks", stage: "senior", status: "live", path: "food/drinks/why-soda-fizzes/", created: "2026-12-25"
   },
   {
     slug: "why-spicy-is-not-a-taste",

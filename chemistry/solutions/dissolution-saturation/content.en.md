@@ -47,7 +47,7 @@ nav1: 1 Hotter, more
 
 Step 1 · Hotter, more {#s1k .step-kicker i18n=text}
 
-This step asks: put the same 60 g of solute in 100 g of water — how do solubility and the amount on the bottom change with temperature? The left chart is the solubility curve (x: temperature, y: most grams that 100 g of water dissolves); the right is the beaker. Drag the temperature, then switch substances: some depend strongly on temperature, some hardly at all. {#s1e .explain}
+This step asks: put the same 60 g of solute in 100 g of water — how do solubility and the amount on the bottom change with temperature? The left chart is the solubility curve (x: temperature, y: most grams that 100 g of water dissolves); the right is the beaker. Drag the temperature, then switch substances: some depend strongly on temperature, some hardly at all. Unlike most solids, gases dissolve better in cold water; see [[why-soda-fizzes#ch2|Why Does Soda Fizz?, chapter 2]]. {#s1e .explain}
 
 ::: html step1-1
 s1stage: Solubility curves: x temperature (°C), y solubility (g per 100 g water); the orange dot is the current temperature; the beaker holds 60 g solute and 100 g water
