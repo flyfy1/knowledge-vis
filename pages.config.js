@@ -504,6 +504,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-children-learn-to-read",
   "why-some-countries-drive-on-the-left",
   "how-jpeg-shrinks-a-photo",
+  "why-the-tower-of-pisa-leans",
   "scarcity-moves"
 ];
 
@@ -3217,6 +3218,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一根钢梁自己都会弯，几万吨的桥怎么把重量送到地上？这篇从节点上的力平衡讲起：桁架里每根杆是拉还是压，梁为什么做成工字形，细长的柱子为什么是被压弯而不是被压碎，拱和悬索怎样让材料只受压或只受拉，桥为什么不能简单放大一倍，人群和风怎样让桥晃起来，以及安全系数和金属疲劳。九个可以动手的模型，最后是最长跨度、健康监测和近年垮塌调查的前沿。", en: "A steel beam sags under its own weight, so how does a bridge of tens of thousands of tonnes carry its load down to the ground? This essay starts from the balance of forces at a single joint: which truss members pull and which push, why beams are I-shaped, why slender columns fail by bending rather than crushing, how arches and cables keep their material only in compression or only in tension, why a bridge cannot simply be scaled up, how crowds and wind set bridges swaying, and what safety factors and metal fatigue mean. Nine hands-on models, ending with the frontier: record spans, health monitoring and recent collapse investigations." },
     tags: [{ zh: "结构力学", en: "Structural Mechanics" }, { zh: "桥梁", en: "Bridges" }, { zh: "材料与强度", en: "Strength of Materials" }, { zh: "工程安全", en: "Engineering Safety" }, { zh: "长文", en: "Long-form Essay" }],
     category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/why-bridges-stand/", created: "2026-12-02"
+  },
+  {
+    slug: "why-the-tower-of-pisa-leans",
+    title: { zh: "比萨斜塔为什么是斜的，却不倒？", en: "Why Does the Leaning Tower of Pisa Lean, and Why Hasn't It Fallen?" },
+    desc: { zh: "比萨斜塔为什么会斜，又为什么没倒？软黏土、两次停工、差点出事的 1995 年，以及从高的一侧掏土的办法。哪些是量出来的，哪些是解释，哪些是传说。五个可以动手的模型。", en: "Why the Tower of Pisa leans and why it hasn't fallen: soft clay, two long pauses, a close call in 1995 and soil taken from under the high side." },
+    tags: [{ zh: "建筑", en: "Architecture" }, { zh: "地基", en: "Foundations" }, { zh: "土力学", en: "Soil Mechanics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/why-the-tower-of-pisa-leans/", created: "2026-12-24"
   },
   {
     slug: "how-tunnels-are-built-underwater",

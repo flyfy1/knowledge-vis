@@ -6851,6 +6851,21 @@
       "path": "signal/transforms/how-jpeg-shrinks-a-photo/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-the-tower-of-pisa-leans": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-the-tower-of-pisa-leans-20261224",
+      "kind": "original",
+      "sourceRevision": "4c5b92f3cfa5538951ab74d2782a3fc243c7434c",
+      "previousSourceRevision": "4c5b92f3cfa5538951ab74d2782a3fc243c7434c",
+      "scope": {
+        "zh": "整篇长文从零编写：比萨斜塔到底斜多少度？；比萨斜塔为什么会斜？；停工为什么救了比萨斜塔？；比萨斜塔为什么有点弯？；重心还在底座上方，为什么还危险？；什么是“倾斜失稳”？；二十世纪，它为什么越来越险？；比萨斜塔是怎么被救回来的？；比萨斜塔为什么没有被地震震倒？；比萨斜塔现在还在动吗？；别的斜楼斜塔呢？怎样读懂这类新闻？",
+        "en": "Whole essay written from scratch: How far does the Leaning Tower of Pisa lean?; Why does the Tower of Pisa lean?; Why did the pauses in building save the Tower of Pisa?; Why is the Tower of Pisa slightly bent?; If its centre of gravity is over the base, why was it in danger?; What is leaning instability?; Why did the Tower of Pisa become more dangerous in the 20th century?; How was the Leaning Tower of Pisa saved?; Why hasn't an earthquake knocked down the Tower of Pisa?; Is the Leaning Tower of Pisa still moving?; What about other leaning towers, and how should you read such news?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "engineering/structures/why-the-tower-of-pisa-leans/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

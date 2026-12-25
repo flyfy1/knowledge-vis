@@ -383,7 +383,7 @@ Make the tunnel twice as deep and the middle sinks only half as much, {=ch8.S40}
 
 On one part of London's Crossrail, in Whitechapel, the contract said that no more than 1.25% could be lost. Engineers set up measuring points along the route and checked them as the work went on.
 
-This curve covers only the sinking just after digging, and assumes open ground that is the same everywhere. Water slowly squeezes out of clay, so the ground can go on sinking for years. That Crossrail report says the later settlement was larger than expected. {.take}
+This curve covers only the sinking just after digging, and assumes open ground that is the same everywhere. Water slowly squeezes out of clay, so the ground can go on sinking for years. That Crossrail report says the later settlement was larger than expected. Clay that grew firmer in this way once saved a tower; see [[why-the-tower-of-pisa-leans#ch3|Why Does the Leaning Tower of Pisa Lean?, chapter 3]]. {.take}
 
 ## Why are some tunnels sunk, others bored and others blasted? {#ch9}
 

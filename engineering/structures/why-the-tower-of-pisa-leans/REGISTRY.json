@@ -24,7 +24,7 @@
       "anchor": "#ch2",
       "title": { "zh": "不均匀沉降", "en": "Differential settlement" },
       "desc": { "zh": "房子整体下沉未必要命，一边比另一边沉得多，才会歪、会裂。", "en": "A building can sink evenly without harm; it tilts and cracks when one side sinks more than the other." },
-      "aliases": { "zh": ["差异沉降", "地基沉降", "房子倾斜"], "en": ["uneven settlement", "foundation settlement", "why buildings tilt"] },
+      "aliases": { "zh": ["差异沉降", "地基沉降"], "en": ["uneven settlement", "foundation settlement", "why buildings tilt"] },
       "relatedPages": ["why-concrete-hardens"]
     },
     {
