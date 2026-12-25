@@ -90,7 +90,7 @@
   svg text.mono { font-family:var(--mono); }
 
   footer { margin:90px 0 0; padding:40px 0 70px; border-top:1px solid var(--line); color:var(--mute); font-size:14px; line-height:1.8; }
-  footer a { color:var(--mute); }
+  footer a { color:var(--mute); overflow-wrap:anywhere; }
   .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
   @media (max-width:640px) {
     body { font-size:16px; } .wrap,.wide { padding:0 16px; }
@@ -112,5 +112,8 @@
   .btn:hover { border-color:var(--gold); color:var(--gold); }
   .btn[aria-pressed="true"] { border-color:var(--gold); color:var(--gold); background:rgba(233,185,73,.12); }
   .eq { font:500 clamp(16px,2.3vw,20px)/1.7 var(--mono); color:var(--ink) !important; text-align:center; margin:1.2em 0 1.4em !important; overflow-wrap:anywhere; }
+  /* worked calculations: one block per step, tables never broken across lines */
+  .eq .st { display:block; } .eq .st + .st { margin-top:.45em; } .eq .nb { white-space:nowrap; }
+  .eq:has(.st) { text-align:left; font-size:clamp(14px,2vw,17px); }
   .sub3 { font:600 17px/1.5 var(--sans); color:var(--ink); margin:1.8em 0 .5em; }
   @media (max-width:640px) { .cv.tall { height:300px; } }

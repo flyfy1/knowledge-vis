@@ -9,7 +9,8 @@ function directGain(M,w){let re=0,im=0;for(let n=0;n<M;n++){re+=Math.cos(w*n)/M;
 near(ma.maSim(3,Math.PI).amp,1/3);
 for(const M of [2,3,4,7,8,16,31,32])for(const w of [0,.05,.2,.7831,Math.PI/2,Math.PI-1e-8,Math.PI]){const ref=directGain(M,w);near(ma.maMag(M,w),ref);near(ma.maSim(M,w).amp,ref,3e-7);}
 for(let M=2;M<=32;M++){near(ma.maMag(M,0),1);near(ma.maMag(M,2*Math.PI),1);for(let k=1;k<M;k++)near(ma.maMag(M,2*Math.PI*k/M),0);for(const w of [.1,.72,Math.PI])near(ma.maMag(M,w+2*Math.PI),ma.maMag(M,w));}
-const sampling=fs.readFileSync(path.join(root,'signal/sampling/sampling/app.js'),'utf8');const ai=sampling.indexOf('function aliasSigned('),bi=sampling.indexOf('/* ---------- 画布',ai);const ss=vm.createContext({Math,window:{}});vm.runInContext(sampling.slice(ai,bi),ss);
+// The sampling lesson keeps its formulas in model.js, which the page and this test load alike.
+const ss=require(path.join(root,'signal/sampling/sampling/model.js'));
 for(const[f,fsamp]of [[3,25],[9,10],[14,20],[10,10],[4,8],[15,4]]){const g=ss.aliasSigned(f,fsamp).g;assert.ok(Math.abs(g)<=fsamp/2+1e-12);for(let n=0;n<32;n++)near(Math.sin(2*Math.PI*f*n/fsamp),Math.sin(2*Math.PI*g*n/fsamp));}
 // A counterexample to unqualified uniqueness even above2f; the extra high-frequency candidate is ruled out only by a bandlimit assumption.
 for(let n=0;n<32;n++)near(Math.sin(2*Math.PI*3*n/25),Math.sin(2*Math.PI*28*n/25));

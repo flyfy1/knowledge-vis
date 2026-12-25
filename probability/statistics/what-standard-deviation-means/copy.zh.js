@@ -364,7 +364,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../../investment/basics/risk-return/\">风险与回报 · 为什么风险大承诺回报高</a>：<a href=\"../../../investment/basics/risk-return/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.5": "<a href=\"../../../investment/portfolio/how-leverage-cuts-both-ways/\">杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF</a>：<a href=\"../../../investment/portfolio/how-leverage-cuts-both-ways/#ch1\">该文第 1 章</a>",
   "site.bl.6": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：→ <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.7": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：→ <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.7": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：→ <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.8": "<a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/\">先有鸡还是先有蛋？科学怎么回答</a>：<a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/#ch4\">该文第 4 章</a>",
   "site.bl.9": "<a href=\"../../basics/probability-distribution/\">概率分布 · 随机性也有形状</a>：→ <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.10": "<a href=\"../../inference/statistical-inference/\">统计推断：标准误、置信区间和 p 值怎么算（附例题）</a>：<a href=\"../../inference/statistical-inference/#step6\">该课第 6 步</a> → <a href=\"#ch8\">本页第 8 章</a>",

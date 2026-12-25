@@ -496,6 +496,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "机器学习",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/\">相机是怎么拍出一张照片的？</a>：<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch10\">该文第 10 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch7\">该文第 7 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/probability-distribution/\">概率分布 · 随机性也有形状</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/monte-carlo/\">蒙特卡洛 · 撒豆子算 π</a>",

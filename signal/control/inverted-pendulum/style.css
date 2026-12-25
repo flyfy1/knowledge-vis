@@ -245,3 +245,9 @@ canvas{touch-action:pan-y}
 figure.fig-wrap{margin:14px 0 20px;padding:0}
 figure.fig-wrap .fig-svg{display:block;width:100%;max-width:640px;height:auto;margin:0 auto}
 figure.fig-wrap figcaption{margin-top:8px;font-size:14px;line-height:1.65;color:var(--mute)}
+
+/* worked examples (Claude Code, claude-opus-5-6, 2026-12-25) */
+.work{border-left:3px solid var(--line);padding-left:14px}
+.hint+.work{margin-top:16px}
+.explain sup{font-size:.75em;line-height:0}
+@media(max-width:640px){.work{padding-left:10px}}

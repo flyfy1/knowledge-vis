@@ -121,3 +121,10 @@ Checks: --check OK; models.cjs 379/379; browser.cjs 18/18 (PORT 19001); en smoke
 no console errors, no overflow, no {placeholders}, no CJK except the 中 language toggle, no SVG label outside or overlapping;
 GA test passed. Not checked: zh diagram overlap sweep, canvas-text-overlap. Minor: dg-rsvd "Ω (random)" touches the A box (both languages).
 Stray empty file from the reviewer to delete: /tmp/agent-tasks-c2-edits.txt.
+
+## Status 2026-12-25 (reviewer, formula explanations)
+
+Verified-By: Claude Code (claude-opus-5-6), independent review of the worked examples, zh and en.
+
+Worked examples recomputed with own code (SVD, pseudoinverse, ridge factors, band, density, spike). Added: why both ridge factors are 0.498, what the 0.01 shift becomes with and without ridge.
+Paragraphs that existed before carry their old key explicitly (`{#pN}`), because an inserted paragraph shifts the automatic numbers. Give every new paragraph its own `{#key}`.

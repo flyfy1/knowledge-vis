@@ -301,7 +301,7 @@ const curTxt = a => { const x = Math.abs(a); if (x >= 1e-6) return t('ch3.unit.u
 
 /* ───────── 05 lithography ───────── */
 (() => {
-  const cv = $('#c5Cv'), cv2 = $('#c5Cv2'), L = M.litho, COLS = [C.gold, C.cyan, C.violet, C.green];
+  const cv0 = $('#c5Cv0'), cv = $('#c5Cv'), cv2 = $('#c5Cv2'), L = M.litho, COLS = [C.gold, C.cyan, C.violet, C.green];
   const limCache = {};
   // the slider is logarithmic: the pitch is rounded to what its label shows (whole nm from 20 nm, 0.1 nm below), so the
   // label, the half-pitch tile and the model all use the same number
@@ -320,9 +320,26 @@ const curTxt = a => { const x = Math.abs(a); if (x >= 1e-6) return t('ch3.unit.u
     cache = { P, ep, con, lo, hi, thr, ok: con >= L.CMIN, dark: con < 1e-6 };
   }
   model();
-  const sim = reg([cv, cv2], {
+  const sim = reg([cv0, cv, cv2], {
     draw() {
       const m = cache, P = m.P, span = 3 * m.ep;
+      { // the lens as a window from −NA to +NA, and where the −1, 0 and +1 orders of one source pole land on it
+        const { c, w, h } = fit(cv0), na = P.tool.na, xr = 3 * na, name = o => tt('ch5.cv.ord', { m: o === 0 ? '0' : o > 0 ? '+1' : '−1' });
+        const lm = 12 + Math.max(...[-1, 0, 1].map(o => c.measureText(name(o)).width)), f = frame(w, h, [26, 14, 38, lm], -xr, xr, 0, 3);
+        c.fillStyle = tint(C.cyan, 0.13); c.fillRect(f.X(-na), f.T, f.X(na) - f.X(-na), f.B - f.T);
+        c.strokeStyle = C.cyan; c.lineWidth = 1.4; for (const e of [-na, na]) { c.beginPath(); c.moveTo(f.X(e), f.T); c.lineTo(f.X(e), f.B); c.stroke(); }
+        c.strokeStyle = C.line; c.lineWidth = 1; c.beginPath(); c.moveTo(f.L, f.B); c.lineTo(f.R, f.B); c.stroke();
+        xTicks(c, f, [-na, 0, na], v => (v < 0 ? '−' : '') + fmt(Math.abs(v), v ? 2 : 0));
+        c.textAlign = 'right'; c.fillText(tt('ch5.cv.dir'), f.R, f.B + 26);
+        c.fillStyle = C.cyan; c.textAlign = 'center'; c.fillText(tt('ch5.cv.lens'), f.X(0), f.T - 12);
+        [-1, 0, 1].forEach((o, i) => {
+          const s = L.orderSpan(P.tool.lam, na, m.ep, P.mode, o), y = f.Y(2.5 - i), bh = 12;
+          c.fillStyle = s.share > 0 ? C.gold : C.mute; c.textAlign = 'right'; c.fillText(name(o), f.L - 6, y);
+          const a = Math.max(s.lo, -xr), b = Math.min(s.hi, xr);
+          if (b > a) { c.fillStyle = tint(C.mute, 0.6); c.fillRect(f.X(a), y - bh / 2, f.X(b) - f.X(a), bh); }
+          else { const d = o > 0 ? 1 : -1, x = f.X(d * xr); c.fillStyle = C.mute; c.beginPath(); c.moveTo(x, y); c.lineTo(x - d * 9, y - 6); c.lineTo(x - d * 9, y + 6); c.fill(); } // beyond the edge of the plot
+          if (s.share > 0) { c.fillStyle = C.gold; c.fillRect(f.X(s.inLo), y - bh / 2, Math.max(1, f.X(s.inHi) - f.X(s.inLo)), bh); }
+        }); }
       { const { c, w, h } = fit(cv), yMax = Math.max(1.0, Math.ceil(m.hi * 5) / 5 + 0.1), f = frame(w, h, [26, 14, 38, 46], -span / 2, span / 2, 0, yMax);
         yTicks(c, f, [0, 0.5, 1].filter(v => v <= yMax), v => fmt(v, 1)); axes(c, f, tt('ch5.cv.x'), tt('ch5.cv.I'));
         const ticks = [-span / 2, -span / 4, 0, span / 4, span / 2].map(x => +x.toFixed(1));
@@ -663,6 +680,36 @@ function panels(L, cols, list) {
 }
 const DG = {};
 
+// ch1: a row of bonds at four moments; one electron at a time hops into the empty place (schematic)
+DG.hole = L => { const wide = L === 'w', W = wide ? 720 : 340, sz = wide ? 46 : 33; return { W, H: wide ? 270 : 324, draw(g) {
+  const n = 8, x0 = (W - n * sz) / 2 + (wide ? 0 : 8), y0 = 44, rh = 46, r0 = 30;
+  g.text(x0 - 16, y0 + r0 / 2, { raw: '+' }, { a: 'middle', c: 'r', weight: 700 }); g.text(x0 + n * sz + 14, y0 + r0 / 2, { raw: '−' }, { a: 'middle', c: 'c', weight: 700 });
+  g.line(x0 - 16, y0 + r0 + 12, x0 - 16, y0 + 3 * rh + r0, C.mute, { sw: 1.4, arrow: 1 });
+  g.text(x0 - 20, 14, 'dg.hole.time', { c: 'm' });
+  for (let r = 0; r < 4; r++) {
+    const hole = 2 + r, y = y0 + r * rh, cy = y + r0 / 2, cx = i => x0 + (i + 0.5) * sz;
+    for (let i = 0; i < n; i++) {
+      g.box(x0 + i * sz + 2, y, sz - 4, r0, i === hole ? C.red : C.mute, { a: i === hole ? 0.12 : 0.06, sw: 1, rx: 4 });
+      if (i === hole) g.circle(cx(i), cy, 7, C.red, { bg: 1, sw: 2 }); else g.circle(cx(i), cy, 6, C.cyan, { solid: 1 });
+    }
+    if (r) g.path(`M${cx(hole)},${y - 2} q ${-sz / 2},-11 ${-sz + 3},-1`, C.gold, { sw: 1.8, arrow: 1 }); // the hop that made this row
+  }
+  g.text(W / 2, y0 + 4 * rh + 6, 'dg.hole.e', { a: 'middle', c: 'c', w: W - 16 }); g.text(W / 2, y0 + 4 * rh + (wide ? 28 : 48), 'dg.hole.h', { a: 'middle', c: 'r', w: W - 16 });
+} }; };
+
+// ch1: seats × chance. The band gap and the Fermi level are to scale; every number comes from the model at 300 K.
+DG.seats = L => { const W = L === 'w' ? 720 : 340; return { W, H: 356, draw(g) {
+  const CR = M.carriers, half = CR.Eg(300) / 2, k = half / M.vth(300), v = { f: sci(Math.exp(-k), 1) }, x0 = 8, bw = W - 16, yc = 98, ye = yc + 75, yv = yc + 150, bh = 42;
+  const seats = (y, full) => { const n = Math.floor(bw / 22), off = (bw - n * 22) / 2, odd = Math.round(n * 0.62); for (let r = 0; r < 2; r++) for (let i = 0; i < n; i++) { const taken = (r === 0 && i === odd) !== full; g.box(x0 + off + i * 22 + 4, y + 4 + r * 19, 14, 14, full ? C.red : C.cyan, { a: 0.06, sw: 1, rx: 3 }); if (taken) g.circle(x0 + off + i * 22 + 11, y + 11 + r * 19, 4, C.cyan, { solid: 1 }); } };
+  g.text(W / 2, 14, 'dg.seats.c', { a: 'middle', c: 'c', weight: 600, vars: { N: sci(CR.NC300, 2) } }); g.text(W / 2, 36, 'dg.seats.c2', { a: 'middle', c: 'c', vars: v });
+  g.box(x0, yc - bh, bw, bh, C.cyan, { a: 0.08, nostroke: 1 }); seats(yc - bh, false); g.line(x0, yc, x0 + bw, yc, C.ink, { sw: 2 });
+  g.box(x0, yv, bw, bh, C.red, { a: 0.08, nostroke: 1 }); seats(yv, true); g.line(x0, yv, x0 + bw, yv, C.ink, { sw: 2 });
+  g.line(x0, ye, x0 + bw, ye, C.gold, { sw: 1.8, dash: '6 4' }); g.text(x0 + bw - 4, ye + 16, 'dg.seats.ef', { a: 'end', c: 'g' });
+  g.dim(x0 + 16, yc + 5, x0 + 16, ye - 4, C.gold); g.text(x0 + 28, (yc + ye) / 2, 'dg.seats.half', { c: 'g', w: W - 48, vars: { e: fmt(half, 3), k: fmt(k, 2) } });
+  g.text(x0 + 28, (ye + yv) / 2 + 12, 'dg.seats.none', { c: 'm' });
+  g.text(W / 2, yv + bh + 18, 'dg.seats.v', { a: 'middle', c: 'r', weight: 600, vars: { N: sci(CR.NV300, 2) } }); g.text(W / 2, yv + bh + 40, 'dg.seats.v2', { a: 'middle', c: 'r', w: W - 12, vars: v });
+} }; };
+
 // ch1: a dopant atom in the silicon lattice (flattened to a square grid; schematic). Electrons cyan, holes red.
 DG.lattice = L => panels(L, 2, ['n', 'p'].map(tp => ({ h: 264, draw(g, x, y, pw) {
   const col = tp === 'n' ? C.cyan : C.red, cls = tp === 'n' ? 'c' : 'r', sp = 62, gx = x + (pw - 3 * sp) / 2, gy = y + 66;
@@ -731,6 +778,20 @@ DG.mosfet = L => panels(L, 2, [false, true].map(on => ({ h: 250, draw(g, x, y, p
   g.text(cx, y + 222, 'dg.mos.sub', { a: 'middle', c: 'r' });
 } })));
 
+// ch3: the gate raises the wall between source and drain; one swing's worth of height leaves a tenth of the electrons (schematic)
+DG.hill = L => panels(L, 2, [false, true].map(hi => ({ h: 240, draw(g, x, y, pw) {
+  const cx = x + pw / 2, xl = cx - 160, xr = cx + 160, ys = y + 158, yd = y + 194, ya = y + 116, yt = hi ? y + 84 : ya, yb = y + 226;
+  const hill = top => `M${xl},${ys} H${cx - 76} C${cx - 58},${ys} ${cx - 62},${top} ${cx - 44},${top} H${cx + 40} C${cx + 62},${top} ${cx + 56},${yd} ${cx + 78},${yd} H${xr}`;
+  g.text(cx, y + 16, hi ? 'dg.hill.b' : 'dg.hill.a', { a: 'middle', c: hi ? 'r' : 'g', weight: 600, w: pw - 16, vars: { v: fmt(M.junction.perDecade(300) * 1000) } });
+  g.path(hill(yt) + ` V${yb} H${xl} Z`, C.mute, { fill: C.mute, a: 0.14, nostroke: 1 }); g.path(hill(yt), C.ink, { sw: 2 });
+  if (hi) { g.line(cx - 40, ya, cx + 40, ya, C.mute, { sw: 1.4, dash: '4 4' }); g.line(cx, ya - 2, cx, yt + 4, C.red, { sw: 1.8, arrow: 1 }); }
+  for (let r = 0; r < 2; r++) for (let i = 0; i < 6; i++) g.circle(xl + 8 + i * 14, ys - 8 - r * 13, 4, C.cyan, { solid: 1 });
+  if (hi) g.circle(cx - 6, yt - 9, 4, C.cyan, { solid: 1 }); else for (let r = 0; r < 2; r++) for (let i = 0; i < 5; i++) g.circle(cx - 34 + i * 14, yt - 9 - r * 13, 4, C.cyan, { solid: 1 });
+  g.line(cx + (hi ? 6 : 34), yt - 14, cx + 70, yt - 14, C.cyan, { sw: 1.6, arrow: 1 });
+  g.text(cx + 76, yt - 14, hi ? 'dg.hill.nb' : 'dg.hill.na', { c: 'c', w: 90 });
+  g.text(cx - 116, y + 192, 'dg.hill.s', { a: 'middle' }); g.text(cx + 118, y + 211, 'dg.hill.d', { a: 'middle' });
+} })));
+
 // ch4: one generation of constant-field scaling, drawn at the model's ratio 1/κ (oxide thickness exaggerated in both)
 DG.scaling = L => { const k = M.dennard.kappa(1); return panels(L, 2, [1, 1 / k].map((s, i) => ({ h: 282, draw(g, x, y, pw) {
   const cx = x + pw / 2, base = y + 182, yb = base - 60 * s, top = yb - 44 * s;
@@ -739,6 +800,23 @@ DG.scaling = L => { const k = M.dennard.kappa(1); return panels(L, 2, [1, 1 / k]
   g.dim(cx - 60 * s, top - 9, cx + 60 * s, top - 9, C.gold); g.text(cx, top - 24, { raw: i ? 'L/κ' : 'L' }, { a: 'middle', c: 'g' });
   g.text(x + 12, y + 206, i ? 'dg.scale.b' : 'dg.scale.a', { c: 'm', w: pw - 24 });
 } }))); };
+
+// ch5: the first order of a 400 nm and a 250 nm period at 193 nm, to scale (0.17 units per nm): the path difference is one wavelength
+DG.orders = L => panels(L, 2, [400, 250].map(p => ({ h: 256, draw(g, x, y, pw) {
+  const k = 0.17, T = M.litho.TOOLS.arf, s = M.litho.orderSin(T.lam, p, 1), th = Math.asin(s), dx = Math.sin(th), dy = Math.cos(th), P = p * k, lam = T.lam * k;
+  const ox = x + (pw - 340) / 2 + (p === 400 ? 96 : 84), y0 = y + 82, drop = 122, xs = [0, 1, 2].map(i => ox + i * P);
+  g.text(x + pw / 2, y + 16, 'dg.orders.t', { a: 'middle', weight: 600, vars: { p: fmt(p), a: fmt(M.litho.orderAngle(T.lam, p, 1)) } });
+  const edges = [ox - 52, ...xs.flatMap(v => [v - 5, v + 5]), xs[2] + 52]; // mask: bars between 10-unit openings
+  for (let i = 0; i < edges.length; i += 2) g.box(edges[i], y0 - 6, edges[i + 1] - edges[i], 6, C.ink, { solid: 1, nostroke: 1 });
+  for (const v of xs) { g.line(v, y + 36, v, y0 - 9, C.gold, { sw: 1.8, arrow: 1 }); g.line(v, y0, v + drop * Math.tan(th), y0 + drop, C.gold, { sw: 1.8, arrow: 1 }); }
+  g.dim(xs[0] + 4, y + 62, xs[1] - 4, y + 62); g.text((xs[0] + xs[1]) / 2, y + 48, 'dg.orders.p', { a: 'middle', weight: 600 });
+  const fx = xs[0] + lam * dx, fy = y0 + lam * dy;
+  g.line(xs[1], y0, fx, fy, C.mute, { sw: 1.3, dash: '4 3' }); g.line(xs[0], y0, fx, fy, C.red, { sw: 4 });
+  g.text(xs[0] - 6, y0 + 16, 'dg.orders.x', { a: 'end', c: 'r', w: 76 });
+  g.line(xs[2], y0, xs[2], y0 + 84, C.mute, { sw: 1.2, dash: '3 4' }); const R = 44; g.path(`M${xs[2]},${y0 + R} A${R},${R} 0 0 0 ${xs[2] + R * dx},${y0 + R * dy}`, C.violet, { sw: 1.6 });
+  const rt = p === 400 ? 58 : 29; g.text(xs[2] + rt * Math.sin(th / 2), y0 + rt * Math.cos(th / 2), { raw: 'θ' }, { a: 'middle', c: 'v' });
+  g.text(x + pw / 2, y + 236, 'dg.orders.sin', { a: 'middle', c: 'v', vars: { l: fmt(T.lam), p: fmt(p), s: fmt(s, 2) } });
+} })));
 
 // ch5: which diffraction orders the lens collects (schematic; angles not to scale). Light gold, lens cyan.
 DG.abbe = L => panels(L, 3, ['a', 'b', 'c'].map(k => ({ h: 328, draw(g, x, y, pw) {
@@ -766,6 +844,20 @@ DG.abbe = L => panels(L, 3, ['a', 'b', 'c'].map(k => ({ h: 328, draw(g, x, y, pw
   g.text(cx - 76, yw + 5, 'dg.abbe.wafer', { a: 'end', c: 'm' });
   g.text(cx, yw + 30, 'dg.abbe.r' + k, { a: 'middle', c: pass.length < 2 ? 'r' : 'n', w: pw - 12 });
 } })));
+
+// ch6: two reflections from a multilayer, one pair apart (schematic: angle exaggerated, refraction not drawn)
+DG.mirror = L => { const wide = L === 'w', W = wide ? 720 : 340; return { W, H: 366, draw(g) {
+  const lam = M.litho.TOOLS.euv.lam, y0 = 100, dp = 52, mo = 21, tn = 0.466, ax = wide ? 270 : 84, up = 52, v = { d: fmt(lam / 2, 2), l: fmt(lam, 1) };
+  for (let i = 0; i < 4; i++) { g.box(8, y0 + i * dp, W - 16, mo, C.cyan, { a: 0.3, nostroke: 1 }); g.box(8, y0 + i * dp + mo, W - 16, dp - mo, C.mute, { a: 0.12, nostroke: 1 }); }
+  g.text(18, y0 + 2 * dp + mo / 2, 'dg.mirror.mo', { c: 'c' }); g.text(18, y0 + 2 * dp + mo + (dp - mo) / 2, 'dg.mirror.si', { c: 'm' });
+  const bx = ax + dp * tn, ex = ax + 2 * dp * tn;
+  g.line(ax - up * tn, y0 - up, ax, y0, C.gold, { sw: 2, arrow: 1 });
+  g.line(ax, y0, ax + up * tn, y0 - up, C.gold, { sw: 2, arrow: 1 }); g.line(ex, y0, ex + up * tn, y0 - up, C.gold, { sw: 2, arrow: 1 });
+  g.path(`M${ax},${y0} L${bx},${y0 + dp} L${ex},${y0}`, C.red, { sw: 3 });
+  g.text(wide ? ax - up * tn - 10 : 8, 26, 'dg.mirror.in', { a: wide ? 'end' : 'start', c: 'g' }); g.text(ex + up * tn + 10, 22, 'dg.mirror.out', { c: 'g', w: wide ? 300 : W - ex - up * tn - 16 });
+  g.dim(ex + 16, y0 + 2, ex + 16, y0 + dp - 2, C.ink); g.text(ex + 27, y0 + 26, 'dg.mirror.d', { w: W - ex - 36, vars: v });
+  g.text(W / 2, y0 + 4 * dp + 22, 'dg.mirror.x', { a: 'middle', c: 'r', w: W - 20, vars: v });
+} }; };
 
 // ch6: the light path, one mark per reflection; the count and the fractions left come from the model's defaults
 DG.euvpath = L => {
