@@ -191,7 +191,7 @@ leg.cold: Starting from scratch, learning while encoding
 leg.warm: Having read the training text first
 leg.flat: log₂ 27 = 4.75
 ctl.src: Text to compress
-src.alice: End of *Alice*
+src.alice: End of Alice
 src.random: Random letters
 ctl.order: Letters of context the model looks at, k
 read.cold: From scratch (bits/letter)

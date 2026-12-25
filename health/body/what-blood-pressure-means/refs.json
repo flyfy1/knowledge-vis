@@ -119,6 +119,15 @@
    ]
   },
   {
+   "from": "body-in-balance",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "what-exercise-changes",
    "links": [
     {
@@ -167,7 +176,6 @@
  "related": [
   "pressure",
   "power-converters",
-  "body-in-balance",
   "inverted-pendulum",
   "numbers-lie",
   "how-science-decides",

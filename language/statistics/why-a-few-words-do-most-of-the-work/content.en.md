@@ -138,7 +138,7 @@ In *Alice*, the 20 most common words average only {=ch3.top20} letters. Words th
 
 ::: lab ch3-model
 model.title: Word length and frequency: the real book, a shuffled book, the most efficient book
-model.how: Each point is one word in *Alice*: the horizontal axis is its rank (logarithmic) and the vertical axis is its number of letters. The gold line is the mean word length within each frequency band. The three buttons compare three versions of the same book: as written, with word lengths randomly reassigned, and with the most efficient spelling, which gives the most common words the shortest strings (26 one-letter words, then 676 two-letter words, and so on).
+model.how: Each point is one word in Alice: the horizontal axis is its rank (logarithmic) and the vertical axis is its number of letters. The gold line is the mean word length within each frequency band. The three buttons compare three versions of the same book: as written, with word lengths randomly reassigned, and with the most efficient spelling, which gives the most common words the shortest strings (26 one-letter words, then 676 two-letter words, and so on).
 btn.act: As written
 btn.shuf: Lengths randomly reassigned
 btn.opt: Most efficient spelling
@@ -247,7 +247,7 @@ line: Corners: a line
 
 ::: lab ch5-model
 model.title: One monkey, one typewriter
-model.how: Set how many letters the keyboard has, the probability of striking the space bar, and whether the letters are equally likely or follow English letter frequencies. The monkey types as many "words" as *Alice* has. Gold shows the monkey's rank–frequency points, grey shows *Alice*, and the dashed line is the slope predicted above.
+model.how: Set how many letters the keyboard has, the probability of striking the space bar, and whether the letters are equally likely or follow English letter frequencies. The monkey types as many "words" as Alice has. Gold shows the monkey's rank–frequency points, grey shows Alice, and the dashed line is the slope predicted above.
 ctl.m: Letters on the keyboard
 ctl.ps: Probability of striking the space bar
 btn.eq: Letters equally likely
@@ -308,7 +308,7 @@ cur2: {=dg.bpe.cur2}
 :::
 
 ::: lab ch6-model
-model.title: Running BPE on *Alice*
+model.title: Running BPE on Alice
 model.how: Drag "Number of merges". The grey curve is the rank–frequency plot by whole word; the gold curve is the plot after cutting the text into tokens. Below are a few words and how they are cut under the current vocabulary. The number of merges is how much larger the vocabulary is than the starting 27 symbols.
 ctl.k: Number of merges
 seg.label: A few words are now split as follows:

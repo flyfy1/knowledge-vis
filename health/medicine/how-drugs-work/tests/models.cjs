@@ -121,7 +121,7 @@ const eq = (name, key, want) => ok(name, B[key] === want, `${key} = ${B[key]}, e
   const cleaned = html.replace(/<!--[\s\S]*?-->/g, '').replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta[^>]*>/g, '');
   const leftCjk = (cleaned.match(/[一-鿿]+/g) || []).filter(s => s !== '中');
   ok('no hand-typed CJK in index.html', leftCjk.length === 0, leftCjk.slice(0, 3).join(','));
-  ok('page.json has no status=live', PJ.status !== 'live');
+  ok('page.json status is live (registered)', PJ.status === 'live');
   ok('REGISTRY has <= 6 concepts', REG.concepts.length <= 6);
   const rawHtml = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8');
   for (const c of REG.concepts) {

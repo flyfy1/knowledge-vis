@@ -323,9 +323,9 @@ const P = M.prose();
   for (const [k, v] of Object.entries(Z)) if (/^dg\./.test(k)) for (const m of v.matchAll(/\{(\w+)\}/g)) { n++; if (!new RegExp(`'${k.replace(/\./g, '\\.')}'[^\\n]*vars: \\{[^}]*\\b${m[1]}\\b`).test(app)) { fails++; console.error(`FAIL {${m[1]}} in ${k} not supplied`); } }
   check('eleven diagrams (six or more required)', [...html.matchAll(/class="dia" data-dg="/g)].length, 11);
   check('every diagram has a spec, an aria label and a caption', [...html.matchAll(/data-dg="(\w+)"/g)].every(m => app.includes('DG.' + m[1] + ' =') && Z['dg.' + m[1] + '.aria'] && Z['dg.' + m[1] + '.cap']), true);
-  // a template page (specs/site-template.md) takes its ?v= key from page.json (§9 step 4); the hand-written page keeps the pinned one
-  const VER = fs.existsSync(path.join(DIR, 'page.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8')).version : null;
-  check('script cache keys on all four scripts', (html.match(new RegExp('\\.js\\?v=' + (VER || '20261115[a-z]?') + '"', 'g')) || []).length, 4);
+  // the build writes each own script's content key (specs/site-template.md 「缓存键」)
+  const { cacheKeyFor } = require(path.join(DIR, '../../../scripts/lib/template.cjs'));
+  check('script cache keys on all four scripts', ['models.js', 'copy.zh.js', 'copy.en.js', 'app.js'].filter(f => html.includes(`src="${f}?v=${cacheKeyFor(fs.readFileSync(path.join(DIR, f)))}"`)).length, 4);
   // the registrar adds one bilingual page-provenance label (skipped in the CJK check below)
   check('at most one provenance label', (html.match(/<details class="page-provenance"/g) || []).length <= 1, true);
   for (const file of ['index.html', 'app.js', 'models.js']) {

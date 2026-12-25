@@ -225,7 +225,8 @@ ok('varint round trip -70000..70000', rt);
   const norm = s => String(s).toLowerCase().replace(/\s+/g, ' ').trim();
   const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8'));
   const taken = new Map();
-  for (const [id, c] of Object.entries(site.concepts)) { taken.set(id, id); for (const l of ['zh', 'en']) for (const a of ((c.aliases || {})[l] || [])) taken.set(norm(a), id); }
+  const SLUG = path.basename(DIR);
+  for (const [id, c] of Object.entries(site.concepts)) { if (c.page === SLUG) continue; taken.set(id, id); for (const l of ['zh', 'en']) for (const a of ((c.aliases || {})[l] || [])) taken.set(norm(a), id); }
   const walk = d => { for (const f of fs.readdirSync(d, { withFileTypes: true })) {
     if (f.name.startsWith('.') || f.name === 'node_modules') continue;
     const p = path.join(d, f.name);
@@ -234,10 +235,13 @@ ok('varint round trip -70000..70000', rt);
   } };
   walk(ROOT);
   const atlas = fs.readFileSync(path.join(ROOT, 'atlas', 'data.js'), 'utf8');
+  const atlasCtx = { window: {} }; vm.runInNewContext(atlas, atlasCtx);
+  const otherNode = id => atlasCtx.window.ATLAS.nodes.some(nd => nd.id === id && !String(nd.source).startsWith('../' + path.relative(ROOT, DIR) + '/'));
   const clashes = [];
   const seen = new Set();
   for (const c of reg.concepts) {
-    if (taken.has(c.id) || atlas.includes(`"${c.id}"`)) clashes.push('id ' + c.id);
+    if (taken.has(c.id) || otherNode(c.id)) clashes.push('id ' + c.id);
+    if ((site.concepts[c.id] || {}).page !== SLUG) clashes.push('id not registered to this page: ' + c.id);
     for (const l of ['zh', 'en']) for (const a of c.aliases[l]) { const k = norm(a); if (taken.has(k)) clashes.push(`${a} (${taken.get(k)})`); if (seen.has(l + k)) clashes.push('dup ' + a); seen.add(l + k); }
   }
   ok('no id or alias collides with the registry, atlas or other drafts', !clashes.length, clashes.join(', '));
@@ -250,7 +254,7 @@ ok('varint round trip -70000..70000', rt);
   check('REGISTRY zh desc = front matter', reg.desc.zh, desc(zhMd));
   check('REGISTRY en desc = front matter', reg.desc.en, desc(enMd));
   const pj = JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8'));
-  ok('page.json has no status while a draft', !('status' in pj));
+  ok('page.json status is live (registered)', pj.status === 'live');
   ok('provenance names Claude, not another author', /Claude/.test(pj.provenanceNote.en) && !/Antigravity/.test(JSON.stringify(pj)));
 }
 

@@ -243,7 +243,10 @@ check('dominant wavelength of a pure 410 nm light is 410', f(M.dominant((c => ({
   // no Chinese text outside copy.zh.js except comments and the 中 button
   for (const file of ['index.html', 'app.js', 'models.js']) {
     // The site's static provenance label (specs/visual-page-provenance.md) is bilingual by contract and not essay copy.
-    const src = fs.readFileSync(path.join(__dirname, '..', file), 'utf8').replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '').replace(/<!--[\s\S]*?-->/g, '');
+    let raw = fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
+    // the build pre-fills the zh copy and writes title/meta into index.html; anything else in Chinese is hand-typed
+    if (file === 'index.html') raw = require(path.join(__dirname, '../../../../scripts/lib/prefill.cjs')).unprefill(raw, Z).replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta[^>]*>/g, '');
+    const src = raw.replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/\/\*[\s\S]*?\*\//g, '').replace(/\/\/.*$/gm, '').replace(/<!--[\s\S]*?-->/g, '');
     const hits = (src.match(/[㐀-鿿]+/g) || []).filter(x => x !== '中'); n++;
     if (hits.length) { fails++; console.error(`FAIL Chinese text in ${file}: ${hits.slice(0, 3).join(' ')}`); }
   }

@@ -163,13 +163,15 @@ near('PhiInv(0.1)', M.PhiInv(0.1), -1.2815516, 1e-6);
   ok('title = hero heading', ZMD.includes(`# ${R.title.zh} {#hero}`) && EMD.includes(`# ${R.title.en} {#hero}`));
   const ctx = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(ROOT, 'atlas', 'data.js'), 'utf8'), ctx);
   const nodes = ctx.window.ATLAS.nodes, taken = new Map();
-  for (const nd of nodes) for (const a of [...((nd.aliases || {}).zh || []), ...((nd.aliases || {}).en || [])]) taken.set(a.toLowerCase(), nd.id);
+  const SLUG = path.basename(DIR), own = nd => String(nd.source).startsWith('../' + path.relative(ROOT, DIR) + '/');
+  for (const nd of nodes.filter(nd => !own(nd))) for (const a of [...((nd.aliases || {}).zh || []), ...((nd.aliases || {}).en || [])]) taken.set(a.toLowerCase(), nd.id);
+  const siteConcepts = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8')).concepts;
+  for (const [id, sc] of Object.entries(siteConcepts)) if (sc.page !== SLUG) for (const a of [...((sc.aliases || {}).zh || []), ...((sc.aliases || {}).en || [])]) taken.set(a.toLowerCase(), id);
   const titles = ['zh', 'en'].map(l => { const p = path.join(ROOT, 'atlas', 'details', `titles.${l}.js`); return fs.existsSync(p) ? fs.readFileSync(p, 'utf8') : ''; }).join('\n');
-  const reg = fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8');
   for (const c of R.concepts) {
-    ok(`concept id ${c.id} is new to the atlas`, !nodes.some(nd => nd.id === c.id));
+    ok(`concept id ${c.id} is held by no other page in the atlas`, nodes.filter(nd => nd.id === c.id).every(own));
     ok(`concept id ${c.id} is not in titles.*.js`, !titles.includes(`"${c.id}"`) && !titles.includes(`'${c.id}'`));
-    ok(`concept id ${c.id} is not in site-registry.json`, !reg.includes(`"${c.id}"`));
+    ok(`concept id ${c.id} is registered to this page in site-registry.json`, (siteConcepts[c.id] || {}).page === SLUG);
     for (const a of [...c.aliases.zh, ...c.aliases.en]) ok(`alias "${a}" not taken`, !taken.has(a.toLowerCase()), taken.get(a.toLowerCase()));
   }
   for (const id of ['prospect-theory-loss-aversion', 'exp-log', 'regression-correlation', 'mean-vs-median-long-tail', 'behavioural-replication-record']) ok(`linked atlas id ${id} exists`, nodes.some(nd => nd.id === id));

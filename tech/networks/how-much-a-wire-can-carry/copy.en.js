@@ -134,7 +134,7 @@ window.ESSAY_COPY.en = {
   "ch3.leg.warm": "Having read the training text first",
   "ch3.leg.flat": "log₂ 27 = 4.75",
   "ch3.ctl.src": "Text to compress",
-  "ch3.src.alice": "End of <em>Alice</em>",
+  "ch3.src.alice": "End of Alice",
   "ch3.src.random": "Random letters",
   "ch3.ctl.order": "Letters of context the model looks at, k",
   "ch3.read.cold": "From scratch (bits/letter)",

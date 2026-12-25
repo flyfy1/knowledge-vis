@@ -182,7 +182,7 @@ check('socket dir mode is owner-only', M.CONST.SOCK_DIR_MODE & 0o077, 0);
   const html = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8');
   ok('no unresolved bindings in the page', !/\{=[\w.]+\}/.test(html));
   const page = JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8'));
-  ok('draft page.json has no status', !('status' in page));
+  ok('page.json status is live (registered)', page.status === 'live');
   const reg = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8'));
   ok('at most 6 concepts + frontier', reg.concepts.length <= 7 && reg.concepts.filter(c => /frontier/.test(c.id)).length === 1);
   ok('aliases ≤ 8 per language', reg.concepts.every(c => c.aliases.zh.length <= 8 && c.aliases.en.length <= 8));

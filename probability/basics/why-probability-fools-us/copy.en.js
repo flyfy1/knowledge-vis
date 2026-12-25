@@ -216,7 +216,7 @@ window.ESSAY_COPY.en = {
   "dg.pairs.m1": "3 pairs",
   "dg.pairs.m2": "15 pairs",
   "dg.pairs.m3": "253 pairs",
-  "ch6.p4": "Where does intuition go wrong? On hearing the question, we quietly swap it for another: **does anyone share <em>my</em> birthday?** That chance really is small. In a room of 23, the chance that one of the other 22 has your birthday is only 5.9%. To pass a half you need 253 people besides yourself (50.05%; with 252 it falls just short, at 49.91%).",
+  "ch6.p4": "Where does intuition go wrong? On hearing the question, we quietly swap it for another: <strong>does anyone share <em>my</em> birthday?</strong> That chance really is small. In a room of 23, the chance that one of the other 22 has your birthday is only 5.9%. To pass a half you need 253 people besides yourself (50.05%; with 252 it falls just short, at 49.91%).",
   "ch6.p5": "Did you notice the same 253? It is no accident. To hit your birthday, 253 people give 253 comparisons. Among themselves, 23 people give 23 × 22 ÷ 2 = 253 comparisons. <strong>About the same number of comparisons gives about the same chance.</strong> The 253 comparisons inside the room are not fully independent, which is why the exact value, 50.73%, is slightly above 50.05%.",
   "ch6.model.title": "Birthday paradox calculator",
   "ch6.model.how": "Drag the number of people and compare the gold line (any two people) with the blue one (you). Press “Another room” to see where one group’s birthdays fall in the year. Leave the source of the days alone until Chapter 7.",

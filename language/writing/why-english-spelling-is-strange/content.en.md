@@ -90,10 +90,10 @@ now: Today
 
 How can we know without recordings? From people who wrote about it at the time: books on pronunciation, rhymes, and lists of words that sound alike. The Danish linguist Otto Jespersen set this evidence side by side in 1909:
 
-- **The *k* in *kn*** began to go late in the 1600s. A list of 1679 already pairs *knight* with *night*, *knot* with *not*, and *knave* with *nave*. {#li1}
-- **The *w* in *wr*** went in the middle of the 1600s. Writers up to about 1640 don't mention the loss; the 1679 list has *wry* and *rye* as the same. {#li2}
+- <strong>The *k* in *kn*</strong> began to go late in the 1600s. A list of 1679 already pairs *knight* with *night*, *knot* with *not*, and *knave* with *nave*. {#li1}
+- <strong>The *w* in *wr*</strong> went in the middle of the 1600s. Writers up to about 1640 don't mention the loss; the 1679 list has *wry* and *rye* as the same. {#li2}
 - ***gh***: in the 1400s and 1500s *light* was said both with the rubbing sound and without it. By 1633 one writer lists words where *gh* is sometimes "like F", and they are *laugh*, *cough*, *tough* and *enough*. In others, such as *plough* and *right*, it was already silent. {#li3}
-- **The *b* in *mb***: writers between 1621 and 1633 say it is not heard in words such as *comb* and *lamb*. {#li4}
+- <strong>The *b* in *mb*</strong>: writers between 1621 and 1633 say it is not heard in words such as *comb* and *lamb*. {#li4}
 
 That goes a long way towards the opening question. A word once had several forms. Where *gh* stood at the very end, it sometimes turned into /f/, giving *rough*, *tough* and *enough*. Where an ending followed, the sound dropped out, and *plough*, *bough* and *dough* come from forms of that kind. *Though* and *through*, Jespersen thought, lost it mainly because they are usually spoken without stress; in the 1700s many people still ended *though* with /f/. Which form won has to be looked up word by word. No single rule covers them all.
 
@@ -187,9 +187,9 @@ Samuel Johnson's Dictionary of 1755 invented few spellings. It mostly recorded h
 
 Two more stories are often told too firmly. {.sub3 #sub}
 
-**Did Flemish typesetters put the *h* in *ghost*?** Caxton lived in the Low Countries for years, and the books from that press are full of *gh*, even *ghoos* for *goose*. The first Oxford English Dictionary says that *gh-* in this word first appears in Caxton and was "probably influenced" by Flemish *gheest*. But the spelling stayed rare until the middle of the 1500s and was not firmly established until about 1590. So the origin has support, with a "probably" attached. The story does not explain why *ghost* kept its *h* a century later when *ghoos* did not.
+<strong>Did Flemish typesetters put the *h* in *ghost*?</strong> Caxton lived in the Low Countries for years, and the books from that press are full of *gh*, even *ghoos* for *goose*. The first Oxford English Dictionary says that *gh-* in this word first appears in Caxton and was "probably influenced" by Flemish *gheest*. But the spelling stayed rare until the middle of the 1500s and was not firmly established until about 1590. So the origin has support, with a "probably" attached. The story does not explain why *ghost* kept its *h* a century later when *ghoos* did not.
 
-**Did scribes put an *o* in *son*, *love* and *come* because *u* was hard to read?** In medieval handwriting *u*, *n*, *m* and *v* were all rows of short upright strokes, and Jespersen thought that *o* was written for clarity. A later study followed eight words, *son* and *some* among them, through 111 texts and found no rule that holds everywhere: each word changed at its own time and in its own region. (I know that 2014 study only from a quotation on a blog about the history of English.) Legibility may be one reason. It is not the whole story. {.take}
+<strong>Did scribes put an *o* in *son*, *love* and *come* because *u* was hard to read?</strong> In medieval handwriting *u*, *n*, *m* and *v* were all rows of short upright strokes, and Jespersen thought that *o* was written for clarity. A later study followed eight words, *son* and *some* among them, through 111 texts and found no rule that holds everywhere: each word changed at its own time and in its own region. (I know that 2014 study only from a quotation on a blog about the history of English.) Legibility may be one reason. It is not the whole story. {.take}
 
 ## Who put the b in debt? {#ch5}
 
@@ -248,7 +248,7 @@ b: Greek, Latin
 c: Later French
 :::
 
-Jespersen lists *machine*, *magazine*, *marine* and *routine*. By the time they came into English, the *i* of *bite* was already a gliding vowel, so these words kept the French /iː/. **The sound of an *i* can tell you whether a word was here in time for the vowel shift.**
+Jespersen lists *machine*, *magazine*, *marine* and *routine*. By the time they came into English, the *i* of *bite* was already a gliding vowel, so these words kept the French /iː/. <strong>The sound of an *i* can tell you whether a word was here in time for the vowel shift.</strong>
 
 Japanese has something similar. It borrowed Chinese characters along with their sounds, from different parts of China at different times, so one character may have several readings of Chinese origin. English does much the same with strings of letters.
 
