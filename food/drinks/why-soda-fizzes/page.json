@@ -1,0 +1,31 @@
+{
+  "slug": "why-soda-fizzes",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "category": "food",
+  "subtopic": "drinks",
+  "stage": "senior",
+  "path": "food/drinks/why-soda-fizzes/",
+  "tags": [
+    { "zh": "汽水", "en": "Soda" },
+    { "zh": "气泡", "en": "Bubbles" },
+    { "zh": "溶解", "en": "Dissolving" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261225a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分为摘要或转引，见 BRIEF.md），模型的设定和检验也写在那里。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some in abstract or second-hand, see BRIEF.md), which also records the models' settings and tests."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "c", "gl", "bar", "vol", "um", "mm", "cm", "ml", "min", "times", "x", "none"],
+    "ch2.say": ["none", "quiet", "push"],
+    "ch4.say": ["shrink", "edge", "grow", "flat"],
+    "ch5.say": ["none", "start", "grow"],
+    "ch6.n": ["2", "3", "4", "5", "6", "7"],
+    "ch6.say": ["calm", "rise", "spill", "wait"],
+    "ch11.say": ["lively", "weak", "flat"]
+  }
+}
