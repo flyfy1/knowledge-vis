@@ -46,6 +46,12 @@ if (isMainThread && !dirs.length && !flag('--all')) {
 }
 dirs = [...new Set(dirs)];
 
+// Formulas without letters or origin (scripts/check-formulas.cjs): a hint on stderr, never an error.
+function formulaHints(dir) {
+  try { return require('./check-formulas.cjs').check(path.join(dir, 'content.zh.md')).rows.filter(x => x.level === 'WARN').map(x => `formula? ${x.text}`); }
+  catch (e) { return [`formula check skipped: ${e.message}`]; }
+}
+
 /* One page: its lines for stdout and stderr, and whether it failed. */
 function onePage(dir) {
   const lines = [], out = s => lines.push(['log', s]), err = s => lines.push(['error', s]), fail = s => { if (s != null) err(s); return { lines, failed: 1 }; };
@@ -66,6 +72,7 @@ function onePage(dir) {
     for (const [f, s] of Object.entries(res.outputs)) fs.writeFileSync(path.join(dir, f), s);
     const st = res.stats;
     out(`built ${rel}: ${st.keys} keys/lang, ${st.chapters} chapters, ${st.refs} refs, ${st.backlinks} backlinking pages, ${st.related} related${st.bindings ? ', ' + st.bindings + ' bound numbers' : ''}`);
+    if (!flag('--all')) for (const w of formulaHints(dir)) lines.push(['warn', w]);
   }
   return { lines, failed: 0 };
 }
