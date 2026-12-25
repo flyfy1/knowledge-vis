@@ -1,0 +1,125 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-the-tower-of-pisa-leans",
+ "refs": [
+  {
+   "from": "ch2.p4",
+   "to": "how-tunnels-are-built-underwater",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch2.p5",
+   "to": "pressure",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p4",
+   "to": "why-ships-float",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "why-bridges-stand",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "inverted-pendulum",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "resonance",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-buildings-survive-earthquakes",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch10.p5",
+   "to": "how-brunelleschis-dome-was-built",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.limit",
+   "to": "why-concrete-hardens",
+   "anchor": "ch11"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-brunelleschis-dome-was-built",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "why-ships-float",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-buildings-survive-earthquakes",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-tunnels-are-built-underwater",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "inverted-pendulum",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "why-concrete-hardens",
+  "pressure"
+ ],
+ "bindings": [
+  "a.now",
+  "a.turn",
+  "g.tip",
+  "g.lift",
+  "g.e",
+  "g.avg",
+  "g.low",
+  "g.high",
+  "k.fs",
+  "k.more",
+  "k.sixty",
+  "r.edge"
+ ]
+}

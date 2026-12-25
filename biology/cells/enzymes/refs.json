@@ -163,6 +163,24 @@
    ]
   },
   {
+   "from": "why-food-goes-bad",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "why-teeth-decay",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-drugs-work",
    "links": [
     {

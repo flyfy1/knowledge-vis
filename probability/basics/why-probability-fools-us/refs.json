@@ -23,6 +23,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch6.limit",
+   "to": "why-so-many-people-share-a-surname",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch8.p8",
    "to": "numbers-lie",
    "anchor": "c4"
@@ -164,6 +169,15 @@
     {
      "from": "ch5",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "why-so-many-people-share-a-surname",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
     }
    ]
   }

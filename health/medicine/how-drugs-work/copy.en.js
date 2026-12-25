@@ -362,6 +362,7 @@ window.ESSAY_COPY.en = {
   "site.bl.1": "<a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/\">How Antibiotic Resistance Works</a>: <a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/#ch1\">its chapter 1</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.2": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>: <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch9\">its chapter 9</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.3": "<a href=\"../../body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../body/how-the-immune-system-decides/#ch7\">its chapter 7</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.4": "<a href=\"../../body/what-blood-pressure-means/\">What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained</a>: <a href=\"../../body/what-blood-pressure-means/#ch8\">its chapter 8</a> → <a href=\"#ch11\">this page chapter 11</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../biology/cells/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>",
   "site.rel.2": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",

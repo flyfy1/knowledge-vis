@@ -23,6 +23,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-soda-fizzes",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch4.p1",
    "to": "what-plastic-is",
    "anchor": "ch4"
@@ -82,6 +87,15 @@
    "links": [
     {
      "from": "ch7",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-soda-fizzes",
+   "links": [
+    {
+     "from": "ch2",
      "to": "ch2"
     }
    ]

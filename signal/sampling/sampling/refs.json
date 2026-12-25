@@ -142,6 +142,15 @@
    ]
   },
   {
+   "from": "how-jpeg-shrinks-a-photo",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "laplace",
    "links": [
     {

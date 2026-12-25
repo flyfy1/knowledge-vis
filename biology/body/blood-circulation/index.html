@@ -8,7 +8,7 @@
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="style.css?v=b072eddc">
 <script src="../../../canvas-label-guard.js"></script>
-<script src="i18n.js?v=eb02a286"></script>
+<script src="i18n.js?v=4ca97bd0"></script>
   <link rel="stylesheet" href="../../../edition-compare.css">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224b">
 </head>
@@ -43,7 +43,7 @@
 <p class="readout" id="s2-ro" aria-live="polite"></p><p class="readout" data-i18n="s2result">结论：流速与总横截面积成反比（连续性方程），毛细血管总面积最大、流速最慢。条件：面积数值是常见教材的近似值；血液当作不可压缩液体，忽略脉动。</p>
 </div></section>
 <section class="step" id="step3" data-step="3"><div class="step-inner">
-<p class="step-kicker" data-i18n="s3k">第 3 步 · 血压从哪来</p><h2 data-i18n="s3t">血压是怎么由心脏和血管共同决定的？</h2><p class="explain" data-i18n-html="s3e">这一步要回答：血压的高低由哪几样东西决定？<strong>血压</strong>是血液对血管壁的压强（单位 mmHg）。心脏每分钟泵出的血量（心输出量 CO）越大、全身小血管对血流的阻力 R 越大，平均血压越高：平均动脉压 ≈ CO × R。每次心跳时压力上升到<strong>收缩压</strong>、回落到<strong>舒张压</strong>。调心率、每搏输出量、血管阻力，看波形和数字。管子细一点，阻力为什么会大那么多，见<a href="../../../physics/mechanics/how-fluids-flow/#ch5">《伯努利原理、层流和湍流》第 5 章</a>。</p>
+<p class="step-kicker" data-i18n="s3k">第 3 步 · 血压从哪来</p><h2 data-i18n="s3t">血压是怎么由心脏和血管共同决定的？</h2><p class="explain" data-i18n-html="s3e">这一步要回答：血压的高低由哪几样东西决定？<strong>血压</strong>是血液对血管壁的压强（单位 mmHg）。心脏每分钟泵出的血量（心输出量 CO）越大、全身小血管对血流的阻力 R 越大，平均血压越高：平均动脉压 ≈ CO × R。每次心跳时压力上升到<strong>收缩压</strong>、回落到<strong>舒张压</strong>。调心率、每搏输出量、血管阻力，看波形和数字。管子细一点，阻力为什么会大那么多，见<a href="../../../physics/mechanics/how-fluids-flow/#ch5">《伯努利原理、层流和湍流》第 5 章</a>。两次心跳之间，血压为什么不会掉到零，见<a href="../../../health/body/what-blood-pressure-means/#ch2">《高压和低压是什么意思》第 2 章</a>。</p>
 <div class="stage"><p class="stage-title" data-i18n="s3stage">血压波形（教学示意）：横轴时间（2 s），纵轴压力（mmHg）；上沿是收缩压，下沿是舒张压，虚线是平均动脉压</p><canvas id="s3-cv" height="320" tabindex="0" role="img" data-i18n-aria="s3canvas" aria-label="动脉血压波形：随心率、每搏输出量和血管阻力改变而变化"></canvas></div>
 <div class="controls"><label for="s3-hr"><span><span data-i18n="s3hr">心率</span> <output id="s3-hr-o" for="s3-hr"></output></span><input id="s3-hr" data-step="3" type="range" min="40" max="180" step="5" value="75"></label><label for="s3-sv"><span><span data-i18n="s3sv">每搏输出量</span> <output id="s3-sv-o" for="s3-sv"></output></span><input id="s3-sv" data-step="3" type="range" min="40" max="120" step="5" value="70"></label><label for="s3-r"><span><span data-i18n="s3r">外周阻力 R</span> <output id="s3-r-o" for="s3-r"></output></span><input id="s3-r" data-step="3" type="range" min="10" max="30" step="1" value="18"></label></div>
 <p class="readout" id="s3-ro" aria-live="polite"></p><p class="readout" data-i18n="s3result">结论：CO 或 R 增大，血压升高；每搏输出量大则脉压（收缩压 − 舒张压）大。条件：教学模型，血管弹性常数取 1.5 mL/mmHg、R 的单位为 mmHg·min/L；仅用于理解原理，不能用来判断健康状况。</p>
@@ -69,8 +69,9 @@
       <li data-i18n-html="site.bl.1"><a href="../body-in-balance/">身体是怎么稳住的</a>：<a href="../body-in-balance/#ch7">该文第 7 章</a> → <a href="#step4">本页第 4 步</a>、<a href="#step3">本页第 3 步</a>；<a href="../body-in-balance/#ch10">该文第 10 章</a> → <a href="#step4">本页第 4 步</a></li>
       <li data-i18n-html="site.bl.2"><a href="../../cells/how-cells-make-energy/">细胞呼吸：食物是怎么变成 ATP 的</a>：<a href="../../cells/how-cells-make-energy/#ch1">该文第 1 章</a></li>
       <li data-i18n-html="site.bl.3"><a href="../../cells/membrane-transport/">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href="../../cells/membrane-transport/#step0">该课「扩散」</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../../../health/body/what-exercise-changes/">运动到底改变了身体什么</a>：→ <a href="#step1">本页第 1 步</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../../../physics/mechanics/how-fluids-flow/">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href="../../../physics/mechanics/how-fluids-flow/#ch2">该文第 2 章</a> → <a href="#step2">本页第 2 步</a>；<a href="../../../physics/mechanics/how-fluids-flow/#ch5">该文第 5 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../health/body/what-blood-pressure-means/">高压和低压是什么意思：血压的两个数字</a>：<a href="../../../health/body/what-blood-pressure-means/#ch2">该文第 2 章</a> → <a href="#step3">本页第 3 步</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../health/body/what-exercise-changes/">运动到底改变了身体什么</a>：→ <a href="#step1">本页第 1 步</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../physics/mechanics/how-fluids-flow/">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href="../../../physics/mechanics/how-fluids-flow/#ch2">该文第 2 章</a> → <a href="#step2">本页第 2 步</a>；<a href="../../../physics/mechanics/how-fluids-flow/#ch5">该文第 5 章</a> → <a href="#step3">本页第 3 步</a></li>
     </ul>
   </div>
 </section><footer class="site-foot" data-i18n="foot">血液循环 · 由 Claude Sonnet 经 Mini Claude Code 构建 · 纯静态双语页</footer>

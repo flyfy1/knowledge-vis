@@ -242,10 +242,16 @@ for (const k of ['doc.title', 'doc.desc', 'footer']) ok(`copy has ${k}`, Z[k] !=
   for (const m of cfg.matchAll(/title: \{ zh: "([^"]+)", en: "([^"]+)" \},[\s\S]*?path: "([^"]+)"/g)) titles[m[3]] = { zh: m[1], en: m[2] };
   const here = 'physics/modern/why-fusion-is-hard/';
   for (const [lang, C] of [['zh', Z], ['en', E]]) for (const k in C) { if (typeof C[k] !== 'string') continue;
-    for (const m of C[k].matchAll(/<a href="(\.\.\/[^"#]*)(?:#[^"]*)?">([^<]+)<\/a>/g)) {
+    for (const m of C[k].matchAll(/<a href="(\.\.\/[^"#]*)(?:#([^"]*))?">([^<]+)<\/a>/g)) {
       const target = path.posix.normalize(here + m[1]); if (target === './' || target === '.') continue;
-      const tt = titles[target]; ok(`${lang} ${k}: link target ${target} is a registered page`, !!tt);
-      if (tt) ok(`${lang} ${k}: link text "${m[2]}" is the registered title`, lang === 'en' ? m[2] === tt.en : m[2] === tt.zh.split(' · ')[0]); } } }
+      const tt = titles[target], text = m[3]; ok(`${lang} ${k}: link target ${target} is a registered page`, !!tt);
+      if (!tt) continue;
+      const page = () => fs.readFileSync(path.join(dir, '..', '..', '..', target, 'index.html'), 'utf8');
+      // "《title》第 N 章" / "Title?, chapter N": the title without its subtitle, N the linked chapter, which exists
+      const cite = text.match(lang === 'zh' ? /^《(.+)》第 (\d+) 章$/ : /^(.+), chapter (\d+)$/);
+      if (cite) ok(`${lang} ${k}: citation "${text}" names the target and its linked chapter`, cite[1] === (lang === 'zh' ? tt.zh.split(/[：，]/)[0] : tt.en.split(/(?<=\?) /)[0]) && m[2] === 'ch' + cite[2] && page().includes(`id="ch${cite[2]}"`));
+      // The registered title, whole or without its subtitle (": "; Chinese " · " or "："); in Chinese also the target's own heading
+      else ok(`${lang} ${k}: link text "${text}" is the registered title`, lang === 'en' ? [tt.en, tt.en.split(': ')[0]].includes(text) : [tt.zh.split(' · ')[0], tt.zh.split('：')[0], (page().match(/<h1[^>]*>([^<]*)<\/h1>/) || [])[1]].includes(text)); } } }
 const CJK = /[㐀-鿿]/;
 ok('no Chinese in models.js', !CJK.test(fs.readFileSync(path.join(dir, 'models.js'), 'utf8')));
 ok('no Chinese in app.js', !CJK.test(fs.readFileSync(path.join(dir, 'app.js'), 'utf8')));

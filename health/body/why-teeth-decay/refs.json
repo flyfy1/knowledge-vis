@@ -1,0 +1,125 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-teeth-decay",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "why-teeth-decay",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "dissolution-saturation",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "ph-scale",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "enzymes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.v3",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "what-blood-pressure-means",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "buffer-capacity",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "body-in-balance",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "numbers-lie",
+   "anchor": "c7"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "how-to-read-a-medical-study",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "how-to-read-a-medical-study",
+   "anchor": "ch4"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "buffer-capacity",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "dissolution-saturation",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "ph-scale",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-a-medical-study",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-tap-water-reaches-you",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "enzymes",
+  "how-we-know-what-causes-what",
+  "body-in-balance",
+  "numbers-lie"
+ ],
+ "bindings": [
+  "ch1.kp",
+  "ch1.kr",
+  "ch1.ks",
+  "ch2.slight",
+  "ch2.marked",
+  "ch3.three",
+  "ch3.ten",
+  "ch3.sip",
+  "ch5.f"
+ ]
+}

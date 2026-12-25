@@ -115,7 +115,7 @@ A "short building" of 0.2 seconds feels {=ch2.k02}% of its weight on rock but on
 
 The authors of the paper say themselves that this slow motion was strong enough to damage tall buildings with periods of 3 to 5 seconds, and that the valley had no such tall or base-isolated buildings at the time. That was luck. Nothing had been tested.
 
-**Limits of this chapter.** The instruments stood in two low buildings, not in open fields, and a building changes the reading slightly. The 2 seconds of Mexico City and the 3 to 5 seconds of Kathmandu belong to those two lake beds and can't be carried over to other cities. A matching period is only one reason why buildings fail. How they were built matters just as much. {.take}
+**Limits of this chapter.** The instruments stood in two low buildings, not in open fields, and a building changes the reading slightly. The 2 seconds of Mexico City and the 3 to 5 seconds of Kathmandu belong to those two lake beds and can't be carried over to other cities. A matching period is only one reason why buildings fail. How they were built matters just as much. Soft ground may also have spared a tower the hardest shaking; see [[why-the-tower-of-pisa-leans#ch9|Why Does the Leaning Tower of Pisa Lean?, chapter 9]]. {.take}
 
 ## What is an earthquake response spectrum? {#ch3}
 

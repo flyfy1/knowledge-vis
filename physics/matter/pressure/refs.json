@@ -101,6 +101,15 @@
    ]
   },
   {
+   "from": "why-the-tower-of-pisa-leans",
+   "links": [
+    {
+     "from": "ch2",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "how-tunnels-are-built-underwater",
    "links": [
     {
@@ -118,6 +127,15 @@
    "links": [
     {
      "from": "ch2",
+     "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "what-blood-pressure-means",
+   "links": [
+    {
+     "from": "ch1",
      "to": "step0"
     }
    ]

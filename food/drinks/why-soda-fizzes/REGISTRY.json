@@ -1,0 +1,107 @@
+{
+  "slug": "why-soda-fizzes",
+  "path": "food/drinks/why-soda-fizzes/",
+  "category": "food",
+  "subtopic": "drinks",
+  "stage": "senior",
+  "title": {
+    "zh": "可乐为什么会冒泡？摇了为什么会喷？",
+    "en": "Why Does Soda Fizz, and Why Does It Explode When You Shake It?"
+  },
+  "desc": {
+    "zh": "汽水打开以后，溶着的气比它留得住的多，所以要冒泡。摇过的可乐为什么会喷、敲罐子有没有用、可乐加曼妥思为什么会喷出来、气为什么会跑光。配五个可以动手的模型。",
+    "en": "An open soda holds more gas than it can keep. Why bubbles need a starting point, why shaken cans spray, whether tapping helps, and what Mentos do."
+  },
+  "tags": [
+    { "zh": "汽水", "en": "Soda" },
+    { "zh": "气泡", "en": "Bubbles" },
+    { "zh": "溶解", "en": "Dissolving" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "henrys-law-carbonation",
+      "anchor": "#ch2",
+      "title": { "zh": "亨利定律和汽水", "en": "Henry's law in a bottle of soda" },
+      "desc": {
+        "zh": "水面上二氧化碳的压力加倍，溶进去的也加倍；水越冷留得住越多，所以盖着的可乐在 4 °C 约 2.4 巴，20 °C 约 3.8 巴。",
+        "en": "Double the pressure of carbon dioxide above the water and twice as much dissolves; cold water keeps more, so closed cola is at about 2.4 bar at 4 °C and 3.8 bar at 20 °C."
+      },
+      "aliases": {
+        "zh": ["亨利定律", "气体溶解度和压力", "可乐瓶里的压力", "碳酸饮料含气量"],
+        "en": ["Henry's law", "gas solubility and pressure", "pressure in a soda bottle", "volumes of CO2"]
+      },
+      "relatedPages": ["dissolution-saturation", "kinetic-theory", "how-bread-rises"]
+    },
+    {
+      "id": "bubble-nucleation-site",
+      "anchor": "#ch4",
+      "title": { "zh": "气泡的起点", "en": "Where bubbles start" },
+      "desc": {
+        "zh": "饮料里的气泡不会凭空出现，它从已经藏着一小包气的地方开始；香槟杯里多数是空心的纤维。",
+        "en": "Bubbles in a drink don't appear out of nothing; they start where a little gas is already trapped, in a champagne glass mostly in hollow fibres."
+      },
+      "aliases": {
+        "zh": ["气泡成核", "成核点", "杯壁上的气泡为什么从一个点冒出来"],
+        "en": ["bubble nucleation", "nucleation site", "why do bubbles form on the side of a glass"]
+      },
+      "relatedPages": ["how-cheese-is-made", "how-bread-rises"]
+    },
+    {
+      "id": "critical-bubble-radius",
+      "anchor": "#ch4",
+      "title": { "zh": "气泡的生死线", "en": "The smallest bubble that can grow" },
+      "desc": {
+        "zh": "表面张力把小泡往里勒，越小勒得越紧；小于某个半径就被挤没。刚开的可乐在 4 °C 约 1 微米，20 °C 约 0.5 微米。",
+        "en": "Surface tension squeezes a bubble harder the smaller it is, so below a certain radius it is crushed: about 1 µm in fresh cola at 4 °C and 0.5 µm at 20 °C."
+      },
+      "aliases": {
+        "zh": ["临界半径", "气泡临界半径", "气泡内外压力差"],
+        "en": ["critical radius of a bubble", "Laplace pressure in a bubble"]
+      },
+      "relatedPages": ["why-oil-and-water-dont-mix"]
+    },
+    {
+      "id": "soda-geyser",
+      "anchor": "#ch8",
+      "title": { "zh": "可乐加曼妥思的喷泉", "en": "The Mentos and Coke fountain" },
+      "desc": {
+        "zh": "糖面上几万个小坑带着空气，一沉到底，成了几万个起点；没有酸碱反应，可乐喷前喷后 pH 都是 3.0。",
+        "en": "Tens of thousands of tiny pits carry air down with the sinking sweet and become starting points; it is not an acid-base reaction, and the cola is at pH 3.0 before and after."
+      },
+      "aliases": {
+        "zh": ["曼妥思可乐", "曼妥思加可乐为什么会喷", "可乐喷泉原理"],
+        "en": ["Mentos and Coke", "Diet Coke and Mentos", "why do Mentos make Coke explode", "soda geyser"]
+      },
+      "relatedPages": ["ph-scale"]
+    },
+    {
+      "id": "going-flat",
+      "anchor": "#ch11",
+      "title": { "zh": "汽水为什么会没气", "en": "Why soda goes flat" },
+      "desc": {
+        "zh": "开着时气跑到屋里，盖上后又有一份去填上面的空处；空处越大、水越暖，每开一次丢得越多。",
+        "en": "Gas escapes into the room while the bottle is open, and once it is closed more goes to fill the empty space; the larger the space and the warmer the drink, the more each opening costs."
+      },
+      "aliases": {
+        "zh": ["可乐跑气", "可乐没气了", "怎么保存喝剩的可乐"],
+        "en": ["soda going flat", "how to keep soda from going flat", "flat soda"]
+      },
+      "relatedPages": ["dissolution-saturation"]
+    },
+    {
+      "id": "bubble-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "汽水里还没弄清的事", "en": "Open questions about fizzy drinks" },
+      "desc": {
+        "zh": "2026 年 12 月：健怡为什么喷得更高、摇晃到底怎样改变压力、敲可乐罐有没有用，都没有定论。",
+        "en": "As of December 2026: why diet cola shoots higher, what exactly shaking does to the pressure, and whether tapping helps a can of cola are open."
+      },
+      "aliases": {
+        "zh": ["健怡可乐为什么喷得更高"],
+        "en": ["why does Diet Coke work better with Mentos"]
+      },
+      "relatedPages": []
+    }
+  ]
+}

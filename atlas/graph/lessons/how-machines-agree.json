@@ -167,7 +167,6 @@
         "zh": [
           "线性一致性",
           "强一致性",
-          "顺序一致性",
           "最终一致性",
           "CRDT",
           "无冲突复制数据类型",
@@ -177,7 +176,6 @@
         "en": [
           "linearizability",
           "strong consistency",
-          "sequential consistency",
           "eventual consistency",
           "CRDT",
           "conflict-free replicated data type",

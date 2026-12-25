@@ -277,7 +277,7 @@ ch4.say.ign: 这一点已经<em>点火</em>：α 加热比漏损还多（{self}%
 ::: prose ch5
 带电粒子绕着磁力线转圈，所以磁场能挡住横向运动；可弯曲的磁场会让粒子慢慢漂移出去，要把磁力线拧起来，才能抵消这个漂移。 {#ch5.law .law}
 
-洛伦兹力让带电粒子绕磁力线回旋（见<a href="../../electromagnetism/magnetic-force/#step1">磁场与洛伦兹力</a>）。回旋半径叫拉莫尔半径，ρ = m·v⊥ / (|q|·B)：在 {B0} T 的磁场里，{ED} keV 的氘核最多约 {rhoD} 毫米，电子更小，{ea} MeV 的 α 粒子约 {rhoA} 厘米。沿着磁力线，粒子却可以自由地跑。把磁力线首尾相接弯成一个环，就没有出口了。 {#ch5.p1}
+洛伦兹力让带电粒子绕磁力线回旋（见<a href="../../electromagnetism/magnetic-force/#step1">洛伦兹力</a>）。回旋半径叫拉莫尔半径，ρ = m·v⊥ / (|q|·B)：在 {B0} T 的磁场里，{ED} keV 的氘核最多约 {rhoD} 毫米，电子更小，{ea} MeV 的 α 粒子约 {rhoA} 厘米。沿着磁力线，粒子却可以自由地跑。把磁力线首尾相接弯成一个环，就没有出口了。 {#ch5.p1}
 
 麻烦在于，弯成环的磁场内侧强、外侧弱（B ∝ 1/R），而且磁力线是弯的。粒子回旋时在强场一侧转得紧、弱场一侧转得松，再加上沿着弯曲磁力线跑产生的离心力，合起来是一个上下方向的**漂移**：v_d = (m / (qBR))·(v∥² + v⊥²/2)。离子往一边漂，电子往另一边。注意 m·v² 就是两倍动能，所以同样 {ED} keV 的氘核和电子漂得一样快，只是方向相反。 {#ch5.p2}
 :::
@@ -748,7 +748,7 @@ ch11.read.ratio: 实际 ÷ 计划
 
 聚变难在三件事叠在一起：把气体加热到一亿多度，把它关住足够久，还要让装置在中子和热流下活下来、自己造燃料。第一件已经做到；第二件，惯性约束已跨过门槛，磁约束还差几倍；第三件基本还没开始在真实条件下检验。“还要三十年”这句话，把这三件事的进度和一条经费曲线压成了*一个数字*。 {#ch11.sum .sum tag=div}
 
-相关页面：<a href="../relativity/">狭义相对论</a> · <a href="../quantum-tunneling/">量子隧穿</a> · <a href="../../thermal/kinetic-theory/">气体压强的微观图景</a> · <a href="../../electromagnetism/magnetic-force/">磁场与洛伦兹力</a> · <a href="../../electromagnetism/electric-fields/">电场</a> · <a href="../../thermal/carnot-cycle/">卡诺循环</a> · <a href="../../../chemistry/reactions/activation-energy/">活化能</a> · <a href="../../../chemistry/matter/atomic-structure/">原子结构</a> {#ch11.links style="margin-top:2em"}
+相关页面：<a href="../relativity/">狭义相对论</a> · <a href="../quantum-tunneling/">量子隧穿</a> · <a href="../../thermal/kinetic-theory/">气体压强的微观图景</a> · <a href="../../electromagnetism/magnetic-force/">洛伦兹力</a> · <a href="../../electromagnetism/electric-fields/">电场</a> · <a href="../../thermal/carnot-cycle/">卡诺循环</a> · <a href="../../../chemistry/reactions/activation-energy/">活化能</a> · <a href="../../../chemistry/matter/atomic-structure/">原子结构</a> {#ch11.links style="margin-top:2em"}
 :::
 
 ::: strings

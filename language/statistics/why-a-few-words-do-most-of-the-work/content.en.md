@@ -84,7 +84,7 @@ The character curve bends more sharply in the tail. The reason is not hard to gu
 
 This curve is a long tail. A few words occur very often, and many words occur only once or twice. In a long tail, the mean and the median sit far apart. In *Alice*, the average word occurs {=ch1.meanCount} times, but half the words occur at most {=ch1.medCount} times. See [[numbers-lie#c8|the long tail in *Every Number Was True, and the Conclusion Was Still Wrong*]]. Power-law tails also appear in stock returns, earthquake sizes and city populations; see [[random-walks#ch5|fat tails and stable distributions]] and [[what-magnitude-means#ch6|the Gutenberg–Richter law]].
 
-Two books are only two books. *Alice* is the adventure of a girl, and "alice" ranks 10th in it. A different book would have a different tenth word. Zipf's law describes a shape, not a fixed list. A book of a few tens of thousands of words can only show the top thousand or so ranks clearly; a longer tail needs a corpus of hundreds of millions of words. For English, punctuation has been removed and apostrophes joined (*don't* counts as *dont*). For Chinese, the text was converted character by character from traditional to simplified; a few one-to-many characters may have been converted wrongly. The electronic edition is also missing a few rare characters: in *Hometown*, one rare character is blank in the source file (at least six occurrences), so rare characters are slightly undercounted. When a search engine scores words, the rarer ones weigh more; see [[how-search-engines-rank-pages#ch5|How Search Engines Rank Pages, chapter 5]]. How many words a learner needs in order to read also depends on this curve; see [[why-learning-a-language-is-hard#ch5|How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?, chapter 5]]. A few languages likewise have most of the speakers; see [[how-many-languages-are-there#ch6|How Many Languages Are There?, chapter 6]]. {.take}
+Two books are only two books. *Alice* is the adventure of a girl, and "alice" ranks 10th in it. A different book would have a different tenth word. Zipf's law describes a shape, not a fixed list. A book of a few tens of thousands of words can only show the top thousand or so ranks clearly; a longer tail needs a corpus of hundreds of millions of words. For English, punctuation has been removed and apostrophes joined (*don't* counts as *dont*). For Chinese, the text was converted character by character from traditional to simplified; a few one-to-many characters may have been converted wrongly. The electronic edition is also missing a few rare characters: in *Hometown*, one rare character is blank in the source file (at least six occurrences), so rare characters are slightly undercounted. When a search engine scores words, the rarer ones weigh more; see [[how-search-engines-rank-pages#ch5|How Search Engines Rank Pages, chapter 5]]. How many words a learner needs in order to read also depends on this curve; see [[why-learning-a-language-is-hard#ch5|How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?, chapter 5]]. A few languages likewise have most of the speakers; see [[how-many-languages-are-there#ch6|How Many Languages Are There?, chapter 6]]. A few surnames also cover most people; see [[why-so-many-people-share-a-surname#ch1|Why Do So Many People Share a Surname?, chapter 1]]. {.take}
 
 ## The more you read, the slower new words come {#ch2}
 
@@ -138,7 +138,7 @@ In *Alice*, the 20 most common words average only {=ch3.top20} letters. Words th
 
 ::: lab ch3-model
 model.title: Word length and frequency: the real book, a shuffled book, the most efficient book
-model.how: Each point is one word in *Alice*: the horizontal axis is its rank (logarithmic) and the vertical axis is its number of letters. The gold line is the mean word length within each frequency band. The three buttons compare three versions of the same book: as written, with word lengths randomly reassigned, and with the most efficient spelling, which gives the most common words the shortest strings (26 one-letter words, then 676 two-letter words, and so on).
+model.how: Each point is one word in Alice: the horizontal axis is its rank (logarithmic) and the vertical axis is its number of letters. The gold line is the mean word length within each frequency band. The three buttons compare three versions of the same book: as written, with word lengths randomly reassigned, and with the most efficient spelling, which gives the most common words the shortest strings (26 one-letter words, then 676 two-letter words, and so on).
 btn.act: As written
 btn.shuf: Lengths randomly reassigned
 btn.opt: Most efficient spelling
@@ -175,7 +175,7 @@ A word's "length" is ultimately its length when spoken. On the page we count let
 
 In 2011, Steven Piantadosi, Harry Tily and Edward Gibson proposed a more precise account: word length depends not on frequency itself but on how hard the word is to guess from its context on average. They reported that, across 10 languages, "average information content" predicts word length better than frequency alone. This claim is disputed, and Chapter 7 covers the dispute.
 
-The model counts letters only and ignores pronunciation. The most efficient spelling ignores whether a spelling is acceptable or pronounceable, so it is only a lower bound. English is also shaped by historical spelling: the *k* in *knight* and the *gh* were silent long ago. Chinese characters are each one syllable and cannot be measured this way; Chinese word length has to be measured after segmenting the text into words. Frequent words have another habit: they are replaced more slowly; see [[how-languages-change#ch9|Why Languages Change, chapter 9]]. The spellings that break the rules are concentrated in the commonest words; see [[why-english-spelling-is-strange#ch8|Why Is English Spelling So Weird?, chapter 8]]. {.take}
+The model counts letters only and ignores pronunciation. The most efficient spelling ignores whether a spelling is acceptable or pronounceable, so it is only a lower bound. English is also shaped by historical spelling: the *k* in *knight* and the *gh* were silent long ago. Chinese characters are each one syllable and cannot be measured this way; Chinese word length has to be measured after segmenting the text into words. Frequent words have another habit: they are replaced more slowly; see [[how-languages-change#ch9|Why Languages Change, chapter 9]]. The spellings that break the rules are concentrated in the commonest words; see [[why-english-spelling-is-strange#ch8|Why Is English Spelling So Weird?, chapter 8]]. English braille also gives its short forms to common words, but there people agreed on them; see [[how-braille-works#ch7|How Does Braille Work?, chapter 7]]. {.take}
 
 ## How much of a sentence is redundant {#ch4}
 
@@ -247,7 +247,7 @@ line: Corners: a line
 
 ::: lab ch5-model
 model.title: One monkey, one typewriter
-model.how: Set how many letters the keyboard has, the probability of striking the space bar, and whether the letters are equally likely or follow English letter frequencies. The monkey types as many "words" as *Alice* has. Gold shows the monkey's rank–frequency points, grey shows *Alice*, and the dashed line is the slope predicted above.
+model.how: Set how many letters the keyboard has, the probability of striking the space bar, and whether the letters are equally likely or follow English letter frequencies. The monkey types as many "words" as Alice has. Gold shows the monkey's rank–frequency points, grey shows Alice, and the dashed line is the slope predicted above.
 ctl.m: Letters on the keyboard
 ctl.ps: Probability of striking the space bar
 btn.eq: Letters equally likely
@@ -308,7 +308,7 @@ cur2: {=dg.bpe.cur2}
 :::
 
 ::: lab ch6-model
-model.title: Running BPE on *Alice*
+model.title: Running BPE on Alice
 model.how: Drag "Number of merges". The grey curve is the rank–frequency plot by whole word; the gold curve is the plot after cutting the text into tokens. Below are a few words and how they are cut under the current vocabulary. The number of merges is how much larger the vocabulary is than the starting 27 symbols.
 ctl.k: Number of merges
 seg.label: A few words are now split as follows:

@@ -485,6 +485,7 @@ window.ESSAY_COPY.en = {
   "site.bl.4": "<a href=\"../../public-finance/can-a-country-go-bankrupt/\">Can a Country Go Bankrupt?</a>: <a href=\"../../public-finance/can-a-country-go-bankrupt/#ch4\">its chapter 4</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.5": "<a href=\"../../../history/economy/how-money-changed-shape/\">The History of Money: From Barter Myth to Gold Standard to Bank Money</a>: <a href=\"../../../history/economy/how-money-changed-shape/#ch8\">its chapter 8</a>; <a href=\"../../../history/economy/how-money-changed-shape/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.6": "<a href=\"../../../history/economy/what-caused-the-great-depression/\">What Caused the Great Depression? Bank Runs, Gold and Falling Prices</a>: <a href=\"../../../history/economy/what-caused-the-great-depression/#ch6\">its chapter 6</a> → <a href=\"#ch7\">this page chapter 7</a>, <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.7": "<a href=\"../../../society/cooperation/why-some-countries-drive-on-the-left/\">Why Do Some Countries Drive on the Left?</a>: <a href=\"../../../society/cooperation/why-some-countries-drive-on-the-left/#ch11\">its chapter 11</a> → <a href=\"#ch11\">this page chapter 11</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../trade/who-pays-a-tariff/\">Who Pays a Tariff</a>",
   "site.rel.2": "<a href=\"../../macro/how-an-economy-is-measured/\">How an Economy Is Measured</a>",

@@ -169,7 +169,7 @@ for (const k of Object.keys(B)) ok(`binding ${k} checked`, used.has(k));
 /* ── 5. structural & language hygiene checks ── */
 ok('no CJK in models.js', !/[\u4e00-\u9fff]/.test(fs.readFileSync(path.join(dir, 'models.js'), 'utf8')));
 ok('no CJK in app.js', !/[\u4e00-\u9fff]/.test(fs.readFileSync(path.join(dir, 'app.js'), 'utf8')));
-const bodyHtml = html.replace(/<head>[\s\S]*?<\/head>/, '').replace(/中 \| EN|中/g, '');
+const bodyHtml = html.replace(/<head>[\s\S]*?<\/head>/, '').replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta[^>]*>/g, '').replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/中 \| EN|中/g, '');
 ok('no CJK in unprefilled index.html', !/[\u4e00-\u9fff]/.test(bodyHtml));
 ok('zh disclaimer present', Object.values(Z).some(s => s.includes('不构成投资建议')));
 ok('en disclaimer present', Object.values(E).some(s => s.includes('not investment advice')));

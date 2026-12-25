@@ -339,6 +339,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../why-chocolate-turns-white/\">巧克力为什么会变白</a>：<a href=\"../why-chocolate-turns-white/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.4": "<a href=\"../why-onions-make-you-cry/\">切洋葱为什么会流泪，苹果切开为什么会变黄</a>：<a href=\"../why-onions-make-you-cry/#ch7\">该文第 7 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.5": "<a href=\"../../flavor/why-spicy-is-not-a-taste/\">辣为什么不是一种味道</a>：<a href=\"../../flavor/why-spicy-is-not-a-taste/#ch11\">该文第 11 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.6": "<a href=\"../../keeping/why-food-goes-bad/\">食物为什么会变质，保质期说的又是什么</a>：<a href=\"../../keeping/why-food-goes-bad/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>",
   "site.rel.2": "<a href=\"../../../chemistry/reactions/activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>",

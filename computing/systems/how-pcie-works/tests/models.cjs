@@ -297,9 +297,9 @@ const hx = a => TLP.hex(a).join(' ');
     const others = (src.match(/[一-鿿]+/g) || []).filter(x => !(file === 'index.html' && x === '中'));
     if (others.length) { fails++; console.error(`FAIL Chinese text in ${file}: ${others.slice(0, 3).join(' ')}`); }
   }
-  // a template page (specs/site-template.md) takes its ?v= key from page.json (§9 step 4); the hand-written page keeps the pinned one
-  const VER = fs.existsSync(path.join(DIR, 'page.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8')).version : null;
-  check('cache keys ?v=20261115 (page.json version on a template page)', (html.match(new RegExp('\\.js\\?v=' + (VER || '20261115'), 'g')) || []).length, 4);
+  // the build writes each own script's content key (specs/site-template.md 「缓存键」)
+  const { cacheKeyFor } = require(path.join(DIR, '../../../scripts/lib/template.cjs'));
+  check('content cache keys on all four scripts', ['models.js', 'copy.zh.js', 'copy.en.js', 'app.js'].filter(f => html.includes(`src="${f}?v=${cacheKeyFor(fs.readFileSync(path.join(DIR, f)))}"`)).length, 4);
   const R = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8'));
   check('registry slug/path', R.slug + ' ' + R.path, 'how-pcie-works computing/systems/how-pcie-works/');
   check('registry category', [R.category, R.subtopic, R.stage].join('/'), 'computing/systems/university');

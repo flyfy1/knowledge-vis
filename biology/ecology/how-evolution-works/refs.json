@@ -73,6 +73,11 @@
    "anchor": "step4"
   },
   {
+   "from": "ch4.limit",
+   "to": "why-so-many-people-share-a-surname",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch5.limit",
    "to": "which-came-first-chicken-or-egg",
    "anchor": "ch4"
@@ -242,6 +247,15 @@
     {
      "from": "ch4",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-so-many-people-share-a-surname",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
     }
    ]
   }

@@ -1,0 +1,22 @@
+<figure class="lab" id="lab3">
+  <h3 data-i18n="ch3.model.title"></h3>
+  <p class="how" data-i18n="ch3.model.how"></p>
+  <div class="btns">
+    <button type="button" class="btn" id="c3Up" data-i18n="ch3.btn.up"></button><button type="button" class="btn" id="c3Wait" data-i18n="ch3.btn.wait"></button><button type="button" class="btn" id="c3Zero" data-i18n="ch3.btn.zero"></button>
+  </div>
+  <div class="btns">
+    <button type="button" class="btn" id="c3Non" data-i18n="ch3.btn.non"></button><button type="button" class="btn" id="c3Real" data-i18n="ch3.btn.real"></button><button type="button" class="btn" id="c3Half" data-i18n="ch3.btn.half"></button>
+  </div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch3.ctl.tau"></span><input type="range" id="c3T" min="10" max="100" step="5" value="30"><output id="c3To" for="c3T"></output></label>
+  </div>
+  <canvas class="cv" id="c3Cv" role="img" data-i18n-aria="ch3.cv.aria"></canvas>
+  <div class="legend"><span><i class="sq" style="background:#e9b949"></i><span data-i18n="ch3.lg.load"></span></span><span><i class="sq" style="background:#63c7e6"></i><span data-i18n="ch3.lg.soil"></span></span></div>
+  <div class="read">
+    <div><span data-i18n="ch3.read.year"></span><b id="c3Y"></b></div>
+    <div><span data-i18n="ch3.read.n"></span><b id="c3N"></b></div>
+    <div><span data-i18n="ch3.read.load"></span><b id="c3L" class="g"></b></div>
+    <div><span data-i18n="ch3.read.soil"></span><b id="c3S" class="c"></b></div>
+  </div>
+  <p class="say" id="c3Say" aria-live="polite"></p>
+</figure>

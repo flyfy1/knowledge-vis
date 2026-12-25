@@ -48,6 +48,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-the-tower-of-pisa-leans",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch5.p5",
    "to": "resonance",
    "anchor": "step2"
@@ -65,6 +70,15 @@
     {
      "from": "ch5",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-the-tower-of-pisa-leans",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
     }
    ]
   },

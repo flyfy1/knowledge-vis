@@ -166,7 +166,7 @@ s6clear: Clear & redraw
 s6heart: Preset: Heart
 s6star: Preset: Star
 s6person: Preset: Cartoon figure
-finaleText: The audio equaliser in your phone, JPEG photo compression, noise-cancelling headphones, MRI imaging in hospitals — behind all of them is the same idea: **break a complex signal into simple waves, work on the pieces, then put them back together**. From a single sine wave to a chain of circles that can draw anything — that is the Fourier transform.
+finaleText: The audio equaliser in your phone, JPEG photo compression, noise-cancelling headphones, MRI imaging in hospitals — behind all of them is the same idea: **break a complex signal into simple waves, work on the pieces, then put them back together**. From a single sine wave to a chain of circles that can draw anything — that is the Fourier transform. For how JPEG takes a photo apart into patterns, see [[how-jpeg-shrinks-a-photo#ch3|How Does JPEG Compression Work?, chapter 3]].
 s6lkConv: The convolution theorem: convolution becomes pointwise multiplication →
 s6lkMod: Multiply once and the spectrum moves house: modulation →
 s6lkSamp: Sampling clones the whole spectrum: aliasing in the frequency domain →

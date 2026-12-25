@@ -264,7 +264,7 @@ Drag initial fertility down to 1.3 and momentum flips sign: a country with long-
 
 Momentum means the same thing for policy in both directions: effects arrive slowly. When a high-fertility country adopts family planning, population keeps rising for decades; when a low-fertility country boosts births, even instant success takes twenty years to expand the workforce—and in the meantime, those extra children have to be supported. Researchers estimated that roughly half of developing-world population growth projected from the 1990s came from momentum rather than "high desired fertility" (Bongaarts, 1994).
 
-In this model, fertility jumps to replacement in a single year with constant mortality and zero migration; real transitions are gradual and coincide with rising life expectancy, so real momentum combines with both. Both Keyfitz's formula and this model assume a stable starting population; real pyramids with bulges and notches like China's or Japan's must be projected year by year. {.take}
+In this model, fertility jumps to replacement in a single year with constant mortality and zero migration; real transitions are gradual and coincide with rising life expectancy, so real momentum combines with both. Both Keyfitz's formula and this model assume a stable starting population; real pyramids with bulges and notches like China's or Japan's must be projected year by year. For how surnames end when families have few children, see [[why-so-many-people-share-a-surname#ch3|Why Do So Many People Share a Surname?, chapter 3]]. {.take}
 
 ## The Demographic Transition: Mortality Falls First, Fertility Follows {#ch5}
 

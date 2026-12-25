@@ -1,0 +1,33 @@
+{
+  "slug": "why-the-tower-of-pisa-leans",
+  "kind": "essay",
+  "status": "live",
+  "category": "engineering",
+  "subtopic": "structures",
+  "stage": "senior",
+  "path": "engineering/structures/why-the-tower-of-pisa-leans/",
+  "tags": [
+    { "zh": "建筑", "en": "Architecture" },
+    { "zh": "地基", "en": "Foundations" },
+    { "zh": "土力学", "en": "Soil Mechanics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "dynamicKeys": {
+    "u": ["deg", "m", "m3", "mn", "mnm", "kpa", "pct", "yr"],
+    "ch3.say": ["start", "ok", "wait", "gone", "done"],
+    "ch4": ["cv.true", "cv.big"],
+    "ch4.say": ["line", "bent", "back", "plumb"],
+    "ch5": ["out", "na", "zero"],
+    "ch5.cv": ["n", "s", "press", "lift"],
+    "ch5.say": ["both", "light", "lift", "fall"],
+    "ch6": ["never", "over", "over50", "cv.rounds", "cv.extra"],
+    "ch6.say": ["calm", "grow", "run"],
+    "ch8": ["north", "south", "cv.n", "cv.s", "cv.line"],
+    "ch8.say": ["start", "good", "far", "zero", "wrong", "lost", "done"]
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+}

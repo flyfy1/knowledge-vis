@@ -47,7 +47,7 @@ nav1: 1 Hotter, more
 
 Step 1 · Hotter, more {#s1k .step-kicker i18n=text}
 
-This step asks: put the same 60 g of solute in 100 g of water — how do solubility and the amount on the bottom change with temperature? The left chart is the solubility curve (x: temperature, y: most grams that 100 g of water dissolves); the right is the beaker. Drag the temperature, then switch substances: some depend strongly on temperature, some hardly at all. {#s1e .explain}
+This step asks: put the same 60 g of solute in 100 g of water — how do solubility and the amount on the bottom change with temperature? The left chart is the solubility curve (x: temperature, y: most grams that 100 g of water dissolves); the right is the beaker. Drag the temperature, then switch substances: some depend strongly on temperature, some hardly at all. Unlike most solids, gases dissolve better in cold water; see [[why-soda-fizzes#ch2|Why Does Soda Fizz?, chapter 2]]. {#s1e .explain}
 
 ::: html step1-1
 s1stage: Solubility curves: x temperature (°C), y solubility (g per 100 g water); the orange dot is the current temperature; the beaker holds 60 g solute and 100 g water
@@ -70,7 +70,7 @@ nav2: 2 Dynamic balance
 
 Step 2 · Dynamic balance {#s2k .step-kicker i18n=text}
 
-This step asks: with solid on the bottom and a saturated solution, has dissolving really stopped? Model: the solid’s surface keeps dissolving into the water (rate kd, g/s), and particles in the water keep returning to the solid surface (rate proportional to concentration). **Dynamic equilibrium** means two opposite processes run at equal rates, so nothing changes on the large scale. Press “Start” and watch the two rate lines close in while the amounts level off. Coffee is usually stopped well before saturation, so what matters is how fast things dissolve; see [[how-coffee-and-tea-extract#ch2|How Coffee and Tea Give Up Their Flavour, chapter 2]]. In ice water at 0 °C, ice melts and freezes at once in the same way; see [[why-salt-melts-ice#ch1|Why Does Salt Melt Ice?, chapter 1]]. {#s2e .explain}
+This step asks: with solid on the bottom and a saturated solution, has dissolving really stopped? Model: the solid’s surface keeps dissolving into the water (rate kd, g/s), and particles in the water keep returning to the solid surface (rate proportional to concentration). **Dynamic equilibrium** means two opposite processes run at equal rates, so nothing changes on the large scale. Press “Start” and watch the two rate lines close in while the amounts level off. Coffee is usually stopped well before saturation, so what matters is how fast things dissolve; see [[how-coffee-and-tea-extract#ch2|How Coffee and Tea Give Up Their Flavour, chapter 2]]. In ice water at 0 °C, ice melts and freezes at once in the same way; see [[why-salt-melts-ice#ch1|Why Does Salt Melt Ice?, chapter 1]]. The surface of a tooth, too, keeps losing mineral and regaining it; see [[why-teeth-decay#ch1|What Causes Cavities?, chapter 1]]. {#s2e .explain}
 
 ::: html step2-1
 s2stage: Top: two rate lines (dissolving / crystallising, g/s) closing in over time; bottom: dissolved amount and remaining solid (g) over time

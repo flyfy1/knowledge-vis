@@ -339,6 +339,7 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../why-chocolate-turns-white/\">Why Does Chocolate Turn White?</a>: <a href=\"../why-chocolate-turns-white/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.4": "<a href=\"../why-onions-make-you-cry/\">Why Do Onions Make You Cry and Apples Turn Brown?</a>: <a href=\"../why-onions-make-you-cry/#ch7\">its chapter 7</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.5": "<a href=\"../../flavor/why-spicy-is-not-a-taste/\">Why Spicy Is Not a Taste</a>: <a href=\"../../flavor/why-spicy-is-not-a-taste/#ch11\">its chapter 11</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.6": "<a href=\"../../keeping/why-food-goes-bad/\">Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does</a>: <a href=\"../../keeping/why-food-goes-bad/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>",
   "site.rel.2": "<a href=\"../../../chemistry/reactions/activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>",

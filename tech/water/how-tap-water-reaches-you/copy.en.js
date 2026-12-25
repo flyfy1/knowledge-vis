@@ -378,7 +378,7 @@ window.ESSAY_COPY.en = {
   "ch10.h.open": "Still open",
   "ch10.o1": "<strong>Which by-products have we missed, and what do they do over a lifetime?</strong> The ones in the standards are only some of them.",
   "ch10.o2": "<strong>How will sources change as downpours and droughts become more common?</strong> In both Walkerton and Milwaukee the source had suddenly become worse. Giving plants a few days’ warning is still work in progress.",
-  "ch10.limit": "This chapter was written in December 2026 and will go out of date sooner than the others.",
+  "ch10.limit": "This chapter was written in December 2026 and will go out of date sooner than the others. Some places add fluoride to tap water; for the evidence on benefit and risk, see <a href=\"../../../health/body/why-teeth-decay/#ch7\">What Causes Cavities?, chapter 7</a>.",
   "ch11.title": "Why is my tap water cloudy, brown or smelly, and what should I do?",
   "toc.ch11": "Cloudy, brown or smelly water: what to do",
   "ch11.law": "Look, wait, then ask. White is mostly air and clears if you wait. If water suddenly turns brown or smells strange, do not drink it until you have asked your utility.",

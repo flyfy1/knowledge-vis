@@ -8,6 +8,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch4.limit",
+   "to": "why-so-many-people-share-a-surname",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch5.p3",
    "to": "logistic-growth",
    "anchor": "step2"
@@ -91,6 +96,19 @@
    "links": [
     {
      "from": "ch10",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-so-many-people-share-a-surname",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
+    },
+    {
+     "from": "ch11",
      "to": null
     }
    ]

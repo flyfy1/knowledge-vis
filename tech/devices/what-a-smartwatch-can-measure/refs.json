@@ -33,6 +33,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch8.limit",
+   "to": "what-blood-pressure-means",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch9.p4",
    "to": "bayes-diagnostics",
    "anchor": "step3"
@@ -54,6 +59,19 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "what-blood-pressure-means",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch8"
+    },
+    {
+     "from": "ch10",
+     "to": "ch8"
+    }
+   ]
+  },
   {
    "from": "what-exercise-changes",
    "links": [

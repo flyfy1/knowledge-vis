@@ -177,7 +177,7 @@ Nor is an R above 1 a guarantee. With everyone much alike, {=ch3.d11}% of things
 
 Why a few people have so many more connections, and how the shape of a network moves the threshold, is the subject of [[how-small-choices-become-big-patterns#ch4|chapter 4]] and [[how-small-choices-become-big-patterns#ch6|chapter 6 of "How Small Choices Become Big Patterns"]]. Very long tails have another awkward property: the largest one so far says little about how large the next might be. See [[random-walks#ch5|the chapter on fat tails in "Random Walks and Brownian Motion"]].
 
-The model is too simple: every post in it is equally good and every sharer has the same odds. Real content differs, and that stretches the tail. So do not use it to estimate how common a hit of a given size is. The picture shows only that a low average and a rare explosion can live together without strain. {.take}
+The model is too simple: every post in it is equally good and every sharer has the same odds. Real content differs, and that stretches the tail. So do not use it to estimate how common a hit of a given size is. The picture shows only that a low average and a rare explosion can live together without strain. Surnames die out in the same way, generation by generation; see [[why-so-many-people-share-a-surname#ch3|Why Do So Many People Share a Surname?, chapter 3]]. {.take}
 
 ## Do things go viral person to person, or through big accounts? {#ch4}
 

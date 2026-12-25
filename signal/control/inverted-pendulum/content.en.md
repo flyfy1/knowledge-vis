@@ -60,7 +60,7 @@ nav1: 1 No feedback
 
 Step 1 · A world without feedback {#s1k .step-kicker i18n=text}
 
-On the left, the robot with control off. Set a starting angle and let go — it does not topple “slowly”: it falls **faster and faster**, the tilt growing exponentially like a snowball, while the timer tells you how long it lived. On the right, a swing (a hanging pendulum): the same pendulum equation, except one balance point sits on a hilltop and the other in a valley. Poke the valley one and it merely sways; the hilltop one treats a breath as a disturbance. For why a leaning ship comes back upright by herself, see [[why-ships-float#ch3|Why Do Ships Float?, chapter 3]]. {#s1e .explain}
+On the left, the robot with control off. Set a starting angle and let go — it does not topple “slowly”: it falls **faster and faster**, the tilt growing exponentially like a snowball, while the timer tells you how long it lived. On the right, a swing (a hanging pendulum): the same pendulum equation, except one balance point sits on a hilltop and the other in a valley. Poke the valley one and it merely sways; the hilltop one treats a breath as a disturbance. For why a leaning ship comes back upright by herself, see [[why-ships-float#ch3|Why Do Ships Float?, chapter 3]]. For when a leaning tower, which has no motor, comes to a stop, see [[why-the-tower-of-pisa-leans#ch6|Why Does the Leaning Tower of Pisa Lean?, chapter 6]]. {#s1e .explain}
 
 ::: html step1-1
 s1ang: Starting angle

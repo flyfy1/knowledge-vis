@@ -1,0 +1,35 @@
+{
+  "slug": "how-braille-works",
+  "kind": "essay",
+  "status": "live",
+  "category": "language",
+  "subtopic": "writing",
+  "stage": "senior",
+  "path": "language/writing/how-braille-works/",
+  "tags": [
+    { "zh": "盲文", "en": "Braille" },
+    { "zh": "文字系统", "en": "Writing Systems" },
+    { "zh": "触觉", "en": "Touch" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": ["data.js", "models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "dynamicKeys": {
+    "d": ["none", "one", "many", "sep", "semi", "space"],
+    "u": ["pct", "pages", "chars", "chars2", "times", "cells", "forms"],
+    "ch2.is": ["letter", "digit", "alone", "group", "ini", "fin", "tone", "other"],
+    "ch2.sg": ["comma", "semi", "colon", "stop", "excl", "quest", "hyph", "apos", "quote", "cap", "num", "g1", "pre"],
+    "ch2.val": ["no", "same"],
+    "ch2.say": ["cell", "blank"],
+    "ch3.say": ["x0", "x3", "x36", "x6"],
+    "ch6.say": ["more", "fewer", "same"],
+    "ch7.kind": ["w", "g", "s"],
+    "ch7.say": ["some", "none", "one", "n"],
+    "ch8.say": ["neutral", "none", "kept", "full", "left", "many", "one"]
+  },
+  "generators": [
+    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }
+  ]
+}

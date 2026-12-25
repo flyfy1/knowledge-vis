@@ -532,7 +532,7 @@ Red text on blue, at 4:2:0, is off by {subT} on average, with {subTbad} of the p
 
 “Visually lossless” is VESA's term: under its specified subjective tests, viewers cannot tell compressed from uncompressed. It is not mathematically lossless, and certain patterns (such as fine test stripes) may show artefacts. Compression has a practical cost too: the graphics card needs an encoder and the screen needs a decoder, and some graphics cards can drive fewer screens with DSC on.
 
-The 4:2:0 in the model uses the simplest 2×2 averaging and copy-back reconstruction. Real video encoders and TVs use better filters, so the error is smaller, but the problem with fine coloured lines does not go away. The DSC algorithm (prediction, quantisation, rate control) is not implemented here; only its target bit count is used. {.take}
+The 4:2:0 in the model uses the simplest 2×2 averaging and copy-back reconstruction. Real video encoders and TVs use better filters, so the error is smaller, but the problem with fine coloured lines does not go away. The DSC algorithm (prediction, quantisation, rate control) is not implemented here; only its target bit count is used. JPEG photos often store colour more coarsely as well; see [[how-jpeg-shrinks-a-photo#ch5|How Does JPEG Compression Work?, chapter 5]]. {.take}
 
 ## Inside the panel: a few microseconds per row {#ch8}
 

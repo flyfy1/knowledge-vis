@@ -9,6 +9,8 @@ const dir = path.join(__dirname, '..');
 const Q = require(path.join(dir, 'models.js'));
 const win = {}; vm.runInNewContext(fs.readFileSync(path.join(dir, 'copy.zh.js'), 'utf8'), { window: win });
 const Z = win.ESSAY_COPY.zh;
+vm.runInNewContext(fs.readFileSync(path.join(dir, 'copy.en.js'), 'utf8'), { window: win });
+const EN = win.ESSAY_COPY.en;
 const appSrc = fs.readFileSync(path.join(dir, 'app.js'), 'utf8');
 
 let pass = 0, fail = 0;
@@ -20,6 +22,7 @@ const SUP = '⁰¹²³⁴⁵⁶⁷⁸⁹';
 const sci = (x, d = 1) => { let e = Math.floor(Math.log10(x)), m = +(x / Math.pow(10, e)).toFixed(d); if (m >= 10) { m = 1; e++; } return fmt(m, d) + ' × 10' + String(e).split('').map(c => SUP[+c]).join(''); };
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII'];
 function says(key, phrase) { ok(Z[key] != null && Z[key].includes(phrase), `${key} should contain “${phrase}”`); }
+function saysEn(key, phrase) { ok(EN[key] != null && EN[key].includes(phrase), `en ${key} should contain “${phrase}”`); }
 
 /* ───── 1 · block ───── */
 const B = Q.block, P0 = { v: 3, drop: 1 };
@@ -100,7 +103,7 @@ const S = Q.sheet, cat = S.catalogue(7, 20000), MS = [5, 5.5, 6, 6.5, 7], rates 
 says('ch5.p2', `${r0(S.L)} × ${r0(S.L)} = ${r0(S.L * S.L)} 块`);
 says('ch5.p2', `${r0(S.PATCH_KM)} × ${r0(S.PATCH_KM)} 千米`);
 says('ch5.p2', `${r0(S.DSIG / 1e6)} 兆帕`);
-says('ch5.p3', `每 ${r0(S.YEARS)} 模型年`);
+says('ch5.p3', `要 ${r0(S.YEARS)} 模型年才涨满`);
 says('ch5.p3', `约 ${r1(S.mw(1))} 级`);
 says('ch5.p3', `α = ${r1(S.ALPHA)}`);
 says('ch5.p3', `平均每千年 ${r0(rates[0])} 次，5.5 级以上 ${r0(rates[1])} 次，6 级以上 ${r0(rates[2])} 次`);
@@ -109,6 +112,8 @@ says('ch5.p3', `平均每千年 ${r0(rates[0])} 次，5.5 级以上 ${r0(rates[1
 { const mx = cat.reduce((m, e) => Math.max(m, e.M), 0); says('ch5.limit', `最大的一次是 ${r1(mx)} 级`); says('ch5.limit', `就算 ${r0(S.L * S.L)} 块一起滑，也只到 ${r1(S.mw(S.L * S.L))} 级`); }
 says('ch5.model.title', `${r0(S.L * S.L)} 块木头`);
 says('ch6.say.model.none', `${r0(S.L * S.PATCH_KM)} × ${r0(S.L * S.PATCH_KM)} 千米`);
+// a block slips far more often than plate loading alone would allow: its neighbours pass stress on
+{ const span = cat[cat.length - 1].t - cat[0].t, gap = span * S.L * S.L / cat.reduce((n, e) => n + e.area, 0); ok(gap < S.YEARS / 3, `a block slips every ${gap.toFixed(1)} years`); says('ch5.p3', `平均约 ${r0(gap)} 年滑一次`); saysEn('ch5.p3', `about once every ${r0(gap)} years`); }
 // determinism: same seed, same catalogue
 { const a = S.catalogue(3, 300), b = S.catalogue(3, 300); ok(a.length === b.length && a.every((e, i) => e.M === b[i].M && e.t === b[i].t), 'sheet is deterministic'); }
 
@@ -141,6 +146,13 @@ ok(Math.abs(A.prob(6, 5, 7, 30) - 0.206) < 0.0015, 'Reasenberg–Jones table cel
 ok(Math.abs(A.prob(6, 5, 0.01, 30) - 0.656) < 0.0015 || Math.abs(A.prob(6, 5, 0.01, 30) - 0.66) < 0.01, 'table cell (M6, 0.01–30 d) ≈ 0.66');
 { let tot = 0; for (let s = 1; s <= 200; s++) tot += A.simulate(6.5, 5, 30, s).length; const exp = A.expected(6.5, 5, 0, 30) * 200; ok(Math.abs(tot - exp) < 4 * Math.sqrt(exp), `simulate matches expected count (${tot} vs ${exp.toFixed(0)})`); }
 
+// drawn magnitudes follow the untruncated Gutenberg–Richter tail: never below the threshold, sometimes above the mainshock
+{ let n = 0, over = 0, low = 0; for (let s = 1; s <= 100; s++) for (const e of A.simulate(7, 4, 30, s)) { n++; if (e.M < 4) low++; if (e.M >= 5) over++; }
+  ok(low === 0, 'no drawn aftershock below the threshold'); ok(Math.abs(over / n - Math.pow(10, -A.P.b)) < 0.015, `one magnitude up is ${(over / n).toFixed(2)} of the draw`);
+  for (const e of A.simulate(5, 6, 30, 3).concat(...[4, 5, 6, 7, 8, 9].map(s => A.simulate(5, 6, 30, s)))) ok(e.M >= 6, 'threshold above the mainshock is respected'); }
+{ const q = r0(A.prob(6.5, 6.5, 0, 30) * 100); says('ch7.limit', `概率约 ${q}%`); saysEn('ch7.limit', `about ${q}%`); }
+{ const d = M => Math.abs(G.energyUSGS(M) / G.energy(M) - 1); ok(d(7) < 0.05 && Math.abs(d(9) - 0.2) < 0.01 && d(5) > 0.37 && d(5) < 0.4, `energy relations differ by ${d(5).toFixed(2)} / ${d(7).toFixed(2)} / ${d(9).toFixed(2)} at 5 / 7 / 9`); }
+
 /* ───── 8 · prediction ───── */
 { const iv = S.intervals(cat, 7), hr = Q.call.hitRates(cat, 7, 30, 2);
   says('ch8.p3', `7 级以上平均每 ${r0(S.mean(iv))} 年一次`);
@@ -148,6 +160,11 @@ ok(Math.abs(A.prob(6, 5, 0.01, 30) - 0.656) < 0.0015 || Math.abs(A.prob(6, 5, 0.
   says('ch8.p3', `30 年内至少来一次 7 级的概率约 ${r0(hr.now * 100)}%`);
   says('ch8.p3', `命中率约 ${r0(hr.periodic * 100)}%`);
   ok(hr.periodic <= hr.now + 0.02, 'periodic rule no better than chance'); }
+// other starting forces: the averages move, the conclusion does not
+{ const means = [], nows = []; for (const seed of [1, 2, 3, 4, 5, 6, 8]) { const c = S.catalogue(seed, 20000), hr = Q.call.hitRates(c, 7, 30, 2); means.push(hr.mean); nows.push(hr.now * 100); ok(hr.periodic <= hr.now + 0.02 && S.cv(S.intervals(c, 7)) > 1, `seed ${seed}: clustered, periodic rule no better`); }
+  const lo = a => r0(Math.min(...a)), hi = a => r0(Math.max(...a));
+  says('ch8.p3', `平均间隔在 ${lo(means)} 到 ${hi(means)} 年之间，30 年概率在 ${lo(nows)}% 到 ${hi(nows)}% 之间`);
+  saysEn('ch8.p3', `the average gap was ${lo(means)} to ${hi(means)} years and the 30-year probability ${lo(nows)}% to ${hi(nows)}%`); }
 // periodic rule on the single block: always a hit
 { const T = B.recurrence(P0), W = 30, events = []; for (let k = 1; k < 40; k++) events.push(k * T); let hits = 0, n = 0;
   for (let now = T + 0.5; now < 38 * T; now += 1) { const last = events.filter(e => e <= now).pop(), c = Math.max(now, last + T - W / 2); n++; if (events.some(e => e >= c && e <= c + W)) hits++; }

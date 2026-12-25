@@ -149,8 +149,9 @@ near('Phi(-1)', M.Phi(-1), 0.1586553, 2e-7);
   for (const r of reserved) ok(`reserved alias not taken: ${r}`, !mine.includes(r.toLowerCase()));
   const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8'));
   const SC = Array.isArray(site.concepts) ? site.concepts : Object.entries(site.concepts).map(([k, v]) => Object.assign({ id: k }, v));
-  const taken = new Set(SC.flatMap(c => [c.id].concat((c.aliases && c.aliases.zh) || [], (c.aliases && c.aliases.en) || [])).map(s => String(s).toLowerCase()));
-  for (const c of REG.concepts) { ok(`concept id free: ${c.id}`, !taken.has(c.id)); for (const a of [].concat(c.aliases.zh, c.aliases.en)) ok(`alias free: ${a}`, !taken.has(a.toLowerCase())); }
+  const SLUG = path.basename(DIR);
+  const taken = new Set(SC.filter(c => c.page !== SLUG).flatMap(c => [c.id].concat((c.aliases && c.aliases.zh) || [], (c.aliases && c.aliases.en) || [])).map(s => String(s).toLowerCase()));
+  for (const c of REG.concepts) { ok(`concept id registered to this page, not another: ${c.id}`, (site.concepts[c.id] || {}).page === SLUG && !taken.has(c.id)); for (const a of [].concat(c.aliases.zh, c.aliases.en)) ok(`alias free: ${a}`, !taken.has(a.toLowerCase())); }
   if (!(PJ.languages && PJ.languages.en === 'stub')) for (const [k, v] of Object.entries(E)) ok(`no CJK in English: ${k}`, !/[㐀-鿿]/.test(String(v)));
 }
 
