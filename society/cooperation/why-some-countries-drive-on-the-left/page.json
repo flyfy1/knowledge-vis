@@ -1,0 +1,82 @@
+{
+  "slug": "why-some-countries-drive-on-the-left",
+  "kind": "essay",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；法规、统计和研究在 2026-12-24 打开来源核对，只读了摘要的和二手的在文中或文末注明。页面里的模型由代码计算，用独立的算法检验。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Laws, statistics and studies were checked against opened sources on 2026-12-24; the text or the source list marks what was read only as an abstract or second-hand. The models are computed on the page and tested by independent calculation. No human expert has reviewed it."
+  },
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "m",
+      "yr",
+      "x"
+    ],
+    "ch4.end": [
+      "left",
+      "right",
+      "none"
+    ],
+    "ch4.say": [
+      "left",
+      "right",
+      "none",
+      "split"
+    ],
+    "ch5.t": [
+      "now",
+      "wait",
+      "never"
+    ],
+    "ch5.say": [
+      "now",
+      "wait",
+      "never"
+    ],
+    "ch6": [
+      "more",
+      "less",
+      "same"
+    ],
+    "ch6.say": [
+      "less",
+      "mixed"
+    ],
+    "ch8": [
+      "self",
+      "any"
+    ],
+    "ch8.say": [
+      "stay",
+      "back",
+      "moved",
+      "self",
+      "tie"
+    ],
+    "ch9.c": [
+      "mid",
+      "edge",
+      "same"
+    ],
+    "ch9.say": [
+      "match",
+      "miss"
+    ]
+  }
+}

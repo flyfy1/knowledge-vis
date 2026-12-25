@@ -1,0 +1,215 @@
+{
+  "slug": "why-some-countries-drive-on-the-left",
+  "path": "society/cooperation/why-some-countries-drive-on-the-left/",
+  "category": "society",
+  "subtopic": "cooperation",
+  "stage": "senior",
+  "title": {
+    "zh": "为什么有的国家靠左行驶，有的靠右？",
+    "en": "Why Do Some Countries Drive on the Left?"
+  },
+  "desc": {
+    "zh": "为什么英国、日本靠左行驶，中国、美国靠右？拔剑和拿破仑的故事有没有证据，规矩怎样自己长出来，瑞典和中国为什么换过边，方向盘为什么有左有右，一篇讲清。",
+    "en": "Which countries drive on the left, whether the sword and Napoleon stories hold up, how a rule grows with nobody in charge, and why Sweden and China changed sides."
+  },
+  "tags": [
+    {
+      "zh": "交通规则",
+      "en": "Rules of the Road"
+    },
+    {
+      "zh": "博弈论",
+      "en": "Game Theory"
+    },
+    {
+      "zh": "惯例",
+      "en": "Conventions"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "left-driving-countries",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "靠左行驶的国家",
+        "en": "Countries that drive on the left"
+      },
+      "desc": {
+        "zh": "2026 年 1 月的列表里有 54 个联合国会员国靠左，约占 28%，住着世界 36% 的人，其中差不多一半在印度。",
+        "en": "A list of January 2026 has 54 UN members on the left: 28% of members, 36% of the world’s people, nearly half of them in India."
+      },
+      "aliases": {
+        "zh": [
+          "靠左行驶",
+          "哪些国家靠左行驶",
+          "为什么英国靠左行驶",
+          "为什么日本靠左行驶",
+          "左侧通行"
+        ],
+        "en": [
+          "drive on the left",
+          "left-hand traffic",
+          "which countries drive on the left",
+          "why does the UK drive on the left",
+          "why does Japan drive on the left"
+        ]
+      },
+      "relatedPages": [
+        "why-strangers-cooperate"
+      ]
+    },
+    {
+      "id": "self-enforcing-convention",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "惯例：没人下令也立得住的规矩",
+        "en": "Convention: a rule that holds with nobody in charge"
+      },
+      "desc": {
+        "zh": "人人照做，因为人人都照做。一半一半站不住，全左和全右都站得住。",
+        "en": "Everyone follows it because everyone follows it. Half and half can’t hold; all left can, and so can all right."
+      },
+      "aliases": {
+        "zh": [
+          "惯例",
+          "规矩怎样形成",
+          "不成文的规矩"
+        ],
+        "en": [
+          "self-enforcing convention",
+          "how conventions form",
+          "rule of the road"
+        ]
+      },
+      "relatedPages": [
+        "why-we-go-along",
+        "why-strangers-cooperate"
+      ]
+    },
+    {
+      "id": "equal-coordination-game",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "两个结局一样好的协调博弈",
+        "en": "A coordination game with two equally good endings"
+      },
+      "desc": {
+        "zh": "两个人要的一样，难的只是选同一个。和囚徒困境相反：规矩立住就能自己守住，所以也难改。",
+        "en": "Both players want the same and only have to pick the same one. Unlike the prisoner’s dilemma, the rule guards itself, which is also why it is hard to change."
+      },
+      "aliases": {
+        "zh": [
+          "纯协调博弈",
+          "协调博弈和囚徒困境的区别"
+        ],
+        "en": [
+          "pure coordination game",
+          "coordination game vs prisoner’s dilemma",
+          "driving side game theory"
+        ]
+      },
+      "relatedPages": [
+        "game-theory",
+        "prisoners-dilemma",
+        "why-banks-run"
+      ]
+    },
+    {
+      "id": "coordinated-switch",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "约好一个时刻一起换：瑞典 1967",
+        "en": "Changing together at one moment: Sweden, 1967"
+      },
+      "desc": {
+        "zh": "1967 年 9 月 3 日瑞典全国改靠右。死亡人数先降后升，功劳有多大取决于拿什么来比。",
+        "en": "On 3 September 1967 all of Sweden moved to the right. Deaths fell and then rose; how much credit the change gets depends on the comparison."
+      },
+      "aliases": {
+        "zh": [
+          "瑞典改靠右",
+          "瑞典换边",
+          "H日"
+        ],
+        "en": [
+          "Dagen H",
+          "Sweden changed driving side",
+          "when did Sweden switch sides",
+          "countries that changed driving side"
+        ]
+      },
+      "relatedPages": [
+        "how-small-choices-become-big-patterns"
+      ]
+    },
+    {
+      "id": "steering-wheel-side",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "方向盘为什么有左有右",
+        "en": "Why the steering wheel is on the left or the right"
+      },
+      "desc": {
+        "zh": "司机坐在靠路中间的一侧，超车时看得更远。要紧的是车和路相配；没有找到能说清哪一边更安全的研究。",
+        "en": "A driver nearer the middle of the road sees further past a lorry. What matters is that car and road match; no study found settles which side is safer."
+      },
+      "aliases": {
+        "zh": [
+          "方向盘在左还是在右",
+          "左舵右舵",
+          "右舵车",
+          "靠左还是靠右更安全"
+        ],
+        "en": [
+          "why is the steering wheel on the left",
+          "right-hand drive",
+          "left-hand drive",
+          "which side of the road is safer"
+        ]
+      },
+      "relatedPages": [
+        "why-inventions-spread-slowly"
+      ]
+    },
+    {
+      "id": "driving-side-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "还有国家会换边吗（2026 年 12 月）",
+        "en": "Will any other country change sides? (December 2026)"
+      },
+      "desc": {
+        "zh": "没有找到哪个国家定了日子；卢旺达研究过，英国算过账没有改；各地最初为什么这么选，多半不知道。",
+        "en": "No country found with a date set; Rwanda has studied it, Britain did the sums and stayed; why most places first chose as they did is unknown."
+      },
+      "aliases": {
+        "zh": [
+          "英国会改靠右吗",
+          "卢旺达换边"
+        ],
+        "en": [
+          "will the UK switch to driving on the right",
+          "Rwanda driving side"
+        ]
+      },
+      "relatedPages": [
+        "why-a-few-firms-win"
+      ]
+    }
+  ],
+  "proposedEdges": [
+    "self-enforcing-convention>equal-coordination-game:foundation",
+    "equal-coordination-game>coordinated-switch:foundation",
+    "equal-coordination-game>steering-wheel-side:application",
+    "coordinated-switch>driving-side-frontier:application",
+    "bank-run-diamond-dybvig>equal-coordination-game:connection",
+    "threshold-cascade>coordinated-switch:connection",
+    "game-theory>equal-coordination-game:foundation",
+    "prisoners-dilemma>equal-coordination-game:connection",
+    "left-driving-countries>self-enforcing-convention:connection"
+  ]
+}
