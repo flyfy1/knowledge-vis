@@ -73,13 +73,47 @@
    "anchor": "step6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "seasons-orbit",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "latitude-longitude",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-inventions-spread-slowly",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-gps-finds-you",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch10"
+    }
+   ]
+  }
+ ],
  "related": [
-  "latitude-longitude",
   "day-night-rotation",
   "random-walks",
-  "why-inventions-spread-slowly",
-  "how-gps-finds-you",
   "moon-phases",
   "gravity-orbits",
   "inside-a-phone"

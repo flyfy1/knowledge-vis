@@ -340,6 +340,7 @@ window.ESSAY_COPY.en = {
   "site.bl.7": "<a href=\"../../../physics/waves/doppler-effect/\">Doppler Effect: Formula, Examples and Why Sirens Drop</a>: <a href=\"../../../physics/waves/doppler-effect/#step7\">its step 7</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.8": "<a href=\"../../../signal/control/kalman/\">Kalman Filter Explained: Predict, Update and an Example</a>: <a href=\"../../../signal/control/kalman/#step8\">its step 8</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.9": "<a href=\"../../../signal/systems/how-radar-works/\">How Does Radar Work? Echoes, Range, Speed and Rain</a>: <a href=\"../../../signal/systems/how-radar-works/#ch6\">its chapter 6</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.10": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails</a>: <a href=\"../../../society/cooperation/when-crowds-are-wise/#ch8\">its chapter 8</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>",

@@ -28,6 +28,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-we-change-the-clocks",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch6.p7",
    "to": "why-an-hour-has-sixty-minutes",
    "anchor": "ch2"
@@ -126,6 +131,15 @@
     {
      "from": "step0",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-we-change-the-clocks",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch5"
     }
    ]
   }

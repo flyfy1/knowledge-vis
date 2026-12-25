@@ -15,7 +15,7 @@ const STR = {
     nav0: "0 加权相加",
     s0step: "第 0 步 · ",
     s0k: "加权相加",
-    s0e: "<b>这一步回答：期望怎样算出来？</b>每个结果的数值乘以它的概率，再全部相加：E = Σ p·x。表格每一行是“数值 × 概率 = 贡献”，横条是所有贡献首尾相接，黑线的位置就是 E。选四个游戏：骰子（E = 3.5，却永远掷不出 3.5）、投币赢 2、轮盘押红（返还 2，赢的概率 18/38）、彩票（极小概率赢一百万）。",
+    s0e: "<b>这一步回答：期望怎样算出来？</b>每个结果的数值乘以它的概率，再全部相加：E = Σ p·x。表格每一行是“数值 × 概率 = 贡献”，横条是所有贡献首尾相接，黑线的位置就是 E。选四个游戏：骰子（E = 3.5，却永远掷不出 3.5）、投币赢 2、轮盘押红（返还 2，赢的概率 18/38）、彩票（极小概率赢一百万）。有一道题，两种算平均的办法给出相反的答案，见<a href=\"../../../philosophy/reasoning/what-is-newcombs-paradox/#ch5\">《纽科姆悖论》第 5 章</a>。",
     s0cv: "结果、概率与贡献的表格，以及贡献首尾相接的横条",
     gDie: "掷骰子（得点数）",
     gCoin: "投币（正面得 2）",
@@ -118,11 +118,12 @@ const STR = {
     "site.bl.12": "<a href=\"../../../math/applied/auction-basics/\">维克里拍卖（第二价格拍卖）：为什么报真实价格最划算</a>：<a href=\"../../../math/applied/auction-basics/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../math/applied/auction-basics/#step6\">该课第 6 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.13": "<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/\">帕斯卡的赌注：赌上帝存在，划算吗？</a>：<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch8\">该文第 8 章</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch9\">该文第 9 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.14": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">电车难题：为什么五比一还不够</a>：<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">该文第 2 章</a>",
-    "site.bl.15": "<a href=\"../why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../why-probability-fools-us/#ch11\">该文第 11 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.16": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch6\">该文第 6 章</a>",
-    "site.bl.17": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.18": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">该课第 1 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.19": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch4\">该文第 4 章</a>"
+    "site.bl.15": "<a href=\"../../../philosophy/reasoning/what-is-newcombs-paradox/\">纽科姆悖论：拿一个盒子，还是两个都拿？</a>：<a href=\"../../../philosophy/reasoning/what-is-newcombs-paradox/#ch4\">该文第 4 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.16": "<a href=\"../why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../why-probability-fools-us/#ch11\">该文第 11 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.17": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch6\">该文第 6 章</a>",
+    "site.bl.18": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：→ <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.19": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">该课第 1 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">该课第 3 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.20": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch4\">该文第 4 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -138,7 +139,7 @@ const STR = {
     nav0: "0 Weighted sum",
     s0step: "Step 0 · ",
     s0k: "The weighted sum",
-    s0e: "<b>This step answers: how is the expected value computed?</b> Multiply each outcome by its probability and add them all: E = Σ p·x. Each table row is “value × probability = contribution”, and the bar lays the contributions end to end; the black line marks E. Pick one of four games: a die (E = 3.5, yet you can never roll 3.5), a coin that pays 2 or 0, a roulette bet on red (returns 2 with probability 18/38), and a lottery (a tiny chance of one million).",
+    s0e: "<b>This step answers: how is the expected value computed?</b> Multiply each outcome by its probability and add them all: E = Σ p·x. Each table row is “value × probability = contribution”, and the bar lays the contributions end to end; the black line marks E. Pick one of four games: a die (E = 3.5, yet you can never roll 3.5), a coin that pays 2 or 0, a roulette bet on red (returns 2 with probability 18/38), and a lottery (a tiny chance of one million). In one puzzle, two ways of working out the average give opposite answers; see <a href=\"../../../philosophy/reasoning/what-is-newcombs-paradox/#ch5\">Newcomb’s Paradox Explained, chapter 5</a>.",
     s0cv: "A table of outcome, probability and contribution, and a bar laying the contributions end to end",
     gDie: "Roll a die (win the face)",
     gCoin: "Coin (heads wins 2)",
@@ -241,11 +242,12 @@ const STR = {
     "site.bl.12": "<a href=\"../../../math/applied/auction-basics/\">Vickrey Auction Explained: Second-Price vs First-Price Bids</a>: <a href=\"../../../math/applied/auction-basics/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../math/applied/auction-basics/#step6\">its step 6</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.13": "<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/\">Pascal’s Wager Explained: Is It a Good Bet?</a>: <a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch8\">its chapter 8</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch9\">its chapter 9</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.14": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">The Trolley Problem Explained: Utilitarianism, Rules and What People Choose</a>: <a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch2\">its chapter 2</a>",
-    "site.bl.15": "<a href=\"../why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../why-probability-fools-us/#ch11\">its chapter 11</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.16": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch6\">its chapter 6</a>",
-    "site.bl.17": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.18": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">its step 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.19": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch4\">its chapter 4</a>"
+    "site.bl.15": "<a href=\"../../../philosophy/reasoning/what-is-newcombs-paradox/\">Newcomb’s Paradox Explained: One Box or Two?</a>: <a href=\"../../../philosophy/reasoning/what-is-newcombs-paradox/#ch4\">its chapter 4</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.16": "<a href=\"../why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../why-probability-fools-us/#ch11\">its chapter 11</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.17": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch6\">its chapter 6</a>",
+    "site.bl.18": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.19": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">its step 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step3\">its step 3</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.20": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch4\">its chapter 4</a>"
   }
 };
 let currentLang = 'en';

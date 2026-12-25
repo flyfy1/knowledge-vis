@@ -124,7 +124,9 @@ const STR={
     "site.bl.4": "<a href=\"../titration-curves/\">酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择</a>：<a href=\"../titration-curves/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../titration-curves/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.5": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step3\">该课第 3 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.7": "<a href=\"../../../health/body/why-teeth-decay/\">蛀牙是怎么形成的：糖、酸和一直在修补的牙</a>：<a href=\"../../../health/body/why-teeth-decay/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.7": "<a href=\"../../../health/body/how-digestion-works/\">食物是怎么消化的：从一口饭到血里要走多久</a>：<a href=\"../../../health/body/how-digestion-works/#ch4\">该文第 4 章</a>",
+    "site.bl.8": "<a href=\"../../../health/body/how-kidneys-clean-blood/\">肾脏是怎么工作的：先全倒掉，再捡回来</a>：<a href=\"../../../health/body/how-kidneys-clean-blood/#ch8\">该文第 8 章</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.9": "<a href=\"../../../health/body/why-teeth-decay/\">蛀牙是怎么形成的：糖、酸和一直在修补的牙</a>：<a href=\"../../../health/body/why-teeth-decay/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Buffer Solutions: How They Work, pH Formula and Examples",
@@ -249,7 +251,9 @@ const STR={
     "site.bl.4": "<a href=\"../titration-curves/\">Titration Curve Explained: Equivalence Point, pKa, Indicator</a>: <a href=\"../titration-curves/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../titration-curves/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.5": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../../../earth/climate/carbon-cycle/#step3\">its step 3</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.7": "<a href=\"../../../health/body/why-teeth-decay/\">What Causes Cavities? How Teeth Dissolve and Repair Themselves</a>: <a href=\"../../../health/body/why-teeth-decay/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.7": "<a href=\"../../../health/body/how-digestion-works/\">How Does Digestion Work? The Stages, and How Long Each One Takes</a>: <a href=\"../../../health/body/how-digestion-works/#ch4\">its chapter 4</a>",
+    "site.bl.8": "<a href=\"../../../health/body/how-kidneys-clean-blood/\">How Do Kidneys Work? The Nephron, Step by Step</a>: <a href=\"../../../health/body/how-kidneys-clean-blood/#ch8\">its chapter 8</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.9": "<a href=\"../../../health/body/why-teeth-decay/\">What Causes Cavities? How Teeth Dissolve and Repair Themselves</a>: <a href=\"../../../health/body/why-teeth-decay/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let current=stored()||((typeof navigator!=='undefined'&&(navigator.language||'zh').toLowerCase().startsWith('en'))?'en':'zh'); // known before the first canvas is drawn

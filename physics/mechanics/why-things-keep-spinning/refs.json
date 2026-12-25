@@ -135,6 +135,15 @@
    ]
   },
   {
+   "from": "how-sailors-found-longitude",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
    "from": "why-an-hour-has-sixty-minutes",
    "links": [
     {

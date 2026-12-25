@@ -33,6 +33,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch5.p6",
+   "to": "are-some-infinities-bigger",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch8.limit",
    "to": "why-achilles-catches-the-tortoise",
    "anchor": null
@@ -103,6 +108,15 @@
     {
      "from": "step6",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "are-some-infinities-bigger",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
     }
    ]
   },

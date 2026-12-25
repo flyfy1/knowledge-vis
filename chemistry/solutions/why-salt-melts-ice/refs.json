@@ -33,6 +33,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-jam-sets",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch5.p3",
    "to": "how-a-heat-pump-moves-heat",
    "anchor": "ch1"
@@ -106,6 +111,15 @@
     {
      "from": "ch8",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-jam-sets",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
     }
    ]
   },

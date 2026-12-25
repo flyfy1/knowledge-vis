@@ -19,6 +19,7 @@ Childhood amnesia (infantile amnesia)
 Confirmation bias: testing only what will say yes
 Critical pH of enamel
 The marshmallow test: how delay of gratification is measured
+The stages of digestion
 Divorce prediction on new couples: why the 90% falls
 Drug targets and receptor occupancy
 The three energy systems and critical speed
@@ -34,6 +35,7 @@ Life evaluation and experienced well-being: two ways to measure happiness
 Logistic growth · the S-shaped curve
 Reinforcement, punishment and the matching law: behaviour follows its consequences
 Membrane transport · diffusion, osmosis and pumps
+The nephron and glomerular filtration
 Phonemic awareness: taking speech apart into sounds
 Predators & prey · oscillations from delay
 Primary immune response: the race against the virus
@@ -60,6 +62,7 @@ Half-life and the dosing plateau
 Dual-task interference: two tasks, one bottleneck
 The age of the earliest memory, and how it is dated
 Response vigour and the opportunity cost of time
+Gastric emptying
 Gene switches: repressors, activators and memory
 Glycolysis and the Krebs cycle
 The four horsemen and the 5 to 1 ratio: averages, not rules
@@ -87,6 +90,7 @@ Striatum and dopamine: how prediction errors stamp in an action
 The tadpole figure: a head with legs
 How long and how often tantrums usually are
 Reliability, validity and the error on one score
+Tubular reabsorption and secretion
 V(D)J recombination: billions of receptors from a few parts
 VO2max: the product of an oxygen chain
 Age posing as birth order
@@ -98,8 +102,10 @@ How blood pressure is controlled and why it runs high
 The Chicxulub crater
 Clonal selection: the virus picks the cells that fit
 Cortical maps and plasticity: a moved border is not new wiring
+The countercurrent multiplier
 Do arguments cause unhappiness, or the reverse?
 Defaults and choice architecture: not choosing is a choice
+Stomach acid and acidity along the gut
 The Easterlin paradox and relative income: comparing with others
 The electron transport chain and the proton gradient
 How emotion regulation develops: from the adult to the child
@@ -153,6 +159,7 @@ Hindsight bias: I knew it all along
 Plasmids and horizontal gene transfer
 Impact winter
 The “23 minutes to refocus” claim and attention residue
+Surface area of the small intestine
 Lead time and overdiagnosis: the illusions of screening
 Mental accounting: money in separate mental jars
 The stages of mitosis
@@ -166,6 +173,7 @@ How new species form: reproductive isolation
 Strength training: nerves first, muscle later
 Vaccine efficacy as relative risk reduction
 Vocabulary norms, variability and late talkers
+Antidiuretic hormone and water channels
 Comparing within families
 What causes allergies: IgE and mast cells
 Why antibiotics do not work on viruses
@@ -184,12 +192,14 @@ How fluoride protects teeth
 What fMRI measures: blood flow and a statistical threshold
 Genome-wide association studies
 GLP-1 weight-loss drugs: they change the appetite loop, and weight returns when they stop
+Water in the gut and oral rehydration
 Context and habit discontinuity: change the setting and the habit loosens
 Hand and planning: fine motor control in drawing
 Language input: child-directed speech, conversational turns and the word gap
 How children learn Chinese characters
 Why life expectancy soared while maximum lifespan barely moved
 Meta-analysis and the forest plot: pooling trials, including the ones in the drawer
+Nephron reserve and hyperfiltration
 New neurons in the hippocampus and forgetting
 Regular number words: ten-one and eleven
 The only-child stereotype
@@ -219,6 +229,7 @@ Blood pressure thresholds and the trials behind them
 How complex organs evolve step by step: the eye
 The frontier of couples research: what is not known
 Dental erosion and decay
+What dialysis replaces
 Brain networks and reverse inference: a lit area is not a label
 Drawings as tests: weak for intelligence, no use for spotting abuse
 How adults respond to children's emotions: the evidence on emotion coaching
@@ -227,6 +238,7 @@ The frontier of exercise science (2026)
 Fermentation and lactate: life without oxygen
 Finger counting: holding numbers for the mind
 Goal setting: effects and side effects
+The large intestine and fermentation
 Changing a habit: friction, substitution and if-then plans
 The frontier of happiness research (2026)
 Heritability: what it does and does not say
@@ -253,6 +265,7 @@ The frontier of brain mapping and brain–computer interfaces (2026)
 Cardiac output = heart rate × stroke volume
 Frontier: new blood pressure treatments and open questions
 The frontier of cell division (2026)
+Open questions about the gut
 Dinosaur extinction: open questions (2026)
 The frontier of discipline research (2026)
 The frontier of research on children's drawing (2026)
@@ -262,6 +275,7 @@ The frontier of evolutionary biology (2026)
 The frontier of habit research (2026)
 The frontier of immunology (2026)
 The frontier of infant memory research (2026)
+The frontier in kidney medicine
 The frontier of child language research (2026)
 Prebunking, discernment and AI (2026)
 Where mitochondria came from, and open questions

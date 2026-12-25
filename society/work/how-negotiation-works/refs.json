@@ -23,6 +23,11 @@
    "anchor": null
   },
   {
+   "from": "ch3.limit",
+   "to": "how-to-split-things-fairly",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch4.p4",
    "to": "why-strangers-cooperate",
    "anchor": "ch9"
@@ -103,6 +108,15 @@
     {
      "from": "ch3",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-to-split-things-fairly",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
     }
    ]
   },

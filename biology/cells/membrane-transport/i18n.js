@@ -240,8 +240,8 @@ const STR = {
     h10t: "继发性主动运输：小肠怎样逆着浓度差吸收葡萄糖？",
     nav10: "协同转运",
     k10: "协同转运",
-    x10p1: "饭后，小肠要把糖吸收得一点不剩，哪怕细胞里的葡萄糖已经比肠腔里多。它的蛋白质 <strong>SGLT1</strong> 把两段路绑在一起：2 个 Na⁺ 顺着浓度差进细胞，顺手把 1 个葡萄糖逆着浓度差拉进来。这个蛋白质自己不用 ATP，能量来自钠的浓度差。这叫<strong>继发性主动运输</strong>，也叫<strong>协同转运</strong>。肾脏用同样的办法，把葡萄糖从将要变成尿的液体里收回来，主要靠 <strong>SGLT2</strong>，每个葡萄糖配 1 个 Na⁺。",
-    x10p2: "把钠拉进来的有两股力量：细胞内钠少；细胞内还带负电，比外面低几十毫伏（mV），会吸引带正电的离子。两者加起来，决定了葡萄糖最多能堆到多高。",
+    x10p1: "饭后，小肠要把糖吸收得一点不剩，哪怕细胞里的葡萄糖已经比肠腔里多。它的蛋白质 <strong>SGLT1</strong> 把两段路绑在一起：2 个 Na⁺ 顺着浓度差进细胞，顺手把 1 个葡萄糖逆着浓度差拉进来。这个蛋白质自己不用 ATP，能量来自钠的浓度差。这叫<strong>继发性主动运输</strong>，也叫<strong>协同转运</strong>。肾脏用同样的办法，把葡萄糖从将要变成尿的液体里收回来，主要靠 <strong>SGLT2</strong>，每个葡萄糖配 1 个 Na⁺。肾脏怎样用这个办法把滤出去的糖捡回来，见<a href=\"../../../health/body/how-kidneys-clean-blood/#ch3\">《肾脏是怎么工作的》第 3 章</a>。",
+    x10p2: "把钠拉进来的有两股力量：细胞内钠少；细胞内还带负电，比外面低几十毫伏（mV），会吸引带正电的离子。两者加起来，决定了葡萄糖最多能堆到多高。得了霍乱的人，怎样靠钠和糖一起把水带回身体，见<a href=\"../../../health/body/how-digestion-works/#ch9\">《食物是怎么消化的》第 9 章</a>。",
     s10lgConc: "Na⁺ 浓度差付的",
     s10lgVolt: "电压付的",
     s10lg2: "每个葡萄糖配 2 个 Na⁺",
@@ -277,7 +277,7 @@ const STR = {
     x11h5: "水进出细胞是自由扩散还是协助扩散？",
     x11p5: "两种都有。一部分水直接穿过磷脂双分子层；红细胞、肾脏细胞这类水流量大的细胞有水通道蛋白，大部分水从那里走，属于协助扩散。",
     x11h6: "为什么海水越喝越渴？",
-    x11p6: "每升海水里的盐，比肾脏能放进每升尿里的盐还多，因为尿里还得装下尿素等废物。为了排掉这些盐，身体排出的水比喝进去的还多；同时细胞周围的液体变成高渗，把水从细胞里拉出来。",
+    x11p6: "每升海水里的盐，比肾脏能放进每升尿里的盐还多，因为尿里还得装下尿素等废物。为了排掉这些盐，身体排出的水比喝进去的还多；同时细胞周围的液体变成高渗，把水从细胞里拉出来。尿为什么能比血浓，见<a href=\"../../../health/body/how-kidneys-clean-blood/#ch5\">《肾脏是怎么工作的》第 5 章</a>。",
     x11h7: "什么是反渗透？",
     x11p7: "在咸的一侧加压，压力超过渗透压（刚好能让渗透停下来的压力），水就从咸的一侧流出来，盐留在原处。<a href=\"../../../tech/water/how-tap-water-reaches-you/\">家用净水器</a>和<a href=\"../../../tech/water/where-wastewater-goes/\">污水再生</a>都用到它。",
     h5t: "小结",
@@ -312,10 +312,12 @@ const STR = {
     "site.bl.2": "<a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/\">电池为什么就是装不下更多电</a>：<a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/#ch4\">该文第 4 章</a>",
     "site.bl.3": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>：<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch7\">该文第 7 章</a> → <a href=\"#step7\">本页第 7 步</a>",
     "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">该文第 4 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
-    "site.bl.5": "<a href=\"../../../health/body/what-exercise-changes/\">运动到底改变了身体什么</a>：<a href=\"../../../health/body/what-exercise-changes/#ch4\">该文第 4 章</a>",
-    "site.bl.6": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch3\">该文第 3 章</a>",
-    "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch9\">该文第 9 章</a>",
-    "site.bl.8": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch8\">该文第 8 章</a>"
+    "site.bl.5": "<a href=\"../../../health/body/how-digestion-works/\">食物是怎么消化的：从一口饭到血里要走多久</a>：<a href=\"../../../health/body/how-digestion-works/#ch1\">该文第 1 章</a> → <a href=\"#step7\">本页第 7 步</a>；<a href=\"../../../health/body/how-digestion-works/#ch6\">该文第 6 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../health/body/how-digestion-works/#ch8\">该文第 8 章</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step10\">本页第 10 步</a>；<a href=\"../../../health/body/how-digestion-works/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../../../health/body/how-kidneys-clean-blood/\">肾脏是怎么工作的：先全倒掉，再捡回来</a>：<a href=\"../../../health/body/how-kidneys-clean-blood/#ch3\">该文第 3 章</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step10\">本页第 10 步</a>、<a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../health/body/how-kidneys-clean-blood/#ch5\">该文第 5 章</a> → <a href=\"#step9\">本页第 9 步</a>；<a href=\"../../../health/body/how-kidneys-clean-blood/#ch6\">该文第 6 章</a> → <a href=\"#step11\">本页第 11 步</a>",
+    "site.bl.7": "<a href=\"../../../health/body/what-exercise-changes/\">运动到底改变了身体什么</a>：<a href=\"../../../health/body/what-exercise-changes/#ch4\">该文第 4 章</a>",
+    "site.bl.8": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch3\">该文第 3 章</a>",
+    "site.bl.9": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch9\">该文第 9 章</a>",
+    "site.bl.10": "<a href=\"../../../tech/water/where-wastewater-goes/\">污水处理的流程和化粪池原理：马桶冲下去的水去哪了</a>：<a href=\"../../../tech/water/where-wastewater-goes/#ch8\">该文第 8 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -556,8 +558,8 @@ const STR = {
     h10t: "Secondary active transport: how does the gut pull in glucose against the difference?",
     nav10: "Cotransport",
     k10: "Cotransport",
-    x10p1: "After a meal the small intestine should take up every last bit of sugar, even when there is already more glucose inside its cells than in the gut. Its protein <strong>SGLT1</strong> couples two journeys: 2 Na⁺ run downhill into the cell and drag 1 glucose uphill with them. The protein itself uses no ATP; the energy comes from the sodium difference. This is <strong>secondary active transport</strong>, or <strong>cotransport</strong>. The kidney uses the same trick to take glucose back out of what becomes urine, mostly with <strong>SGLT2</strong>, which takes 1 Na⁺ per glucose.",
-    x10p2: "Two things pull sodium in: it is scarcer inside, and the inside of the cell is electrically negative, by some tens of millivolts (mV), which attracts a positive ion. Added up, they set a ceiling for how much glucose can be piled up.",
+    x10p1: "After a meal the small intestine should take up every last bit of sugar, even when there is already more glucose inside its cells than in the gut. Its protein <strong>SGLT1</strong> couples two journeys: 2 Na⁺ run downhill into the cell and drag 1 glucose uphill with them. The protein itself uses no ATP; the energy comes from the sodium difference. This is <strong>secondary active transport</strong>, or <strong>cotransport</strong>. The kidney uses the same trick to take glucose back out of what becomes urine, mostly with <strong>SGLT2</strong>, which takes 1 Na⁺ per glucose. For how the kidney takes back filtered sugar this way, see <a href=\"../../../health/body/how-kidneys-clean-blood/#ch3\">How Do Kidneys Work?, chapter 3</a>.",
+    x10p2: "Two things pull sodium in: it is scarcer inside, and the inside of the cell is electrically negative, by some tens of millivolts (mV), which attracts a positive ion. Added up, they set a ceiling for how much glucose can be piled up. For how sodium and sugar together bring water back into the body in cholera, see <a href=\"../../../health/body/how-digestion-works/#ch9\">How Does Digestion Work?, chapter 9</a>.",
     s10lgConc: "Paid by the concentration difference of Na⁺",
     s10lgVolt: "Paid by the voltage",
     s10lg2: "2 Na⁺ per glucose",
@@ -593,7 +595,7 @@ const STR = {
     x11h5: "Does water cross by simple or by facilitated diffusion?",
     x11p5: "Both. Some slips straight through the bilayer; cells that move a lot of water, such as red blood cells and kidney cells, have aquaporins, through which most of it goes; that part counts as facilitated diffusion.",
     x11h6: "Why does seawater make you thirstier?",
-    x11p6: "Seawater holds more salt per litre than the kidneys can put into a litre of urine, because urine has to carry urea and other waste as well. To get rid of its salt the body has to pass more water than it drank. Meanwhile the fluid around the cells becomes hypertonic and draws water out of them.",
+    x11p6: "Seawater holds more salt per litre than the kidneys can put into a litre of urine, because urine has to carry urea and other waste as well. To get rid of its salt the body has to pass more water than it drank. Meanwhile the fluid around the cells becomes hypertonic and draws water out of them. For how urine can be more concentrated than blood, see <a href=\"../../../health/body/how-kidneys-clean-blood/#ch5\">How Do Kidneys Work?, chapter 5</a>.",
     x11h7: "What is reverse osmosis?",
     x11p7: "Pushing on the salty side with more than the osmotic pressure, the pressure at which osmosis would just stop, so that water flows out of it and the salt stays behind. It is used in <a href=\"../../../tech/water/how-tap-water-reaches-you/\">water filters</a> and in <a href=\"../../../tech/water/where-wastewater-goes/\">recycling waste water</a>.",
     h5t: "Summary",
@@ -628,10 +630,12 @@ const STR = {
     "site.bl.2": "<a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/\">Why Batteries Just Can't Hold More Charge</a>: <a href=\"../../../chemistry/reactions/why-batteries-hold-so-little/#ch4\">its chapter 4</a>",
     "site.bl.3": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>: <a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch7\">its chapter 7</a> → <a href=\"#step7\">this page step 7</a>",
     "site.bl.4": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch4\">its chapter 4</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
-    "site.bl.5": "<a href=\"../../../health/body/what-exercise-changes/\">What Exercise Changes in the Body</a>: <a href=\"../../../health/body/what-exercise-changes/#ch4\">its chapter 4</a>",
-    "site.bl.6": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch3\">its chapter 3</a>",
-    "site.bl.7": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch9\">its chapter 9</a>",
-    "site.bl.8": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch8\">its chapter 8</a>"
+    "site.bl.5": "<a href=\"../../../health/body/how-digestion-works/\">How Does Digestion Work? The Stages, and How Long Each One Takes</a>: <a href=\"../../../health/body/how-digestion-works/#ch1\">its chapter 1</a> → <a href=\"#step7\">this page step 7</a>; <a href=\"../../../health/body/how-digestion-works/#ch6\">its chapter 6</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../health/body/how-digestion-works/#ch8\">its chapter 8</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step10\">this page step 10</a>; <a href=\"../../../health/body/how-digestion-works/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../../../health/body/how-kidneys-clean-blood/\">How Do Kidneys Work? The Nephron, Step by Step</a>: <a href=\"../../../health/body/how-kidneys-clean-blood/#ch3\">its chapter 3</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step10\">this page step 10</a>, <a href=\"#step3\">this page step 3</a>; <a href=\"../../../health/body/how-kidneys-clean-blood/#ch5\">its chapter 5</a> → <a href=\"#step9\">this page step 9</a>; <a href=\"../../../health/body/how-kidneys-clean-blood/#ch6\">its chapter 6</a> → <a href=\"#step11\">this page step 11</a>",
+    "site.bl.7": "<a href=\"../../../health/body/what-exercise-changes/\">What Exercise Changes in the Body</a>: <a href=\"../../../health/body/what-exercise-changes/#ch4\">its chapter 4</a>",
+    "site.bl.8": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch3\">its chapter 3</a>",
+    "site.bl.9": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch9\">its chapter 9</a>",
+    "site.bl.10": "<a href=\"../../../tech/water/where-wastewater-goes/\">How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush</a>: <a href=\"../../../tech/water/where-wastewater-goes/#ch8\">its chapter 8</a>"
   }
 };
 let currentLang = 'en';

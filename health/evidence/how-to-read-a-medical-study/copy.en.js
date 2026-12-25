@@ -361,6 +361,7 @@ window.ESSAY_COPY.en = {
   "site.bl.8": "<a href=\"../../../psychology/cognition/what-switching-tasks-costs/\">Is Multitasking a Myth? What Context Switching Costs Your Attention</a>: <a href=\"../../../psychology/cognition/what-switching-tasks-costs/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.9": "<a href=\"../../../psychology/emotion/what-stress-does/\">What Stress Does to Your Body and Brain</a>: <a href=\"../../../psychology/emotion/what-stress-does/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.10": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch9\">its chapter 9</a>",
+  "site.bl.11": "<a href=\"../../../society/cooperation/why-we-change-the-clocks/\">Daylight Saving Time: Why Do We Change the Clocks?</a>: <a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch6\">its chapter 6</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
   "site.rel.2": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",

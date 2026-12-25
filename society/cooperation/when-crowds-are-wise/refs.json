@@ -103,17 +103,51 @@
    "anchor": "ch9"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "diversification",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-markets-go-mad",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "mean-median-mode",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-we-go-along",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
   "averaging-leveling",
   "what-standard-deviation-means",
-  "diversification",
   "central-limit-theorem",
   "statistical-inference",
   "same-votes-different-winner",
   "why-some-things-go-viral",
-  "why-we-go-along",
-  "why-markets-go-mad",
   "how-weather-is-forecast",
   "how-science-decides"
  ],

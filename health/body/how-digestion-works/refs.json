@@ -163,15 +163,49 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "enzymes",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "membrane-transport",
+   "links": [
+    {
+     "from": "step10",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
-  "enzymes",
-  "membrane-transport",
   "body-in-balance",
   "why-weight-is-hard-to-lose",
   "ph-scale",
-  "buffer-capacity",
-  "how-bacteria-beat-antibiotics"
+  "buffer-capacity"
  ],
  "bindings": [
   "ch5.empty",

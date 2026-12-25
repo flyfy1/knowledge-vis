@@ -340,6 +340,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../../physics/waves/doppler-effect/\">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href=\"../../../physics/waves/doppler-effect/#step7\">该课第 7 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.8": "<a href=\"../../../signal/control/kalman/\">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href=\"../../../signal/control/kalman/#step8\">该课第 8 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.9": "<a href=\"../../../signal/systems/how-radar-works/\">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href=\"../../../signal/systems/how-radar-works/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.10": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">群体智慧什么时候可靠，什么时候一起错？</a>：<a href=\"../../../society/cooperation/when-crowds-are-wise/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>",

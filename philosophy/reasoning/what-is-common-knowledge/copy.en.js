@@ -38,7 +38,7 @@ window.ESSAY_COPY.en = {
   "ch1.p5": "The brown-eyed people stay. Once the others have gone they know that their own eyes aren’t blue, but not what colour they are. For all they know, they could be red. (If everyone knew that, the Guru aside, the only colours were blue and brown, they would leave the next night.)",
   "ch1.p6": "Here is the strange part. Before the Guru spoke, everyone could already see at least 99 pairs of blue eyes. Who didn’t know what she said? Yet if she had kept quiet, they would all have stayed for ever.",
   "ch1.p7": "The same puzzle appears in other clothes: children with mud on their foreheads, diners with sauce on their faces. The mathematician J. E. Littlewood printed a version in 1953 and noted that it was already well known (according to the Stanford Encyclopedia of Philosophy).",
-  "ch1.limit": "This is a puzzle about ideal reasoners and not a forecast about people. Real people come on stage in Chapter 8.",
+  "ch1.limit": "This is a puzzle about ideal reasoners and not a forecast about people. Real people come on stage in Chapter 8. In another puzzle, somebody has already predicted what you will choose; see <a href=\"../what-is-newcombs-paradox/#ch1\">Newcomb’s Paradox Explained, chapter 1</a>.",
   "ch2.title": "What happens with one, two or three blue-eyed people?",
   "toc.ch2": "Start with one person",
   "ch2.law": "With k blue-eyed people, they leave on night k. Each quiet night is a message: one more possible number has been ruled out.",
@@ -363,10 +363,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Philosophy & Reasoning",
   "site.crumb.sub": "Reasoning",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../computing/systems/how-machines-agree/\">How Machines That Can Fail Agree on One Answer</a>: <a href=\"../../../computing/systems/how-machines-agree/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.2": "<a href=\"../../../history/states/what-caused-the-french-revolution/\">What Caused the French Revolution? Debt, Bread and How Votes Were Counted</a>: <a href=\"../../../history/states/what-caused-the-french-revolution/#ch8\">its chapter 8</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.3": "<a href=\"../what-is-newcombs-paradox/\">Newcomb’s Paradox Explained: One Box or Two?</a>: <a href=\"../what-is-newcombs-paradox/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step5\">its step 5</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.5": "<a href=\"../../../psychology/social/why-we-go-along/\">Why We Go Along with Others</a>: <a href=\"../../../psychology/social/why-we-go-along/#ch6\">its chapter 6</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>",
-  "site.rel.2": "<a href=\"../../../computing/systems/how-machines-agree/\">How Machines That Can Fail Agree on One Answer</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/game-theory/\">Game Theory · Look at the Other Choice First</a>",
-  "site.rel.4": "<a href=\"../../../psychology/social/why-we-go-along/\">Why We Go Along with Others</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">Game Theory · Look at the Other Choice First</a>"
 };

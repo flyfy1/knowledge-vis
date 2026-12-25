@@ -304,6 +304,15 @@
      "to": "ch4"
     }
    ]
+  },
+  {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
+    }
+   ]
   }
  ],
  "related": [

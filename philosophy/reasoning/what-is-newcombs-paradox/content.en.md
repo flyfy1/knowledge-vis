@@ -461,7 +461,7 @@ k3: other
 
 {.pc}
 - **Scientific American, 1974.** Martin Gardner wrote about the puzzle in 1973, and Nozick went through the letters. Of the first 148 from readers who tried to solve it, 89 took one box and 37 both. Another 13 called the conditions impossible or inconsistent, 5 suggested cheating, and 4 said that such a predictor can’t exist. These are people who felt like writing in. {#s1}
-- ***The Guardian*, 2016.** Of 31,854 votes, 53.5% were for one box and 46.5% for both. Anyone could vote, and a short argument for each side was printed above the vote. {#s2}
+- <strong>*The Guardian*, 2016.</strong> Of 31,854 votes, 53.5% were for one box and 46.5% for both. Anyone could vote, and a short argument for each side was printed above the vote. {#s2}
 - **Philosophers, 2020.** The PhilPapers survey asked philosophers at departments that teach to degree level: the regular staff in six English-speaking countries, and elsewhere those who publish in English. The planning document for the survey words the question like this: “Newcomb’s problem: one box or two boxes?” Of 1,071 who answered, 31% accepted or leaned towards one box and 39% towards both; 22% were undecided. A few gave more than one answer. Another 714 skipped the question or didn’t know it well enough. Specialists in decision theory lean more strongly towards both, according to second-hand reports; their figures don’t agree, so none is given here. {#s3}
 - **People who are not philosophers.** A study in *Synthese* in 2024 reports that ordinary people overwhelmingly don’t choose the way causal decision theory says (abstract only). {#s4}
 

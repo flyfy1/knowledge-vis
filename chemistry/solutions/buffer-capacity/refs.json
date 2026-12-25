@@ -73,6 +73,24 @@
    ]
   },
   {
+   "from": "how-digestion-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-kidneys-clean-blood",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step6"
+    }
+   ]
+  },
+  {
    "from": "why-teeth-decay",
    "links": [
     {

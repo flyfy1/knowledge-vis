@@ -38,6 +38,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch7.w2",
+   "to": "what-is-common-knowledge",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch7.w3",
    "to": "is-time-travel-possible",
    "anchor": "ch7"
@@ -63,10 +68,63 @@
    "anchor": "ch4"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "prisoners-dilemma",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "what-consciousness-is",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-is-common-knowledge",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "is-time-travel-possible",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "expected-value",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
-  "prisoners-dilemma",
-  "expected-value",
   "game-theory",
   "how-we-know-what-causes-what",
   "what-computers-cannot-compute"

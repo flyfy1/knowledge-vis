@@ -119,6 +119,15 @@
    ]
   },
   {
+   "from": "why-jam-sets",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "why-popcorn-pops",
    "links": [
     {
@@ -154,6 +163,15 @@
    "links": [
     {
      "from": "ch5",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-digestion-works",
+   "links": [
+    {
+     "from": "ch8",
      "to": "ch6"
     }
    ]

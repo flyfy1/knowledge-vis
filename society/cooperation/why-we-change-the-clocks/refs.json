@@ -63,11 +63,54 @@
    "anchor": "ch4"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "day-night-rotation",
+   "links": [
+    {
+     "from": "step7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "seasons-orbit",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "latitude-longitude",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-an-hour-has-sixty-minutes",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-some-countries-drive-on-the-left",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
-  "seasons-orbit",
-  "latitude-longitude",
-  "day-night-rotation",
   "how-calendars-keep-time",
   "how-electricity-is-priced",
   "how-electricity-reaches-you",

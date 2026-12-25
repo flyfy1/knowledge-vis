@@ -55,7 +55,7 @@ const STR = {
     nav4: "4 分散不掉的部分",
     s4step: "第 4 步 · ",
     s4k: "分散不掉的部分",
-    s4e: "<b>这一步回答：不能，有一部分风险是系统性的。</b>每只资产的波动可以拆成两部分：个别风险（这家公司自己的事）和系统风险（整个市场一起动）。个别风险随资产数 n 按 1/√n 缩小；系统风险是地板，分散不掉。拖动资产数，看曲线贴近地板 10% 就不再往下走。",
+    s4e: "<b>这一步回答：不能，有一部分风险是系统性的。</b>每只资产的波动可以拆成两部分：个别风险（这家公司自己的事）和系统风险（整个市场一起动）。个别风险随资产数 n 按 1/√n 缩小；系统风险是地板，分散不掉。拖动资产数，看曲线贴近地板 10% 就不再往下走。很多人一起估计一个数，也有这样一块降不下去的地板，见<a href=\"../../../society/cooperation/when-crowds-are-wise/#ch4\">《群体智慧什么时候可靠，什么时候一起错》第 4 章</a>。",
     s4cv: "组合波动随资产数下降，贴近 10% 的系统风险地板",
     lblCount: "资产数 n",
     s4ro: "n = {n}：个别风险约 {idio}%，系统风险地板 10%，组合波动约 {tot}%——再加资产，也降不到 10% 以下。",
@@ -106,7 +106,8 @@ const STR = {
     "site.bl.7": "<a href=\"../../planning/how-long-will-the-money-last/\">存的钱够花多少年</a>：<a href=\"../../planning/how-long-will-the-money-last/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.8": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step2\">本页第 2 步</a>",
     "site.bl.9": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.10": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch4\">该文第 4 章</a>"
+    "site.bl.10": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch4\">该文第 4 章</a>",
+    "site.bl.11": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">群体智慧什么时候可靠，什么时候一起错？</a>：<a href=\"../../../society/cooperation/when-crowds-are-wise/#ch4\">该文第 4 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -162,7 +163,7 @@ const STR = {
     nav4: "4 The part diversification cannot remove",
     s4step: "Step 4 · ",
     s4k: "The part diversification cannot remove",
-    s4e: "<b>This step answers: no — part of the risk is systematic.</b> Each asset's swing splits in two: idiosyncratic risk (that company's own business) and systematic risk (the whole market moving together). Idiosyncratic risk shrinks as 1/√n with the number of assets n; systematic risk is a floor that diversification cannot remove. Drag the asset count and watch the curve settle on the 10% floor and go no lower.",
+    s4e: "<b>This step answers: no — part of the risk is systematic.</b> Each asset's swing splits in two: idiosyncratic risk (that company's own business) and systematic risk (the whole market moving together). Idiosyncratic risk shrinks as 1/√n with the number of assets n; systematic risk is a floor that diversification cannot remove. Drag the asset count and watch the curve settle on the 10% floor and go no lower. When many people estimate the same number, there is a floor of this kind too; see <a href=\"../../../society/cooperation/when-crowds-are-wise/#ch4\">The Wisdom of Crowds, chapter 4</a>.",
     s4cv: "Portfolio volatility falls with asset count, settling on the 10% systematic floor",
     lblCount: "Number of assets n",
     s4ro: "n = {n}: idiosyncratic risk about {idio}%, the systematic floor 10%, portfolio volatility about {tot}% — adding more assets never goes below 10%.",
@@ -213,7 +214,8 @@ const STR = {
     "site.bl.7": "<a href=\"../../planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>: <a href=\"../../planning/how-long-will-the-money-last/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.8": "<a href=\"../../portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../portfolio/how-much-risk-is-worth-taking/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step2\">this page step 2</a>",
     "site.bl.9": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.10": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch4\">its chapter 4</a>"
+    "site.bl.10": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch4\">its chapter 4</a>",
+    "site.bl.11": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails</a>: <a href=\"../../../society/cooperation/when-crowds-are-wise/#ch4\">its chapter 4</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };
 

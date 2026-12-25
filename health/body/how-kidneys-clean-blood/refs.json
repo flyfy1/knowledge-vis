@@ -68,6 +68,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch7.limit",
+   "to": "what-blood-pressure-means",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch8.p1",
    "to": "buffer-capacity",
    "anchor": "step6"
@@ -88,10 +93,40 @@
    "anchor": "ch5"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "blood-circulation",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "membrane-transport",
+   "links": [
+    {
+     "from": "step10",
+     "to": "ch3"
+    },
+    {
+     "from": "step11",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-blood-pressure-means",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
-  "blood-circulation",
-  "membrane-transport",
   "how-drugs-work",
   "body-in-balance",
   "why-we-age",

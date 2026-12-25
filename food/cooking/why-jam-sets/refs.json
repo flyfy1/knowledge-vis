@@ -108,16 +108,62 @@
    "anchor": "ch5"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "enzymes",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-plastic-is",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-salt-melts-ice",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-cheese-is-made",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-cooking-times-vary",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    },
+    {
+     "from": "ch7",
+     "to": "ch5"
+    }
+   ]
+  }
+ ],
  "related": [
-  "what-plastic-is",
   "how-small-choices-become-big-patterns",
-  "how-cheese-is-made",
   "why-atoms-stick-together",
   "why-fermented-tofu-tastes-good",
-  "why-cooking-times-vary",
   "why-chocolate-turns-white",
-  "enzymes",
   "activation-energy"
  ],
  "bindings": [

@@ -86,6 +86,11 @@
    "from": "ch8.p3",
    "to": "kalman",
    "anchor": null
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-sailors-found-longitude",
+   "anchor": "ch10"
   }
  ],
  "backlinks": [
@@ -113,6 +118,23 @@
     {
      "from": "step0",
      "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "how-sailors-found-longitude",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    },
+    {
+     "from": "ch2",
+     "to": "ch2"
+    },
+    {
+     "from": "ch10",
+     "to": "ch9"
     }
    ]
   },

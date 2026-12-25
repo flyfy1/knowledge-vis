@@ -98,6 +98,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch5.limit",
+   "to": "when-crowds-are-wise",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch6.p1",
    "to": "expected-value",
    "anchor": null
@@ -298,6 +303,19 @@
     },
     {
      "from": "ch2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    },
+    {
+     "from": "ch8",
      "to": "ch5"
     }
    ]

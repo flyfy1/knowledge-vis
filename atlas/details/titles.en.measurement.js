@@ -8,9 +8,11 @@ Mean, Median, Mode · Three “Averages”, Three Stories
 Probability & frequency · the law of large numbers
 Axioms are chosen, consequences are not
 Binomial to normal
+Solving the blue eyes puzzle
 How to calculate standard deviation
 Eggs are far older than chickens
 Confidence intervals & standard error
+Cut and choose
 Estimation & uncertainty
 Falsifiability: say what would prove it wrong
 The hard problem of consciousness: why is anything felt?
@@ -19,6 +21,8 @@ Meiosis and gamete diversity
 Mendelian inheritance as probability · the Punnett square
 The Monty Hall problem: switching wins 2/3
 Natural selection
+The set-up of Newcomb’s problem: guess first, choice later
+One-to-one pairing: are there as many evens as whole numbers?
 The wager as a decision table, and dominance
 Positive predictive value · what a positive test means
 Probability Distributions · Randomness Has a Shape
@@ -35,31 +39,42 @@ Why divide by n − 1: Bessel's correction
 The bland principle of indifference: from “most” to “me”
 Four conditional inferences: two valid, two invalid
 Two meanings of “chicken egg”
+Dominance reasoning, and how you divide up the possibilities
+Hilbert’s hotel: a full hotel that takes more guests
 Infinite expected value: the coin toss ties
 How the news reached you: does the host know?
+Last diminisher: enough for any number of people
 Neural correlates of consciousness: rivalry, masking and blindsight
 What a pass rate is compared with
 The problem of induction: why theories cannot be proved
+What a public announcement adds
 Small samples swing more
 Triangle angles in three geometries
 Supertasks: can infinitely many things be finished?
 Auxiliary hypotheses: when a prediction fails, what is wrong?
 Bertrand’s box paradox
+Common knowledge vs mutual knowledge
+Countable: every fraction gets a number
 The ELIZA effect: the listener supplies the meaning
 The 68–95–99.7 rule and Chebyshev's inequality
+Evidential and causal decision theory
 Global workspace, ignition and its rivals
 Independent statements: neither provable nor refutable
 The many-gods objection
 Means or side effect: double effect and never merely using people
 No first chicken: a population shifts
+Proportional vs envy-free
 The Sleeping Beauty problem
 The sorites paradox and vagueness: three theories
 Survivorship bias
 Testing a syllogism with a Venn diagram
+Aumann’s agreement theorem
 Can you choose what to believe?
 The boy or girl paradox
 The brain in a vat
 Where chickens came from: red junglefowl and disputed dates
+Choosing when a hidden cause is at work: the tickle defence
+Envy-free rent
 The Ship of Theseus: the same thing after change?
 Common logical fallacies, and when they are not mistakes
 Integrated information theory and Φ
@@ -69,21 +84,30 @@ What people choose: surveys of moral intuitions
 Many comparisons
 Standard deviation vs standard error
 Simplicity: fitting the past is not predicting the future
+The decimals are uncountable: every list misses one
 How can we know about numbers? Benacerraf’s problem
 The birthday paradox: 23 people are enough
 The Chinese room: right answers without understanding
 How circular dependence gets started
 Combining two errors: squares add when they are unrelated
 The liar paradox and sentences that point at each other
+How many layers people reason
 The mind–body problem: physicalism, dualism, panpsychism, illusionism
 Paradigm shift: Kuhn and Lakatos
 Pascal’s mugging: how far to trust a huge promise
+Death in Damascus: choices that undermine themselves
 Putnam’s reply: a sentence that refutes itself
+Shapley value
 Simpson's paradox and confounding
+Sizes of infinity, and other things called infinity
 Straw man and steelman
 Are thought experiments any use?
 Base-rate neglect
 Chicken and egg: what is still open (December 2026)
+Open questions about common knowledge
+The contested garment rule: the Talmud on a shortfall
+The continuum hypothesis: the rules don’t say
+Frontier: who takes which box, and what is still disputed (December 2026)
 The demarcation problem: science vs pseudoscience
 Why math works, and when it doesn’t
 Frontier: who writes the rules for machines (December 2026)
@@ -97,6 +121,8 @@ Replies to the Chinese room
 Frontier: infinite values and tiny chances (December 2026)
 Machines and arguments: the frontier (December 2026)
 The frontier: rival theories tested together (December 2026)
+Frontier: open questions in fair division (December 2026)
+What is unsettled about infinity (December 2026)
 Paradoxes: what is still open (December 2026)
 Computer proofs and the open questions about math
 How science works: the frontier (December 2026)

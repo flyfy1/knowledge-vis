@@ -371,6 +371,7 @@ window.ESSAY_COPY.en = {
   "site.bl.11": "<a href=\"../mean-median-mode/\">Mean, Median, Mode · Three “Averages”, Three Stories</a>: <a href=\"../mean-median-mode/#step5\">its step 5</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.12": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../stochastic/random-walks/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.13": "<a href=\"../../../psychology/individual/what-tests-measure/\">What Do IQ, Big Five and MBTI Tests Actually Measure?</a>: <a href=\"../../../psychology/individual/what-tests-measure/#ch1\">its chapter 1</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.14": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails</a>: <a href=\"../../../society/cooperation/when-crowds-are-wise/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../computing/systems/how-a-cpu-does-math/\">How a CPU Does Math: Real Numbers, and Many at Once</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/statistical-inference/\">Statistical Inference · From Sample to Judgment</a>",

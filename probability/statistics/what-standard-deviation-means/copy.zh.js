@@ -371,6 +371,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.11": "<a href=\"../mean-median-mode/\">平均数、中位数、众数之争 · 三个“平均”三个故事</a>：<a href=\"../mean-median-mode/#step5\">该课第 5 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.12": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../stochastic/random-walks/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.13": "<a href=\"../../../psychology/individual/what-tests-measure/\">智商测试和 MBTI 准吗：它们量的到底是什么</a>：<a href=\"../../../psychology/individual/what-tests-measure/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.14": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">群体智慧什么时候可靠，什么时候一起错？</a>：<a href=\"../../../society/cooperation/when-crowds-are-wise/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../computing/systems/how-a-cpu-does-math/\">CPU 是怎么算小数的，又怎么一次算一排</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/statistical-inference/\">统计推断 · 从样本到判断</a>",

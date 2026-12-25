@@ -368,13 +368,15 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "History",
   "site.crumb.sub": "Technology",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../earth/astronomy/seasons-orbit/\">Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons</a>: <a href=\"../../../earth/astronomy/seasons-orbit/#step2\">its step 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../../../earth/geo/latitude-longitude/\">Latitude and Longitude: How to Read and Write Coordinates</a>: <a href=\"../../../earth/geo/latitude-longitude/#step4\">its step 4</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.3": "<a href=\"../why-inventions-spread-slowly/\">The Technology Adoption Curve: Why Good Inventions Spread Slowly</a>: <a href=\"../why-inventions-spread-slowly/#ch1\">its chapter 1</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch9\">its chapter 9</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../earth/geo/latitude-longitude/\">Latitude and Longitude: How to Read and Write Coordinates</a>",
-  "site.rel.2": "<a href=\"../../../earth/astronomy/day-night-rotation/\">What Causes Day and Night? The Earth’s Rotation Explained</a>",
-  "site.rel.3": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>",
-  "site.rel.4": "<a href=\"../why-inventions-spread-slowly/\">The Technology Adoption Curve: Why Good Inventions Spread Slowly</a>",
-  "site.rel.5": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>",
-  "site.rel.6": "<a href=\"../../../earth/astronomy/moon-phases/\">Moon Phases: The 8 Phases in Order, Names and Causes</a>",
-  "site.rel.7": "<a href=\"../../../variants/claude-code/gravity-orbits/\">Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape</a>",
-  "site.rel.8": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>"
+  "site.rel.1": "<a href=\"../../../earth/astronomy/day-night-rotation/\">What Causes Day and Night? The Earth’s Rotation Explained</a>",
+  "site.rel.2": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>",
+  "site.rel.3": "<a href=\"../../../earth/astronomy/moon-phases/\">Moon Phases: The 8 Phases in Order, Names and Causes</a>",
+  "site.rel.4": "<a href=\"../../../variants/claude-code/gravity-orbits/\">Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape</a>",
+  "site.rel.5": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>"
 };

@@ -38,7 +38,7 @@ window.ESSAY_COPY.zh = {
   "ch1.p5": "棕眼睛的人不走。那 100 人离开以后，他们知道了自己的眼睛不是蓝色，可是不知道究竟是什么颜色，也许是棕的，也许是红的。（要是人人都清楚，除了长老，岛上只有蓝棕两种颜色，他们就会在下一晚走。）",
   "ch1.p6": "真正奇怪的是这一点：长老说话之前，每个人都至少看得见 99 双蓝眼睛。她说的事谁不知道呢？可是如果她不开口，这些人会在岛上待到永远。",
   "ch1.p7": "同一个谜题还有别的外衣：红眼睛和蓝眼睛的村子、额头沾了泥的孩子、脸上沾了酱的食客。数学家利特尔伍德 1953 年写过它的一个版本，并说它那时已经广为人知（据《斯坦福哲学百科》）。",
-  "ch1.limit": "这是一道关于理想推理者的谜题，不是对真人的预测。第 8 章会让真人上场。",
+  "ch1.limit": "这是一道关于理想推理者的谜题，不是对真人的预测。第 8 章会让真人上场。另一道谜题里，有人早就猜好了你会怎么选，见<a href=\"../what-is-newcombs-paradox/#ch1\">《纽科姆悖论》第 1 章</a>。",
   "ch2.title": "只有一个、两个、三个蓝眼睛时会怎样？",
   "toc.ch2": "从一个人开始数",
   "ch2.law": "有 k 个蓝眼睛的人，他们就在第 k 晚走。每个安静的夜晚都是一条消息：可能的人数又少了一种。",
@@ -363,10 +363,13 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "哲学与思辨",
   "site.crumb.sub": "推理与论证",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../computing/systems/how-machines-agree/\">几台随时会坏的机器怎么说出同一个答案</a>：<a href=\"../../../computing/systems/how-machines-agree/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.2": "<a href=\"../../../history/states/what-caused-the-french-revolution/\">法国大革命的原因：债务、面包和一张选票</a>：<a href=\"../../../history/states/what-caused-the-french-revolution/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.3": "<a href=\"../what-is-newcombs-paradox/\">纽科姆悖论：拿一个盒子，还是两个都拿？</a>：<a href=\"../what-is-newcombs-paradox/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step5\">该课第 5 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.5": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>：<a href=\"../../../psychology/social/why-we-go-along/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>",
-  "site.rel.2": "<a href=\"../../../computing/systems/how-machines-agree/\">几台随时会坏的机器怎么说出同一个答案</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>",
-  "site.rel.4": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>"
 };

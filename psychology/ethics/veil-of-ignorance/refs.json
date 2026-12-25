@@ -3,6 +3,11 @@
  "page": "veil-of-ignorance",
  "refs": [
   {
+   "from": "s0e",
+   "to": "how-to-split-things-fairly",
+   "anchor": "ch9"
+  },
+  {
    "from": "s1e",
    "to": "what-is-the-trolley-problem",
    "anchor": "ch2"
@@ -33,6 +38,15 @@
     {
      "from": "ch3",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-to-split-things-fairly",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step0"
     }
    ]
   },

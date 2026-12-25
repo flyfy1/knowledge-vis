@@ -109,6 +109,15 @@
    ]
   },
   {
+   "from": "how-sailors-found-longitude",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "why-an-hour-has-sixty-minutes",
    "links": [
     {
@@ -131,6 +140,15 @@
     {
      "from": "ch10",
      "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "why-we-change-the-clocks",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch4"
     }
    ]
   },

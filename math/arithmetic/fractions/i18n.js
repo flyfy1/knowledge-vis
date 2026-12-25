@@ -170,7 +170,8 @@ const STR = {
     "site.bl.4": "<a href=\"../division-remainder/\">除法与余数 · 分不完的那一点</a>：<a href=\"../division-remainder/#step4\">该课第 4 步</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.5": "<a href=\"../negative-numbers/\">负数 · 0 以下的世界</a>：<a href=\"../negative-numbers/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.6": "<a href=\"../../geometry/perimeter-area/\">周长 vs 面积 · 一根绳子两种账</a>：<a href=\"../../geometry/perimeter-area/#step4\">该课第 4 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../geometry/pythagoras/\">勾股定理 · 一步一交互</a>：<a href=\"../../geometry/pythagoras/#step6\">该课第 6 步</a> → <a href=\"#step6\">本页第 6 步</a>"
+    "site.bl.7": "<a href=\"../../geometry/pythagoras/\">勾股定理 · 一步一交互</a>：<a href=\"../../geometry/pythagoras/#step6\">该课第 6 步</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.8": "<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/\">无穷大有大小吗？希尔伯特旅馆讲清楚</a>：<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Fractions · Cutting the Whole into Equal Parts — One Interaction at a Time",
@@ -334,7 +335,8 @@ const STR = {
     "site.bl.4": "<a href=\"../division-remainder/\">Division & Remainders · What Is Left Over</a>: <a href=\"../division-remainder/#step4\">its step 4</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.5": "<a href=\"../negative-numbers/\">Negative Numbers · The World Below Zero</a>: <a href=\"../negative-numbers/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.6": "<a href=\"../../geometry/perimeter-area/\">Perimeter vs Area · One Rope, Two Ledgers</a>: <a href=\"../../geometry/perimeter-area/#step4\">its step 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../geometry/pythagoras/\">The Pythagorean Theorem · One Interaction at a Time</a>: <a href=\"../../geometry/pythagoras/#step6\">its step 6</a> → <a href=\"#step6\">this page step 6</a>"
+    "site.bl.7": "<a href=\"../../geometry/pythagoras/\">The Pythagorean Theorem · One Interaction at a Time</a>: <a href=\"../../geometry/pythagoras/#step6\">its step 6</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.8": "<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/\">Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained</a>: <a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

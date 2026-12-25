@@ -265,7 +265,7 @@ const STR = {
     s5t: "经度和时差：北京正午，伦敦和纽约是几点？",
     nav4: "经度与时间",
     s5k: "经度与时间",
-    s5e: "经度为什么能换算成时间？地球自西向东自转，24 小时转 360°，也就是每小时 15°（<a href=\"../../astronomy/day-night-rotation/#step2\">昼夜交替：转一圈是一天</a>）。太阳正对着的那条经线叫<strong>正午经线</strong>，那里此刻是中午 12 点；它每小时向西移 15°。以太阳在正南（或正北）最高处为 12 点算出的时间叫<strong>地方太阳时</strong>：地方太阳时 = 世界时 + 经度 ÷ 15（东经为正、西经为负，单位小时）。世界时是 0° 经线的地方太阳时。地图上暗的一半是夜，按春分、秋分那天画（太阳直射赤道，昼夜分界是两条竖线）。",
+    s5e: "经度为什么能换算成时间？地球自西向东自转，24 小时转 360°，也就是每小时 15°（<a href=\"../../astronomy/day-night-rotation/#step2\">昼夜交替：转一圈是一天</a>）。太阳正对着的那条经线叫<strong>正午经线</strong>，那里此刻是中午 12 点；它每小时向西移 15°。以太阳在正南（或正北）最高处为 12 点算出的时间叫<strong>地方太阳时</strong>：地方太阳时 = 世界时 + 经度 ÷ 15（东经为正、西经为负，单位小时）。世界时是 0° 经线的地方太阳时。地图上暗的一半是夜，按春分、秋分那天画（太阳直射赤道，昼夜分界是两条竖线）。钟面上的时间还可以由法律拨快一小时，见<a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch1\">《为什么要实行夏令时》第 1 章</a>。水手就是靠两地的时间差求经度的，见<a href=\"../../../history/technology/how-sailors-found-longitude/#ch2\">《古代水手怎么知道自己在哪里》第 2 章</a>。",
     c5: "经纬方格图：太阳此刻正对哪条经线？",
     s5lgNoon: "正午经线",
     s5lgNight: "夜（春秋分那天）",
@@ -313,10 +313,12 @@ const STR = {
     "site.bl.1": "<a href=\"../../astronomy/day-night-rotation/\">为什么有白天和黑夜？地球自转与昼夜交替的原因</a>：<a href=\"../../astronomy/day-night-rotation/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.2": "<a href=\"../../climate/atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../../climate/atmospheric-circulation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历</a>：<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch7\">该文第 7 章</a> → <a href=\"#step6\">本页第 6 步</a>",
-    "site.bl.5": "<a href=\"../../../math/geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../../math/geometry/trigonometry/#step3\">该课第 3 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.4": "<a href=\"../../../history/technology/how-sailors-found-longitude/\">没有 GPS，古代水手怎么知道自己在哪里？纬度、经度和海上的钟</a>：<a href=\"../../../history/technology/how-sailors-found-longitude/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../history/technology/how-sailors-found-longitude/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../../../history/technology/how-sailors-found-longitude/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../history/technology/how-sailors-found-longitude/#ch11\">该文第 11 章</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.5": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历</a>：<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch7\">该文第 7 章</a> → <a href=\"#step6\">本页第 6 步</a>",
+    "site.bl.6": "<a href=\"../../../math/geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../../math/geometry/trigonometry/#step3\">该课第 3 步</a>",
+    "site.bl.7": "<a href=\"../../../society/cooperation/why-we-change-the-clocks/\">为什么要实行夏令时？中国为什么取消了？</a>：<a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch1\">该文第 1 章</a>",
+    "site.bl.8": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">一块硅片怎么把阳光变成电</a>：<a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.9": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -582,7 +584,7 @@ const STR = {
     s5t: "Longitude and time: when it is noon in Beijing, what time is it in London and New York?",
     nav4: "Longitude & time",
     s5k: "Longitude and time",
-    s5e: "Why can longitude be turned into time? Earth spins west to east, 360° in 24 hours — 15° per hour (<a href=\"../../astronomy/day-night-rotation/#step2\">Day and night: one turn is one day</a>). The meridian facing the Sun is the <strong>noon meridian</strong>: it is 12:00 there right now, and it moves 15° west every hour. Time counted so that 12:00 is when the Sun is highest is called <strong>local solar time</strong>: local solar time = UT + longitude ÷ 15 (east positive, west negative, in hours). UT, universal time, is the local solar time at 0° longitude. The dark half of the map is night, drawn for an equinox (the Sun over the equator, so day and night are split by two vertical lines).",
+    s5e: "Why can longitude be turned into time? Earth spins west to east, 360° in 24 hours — 15° per hour (<a href=\"../../astronomy/day-night-rotation/#step2\">Day and night: one turn is one day</a>). The meridian facing the Sun is the <strong>noon meridian</strong>: it is 12:00 there right now, and it moves 15° west every hour. Time counted so that 12:00 is when the Sun is highest is called <strong>local solar time</strong>: local solar time = UT + longitude ÷ 15 (east positive, west negative, in hours). UT, universal time, is the local solar time at 0° longitude. The dark half of the map is night, drawn for an equinox (the Sun over the equator, so day and night are split by two vertical lines). The law can also put the time on the clock an hour ahead; see <a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch1\">Why Do We Change the Clocks?, chapter 1</a>. Sailors worked out longitude from the time difference between two places; see <a href=\"../../../history/technology/how-sailors-found-longitude/#ch2\">How Did Sailors Find Longitude?, chapter 2</a>.",
     c5: "Plate carrée map: which meridian faces the Sun now?",
     s5lgNoon: "noon meridian",
     s5lgNight: "night (equinox day)",
@@ -630,10 +632,12 @@ const STR = {
     "site.bl.1": "<a href=\"../../astronomy/day-night-rotation/\">What Causes Day and Night? The Earth’s Rotation Explained</a>: <a href=\"../../astronomy/day-night-rotation/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.2": "<a href=\"../../climate/atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../../climate/atmospheric-circulation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero</a>: <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch7\">its chapter 7</a> → <a href=\"#step6\">this page step 6</a>",
-    "site.bl.5": "<a href=\"../../../math/geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../../math/geometry/trigonometry/#step3\">its step 3</a>",
-    "site.bl.6": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.4": "<a href=\"../../../history/technology/how-sailors-found-longitude/\">How Did Sailors Find Longitude? Navigating Before GPS</a>: <a href=\"../../../history/technology/how-sailors-found-longitude/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../history/technology/how-sailors-found-longitude/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../../../history/technology/how-sailors-found-longitude/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../history/technology/how-sailors-found-longitude/#ch11\">its chapter 11</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.5": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero</a>: <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch7\">its chapter 7</a> → <a href=\"#step6\">this page step 6</a>",
+    "site.bl.6": "<a href=\"../../../math/geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../../math/geometry/trigonometry/#step3\">its step 3</a>",
+    "site.bl.7": "<a href=\"../../../society/cooperation/why-we-change-the-clocks/\">Daylight Saving Time: Why Do We Change the Clocks?</a>: <a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch1\">its chapter 1</a>",
+    "site.bl.8": "<a href=\"../../../tech/energy/how-a-solar-cell-works/\">How a Solar Cell Turns Light into Current</a>: <a href=\"../../../tech/energy/how-a-solar-cell-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.9": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

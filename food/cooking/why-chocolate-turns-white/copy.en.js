@@ -342,6 +342,7 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../../earth/climate/water-cycle/\">The Water Cycle: Steps in Order, From Evaporation to Runoff</a>: <a href=\"../../../earth/climate/water-cycle/#step1\">its step 1</a> → <a href=\"#ch11\">this page chapter 11</a>",
   "site.bl.3": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../../earth/geo/how-rocks-form/#ch3\">its chapter 3</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.4": "<a href=\"../why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../why-browning-tastes-good/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../why-jam-sets/\">Why Does Jam Set?</a>: <a href=\"../why-jam-sets/#ch7\">its chapter 7</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/particles-states/\">Particles & States · Temperature Is How Wildly They Move</a>",
   "site.rel.2": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",

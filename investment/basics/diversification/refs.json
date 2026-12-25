@@ -1,7 +1,13 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "diversification",
- "refs": [],
+ "refs": [
+  {
+   "from": "s4e",
+   "to": "when-crowds-are-wise",
+   "anchor": "ch4"
+  }
+ ],
  "backlinks": [
   {
    "from": "how-a-crisis-spreads",
@@ -110,6 +116,15 @@
     {
      "from": "ch4",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step4"
     }
    ]
   }

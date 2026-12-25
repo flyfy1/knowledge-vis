@@ -46,6 +46,15 @@
    ]
   },
   {
+   "from": "are-some-infinities-bigger",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "why-achilles-catches-the-tortoise",
    "links": [
     {

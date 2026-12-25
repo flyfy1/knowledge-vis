@@ -43,11 +43,29 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "veil-of-ignorance",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-negotiation-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
   "game-theory",
-  "same-votes-different-winner",
-  "how-negotiation-works"
+  "same-votes-different-winner"
  ],
  "bindings": [
   "ch1.gain",

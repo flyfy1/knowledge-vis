@@ -73,18 +73,67 @@
    "anchor": "ch9"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-computers-cannot-compute",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "real-number-line",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-you-cannot-divide-by-zero",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "is-math-invented-or-discovered",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-achilles-catches-the-tortoise",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-arguments-work",
-  "why-achilles-catches-the-tortoise",
   "number-combinatorics",
   "fractions",
-  "what-computers-cannot-compute",
-  "why-you-cannot-divide-by-zero",
-  "real-number-line",
-  "limits-epsilon",
-  "is-pascals-wager-a-good-bet",
-  "is-math-invented-or-discovered"
+  "limits-epsilon"
  ],
  "bindings": [
   "ch2.pow",
