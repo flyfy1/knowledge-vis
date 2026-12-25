@@ -330,6 +330,9 @@ the parallel editions first, then smaller thumbnails; never the text.
   update that changes most pages goes over it while old and new files stand side by side; `storedHashes` then looks each name
   up. At every page the worker also fetches `offline-pack.mjs` in the background (`/__pack/updater`) and answers with it from the
   next page on, so a fault in the updater can be repaired on every device; it therefore has to work with the `/offline/` page of any saved version.
+- **Closed or reloaded during an update**: the finished copy answers until the new one is complete; the new list and its clearing
+  away are two steps, and the draft is deleted last. At every start the page compares what is stored with the finished copy's
+  list and clears the rest (`tidy`), also what older code left. Only then it says that everything is saved.
 - **A rollback of the site** to a version before the source pack: its worker finds its list out of date and saves the finished files
   again; until that is done, a device with the source pack has no pages offline. A device that never used the switch keeps its copy.
 

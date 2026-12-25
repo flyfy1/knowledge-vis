@@ -102,18 +102,50 @@ async function until(release, langs, ms = 720000) {
     await page.waitForTimeout(300);
   }
 }
+// "All saved" may be said only when the copy is the current one, whole, and alone.
+const honest = async what => {
+  const r = await page.evaluate(async () => {
+    const s = window.KGPack && window.KGPack.state(); if (!s || s.phase !== 'done' || s.newer) return null;
+    const a = await (await caches.match('/__pack/active', {cacheName: 'visual-pack-v1'})).json(), need = new Set(Object.values(a.files)), have = new Set();
+    for (const n of ['visual-pack-v1', 'visual-pack-gz-v1']) if (await caches.has(n)) for (const k of await (await caches.open(n)).keys()) have.add(k.url.split('/__pack/')[1]);
+    const draft = have.has('draft'); for (const n of ['active', 'draft', 'updater']) have.delete(n);
+    return {draft, missing: [...need].filter(h => !have.has(h)).length, left: [...have].filter(h => !need.has(h)).length};
+  }).catch(e => /too large/.test(e.message) ? {left: 'more than can be listed'} : null);
+  if (r) assert.deepEqual(r, {draft: false, missing: 0, left: 0}, what + ': says all saved, but');
+  return !!r;
+};
+// The reader reopens the page twice: while files are loading (first the home page, which must not say that all is saved),
+// and at the moment the new list is in place and the old files are being cleared away.
+async function meddle(name, release) {
+  const end = Date.now() + 600000, inList = which => page.evaluate(async w => { const r = await caches.match('/__pack/' + w, {cacheName: 'visual-pack-v1'}); return r ? (await r.json()).release : null; }, which).catch(() => null);
+  let loading = false, clearing = false, line = '';
+  for (let opened = Date.now(); Date.now() < end && !clearing;) {
+    const s = await state();
+    if (await inList('active') === release) { await page.goto(SITE + '/offline/', {waitUntil: 'commit'}); clearing = true; break; }
+    if (!loading && s && s.active && s.phase === 'load') {
+      await page.goto(SITE + '/', {waitUntil: 'load'}); loading = true;
+      for (let i = 0; i < 20; i++) { line = await page.locator('#offlineEntry span').innerText(); if (await inList('active') !== release) assert.ok(!/全部存好/.test(line), name + ': the home page says ' + line); await page.waitForTimeout(100); }
+      await page.goto(SITE + '/offline/', {waitUntil: 'load'}); opened = Date.now();
+    } else if (s && s.active && s.phase === 'done' && !s.newer && Date.now() - opened > 8000) { await page.goto(SITE + '/offline/', {waitUntil: 'load'}); opened = Date.now(); }
+    await page.waitForTimeout(20);
+  }
+  assert.ok(clearing, name + ': the new list came');
+  for (const stop = Date.now() + 180000; !(await honest(name)) && Date.now() < stop;) await page.waitForTimeout(50);
+  console.log('  ', name + ': reopened', loading ? 'while loading (home said "' + line + '") and' : '(loading was too quick to meet)', 'while clearing away');
+}
 // One change: cut off after some files; the copy of `was` answers; then to the end, then offline with everything in place.
-async function change(name, {query = '', serve, was, langs, after = 25, touch = false, wasTouched = false}) {
+async function change(name, {query = '', serve, was, langs, after = 25, touch = false, wasTouched = false, reopen = false}) {
   const before = await kept(); dir = serve; touched = touch; files = bytes = 0; cutAfter = after;
   const release = releaseOf(serve) + (touch ? '-t' : '');
   await page.goto(SITE + '/offline/' + query, {waitUntil: 'load'});
+  if (reopen) await meddle(name, release);
   await until(release, langs);
   let halfway = 'not cut, fewer files needed';
   if (!up) {
     await ctx.setOffline(true); await page.goto(SITE + ESSAY, {waitUntil: 'load'}); await answers(was, name + ', halfway', wasTouched); halfway = 'last copy answered';
     await ctx.setOffline(false); up = true; await page.goto(SITE + '/offline/', {waitUntil: 'load'});
   }
-  cutAfter = 0; const s = await until(release, langs); await page.waitForTimeout(2500);
+  cutAfter = 0; const s = await until(release, langs); await honest(name); await page.waitForTimeout(2500);
   cut(); await ctx.setOffline(true); await restart(); await ctx.setOffline(true);
   await reading(ESSAY); await answers(serve, name, touch);
   assert.deepEqual(await kept(), before, name + ': notes, progress and what waits are the same');
@@ -150,9 +182,13 @@ const online = async () => { await ctx.setOffline(false); up = true; };
     // A rollback of the site for a reader who never used the switch, and the update once more.
     await online(); await change('rollback, switch never used', {serve: OLD, was: NEW, langs: '', after: 2});
     await online(); await change('update again', {serve: NEW, was: OLD, langs: '', after: 5});
+    await online(); await change('rollback once more', {serve: OLD, was: NEW, langs: '', after: 0});
+    await online(); await change('update again, page reopened twice', {serve: NEW, was: OLD, langs: '', after: 0, reopen: true});
     // A release that changes every page: more entries than the browser lists, while old and new stand side by side.
     await online(); await change('every page changed', {serve: NEW, was: NEW, langs: '', after: 200, touch: true});
     await online(); await change('and back', {serve: NEW, was: NEW, langs: '', after: 200, wasTouched: true});
+    await online(); await change('every page changed, page reopened twice', {serve: NEW, was: NEW, langs: '', after: 0, touch: true, reopen: true});
+    await online(); await change('back again', {serve: NEW, was: NEW, langs: '', after: 0, wasTouched: true});
     await online(); await change('?pack=2', {query: '?pack=2', serve: NEW, was: NEW, langs: 'zh'});
     await note(FRAMED, 1, 'written offline, source pack');
     await online(); await change('?pack=1', {query: '?pack=1', serve: NEW, was: NEW, langs: ''});

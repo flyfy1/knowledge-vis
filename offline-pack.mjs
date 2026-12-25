@@ -149,8 +149,9 @@
       const room = navigator.storage && navigator.storage.estimate ? await navigator.storage.estimate().catch(() => ({})) : {};
       const more = todo.reduce((n, f) => n + f.room, 0);
       if (room.quota && room.quota - room.usage < more * 1.15) { set({phase: 'space', needBytes: more, freeBytes: Math.max(0, room.quota - room.usage)}); return; }
-      // old: what an unfinished download has to clear away, also after an interruption.
-      if (todo.length) { await writeList(cache, 'draft', {release, files, ...kept, old: [...new Set(before)].filter(h => !need.has(h))}); await askWorker({type: 'pack-changed'}); }
+      // old: what has to be cleared away at the end. The draft stays until that is done, so an interrupted end is noticed.
+      await writeList(cache, 'draft', {release, files, ...kept, old: [...new Set(before)].filter(h => !need.has(h))});
+      await askWorker({type: 'pack-changed'});
 
       const result = await load(cache, todo, failures, release);
       if (result === 'space') { set({phase: 'space', needBytes: more, freeBytes: 0}); return; }
@@ -165,9 +166,7 @@
       await writeList(cache, 'active', {release, files, bytes, ...kept, checked: Date.now()});
       await cache.delete(AT + 'updater'); // the new version brings its own
       await askWorker({type: 'pack-changed'});
-      for (const h of await storedHashes(before)) if (!need.has(h)) await drop(h);
-      await cache.delete(AT + 'draft');
-      if (list.langs) await squeeze(cache, need);
+      await clearUp(cache, need, before, list.langs);
       // Copies collected page by page before are older now, and not needed.
       await Promise.all(['visual-pages-v1', 'visual-assets-v1'].map(n => caches.delete(n)));
       set({phase: 'done', files: need.size, bytes, active: await active(), newer: false});
@@ -210,6 +209,26 @@
     };
     await Promise.all(Array.from({length: LANES}, lane));
     return answer;
+  }
+  async function clearUp(cache, need, names, compress) {
+    for (const h of await storedHashes(names)) if (!need.has(h)) await drop(h);
+    if (compress) await squeeze(cache, need);
+    await cache.delete(AT + 'draft');
+  }
+  // The page was closed while an update cleared away: the rest of that, at the next start. Needs no network. False when
+  // another tab is at it; that one says when it is done.
+  async function tidy() {
+    let mine = false;
+    const work = async lock => {
+      if (navigator.locks && !lock) return;
+      mine = true;
+      const a = await readList('active'), d = await readList('draft');
+      if (a && (!d || d.release === a.release)) await clearUp(await caches.open(PACK), new Set(Object.values(a.files)), await namesIn('active', 'draft'), a.langs);
+    };
+    set({phase: 'list'});
+    running = Promise.resolve(navigator.locks ? navigator.locks.request(LS, {ifAvailable: true}, work) : work(true)).finally(() => { running = null; });
+    await running;
+    return mine;
   }
   // Files taken over from the pack of finished files are not compressed yet.
   async function squeeze(cache, need) {
@@ -273,12 +292,18 @@
     const a = await readList('active'), p = prefs(), wanted = installed() || p.want;
     set({active: summary(a), persisted: navigator.storage && navigator.storage.persisted ? await navigator.storage.persisted().catch(() => false) : false});
     if (a) {
-      const have = await storedHashes(Object.values(a.files)), gone = Object.entries(a.files).filter(([, h]) => !have.has(h)).map(([path]) => path);
-      set(gone.length ? {phase: 'missing', missing: gone} : {phase: 'done'});
-      if (!gone.length) {
+      const d = await readList('draft'), have = await storedHashes(await namesIn('active', 'draft')), need = new Set(Object.values(a.files));
+      const gone = Object.entries(a.files).filter(([, h]) => !have.has(h)).map(([path]) => path);
+      if (gone.length) set({phase: 'missing', missing: gone});
+      else {
         const v = await askWorker({type: 'version'});
-        if ((!v || v.release === a.release) && asWanted(a)) return;
-        set({newer: true});
+        // Said to be done only without files of another version. A draft of another one: that update goes on below.
+        if ((!v || v.release === a.release) && asWanted(a) && (!d || d.release === a.release)) {
+          if ((d || [...have].some(h => !need.has(h))) && !(await tidy())) set({elsewhere: true});
+          else set({phase: 'done', newer: false});
+          return;
+        }
+        set({phase: 'done', newer: true});
       }
     }
     if (!wanted) return;
@@ -309,16 +334,16 @@
   if (!entry) return;
   const STR = {
     zh: {load: p => '正在存到本机：' + p + '%', list: '正在准备离线内容…', wait: p => '等待网络，已存 ' + p + '%', check: p => '正在核对文件：' + p + '%',
-      done: '已全部存好 ✓', missing: n => '离线内容缺 ' + n + ' 个文件', space: '空间不够，没有存完', paused: p => '已暂停，存了 ' + p + '%'},
+      done: '已全部存好 ✓', busy: '已存好，正在更新', later: '已存好，联网后更新', newer: '已存好，有新内容', missing: n => '离线内容缺 ' + n + ' 个文件', space: '空间不够，没有存完', paused: p => '已暂停，存了 ' + p + '%'},
     en: {load: p => 'Saving for offline: ' + p + '%', list: 'Preparing the offline copy…', wait: p => 'Waiting for a connection, ' + p + '% saved', check: p => 'Checking every file: ' + p + '%',
-      done: 'Everything is saved ✓', missing: n => n + (n === 1 ? ' offline file is' : ' offline files are') + ' missing', space: 'Not enough space to save it all', paused: p => 'Paused, ' + p + '% saved'}
+      done: 'Everything is saved ✓', busy: 'Saved, updating now', later: 'Saved, update waits for a connection', newer: 'Saved, something new is out', missing: n => n + (n === 1 ? ' offline file is' : ' offline files are') + ' missing', space: 'Not enough space to save it all', paused: p => 'Paused, ' + p + '% saved'}
   };
   const plain = entry.textContent;
   global.KGPack.on(s => {
     const t = STR[/^zh/i.test(document.documentElement.lang) ? 'zh' : 'en'];
     const part = s.phase === 'check' ? s.files / s.total : s.bytes / s.totalBytes, pct = Math.min(100, Math.floor(100 * (part || 0)));
-    const saved = !!s.active && s.phase !== 'missing' && s.phase !== 'space'; // an update runs quietly: the saved version works
-    const word = saved ? t.done : t[s.phase];
+    const saved = !!s.active && s.phase !== 'missing' && s.phase !== 'space'; // during an update the saved version works
+    const word = !saved ? t[s.phase] : s.phase === 'done' ? (s.newer ? t.newer : t.done) : s.phase === 'wait' ? t.later : /^(list|load|check)$/.test(s.phase) ? t.busy : '';
     entry.textContent = !word ? plain : typeof word === 'function' ? word(s.phase === 'missing' ? s.missing.length : pct) : word;
     entry.parentElement.dataset.state = saved ? 'done' : s.phase;
   });
