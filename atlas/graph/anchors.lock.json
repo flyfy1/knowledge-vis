@@ -703,20 +703,24 @@
   },
   "computing/ml/attention-mechanism/": {
    "zh": {
-    "step0": "d51dd76c",
-    "step1": "4953d952",
-    "step2": "c8768008",
-    "step3": "f3d09cdf",
-    "step4": "b6627a75",
-    "step5": "34464998"
+    "step0": "8d309d7c",
+    "step1": "63c8b5e9",
+    "step2": "20010278",
+    "step3": "8e68aa8b",
+    "step4": "92671ae2",
+    "step5": "5b4d244e",
+    "step6": "ca67eb2f",
+    "step7": "e6edc756"
    },
    "en": {
-    "step0": "06a055bd",
-    "step1": "9629cd16",
-    "step2": "d52a0bbe",
-    "step3": "6a84b7c2",
-    "step4": "6cec5246",
-    "step5": "2e1d11c6"
+    "step0": "c450d7cc",
+    "step1": "00850b6f",
+    "step2": "dc8239d3",
+    "step3": "05728096",
+    "step4": "6ceed3b1",
+    "step5": "fb1e8cfe",
+    "step6": "e504b730",
+    "step7": "4ab9a953"
    }
   },
   "computing/ml/backpropagation/": {

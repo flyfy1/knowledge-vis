@@ -4619,7 +4619,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-markov-chains-20261223",
       "kind": "original",
-      "sourceRevision": "f03dc9e162670956efe2453ccdbdba2fed34d316",
+      "sourceRevision": "68b18384d7cbd389f4ba7a0bf69bc6340036e66e",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-23 起取代本地址上的原版，由 claude-opus-5-6 合并修订；天气算例和赌徒破产两节取自原版（Claude Sonnet）的内容，重新编写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-23 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the weather example and the gambler’s ruin follow the earlier lesson (Claude Sonnet) and were rewritten"
@@ -4628,7 +4628,7 @@
       "path": "probability/stochastic/markov-chains/index.html",
       "model": "claude-opus-5-5 (2026-12-23 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-23 merge: on, effort unavailable)",
-      "previousSourceRevision": "a33e2920145da52c0a093853b38f874c6a31a8a1"
+      "previousSourceRevision": "f03dc9e162670956efe2453ccdbdba2fed34d316"
     },
     "water-cycle": {
       "developer": "Claude Code",
