@@ -29,7 +29,7 @@
       "anchor": "#ch2",
       "title": { "zh": "吃糖后的酸曲线（Stephan 曲线）", "en": "The acid dip after sugar (Stephan curve)" },
       "desc": { "zh": "吃糖后牙菌斑的 pH 几分钟内下降，再用半小时到一小时回来。深浅和快慢因人、因牙的位置而异。", "en": "After sugar the pH of plaque falls within minutes and returns in half an hour to an hour. Depth and speed vary with the person and the spot." },
-      "aliases": { "zh": ["Stephan 曲线", "牙菌斑 pH", "蛀牙是怎么形成的"], "en": ["Stephan curve", "plaque pH", "what causes cavities"] },
+      "aliases": { "zh": ["Stephan 曲线", "牙菌斑 pH"], "en": ["Stephan curve", "plaque pH"] },
       "relatedPages": ["enzymes", "ph-scale"]
     },
     {
@@ -53,7 +53,7 @@
       "anchor": "#ch5",
       "title": { "zh": "氟怎样保护牙齿", "en": "How fluoride protects teeth" },
       "desc": { "zh": "牙周围有一点氟时，矿物一边溶，更难溶的氟磷灰石一边长。氟主要在牙表面起作用；太多会在牙发育时留下氟斑。", "en": "With a trace of fluoride around the tooth, less soluble fluorapatite can grow while mineral dissolves. It acts mainly at the surface; too much while teeth form causes fluorosis." },
-      "aliases": { "zh": ["含氟牙膏", "氟斑牙", "氟磷灰石", "自来水加氟"], "en": ["fluoride toothpaste", "dental fluorosis", "fluorapatite", "water fluoridation"] },
+      "aliases": { "zh": ["含氟牙膏", "氟磷灰石"], "en": ["fluoride toothpaste", "fluorapatite"] },
       "relatedPages": ["numbers-lie", "how-to-read-a-medical-study"]
     },
     {

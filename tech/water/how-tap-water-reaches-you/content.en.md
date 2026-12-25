@@ -594,7 +594,7 @@ Killing germs is a mature craft. The hard parts are old pipes under the ground, 
 - **Which by-products have we missed, and what do they do over a lifetime?** The ones in the standards are only some of them. {#o1}
 - **How will sources change as downpours and droughts become more common?** In both Walkerton and Milwaukee the source had suddenly become worse. Giving plants a few days’ warning is still work in progress. {#o2}
 
-This chapter was written in December 2026 and will go out of date sooner than the others. {.take}
+This chapter was written in December 2026 and will go out of date sooner than the others. Some places add fluoride to tap water; for the evidence on benefit and risk, see [[why-teeth-decay#ch7|What Causes Cavities?, chapter 7]]. {.take}
 
 ## Why is my tap water cloudy, brown or smelly, and what should I do? {#ch11}
 

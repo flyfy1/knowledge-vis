@@ -6926,6 +6926,21 @@
       "path": "health/body/what-blood-pressure-means/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-teeth-decay": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-teeth-decay-20261224",
+      "kind": "original",
+      "sourceRevision": "7a7eac623a6fe50d79ba648ac4ad8628b3ad9ef8",
+      "previousSourceRevision": "7a7eac623a6fe50d79ba648ac4ad8628b3ad9ef8",
+      "scope": {
+        "zh": "整篇长文从零编写：最硬的牙釉质，为什么会被酸溶掉？；吃一口糖以后的一小时，牙上发生了什么？；吃糖的次数和总量，哪个更伤牙？；牙齿会自己修补吗？从白斑到洞；氟是怎么保护牙齿的？；含氟牙膏有多大用，各国给孩子定的量为什么不一样？；自来水加氟安全吗，还有用吗？；不吃糖也会坏牙吗？汽水、果汁和胃酸；为什么有人天天刷牙还蛀，有人不刷也没事？；蛀掉的牙能长回来吗？；蛀到里面以后会怎样，各种防蛀办法有多可靠？",
+        "en": "Whole essay written from scratch: Why does acid dissolve something as hard as enamel?; What happens in the hour after you eat sugar?; Is it how often you eat sugar, or how much?; Can teeth repair themselves? From white spot to cavity; How does fluoride protect teeth?; How well does fluoride toothpaste work, and why do countries set different amounts for children?; Is fluoride in tap water safe, and does it still help?; Can teeth go bad without sugar? Fizzy drinks, juice and stomach acid; Why do some people brush every day and still get cavities?; Can a decayed tooth grow back?; What happens once decay gets inside, and how solid is the evidence for preventing it?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "health/body/why-teeth-decay/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

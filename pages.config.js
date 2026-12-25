@@ -510,6 +510,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-braille-works",
   "why-food-goes-bad",
   "what-blood-pressure-means",
+  "why-teeth-decay",
   "scarcity-moves"
 ];
 
@@ -3349,6 +3350,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "睡眠分哪几个阶段，深度睡眠和快速眼动睡眠各在做什么？用真实的整夜记录看周期是不是 90 分钟、手表准不准、少睡两周会怎样，以及哪些说法还在争论。", en: "Stages of sleep explained with real overnight recordings: what deep sleep and REM do, how long a cycle lasts, how accurate trackers are, what short nights cost." },
     tags: [{ zh: "睡眠", en: "Sleep" }, { zh: "健康", en: "Health" }, { zh: "脑电波", en: "Brain Waves" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-sleep-does/", created: "2026-12-23"
+  },
+  {
+    slug: "why-teeth-decay",
+    title: { zh: "蛀牙是怎么形成的：糖、酸和一直在修补的牙", en: "What Causes Cavities? How Teeth Dissolve and Repair Themselves" },
+    desc: { zh: "蛀牙是细菌把糖变成酸、酸把牙溶掉，唾液又来不及补回的结果。讲清吃糖后一小时发生什么、次数和总量哪个要紧、氟的好处和争议，以及各种防蛀办法的证据有多硬，带五个模型。", en: "Bacteria turn sugar into acid, acid dissolves the tooth, and saliva can't always keep up. How often or how much, what fluoride does, and how solid the evidence is." },
+    tags: [{ zh: "牙齿", en: "Teeth" }, { zh: "糖", en: "Sugar" }, { zh: "氟", en: "Fluoride" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/why-teeth-decay/", created: "2026-12-24"
   },
   {
     slug: "why-we-age",
