@@ -69,9 +69,9 @@ I put these two recipes together from common proportions, so that you can bake a
 
 Later chapters explain these numbers one by one. Remember just one thing for now: **the time is an estimate, and the size is what counts.** If the kitchen is a few degrees colder, the same dough may need another hour.
 
-**Don't taste raw dough.** Flour looks clean, but most of it is raw. The US Centers for Disease Control and Prevention (CDC) says that most flour has not been treated to kill germs, and that the germs die only when the flour is baked or cooked. So don't eat raw dough, and don't let children play with it. After handling raw flour, wash your hands with soap, and wash bowls and counters with hot, soapy water. {#safe1}
+**Raw flour is raw.** Flour looks clean, but most of it is raw. The US Centers for Disease Control and Prevention (CDC) says that most flour has not been treated to kill germs, and that the germs die only when the flour is baked or cooked. That is why it says not to taste raw dough or let children play with it, and to wash hands, bowls and counters after handling raw flour. {#safe1}
 
-**Every bread and bun in this essay contains gluten.** Gluten from wheat, barley and rye damages the small intestine of people with coeliac disease. If you have it or think you might, follow your doctor's advice and do not make these recipes to eat. Chapter 6 explains why sourdough is no exception. {#safe2}
+**Every bread and bun in this essay contains gluten.** Gluten from wheat, barley and rye damages the small intestine of people with coeliac disease. Chapter 6 explains why sourdough is no exception. {#safe2}
 
 Real baking has more variety than Figure 1. Some people let dough rise once, some leave it in the fridge overnight, some make a starter first. All of that changes how long each box takes, not the chain itself. {.take}
 
@@ -101,7 +101,7 @@ ss: disulphide bonds: the bridges
 
 **Can you skip the kneading?** Yes, if you pay in time. No-knead bread uses a wetter dough and leaves it for twelve hours or more. King Arthur calls it passive gluten development: time takes the place of kneading. Beyond that, bakers often give two reasons, and I found no experiment that measured them separately: growing bubbles pull the dough about, and enzymes in the flour clip the long chains a little so that they line up more easily. {#noknead}
 
-**Can no-knead dough sit out overnight?** Advice differs. King Arthur leaves it at room temperature for at least 8 hours. Colorado State University Extension is more careful: dough made with commercial yeast doesn't turn acid the way sourdough does, so it should have no more than two hours at room temperature and spend the rest of the time in the fridge. That advice is about the long no-knead rest; it does not mean that ordinary dough is unsafe because it needs a little longer. If you want to be careful, follow the second. King Arthur, too, says that dough with eggs should not sit out overnight.
+**Can no-knead dough sit out overnight?** Advice differs. King Arthur leaves it at room temperature for at least 8 hours. Colorado State University Extension is more careful: dough made with commercial yeast doesn't turn acid the way sourdough does, so it should have no more than two hours at room temperature and spend the rest of the time in the fridge. That advice is about the long no-knead rest; it does not mean that ordinary dough is unsafe because it needs a little longer. King Arthur, too, says that dough with eggs should not sit out overnight.
 
 Even on the structure of gluten itself, a review from 2024 says that our understanding is still incomplete.
 
@@ -296,7 +296,7 @@ acid: Dough turns sour
 soda: Old-dough buns: add alkali
 :::
 
-**Keeping a starter safely.** Colorado State University Extension says not to taste raw starter, because flour is not a ready-to-eat food. If you see any mould, coloured or fuzzy, throw the whole starter away and clean the jar before you begin again. South Dakota State University Extension adds that green, pink or orange spots or a foul smell also mean it has gone bad. A layer of liquid that smells of alcohol is normal. Judge old dough the same way, and never cut off a mouldy patch and use the rest. {#starter}
+**What does a spoiled starter look like?** Colorado State University Extension says not to taste raw starter, because flour is not a ready-to-eat food. If there is any mould, coloured or fuzzy, it says to throw the whole starter away and clean the jar. South Dakota State University Extension adds that green, pink or orange spots or a foul smell also mean it has gone bad. A layer of liquid that smells of alcohol is normal. {#starter}
 
 The German researcher Michael Gänzle and colleagues measured how fast a yeast and a lactic acid bacterium from sourdough grow at different temperatures, and fitted a formula to the results. The curves below use that formula. Note that this yeast is a wild one from sourdough, not the baker's yeast sold in shops. Baker's yeast copes with more heat and grows fastest at about 32 °C.
 
@@ -329,7 +329,7 @@ These rates were measured in a laboratory broth. The researchers say that in dou
 
 Soy sauce has its own relay between bacteria and yeast, though there they must first cope with a lot of salt; see [[how-soy-sauce-gets-its-flavor#ch4|chapter 4 of How Soy Sauce Gets Its Flavor]].
 
-**Is sourdough safe for people with coeliac disease?** Ordinary wheat or rye sourdough is not. The US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) says that people with the disease need to remove foods containing gluten from their diet, and that includes breads made from wheat, barley or rye. You may hear that long fermentation “eats” the gluten, but do not rely on it. The US Food and Drug Administration (FDA) says that fermentation is not considered a process that removes gluten, and that food fermented from gluten-containing grain can't be called gluten-free on that account. One experiment with ordinary sourdough methods also found that the protein fragments that cause trouble did not fall enough to make the bread fit for people with coeliac disease, and under some conditions they even rose. People with coeliac disease should choose products labelled gluten-free and follow their doctor's advice. {#coeliac}
+**Is sourdough safe for people with coeliac disease?** Ordinary wheat or rye sourdough is not. The US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) says that people with the disease need to remove foods containing gluten from their diet, and that includes breads made from wheat, barley or rye. You may hear that long fermentation “eats” the gluten, but tests do not bear it out. The US Food and Drug Administration (FDA) says that fermentation is not considered a process that removes gluten, and that food fermented from gluten-containing grain can't be called gluten-free on that account. One experiment with ordinary sourdough methods also found that the protein fragments that cause trouble did not fall enough to make the bread fit for people with coeliac disease, and under some conditions they even rose. {#coeliac}
 
 The curves come from representative strains of two microbes. The species and proportions in your jar may differ, so read them as a direction, not a timetable. {.take}
 

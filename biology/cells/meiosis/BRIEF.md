@@ -35,3 +35,9 @@ Compared with the earlier lesson at this address (0c43b0a30) and the retired edi
 | Terms used in the table before their explanation | explained before the table |
 | Meaning of 50 % recombination | one sentence |
 | Table said the four cells are always different | "usually all different" |
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. One sentence on prenatal tests is gone.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

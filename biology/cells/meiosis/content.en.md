@@ -336,7 +336,7 @@ At the end of division I. Each cell then has one of every pair, though each stil
 
 Why does the risk of trisomy rise with the mother’s age? {#x8h7 .sub tag=h3 i18n=text}
 
-Egg cells wait in prophase I for decades, and the older they are, the more often chromosomes separate wrongly; the risk climbs faster after 35 (<a class="xlink" href="https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders" rel="noopener">OpenStax</a>). For personal risk and prenatal tests, ask a doctor. For why chromosomes that have waited for decades separate wrongly more often, see [[how-cells-divide#ch9|What Is Mitosis?, chapter 9]]. {#x8p8 .explain}
+Egg cells wait in prophase I for decades, and the older they are, the more often chromosomes separate wrongly; the risk climbs faster after 35 (<a class="xlink" href="https://openstax.org/books/biology-2e/pages/13-2-chromosomal-basis-of-inherited-disorders" rel="noopener">OpenStax</a>). For why chromosomes that have waited for decades separate wrongly more often, see [[how-cells-divide#ch9|What Is Mitosis?, chapter 9]]. {#x8p8 .explain}
 
 Does meiosis create new genes? {#x8h9 .sub tag=h3 i18n=text}
 

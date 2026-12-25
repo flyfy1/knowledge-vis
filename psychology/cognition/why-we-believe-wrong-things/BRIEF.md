@@ -151,3 +151,9 @@ its text link stays. backfire-effect > misinformation-frontier is a connection, 
 the fair reader, links to why-probability-fools-us#ch2 with one added sentence on whether the studies were picked beforehand.
 Back-links added on numbers-lie (c1), why-we-choose-badly (ch5, ch7), why-we-go-along (ch7), why-we-forget (ch8, to ch5 here instead of ch6: that
 paragraph is about familiarity), signal-detection (step 3), hypothesis-testing (step 0) and how-arguments-work (ch3).
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Ch9: "ask a doctor about your own child" is gone.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

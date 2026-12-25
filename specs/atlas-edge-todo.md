@@ -2068,7 +2068,7 @@ anchor; a link to the page top has no anchor).
 
 ## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
 
-- `how-bacteria-beat-antibiotics#ch11` → `how-the-immune-system-decides#ch7`
+- `how-bacteria-beat-antibiotics#ch11` → `how-the-immune-system-decides#ch8`: ? → allergy-ige-mast-cells
 
 ## 细胞是怎么分裂的 / How Cells Divide → 桥为什么不塌 / Why Bridges Stand
 
@@ -4520,6 +4520,7 @@ anchor; a link to the page top has no anchor).
 ## 药是怎么起作用的 / How Drugs Work → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
 
 - `how-drugs-work#ch7` → `how-the-immune-system-decides#ch7`: antibiotics-vs-viruses-trials → ?
+- `how-drugs-work#ch11` → `how-the-immune-system-decides#ch8`: ? → allergy-ige-mast-cells
 
 ## 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money → 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492
 

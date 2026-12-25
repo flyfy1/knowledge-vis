@@ -105,3 +105,9 @@ Status 2026-12-24 (reviewer): READY. Corrected: carbon monoxide lines (action fi
 Not re-opened by the reviewer (site refused): the Nobel press release, seen only in search results; the full text of PMC3311377 (its abstract confirms 4 or 3 protons, and a 1974 rat-liver paper gives 170 and 228 mV).
 
 Verified-By: Claude Code (claude-opus-5-6, thinking: on, effort unavailable), independent review: sources, own recalculation of the models, zh/en parity, browser at 1280, 390 and 320, canvas sweep
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Ch11: "see a doctor" for tiredness is gone; the sentence says that the essay cannot explain it.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

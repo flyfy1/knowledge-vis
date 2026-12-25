@@ -3711,7 +3711,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 改习惯：摩擦、替代和“如果—那么”计划 / Changing a habit: friction, substitution and if-then plans | ../psychology/behaviour/how-habits-form/#ch6 | how-habits-form |
 | 幸福研究的前沿（2026） / The frontier of happiness research (2026) | ../psychology/emotion/what-makes-people-happy/#ch10 | what-makes-people-happy |
 | 遗传率：说什么，不说什么 / Heritability: what it does and does not say | ../biology/cells/how-genes-become-traits/#ch7 | how-genes-become-traits |
-| 失眠：指南怎么说，何时看医生 / Insomnia: what guidelines say and when to see a doctor | ../health/body/what-sleep-does/#ch11 | what-sleep-does |
+| 失眠是什么，指南把什么放在首位 / Insomnia: what it is and what guidelines put first | ../health/body/what-sleep-does/#ch11 | what-sleep-does |
 | MBTI：把刻度切成类型 / The MBTI: cutting scales into types | ../psychology/individual/what-tests-measure/#ch9 | what-tests-measure |
 | 媒体多任务与注意力：差别很小，因果不明 / Media multitasking and attention: a small link, cause unknown | ../psychology/cognition/what-switching-tasks-costs/#ch8 | what-switching-tasks-costs |
 | 医学证据的前沿（2026） / The frontier of medical evidence (2026) | ../health/evidence/how-to-read-a-medical-study/#ch10 | how-to-read-a-medical-study |
@@ -9534,7 +9534,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 睡眠与记忆巩固 / Sleep and memory consolidation | `health/body/what-sleep-does/#ch5` |
 | 连续少睡的代价 / The cost of chronic short sleep | `health/body/what-sleep-does/#ch7` |
 | 该睡多久，深度睡眠要多久 / How much sleep and deep sleep you need | `health/body/what-sleep-does/#ch8` |
-| 失眠：指南怎么说，何时看医生 / Insomnia: what guidelines say and when to see a doctor | `health/body/what-sleep-does/#ch11` |
+| 失眠是什么，指南把什么放在首位 / Insomnia: what it is and what guidelines put first | `health/body/what-sleep-does/#ch11` |
 | 人为什么要睡觉：已知、争议和未知（2026） / Why we sleep: known, disputed and open (2026) | `health/body/what-sleep-does/#ch10` |
 
 ### 蛀牙是怎么形成的：糖、酸和一直在修补的牙 / What Causes Cavities? How Teeth Dissolve and Repair Themselves

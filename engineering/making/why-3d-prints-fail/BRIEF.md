@@ -79,3 +79,9 @@ Draft complete in both languages; not registered. Check results are in the write
 READY. Corrections are in "Added in review" and in the model notes above. Still open: Spoerk, Lendvai, Azimi, Stephens, Brion, Kelly known only from abstracts or search copies; Hernandez, the two reviews and arXiv 2512.19188 not reopened; the ooze model is untested and says so. No link to how-bread-rises: nothing in the text needs it, and it is not in this clone's registry.
 
 Verified-By: Claude Code (claude-opus-5-6), independent reviewer. Scope: main sources, all five models, both languages, model and browser tests, canvas sweep, labs at 320 px.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. One "see a doctor" is gone; the safety information about the machine and the resin stays.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

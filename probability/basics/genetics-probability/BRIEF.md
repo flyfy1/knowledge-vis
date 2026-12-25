@@ -68,3 +68,9 @@ Anchors: 0 alleles and segregation, 1 Punnett square, 2 two genes, 3 phenotype b
 
 Corrected in the fuller edition: a chance under 0.05% was shown as 0%; for n = 3, 7 and 11 two counts tie and only one was named; an allele was defined as a copy, not a version; the quiz was answered in the hint above it.
 Sources opened: OpenStax Biology 2e 12.1, 12.2, 12.3, 13.1; NHGRI glossary (allele, genotype, phenotype, dominant, carrier); Mendel 1865 in English (mendelweb.org); Reid and Ross 2011 (linkage groups II and V).
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The exercise says that it is not the risk of a real family.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

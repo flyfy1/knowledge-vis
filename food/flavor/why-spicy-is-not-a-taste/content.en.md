@@ -353,7 +353,7 @@ Oddly, tiny tissue samples from the volunteers' tongues showed no drop in the TR
 
 **How long does it last?** In an experiment from 1991 that retested a single strength, the dullness from 10 ppm wore off in one to two days, and from 100 ppm in two to four. When people were tested daily with a whole series of strengths, it hadn't worn off after six. So tolerance is something you keep up, not something you learn once like riding a bicycle. Part of the difference between people may also have been there all along. A study of Finnish twins put 18 to 58% of the variation in liking for spicy food down to genetic differences.
 
-Don't “train” with extremely hot sauces. The rinses in these studies were very mild and brief, and the volunteers were screened. None of this shows that toughing it out is safe. {.take}
+The rinses in these studies were very mild and brief, and the volunteers were screened. None of this shows that toughing it out is safe. {.take}
 
 ## Why do people like spicy food, and how did chillies reach China? {#ch8}
 
@@ -419,7 +419,7 @@ Those who ate spicy food almost daily had a 14% lower risk of death. But this wa
 
 Studies in the US and Italy point the same way, but when the studies are pooled, their figures scatter widely. Proof would take a randomised trial, and there isn't one.
 
-**Does spicy food cause stomach ulcers?** It isn't a main cause. The US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) says that researchers have not found diet to play an important role in causing, preventing or treating peptic ulcers. The usual causes are a bacterium, *Helicobacter pylori*, and a class of painkillers. Beijing's municipal health commission likewise tells the public that infection with this bacterium can cause ulcers of the stomach and duodenum. There was also a direct test in 1988: 12 people ate a Mexican meal with 30 g of jalapeños and had their stomachs examined by camera the next day. Almost none showed any damage. For people who already have stomach trouble, though, spicy food may make symptoms worse. Then listen to your doctor and to your own body.
+**Does spicy food cause stomach ulcers?** It isn't a main cause. The US National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK) says that researchers have not found diet to play an important role in causing, preventing or treating peptic ulcers. The usual causes are a bacterium, *Helicobacter pylori*, and a class of painkillers. Beijing's municipal health commission likewise tells the public that infection with this bacterium can cause ulcers of the stomach and duodenum. There was also a direct test in 1988: 12 people ate a Mexican meal with 30 g of jalapeños and had their stomachs examined by camera the next day. Almost none showed any damage. For people who already have stomach trouble, though, spicy food may make symptoms worse.
 
 **Does it cause cancer?** The studies disagree. Some that compare patients with healthy people found more stomach and oesophageal cancer among those who ate more chilli. In the long Chinese study above, people who ate spicy food died of cancer less often. The first kind relies on patients remembering what they used to eat, which is easily skewed, and the results differ a lot from one another. No conclusion is possible yet.
 
@@ -427,10 +427,10 @@ Studies in the US and Italy point the same way, but when the studies are pooled,
 
 - **Extreme challenges.** The US National Capital Poison Center says that a 14-year-old died in September 2023, hours after taking part in the “One Chip Challenge”, and the product was withdrawn. CBS News reported that the autopsy listed cardiopulmonary arrest after he had recently eaten food with a high concentration of capsaicin; the medical examiner also found an enlarged heart and a heart defect he was born with. Medical journals describe a person with violent headaches and temporarily narrowed brain arteries after a pepper contest, and another whose gullet tore from vomiting. {#d1}
 - **Children.** Germany's Federal Institute for Risk Assessment (BfR) says that children are particularly sensitive to very hot products. After too much, it lists irritated mucous membranes, nausea, vomiting and high blood pressure, and it says that large amounts of extremely hot food, as in an eating contest, can be life-threatening under some circumstances. It advises keeping hot sauces out of small children's reach. Spicy dishes in the usual amounts are, in its view, not linked to acute harm. {#d2}
-- **Eyes.** In the words of the same poison center: if capsaicin gets in your eyes, “immediately irrigate the eyes with room-temperature water for 15–20 minutes.” After handling chillies, wash your hands thoroughly with soap and water, because capsaicin can pass from your hands to your face and eyes. {#d3}
-- **When to get help.** It also says to seek medical care immediately for chest pain, difficulty breathing or a severe headache after eating them. {#d4}
+- **Eyes.** In the <a href="https://www.poison.org/articles/is-the-one-chip-challenge-dangerous" rel="noopener">words of the same poison center</a> (read in December 2026): if capsaicin gets in your eyes, “immediately irrigate the eyes with room-temperature water for 15–20 minutes.” Capsaicin often gets there from the hands. {#d3}
+- **Emergencies.** It also says to seek medical care immediately for chest pain, difficulty breathing or a severe headache after eating them. {#d4}
 
-This chapter only passes on what official bodies and papers say. It doesn't replace a doctor. If you have a stomach or bowel condition, are pregnant or take medicines, ask yours when in doubt. {.take}
+This chapter only passes on what official bodies and papers say. {.take}
 
 ## What don't we know yet about spiciness? {#ch10}
 

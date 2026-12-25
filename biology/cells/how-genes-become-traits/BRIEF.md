@@ -126,3 +126,9 @@ Final run: `221/221 model checks passed` · `309/309 browser checks passed` · `
 Registrar: move the alias "gene expression" from `dna-replication` to `cell-differentiation-same-genome` (#ch2); keep `heritability` here (#ch7) and let `what-tests-measure` link to it. Planned id `epistasis-gene-interaction` was not made; epistasis is explained in ch4. The eye-colour and tongue-rolling aliases sit on a #ch5 concept although the text is in #ch4. Link the plain-words mention of the evolution essay in ch7 when that page is live.
 
 Verified-By: Claude Code (claude-opus-5-6, thinking: on, effort unavailable), independent review: sources, models, zh/en parity, browser and canvas checks
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. One sentence on genetic tests says what the page cannot answer.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.
