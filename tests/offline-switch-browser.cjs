@@ -99,7 +99,7 @@ async function until(release, langs, ms = 720000) {
     if (s && (/done|missing/.test(s.phase) || Date.now() - idle > 60000) && a && a.release !== release) {
       await page.waitForTimeout(3000);
       const now = await state(); // an update that has begun by itself is left alone: closing the page while it clears away leaves files until the next one
-      if (now && (/list|load|check|wait/.test(now.phase) || now.newer) && Date.now() - idle < 120000) { if (!noted) { noted = true; console.log('   an update runs by itself:', now.phase); } continue; }
+      if (now && (/list|load|check|wait/.test(now.phase) || (now.phase === 'done' && now.newer)) && Date.now() - idle < 120000) { if (!noted) { noted = true; console.log('   an update runs by itself:', now.phase); } continue; }
       idle = Date.now(); await page.goto(SITE + '/offline/', {waitUntil: 'load'}).catch(() => {}); } // the new worker took over
     await page.waitForTimeout(300);
   }
@@ -214,6 +214,7 @@ const online = async () => { await ctx.setOffline(false); up = true; };
       touched = false;
     }
     await online(); await change('update, switch off', {serve: NEW, was: OLD, langs: '', after: 5});
+    if (!process.env.QUICK) { // QUICK=1: only the switch, the way back and the rollbacks
     // A rollback of the site for a reader who never used the switch, and the update once more.
     await online(); await change('rollback, switch never used', {serve: OLD, was: NEW, langs: '', after: 2});
     await online(); await change('update again', {serve: NEW, was: OLD, langs: '', after: 5});
@@ -226,7 +227,8 @@ const online = async () => { await ctx.setOffline(false); up = true; };
     await online(); await change('every page changed, page reopened twice', {serve: NEW, was: NEW, langs: '', after: 0, touch: true, reopen: true});
     await online(); await change('back again', {serve: NEW, was: NEW, langs: '', after: 0, wasTouched: true});
     await online(); await damaged();
-    await change('?pack=2', {query: '?pack=2', serve: NEW, was: NEW, langs: 'zh'});
+    }
+    await online(); await change('?pack=2', {query: '?pack=2', serve: NEW, was: NEW, langs: 'zh'});
     await note(FRAMED, 1, 'written offline, source pack');
     await online(); await change('?pack=1', {query: '?pack=1', serve: NEW, was: NEW, langs: ''});
     // Text that stayed compressed is lost to the old worker, so its copy has holes until it has fetched that again: not cut here.

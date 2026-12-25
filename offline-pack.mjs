@@ -133,7 +133,7 @@
     }
     if (navigator.storage && navigator.storage.persist) set({persisted: await navigator.storage.persist().catch(() => false)});
     const cache = await caches.open(PACK);
-    let release = '', failures = new Map(), first = !(await readList('active'));
+    let release = '', failures = new Map(), first = !(await readList('active')), oncemore = true;
     while (!halted()) {
       set({phase: 'list'});
       let list;
@@ -166,6 +166,8 @@
       // because each file was checked before it was stored.
       const bad = await check(cache, need, first);
       if (halted()) return;
+      // Files that were stored and are gone (after a rollback the old worker deletes the compressed ones): fetched once more.
+      if (oncemore && bad.some(f => !failures.has(f.h))) { oncemore = false; continue; }
       if (bad.length) { set({phase: 'missing', missing: bad.map(f => f.path)}); return; }
       await writeList(cache, 'active', {release, files, bytes, ...kept, checked: Date.now()});
       await cache.delete(AT + 'updater'); // the new version brings its own
