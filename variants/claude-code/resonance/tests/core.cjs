@@ -135,4 +135,13 @@ for (let i = 0; i <= 5; i++) ok(html.includes(`id="step${i}"`) && html.includes(
   ok(!htmlX.includes('canvas-label-guard'), 'no canvas-label-guard');
   ok(htmlX.includes('<!-- page-provenance -->') && htmlX.includes('../../../page-provenance.css'), 'provenance placeholder');
 }
+// ---- worked examples in the text (2026-12-25): each quoted number is recomputed here ----
+{ const quote = (key, list) => { for (const [v, d] of list) for (const l of ['zh', 'en']) ok(STRINGS[l][key].includes(Math.abs(v).toFixed(d)), `${l}.${key} quotes ${v.toFixed(d)}`); };
+  const O = 0.8 * w0, el = k - m * O * O, dr = 0.4 * O, z = Math.hypot(el, dr);
+  quote('s3e', [[O, 2], [m * O * O, 1], [el, 1], [dr, 2], [z, 1], [1 / z, 3], [100 / z, 1], [w0, 2], [0.4 * w0, 2], [1 / (0.4 * w0), 3], [100 / (0.4 * w0), 1]]);
+  // spring + inertia and drag, a quarter turn apart, add up to the push at every moment
+  const A = 1 / z, ph = Math.atan2(dr, el); for (let t = 0; t < 3; t += 0.01) { const x = A * Math.cos(O * t - ph), v = -A * O * Math.sin(O * t - ph); near((k - m * O * O) * x + 0.4 * v, Math.cos(O * t), 1e-9, 'force balance'); } }
+{ const quote = (key, list) => { for (const [v, d] of list) for (const l of ['zh', 'en']) ok(STRINGS[l][key].includes(Math.abs(v).toFixed(d)), `${l}.${key} quotes ${v.toFixed(d)}`); };
+  const T = 2 * Math.PI / w0; quote('s0e', [[w0, 2], [T, 2]]); quote('s1e', [[100 * Math.exp(-0.2 * T), 0]]); quote('s2e', [[Math.exp(-1), 2]]); quote('s1wB', [[2 * Math.sqrt(k * m), 1]]);
+  quote('s3wB', [[w0 / 0.4, 1], [0.4 / w0, 3], [Math.sqrt(1 - 0.4 ** 2 / (2 * m * k)), 3], [Math.sqrt(1 - 1.6 ** 2 / (2 * m * k)), 3]]); }
 console.log(`PASS resonance core: ${checks} checks · ${zk.length} bilingual keys · ${new Set(hrefs).size} deep links`);

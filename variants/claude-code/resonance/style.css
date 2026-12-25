@@ -20,3 +20,6 @@
 .table-wrap{overflow-x:auto;margin:6px 0 12px}.data{border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums;min-width:100%}.data th,.data td{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left;white-space:nowrap}.data th{color:var(--muted);font-weight:600}.data tr.on td{color:var(--cyan)}.data td.wrap{white-space:normal;min-width:10em}
 .formula{white-space:pre-line}
 @media(max-width:640px){.data{font-size:13px}.data th,.data td{padding:5px 6px}}
+
+/* closed parts with the longer derivations */
+details.work{margin:0 0 18px;border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:0 16px}details.work>summary{cursor:pointer;min-height:48px;padding:12px 0;color:var(--cyan);font-size:15px;line-height:1.5;overflow-wrap:anywhere}details.work>summary:focus-visible{outline:2px solid var(--orange);outline-offset:3px}details.work[open]>summary{border-bottom:1px solid var(--line);margin-bottom:12px}details.work p{color:#c9d5e3;font-size:15.5px;margin-bottom:12px;overflow-wrap:anywhere}details.work strong{color:var(--orange)}
