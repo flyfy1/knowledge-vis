@@ -1,0 +1,120 @@
+{
+  "slug": "what-newborns-can-see",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "path": "childhood/mind/what-newborns-can-see/",
+  "tags": [
+    {
+      "zh": "婴儿",
+      "en": "Babies"
+    },
+    {
+      "zh": "视觉",
+      "en": "Vision"
+    },
+    {
+      "zh": "发展心理学",
+      "en": "Developmental Psychology"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261225a",
+  "generators": [
+    {
+      "run": "tools/figures.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（多数只读到摘要，见 BRIEF.md），滤镜用已知的条纹检验过。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (most only in abstract, see BRIEF.md) and the filter was tested on known gratings."
+  },
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "cpd",
+      "cm",
+      "mm",
+      "m"
+    ],
+    "ch1.say": [
+      "ok",
+      "odd",
+      "none",
+      "lim"
+    ],
+    "ch2.s": [
+      "face",
+      "room",
+      "blocks"
+    ],
+    "ch2.g": [
+      "nb",
+      "m1",
+      "m3"
+    ],
+    "ch2.say": [
+      "none",
+      "on",
+        "only",
+      "col",
+      "coloff",
+      "colna"
+    ],
+    "ch3.v": [
+      "yes",
+      "no",
+      "fine"
+    ],
+    "ch3.say": [
+      "yes",
+      "no",
+      "fine"
+    ],
+    "ch4.h": [
+      "red",
+      "yellow",
+      "green",
+      "blue"
+    ],
+    "ch4.say": [
+      "yes",
+      "no",
+      "blue"
+    ],
+    "ch5.r": [
+      "a",
+      "b",
+      "none"
+    ],
+    "ch5.say": [
+      "e1",
+      "e2",
+      "e3",
+      "e4",
+      "e5",
+      "n"
+    ],
+    "ch9.say": [
+      "none",
+      "mix",
+      "wave",
+      "look"
+    ]
+  }
+}

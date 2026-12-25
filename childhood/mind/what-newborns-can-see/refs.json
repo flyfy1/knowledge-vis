@@ -1,0 +1,73 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-newborns-can-see",
+ "refs": [
+  {
+   "from": "ch1.p3",
+   "to": "signal-detection",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "eye-vision",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-jpeg-shrinks-a-photo",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "what-colour-is",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "how-attachment-works",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "how-the-brain-divides-its-work",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "why-we-cannot-remember-being-babies",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "why-children-draw-that-way",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "signal-detection",
+  "eye-vision",
+  "pinhole-camera",
+  "what-colour-is",
+  "how-attachment-works",
+  "how-the-brain-divides-its-work",
+  "how-children-learn-to-talk"
+ ],
+ "bindings": [
+  "ch1.p15",
+  "ch2.a",
+  "ch2.b",
+  "ch2.wa",
+  "ch2.wb",
+  "ch2.sa",
+  "ch2.sb",
+  "ch3.t",
+  "ch3.best",
+  "ch9.sp"
+ ]
+}

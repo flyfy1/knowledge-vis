@@ -1,0 +1,222 @@
+{
+  "slug": "what-newborns-can-see",
+  "path": "childhood/mind/what-newborns-can-see/",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "title": {
+    "zh": "新生儿能看见什么？",
+    "en": "What Can Newborns See?"
+  },
+  "desc": {
+    "zh": "新生儿看得见，但只看得见粗大、对比强的东西：细节糊，颜色淡。他认得脸吗？黑白卡片有用吗？用实测数据做成滤镜，附六个可动手的模型。",
+    "en": "Newborns can see, but only what is big and bold: detail is blurred, colour is weak. Do they know a face? Real measurements turned into filters you can try."
+  },
+  "tags": [
+    {
+      "zh": "婴儿",
+      "en": "Babies"
+    },
+    {
+      "zh": "视觉",
+      "en": "Vision"
+    },
+    {
+      "zh": "发展心理学",
+      "en": "Developmental Psychology"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "preferential-looking-method",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "优先注视法",
+        "en": "Preferential looking"
+      },
+      "desc": {
+        "zh": "把条纹和同样亮的灰并排放，看婴儿更常看向哪边，由此测出他至少看得见多细。",
+        "en": "Put stripes beside an equal grey and see where the baby looks more often; it shows the least they can see."
+      },
+      "aliases": {
+        "zh": [
+          "优先注视",
+          "怎么测婴儿视力",
+          "婴儿视力测试原理"
+        ],
+        "en": [
+          "preferential looking",
+          "how do you test a baby's vision",
+          "forced-choice preferential looking"
+        ]
+      },
+      "relatedPages": [
+        "signal-detection"
+      ]
+    },
+    {
+      "id": "grating-acuity-development",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "新生儿的视力有多清楚",
+        "en": "How sharp a newborn's vision is"
+      },
+      "desc": {
+        "zh": "以每度几对条纹计，新生儿约 0.7 到 1.2，成年人按惯例 30；距离改变的主要是大小。",
+        "en": "About 0.7 to 1.2 cycles per degree at birth against 30 for an adult; distance matters mainly through size."
+      },
+      "aliases": {
+        "zh": [
+          "新生儿视力距离",
+          "新生儿视力多少",
+          "条纹视力"
+        ],
+        "en": [
+          "how far can newborns see",
+          "newborn visual acuity",
+          "is newborn vision 20/400",
+          "baby vision simulation"
+        ]
+      },
+      "relatedPages": [
+        "eye-vision",
+        "pinhole-camera"
+      ]
+    },
+    {
+      "id": "infant-contrast-sensitivity",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "婴儿的对比敏感度",
+        "en": "Infant contrast sensitivity"
+      },
+      "desc": {
+        "zh": "看不看得见由粗细和反差共同决定；新生儿最拿手的条纹也要约三成反差。",
+        "en": "Visibility depends on size and contrast together; newborns need about a third of full contrast even at their best size."
+      },
+      "aliases": {
+        "zh": [
+          "新生儿 对比度",
+          "婴儿对比敏感度"
+        ],
+        "en": [
+          "why do babies like high contrast",
+          "contrast sensitivity in infants"
+        ]
+      },
+      "relatedPages": [
+        "eye-vision"
+      ]
+    },
+    {
+      "id": "infant-colour-categories",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "婴儿的颜色视觉",
+        "en": "Infant colour vision"
+      },
+      "desc": {
+        "zh": "新生儿能分辨大而浓的颜色，红色最容易；几个月后会把色相归成五类。",
+        "en": "Newborns can pick out large, strong colours, red most easily; some months later babies sort hues into five groups."
+      },
+      "aliases": {
+        "zh": [
+          "婴儿视力颜色",
+          "婴儿什么时候能看见颜色",
+          "新生儿看得见颜色吗",
+          "新生儿视力 黑白"
+        ],
+        "en": [
+          "can newborns see color",
+          "when do babies see color",
+          "infant color categories"
+        ]
+      },
+      "relatedPages": [
+        "what-colour-is"
+      ]
+    },
+    {
+      "id": "newborn-face-preference",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "新生儿对脸形图案的偏好",
+        "en": "Newborn face preference"
+      },
+      "desc": {
+        "zh": "多数实验里新生儿更爱看像脸的图案；原因可能是脸，也可能是上重下轻、深浅对比等更简单的偏好。",
+        "en": "Most experiments find newborns prefer face-like patterns, perhaps for the face itself, perhaps for simpler reasons such as top-heaviness."
+      },
+      "aliases": {
+        "zh": [
+          "新生儿认识人脸吗",
+          "新生儿 人脸偏好"
+        ],
+        "en": [
+          "can newborns see faces",
+          "newborn face preference"
+        ]
+      },
+      "relatedPages": [
+        "how-attachment-works"
+      ]
+    },
+    {
+      "id": "vision-maturation-age",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "视力要长到什么时候",
+        "en": "When vision matures"
+      },
+      "desc": {
+        "zh": "头几个月最快，分辨条纹约 5 到 7 岁接近成年，看弱反差更晚；测法不同，数字差几倍。",
+        "en": "Fastest in the first months; stripes near adult level at about 5 to 7 years, faint contrast later; methods differ several-fold."
+      },
+      "aliases": {
+        "zh": [
+          "婴儿视力发展阶段",
+          "视力什么时候发育完全",
+          "立体视觉什么时候形成"
+        ],
+        "en": [
+          "when is baby vision fully developed",
+          "baby eyesight development",
+          "when do babies get depth perception"
+        ]
+      },
+      "relatedPages": [
+        "how-the-brain-divides-its-work",
+        "how-children-learn-to-talk"
+      ]
+    },
+    {
+      "id": "infant-vision-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "婴儿视觉研究的前沿",
+        "en": "Open questions about infant vision"
+      },
+      "desc": {
+        "zh": "两个月大脑已能区分物体类别，出生前已有视觉地图的大致布局；婴儿感受到什么仍无法测量。",
+        "en": "Brains sort categories at two months and visual maps exist before birth; what babies experience still can't be measured."
+      },
+      "aliases": {
+        "zh": [
+          "婴儿 脑成像",
+          "宝宝眼中的世界"
+        ],
+        "en": [
+          "what does the world look like to a baby",
+          "infant fMRI vision"
+        ]
+      },
+      "relatedPages": [
+        "how-the-brain-divides-its-work"
+      ]
+    }
+  ]
+}
