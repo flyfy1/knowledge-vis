@@ -327,13 +327,13 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.3": "<a href=\"../../../probability/statistics/mean-median-mode/\">平均数、中位数、众数之争 · 三个“平均”三个故事</a>：<a href=\"../../../probability/statistics/mean-median-mode/#step4\">该课第 4 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.4": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>：<a href=\"../../../psychology/social/why-we-go-along/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../../civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../civics/same-votes-different-winner/#ch9\">该文第 9 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/averaging-leveling/\">平均数 · 移多补少</a>",
   "site.rel.2": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/statistical-inference/\">统计推断 · 从样本到判断</a>",
-  "site.rel.5": "<a href=\"../../civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>",
-  "site.rel.6": "<a href=\"../../networks/why-some-things-go-viral/\">为什么有的东西会火，大多数不会</a>",
-  "site.rel.7": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>",
-  "site.rel.8": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"
+  "site.rel.5": "<a href=\"../../networks/why-some-things-go-viral/\">为什么有的东西会火，大多数不会</a>",
+  "site.rel.6": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>",
+  "site.rel.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"
 };

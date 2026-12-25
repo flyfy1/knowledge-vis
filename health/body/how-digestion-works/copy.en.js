@@ -326,13 +326,13 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Health & the Body",
   "site.crumb.sub": "The Body",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../biology/cells/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>: <a href=\"../../../biology/cells/enzymes/#step3\">its step 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.2": "<a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/\">How Antibiotic Resistance Works</a>: <a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/#ch1\">its chapter 1</a> → <a href=\"#ch10\">this page chapter 10</a>",
-  "site.bl.3": "<a href=\"../../../biology/cells/how-genes-become-traits/\">How Genes Become Traits</a>: <a href=\"../../../biology/cells/how-genes-become-traits/#ch3\">its chapter 3</a> → <a href=\"#ch6\">this page chapter 6</a>",
-  "site.bl.4": "<a href=\"../../../biology/cells/membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>: <a href=\"../../../biology/cells/membrane-transport/#step10\">its step 10</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.1": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../../../biology/body/body-in-balance/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.2": "<a href=\"../../../biology/cells/enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>: <a href=\"../../../biology/cells/enzymes/#step3\">its step 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.3": "<a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/\">How Antibiotic Resistance Works</a>: <a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/#ch1\">its chapter 1</a> → <a href=\"#ch10\">this page chapter 10</a>",
+  "site.bl.4": "<a href=\"../../../biology/cells/how-genes-become-traits/\">How Genes Become Traits</a>: <a href=\"../../../biology/cells/how-genes-become-traits/#ch3\">its chapter 3</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.5": "<a href=\"../../../biology/cells/membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>: <a href=\"../../../biology/cells/membrane-transport/#step10\">its step 10</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",
-  "site.rel.2": "<a href=\"../why-weight-is-hard-to-lose/\">Why Weight Is Hard to Lose</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/ph-scale/\">The pH Scale</a>",
-  "site.rel.4": "<a href=\"../../../chemistry/solutions/buffer-capacity/\">Buffer Solutions: How They Work, pH Formula and Examples</a>"
+  "site.rel.1": "<a href=\"../why-weight-is-hard-to-lose/\">Why Weight Is Hard to Lose</a>",
+  "site.rel.2": "<a href=\"../../../variants/claude-code/ph-scale/\">The pH Scale</a>",
+  "site.rel.3": "<a href=\"../../../chemistry/solutions/buffer-capacity/\">Buffer Solutions: How They Work, pH Formula and Examples</a>"
 };

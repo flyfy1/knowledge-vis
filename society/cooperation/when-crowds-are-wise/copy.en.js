@@ -327,13 +327,13 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>: <a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.3": "<a href=\"../../../probability/statistics/mean-median-mode/\">Mean, Median, Mode · Three “Averages”, Three Stories</a>: <a href=\"../../../probability/statistics/mean-median-mode/#step4\">its step 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.4": "<a href=\"../../../psychology/social/why-we-go-along/\">Why We Go Along with Others</a>: <a href=\"../../../psychology/social/why-we-go-along/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../../civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../civics/same-votes-different-winner/#ch9\">its chapter 9</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/averaging-leveling/\">Averages · Level by Pouring</a>",
   "site.rel.2": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/central-limit-theorem/\">Central Limit Theorem · Averages Always Turn Bell-Shaped</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/statistical-inference/\">Statistical Inference · From Sample to Judgment</a>",
-  "site.rel.5": "<a href=\"../../civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>",
-  "site.rel.6": "<a href=\"../../networks/why-some-things-go-viral/\">Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts</a>",
-  "site.rel.7": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>",
-  "site.rel.8": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>"
+  "site.rel.5": "<a href=\"../../networks/why-some-things-go-viral/\">Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts</a>",
+  "site.rel.6": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>",
+  "site.rel.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>"
 };

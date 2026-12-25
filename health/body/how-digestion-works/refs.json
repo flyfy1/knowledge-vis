@@ -165,6 +165,15 @@
  ],
  "backlinks": [
   {
+   "from": "body-in-balance",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "enzymes",
    "links": [
     {
@@ -202,7 +211,6 @@
   }
  ],
  "related": [
-  "body-in-balance",
   "why-weight-is-hard-to-lose",
   "ph-scale",
   "buffer-capacity"

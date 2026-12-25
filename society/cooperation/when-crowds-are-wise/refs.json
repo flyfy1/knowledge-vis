@@ -139,6 +139,15 @@
      "to": "ch2"
     }
    ]
+  },
+  {
+   "from": "same-votes-different-winner",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch4"
+    }
+   ]
   }
  ],
  "related": [
@@ -146,7 +155,6 @@
   "what-standard-deviation-means",
   "central-limit-theorem",
   "statistical-inference",
-  "same-votes-different-winner",
   "why-some-things-go-viral",
   "how-weather-is-forecast",
   "how-science-decides"

@@ -54,6 +54,15 @@
    ]
   },
   {
+   "from": "same-votes-different-winner",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-negotiation-works",
    "links": [
     {
@@ -64,8 +73,7 @@
   }
  ],
  "related": [
-  "game-theory",
-  "same-votes-different-winner"
+  "game-theory"
  ],
  "bindings": [
   "ch1.gain",

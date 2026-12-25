@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4439 linked page pairs · 2803 covered by an atlas edge · 14 with no concept on one side · **1622 to do**.
+4443 linked page pairs · 2806 covered by an atlas edge · 14 with no concept on one side · **1623 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -48,6 +48,10 @@ anchor; a link to the page top has no anchor).
 ## 钱是从哪里来的 / Where Money Comes From → 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
 
 - `where-money-comes-from` → `stocks-bonds`
+
+## 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness → 怎样分才公平？分蛋糕、分房租和夏普利值 / How to Split Things Fairly: Cake, Rent and Shapley Values Explained
+
+- `same-votes-different-winner#ch7` → `how-to-split-things-fairly#ch4`: apportionment-alabama-paradox → ?
 
 ## 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness → 法院怎么判案：疑罪从无，以及两大法系的区别 / Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law
 

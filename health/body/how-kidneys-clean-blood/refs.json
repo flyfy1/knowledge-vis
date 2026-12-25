@@ -104,6 +104,15 @@
    ]
   },
   {
+   "from": "body-in-balance",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "membrane-transport",
    "links": [
     {
@@ -128,7 +137,6 @@
  ],
  "related": [
   "how-drugs-work",
-  "body-in-balance",
   "why-we-age",
   "how-the-immune-system-decides",
   "why-weight-is-hard-to-lose"
