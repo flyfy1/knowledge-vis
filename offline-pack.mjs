@@ -80,7 +80,7 @@
     }
     return out;
   }
-  const namesIn = async (...lists) => (await Promise.all(lists.map(readList))).flatMap(l => l ? Object.values(l.files) : []);
+  const namesIn = async (...lists) => (await Promise.all(lists.map(readList))).flatMap(l => l ? [...Object.values(l.files), ...(l.old || [])] : []);
   async function askWorker(message, ms = 4000) {
     const reg = await Promise.race([navigator.serviceWorker.ready, sleep(20000)]);
     const w = navigator.serviceWorker.controller || (reg && reg.active);
@@ -149,7 +149,8 @@
       const room = navigator.storage && navigator.storage.estimate ? await navigator.storage.estimate().catch(() => ({})) : {};
       const more = todo.reduce((n, f) => n + f.room, 0);
       if (room.quota && room.quota - room.usage < more * 1.15) { set({phase: 'space', needBytes: more, freeBytes: Math.max(0, room.quota - room.usage)}); return; }
-      if (todo.length) { await writeList(cache, 'draft', {release, files, ...kept}); await askWorker({type: 'pack-changed'}); }
+      // old: what an unfinished download has to clear away, also after an interruption.
+      if (todo.length) { await writeList(cache, 'draft', {release, files, ...kept, old: [...new Set(before)].filter(h => !need.has(h))}); await askWorker({type: 'pack-changed'}); }
 
       const result = await load(cache, todo, failures, release);
       if (result === 'space') { set({phase: 'space', needBytes: more, freeBytes: 0}); return; }
@@ -162,9 +163,9 @@
       if (halted()) return;
       if (bad.length) { set({phase: 'missing', missing: bad.map(f => f.path)}); return; }
       await writeList(cache, 'active', {release, files, bytes, ...kept, checked: Date.now()});
-      await cache.delete(AT + 'draft');
       await askWorker({type: 'pack-changed'});
       for (const h of await storedHashes(before)) if (!need.has(h)) await drop(h);
+      await cache.delete(AT + 'draft');
       if (list.langs) await squeeze(cache, need);
       // Copies collected page by page before are older now, and not needed.
       await Promise.all(['visual-pages-v1', 'visual-assets-v1'].map(n => caches.delete(n)));
