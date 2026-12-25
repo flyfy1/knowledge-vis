@@ -1,0 +1,125 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "do-job-interviews-predict-performance",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "regression-correlation",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "hypothesis-testing",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "what-tests-measure",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "how-to-read-a-medical-study",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "bayes-updating",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "how-courts-decide",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "when-crowds-are-wise",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "why-performance-ratings-go-wrong",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "what-tests-measure",
+   "anchor": "ch7"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "what-tests-measure",
+  "how-to-read-a-medical-study",
+  "numbers-lie",
+  "regression-correlation",
+  "why-performance-ratings-go-wrong",
+  "bayes-updating",
+  "how-courts-decide",
+  "when-crowds-are-wise",
+  "why-we-believe-wrong-things",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch1.r2",
+  "ch1.r2u",
+  "ch1.pair",
+  "ch1.pairU",
+  "ch1.half",
+  "ch1.miss",
+  "ch2.n",
+  "ch4.def",
+  "ch4.full",
+  "ch4.ten",
+  "ch4.cap",
+  "ch4.capH",
+  "ch6.seen",
+  "ch6.iseen",
+  "ch6.ilent",
+  "ch6.left",
+  "ch6.ileft",
+  "ch6.nleft",
+  "ch6.nseen",
+  "ch7.p3",
+  "ch7.a3",
+  "ch7.cap",
+  "ch7.one",
+  "ch7.need",
+  "ch7.like",
+  "ch7.worth",
+  "ch8.share",
+  "ch8.one",
+  "ch8.two",
+  "ch8.tight",
+  "ch8.a",
+  "ch8.b",
+  "ch9.you",
+  "ch9.steady",
+  "ch9.equal",
+  "ch9.f100",
+  "ch9.f20",
+  "ch9.f10",
+  "ch9.best"
+ ]
+}

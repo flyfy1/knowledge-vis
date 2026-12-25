@@ -1,0 +1,31 @@
+{
+  "slug": "do-job-interviews-predict-performance",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "category": "psychology",
+  "subtopic": "individual",
+  "stage": "senior",
+  "path": "psychology/individual/do-job-interviews-predict-performance/",
+  "tags": [
+    { "zh": "面试", "en": "Job Interviews" },
+    { "zh": "测量", "en": "Measurement" },
+    { "zh": "统计", "en": "Statistics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261225b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成，另一次独立的 Claude Code 会话审阅过；研究数字对照过公开来源，好几篇只读到摘要，正文里标明，清单见 BRIEF.md；模型的数字在测试里用另写的模拟和已发表的表格核对过。没有心理学或招聘研究的专业人士审阅过。",
+    "en": "Written by Claude Code (claude-opus-5-6) and reviewed by a separate Claude Code session. Research figures were checked against published sources, several of them only as abstracts, which the text marks; the list is in BRIEF.md. The models are tested against separately written simulations and published tables. No psychologist or hiring researcher has reviewed it."
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html", "figures/ch*-model.html"] }],
+  "dynamicKeys": {
+    "ch4.say": ["loose", "full", "cap"],
+    "ch6.say": ["all", "hit", "over", "under"],
+    "ch7.say": ["one", "same", "gap"],
+    "ch8.say": ["gap", "none"],
+    "ch9.say": ["empty", "win", "whim", "lose"],
+    "ch9.cv": ["you", "equal", "fitted"]
+  }
+}
