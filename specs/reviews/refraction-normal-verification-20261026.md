@@ -34,12 +34,12 @@ optional原生details说明单位圆的sin值域、法线参考与arcsin含义�
 - CONCEPT-MAP的附加映射、既有atlas/覆盖/晨间索引与本报告/证据。
 
 ```sh
-# /Users/songyy/Documents/knowledge-vis（已有静态服务器运行时不重复启动）
+# ~/Documents/knowledge-vis（已有静态服务器运行时不重复启动）
 python3 -m http.server 18775 --bind 127.0.0.1
 node --check reflection-refraction/app.js
 node reflection-refraction/tests/snell-core.cjs
 node atlas/tests/data-quality.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules \
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules \
   ATLAS_BASE_URL=http://127.0.0.1:18775 REFRACTION_EVIDENCE=/tmp/refraction-normal \
   node reflection-refraction/tests/snell-browser.cjs
 ```

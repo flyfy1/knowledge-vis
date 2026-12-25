@@ -328,6 +328,19 @@
    ]
   },
   {
+   "from": "statistical-inference",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step6"
+    },
+    {
+     "from": "step9",
+     "to": "step6"
+    }
+   ]
+  },
+  {
    "from": "bandit-arms",
    "links": [
     {

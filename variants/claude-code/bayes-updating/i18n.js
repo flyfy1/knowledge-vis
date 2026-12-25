@@ -94,7 +94,7 @@ const STRINGS = {
     linksTitle: '接着去看',
     lk1: '遗传概率第 3 步：看到显性表型，倒推基因型（同一种「反过来求」） →',
     lk2: '假设检验第 2 步：p ≤ 0.05 的误判风险，回答的是另一个方向的条件概率 →',
-    lk3: '统计推断第 1 步：频率学派的置信区间，与本页可信区间对照 →',
+    lk3: '统计推断第 4 步：频率学派的置信区间，与本页可信区间对照 →',
     lk4: '频率与概率第 1 步：转得越多，频率越稳定 →',
     foot: '本页由 Claude Code（claude-opus-5-5）独立编写，是《贝叶斯 · 先查底子，再看证据》的平行版本。'
   },
@@ -189,7 +189,7 @@ const STRINGS = {
     linksTitle: 'Where to next',
     lk1: 'Genetics probability, step 3: infer the genotype from a dominant trait (the same “reverse” question) →',
     lk2: 'Hypothesis testing, step 2: the false-alarm risk of p ≤ 0.05 answers the other direction of conditioning →',
-    lk3: 'Statistical inference, step 1: frequentist confidence intervals, to set beside this page’s credible intervals →',
+    lk3: 'Statistical inference, step 4: frequentist confidence intervals, to set beside this page’s credible intervals →',
     lk4: 'Probability as frequency, step 1: the more spins, the steadier the frequency →',
     foot: 'Written independently by Claude Code (claude-opus-5-5) as a parallel edition of “Bayes · Check the Base Rate Before the Evidence”.'
   }

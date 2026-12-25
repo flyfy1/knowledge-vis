@@ -13,7 +13,7 @@ Category: `leetcode`; stage: `university`.
 The smallest useful outcome is a verified problem-specific learning loop with
 reversible simulation, prediction, executable canonical source, and separate review.
 No new layout, shared renderer, service, registry change, or deployment is proposed.
-Website-design skill read: `/home/songyy/Documents/agent-skills/website-design/SKILL.md`.
+Website-design skill read: `~/Documents/agent-skills/website-design/SKILL.md`.
 Required workflow, i18n, explainer, trace, review, and rendered-state documents read.
 
 ## Official verification, 2026-10-25

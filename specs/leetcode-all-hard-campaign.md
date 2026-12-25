@@ -144,7 +144,7 @@ perform unrelated cleanup. The development/review ledger and locks remain intact
 
 ### Configuring the release interface
 
-The production worker supplies `--publish-root /home/songyy/projects/visual-site`,
+The production worker supplies `--publish-root ~/projects/visual-site`,
 `--public-base https://visual.integ.life`, and `--publish-every 20` (also the runner
 default). Without both
 explicit target fields, the queue does not publish. The production directory must
@@ -189,7 +189,7 @@ separate checkout/state locks and preview ports; they never publish or change th
 central checkout while its reviewer is running. The first lanes are #68 and #76,
 from revision `00982ff44c2c923722a3a2ea813bb32135158e34`. Actual process handles and
 state directories are recorded on Pi in
-`/home/songyy/projects/leetcode-hard-parallel-20261018/lanes.json`.
+`~/projects/leetcode-hard-parallel-20261018/lanes.json`.
 
 Keep the additional concurrency at two on the observed 4-core/4-GB Pi and run the
 extra workers at reduced scheduling priority. Recheck process/resource evidence

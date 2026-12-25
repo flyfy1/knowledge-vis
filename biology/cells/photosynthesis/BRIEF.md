@@ -1,7 +1,7 @@
 # BRIEF：光合作用 · 用光开工的糖厂（Claude Code 版本）
 
 - **作者 Agent**：Claude Code（`claude-opus-5-5`），2026-11-09 从零独立编写。
-- **与原版的关系**：2026-11-09 作为《光合作用 · 用光开工的糖厂》的平行版本写在 `variants/claude-code/photosynthesis/`（只读了原版的 `BRIEF.md` 和 `pages.config.js` 条目，没有读原版代码）。2026-11-17 按 Yangyu「多 agent 写同一篇的话，默认用更好的那个版本」的要求，对比后替换了 `biology/cells/photosynthesis` 上的原版，见下方「Change 2026-11-17」。`variants/claude-code/photosynthesis/` 原样保留（冻结，作审计记录）。
+- **与原版的关系**：2026-11-09 作为《光合作用 · 用光开工的糖厂》的平行版本写在 `variants/claude-code/photosynthesis/`（只读了原版的 `BRIEF.md` 和 `pages.config.js` 条目，没有读原版代码）。2026-11-17 按站长「多 agent 写同一篇的话，默认用更好的那个版本」的要求，对比后替换了 `biology/cells/photosynthesis` 上的原版，见下方「Change 2026-11-17」。`variants/claude-code/photosynthesis/` 原样保留（冻结，作审计记录）。
 - **署名标签**：本地址的标签在 `page-provenance.json` 的 `photosynthesis` 条目（Claude Code · 原创版本）；变体目录的标签仍在 `cc-photosynthesis`。
 - **评审状态**：只做了自查（self-check），未经独立评审。
 

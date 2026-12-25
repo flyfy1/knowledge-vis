@@ -10,10 +10,10 @@
 4. **修复 → 窄幅复评**：循环至必须级清零。
 5. **上线**：并入本仓库 + `pages.config.js` 登记 → 部署 Pi（visual-site.service）→ 同步 GitHub（flyfy1/knowledge-vis）→ Overlord 项目 knowledge-vis 更新 → 记忆落档。
 
-## 执行分工约定（2026-10-17 Yangyu 定）
+## 执行分工约定（2026-10-17 站长定）
 
 - **实现与检查默认由 Codex 执行**：在 Pi 上以 `codex exec -m gpt-6.1-sol -c model_reasoning_effort="medium"` 派单（SOL 6.1 + Mid）。原因：Codex 已换成 Pro 订阅，Claude 侧是 S$30/月的档位，要省 Claude 的 token。
-- **Alberto（Muse）是脑 + 监工**：写任务书/BRIEF、拆单、盯进度、裁决评审分歧、执行部署与 GitHub 同步、向 Yangyu 汇报。不再默认亲自或派 Claude 子 Agent 做实现与复核检查。
+- **Alberto（Muse）是脑 + 监工**：写任务书/BRIEF、拆单、盯进度、裁决评审分歧、执行部署与 GitHub 同步、向站长汇报。不再默认亲自或派 Claude 子 Agent 做实现与复核检查。
 - **交叉评审原则**：实现与评审必须是不同的 run；条件允许时换模型系评审（例：Claude 系实现 → Codex 评审，或反之），让盲区不重合。2026-10-17 实证：波 1 六处修复经 Claude 侧 111 项实测全过，Codex 交叉评审又在 freqresp 逮出 3 条组合路径必须级。
 - **已在跑的任务不打断**：新规矩只管新派单。
 - **提交归因**：每个 commit 如实写明 `Built-By: <执行方> (<精确模型>, thinking: <思考深度>)[; 角色说明]` 与 `Verified-By: <实际检查者 + 检查范围>`，供事后交叉评估各模型与思考深度的工作。精确模型或具体思考深度不可得时分别明写 `model unavailable` / `thinking unavailable`（确认开启思考但无档位写 `on, effort unavailable`）；独立评审未完成时标记 pending，自查必须标明 self-check。只有 Alberto 实际审核后才能署名 Alberto，不得预填他人背书。格式、Agent/模型注册表与按文件推导作者的规则以 [AUTHORSHIP.md](AUTHORSHIP.md)（作者归属宪法）为准，另需 `Authorship-Impact: authored | mechanical`。

@@ -1,6 +1,6 @@
 # Task: 酱油 (second essay of the food section)
 
-Requested by Yangyu on 2026-11-12: "接着写食物分区的下一篇，酱油". The first essay of the section is
+Requested by 站长 on 2026-11-12: "接着写食物分区的下一篇，酱油". The first essay of the section is
 `food/flavor/why-fermented-tofu-tastes-good/` (酱豆腐为什么好吃), live since the same day.
 
 - Directory: `food/flavor/how-soy-sauce-gets-its-flavor/` (category `food` 饮食与风味 / Food & Flavor and

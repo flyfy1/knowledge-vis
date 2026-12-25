@@ -503,7 +503,7 @@ window.KNOWLEDGE_ESSAYS = [
   "scarcity-moves"
 ];
 
-/* 默认版本开关（2026-11-19 增设，Yangyu：「让 Claude Code 开发的版本都作为默认版本」；细则 specs/claude-code-editions.md「默认版本」）。
+/* 默认版本开关（2026-11-19 增设，站长：「让 Claude Code 开发的版本都作为默认版本」；细则 specs/claude-code-editions.md「默认版本」）。
  *   "claude-code"  有 Claude Code 平行版（variants/claude-code/<slug>/）的课，页面级链接都指向平行版：
  *                  首页卡片、精选、分类/子主题视图（含 /<分类>/<子主题>/ 目录页）、首页搜索的页面结果和不带锚点的概念结果、
  *                  手写页上的《标题》自动链接、模板页里不带锚点的 [[slug]] 和「相关页面」。
@@ -1517,11 +1517,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "statistical-inference",
-    title: { zh: "统计推断 · 从样本到判断", en: "Statistical Inference · From Sample to Judgment" },
-    desc: { zh: "从抽样分布走到置信区间、z 分数和 p 值，区分“数据有多不确定”和“假设有多不寻常”。", en: "Move from sampling distributions to confidence intervals, z-scores and p-values, separating data uncertainty from how unusual a hypothesis looks." },
-    tags: [{ zh: "抽样分布", en: "Sampling Distribution" }, { zh: "置信区间", en: "Confidence Interval" }, { zh: "p 值", en: "p-value" }],
-    category: "probability", subtopic: "inference", stage: "senior", status: "live", path: "probability/inference/statistical-inference/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/statistical-inference/" }
+    title: { zh: "统计推断：标准误、置信区间和 p 值怎么算（附例题）", en: "Statistical Inference: Standard Error, Confidence Intervals and p-Values" },
+    desc: { zh: "标准误 SE = σ/√n 怎么算，置信区间 x̄ ± z*·SE 和 p 值分别回答什么问题，95% 和 p < 0.05 到底是什么意思。用一台灌装机的例子一步步算，附算例、对照表和常见问答。", en: "How to compute the standard error σ/√n, what a confidence interval x̄ ± z*·SE and a p-value each answer, and what “95%” and “p < 0.05” really mean — worked step by step on a bottling machine, with a comparison table and a Q&A." },
+    tags: [{ zh: "标准误", en: "Standard Error" }, { zh: "置信区间", en: "Confidence Interval" }, { zh: "p 值", en: "p-value" }, { zh: "抽样分布", en: "Sampling Distribution" }],
+    category: "probability", subtopic: "inference", stage: "senior", status: "live", path: "probability/inference/statistical-inference/", created: "2026-10-29"
   },
   {
     slug: "robot-kinematics",

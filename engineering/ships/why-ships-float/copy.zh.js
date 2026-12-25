@@ -372,7 +372,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.2": "<a href=\"../../tunnels/how-tunnels-are-built-underwater/\">海底隧道是怎么建的，水为什么不灌进来</a>：<a href=\"../../tunnels/how-tunnels-are-built-underwater/#ch5\">该文第 5 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.3": "<a href=\"../../../physics/matter/buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../../../physics/matter/buoyancy-archimedes/#step4\">该课第 4 步</a> → <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.3": "<a href=\"../../../physics/matter/buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../../../physics/matter/buoyancy-archimedes/#step4\">该课「钢船」</a> → <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.4": "<a href=\"../../../physics/matter/float-sink/\">浮与沉 · 排开的水托住了谁</a>：<a href=\"../../../physics/matter/float-sink/#step1\">该课第 1 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.5": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch9\">该文第 9 章</a>",
   "site.bl.6": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step1\">该课第 1 步</a> → <a href=\"#ch5\">本页第 5 章</a>",

@@ -5,5 +5,5 @@
 - Added focused math test at `bayes-diagnostics/tests/core.cjs`.
 - Added `bayes-diagnostics/BRIEF.md` and `specs/bayes-diagnostics.md`.
 - Validation: `node bayes-diagnostics/tests/core.cjs`; JS syntax checks; static key scan.
-- Integration note: source checkout `/Users/songyy/Documents/Codex/2026-10-29/task-3/knowledge-vis` is outside the writable root, so this deliverable is committed in the task-12 isolated workspace for later copy/cherry-pick.
+- Integration note: source checkout `~/Documents/Codex/2026-10-29/task-3/knowledge-vis` is outside the writable root, so this deliverable is committed in the task-12 isolated workspace for later copy/cherry-pick.
 - Additional validation: `node bayes-diagnostics/tests/static.cjs` checks interactive IDs, conditional-direction copy, formula denominator copy, and bilingual key coverage.

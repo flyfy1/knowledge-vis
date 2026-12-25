@@ -370,7 +370,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../biology/ecology/what-killed-the-dinosaurs/\">恐龙是怎么灭绝的：小行星、火山和五次大灭绝</a>：<a href=\"../../../biology/ecology/what-killed-the-dinosaurs/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.2": "<a href=\"../how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../how-rocks-form/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.3": "<a href=\"../plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../plate-tectonics/#step5\">该课第 5 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.3": "<a href=\"../plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../plate-tectonics/#step5\">该课「问答」</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.4": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch8\">该文第 8 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.5": "<a href=\"../../../food/cooking/why-popcorn-pops/\">爆米花为什么会爆开：一粒玉米里的高压锅</a>：<a href=\"../../../food/cooking/why-popcorn-pops/#ch4\">该文第 4 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.6": "<a href=\"../../../history/states/why-dynasties-cycle/\">王朝为什么兴衰：“周期”是真的吗</a>：<a href=\"../../../history/states/why-dynasties-cycle/#ch10\">该文第 10 章</a> → <a href=\"#ch9\">本页第 9 章</a>",

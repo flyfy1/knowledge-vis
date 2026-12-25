@@ -1,6 +1,6 @@
 # Essay builders, batch 3 (2026-11-11): what differs from BRIEF-COMMON, and the rules
 
-Repo: /Users/songyy/Documents/projects/knowledge-vis (static site, live at visual.integ.life). The owner's goal:
+Repo: ~/Documents/projects/knowledge-vis (static site, live at visual.integ.life). The owner's goal:
 "whatever I don't understand, I can come in, click once, and see a visualization of it", and he has asked for the
 range of subjects to keep widening. Ten long interactive essays exist so far; `demos/scarcity-moves/` is his stated
 model of quality. You build one more, on the topic in your task message.

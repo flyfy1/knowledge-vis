@@ -127,7 +127,7 @@ integ-family-bar { display:contents; }
 .il-family-bar a.il-wordmark:hover { color:var(--il-text); text-decoration:underline; text-decoration-thickness:2px; text-underline-offset:4px; }
 .il-family-bar a.il-wordmark:focus-visible { outline:2px solid var(--il-focus); outline-offset:3px; }
 
-/* 0.7.0 (Yangyu, 2026-12-10): a 48px bar on phones (max-width 700px), site-wide, to save space.
+/* 0.7.0 (the owner, 2026-12-10): a 48px bar on phones (max-width 700px), site-wide, to save space.
    --integ-familybar-height is the bar's real outer height, border included: 57px on wider screens
    (unchanged), 48px on phones. Hosts lay out against it, e.g. top:var(--integ-familybar-height). */
 :root { --integ-familybar-height:57px; }
@@ -144,7 +144,7 @@ integ-family-bar { display:contents; }
   .il-family-bar .il-wordmark { font-size:16px; }
 }
 
-/* 0.8.0 (Yangyu, 2026-12-10): one shell for every app.
+/* 0.8.0 (the owner, 2026-12-10): one shell for every app.
    [logo ▾ | wordmark] … [host actions][signed out: language, appearance, Sign in | signed in: avatar menu].
    The avatar menu holds name/email, host account items, phone overflow actions, language, appearance and sign out. */
 .il-family-bar .il-switch.il-switch--chevron { width:auto; min-width:44px; flex:0 0 auto; display:inline-flex; align-items:center; gap:0; padding:0 3px 0 8px; }

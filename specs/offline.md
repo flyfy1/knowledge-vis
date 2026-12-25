@@ -1,7 +1,7 @@
 # Offline reading (PWA)
 
-Added 2026-12-08. Yangyu: 「我希望有办法让它可以有 offline access」.
-Progressive download added 2026-12-10. Yangyu: 「我希望它可以渐进式地让用户下载，并且支持一些离线网页，在离线时就能把具体内容存进去。
+Added 2026-12-08. 站长: 「我希望有办法让它可以有 offline access」.
+Progressive download added 2026-12-10. 站长: 「我希望它可以渐进式地让用户下载，并且支持一些离线网页，在离线时就能把具体内容存进去。
 最开始存的是比较基本的资源，随着用户使用，如果是在联网状态下，它可以动态地加载那些更加进阶的资源。」
 
 ## Tiers (2026-12-10)

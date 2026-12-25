@@ -98,7 +98,7 @@ const STR = {
     "site.crumb.sub": "电磁",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../engineering/rail/how-trains-stay-on-track/\">火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮</a>：<a href=\"../../../engineering/rail/how-trains-stay-on-track/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../magnetic-force/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../magnetic-force/#step0\">该课「公式与方向」</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.3": "<a href=\"../what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../what-travels-through-empty-space/#ch1\">该文第 1 章</a>；<a href=\"../what-travels-through-empty-space/#ch13\">该文第 13 章</a>"
   },
   en: {
@@ -198,7 +198,7 @@ const STR = {
     "site.crumb.sub": "Electromagnetism",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../engineering/rail/how-trains-stay-on-track/\">How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev</a>: <a href=\"../../../engineering/rail/how-trains-stay-on-track/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../magnetic-force/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../magnetic-force/#step0\">its “Direction”</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.3": "<a href=\"../what-travels-through-empty-space/\">What Is Actually Travelling When a Signal Crosses Empty Space</a>: <a href=\"../what-travels-through-empty-space/#ch1\">its chapter 1</a>; <a href=\"../what-travels-through-empty-space/#ch13\">its chapter 13</a>"
   }
 };

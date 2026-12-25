@@ -77,7 +77,7 @@
     "zh": "多普勒红移来自光源在空间中远离；宇宙学红移是光在路上随空间一起被拉长，λ观测 = (1+z)λ₀ 由发光到接收之间尺度因子增大了多少决定——近处两者数值相近，远处不能混用。",
     "en": "A Doppler redshift comes from a source moving away through space; a cosmological redshift is light stretched along with space on its journey, λ_obs = (1+z)λ₀ set by how much the scale factor grew between emission and reception — close by the numbers agree, far away they must not be mixed up."
    },
-   "source": "../earth/astronomy/cosmology-expansion/#step2"
+   "source": "../earth/astronomy/cosmology-expansion/#step3"
   }
  ]
 }

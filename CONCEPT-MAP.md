@@ -6619,13 +6619,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 无知之幕 · 平均原则与最大最小原则 / The veil of ignorance · average rule vs maximin | `psychology/ethics/veil-of-ignorance/#step0` |
 
-### 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+### 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
 `probability/inference/statistical-inference/` · lesson
 
 | 概念 | 深链 |
 | --- | --- |
-| 置信区间与标准误 / Confidence intervals & standard error | `probability/inference/statistical-inference/#step1` |
+| 置信区间与标准误 / Confidence intervals & standard error | `probability/inference/statistical-inference/#step4` |
 
 ### 高阶机器人学 · 从角度到末端 / Advanced Robotics · From Angles to the End Effector
 

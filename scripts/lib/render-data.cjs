@@ -46,9 +46,17 @@ function renderData(root, opts) {
     layouts: { essay: site.layout('essay'), lesson: site.layout('lesson') },
     rows: site.pages.map(p => used({ slug: p.slug, path: slash(p.path), title: two(p.title), category: p.category, subtopic: p.subtopic, stage: p.stage, stepNumbers: p.stepNumbers,
       editions: p.editions ? Object.fromEntries(Object.entries(p.editions).map(([k, e]) => [k, slash(e)])) : null, href: site.pageHref(p) === p.path ? null : site.pageHref(p) })),
-    concepts: {}, pages: {},
+    concepts: {}, pages: {}, sections: {},
   };
   const slugs = new Set(site.pages.map(p => p.slug));
+  /* What the label of a link between sections may show: [num, nav, heading] per language, for the sections that
+   * links actually name. Collected through site.sectionInfo, the same reader the build uses, so there is no
+   * second reader to keep in step (scripts/lib/sections.cjs, specs/page-renderer.md). */
+  const note = (p, anchor) => {
+    if (!/^step\d+$/.test(anchor || '')) return;
+    const at = data.sections[p.slug] || (data.sections[p.slug] = {});
+    if (!at[anchor]) at[anchor] = Object.fromEntries(T.LANGS.map(l => { const i = site.sectionInfo(p, anchor, l); return [l, i ? [i.num, i.nav, i.heading] : null]; }));
+  };
   // no page of its own under /en/: there is none, or it is a link to the Chinese file
   const noEnglish = dir => { const f = path.join(opts.package, 'en', dir, 'index.html'); return !fs.existsSync(f) || !/<html\b[^>]*\bdata-lang-url="en"/.test(read(f).slice(0, 4000)); };
   const all = [...pagesWithSources(root).map(p => [p, p]), ...editionsWithSources(root).map(([dir, p]) => [{ slug: p.slug, path: dir }, p])];
@@ -62,11 +70,14 @@ function renderData(root, opts) {
       data.concepts[q] = [r.p.slug, r.anchor, { zh: r.text, en: T.resolveRef('concept:' + q, { site, page, lang: 'en', ownAnchors: new Set() }).text }];
     }
     const runtime = ['i18n.shell.js', 'app.js'].map(f => (S.has(f) ? S.text(f) : '')).join('\n');
+    // the back links of this page, and the sections their labels name on both sides of each row
+    const bl = edition ? [] : T.scanBacklinks(site, page);
+    for (const r of bl) for (const x of r.links) { note(r.p, x.from); note(page, x.to); }
     const facts = {
       kind: reg.kind, created: reg.created, desc: reg.desc && two(reg.desc), modified: dirDate(opts.dates || {}, slash(page.path)).slice(0, 10) || null, single: noEnglish(page.path) || null, noEnglish: noEnglish(main.path) || null,
       canonical: edition ? slash(main.path) : null,
       provenance: edition ? null : site.provenanceOf(page), related: edition ? null : site.relatedOf(page, S).filter(s => slugs.has(s)), editions: edition ? null : site.editionsOf(page), keys, aria: /data-i18n-aria|i18nAria/.test(runtime) || null,
-      backlinks: edition ? null : T.scanBacklinks(site, page).map(r => [r.p.slug, r.links.map(x => [x.from, x.to])]),
+      backlinks: edition ? null : bl.map(r => [r.p.slug, r.links.map(x => [x.from, x.to])]),
       bindings: S.bindings([]),
     };
     data.pages[slash(page.path)] = used(facts);

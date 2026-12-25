@@ -101,7 +101,7 @@ const STR = {
     "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">免疫系统怎么分清敌我</a>：<a href=\"../../../health/body/how-the-immune-system-decides/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.3": "<a href=\"../../../language/statistics/how-machine-translation-works/\">机器翻译的原理：翻译软件为什么还会翻错</a>：<a href=\"../../../language/statistics/how-machine-translation-works/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.4": "<a href=\"../../../math/calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../../math/calculus/what-is-eulers-number/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../genetics-probability/\">孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）</a>：<a href=\"../genetics-probability/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../genetics-probability/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.5": "<a href=\"../genetics-probability/\">孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）</a>：<a href=\"../genetics-probability/#step5\">该课「一小批后代」</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../genetics-probability/#step4\">该课「自测与小结」</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.6": "<a href=\"../why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../why-probability-fools-us/#ch6\">该文第 6 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
@@ -204,7 +204,7 @@ const STR = {
     "site.bl.2": "<a href=\"../../../health/body/how-the-immune-system-decides/\">How the Immune System Works: Telling Friend from Foe</a>: <a href=\"../../../health/body/how-the-immune-system-decides/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.3": "<a href=\"../../../language/statistics/how-machine-translation-works/\">How Does Google Translate Work, and How Accurate Is It?</a>: <a href=\"../../../language/statistics/how-machine-translation-works/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.4": "<a href=\"../../../math/calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../../math/calculus/what-is-eulers-number/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../genetics-probability/\">Punnett Squares and Probability: Why 3:1 and 9:3:3:1?</a>: <a href=\"../genetics-probability/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../genetics-probability/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.5": "<a href=\"../genetics-probability/\">Punnett Squares and Probability: Why 3:1 and 9:3:3:1?</a>: <a href=\"../genetics-probability/#step5\">its “A small batch”</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../genetics-probability/#step4\">its “Check & summary”</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.6": "<a href=\"../why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../why-probability-fools-us/#ch6\">its chapter 6</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };

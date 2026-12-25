@@ -65,7 +65,7 @@ full-browser check. No score, acceptance, campaign state or publication changed.
 
 Served the snapshot with `python3 -m http.server 18792 --bind 127.0.0.1
 --directory /tmp/leetcode-782-candidate-20261025`. With installed Playwright via
-`NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules`,
+`NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules`,
 ran `/tmp/leetcode-782-fit-baseline-20261025.cjs` (exit 1) and
 `/tmp/leetcode-782-fit-probes-20261025.cjs` (exit 0, records both red and green
 diagnostic cases). Exact scripts are archived alongside JSON and screenshots.

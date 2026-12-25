@@ -7,7 +7,7 @@ or submission claim. Scope only leetcode/878. No registration or publication.
 ## Approved product and design contract
 Reuse the collection lesson pattern approved/adjudicated in
 specs/reviews/leetcode-all-hard-design-review.md; apply the website-design skill
-(/home/songyy/Documents/agent-skills/website-design/SKILL.md). No new layout or
+(~/Documents/agent-skills/website-design/SKILL.md). No new layout or
 product. Category computing; stage university. Reader: basic Python, integer
 arithmetic; no prior binary search or number theory assumed. Useful outcome:
 count a union of multiples, reconstruct a first-true search, and implement Python.

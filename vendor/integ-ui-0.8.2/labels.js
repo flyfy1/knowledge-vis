@@ -49,7 +49,7 @@ export const products = [
  {id:'knowledge',name:'Knowledge Graph',href:'https://knowledge.integ.life/',domain:'knowledge.integ.life',listed:true,access:'open',group:'learn'},
  {id:'elements',name:'Say the Elements',href:'https://elements.integ.life/',domain:'elements.integ.life',listed:true,access:'open',group:'learn'},
  {id:'story',name:'And Then?',href:'https://story.integ.life/',domain:'story.integ.life',listed:true,access:'account',group:'learn'},
- // 0.8.2: Lab stays registered (its own bar uses this name and mark) but is not shown in the switcher (Yangyu, 2026-12-10).
+ // 0.8.2: Lab stays registered (its own bar uses this name and mark) but is not shown in the switcher (the owner, 2026-12-10).
  {id:'lab',name:'Integ Lab',href:'https://lab.integ.life/',domain:'lab.integ.life',listed:true,access:'open',group:'play',switcher:false},
  {id:'fitness',name:'Hopmodo',href:'https://fitness.integ.life/',domain:'fitness.integ.life',listed:true,access:'open',group:'play'},
  {id:'party',name:'Integ Party',href:'https://party.integ.life/',domain:'party.integ.life',listed:true,access:'open',group:'play'},

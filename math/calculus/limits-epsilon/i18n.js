@@ -72,7 +72,7 @@ const STR={
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../algebra/sequences-series/\">数列与求和 · 叠砖与棋盘麦粒</a>：<a href=\"../../algebra/sequences-series/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.2": "<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/\">0 为什么不能做除数，0.999… 等于 1 吗</a>：<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.3": "<a href=\"../taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>：<a href=\"../taylor-series/#step9\">该课第 9 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.3": "<a href=\"../taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>：<a href=\"../taylor-series/#step9\">该课「小结」</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.4": "<a href=\"../what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../what-is-eulers-number/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.5": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.6": "<a href=\"../../../physics/modern/is-time-travel-possible/\">时间旅行可能吗：祖父悖论怎么破解</a>：<a href=\"../../../physics/modern/is-time-travel-possible/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>"
@@ -149,7 +149,7 @@ const STR={
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../algebra/sequences-series/\">Sequences & Series · Stacked Bricks and Chessboard Grains</a>: <a href=\"../../algebra/sequences-series/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.2": "<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/\">Why Can’t You Divide by Zero, and Does 0.999… Equal 1?</a>: <a href=\"../../arithmetic/why-you-cannot-divide-by-zero/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.3": "<a href=\"../taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>: <a href=\"../taylor-series/#step9\">its step 9</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.3": "<a href=\"../taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>: <a href=\"../taylor-series/#step9\">its “Summary”</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.4": "<a href=\"../what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../what-is-eulers-number/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.5": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained</a>: <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.6": "<a href=\"../../../physics/modern/is-time-travel-possible/\">Is Time Travel Possible? The Grandfather Paradox Explained</a>: <a href=\"../../../physics/modern/is-time-travel-possible/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>"

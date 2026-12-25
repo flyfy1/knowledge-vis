@@ -360,7 +360,7 @@ window.ESSAY_COPY.en = {
   "site.bl.1": "<a href=\"../how-instruments-make-sound/\">How Do Instruments Make Sound? Strings, Pipes and Drums</a>: <a href=\"../how-instruments-make-sound/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.2": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">How Everything Becomes Zeros and Ones</a>: <a href=\"../../../computing/foundations/how-everything-becomes-bits/#ch7\">its chapter 7</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.3": "<a href=\"../../../physics/electromagnetism/electromagnetic-induction/\">Electromagnetic Induction · Change the Flux, Get a Voltage</a>: <a href=\"../../../physics/electromagnetism/electromagnetic-induction/#step1\">its step 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
-  "site.bl.4": "<a href=\"../../../signal/sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>: <a href=\"../../../signal/sampling/sampling/#step3\">its step 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../../../signal/sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>: <a href=\"../../../signal/sampling/sampling/#step3\">its “Nyquist condition”</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.5": "<a href=\"../../../signal/systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../../../signal/systems/frequency-response/#step2\">its step 2</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/fourier/\">The Fourier Transform · One Interaction at a Time</a>",

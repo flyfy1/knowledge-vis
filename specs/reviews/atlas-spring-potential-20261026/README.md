@@ -12,8 +12,8 @@ node atlas/tests/spring-potential-core.cjs
 node atlas/tests/motion-core.cjs
 node atlas/tests/work-core.cjs
 node atlas/tests/data-quality-core.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18939 POTENTIAL_EVIDENCE=specs/reviews/atlas-spring-potential-20261026/browser node atlas/tests/spring-potential-browser.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18939 ATLAS_WORK_EVIDENCE=specs/reviews/atlas-spring-potential-20261026/work-regression node atlas/tests/work-browser.cjs
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18939 POTENTIAL_EVIDENCE=specs/reviews/atlas-spring-potential-20261026/browser node atlas/tests/spring-potential-browser.cjs
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18939 ATLAS_WORK_EVIDENCE=specs/reviews/atlas-spring-potential-20261026/work-regression node atlas/tests/work-browser.cjs
 ```
 
 Both local Chrome suites passed serially. Old work suite covers Fdx signs/units, quarter/reverse/equal/full-return intervals, four-view shared play/locale/parameters, actual shading/curve pixels, help/return/back/reload,48px,320/390/768/1280, keyboard/doubledtext,DPR1/2/3,deniedstorage,forcedcolors/reducedmotion. Focused suite adds actual current kinetic-gap pixel and turn/cross captures, a-only and mass-image invariance, amplitude visibility, concept link/state and canvas fallback. No script errors/external runtime requests. Core records and presentation contrast/bytes archived. View actual captures; do not treat just numeric DOM as visual acceptance.

@@ -1,0 +1,131 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "statistical-inference",
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "central-limit-theorem",
+   "anchor": "step3"
+  },
+  {
+   "from": "s2e",
+   "to": "binomial-normal",
+   "anchor": "step3"
+  },
+  {
+   "from": "s3e",
+   "to": "hypothesis-testing",
+   "anchor": "step0"
+  },
+  {
+   "from": "s5e",
+   "to": "hypothesis-testing",
+   "anchor": "step3"
+  },
+  {
+   "from": "s6links",
+   "to": "central-limit-theorem",
+   "anchor": "step3"
+  },
+  {
+   "from": "s6links",
+   "to": "hypothesis-testing",
+   "anchor": "step5"
+  },
+  {
+   "from": "s6links",
+   "to": "bayes-updating",
+   "anchor": "step6"
+  },
+  {
+   "from": "s6links",
+   "to": "monte-carlo",
+   "anchor": "step2"
+  },
+  {
+   "from": "s6links",
+   "to": "what-standard-deviation-means",
+   "anchor": "ch8"
+  },
+  {
+   "from": "s9a1",
+   "to": "bayes-updating",
+   "anchor": "step6"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "will-anyone-want-it",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-a-medical-study",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "how-carbon-dating-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-we-know-what-causes-what",
+   "links": [
+    {
+     "from": null,
+     "to": "step4"
+    },
+    {
+     "from": "ch2",
+     "to": "step4"
+    }
+   ]
+  },
+  {
+   "from": "hypothesis-testing",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step7"
+    }
+   ]
+  },
+  {
+   "from": "regression-correlation",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "what-standard-deviation-means",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step4"
+    },
+    {
+     "from": "ch11",
+     "to": null
+    }
+   ]
+  }
+ ],
+ "related": [],
+ "bindings": []
+}

@@ -2,9 +2,9 @@
 
 Outcome: **changes_required**. Required open: **R1**. Scope is tooling only; this report does not accept lesson115, its teaching, or a release.
 
-Reviewed candidate `b713024f7081a96e2b400eb569d7fa18f5c5d49a` against base `a2d20f24132b766bba2e975b53118c5f5e29dacb`, on 2026-10-18. HEAD matched candidate. Read WORKFLOW.md and both requested skills in `/home/songyy/Documents/agent-skills/`. This reviewer did not reuse author session `01a14ec7-44ae-7980-8ffe-10dc844f77ac`, invoke agents, or consult author evidence to establish results. Implementation remained frozen. No commits, pushes, deployments, or changes to active lessons, lanes, shared state, prior reports or acceptance were made.
+Reviewed candidate `b713024f7081a96e2b400eb569d7fa18f5c5d49a` against base `a2d20f24132b766bba2e975b53118c5f5e29dacb`, on 2026-10-18. HEAD matched candidate. Read WORKFLOW.md and both requested skills in `~/Documents/agent-skills/`. This reviewer did not reuse author session `01a14ec7-44ae-7980-8ffe-10dc844f77ac`, invoke agents, or consult author evidence to establish results. Implementation remained frozen. No commits, pushes, deployments, or changes to active lessons, lanes, shared state, prior reports or acceptance were made.
 
-Evidence directory below is abbreviated **S** = `/home/songyy/projects/leetcode-metadata-review-state-115-da946ab5`. All filesystem manifests, harnesses, exports and logs are there. This report is the only repository write. Python 3.12.3; Node v20.20.2.
+Evidence directory below is abbreviated **S** = `~/projects/leetcode-metadata-review-state-115-da946ab5`. All filesystem manifests, harnesses, exports and logs are there. This report is the only repository write. Python 3.12.3; Node v20.20.2.
 
 ## R1 — P2: validate complete and resumed new lessons before reviewer launch
 

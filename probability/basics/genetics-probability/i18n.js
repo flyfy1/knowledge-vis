@@ -268,14 +268,14 @@ const STR = {
     "site.crumb.cat": "概率与统计",
     "site.crumb.sub": "概率基础",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../../biology/cells/dna-replication/\">DNA 复制与翻译 · 拉链、抄写和流水线</a>：<a href=\"../../../biology/cells/dna-replication/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../../../biology/cells/how-genes-become-traits/\">基因是怎么决定性状的</a>：<a href=\"../../../biology/cells/how-genes-become-traits/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../../biology/cells/meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../../../biology/cells/meiosis/#step2\">该课第 2 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../biology/cells/meiosis/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>、<a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.5": "<a href=\"../../../biology/ecology/how-evolution-works/\">进化是怎么发生的</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../../biology/ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../../biology/ecology/natural-selection/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.7": "<a href=\"../../../childhood/mind/how-attachment-works/\">依恋是怎么回事，它到底决定多少</a>：<a href=\"../../../childhood/mind/how-attachment-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.8": "<a href=\"../../../childhood/parenting/discipline-that-works/\">管教：什么真的管用</a>：<a href=\"../../../childhood/parenting/discipline-that-works/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页「方格与 3」</a>",
+    "site.bl.2": "<a href=\"../../../biology/cells/dna-replication/\">DNA 复制与翻译 · 拉链、抄写和流水线</a>：<a href=\"../../../biology/cells/dna-replication/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页「分离定律」</a>",
+    "site.bl.3": "<a href=\"../../../biology/cells/how-genes-become-traits/\">基因是怎么决定性状的</a>：<a href=\"../../../biology/cells/how-genes-become-traits/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页「方格与 3」</a>",
+    "site.bl.4": "<a href=\"../../../biology/cells/meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../../../biology/cells/meiosis/#step2\">该课「自由组合」</a> → <a href=\"#step2\">本页「9:3:3:1」</a>；<a href=\"../../../biology/cells/meiosis/#step5\">该课「小结」</a> → <a href=\"#step2\">本页「9:3:3:1」</a>、<a href=\"#step0\">本页「分离定律」</a>",
+    "site.bl.5": "<a href=\"../../../biology/ecology/how-evolution-works/\">进化是怎么发生的</a>：→ <a href=\"#step1\">本页「方格与 3」</a>",
+    "site.bl.6": "<a href=\"../../../biology/ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../../biology/ecology/natural-selection/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页「分离定律」</a>",
+    "site.bl.7": "<a href=\"../../../childhood/mind/how-attachment-works/\">依恋是怎么回事，它到底决定多少</a>：<a href=\"../../../childhood/mind/how-attachment-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页「方格与 3」</a>",
+    "site.bl.8": "<a href=\"../../../childhood/parenting/discipline-that-works/\">管教：什么真的管用</a>：<a href=\"../../../childhood/parenting/discipline-that-works/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页「方格与 3」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -544,14 +544,14 @@ const STR = {
     "site.crumb.cat": "Probability & Statistics",
     "site.crumb.sub": "Probability Basics",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../../biology/cells/dna-replication/\">DNA Replication and Translation · A Zipper, a Copy and an Assembly Line</a>: <a href=\"../../../biology/cells/dna-replication/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../../../biology/cells/how-genes-become-traits/\">How Genes Become Traits</a>: <a href=\"../../../biology/cells/how-genes-become-traits/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../../biology/cells/meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../../../biology/cells/meiosis/#step2\">its step 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../biology/cells/meiosis/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>, <a href=\"#step0\">this page step 0</a>",
-    "site.bl.5": "<a href=\"../../../biology/ecology/how-evolution-works/\">How Evolution Works</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../../biology/ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../../biology/ecology/natural-selection/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.7": "<a href=\"../../../childhood/mind/how-attachment-works/\">Attachment in Children: How It Works, and How Much It Decides</a>: <a href=\"../../../childhood/mind/how-attachment-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.8": "<a href=\"../../../childhood/parenting/discipline-that-works/\">Discipline: What Actually Works</a>: <a href=\"../../../childhood/parenting/discipline-that-works/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page’s “Punnett square”</a>",
+    "site.bl.2": "<a href=\"../../../biology/cells/dna-replication/\">DNA Replication and Translation · A Zipper, a Copy and an Assembly Line</a>: <a href=\"../../../biology/cells/dna-replication/#step5\">its step 5</a> → <a href=\"#step0\">this page’s “Segregation”</a>",
+    "site.bl.3": "<a href=\"../../../biology/cells/how-genes-become-traits/\">How Genes Become Traits</a>: <a href=\"../../../biology/cells/how-genes-become-traits/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page’s “Punnett square”</a>",
+    "site.bl.4": "<a href=\"../../../biology/cells/meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../../../biology/cells/meiosis/#step2\">its “Assortment”</a> → <a href=\"#step2\">this page’s “9:3:3:1”</a>; <a href=\"../../../biology/cells/meiosis/#step5\">its “Summary”</a> → <a href=\"#step2\">this page’s “9:3:3:1”</a>, <a href=\"#step0\">this page’s “Segregation”</a>",
+    "site.bl.5": "<a href=\"../../../biology/ecology/how-evolution-works/\">How Evolution Works</a>: → <a href=\"#step1\">this page’s “Punnett square”</a>",
+    "site.bl.6": "<a href=\"../../../biology/ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../../biology/ecology/natural-selection/#step5\">its step 5</a> → <a href=\"#step0\">this page’s “Segregation”</a>",
+    "site.bl.7": "<a href=\"../../../childhood/mind/how-attachment-works/\">Attachment in Children: How It Works, and How Much It Decides</a>: <a href=\"../../../childhood/mind/how-attachment-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page’s “Punnett square”</a>",
+    "site.bl.8": "<a href=\"../../../childhood/parenting/discipline-that-works/\">Discipline: What Actually Works</a>: <a href=\"../../../childhood/parenting/discipline-that-works/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page’s “Punnett square”</a>"
   }
 };
 let currentLang = 'en';

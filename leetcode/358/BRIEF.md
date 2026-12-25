@@ -12,7 +12,7 @@ Reuse the existing collection and problem-local lesson pattern, as approved in
 adjudication. Follow ../../WORKFLOW.md, ../../UI-I18N-SPEC.md,
 ../../specs/leetcode-explainers.md, ../../specs/leetcode-hard-traces.md,
 ../../specs/leetcode-review-gates.md and the website-design skill at
-/home/songyy/Documents/agent-skills/website-design/SKILL.md.
+~/Documents/agent-skills/website-design/SKILL.md.
 No new layout or shared framework is proposed. Future implementation will reuse
 the exact shared style tokens and common locale controls. No CSS or runtime UI
 has been authored while the official contract is inaccessible.

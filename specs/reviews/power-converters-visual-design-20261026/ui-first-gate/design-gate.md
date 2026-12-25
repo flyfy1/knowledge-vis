@@ -1,6 +1,6 @@
 # Power converters：UI-first 冷走与设计 gate
 
-日期：2026-10-25（任务环境日期）。独立视觉 reviewer，真实 repo 只读；未部署、未修改源码、未读取课程 BRIEF。设计技能：`/Users/songyy/Documents/agent-skills/website-design/SKILL.md`。
+日期：2026-10-25（任务环境日期）。独立视觉 reviewer，真实 repo 只读；未部署、未修改源码、未读取课程 BRIEF。设计技能：`~/Documents/agent-skills/website-design/SKILL.md`。
 
 ## 冷走判定
 

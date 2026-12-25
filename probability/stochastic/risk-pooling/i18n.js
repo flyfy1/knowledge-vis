@@ -115,7 +115,7 @@ const STR = {
     "site.bl.8": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">该文第 1 章</a>",
     "site.bl.9": "<a href=\"../poisson-process/\">泊松过程：定义、公式和算例</a>：<a href=\"../poisson-process/#step2\">该课第 2 步</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.10": "<a href=\"../random-walks/\">随机游走与布朗运动</a>：<a href=\"../random-walks/#ch2\">该文第 2 章</a>；<a href=\"../random-walks/#ch6\">该文第 6 章</a>",
-    "site.bl.11": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.11": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>：<a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">该课「5 收束」</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -231,7 +231,7 @@ const STR = {
     "site.bl.8": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">How Much Risk Is Worth Taking</a>: <a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/#ch1\">its chapter 1</a>",
     "site.bl.9": "<a href=\"../poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>: <a href=\"../poisson-process/#step2\">its step 2</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.10": "<a href=\"../random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../random-walks/#ch2\">its chapter 2</a>; <a href=\"../random-walks/#ch6\">its chapter 6</a>",
-    "site.bl.11": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.11": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step5\">its “5 Wrap-up”</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

@@ -105,7 +105,7 @@ Reusable findings are now requirements in
 
 Published implementation revision: `09d84e9` (2026-10-17). The deployment target
 was verified live before publication: Pi `visual-site.service` active, serving
-`/home/songyy/projects/visual-site` on loopback port 18513, matching this repo's
+`~/projects/visual-site` on loopback port 18513, matching this repo's
 README. No machine-local deployment contract exists in this checkout; the
 README route was corroborated by service state and served bytes.
 
@@ -114,7 +114,7 @@ revision before any mutation, and required every new destination to be absent.
 All 55 candidate files were staged and hashed. Dependencies and lesson files
 were installed before the collection registry and index. No unrelated files
 were removed or replaced. A guarded rollback manifest, old files, and rollback
-script remain on Pi at `/home/songyy/backups/visual-site/hard10-09d84e9/`.
+script remain on Pi at `~/backups/visual-site/hard10-09d84e9/`.
 
 Public verification against `https://visual.integ.life`:
 

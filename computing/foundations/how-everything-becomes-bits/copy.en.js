@@ -359,7 +359,7 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../arts/music/how-vinyl-records-work/\">How Do Vinyl Records Work? One Groove, a Whole Band</a>: <a href=\"../../../arts/music/how-vinyl-records-work/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.2": "<a href=\"../from-truth-tables-to-an-alu/\">How an ALU Works: From a Truth Table to an Arithmetic Unit</a>",
-  "site.bl.3": "<a href=\"../../../signal/sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>: <a href=\"../../../signal/sampling/sampling/#step8\">its step 8</a>",
+  "site.bl.3": "<a href=\"../../../signal/sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>: <a href=\"../../../signal/sampling/sampling/#step8\">its “Choosing a rate”</a>",
   "site.bl.4": "<a href=\"../../../tech/devices/how-qr-codes-work/\">How Do QR Codes Work, and How Much Can Be Damaged?</a>: <a href=\"../../../tech/devices/how-qr-codes-work/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>, <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/entropy/\">Entropy · The Average of Surprise</a>",

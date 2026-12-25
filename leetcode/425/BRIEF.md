@@ -13,7 +13,7 @@ Reuse `/leetcode/425/`, shared `../common.js`, `../style.css`, exact shared toke
 locale behavior, and the existing lesson controls. The design review and dispatcher
 adjudication are in `../../specs/reviews/leetcode-all-hard-design-review.md`.
 The website-design skill was read at
-`/home/songyy/Documents/agent-skills/website-design/SKILL.md`.
+`~/Documents/agent-skills/website-design/SKILL.md`.
 No new layout, framework, shared file, or registry change is proposed.
 
 ## P0: verify the official contract

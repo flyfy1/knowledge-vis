@@ -12,7 +12,7 @@ Python is the preferred faithfully supported language; no fallback was needed.
 
 ## Executed checks
 
-From /home/songyy/projects/leetcode-hard-campaign-20261018:
+From ~/projects/leetcode-hard-campaign-20261018:
 
 - `python3 -B leetcode/782/tests/check.py`: PASS, 704 cases. All 528 binary boards
   of size2/3 matched both a legal-swap BFS oracle and exhaustive permutation

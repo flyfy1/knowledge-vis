@@ -355,7 +355,7 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../../algebra/sequences-series/\">Sequences & Series · Stacked Bricks and Chessboard Grains</a>: <a href=\"../../algebra/sequences-series/#step3\">its step 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.4": "<a href=\"../negative-numbers/\">Negative Numbers · The World Below Zero</a>: <a href=\"../negative-numbers/#step3\">its step 3</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.bl.5": "<a href=\"../../calculus/derivative/\">The Derivative · Squeezing the Average into the Instant</a>: <a href=\"../../calculus/derivative/#step1\">its step 1</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.6": "<a href=\"../../geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../geometry/trigonometry/#step4\">its step 4</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.6": "<a href=\"../../geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../geometry/trigonometry/#step4\">its “Tangent”</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.7": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch3\">its chapter 3</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/division-remainder/\">Division & Remainders · What Is Left Over</a>",

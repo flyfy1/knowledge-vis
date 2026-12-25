@@ -200,8 +200,8 @@ const STR = {
     "site.crumb.sub": "微积分与分析",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">3D 打印是怎么打出来的，又为什么会失败</a>：<a href=\"../../../engineering/making/why-3d-prints-fail/#ch4\">该文第 4 章</a>",
-    "site.bl.2": "<a href=\"../the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../the-best-under-constraints/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../what-is-eulers-number/#ch5\">该文第 5 章</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.2": "<a href=\"../the-best-under-constraints/\">有限制的时候，怎么找到最好的</a>：<a href=\"../the-best-under-constraints/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页「收敛半径」</a>",
+    "site.bl.3": "<a href=\"../what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../what-is-eulers-number/#ch5\">该文第 5 章</a> → <a href=\"#step4\">本页「算 eˣ」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -402,8 +402,8 @@ const STR = {
     "site.crumb.sub": "Calculus & Analysis",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../engineering/making/why-3d-prints-fail/\">How 3D Printing Works, and Why Prints Fail</a>: <a href=\"../../../engineering/making/why-3d-prints-fail/#ch4\">its chapter 4</a>",
-    "site.bl.2": "<a href=\"../the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../the-best-under-constraints/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../what-is-eulers-number/#ch5\">its chapter 5</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.2": "<a href=\"../the-best-under-constraints/\">The Best You Can Do Under Constraints</a>: <a href=\"../the-best-under-constraints/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page’s “Radius”</a>",
+    "site.bl.3": "<a href=\"../what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../what-is-eulers-number/#ch5\">its chapter 5</a> → <a href=\"#step4\">this page’s “Computing eˣ”</a>"
   }
 };
 let currentLang = 'en';

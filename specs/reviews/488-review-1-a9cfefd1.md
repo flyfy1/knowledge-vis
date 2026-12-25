@@ -42,7 +42,7 @@ The source performs complete legal insertion enumeration with only safe duplicat
 
 ### Commands and observed results
 
-All emitting suites were inspected first and run with `OUTPUT_DIR=/home/songyy/projects/leetcode-hard-campaign-20261018/specs/reviews/488-evidence/488-review-1-a9cfefd1`. No tracked author results/screenshots were regenerated. Python used `-B`; browser scripts used the installed NODE_PATH package and honor `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH`.
+All emitting suites were inspected first and run with `OUTPUT_DIR=~/projects/leetcode-hard-campaign-20261018/specs/reviews/488-evidence/488-review-1-a9cfefd1`. No tracked author results/screenshots were regenerated. Python used `-B`; browser scripts used the installed NODE_PATH package and honor `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH`.
 
 | Command (from repository root) | Observed result |
 | --- | --- |

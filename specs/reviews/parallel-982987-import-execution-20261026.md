@@ -4,7 +4,7 @@
 
 Root authorized source `8f7d005b91072d953251ecb7f3188388b873351a`, operator SHA256 `e0e530655dd21c90a95c5a0b0baa7f6b4e84fa96ae359c6cd72da3e34d5798f6`, pins `0d9dec18554ed18154ac5b4137371b08382bd217c290149fd048a46987387a01`, and unchanged helper `f0c4ac708a4b0209c7a6522787b38a04923ac922d61d8afa0dbecf7b8ad61698`. The matching independent review was read before dispatch.
 
-At **2026-10-25 21:58:35 UTC**, fresh preflight matched the frozen854 author679ce856a357, HEAD7fd4aa457c318f053d7dc722fd63b3012bccb838, runner1696215 and exact completed release ledger. Verified bytes were copied exclusively into `/home/songyy/projects/leetcode-hard-campaign-state-20261018/import982987-only-20261026-e0e53065/`. The operator was dispatched **once** at21:58:57, PID1734230, using token `root-reviewed-import982987-only-20261026`.
+At **2026-10-25 21:58:35 UTC**, fresh preflight matched the frozen854 author679ce856a357, HEAD7fd4aa457c318f053d7dc722fd63b3012bccb838, runner1696215 and exact completed release ledger. Verified bytes were copied exclusively into `~/projects/leetcode-hard-campaign-state-20261018/import982987-only-20261026-e0e53065/`. The operator was dispatched **once** at21:58:57, PID1734230, using token `root-reviewed-import982987-only-20261026`.
 
 The transaction owner is `import982987-only-20261026-891ce2d4`. Its STOP was created21:58:59. #854 author finished naturally at candidate `3e43152b93a13225e8232e34f61f88482027fdcd`; runner1696215 exited before imports. No signal interrupted an active agent.
 
@@ -21,7 +21,7 @@ The exact final HEAD `1be3c657ef0c1ef3152f8abced78df2e278f09da` was pushed and i
 - Run **854-review-0add7000fba0**, started22:05:14.589592UTC.
 - Session **01a17518-b387-7960-b6d6-60e162d298e1**, with actual thread/turn events and native cwd/output binding.
 
-The terminal receipt was saved **22:05:19.001424 UTC** as `completed-resumed`; operator1734230 exited. Its raw SHA256 is `cb5fdd343af51ee94fd03ec2caa438e115e5d8173558050cfa19304754510e46`. Remote receipt: `/home/songyy/projects/leetcode-hard-campaign-state-20261018/import982987-only-20261026-891ce2d4.json`.
+The terminal receipt was saved **22:05:19.001424 UTC** as `completed-resumed`; operator1734230 exited. Its raw SHA256 is `cb5fdd343af51ee94fd03ec2caa438e115e5d8173558050cfa19304754510e46`. Remote receipt: `~/projects/leetcode-hard-campaign-state-20261018/import982987-only-20261026-891ce2d4.json`.
 
 ## Preservation and limits
 

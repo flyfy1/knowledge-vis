@@ -1,6 +1,6 @@
 # Task: software series (软件核心原理)
 
-Requested by Yangyu on 2026-11-20: "我希望做一个 软件核心原理 介绍系列。我们可以首先以 ThreeJS 开始。"
+Requested by 站长 on 2026-11-20: "我希望做一个 软件核心原理 介绍系列。我们可以首先以 ThreeJS 开始。"
 
 Each essay takes one widely used piece of software and explains the handful of ideas that make it work, at the level
 of its real data structures and algorithms. The reader has used the software (or something built on it) and wants to

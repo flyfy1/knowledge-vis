@@ -464,7 +464,7 @@ ch8.say.max: 写满 {n} 个 token 还没遇到句号，先停下。按“重来�
 
 合起来是一句话：*切成 token*，*看前文*，*算出概率*，*抽一个*，*接上去*；概率表里的每一个数，都是用*梯度下降*在文本上一点一点推出来的。 {#ch9.sum .sum tag=div}
 
-站内相关的页面：<a href="../llm-sampling/#step0">大语言模型如何逐词生成</a>、<a href="../embeddings/#step0">词向量 · 把词摆成地图</a>、<a href="../attention-mechanism/#step0">注意力机制 · 每个词决定看谁</a>、<a href="../gradient-descent/#step0">梯度下降 · 摸黑下山</a>、<a href="../../../probability/stochastic/entropy/#step0">熵 · 惊讶的平均值</a>（第六、七章的熵和交叉熵）、<a href="../../../probability/stochastic/markov-chains/#step0">马尔可夫链 · 下一步只看现在</a>（第二章的二元模型就是一条马尔可夫链）。想知道真正的大模型在结构、算力和成本上是什么样子，可以接着读<a href="../what-a-frontier-model-takes/">《造出并运行一个最前沿的大语言模型，需要什么》</a>。 {#ch9.links style="margin-top:2em"}
+站内相关的页面：<a href="../llm-sampling/#step0">大语言模型如何逐词生成</a>、<a href="../embeddings/#step0">词向量 · 把词摆成地图</a>、<a href="../attention-mechanism/#step0">注意力机制 · 每个词决定看谁</a>、<a href="../gradient-descent/#step0">梯度下降 · 摸黑下山</a>、<a href="../../../probability/stochastic/entropy/#step0">熵 · 惊讶的平均值</a>（第六、七章的熵和交叉熵）、<a href="../../../probability/stochastic/markov-chains/#step0">马尔可夫链</a>（第二章的二元模型就是一条马尔可夫链）。想知道真正的大模型在结构、算力和成本上是什么样子，可以接着读<a href="../what-a-frontier-model-takes/">《造出并运行一个最前沿的大语言模型，需要什么》</a>。 {#ch9.links style="margin-top:2em"}
 :::
 
 ::: prose footer

@@ -377,7 +377,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../arts/architecture/how-brunelleschis-dome-was-built/\">圣母百花大教堂的穹顶是怎么建成的？</a>：<a href=\"../../../arts/architecture/how-brunelleschis-dome-was-built/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../../../arts/architecture/how-brunelleschis-dome-was-built/#ch9\">该文第 9 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
   "site.bl.2": "<a href=\"../../../arts/craft/how-porcelain-is-made/\">瓷器是怎么烧成的？陶和瓷有什么区别？</a>：<a href=\"../../../arts/craft/how-porcelain-is-made/#ch5\">该文第 5 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.3": "<a href=\"../../../chemistry/reactions/mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../../../chemistry/reactions/mass-conservation/#step4\">该课第 4 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.3": "<a href=\"../../../chemistry/reactions/mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../../../chemistry/reactions/mass-conservation/#step4\">该课「变重」</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.4": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.5": "<a href=\"../../../chemistry/solutions/why-salt-melts-ice/\">盐为什么能融化冰，又为什么能做冰淇淋</a>：<a href=\"../../../chemistry/solutions/why-salt-melts-ice/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.6": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch1\">该文第 1 章</a> → <a href=\"#ch10\">本页第 10 章</a>",

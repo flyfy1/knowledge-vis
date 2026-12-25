@@ -50,7 +50,7 @@ items the registration has since done marked as done.
   those pages are registered. — Registrar: ch8.p1 and ch11.links now link the quantum essay (3a4bbfb6). ch3.p4 and the other half of
   ch11.links name 《网页是怎么来到你手机上的》, still an unregistered draft, so they stay plain text. REGISTRY.json aliases were
   edited at registration (specs/a-secret-in-public.md).
-- From HANDOFF: the RSA-896 sentence says only what the authors' post says (wording in §4 of the record); it waits for Yangyu to look.
+- From HANDOFF: the RSA-896 sentence says only what the authors' post says (wording in §4 of the record); it waits for the owner to look.
 
 ### what-quantum-computers-do (specs/reviews/what-quantum-computers-do-review-20261118.md, "Completion pass" → "Still open")
 - Willow spec-sheet numbers and the Nature peer-review file: see above (in the record).
@@ -153,7 +153,7 @@ computing); its open items are in section 1.
 ## 4. Next steps
 
 1. **Compact the atlas up-front index (option B), before the next essay import.** The limit was raised from 150,000 to 160,000 bytes
-   as a stop-gap (5a55828e, team lead, reported to Yangyu); the index is 153,348 bytes. Proper fix: stop repeating the lesson slug in
+   as a stop-gap (5a55828e, team lead, reported to the owner); the index is 153,348 bytes. Proper fix: stop repeating the lesson slug in
    every row of an essay's concepts (about 25 bytes per concept) or similar, independently reviewed, so the limit can stay put.
 2. The two drafts that have English (what-travels-through-empty-space, a-fair-price-for-a-bet): fix the translator's doubts
    above, then independent review, then registration.
@@ -163,7 +163,7 @@ computing); its open items are in section 1.
    the recipe in HANDOFF "2026-11-18 这一轮". why-we-get-sleepy's model direction first.
 5. Small follow-ups on live pages: the why-compute-waits-for-memory English link titles (with an evidence note); the search words in
    section 1 that moved by title/description, if any should go back; `git rm` money's two scratch tools.
-6. Yangyu: the RSA-896 wording in a-secret-in-public.
+6. the owner: the RSA-896 wording in a-secret-in-public.
 
 ## 5. Deployed 2026-11-19, and what was not checked (team lead)
 
