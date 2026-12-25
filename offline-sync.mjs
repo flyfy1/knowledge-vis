@@ -356,7 +356,7 @@
     var s = readState();
     writeState({limit: s.limit, reads: [], done: {}});
     if (global.KGPack) global.KGPack.forget();
-    return Promise.all([caches.delete(PAGES), caches.delete(ASSETS), caches.delete(PACK)]).then(function () {
+    return Promise.all([caches.delete(PAGES), caches.delete(ASSETS), caches.delete(PACK), caches.delete('visual-pack-gz-v1')]).then(function () {
       if (nav.serviceWorker && nav.serviceWorker.controller) nav.serviceWorker.controller.postMessage({type: 'pack-changed'});
     });
   }

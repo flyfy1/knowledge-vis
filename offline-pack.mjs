@@ -10,7 +10,7 @@
 (function (global) {
   'use strict';
   if (global.KGPack || !global.caches || !global.crypto || !global.crypto.subtle || !navigator.serviceWorker) return;
-  const PACK = 'visual-pack-v1', AT = location.origin + '/__pack/', LS = 'kg-pack', LIST = '/offline-pack.json';
+  const PACK = 'visual-pack-v1', PACK_GZ = 'visual-pack-gz-v1', AT = location.origin + '/__pack/', LS = 'kg-pack', LIST = '/offline-pack.json';
   const TEXT = /^(?:text\/|application\/(?:json|javascript|manifest\+json)|image\/svg)/;
   const LANES = 6, WAIT_MS = 25000, RETRY_MS = 8000, TRIES = 3;
   const sleep = ms => new Promise(r => setTimeout(r, ms));
@@ -34,12 +34,12 @@
   const bytesOf = r => r.headers.get('X-Gz') ? new Response(r.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer() : r.arrayBuffer();
   const store = async (cache, h, buf, type) => {
     const z = small() && TEXT.test(type) ? await zip(buf) : null, gz = z && z.byteLength < buf.byteLength;
-    await cache.put(AT + h + (gz ? '.gz' : ''), new Response(gz ? z : buf, {headers: {'Content-Type': type, ...(gz ? {'X-Gz': '1'} : {})}}));
+    await (gz ? await caches.open(PACK_GZ) : cache).put(AT + h, new Response(gz ? z : buf, {headers: {'Content-Type': type, ...(gz ? {'X-Gz': '1'} : {})}}));
     return gz;
   };
-  // Compressed text has a name of its own, so a worker from before the source pack never takes it for the file itself.
-  const inStore = async (cache, h) => (await cache.match(AT + h)) || cache.match(AT + h + '.gz');
-  const drop = (cache, h) => Promise.all([cache.delete(AT + h), cache.delete(AT + h + '.gz')]);
+  // Compressed text has a cache of its own: a worker from before the source pack never takes it for the file itself.
+  const inStore = async h => (await caches.match(AT + h, {cacheName: PACK})) || caches.match(AT + h, {cacheName: PACK_GZ});
+  const drop = async h => { for (const n of [PACK, PACK_GZ]) if (await caches.has(n)) await (await caches.open(n)).delete(AT + h); };
 
   // phase: idle, ask (mobile data), list, load, wait (no network), check, done, missing, space, paused, old (unsupported
   // worker), elsewhere (another tab is at it)
@@ -66,12 +66,21 @@
   const asWanted = a => small() ? !!a.langs && a.langs.slice().sort().join() === langs().slice().sort().join() : !a.langs;
   const active = async () => summary(await readList('active'));
   const writeList = (cache, name, data) => cache.put(AT + name, new Response(JSON.stringify(data), {headers: {'Content-Type': 'application/json'}}));
-  async function storedHashes(cache) {
+  // Which files are stored. Chromium refuses to list a cache of more than about 19,000 entries ("Operation too large"), and
+  // an update that touches most pages gets there, with the old and the new files side by side. Then each name is looked up.
+  async function storedHashes(names) {
     const out = new Set();
-    for (const r of await cache.keys()) out.add(r.url.slice(AT.length).replace(/\.gz$/, ''));
-    out.delete('active'); out.delete('draft');
+    try {
+      for (const n of [PACK, PACK_GZ]) if (await caches.has(n)) for (const r of await (await caches.open(n)).keys()) out.add(r.url.slice(AT.length));
+      out.delete('active'); out.delete('draft');
+    } catch (e) {
+      out.clear();
+      const todo = [...new Set(names)];
+      await Promise.all(Array.from({length: 32}, async () => { while (todo.length) { const h = todo.pop(); if (await inStore(h)) out.add(h); } }));
+    }
     return out;
   }
+  const namesIn = async (...lists) => (await Promise.all(lists.map(readList))).flatMap(l => l ? Object.values(l.files) : []);
   async function askWorker(message, ms = 4000) {
     const reg = await Promise.race([navigator.serviceWorker.ready, sleep(20000)]);
     const w = navigator.serviceWorker.controller || (reg && reg.active);
@@ -126,7 +135,7 @@
       let list;
       try { list = await getList(); } catch (e) { set({phase: 'wait'}); await nap(RETRY_MS); continue; }
       if (list.release !== release) { release = list.release; failures = new Map(); }
-      const files = {}, need = new Map(), have = await storedHashes(cache);
+      const files = {}, need = new Map(), before = await namesIn('active', 'draft'), have = await storedHashes([...before, ...list.files.map(f => f[2])]);
       let bytes = 0, there = 0;
       const kept = list.langs ? {langs: list.langs, alias: list.alias, stored: list.stored} : {};
       for (const [path, size, h, less] of list.files) {
@@ -155,7 +164,7 @@
       await writeList(cache, 'active', {release, files, bytes, ...kept, checked: Date.now()});
       await cache.delete(AT + 'draft');
       await askWorker({type: 'pack-changed'});
-      for (const h of await storedHashes(cache)) if (!need.has(h)) await drop(cache, h);
+      for (const h of await storedHashes(before)) if (!need.has(h)) await drop(h);
       if (list.langs) await squeeze(cache, need);
       // Copies collected page by page before are older now, and not needed.
       await Promise.all(['visual-pages-v1', 'visual-assets-v1'].map(n => caches.delete(n)));
@@ -208,14 +217,14 @@
     }
   }
   async function check(cache, need, whole) {
-    const have = await storedHashes(cache), bad = [], list = [...need.values()];
+    const have = await storedHashes(need.keys()), bad = [], list = [...need.values()];
     if (!whole) return list.filter(f => !have.has(f.h));
     let n = 0;
     set({phase: 'check', files: 0, total: list.length});
     const lane = async () => {
       while (list.length && !halted()) {
-        const f = list.pop(), r = have.has(f.h) ? await inStore(cache, f.h) : null;
-        if (!r || (await hash(await bytesOf(r).catch(() => new ArrayBuffer(0)))) !== f.h) { bad.push(f); if (r) await drop(cache, f.h); }
+        const f = list.pop(), r = have.has(f.h) ? await inStore(f.h) : null;
+        if (!r || (await hash(await bytesOf(r).catch(() => new ArrayBuffer(0)))) !== f.h) { bad.push(f); if (r) await drop(f.h); }
         set({files: ++n}, true);
       }
     };
@@ -262,7 +271,7 @@
     const a = await readList('active'), p = prefs(), wanted = installed() || p.want;
     set({active: summary(a), persisted: navigator.storage && navigator.storage.persisted ? await navigator.storage.persisted().catch(() => false) : false});
     if (a) {
-      const have = await storedHashes(await caches.open(PACK)), gone = Object.entries(a.files).filter(([, h]) => !have.has(h)).map(([path]) => path);
+      const have = await storedHashes(Object.values(a.files)), gone = Object.entries(a.files).filter(([, h]) => !have.has(h)).map(([path]) => path);
       set(gone.length ? {phase: 'missing', missing: gone} : {phase: 'done'});
       if (!gone.length) {
         const v = await askWorker({type: 'version'});

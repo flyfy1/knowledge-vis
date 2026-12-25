@@ -15,7 +15,8 @@ const ASSETS = PREFIX + 'assets-v1';
 // {release, files: {path: hash}}. "active" is a complete, checked version of the whole site and answers first, online
 // too, so a page never meets scripts of another version. "draft" is a download under way, used only when all else fails.
 const PACK = PREFIX + 'pack-v1', PACK_AT = self.location.origin + '/__pack/';
-const KEEP = [SHELL_CACHE, PAGES, ASSETS, PACK];
+const PACK_GZ = PREFIX + 'pack-gz-v1'; // its compressed text
+const KEEP = [SHELL_CACHE, PAGES, ASSETS, PACK, PACK_GZ];
 const PAGE_WAIT = 12000, FILE_WAIT = 20000; // in-flight Wi-Fi accepts a request and never answers it
 const OFFLINE_URL = '/offline/';
 // The pages manifest + graph (offline-sync.mjs, tier 2). Served from this release's shell first, never stored in
@@ -112,8 +113,8 @@ async function fromPack(which, url, referrer) {
   }
   return null;
 }
-// Text of the source pack is stored compressed, as <hash>.gz.
-const entry = async hash => (await caches.match(PACK_AT + hash, {cacheName: PACK})) || caches.match(PACK_AT + hash + '.gz', {cacheName: PACK});
+// Text of the source pack is stored compressed, in a cache of its own.
+const entry = async hash => (await caches.match(PACK_AT + hash, {cacheName: PACK})) || caches.match(PACK_AT + hash, {cacheName: PACK_GZ});
 function inflate(res) {
   if (!res || !res.headers || !res.headers.get('X-Gz')) return res;
   return new Response(res.body.pipeThrough(new DecompressionStream('gzip')), {headers: {'Content-Type': res.headers.get('Content-Type') || ''}});
@@ -189,6 +190,12 @@ self.addEventListener('fetch', event => {
   else event.respondWith(answer(event, url));
 });
 async function answer(event, url) {
+  // What saves and updates the copy comes from the network when there is one: from the copy itself, a device whose updater
+  // has a fault could never get the repaired one.
+  if (url.pathname === '/offline-pack.mjs' && (await packs()).active) {
+    const res = await fetchIn(4000, event.request).catch(() => null);
+    if (storable(res) && !isHtml(res)) return res;
+  }
   const asPage = event.request.mode === 'navigate' || isPageUrl(url), p = (await packs()).active, from = event.request.referrer;
   // The files of a page that came from the network come from there too, so versions don't mix; the pack is the way out.
   const foreign = !asPage && from && otherOnly(p, new URL(from).pathname);

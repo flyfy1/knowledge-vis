@@ -316,9 +316,9 @@ the parallel editions first, then smaller thumbnails; never the text.
   `offline-src/<lang>/<page>.json.gz` (specs/page-renderer.md). `offline-pack.<lang>.json` (schema 2, `build-offline-pack.cjs`)
   lists them with everything a page loads: `[path, size, hash, size as stored]`. Left out: generated pages and string tables,
   figure files (they are in the sources), Pagefind, the other language's pages and thumbnails, files no page loads.
-- **Stored** in the same cache, under hashes of the published bytes. Text is compressed on the device, as `/__pack/<hash>.gz` with
-  `X-Gz: 1`: a worker from before the source pack never finds it and so never answers with compressed bytes. A check unpacks
-  before it hashes. Renderer, facts and sources stand in one list, so versions never mix.
+- **Stored** in the same cache, under hashes of the published bytes. Text is compressed on the device (`X-Gz: 1`) into a cache of its
+  own, `visual-pack-gz-v1`: a worker from before the source pack never answers with compressed bytes, and removes that cache. A
+  check unpacks before it hashes. Renderer, facts and sources stand in one list, so versions never mix.
 - **The worker** (`rendered` in `sw.mjs`) makes a page, `copy.*.js` or `i18n.js` when it is asked for, a few milliseconds
   each, and keeps nothing. The bytes are the published ones, so notes stay on their words.
 - **The other language**: online it comes from the network, together with its files (never mixed with the pack's version);
@@ -326,6 +326,10 @@ the parallel editions first, then smaller thumbnails; never the text.
 - **Moving** from the pack of finished files: what both lists have is kept, the rest is fetched, and the old pack answers until
   the new one is complete and checked. Then its files go. Notes and progress are in IndexedDB and are not touched. `?pack=1`
   goes back the same way (files that both have stay, compressed or not).
+- **Chromium lists at most about 19,000 entries of a cache** (`keys()`: "Operation too large"). The full copy has 15,100, so an
+  update that changes most pages goes over it while old and new files stand side by side; `storedHashes` then looks each name
+  up. The worker takes `offline-pack.mjs` from the network first, so a fault in the updater can be repaired on every device;
+  it therefore has to work with the `/offline/` page of any saved version.
 - **A rollback of the site** to a version before the source pack: its worker finds its list out of date and saves the finished files
   again; until that is done, a device with the source pack has no pages offline. A device that never used the switch keeps its copy.
 

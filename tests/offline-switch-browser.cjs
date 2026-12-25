@@ -6,19 +6,36 @@
      OLD_DIR=<package of main> PACK_DIR=<package of the branch> PACK_PROFILE=<empty directory> node tests/offline-switch-browser.cjs
    Needs the API (KAPI_NOTES=shared) on 18990 and integ-auth in demo mode on 18991, as in specs/reader-accounts.md. Invented reader
    only; an outage touches only this file's own server and the test browser. */
-const fs = require('node:fs'), path = require('node:path'), http = require('node:http'), zlib = require('node:zlib');
+const fs = require('node:fs'), path = require('node:path'), http = require('node:http'), crypto = require('node:crypto'), zlib = require('node:zlib');
 const {SITE, API, assert, chromium, open, prepare, login, ready, sent} = require('./reader-lib.cjs');
 const OLD = process.env.OLD_DIR, NEW = process.env.PACK_DIR, PROFILE = process.env.PACK_PROFILE;
 if (!OLD || !NEW || !PROFILE) throw new Error('OLD_DIR, PACK_DIR and PACK_PROFILE are needed');
 const TYPES = {html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', json: 'application/json', svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg', webmanifest: 'application/manifest+json', txt: 'text/plain'};
-let dir = OLD, up = true, files = 0, bytes = 0, cutAfter = 0, held = false; const sockets = new Set(), zipped = new Map();
+// "TOUCHED" is a release that changes every page: the same package with a comment added to each HTML file.
+const TOUCH = '<!-- another release -->', touchedLists = new Map();
+let dir = OLD, touched = false, up = true, files = 0, bytes = 0, cutAfter = 0, held = false; const sockets = new Set(), zipped = new Map();
 const cut = () => { up = false; for (const s of sockets) s.destroy(); };
+const sha = b => crypto.createHash('sha256').update(b).digest('hex').slice(0, 16);
+function contents(file, t = touched) {
+  const b = fs.readFileSync(file);
+  if (!t) return b;
+  if (file.endsWith('.html')) return Buffer.concat([b, Buffer.from(TOUCH)]);
+  if (path.basename(file) === 'sw.mjs') return Buffer.from(b.toString().replaceAll(releaseOf(dir), releaseOf(dir) + '-t'));
+  if (path.basename(file) !== 'offline-pack.json') return b;
+  if (!touchedLists.has(file)) {
+    const l = JSON.parse(b), at = p => path.join(path.dirname(file), decodeURIComponent(p), p.endsWith('/') ? 'index.html' : '');
+    l.release += '-t'; l.files = l.files.map(f => { if (!at(f[0]).endsWith('.html')) return f; const c = contents(at(f[0]), true); return [f[0], c.length, sha(c)]; });
+    touchedLists.set(file, Buffer.from(JSON.stringify(l)));
+  }
+  return touchedLists.get(file);
+}
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, SITE), p = url.pathname, file = path.join(dir, decodeURIComponent(p), p.endsWith('/') ? 'index.html' : '');
   if (!file.startsWith(dir) || !fs.existsSync(file) || !fs.statSync(file).isFile()) { res.writeHead(404); return res.end('no'); }
   const type = TYPES[p.endsWith('/') ? 'html' : p.split('.').pop()] || 'application/octet-stream', text = !/octet|png|jpeg/.test(type);
-  if (text && !zipped.has(file)) zipped.set(file, zlib.gzipSync(fs.readFileSync(file), {level: 1}));
-  const body = text ? zipped.get(file) : fs.readFileSync(file);
+  const key = file + touched;
+  if (text && !zipped.has(key)) zipped.set(key, zlib.gzipSync(contents(file), {level: 1}));
+  const body = text ? zipped.get(key) : fs.readFileSync(file);
   if (url.searchParams.has('kgpack') && !/offline-pack/.test(p)) { files++; bytes += body.length; if (cutAfter && files >= cutAfter) { cutAfter = 0; return cut(); } }
   res.writeHead(200, {'Content-Type': type, 'Cache-Control': 'no-cache', ...(text ? {'Content-Encoding': 'gzip'} : {})}); res.end(body);
 });
@@ -55,10 +72,10 @@ async function note(p, k, text) {
   await page.evaluate(() => { const t = window.KGReader.tracker, all = t.sections.map(x => x.id); return window.KGReader.store.addProgress({page: t.page, all, read: all.slice(0, 2), pos: {section: all[1], frac: 0, lang: 'zh', at: Date.now()}}); });
 }
 // The page as fetched is the published one of that version.
-async function answers(d, what) {
+async function answers(d, what, t = false) {
   for (const p of ['/', ESSAY, FRAMED, ALSO]) {
     const got = await page.evaluate(async u => { const r = await fetch(u).catch(() => null); return r && r.text(); }, p);
-    assert.ok(got === fs.readFileSync(path.join(d, p, 'index.html'), 'utf8'), what + ': ' + p);
+    assert.ok(got === contents(path.join(d, p, 'index.html'), t).toString(), what + ': ' + p);
   }
 }
 async function until(release, langs, ms = 720000) {
@@ -74,23 +91,23 @@ async function until(release, langs, ms = 720000) {
   }
 }
 // One change: cut off after some files; the copy of `was` answers; then to the end, then offline with everything in place.
-async function change(name, {query = '', serve, was, langs, after = 25}) {
-  const before = await kept(); dir = serve; files = bytes = 0; cutAfter = after;
-  const release = releaseOf(serve);
+async function change(name, {query = '', serve, was, langs, after = 25, touch = false, wasTouched = false}) {
+  const before = await kept(); dir = serve; touched = touch; files = bytes = 0; cutAfter = after;
+  const release = releaseOf(serve) + (touch ? '-t' : '');
   await page.goto(SITE + '/offline/' + query, {waitUntil: 'load'});
   await until(release, langs);
   let halfway = 'not cut, fewer files needed';
   if (!up) {
-    await ctx.setOffline(true); await page.goto(SITE + ESSAY, {waitUntil: 'load'}); await answers(was, name + ', halfway'); halfway = 'last copy answered';
+    await ctx.setOffline(true); await page.goto(SITE + ESSAY, {waitUntil: 'load'}); await answers(was, name + ', halfway', wasTouched); halfway = 'last copy answered';
     await ctx.setOffline(false); up = true; await page.goto(SITE + '/offline/', {waitUntil: 'load'});
   }
   cutAfter = 0; const s = await until(release, langs); await page.waitForTimeout(2500);
   cut(); await ctx.setOffline(true); await restart(); await ctx.setOffline(true);
-  await reading(ESSAY); await answers(serve, name);
+  await reading(ESSAY); await answers(serve, name, touch);
   assert.deepEqual(await kept(), before, name + ': notes, progress and what waits are the same');
   const placed = {}; for (const p of [ESSAY, FRAMED]) { await reading(p); placed[p] = await page.evaluate(() => window.KGReader.notes.placed().size); }
   for (const p of [ESSAY, FRAMED]) assert.equal(placed[p], before.notes.filter(n => ('/' + n.page + '/').replace(/\/+/g, '/') === p).length, name + ': notes stand on their words ' + p);
-  const raw = await page.evaluate(async () => { const c = await caches.open('visual-pack-v1'), k = (await c.keys()).map(r => r.url); return {entries: k.length, gz: k.filter(u => u.endsWith('.gz')).length}; });
+  const raw = await page.evaluate(async () => { const n = async c => (await caches.has(c)) ? (await (await caches.open(c)).keys()).length : 0; return {entries: await n('visual-pack-v1'), gz: await n('visual-pack-gz-v1')}; });
   await page.goto(SITE + '/offline/', {waitUntil: 'load'}); await page.waitForFunction(() => window.KGPack && window.KGPack.state().active, null, {timeout: 60000});
   assert.deepEqual(ctx.errors, [], name + ': script errors'); await reading(ESSAY);
   console.log(name + ':', JSON.stringify({files, MB: +(bytes / 1e6).toFixed(1), halfway, listed: s.active.count, ...raw, notes: before.notes.length, waiting: before.notes.filter(n => n.waits).length + before.read.filter(n => n.waits).length}));
@@ -110,10 +127,19 @@ const online = async () => { await ctx.setOffline(false); up = true; };
     await note(ESSAY, 1, 'written offline, old copy'); await note(FRAMED, 0, 'written offline, second page');
     const first = await kept(); assert.equal(first.notes.length, 3); assert.equal(first.notes.filter(n => n.waits).length, 2); assert.ok(first.read.some(p => p.waits));
 
+    if (process.env.STUCK) { // OLD_DIR from before 2026-12-26: a release that changes every page leaves its updater unable to finish
+      await online(); dir = OLD; touched = true; await page.goto(SITE + '/offline/', {waitUntil: 'load'});
+      let s; for (const end = Date.now() + 300000; Date.now() < end; await page.waitForTimeout(500)) { s = await state(); if (s && (s.phase === 'missing' || (s.phase === 'done' && s.active.release.endsWith('-t')))) break; }
+      console.log('the old code and a release that changes every page:', s.phase, '| still on the old copy:', !s.active.release.endsWith('-t'), '|', ctx.log.filter(l => /offline pack/.test(l))[0] || 'no error');
+      touched = false;
+    }
     await online(); await change('update, switch off', {serve: NEW, was: OLD, langs: '', after: 5});
     // A rollback of the site for a reader who never used the switch, and the update once more.
-    await online(); await change('rollback, switch never used', {serve: OLD, was: NEW, langs: '', after: 5});
+    await online(); await change('rollback, switch never used', {serve: OLD, was: NEW, langs: '', after: 2});
     await online(); await change('update again', {serve: NEW, was: OLD, langs: '', after: 5});
+    // A release that changes every page: more entries than the browser lists, while old and new stand side by side.
+    await online(); await change('every page changed', {serve: NEW, was: NEW, langs: '', after: 200, touch: true});
+    await online(); await change('and back', {serve: NEW, was: NEW, langs: '', after: 200, wasTouched: true});
     await online(); await change('?pack=2', {query: '?pack=2', serve: NEW, was: NEW, langs: 'zh'});
     await note(FRAMED, 1, 'written offline, source pack');
     await online(); await change('?pack=1', {query: '?pack=1', serve: NEW, was: NEW, langs: ''});
