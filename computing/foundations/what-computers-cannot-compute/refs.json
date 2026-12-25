@@ -23,6 +23,11 @@
    "anchor": "step4"
   },
   {
+   "from": "ch1.limit",
+   "to": "what-the-turing-test-shows",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p5",
    "to": "switches-that-compute",
    "anchor": "ch9"
@@ -46,6 +51,11 @@
    "from": "ch9.limit",
    "to": "are-we-living-in-a-simulation",
    "anchor": "ch6"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "is-math-invented-or-discovered",
+   "anchor": "ch5"
   },
   {
    "from": "ch10.f10",
@@ -95,6 +105,24 @@
    ]
   },
   {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-the-turing-test-shows",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "are-we-living-in-a-simulation",
    "links": [
     {
@@ -103,6 +131,15 @@
     },
     {
      "from": "ch6",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "is-math-invented-or-discovered",
+   "links": [
+    {
+     "from": "ch5",
      "to": "ch9"
     }
    ]

@@ -29,7 +29,7 @@ k2: "Sum formula"
 
 **The interior angles of an n-sided polygon add up to (n − 2) × 180°**, and the exterior angles add up to 360° (<a class="xlink" href="https://en.wikipedia.org/wiki/Internal_and_external_angles" rel="noopener">Wikipedia</a>). From one corner you can cut an n-gon into n − 2 triangles, and each triangle’s angles add up to 180°. {#x2p1 .explain}
 
-**Example:** the angles of a hexagon add up to (6 − 2) × 180° = 4 × 180° = **720°**. In a regular hexagon each one is 720° ÷ 6 = **120°**. {#x2p2 .explain}
+**Example:** the angles of a hexagon add up to (6 − 2) × 180° = 4 × 180° = **720°**. In a regular hexagon each one is 720° ÷ 6 = **120°**. The angles round a single point decide whether a crease pattern folds flat; see [[how-paper-folds#ch6|How Many Times Can You Fold a Piece of Paper?, chapter 6]]. {#x2p2 .explain}
 
 Cut one up and see where the formula comes from {#x2h3 .sub tag=h3 i18n=text}
 
@@ -160,7 +160,7 @@ k6: "Proof"
 
 Measuring can be off, and it only covers the triangles you tried. A line through one corner, parallel to the opposite side, proves it for every triangle. {#x6p1 .explain}
 
-Draw the line ℓ through corner C **parallel** to the base AB (parallel: two lines in a plane that never meet). We use one fact you have met before: when a third line cuts across two parallel lines, the two angles at the ends of the “Z” it makes are equal. They are called **alternate angles**. Side CA is such a crossing line, so the angle it makes with ℓ at C equals the angle it makes with AB at A — that is α, the triangle’s angle at A. Side CB gives β the same way. So at C, along the line ℓ, three angles sit side by side: α, γ, β. Together they fill a straight angle on ℓ: 180°. Press “Next stroke” to draw it one stroke at a time. {#s1e .explain}
+Draw the line ℓ through corner C **parallel** to the base AB (parallel: two lines in a plane that never meet). We use one fact you have met before: when a third line cuts across two parallel lines, the two angles at the ends of the “Z” it makes are equal. They are called **alternate angles**. Side CA is such a crossing line, so the angle it makes with ℓ at C equals the angle it makes with AB at A — that is α, the triangle’s angle at A. Side CB gives β the same way. So at C, along the line ℓ, three angles sit side by side: α, γ, β. Together they fill a straight angle on ℓ: 180°. Press “Next stroke” to draw it one stroke at a time. Off the flat plane this parallel line fails; see [[is-math-invented-or-discovered#ch4|Is Math Invented or Discovered?, chapter 4]]. {#s1e .explain}
 
 ::: html step6-2
 c1a: "Line ℓ through C, parallel to AB"
@@ -187,7 +187,7 @@ nav1: "Quadrilateral"
 k1: "Quadrilateral"
 :::
 
-**360°.** One diagonal splits a quadrilateral into two triangles, and 2 × 180° = 360°. A rectangle shows it at a glance: four right angles, 4 × 90° = 360°. Set n to 4 in <a href="#step2">the cutting figure</a> to see one diagonal make two triangles. {#x1p1 .explain}
+**360°.** One diagonal splits a quadrilateral into two triangles, and 2 × 180° = 360°. A rectangle shows it at a glance: four right angles, 4 × 90° = 360°. Set n to 4 in <a href="#step2">the cutting figure of “Sum formula”</a> to see one diagonal make two triangles. {#x1p1 .explain}
 
 ::: html step1-2
 x1l2i0: "<strong>The fourth angle:</strong> if three angles are 80°, 95° and 110°, the fourth is 360° − 285° = <strong>75°</strong>."

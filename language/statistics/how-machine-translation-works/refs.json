@@ -80,6 +80,19 @@
  ],
  "backlinks": [
   {
+   "from": "how-a-chatbot-writes",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    },
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "how-many-languages-are-there",
    "links": [
     {
@@ -114,13 +127,29 @@
      "to": "ch3"
     }
    ]
+  },
+  {
+   "from": "what-the-turing-test-shows",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch6"
+    }
+   ]
   }
  ],
  "related": [
-  "how-a-chatbot-writes",
   "what-a-neural-network-is",
   "counting-permutations",
-  "numbers-lie",
   "why-performance-ratings-go-wrong",
   "what-a-frontier-model-takes"
  ],

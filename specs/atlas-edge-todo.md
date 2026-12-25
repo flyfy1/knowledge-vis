@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-3887 linked page pairs · 2452 covered by an atlas edge · 14 with no concept on one side · **1421 to do**.
+4139 linked page pairs · 2616 covered by an atlas edge · 14 with no concept on one side · **1509 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -36,6 +36,10 @@ anchor; a link to the page top has no anchor).
 ## 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
 - `numbers-lie` → `central-limit-theorem`
+
+## 一部手机里的十个道理 / Ten Ideas Inside One Phone → 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple?
+
+- `inside-a-phone` → `how-paint-colours-mix#ch1`
 
 ## 钱是从哪里来的 / Where Money Comes From → 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
 
@@ -420,6 +424,10 @@ anchor; a link to the page top has no anchor).
 
 - `sampling#step6` → `convolution#step4`
 
+## 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs → 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
+
+- `trigonometry#step4` → `why-you-cannot-divide-by-zero#ch6`: ? → extended-number-systems
+
 ## 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs → 声音从振动来 · 米粒会跳的鼓 / Sound from Vibration · A Drum with Jumping Rice
 
 - `trigonometry#step5` → `sound-vibration#step2`: ? → sound-vibration
@@ -580,6 +588,10 @@ anchor; a link to the page top has no anchor).
 ## 定积分 · 把小条加回整体 / The Definite Integral · Adding the Strips Back Up → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
 
 - `integral#step5` → `derivative#step2`: ? → derivative
+
+## 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant → 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
+
+- `derivative#step1` → `why-you-cannot-divide-by-zero#ch3`
 
 ## 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant → 抛物线 · 投篮的弧线 / Parabolas · The Arc of a Shot
 
@@ -756,6 +768,10 @@ anchor; a link to the page top has no anchor).
 - `kepler-orbits#step0` → `seasons-orbit#step0`: kepler-orbits → ?
 - `kepler-orbits#step6` → `seasons-orbit#step0`
 
+## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 数学是发明的还是发现的？ / Is Math Invented or Discovered?
+
+- `kepler-orbits#step3` → `is-math-invented-or-discovered#ch10`
+
 ## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
 
 - `kepler-orbits#step6` → `blackbody-radiation#step2`
@@ -813,6 +829,14 @@ anchor; a link to the page top has no anchor).
 ## 无知之幕 · 不知道自己会是谁时，你选哪种社会 / The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be → 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In
 
 - `veil-of-ignorance#step5` → `risk-pooling#step1`: ? → risk-pooling
+
+## 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `statistical-inference#step2` → `binomial-normal#step3`: ? → binomial-normal
+
+## 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
+
+- `statistical-inference#step6` → `monte-carlo#step2`
 
 ## 血液循环 / Blood Circulation → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 
@@ -1095,6 +1119,10 @@ anchor; a link to the page top has no anchor).
 
 - `resonance#step1` → `why-3d-prints-fail#ch8`
 
+## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out
+
+- `resonance#step1` → `how-animation-works#ch6`: ? → overlapping-action
+
 ## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `resonance#step5` → `interference#step3`
@@ -1176,6 +1204,10 @@ anchor; a link to the page top has no anchor).
 ## 圆的认识 · 圆规、半径与 π / The Circle · Compass, Radius and π → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
 
 - `circle-intro#step5` → `area-model#step1`: ? → area-model-multiplication
+
+## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero
+
+- `clock-angles#step0` → `why-an-hour-has-sixty-minutes#ch2`
 
 ## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 为什么有白天和黑夜？地球自转与昼夜交替的原因 / What Causes Day and Night? The Earth’s Rotation Explained
 
@@ -1555,6 +1587,10 @@ anchor; a link to the page top has no anchor).
 
 - `markov-chains#step8` → `probability-frequency#step4`
 
+## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `mechanical-energy#step5` → `what-is-the-trolley-problem#ch8`
+
 ## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → 杠杆与滑轮 · 支点挪一挪，省力见分晓 / Levers & Pulleys · Move the Fulcrum, Feel the Trade
 
 - `mechanical-energy#step5` → `lever-pulley#step3`
@@ -1628,9 +1664,9 @@ anchor; a link to the page top has no anchor).
 
 - `regression-correlation#step5` → `mean-median-mode#step0`
 
-## 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+## 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
-- `regression-correlation#step5` → `statistical-inference#step1`: ? → confidence-interval
+- `regression-correlation#step5` → `statistical-inference#step1`
 
 ## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → v-t 图像怎么看？斜率是加速度，面积是位移 / Velocity–Time Graph: Slope, Area, Distance and Examples
 
@@ -1682,6 +1718,10 @@ anchor; a link to the page top has no anchor).
 ## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained
 
 - `sequences-series#step3` → `why-achilles-catches-the-tortoise#ch2`: ? → zeno-dichotomy-achilles
+
+## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
+
+- `sequences-series#step3` → `why-you-cannot-divide-by-zero#ch9`: ? → repeating-nines-equal-one
 
 ## 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains → 找规律：怎样找出规律、算出第 n 个（图解和例题） / Number Patterns: How to Find the Rule and the nth Term
 
@@ -1784,6 +1824,18 @@ anchor; a link to the page top has no anchor).
 
 - `interest-rates-bonds#step5` → `supply-demand#step0`: ? → supply-demand
 
+## 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built? → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
+
+- `how-brunelleschis-dome-was-built#ch1` → `how-perspective-works#ch1`: ? → picture-plane-projection
+
+## 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built? → 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour
+
+- `how-brunelleschis-dome-was-built#ch8` → `how-the-pyramids-were-built`
+
+## 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built? → 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes?
+
+- `how-brunelleschis-dome-was-built#ch10` → `how-buildings-survive-earthquakes#ch5`: masonry-dome-frontier → soft-storey-mechanism
+
 ## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 一部手机里的十个道理 / Ten Ideas Inside One Phone
 
 - `how-paint-colours-mix#ch1` → `inside-a-phone#screen`: ? → metamerism-rgb-subpixels
@@ -1840,9 +1892,22 @@ anchor; a link to the page top has no anchor).
 
 - `how-film-editing-works#ch10` → `what-switching-tasks-costs#ch8`: film-editing-frontier → media-multitasking-evidence
 
+## 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums → 黑胶唱片原理：唱片为什么能发出声音？ / How Do Vinyl Records Work? One Groove, a Whole Band
+
+- `how-instruments-make-sound#ch1` → `how-vinyl-records-work#ch2`: ? → groove-modulation
+
 ## 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums → 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
 
 - `how-instruments-make-sound#ch8` → `why-rhythm-moves-us`: drum-membrane-modes → ?
+
+## 黑胶唱片原理：唱片为什么能发出声音？ / How Do Vinyl Records Work? One Groove, a Whole Band → 为什么有些音放在一起好听 / Why Some Notes Sound Good Together
+
+- `how-vinyl-records-work#ch2` → `why-notes-sound-good-together#ch1`: groove-modulation → harmonics-and-timbre
+- `how-vinyl-records-work#ch8` → `why-notes-sound-good-together#ch8`: record-pressing → equal-temperament
+
+## 黑胶唱片原理：唱片为什么能发出声音？ / How Do Vinyl Records Work? One Groove, a Whole Band → 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones
+
+- `how-vinyl-records-work#ch9` → `how-everything-becomes-bits#ch7`: vinyl-versus-digital → ?
 
 ## 为什么有些音放在一起好听 / Why Some Notes Sound Good Together → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
@@ -1917,9 +1982,21 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-camera-makes-a-picture#ch8` → `how-paint-colours-mix#ch3`: bayer-demosaicing → mixing-purple-paint
 
+## 名画造假是怎么被识破的？ / How Are Fake Paintings Caught? → 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple?
+
+- `how-fake-paintings-are-caught#ch6` → `how-paint-colours-mix#ch1`: terminus-post-quem, anachronistic-pigment → ?
+
+## 名画造假是怎么被识破的？ / How Are Fake Paintings Caught? → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `how-fake-paintings-are-caught#ch7` → `bayes-updating#step3`
+
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `how-perspective-works#ch1` → `eye-vision#step2`: picture-plane-projection → eye-vision
+
+## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built?
+
+- `how-perspective-works#ch1` → `how-brunelleschis-dome-was-built#ch1`: picture-plane-projection → ?
 
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 线性变换（线性映射）：矩阵、行列式与算例 / Linear Map (Linear Transformation): Matrix and Examples
 
@@ -2220,6 +2297,48 @@ anchor; a link to the page top has no anchor).
 
 - `why-batteries-hold-so-little#ch10` → `exponents-logarithms`
 
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
+
+- `why-salt-melts-ice#ch1` → `frozen-bubble#step0`: ? → frozen-bubble
+
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 原子为什么会粘在一起 / Why Atoms Stick Together
+
+- `why-salt-melts-ice#ch2` → `why-atoms-stick-together#ch7`: ? → intermolecular-forces, lennard-jones-md
+
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
+
+- `why-salt-melts-ice#ch3` → `how-ocean-currents-work#ch4`: freezing-point-depression → thermohaline-circulation
+
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
+
+- `why-salt-melts-ice#ch7` → `why-oil-and-water-dont-mix#ch8`: ice-cream-frozen-fraction → ?
+
+## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `why-salt-melts-ice#ch9` → `why-concrete-hardens#ch8`: ? → concrete-carbonation-corrosion
+
+## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 孩子是怎么学会说话的 / How Children Learn to Talk
+
+- `how-children-learn-to-count` → `how-children-learn-to-talk`
+- `how-children-learn-to-count#ch4` → `how-children-learn-to-talk#ch3`: give-n-knower-levels → vocabulary-explosion-model
+
+## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `how-children-learn-to-count#ch3` → `how-we-know-what-causes-what#ch1`: approximate-number-sense → confounding-causal-diagram
+- `how-children-learn-to-count#ch11` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
+## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
+
+- `how-children-learn-to-count#ch4` → `probability-distribution#step0`: give-n-knower-levels → probability-distribution
+
+## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 管教：什么真的管用 / Discipline: What Actually Works
+
+- `how-children-learn-to-count#ch7` → `discipline-that-works#ch5`: finger-counting → effect-size-overlap
+
+## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
+
+- `how-children-learn-to-count#ch9` → `exponents-logarithms`
+
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
 
 - `how-children-learn-to-talk` → `why-children-melt-down`
@@ -2235,6 +2354,10 @@ anchor; a link to the page top has no anchor).
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure?
 
 - `how-children-learn-to-talk#ch4` → `what-tests-measure#ch1`: vocabulary-norms-variability → iq-score-norms
+
+## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子是怎么学会数数的？ / How Do Children Learn to Count?
+
+- `how-children-learn-to-talk#ch7` → `how-children-learn-to-count#ch6`: ? → number-word-regularity
 
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
 
@@ -2301,6 +2424,18 @@ anchor; a link to the page top has no anchor).
 
 - `can-children-wait#ch11` → `what-sleep-does`
 
+## 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality? → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
+
+- `does-birth-order-shape-personality#ch4` → `numbers-lie#c5`: within-family-comparison → simpsons-paradox
+
+## 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality? → 基因是怎么决定性状的 / How Genes Become Traits
+
+- `does-birth-order-shape-personality#ch7` → `how-genes-become-traits#ch7`: ? → heritability
+
+## 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality? → 人口为什么会变少、变老 / Why Populations Shrink and Age
+
+- `does-birth-order-shape-personality#ch8` → `why-fewer-babies#ch6`: only-child-stereotype → ?
+
 ## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 反馈控制 · 先看差多少，再决定推多少 / Feedback Control · See the Error, Then Act
 
 - `how-attachment-works#ch2` → `pid-control#step1`: secure-base-control-loop → pid-controller
@@ -2312,6 +2447,10 @@ anchor; a link to the page top has no anchor).
 ## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1?
 
 - `how-attachment-works#ch5` → `genetics-probability#step1`: sensitivity-transmission-gap → mendelian-inheritance
+
+## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained
+
+- `how-attachment-works#ch7` → `why-we-cannot-remember-being-babies#ch11`: attachment-stability-prototype → ?
 
 ## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 孩子是怎么学会说话的 / How Children Learn to Talk
 
@@ -2330,6 +2469,21 @@ anchor; a link to the page top has no anchor).
 ## 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `why-children-melt-down#ch4` → `what-stress-does#ch9`: co-regulation-mismatch-repair → ?
+
+## 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained → 大脑是怎么分工的 / Parts of the Brain and What They Do
+
+- `why-we-cannot-remember-being-babies#ch2` → `how-the-brain-divides-its-work#ch1`: infant-episodic-encoding → brain-regions-overview
+- `why-we-cannot-remember-being-babies#ch2` → `how-the-brain-divides-its-work#ch8`: infant-episodic-encoding → fmri-bold-signal
+
+## 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `why-we-cannot-remember-being-babies#ch2` → `how-we-know-what-causes-what#ch6`: infant-episodic-encoding → statistical-power-replication
+- `why-we-cannot-remember-being-babies#ch7` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
+## 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
+
+- `why-we-cannot-remember-being-babies#ch11` → `how-attachment-works#ch8`
+- `why-we-cannot-remember-being-babies#ch11` → `how-attachment-works#ch7`: ? → attachment-stability-prototype
 
 ## 管教：什么真的管用 / Discipline: What Actually Works → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
 
@@ -2450,6 +2604,10 @@ anchor; a link to the page top has no anchor).
 ## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 像素是怎么到屏幕上的 / How Pixels Reach a Screen
 
 - `how-everything-becomes-bits#ch6` → `how-pixels-reach-a-screen`: bitmap-pixels-channels → ?
+
+## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 黑胶唱片原理：唱片为什么能发出声音？ / How Do Vinyl Records Work? One Groove, a Whole Band
+
+- `how-everything-becomes-bits#ch7` → `how-vinyl-records-work#ch9`: ? → vinyl-versus-digital
 
 ## 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
 
@@ -3243,6 +3401,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-ocean-currents-work#ch2` → `how-fluids-flow#ch10`: ? → turbulence-navier-stokes-frontier
 
+## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream?
+
+- `how-ocean-currents-work#ch4` → `why-salt-melts-ice#ch3`: thermohaline-circulation → freezing-point-depression
+
 ## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
 
 - `how-ocean-currents-work#ch5` → `how-carbon-dating-works#ch7`: ? → reservoir-effect
@@ -3310,7 +3472,7 @@ anchor; a link to the page top has no anchor).
 
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
-- `what-magnitude-means#ch3` → `sound-waves#step1`: intensity-attenuation → sound-waves
+- `what-magnitude-means#ch3` → `sound-waves#step7`: intensity-attenuation → ?
 - `what-magnitude-means#ch4` → `sound-waves#step1`: sp-location-early-warning → sound-waves
 
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 一部手机里的十个道理 / Ten Ideas Inside One Phone
@@ -3701,6 +3863,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-concrete-hardens#ch2` → `how-rocks-form#ch1`: ? → three-rock-types
 
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood?
+
+- `why-concrete-hardens#ch5` → `how-tunnels-are-built-underwater#ch5`: concrete-curing → ?
+
 ## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes?
 
 - `why-concrete-hardens#ch6` → `how-buildings-survive-earthquakes#ch4`: reinforced-concrete-section → ductility-energy-dissipation
@@ -3712,6 +3878,10 @@ anchor; a link to the page top has no anchor).
 ## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 随机游走与布朗运动 / Random Walks and Brownian Motion
 
 - `why-concrete-hardens#ch8` → `random-walks#ch3`: concrete-carbonation-corrosion → brownian-motion-diffusion
+
+## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream?
+
+- `why-concrete-hardens#ch8` → `why-salt-melts-ice#ch9`: concrete-carbonation-corrosion → ?
 
 ## 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev → 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric
 
@@ -3772,6 +3942,10 @@ anchor; a link to the page top has no anchor).
 ## 桥为什么不塌 / Why Bridges Stand → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
 
 - `why-bridges-stand#ch6` → `mechanical-energy`: structural-dynamics-damping → ?
+
+## 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
+
+- `how-tunnels-are-built-underwater#ch5` → `why-concrete-hardens#ch5`: ? → concrete-curing
 
 ## 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt? → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -3900,6 +4074,14 @@ anchor; a link to the page top has no anchor).
 
 - `why-oil-and-water-dont-mix#ch4` → `why-cooking-times-vary#ch3`: emulsifier-film → protein-set-temperatures
 
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt?
+
+- `why-oil-and-water-dont-mix#ch8` → `how-cheese-is-made#ch2`: ? → rennet-clotting
+
+## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream?
+
+- `why-oil-and-water-dont-mix#ch8` → `why-salt-melts-ice#ch7`: ? → ice-cream-frozen-fraction
+
 ## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
 
 - `why-onions-make-you-cry#ch3` → `why-spicy-is-not-a-taste#ch2`: onion-lachrymatory-factor → capsaicin-trpv1
@@ -3952,6 +4134,10 @@ anchor; a link to the page top has no anchor).
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
 
 - `why-spicy-is-not-a-taste#ch3` → `why-onions-make-you-cry#ch3`: sichuan-pepper-tingle → onion-lachrymatory-factor
+
+## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt?
+
+- `why-spicy-is-not-a-taste#ch6` → `how-cheese-is-made#ch1`: ? → casein-micelle
 
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 钱能买到多少快乐 / How Much Happiness Money Buys
 
@@ -4133,9 +4319,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-to-read-a-medical-study#ch1` → `why-spicy-is-not-a-taste#ch9`: study-designs-healthy-user → spicy-food-health-evidence
 
-## 一条健康新闻该信几分 / How to Read a Medical Study → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+## 一条健康新闻该信几分 / How to Read a Medical Study → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
-- `how-to-read-a-medical-study#ch6` → `statistical-inference#step1`: ? → confidence-interval
+- `how-to-read-a-medical-study#ch6` → `statistical-inference#step4`: ? → confidence-interval
 
 ## 一条健康新闻该信几分 / How to Read a Medical Study → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
@@ -4312,7 +4498,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-carbon-dating-works#ch3` → `exponents-logarithms#step2`: ? → exp-log
 
-## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
 - `how-carbon-dating-works#ch5` → `statistical-inference`: calibration-plateau-ambiguity → ?
 
@@ -4406,6 +4592,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-the-pyramids-were-built#ch9` → `why-dynasties-cycle#ch3`: pyramid-workforce-evidence → tax-base-erosion-spiral
 
+## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built?
+
+- `how-the-pyramids-were-built#ch9` → `how-brunelleschis-dome-was-built#ch8`: pyramid-workforce-evidence → ?
+
 ## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 体重为什么难减 / Why Weight Is Hard to Lose
 
 - `how-the-pyramids-were-built#ch10` → `why-weight-is-hard-to-lose#ch1`: pyramid-labour-arithmetic → ?
@@ -4413,6 +4603,34 @@ anchor; a link to the page top has no anchor).
 ## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
 
 - `how-the-pyramids-were-built#ch10` → `why-farming-began#ch8`: pyramid-labour-arithmetic → population-ratchet-farming
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 为什么有白天和黑夜？地球自转与昼夜交替的原因 / What Causes Day and Night? The Earth’s Rotation Explained
+
+- `why-an-hour-has-sixty-minutes#ch4` → `day-night-rotation#step4`
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples
+
+- `why-an-hour-has-sixty-minutes#ch7` → `circle-angles#step7`
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands
+
+- `why-an-hour-has-sixty-minutes#ch7` → `clock-angles#step1`: ? → clock-angles
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted
+
+- `why-an-hour-has-sixty-minutes#ch8` → `what-caused-the-french-revolution#ch1`: decimal-time-1793 → ?
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
+
+- `why-an-hour-has-sixty-minutes#ch10` → `why-things-keep-spinning#ch10`: time-division-frontier → ?
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings?
+
+- `why-an-hour-has-sixty-minutes#ch10` → `how-gps-finds-you#ch2`: time-division-frontier → ?
+
+## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time
+
+- `why-an-hour-has-sixty-minutes#ch10` → `how-gravity-bends-time#ch3`: time-division-frontier → ?
 
 ## 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly → 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
 
@@ -4805,6 +5023,10 @@ anchor; a link to the page top has no anchor).
 
 - `do-animals-have-language#ch1` → `how-many-languages-are-there#ch1`: design-features-of-language → ?
 
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show?
+
+- `do-animals-have-language#ch1` → `what-the-turing-test-shows#ch1`: design-features-of-language → imitation-game
+
 ## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 
 - `do-animals-have-language#ch4` → `bayes-updating#step4`: referential-alarm-calls → ?
@@ -4931,6 +5153,26 @@ anchor; a link to the page top has no anchor).
 
 - `is-the-golden-ratio-real#ch9` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
 
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
+
+- `why-you-cannot-divide-by-zero#ch3` → `derivative#step1`
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
+
+- `why-you-cannot-divide-by-zero#ch4` → `a-secret-in-public#mod`: ? → modular-arithmetic-finite-fields
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs
+
+- `why-you-cannot-divide-by-zero#ch6` → `trigonometry#step4`: extended-number-systems → ?
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 实数与数轴 · √2 落在哪一点 / Real Numbers & the Number Line · Where √2 Lands
+
+- `why-you-cannot-divide-by-zero#ch9` → `real-number-line#step2`: repeating-nines-equal-one → real-number-line
+
+## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains
+
+- `why-you-cannot-divide-by-zero#ch9` → `sequences-series#step3`: repeating-nines-equal-one → ?
+
 ## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
 
 - `the-best-under-constraints#ch1` → `regression-correlation#step1`: convexity-local-global → regression-correlation
@@ -4969,6 +5211,30 @@ anchor; a link to the page top has no anchor).
 
 - `how-much-is-in-a-table#ch6` → `diversification#step1`: random-matrix-noise-floor → diversification
 
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance
+
+- `is-pascals-wager-a-good-bet#ch3` → `when-buyers-cant-see-quality#ch1`: ? → certainty-equivalent-insurance
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed
+
+- `is-pascals-wager-a-good-bet#ch4` → `what-computers-cannot-compute#ch5`: ? → diagonal-argument
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
+
+- `is-pascals-wager-a-good-bet#ch7` → `how-habits-form#ch3`: belief-at-will → habit-formation-time
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
+
+- `is-pascals-wager-a-good-bet#ch8` → `are-we-living-in-a-simulation#ch3`: pascals-mugging → bland-indifference
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
+
+- `is-pascals-wager-a-good-bet#ch9` → `game-theory#step0`: ? → game-theory
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `is-pascals-wager-a-good-bet#ch9` → `what-is-the-trolley-problem#ch2`: ? → act-rule-consequentialism
+
 ## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
 
 - `what-is-the-trolley-problem#ch7` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
@@ -5001,6 +5267,22 @@ anchor; a link to the page top has no anchor).
 
 - `what-consciousness-is#ch11` → `what-is-the-trolley-problem#ch10`: machine-consciousness-question → ethics-of-machines-frontier
 
+## 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show? → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
+
+- `what-the-turing-test-shows#ch5` → `how-arguments-work#ch5`
+
+## 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show? → 大模型的预训练：它到底在学什么，为什么学完就“知道”东西 / What Pretraining Teaches a Language Model
+
+- `what-the-turing-test-shows#ch7` → `how-pretraining-works#ch3`: lookup-table-mind → prediction-is-compression
+
+## 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show? → 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It?
+
+- `what-the-turing-test-shows#ch8` → `how-machine-translation-works#ch3`: chinese-room → word-alignment-em
+
+## 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show? → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
+
+- `what-the-turing-test-shows#ch10` → `do-animals-have-language#ch1`: turing-test-frontier → design-features-of-language
+
 ## 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
 - `are-we-living-in-a-simulation#ch1` → `how-arguments-work#ch2`: simulation-trilemma → valid-vs-sound-argument
@@ -5020,6 +5302,14 @@ anchor; a link to the page top has no anchor).
 ## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
 
 - `how-arguments-work#ch3` → `why-we-believe-wrong-things#ch2`: conditional-reasoning-forms → ?
+
+## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer
+
+- `how-arguments-work#ch9` → `which-came-first-chicken-or-egg#ch3`: ? → definition-dependent-answer
+
+## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 数学是发明的还是发现的？ / Is Math Invented or Discovered?
+
+- `how-arguments-work#ch10` → `is-math-invented-or-discovered#ch11`: argumentation-frontier → philosophy-of-math-frontier
 
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
@@ -5049,6 +5339,63 @@ anchor; a link to the page top has no anchor).
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
 
 - `how-science-decides#ch8` → `why-markets-go-mad#ch5`: ? → information-cascade-herding
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
+
+- `is-math-invented-or-discovered#ch3` → `a-secret-in-public#mod`: axioms-choice-consequence → modular-arithmetic-finite-fields
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
+
+- `is-math-invented-or-discovered#ch3` → `why-you-cannot-divide-by-zero#ch10`: axioms-choice-consequence → negative-times-negative, zero-to-the-zero
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained
+
+- `is-math-invented-or-discovered#ch8` → `why-achilles-catches-the-tortoise`: access-problem-mathematics → ?
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 复数 · 平面上的旋转 / Complex Numbers · Rotation on the Plane
+
+- `is-math-invented-or-discovered#ch9` → `complex-numbers#step0`: effectiveness-of-mathematics → ?
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 立体几何 · 转一转，再切一刀 / Solid Geometry · Turn It, Then Cut It
+
+- `is-math-invented-or-discovered#ch10` → `solid-geometry`
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples
+
+- `is-math-invented-or-discovered#ch10` → `kepler-orbits#step3`
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
+
+- `is-math-invented-or-discovered#ch10` → `is-the-golden-ratio-real`
+
+## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
+
+- `is-math-invented-or-discovered#ch11` → `are-we-living-in-a-simulation#ch9`: philosophy-of-math-frontier → ?
+
+## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
+
+- `which-came-first-chicken-or-egg#ch3` → `how-arguments-work#ch9`: definition-dependent-answer → ?
+- `which-came-first-chicken-or-egg#ch8` → `how-arguments-work#ch9`: circular-dependence → ?
+
+## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 基因是怎么决定性状的 / How Genes Become Traits
+
+- `which-came-first-chicken-or-egg#ch4` → `how-genes-become-traits#ch5`: no-first-member → polygenic-trait-bell-curve
+
+## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
+
+- `which-came-first-chicken-or-egg#ch4` → `what-standard-deviation-means`: no-first-member → ?
+
+## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
+
+- `which-came-first-chicken-or-egg#ch6` → `how-carbon-dating-works#ch1`: chicken-domestication → radiocarbon-exchange-clock
+
+## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律 / Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law
+
+- `which-came-first-chicken-or-egg#ch9` → `why-projects-run-late#ch8`: ? → brooks-law
+
+## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
+
+- `which-came-first-chicken-or-egg#ch9` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
 
 ## 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
 
@@ -5400,6 +5747,10 @@ anchor; a link to the page top has no anchor).
 ## 大脑是怎么分工的 / Parts of the Brain and What They Do → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
 - `how-the-brain-divides-its-work#ch1` → `eye-vision#step2`: brain-regions-overview → eye-vision
+
+## 大脑是怎么分工的 / Parts of the Brain and What They Do → 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained
+
+- `how-the-brain-divides-its-work#ch1` → `why-we-cannot-remember-being-babies#ch2`: brain-regions-overview → infant-episodic-encoding
 
 ## 大脑是怎么分工的 / Parts of the Brain and What They Do → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
@@ -5818,6 +6169,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-fewer-babies#ch5` → `why-housing-costs-so-much#ch5`: demographic-transition → housing-demand-demographics
 
+## 人口为什么会变少、变老 / Why Populations Shrink and Age → 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality?
+
+- `why-fewer-babies#ch6` → `does-birth-order-shape-personality#ch8`: ? → only-child-stereotype
+
 ## 人口为什么会变少、变老 / Why Populations Shrink and Age → 国家会破产吗 / Can a Country Go Bankrupt?
 
 - `why-fewer-babies#ch8` → `can-a-country-go-bankrupt#ch6`: ? → pension-paygo-dependency
@@ -6117,6 +6472,10 @@ anchor; a link to the page top has no anchor).
 ## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 
 - `where-wastewater-goes#ch2` → `how-fluids-flow#ch6`: sewer-trap-gravity-flow → reynolds-number
+
+## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood?
+
+- `where-wastewater-goes#ch3` → `how-tunnels-are-built-underwater#ch3`: ? → tunnel-boring-shield
 
 ## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
 

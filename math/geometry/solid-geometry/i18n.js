@@ -205,7 +205,8 @@ const STR = {
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch1\">该文第 1 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.2": "<a href=\"../similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../similarity-scaling/#step2\">该课第 2 步</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.2": "<a href=\"../similarity-scaling/\">相似与缩放 · 长度、面积、体积各变几倍</a>：<a href=\"../similarity-scaling/#step2\">该课第 2 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch10\">该文第 10 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -411,7 +412,8 @@ const STR = {
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch1\">its chapter 1</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.2": "<a href=\"../similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../similarity-scaling/#step2\">its step 2</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.2": "<a href=\"../similarity-scaling/\">Similarity & Scaling · Lengths, Areas and Volumes Each Change Differently</a>: <a href=\"../similarity-scaling/#step2\">its step 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch10\">its chapter 10</a>"
   }
 };
 let currentLang = 'en';

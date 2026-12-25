@@ -29,6 +29,15 @@
    ]
   },
   {
+   "from": "why-salt-melts-ice",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "why-oil-and-water-dont-mix",
    "links": [
     {

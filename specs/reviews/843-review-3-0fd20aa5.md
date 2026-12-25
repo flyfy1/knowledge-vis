@@ -46,7 +46,7 @@ The baseline loops through the original input until 6: at most n Master calls an
 
 Read test_solution.py, test_budget.py, test_core.cjs, browser.cjs, budget_browser.cjs, focused.cjs and selection_browser.cjs before running them. Their result/screenshot writes use OUTPUT_DIR or explicit --output. Build scripts were not run. All results went inside this run's exclusive directory; the harness's literal “author self-check” labels describe the reused harness, not a second independent reviewer.
 
-Commands from repository root (D below is `/home/songyy/projects/leetcode-hard-campaign-20261018/specs/reviews/843-evidence/843-review-3-0fd20aa5`):
+Commands from repository root (D below is `~/projects/leetcode-hard-campaign-20261018/specs/reviews/843-evidence/843-review-3-0fd20aa5`):
 
 ```sh
 python3 -B leetcode/843/tests/test_budget.py --output "$D/green.json"

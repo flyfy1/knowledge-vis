@@ -88,7 +88,7 @@ cement: cement
 
 Today's cement was not one person's invention. People had burned lime for thousands of years. The English engineer John Smeaton, building the Eddystone lighthouse between 1755 and 1759, studied which kinds of lime harden under water. On 21 October 1824 Joseph Aspdin, a bricklayer in Leeds, was granted a patent for a material he called "Portland cement", because it looked like the stone from Portland. The American Cement Association says he burned it on his kitchen stove. Hotter kilns, turning kilns and the gypsum were added step by step by many others.
 
-**Limits of this chapter.** This is only the most common kind of cement. Many cements also contain slag, fly ash, ground limestone or calcined clay. Chapter 10 explains why. {.take}
+**Limits of this chapter.** This is only the most common kind of cement. Many cements also contain slag, fly ash, ground limestone or calcined clay. Chapter 10 explains why. For what happens to clay in a porcelain kiln, see [[how-porcelain-is-made#ch4|How Is Porcelain Made?, chapter 4]]. {.take}
 
 ## What happens when cement meets water? {#ch3}
 
@@ -228,7 +228,7 @@ The "28 days" are a convention, not a finish line. Nothing special happens on da
 
 If you ever handle wet cement, there is one thing to know. Britain's Health and Safety Executive warns that it harms the skin, and that "a serious burn or ulcer can rapidly develop if it is trapped against the skin", for instance inside a boot or a glove. The cause is the strong alkalinity from chapter 3. Its advice is to "wash off any cement on the skin as soon as possible", to use an emergency eyewash for cement in the eyes, and to wear trousers over the top of boots so that cement can't get in.
 
-**Limits of this chapter.** The model treats a whole piece of concrete as equally wet and equally warm. Real concrete is dry outside and moist inside, the surface and the middle can differ widely, and small samples dry faster than large members. At very low water–cement ratios hydration itself uses up the water, which is called self-desiccation. The model leaves that out. {.take}
+**Limits of this chapter.** The model treats a whole piece of concrete as equally wet and equally warm. Real concrete is dry outside and moist inside, the surface and the middle can differ widely, and small samples dry faster than large members. At very low water–cement ratios hydration itself uses up the water, which is called self-desiccation. The model leaves that out. Tunnel sections to be sunk in the sea must not crack as they set; see [[how-tunnels-are-built-underwater#ch5|How Are Underwater Tunnels Built?, chapter 5]]. {.take}
 
 ## Why is concrete strong in compression but weak in tension? {#ch6}
 
@@ -417,7 +417,7 @@ Extending those five years of tests, the average for concrete sheltered from rai
 
 Oddly, concrete that gets rained on carbonates more slowly, because its pores are full of water and carbon dioxide can't get through. But with water around, steel rusts faster. Carbonation alone doesn't settle the matter.
 
-**Limits of this chapter.** The model covers only carbonation. By the sea and on salted roads, salt usually matters more. The model can't tell you how many years any building has left. {.take}
+**Limits of this chapter.** The model covers only carbonation. By the sea and on salted roads, salt usually matters more. The model can't tell you how many years any building has left. For what else road salt costs, see [[why-salt-melts-ice#ch9|Why Does Salt Melt Ice?, chapter 9]]. {.take}
 
 ## Why has Roman concrete lasted 2,000 years? {#ch9}
 
@@ -458,7 +458,7 @@ A fair summary is this. Lumps of lime can make **newly made** mortar close crack
 
 Nor is it a ready-made answer for the climate. A study of 2025 (Martinez and colleagues) estimates that, made with today's average technology, a cubic metre of concrete to a Roman recipe would cause about 29 to 110% more greenhouse gas than a modern one, depending on the share of lime. Only the recipe with the least lime, burned with renewable electricity, comes out lower, by about 12%. The authors add that Roman buildings had no steel and that perhaps only the most durable ones survive, so direct comparisons need care.
 
-**Limits of this chapter.** Nobody queues to see the Roman buildings that fell down. What still stands had good materials, a good shape, a kind climate, and people who went on using and repairing it. Comparing that with average modern concrete was never fair. {.take}
+**Limits of this chapter.** Nobody queues to see the Roman buildings that fell down. What still stands had good materials, a good shape, a kind climate, and people who went on using and repairing it. Comparing that with average modern concrete was never fair. For why the brick dome in Florence has two shells, see [[how-brunelleschis-dome-was-built#ch6|How Was Brunelleschi’s Dome Built?, chapter 6]]. {.take}
 
 ## How can cement give off less carbon? (as of December 2026) {#ch10}
 

@@ -210,7 +210,7 @@ nav4: "Tangent"
 k4: "Tangent"
 :::
 
-How steep is the radius OP? The steepness of a line is its **slope**: vertical change ÷ horizontal change. OP runs from (0, 0) to (cos θ, sin θ), so its slope is sin θ ÷ cos θ, written **tan θ** (tangent). Geometrically, extend the line through OP until it meets the vertical line x = 1; the height of that meeting point is exactly tan θ (go 1 across and you go up by the slope). When cos θ = 0 (θ = 90°, 270°) OP is vertical, parallel to x = 1, and never meets it; dividing by 0 means nothing, so tan θ is **undefined**. Close to 90° the meeting point shoots very high but is still a finite number; past 90° the line swings to the other side, the meeting point jumps from above to below, and tan θ changes sign. {#s3e .explain}
+How steep is the radius OP? The steepness of a line is its **slope**: vertical change ÷ horizontal change. OP runs from (0, 0) to (cos θ, sin θ), so its slope is sin θ ÷ cos θ, written **tan θ** (tangent). Geometrically, extend the line through OP until it meets the vertical line x = 1; the height of that meeting point is exactly tan θ (go 1 across and you go up by the slope). When cos θ = 0 (θ = 90°, 270°) OP is vertical, parallel to x = 1, and never meets it; dividing by 0 means nothing, so tan θ is **undefined**. Close to 90° the meeting point shoots very high but is still a finite number; past 90° the line swings to the other side, the meeting point jumps from above to below, and tan θ changes sign. Add a “point at infinity” and the gap at 90° closes; see [[why-you-cannot-divide-by-zero#ch6|Why Can’t You Divide by Zero?, chapter 6]]. {#s3e .explain}
 
 ::: html step4-2
 c3aria: "Unit circle, line OP and the vertical line x = 1"

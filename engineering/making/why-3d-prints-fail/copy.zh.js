@@ -355,7 +355,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>：<a href=\"../../materials/why-concrete-hardens/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.5": "<a href=\"../../structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../structures/why-bridges-stand/#ch2\">该文第 2 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.6": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.7": "<a href=\"../../../physics/mechanics/velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.7": "<a href=\"../../../physics/mechanics/velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step2\">该课「切成窄条」</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.8": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step1\">该课第 1 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.9": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",

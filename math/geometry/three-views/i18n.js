@@ -92,7 +92,7 @@ const STR = {
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch5\">该文第 5 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../solid-geometry/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.2": "<a href=\"../solid-geometry/\">立体几何 · 转一转，再切一刀</a>：<a href=\"../solid-geometry/#step7\">该课「7 问答」</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../solid-geometry/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -185,7 +185,7 @@ const STR = {
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch5\">its chapter 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../solid-geometry/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.2": "<a href=\"../solid-geometry/\">Solid Geometry · Turn It, Then Cut It</a>: <a href=\"../solid-geometry/#step7\">its “7 Q&A”</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../solid-geometry/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

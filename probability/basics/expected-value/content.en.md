@@ -155,7 +155,7 @@ s5step: "Step 5 · "
 s5k: Finale · the St. Petersburg paradox
 :::
 
-<b>This step answers: does a huge expectation always justify a huge price?</b> Flip a coin until the first head; if it comes on flip k the prize is 2ᵏ. Each k contributes 2ᵏ × 2⁻ᵏ = 1, so the expectation is infinite. But the bank is finite: with prizes capped at 2ᴹ the expectation is only M + 1, growing just logarithmically with the bank. Play a few: the average is dragged up by rare big wins while the median stays tiny. Expectation answers “the long-run average”, not “what you will get this time”. {#s5e .explain}
+<b>This step answers: does a huge expectation always justify a huge price?</b> Flip a coin until the first head; if it comes on flip k the prize is 2ᵏ. Each k contributes 2ᵏ × 2⁻ᵏ = 1, so the expectation is infinite. But the bank is finite: with prizes capped at 2ᴹ the expectation is only M + 1, growing just logarithmically with the bank. Play a few: the average is dragged up by rare big wins while the median stays tiny. Expectation answers “the long-run average”, not “what you will get this time”. If the prize really were infinite, tossing a coin to decide would score just as well; see [[is-pascals-wager-a-good-bet#ch5|Pascal’s Wager Explained, chapter 5]]. {#s5e .explain}
 
 ::: html step5-2
 s5cv: The fair price with capped prizes growing about linearly with the bank exponent M

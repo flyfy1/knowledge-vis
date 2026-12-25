@@ -1,0 +1,3365 @@
+{
+ "note": "Written by tests/concept-anchors.cjs --update. Each entry is the page a lesson file points into, with a short hash of every section's menu entry, zh and en. A mismatch means the page moved its sections and every concept anchor into it has to be looked at again.",
+ "pages": {
+  "biology/body/action-potential/": {
+   "zh": {
+    "step0": "c8baad5e",
+    "step1": "c6252947",
+    "step2": "f3607f6f",
+    "step3": "4492647a"
+   },
+   "en": {
+    "step0": "ee23c944",
+    "step1": "d7cfcdce",
+    "step2": "189bb87a",
+    "step3": "fd478ec8"
+   }
+  },
+  "biology/body/blood-circulation/": {
+   "zh": {
+    "step0": "d284ab7d",
+    "step1": "40f4429b",
+    "step2": "81526f5c",
+    "step3": "84582212",
+    "step4": "c894f825",
+    "step5": "f7e30218"
+   },
+   "en": {
+    "step0": "8fa9d539",
+    "step1": "617011fd",
+    "step2": "62067d2d",
+    "step3": "65d5fa6e",
+    "step4": "e11ce7ee",
+    "step5": "20227106"
+   }
+  },
+  "biology/body/neuroscience-basics/": {
+   "zh": {
+    "step0": "88e55743",
+    "step1": "1138afa1",
+    "step2": "adc2be30",
+    "step3": "fdcea754"
+   },
+   "en": {
+    "step0": "6265434d",
+    "step1": "b682d7e5",
+    "step2": "d776f300",
+    "step3": "d4d25f96"
+   }
+  },
+  "biology/body/public-health/": {
+   "zh": {
+    "step0": "e21da0d3",
+    "step1": "fc013102",
+    "step2": "fa5e5b8e",
+    "step3": "9f027f42"
+   },
+   "en": {
+    "step0": "b76e12f2",
+    "step1": "b8d0cb6e",
+    "step2": "15dffa1a",
+    "step3": "0e337a2d"
+   }
+  },
+  "biology/cells/cell-structure/": {
+   "zh": {
+    "step0": "afd3a6bc",
+    "step1": "aa5886a0",
+    "step2": "80afec1a",
+    "step3": "fbd50cad",
+    "step4": "62dd6fdd",
+    "step5": "683ea892"
+   },
+   "en": {
+    "step0": "5ff9f926",
+    "step1": "7721745d",
+    "step2": "afbcf409",
+    "step3": "6fd762ec",
+    "step4": "1d2c7dd4",
+    "step5": "450c9709"
+   }
+  },
+  "biology/cells/dna-replication/": {
+   "zh": {
+    "step0": "e5c24dfb",
+    "step1": "815661d5",
+    "step2": "0304c399",
+    "step3": "e6366c95",
+    "step4": "5763bc2d",
+    "step5": "28e7c717"
+   },
+   "en": {
+    "step0": "9b3b0039",
+    "step1": "d90703ea",
+    "step2": "0ced4ecc",
+    "step3": "db81a819",
+    "step4": "70365354",
+    "step5": "33f6ced7"
+   }
+  },
+  "biology/cells/enzymes/": {
+   "zh": {
+    "step0": "fd0bcaed",
+    "step1": "ec7e8c33",
+    "step2": "58b6b2e1",
+    "step3": "a276b104",
+    "step4": "e669bb54",
+    "step6": "e39fb315",
+    "step5": "28e7c717"
+   },
+   "en": {
+    "step0": "90ec1d5e",
+    "step1": "910a9aea",
+    "step2": "b6d06f03",
+    "step3": "1845ed8c",
+    "step4": "5bc0c8ec",
+    "step6": "cfbc5d21",
+    "step5": "33f6ced7"
+   }
+  },
+  "biology/cells/meiosis/": {
+   "zh": {
+    "step0": "51393ea2",
+    "step1": "e6cfb9bc",
+    "step4": "653d526a",
+    "step2": "7d9e1823",
+    "step3": "77f44cc3",
+    "step6": "9da79445",
+    "step7": "567be5ec",
+    "step8": "3fb9c45d",
+    "step5": "87b19c5d"
+   },
+   "en": {
+    "step0": "05bdf592",
+    "step1": "a15e4771",
+    "step4": "38a64709",
+    "step2": "8f70f9b6",
+    "step3": "ec07c31e",
+    "step6": "44f15add",
+    "step7": "b75c16a7",
+    "step8": "bae41cd8",
+    "step5": "d71fe952"
+   }
+  },
+  "biology/ecology/energy-pyramid/": {
+   "zh": {
+    "step0": "d5715ce4",
+    "step1": "7427ced0",
+    "step2": "e4569d27",
+    "step3": "b8cf3078",
+    "step4": "ab068d12",
+    "step5": "28e7c717"
+   },
+   "en": {
+    "step0": "05e8529a",
+    "step1": "94edfc96",
+    "step2": "3aad21ac",
+    "step3": "ce225f71",
+    "step4": "9210d405",
+    "step5": "33f6ced7"
+   }
+  },
+  "biology/ecology/food-web/": {
+   "zh": {
+    "step0": "5fca69ee",
+    "step6": "aae1bb91",
+    "step1": "6c399c51",
+    "step7": "f3877449",
+    "step3": "d2365281",
+    "step2": "55c70090",
+    "step4": "691ce67b",
+    "step8": "2304a689",
+    "step5": "bb51f555"
+   },
+   "en": {
+    "step0": "c88fc529",
+    "step6": "774f2104",
+    "step1": "8ab441c7",
+    "step7": "ff79fc9a",
+    "step3": "a1cc52ca",
+    "step2": "8149aa88",
+    "step4": "e39563ac",
+    "step8": "9472a7a5",
+    "step5": "fbff8abb"
+   }
+  },
+  "biology/ecology/logistic-growth/": {
+   "zh": {
+    "step8": "e1304a77",
+    "step0": "3b305941",
+    "step1": "0a07475e",
+    "step2": "5e75deac",
+    "step6": "0b227296",
+    "step3": "ebabf3e4",
+    "step7": "e67b7f41",
+    "step4": "65e498d0",
+    "step9": "3c395b21",
+    "step5": "c38db434"
+   },
+   "en": {
+    "step8": "dcd2dfca",
+    "step0": "28ab9b34",
+    "step1": "0fbee668",
+    "step2": "1aa24216",
+    "step6": "69821c9c",
+    "step3": "b66c589a",
+    "step7": "2fd5e6b6",
+    "step4": "262cf967",
+    "step9": "bc13d9ec",
+    "step5": "cc34d175"
+   }
+  },
+  "biology/ecology/natural-selection/": {
+   "zh": {
+    "step0": "053ad650",
+    "step1": "c2c0a2b8",
+    "step2": "dd32911a",
+    "step3": "7bebc0d1",
+    "step4": "69e2bf95",
+    "step5": "28e7c717"
+   },
+   "en": {
+    "step0": "bb165c0e",
+    "step1": "1537eded",
+    "step2": "569aea5f",
+    "step3": "c51eaf54",
+    "step4": "aec80e4c",
+    "step5": "33f6ced7"
+   }
+  },
+  "biology/ecology/population-ecology/": {
+   "zh": {
+    "step0": "f0bf9704",
+    "step1": "13b87b48",
+    "step2": "fac3cfcd",
+    "step3": "4492647a"
+   },
+   "en": {
+    "step0": "cb81c7a0",
+    "step1": "52de20fb",
+    "step2": "76784686",
+    "step3": "9d5e9a5b"
+   }
+  },
+  "chemistry/matter/atomic-structure/": {
+   "zh": {
+    "step0": "2a7affc3",
+    "step1": "3b943906",
+    "step2": "fc7e8425",
+    "step7": "d30d6e25",
+    "step3": "79852616",
+    "step4": "d4e31d05",
+    "step5": "36d711bd",
+    "step8": "b1856e63",
+    "step6": "c38db434"
+   },
+   "en": {
+    "step0": "9dac1ced",
+    "step1": "05116e33",
+    "step2": "7d9f1230",
+    "step7": "f048c6d6",
+    "step3": "4def16f2",
+    "step4": "6d719385",
+    "step5": "1dd3e76d",
+    "step8": "ec041924",
+    "step6": "cc34d175"
+   }
+  },
+  "chemistry/matter/isomers/": {
+   "zh": {
+    "step0": "f5827717",
+    "step7": "0d946840",
+    "step2": "5e14b416",
+    "step1": "21963f3d",
+    "step8": "7a6312a5",
+    "step6": "de52e508",
+    "step3": "dcfb8c12",
+    "step4": "4336312b",
+    "step9": "6068b201",
+    "step5": "c38db434"
+   },
+   "en": {
+    "step0": "9332cd77",
+    "step7": "629dca12",
+    "step2": "9d91a65d",
+    "step1": "f9e8d050",
+    "step8": "20d97126",
+    "step6": "1a4d0043",
+    "step3": "d41e09e5",
+    "step4": "9f19d578",
+    "step9": "197a3e7f",
+    "step5": "cc34d175"
+   }
+  },
+  "chemistry/matter/molecular-shapes/": {
+   "zh": {
+    "step0": "26b77e61",
+    "step6": "72ec7f5b",
+    "step7": "29c2d506",
+    "step1": "2147b3dc",
+    "step2": "ffaf45db",
+    "step3": "469d2172",
+    "step4": "3f77c358",
+    "step8": "463cd6bd",
+    "step5": "555f4599"
+   },
+   "en": {
+    "step0": "5c15734a",
+    "step6": "6203e5c4",
+    "step7": "b8096c2d",
+    "step1": "007b5929",
+    "step2": "df3ea8ca",
+    "step3": "5802c0b5",
+    "step4": "91c05e04",
+    "step8": "5bfb3d00",
+    "step5": "ec5193da"
+   }
+  },
+  "chemistry/matter/particles-states/": {
+   "zh": {
+    "step0": "05d93111",
+    "step1": "f2079a02",
+    "step2": "e5fae35c",
+    "step3": "37925588",
+    "step4": "541ab189",
+    "step5": "e4ba1b50"
+   },
+   "en": {
+    "step0": "546dbcc9",
+    "step1": "2bd5cbab",
+    "step2": "14eb7401",
+    "step3": "3a50988c",
+    "step4": "f2229553",
+    "step5": "bd06c635"
+   }
+  },
+  "chemistry/matter/periodic-trends/": {
+   "zh": {
+    "step0": "1564525c",
+    "step1": "ff6463b5",
+    "step2": "ac6f7e97",
+    "step3": "47f2f364",
+    "step4": "caac48d4",
+    "step5": "28e7c717",
+    "step6": "4495c17b",
+    "step7": "b27a857b"
+   },
+   "en": {
+    "step0": "97db3518",
+    "step1": "eeb85287",
+    "step2": "ee76cfeb",
+    "step3": "918799d3",
+    "step4": "03562486",
+    "step5": "33f6ced7",
+    "step6": "744cc981",
+    "step7": "fd3dfc61"
+   }
+  },
+  "chemistry/reactions/activation-energy/": {
+   "zh": {
+    "step0": "126a01f2",
+    "step7": "36adf7dd",
+    "step1": "531a6c95",
+    "step6": "3213cf09",
+    "step2": "76a94cb0",
+    "step3": "1d584e12",
+    "step4": "cf61939b",
+    "step8": "117d0bbb",
+    "step5": "f4916045"
+   },
+   "en": {
+    "step0": "65a31e34",
+    "step7": "2c91f9d5",
+    "step1": "64227fb3",
+    "step6": "1faf9f5e",
+    "step2": "61b4efab",
+    "step3": "2f8d3bf6",
+    "step4": "0e9485ea",
+    "step8": "561d408e",
+    "step5": "f210d220"
+   }
+  },
+  "chemistry/reactions/chemical-equilibrium/": {
+   "zh": {
+    "step0": "aa719d6a",
+    "step1": "2a9a802a",
+    "step2": "600f5a13",
+    "step3": "4ed3f578",
+    "step4": "d240f263",
+    "step6": "2eee34f5",
+    "step5": "c3fe52fb",
+    "step7": "0c345a99"
+   },
+   "en": {
+    "step0": "4995e7c4",
+    "step1": "90198691",
+    "step2": "4b655134",
+    "step3": "81c36fd9",
+    "step4": "816ecd74",
+    "step6": "eccc5a2d",
+    "step5": "96123dd9",
+    "step7": "04d1ce00"
+   }
+  },
+  "chemistry/reactions/combustion-triangle/": {
+   "zh": {
+    "step0": "f4c5e450",
+    "step2": "7afc3b1a",
+    "step1": "df512aea",
+    "step3": "f7fb71ef",
+    "step4": "daaffa55",
+    "step6": "e72236a5",
+    "step5": "edc5a0d8"
+   },
+   "en": {
+    "step0": "c027a53d",
+    "step2": "af7a0014",
+    "step1": "d2f58bdb",
+    "step3": "73c4b6a6",
+    "step4": "c3b73b9a",
+    "step6": "e0bd35f9",
+    "step5": "39d25d4c"
+   }
+  },
+  "chemistry/reactions/electrochemistry/": {
+   "zh": {
+    "step0": "c068bb4b",
+    "step1": "4f1ab9ed",
+    "step2": "66138c53",
+    "step3": "c46246f1",
+    "step4": "a408e264",
+    "step5": "28e7c717"
+   },
+   "en": {
+    "step0": "9e5d8440",
+    "step1": "29fc4293",
+    "step2": "48bdaeb7",
+    "step3": "01a45988",
+    "step4": "e2600689",
+    "step5": "33f6ced7"
+   }
+  },
+  "chemistry/reactions/equation-balancing/": {
+   "zh": {
+    "step0": "f3e3df31",
+    "step6": "7eede83c",
+    "step1": "ed0fb0fc",
+    "step2": "f07dbcce",
+    "step3": "2a8aa409",
+    "step4": "016c67cd",
+    "step7": "51010273",
+    "step5": "c38db434"
+   },
+   "en": {
+    "step0": "4a77e1fc",
+    "step6": "8e894c50",
+    "step1": "f79a78eb",
+    "step2": "602caa19",
+    "step3": "62f43c59",
+    "step4": "e94e2601",
+    "step7": "fec4190d",
+    "step5": "cc34d175"
+   }
+  },
+  "chemistry/reactions/mass-conservation/": {
+   "zh": {
+    "step0": "d4fc3ae8",
+    "step1": "a8cb2e70",
+    "step2": "68aecd1b",
+    "step6": "39e32cbf",
+    "step3": "bfd417b6",
+    "step4": "ecbc1f9c",
+    "step7": "f1ee2f18",
+    "step5": "cad83700"
+   },
+   "en": {
+    "step0": "d84fc183",
+    "step1": "a41e0848",
+    "step2": "4a6c8baa",
+    "step6": "61a34d42",
+    "step3": "1ae2627d",
+    "step4": "e98fd3de",
+    "step7": "74782ee9",
+    "step5": "77f1d1b4"
+   }
+  },
+  "chemistry/reactions/reaction-rates/": {
+   "zh": {
+    "step0": "149650d8",
+    "step1": "2013826e",
+    "step2": "90de915a",
+    "step3": "44b11be8",
+    "step4": "cf6c35f6",
+    "step5": "6113e414"
+   },
+   "en": {
+    "step0": "ae4f38eb",
+    "step1": "3cc80521",
+    "step2": "82230cc7",
+    "step3": "e00c2676",
+    "step4": "0dce4aaa",
+    "step5": "6b227707"
+   }
+  },
+  "chemistry/solutions/acid-base-equilibrium/": {
+   "zh": {
+    "step0": "a78abffa",
+    "step1": "deb189c1",
+    "step2": "158c4e4c",
+    "step3": "bfdb8fb3",
+    "step4": "4a711781",
+    "step5": "86847b81"
+   },
+   "en": {
+    "step0": "41f3c5fc",
+    "step1": "1f1694b6",
+    "step2": "4e04724b",
+    "step3": "d029366e",
+    "step4": "68a9a773",
+    "step5": "c97719f9"
+   }
+  },
+  "chemistry/solutions/buffer-capacity/": {
+   "zh": {
+    "step0": "af08c2ee",
+    "step1": "4ae27020",
+    "step2": "d87a9600",
+    "step3": "1e84a23d",
+    "step4": "afda52de",
+    "step5": "e8b37a17",
+    "step6": "91f801bc"
+   },
+   "en": {
+    "step0": "f838544e",
+    "step1": "03317a53",
+    "step2": "8f6d2e19",
+    "step3": "b3f06ec3",
+    "step4": "170ed72d",
+    "step5": "f2ebcaf2",
+    "step6": "83c540ab"
+   }
+  },
+  "chemistry/solutions/dissolution-saturation/": {
+   "zh": {
+    "step0": "bd443a03",
+    "step1": "26f63a60",
+    "step2": "f1738982",
+    "step3": "bae8510e",
+    "step4": "072bf2c5",
+    "step5": "bb699cee"
+   },
+   "en": {
+    "step0": "1f4714f0",
+    "step1": "de880e8f",
+    "step2": "8eb434c0",
+    "step3": "0300b259",
+    "step4": "bd24ee84",
+    "step5": "5769e50b"
+   }
+  },
+  "chemistry/solutions/ph-scale/": {
+   "zh": {
+    "step0": "7bbde700",
+    "step1": "c5031a8a",
+    "step2": "cc053a01",
+    "step3": "a0c0cd87",
+    "step4": "bbbd8d7e",
+    "step5": "f611511a"
+   },
+   "en": {
+    "step0": "82256300",
+    "step1": "87562244",
+    "step2": "32af7812",
+    "step3": "36e0e4e0",
+    "step4": "8f13eaf4",
+    "step5": "8546b990"
+   }
+  },
+  "chemistry/solutions/titration-curves/": {
+   "zh": {
+    "step0": "fa9868ab",
+    "step1": "38883f57",
+    "step2": "67d54dbb",
+    "step3": "15727438",
+    "step4": "2356119b",
+    "step6": "0001920b",
+    "step7": "38527ff4",
+    "step8": "a17349c4",
+    "step5": "555f4599"
+   },
+   "en": {
+    "step0": "9fab79b8",
+    "step1": "1d7f7e58",
+    "step2": "8b528f3d",
+    "step3": "2df6fc3a",
+    "step4": "27e7cf12",
+    "step6": "a819c8dd",
+    "step7": "fc6eeaba",
+    "step8": "25eb77da",
+    "step5": "ec5193da"
+   }
+  },
+  "computing/algorithms/pagerank/": {
+   "zh": {
+    "step0": "4f28417d",
+    "step1": "af38e379",
+    "step2": "4ff90a67",
+    "step3": "954384b9",
+    "step4": "4fd65571",
+    "step5": "c33a1b05"
+   },
+   "en": {
+    "step0": "64cc63fa",
+    "step1": "7f673b6a",
+    "step2": "8f62a9bb",
+    "step3": "0c0a6966",
+    "step4": "8e51928a",
+    "step5": "9dd8c707"
+   }
+  },
+  "computing/algorithms/recursion-divide/": {
+   "zh": {
+    "step0": "783aa914",
+    "step1": "5ce71d74",
+    "step2": "efd738f7",
+    "step3": "883014de",
+    "step4": "248fa696",
+    "step5": "c88cef7f"
+   },
+   "en": {
+    "step0": "901eede1",
+    "step1": "1a81bc78",
+    "step2": "bcf64388",
+    "step3": "a6968f6d",
+    "step4": "6cea827e",
+    "step5": "be00199c"
+   }
+  },
+  "computing/algorithms/shortest-path/": {
+   "zh": {
+    "step0": "f2173fc2",
+    "step1": "c0f34440",
+    "step2": "fe015bcd",
+    "step3": "abe17de1",
+    "step4": "49b60789",
+    "step5": "e12b397d"
+   },
+   "en": {
+    "step0": "da043e3f",
+    "step1": "063535fa",
+    "step2": "439101ac",
+    "step3": "2a31d89b",
+    "step4": "baf08719",
+    "step5": "2e3282c4"
+   }
+  },
+  "computing/algorithms/sorting/": {
+   "zh": {
+    "step0": "ef8873f9",
+    "step1": "41131ddc",
+    "step2": "b10d0125",
+    "step3": "31d815ea",
+    "step4": "dec131a2",
+    "step5": "155edd4c",
+    "step6": "28df7490"
+   },
+   "en": {
+    "step0": "360b1822",
+    "step1": "30592363",
+    "step2": "c51b662d",
+    "step3": "4768a028",
+    "step4": "a339e263",
+    "step5": "b66b2de7",
+    "step6": "e9e11f39"
+   }
+  },
+  "computing/graphics/computer-graphics/": {
+   "zh": {
+    "step0": "59324ab7",
+    "step1": "9e3b258c",
+    "step2": "c25a0c02",
+    "step3": "a2ded4af"
+   },
+   "en": {
+    "step0": "031e315e",
+    "step1": "138e335a",
+    "step2": "c3cb8f56",
+    "step3": "8709274b"
+   }
+  },
+  "computing/graphics/robot-kinematics/": {
+   "zh": {
+    "step0": "647fef3f",
+    "step1": "8ca0a3ab",
+    "step2": "21b88aac",
+    "step3": "c413fb9b"
+   },
+   "en": {
+    "step0": "3c65cb28",
+    "step1": "83945f18",
+    "step2": "988ebe5b",
+    "step3": "65d3b2e8"
+   }
+  },
+  "computing/ml/attention-mechanism/": {
+   "zh": {
+    "step0": "d51dd76c",
+    "step1": "4953d952",
+    "step2": "c8768008",
+    "step3": "f3d09cdf",
+    "step4": "b6627a75",
+    "step5": "34464998"
+   },
+   "en": {
+    "step0": "06a055bd",
+    "step1": "9629cd16",
+    "step2": "d52a0bbe",
+    "step3": "6a84b7c2",
+    "step4": "6cec5246",
+    "step5": "2e1d11c6"
+   }
+  },
+  "computing/ml/backpropagation/": {
+   "zh": {
+    "step0": "22d2c14f",
+    "step1": "a0203377",
+    "step2": "7f1348f7",
+    "step3": "d02682e4",
+    "step4": "cb8ff9f1",
+    "step5": "839d397a"
+   },
+   "en": {
+    "step0": "78ee38c4",
+    "step1": "a7b5ac14",
+    "step2": "a1534025",
+    "step3": "a1a8310f",
+    "step4": "a06e691a",
+    "step5": "6025b6bc"
+   }
+  },
+  "computing/ml/cnn-feature-maps/": {
+   "zh": {
+    "step0": "e72a249b",
+    "step1": "d98db9ea",
+    "step2": "d77ee082",
+    "step3": "2b668a75",
+    "step4": "11f47e0a",
+    "step5": "3f13b24c"
+   },
+   "en": {
+    "step0": "c47e4cd0",
+    "step1": "bd96de09",
+    "step2": "a078c854",
+    "step3": "97e5b974",
+    "step4": "75fbb6dd",
+    "step5": "ec0ed596"
+   }
+  },
+  "computing/ml/decision-trees/": {
+   "zh": {
+    "step6": "ab463a74",
+    "step0": "20950369",
+    "step1": "f6070d7e",
+    "step8": "4fb81167",
+    "step2": "ec433aac",
+    "step4": "0586f301",
+    "step3": "ce5692e9",
+    "step7": "a2339dc6",
+    "step9": "55c3b5a0",
+    "step5": "f4916045"
+   },
+   "en": {
+    "step6": "44d3ded6",
+    "step0": "a1cb4a50",
+    "step1": "10d8cc5b",
+    "step8": "c5299d00",
+    "step2": "11f017ee",
+    "step4": "1c1fdb2b",
+    "step3": "71acbfc3",
+    "step7": "627d583c",
+    "step9": "e754cd72",
+    "step5": "f210d220"
+   }
+  },
+  "computing/ml/embeddings/": {
+   "zh": {
+    "step0": "ea8c6591",
+    "step1": "7790ebad",
+    "step2": "3cf2d1b8",
+    "step3": "8743c2fc",
+    "step4": "17f80541",
+    "step5": "208a96a5"
+   },
+   "en": {
+    "step0": "3856ac68",
+    "step1": "c3441e1b",
+    "step2": "01ed4ba9",
+    "step3": "8aa17513",
+    "step4": "db8954de",
+    "step5": "e04f9013"
+   }
+  },
+  "computing/ml/llm-sampling/": {
+   "zh": {
+    "step0": "562dbb6f",
+    "step1": "d687e6db",
+    "step2": "0ad757eb",
+    "step3": "76645599",
+    "step4": "0e6a9bb6",
+    "step5": "93543350"
+   },
+   "en": {
+    "step0": "94d3147d",
+    "step1": "6c220b98",
+    "step2": "c2d548eb",
+    "step3": "938b3a28",
+    "step4": "9c15ab9d",
+    "step5": "78e896db"
+   }
+  },
+  "computing/ml/overfitting/": {
+   "zh": {
+    "step0": "e8d7bb6b",
+    "step1": "c75dcad1",
+    "step2": "3116d0bf",
+    "step3": "07c3761d",
+    "step4": "cb4e4880",
+    "step5": "c4417402"
+   },
+   "en": {
+    "step0": "36e5a2b3",
+    "step1": "f0e86ece",
+    "step2": "1e935538",
+    "step3": "2ba04be7",
+    "step4": "de876902",
+    "step5": "6f7e5f29"
+   }
+  },
+  "computing/systems/distributed-systems/": {
+   "zh": {
+    "step0": "6cb86840",
+    "step1": "870f94cd",
+    "step2": "874e73ea",
+    "step3": "ee1bec4a"
+   },
+   "en": {
+    "step0": "438a8e60",
+    "step1": "758fe856",
+    "step2": "4cac7de1",
+    "step3": "6cd6b3d5"
+   }
+  },
+  "computing/systems/rsa-encryption/": {
+   "zh": {
+    "step0": "48b863d9",
+    "step1": "97259527",
+    "step2": "a73bf7ae",
+    "step3": "bf542253",
+    "step4": "a1a3dd5d",
+    "step5": "f1877dff"
+   },
+   "en": {
+    "step0": "6c25c7b8",
+    "step1": "5f57f9fa",
+    "step2": "c6f528a4",
+    "step3": "b6c641b9",
+    "step4": "dd157348",
+    "step5": "8bd979ff"
+   }
+  },
+  "computing/systems/tcp-congestion/": {
+   "zh": {
+    "step0": "e8db1643",
+    "step1": "32985ead",
+    "step2": "bdc32666",
+    "step3": "4838614c",
+    "step4": "2f2d8d28",
+    "step5": "9a1db2ed"
+   },
+   "en": {
+    "step0": "5e39f3dc",
+    "step1": "a0b4f02f",
+    "step2": "aa2ae5c6",
+    "step3": "2d0f18c1",
+    "step4": "a94c706f",
+    "step5": "aa9aaf8f"
+   }
+  },
+  "earth/astronomy/cosmology-expansion/": {
+   "zh": {
+    "step7": "ef8fc07a",
+    "step0": "43a1eb80",
+    "step1": "51ec2b65",
+    "step2": "d512821b",
+    "step3": "5f5ec2e7",
+    "step4": "79578cac",
+    "step5": "580288ad",
+    "step8": "111c650e",
+    "step9": "21a218bb",
+    "step6": "0ed34a8d"
+   },
+   "en": {
+    "step7": "7b9b3b57",
+    "step0": "aad8243b",
+    "step1": "f093d944",
+    "step2": "391dfc21",
+    "step3": "c603d9ce",
+    "step4": "ef084a50",
+    "step5": "809e0eda",
+    "step8": "b9b75517",
+    "step9": "3e0b59a1",
+    "step6": "4c21fd73"
+   }
+  },
+  "earth/astronomy/day-night-rotation/": {
+   "zh": {
+    "step0": "0f5923da",
+    "step1": "fb13d60a",
+    "step2": "b6002bfe",
+    "step3": "0beb0566",
+    "step4": "d3736bac",
+    "step7": "ce49fae2",
+    "step6": "a47fe0fa",
+    "step8": "4330a861",
+    "step5": "d1dc1a63"
+   },
+   "en": {
+    "step0": "1c42cf5c",
+    "step1": "7cd36e07",
+    "step2": "be451b7c",
+    "step3": "3e62bc6f",
+    "step4": "4ca8b357",
+    "step7": "750a4398",
+    "step6": "25780137",
+    "step8": "05edd17c",
+    "step5": "405080e1"
+   }
+  },
+  "earth/astronomy/gravitational-lensing/": {
+   "zh": {
+    "step0": "04f4dbfc",
+    "step1": "b9ca8e93",
+    "step2": "2c684d71",
+    "step3": "caf5922f",
+    "step4": "8f8bdd02",
+    "step6": "93a1db46",
+    "step5": "a7e0e95d",
+    "step7": "1e21a4ec"
+   },
+   "en": {
+    "step0": "655e60e8",
+    "step1": "ffaad375",
+    "step2": "42111417",
+    "step3": "58721328",
+    "step4": "c9e587cc",
+    "step6": "7d55c59b",
+    "step5": "9c26abcc",
+    "step7": "c9dbc807"
+   }
+  },
+  "earth/astronomy/gravity-orbits/": {
+   "zh": {
+    "step0": "a014006b",
+    "step1": "a68347df",
+    "step2": "2209ee82",
+    "step3": "87430aa1",
+    "step4": "cf908721",
+    "step5": "d169f14d"
+   },
+   "en": {
+    "step0": "74ff8ebf",
+    "step1": "fc565def",
+    "step2": "b8e00a86",
+    "step3": "a2154b57",
+    "step4": "0375b56f",
+    "step5": "ca4e926a"
+   }
+  },
+  "earth/astronomy/kepler-orbits/": {
+   "zh": {
+    "step7": "cbf1712b",
+    "step0": "7a2b1d8a",
+    "step1": "be55a9e3",
+    "step2": "e4d156eb",
+    "step3": "aa77be19",
+    "step8": "0f41115a",
+    "step4": "c29a320e",
+    "step5": "c2fc979c",
+    "step9": "7370847c",
+    "step6": "f4916045"
+   },
+   "en": {
+    "step7": "6a166276",
+    "step0": "9163bb72",
+    "step1": "0b0413ef",
+    "step2": "b66d64f0",
+    "step3": "b29adceb",
+    "step8": "afb1853a",
+    "step4": "80482085",
+    "step5": "2b3ee93e",
+    "step9": "866cfeb0",
+    "step6": "f210d220"
+   }
+  },
+  "earth/astronomy/moon-phases/": {
+   "zh": {
+    "step0": "5d9fd135",
+    "step1": "cd728654",
+    "step7": "e0de6772",
+    "step2": "72b2958a",
+    "step6": "1afc0d23",
+    "step3": "b0e2184c",
+    "step4": "beddcd30",
+    "step5": "8d40c529",
+    "step8": "6f083e0f",
+    "step9": "c38db434"
+   },
+   "en": {
+    "step0": "10d3736f",
+    "step1": "36c661ba",
+    "step7": "f282e2af",
+    "step2": "694c30db",
+    "step6": "a36db2df",
+    "step3": "cd1dc6d8",
+    "step4": "e367adf9",
+    "step5": "747599b2",
+    "step8": "e7c47037",
+    "step9": "cc34d175"
+   }
+  },
+  "earth/astronomy/seasons-orbit/": {
+   "zh": {
+    "step0": "c27dee6d",
+    "step1": "d3e2851d",
+    "step2": "57b84f06",
+    "step3": "ba352002",
+    "step4": "d4836f49",
+    "step6": "e251c290",
+    "step5": "c577596d"
+   },
+   "en": {
+    "step0": "39167206",
+    "step1": "40c39d86",
+    "step2": "093d37d7",
+    "step3": "51ea62d1",
+    "step4": "564ca4f4",
+    "step6": "89027f30",
+    "step5": "20540774"
+   }
+  },
+  "earth/climate/atmospheric-circulation/": {
+   "zh": {
+    "step0": "7bdbf206",
+    "step1": "f80671f3",
+    "step2": "1fbb08aa",
+    "step3": "1f85e747",
+    "step6": "f96fd42f",
+    "step4": "178145ac",
+    "step5": "0cbcb735",
+    "step7": "e5da4c99"
+   },
+   "en": {
+    "step0": "15105315",
+    "step1": "45094b66",
+    "step2": "c67c24e3",
+    "step3": "b93b4b23",
+    "step6": "ae265b91",
+    "step4": "22212136",
+    "step5": "ef12d879",
+    "step7": "31007525"
+   }
+  },
+  "earth/climate/carbon-cycle/": {
+   "zh": {
+    "step0": "3d201f96",
+    "step1": "d98e3c7d",
+    "step2": "8b938232",
+    "step3": "4c57cb6f",
+    "step4": "98ac708e",
+    "step6": "7c45acf4",
+    "step5": "936aa02d",
+    "step7": "18f9c682"
+   },
+   "en": {
+    "step0": "b3f19ff1",
+    "step1": "3bbf9337",
+    "step2": "9217bfd1",
+    "step3": "fd79bd20",
+    "step4": "0cfc35f1",
+    "step6": "4cb1f5d9",
+    "step5": "563e387a",
+    "step7": "7d2f226f"
+   }
+  },
+  "earth/climate/climate-feedback/": {
+   "zh": {
+    "step0": "c637594b",
+    "step1": "02e6b714",
+    "step2": "1fb4aed5",
+    "step3": "83beeefb"
+   },
+   "en": {
+    "step0": "6c38ab38",
+    "step1": "dae61aee",
+    "step2": "5da8045b",
+    "step3": "00e074a3"
+   }
+  },
+  "earth/climate/water-cycle/": {
+   "zh": {
+    "step0": "504dbebe",
+    "step1": "275be76a",
+    "step2": "9ccd04dd",
+    "step3": "dfdae8b9",
+    "step4": "3d342219",
+    "step6": "029eaf02",
+    "step5": "08274511",
+    "step7": "d69828ee",
+    "step8": "c38db434"
+   },
+   "en": {
+    "step0": "27d9dab1",
+    "step1": "bc58a6dc",
+    "step2": "30ea184a",
+    "step3": "f09543af",
+    "step4": "80c0c26c",
+    "step6": "d2fd95f2",
+    "step5": "7b46d66d",
+    "step7": "cb29fa01",
+    "step8": "cc34d175"
+   }
+  },
+  "earth/geo/contour-lines/": {
+   "zh": {
+    "step0": "f1af4e29",
+    "step1": "ef7a81f4",
+    "step2": "36fdd4d0",
+    "step3": "660f04a0",
+    "step4": "d8950abb",
+    "step5": "3623f4e3",
+    "step6": "c3740cb8",
+    "step7": "1507ff8e"
+   },
+   "en": {
+    "step0": "88f50db4",
+    "step1": "2e079518",
+    "step2": "f8cd64e9",
+    "step3": "3420e511",
+    "step4": "39fa6910",
+    "step5": "4c642030",
+    "step6": "3411142f",
+    "step7": "70b7be74"
+   }
+  },
+  "earth/geo/latitude-longitude/": {
+   "zh": {
+    "step0": "9fdcec5a",
+    "step6": "0bb72318",
+    "step1": "0600de58",
+    "step2": "4bfa2d3b",
+    "step3": "ca9d840e",
+    "step4": "b57c7bea",
+    "step7": "918cdb0e",
+    "step5": "c38db434"
+   },
+   "en": {
+    "step0": "5c545df5",
+    "step6": "b15320a2",
+    "step1": "5ff89f7c",
+    "step2": "6f3f891c",
+    "step3": "d7630e2b",
+    "step4": "dd8e948e",
+    "step7": "bc72b206",
+    "step5": "cc34d175"
+   }
+  },
+  "earth/geo/plate-tectonics/": {
+   "zh": {
+    "step0": "e643f931",
+    "step1": "abb2ed66",
+    "step2": "01b71125",
+    "step4": "52c853e5",
+    "step3": "bd7850c1",
+    "step5": "d84c57eb"
+   },
+   "en": {
+    "step0": "05223be1",
+    "step1": "53905a01",
+    "step2": "97c51c2a",
+    "step4": "15978ef1",
+    "step3": "f5f7d446",
+    "step5": "ee4f0f81"
+   }
+  },
+  "earth/geo/seismic-waves/": {
+   "zh": {
+    "step0": "d2be88f5",
+    "step1": "bd22883e",
+    "step5": "d9fed506",
+    "step4": "330065a2",
+    "step2": "9fdf8343",
+    "step3": "dadc016b",
+    "step6": "3d12e6c8",
+    "step7": "1b592396",
+    "step9": "edf219c1",
+    "step8": "c38db434"
+   },
+   "en": {
+    "step0": "63864f32",
+    "step1": "a711e352",
+    "step5": "d1baad92",
+    "step4": "6ac5b233",
+    "step2": "daf26220",
+    "step3": "7678f478",
+    "step6": "60c20c2b",
+    "step7": "74771c11",
+    "step9": "459d9c36",
+    "step8": "cc34d175"
+   }
+  },
+  "engineering/control/pid-control/": {
+   "zh": {
+    "step0": "05d8b24c",
+    "step1": "9fabe347",
+    "step2": "4366600f",
+    "step3": "69038f3d",
+    "step4": "d922d684",
+    "step5": "0c0dc1a7"
+   },
+   "en": {
+    "step0": "11d0d941",
+    "step1": "17b83cb4",
+    "step2": "da031fd7",
+    "step3": "11cc6078",
+    "step4": "f1a93c6f",
+    "step5": "23017b7d"
+   }
+  },
+  "engineering/control/step-response/": {
+   "zh": {
+    "step0": "ed7ddc16",
+    "step1": "431226aa",
+    "step2": "74b63839",
+    "step3": "165d599a",
+    "step4": "d686bce9",
+    "step5": "144ff8d2",
+    "step6": "955572c9"
+   },
+   "en": {
+    "step0": "d6e201a6",
+    "step1": "a014084f",
+    "step2": "89f25d5c",
+    "step3": "93b4a3f0",
+    "step4": "ee9baee5",
+    "step5": "60f7fbe2",
+    "step6": "ec5827bf"
+   }
+  },
+  "investment/basics/diversification/": {
+   "zh": {
+    "step0": "85e1eff6",
+    "step1": "e42c4d04",
+    "step2": "b79a0640",
+    "step3": "fd4c0c4f",
+    "step4": "29dc44c0",
+    "step5": "aeebf0bf"
+   },
+   "en": {
+    "step0": "643d19e1",
+    "step1": "877b049b",
+    "step2": "58e9d89e",
+    "step3": "6a283340",
+    "step4": "cd9293ad",
+    "step5": "a83755d4"
+   }
+  },
+  "investment/basics/risk-return/": {
+   "zh": {
+    "step0": "f9f6eaa7",
+    "step1": "f340b94a",
+    "step2": "10ac7de9",
+    "step3": "59cc53f0",
+    "step4": "5a94c576",
+    "step5": "6fa77a97"
+   },
+   "en": {
+    "step0": "62a05610",
+    "step1": "1bebf7ca",
+    "step2": "64dfc6d5",
+    "step3": "b926d8b5",
+    "step4": "dde7a66f",
+    "step5": "47d63b32"
+   }
+  },
+  "investment/basics/stocks-bonds/": {
+   "zh": {
+    "step0": "83ec815d",
+    "step1": "0008ea91",
+    "step2": "e0d34fb0",
+    "step3": "c79f8859",
+    "step4": "d3436b07",
+    "step5": "055e08fc"
+   },
+   "en": {
+    "step0": "f7a29625",
+    "step1": "ad8226df",
+    "step2": "bc598759",
+    "step3": "bf2e83b4",
+    "step4": "169e3e50",
+    "step5": "89c2652f"
+   }
+  },
+  "investment/rates/compound-interest/": {
+   "zh": {
+    "step0": "310ed7ea",
+    "step1": "c7a85f11",
+    "step2": "5964d15c",
+    "step3": "5a8a341f",
+    "step4": "2abfc062",
+    "step5": "53bd5bde",
+    "step6": "28049264"
+   },
+   "en": {
+    "step0": "dbbcf0a3",
+    "step1": "dc755138",
+    "step2": "e2a57e91",
+    "step3": "31165952",
+    "step4": "21df82ce",
+    "step5": "254bf82b",
+    "step6": "94164f73"
+   }
+  },
+  "investment/rates/fees-compounding/": {
+   "zh": {
+    "step0": "738fcec6",
+    "step1": "8ff50ccf",
+    "step2": "d833faf4",
+    "step3": "57bc0099",
+    "step4": "bf2d1dee",
+    "step5": "18819cac"
+   },
+   "en": {
+    "step0": "dcfe9d2f",
+    "step1": "31b8e229",
+    "step2": "481bae60",
+    "step3": "38abd0ba",
+    "step4": "1e436806",
+    "step5": "7dcb0061"
+   }
+  },
+  "investment/rates/interest-rates-bonds/": {
+   "zh": {
+    "step0": "d434ebd5",
+    "step1": "a386a4d0",
+    "step2": "c92c0747",
+    "step3": "8f273c13",
+    "step4": "c401396e",
+    "step6": "18c3d08b",
+    "step5": "79e65f21"
+   },
+   "en": {
+    "step0": "55294042",
+    "step1": "5f267ac4",
+    "step2": "33c2cb34",
+    "step3": "61e585ea",
+    "step4": "49b5b5d4",
+    "step6": "3be8c7c9",
+    "step5": "4cc06b45"
+   }
+  },
+  "language/phonology/phonemes/": {
+   "zh": {
+    "step0": "a1327058",
+    "step1": "94d2465a",
+    "step2": "30b7c700",
+    "step3": "2d9abaaf",
+    "step4": "b6e7e9da"
+   },
+   "en": {
+    "step0": "fad86f3d",
+    "step1": "30fe4628",
+    "step2": "1e0663b9",
+    "step3": "32953103",
+    "step4": "f839f9ea"
+   }
+  },
+  "language/phonology/vowel-space/": {
+   "zh": {
+    "step0": "4ad13034",
+    "step1": "b5f67f50",
+    "step2": "14b9327b",
+    "step3": "821f6b1a",
+    "step4": "d86745ce",
+    "step5": "742e6771"
+   },
+   "en": {
+    "step0": "233b9e6a",
+    "step1": "9514dd8d",
+    "step2": "dbaa5909",
+    "step3": "596d30bb",
+    "step4": "3a1f862c",
+    "step5": "660bbbc9"
+   }
+  },
+  "math/algebra/coordinate-plane/": {
+   "zh": {
+    "step0": "9a534975",
+    "step1": "5ca55e76",
+    "step2": "c913179b",
+    "step3": "88fa1d10",
+    "step4": "07ec1f51",
+    "step5": "42fa0918",
+    "step6": "32d57c39"
+   },
+   "en": {
+    "step0": "9a51ffbf",
+    "step1": "d928a923",
+    "step2": "7f32d672",
+    "step3": "0694b195",
+    "step4": "0d5ddea2",
+    "step5": "b6e63072",
+    "step6": "616c51ed"
+   }
+  },
+  "math/algebra/equation-scale/": {
+   "zh": {
+    "step0": "19c93867",
+    "step1": "77eee51f",
+    "step2": "723920b3",
+    "step3": "0fe51f40",
+    "step4": "2b43671a",
+    "step5": "c314b439",
+    "step6": "b986a3d8"
+   },
+   "en": {
+    "step0": "26720234",
+    "step1": "fae6aaf5",
+    "step2": "9b39032f",
+    "step3": "9141c562",
+    "step4": "a234067f",
+    "step5": "8dae6397",
+    "step6": "4534dba3"
+   }
+  },
+  "math/algebra/inequalities/": {
+   "zh": {
+    "step0": "a3e317c6",
+    "step1": "15f0d523",
+    "step2": "1027ee81",
+    "step3": "8bc85d1d",
+    "step4": "ec831907",
+    "step5": "4f2032d8"
+   },
+   "en": {
+    "step0": "3db4cbe5",
+    "step1": "121cb8b5",
+    "step2": "0f94aeff",
+    "step3": "218785f9",
+    "step4": "a8e2764e",
+    "step5": "e69cb049"
+   }
+  },
+  "math/algebra/inverse-proportion/": {
+   "zh": {
+    "step0": "37bfa0e4",
+    "step1": "bf341fdc",
+    "step2": "55ce33c0",
+    "step3": "c1b3bc44",
+    "step4": "856c8371",
+    "step6": "350ecb49",
+    "step5": "82b32cc5"
+   },
+   "en": {
+    "step0": "5f3dbe61",
+    "step1": "fb1a1e86",
+    "step2": "e053102f",
+    "step3": "3d142ee3",
+    "step4": "b78880c7",
+    "step6": "109e7b27",
+    "step5": "fbcf4089"
+   }
+  },
+  "math/algebra/parabola/": {
+   "zh": {
+    "step0": "038b7bd4",
+    "step1": "846fa33d",
+    "step2": "7d40c5ee",
+    "step3": "8dc170df",
+    "step4": "edcee1f2",
+    "step5": "975f3687"
+   },
+   "en": {
+    "step0": "ddc105e9",
+    "step1": "300af470",
+    "step2": "8f544f23",
+    "step3": "aa876fab",
+    "step4": "74429f86",
+    "step5": "83d7766f"
+   }
+  },
+  "math/algebra/patterns-sequences/": {
+   "zh": {
+    "step0": "3e43881b",
+    "step1": "a6ab27be",
+    "step2": "d2e4683d",
+    "step7": "b9c26566",
+    "step3": "a7594b5f",
+    "step6": "43517b26",
+    "step4": "307e3415",
+    "step8": "aae801b5",
+    "step9": "1ce4da8b",
+    "step5": "c38db434"
+   },
+   "en": {
+    "step0": "dd4d5e16",
+    "step1": "1f5d886e",
+    "step2": "d922707f",
+    "step7": "141b3d3b",
+    "step3": "ecc51961",
+    "step6": "641b2004",
+    "step4": "2273aacb",
+    "step8": "0a8bc509",
+    "step9": "c517c200",
+    "step5": "cc34d175"
+   }
+  },
+  "math/algebra/sequences-series/": {
+   "zh": {
+    "step0": "08c95641",
+    "step1": "78427e94",
+    "step2": "dec5aa5e",
+    "step3": "4eebe640",
+    "step4": "b1a0d914",
+    "step5": "7d556e29"
+   },
+   "en": {
+    "step0": "6542474d",
+    "step1": "4156146c",
+    "step2": "09d2274b",
+    "step3": "aea52d71",
+    "step4": "343c9545",
+    "step5": "bf5c7bc7"
+   }
+  },
+  "math/algebra/simultaneous-equations/": {
+   "zh": {
+    "step0": "777d8743",
+    "step1": "5d5c85f5",
+    "step2": "7c6a38a8",
+    "step3": "7b1a9e98",
+    "step4": "ba58c743",
+    "step5": "06927b21"
+   },
+   "en": {
+    "step0": "6c5724e6",
+    "step1": "949246f0",
+    "step2": "0c1a341b",
+    "step3": "8de2653f",
+    "step4": "6a5e215c",
+    "step5": "0a2ffa7d"
+   }
+  },
+  "math/applied/auction-basics/": {
+   "zh": {
+    "step1": "22b496ff",
+    "step4": "6579abca",
+    "step0": "7fead9c6",
+    "step2": "00cada99",
+    "step3": "237480c4",
+    "step5": "91f7c302",
+    "step7": "27e2eb54",
+    "step6": "c38db434"
+   },
+   "en": {
+    "step1": "7e9c22f8",
+    "step4": "4ab396bd",
+    "step0": "cbfcf869",
+    "step2": "0377beb7",
+    "step3": "058ee93d",
+    "step5": "a6181b93",
+    "step7": "ab070de2",
+    "step6": "cc34d175"
+   }
+  },
+  "math/applied/externalities/": {
+   "zh": {
+    "step0": "b44110a0",
+    "step1": "1370ef32",
+    "step2": "a05401a2",
+    "step3": "44310018",
+    "step4": "91a4d053",
+    "step5": "68344b04"
+   },
+   "en": {
+    "step0": "207eb679",
+    "step1": "34b81fa4",
+    "step2": "057ff7b6",
+    "step3": "8cc9b35e",
+    "step4": "48906dff",
+    "step5": "b380da62"
+   }
+  },
+  "math/applied/music-theory/": {
+   "zh": {
+    "step0": "23099373",
+    "step1": "2588c249",
+    "step2": "18684612",
+    "step3": "d70a2044"
+   },
+   "en": {
+    "step0": "f9c68988",
+    "step1": "8568f391",
+    "step2": "81609640",
+    "step3": "1460d94b"
+   }
+  },
+  "math/applied/prisoners-dilemma/": {
+   "zh": {
+    "step0": "db2f5a6a",
+    "step1": "ae691d29",
+    "step2": "c26860aa",
+    "step3": "c19d15fb",
+    "step4": "3b0e1924",
+    "step5": "a741680d"
+   },
+   "en": {
+    "step0": "7f20fb9f",
+    "step1": "76c57daf",
+    "step2": "d6719ade",
+    "step3": "40dfc5b1",
+    "step4": "fee6c714",
+    "step5": "0a489d33"
+   }
+  },
+  "math/applied/supply-demand/": {
+   "zh": {
+    "step0": "30b5a74a",
+    "step1": "e54636de",
+    "step2": "b6bb2b4c",
+    "step3": "41bba30d",
+    "step4": "b45f1833"
+   },
+   "en": {
+    "step0": "bf4f4e8d",
+    "step1": "89345b71",
+    "step2": "acd2d7fa",
+    "step3": "40847fac",
+    "step4": "42dfae97"
+   }
+  },
+  "math/arithmetic/area-model/": {
+   "zh": {
+    "step0": "2c48bd47",
+    "step1": "1d7f1232",
+    "step2": "94d4e76c",
+    "step3": "abcea17d",
+    "step4": "35597881"
+   },
+   "en": {
+    "step0": "7c6dcf89",
+    "step1": "8cc59a46",
+    "step2": "00a0c189",
+    "step3": "41a282de",
+    "step4": "2ca15084"
+   }
+  },
+  "math/arithmetic/chicken-rabbit/": {
+   "zh": {
+    "step0": "86487bf5",
+    "step1": "7e322f78",
+    "step2": "9d46a799",
+    "step3": "33629ef4",
+    "step4": "927c8e5b",
+    "step5": "69c61350"
+   },
+   "en": {
+    "step0": "019d9a4a",
+    "step1": "f5709b3c",
+    "step2": "aa1e8ef8",
+    "step3": "8e380401",
+    "step4": "612d5ad0",
+    "step5": "a4278eb1"
+   }
+  },
+  "math/arithmetic/division-remainder/": {
+   "zh": {
+    "step0": "0698cd9c",
+    "step1": "b2f73bb9",
+    "step2": "264bb264",
+    "step3": "92a97667",
+    "step4": "c21b7154"
+   },
+   "en": {
+    "step0": "422cb589",
+    "step1": "ff25f4ae",
+    "step2": "73f6cd86",
+    "step3": "3046a94d",
+    "step4": "049fb9e2"
+   }
+  },
+  "math/arithmetic/fractions/": {
+   "zh": {
+    "step0": "acaab524",
+    "step1": "84f52ce8",
+    "step2": "86738287",
+    "step3": "f7850185",
+    "step4": "a8062186",
+    "step5": "35dee803",
+    "step6": "8ec5f464"
+   },
+   "en": {
+    "step0": "01693431",
+    "step1": "594061f3",
+    "step2": "606a82a5",
+    "step3": "2dbfbf42",
+    "step4": "415dd704",
+    "step5": "97efec04",
+    "step6": "6107fe9c"
+   }
+  },
+  "math/arithmetic/intervals-fences/": {
+   "zh": {
+    "step0": "4640bd61",
+    "step1": "968d81d8",
+    "step2": "364481cf",
+    "step3": "9459bd2d",
+    "step4": "7b16f9cb",
+    "step5": "692e62d7"
+   },
+   "en": {
+    "step0": "9dafca04",
+    "step1": "5738823d",
+    "step2": "c00601af",
+    "step3": "d83a4457",
+    "step4": "c82e8fb3",
+    "step5": "dd718d97"
+   }
+  },
+  "math/arithmetic/negative-numbers/": {
+   "zh": {
+    "step0": "dbb2011e",
+    "step1": "5b958e22",
+    "step2": "51e2f066",
+    "step3": "38d6ff71",
+    "step4": "4ae97a87",
+    "step5": "5bdebd0b"
+   },
+   "en": {
+    "step0": "d4e253ed",
+    "step1": "d425ea84",
+    "step2": "a4902013",
+    "step3": "adb56a03",
+    "step4": "5a08b8f1",
+    "step5": "a8459756"
+   }
+  },
+  "math/arithmetic/number-combinatorics/": {
+   "zh": {
+    "step0": "c305bc30",
+    "step1": "aa6885df",
+    "step2": "d1817f76",
+    "step3": "fa18bc01"
+   },
+   "en": {
+    "step0": "f65e43f9",
+    "step1": "0aa3790e",
+    "step2": "f4968c87",
+    "step3": "efbe97a5"
+   }
+  },
+  "math/arithmetic/place-value/": {
+   "zh": {
+    "step0": "c1b79eef",
+    "step1": "02a78b6e",
+    "step2": "3cc2422b",
+    "step3": "96e09df2",
+    "step4": "703af841",
+    "step5": "bf240c5a"
+   },
+   "en": {
+    "step0": "42b24750",
+    "step1": "88a2272d",
+    "step2": "525d4d75",
+    "step3": "72c2d23b",
+    "step4": "98ecee58",
+    "step5": "d578373f"
+   }
+  },
+  "math/arithmetic/real-number-line/": {
+   "zh": {
+    "step0": "8766e3f1",
+    "step1": "b9120671",
+    "step2": "b56952d5",
+    "step3": "8c109753",
+    "step4": "10e7a0a5",
+    "step5": "208a3216"
+   },
+   "en": {
+    "step0": "6f370506",
+    "step1": "2ab826c9",
+    "step2": "56bc5e15",
+    "step3": "c622ff34",
+    "step4": "a1723d93",
+    "step5": "3d84bf64"
+   }
+  },
+  "math/calculus/limits-epsilon/": {
+   "zh": {
+    "step0": "4a9ca70e",
+    "step1": "b71a09f9",
+    "step2": "afd861c5",
+    "step3": "48495a89",
+    "step4": "e2902768",
+    "step5": "28e7c717"
+   },
+   "en": {
+    "step0": "a4b1a420",
+    "step1": "fae08a02",
+    "step2": "0b9ca8fc",
+    "step3": "bbdaff0f",
+    "step4": "f980830f",
+    "step5": "33f6ced7"
+   }
+  },
+  "math/calculus/mandelbrot/": {
+   "zh": {
+    "step0": "02b98a8b",
+    "step1": "edae06fa",
+    "step2": "d4131604",
+    "step3": "69b608e0",
+    "step4": "e1de7645",
+    "step5": "fc2c35bc",
+    "step6": "5aea8f83"
+   },
+   "en": {
+    "step0": "28dafbbb",
+    "step1": "98970690",
+    "step2": "9c921959",
+    "step3": "bf060171",
+    "step4": "7354be46",
+    "step5": "d3cc5a92",
+    "step6": "5fb99256"
+   }
+  },
+  "math/calculus/newton-method/": {
+   "zh": {
+    "step0": "533f3157",
+    "step1": "781a30b9",
+    "step2": "60aabc6a",
+    "step3": "0ab82c10",
+    "step4": "072d3c1c",
+    "step5": "0f074dbd"
+   },
+   "en": {
+    "step0": "9d3d853f",
+    "step1": "50717f2d",
+    "step2": "c8ec90ec",
+    "step3": "fc2168d5",
+    "step4": "fee3d344",
+    "step5": "73ca803e"
+   }
+  },
+  "math/calculus/ode-phase-portraits/": {
+   "zh": {
+    "step0": "f95687eb",
+    "step1": "a3fe670a",
+    "step2": "a759cae7",
+    "step3": "c4b5dfd7",
+    "step4": "cbde0d27",
+    "step5": "8acdc355"
+   },
+   "en": {
+    "step0": "bef94556",
+    "step1": "acf6aa74",
+    "step2": "709aaabd",
+    "step3": "13d7e8c0",
+    "step4": "0a7bde6e",
+    "step5": "aefc632d"
+   }
+  },
+  "math/calculus/taylor-series/": {
+   "zh": {
+    "step0": "76f03e99",
+    "step1": "b161f112",
+    "step3": "e6193497",
+    "step7": "c2c7f82e",
+    "step6": "5dd91a04",
+    "step2": "445941ed",
+    "step4": "330b9260",
+    "step5": "920ef273",
+    "step8": "c02c647f",
+    "step9": "f4916045"
+   },
+   "en": {
+    "step0": "0bb76462",
+    "step1": "3ce0f420",
+    "step3": "6b1a3370",
+    "step7": "c0317d73",
+    "step6": "cebdbe96",
+    "step2": "9a91bd8f",
+    "step4": "498a6ae7",
+    "step5": "f3787bcb",
+    "step8": "a8111d61",
+    "step9": "f210d220"
+   }
+  },
+  "math/data/averaging-leveling/": {
+   "zh": {
+    "step0": "87a56f5c",
+    "step1": "5f066f23",
+    "step2": "15faa7e5",
+    "step3": "172ba5c4",
+    "step4": "71c40a9d",
+    "step5": "b2504d18"
+   },
+   "en": {
+    "step0": "2f31278e",
+    "step1": "61706e9d",
+    "step2": "abf07b2c",
+    "step3": "6cf79bb5",
+    "step4": "8c29f47d",
+    "step5": "ea9dd017"
+   }
+  },
+  "math/data/bar-charts/": {
+   "zh": {
+    "step0": "9b310480",
+    "step1": "bf1eae76",
+    "step2": "a518368e",
+    "step3": "5f66e9f4",
+    "step4": "b61b02b5",
+    "step5": "7b0a1419"
+   },
+   "en": {
+    "step0": "0a2878f2",
+    "step1": "172ac1d3",
+    "step2": "5b610583",
+    "step3": "69372720",
+    "step4": "64a4bf31",
+    "step5": "03edffa9"
+   }
+  },
+  "math/geometry/circle-angles/": {
+   "zh": {
+    "step0": "a774580c",
+    "step1": "629ec069",
+    "step2": "3d29e985",
+    "step3": "75ec92bc",
+    "step4": "27bc9a15",
+    "step5": "88af124a",
+    "step6": "b0fa49c4",
+    "step7": "99a982e0",
+    "step8": "d9344375"
+   },
+   "en": {
+    "step0": "b1d16003",
+    "step1": "7ca6c6ed",
+    "step2": "a77353ad",
+    "step3": "a6f9f2de",
+    "step4": "60c940b5",
+    "step5": "764ae2ef",
+    "step6": "84de7f7e",
+    "step7": "966922c9",
+    "step8": "27575984"
+   }
+  },
+  "math/geometry/circle-intro/": {
+   "zh": {
+    "step0": "34487d5a",
+    "step1": "f802caed",
+    "step2": "2a8e265b",
+    "step3": "2bfa14f3",
+    "step4": "8ee6b3dc",
+    "step5": "14eb087c"
+   },
+   "en": {
+    "step0": "0c555906",
+    "step1": "28645506",
+    "step2": "83a439a6",
+    "step3": "6f46b6c2",
+    "step4": "3629fc84",
+    "step5": "c58b8418"
+   }
+  },
+  "math/geometry/clock-angles/": {
+   "zh": {
+    "step0": "d8f25b33",
+    "step1": "06203365",
+    "step2": "f2b3bd6b",
+    "step3": "708e644f",
+    "step4": "ba189ef0",
+    "step5": "a23ea4f4"
+   },
+   "en": {
+    "step0": "1a79c378",
+    "step1": "9e37a333",
+    "step2": "e7e72722",
+    "step3": "828a4993",
+    "step4": "bb564bf3",
+    "step5": "82839aaa"
+   }
+  },
+  "math/geometry/conic-sections/": {
+   "zh": {
+    "step0": "35376005",
+    "step6": "7e38d710",
+    "step2": "7632127c",
+    "step1": "81b7fc25",
+    "step3": "616ab51c",
+    "step4": "4eb0a754",
+    "step7": "dfa8a3b6",
+    "step8": "8d6dafee",
+    "step5": "f4916045"
+   },
+   "en": {
+    "step0": "a5e955eb",
+    "step6": "fe985a91",
+    "step2": "7cf0aa15",
+    "step1": "d9aab345",
+    "step3": "5dcce470",
+    "step4": "c664a4c6",
+    "step7": "fdf5afa9",
+    "step8": "7d7c5daf",
+    "step5": "f210d220"
+   }
+  },
+  "math/geometry/perimeter-area/": {
+   "zh": {
+    "step0": "302bd886",
+    "step1": "78ceba36",
+    "step2": "e8a2695f",
+    "step3": "9bde1a4f",
+    "step4": "605eb244"
+   },
+   "en": {
+    "step0": "2058d9c8",
+    "step1": "095356e7",
+    "step2": "ba7a124f",
+    "step3": "3ebfdb2c",
+    "step4": "294eae5d"
+   }
+  },
+  "math/geometry/polygon-angles/": {
+   "zh": {
+    "step2": "49a1a47e",
+    "step5": "ba7c5127",
+    "step0": "08922900",
+    "step6": "5a382073",
+    "step1": "4f72f067",
+    "step3": "b7a07b6b",
+    "step4": "a1c308c6",
+    "step7": "1a5cdc72",
+    "step8": "03a264ba",
+    "step9": "4257aa76"
+   },
+   "en": {
+    "step2": "044c7dc3",
+    "step5": "d3fff548",
+    "step0": "a54ff673",
+    "step6": "4481da66",
+    "step1": "4fc17078",
+    "step3": "823e669a",
+    "step4": "7a4d9367",
+    "step7": "68c24275",
+    "step8": "a393bd9a",
+    "step9": "1c85897c"
+   }
+  },
+  "math/geometry/pythagoras/": {
+   "zh": {
+    "step0": "fda677ee",
+    "step1": "c630a886",
+    "step2": "f63337c9",
+    "step3": "aa22a3ae",
+    "step4": "7f8a56af",
+    "step5": "b16574a5",
+    "step6": "852e87c0"
+   },
+   "en": {
+    "step0": "0d738ac6",
+    "step1": "b97594d2",
+    "step2": "b6a0bf71",
+    "step3": "5eaccd9c",
+    "step4": "6b773524",
+    "step5": "16ce9d2e",
+    "step6": "6779ca3c"
+   }
+  },
+  "math/geometry/similarity-scaling/": {
+   "zh": {
+    "step0": "8fe042c3",
+    "step1": "723bf93f",
+    "step2": "28f3679d",
+    "step3": "6c4d803e",
+    "step4": "c105a78a",
+    "step5": "00c24216"
+   },
+   "en": {
+    "step0": "af2d50ad",
+    "step1": "059a8bc8",
+    "step2": "d7da8d6f",
+    "step3": "9aa50498",
+    "step4": "b7162a3a",
+    "step5": "2c237ee2"
+   }
+  },
+  "math/geometry/solid-geometry/": {
+   "zh": {
+    "step0": "58b0453e",
+    "step1": "48a66797",
+    "step2": "6f5cff1b",
+    "step3": "392471cd",
+    "step4": "95c0a04e",
+    "step5": "73349e67",
+    "step6": "ddf6870b",
+    "step7": "351bcce5"
+   },
+   "en": {
+    "step0": "b8be982d",
+    "step1": "a8eabb45",
+    "step2": "fa9a5be5",
+    "step3": "923e2221",
+    "step4": "c053d617",
+    "step5": "bda4ff49",
+    "step6": "0f2be9b2",
+    "step7": "652cf1ae"
+   }
+  },
+  "math/geometry/space-diagonal/": {
+   "zh": {
+    "step0": "15199c39",
+    "step1": "91c7bd6e",
+    "step2": "3f7b38b1"
+   },
+   "en": {
+    "step0": "14bf047b",
+    "step1": "e8cc2ee0",
+    "step2": "40b6c2fb"
+   }
+  },
+  "math/geometry/symmetry-rotation/": {
+   "zh": {
+    "step0": "c66fcf80",
+    "step1": "7f78eb9c",
+    "step2": "2e5a5d00",
+    "step3": "653895e0",
+    "step4": "ef7a2586"
+   },
+   "en": {
+    "step0": "57857992",
+    "step1": "bf4bfc39",
+    "step2": "7e693b02",
+    "step3": "a49c2241",
+    "step4": "aa16bb14"
+   }
+  },
+  "math/geometry/three-views/": {
+   "zh": {
+    "step0": "35973dc5",
+    "step1": "62f9f3a9",
+    "step2": "06d01391",
+    "step3": "772a3eae",
+    "step4": "01a9cab8",
+    "step5": "2ffd6758"
+   },
+   "en": {
+    "step0": "37fef342",
+    "step1": "64fb7bd2",
+    "step2": "328148ec",
+    "step3": "e55daab3",
+    "step4": "090d7125",
+    "step5": "91884024"
+   }
+  },
+  "math/linear-algebra/linear-transform/": {
+   "zh": {
+    "step0": "8578d2e0",
+    "step1": "81759acf",
+    "step2": "c2c3f1c7",
+    "step3": "530c22b3",
+    "step4": "d11b9fc8",
+    "step5": "33546edf",
+    "step6": "ffa860c1"
+   },
+   "en": {
+    "step0": "ab2957b6",
+    "step1": "a5c3d114",
+    "step2": "2512a8d5",
+    "step3": "066c4813",
+    "step4": "f1a04510",
+    "step5": "cad15ce2",
+    "step6": "731951e8"
+   }
+  },
+  "math/linear-algebra/vectors/": {
+   "zh": {
+    "step0": "47493079",
+    "step1": "406e1316",
+    "step2": "758cda14",
+    "step3": "69680c5a",
+    "step4": "14b6e043",
+    "step5": "e46b6290"
+   },
+   "en": {
+    "step0": "6868b939",
+    "step1": "21413be1",
+    "step2": "173d8137",
+    "step3": "64ca5633",
+    "step4": "96f8ad72",
+    "step5": "2a359713"
+   }
+  },
+  "physics/circuits/ohms-law/": {
+   "zh": {
+    "step0": "09443b44",
+    "step1": "af3f6a5a",
+    "step2": "abd7c3db",
+    "step3": "5836d126",
+    "step4": "7fa30754",
+    "step5": "dc3695a8"
+   },
+   "en": {
+    "step0": "f18187a9",
+    "step1": "c6f37adf",
+    "step2": "e5cb4a26",
+    "step3": "0cfc02aa",
+    "step4": "b5da92f0",
+    "step5": "b795c7e4"
+   }
+  },
+  "physics/circuits/series-parallel/": {
+   "zh": {
+    "step0": "b7b9328d",
+    "step1": "77ff9a3f",
+    "step2": "d274a214",
+    "step3": "0e05cd86",
+    "step4": "2b3793f9",
+    "step5": "48e526e8"
+   },
+   "en": {
+    "step0": "2c6b2fbd",
+    "step1": "586ad94f",
+    "step2": "1cde6234",
+    "step3": "9bc9ccfa",
+    "step4": "1ca97502",
+    "step5": "6e59bdb2"
+   }
+  },
+  "physics/circuits/simple-circuits/": {
+   "zh": {
+    "step0": "2369efdd",
+    "step1": "2609ad21",
+    "step2": "09ab295c",
+    "step3": "200d61ba",
+    "step4": "ca966d0b",
+    "step5": "eac56e66"
+   },
+   "en": {
+    "step0": "29bb794a",
+    "step1": "f666edea",
+    "step2": "d6fab352",
+    "step3": "fcc18913",
+    "step4": "86488d74",
+    "step5": "62f4bd03"
+   }
+  },
+  "physics/electromagnetism/electric-fields/": {
+   "zh": {
+    "step0": "859bdc1a",
+    "step1": "69395679",
+    "step2": "ff39f78b",
+    "step3": "165f4a09",
+    "step4": "bb7311b9",
+    "step5": "28e7c717"
+   },
+   "en": {
+    "step0": "17ebe7a6",
+    "step1": "417506e3",
+    "step2": "0cbbf034",
+    "step3": "fcb123ca",
+    "step4": "1260e1ab",
+    "step5": "33f6ced7"
+   }
+  },
+  "physics/electromagnetism/electromagnetic-induction/": {
+   "zh": {
+    "step0": "003b6f20",
+    "step1": "90ba53df",
+    "step2": "c12eb3a6",
+    "step3": "a8ad757e",
+    "step4": "1f7ae465",
+    "step5": "28e7c717"
+   },
+   "en": {
+    "step0": "04157c94",
+    "step1": "d46ee830",
+    "step2": "a94b82be",
+    "step3": "72c6c0c4",
+    "step4": "da764672",
+    "step5": "33f6ced7"
+   }
+  },
+  "physics/electromagnetism/magnetic-force/": {
+   "zh": {
+    "step0": "04371459",
+    "step6": "9a95ea2a",
+    "step1": "a49e8227",
+    "step2": "f8d73e82",
+    "step4": "59de6dd3",
+    "step3": "6fea2a93",
+    "step7": "09f19398",
+    "step8": "f7d0d56e",
+    "step5": "21f64621"
+   },
+   "en": {
+    "step0": "990acd96",
+    "step6": "99a1861d",
+    "step1": "b1c110ae",
+    "step2": "63b881be",
+    "step4": "aac59434",
+    "step3": "a98197d4",
+    "step7": "41af61e7",
+    "step8": "81fead5e",
+    "step5": "993beea7"
+   }
+  },
+  "physics/electromagnetism/magnets/": {
+   "zh": {
+    "step0": "bf49f8c8",
+    "step1": "65cb2bb2",
+    "step2": "8a5a12e3",
+    "step3": "0d1a0736",
+    "step4": "cbdf37c5",
+    "step5": "755d048b"
+   },
+   "en": {
+    "step0": "21ec8a6a",
+    "step1": "68d9ef10",
+    "step2": "074c72fc",
+    "step3": "9f1c9b5a",
+    "step4": "4a398b98",
+    "step5": "a3bda81d"
+   }
+  },
+  "physics/matter/buoyancy-archimedes/": {
+   "zh": {
+    "step0": "31bbe01b",
+    "step1": "6e0c71b7",
+    "step2": "38992b5d",
+    "step3": "c00cd0f8",
+    "step4": "f567b1f6",
+    "step6": "3fca6cf1",
+    "step7": "f3ca0acd",
+    "step5": "f4916045"
+   },
+   "en": {
+    "step0": "5fec9d1a",
+    "step1": "4ae35fab",
+    "step2": "e1d47a83",
+    "step3": "3f20ff1f",
+    "step4": "365d20bd",
+    "step6": "0704367b",
+    "step7": "4461270c",
+    "step5": "f210d220"
+   }
+  },
+  "physics/matter/density/": {
+   "zh": {
+    "step0": "ffdb71a1",
+    "step7": "d00d9fe1",
+    "step1": "be601bdb",
+    "step2": "a3ca5ca5",
+    "step4": "b687932f",
+    "step3": "55e737ac",
+    "step6": "9102f098",
+    "step8": "cabfc689",
+    "step5": "c38db434"
+   },
+   "en": {
+    "step0": "742b3340",
+    "step7": "230f960f",
+    "step1": "766389f9",
+    "step2": "da8f770f",
+    "step4": "d33a3bef",
+    "step3": "5dd86d41",
+    "step6": "3b3e4975",
+    "step8": "e0dc5845",
+    "step5": "cc34d175"
+   }
+  },
+  "physics/matter/float-sink/": {
+   "zh": {
+    "step0": "f8043f0c",
+    "step1": "dbab08dd",
+    "step2": "494b46b4",
+    "step3": "f043c659",
+    "step4": "6ebc22c7",
+    "step5": "11374231"
+   },
+   "en": {
+    "step0": "24c85fdf",
+    "step1": "dada59ef",
+    "step2": "3e092378",
+    "step3": "e0ab573e",
+    "step4": "57e0e521",
+    "step5": "25d4d82f"
+   }
+  },
+  "physics/matter/materials-science/": {
+   "zh": {
+    "step0": "40a6fc9d",
+    "step1": "741c473f",
+    "step2": "7431caea",
+    "step3": "c8d69a4b",
+    "step4": "32e3e6fc"
+   },
+   "en": {
+    "step0": "167404aa",
+    "step1": "38eea2e8",
+    "step2": "fd41e396",
+    "step3": "659bf9c6",
+    "step4": "c7d8155d"
+   }
+  },
+  "physics/matter/pressure/": {
+   "zh": {
+    "step0": "87eca04e",
+    "step1": "ecb56fae",
+    "step2": "a0db81af",
+    "step3": "ccb1c4a7",
+    "step4": "535fe4a2",
+    "step5": "f51512c4"
+   },
+   "en": {
+    "step0": "1aa83e57",
+    "step1": "f8a2fb87",
+    "step2": "4e906875",
+    "step3": "d8134f8c",
+    "step4": "d307381a",
+    "step5": "df542b1e"
+   }
+  },
+  "physics/mechanics/chaos-threebody/": {
+   "zh": {
+    "step0": "e01a151e",
+    "step1": "53e19578",
+    "step2": "1281a45c",
+    "step3": "e16d3d71",
+    "step4": "c8496771",
+    "step5": "1c84fcf9"
+   },
+   "en": {
+    "step0": "7a477b95",
+    "step1": "5fa9ebcf",
+    "step2": "83b59db7",
+    "step3": "5efb11bb",
+    "step4": "c5ba69e9",
+    "step5": "1c28f332"
+   }
+  },
+  "physics/mechanics/lever-pulley/": {
+   "zh": {
+    "step0": "ede96c1f",
+    "step1": "d84aeb5a",
+    "step2": "83267a43",
+    "step3": "54df972c",
+    "step4": "1b66f945",
+    "step5": "4de1f085"
+   },
+   "en": {
+    "step0": "3c7ace7b",
+    "step1": "ce7b90e3",
+    "step2": "5ac69ee7",
+    "step3": "2622d117",
+    "step4": "08e9bb0e",
+    "step5": "d66a5cf2"
+   }
+  },
+  "physics/mechanics/mechanical-energy/": {
+   "zh": {
+    "step0": "aa1ee466",
+    "step1": "f51f173f",
+    "step2": "7752922f",
+    "step3": "3b1c7cbb",
+    "step4": "7009f9c2",
+    "step5": "0f01ab8a"
+   },
+   "en": {
+    "step0": "fe68f559",
+    "step1": "9523a663",
+    "step2": "120fe66b",
+    "step3": "ab790076",
+    "step4": "2cad6890",
+    "step5": "26dd85eb"
+   }
+  },
+  "physics/mechanics/momentum-collision/": {
+   "zh": {
+    "step0": "749c6d00",
+    "step1": "58844573",
+    "step2": "84933bc8",
+    "step3": "c839ed47",
+    "step4": "7f2e167d"
+   },
+   "en": {
+    "step0": "43299e53",
+    "step1": "80d51323",
+    "step2": "153f7bab",
+    "step3": "1f9fc67d",
+    "step4": "853b14ae"
+   }
+  },
+  "physics/mechanics/newton-laws/": {
+   "zh": {
+    "step0": "4904c89b",
+    "step1": "8cb084aa",
+    "step2": "35af9902",
+    "step3": "215e476a",
+    "step4": "73e5f943",
+    "step5": "3fc3579c"
+   },
+   "en": {
+    "step0": "86350a9f",
+    "step1": "c119a7b2",
+    "step2": "7f29c5fc",
+    "step3": "589f56c4",
+    "step4": "5aa3addc",
+    "step5": "d14d5a0a"
+   }
+  },
+  "physics/mechanics/projectile-circular/": {
+   "zh": {
+    "step0": "79f6053c",
+    "step1": "cb5914d3",
+    "step2": "fa1c1192",
+    "step3": "17d87cc1",
+    "step4": "044d8d04",
+    "step5": "bce726b1"
+   },
+   "en": {
+    "step0": "9bead53f",
+    "step1": "b98e6cd1",
+    "step2": "cb501db5",
+    "step3": "4917a567",
+    "step4": "aad56cb9",
+    "step5": "c196c74d"
+   }
+  },
+  "physics/modern/blackbody-radiation/": {
+   "zh": {
+    "step0": "4184d4ea",
+    "step1": "094890ff",
+    "step2": "d44ef4ea",
+    "step7": "bd2ad134",
+    "step3": "6933c617",
+    "step4": "e524c388",
+    "step5": "b14278dc",
+    "step8": "1301f185",
+    "step6": "3b9e7336"
+   },
+   "en": {
+    "step0": "788661f7",
+    "step1": "f36f431f",
+    "step2": "dd97c918",
+    "step7": "43f56464",
+    "step3": "3ffcda14",
+    "step4": "56afd92f",
+    "step5": "be6b8577",
+    "step8": "ab975a89",
+    "step6": "f4132351"
+   }
+  },
+  "physics/modern/double-slit/": {
+   "zh": {
+    "step0": "5c2a3fd3",
+    "step1": "3e83aa39",
+    "step2": "d25758b8",
+    "step3": "51836460",
+    "step4": "3cd94c4c",
+    "step5": "55e4bc45"
+   },
+   "en": {
+    "step0": "14aeaa0e",
+    "step1": "bc998944",
+    "step2": "c0b75b1c",
+    "step3": "0a90dcdf",
+    "step4": "ed72a9d7",
+    "step5": "eb4bab2e"
+   }
+  },
+  "physics/modern/photoelectric-effect/": {
+   "zh": {
+    "step0": "b5583746",
+    "step1": "9e9124e4",
+    "step2": "c80f5332",
+    "step3": "cfcbfdcc",
+    "step4": "52ecf459",
+    "step6": "ec1f1efe",
+    "step5": "763e4e45",
+    "step7": "d4910167"
+   },
+   "en": {
+    "step0": "3523eaaa",
+    "step1": "b8933686",
+    "step2": "9afacf01",
+    "step3": "73a1077f",
+    "step4": "d5403dde",
+    "step6": "b310777c",
+    "step5": "52a02d32",
+    "step7": "3c0dc94a"
+   }
+  },
+  "physics/modern/quantum-basics/": {
+   "zh": {
+    "step0": "478c7e47",
+    "step1": "2ad3c5f1",
+    "step2": "1991fb02",
+    "step3": "b9eeb320"
+   },
+   "en": {
+    "step0": "e352838a",
+    "step1": "4120235b",
+    "step2": "72b9adb8",
+    "step3": "18071727"
+   }
+  },
+  "physics/modern/quantum-tunneling/": {
+   "zh": {
+    "step0": "4f0e44b6",
+    "step1": "6e66b06f",
+    "step2": "9cbcef81",
+    "step3": "90194398",
+    "step4": "8f3f4c8f",
+    "step5": "0fbaaa3e"
+   },
+   "en": {
+    "step0": "5388c01e",
+    "step1": "ddc895ed",
+    "step2": "823809db",
+    "step3": "1b217ee9",
+    "step4": "e2b14b3c",
+    "step5": "9a49c00b"
+   }
+  },
+  "physics/modern/relativity/": {
+   "zh": {
+    "step0": "00b77f96",
+    "step8": "d27b30f7",
+    "step1": "a597156b",
+    "step2": "62931c4b",
+    "step3": "cbbf7b1f",
+    "step6": "2b93f4c0",
+    "step4": "f9db0cc0",
+    "step5": "33e657fa",
+    "step9": "3222a68b",
+    "step7": "c38db434"
+   },
+   "en": {
+    "step0": "5598ece5",
+    "step8": "45e8badb",
+    "step1": "9b4bf07b",
+    "step2": "98a1dc1c",
+    "step3": "45e611d9",
+    "step6": "46fb5d75",
+    "step4": "7b3b6d9f",
+    "step5": "1db5bc50",
+    "step9": "7b091217",
+    "step7": "cc34d175"
+   }
+  },
+  "physics/optics/eye-vision/": {
+   "zh": {
+    "step0": "3275f448",
+    "step1": "0b80ad23",
+    "step2": "3e8abe60",
+    "step3": "baccf9df",
+    "step6": "8682d236",
+    "step4": "be4b499c",
+    "step7": "5e120687",
+    "step8": "d94ed09b",
+    "step5": "f4916045"
+   },
+   "en": {
+    "step0": "a8f8971e",
+    "step1": "4cda256d",
+    "step2": "bd690a46",
+    "step3": "42393339",
+    "step6": "660e1d35",
+    "step4": "ba4f9c6d",
+    "step7": "c18f144c",
+    "step8": "7f950918",
+    "step5": "f210d220"
+   }
+  },
+  "physics/optics/lens/": {
+   "zh": {
+    "step6": "07d8fd06",
+    "step0": "368460df",
+    "step1": "e1f7ffc6",
+    "step2": "d9aa34ac",
+    "step8": "aaea67cb",
+    "step3": "d9ac267b",
+    "step4": "b2c1f095",
+    "step7": "aba6df0c",
+    "step5": "2d568f17"
+   },
+   "en": {
+    "step6": "bdc9b9c2",
+    "step0": "43ce5f0e",
+    "step1": "33520103",
+    "step2": "06efde2d",
+    "step8": "cab8df58",
+    "step3": "2874b230",
+    "step4": "2fb3d797",
+    "step7": "dd62d09b",
+    "step5": "d697d359"
+   }
+  },
+  "physics/thermal/carnot-cycle/": {
+   "zh": {
+    "step0": "635f188f",
+    "step1": "f99e14a1",
+    "step2": "73c9adfd",
+    "step3": "7d166f5c",
+    "step4": "5281c28f",
+    "step6": "7c5292ee",
+    "step5": "c58c506d",
+    "step7": "04ebc653"
+   },
+   "en": {
+    "step0": "4ab42d70",
+    "step1": "37ed54cb",
+    "step2": "b9b5a54c",
+    "step3": "71574e52",
+    "step4": "b6d1bec4",
+    "step6": "8f8f1fd6",
+    "step5": "589ee79f",
+    "step7": "414c923d"
+   }
+  },
+  "physics/thermal/frozen-bubble/": {
+   "zh": {
+    "step0": "d8cf103a",
+    "step1": "2a5afa42",
+    "step2": "b920be45",
+    "step3": "3a8d8211"
+   },
+   "en": {
+    "step0": "59d350e6",
+    "step1": "e6ccdd47",
+    "step2": "8c9bd0f7",
+    "step3": "5d4cedfb"
+   }
+  },
+  "physics/thermal/kinetic-theory/": {
+   "zh": {
+    "step0": "6bd8a83e",
+    "step1": "040c8273",
+    "step2": "02d4b0ae",
+    "step3": "1abfd6ad",
+    "step4": "c25fed61",
+    "step5": "28e7c717"
+   },
+   "en": {
+    "step0": "5edb6b3c",
+    "step1": "8c3bf1ca",
+    "step2": "461936d3",
+    "step3": "3c51278f",
+    "step4": "51aa6836",
+    "step5": "33f6ced7"
+   }
+  },
+  "physics/thermal/thermodynamics/": {
+   "zh": {
+    "step0": "49395315",
+    "step1": "3f87c1e1",
+    "step2": "27e0e667",
+    "step3": "833fb6d3"
+   },
+   "en": {
+    "step0": "9781b1cc",
+    "step1": "b7f44f5d",
+    "step2": "58293e52",
+    "step3": "602b2818"
+   }
+  },
+  "physics/waves/doppler-effect/": {
+   "zh": {
+    "step0": "570cdb3d",
+    "step8": "e924f01c",
+    "step1": "6e1a98de",
+    "step6": "0f8570c2",
+    "step2": "da20d09c",
+    "step3": "b13b6125",
+    "step7": "abd65cfb",
+    "step4": "d60c1f64",
+    "step9": "e5a343e0",
+    "step5": "d1dc1a63"
+   },
+   "en": {
+    "step0": "65aecece",
+    "step8": "6f45fdb4",
+    "step1": "af4ca14f",
+    "step6": "f0259db7",
+    "step2": "0d0c9f89",
+    "step3": "35714025",
+    "step7": "07619e22",
+    "step4": "cbc48e9f",
+    "step9": "80e0de03",
+    "step5": "405080e1"
+   }
+  },
+  "physics/waves/resonance/": {
+   "zh": {
+    "step0": "adf00954",
+    "step1": "afb0c874",
+    "step2": "bbcbf981",
+    "step3": "f9e520b2",
+    "step4": "4e097e25",
+    "step5": "28e7c717"
+   },
+   "en": {
+    "step0": "1d8c3ff3",
+    "step1": "e789f26c",
+    "step2": "fb0ba650",
+    "step3": "8d9884bd",
+    "step4": "ae8ef2e8",
+    "step5": "33f6ced7"
+   }
+  },
+  "physics/waves/sound-vibration/": {
+   "zh": {
+    "step0": "5288ffa5",
+    "step1": "fc60cbfc",
+    "step2": "2882699d",
+    "step3": "a8b5bb6a",
+    "step4": "857d0259",
+    "step5": "8ab8e53c"
+   },
+   "en": {
+    "step0": "520f8fc0",
+    "step1": "a43ac190",
+    "step2": "b9f877c4",
+    "step3": "24a3ec71",
+    "step4": "00064bce",
+    "step5": "fec5f03b"
+   }
+  },
+  "physics/waves/sound-waves/": {
+   "zh": {
+    "step0": "64f81108",
+    "step5": "85c15d3b",
+    "step1": "2e8a7c38",
+    "step7": "601b75e4",
+    "step3": "6bec493e",
+    "step2": "0e216194",
+    "step4": "904507fe",
+    "step8": "82a62226",
+    "step6": "c38db434"
+   },
+   "en": {
+    "step0": "8d663c0e",
+    "step5": "77ff8520",
+    "step1": "559b1b5f",
+    "step7": "fe12b5dc",
+    "step3": "39b153c7",
+    "step2": "fe0f7836",
+    "step4": "d5353bb4",
+    "step8": "360d3e70",
+    "step6": "cc34d175"
+   }
+  },
+  "physics/waves/standing-wave/": {
+   "zh": {
+    "step0": "f5daaf08",
+    "step1": "de11ce61",
+    "step2": "80e26cb5",
+    "step3": "f9a131c8",
+    "step4": "49f87175",
+    "step5": "002edb74",
+    "step7": "76a3fccc",
+    "step6": "feffe884"
+   },
+   "en": {
+    "step0": "669b54e7",
+    "step1": "f7fce257",
+    "step2": "f559f2ec",
+    "step3": "3220c1b0",
+    "step4": "6a541c17",
+    "step5": "468c218a",
+    "step7": "d18a5be9",
+    "step6": "66c401f6"
+   }
+  },
+  "probability/basics/binomial-normal/": {
+   "zh": {
+    "step0": "bee2ab6e",
+    "step1": "a854a6c4",
+    "step2": "2a75178e",
+    "step3": "c018d8ab",
+    "step4": "aec81365",
+    "step5": "c456bed9"
+   },
+   "en": {
+    "step0": "1f5d5ac3",
+    "step1": "dc603c92",
+    "step2": "081e0889",
+    "step3": "3303bb16",
+    "step4": "8fffa06a",
+    "step5": "982eec93"
+   }
+  },
+  "probability/basics/counting-permutations/": {
+   "zh": {
+    "step0": "d468876c",
+    "step1": "8b1d95c1",
+    "step2": "05d32827",
+    "step3": "8a041f94",
+    "step4": "918e8196",
+    "step5": "e11b710c"
+   },
+   "en": {
+    "step0": "0f20e283",
+    "step1": "c96372a5",
+    "step2": "6dd26a03",
+    "step3": "6c78cf1e",
+    "step4": "4b878ee9",
+    "step5": "ec7c5fa6"
+   }
+  },
+  "probability/basics/expected-value/": {
+   "zh": {
+    "step0": "c1f50da8",
+    "step1": "c4b964ca",
+    "step2": "4fc42ca7",
+    "step3": "6738dd66",
+    "step4": "1768ac89",
+    "step5": "90639c04"
+   },
+   "en": {
+    "step0": "f10e1b32",
+    "step1": "a03a6ca3",
+    "step2": "6d3f2c38",
+    "step3": "3899ca9b",
+    "step4": "84beb676",
+    "step5": "0b33419b"
+   }
+  },
+  "probability/basics/genetics-probability/": {
+   "zh": {
+    "step0": "a209023b",
+    "step1": "ed03fe69",
+    "step5": "c7bf348c",
+    "step6": "194d72b0",
+    "step2": "eaeb563b",
+    "step7": "914c1e89",
+    "step8": "04bab558",
+    "step3": "5f95b07b",
+    "step9": "374ca92a",
+    "step10": "565d9526",
+    "step4": "6504be96"
+   },
+   "en": {
+    "step0": "45a7d722",
+    "step1": "58884999",
+    "step5": "956040be",
+    "step6": "377deddf",
+    "step2": "76ee4ed2",
+    "step7": "c25e94a7",
+    "step8": "16f4520a",
+    "step3": "d5fb02d0",
+    "step9": "ca6c60d3",
+    "step10": "c743b405",
+    "step4": "3c899e18"
+   }
+  },
+  "probability/basics/probability-distribution/": {
+   "zh": {
+    "step0": "c049b297",
+    "step1": "5b8a3b7c",
+    "step2": "54fa9e32",
+    "step3": "fe0091c6",
+    "step4": "64a6a9df"
+   },
+   "en": {
+    "step0": "454c40ce",
+    "step1": "2142fbca",
+    "step2": "42553666",
+    "step3": "a666214c",
+    "step4": "52d44b6e"
+   }
+  },
+  "probability/basics/probability-frequency/": {
+   "zh": {
+    "step0": "ba2af251",
+    "step1": "b14f67ca",
+    "step2": "063b621f",
+    "step3": "83b7d550",
+    "step4": "0e16889c",
+    "step5": "4182a369"
+   },
+   "en": {
+    "step0": "aeda88f9",
+    "step1": "e6b3f3fe",
+    "step2": "3ef4157c",
+    "step3": "c1f0f148",
+    "step4": "48d3ae96",
+    "step5": "7f87fec7"
+   }
+  },
+  "probability/inference/bayes-diagnostics/": {
+   "zh": {
+    "step0": "fd548daa",
+    "step1": "1dae5a3b",
+    "step2": "5be92b87",
+    "step3": "b629f757",
+    "step4": "49d1597b",
+    "step5": "f856316b",
+    "step6": "b45328d2"
+   },
+   "en": {
+    "step0": "b4cbea33",
+    "step1": "16bc6142",
+    "step2": "1c607c04",
+    "step3": "c80899be",
+    "step4": "79a0cdc6",
+    "step5": "5c821b82",
+    "step6": "4c40177e"
+   }
+  },
+  "probability/inference/hypothesis-testing/": {
+   "zh": {
+    "step0": "44b1ff52",
+    "step1": "fc24b469",
+    "step2": "51d6dc5e",
+    "step3": "1d0ffd4c",
+    "step4": "6728295b",
+    "step5": "038d33d1"
+   },
+   "en": {
+    "step0": "62f0f194",
+    "step1": "739b3693",
+    "step2": "e56dcb8f",
+    "step3": "de82093d",
+    "step4": "e82fb57b",
+    "step5": "c31f03c7"
+   }
+  },
+  "probability/inference/statistical-inference/": {
+   "zh": {
+    "step7": "491bf92d",
+    "step0": "594c3869",
+    "step1": "e7b3bf25",
+    "step2": "5594e5b0",
+    "step3": "ee52d617",
+    "step4": "2a142de9",
+    "step5": "0d71d4a8",
+    "step6": "ec2815ec",
+    "step8": "02bbcbd6",
+    "step9": "985bfd72"
+   },
+   "en": {
+    "step7": "84cb535e",
+    "step0": "b3686d6a",
+    "step1": "ca00a65d",
+    "step2": "4efcae20",
+    "step3": "a58d1b5c",
+    "step4": "4658041b",
+    "step5": "f82fc239",
+    "step6": "5f10130f",
+    "step8": "542f554c",
+    "step9": "a6f244af"
+   }
+  },
+  "probability/statistics/mean-median-mode/": {
+   "zh": {
+    "step0": "b5af03e5",
+    "step1": "28bb7633",
+    "step2": "700020fc",
+    "step3": "23557ef5",
+    "step4": "df9f06ab",
+    "step5": "47d04edf"
+   },
+   "en": {
+    "step0": "3518e76f",
+    "step1": "bc483be7",
+    "step2": "8142c3d3",
+    "step3": "e16bfef1",
+    "step4": "73855f1d",
+    "step5": "7ad3c25b"
+   }
+  },
+  "probability/statistics/regression-correlation/": {
+   "zh": {
+    "step0": "8d2407eb",
+    "step1": "a9d48de7",
+    "step2": "3c919e46",
+    "step3": "72c54357",
+    "step4": "555c5e06",
+    "step5": "6a3d7f3b"
+   },
+   "en": {
+    "step0": "05757acf",
+    "step1": "bd4d4fc0",
+    "step2": "da92a274",
+    "step3": "a8e791e4",
+    "step4": "1115a19c",
+    "step5": "08303967"
+   }
+  },
+  "probability/stochastic/bandit-arms/": {
+   "zh": {
+    "step0": "05c55296",
+    "step1": "58e8adc3",
+    "step2": "8483ae6f",
+    "step3": "9c9645c3",
+    "step4": "b1ccdf90",
+    "step5": "81b1c6d8"
+   },
+   "en": {
+    "step0": "bcdf1f98",
+    "step1": "e48fe25f",
+    "step2": "90ba66a2",
+    "step3": "df0c3b9f",
+    "step4": "1b738c94",
+    "step5": "af7ffe85"
+   }
+  },
+  "probability/stochastic/entropy/": {
+   "zh": {
+    "step0": "0173a028",
+    "step1": "b74fed0e",
+    "step2": "638c5e19",
+    "step3": "5748d153",
+    "step4": "8fd1144f",
+    "step5": "fd8a8e23",
+    "step6": "d1d73748"
+   },
+   "en": {
+    "step0": "3b3a0095",
+    "step1": "0e40d5bf",
+    "step2": "f71742ac",
+    "step3": "28b458ab",
+    "step4": "6e9c5a6a",
+    "step5": "4fb78c0a",
+    "step6": "b7631d8f"
+   }
+  },
+  "probability/stochastic/markov-chains/": {
+   "zh": {
+    "step0": "cde50a52",
+    "step1": "3380600d",
+    "step2": "845f4622",
+    "step3": "a1fea4e4",
+    "step4": "c0b59b39",
+    "step6": "3b57c9de",
+    "step5": "23caf8b1",
+    "step7": "7128d0fa",
+    "step9": "2307ac0f",
+    "step8": "c38db434"
+   },
+   "en": {
+    "step0": "c4e0cc94",
+    "step1": "2be88c3f",
+    "step2": "62ec80f9",
+    "step3": "ec92b376",
+    "step4": "4f504691",
+    "step6": "c164070f",
+    "step5": "776829e2",
+    "step7": "437b87bf",
+    "step9": "8cdab665",
+    "step8": "cc34d175"
+   }
+  },
+  "probability/stochastic/poisson-process/": {
+   "zh": {
+    "step0": "3629972d",
+    "step1": "3dcff37c",
+    "step2": "35db2e56",
+    "step3": "134848ad",
+    "step4": "ac6b13dd",
+    "step5": "d8743883",
+    "step6": "4cd90e90",
+    "step7": "cbf52695"
+   },
+   "en": {
+    "step0": "91cebfb4",
+    "step1": "ff5596b6",
+    "step2": "2b6b9cf4",
+    "step3": "74aa5040",
+    "step4": "a73c5062",
+    "step5": "ef9914fb",
+    "step6": "727ab69f",
+    "step7": "b9b5c7cf"
+   }
+  },
+  "probability/stochastic/risk-pooling/": {
+   "zh": {
+    "step0": "ec1c6bc4",
+    "step1": "bb2de0ae",
+    "step2": "953b82e4",
+    "step3": "c6c229e8",
+    "step4": "0f8908e8",
+    "step5": "d40bd9ea"
+   },
+   "en": {
+    "step0": "2991cbe8",
+    "step1": "416003b6",
+    "step2": "23de3f31",
+    "step3": "51104940",
+    "step4": "ad405061",
+    "step5": "806d4f30"
+   }
+  },
+  "psychology/cognition/memory-attention/": {
+   "zh": {
+    "step0": "a266b551",
+    "step1": "6d52ebca",
+    "step2": "98c1e7bc",
+    "step3": "062d2176"
+   },
+   "en": {
+    "step0": "e4e9566f",
+    "step1": "defe48f2",
+    "step2": "7d4f6270",
+    "step3": "7063bf5c"
+   }
+  },
+  "psychology/cognition/signal-detection/": {
+   "zh": {
+    "step0": "364074aa",
+    "step1": "a5b9ffa2",
+    "step2": "3fa50f59",
+    "step3": "54c57ee9",
+    "step4": "a78dd827",
+    "step5": "07f8cb79",
+    "step6": "d45c919d"
+   },
+   "en": {
+    "step0": "278f1c4c",
+    "step1": "60bb7df9",
+    "step2": "1fc6ca3f",
+    "step3": "117cbe1d",
+    "step4": "3186d1b0",
+    "step5": "bdacf7f7",
+    "step6": "1fed95ed"
+   }
+  },
+  "psychology/ethics/ethics-decisions/": {
+   "zh": {
+    "step0": "bf82ebe7",
+    "step1": "f227ba86",
+    "step2": "92a251df",
+    "step3": "5a73ae8b"
+   },
+   "en": {
+    "step0": "6ef813db",
+    "step1": "94486e8b",
+    "step2": "b3983e3c",
+    "step3": "46cbe0e3"
+   }
+  },
+  "psychology/ethics/veil-of-ignorance/": {
+   "zh": {
+    "step0": "330bdc8e",
+    "step1": "e25a74a9",
+    "step2": "0e2f62d1",
+    "step3": "8d925fb3",
+    "step4": "1f4e7ab4",
+    "step5": "b26fba1e"
+   },
+   "en": {
+    "step0": "6d4d7c57",
+    "step1": "e9882fee",
+    "step2": "0a27363e",
+    "step3": "0b238f0b",
+    "step4": "6c9cd107",
+    "step5": "0373e1fe"
+   }
+  },
+  "signal/sampling/modulation/": {
+   "zh": {
+    "step0": "94bddb9d",
+    "step1": "d8629090",
+    "step2": "b9d50ccb",
+    "step3": "3173911a",
+    "step4": "47da1c0e",
+    "step5": "ef1ee548",
+    "step6": "b5ccb2b5"
+   },
+   "en": {
+    "step0": "ca59d081",
+    "step1": "6518d239",
+    "step2": "a9b1d0bc",
+    "step3": "caeafee6",
+    "step4": "4fab57f4",
+    "step5": "ec18fa3d",
+    "step6": "655dff40"
+   }
+  },
+  "signal/sampling/sampling/": {
+   "zh": {
+    "step0": "ecf765c8",
+    "step1": "f53d69cb",
+    "step2": "34e26562",
+    "step3": "1241d241",
+    "step4": "d2d9d7bc",
+    "step5": "670ce600",
+    "step8": "fe166586",
+    "step7": "0be7e337",
+    "step9": "766dd7c0",
+    "step6": "e5f62408"
+   },
+   "en": {
+    "step0": "f87cf5eb",
+    "step1": "0b0c36e9",
+    "step2": "bdc04353",
+    "step3": "a8cc45c6",
+    "step4": "e4eb3185",
+    "step5": "fa60704a",
+    "step8": "1bef705b",
+    "step7": "42461e22",
+    "step9": "31f6d5be",
+    "step6": "c3c98364"
+   }
+  },
+  "signal/transforms/wavelets/": {
+   "zh": {
+    "step0": "5efa8cf3",
+    "step1": "215c5e65",
+    "step2": "51274ebc",
+    "step3": "d61e607c",
+    "step4": "58a0eb9c",
+    "step5": "f70f9d67"
+   },
+   "en": {
+    "step0": "3d394ff2",
+    "step1": "64fecde9",
+    "step2": "6f3c274d",
+    "step3": "39db5bf0",
+    "step4": "88b86737",
+    "step5": "6797b012"
+   }
+  },
+  "signal/transforms/z-transform/": {
+   "zh": {
+    "step0": "578277cb",
+    "step1": "af480580",
+    "step2": "7b8bf92c",
+    "step3": "8090ea64",
+    "step4": "8549c471",
+    "step5": "80d4906a",
+    "step6": "4f39a7ed"
+   },
+   "en": {
+    "step0": "d735b6c6",
+    "step1": "6f6c2495",
+    "step2": "61f40f6c",
+    "step3": "2682d7e1",
+    "step4": "4bd1ac71",
+    "step5": "9ebb21c9",
+    "step6": "2eeece18"
+   }
+  }
+ }
+}

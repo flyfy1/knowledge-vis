@@ -88,6 +88,16 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-tunnels-are-built-underwater",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "how-brunelleschis-dome-was-built",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch5.p1",
    "to": "similarity-scaling",
    "anchor": "step2"
@@ -185,6 +195,23 @@
  ],
  "backlinks": [
   {
+   "from": "how-brunelleschis-dome-was-built",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    },
+    {
+     "from": "ch2",
+     "to": "ch4"
+    },
+    {
+     "from": "ch5",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-cells-divide",
    "links": [
     {
@@ -273,6 +300,15 @@
     {
      "from": "ch9",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-tunnels-are-built-underwater",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
     }
    ]
   },

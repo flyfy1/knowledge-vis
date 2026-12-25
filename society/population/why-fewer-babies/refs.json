@@ -28,6 +28,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch6.limit",
+   "to": "does-birth-order-shape-personality",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch8.p2",
    "to": "can-a-country-go-bankrupt",
    "anchor": "ch6"
@@ -60,6 +65,15 @@
     {
      "from": "step9",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "does-birth-order-shape-personality",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch6"
     }
    ]
   },

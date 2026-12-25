@@ -95,6 +95,7 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "machines", name: { zh: "机械", en: "Machines" } },
     { id: "materials", name: { zh: "材料", en: "Materials" } },
     { id: "rail", name: { zh: "铁路", en: "Rail" } },
+    { id: "tunnels", name: { zh: "隧道", en: "Tunnels" } },
     { id: "making", name: { zh: "动手制造", en: "Making Things" } }
   ],
   "probability": [
@@ -214,7 +215,9 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "film", name: { zh: "电影", en: "Film" } },
     { id: "music", name: { zh: "音乐", en: "Music" } },
     { id: "colour", name: { zh: "色彩", en: "Colour" } },
-    { id: "visual", name: { zh: "绘画与图像", en: "Pictures & Drawing" } }
+    { id: "visual", name: { zh: "绘画与图像", en: "Pictures & Drawing" } },
+    { id: "craft", name: { zh: "工艺", en: "Craft" } },
+    { id: "architecture", name: { zh: "建筑", en: "Architecture" } }
   ]
 };
 
@@ -482,10 +485,25 @@ window.KNOWLEDGE_ESSAYS = [
   "why-english-spelling-is-strange",
   "how-animation-works",
   "are-we-living-in-a-simulation",
+  "why-salt-melts-ice",
+  "how-tunnels-are-built-underwater",
+  "why-an-hour-has-sixty-minutes",
+  "why-you-cannot-divide-by-zero",
+  "is-pascals-wager-a-good-bet",
+  "what-the-turing-test-shows",
+  "which-came-first-chicken-or-egg",
+  "how-vinyl-records-work",
+  "why-we-cannot-remember-being-babies",
+  "how-fake-paintings-are-caught",
+  "does-birth-order-shape-personality",
+  "how-porcelain-is-made",
+  "how-children-learn-to-count",
+  "how-brunelleschis-dome-was-built",
+  "is-math-invented-or-discovered",
   "scarcity-moves"
 ];
 
-/* 默认版本开关（2026-11-19 增设，Yangyu：「让 Claude Code 开发的版本都作为默认版本」；细则 specs/claude-code-editions.md「默认版本」）。
+/* 默认版本开关（2026-11-19 增设，站长：「让 Claude Code 开发的版本都作为默认版本」；细则 specs/claude-code-editions.md「默认版本」）。
  *   "claude-code"  有 Claude Code 平行版（variants/claude-code/<slug>/）的课，页面级链接都指向平行版：
  *                  首页卡片、精选、分类/子主题视图（含 /<分类>/<子主题>/ 目录页）、首页搜索的页面结果和不带锚点的概念结果、
  *                  手写页上的《标题》自动链接、模板页里不带锚点的 [[slug]] 和「相关页面」。
@@ -1499,11 +1517,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "statistical-inference",
-    title: { zh: "统计推断 · 从样本到判断", en: "Statistical Inference · From Sample to Judgment" },
-    desc: { zh: "从抽样分布走到置信区间、z 分数和 p 值，区分“数据有多不确定”和“假设有多不寻常”。", en: "Move from sampling distributions to confidence intervals, z-scores and p-values, separating data uncertainty from how unusual a hypothesis looks." },
-    tags: [{ zh: "抽样分布", en: "Sampling Distribution" }, { zh: "置信区间", en: "Confidence Interval" }, { zh: "p 值", en: "p-value" }],
-    category: "probability", subtopic: "inference", stage: "senior", status: "live", path: "probability/inference/statistical-inference/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/statistical-inference/" }
+    title: { zh: "统计推断：标准误、置信区间和 p 值怎么算（附例题）", en: "Statistical Inference: Standard Error, Confidence Intervals and p-Values" },
+    desc: { zh: "标准误 SE = σ/√n 怎么算，置信区间 x̄ ± z*·SE 和 p 值分别回答什么问题，95% 和 p < 0.05 到底是什么意思。用一台灌装机的例子一步步算，附算例、对照表和常见问答。", en: "How to compute the standard error σ/√n, what a confidence interval x̄ ± z*·SE and a p-value each answer, and what “95%” and “p < 0.05” really mean — worked step by step on a bottling machine, with a comparison table and a Q&A." },
+    tags: [{ zh: "标准误", en: "Standard Error" }, { zh: "置信区间", en: "Confidence Interval" }, { zh: "p 值", en: "p-value" }, { zh: "抽样分布", en: "Sampling Distribution" }],
+    category: "probability", subtopic: "inference", stage: "senior", status: "live", path: "probability/inference/statistical-inference/", created: "2026-10-29"
   },
   {
     slug: "robot-kinematics",
@@ -2390,6 +2407,13 @@ window.KNOWLEDGE_PAGES = [
     category: "investment", stage: "university", status: "live", path: "investment/atlas/", created: "2026-10-30"
   },
   {
+    slug: "how-brunelleschis-dome-was-built",
+    title: { zh: "圣母百花大教堂的穹顶是怎么建成的？", en: "How Was Brunelleschi's Dome Built?" },
+    desc: { zh: "四十多米的大口，没有从地面搭起的木拱架，布鲁内莱斯基的穹顶怎么一圈圈砌到顶？鱼骨纹、双层壳、牛拉吊机和裂缝，文书写了什么，哪些只是后人推想。五个可以动手的模型。", en: "How was Brunelleschi's dome built with no timber frame from the ground? Rings, herringbone brick, two shells and an ox hoist: what is documented, what is theory." },
+    tags: [{ zh: "建筑", en: "Architecture" }, { zh: "穹顶", en: "Domes" }, { zh: "文艺复兴", en: "Renaissance" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "architecture", stage: "senior", status: "live", path: "arts/architecture/how-brunelleschis-dome-was-built/", created: "2026-12-24"
+  },
+  {
     slug: "how-paint-colours-mix",
     title: { zh: "什么颜色加什么颜色等于紫色、棕色？", en: "What Colors Make Brown or Purple?" },
     desc: { zh: "偏蓝的红加蓝，再加白，才调得出紫；棕色其实是暗下去的橙。为什么黄颜料加蓝颜料变绿，黄光加蓝光却不会？用实测的油画颜料光谱讲清混色，附六个可动手的模型和一张调色对照表。", en: "Purple needs a bluish red and a blue, plus white. Brown is a dark orange. Why yellow and blue paint give green when lights don't, with six labs to try." },
@@ -2402,6 +2426,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "光只有波长，可“品红”没有对应的波长，那它是什么？这篇从眼睛里的三种视锥讲起：一整条光谱怎样被压成三个数，所有颜色怎样画进一张图，光为什么越加越亮、颜料为什么越混越暗，屏幕和打印机各能显示多少，亮度为什么不是线性的，同一条裙子为什么有人看成白金、有人看成蓝黑，以及颜料和肥皂泡的颜色从哪来。七个可以动手的模型，最后是广色域显示、色觉矫正和量子点的前沿。", en: "Light has only wavelengths, yet magenta has no wavelength of its own, so what is it? This essay starts from the three kinds of cone cell in the eye: how a whole spectrum is squeezed into three numbers, how every colour fits on one chart, why lights get brighter as you add them while paints get darker, how much a screen or a printer can show, why brightness is not linear, why the same dress looks white and gold to some people and blue and black to others, and where the colours of pigments and soap bubbles come from. Seven hands-on models, ending with the frontier: wide-gamut displays, correcting colour blindness and quantum dots." },
     tags: [{ zh: "色彩", en: "Colour" }, { zh: "色觉", en: "Colour Vision" }, { zh: "色度学", en: "Colorimetry" }, { zh: "显示与印刷", en: "Displays & Print" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "colour", stage: "senior", status: "live", path: "arts/colour/what-colour-is/", created: "2026-12-02"
+  },
+  {
+    slug: "how-porcelain-is-made",
+    title: { zh: "瓷器是怎么烧成的？陶和瓷有什么区别？", en: "How Is Porcelain Made, and How Is It Different from Pottery?" },
+    desc: { zh: "陶的泥坯烧完仍有孔，会吸水；瓷里的长石化成玻璃，把孔填满，所以不吸水，薄处还透光。从高岭土、窑里每一段温度讲到青花、开片和迈森，附五个可以动手的模型。", en: "Fired pottery is still full of pores. In porcelain, melted feldspar fills them with glass, so it holds water and lets light through. Five labs to try." },
+    tags: [{ zh: "陶瓷", en: "Ceramics" }, { zh: "工艺", en: "Craft" }, { zh: "材料", en: "Materials" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "craft", stage: "senior", status: "live", path: "arts/craft/how-porcelain-is-made/", created: "2026-12-24"
   },
   {
     slug: "how-animation-works",
@@ -2425,6 +2456,13 @@ window.KNOWLEDGE_PAGES = [
     category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/how-instruments-make-sound/", created: "2026-12-24"
   },
   {
+    slug: "how-vinyl-records-work",
+    title: { zh: "黑胶唱片原理：唱片为什么能发出声音？", en: "How Do Vinyl Records Work? One Groove, a Whole Band" },
+    desc: { zh: "一条塑料沟槽怎么存下一整支乐队，还分得出左右？从针尖、立体声沟槽、每分钟 33 转、内圈失真、RIAA 曲线讲到压片和磨损，也公平地回答黑胶是不是更好听。六个可以动手的模型，声音按了才响。", en: "How do vinyl records work? One groove holds a whole band in stereo. See the needle, the 33 rpm choice, the RIAA curve, and whether vinyl really sounds better." },
+    tags: [{ zh: "黑胶唱片", en: "Vinyl Records" }, { zh: "声学", en: "Acoustics" }, { zh: "录音技术", en: "Sound Recording" }, { zh: "立体声", en: "Stereo Sound" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/how-vinyl-records-work/", created: "2026-12-24"
+  },
+  {
     slug: "why-notes-sound-good-together",
     title: { zh: "为什么有些音放在一起好听", en: "Why Some Notes Sound Good Together" },
     desc: { zh: "一个音其实是一叠泛音；两个音的泛音撞在一起会拍、会发糙。把粗糙加起来，简单的频率比自己冒出来；再把五度一个个叠上去，就明白钢琴为什么一个八度是十二个键。八个可以听、可以拖动的模型。", en: "A note is really a stack of harmonics, and when two notes' harmonics collide they beat and turn rough. Add up the roughness and the simple frequency ratios appear on their own; stack fifths one by one and you see why a piano has twelve keys to the octave. Eight models you can hear and drag." },
@@ -2444,6 +2482,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "光圈、快门决定有多少光进来，ISO 只决定这些光显示得多亮。从一个小孔讲起：对焦、景深、运动模糊、噪点、颜色、手机的计算摄影，以及算出来的照片还算不算记录。", en: "Aperture and shutter speed set how much light gets in; ISO only sets how bright it looks. Built up from a pinhole: focus, depth of field, blur, noise, colour, phones." },
     tags: [{ zh: "摄影", en: "Photography" }, { zh: "光学", en: "Optics" }, { zh: "图像", en: "Images" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-a-camera-makes-a-picture/", created: "2026-12-24"
+  },
+  {
+    slug: "how-fake-paintings-are-caught",
+    title: { zh: "名画造假是怎么被识破的？", en: "How Are Fake Paintings Caught?" },
+    desc: { zh: "几粒颜料怎么证明一幅画比它的签名年轻？从梅赫伦（van Meegeren）的假维米尔讲起：铅 210、核试验留下的碳 14、不该出现的颜料、X 射线和裂纹，中国书画的临摹与印章，还有 AI。配六个能动手的模型。", en: "How can a few grains of paint show that a painting is younger than its signature? Van Meegeren’s fake Vermeers, lead-210, bomb carbon, pigments, X-rays and AI." },
+    tags: [{ zh: "艺术品鉴定", en: "Art authentication" }, { zh: "赝品", en: "Forgery" }, { zh: "断代", en: "Dating methods" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-fake-paintings-are-caught/", created: "2026-12-24"
   },
   {
     slug: "how-paper-folds",
@@ -2537,6 +2582,20 @@ window.KNOWLEDGE_PAGES = [
     category: "chemistry", subtopic: "reactions", stage: "university", status: "live", path: "chemistry/reactions/why-batteries-hold-so-little/", created: "2026-11-18"
   },
   {
+    slug: "why-salt-melts-ice",
+    title: { zh: "盐为什么能融化冰，又为什么能做冰淇淋", en: "Why Does Salt Melt Ice, and How Does It Make Ice Cream?" },
+    desc: { zh: "盐不是把冰烤化的，它让水更难冻回去。撒盐融雪的原理、为什么冰加盐反而更冷、氯化钠和氯化钙冷到几度就不管用、冰淇淋为什么有冰碴，以及路上的盐最后去了哪里。配五个可以动手的模型。", en: "Salt does not heat ice; it stops meltwater freezing back. Why ice and salt get colder, when road salt stops working, and why homemade ice cream turns icy." },
+    tags: [{ zh: "溶液", en: "Solutions" }, { zh: "凝固点", en: "Freezing Point" }, { zh: "冰淇淋", en: "Ice Cream" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/why-salt-melts-ice/", created: "2026-12-24"
+  },
+  {
+    slug: "how-children-learn-to-count",
+    title: { zh: "孩子是怎么学会数数的？", en: "How Do Children Learn to Count?" },
+    desc: { zh: "会背“一二三”为什么还拿不准三块积木？这篇讲孩子怎样学会数数：一眼认出三个以内，听懂“给我三个”，明白最后一个数就是总数，数手指有没有用，中文数词是不是更好学，以及哪些数数游戏真的有人试过。", en: "How do children learn to count? Why reciting to ten isn't counting, what \"give me three\" shows, whether finger counting helps, and which games were tested." },
+    tags: [{ zh: "数感", en: "Number Sense" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "育儿", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/how-children-learn-to-count/", created: "2026-12-24"
+  },
+  {
     slug: "how-children-learn-to-talk",
     title: { zh: "孩子是怎么学会说话的", en: "How Children Learn to Talk" },
     desc: { zh: "没人教语法，也没人告诉孩子一串声音里哪里是词的边界，他却在三年里学会一门语言，有时候是两门。这篇从婴儿怎样在没有空格的语音里找出词、怎样把耳朵调成母语的形状讲起，看词汇为什么先慢后快、同龄孩子的差别有多大、“三千万词差距”经过重新检验还剩多少、双语孩子的词该怎么数、汉语孩子有什么不同、学语言的窗口什么时候关，六个可以动手的模型，最后是哪些说法站住了、前沿在哪，以及在家里能做什么。", en: "Nobody teaches a toddler grammar or tells them where one word ends and the next begins, yet within three years they learn a language, sometimes two. How babies find words in speech that has no spaces, how their ears tune to the home language, why vocabulary grows slowly and then fast, how far apart children of the same age are, what is left of the \"30-million-word gap\" after re-examination, how to count a bilingual child's words, what is different for children learning Chinese, and when the window for language closes. Six hands-on models, then which claims held up, where the frontier is, and what all this means at home." },
@@ -2558,6 +2617,13 @@ window.KNOWLEDGE_PAGES = [
     category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/can-children-wait/", created: "2026-12-23"
   },
   {
+    slug: "does-birth-order-shape-personality",
+    title: { zh: "老大、老二、老三，性格真的不一样吗？", en: "Does Birth Order Affect Personality?" },
+    desc: { zh: "出生顺序对性格的影响有多大？几项大研究几乎找不到，可在自己家里看着总是特别准。这篇讲年龄和家庭大小怎样造出这种错觉、智力测验上的小差别有多小、独生子女是不是真的不一样，以及到 2026 年还在争什么。五个可以动手的模型。", en: "Does birth order affect personality? Large studies find almost no link. Why it still looks true at home, and how small the gap in test scores really is." },
+    tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "性格", en: "Personality" }, { zh: "研究方法", en: "Research Methods" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/does-birth-order-shape-personality/", created: "2026-12-24"
+  },
+  {
     slug: "how-attachment-works",
     title: { zh: "依恋是怎么回事，它到底决定多少", en: "Attachment in Children: How It Works, and How Much It Decides" },
     desc: { zh: "孩子黏人正常吗？安全型依恋怎么来，又能决定多少？这篇讲陌生情境测的是什么、各国比例、父母敏感度的分量（相关约 0.25）、依恋会不会跟一辈子，以及托班、老人带、爸爸带、哭着睡会不会伤到依恋，把早期剥夺和普通家庭分开讲。六个可以动手的模型。", en: "What is secure attachment, where does it come from, and does it last? Attachment theory, day care and sleep training, with real effect sizes and six models." },
@@ -2570,6 +2636,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一个两三岁的孩子为了一块切错的面包哭二十分钟，是脾气坏，还是这个年纪的脑子本来就这样运转？这篇从一次发脾气的常见形状讲起：怒气在开头最高、委屈一直拖到最后，大多数只有几分钟但尾巴很长；再看情绪调节怎样从靠大人慢慢变成靠自己、静止脸实验、失配与修复、天生的气质、大人的回应方式，五个可以动手的模型，最后是哪些说法站住了、前沿在哪，以及在家里这意味着什么。", en: "A two-year-old cries for twenty minutes because the bread was cut the wrong way. Is that a bad temper, or simply how a mind that age works? This essay starts from the typical shape of a tantrum: anger peaks at the start, distress lasts to the end, and most are over in minutes but the tail is long. Then how regulating emotion moves from the adult to the child, the still-face experiment, mismatch and repair, inborn temperament and how adults respond, with five hands-on models; then which popular claims held up, the research frontier, and what it means at home." },
     tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "情绪", en: "Emotion" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/why-children-melt-down/", created: "2026-12-10"
+  },
+  {
+    slug: "why-we-cannot-remember-being-babies",
+    title: { zh: "为什么人不记得三岁以前的事？", en: "Why Can't We Remember Being Babies? Childhood Amnesia Explained" },
+    desc: { zh: "为什么不记得三岁以前的事？婴儿其实会记，小孩也记得去年的事，可是三岁时的事，到八九岁大半讲不出来了。这篇讲最早的记忆是几岁、怎么量、海马体在做什么、语言和文化的影响，以及记忆是没了还是找不到了。五个可以动手的模型。", en: "Why can't we remember being a baby? Babies do form memories, and small children recall last year. When recall fades, why, and what is still unknown." },
+    tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "记忆", en: "Memory" }, { zh: "大脑", en: "Brain" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/why-we-cannot-remember-being-babies/", created: "2026-12-24"
   },
   {
     slug: "discipline-that-works",
@@ -3132,6 +3205,13 @@ window.KNOWLEDGE_PAGES = [
     category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/why-bridges-stand/", created: "2026-12-02"
   },
   {
+    slug: "how-tunnels-are-built-underwater",
+    title: { zh: "海底隧道是怎么建的，水为什么不灌进来", en: "How Are Underwater Tunnels Built, and Why Don't They Flood?" },
+    desc: { zh: "海底隧道大多不在水里，而在海床下面的岩石和泥土里。这篇讲清三种建法：钻爆、盾构机、沉管，盾构机的工作原理，管子在水下怎么接得不漏，隧道里的水怎么排，附五个可以动手的模型。", en: "Most underwater tunnels run through the ground below the sea. How they are blasted, bored or sunk, how joints are sealed, and where leaks go, with five models." },
+    tags: [{ zh: "隧道", en: "Tunnels" }, { zh: "土木工程", en: "Civil Engineering" }, { zh: "盾构机", en: "Tunnel Boring Machines" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "tunnels", stage: "senior", status: "live", path: "engineering/tunnels/how-tunnels-are-built-underwater/", created: "2026-12-24"
+  },
+  {
     slug: "how-bread-rises",
     title: { zh: "面团是怎么变成面包和馒头的", en: "How Dough Becomes Bread" },
     desc: { zh: "面团为什么会发起来，又为什么有时发不起来？从面筋、含水量、酵母和温度讲到老面、进炉膨胀、蒸和烤的差别，最后给出一套查失败原因的办法。", en: "Yeast makes gas and gluten holds it. How bread rises, why dough sometimes won't, what hydration and sourdough do, and how to find out why a loaf failed." },
@@ -3328,6 +3408,13 @@ window.KNOWLEDGE_PAGES = [
     category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/how-the-pyramids-were-built/", created: "2026-12-24"
   },
   {
+    slug: "why-an-hour-has-sixty-minutes",
+    title: { zh: "为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历", en: "Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero" },
+    desc: { zh: "为什么一小时有 60 分钟、一天有 24 小时？60 来自两河流域的计数法，24 来自古埃及的 12 加 12。讲清哪些有文物作证、哪些只是猜测，还有十二时辰与百刻、法国的十进制时间、0 是谁发明的，配五个能动手的模型。", en: "Why are there 60 minutes in an hour and 24 hours in a day? Babylon’s sixties, Egypt’s twelves, who invented zero, and why decimal time failed in France." },
+    tags: [{ zh: "计时", en: "Timekeeping" }, { zh: "六十进制", en: "Base 60" }, { zh: "数字史", en: "History of Numbers" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/why-an-hour-has-sixty-minutes/", created: "2026-12-24"
+  },
+  {
     slug: "why-inventions-spread-slowly",
     title: { zh: "创新扩散曲线：好发明为什么要几十年才普及", en: "The Technology Adoption Curve: Why Good Inventions Spread Slowly" },
     desc: { zh: "好发明为什么普及得这么慢？从杂交玉米、工厂电动机、集装箱到活字印刷和手机支付，一条一条讲清原因，再看 S 形扩散曲线能说明什么、不能预测什么，附六个可以动手的模型。", en: "Why do good inventions spread so slowly? Hybrid corn, factory motors, containers and mobile money, and what the technology adoption S-curve cannot predict." },
@@ -3517,6 +3604,13 @@ window.KNOWLEDGE_PAGES = [
     category: "math", subtopic: "arithmetic", stage: "senior", status: "live", path: "math/arithmetic/is-the-golden-ratio-real/", created: "2026-12-23"
   },
   {
+    slug: "why-you-cannot-divide-by-zero",
+    title: { zh: "0 为什么不能做除数，0.999… 等于 1 吗", en: "Why Can’t You Divide by Zero, and Does 0.999… Equal 1?" },
+    desc: { zh: "0 为什么不能做除数？6÷0 一个答案都没有，0÷0 每个数都是答案。动手试试把它定成无穷大或别的数会坏掉哪条规则，看电脑怎么除以 0，再弄清 0.999… 为什么等于 1。", en: "Why can’t you divide by zero? 6 ÷ 0 has no answer and 0 ÷ 0 has every answer. Try infinity, see what computers do, and find out why 0.999… equals 1." },
+    tags: [{ zh: "除以 0", en: "Division by Zero" }, { zh: "无穷", en: "Infinity" }, { zh: "0.999…", en: "0.999…" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "math", subtopic: "arithmetic", stage: "junior", status: "live", path: "math/arithmetic/why-you-cannot-divide-by-zero/", created: "2026-12-24"
+  },
+  {
     slug: "the-best-under-constraints",
     title: { zh: "有限制的时候，怎么找到最好的", en: "The Best You Can Do Under Constraints" },
     desc: { zh: "预算、产能、时间都有上限，「最好」在哪里，放宽一点上限又值多少？这篇从碗和山地讲起：凸的问题只有一个谷底，所以好解；约束和等高线相切的地方就是最优，拉格朗日乘数是多一块钱能换来多少；不等式约束只有贴住的那几条才算数；线性规划的答案总在角上，每个问题都有一个给资源定价的影子问题，电力市场的出清价就是它的解；只看一小批数据也能下山，批量大到一定程度就不再省步数；整数一进来，问题就难得多。最后是求解器的规模、内点法和学习出来的启发式。八个可以动手的模型，其中一个是四台机组的电网。", en: "Budgets, capacity and time all have limits. Where is the best point, and what is it worth to loosen a limit a little? Starting from bowls and hills: convex problems have a single valley, which is why they are easy; the optimum sits where a constraint touches a contour, and the Lagrange multiplier says what one more yuan buys; with inequality constraints only the ones you press against count; a linear program's answer is always at a corner, and every such problem has a shadow problem that prices the resources, whose solution is the clearing price of an electricity market; a small batch of data is enough to walk downhill, until a larger batch stops saving steps; and once answers must be whole numbers, the problem gets much harder. Then the frontier: solver scale, interior-point methods and learned heuristics. Eight hands-on models, one of them a four-plant power grid." },
@@ -3538,6 +3632,13 @@ window.KNOWLEDGE_PAGES = [
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/how-much-is-in-a-table/", created: "2026-12-02"
   },
   {
+    slug: "is-pascals-wager-a-good-bet",
+    title: { zh: "帕斯卡的赌注：赌上帝存在，划算吗？", en: "Pascal’s Wager Explained: Is It a Good Bet?" },
+    desc: { zh: "帕斯卡的赌注是什么意思？他说，赌上帝存在，赢了得到一切，输了不失去什么。本文按他写下的顺序讲清几层论证，再看奖赏变成无穷大时哪一步出了问题、有很多种宗教时怎么办，以及人能不能决定自己信什么。", en: "Pascal’s Wager explained simply: his arguments in his own words and order, what infinity does to the table, the many-gods objection, and whether belief is a choice." },
+    tags: [{ zh: "帕斯卡的赌注", en: "Pascal’s Wager" }, { zh: "决策理论", en: "Decision Theory" }, { zh: "宗教哲学", en: "Philosophy of Religion" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "ethics", stage: "senior", status: "live", path: "philosophy/ethics/is-pascals-wager-a-good-bet/", created: "2026-12-24"
+  },
+  {
     slug: "what-is-the-trolley-problem",
     title: { zh: "电车难题：为什么五比一还不够", en: "The Trolley Problem Explained: Utilitarianism, Rules and What People Choose" },
     desc: { zh: "电车难题问的是：牺牲一个人去救五个人，什么时候可以？从拉杆、推人到环形轨道，看功利主义、义务论等几种看法各自的理由，再看七万人的回答，以及自动驾驶汽车到底会不会遇到它。", en: "The trolley problem explained: when may you sacrifice one to save five? Compare utilitarianism and deontology, see 70,000 answers, and ask about driverless cars." },
@@ -3550,6 +3651,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "意识是什么，目前没有公认的答案。从难问题讲到全局工作空间和整合信息，看盲视、里贝特实验和对没有反应的病人的研究查明了什么，再看动物和人工智能该用什么标准判断。", en: "What is consciousness? Nobody has an agreed answer. Try the experiments, compare the main views fairly, and see how people judge patients, animals and AI." },
     tags: [{ zh: "心灵哲学", en: "Philosophy of Mind" }, { zh: "神经科学", en: "Neuroscience" }, { zh: "人工智能", en: "Artificial Intelligence" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "mind", stage: "senior", status: "live", path: "philosophy/mind/what-consciousness-is/", created: "2026-12-23"
+  },
+  {
+    slug: "what-the-turing-test-shows",
+    title: { zh: "图灵测试是什么？AI 通过了吗？", en: "Has Any AI Passed the Turing Test, and What Would That Show?" },
+    desc: { zh: "图灵测试是什么，AI 通过了吗？看规则：2026 年两篇经同行评审的论文，结论正相反。这篇列出每次结果的时长、评判和对照，再讲 ELIZA、答案书和中文房间，附五个可以动手的实验。", en: "Has any AI passed the Turing test? Under some rules yes, under others no. Every result with its rules, then ELIZA, the Chinese room and five labs to try." },
+    tags: [{ zh: "图灵测试", en: "Turing Test" }, { zh: "中文房间", en: "Chinese Room" }, { zh: "ELIZA", en: "ELIZA" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "mind", stage: "senior", status: "live", path: "philosophy/mind/what-the-turing-test-shows/", created: "2026-12-24"
   },
   {
     slug: "are-we-living-in-a-simulation",
@@ -3571,6 +3679,20 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "可证伪性是说，一个说法得讲清什么结果会证明它错了。从波普尔讲到库恩和拉卡托斯，用水星、1919 年日食、大陆漂移的真实历史，看科学怎样在理论之间做选择，又怎样和伪科学分开。", en: "Falsifiability means a claim must say what would prove it wrong. From Popper to Kuhn, with real cases, see how science picks theories and how it differs from pseudoscience." },
     tags: [{ zh: "科学哲学", en: "Philosophy of Science" }, { zh: "科学史", en: "History of Science" }, { zh: "证据", en: "Evidence" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/how-science-decides/", created: "2026-12-23"
+  },
+  {
+    slug: "is-math-invented-or-discovered",
+    title: { zh: "数学是发明的还是发现的？", en: "Is Math Invented or Discovered?" },
+    desc: { zh: "数学是发明还是发现？符号、定义和公理是人选的，选定之后的结果却由不得人。动手定几条规则，看它们逼出什么，再听柏拉图主义、形式主义等五种立场各自最强的理由。", en: "Is math invented or discovered? We choose the axioms, but not what follows from them. Set some rules, see what they force, and weigh five serious answers." },
+    tags: [{ zh: "发明还是发现", en: "Invented or Discovered" }, { zh: "哲学", en: "Philosophy" }, { zh: "数学", en: "Mathematics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/is-math-invented-or-discovered/", created: "2026-12-24"
+  },
+  {
+    slug: "which-came-first-chicken-or-egg",
+    title: { zh: "先有鸡还是先有蛋？科学怎么回答", en: "Which Came First, the Chicken or the Egg? The Scientific Answer" },
+    desc: { zh: "先有鸡还是先有蛋？蛋比鸡早几亿年。如果只问“鸡蛋”，答案要看这个词的意思。动手拨一拨定义、看一群鸟慢慢变成鸡，再看 2010 年的“蛋壳蛋白”新闻到底说明了什么。", en: "What came first, the chicken or the egg? Eggs are hundreds of millions of years older. For a “chicken egg” the answer turns on what the words mean. See both answers for yourself." },
+    tags: [{ zh: "鸡与蛋", en: "Chicken or Egg" }, { zh: "哲学", en: "Philosophy" }, { zh: "进化", en: "Evolution" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/which-came-first-chicken-or-egg/", created: "2026-12-24"
   },
   {
     slug: "why-achilles-catches-the-tortoise",

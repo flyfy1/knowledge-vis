@@ -163,9 +163,10 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "热学",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>：<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../../arts/colour/what-colour-is/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页「03 理解颜色」</a>",
+    "site.bl.2": "<a href=\"../../../chemistry/solutions/why-salt-melts-ice/\">盐为什么能融化冰，又为什么能做冰淇淋</a>：<a href=\"../../../chemistry/solutions/why-salt-melts-ice/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页「01 看冰纹长大」</a>",
+    "site.bl.3": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">油和水为什么不相溶</a>：<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页「02 看冰晶移动」</a>",
+    "site.bl.4": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页「02 看冰晶移动」</a>"
   },
   en: {
     docTitle: "How to Make Frozen Soap Bubbles, and Why They Freeze",
@@ -330,8 +331,9 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Heat",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>: <a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../../../arts/colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../../arts/colour/what-colour-is/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page’s “03 Explain color”</a>",
+    "site.bl.2": "<a href=\"../../../chemistry/solutions/why-salt-melts-ice/\">Why Does Salt Melt Ice, and How Does It Make Ice Cream?</a>: <a href=\"../../../chemistry/solutions/why-salt-melts-ice/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page’s “01 Watch ice grow”</a>",
+    "site.bl.3": "<a href=\"../../../food/cooking/why-oil-and-water-dont-mix/\">Why Don't Oil and Water Mix?</a>: <a href=\"../../../food/cooking/why-oil-and-water-dont-mix/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page’s “02 Watch ice move”</a>",
+    "site.bl.4": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page’s “02 Watch ice move”</a>"
   }
 };

@@ -1,12 +1,10 @@
 # 交接：经济/投资知识图谱，第一轮（2026-11-25）
 
-写给：Yangyu，以及下一个接手的 Claude Code 主会话（team lead）。
+写给：站长，以及下一个接手的 Claude Code 主会话（team lead）。
 写的人：Claude Code team lead（claude-opus-5-5）。
 仓库：`~/fast/knowledge-vis`。线上站点：https://visual.integ.life
 
-## 1. 这一轮要做什么
-
-Yangyu 的原话：「我的目标是要建立非常好的 knowledge graph……这一次主要 focus 在经济/投资的领域」。
+## 1. 这一轮要做什么站长的原话：「我的目标是要建立非常好的 knowledge graph……这一次主要 focus 在经济/投资的领域」。
 
 分工：
 
@@ -19,7 +17,7 @@ Yangyu 的原话：「我的目标是要建立非常好的 knowledge graph……
 
 一共派了约 25 个子 Agent，同时在跑的最多 18 个。
 
-这一轮 Yangyu 给的规矩，之后也适用：
+这一轮站长给的规矩，之后也适用：
 
 1. **内容优先，轻验收。**原话：「不要专注于文章的验收，主要专注于文章的内容输出；但是对于系统结构的话，该做检查还是要做检查」。
    - 不做：中英文 × 三种宽度的截图矩阵、逐个控件状态核对解说句。
@@ -102,7 +100,7 @@ Yangyu 的原话：「我的目标是要建立非常好的 knowledge graph……
 - 期权那篇的 `tests/browser.cjs` 在登记后报了一个 Node 错误，没查。这个测试不在部署检查里，线上页面正常。
 - `atlas/tests/browser.cjs` 卡在 power-converters、kepler-orbits 两处旧锚点上，这是本轮之前就有的问题。
 - 有几个文件要清掉，可以用 `git rm` 或手动删：who-pays-a-tariff 目录里多余的 `page.css.tmp`，以及 why-banks-run 里两个没有引用的 `figures/ch6-model.html`、`figures/ch8-model.html`。
-- `tests/home-concept-search.cjs` 头部注释里的 `NODE_PATH` 写旧了，要用 `/Users/songyy/fast/integ-life/integ-games/node_modules`。
+- `tests/home-concept-search.cjs` 头部注释里的 `NODE_PATH` 写旧了，要用 `~/fast/integ-life/integ-games/node_modules`。
 
 **这一轮的事实核查缺口：**每篇 BRIEF.md 都列了。最常见的是数据从搜索摘要或二手报道读来，没打开原文。评审时优先核前沿一章。
 

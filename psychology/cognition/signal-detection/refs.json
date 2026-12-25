@@ -33,6 +33,16 @@
    "anchor": "ch3"
   },
   {
+   "from": "s3e",
+   "to": "what-the-turing-test-shows",
+   "anchor": "ch2"
+  },
+  {
+   "from": "s3e",
+   "to": "how-children-learn-to-count",
+   "anchor": "ch3"
+  },
+  {
    "from": "s5hint",
    "to": "do-animals-have-language",
    "anchor": "ch4"
@@ -62,6 +72,15 @@
    "links": [
     {
      "from": "ch8",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "how-children-learn-to-count",
+   "links": [
+    {
+     "from": "ch3",
      "to": "step3"
     }
    ]
@@ -130,6 +149,15 @@
     {
      "from": "ch4",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-the-turing-test-shows",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step3"
     }
    ]
   },

@@ -6,6 +6,11 @@
    "from": "s0e",
    "to": "why-achilles-catches-the-tortoise",
    "anchor": "ch5"
+  },
+  {
+   "from": "s1hint",
+   "to": "why-you-cannot-divide-by-zero",
+   "anchor": "ch3"
   }
  ],
  "backlinks": [
@@ -78,6 +83,15 @@
     {
      "from": "ch1",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-you-cannot-divide-by-zero",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step1"
     }
    ]
   },

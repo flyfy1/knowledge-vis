@@ -548,7 +548,7 @@ ch8.table.diff: 差
 
 一个音是一叠*泛音*；两个音的泛音靠得太近，就会*拍*、会*糙*。把粗糙加起来，*简单整数比*自己成了低谷，可低谷的位置跟着*音色*走。用纯五度叠音阶，叠不回起点；把八度切成*十二*份，五度几乎准，三度凑合，每个调都一样。至于好不好听，物理只说了一半。 {#ch10.sum .sum tag=div}
 
-相关页面：<a href="../../../physics/waves/standing-wave/">驻波 · 原地起伏的波</a> · <a href="../../../signal/transforms/fourier/">傅里叶变换 · 一步一交互</a> · <a href="../../../physics/waves/sound-waves/">声音是波 · 看见自己的声音</a> · <a href="../../../physics/waves/resonance/">共振 · 踩中节拍，小推也能荡高</a> · <a href="../../../math/applied/music-theory/">音乐理论 · 从音程到终止</a> · <a href="../../../math/algebra/exponents-logarithms/">指数与对数 · 翻倍与逆问</a> · <a href="../../../physics/waves/interference/">波的干涉 · 闹与静的图样</a> · <a href="../../../math/arithmetic/number-combinatorics/">数论与组合 · 把结构算出来</a> {#ch10.links style="margin-top:2em"}
+相关页面：<a href="../../../physics/waves/standing-wave/">驻波：形成、波节与波腹、公式和常见例子</a> · <a href="../../../signal/transforms/fourier/">傅里叶变换 · 一步一交互</a> · <a href="../../../physics/waves/sound-waves/">声波是什么？声音的频率、波长、声速、响度和音色</a> · <a href="../../../physics/waves/resonance/">共振 · 踩中节拍，小推也能荡高</a> · <a href="../../../math/applied/music-theory/">音乐理论 · 从音程到终止</a> · <a href="../../../math/algebra/exponents-logarithms/">指数与对数 · 翻倍与逆问</a> · <a href="../../../physics/waves/interference/">波的干涉：加强与抵消的条件、公式和算例</a> · <a href="../../../math/arithmetic/number-combinatorics/">数论与组合 · 把结构算出来</a> {#ch10.links style="margin-top:2em"}
 :::
 
 ::: prose footer

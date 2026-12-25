@@ -416,9 +416,9 @@ dress: Dressing
 :::
 
 {.ex}
-- **Milk** is fat in water, coated with protein and natural membranes. Fresh from the cow its fat drops range up to about 15 µm across, and cream rises within hours. In a dairy the milk is forced through a narrow gap that breaks the drops to about 1 to 2 µm. This is **homogenisation**. The milk protein casein helps to coat all the new surface, and the cream stays down. {#k1}
+- **Milk** is fat in water, coated with protein and natural membranes. Fresh from the cow its fat drops range up to about 15 µm across, and cream rises within hours. In a dairy the milk is forced through a narrow gap that breaks the drops to about 1 to 2 µm. This is **homogenisation**. The milk protein casein helps to coat all the new surface, and the cream stays down. Casein can also join into a net and turn milk into cheese; see [[how-cheese-is-made#ch2|How Is Cheese Made?, chapter 2]]. {#k1}
 - **Butter** goes the other way. Cream is chilled until some of its fat forms crystals, and then beaten. Crystals poke through the skin of one drop into the next, the drops stick, and clumps grow until the fat becomes the continuous part. The watery part drains off as buttermilk. In the US, butter must be at least 80 percent milk fat by weight; much of the rest is water, as fine drops. {#k2}
-- **Ice cream and whipped cream** stop halfway. Their fat drops link up without merging fully, because the crystals keep them stiff. The chain of drops props up the air bubbles. Beat whipped cream too long and you get butter. {#k3}
+- **Ice cream and whipped cream** stop halfway. Their fat drops link up without merging fully, because the crystals keep them stiff. The chain of drops props up the air bubbles. Beat whipped cream too long and you get butter. For why frozen ice cream can still be scooped, see [[why-salt-melts-ice#ch7|Why Does Salt Melt Ice?, chapter 7]]. {#k3}
 - **Dressing** has nothing on its drops, so you shake it just before you pour. Mustard, or a little mayonnaise, buys time. {#k4}
 
 You can see chapter 1 at work in milk. By Stokes' law a fat drop 4 µm across rises {=ch8.ratio} times as fast as one of 1.5 µm. That difference is enough to decide whether there is a layer of cream in the morning.

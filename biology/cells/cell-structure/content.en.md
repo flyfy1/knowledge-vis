@@ -102,7 +102,7 @@ nav3: 3 Animal vs plant
 
 STEP 3 · ANIMAL VS PLANT {#s3k .step-kicker i18n=text}
 
-This step answers: which structures differ between animal and plant cells? Switch to the plant cell, then click the three extra features in the diagram or the buttons below (shared structures are mixed in; a wrong pick tells you why). A **cell wall** supports the cell, a **chloroplast** runs photosynthesis, and a **large vacuole** stores water and materials; shared structures keep the same colour. {#s3e .explain}
+This step answers: which structures differ between animal and plant cells? Switch to the plant cell, then click the three extra features in the diagram or the buttons below (shared structures are mixed in; a wrong pick tells you why). A **cell wall** supports the cell, a **chloroplast** runs photosynthesis, and a **large vacuole** stores water and materials; shared structures keep the same colour. The vacuole keeps an enzyme away from its raw material until a knife lets them meet; see [[why-onions-make-you-cry#ch1|Why Do Onions Make You Cry?, chapter 1]]. {#s3e .explain}
 
 ::: html step3-1
 animal: Animal cell

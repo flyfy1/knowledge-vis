@@ -99,7 +99,7 @@ The crossed-out box is the useful one, and it works in both directions:
 
 A valid argument whose premises are all true is **sound**, and a sound argument always has a true conclusion. So “that’s valid, but I disagree” makes sense. It means: your reasoning is fine, and I think a premise is wrong.
 
-In ordinary speech “a valid point” means something much looser, roughly “a fair point”. Logic can check only the step. To find out whether goldfish climb trees, you have to look at goldfish. For an argument whose form is fine and whose premise is the whole dispute, see [[what-consciousness-is#ch2|What Is Consciousness?, chapter 2]]. “At least one of three statements is true” is another example; see [[are-we-living-in-a-simulation#ch1|Are We Living in a Simulation?, chapter 1]]. {.take}
+In ordinary speech “a valid point” means something much looser, roughly “a fair point”. Logic can check only the step. To find out whether goldfish climb trees, you have to look at goldfish. For an argument whose form is fine and whose premise is the whole dispute, see [[what-consciousness-is#ch2|What Is Consciousness?, chapter 2]]. “At least one of three statements is true” is another example; see [[are-we-living-in-a-simulation#ch1|Are We Living in a Simulation?, chapter 1]]. For an argument disputed both in its steps and in its premises, see [[is-pascals-wager-a-good-bet#ch2|Pascal’s Wager Explained, chapter 2]]. {.take}
 
 ## Which “if … then” arguments are valid? {#ch3}
 
@@ -488,7 +488,7 @@ Thinkers in ancient China noticed early on that sentences can look alike without
 
 More famous still is the claim, in the *Gongsun Longzi*, that “a white horse is not a horse”. On one reading it trades on two meanings of “is not”. White horses and horses are **not exactly the same things**, since some horses are not white. That is reasonable. That a white horse does **not belong among** horses is not reasonable. But this is only one reading. Others take the text to be about parts and wholes, or about how much a name covers, and some think it was a showpiece of clever debate. The question is not settled. Nor do scholars agree on whether this early Chinese study of names and disputation counts as logic. Sun Zhongyuan calls the existence of ancient Chinese logic an undeniable fact. Cheng Zhongtang holds that ancient China had logical thought but no science of logic. Part of the disagreement is over how to use the word “logic”.
 
-Words grow wider and narrower all the time. That is normal in a language, and usually nobody is playing tricks. Circles come in sizes too: the words in a dictionary all end up explaining one another, and the dictionary is still useful. The fault described here is only a fault when you use the circle to persuade somebody who disagrees. {.take}
+Words grow wider and narrower all the time. That is normal in a language, and usually nobody is playing tricks. Circles come in sizes too: the words in a dictionary all end up explaining one another, and the dictionary is still useful. The fault described here is only a fault when you use the circle to persuade somebody who disagrees. For a long dispute kept alive by one term with two meanings, see [[which-came-first-chicken-or-egg#ch3|Which Came First, the Chicken or the Egg?, chapter 3]]. {.take}
 
 ## Can AI check an argument? The frontier in 2026 {#ch10}
 
@@ -525,7 +525,7 @@ k2: by machine, line by line
 
 So when you ask a chatbot to check an argument, give it three jobs: list the premises, point out the unspoken one, and state the other side’s strongest reason. Treat its verdict as a lead, not a ruling. There is more in [[how-a-chatbot-writes#ch9|how to use chatbots well]]. An AI wrote this essay as well, so the same goes for it.
 
-For these studies I read abstracts, parts of the papers or the institutions’ own accounts, and did not repeat any experiment. Models change quickly, and the exact numbers may already be out of date. Three distinctions should last longer: checking is not translating, form is not content, and persuading is not being right. {.take}
+For these studies I read abstracts, parts of the papers or the institutions’ own accounts, and did not repeat any experiment. Models change quickly, and the exact numbers may already be out of date. Three distinctions should last longer: checking is not translating, form is not content, and persuading is not being right. For whether a proof checked by machine but not yet understood counts as knowing, see [[is-math-invented-or-discovered#ch11|Is Math Invented or Discovered?, chapter 11]]. {.take}
 
 ## How do you analyse an argument in a text? Take a letter apart {#ch11}
 

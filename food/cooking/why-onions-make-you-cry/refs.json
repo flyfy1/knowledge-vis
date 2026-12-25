@@ -55,6 +55,24 @@
  ],
  "backlinks": [
   {
+   "from": "cell-structure",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "enzymes",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "why-browning-tastes-good",
    "links": [
     {
@@ -83,8 +101,6 @@
   }
  ],
  "related": [
-  "enzymes",
-  "cell-structure",
   "reaction-rates",
   "how-fluids-flow",
   "how-tap-water-reaches-you",

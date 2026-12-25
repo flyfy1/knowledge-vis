@@ -579,7 +579,7 @@ Social choice theory cannot give a perfect rule. What it gives is a manual: unde
 :::
 
 ::: prose ch10-4
-Related pages: <a href="../../../math/applied/game-theory/#step2">Game Theory · Look at the Other Choice First</a> · <a href="../../../math/applied/mechanism-design/#s0">Mechanism Design &amp; Auctions · How Bids Change Outcomes</a> · <a href="../../../math/applied/auction-basics/#step1">Auctions · Bidding and Telling the Truth</a> · <a href="../../../math/applied/prisoners-dilemma/">The Prisoner’s Dilemma &amp; Evolutionary Games · How Cooperation Survives</a> · <a href="../../../psychology/ethics/veil-of-ignorance/#step0">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a> {#ch10.more .take style="margin-top:1.6em"}
+Related pages: <a href="../../../math/applied/game-theory/#step2">Game Theory · Look at the Other Choice First</a> · <a href="../../../math/applied/mechanism-design/#s0">Mechanism Design &amp; Auctions · How Bids Change Outcomes</a> · <a href="../../../math/applied/auction-basics/#step1">Vickrey Auction Explained: Second-Price vs First-Price Bids</a> · <a href="../../../math/applied/prisoners-dilemma/">The Prisoner’s Dilemma &amp; Evolutionary Games · How Cooperation Survives</a> · <a href="../../../psychology/ethics/veil-of-ignorance/#step0">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a> {#ch10.more .take style="margin-top:1.6em"}
 :::
 
 ::: prose footer

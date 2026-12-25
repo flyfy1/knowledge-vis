@@ -236,15 +236,16 @@ const STR = {
     "site.crumb.cat": "地球与太空",
     "site.crumb.sub": "天文",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../how-calendars-keep-time/\">农历是怎么算的：闰年、闰月和二十四节气</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../moon-phases/\">月相变化图解：八种月相的名称、顺序、时间和成因</a>：<a href=\"../moon-phases/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../moon-phases/#step9\">该课第 9 步</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.3": "<a href=\"../seasons-orbit/\">地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度</a>：<a href=\"../seasons-orbit/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../seasons-orbit/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../climate/atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../../climate/atmospheric-circulation/#step2\">该课第 2 步</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.6": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.7": "<a href=\"../../geo/latitude-longitude/\">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href=\"../../geo/latitude-longitude/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../geo/latitude-longitude/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.8": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">该文第 8 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.9": "<a href=\"../../../math/geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../../math/geometry/clock-angles/#step1\">该课第 1 步</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.1": "<a href=\"../how-calendars-keep-time/\">农历是怎么算的：闰年、闰月和二十四节气</a>：→ <a href=\"#step2\">本页「转一圈」</a>",
+    "site.bl.2": "<a href=\"../moon-phases/\">月相变化图解：八种月相的名称、顺序、时间和成因</a>：<a href=\"../moon-phases/#step6\">该课「升落时间」</a> → <a href=\"#step3\">本页「东升西落」</a>；<a href=\"../moon-phases/#step9\">该课「小结」</a> → <a href=\"#step1\">本页「照亮一半」</a>、<a href=\"#step3\">本页「东升西落」</a>",
+    "site.bl.3": "<a href=\"../seasons-orbit/\">地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度</a>：<a href=\"../seasons-orbit/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页「照亮一半」</a>；<a href=\"../seasons-orbit/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页「照亮一半」</a>、<a href=\"#step2\">本页「转一圈」</a>",
+    "site.bl.4": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step2\">本页「转一圈」</a>",
+    "site.bl.5": "<a href=\"../../climate/atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../../climate/atmospheric-circulation/#step2\">该课第 2 步</a> → <a href=\"#step4\">本页「方向和时间」</a>",
+    "site.bl.6": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../climate/how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页「转一圈」</a>",
+    "site.bl.7": "<a href=\"../../geo/latitude-longitude/\">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href=\"../../geo/latitude-longitude/#step4\">该课「经度与时间」</a> → <a href=\"#step2\">本页「转一圈」</a>；<a href=\"../../geo/latitude-longitude/#step5\">该课「小结」</a> → <a href=\"#step2\">本页「转一圈」</a>",
+    "site.bl.8": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">该文第 8 章</a> → <a href=\"#step4\">本页「方向和时间」</a>",
+    "site.bl.9": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历</a>：<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch4\">该文第 4 章</a> → <a href=\"#step4\">本页「方向和时间」</a>",
+    "site.bl.10": "<a href=\"../../../math/geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../../math/geometry/clock-angles/#step1\">该课第 1 步</a> → <a href=\"#step4\">本页「方向和时间」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -481,15 +482,16 @@ const STR = {
     "site.crumb.cat": "Earth & Space",
     "site.crumb.sub": "Astronomy",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../how-calendars-keep-time/\">Why Do We Have Leap Years? How Solar and Lunar Calendars Work</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../moon-phases/\">Moon Phases: The 8 Phases in Order, Names and Causes</a>: <a href=\"../moon-phases/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../moon-phases/#step9\">its step 9</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step3\">this page step 3</a>",
-    "site.bl.3": "<a href=\"../seasons-orbit/\">Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons</a>: <a href=\"../seasons-orbit/#step3\">its step 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../seasons-orbit/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../climate/atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../../climate/atmospheric-circulation/#step2\">its step 2</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.6": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.7": "<a href=\"../../geo/latitude-longitude/\">Latitude and Longitude: How to Read and Write Coordinates</a>: <a href=\"../../geo/latitude-longitude/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../geo/latitude-longitude/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.8": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">its chapter 8</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.9": "<a href=\"../../../math/geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../../math/geometry/clock-angles/#step1\">its step 1</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.1": "<a href=\"../how-calendars-keep-time/\">Why Do We Have Leap Years? How Solar and Lunar Calendars Work</a>: → <a href=\"#step2\">this page’s “One turn”</a>",
+    "site.bl.2": "<a href=\"../moon-phases/\">Moon Phases: The 8 Phases in Order, Names and Causes</a>: <a href=\"../moon-phases/#step6\">its “Moonrise”</a> → <a href=\"#step3\">this page’s “East to west”</a>; <a href=\"../moon-phases/#step9\">its “Summary”</a> → <a href=\"#step1\">this page’s “Half lit”</a>, <a href=\"#step3\">this page’s “East to west”</a>",
+    "site.bl.3": "<a href=\"../seasons-orbit/\">Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons</a>: <a href=\"../seasons-orbit/#step3\">its step 3</a> → <a href=\"#step1\">this page’s “Half lit”</a>; <a href=\"../seasons-orbit/#step5\">its step 5</a> → <a href=\"#step1\">this page’s “Half lit”</a>, <a href=\"#step2\">this page’s “One turn”</a>",
+    "site.bl.4": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step2\">this page’s “One turn”</a>",
+    "site.bl.5": "<a href=\"../../climate/atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>: <a href=\"../../climate/atmospheric-circulation/#step2\">its step 2</a> → <a href=\"#step4\">this page’s “Direction and time”</a>",
+    "site.bl.6": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../climate/how-weather-is-forecast/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page’s “One turn”</a>",
+    "site.bl.7": "<a href=\"../../geo/latitude-longitude/\">Latitude and Longitude: How to Read and Write Coordinates</a>: <a href=\"../../geo/latitude-longitude/#step4\">its “Longitude & time”</a> → <a href=\"#step2\">this page’s “One turn”</a>; <a href=\"../../geo/latitude-longitude/#step5\">its “Summary”</a> → <a href=\"#step2\">this page’s “One turn”</a>",
+    "site.bl.8": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">its chapter 8</a> → <a href=\"#step4\">this page’s “Direction and time”</a>",
+    "site.bl.9": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero</a>: <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch4\">its chapter 4</a> → <a href=\"#step4\">this page’s “Direction and time”</a>",
+    "site.bl.10": "<a href=\"../../../math/geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../../math/geometry/clock-angles/#step1\">its step 1</a> → <a href=\"#step4\">this page’s “Direction and time”</a>"
   }
 };
 let currentLang = 'en';

@@ -17,7 +17,7 @@ Read authoring references: `../../WORKFLOW.md`, `../../UI-I18N-SPEC.md`,
 `../../specs/leetcode-explainers.md`, `../../specs/leetcode-hard-traces.md`,
 `../../specs/leetcode-review-gates.md`,
 `../../specs/leetcode-rendered-state-contract.md`, and
-`/home/songyy/Documents/agent-skills/website-design/SKILL.md`.
+`~/Documents/agent-skills/website-design/SKILL.md`.
 
 ## Verification before lesson design
 

@@ -18,7 +18,7 @@ were included.
 
 ## Deployment
 
-Target: Pi host `songyy-pi`, `/home/songyy/projects/visual-site/`, served by the active
+Target: Pi host `songyy-pi`, `~/projects/visual-site/`, served by the active
 `visual-site.service` (`python3 -m http.server 18513 --bind 127.0.0.1`). The Cloudflare tunnel
 already routes `visual.integ.life` to that service. Deployment used an explicit rsync file list
 for the four page runtime assets, without `--delete`; tests, specs, evidence and local secrets

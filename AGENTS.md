@@ -6,7 +6,7 @@
 
 ## 先读
 
-0. [HANDOFF.md](HANDOFF.md) — **开工前第一个读**：Yangyu 与 Claude Code team lead 的工作约定，以及当前进展和下一步。
+0. [HANDOFF.md](HANDOFF.md) — **开工前第一个读**：站长与 Claude Code team lead 的工作约定，以及当前进展和下一步。
 1. [AUTHORSHIP.md](AUTHORSHIP.md) — 作者归属宪法：提交怎么署名、页面怎么贴标、谁写了什么怎么查。
 2. [WORKFLOW.md](WORKFLOW.md) — 生产流水线、分工、交叉评审、质量红线。
 3. [UI-I18N-SPEC.md](UI-I18N-SPEC.md) — 界面与双语规范（规则 1–12）。
@@ -25,9 +25,9 @@
   Authorship-Impact: authored | mechanical
   ```
   不要替别人预填背书；多模型 / 子 Agent 协作时，把写文件的主模型放第一位，规划/翻译/辅助角色写在 `;` 后并写明各自模型与思考深度。
-- **不猜作者**。没有 `Built-By`，也没有 `authorship/overrides.json` 里的人工确认，就当作 unattributed。`overrides.json` 只记 Yangyu（或经他确认的人）确认过的事实，并写明 `source`。
+- **不猜作者**。没有 `Built-By`，也没有 `authorship/overrides.json` 里的人工确认，就当作 unattributed。`overrides.json` 只记站长（或经其确认的人）确认过的事实，并写明 `source`。
 - **每次修复都要同步更新对应的 spec**（缺了就新建）。只在 worklog 里记一笔不算完成。
-- **AUTHORSHIP.md 的修改需要 Yangyu 同意**，并在它的 §9 记一笔。
+- **AUTHORSHIP.md 的修改需要站长同意**，并在它的 §9 记一笔。
 
 ## 登记页面：写 page.json，不手改 pages.config.js（2026-11-16 起）
 
@@ -79,6 +79,7 @@ HOME_TEST_URL=http://127.0.0.1:18871/ node tests/home-redesign.cjs   # 浏览器
 # 站点模板（改了 scripts/build-pages.cjs、scripts/lib/template.cjs、scripts/convert-essay.cjs、templates/ 或任何带 "layout" 的 page.json 的页面时跑）
 node scripts/build-pages.cjs --all --check        # 已迁移页面的生成物与源文件一致 + 双语对齐 + [[引用]] + 数字绑定
 node tests/site-template.cjs                      # 夹具构建、失败模式、转换器 round trip
+node tests/render-pages.cjs <发布包> --dates <文件>    # 页面生成器：由 Markdown 重新生成的页面与发布包逐字节一致（specs/page-renderer.md；发布脚本会跑）
 node tests/framed.cjs                             # "layout": "framed" 页面的内容格式
 node tests/markdown-sources.cjs                   # 登记的课和文章都要有 content.zh.md / content.en.md（例外按名字列出）
 node tests/urgent-signs.cjs                       # 含急救电话的段落都要列在 page.json 的 "urgent" 里（specs/site-navigation.md "Urgent signs"）
@@ -131,4 +132,4 @@ OFFLINE_BASE_URL=http://127.0.0.1:18871/ OFFLINE_PKG_DIR=<发布包目录> node 
 
 ## 需要明确授权才做
 
-push、部署、同步 GitHub、更新外部项目记录，都要等 Yangyu 或 Alberto 明确授权才做。具体步骤不写在这里。
+push、部署、同步 GitHub、更新外部项目记录，都要等站长或 Alberto 明确授权才做。具体步骤不写在这里。

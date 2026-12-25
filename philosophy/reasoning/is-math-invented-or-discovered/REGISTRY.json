@@ -1,0 +1,235 @@
+{
+  "slug": "is-math-invented-or-discovered",
+  "path": "philosophy/reasoning/is-math-invented-or-discovered/",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "title": {
+    "zh": "数学是发明的还是发现的？",
+    "en": "Is Math Invented or Discovered?"
+  },
+  "desc": {
+    "zh": "数学是发明还是发现？符号、定义和公理是人选的，选定之后的结果却由不得人。动手定几条规则，看它们逼出什么，再听柏拉图主义、形式主义等五种立场各自最强的理由。",
+    "en": "Is math invented or discovered? We choose the axioms, but not what follows from them. Set some rules, see what they force, and weigh five serious answers."
+  },
+  "tags": [
+    {
+      "zh": "发明还是发现",
+      "en": "Invented or Discovered"
+    },
+    {
+      "zh": "哲学",
+      "en": "Philosophy"
+    },
+    {
+      "zh": "数学",
+      "en": "Mathematics"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "axioms-choice-consequence",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "公理可以选，后果不能选",
+        "en": "Axioms are chosen, consequences are not"
+      },
+      "desc": {
+        "zh": "定下三条规则、填两格，表格其余的格子就全被逼出来。规则是人选的，从规则推出什么却由不得人。",
+        "en": "Set three rules, fill two cells, and every other cell in the table is forced. People choose the rules but not what follows from them."
+      },
+      "aliases": {
+        "zh": [
+          "公理的选择",
+          "公理和定理的区别",
+          "什么是公理"
+        ],
+        "en": [
+          "what is an axiom",
+          "axioms and theorems",
+          "can you choose axioms"
+        ]
+      },
+      "relatedPages": [
+        "why-achilles-catches-the-tortoise"
+      ]
+    },
+    {
+      "id": "spherical-triangle-excess",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "三种几何里的三角形内角和",
+        "en": "Triangle angles in three geometries"
+      },
+      "desc": {
+        "zh": "平面上内角和总是 180°，球面上总是更大，双曲平面上总是更小，差多少与面积成正比。分别在于有几条平行线。",
+        "en": "Angles add up to 180° on a plane, always more on a sphere and always less on a hyperbolic plane. The difference is proportional to the area and goes back to the parallel axiom."
+      },
+      "aliases": {
+        "zh": [
+          "非欧几何",
+          "球面三角形内角和",
+          "平行公理",
+          "双曲几何",
+          "三角形内角和不是180度"
+        ],
+        "en": [
+          "non-euclidean geometry",
+          "triangle with angles more than 180 degrees",
+          "parallel postulate",
+          "hyperbolic geometry",
+          "spherical excess"
+        ]
+      },
+      "relatedPages": [
+        "polygon-angles",
+        "how-gravity-bends-time"
+      ]
+    },
+    {
+      "id": "independent-statement",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "独立命题：证不出也推翻不了",
+        "en": "Independent statements: neither provable nor refutable"
+      },
+      "desc": {
+        "zh": "两个守同样规则的世界，一个里它真，一个里它假，规则就定不了它。平行公理和连续统假设是例子。",
+        "en": "If a statement is true in one world that keeps the rules and false in another, the rules cannot settle it. The parallel axiom and the continuum hypothesis are examples."
+      },
+      "aliases": {
+        "zh": [
+          "连续统假设",
+          "独立性",
+          "哥德尔不完备定理的误解",
+          "有限几何"
+        ],
+        "en": [
+          "continuum hypothesis",
+          "independence in mathematics",
+          "what Gödel did not prove",
+          "finite geometry"
+        ]
+      },
+      "relatedPages": [
+        "what-computers-cannot-compute"
+      ]
+    },
+    {
+      "id": "mathematical-platonism",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "数存在吗：柏拉图主义和另外四种立场",
+        "en": "Do numbers exist? Platonism and four rivals"
+      },
+      "desc": {
+        "zh": "柏拉图主义、结构主义、形式主义、直觉主义和虚构主义，各自最强的理由和最难咽的后果。",
+        "en": "Platonism, structuralism, formalism, intuitionism and fictionalism, each with its best argument and its hardest consequence."
+      },
+      "aliases": {
+        "zh": [
+          "数学柏拉图主义",
+          "数存在吗",
+          "形式主义数学",
+          "直觉主义",
+          "数学虚构主义",
+          "数学结构主义"
+        ],
+        "en": [
+          "mathematical platonism",
+          "do numbers exist",
+          "are numbers real",
+          "formalism in mathematics",
+          "intuitionism",
+          "mathematical fictionalism"
+        ]
+      },
+      "relatedPages": [
+        "how-arguments-work"
+      ]
+    },
+    {
+      "id": "access-problem-mathematics",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "我们怎么会知道数：贝纳塞拉夫难题",
+        "en": "How can we know about numbers? Benacerraf’s problem"
+      },
+      "desc": {
+        "zh": "五句都像常识的话不能同真。放弃哪一句，差不多就决定了你在数学哲学里站在哪里。",
+        "en": "Five statements that all sound like common sense cannot all be true. The one you give up more or less fixes your place in the philosophy of mathematics."
+      },
+      "aliases": {
+        "zh": [
+          "贝纳塞拉夫问题",
+          "不可或缺论证",
+          "数学知识从哪来"
+        ],
+        "en": [
+          "Benacerraf problem",
+          "indispensability argument",
+          "mathematical knowledge"
+        ]
+      },
+      "relatedPages": [
+        "how-arguments-work"
+      ]
+    },
+    {
+      "id": "effectiveness-of-mathematics",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "数学为什么管用，又何时不管用",
+        "en": "Why math works, and when it doesn’t"
+      },
+      "desc": {
+        "zh": "圆锥曲线等了近两千年才用在行星上；开普勒的正多面体和涡环原子漂亮却错了。",
+        "en": "Conic sections waited almost two thousand years for the planets, while Kepler’s nested solids and vortex atoms were beautiful and wrong."
+      },
+      "aliases": {
+        "zh": [
+          "数学不可思议的有效性",
+          "数学为什么有用",
+          "开普勒正多面体"
+        ],
+        "en": [
+          "unreasonable effectiveness of mathematics",
+          "why does math work",
+          "Kepler nested solids"
+        ]
+      },
+      "relatedPages": [
+        "how-science-decides",
+        "kepler-orbits"
+      ]
+    },
+    {
+      "id": "philosophy-of-math-frontier",
+      "anchor": "#ch11",
+      "title": {
+        "zh": "机器的证明，和数学哲学里没有定论的事",
+        "en": "Computer proofs and the open questions about math"
+      },
+      "desc": {
+        "zh": "一份证明由机器逐步查对，却没有人看懂，算不算知道？数学对象存不存在、集合的世界有几个，仍无定论（截至 2026 年 12 月）。",
+        "en": "If a machine has checked every step of a proof and nobody understands it, do we know the result? Whether mathematical objects exist also remains open (December 2026)."
+      },
+      "aliases": {
+        "zh": [
+          "机器证明算不算证明"
+        ],
+        "en": [
+          "computer-checked proof",
+          "AI and mathematical proof"
+        ]
+      },
+      "relatedPages": [
+        "how-arguments-work"
+      ]
+    }
+  ]
+}

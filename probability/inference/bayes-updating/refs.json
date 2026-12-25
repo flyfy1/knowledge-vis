@@ -8,6 +8,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "s1e",
+   "to": "are-we-living-in-a-simulation",
+   "anchor": "ch4"
+  },
+  {
    "from": "s2e",
    "to": "why-probability-fools-us",
    "anchor": "ch2"
@@ -20,11 +25,29 @@
  ],
  "backlinks": [
   {
+   "from": "how-fake-paintings-are-caught",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "which-way-reactions-go",
    "links": [
     {
      "from": "ch2",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "how-children-learn-to-count",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
     }
    ]
   },
@@ -194,6 +217,15 @@
    ]
   },
   {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "are-we-living-in-a-simulation",
    "links": [
     {
@@ -292,6 +324,19 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "statistical-inference",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step6"
+    },
+    {
+     "from": "step9",
+     "to": "step6"
     }
    ]
   },

@@ -16,26 +16,14 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const P = require('./lib/publish-page.cjs');
+const {SITE, SITE_ZH, LD_LANG, two, langOf, urlLang, fillH1, addLd, crumbs} = P;
+const {escAttr: esc, stripBlock, setTitleOrAdd: setTitle} = P;
 const ORIGIN = 'https://knowledge.integ.life';
-const SITE = 'Knowledge Graph', SITE_ZH = '知识图谱';
 const KEY_FILE = path.join(__dirname, 'indexnow.key');
-const LD_START = '<!-- seo-ld -->', LD_END = '<!-- /seo-ld -->';
 const LIST_START = '<!-- static-index -->', LIST_END = '<!-- /static-index -->';
 
-function esc(s) { return String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;'); }
-function stripBlock(html, start, end) {
-  const i = html.indexOf(start); if (i < 0) return html;
-  const j = html.indexOf(end, i); if (j < 0) throw new Error('Unterminated ' + start);
-  return html.slice(0, i) + html.slice(j + end.length).replace(/^\n/, '');
-}
-const two = v => (v && typeof v === 'object') ? {zh: v.zh || v.en || '', en: v.en || v.zh || ''} : {zh: String(v || ''), en: String(v || '')};
-const langOf = html => /^zh/i.test((html.match(/<html\b[^>]*\blang=["']([^"']+)/i) || [])[1] || 'en') ? 'zh' : 'en';
-// 'zh' / 'en' on a page that build-lang-pages.cjs gave one URL per language, '' on a page that still switches at runtime.
-const urlLang = html => (html.match(/<html\b[^>]*\bdata-lang-url="(zh|en)"/i) || [])[1] || '';
 const TREES = ['', 'en/'];
-const LD_LANG = {zh: 'zh-CN', en: 'en'};
-const jsonLd = obj => '<script type="application/ld+json">' + JSON.stringify(obj).replace(/</g, '\\u003c') + '</script>';
-
 function runConfig(file, names) {
   const sandbox = {window: {}};
   vm.runInNewContext(fs.readFileSync(file, 'utf8'), sandbox, {filename: file});
@@ -56,28 +44,6 @@ function dirDate(dates, dir) {
   }
   return byDir.get(dir) || '';
 }
-function setTitle(html, text) {
-  if (!/<title\b[^>]*>[\s\S]*?<\/title>/i.test(html)) return html.replace(/<\/head\s*>/i, () => '<title>' + esc(text) + '</title>\n</head>');
-  return html.replace(/(<title\b[^>]*>)[\s\S]*?(<\/title>)/i, (m, a, b) => a + esc(text) + b);
-}
-// Replacements below use functions: registry text may contain $1, $& etc.
-// Fill the first <h1> only when it is literally empty; one with child markup is left alone and reported.
-function fillH1(html, text, stats, route) {
-  const m = html.match(/<h1\b([^>]*)>([\s\S]*?)<\/h1>/i);
-  if (!m) { stats.noH1.push(route); return html; }
-  if (m[2].trim()) {
-    if (!m[2].replace(/<[^>]*>/g, '').trim()) stats.h1Markup.push(route);
-    return html;
-  }
-  stats.h1Filled++;
-  return html.replace(m[0], () => '<h1' + m[1] + '>' + esc(text) + '</h1>');
-}
-function addLd(html, objs) {
-  html = stripBlock(html, LD_START, LD_END);
-  if (!objs.length) return html;
-  return html.replace(/<\/head\s*>/i, () => LD_START + '\n' + objs.map(jsonLd).join('\n') + '\n' + LD_END + '\n</head>');
-}
-
 // A lesson's copy.js as {zh: {key: text}, en: {key: text}}. Three shapes exist: window.X = {key: [zh, en]},
 // a top-level const X = {key: [zh, en]}, and window.X = {zh: {...}, en: {...}}. Unknown shapes give null.
 function loadCopy(file) {
@@ -118,9 +84,6 @@ function prerenderCopy(html, strings) {
   });
   return {html, filled};
 }
-const crumbs = items => ({'@context': 'https://schema.org', '@type': 'BreadcrumbList',
-  itemListElement: items.map(([name, item], i) => ({'@type': 'ListItem', position: i + 1, name, item}))});
-
 function inject(root, opts = {}) {
   root = path.resolve(root);
   if (fs.existsSync(path.join(root, '.git'))) throw new Error('Refusing to mutate a Git checkout; use an exported publication package.');
@@ -223,24 +186,9 @@ function inject(root, opts = {}) {
     const p = p0.replace(/^\/+/, ''), rel = tree + p + 'index.html';
     if (!isPage(rel)) continue;
     let html = read(rel);
-    const lang = langOf(html), title = two(pg.title), desc = two(pg.desc);
-    html = fillH1(html, title[lang], stats, '/' + tree + p);
-    if (pg.kind === 'essay' || pg.kind === 'lesson') {
-      const url = ORIGIN + '/' + tree + p;
-      const cat = cats.find(c => c.id === pg.category);
-      const modified = dirDate(dates, p).slice(0, 10);
-      const article = {'@context': 'https://schema.org', '@type': pg.kind === 'essay' ? 'Article' : ['Article', 'LearningResource'], headline: title[lang].slice(0, 110),
-        description: desc[lang] || undefined, inLanguage: lang === 'zh' ? 'zh-CN' : 'en', url, mainEntityOfPage: url,
-        image: ORIGIN + '/og-image.png?v=kg-261210', datePublished: pg.created || undefined,
-        dateModified: modified && (!pg.created || modified >= pg.created) ? modified : undefined,
-        author: {'@type': 'Organization', name: SITE, url: ORIGIN + '/'},
-        publisher: {'@type': 'Organization', name: 'Integ Life', url: 'https://integ.life/'},
-        isPartOf: {'@type': 'WebSite', name: SITE, url: urlIn(tree, '')}};
-      if (pg.kind === 'lesson') { article.learningResourceType = 'Interactive lesson'; article.isAccessibleForFree = true; }
-      html = addLd(html, [article, crumbs([[SITE, urlIn(tree, '')],
-        ...(cat ? [[cat.name[lang], urlIn(tree, '') + '?category=' + encodeURIComponent(cat.id)]] : []), [title[lang], url]])]);
-      if (tree) { /* counted once, in the root tree */ } else if (pg.kind === 'essay') stats.articles++; else stats.lessons++;
-    }
+    const cat = cats.find(c => c.id === pg.category);
+    html = P.searchData(html, {tree, path: p, pg, cat, modified: dirDate(dates, p).slice(0, 10), home: urlIn(tree, '')}, stats);
+    if (!tree) { if (pg.kind === 'essay') stats.articles++; else if (pg.kind === 'lesson') stats.lessons++; }
     write(rel, html);
   }
 

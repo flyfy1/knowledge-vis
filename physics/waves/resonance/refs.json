@@ -13,6 +13,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "s1e",
+   "to": "how-animation-works",
+   "anchor": "ch6"
+  },
+  {
    "from": "s2e",
    "to": "how-the-solar-system-formed",
    "anchor": "ch6"

@@ -13,6 +13,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch1.limit",
+   "to": "does-birth-order-shape-personality",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch2.limit",
    "to": "how-arguments-work",
    "anchor": "ch3"
@@ -30,6 +35,11 @@
   {
    "from": "ch3.limit",
    "to": "why-we-go-along",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "is-pascals-wager-a-good-bet",
    "anchor": "ch7"
   },
   {
@@ -105,11 +115,29 @@
  ],
  "backlinks": [
   {
+   "from": "does-birth-order-shape-personality",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "will-anyone-want-it",
    "links": [
     {
      "from": "ch2",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
     }
    ]
   },

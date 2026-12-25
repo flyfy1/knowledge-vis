@@ -1,6 +1,6 @@
 # Register-boundary diagnosis (preparation only)
 
-Discipline: `/Users/songyy/Documents/agent-skills/diagnosing-bugs/SKILL.md`. No Pi mutation or dispatch is authorized by this diagnosis.
+Discipline: `~/Documents/agent-skills/diagnosing-bugs/SKILL.md`. No Pi mutation or dispatch is authorized by this diagnosis.
 
 ## Reproduction before hypotheses/fixes
 

@@ -13,6 +13,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch2.limit",
+   "to": "is-pascals-wager-a-good-bet",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch3.p3",
    "to": "switches-that-compute",
    "anchor": "ch1"
@@ -63,9 +68,19 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch9.limit",
+   "to": "which-came-first-chicken-or-egg",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch10.p2",
    "to": "how-a-chatbot-writes",
    "anchor": "ch9"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "is-math-invented-or-discovered",
+   "anchor": "ch11"
   },
   {
    "from": "ch11.q5",
@@ -102,6 +117,15 @@
    ]
   },
   {
+   "from": "is-pascals-wager-a-good-bet",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-is-the-trolley-problem",
    "links": [
     {
@@ -124,6 +148,15 @@
    ]
   },
   {
+   "from": "what-the-turing-test-shows",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "are-we-living-in-a-simulation",
    "links": [
     {
@@ -142,6 +175,19 @@
     {
      "from": "ch11",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "which-came-first-chicken-or-egg",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch9"
+    },
+    {
+     "from": "ch8",
+     "to": "ch9"
     }
    ]
   },

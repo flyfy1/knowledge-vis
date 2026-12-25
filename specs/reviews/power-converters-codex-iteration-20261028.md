@@ -8,7 +8,7 @@ Photosynthesis and Frozen Bubble already have recent page-specific repair and te
 acceptance records; this page offered a narrow beginner-feedback gap without changing its
 accepted circuit model.
 
-Repository: `/Users/songyy/Documents/projects/knowledge-vis`, `origin` remains
+Repository: `~/Documents/projects/knowledge-vis`, `origin` remains
 `git@github.com:flyfy1/knowledge-vis.git`, branch `main`. The checkout was clean before this
 iteration. No other pending user changes were touched.
 

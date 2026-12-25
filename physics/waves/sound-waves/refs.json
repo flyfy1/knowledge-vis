@@ -65,6 +65,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-vinyl-records-work",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-notes-sound-good-together",
    "links": [
     {
@@ -125,7 +134,7 @@
    "links": [
     {
      "from": "ch3",
-     "to": "step1"
+     "to": "step7"
     },
     {
      "from": "ch4",

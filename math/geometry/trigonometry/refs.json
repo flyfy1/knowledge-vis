@@ -18,6 +18,11 @@
    "anchor": null
   },
   {
+   "from": "s3e",
+   "to": "why-you-cannot-divide-by-zero",
+   "anchor": "ch6"
+  },
+  {
    "from": "x5p3",
    "to": "sound-vibration",
    "anchor": "step2"
@@ -75,6 +80,15 @@
     {
      "from": "step6",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-you-cannot-divide-by-zero",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step4"
     }
    ]
   },

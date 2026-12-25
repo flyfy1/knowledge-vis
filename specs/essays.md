@@ -12,7 +12,7 @@ The first essay was `demos/scarcity-moves/`. Six more were added on 2026-11-11 a
 - **One page, chapters, models.** About 8–12 chapters. Each chapter has an anchor (`#ch1…`, `#c1…` or a word
   such as `#gps`) and at least one interactive model. The prose states only numbers the models produce.
   `tests/models.cjs` recomputes every number in the prose from `models.js`.
-- **Diagrams.** From 2026-11-15 (Yangyu), every chapter that introduces a structure also has a static schematic
+- **Diagrams.** From 2026-11-15 (the owner), every chapter that introduces a structure also has a static schematic
   diagram, at least six per essay: inline SVG, labels from the copy files, schematic or pinned to the models.
   Rules in specs/essay-briefs/STANDARD.md §4a.
 - **Copy outside the markup.** All visible text lives in `copy.zh.js`; the English is in `copy.en.js`, which
@@ -321,7 +321,7 @@ where-money-comes-from #ch7. Atlas edges: 5 between chapters, 4 to other pages.
 
 ### why-fermented-tofu-tastes-good: 酱豆腐为什么好吃
 
-Requested by Yangyu on 2026-11-12 as the opening page of a food section (category `food` 饮食与风味 / Food &
+Requested by 站长 on 2026-11-12 as the opening page of a food section (category `food` 饮食与风味 / Food &
 Flavor, subtopic `flavor` 味道从哪来). Bland tofu becomes savoury after mould, salt and months; does century
 egg get there the same way? Random chain scission, endo- and exo-peptidases, Yamaguchi's umami synergy, NaCl
 water activity against minimum a_w for pathogens, odour activity values, alkali diffusing into an egg (Crank),
@@ -337,7 +337,7 @@ so the label points at the follow-up BRIEF commit; write the trailer as `Claude 
 
 ### how-soy-sauce-gets-its-flavor: 酱油是怎么酿出来的
 
-Second page of the food section (Yangyu, 2026-11-12). Soybeans, wheat, salt and water become soy sauce in
+Second page of the food section (the owner, 2026-11-12). Soybeans, wheat, salt and water become soy sauce in
 half a year, while some products are made in days. Koji as a way to grow enzymes (logistic growth, Rosso
 cardinal temperatures, a heat balance for the bed), the soybean : wheat mass balance, the hand-over in brine
 from Tetragenococcus halophilus to Zygosaccharomyces rouxii (Zwietering growth, Rosso cardinal pH, Monod,
@@ -400,7 +400,7 @@ OS/pixels registrar (2026-11-15): ch7.p2 links its existing words io_uring IOPOL
 
 ### what-a-drive-is-made-of: 硬盘里到底是什么
 
-Storage series S1 (specs/essay-briefs/TASK-storage-series.md, Yangyu 2026-11-14). A hard disk and an SSD hold
+Storage series S1 (specs/essay-briefs/TASK-storage-series.md, the owner 2026-11-14). A hard disk and an SSD hold
 completely different things, yet the computer reads both the same way: numbered blocks and 512e read-modify-write,
 seek and rotation (Ruemmler & Wilkes fitted to the Barracuda 7200.12), shingled recording, flash voltage levels and
 RBER, endurance from the ECC model and the lifetime equation (Cai et al. 2017; σ0 and k solved so MLC = 3,000 and
@@ -551,7 +551,7 @@ Nine-essay registrar (2026-11-18): ch7.p1 links why-chips-are-hard #ch10 (the yi
 
 ### how-thunderbolt-works: 雷电接口是怎么工作的
 
-Bus series B6 (requested by Yangyu 2026-11-15). One USB-C cable carries a display, a network card, a disk and power and
+Bus series B6 (requested by the owner 2026-11-15). One USB-C cable carries a display, a network card, a disk and power and
 chains device after device; what are Thunderbolt and USB4 to each other? The 24 pins of Type-C R2.5 and the CC divider
 (Table 4-36), USB4 routers and tunnels with the 4-byte transport header and its HEC (USB4 2.0 Table 5-2, Appendix A), the
 connection manager's bandwidth rules (CM Guide 2.0 ch. 6), daisy chains and the depth limit, PAM3 and the 3+1 asymmetric
@@ -573,7 +573,7 @@ Template Phase 1 batch A (2026-11-16): tests/models.cjs reads index.html through
 
 ### how-cpu-caches-work: CPU 的三级缓存是怎么工作的
 
-Computer architecture series A2 (requested by Yangyu 2026-11-15, specs/essay-briefs/TASK-arch-series.md). Memory takes tens
+Computer architecture series A2 (requested by the owner 2026-11-15, specs/essay-briefs/TASK-arch-series.md). Memory takes tens
 of nanoseconds and a core does several things a nanosecond: how do caches of tens of KB to tens of MB keep it from waiting,
 why three levels, and why each is the size it is? AMAT on Zen 5's documented latencies with Mattson reuse distance, the
 tag / index / offset split with a toy direct-mapped cache, associativity and Hill's 3C misses, replacement (LRU, tree-PLRU,

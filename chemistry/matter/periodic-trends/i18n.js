@@ -169,8 +169,8 @@ const STR={
     "site.crumb.cat": "化学",
     "site.crumb.sub": "物质构成",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../atomic-structure/\">原子结构：质子、中子、电子和电子层排布</a>：<a href=\"../atomic-structure/#step7\">该课第 7 步</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../atomic-structure/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../molecular-shapes/\">VSEPR 模型与分子的空间构型：形状表、键角与判断方法</a>：<a href=\"../molecular-shapes/#step4\">该课第 4 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../molecular-shapes/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.1": "<a href=\"../atomic-structure/\">原子结构：质子、中子、电子和电子层排布</a>：<a href=\"../atomic-structure/#step7\">该课「前 20 号元素」</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../atomic-structure/#step6\">该课「小结」</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../molecular-shapes/\">VSEPR 模型与分子的空间构型：形状表、键角与判断方法</a>：<a href=\"../molecular-shapes/#step4\">该课「极性」</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../molecular-shapes/#step5\">该课「小结」</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.3": "<a href=\"../why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../why-atoms-stick-together/#ch4\">该文第 4 章</a>；<a href=\"../why-atoms-stick-together/#ch11\">该文第 11 章</a>"
   },
   en: {
@@ -342,8 +342,8 @@ const STR={
     "site.crumb.cat": "Chemistry",
     "site.crumb.sub": "Structure of Matter",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../atomic-structure/\">Atomic Structure: Protons, Neutrons, Electrons, Shells</a>: <a href=\"../atomic-structure/#step7\">its step 7</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../atomic-structure/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../molecular-shapes/\">Molecular Geometry: VSEPR Chart, Shapes and Bond Angles</a>: <a href=\"../molecular-shapes/#step4\">its step 4</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../molecular-shapes/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.1": "<a href=\"../atomic-structure/\">Atomic Structure: Protons, Neutrons, Electrons, Shells</a>: <a href=\"../atomic-structure/#step7\">its “First 20”</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../atomic-structure/#step6\">its “Summary”</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../molecular-shapes/\">Molecular Geometry: VSEPR Chart, Shapes and Bond Angles</a>: <a href=\"../molecular-shapes/#step4\">its “Polarity”</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../molecular-shapes/#step5\">its “Summary”</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.3": "<a href=\"../why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../why-atoms-stick-together/#ch4\">its chapter 4</a>; <a href=\"../why-atoms-stick-together/#ch11\">its chapter 11</a>"
   }
 };

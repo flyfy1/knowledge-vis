@@ -108,7 +108,7 @@ and `LESSON_SCREENSHOTS` (optional screenshot directory).
   returned exact source bytes. The complete browser check also passed against
   `https://knowledge.integ.life`. Unrelated served pages were not replaced; previous
   homepage/config files are backed up at
-  `/home/songyy/backups/visual-site/leetcode-a3386ea` on Pi.
+  `~/backups/visual-site/leetcode-a3386ea` on Pi.
 
 ## Novice-clarity review iterations
 

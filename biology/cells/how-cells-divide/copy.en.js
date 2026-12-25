@@ -357,7 +357,7 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../dna-replication/\">DNA Replication and Translation · A Zipper, a Copy and an Assembly Line</a>: <a href=\"../dna-replication/#step1\">its step 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.3": "<a href=\"../how-bacteria-beat-antibiotics/\">How Antibiotic Resistance Works</a>: <a href=\"../how-bacteria-beat-antibiotics/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.4": "<a href=\"../how-genes-become-traits/\">How Genes Become Traits</a>: <a href=\"../how-genes-become-traits/#ch2\">its chapter 2</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.5": "<a href=\"../meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../meiosis/#step4\">its step 4</a> → <a href=\"#ch6\">this page chapter 6</a>; <a href=\"../meiosis/#step8\">its step 8</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.5": "<a href=\"../meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../meiosis/#step4\">its “vs Mitosis”</a> → <a href=\"#ch6\">this page chapter 6</a>; <a href=\"../meiosis/#step8\">its “Q&A”</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.6": "<a href=\"../../../health/body/why-we-age/\">Why We Age</a>: <a href=\"../../../health/body/why-we-age/#ch5\">its chapter 5</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>",

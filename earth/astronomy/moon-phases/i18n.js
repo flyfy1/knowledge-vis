@@ -218,9 +218,9 @@ const STR = {
     "site.crumb.cat": "地球与太空",
     "site.crumb.sub": "天文",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../day-night-rotation/\">为什么有白天和黑夜？地球自转与昼夜交替的原因</a>：<a href=\"../day-night-rotation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../how-calendars-keep-time/\">农历是怎么算的：闰年、闰月和二十四节气</a>：→ <a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-calendars-keep-time/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step2\">本页第 2 步</a>；<a href=\"../what-causes-tides/#ch9\">该文第 9 章</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.1": "<a href=\"../day-night-rotation/\">为什么有白天和黑夜？地球自转与昼夜交替的原因</a>：<a href=\"../day-night-rotation/#step5\">该课「小结与测验」</a> → <a href=\"#step0\">本页「成因」</a>",
+    "site.bl.2": "<a href=\"../how-calendars-keep-time/\">农历是怎么算的：闰年、闰月和二十四节气</a>：→ <a href=\"#step2\">本页「一个月」</a>；<a href=\"../how-calendars-keep-time/#ch7\">该文第 7 章</a> → <a href=\"#step0\">本页「成因」</a>",
+    "site.bl.3": "<a href=\"../what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：→ <a href=\"#step2\">本页「一个月」</a>；<a href=\"../what-causes-tides/#ch9\">该文第 9 章</a> → <a href=\"#step4\">本页「同一面」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -439,9 +439,9 @@ const STR = {
     "site.crumb.cat": "Earth & Space",
     "site.crumb.sub": "Astronomy",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../day-night-rotation/\">What Causes Day and Night? The Earth’s Rotation Explained</a>: <a href=\"../day-night-rotation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../how-calendars-keep-time/\">Why Do We Have Leap Years? How Solar and Lunar Calendars Work</a>: → <a href=\"#step2\">this page step 2</a>; <a href=\"../how-calendars-keep-time/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step2\">this page step 2</a>; <a href=\"../what-causes-tides/#ch9\">its chapter 9</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.1": "<a href=\"../day-night-rotation/\">What Causes Day and Night? The Earth’s Rotation Explained</a>: <a href=\"../day-night-rotation/#step5\">its “Summary and quiz”</a> → <a href=\"#step0\">this page’s “Cause”</a>",
+    "site.bl.2": "<a href=\"../how-calendars-keep-time/\">Why Do We Have Leap Years? How Solar and Lunar Calendars Work</a>: → <a href=\"#step2\">this page’s “One month”</a>; <a href=\"../how-calendars-keep-time/#ch7\">its chapter 7</a> → <a href=\"#step0\">this page’s “Cause”</a>",
+    "site.bl.3": "<a href=\"../what-causes-tides/\">What Causes Tides, and Why Are There Two High Tides a Day?</a>: → <a href=\"#step2\">this page’s “One month”</a>; <a href=\"../what-causes-tides/#ch9\">its chapter 9</a> → <a href=\"#step4\">this page’s “Same side”</a>"
   }
 };
 let currentLang = 'en';

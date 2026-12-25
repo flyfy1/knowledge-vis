@@ -47,6 +47,15 @@
    ]
   },
   {
+   "from": "how-children-learn-to-count",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "how-children-learn-to-talk",
    "links": [
     {
@@ -127,6 +136,15 @@
    ]
   },
   {
+   "from": "what-the-turing-test-shows",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "what-entanglement-is",
    "links": [
     {
@@ -141,6 +159,15 @@
     {
      "from": "step5",
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "statistical-inference",
+   "links": [
+    {
+     "from": "step2",
+     "to": "step3"
     }
    ]
   },

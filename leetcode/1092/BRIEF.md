@@ -3,7 +3,7 @@
 Status: author implementation run; independent review pending. No independent acceptance, learner study, LeetCode submission or publication claimed. Candidate identity will be recorded by tests/evidence/candidate.json. Only this lesson directory is owned.
 
 ## Product and design contract
-Reuse the approved collection lesson pattern per specs/reviews/leetcode-all-hard-design-review.md and dispatcher adjudication. Applied /home/songyy/Documents/agent-skills/website-design/SKILL.md. Category algorithms (collection: leetcode); stage university. Reader knows basic Python loops, indexing and lists. Goal: reconstruct a shortest string, not merely its length. Five sections expose hand calculation, repeated subproblems, reversible DP/reconstruction, fresh prediction and actual Python.
+Reuse the approved collection lesson pattern per specs/reviews/leetcode-all-hard-design-review.md and dispatcher adjudication. Applied ~/Documents/agent-skills/website-design/SKILL.md. Category algorithms (collection: leetcode); stage university. Reader knows basic Python loops, indexing and lists. Goal: reconstruct a shortest string, not merely its length. Five sections expose hand calculation, repeated subproblems, reversible DP/reconstruction, fresh prediction and actual Python.
 
 Official contract: provenance/official-verification.md and official-graphql.json, accessed 2026-10-26. Both nonempty lowercase strings length 1..1000; any shortest output allowed; inputs unchanged. Python3 selector provides Solution.shortestCommonSupersequence(self, str1: str, str2: str) -> str. Python is canonical. Empty suffixes are internal boundaries, empty original input is outside official constraints.
 

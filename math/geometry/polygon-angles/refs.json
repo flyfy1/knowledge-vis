@@ -3,6 +3,11 @@
  "page": "polygon-angles",
  "refs": [
   {
+   "from": "x2p2",
+   "to": "how-paper-folds",
+   "anchor": "ch6"
+  },
+  {
    "from": "x5p5",
    "to": "is-the-golden-ratio-real",
    "anchor": "ch4"
@@ -11,6 +16,11 @@
    "from": "s0e",
    "to": "clock-angles",
    "anchor": "step0"
+  },
+  {
+   "from": "s1e",
+   "to": "is-math-invented-or-discovered",
+   "anchor": "ch4"
   },
   {
    "from": "s3e",
@@ -52,6 +62,15 @@
     {
      "from": "ch4",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "is-math-invented-or-discovered",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step6"
     }
    ]
   }

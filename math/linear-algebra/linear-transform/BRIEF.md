@@ -1,6 +1,6 @@
 # BRIEF · 2D Linear Maps / 二维线性变换
 
-> Author: Alberto (Muse), model unavailable — confirmed by Yangyu on 2026-11-09 and recorded in `authorship/overrides.json` (creating commit a0ef4c69 has no `Built-By`).
+> Author: Alberto (Muse), model unavailable — confirmed by the owner on 2026-11-09 and recorded in `authorship/overrides.json` (creating commit a0ef4c69 has no `Built-By`).
 
 ## Learning contract
 

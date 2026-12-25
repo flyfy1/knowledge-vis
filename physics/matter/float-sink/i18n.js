@@ -96,7 +96,7 @@ const STR = {
     "site.crumb.sub": "物质与流体",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../engineering/ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：<a href=\"../../../engineering/ships/why-ships-float/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../buoyancy-archimedes/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.2": "<a href=\"../buoyancy-archimedes/\">浮力与阿基米德原理：公式、算例与浮沉条件</a>：<a href=\"../buoyancy-archimedes/#step5\">该课「小结」</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -193,7 +193,7 @@ const STR = {
     "site.crumb.sub": "Matter & Fluids",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../engineering/ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: <a href=\"../../../engineering/ships/why-ships-float/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../buoyancy-archimedes/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.2": "<a href=\"../buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../buoyancy-archimedes/#step5\">its “Summary”</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

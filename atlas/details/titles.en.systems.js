@@ -20,6 +20,7 @@ The rocket equation and delta-v
 Slicing and the toolpath
 Equilibrium at the joints: which truss members pull and which push
 Second-order step response · damping ratio and natural frequency
+Tunnelling shields and boring machines
 Bending moment, second moment of area and the I-beam
 Circulation and the Kutta condition: why the top is faster
 Ductility: why codes allow damage but not collapse
@@ -30,12 +31,14 @@ The radar equation and the fourth-power law
 Rocket staging
 Steering trail and fork angle
 The traction sheave and the capstan equation
+Face pressure in tunnelling
 The water–cement ratio: spare water turns into pores
 Curing concrete: why it is kept wet
 Countersteering
 Euler buckling: slender struts bend before they crush
 Derailment and Nadal's limit
 Gravity turn and ascent losses
+Immersed tubes and pressure-closed joints
 Overspeed governor and safety gear: what stops a falling elevator
 Printed parts are weaker across layers
 Swept pulses, pulse compression and FMCW
@@ -53,6 +56,7 @@ Reinforced concrete: concrete takes the squeeze, steel the pull
 Soil liquefaction and soft ground: when the ground fails first
 Nozzles and specific impulse
 Cooling shrinkage and warping
+Water inflow and drainage in tunnels
 Base isolation: a building on soft bearings
 Carbonation and rusting steel: how rust splits concrete
 Where cycling power goes
@@ -63,6 +67,7 @@ How weather radar estimates rain, and why the beam climbs
 Re-entry heating and blunt bodies
 Self-weight and the limit on span: the square–cube law applied to bridges
 Track ballast and slab track
+Ground settlement above tunnels
 Watertight compartments
 Front brake and pitchover
 The economics of reusable rockets
@@ -75,6 +80,7 @@ Progressive flooding: how the Titanic sank
 Resin and powder printing
 Roman concrete and lime clasts: can it heal itself?
 Bridge vibration: damping, tuned mass dampers and negative damping
+Undersea tunnels under construction (2026)
 Open questions in 3D printing
 Open questions about bicycles (2026)
 The frontier of low-carbon cement (December 2026)

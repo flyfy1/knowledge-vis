@@ -1,8 +1,36 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "place-value",
- "refs": [],
+ "refs": [
+  {
+   "from": "s1e",
+   "to": "how-children-learn-to-count",
+   "anchor": "ch6"
+  },
+  {
+   "from": "s3e",
+   "to": "why-an-hour-has-sixty-minutes",
+   "anchor": "ch3"
+  }
+ ],
  "backlinks": [
+  {
+   "from": "how-children-learn-to-count",
+   "links": [
+    {
+     "from": null,
+     "to": null
+    },
+    {
+     "from": "ch6",
+     "to": "step1"
+    },
+    {
+     "from": "ch8",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "switches-that-compute",
    "links": [
@@ -13,6 +41,24 @@
     {
      "from": "ch11",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-an-hour-has-sixty-minutes",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
+    }
+   ]
+  },
+  {
+   "from": "is-math-invented-or-discovered",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step2"
     }
    ]
   }

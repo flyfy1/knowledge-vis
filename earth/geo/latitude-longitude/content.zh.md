@@ -173,7 +173,7 @@ dm2: "经度：74 + 2 ÷ 60 + 40 ÷ 3600 = 74 + 0.0333 + 0.0111 ≈ <b>74.044° 
 dm3: "西经写成负数，在地图里搜索：<b>40.689, -74.044</b>"
 :::
 
-先输纬度，再输经度；小数点用英文句点，不能用逗号（<a class="xlink" href="https://support.google.com/maps/answer/18539" rel="noopener">谷歌地图的说明</a>）。 {#dmq .explain}
+先输纬度，再输经度；小数点用英文句点，不能用逗号（<a class="xlink" href="https://support.google.com/maps/answer/18539" rel="noopener">谷歌地图的说明</a>）。角度为什么也按 60 分，见[[why-an-hour-has-sixty-minutes#ch7|《为什么一小时有 60 分钟》第 7 章]]。 {#dmq .explain}
 
 ::: strings
 s1before: "第 {round} 题。目前估计：{lat}，{lon}。估好了就按「检查」。"

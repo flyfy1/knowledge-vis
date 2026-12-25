@@ -335,7 +335,7 @@ At 298 K and 1 bar, this reaction's ΔG° is +{=ch5.dG} kJ/mol, positive, so by 
 
 Raise the pressure from 1 bar to 10 bar and the bottom moves back to ξ = {=ch5.xi10}; lower it to 0.1 bar and it moves forward to {=ch5.xi01}. Raise the temperature to 350 K and the bottom goes to {=ch5.xi350}. Equilibrium is nudged and shifts in the direction that undoes the nudge. This is **Le Chatelier's principle**, which the next chapter gives a quantitative form.
 
-Here both gases are treated as ideal, and ΔH° and ΔS° are fixed at their 298 K values. The error is small across 250–400 K; N<sub>2</sub>O<sub>4</sub> liquefies below 294 K, and that case needs a separate calculation. In liquids and solutions the chemical potential has the same form, with concentrations or "activities" in place of partial pressures. {.take}
+Here both gases are treated as ideal, and ΔH° and ΔS° are fixed at their 298 K values. The error is small across 250–400 K; N<sub>2</sub>O<sub>4</sub> liquefies below 294 K, and that case needs a separate calculation. In liquids and solutions the chemical potential has the same form, with concentrations or "activities" in place of partial pressures. For why salt water has to get colder before it freezes, see [[why-salt-melts-ice#ch3|Why Does Salt Melt Ice?, chapter 3]]. {.take}
 
 ## Q, K and which way equilibrium shifts {#ch6}
 
@@ -507,7 +507,7 @@ Why does the carbon line fall? 2C + O<sub>2</sub> → 2CO turns one mole of gas 
 
 So aluminium is made by electrolysis. In an electrolytic cell at 960 °C, splitting alumina into aluminium and oxygen needs at least {=ch8.alV} V. In practice the carbon is used as the anode, letting the carbon take the oxygen away and burn to CO<sub>2</sub>, and this downhill help lowers the minimum voltage to {=ch8.alVc} V. This is a double coupling of electricity and carbon. Aluminium became an everyday metal only once cheap electricity was available, in 1886, and the reason is on this diagram.
 
-The lines on the Ellingham diagram are straight here, using ΔH° and ΔS° at 298 K, and the kinks where metals melt or boil are not drawn. The crossing temperatures are therefore accurate only to a few tens of degrees; on a real diagram the aluminium–carbon crossing is a little over two thousand degrees, and the conclusion stands. The "minimum voltage" for electrolysis is a thermodynamic lower limit; real cells must also overcome resistance and the barriers at the electrodes (textbook aluminium cells run at around 4 V). For why the energy of ATP is not “stored in a bond”, see [[how-cells-make-energy#ch2|Cellular Respiration Explained, chapter 2]]. {.take}
+The lines on the Ellingham diagram are straight here, using ΔH° and ΔS° at 298 K, and the kinks where metals melt or boil are not drawn. The crossing temperatures are therefore accurate only to a few tens of degrees; on a real diagram the aluminium–carbon crossing is a little over two thousand degrees, and the conclusion stands. The "minimum voltage" for electrolysis is a thermodynamic lower limit; real cells must also overcome resistance and the barriers at the electrodes (textbook aluminium cells run at around 4 V). For why the energy of ATP is not “stored in a bond”, see [[how-cells-make-energy#ch2|Cellular Respiration Explained, chapter 2]]. When a kiln is short of oxygen, the same glaze turns another colour; see [[how-porcelain-is-made#ch9|How Is Porcelain Made?, chapter 9]]. {.take}
 
 ## Ammonia synthesis: neither hot nor cold works {#ch9}
 

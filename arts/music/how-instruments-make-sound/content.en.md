@@ -61,7 +61,7 @@ The simplest way to sort instruments is to ask what starts moving first. The sys
 
 An older Chinese system asks something else: **what is it made of?** The *Rites of Zhou* names the "eight sounds": metal, stone, earth, hide, silk, wood, gourd and bamboo. Bells are metal, stone chimes are stone, the xun is baked earth, drums are hide, the qin and se have silk strings, the sheng has a gourd, and pipes are bamboo. Neither system is wrong. They answer different questions. Whether the material matters much to the sound is a separate matter, and only an experiment can settle it.
 
-Tone colour is also more than one picture of a spectrum. How a sound starts, how it fades and how it wavers all count. Chapter 9 is about the start. {.take}
+Tone colour is also more than one picture of a spectrum. How a sound starts, how it fades and how it wavers all count. Chapter 9 is about the start. For how so many instruments fit into the single groove of a record, see [[how-vinyl-records-work#ch2|How Do Vinyl Records Work?, chapter 2]]. {.take}
 
 ## A string alone is almost silent. How does a guitar make sound? {#ch2}
 

@@ -72,7 +72,7 @@ Why something so primitive? Because Turing was not after a useful machine but a 
 
 A side note: Turing called his device an "automatic machine" (a-machine); the name "Turing machine" was coined by Church in his review of the paper. The paper's date is given both as 1936 and 1937, because it appeared in two parts.
 
-The tape in Figure 1 is a metaphor, not a blueprint: nobody has ever built an infinite tape. The model deliberately leaves out everything irrelevant to whether something can be computed: speed, energy and how fast memory can be reached are not in it. It answers one question only: is there a finite, mechanical method for this task at all? {.take}
+The tape in Figure 1 is a metaphor, not a blueprint: nobody has ever built an infinite tape. The model deliberately leaves out everything irrelevant to whether something can be computed: speed, energy and how fast memory can be reached are not in it. It answers one question only: is there a finite, mechanical method for this task at all? Turing later asked how to tell whether a machine can think; see [[what-the-turing-test-shows#ch1|Has Any AI Passed the Turing Test?, chapter 1]]. {.take}
 
 ## Writing a few Turing machines {#ch2}
 
@@ -566,7 +566,7 @@ The halting problem gives a weaker version of incompleteness in three sentences.
 
 Carry this to the busy beaver and you get a startling conclusion: for large enough n, the value of BB(n) cannot be settled within the standard axioms of today's mathematics (ZFC set theory), provided those axioms are consistent. The reason is that one can build a machine that halts exactly when ZFC derives a contradiction; ZFC cannot prove its own consistency (Gödel's second incompleteness theorem), so it cannot prove that this machine never halts, and so it cannot fix the busy-beaver value at that size. Such machines are currently known with a few hundred states (see the next chapter).
 
-Gödel's theorem does not say "some mathematical truths can never be known", nor "every system is inconsistent". It says that no fixed, mechanically checkable set of rules proves every true statement. You can add new axioms, but then new unprovable statements appear. The three-sentence proof in this chapter gives only the weaker version (it needs the system to prove only true things); Gödel's own version needs only consistency, and its proof is more delicate. Some have used these theorems to argue that the world cannot be a simulation; see [[are-we-living-in-a-simulation#ch6|Are We Living in a Simulation?, chapter 6]]. {.take}
+Gödel's theorem does not say "some mathematical truths can never be known", nor "every system is inconsistent". It says that no fixed, mechanically checkable set of rules proves every true statement. You can add new axioms, but then new unprovable statements appear. The three-sentence proof in this chapter gives only the weaker version (it needs the system to prove only true things); Gödel's own version needs only consistency, and its proof is more delicate. Some have used these theorems to argue that the world cannot be a simulation; see [[are-we-living-in-a-simulation#ch6|Are We Living in a Simulation?, chapter 6]]. For what it means that a statement can be neither proved nor refuted, see [[is-math-invented-or-discovered#ch5|Is Math Invented or Discovered?, chapter 5]]. {.take}
 
 ## The frontier: what is known and what is not (December 2026) {#ch10}
 

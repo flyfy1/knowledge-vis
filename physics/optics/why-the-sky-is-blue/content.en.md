@@ -311,7 +311,7 @@ ch6.say.low: With the sun only {e}° high, the ring along the horizon takes on t
 ::: prose ch7
 When particles are much larger than light waves, all colours are scattered about equally, and the scattered light is white. Clouds are water droplets, and water droplets are much larger than light waves. {#ch7.law .law}
 
-Hung in the same sky, clear air is blue but clouds are white; milk is white, fog is white, and smoke can sometimes look bluish. The difference is not in the material but in **the size of the particles**: particles much smaller than a light wave favour blue light, as Chapter 2 showed, while particles much larger than a light wave treat all colours almost alike. {#ch7.p1}
+Hung in the same sky, clear air is blue but clouds are white; milk is white, fog is white, and smoke can sometimes look bluish. The difference is not in the material but in **the size of the particles**: particles much smaller than a light wave favour blue light, as Chapter 2 showed, while particles much larger than a light wave treat all colours almost alike. For what floats in milk, see [[how-cheese-is-made#ch1|How Is Cheese Made?, chapter 1]]. {#ch7.p1}
 
 The most interesting cases lie in between. When particles are about the size of light waves, the paths by which light goes around them reinforce or cancel one another, the scattering rises and falls with wavelength, and it can even come to favour red. {#ch7.p2}
 :::

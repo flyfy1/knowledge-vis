@@ -7,7 +7,7 @@ Applied website-design and diagnosing-bugs skills. No Pi/state change.
 ## Red-capable loop before hypotheses
 
 Command (local preview served at19892):
-`NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node leetcode/1092/tests/header-fit-regression.cjs`.
+`NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node leetcode/1092/tests/header-fit-regression.cjs`.
 It selects English,320x1000, CSS zoom2, eight a/eight a, Complete trace, max table
 scroll, and positions the header below real sticky navigation. The actual DOM Range
 must expose complete `8 · empty` beside the corner. It failed with exit1 in0.48s.

@@ -8,12 +8,26 @@
    "anchor": "step4"
   },
   {
+   "from": "s2br",
+   "to": "why-you-cannot-divide-by-zero",
+   "anchor": "ch1"
+  },
+  {
    "from": "fa3",
    "to": "ohms-law",
    "anchor": "step0"
   }
  ],
  "backlinks": [
+  {
+   "from": "why-you-cannot-divide-by-zero",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "density",
    "links": [

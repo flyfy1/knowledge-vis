@@ -13,6 +13,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s3e",
+   "to": "how-paper-folds",
+   "anchor": "ch8"
+  },
+  {
    "from": "s4e",
    "to": "reflection-refraction",
    "anchor": "step0"
@@ -66,6 +71,15 @@
     {
      "from": "ch4",
      "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "is-math-invented-or-discovered",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "step0"
     }
    ]
   }

@@ -14,7 +14,7 @@ const STR = {
     nav0: "0 谁转得快",
     s0step: "第 0 步 · ",
     s0k: "谁转得快",
-    s0e: "这一步要回答：两根针的转速是多少？钟面一圈是 360°。拖动滑杆让时间流逝（从 12:00 起的分钟数）：分针转一圈 60 分钟，所以每分钟转 360° ÷ 60 = 6°；时针转一圈 12 小时 = 720 分钟，每分钟转 360° ÷ 720 = 0.5°。图上的弧线是各自从 12 点位置起转过的角度。",
+    s0e: "这一步要回答：两根针的转速是多少？钟面一圈是 360°。拖动滑杆让时间流逝（从 12:00 起的分钟数）：分针转一圈 60 分钟，所以每分钟转 360° ÷ 60 = 6°；时针转一圈 12 小时 = 720 分钟，每分钟转 360° ÷ 720 = 0.5°。图上的弧线是各自从 12 点位置起转过的角度。一圈为什么是 60 分钟，不是 100 分钟，见<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch2\">《为什么一小时有 60 分钟》第 2 章</a>。",
     s0cv: "钟面和两根指针转过的角度",
     elapsed: "12:00 之后的分钟数",
     s0ro: "时间 {time}（过了 {t} 分钟）：分针转过 {mb}°（6° × {t} 再减整圈），时针转过 {hb}°（0.5° × {t}）。",
@@ -97,7 +97,8 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../polygon-angles/#step9\">该课第 9 步</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历</a>：<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../polygon-angles/#step0\">该课「三角形」</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../polygon-angles/#step9\">该课「小结」</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -112,7 +113,7 @@ const STR = {
     nav0: "0 Who is faster",
     s0step: "STEP 0 · ",
     s0k: "WHO IS FASTER",
-    s0e: "This step answers: how fast does each hand turn? A full dial is 360°. Drag the slider to let time pass (minutes after 12:00): the minute hand turns once in 60 minutes, so 360° ÷ 60 = 6° per minute; the hour hand turns once in 12 hours = 720 minutes, so 360° ÷ 720 = 0.5° per minute. The arcs show how far each hand has turned from the 12 position.",
+    s0e: "This step answers: how fast does each hand turn? A full dial is 360°. Drag the slider to let time pass (minutes after 12:00): the minute hand turns once in 60 minutes, so 360° ÷ 60 = 6° per minute; the hour hand turns once in 12 hours = 720 minutes, so 360° ÷ 720 = 0.5° per minute. The arcs show how far each hand has turned from the 12 position. For why it is 60 minutes round and not 100, see <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch2\">Why Are There 60 Minutes in an Hour?, chapter 2</a>.",
     s0cv: "Clock face and the angle each hand has turned",
     elapsed: "Minutes after 12:00",
     s0ro: "Time {time} ({t} minutes in): the minute hand is {mb}° from 12 (6° × {t}, minus whole turns); the hour hand is {hb}° (0.5° × {t}).",
@@ -195,7 +196,8 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../polygon-angles/#step9\">its step 9</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero</a>: <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../polygon-angles/#step0\">its “Triangle”</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../polygon-angles/#step9\">its “Summary”</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

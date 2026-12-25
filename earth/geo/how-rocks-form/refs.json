@@ -43,6 +43,11 @@
    "anchor": null
   },
   {
+   "from": "ch4.limit",
+   "to": "how-porcelain-is-made",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch5.limit",
    "to": "plate-tectonics",
    "anchor": "step1"
@@ -95,6 +100,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-porcelain-is-made",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "natural-selection",
    "links": [
     {
@@ -118,6 +132,15 @@
   },
   {
    "from": "why-atoms-stick-together",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-salt-melts-ice",
    "links": [
     {
      "from": "ch8",

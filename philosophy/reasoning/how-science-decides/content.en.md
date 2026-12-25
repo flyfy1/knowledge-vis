@@ -95,7 +95,7 @@ say.weak: It forbids {f} results and it is false, but in {n} throws the chance o
 
 “3 to 11” forbids only two results. Five throws will probably miss the mistake, while fifty have a {=ch1.most50}% chance of finding it. So “it has been tested” is not enough. We also need to ask how hard the test was. The last slider matters even more. Give a bold claim a new excuse for every failure and it becomes as empty as “2 to 12”. That is why Popper insisted that **what counts as failure must be settled before we look**.
 
-We already know how dice behave, so we can calculate how risky each claim is. Real theories come without a grid of 36 cells, and how risky they are has to be judged from background knowledge. {.take}
+We already know how dice behave, so we can calculate how risky each claim is. Real theories come without a grid of 36 cells, and how risky they are has to be judged from background knowledge. Birth order and character is an example of a theory that can explain anything; see [[does-birth-order-shape-personality#ch2|Does Birth Order Affect Personality?, chapter 2]]. {.take}
 
 ## Why can a theory never be proved? {#ch2}
 
@@ -325,7 +325,7 @@ The curve with four bends matches every known planet exactly and misses Neptune 
 
 More adjustable numbers are not always worse, and the lab has an exception. The point is this: **a fit that you bought by adding knobs does not count as evidence.** Statisticians have ways to charge a penalty for each knob, or they hold back part of the data as an exam.
 
-Philosophers do not agree on why simpler should be better. Popper said that a simple theory forbids more, so it is easier to falsify. Bayesians say that it has not spread its stake. Others think that simplicity deserves trust only in particular problems, because of what we know about them. Nobody has shown that the world itself is simple. {.take}
+Philosophers do not agree on why simpler should be better. Popper said that a simple theory forbids more, so it is easier to falsify. Bayesians say that it has not spread its stake. Others think that simplicity deserves trust only in particular problems, because of what we know about them. Nobody has shown that the world itself is simple. For theories that were beautiful, close to the data and wrong, see [[is-math-invented-or-discovered#ch10|Is Math Invented or Discovered?, chapter 10]]. {.take}
 
 ## What is a paradigm shift? {#ch6}
 

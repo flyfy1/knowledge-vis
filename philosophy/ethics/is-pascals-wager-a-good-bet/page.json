@@ -1,0 +1,43 @@
+{
+  "slug": "is-pascals-wager-a-good-bet",
+  "kind": "essay",
+  "status": "live",
+  "created": "2026-12-24",
+  "category": "philosophy",
+  "subtopic": "ethics",
+  "stage": "senior",
+  "path": "philosophy/ethics/is-pascals-wager-a-good-bet/",
+  "tags": [
+    { "zh": "帕斯卡的赌注", "en": "Pascal’s Wager" },
+    { "zh": "决策理论", "en": "Decision Theory" },
+    { "zh": "宗教哲学", "en": "Philosophy of Religion" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；帕斯卡的原文依据可公开读到的早年版本，各家观点在写作时对照过公开来源，清单见 BRIEF.md，只读到摘要或转述的都有标明；模型由页面代码计算，并另行核对。本页不判断上帝是否存在。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Pascal is quoted from older editions that are free to read online. Other views were checked against public sources while writing, listed in BRIEF.md, which says where only an abstract or a second-hand account was read. The models are computed by the page’s own code and checked separately. The page does not judge whether God exists. No human expert has reviewed it."
+  },
+  "generators": [
+    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }
+  ],
+  "dynamicKeys": {
+    "u": ["pct", "sep", "inf", "neginf", "und", "fin"],
+    "ch3.even": ["none"],
+    "ch3.say": ["act", "leave", "even", "zero"],
+    "ch4.k": ["inf"],
+    "ch4.j": ["zero"],
+    "ch4.even": ["none", "never"],
+    "ch4.v": ["yes", "no"],
+    "ch4.say": ["yes", "no", "inf", "zero"],
+    "ch5.plan": ["sure", "coin", "die", "ticket", "none"],
+    "ch5.rank": ["top", "tie", "und"],
+    "ch5.say": ["num", "none", "tie", "und", "shrink", "eps"],
+    "ch6.row": ["a", "b", "c", "n"],
+    "ch6.say": ["none", "one", "tie", "open", "sincere", "und", "neg"],
+    "ch8.v": ["yes", "no"],
+    "ch8.say": ["cross", "edge", "below", "capyes", "capno"]
+  }
+}

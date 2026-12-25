@@ -13,6 +13,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-porcelain-is-made",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch3.p4",
    "to": "how-a-camera-makes-a-picture",
    "anchor": "ch8"
@@ -48,6 +53,15 @@
    ]
   },
   {
+   "from": "how-porcelain-is-made",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-a-camera-makes-a-picture",
    "links": [
     {
@@ -55,10 +69,27 @@
      "to": "ch3"
     }
    ]
+  },
+  {
+   "from": "how-fake-paintings-are-caught",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "inside-a-phone",
+   "links": [
+    {
+     "from": null,
+     "to": "ch1"
+    }
+   ]
   }
  ],
  "related": [
-  "inside-a-phone",
   "exponents-logarithms",
   "how-pixels-reach-a-screen"
  ],

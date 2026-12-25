@@ -14,7 +14,7 @@
 
 **① P1：傅里叶页点击方波预设后，三个分量的滑杆失效**
 
-位置：[fourier/app.js:430](/home/songyy/codex-review/knowledge-site/fourier/app.js:430)，约 430–435 行。
+位置：[fourier/app.js:430](~/codex-review/knowledge-site/fourier/app.js:430)，约 430–435 行。
 
 ```js
 comps.forEach((c, i) => {
@@ -41,7 +41,7 @@ comps[2] = { f: 5, a: 0.2 };
 
 **② P1：卷积页滑动平均自动播放会越过数组末尾，周期性显示 NaN**
 
-位置：[convolution/app.js:333](/home/songyy/codex-review/knowledge-site/convolution/app.js:333)，约 333–386 行。
+位置：[convolution/app.js:333](~/codex-review/knowledge-site/convolution/app.js:333)，约 333–386 行。
 
 ```js
 const i1 = Math.floor(pos);
@@ -66,7 +66,7 @@ current window average = NaN
 
 **③ P1：Z 变换页把单位圆上的重根误判为“等幅振荡”**
 
-位置：[ztransform/app.js:123](/home/songyy/codex-review/knowledge-site/ztransform/app.js:123)、[ztransform/app.js:968](/home/songyy/codex-review/knowledge-site/ztransform/app.js:968)。
+位置：[ztransform/app.js:123](~/codex-review/knowledge-site/ztransform/app.js:123)、[ztransform/app.js:968](~/codex-review/knowledge-site/ztransform/app.js:968)。
 
 冲激响应正确处理了重根：
 
@@ -95,7 +95,7 @@ const verdict = s4.r < 1 - 1e-9 ? t('s4vStable')
 
 **④ P2：卷积终章会把负峰画到 Canvas 外**
 
-位置：[convolution/app.js:1072](/home/songyy/codex-review/knowledge-site/convolution/app.js:1072)。
+位置：[convolution/app.js:1072](~/codex-review/knowledge-site/convolution/app.js:1072)。
 
 ```js
 const baseY = h * 0.68, amp = h * 0.52;
@@ -114,7 +114,7 @@ Y = 1.1584 × h
 
 **⑤ P2：采样页频谱示意忽略相消，给零序列画出非零峰**
 
-位置：[sampling/app.js:449](/home/songyy/codex-review/knowledge-site/sampling/app.js:449)，约 449–487 行。
+位置：[sampling/app.js:449](~/codex-review/knowledge-site/sampling/app.js:449)，约 449–487 行。
 
 ```js
 const pos = new Set();
@@ -136,7 +136,7 @@ sin(2πn) ≈ 0
 
 **⑥ P2：CLT 卷积阶梯的横坐标存在累积偏移**
 
-位置：[clt/app.js:711](/home/songyy/codex-review/knowledge-site/clt/app.js:711)、约 767 行、`CLT.ladder.level()`。
+位置：[clt/app.js:711](~/codex-review/knowledge-site/clt/app.js:711)、约 767 行、`CLT.ladder.level()`。
 
 ```js
 out[i + j] += fi;
@@ -159,7 +159,7 @@ const x = (i + 0.5) * LAD_DX;
 
 **⑦ P2：CLT 实验清零后仍画一个旧样本**
 
-位置：[clt/app.js:451](/home/songyy/codex-review/knowledge-site/clt/app.js:451)、约 470 行。
+位置：[clt/app.js:451](~/codex-review/knowledge-site/clt/app.js:451)、约 470 行。
 
 ```js
 s2.count = 0;
@@ -173,7 +173,7 @@ count: Math.max(1, s2.count)
 
 **⑧ P2：控制页倒地后，历史数组无限增长**
 
-位置：[control/app.js:228](/home/songyy/codex-review/knowledge-site/control/app.js:228)，及多个步骤的动画回调。
+位置：[control/app.js:228](~/codex-review/knowledge-site/control/app.js:228)，及多个步骤的动画回调。
 
 ```js
 arr.push({ t: sim.t, th: sim.theta, a: sim.a });
@@ -191,9 +191,9 @@ while (arr.length && arr[0].t < from) arr.shift();
 
 位置：
 
-- [bayes/app.js:127](/home/songyy/codex-review/knowledge-site/bayes/app.js:127)；
-- [clt/app.js:155](/home/songyy/codex-review/knowledge-site/clt/app.js:155)；
-- [lti/app.js:154](/home/songyy/codex-review/knowledge-site/lti/app.js:154)。
+- [bayes/app.js:127](~/codex-review/knowledge-site/bayes/app.js:127)；
+- [clt/app.js:155](~/codex-review/knowledge-site/clt/app.js:155)；
+- [lti/app.js:154](~/codex-review/knowledge-site/lti/app.js:154)。
 
 ```js
 function ctxOf(id) {
@@ -217,7 +217,7 @@ function ctxOf(id) {
 
 **⑩ P2：图像“卷积”实际使用互相关，与前文翻核规则不一致**
 
-位置：[convolution/app.js:222](/home/songyy/codex-review/knowledge-site/convolution/app.js:222)。
+位置：[convolution/app.js:222](~/codex-review/knowledge-site/convolution/app.js:222)。
 
 ```js
 s += at(x + kx, y + ky, c)
@@ -228,7 +228,7 @@ s += at(x + kx, y + ky, c)
 
 建议统一数学定义，或者在图像步骤中明确说明采用图像库/CNN 常见的互相关约定。
 
-部署辅助脚本另有一个 **P2 操作风险**：[cf_tunnel_visual.py:57](/home/songyy/codex-review/knowledge-site/cf_tunnel_visual.py:57) 与 `cf_tunnel_knowledge.py` 在写入隧道后，没有强制验证回读、DNS 查询及创建成功；DNS 创建失败仍可能打印 `DONE` 并正常退出。两份脚本也不能安全重跑补完部分失败的操作。此结论来自静态检查，本次未执行部署脚本。
+部署辅助脚本另有一个 **P2 操作风险**：[cf_tunnel_visual.py:57](~/codex-review/knowledge-site/cf_tunnel_visual.py:57) 与 `cf_tunnel_knowledge.py` 在写入隧道后，没有强制验证回读、DNS 查询及创建成功；DNS 创建失败仍可能打印 `DONE` 并正常退出。两份脚本也不能安全重跑补完部分失败的操作。此结论来自静态检查，本次未执行部署脚本。
 
 ---
 
@@ -243,7 +243,7 @@ s += at(x + kx, y + ky, c)
 | PRNG、高斯采样 | control、montecarlo、bayes、clt 等 | 可抽取；须保留算法版本和随机数消耗顺序 |
 | 复数、FFT、卷积 | convolution、modulation、ztransform 等 | 谨慎抽取；FFT 正负号、归一化和谱口径必须显式约定 |
 
-CSS 也有明显的整页复制痕迹：至少 **164 条非短行在十个以上页面完全相同**。例如 [bayes/style.css:149](/home/songyy/codex-review/knowledge-site/bayes/style.css:149) 仍包含卷积页序列编辑器、核编辑器，以及采样页专用规则，当前页面并不使用这些组件。
+CSS 也有明显的整页复制痕迹：至少 **164 条非短行在十个以上页面完全相同**。例如 [bayes/style.css:149](~/codex-review/knowledge-site/bayes/style.css:149) 仍包含卷积页序列编辑器、核编辑器，以及采样页专用规则，当前页面并不使用这些组件。
 
 建议采用普通静态文件即可：
 
@@ -275,15 +275,15 @@ shared/base.css
 
 **P2：运行中切换语言，按钮文案与状态脱节。**
 
-- [entropy/app.js:621](/home/songyy/codex-review/knowledge-site/entropy/app.js:621) 只刷新 `s2Render()`，没有恢复采样按钮的运行态文字；已复现 `running=true`，按钮却显示“连发采样”。
-- [sorting/app.js:543](/home/songyy/codex-review/knowledge-site/sorting/app.js:543) 仅在 `!s0.playing` 时更新按钮；运行中切英文，按钮变成 `Start the race`，实际仍在播放。
+- [entropy/app.js:621](~/codex-review/knowledge-site/entropy/app.js:621) 只刷新 `s2Render()`，没有恢复采样按钮的运行态文字；已复现 `running=true`，按钮却显示“连发采样”。
+- [sorting/app.js:543](~/codex-review/knowledge-site/sorting/app.js:543) 仅在 `!s0.playing` 时更新按钮；运行中切英文，按钮变成 `Start the race`，实际仍在播放。
 - `eigen` 部分播放按钮也只注册 `draw()` 刷新，存在相同静态覆盖风险。
 
 根因是 `applyLang()` 先用 HTML 的默认键覆盖动态按钮，再依赖各页手动补回。建议让按钮文案直接由状态渲染函数统一决定，并覆盖“运行、暂停、完成”三态的切语言检查。
 
 **P2：三个页面接受非法的持久化语言值。**
 
-位置：[bayes/i18n.js:242](/home/songyy/codex-review/knowledge-site/bayes/i18n.js:242)，`clt/i18n.js` 约 209 行，`entropy/i18n.js` 约 355 行。
+位置：[bayes/i18n.js:242](~/codex-review/knowledge-site/bayes/i18n.js:242)，`clt/i18n.js` 约 209 行，`entropy/i18n.js` 约 355 行。
 
 ```js
 return window.localStorage.getItem('knowledge-lang');
@@ -305,7 +305,7 @@ document.title = 中文标题
 
 **P2：属性翻译能力没有随模板一起复制。**
 
-`fourier/i18n.js` 支持 `data-i18n-attr`；其他页面普遍只处理文本与 HTML。例如 [bayes/index.html:24](/home/songyy/codex-review/knowledge-site/bayes/index.html:24) 的导航始终为：
+`fourier/i18n.js` 支持 `data-i18n-attr`；其他页面普遍只处理文本与 HTML。例如 [bayes/index.html:24](~/codex-review/knowledge-site/bayes/index.html:24) 的导航始终为：
 
 ```html
 aria-label="步骤导航"
@@ -321,19 +321,19 @@ aria-label="步骤导航"
 
 **性能**
 
-- **P2：CLT 的工作量上限并未真正封顶。**[clt/app.js:807](/home/songyy/codex-review/knowledge-site/clt/app.js:807) 用 `K = clamp(floor(6e6/n), 200, 4000)` 限制组数，但最低 200 组会突破 600 万次采样预算；合法参数 `σ=2、E=0.005` 得到 `n=614656`，总计约 **1.23 亿次同步采样**，期间主线程无法及时响应。
-- **P2 风险：暂停后仍完整重画。**[montecarlo/app.js:324](/home/songyy/codex-review/knowledge-site/montecarlo/app.js:324) 即使暂停，仍每帧调用 `s0Draw()`；满 40,000 个点时，按 60fps 计算，每秒约执行 240 万次点绘制。适合增量绘图或 dirty 标记。
-- **P2 风险：分形分块预算偏长。**[mandelbrot/app.js:266](/home/songyy/codex-review/knowledge-site/mandelbrot/app.js:266) 每块允许计算约 26ms，且只在行之间检查时间；深度迭代时单行也可能超预算。建议缩短预算，重计算再逐步迁移 Worker。
+- **P2：CLT 的工作量上限并未真正封顶。**[clt/app.js:807](~/codex-review/knowledge-site/clt/app.js:807) 用 `K = clamp(floor(6e6/n), 200, 4000)` 限制组数，但最低 200 组会突破 600 万次采样预算；合法参数 `σ=2、E=0.005` 得到 `n=614656`，总计约 **1.23 亿次同步采样**，期间主线程无法及时响应。
+- **P2 风险：暂停后仍完整重画。**[montecarlo/app.js:324](~/codex-review/knowledge-site/montecarlo/app.js:324) 即使暂停，仍每帧调用 `s0Draw()`；满 40,000 个点时，按 60fps 计算，每秒约执行 240 万次点绘制。适合增量绘图或 dirty 标记。
+- **P2 风险：分形分块预算偏长。**[mandelbrot/app.js:266](~/codex-review/knowledge-site/mandelbrot/app.js:266) 每块允许计算约 26ms，且只在行之间检查时间；深度迭代时单行也可能超预算。建议缩短预算，重计算再逐步迁移 Worker。
 - 前述 Canvas 重复登记、倒地历史增长，会进一步放大长期运行成本，应优先解决。
 
 **可访问性**
 
 - **P2：210 个 HTML Canvas 均没有 `aria-label` / `aria-labelledby`。**部分页面有外部读数，这是有用基础；仍需把图表名称、说明和关键数据关联起来。
 - 仅 15 个 Canvas 设置了 `tabindex`。三角函数、Z 变换等已有键盘支持；分形框选、卷积像素探查、傅里叶手绘等仍缺少充分的键盘等价入口。
-- **P2：索引筛选会丢失键盘焦点。**[index.html:142](/home/songyy/codex-review/knowledge-site/index.html:142) 每次点击都清空并重建筛选按钮；已复现激活分类后 `document.activeElement` 变为 `BODY`。建议保留按钮节点，只更新选中状态。
+- **P2：索引筛选会丢失键盘焦点。**[index.html:142](~/codex-review/knowledge-site/index.html:142) 每次点击都清空并重建筛选按钮；已复现激活分类后 `document.activeElement` 变为 `BODY`。建议保留按钮节点，只更新选中状态。
 - 语言、分类及预设选择普遍只靠 `.active` / `.on` 表达，缺少对应的 `aria-pressed`、`aria-current` 或适当选择语义。
 - 未发现 `prefers-reduced-motion` 处理；全站平滑滚动及自动动画应提供减少动态效果的路径。
-- [fourier/app.js:763](/home/songyy/codex-review/knowledge-site/fourier/app.js:763) 手绘仅处理 `pointerdown/move/up`，没有 `pointercancel`；触摸手势被系统取消时，绘制状态可能残留。
+- [fourier/app.js:763](~/codex-review/knowledge-site/fourier/app.js:763) 手绘仅处理 `pointerdown/move/up`，没有 `pointercancel`；触摸手势被系统取消时，绘制状态可能残留。
 
 **已通过的布局基础检查：**索引及全部知识页在 390px、英文模式下未出现整页横向溢出；19 页 `fitCanvas()` 在 DPR 1/2/3 下重复调用均保持尺寸幂等。这不覆盖 Canvas 内部内容裁切，卷积负峰问题正是两者的区别。
 

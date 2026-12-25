@@ -148,13 +148,14 @@ const STR = {
     "site.crumb.sub": "代数与函数",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../inequalities/\">不等式 · 天平倾斜，答案是一整段</a>：<a href=\"../inequalities/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../patterns-sequences/\">找规律：怎样找出规律、算出第 n 个（图解和例题）</a>：<a href=\"../patterns-sequences/#step9\">该课第 9 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../patterns-sequences/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.2": "<a href=\"../patterns-sequences/\">找规律：怎样找出规律、算出第 n 个（图解和例题）</a>：<a href=\"../patterns-sequences/#step9\">该课「问答」</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../patterns-sequences/#step5\">该课「小结」</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.3": "<a href=\"../simultaneous-equations/\">二元一次方程组 · 两条直线的交点</a>：<a href=\"../simultaneous-equations/#step5\">该课第 5 步</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.4": "<a href=\"../../arithmetic/chicken-rabbit/\">鸡兔同笼 · 先假设，差额会说话</a>：<a href=\"../../arithmetic/chicken-rabbit/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.5": "<a href=\"../../arithmetic/intervals-fences/\">间隔与植树 · 段数和点数差一</a>：<a href=\"../../arithmetic/intervals-fences/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../../data/averaging-leveling/\">平均数 · 移多补少</a>：<a href=\"../../data/averaging-leveling/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../../physics/circuits/simple-circuits/\">简单电路 · 电流要走一圈</a>：<a href=\"../../../physics/circuits/simple-circuits/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.8": "<a href=\"../../../physics/matter/float-sink/\">浮与沉 · 排开的水托住了谁</a>：<a href=\"../../../physics/matter/float-sink/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.6": "<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/\">0 为什么不能做除数，0.999… 等于 1 吗</a>：<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.7": "<a href=\"../../data/averaging-leveling/\">平均数 · 移多补少</a>：<a href=\"../../data/averaging-leveling/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.8": "<a href=\"../../../physics/circuits/simple-circuits/\">简单电路 · 电流要走一圈</a>：<a href=\"../../../physics/circuits/simple-circuits/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.9": "<a href=\"../../../physics/matter/float-sink/\">浮与沉 · 排开的水托住了谁</a>：<a href=\"../../../physics/matter/float-sink/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Equations on a Balance · Do the Same to Both Sides — One Interaction at a Time",
@@ -296,13 +297,14 @@ const STR = {
     "site.crumb.sub": "Algebra & Functions",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../inequalities/\">Inequalities · A Tilted Scale Has a Whole Range of Answers</a>: <a href=\"../inequalities/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../patterns-sequences/\">Number Patterns: How to Find the Rule and the nth Term</a>: <a href=\"../patterns-sequences/#step9\">its step 9</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../patterns-sequences/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.2": "<a href=\"../patterns-sequences/\">Number Patterns: How to Find the Rule and the nth Term</a>: <a href=\"../patterns-sequences/#step9\">its “Q&A”</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../patterns-sequences/#step5\">its “Summary”</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.3": "<a href=\"../simultaneous-equations/\">Simultaneous Equations · Where Two Lines Meet</a>: <a href=\"../simultaneous-equations/#step5\">its step 5</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.4": "<a href=\"../../arithmetic/chicken-rabbit/\">Chickens & Rabbits · Assume First, Let the Gap Speak</a>: <a href=\"../../arithmetic/chicken-rabbit/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.5": "<a href=\"../../arithmetic/intervals-fences/\">Intervals & Fences · Gaps and Posts Differ by One</a>: <a href=\"../../arithmetic/intervals-fences/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../../data/averaging-leveling/\">Averages · Level by Pouring</a>: <a href=\"../../data/averaging-leveling/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../../physics/circuits/simple-circuits/\">Simple Circuits · Current Must Go Round</a>: <a href=\"../../../physics/circuits/simple-circuits/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.8": "<a href=\"../../../physics/matter/float-sink/\">Float & Sink · What the Displaced Water Holds Up</a>: <a href=\"../../../physics/matter/float-sink/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.6": "<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/\">Why Can’t You Divide by Zero, and Does 0.999… Equal 1?</a>: <a href=\"../../arithmetic/why-you-cannot-divide-by-zero/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.7": "<a href=\"../../data/averaging-leveling/\">Averages · Level by Pouring</a>: <a href=\"../../data/averaging-leveling/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.8": "<a href=\"../../../physics/circuits/simple-circuits/\">Simple Circuits · Current Must Go Round</a>: <a href=\"../../../physics/circuits/simple-circuits/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.9": "<a href=\"../../../physics/matter/float-sink/\">Float & Sink · What the Displaced Water Holds Up</a>: <a href=\"../../../physics/matter/float-sink/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 

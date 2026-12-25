@@ -35,6 +35,7 @@ function loadCopy(file) {
  */
 const REG = require('./registry.cjs');
 const ED = require('./editions.cjs');
+const sections = require('./sections.cjs');
 function loadPagesConfig(root = REPO_ROOT) {
   return REG.loadRegistry(root).config;
 }
@@ -44,6 +45,19 @@ function isTemplateDir(dir) {
   if (!fs.existsSync(f)) return false;
   try { return !!JSON.parse(fs.readFileSync(f, 'utf8')).layout; } catch (e) { return false; }
 }
+/* What a build reads from a page's own folder. The page renderer (scripts/lib/render.cjs) passes the same five functions over
+   plain data, so everything that turns sources into a page must go through them, never through fs. */
+function dirSources(dir) {
+  const at = f => path.join(dir, f), has = f => fs.existsSync(at(f));
+  return {
+    has,
+    text: f => fs.readFileSync(at(f), 'utf8'),
+    figures: () => (has('figures') ? fs.readdirSync(at('figures')).filter(f => f.endsWith('.html')).sort().map(f => 'figures/' + f) : []),
+    key: f => (has(f) ? cacheKeyFor(fs.readFileSync(at(f))) : null),
+    bindings: errors => loadBindings(dir, errors),
+  };
+}
+const json = (S, f) => JSON.parse(S.text(f));
 const SITES = new Map();
 function createSite(root = REPO_ROOT) {
   root = path.resolve(root);
@@ -71,6 +85,15 @@ function createSite(root = REPO_ROOT) {
     pageHref: p => ED.defaultPath(w, p),
     cats: w.KNOWLEDGE_CATEGORIES || [], subs: w.KNOWLEDGE_SUBTOPICS || {},
     dirOf: p => path.join(root, p.path),
+    /* What a link's label may say about a section of another page: the number that page prints beside it (null
+     * when it prints none), that section's own menu entry, and its heading. Labels ask for it through the site
+     * object and never read another page's files themselves, so the pure renderer can answer the same question
+     * from data collected beforehand (scripts/lib/render.cjs, specs/page-renderer.md). undefined means the page
+     * has no such section, which is not the same as num === null. */
+    sectionInfo: (p, anchor, lang) => {
+      const info = sections.sectionsOf(path.join(root, p.path), lang).get(anchor);
+      return info ? { num: info.num, nav: info.nav, heading: info.h2 } : undefined;
+    },
     isMigrated: p => isTemplateDir(path.join(root, p.path)),
     // "framed" pages (§3d) keep their own HTML, without chrome or pre-fill: ids and links are read as on a hand-written page
     isFramed: p => { try { return JSON.parse(fs.readFileSync(path.join(root, p.path, 'page.json'), 'utf8')).layout === 'framed'; } catch (e) { return false; } },
@@ -85,6 +108,23 @@ function createSite(root = REPO_ROOT) {
       }
       anchorCache.set(p.slug, set);
       return set;
+    },
+    // facts from other files of the repository, one function each (scripts/lib/render.cjs answers them from data)
+    provenanceOf(page) {
+      const file = path.join(root, 'page-provenance.json');
+      return fs.existsSync(file) ? (readJson(file).pages || {})[page.slug] || null : null;
+    },
+    relatedOf(page, S) {
+      const reg = S.has('REGISTRY.json') ? json(S, 'REGISTRY.json') : { concepts: [] };
+      return [...new Set((reg.concepts || []).flatMap(c => c.relatedPages || []))];
+    },
+    editionsOf: page => ED.detect(root, page.slug),
+    layout: name => fs.readFileSync(path.join(LAYOUT_DIR, name + '.html'), 'utf8'),
+    navLines: pagePath => siteNavIncludes(pagePath),
+    // the key of a file at the site root that pages load
+    rootKey(f) {
+      const file = path.join(REPO_ROOT, f);
+      return fs.existsSync(file) ? cacheKeyFor(fs.readFileSync(file)) : null;
     },
   };
   SITES.set(root, site);
@@ -106,7 +146,7 @@ const relHref = (fromPath, toPath) => { const r = path.posix.relative(fromPath, 
    the aliases are already merged from the node, atlas/graph/aliases.json and the essay fragments (build-atlas-data), and
    each term is normalised with search/concept-search.js squash (NFKC, lower case, no spaces, hyphens, middle dots or
    apostrophes). squashed term -> [node id]. */
-const SEARCH = require(path.join(REPO_ROOT, 'search', 'concept-search.js'));
+const SEARCH = require('../../search/concept-search.js');
 function conceptTerms(S) {
   if (S._terms) return S._terms;
   const m = new Map();
@@ -316,8 +356,7 @@ function autoKey(sec, classes, counter) {
 const i18nKeysIn = html => [...new Set([...html.matchAll(/data-i18n(?:-html|-aria)?="([^"]+)"/g)].map(m => m[1]))];
 
 /* ───────── layout ───────── */
-function fillLayout(name, slots) {
-  const tpl = fs.readFileSync(path.join(LAYOUT_DIR, name + '.html'), 'utf8');
+function fillLayout(name, slots, tpl = fs.readFileSync(path.join(LAYOUT_DIR, name + '.html'), 'utf8')) {
   const seen = new Set();
   const out = tpl.replace(/\{\{([\w.]+)\}\}/g, (m, k) => {
     if (!(k in slots)) throw new TemplateError(`layout ${name}: no value for {{${k}}}`);
@@ -334,15 +373,65 @@ function fillLayout(name, slots) {
  */
 const esc = s => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const CHROME_TEXT = {
-  zh: { aria: '页面位置', home: '首页', bl: '被这些页面引用', rel: '相关页面', ch: n => `第 ${n} 章`, src: n => `该文第 ${n} 章`, here: '本页', step: n => `第 ${n} 步`, srcStep: n => `该课第 ${n} 步` },
-  en: { aria: 'Breadcrumb', home: 'Home', bl: 'Linked from', rel: 'Related pages', ch: n => `chapter ${n}`, src: n => `its chapter ${n}`, here: 'this page', step: n => `step ${n}`, srcStep: n => `its step ${n}` },
+  zh: { aria: '页面位置', home: '首页', bl: '被这些页面引用', rel: '相关页面', ch: n => `第 ${n} 章`, src: n => `该文第 ${n} 章`, here: '本页', step: n => `第 ${n} 步`, srcStep: n => `该课第 ${n} 步`,
+       srcNamed: s => `该课「${s}」`, hereNamed: s => `本页「${s}」`, cut: 16 },
+  en: { aria: 'Breadcrumb', home: 'Home', bl: 'Linked from', rel: 'Related pages', ch: n => `chapter ${n}`, src: n => `its chapter ${n}`, here: 'this page', step: n => `step ${n}`, srcStep: n => `its step ${n}`,
+       srcNamed: s => `its “${s}”`, hereNamed: s => `this page’s “${s}”`, cut: 30 },
 };
 // A lesson may print its sections in another order than its anchors run, and then declares the printed numbers in
 // page.json ("stepNumbers": {"6": 7, …}; scripts/lib/registry.cjs). Labels have to name what the reader sees.
 const stepNo = (anchor, numbers) => { const n = anchor.replace(/^step/, ''); return (numbers && numbers[n] != null) ? numbers[n] : n; };
-// The source side of a backlink row: an essay chapter (chN, 该文第 N 章) or a lesson step (stepN, 该课第 N 步; Phase 3).
-// `numbers` is the stepNumbers map of the page the link points INTO.
-const srcLabel = (t, from, numbers) => (/^step\d+$/.test(from) ? t.srcStep(stepNo(from, numbers)) : /^ch?\d+$/.test(from) ? t.src(from.replace(/^ch?/, '')) : '#' + from);
+// A label names a section of a page, so it has to say what that page shows there. Most lessons print no step
+// numbers at all - their sections carry a heading and a menu entry and nothing else - and then a number names
+// something the reader cannot find: such labels quote the section's own menu entry instead (scripts/lib/sections.cjs).
+// A long entry is cut at its first break ("1 Discounting: what future money is worth today" -> "1 Discounting"),
+// then, if it is still long, at a word boundary, so that a row of labels stays a row.
+function shortName(s, t) {
+  let out = String(s == null ? '' : s).trim();
+  const brk = out.search(/[:：·—(（,，;；]/);
+  if (brk > 0 && out.slice(0, brk).trim().length >= 2) out = out.slice(0, brk).trim();
+  if (out.length > t.cut) {
+    const head = out.slice(0, t.cut);
+    const sp = head.lastIndexOf(' ');
+    out = (sp > t.cut * 0.5 ? head.slice(0, sp) : head).trim() + '…';
+  }
+  return out;
+}
+/* The printed number of a section, or null when the page prints none beside it. `info` is what
+ * site.sectionInfo answered for this section, or null when the caller has no page to ask about. */
+function shownNumber(info, anchor, numbers) {
+  const n = anchor.replace(/^step/, '');
+  if (numbers && numbers[n] != null) return numbers[n];
+  if (!info) return Number(n);                                // nothing to ask: keep the anchor's own number
+  return info.num;
+}
+function sectionName(info, t) {
+  return info && info.nav ? shortName(info.nav, t) : '';
+}
+/* The source side of a backlink row: an essay chapter (chN, 该文第 N 章) or a lesson section (stepN: its printed
+ * number, 该课第 N 步, or else its menu entry, 该课「两波相加」). `at` is what site.sectionInfo answered about that
+ * section of the page the link points INTO, or null when there is no page to ask about; `numbers` is that page's
+ * stepNumbers map. Returns '' when the section can be named neither way: the row then carries the page title
+ * alone. Nothing here reads a file, so the pure renderer can call it with collected data. */
+const srcLabel = (t, from, numbers, at) => {
+  if (/^step\d+$/.test(from)) {
+    const n = shownNumber(at, from, numbers);
+    if (n !== null) return t.srcStep(n);
+    const s = sectionName(at, t);
+    return s ? t.srcNamed(s) : '';
+  }
+  return /^ch?\d+$/.test(from) ? t.src(from.replace(/^ch?/, '')) : '#' + from;
+};
+/* The same for a section of the page being built ("本页第 2 步" / "本页「两波相加」"). */
+const hereLabel = (t, to, numbers, at, l) => {
+  if (/^step\d+$/.test(to)) {
+    const n = shownNumber(at, to, numbers);
+    if (n !== null) return `${t.here}${l === 'zh' ? '' : ' '}${t.step(n)}`;
+    const s = sectionName(at, t);
+    if (s) return t.hereNamed(s);
+  }
+  return `${t.here}${l === 'zh' ? '' : ' '}#${to}`;
+};
 const RUNTIME = /\{[a-zA-Z_][\w]*\}/g, HAS_RUNTIME = /\{[a-zA-Z_][\w]*\}/;
 
 function readJson(f) { return JSON.parse(fs.readFileSync(f, 'utf8')); }
@@ -350,7 +439,7 @@ function readJson(f) { return JSON.parse(fs.readFileSync(f, 'utf8')); }
 function compileLang(dir, lang, env) {
   const file = `content.${lang}.md`;
   const { site, page, bindings, errors } = env;
-  const { front, blocks } = parseContent(fs.readFileSync(path.join(dir, file), 'utf8'), file);
+  const { front, blocks } = parseContent((env.sources || dirSources(dir)).text(file), file);
   const copy = {}, order = [], src = {};
   const ctx = { site, page, lang, bindings, refs: [], used: new Set(), ownAnchors: new Set(), key: null };
   for (const b of blocks) if (b.type === 'heading' && b.level <= 2 && b.attrs.key) ctx.ownAnchors.add(b.attrs.key);
@@ -454,8 +543,15 @@ function compileLang(dir, lang, env) {
   return { copy, order, src, skel, refs: ctx.refs, used: ctx.used };
 }
 
+// The values are kept by the text of the two files: a run needs them for the page itself and for the links into other pages,
+// and some models take a second or more.
+const BINDINGS = new Map();
 function loadBindings(dir, errors) {
   if (!fs.existsSync(path.join(dir, 'bindings.cjs'))) return null;
+  const text = ['bindings.cjs', 'models.js'].map(f => { try { return fs.readFileSync(path.join(dir, f), 'utf8'); } catch (e) { return ''; } }).join('\0');
+  const kept = BINDINGS.get(dir);
+  if (kept && kept.text === text) return { ...kept.values };
+  const before = errors.length;
   try {
     const bf = require.resolve(path.join(dir, 'bindings.cjs')), mf = require.resolve(path.join(dir, 'models.js'));
     delete require.cache[bf]; delete require.cache[mf];
@@ -465,6 +561,7 @@ function loadBindings(dir, errors) {
       const extra = Object.keys(v).filter(l => !LANGS.includes(l));
       if (extra.length || LANGS.some(l => v[l] == null || isPerLang(v[l]))) errors.push(`bindings.cjs: binding ${k} must be a string or number, or { ${LANGS.join(', ')} } with one for each language (got ${JSON.stringify(v)})`);
     }
+    if (errors.length === before) BINDINGS.set(dir, { text, values: b });
     return b;
   } catch (e) { errors.push('bindings.cjs: ' + e.message); return {}; }
 }
@@ -528,6 +625,7 @@ function scanLinks(site) {
 }
 
 function scanBacklinks(site, page) {
+  if (site.backlinksOf) return site.backlinksOf(page);
   const out = new Map();
   for (const L of scanLinks(site)) {
     if (L.dst !== page) continue;
@@ -540,9 +638,7 @@ function scanBacklinks(site, page) {
 }
 
 function provenanceLabel(site, page, meta) {
-  const file = path.join(site.root, 'page-provenance.json');
-  if (!fs.existsSync(file)) return '';
-  const all = readJson(file), p = (all.pages || {})[page.slug];
+  const p = site.provenanceOf(page);
   if (!p) return '';
   const span = (zh, en) => `<span class="provenance-zh" lang="zh-CN">${zh}</span><span class="provenance-en" lang="en">${en}</span>`;
   const kind = p.kind === 'original' ? ['原创版本', 'Original edition'] : ['改进版本', 'Revised edition'];
@@ -563,16 +659,16 @@ function siteNavIncludes(pagePath) {
 
 /* page.json "urgent": the keys of the blocks that tell a reader to get help now. Each gets data-urgent, and the page loads
    urgent-clear.js, which keeps the floating buttons off them (specs/site-navigation.md "Urgent signs"). */
-function markUrgent(html, meta, pagePath, errors) {
+function markUrgent(html, meta, pagePath, errors, site) {
   if (!meta.urgent || !meta.urgent.length) return html;
   for (const key of meta.urgent) {
     const at = new RegExp('(<[a-z][\\w-]*\\b[^<>]*?)(\\sdata-i18n(?:-html)?="' + reEsc(key) + '")', 'g');
     if (!at.test(html)) errors.push(`page.json urgent names ${key}, which no element of the page has`);
     html = html.replace(at, '$1 data-urgent$2');
   }
-  const nav = siteNavIncludes(pagePath).script, file = path.join(REPO_ROOT, 'urgent-clear.js');
+  const nav = site.navLines(pagePath).script;
   if (html.split(nav).length !== 2) { errors.push('urgent: the page needs exactly one site-nav.js line'); return html; }
-  const v = cacheKeyFor(fs.readFileSync(file));
+  const v = site.rootKey('urgent-clear.js');
   return html.replace(nav, () => `<script defer src="${'../'.repeat(pagePath.split('/').filter(Boolean).length)}urgent-clear.js?v=${v}"></script>\n` + nav);
 }
 
@@ -591,23 +687,18 @@ function cacheKeyFor(body) {
 /* page-provenance.css lives at the repo root and every page links it with ../ steps, so OWN_FILE skips it and
    411 of the 425 pages that load it had no key at all. It is hashed here, from the root file's bytes. */
 const ROOT_SHARED = /\bhref="((?:\.\.\/)+)(page-provenance\.css)(?:\?[^"]*)?"/g;
-function keyRootShared(html) {
-  const f = path.join(REPO_ROOT, 'page-provenance.css');
-  if (!fs.existsSync(f)) return html;
-  const v = cacheKeyFor(fs.readFileSync(f));
+function keyRootShared(html, site) {
+  const v = site.rootKey('page-provenance.css');
+  if (!v) return html;
   return html.replace(ROOT_SHARED, (all, up, file) => `href="${up}${file}?v=${v}"`);
 }
-function keyOwnFiles(dir, html, outputs) {
+function keyOwnFiles(S, site, html, outputs) {
   const seen = new Map();
-  html = keyRootShared(html);
+  html = keyRootShared(html, site);
   return html.replace(OWN_FILE, (all, attr, file) => {
     if (!seen.has(file)) {
-      let body = outputs && Object.prototype.hasOwnProperty.call(outputs, file) ? outputs[file] : null;
-      if (body == null) {
-        const f = path.join(dir, file);
-        body = fs.existsSync(f) ? fs.readFileSync(f) : null;
-      }
-      seen.set(file, body == null ? null : cacheKeyFor(body));
+      const body = outputs && Object.prototype.hasOwnProperty.call(outputs, file) ? outputs[file] : null;
+      seen.set(file, body == null || S.keysGiven ? S.key(file) : cacheKeyFor(body));
     }
     const key = seen.get(file);
     return key ? `${attr}="${file}?v=${key}"` : all;
@@ -687,12 +778,15 @@ function labelProblems(name, html, copy, lang) {
   return out;
 }
 
+/* opts.site, opts.sources, opts.sitePath: given by the page renderer instead of the folder and the repository.
+   opts.checks === false: leave out the checks that only warn or need other pages (they ran when the page was built). */
 function buildEssay(dir, opts = {}) {
-  const site = createSite(opts.root || REPO_ROOT);
+  const site = opts.site || createSite(opts.root || REPO_ROOT);
   const CHROME = opts.chrome !== false, errors = [], warnings = [];
-  dir = path.resolve(dir);
-  const sitePath = path.relative(site.root, dir).split(path.sep).join('/') + '/';
-  const meta = readJson(path.join(dir, 'page.json'));
+  if (!opts.sources) dir = path.resolve(dir);
+  const S = opts.sources || dirSources(dir), CHECKS = opts.checks !== false;
+  const sitePath = opts.sitePath || path.relative(site.root, dir).split(path.sep).join('/') + '/';
+  const meta = json(S, 'page.json');
   if (meta.layout === 'lesson') return require('./lesson.cjs').buildLesson(dir, opts); // Phase 3 (§3c)
   if (meta.layout === 'framed') return require('./framed.cjs').buildFramed(dir, opts); // the page's own frame (§3d)
   let page = site.bySlug.get(meta.slug);
@@ -701,7 +795,7 @@ function buildEssay(dir, opts = {}) {
     // An unregistered draft (written natively in Markdown) builds from its REGISTRY.json, so it can be tested and
     // reviewed before registration. It is never in --all, nothing links to it yet, and it has no label.
     // Its place comes from page.json when it already names one (category, path; Phase 2), else from REGISTRY.json.
-    const regFile = path.join(dir, 'REGISTRY.json'), reg = meta.path && meta.category ? meta : fs.existsSync(regFile) ? readJson(regFile) : null;
+    const reg = meta.path && meta.category ? meta : S.has('REGISTRY.json') ? json(S, 'REGISTRY.json') : null;
     const from = reg === meta ? 'page.json' : 'REGISTRY.json';
     if (!reg || reg.slug !== meta.slug || !reg.path) return { errors: [`page.json slug "${meta.slug}" is not a live page in the registry, and neither page.json (category, path) nor a REGISTRY.json with that slug and a path says where the draft lives`], warnings, outputs: {} };
     page = { slug: reg.slug, path: reg.path, category: reg.category, subtopic: reg.subtopic, stage: reg.stage, title: reg.title, status: 'draft' };
@@ -713,8 +807,8 @@ function buildEssay(dir, opts = {}) {
   const legacy = meta.legacyLayout || {};
   const join = new Set(legacy.join || []), compact = new Set(legacy.compactLists || []), gaps = legacy.gaps || {};
 
-  const bindings = loadBindings(dir, errors);
-  const env = { site, page, bindings, errors };
+  const bindings = S.bindings(errors);
+  const env = { site, page, bindings, errors, sources: S };
   const C = {};
   for (const l of LANGS) {
     try { C[l] = compileLang(dir, l, env); } catch (e) { errors.push(e.message); }
@@ -757,7 +851,7 @@ function buildEssay(dir, opts = {}) {
   /* REGISTRY.json and pages.config.js repeat the title and description; they must equal the content (title = the
      # … {#hero} heading, desc = front matter desc), so a translation cannot disagree with the registry. */
   {
-    const regFile = path.join(dir, 'REGISTRY.json'), reg = fs.existsSync(regFile) ? readJson(regFile) : null;
+    const reg = S.has('REGISTRY.json') ? json(S, 'REGISTRY.json') : null;
     for (const l of LANGS) {
       const C2 = C[l].copy, q = s => JSON.stringify(String(s));
       if (reg && reg.title && reg.title[l] != null && reg.title[l] !== C2['hero.title']) errors.push(`REGISTRY.json title.${l} ${q(reg.title[l])} differs from the title heading of content.${l}.md ${q(C2['hero.title'])}`);
@@ -769,14 +863,14 @@ function buildEssay(dir, opts = {}) {
   /* dynamic keys: page.json "dynamicKeys": {"ch4.say": ["norm", "sub"]} lists the keys app.js builds at run time
      (t('ch4.say.' + cls)). Each must be defined. Once a page declares any, every such prefix in its scripts must be
      declared, so a new branch cannot ship without its string. */
-  if (meta.dynamicKeys) {
+  if (CHECKS && meta.dynamicKeys) {
     for (const [pre, vals] of Object.entries(meta.dynamicKeys)) {
       if (!Array.isArray(vals) || !vals.length) { errors.push(`page.json dynamicKeys.${pre}: list the values the script appends`); continue; }
       for (const v of vals) for (const l of LANGS) if (!((pre + '.' + v) in C[l].copy)) errors.push(`page.json dynamicKeys: ${pre}.${v} is not defined in content.${l}.md`);
     }
     for (const sc of meta.scripts || []) {
-      if (/^copy\./.test(sc) || !fs.existsSync(path.join(dir, sc))) continue;
-      const js = fs.readFileSync(path.join(dir, sc), 'utf8');
+      if (/^copy\./.test(sc) || !S.has(sc)) continue;
+      const js = S.text(sc);
       for (const m of js.matchAll(/\bt\(\s*(?:(['"])([\w.]+)\.\1\s*\+|`([\w.]+)\.\$\{)/g)) {
         const pre = m[2] || m[3];
         if (!(pre in meta.dynamicKeys)) errors.push(`${sc} builds keys from '${pre}.' + …; list the values in page.json dynamicKeys["${pre}"]`);
@@ -789,23 +883,22 @@ function buildEssay(dir, opts = {}) {
      the partial. With opts.generators (build-pages --check) each generator is rerun in a scratch copy of the page
      directory and its output compared with the committed partials. */
   const gens = meta.generators || [];
-  {
-    const figDir = path.join(dir, 'figures');
-    const figs = fs.existsSync(figDir) ? fs.readdirSync(figDir).filter(f => f.endsWith('.html')).sort().map(f => 'figures/' + f) : [];
+  if (CHECKS) {
+    const figs = S.figures();
     // run: a script inside the page directory (no absolute path, no .. segment), so the --check rerun below executes
     // the scratch copy's own file and nothing outside it; writes: globs under figures/ (review 2026-11-16).
     const insidePage = p => typeof p === 'string' && p !== '' && !path.isAbsolute(p) && !p.split(/[\\/]/).includes('..');
     const badGen = new Set();
     for (const g of gens) {
       if (!insidePage(g.run) || !/\.c?js$/.test(g.run)) { errors.push(`page.json generators: run ${JSON.stringify(g.run)} must be a .cjs/.js path inside the page directory (relative, no ..)`); badGen.add(g); continue; }
-      if (!fs.existsSync(path.join(dir, g.run))) errors.push(`page.json generators: ${g.run} does not exist`);
+      if (!S.has(g.run)) errors.push(`page.json generators: ${g.run} does not exist`);
       for (const w of g.writes || []) {
         if (!insidePage(w) || !/^figures\//.test(w)) { errors.push(`page.json generators: ${g.run} writes ${JSON.stringify(w)}; writes are globs under figures/`); badGen.add(g); continue; }
         if (!figs.some(f => globRe(w).test(f))) errors.push(`page.json generators: ${g.run} writes ${w}, which matches no file`);
       }
     }
     for (const f of figs) {
-      const head = (fs.readFileSync(path.join(dir, f), 'utf8').match(GEN_HEADER) || [])[1];
+      const head = (S.text(f).match(GEN_HEADER) || [])[1];
       const g = gens.find(x => (x.writes || []).some(w => globRe(w).test(f)));
       if (g && head !== g.run) errors.push(`${f} is written by ${g.run} (page.json generators) but does not start with <!-- GENERATED by ${g.run} … -->`);
       if (!g && head) errors.push(`${f} says it is generated by ${head}, but page.json generators does not declare it`);
@@ -832,22 +925,18 @@ function buildEssay(dir, opts = {}) {
   const partials = {};
   const usePartial = name => {
     if (name in partials) return partials[name];
-    const f = path.join(dir, 'figures', name + '.html');
-    if (!fs.existsSync(f)) { errors.push(`missing partial figures/${name}.html`); return (partials[name] = ''); }
-    const s = fs.readFileSync(f, 'utf8').replace(GEN_HEADER, '').replace(/\n$/, '');
+    const f = 'figures/' + name + '.html';
+    if (!S.has(f)) { errors.push(`missing partial ${f}`); return (partials[name] = ''); }
+    const s = S.text(f).replace(GEN_HEADER, '').replace(/\n$/, '');
     for (const k of i18nKeysIn(s)) if (!(k in C.zh.copy)) errors.push(`figures/${name}.html names key ${k}, which no content block defines`);
-    for (const l of LANGS) errors.push(...labelProblems(name, s, C[l].copy, l));
+    if (CHECKS) for (const l of LANGS) errors.push(...labelProblems(name, s, C[l].copy, l));
     return (partials[name] = s);
   };
 
   /* chrome: breadcrumb, backlinks, related; its strings go into the page's own copy tables */
   const BL = CHROME ? scanBacklinks(site, page) : [];
   let related = [];
-  if (CHROME) {
-    const regFile = path.join(dir, 'REGISTRY.json');
-    const reg = fs.existsSync(regFile) ? readJson(regFile) : { concepts: [] };
-    related = [...new Set((reg.concepts || []).flatMap(c => c.relatedPages || []))].filter(s => site.bySlug.has(s) && s !== page.slug && !BL.some(r => r.p.slug === s));
-  }
+  if (CHROME) related = site.relatedOf(page, S).filter(s => site.bySlug.has(s) && s !== page.slug && !BL.some(r => r.p.slug === s));
   const cat = site.cats.find(c => c.id === page.category);
   const sub = (site.subs[page.category] || []).find(s => s.id === page.subtopic);
   const chapNo = id => C.zh.skel.chapters.findIndex(c => c.id === id) + 1;
@@ -862,8 +951,9 @@ function buildEssay(dir, opts = {}) {
       BL.forEach((r, i) => {
         const href = relHref(page.path, r.p.path), groups = new Map();
         for (const x of r.links) { const g = groups.get(x.from || '') || []; if (x.to && !g.includes(x.to)) g.push(x.to); groups.set(x.from || '', g); }
-        const parts = [...groups].map(([from, tos]) => (from ? `<a href="${href}#${from}">${srcLabel(t, from, r.p.stepNumbers)}</a>` : '') +
-          (tos.length ? (from ? ' → ' : '→ ') + tos.map(to => `<a href="#${to}">${t.here}${l === 'zh' ? '' : ' '}${chapNo(to) ? t.ch(chapNo(to)) : '#' + to}</a>`).join(l === 'zh' ? '、' : ', ') : ''));
+        const lab = from => srcLabel(t, from, r.p.stepNumbers, (/^step\d+$/.test(from) ? site.sectionInfo(r.p, from, l) : null) || null);
+        const parts = [...groups].map(([from, tos]) => (from && lab(from) ? `<a href="${href}#${from}">${lab(from)}</a>` : '') +
+          (tos.length ? (from && lab(from) ? ' → ' : '→ ') + tos.map(to => `<a href="#${to}">${t.here}${l === 'zh' ? '' : ' '}${chapNo(to) ? t.ch(chapNo(to)) : '#' + to}</a>`).join(l === 'zh' ? '、' : ', ') : ''));
         add('site.bl.' + (i + 1), `<a href="${href}">${titleOf(r.p, l)}</a>` + (parts.some(Boolean) ? (l === 'zh' ? '：' : ': ') + parts.filter(Boolean).join(l === 'zh' ? '；' : '; ') : ''));
       });
     }
@@ -871,7 +961,7 @@ function buildEssay(dir, opts = {}) {
   }
 
   /* links written as raw HTML (not [[refs]]): warn when they point at no live page or a missing anchor */
-  for (const k of C.zh.order) for (const m of String(C.zh.copy[k]).matchAll(/href=(["'])(\.\.\/[^"']*)\1/g)) {
+  if (CHECKS) for (const k of C.zh.order) for (const m of String(C.zh.copy[k]).matchAll(/href=(["'])(\.\.\/[^"']*)\1/g)) {
     const r = resolveHref(site, page.path, m[2]);
     if (!r) warnings.push(`link: ${k} links to ${m[2]}, which is not a live page`);
     else if (r[1] && !site.anchors(r[0]).has(r[1])) warnings.push(`link: ${k} links to ${m[2]}, but that page has no #${r[1]}`);
@@ -881,7 +971,7 @@ function buildEssay(dir, opts = {}) {
      runtime linker (site-nav.js buildMatcher / citeMatch) linked on hand-written pages: zh 《title》, en “Title” with
      an optional , or . inside the closing quote and ' / ’ interchangeable, and <cite>Title</cite> in either language. */
   const titleRe = s => reEsc(s).replace(/['’]/g, "['’]");
-  for (const l of LANGS) for (const k of C[l].order) {
+  if (CHECKS) for (const l of LANGS) for (const k of C[l].order) {
     if (k.startsWith('site.')) continue;
     const text = String(C[l].copy[k]).replace(/<a\b[\s\S]*?<\/a>/g, '');
     for (const p of site.pages) {
@@ -936,9 +1026,9 @@ function buildEssay(dir, opts = {}) {
     if (related.length) xrefs += `    <h2 ${T1('site.rel.title')}h2>\n    <ul class="xref-list">\n` + related.map((r, i) => `      <li ${TH('site.rel.' + (i + 1))}li>\n`).join('') + '    </ul>\n';
     xrefs += '  </div>\n</section>\n';
   }
-  const style = fs.existsSync(path.join(dir, 'page.css')) ? fs.readFileSync(path.join(dir, 'page.css'), 'utf8') : '';
+  const style = S.has('page.css') ? S.text('page.css') : '';
   const v = meta.version ? '?v=' + meta.version : '';
-  const nav = siteNavIncludes(page.path);
+  const nav = site.navLines(page.path);
   const hero = C.zh.skel.hero || { blocks: [] };
   let html;
   try {
@@ -961,7 +1051,7 @@ function buildEssay(dir, opts = {}) {
       footerBody: (C.zh.skel.footer || []).map(k => `<p ${TH(k)}p>`).join(''),
       chapters: C.zh.skel.chapters.map(chapter).join(gaps.betweenSections || '') + (xrefs ? (gaps.betweenSections || '') + xrefs : ''),
       scripts: (meta.scripts || []).map(s => `<script src="${s}${v}"${s === 'copy.en.js' ? ' onerror="void 0"' : ''}></script>\n`).join(''),
-    });
+    }, site.layout(meta.layout || 'essay'));
   } catch (e) { errors.push(e.message); html = ''; }
   // The layout and chrome name keys too (nav.back, nav.lang, toc.label, toc.title, hero.kicker, footer…): each must be defined.
   for (const k of i18nKeysIn(html)) if (!(k in Z)) errors.push(`the page names key ${k} (layout or chrome), which no content block defines`);
@@ -975,14 +1065,14 @@ function buildEssay(dir, opts = {}) {
     if (typeof v === 'string' && v.includes('`') && (htmlKeys.has(k) || textKeys.has(k))) C[l].copy[k] = codeSpans(v, htmlKeys.has(k));
   }
   if (PREFILL) html = prefill(html, Z);
-  html = markUrgent(html, meta, page.path, errors);
+  html = markUrgent(html, meta, page.path, errors, site);
   const header = l => `/* GENERATED by scripts/build-pages.cjs from content.${l}.md. Edit the Markdown and rebuild; do not edit this file. */\n`;
   const copyJs = l => header(l) + `window.ESSAY_COPY = window.ESSAY_COPY || {};\nwindow.ESSAY_COPY.${l} = {\n` +
     C[l].order.map(k => `  ${JSON.stringify(k)}: ${JSON.stringify(C[l].copy[k])}`).join(',\n') + '\n};\n';
   const refs = C.zh.refs.map(r => ({ from: r.key, to: r.to, anchor: r.anchor }));
   const copies = { 'copy.zh.js': copyJs('zh'), 'copy.en.js': copyJs('en') };
   // the page's own scripts and stylesheets get a key taken from their content (「cache keys」 above)
-  html = keyOwnFiles(dir, html, copies);
+  html = keyOwnFiles(S, site, html, copies);
   const outputs = { 'index.html': html, ...copies };
   if (CHROME) outputs['refs.json'] = JSON.stringify({
     _generated: 'by scripts/build-pages.cjs; do not edit',
@@ -1002,11 +1092,11 @@ function migratedPages(root = REPO_ROOT) {
   return site.pages.filter(p => site.isMigrated(p));
 }
 
-module.exports = { markUrgent,
+module.exports = { markUrgent, dirSources, json,
   REPO_ROOT, LANGS, loadCopy, loadPagesConfig, createSite, pick, titleOf, resolveHref, relHref, resolveRef,
   renderInline, codeSpans, unrenderInline, escapeInline, parseContent, parseAttrs, needsParaEscape, autoKey, i18nKeysIn,
   fillLayout, buildEssay, migratedPages, TemplateError, esc, prefill, unprefill, scanLinks, scanBacklinks, isTemplateDir,
   compileLang, loadBindings,
   svgLabels, labelRoom, emWidth, plainText,
-  CHROME_TEXT, srcLabel, provenanceLabel, siteNavIncludes, keyOwnFiles, cacheKeyFor, OWN_FILE, readJson, splitTrail, CJK, reEsc, RUNTIME, HAS_RUNTIME,
+  CHROME_TEXT, srcLabel, hereLabel, shortName, provenanceLabel, siteNavIncludes, keyOwnFiles, cacheKeyFor, OWN_FILE, readJson, splitTrail, CJK, reEsc, RUNTIME, HAS_RUNTIME,
 };

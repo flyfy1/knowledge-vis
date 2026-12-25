@@ -23,6 +23,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch4.limit",
+   "to": "why-you-cannot-divide-by-zero",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch7.p3",
    "to": "how-a-gpu-computes",
    "anchor": "ch8"
@@ -218,6 +223,15 @@
     {
      "from": "ch10",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-you-cannot-divide-by-zero",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
     }
    ]
   },

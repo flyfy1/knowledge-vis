@@ -20,6 +20,7 @@ Twice as thick, four times as long: the diffusion time L²/α
 How emulsions break: creaming, clumping, merging
 Chemical equilibrium · dynamic balance and Le Chatelier
 Enzyme and raw material kept apart until the cell is cut
+Freezing-point depression
 Gluten: the net that holds the gas
 Maillard vs caramelisation: two browning routes
 Polymerisation: small molecules joined into chains of uneven length
@@ -31,6 +32,7 @@ Dough hydration and baker's percentage
 Tempering chocolate
 Fast rinse, slow diffusion: how coffee dissolves
 Endopeptidases and exopeptidases working together
+The eutectic point of brine
 Glass transition and crystals in plastics
 The cost of oil in water: entropy when small, energy when large
 Koji: growing a batch of enzymes
@@ -48,6 +50,7 @@ Droplet surface area and interfacial tension
 Channelling in espresso
 Fat bloom: cocoa butter that set again at the surface
 The recycling numbers on plastic
+Why ice and salt get colder
 The Scoville scale
 Why soy sauce uses wheat
 Starch foam: from hard kernel to white flake
@@ -58,6 +61,7 @@ Burn grows with the log of the dose
 Still cooking off the heat: carry-over and resting
 Why cheese melts and stretches: calcium and acidity
 Emulsifiers: the film around a drop
+How much of the water in ice cream is frozen
 The relay in brine: lactic bacteria then yeast
 How to cut onions without crying: which tips were tried
 How long plastic lasts, and where 450 years comes from
@@ -69,6 +73,7 @@ Why some kernels never pop
 Building tolerance to spicy food
 Why Swiss cheese has holes
 Why water makes chocolate seize
+How cold is too cold for road salt
 Why mayonnaise splits, and how to fix it
 Microplastics: how they are measured and whether they do harm
 Odour activity value: what you smell is not what is most abundant
@@ -86,6 +91,7 @@ Century egg: alkali soaking into an egg
 Cheese without cows, and open questions
 Chocolate without tempering: the frontier
 The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers
+Alternatives to road salt: the frontier
 Open questions about popcorn
 Recycling losses and downcycling
 Soap and micelles

@@ -18,9 +18,11 @@ Three cones, three numbers: trichromacy and colour blindness
 The Doppler effect
 The equivalence principle
 The exposure triangle: trading aperture, shutter and ISO in stops
+Groove modulation: all the sound in one groove
 Harmonics and timbre
 How a body turns string vibration into sound
 Superposition & interference
+Kaolinite dehydroxylation: when clay stops being mud
 Kubelka–Munk theory of paint mixing
 Moment of inertia
 Net force & Newton’s second law
@@ -32,10 +34,12 @@ Projectiles & Circular Motion
 The entangled state
 Rhythm, beat, metre and time signatures
 Seismic Waves Probing the Earth’s Core
+Rings that hold themselves: building a dome without centring
 Skylight is sunlight scattered by air
 Standing waves · nodes and antinodes
 Tessellation and the 360° condition
 The 12 principles of animation
+Van Meegeren’s fake Vermeers
 Viscosity and shear stress
 Work & energy changes
 Conservation of angular momentum
@@ -46,20 +50,27 @@ The chronology protection conjecture
 Continuity editing and types of cuts
 Creases: paper bent past its limit
 Free fall as the path of most own time
+Herringbone brickwork in domes
 Hidden variables: the note each particle might carry
+Lead-210 dating of lead white
 Mixing purple: it takes a bluish red
 Pentagons that tile: 15 families
 Plucked strings and the Karplus–Strong loop
 Rayleigh's 1/λ⁴ law
 Simple ratios share harmonics
+The 45/45 stereo groove
 Syncopation and groove
 Timing and spacing in animation
 Vanishing points and the horizon: why parallel lines meet
+Vitrification: feldspar glass fills the pores
 Additive and subtractive mixing: lights add up, inks multiply down
 The 180-degree rule
 Beats and roughness
 Bell’s theorem
 Brown is dark orange
+Constant angular velocity and inner-groove distortion
+Double-shell domes
+Firing shrinkage
 Flat folding at a point: Kawasaki’s and Maekawa’s theorems
 The grandfather paradox
 Poiseuille's law: flow and the fourth power of radius
@@ -70,19 +81,24 @@ Shutter speed and motion blur
 The skylight spectrum peaks in the ultraviolet
 Curved spacetime
 Squash and stretch
+Terminus post quem
 Torque = moment of inertia × angular acceleration
 The 17 wallpaper groups
+Anachronistic pigments
 Bell tests and their loopholes
 The crystallographic restriction
 Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix
 The dissonance curve
+Hoop force in a dome
 Edit blindness and change blindness
 Einstein’s field equation
 How a flute makes sound
 ISO is gain, not sensitivity
 Follow through and overlapping action
 Handscrolls and parallel projection: no single viewpoint
+Why porcelain is translucent
 Reynolds number: laminar or turbulent
+RIAA equalisation
 The Miura fold: a sheet with one movement
 Rolling without slipping: ring against disc
 Self-consistent histories and fixed points
@@ -91,17 +107,21 @@ Tinting strength
 Why the sky isn't violet: the eye's three cones
 Bayer filter, demosaicing and white balance
 Distance, not focal length, sets perspective: the dolly zoom
+Attribution from combined evidence
 Deutsch’s rule: time loops with parallel worlds
 What Bell’s theorem leaves open
 Gamma and perceived lightness: why mid-grey reflects only 18 percent
+Glaze fit and crazing
 Why a spinning top does not fall: precession
 Keyframes and in-betweening
 The two halves of light bending
+Open questions about Florence's dome (2026)
 Montage and the Kuleshov effect
 Open and closed pipes
 Origami constructions: folding the cube root of 2
 How far three paints reach
 Penrose tilings
+Record pressing and off-centre records
 Tapping in time: prediction and error correction
 Why sunsets are red: air mass
 Timbre decides which intervals are smooth
@@ -113,19 +133,24 @@ Colour temperature and colour constancy: why one dress has two colours
 Computational photography: merged bursts and synthetic blur
 How a drumhead vibrates
 Using entanglement: keys and teleportation
+Kiln air and glaze colour
 Mercury’s extra 43 arcseconds
 How traditions count beats
 Open questions about folding (2026)
 Hiding power and glazes
 Pythagorean tuning and the comma
 Quasicrystals and girih patterns
+Copies, seals and colophons
 Size constancy, perspective illusions and anamorphosis
 Deepest blue overhead, white at the horizon
 Stop motion, hand-drawn, 3D and motion capture
 Turning with zero angular momentum: cats and reaction wheels
+Vinyl versus digital
 Open questions about AI in animation
 The hat: an aperiodic monotile
 The attack and recognising instruments
+AI authentication: open questions (2026)
+Open questions about porcelain
 The entanglement frontier (2026)
 Open questions about film editing
 The limits of general relativity (2026)
@@ -138,6 +163,7 @@ Open questions about rhythm, and how to count a song
 The frontier of rotation: why pulsars glitch
 The time travel frontier (2026)
 Frontier: turbulence and the Navier–Stokes problem
+Frontier: what is changing in vinyl (2026)
 Why twelve notes to the octave
 The colour frontier: quantum dots, gene therapy for colour vision and a new colour
 Equal temperament and just intonation

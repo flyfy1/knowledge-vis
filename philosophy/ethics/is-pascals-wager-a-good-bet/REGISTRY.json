@@ -1,0 +1,33 @@
+{
+  "slug": "is-pascals-wager-a-good-bet",
+  "path": "philosophy/ethics/is-pascals-wager-a-good-bet/",
+  "category": "philosophy",
+  "subtopic": "ethics",
+  "stage": "senior",
+  "title": { "zh": "帕斯卡的赌注：赌上帝存在，划算吗？", "en": "Pascal’s Wager Explained: Is It a Good Bet?" },
+  "desc": {
+    "zh": "帕斯卡的赌注是什么意思？他说，赌上帝存在，赢了得到一切，输了不失去什么。本文按他写下的顺序讲清几层论证，再看奖赏变成无穷大时哪一步出了问题、有很多种宗教时怎么办，以及人能不能决定自己信什么。",
+    "en": "Pascal’s Wager explained simply: his arguments in his own words and order, what infinity does to the table, the many-gods objection, and whether belief is a choice."
+  },
+  "tags": [ { "zh": "帕斯卡的赌注", "en": "Pascal’s Wager" }, { "zh": "决策理论", "en": "Decision Theory" }, { "zh": "宗教哲学", "en": "Philosophy of Religion" }, { "zh": "长文", "en": "Long-form Essay" } ],
+  "concepts": [
+    { "id": "pascals-wager", "anchor": "#ch2", "title": { "zh": "赌注的收益表和占优", "en": "The wager as a decision table, and dominance" },
+      "desc": { "zh": "把信不信写成两行两列的表，四格里只有一格是无穷大；第一个论证只比大小，不用概率。", "en": "Belief written as a table of two rows and two columns with one infinite box. The first argument compares boxes and needs no probabilities." },
+      "aliases": { "zh": ["帕斯卡赌注的收益矩阵", "决策表", "占优策略论证"], "en": ["pascal's wager decision matrix", "pascal's wager table", "decision table", "superdominance"] }, "relatedPages": ["game-theory", "expected-value"] },
+    { "id": "infinite-expected-value", "anchor": "#ch5", "title": { "zh": "期望值无穷大：抛硬币也得满分", "en": "Infinite expected value: the coin toss ties" },
+      "desc": { "zh": "无穷大乘任何大于 0 的机会还是无穷大，所以所有计划并列；换成能分出一半的无穷，直接下注又领先。", "en": "Infinity times any chance above 0 is still infinity, so every plan ties. With an infinity that can be halved, betting outright leads again." },
+      "aliases": { "zh": ["无穷效用", "混合策略反驳", "期望值无穷大"], "en": ["infinite utility", "mixed strategies objection", "infinite decision theory", "infinite expected utility"] }, "relatedPages": ["expected-value", "what-computers-cannot-compute"] },
+    { "id": "many-gods-objection", "anchor": "#ch6", "title": { "zh": "多神反驳：同样的推理也支持别的宗教", "en": "The many-gods objection" },
+      "desc": { "zh": "几种互相排斥的说法都许诺无穷奖赏时，表格分不出高下；各传统自己对谁能得救的说法也不止一种。", "en": "When several exclusive teachings all promise infinity, the table cannot rank them. Real traditions also hold more than one view of who can be saved." },
+      "aliases": { "zh": ["多神论反驳", "多神反驳"], "en": ["many gods objection", "many gods argument", "pascal's wager wrong god"] }, "relatedPages": ["how-religions-spread"] },
+    { "id": "belief-at-will", "anchor": "#ch7", "title": { "zh": "人能不能决定自己信什么", "en": "Can you choose what to believe?" },
+      "desc": { "zh": "说信就信多半做不到，能决定的是反复做什么。帕斯卡的办法、克利福德的反对和詹姆斯的回答。", "en": "You can rarely believe at will, but you can choose what to practise. Pascal’s method, Clifford’s objection and James’s reply." },
+      "aliases": { "zh": ["信念的伦理", "信仰的意志", "相信的意志"], "en": ["doxastic voluntarism", "ethics of belief", "will to believe", "clifford's principle"] }, "relatedPages": ["how-habits-form", "why-we-believe-wrong-things"] },
+    { "id": "pascals-mugging", "anchor": "#ch8", "title": { "zh": "帕斯卡的打劫：许诺大到离谱时概率该给多少", "en": "Pascal’s mugging: how far to trust a huge promise" },
+      "desc": { "zh": "不用无穷大也会出问题：信任必须至少和许诺一样快地下降，或者价值有上限。", "en": "Trouble without infinity: trust must fall at least as fast as the promise grows, or value must have a ceiling." },
+      "aliases": { "zh": ["帕斯卡打劫", "帕斯卡抢劫", "有界效用", "有上限的效用"], "en": ["pascal's mugging", "pascals mugging", "bounded utility"] }, "relatedPages": ["bayes-updating", "what-carbon-should-cost"] },
+    { "id": "wager-frontier", "anchor": "#ch10", "title": { "zh": "前沿：无穷大和极小的机会该怎么算（2026 年 12 月）", "en": "Frontier: infinite values and tiny chances (December 2026)" },
+      "desc": { "zh": "超现实数、有限但更高的好处、鲁莽与胆怯的三难：截至 2026 年 12 月还没有公认的答案。", "en": "Surreal numbers, a finite but higher good, and the choice between reckless and timid theories. No agreed answer as of December 2026." },
+      "aliases": { "zh": ["狂热主义 决策理论", "极小概率 极大价值"], "en": ["fanaticism decision theory", "tiny probabilities enormous values", "surreal decision theory"] }, "relatedPages": ["how-arguments-work"] }
+  ]
+}

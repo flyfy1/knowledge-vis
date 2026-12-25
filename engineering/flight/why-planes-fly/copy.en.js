@@ -320,7 +320,7 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch4\">its chapter 4</a> → <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../../../physics/mechanics/how-fluids-flow/#ch9\">its chapter 9</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.6": "<a href=\"../../../physics/mechanics/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>: <a href=\"../../../physics/mechanics/mechanical-energy/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.7": "<a href=\"../../../physics/mechanics/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>: <a href=\"../../../physics/mechanics/newton-laws/#step4\">its step 4</a> → <a href=\"#ch2\">this page chapter 2</a>",
-  "site.bl.8": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../../../physics/thermal/carnot-cycle/#step7\">its step 7</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.8": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../../../physics/thermal/carnot-cycle/#step7\">its “Q&A”</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/momentum-collision/\">Momentum & Collisions · Speed Is Not the Whole Story</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>"

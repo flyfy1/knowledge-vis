@@ -386,7 +386,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Cells & Molecules",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../cell-structure/\">The Cell · Life's Smallest Workshop</a>: <a href=\"../cell-structure/#step2\">its step 2</a> → <a href=\"#ch6\">this page chapter 6</a>",
-  "site.bl.2": "<a href=\"../membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>: <a href=\"../membrane-transport/#step4\">its step 4</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.2": "<a href=\"../membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>: <a href=\"../membrane-transport/#step4\">its “Active transport”</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.3": "<a href=\"../photosynthesis/\">Photosynthesis · A Sugar Factory Run by Light</a>: <a href=\"../photosynthesis/#step3\">its step 3</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.4": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: <a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch8\">its chapter 8</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.5": "<a href=\"../../../food/cooking/how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../../../food/cooking/how-bread-rises/#ch4\">its chapter 4</a> → <a href=\"#ch8\">this page chapter 8</a>",

@@ -52,7 +52,7 @@ Published clean tracked revision `ed48a98dc7fe2552eb89cfcb98f7253c5b0ea7e6` to
 `https://visual.integ.life/atlas/`. Only the four atlas runtime files and the root
 index/config were deployed. Before replacing root files, their live hashes matched
 the previous tracked revision. Their previous bytes remain outside the served root
-at `/home/songyy/projects/.atlas-releases/ed48a98/before`; receipt and release tar
+at `~/projects/.atlas-releases/ed48a98/before`; receipt and release tar
 are alongside it. No unrelated lesson bytes were deployed.
 
 All six public asset SHA-256 values match the committed release. A public Chrome

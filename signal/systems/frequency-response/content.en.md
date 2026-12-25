@@ -116,7 +116,7 @@ nav2: 2 The Bode Plot
 
 Step 2 · The Bode Plot {#s2k .step-kicker i18n=text}
 
-Put the two curves from step 1 on a **logarithmic frequency axis**, with amplitude in **decibels** (dB = 20·log₁₀|H|), and you get the **Bode plot** engineers stare at all day. Drag R and C and the cutoff ωc = 1/(RC) moves with them: the −3 dB point (where |H| = 1/√2) is marked on the magnitude plot, the high-frequency asymptote hugs the curve at **−20 dB/dec** (every 10× in frequency costs 20 dB), and φ(ωc) = −45° is marked on the phase plot — all three annotations are computed live from the current R and C. {#s2e .explain}
+Put the two curves from step 1 on a **logarithmic frequency axis**, with amplitude in **decibels** (dB = 20·log₁₀|H|), and you get the **Bode plot** engineers stare at all day. Drag R and C and the cutoff ωc = 1/(RC) moves with them: the −3 dB point (where |H| = 1/√2) is marked on the magnitude plot, the high-frequency asymptote hugs the curve at **−20 dB/dec** (every 10× in frequency costs 20 dB), and φ(ωc) = −45° is marked on the phase plot — all three annotations are computed live from the current R and C. Records turn the bass down when they are cut and back up when they are played, with two opposite curves; see [[how-vinyl-records-work#ch6|How Do Vinyl Records Work?, chapter 6]]. {#s2e .explain}
 
 ::: html step2-1
 s2rLab: Resistor R

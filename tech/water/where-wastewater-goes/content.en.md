@@ -203,7 +203,7 @@ London dug a giant tunnel under the Thames to catch its overflows. Thames Water�
 
 The EU’s 2024 directive sets a non-binding goal: overflows should carry no more than 2% of the yearly load collected in dry weather. China’s environment ministry said in 2026 that wet-weather overflow is a problem worldwide and in China too, and that some of its plants can treat 30 to 50% more when it rains.
 
-The model treats the town as one bucket. Rain rises, then falls evenly, reaches the sewer at once, and the pipes themselves store nothing. The 40 hectares and the factor of three are our settings. It can show which cure helps, but not which street will flood. {.take}
+The model treats the town as one bucket. Rain rises, then falls evenly, reaches the sewer at once, and the pipes themselves store nothing. The 40 hectares and the factor of three are our settings. It can show which cure helps, but not which street will flood. For how big tunnels like these are dug, see [[how-tunnels-are-built-underwater#ch3|How Are Underwater Tunnels Built?, chapter 3]]. {.take}
 
 ## What happens first at a sewage treatment plant? {#ch4}
 

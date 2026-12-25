@@ -4,7 +4,7 @@ The independently approved operator completed on 2026-10-25 at 18:30 UTC. Both a
 
 ## Exact execution and commits
 
-Root dispatched operator SHA256 `600583b0d1f8e53310e4342cd1292805ba2b130eba4f38a67c8db503d7594af0` with pins `41b1113194004167423e42f20ac9f2c4d2f8069709dc0187c5525c433e2f6d93`, after [independent approval](parallel-960964-import-818-review-20261026.md). Remote transferred bytes were verified before one detached invocation. Operator PID1446732 exited successfully. Its external receipt is `/home/songyy/projects/leetcode-hard-campaign-state-20261018/import960964-reopen818964-20261026-c740a1e6.json`.
+Root dispatched operator SHA256 `600583b0d1f8e53310e4342cd1292805ba2b130eba4f38a67c8db503d7594af0` with pins `41b1113194004167423e42f20ac9f2c4d2f8069709dc0187c5525c433e2f6d93`, after [independent approval](parallel-960964-import-818-review-20261026.md). Remote transferred bytes were verified before one detached invocation. Operator PID1446732 exited successfully. Its external receipt is `~/projects/leetcode-hard-campaign-state-20261018/import960964-reopen818964-20261026-c740a1e6.json`.
 
 Owned STOP was installed at18:24:48 UTC. The active #815 reviewer finished naturally; the clean stopped boundary was `0d28209dd4a96c0732a4dea655f6533b3ce98b63`. No active agent was interrupted.
 

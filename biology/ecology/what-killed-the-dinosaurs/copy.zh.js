@@ -393,7 +393,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.cat": "生物",
   "site.crumb.sub": "生态与进化",
   "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../food-web/\">食物链和食物网：区别、箭头方向、营养级与能量传递</a>：<a href=\"../food-web/#step1\">该课第 1 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.1": "<a href=\"../food-web/\">食物链和食物网：区别、箭头方向、营养级与能量传递</a>：<a href=\"../food-web/#step1\">该课「能量」</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.2": "<a href=\"../how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../how-evolution-works/#ch6\">该文第 6 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.3": "<a href=\"../../../earth/astronomy/how-the-solar-system-formed/\">太阳系是怎么形成的：从一团气体到八颗行星</a>：<a href=\"../../../earth/astronomy/how-the-solar-system-formed/#ch9\">该文第 9 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.4": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step3\">该课第 3 步</a> → <a href=\"#ch9\">本页第 9 章</a>",

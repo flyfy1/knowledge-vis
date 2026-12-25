@@ -386,7 +386,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "细胞与分子",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../cell-structure/\">细胞 · 生命的最小单位间</a>：<a href=\"../cell-structure/#step2\">该课第 2 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.2": "<a href=\"../membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../membrane-transport/#step4\">该课第 4 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.2": "<a href=\"../membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../membrane-transport/#step4\">该课「主动运输」</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.3": "<a href=\"../photosynthesis/\">光合作用 · 用光开工的糖厂</a>：<a href=\"../photosynthesis/#step3\">该课第 3 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.4": "<a href=\"../../../chemistry/reactions/which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：<a href=\"../../../chemistry/reactions/which-way-reactions-go/#ch8\">该文第 8 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.5": "<a href=\"../../../food/cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../../../food/cooking/how-bread-rises/#ch4\">该文第 4 章</a> → <a href=\"#ch8\">本页第 8 章</a>",

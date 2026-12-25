@@ -38,6 +38,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-children-learn-to-count",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch5.p5",
    "to": "memory-attention",
    "anchor": "step0"
@@ -85,6 +90,15 @@
     {
      "from": "ch5",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-children-learn-to-count",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
     }
    ]
   },

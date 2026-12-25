@@ -104,7 +104,7 @@ window.ESSAY_COPY.zh = {
   "dg.check.km": "按吸收和散射来算",
   "dg.check.av": "把光直接平均",
   "ch2.p4": "模型差 0.9 到 9.2，直接平均差 29 到 68。这个数叫<strong>色差</strong>，是两种颜色之间的距离。按我自己定的界线，2 以下很难看出来，5 以下算接近。",
-  "ch2.limit": "也有薄弱的地方。<strong>群青</strong>拟合得最差：纯群青的样片跟模型差 34，研究团队自己也没能给这种颜料的反常找到确定的解释。另外，这组数据里没有一片是两种有色颜料相混的。从“颜色加白”走到“黄加蓝”，靠的是一套在颜料混合里通用的理论，不是这组数据。两种有色颜料搅匀以后的检验，我没找到能打开的（见第 10 章），所以那些颜色请当作预测来看。模型也没有算光泽、笔触和干燥。",
+  "ch2.limit": "也有薄弱的地方。<strong>群青</strong>拟合得最差：纯群青的样片跟模型差 34，研究团队自己也没能给这种颜料的反常找到确定的解释。另外，这组数据里没有一片是两种有色颜料相混的。从“颜色加白”走到“黄加蓝”，靠的是一套在颜料混合里通用的理论，不是这组数据。两种有色颜料搅匀以后的检验，我没找到能打开的（见第 10 章），所以那些颜色请当作预测来看。模型也没有算光泽、笔触和干燥。瓷器上的青、红、蓝是另一回事，见<a href=\"../../craft/how-porcelain-is-made/#ch9\">《瓷器是怎么烧成的》第 9 章</a>。",
   "ch3.title": "什么颜色加什么颜色等于紫色？",
   "toc.ch3": "紫色怎么调",
   "ch3.law": "紫色要靠光谱的两头，蓝和红都得留住。偏蓝的红加蓝，再加点白，做得到。偏橙的红会吞掉蓝的那一头，紫色就毁了。",
@@ -344,9 +344,11 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "色彩",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../what-colour-is/\">颜色到底是什么</a>：<a href=\"../what-colour-is/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../what-colour-is/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.2": "<a href=\"../../visual/how-a-camera-makes-a-picture/\">相机是怎么拍出一张照片的？</a>：<a href=\"../../visual/how-a-camera-makes-a-picture/#ch8\">该文第 8 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.2": "<a href=\"../../craft/how-porcelain-is-made/\">瓷器是怎么烧成的？陶和瓷有什么区别？</a>：<a href=\"../../craft/how-porcelain-is-made/#ch9\">该文第 9 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.3": "<a href=\"../../visual/how-a-camera-makes-a-picture/\">相机是怎么拍出一张照片的？</a>：<a href=\"../../visual/how-a-camera-makes-a-picture/#ch8\">该文第 8 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.4": "<a href=\"../../visual/how-fake-paintings-are-caught/\">名画造假是怎么被识破的？</a>：<a href=\"../../visual/how-fake-paintings-are-caught/#ch6\">该文第 6 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
-  "site.rel.3": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
+  "site.rel.2": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>"
 };

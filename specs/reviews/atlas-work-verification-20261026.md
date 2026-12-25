@@ -1,6 +1,6 @@
 # Round7 verification / handoff — signed work and energy
 
-Local2026-10-26 / UTC2026-10-25. Same confirmed `/Users/songyy/Documents/knowledge-vis`; baselineHEAD774f8e79 after concurrent campaign commits. Read round5 inventory and current seams first. Local work only,no commits/push/deployment/fees/credentials/security/system changes or denied-process retry. Main index: [atlas/README](../../atlas/README.md).
+Local2026-10-26 / UTC2026-10-25. Same confirmed `~/Documents/knowledge-vis`; baselineHEAD774f8e79 after concurrent campaign commits. Read round5 inventory and current seams first. Local work only,no commits/push/deployment/fees/credentials/security/system changes or denied-process retry. Main index: [atlas/README](../../atlas/README.md).
 
 ## Completed task
 
@@ -54,7 +54,7 @@ git diff --check
 
 New work suite6174 counted checks:quarter signs,energy invariants,work vs independently computed endpoint K/U,swaps,equal/same-position/opposite-position/full/two-cycle bounds,positive/negative ledger and legs,parameter scaling,invalid and adjacent tiny spans. Separate sampled Fdx errors max1.26e-15J;physical-time Fvdt quadrature max3.44e-10J. Fdt alone is not used for work. Original6107 distance checks and prior force/rate/response cases pass with extracted helper.
 
-Use installed Chrome/Playwright;no dependency changes. In repo set `NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules`, `ATLAS_BASE_URL=http://127.0.0.1:18775`, and a writable suite-specific evidence folder. Run **serially** against the local server:
+Use installed Chrome/Playwright;no dependency changes. In repo set `NODE_PATH=~/Documents/integ-life/integ-games/node_modules`, `ATLAS_BASE_URL=http://127.0.0.1:18775`, and a writable suite-specific evidence folder. Run **serially** against the local server:
 
 ```sh
 node atlas/tests/browser.cjs

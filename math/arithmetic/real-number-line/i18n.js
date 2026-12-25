@@ -87,7 +87,8 @@ const STR = {
     "site.crumb.sub": "数与运算",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../is-the-golden-ratio-real/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../calculus/what-is-eulers-number/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.2": "<a href=\"../why-you-cannot-divide-by-zero/\">0 为什么不能做除数，0.999… 等于 1 吗</a>：<a href=\"../why-you-cannot-divide-by-zero/#ch9\">该文第 9 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.3": "<a href=\"../../calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../calculus/what-is-eulers-number/#ch10\">该文第 10 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -175,7 +176,8 @@ const STR = {
     "site.crumb.sub": "Numbers & Operations",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../is-the-golden-ratio-real/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../calculus/what-is-eulers-number/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.2": "<a href=\"../why-you-cannot-divide-by-zero/\">Why Can’t You Divide by Zero, and Does 0.999… Equal 1?</a>: <a href=\"../why-you-cannot-divide-by-zero/#ch9\">its chapter 9</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.3": "<a href=\"../../calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../calculus/what-is-eulers-number/#ch10\">its chapter 10</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let currentLang = 'en';

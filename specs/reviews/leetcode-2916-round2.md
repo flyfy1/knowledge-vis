@@ -40,7 +40,7 @@ I reread the candidate in Chinese, operated the all-distinct range example, swit
 - The omitted-push counterexample and operation snippets match the real trace. Downward ID numbering and 4*n safe capacity are correct for this implementation.
 - Both languages preserve the new mechanism and workload explanation except the Chinese lazy-definition error above. No browser page errors were observed. At 390px the document width stayed 390, targets remained operable, both trees fit, and the complete code disclosure worked. Code blocks scroll internally where needed.
 
-Evidence files outside source control, under `/Users/songyy/.codex/visualizations/2026/10/17/01a1472a-f9ef-78a3-a4f9-32816fda17c7/`:
+Evidence files outside source control, under `~/.codex/visualizations/2026/10/17/01a1472a-f9ef-78a3-a4f9-32816fda17c7/`:
 - `2916-r2-desktop-step4.png` — desktop push frame.
 - `2916-r2-mobile-step4.png` — Chinese partition plus final lazy frame.
 - `2916-r2-mobile-en-step4.png` — English changed area.
@@ -72,6 +72,6 @@ Checked only the four requested follow-ups on the frozen local candidate, at 390
 - **Real prediction verified:** selected Predict [1,3]. All nine nodes initially had the same neutral/excluded class, with no hot/partial answer marks and a pending instruction. Selecting an answer did not reveal it. Explicit checks of all three choices produced truthful feedback: extra start 0, missing start 3, or exact coverage of 1,2,3. Revealed hot nodes were #9 [1,1], #5 [2,2], #6 [3,3]. Each subsequent choice cleared the revealed highlights and feedback before another check. Switching Chinese/English preserved both choice and reveal state and translated feedback correctly. Wrong and correct choices were also operated directly in English.
 - **Density reduction verified:** operation-specific Python is now a native `details` disclosure, observed `open=false` at the push frame. Actual-d values no longer require scrolling past expanded code by default.
 
-No page errors were observed; document width stayed 390. Screenshot: `/Users/songyy/.codex/visualizations/2026/10/17/01a1472a-f9ef-78a3-a4f9-32816fda17c7/2916-r2-closure-prediction.png`. Python correctness tests were not repeated because the algorithm remained unchanged.
+No page errors were observed; document width stayed 390. Screenshot: `~/.codex/visualizations/2026/10/17/01a1472a-f9ef-78a3-a4f9-32816fda17c7/2916-r2-closure-prediction.png`. Python correctness tests were not repeated because the algorithm remained unchanged.
 
 Final score: **87.5/100**. Keep prior category ratings except bilingual/device access rises from 3/4 to 4/4 (+1.25) after the semantic correction. Interaction remains 3/4: the genuine prediction task improves evidence but the lesson is still cognitively demanding and actual novice teach-back has not been collected. This closure supersedes the earlier conditional verdict for `c83fb52`; it does not retroactively change that candidate's findings.

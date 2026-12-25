@@ -20,7 +20,7 @@
 
 ## Verdict
 
-**Ready to deploy after 352e8f3a and 3c20ff01.** Pushing and deploying still need Yangyu's go-ahead.
+**Ready to deploy after 352e8f3a and 3c20ff01.** Pushing and deploying still need the owner's go-ahead.
 
 - The mechanical handling of 7b8811c4 is honest.
 - The page behaves like the 453f0c4a page in every state I compared.

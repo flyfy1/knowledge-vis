@@ -326,7 +326,7 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../../health/body/what-sleep-does/\">Stages of Sleep: What Deep Sleep and REM Do</a>: <a href=\"../../../health/body/what-sleep-does/#ch4\">its chapter 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.3": "<a href=\"../../../probability/inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>: <a href=\"../../../probability/inference/bayes-diagnostics/#step3\">its step 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.4": "<a href=\"../../../psychology/emotion/what-stress-does/\">What Stress Does to Your Body and Brain</a>: <a href=\"../../../psychology/emotion/what-stress-does/#ch10\">its chapter 10</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.5": "<a href=\"../../../signal/sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>: <a href=\"../../../signal/sampling/sampling/#step7\">its step 7</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.5": "<a href=\"../../../signal/sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>: <a href=\"../../../signal/sampling/sampling/#step7\">its “Hear and see it”</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/fourier/\">The Fourier Transform · One Interaction at a Time</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/convolution/\">Convolution · One Interaction at a Time</a>",

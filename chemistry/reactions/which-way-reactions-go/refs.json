@@ -103,6 +103,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-salt-melts-ice",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch6.p9",
    "to": "acid-base-equilibrium",
    "anchor": null
@@ -148,6 +153,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-porcelain-is-made",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch10.p2",
    "to": "why-atoms-stick-together",
    "anchor": "ch7"
@@ -174,6 +184,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-porcelain-is-made",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
   {
    "from": "how-cells-make-energy",
    "links": [
@@ -215,6 +234,19 @@
     {
      "from": "step7",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-salt-melts-ice",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
+    },
+    {
+     "from": "ch3",
+     "to": "ch5"
     }
    ]
   },

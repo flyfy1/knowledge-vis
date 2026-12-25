@@ -66,7 +66,7 @@ outside this diagnosis. No acceptance, scores, release counters or Pi state chan
 
 Serve the frozen directory with `python3 -m http.server 18865 --bind 127.0.0.1
 --directory /tmp/leetcode-765-778-candidate-20261025`. With
-`NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules`,
+`NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules`,
 run `node /tmp/leetcode-765-fit-diagnosis-20261025.cjs` (exit 1) and
 `node /tmp/leetcode-765-fit-probes-20261025.cjs` (exit 0; records include the
 original failure and green diagnostic variants). Exact script copies are archived

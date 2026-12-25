@@ -347,7 +347,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.cat": "历史",
   "site.crumb.sub": "技术史",
   "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step3\">该课第 3 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step3\">该课「超过 K」</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.2": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">为什么有的国家富</a>：<a href=\"../../../economics/growth/why-some-countries-got-rich/#ch9\">该文第 9 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
   "site.bl.3": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>：<a href=\"../../../economics/markets/why-a-few-firms-win/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.4": "<a href=\"../../economy/what-the-columbian-exchange-changed/\">哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界</a>：<a href=\"../../economy/what-the-columbian-exchange-changed/#ch8\">该文第 8 章</a>",

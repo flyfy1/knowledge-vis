@@ -45,7 +45,7 @@ const STR = {
     nav3: "3 等比求和与极限",
     s3step: "第 3 步 · ",
     s3k: "无穷多项能有总和吗",
-    s3e: "这一步要回答：把等比数列加到无穷多项，会怎样？前 n 项的和是 <strong>Sₙ = a₁(1 − rⁿ)/(1 − r)</strong>（r ≠ 1）。当 |r| &lt; 1 时，rⁿ 越来越小，Sₙ 越来越接近 a₁/(1 − r)，这个值叫<strong>极限</strong>（绿虚线）；当 |r| ≥ 1 时，Sₙ 不会趋近于一个数，称为<strong>发散</strong>。柱子是每一步的部分和 Sₙ（a₁ = 1）。r = 1/2 时 1 + 1/2 + 1/4 + … 一步步逼近 2。<strong>观察：</strong>拖动 r：|r| 越接近 1，收敛越慢；r 为负时柱子上下跳着靠近极限；超过 1 时一路上冲。调大项数 n 看间隙（读数最后一项）是否缩小。阿喀琉斯追乌龟，用的就是这个和，见<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">《芝诺悖论错在哪里》第 2 章</a>。",
+    s3e: "这一步要回答：把等比数列加到无穷多项，会怎样？前 n 项的和是 <strong>Sₙ = a₁(1 − rⁿ)/(1 − r)</strong>（r ≠ 1）。当 |r| &lt; 1 时，rⁿ 越来越小，Sₙ 越来越接近 a₁/(1 − r)，这个值叫<strong>极限</strong>（绿虚线）；当 |r| ≥ 1 时，Sₙ 不会趋近于一个数，称为<strong>发散</strong>。柱子是每一步的部分和 Sₙ（a₁ = 1）。r = 1/2 时 1 + 1/2 + 1/4 + … 一步步逼近 2。<strong>观察：</strong>拖动 r：|r| 越接近 1，收敛越慢；r 为负时柱子上下跳着靠近极限；超过 1 时一路上冲。调大项数 n 看间隙（读数最后一项）是否缩小。阿喀琉斯追乌龟，用的就是这个和，见<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">《芝诺悖论错在哪里》第 2 章</a>。0.999… 也是这样的和，它等于 1，见<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/#ch9\">《0 为什么不能做除数》第 9 章</a>。",
     s3cv: "等比数列的部分和 Sₙ（青柱）与极限（绿虚线）",
     limLine: "极限 = {v}",
     stepAxis: "项数 n",
@@ -97,11 +97,12 @@ const STR = {
     "site.crumb.sub": "代数与函数",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">一张纸最多能对折几次：折纸里的数学</a>：<a href=\"../../../arts/visual/how-paper-folds/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../biology/ecology/logistic-growth/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.2": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step0\">该课「翻倍」</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../biology/ecology/logistic-growth/#step5\">该课「小结」</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.3": "<a href=\"../../../investment/rates/compound-interest/\">复利与贴现 · 时间是钱的形状</a>：<a href=\"../../../investment/rates/compound-interest/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../investment/rates/compound-interest/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.4": "<a href=\"../patterns-sequences/\">找规律：怎样找出规律、算出第 n 个（图解和例题）</a>：<a href=\"../patterns-sequences/#step8\">该课第 8 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../patterns-sequences/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.4": "<a href=\"../patterns-sequences/\">找规律：怎样找出规律、算出第 n 个（图解和例题）</a>：<a href=\"../patterns-sequences/#step8\">该课「常见规律」</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../patterns-sequences/#step5\">该课「小结」</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.5": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch3\">该文第 3 章</a>",
-    "site.bl.6": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.6": "<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/\">0 为什么不能做除数，0.999… 等于 1 吗</a>：<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/#ch9\">该文第 9 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.7": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -147,7 +148,7 @@ const STR = {
     nav3: "3 Geometric sums and limits",
     s3step: "STEP 3 · ",
     s3k: "Can infinitely many terms add up?",
-    s3e: "This step asks: what happens when a geometric sequence is added for ever? The sum of the first n terms is <strong>Sₙ = a₁(1 − rⁿ)/(1 − r)</strong> (r ≠ 1). When |r| &lt; 1, rⁿ keeps shrinking and Sₙ approaches a₁/(1 − r), called the <strong>limit</strong> (green dashes); when |r| ≥ 1, Sₙ approaches no number and is said to <strong>diverge</strong>. The bars are the partial sums Sₙ at each step (a₁ = 1). At r = 1/2 the sum 1 + 1/2 + 1/4 + … creeps up to 2. <strong>What to do:</strong> drag r: the closer |r| is to 1 the slower the convergence; for negative r the bars leap above and below the limit as they approach; beyond 1 they shoot up. Increase the number of terms n and watch whether the gap (last item in the readout) shrinks. Achilles catching the tortoise is this same sum; see <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">Zeno’s Paradox and Other Famous Paradoxes, chapter 2</a>.",
+    s3e: "This step asks: what happens when a geometric sequence is added for ever? The sum of the first n terms is <strong>Sₙ = a₁(1 − rⁿ)/(1 − r)</strong> (r ≠ 1). When |r| &lt; 1, rⁿ keeps shrinking and Sₙ approaches a₁/(1 − r), called the <strong>limit</strong> (green dashes); when |r| ≥ 1, Sₙ approaches no number and is said to <strong>diverge</strong>. The bars are the partial sums Sₙ at each step (a₁ = 1). At r = 1/2 the sum 1 + 1/2 + 1/4 + … creeps up to 2. <strong>What to do:</strong> drag r: the closer |r| is to 1 the slower the convergence; for negative r the bars leap above and below the limit as they approach; beyond 1 they shoot up. Increase the number of terms n and watch whether the gap (last item in the readout) shrinks. Achilles catching the tortoise is this same sum; see <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">Zeno’s Paradox and Other Famous Paradoxes, chapter 2</a>. 0.999… is a sum like this too, and it equals 1; see <a href=\"../../arithmetic/why-you-cannot-divide-by-zero/#ch9\">Why Can’t You Divide by Zero?, chapter 9</a>.",
     s3cv: "Partial sums Sₙ of a geometric sequence (cyan bars) and the limit (green dashes)",
     limLine: "limit = {v}",
     stepAxis: "number of terms n",
@@ -199,11 +200,12 @@ const STR = {
     "site.crumb.sub": "Algebra & Functions",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">How Many Times Can You Fold a Piece of Paper? The Math of Origami</a>: <a href=\"../../../arts/visual/how-paper-folds/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../biology/ecology/logistic-growth/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.2": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step0\">its “Doubling”</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../biology/ecology/logistic-growth/#step5\">its “Summary”</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.3": "<a href=\"../../../investment/rates/compound-interest/\">Compound Interest & Discounting · Time Is the Shape of Money</a>: <a href=\"../../../investment/rates/compound-interest/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../investment/rates/compound-interest/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.4": "<a href=\"../patterns-sequences/\">Number Patterns: How to Find the Rule and the nth Term</a>: <a href=\"../patterns-sequences/#step8\">its step 8</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../patterns-sequences/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.4": "<a href=\"../patterns-sequences/\">Number Patterns: How to Find the Rule and the nth Term</a>: <a href=\"../patterns-sequences/#step8\">its “Common patterns”</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../patterns-sequences/#step5\">its “Summary”</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.5": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch3\">its chapter 3</a>",
-    "site.bl.6": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained</a>: <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.6": "<a href=\"../../arithmetic/why-you-cannot-divide-by-zero/\">Why Can’t You Divide by Zero, and Does 0.999… Equal 1?</a>: <a href=\"../../arithmetic/why-you-cannot-divide-by-zero/#ch9\">its chapter 9</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.7": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained</a>: <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = 'en';

@@ -2224,6 +2224,159 @@ chapters.push(
   ['缸中之脑', 'brain in a vat', SIMULATION + '#ch7'],
   ['语义外在论', 'semantic externalism', SIMULATION + '#ch8'],
 );
+// why-salt-melts-ice (2026-12-24, chemistry/solutions).
+const SALT = 'chemistry/solutions/why-salt-melts-ice/';
+chapters.push(
+  ['盐水几度结冰', 'freezing point of salt water', SALT + '#ch3'],
+  ['共晶点', 'eutectic temperature of salt', SALT + '#ch4'],
+  ['冰加盐为什么更冷', 'why does salt make ice colder', SALT + '#ch5'],
+  ['冰淇淋为什么不硬', 'why is ice cream soft', SALT + '#ch7'],
+  ['甜菜汁融雪', 'road salt alternatives', SALT + '#ch10'],
+  ['融雪盐最低温度', 'at what temperature does salt stop working', SALT + '#ch11'],
+);
+// how-tunnels-are-built-underwater (2026-12-24, engineering/tunnels).
+const TUNNEL = 'engineering/tunnels/how-tunnels-are-built-underwater/';
+chapters.push(
+  ['盾构机工作原理', 'how does a tunnel boring machine work', TUNNEL + '#ch3'],
+  ['掌子面压力', 'tunnel face pressure', TUNNEL + '#ch4'],
+  ['沉管隧道', 'immersed tube tunnel', TUNNEL + '#ch6'],
+  ['海底隧道里的水怎么排', 'how do undersea tunnels keep water out', TUNNEL + '#ch7'],
+  ['地铁施工地面沉降', 'does tunnelling damage houses', TUNNEL + '#ch8'],
+  ['世界最长海底隧道', 'longest undersea tunnel', TUNNEL + '#ch10'],
+);
+// why-an-hour-has-sixty-minutes (2026-12-24, history/technology).
+const SIXTY = 'history/technology/why-an-hour-has-sixty-minutes/';
+chapters.push(
+  ['巴比伦六十进制', 'why did the Sumerians use base 60', SIXTY + '#ch1'],
+  ['巴比伦数字', 'Babylonian numerals', SIXTY + '#ch3'],
+  ['古埃及的小时', 'unequal hours', SIXTY + '#ch5'],
+  ['十二时辰', 'ancient Chinese timekeeping', SIXTY + '#ch6'],
+  ['法国十进制时间', 'French Revolutionary time', SIXTY + '#ch8'],
+  ['零的发明', 'origin of Arabic numerals', SIXTY + '#ch9'],
+  ['秒的重新定义', 'redefinition of the second', SIXTY + '#ch10'],
+);
+// why-you-cannot-divide-by-zero (2026-12-24, math/arithmetic).
+const DIVZERO = 'math/arithmetic/why-you-cannot-divide-by-zero/';
+chapters.push(
+  ['0 除以 0', '0 divided by 0', DIVZERO + '#ch2'],
+  ['黎曼球面', 'Riemann sphere', DIVZERO + '#ch6'],
+  ['除零错误', 'ZeroDivisionError', DIVZERO + '#ch7'],
+  ['约克敦号除以0', 'USS Yorktown divide by zero', DIVZERO + '#ch8'],
+  ['0.999循环等于1吗', 'is 0.9 repeating equal to 1', DIVZERO + '#ch9'],
+  ['负负得正', 'why is a negative times a negative a positive', DIVZERO + '#ch10'],
+);
+// is-pascals-wager-a-good-bet (2026-12-24, philosophy/ethics).
+const PASCAL = 'philosophy/ethics/is-pascals-wager-a-good-bet/';
+chapters.push(
+  ['混合策略反驳', 'mixed strategies objection', PASCAL + '#ch5'],
+  ['多神反驳', 'many gods objection', PASCAL + '#ch6'],
+  ['信念的伦理', 'doxastic voluntarism', PASCAL + '#ch7'],
+  ['帕斯卡打劫', 'pascal\'s mugging', PASCAL + '#ch8'],
+  ['极小概率 极大价值', 'fanaticism decision theory', PASCAL + '#ch10'],
+);
+// what-the-turing-test-shows (2026-12-24, philosophy/mind).
+const TURING = 'philosophy/mind/what-the-turing-test-shows/';
+chapters.push(
+  ['图灵测试的规则', 'can machines think', TURING + '#ch1'],
+  ['图灵测试30%', 'Turing test pass rate', TURING + '#ch4'],
+  ['第一个聊天机器人', 'ELIZA chatbot', TURING + '#ch6'],
+  ['布洛克脑袋', 'Blockhead', TURING + '#ch7'],
+  ['中文房间论证', 'Chinese room argument', TURING + '#ch8'],
+  ['系统反驳', 'systems reply', TURING + '#ch9'],
+  ['图灵测试的争议', 'Turing test criticism', TURING + '#ch10'],
+);
+// which-came-first-chicken-or-egg (2026-12-24, philosophy/reasoning).
+const EGG = 'philosophy/reasoning/which-came-first-chicken-or-egg/';
+chapters.push(
+  ['鸡蛋的定义', 'what is a chicken egg', EGG + '#ch3'],
+  ['第一只鸡是怎么来的', 'was there a first chicken', EGG + '#ch4'],
+  ['红原鸡', 'red junglefowl', EGG + '#ch6'],
+  ['互相依赖', 'circular dependency', EGG + '#ch8'],
+  ['蛋壳蛋白证明先有鸡', 'ovocleidin-17', EGG + '#ch10'],
+);
+// how-vinyl-records-work (2026-12-24, arts/music).
+const VINYL = 'arts/music/how-vinyl-records-work/';
+chapters.push(
+  ['唱片怎么分左右声道', 'how do records play stereo', VINYL + '#ch3'],
+  ['内圈失真', 'inner groove distortion', VINYL + '#ch5'],
+  ['RIAA 曲线', 'why do turntables need a preamp', VINYL + '#ch6'],
+  ['黑胶唱片怎么做的', 'how are vinyl records made', VINYL + '#ch8'],
+  ['黑胶和CD哪个音质好', 'does vinyl sound better', VINYL + '#ch9'],
+  ['黑胶复兴', 'vinyl revival', VINYL + '#ch10'],
+);
+// why-we-cannot-remember-being-babies (2026-12-24, childhood/mind).
+const BABY = 'childhood/mind/why-we-cannot-remember-being-babies/';
+chapters.push(
+  ['人几岁开始记事', 'age of first memory', BABY + '#ch1'],
+  ['婴儿有记忆吗', 'do babies have memories', BABY + '#ch2'],
+  ['童年失忆', 'infantile amnesia', BABY + '#ch3'],
+  ['记忆什么时候丢的', 'when do we lose our baby memories', BABY + '#ch4'],
+  ['新生神经元与遗忘', 'new neurons and forgetting', BABY + '#ch5'],
+  ['真的记得还是听来的', 'remembering or being told', BABY + '#ch8'],
+);
+// how-fake-paintings-are-caught (2026-12-24, arts/visual).
+const FAKES = 'arts/visual/how-fake-paintings-are-caught/';
+chapters.push(
+  ['范梅赫伦', 'Han van Meegeren', FAKES + '#ch2'],
+  ['铅白测年', 'lead white dating', FAKES + '#ch3'],
+  ['旧画布', 'tree-ring dating of panels', FAKES + '#ch6'],
+  ['颜料断代', 'pigment dating', FAKES + '#ch6'],
+  ['归属鉴定', 'art attribution', FAKES + '#ch8'],
+  ['书画鉴定', 'Chinese painting connoisseurship', FAKES + '#ch9'],
+  ['AI 鉴定名画', 'can AI detect fake art', FAKES + '#ch10'],
+);
+// does-birth-order-shape-personality (2026-12-24, childhood/mind).
+const BIRTHORDER = 'childhood/mind/does-birth-order-shape-personality/';
+chapters.push(
+  ['年龄和排行混淆', 'are firstborns more responsible', BIRTHORDER + '#ch3'],
+  ['兄弟姐妹对照', 'sibling comparison design', BIRTHORDER + '#ch4'],
+  ['排行和性格', 'firstborn personality', BIRTHORDER + '#ch5'],
+  ['出生顺序和智商', 'are firstborns smarter', BIRTHORDER + '#ch6'],
+  ['独生子女自私吗', 'only child syndrome', BIRTHORDER + '#ch8'],
+  ['出生顺序 最新研究', 'birth order research 2026', BIRTHORDER + '#ch10'],
+);
+// how-porcelain-is-made (2026-12-24, arts/craft).
+const PORCELAIN = 'arts/craft/how-porcelain-is-made/';
+chapters.push(
+  ['泥烧了为什么变硬', 'what happens to clay in the kiln', PORCELAIN + '#ch4'],
+  ['长石的作用', 'what does feldspar do in porcelain', PORCELAIN + '#ch5'],
+  ['陶瓷收缩率', 'why does clay shrink when fired', PORCELAIN + '#ch6'],
+  ['瓷器为什么透光', 'why is porcelain translucent', PORCELAIN + '#ch7'],
+  ['开片', 'why does glaze crack', PORCELAIN + '#ch8'],
+  ['青瓷为什么是青色', 'why is celadon green', PORCELAIN + '#ch9'],
+  ['瓷器起源之争', 'origin of porcelain debate', PORCELAIN + '#ch12'],
+);
+// how-children-learn-to-count (2026-12-24, childhood/learning).
+const COUNTING = 'childhood/learning/how-children-learn-to-count/';
+chapters.push(
+  ['一眼看出几个', 'subitising', COUNTING + '#ch2'],
+  ['婴儿有数感吗', 'can babies count', COUNTING + '#ch3'],
+  ['给我几个任务', 'knower levels', COUNTING + '#ch4'],
+  ['基数原则', 'counting principles', COUNTING + '#ch5'],
+  ['中文数字好学吗', 'why is eleven not oneteen', COUNTING + '#ch6'],
+  ['孩子算数数手指', 'should kids count on their fingers', COUNTING + '#ch7'],
+  ['儿童数概念研究前沿', 'early number research', COUNTING + '#ch10'],
+);
+// how-brunelleschis-dome-was-built (2026-12-24, arts/architecture).
+const FLORENCEDOME = 'arts/architecture/how-brunelleschis-dome-was-built/';
+chapters.push(
+  ['无拱架施工', 'dome without centering', FLORENCEDOME + '#ch3'],
+  ['人字形砌砖', 'spinapesce', FLORENCEDOME + '#ch5'],
+  ['双层壳穹顶', 'double dome', FLORENCEDOME + '#ch6'],
+  ['穹顶推力', 'hoop tension', FLORENCEDOME + '#ch7'],
+  ['穹顶裂缝监测', 'florence dome cracks', FLORENCEDOME + '#ch10'],
+);
+// is-math-invented-or-discovered (2026-12-24, philosophy/reasoning).
+const MATHREAL = 'philosophy/reasoning/is-math-invented-or-discovered/';
+chapters.push(
+  ['公理和定理的区别', 'what is an axiom', MATHREAL + '#ch3'],
+  ['球面三角形内角和', 'triangle with angles more than 180 degrees', MATHREAL + '#ch4'],
+  ['连续统假设', 'continuum hypothesis', MATHREAL + '#ch5'],
+  ['数存在吗', 'do numbers exist', MATHREAL + '#ch7'],
+  ['不可或缺论证', 'Benacerraf problem', MATHREAL + '#ch8'],
+  ['数学为什么有用', 'why does math work', MATHREAL + '#ch9'],
+  ['机器证明算不算证明', 'computer-checked proof', MATHREAL + '#ch11'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2645,6 +2798,81 @@ for (const q of ['动画的原理', 'how does animation work']) {
 for (const q of ['我们活在模拟世界里吗', 'are we living in a simulation']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === SIMULATION, `"${q}" opens the page ${SIMULATION} itself (got ${hit && hit.href})`);
+}
+// why-salt-melts-ice: the question of the whole page opens the page itself.
+for (const q of ['撒盐为什么能化冰', 'why does salt melt ice', '盐为什么能融化冰', 'why does salt melt ice and make it colder']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SALT, `"${q}" opens the page ${SALT} itself (got ${hit && hit.href})`);
+}
+// how-tunnels-are-built-underwater: the question of the whole page opens the page itself.
+for (const q of ['海底隧道是怎么建的', 'how are underwater tunnels built']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TUNNEL, `"${q}" opens the page ${TUNNEL} itself (got ${hit && hit.href})`);
+}
+// why-an-hour-has-sixty-minutes: the question of the whole page opens the page itself.
+for (const q of ['为什么一小时有60分钟', 'why are there 60 minutes in an hour']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SIXTY, `"${q}" opens the page ${SIXTY} itself (got ${hit && hit.href})`);
+}
+// why-you-cannot-divide-by-zero: the question of the whole page opens the page itself.
+for (const q of ['为什么0不能做除数', 'why can\'t you divide by zero']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === DIVZERO, `"${q}" opens the page ${DIVZERO} itself (got ${hit && hit.href})`);
+}
+// is-pascals-wager-a-good-bet: the question of the whole page opens the page itself.
+for (const q of ['帕斯卡的赌注是什么', 'what is pascal\'s wager', '帕斯卡的赌注', 'pascal\'s wager']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PASCAL, `"${q}" opens the page ${PASCAL} itself (got ${hit && hit.href})`);
+}
+// what-the-turing-test-shows: the question of the whole page opens the page itself.
+for (const q of ['图灵测试是什么', 'what is the turing test', 'AI通过图灵测试了吗', 'has any AI passed the Turing test']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TURING, `"${q}" opens the page ${TURING} itself (got ${hit && hit.href})`);
+}
+// which-came-first-chicken-or-egg: the question of the whole page opens the page itself.
+for (const q of ['先有鸡还是先有蛋', 'which came first the chicken or the egg']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === EGG, `"${q}" opens the page ${EGG} itself (got ${hit && hit.href})`);
+}
+// how-vinyl-records-work: the question of the whole page opens the page itself.
+for (const q of ['黑胶唱片是怎么发声的', 'how do vinyl records work', '黑胶唱片原理', 'how does a vinyl record work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === VINYL, `"${q}" opens the page ${VINYL} itself (got ${hit && hit.href})`);
+}
+// why-we-cannot-remember-being-babies: the question of the whole page opens the page itself.
+for (const q of ['为什么记不得小时候的事', 'why can\'t we remember being babies', '为什么不记得三岁以前的事', 'why don\'t we remember being babies']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === BABY, `"${q}" opens the page ${BABY} itself (got ${hit && hit.href})`);
+}
+// how-fake-paintings-are-caught: the question of the whole page opens the page itself.
+for (const q of ['假画是怎么鉴定出来的', 'how are art forgeries detected', '假画', 'how are fake paintings caught']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === FAKES, `"${q}" opens the page ${FAKES} itself (got ${hit && hit.href})`);
+}
+// does-birth-order-shape-personality: the question of the whole page opens the page itself.
+for (const q of ['出生顺序影响性格吗', 'does birth order affect personality', '老大老二性格真的不一样吗', 'does birth order matter']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === BIRTHORDER, `"${q}" opens the page ${BIRTHORDER} itself (got ${hit && hit.href})`);
+}
+// how-porcelain-is-made: the question of the whole page opens the page itself.
+for (const q of ['瓷器是怎么做的', 'how is porcelain made', '陶和瓷的区别', 'difference between pottery and porcelain']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PORCELAIN, `"${q}" opens the page ${PORCELAIN} itself (got ${hit && hit.href})`);
+}
+// how-children-learn-to-count: the question of the whole page opens the page itself.
+for (const q of ['孩子怎么学会数数', 'how do children learn to count', '怎么教孩子数数', 'how to teach a child to count']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === COUNTING, `"${q}" opens the page ${COUNTING} itself (got ${hit && hit.href})`);
+}
+// how-brunelleschis-dome-was-built: the question of the whole page opens the page itself.
+for (const q of ['佛罗伦萨大教堂穹顶是怎么建的', 'how was Brunelleschi\'s dome built', '圣母百花大教堂穹顶怎么建成的', 'how was the florence dome built']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === FLORENCEDOME, `"${q}" opens the page ${FLORENCEDOME} itself (got ${hit && hit.href})`);
+}
+// is-math-invented-or-discovered: the question of the whole page opens the page itself.
+for (const q of ['数学是发明的还是发现的', 'is math invented or discovered', '数学是发现还是发明', 'was math invented or discovered']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === MATHREAL, `"${q}" opens the page ${MATHREAL} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

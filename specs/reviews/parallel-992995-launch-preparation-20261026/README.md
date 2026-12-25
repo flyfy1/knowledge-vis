@@ -43,7 +43,7 @@ author/fix/review observation, retaining the exact phase-specific ownership chec
    Current pre-import HEAD `7fd4aa4…` is not a permissible substitute. No future
    completion, BASE or active identity is inferred here.
 2. Before any runtime module import, hash-check the actual transferred file
-   `/home/songyy/projects/leetcode-hard-campaign-state-20261018/import982987-only-20261026-e0e53065/pins.json`
+   `~/projects/leetcode-hard-campaign-state-20261018/import982987-only-20261026-e0e53065/pins.json`
    against `0d9dec18554ed18154ac5b4137371b08382bd217c290149fd048a46987387a01`,
    then every runtime/policy source listed in it. Root and campaign_runner
    independently confirmed this external path; the read-only observation checked

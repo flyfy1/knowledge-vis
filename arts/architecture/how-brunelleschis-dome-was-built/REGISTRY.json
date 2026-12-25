@@ -1,0 +1,63 @@
+{
+  "slug": "how-brunelleschis-dome-was-built",
+  "path": "arts/architecture/how-brunelleschis-dome-was-built/",
+  "category": "arts",
+  "subtopic": "architecture",
+  "stage": "senior",
+  "title": {
+    "zh": "圣母百花大教堂的穹顶是怎么建成的？",
+    "en": "How Was Brunelleschi's Dome Built?"
+  },
+  "desc": {
+    "zh": "四十多米的大口，没有从地面搭起的木拱架，布鲁内莱斯基的穹顶怎么一圈圈砌到顶？鱼骨纹、双层壳、牛拉吊机和裂缝，文书写了什么，哪些只是后人推想。五个可以动手的模型。",
+    "en": "How was Brunelleschi's dome built with no timber frame from the ground? Rings, herringbone brick, two shells and an ox hoist: what is documented, what is theory."
+  },
+  "tags": [
+    { "zh": "建筑", "en": "Architecture" },
+    { "zh": "穹顶", "en": "Domes" },
+    { "zh": "文艺复兴", "en": "Renaissance" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "self-supporting-masonry",
+      "anchor": "#ch3",
+      "title": { "zh": "自己站住的圆圈：不用拱架砌穹顶", "en": "Rings that hold themselves: building a dome without centring" },
+      "desc": { "zh": "拱要合到顶才站得住；穹顶每合拢一圈，那一圈就互相顶住。", "en": "An arch stands only once it is complete; in a dome every closed ring wedges itself tight." },
+      "aliases": { "zh": ["无拱架施工", "拱架", "自承重砌筑"], "en": ["dome without centering", "building without centring", "self-supporting dome"] },
+      "relatedPages": ["why-bridges-stand"]
+    },
+    {
+      "id": "herringbone-bond",
+      "anchor": "#ch5",
+      "title": { "zh": "鱼骨纹砌法", "en": "Herringbone brickwork in domes" },
+      "desc": { "zh": "通常的解释：竖砖把一圈切成短段，每段像躺着的平拱一样夹紧，不必等整圈合拢。", "en": "The usual explanation: upright bricks cut a ring into short pieces, each wedged like a flat arch before the ring is closed." },
+      "aliases": { "zh": ["鱼骨纹砖", "人字形砌砖", "spinapesce"], "en": ["herringbone brick pattern", "spinapesce", "herringbone dome"] },
+      "relatedPages": ["why-bridges-stand"]
+    },
+    {
+      "id": "double-shell-dome",
+      "anchor": "#ch6",
+      "title": { "zh": "双层穹顶", "en": "Double-shell domes" },
+      "desc": { "zh": "内层承重，外层挡雨、撑出外形，中间的空隙省重量，也能走人。", "en": "The inner shell carries, the outer one sheds rain and gives the shape, and the gap saves weight." },
+      "aliases": { "zh": ["双层壳穹顶", "苏丹尼耶穹顶", "完者都陵"], "en": ["double dome", "soltaniyeh dome", "mausoleum of oljaytu"] },
+      "relatedPages": ["why-concrete-hardens"]
+    },
+    {
+      "id": "dome-hoop-force",
+      "anchor": "#ch7",
+      "title": { "zh": "穹顶的环向力", "en": "Hoop force in a dome" },
+      "desc": { "zh": "靠近顶上圆圈受压，靠近底边受拉；薄半球的转折在离顶 51.8° 处。", "en": "Rings near the top are squeezed and rings near the base pulled; in a thin half-sphere the change is 51.8° from the top." },
+      "aliases": { "zh": ["环向应力", "穹顶开裂", "穹顶推力"], "en": ["hoop stress in a dome", "hoop tension", "dome thrust"] },
+      "relatedPages": ["why-concrete-hardens"]
+    },
+    {
+      "id": "masonry-dome-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "佛罗伦萨穹顶的未解问题（2026）", "en": "Open questions about Florence's dome (2026)" },
+      "desc": { "zh": "怎样控制形状、墙里有没有铁箍、裂缝怎样随天气变，到 2026 年 12 月仍无定论。", "en": "How the shape was controlled, whether an iron hoop exists and how cracks follow the weather are open as of December 2026." },
+      "aliases": { "zh": ["布鲁内莱斯基的秘密", "穹顶裂缝监测"], "en": ["brunelleschi's secret", "florence dome cracks", "duomo crack monitoring"] },
+      "relatedPages": ["how-buildings-survive-earthquakes"]
+    }
+  ]
+}

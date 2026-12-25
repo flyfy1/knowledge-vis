@@ -1,0 +1,157 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "is-math-invented-or-discovered",
+ "refs": [
+  {
+   "from": "ch2.p2",
+   "to": "place-value",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "a-secret-in-public",
+   "anchor": "mod"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "why-you-cannot-divide-by-zero",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "how-gravity-bends-time",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "polygon-angles",
+   "anchor": "step6"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": null
+  },
+  {
+   "from": "ch9.v1",
+   "to": "conic-sections",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch9.v2",
+   "to": "complex-numbers",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch9.v3",
+   "to": "how-gravity-bends-time",
+   "anchor": null
+  },
+  {
+   "from": "ch10.p1",
+   "to": "solid-geometry",
+   "anchor": null
+  },
+  {
+   "from": "ch10.p4",
+   "to": "kepler-orbits",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch10.p7",
+   "to": "how-science-decides",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch10.p7",
+   "to": "is-the-golden-ratio-real",
+   "anchor": null
+  },
+  {
+   "from": "ch11.o1",
+   "to": "are-we-living-in-a-simulation",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "what-computers-cannot-compute",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "kepler-orbits",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "polygon-angles",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-arguments-work",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-gravity-bends-time",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch4"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "why-achilles-catches-the-tortoise"
+ ],
+ "bindings": [
+  "ch3.id",
+  "ch3.assoc",
+  "ch3.latin",
+  "ch3.kinds4",
+  "ch3.kinds5",
+  "ch3.forced",
+  "ch4.side",
+  "ch4.sph",
+  "ch4.hyp",
+  "ch6.a96",
+  "ch6.b20",
+  "ch6.b20c",
+  "ch10.miss",
+  "ch10.thick",
+  "ch10.luck"
+ ]
+}

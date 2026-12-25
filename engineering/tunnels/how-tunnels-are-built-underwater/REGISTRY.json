@@ -1,0 +1,213 @@
+{
+  "slug": "how-tunnels-are-built-underwater",
+  "category": "engineering",
+  "subtopic": "tunnels",
+  "stage": "senior",
+  "path": "engineering/tunnels/how-tunnels-are-built-underwater/",
+  "title": {
+    "zh": "海底隧道是怎么建的，水为什么不灌进来",
+    "en": "How Are Underwater Tunnels Built, and Why Don't They Flood?"
+  },
+  "desc": {
+    "zh": "海底隧道大多不在水里，而在海床下面的岩石和泥土里。这篇讲清三种建法：钻爆、盾构机、沉管，盾构机的工作原理，管子在水下怎么接得不漏，隧道里的水怎么排，附五个可以动手的模型。",
+    "en": "Most underwater tunnels run through the ground below the sea. How they are blasted, bored or sunk, how joints are sealed, and where leaks go, with five models."
+  },
+  "tags": [
+    {
+      "zh": "隧道",
+      "en": "Tunnels"
+    },
+    {
+      "zh": "土木工程",
+      "en": "Civil Engineering"
+    },
+    {
+      "zh": "盾构机",
+      "en": "Tunnel Boring Machines"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "tunnel-boring-shield",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "盾构与隧道掘进机",
+        "en": "Tunnelling shields and boring machines"
+      },
+      "desc": {
+        "zh": "往前顶的钢筒：前舱用有压力的泥浆或泥土顶住地层，后面拼好内壁，再蹬着内壁前进。",
+        "en": "A steel tube that is pushed forward: pressurised mud or soil in front holds the ground, a lining is built behind, and jacks push off the lining."
+      },
+      "aliases": {
+        "zh": [
+          "盾构机工作原理",
+          "盾构机",
+          "隧道掘进机",
+          "泥水盾构",
+          "土压平衡盾构"
+        ],
+        "en": [
+          "how does a tunnel boring machine work",
+          "tunnel boring machine",
+          "tunnelling shield",
+          "slurry shield",
+          "Thames Tunnel"
+        ]
+      },
+      "relatedPages": [
+        "why-bridges-stand",
+        "pressure"
+      ]
+    },
+    {
+      "id": "tunnel-face-pressure",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "掌子面压力",
+        "en": "Face pressure in tunnelling"
+      },
+      "desc": {
+        "zh": "顶得比水压小，水会进来；顶得比上面的水和土重，海床会被顶起。能用的范围由土层厚度决定。",
+        "en": "Push less than the water does and water comes in; push more than the water and soil above weigh and the sea bed lifts. Soil cover sets the room between."
+      },
+      "aliases": {
+        "zh": [
+          "掌子面",
+          "掌子面压力",
+          "土仓压力"
+        ],
+        "en": [
+          "tunnel face pressure",
+          "tunnel face stability",
+          "tunnel blowout"
+        ]
+      },
+      "relatedPages": [
+        "pressure"
+      ]
+    },
+    {
+      "id": "immersed-tube-joint",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "沉管隧道与水压接头",
+        "en": "Immersed tubes and pressure-closed joints"
+      },
+      "desc": {
+        "zh": "管子在岸上造好、浮运、沉进槽里；抽走封门之间的水，外面的海水就把两节压紧。",
+        "en": "Tunnel elements are built ashore, floated out and sunk into a trench. Pumping out the space between two bulkheads lets the sea press the joint shut."
+      },
+      "aliases": {
+        "zh": [
+          "沉管隧道",
+          "沉管隧道怎么施工",
+          "沉管怎么对接",
+          "GINA止水带",
+          "海底隧道怎么防水"
+        ],
+        "en": [
+          "immersed tube tunnel",
+          "immersed tunnel",
+          "how are underwater tunnels sealed",
+          "Gina gasket",
+          "Fehmarnbelt tunnel"
+        ]
+      },
+      "relatedPages": [
+        "why-ships-float",
+        "pressure",
+        "how-buildings-survive-earthquakes"
+      ]
+    },
+    {
+      "id": "tunnel-water-inflow",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "隧道渗水与排水",
+        "en": "Water inflow and drainage in tunnels"
+      },
+      "desc": {
+        "zh": "水顺着石头的缝渗进来，流到最低处的水池再抽走；裂缝比深度更要紧，挖得更深不一定少漏。",
+        "en": "Water seeps through cracks, runs to a sump at the lowest point and is pumped out. Cracks matter more than depth, and digging deeper does not always mean less water."
+      },
+      "aliases": {
+        "zh": [
+          "海底隧道里的水怎么排",
+          "海底隧道漏水怎么办",
+          "隧道注浆",
+          "青函隧道"
+        ],
+        "en": [
+          "how do undersea tunnels keep water out",
+          "do underwater tunnels leak",
+          "tunnel grouting",
+          "Seikan Tunnel"
+        ]
+      },
+      "relatedPages": [
+        "pressure"
+      ]
+    },
+    {
+      "id": "tunnel-settlement-trough",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "隧道上方的地面沉降",
+        "en": "Ground settlement above tunnels"
+      },
+      "desc": {
+        "zh": "丢掉的土在地面变成一条钟形的浅沟；隧道越深，沟越浅也越宽，最陡的地方最容易伤房子。",
+        "en": "Ground lost below becomes a shallow bell-shaped trough above. A deeper tunnel makes it shallower and wider, and the steepest part is hardest on buildings."
+      },
+      "aliases": {
+        "zh": [
+          "挖隧道房子会不会沉",
+          "地铁施工地面沉降",
+          "沉降槽"
+        ],
+        "en": [
+          "settlement trough",
+          "tunnelling settlement",
+          "does tunnelling damage houses"
+        ]
+      },
+      "relatedPages": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "id": "tunnel-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "正在建的海底隧道（2026）",
+        "en": "Undersea tunnels under construction (2026)"
+      },
+      "desc": {
+        "zh": "截至 2026 年 12 月，费马恩海峡、罗格法斯特和金塘隧道都在建；悬在水中的隧道仍只有方案。",
+        "en": "As of December 2026 the Fehmarnbelt, Rogfast and Jintang tunnels are being built. A tunnel floating in open water is still only a proposal."
+      },
+      "aliases": {
+        "zh": [
+          "世界最长海底隧道",
+          "费马恩海峡隧道",
+          "金塘海底隧道",
+          "悬浮隧道"
+        ],
+        "en": [
+          "longest undersea tunnel",
+          "Rogfast",
+          "Jintang undersea tunnel",
+          "submerged floating tunnel",
+          "deepest undersea tunnel"
+        ]
+      },
+      "relatedPages": [
+        "why-ships-float"
+      ]
+    }
+  ]
+}

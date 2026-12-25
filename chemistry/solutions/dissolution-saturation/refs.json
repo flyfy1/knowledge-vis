@@ -8,6 +8,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "s2e",
+   "to": "why-salt-melts-ice",
+   "anchor": "ch1"
+  },
+  {
    "from": "s3e",
    "to": "where-wastewater-goes",
    "anchor": "ch7"
@@ -29,6 +34,15 @@
     {
      "from": "ch6",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-salt-melts-ice",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
     }
    ]
   },

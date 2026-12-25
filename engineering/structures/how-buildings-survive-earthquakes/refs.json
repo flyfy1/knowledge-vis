@@ -43,6 +43,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-tunnels-are-built-underwater",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch8.p2",
    "to": "frequency-response",
    "anchor": null
@@ -80,6 +85,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-brunelleschis-dome-was-built",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "seismic-waves",
    "links": [
     {
@@ -116,6 +130,15 @@
     {
      "from": "ch6",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-tunnels-are-built-underwater",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch6"
     }
    ]
   },

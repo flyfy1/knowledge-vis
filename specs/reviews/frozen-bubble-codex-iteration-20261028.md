@@ -8,7 +8,7 @@ source card before the comparison, but a learner still had to infer how the card
 map to the visible scene labels. The change stays page-local and keeps the prescribed physics
 model intact.
 
-Repository: `/Users/songyy/Documents/projects/knowledge-vis`, remote remains
+Repository: `~/Documents/projects/knowledge-vis`, remote remains
 `git@github.com:flyfy1/knowledge-vis.git`, branch `main`. The checkout was clean before this
 iteration; no other pending changes were touched. No push, merge, deployment, credential, or
 security change was performed.

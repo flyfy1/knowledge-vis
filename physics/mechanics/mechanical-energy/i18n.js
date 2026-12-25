@@ -59,7 +59,7 @@ const STR = {
     nav5: "5 刹车距离",
     s5step: "第 5 步 · ",
     s5k: "终章 · 刹车距离",
-    s5e: "<b>这一步回答：能量账本在生活中的一个应用。</b>汽车刹车时，摩擦力 μmg 在距离 d 上做功，把动能 ½mv² 全部变成热：½mv² = μmg·d，得 d = v²/(2μg)。质量被约掉了，距离与速度的平方成正比：速度翻倍，距离变四倍。路面越滑（μ 越小）越长。选干燥、湿滑或结冰的路面，拖动车速，看白线沿曲线上升。电动车能把这些动能收回一部分，见<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">《发动机和电动机的工作原理》第 7 章</a>。",
+    s5e: "<b>这一步回答：能量账本在生活中的一个应用。</b>汽车刹车时，摩擦力 μmg 在距离 d 上做功，把动能 ½mv² 全部变成热：½mv² = μmg·d，得 d = v²/(2μg)。质量被约掉了，距离与速度的平方成正比：速度翻倍，距离变四倍。路面越滑（μ 越小）越长。选干燥、湿滑或结冰的路面，拖动车速，看白线沿曲线上升。电动车能把这些动能收回一部分，见<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">《发动机和电动机的工作原理》第 7 章</a>。自动驾驶汽车该先刹车还是先躲，见<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch8\">《电车难题》第 8 章</a>。",
     s5cv: "刹车距离随车速平方增长的曲线，三条细线为干、湿、冰路面，粗线为所选",
     lblCarSpeed: "车速",
     lblMuRoad: "摩擦系数 μ（×0.01）",
@@ -117,7 +117,7 @@ const STR = {
     "site.bl.9": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">电车难题：为什么五比一还不够</a>：<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch8\">该文第 8 章</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.10": "<a href=\"../how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../how-fluids-flow/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../how-fluids-flow/#ch10\">该文第 10 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.11": "<a href=\"../why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../why-things-keep-spinning/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.12": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step5\">该课第 5 步</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.12": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step5\">该课「能量」</a> → <a href=\"#step5\">本页第 5 步</a>；<a href=\"../../modern/relativity/#step7\">该课「小结」</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.13": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.14": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：→ <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">该文第 7 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
@@ -179,7 +179,7 @@ const STR = {
     nav5: "5 Braking",
     s5step: "Step 5 · ",
     s5k: "Finale · braking distance",
-    s5e: "<b>This step answers: an everyday use of the energy ledger.</b> When a car brakes, friction μmg does work over a distance d and turns all of the kinetic energy ½mv² into heat: ½mv² = μmg·d, so d = v²/(2μg). The mass cancels and the distance grows with the square of the speed: double the speed, four times the distance. The slipperier the road (the smaller μ), the longer it is. Pick a dry, wet or icy road and drag the speed to see the white curve climb. An electric car can recover part of this energy; see <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">How Car Engines and Electric Motors Work, chapter 7</a>.",
+    s5e: "<b>This step answers: an everyday use of the energy ledger.</b> When a car brakes, friction μmg does work over a distance d and turns all of the kinetic energy ½mv² into heat: ½mv² = μmg·d, so d = v²/(2μg). The mass cancels and the distance grows with the square of the speed: double the speed, four times the distance. The slipperier the road (the smaller μ), the longer it is. Pick a dry, wet or icy road and drag the speed to see the white curve climb. An electric car can recover part of this energy; see <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">How Car Engines and Electric Motors Work, chapter 7</a>. For whether a self-driving car should brake or swerve, see <a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch8\">The Trolley Problem Explained, chapter 8</a>.",
     s5cv: "Braking distance growing with the square of the speed; thin lines for dry, wet and icy roads, the thick line for the chosen one",
     lblCarSpeed: "Car speed",
     lblMuRoad: "Friction coefficient μ (×0.01)",
@@ -237,7 +237,7 @@ const STR = {
     "site.bl.9": "<a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/\">The Trolley Problem Explained: Utilitarianism, Rules and What People Choose</a>: <a href=\"../../../philosophy/ethics/what-is-the-trolley-problem/#ch8\">its chapter 8</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.10": "<a href=\"../how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../how-fluids-flow/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../how-fluids-flow/#ch10\">its chapter 10</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.11": "<a href=\"../why-things-keep-spinning/\">Torque, Moment of Inertia and Angular Momentum Explained</a>: <a href=\"../why-things-keep-spinning/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.12": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step5\">its step 5</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.12": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step5\">its “Energy”</a> → <a href=\"#step5\">this page step 5</a>; <a href=\"../../modern/relativity/#step7\">its “Summary”</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.13": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.14": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch7\">its chapter 7</a> → <a href=\"#step5\">this page step 5</a>"
   }

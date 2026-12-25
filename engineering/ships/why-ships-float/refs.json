@@ -33,6 +33,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-tunnels-are-built-underwater",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch3.p3",
    "to": "lever-pulley",
    "anchor": "step1"
@@ -56,6 +61,15 @@
  "backlinks": [
   {
    "from": "why-bridges-stand",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-tunnels-are-built-underwater",
    "links": [
     {
      "from": "ch5",

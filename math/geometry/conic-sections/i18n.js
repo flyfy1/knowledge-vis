@@ -106,7 +106,7 @@ const STR = {
     nav1: "离心率",
     k1: "离心率",
     x1p1: "<strong>离心率 e</strong> 说明曲线离圆有多远：0 是圆，越接近 1 椭圆越扁长，等于 1 是抛物线，大于 1 是双曲线。地球轨道 e = 0.017，几乎是圆；水星 0.206（<a class=\"xlink\" href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/\" rel=\"noopener\">NASA</a>）。",
-    s3e: "取一个定点 F（<strong>焦点</strong>）和一条定直线（<strong>准线</strong>）。对平面上任一点 P，量出它到焦点的距离 PF 和到准线的距离 PD（垂直量过去）。把所有满足 <strong>PF = e · PD</strong> 的点连起来：e < 1 得到椭圆，e = 1 得到抛物线，e > 1 得到双曲线的两支。这个 e 就是<strong>离心率</strong>，和<a href=\"#step0\">切圆锥</a>时的 sin β ÷ sin 60°、<a href=\"#step2\">钉子和绳</a>的 c/a 是同一个数（可以证明，这里不展开）。为了让各条曲线大小可比，我们固定一个尺寸：从 F 垂直向上量到曲线的距离始终是 1.5；于是准线在 F 左边 1.5 ÷ e 处，e 越小准线越远，e → 0 时准线退到无穷远，曲线变成以 F 为圆心的圆。",
+    s3e: "取一个定点 F（<strong>焦点</strong>）和一条定直线（<strong>准线</strong>）。对平面上任一点 P，量出它到焦点的距离 PF 和到准线的距离 PD（垂直量过去）。把所有满足 <strong>PF = e · PD</strong> 的点连起来：e < 1 得到椭圆，e = 1 得到抛物线，e > 1 得到双曲线的两支。这个 e 就是<strong>离心率</strong>，和<a href=\"#step0\">切圆锥</a>时的 sin β ÷ sin 60°、<a href=\"#step2\">钉子和绳</a>的 c/a 是同一个数（可以证明，这里不展开）。为了让各条曲线大小可比，我们固定一个尺寸：从 F 垂直向上量到曲线的距离始终是 1.5；于是准线在 F 左边 1.5 ÷ e 处，e 越小准线越远，e → 0 时准线退到无穷远，曲线变成以 F 为圆心的圆。把一个点折到一条线上，折痕总是碰着一条抛物线，见<a href=\"../../../arts/visual/how-paper-folds/#ch8\">《一张纸最多能对折几次》第 8 章</a>。",
     s3t: "能不能用一个数，把圆、椭圆、抛物线、双曲线排成一条线？",
     lgF: "焦点 F 与 PF",
     lgDir: "紫色虚线 = 准线",
@@ -209,9 +209,10 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">一张纸最多能对折几次：折纸里的数学</a>：<a href=\"../../../arts/visual/how-paper-folds/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>：<a href=\"../../../earth/astronomy/kepler-orbits/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../earth/astronomy/kepler-orbits/#step9\">该课第 9 步</a>；<a href=\"../../../earth/astronomy/kepler-orbits/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">一张纸最多能对折几次：折纸里的数学</a>：<a href=\"../../../arts/visual/how-paper-folds/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页「切圆锥」</a>",
+    "site.bl.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>：<a href=\"../../../earth/astronomy/kepler-orbits/#step0\">该课「椭圆」</a> → <a href=\"#step2\">本页「钉子和绳」</a>；<a href=\"../../../earth/astronomy/kepler-orbits/#step9\">该课「问答」</a>；<a href=\"../../../earth/astronomy/kepler-orbits/#step6\">该课「小结」</a> → <a href=\"#step1\">本页「离心率」</a>",
+    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页「离心率」</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页「切圆锥」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -318,7 +319,7 @@ const STR = {
     nav1: "Eccentricity",
     k1: "Eccentricity",
     x1p1: "<strong>Eccentricity, e,</strong> says how far a curve is from a circle: 0 is a circle, an ellipse gets longer as e nears 1, exactly 1 is a parabola and above 1 a hyperbola. Earth’s orbit has e = 0.017, almost a circle; Mercury’s has 0.206 (<a class=\"xlink\" href=\"https://nssdc.gsfc.nasa.gov/planetary/factsheet/\" rel=\"noopener\">NASA</a>).",
-    s3e: "Pick a fixed point F (the <strong>focus</strong>) and a fixed line (the <strong>directrix</strong>). For any point P in the plane, measure its distance PF to the focus and its distance PD to the directrix (straight across, at right angles). Join every point with <strong>PF = e · PD</strong>: e < 1 gives an ellipse, e = 1 a parabola, e > 1 the two branches of a hyperbola. This e is the <strong>eccentricity</strong>, the same number as sin β ÷ sin 60° when <a href=\"#step0\">cutting the cone</a> and c/a with <a href=\"#step2\">pins and string</a> (this can be proved, though not here). To keep the curves comparable in size we fix one measurement: the distance from F straight up to the curve is always 1.5. The directrix then sits 1.5 ÷ e to the left of F; the smaller e, the further away it is, and as e → 0 it retreats to infinity and the curve becomes a circle centred on F.",
+    s3e: "Pick a fixed point F (the <strong>focus</strong>) and a fixed line (the <strong>directrix</strong>). For any point P in the plane, measure its distance PF to the focus and its distance PD to the directrix (straight across, at right angles). Join every point with <strong>PF = e · PD</strong>: e < 1 gives an ellipse, e = 1 a parabola, e > 1 the two branches of a hyperbola. This e is the <strong>eccentricity</strong>, the same number as sin β ÷ sin 60° when <a href=\"#step0\">cutting the cone</a> and c/a with <a href=\"#step2\">pins and string</a> (this can be proved, though not here). To keep the curves comparable in size we fix one measurement: the distance from F straight up to the curve is always 1.5. The directrix then sits 1.5 ÷ e to the left of F; the smaller e, the further away it is, and as e → 0 it retreats to infinity and the curve becomes a circle centred on F. Fold a point on to a line, and the crease always touches a parabola; see <a href=\"../../../arts/visual/how-paper-folds/#ch8\">How Many Times Can You Fold a Piece of Paper?, chapter 8</a>.",
     s3t: "Can one number line up the circle, ellipse, parabola and hyperbola?",
     lgF: "Focus F and PF",
     lgDir: "Purple dashes = directrix",
@@ -421,9 +422,10 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">How Many Times Can You Fold a Piece of Paper? The Math of Origami</a>: <a href=\"../../../arts/visual/how-paper-folds/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>: <a href=\"../../../earth/astronomy/kepler-orbits/#step0\">its step 0</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../earth/astronomy/kepler-orbits/#step9\">its step 9</a>; <a href=\"../../../earth/astronomy/kepler-orbits/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">How Many Times Can You Fold a Piece of Paper? The Math of Origami</a>: <a href=\"../../../arts/visual/how-paper-folds/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page’s “Cutting a cone”</a>",
+    "site.bl.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">Kepler Orbits: Kepler’s Three Laws with Worked Examples</a>: <a href=\"../../../earth/astronomy/kepler-orbits/#step0\">its “Ellipse”</a> → <a href=\"#step2\">this page’s “Pins and string”</a>; <a href=\"../../../earth/astronomy/kepler-orbits/#step9\">its “Q&A”</a>; <a href=\"../../../earth/astronomy/kepler-orbits/#step6\">its “Summary”</a> → <a href=\"#step1\">this page’s “Eccentricity”</a>",
+    "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page’s “Eccentricity”</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page’s “Cutting a cone”</a>"
   }
 };
 let currentLang = 'en';

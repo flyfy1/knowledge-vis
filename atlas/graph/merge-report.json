@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2299,
-    "edges": 3934,
+    "nodes": 2398,
+    "edges": 4090,
     "trails": 14,
     "questions": 124,
-    "fragments": 433
+    "fragments": 448
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -801,6 +801,112 @@
         "unicity-distance-decipherment",
         "undeciphered-scripts",
         "decipherment-frontier"
+      ]
+    },
+    {
+      "concept": "birth-order-effect",
+      "page": "what-tests-measure",
+      "taughtBy": [
+        "iq-score-norms",
+        "test-reliability-validity",
+        "g-factor",
+        "flynn-effect",
+        "big-five-personality",
+        "mbti-type-cutoffs",
+        "psychological-testing-frontier"
+      ]
+    },
+    {
+      "concept": "birth-order-effect",
+      "page": "discipline-that-works",
+      "taughtBy": [
+        "matching-law-behaviour",
+        "coercion-cycle",
+        "partial-reinforcement-extinction-burst",
+        "effect-size-overlap",
+        "physical-punishment-evidence",
+        "authoritative-parenting-culture",
+        "discipline-frontier"
+      ]
+    },
+    {
+      "concept": "birth-order-intelligence",
+      "page": "what-tests-measure",
+      "taughtBy": [
+        "iq-score-norms",
+        "test-reliability-validity",
+        "g-factor",
+        "flynn-effect",
+        "big-five-personality",
+        "mbti-type-cutoffs",
+        "psychological-testing-frontier"
+      ]
+    },
+    {
+      "concept": "age-order-confound",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "within-family-comparison",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "within-family-comparison",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "only-child-stereotype",
+      "page": "why-fewer-babies",
+      "taughtBy": [
+        "total-fertility-replacement",
+        "fertility-tempo-effect",
+        "population-momentum",
+        "demographic-transition",
+        "pronatal-policy-effects",
+        "population-frontier-2026"
+      ]
+    },
+    {
+      "concept": "birth-order-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
       ]
     },
     {
@@ -3917,6 +4023,73 @@
       ]
     },
     {
+      "concept": "self-supporting-masonry",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "herringbone-bond",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "double-shell-dome",
+      "page": "why-concrete-hardens",
+      "taughtBy": [
+        "cement-hydration",
+        "water-cement-ratio",
+        "concrete-curing",
+        "reinforced-concrete-section",
+        "concrete-carbonation-corrosion",
+        "roman-concrete-lime-clasts",
+        "concrete-frontier"
+      ]
+    },
+    {
+      "concept": "dome-hoop-force",
+      "page": "why-concrete-hardens",
+      "taughtBy": [
+        "cement-hydration",
+        "water-cement-ratio",
+        "concrete-curing",
+        "reinforced-concrete-section",
+        "concrete-carbonation-corrosion",
+        "roman-concrete-lime-clasts",
+        "concrete-frontier"
+      ]
+    },
+    {
+      "concept": "masonry-dome-frontier",
+      "page": "how-buildings-survive-earthquakes",
+      "taughtBy": [
+        "earthquake-response-spectrum",
+        "ductility-energy-dissipation",
+        "soft-storey-mechanism",
+        "soil-liquefaction-amplification",
+        "base-isolation",
+        "damper-wind-vs-earthquake",
+        "earthquake-engineering-frontier"
+      ]
+    },
+    {
       "concept": "earthquake-response-spectrum",
       "page": "frequency-response",
       "taughtBy": [
@@ -4660,6 +4833,88 @@
       "page": "enzymes",
       "taughtBy": [
         "enzymes"
+      ]
+    },
+    {
+      "concept": "subitizing",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "approximate-number-sense",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "approximate-number-sense",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "give-n-knower-levels",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "give-n-knower-levels",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "cardinality-principle",
+      "page": "why-children-draw-that-way",
+      "taughtBy": [
+        "scribble-to-shape",
+        "tadpole-figure",
+        "intellectual-visual-realism",
+        "dual-representation-symbols",
+        "hand-and-planning-drawing",
+        "drawing-as-test-validity",
+        "drawing-development-frontier"
+      ]
+    },
+    {
+      "concept": "number-word-regularity",
+      "page": "place-value",
+      "taughtBy": [
+        "place-value"
+      ]
+    },
+    {
+      "concept": "finger-counting",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "finger-counting",
+      "page": "discipline-that-works",
+      "taughtBy": [
+        "matching-law-behaviour",
+        "coercion-cycle",
+        "partial-reinforcement-extinction-burst",
+        "effect-size-overlap",
+        "physical-punishment-evidence",
+        "authoritative-parenting-culture",
+        "discipline-frontier"
       ]
     },
     {
@@ -6278,6 +6533,127 @@
         "reliability-theory-ageing",
         "life-expectancy-vs-lifespan",
         "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "van-meegeren-vermeers",
+      "page": "how-perspective-works",
+      "taughtBy": [
+        "picture-plane-projection",
+        "vanishing-point-horizon",
+        "one-two-three-point-perspective",
+        "parallel-projection-scroll",
+        "camera-distance-perspective",
+        "size-constancy-anamorphosis",
+        "picture-to-3d-frontier"
+      ]
+    },
+    {
+      "concept": "van-meegeren-vermeers",
+      "page": "how-a-camera-makes-a-picture",
+      "taughtBy": [
+        "exposure-stops",
+        "aperture-depth-of-field",
+        "shutter-motion-blur",
+        "iso-gain-noise",
+        "bayer-demosaicing",
+        "computational-photography",
+        "photography-frontier"
+      ]
+    },
+    {
+      "concept": "lead-210-dating",
+      "page": "how-a-reactor-stays-critical",
+      "taughtBy": [
+        "radioactive-decay-half-life",
+        "fission-chain-reaction-k",
+        "neutron-moderation-cross-section",
+        "delayed-neutrons-reactor-control",
+        "negative-temperature-coefficient",
+        "decay-heat",
+        "spent-fuel-waste",
+        "fission-frontier"
+      ]
+    },
+    {
+      "concept": "lead-210-dating",
+      "page": "how-carbon-dating-works",
+      "taughtBy": [
+        "radiocarbon-exchange-clock",
+        "radiocarbon-calibration",
+        "calibration-plateau-ambiguity",
+        "reservoir-effect",
+        "carbon-contamination-limit",
+        "bomb-carbon-pulse",
+        "radiocarbon-frontier"
+      ]
+    },
+    {
+      "concept": "terminus-post-quem",
+      "page": "how-carbon-dating-works",
+      "taughtBy": [
+        "radiocarbon-exchange-clock",
+        "radiocarbon-calibration",
+        "calibration-plateau-ambiguity",
+        "reservoir-effect",
+        "carbon-contamination-limit",
+        "bomb-carbon-pulse",
+        "radiocarbon-frontier"
+      ]
+    },
+    {
+      "concept": "terminus-post-quem",
+      "page": "how-we-see-inside-the-body",
+      "taughtBy": [
+        "xray-attenuation",
+        "ct-filtered-back-projection",
+        "ultrasound-echo-doppler",
+        "mri-spin-k-space",
+        "radiation-dose-sievert",
+        "medical-imaging-frontier"
+      ]
+    },
+    {
+      "concept": "anachronistic-pigment",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "combined-evidence-attribution",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "combined-evidence-attribution",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
+      ]
+    },
+    {
+      "concept": "attribution-frontier",
+      "page": "overfitting",
+      "taughtBy": [
+        "overfitting"
+      ]
+    },
+    {
+      "concept": "attribution-frontier",
+      "page": "bayes-diagnostics",
+      "taughtBy": [
+        "positive-predictive-value"
       ]
     },
     {
@@ -10680,6 +11056,143 @@
       ]
     },
     {
+      "concept": "kaolinite-dehydroxylation",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "kaolinite-dehydroxylation",
+      "page": "why-concrete-hardens",
+      "taughtBy": [
+        "cement-hydration",
+        "water-cement-ratio",
+        "concrete-curing",
+        "reinforced-concrete-section",
+        "concrete-carbonation-corrosion",
+        "roman-concrete-lime-clasts",
+        "concrete-frontier"
+      ]
+    },
+    {
+      "concept": "vitrification",
+      "page": "what-plastic-is",
+      "taughtBy": [
+        "polymerisation-chain-growth",
+        "glass-transition-crystallinity",
+        "resin-identification-code",
+        "plastic-persistence",
+        "microplastics-measurement-health",
+        "recycling-yield-downcycling",
+        "plastics-frontier"
+      ]
+    },
+    {
+      "concept": "vitrification",
+      "page": "why-concrete-hardens",
+      "taughtBy": [
+        "cement-hydration",
+        "water-cement-ratio",
+        "concrete-curing",
+        "reinforced-concrete-section",
+        "concrete-carbonation-corrosion",
+        "roman-concrete-lime-clasts",
+        "concrete-frontier"
+      ]
+    },
+    {
+      "concept": "firing-shrinkage",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "porcelain-translucency",
+      "page": "why-the-sky-is-blue",
+      "taughtBy": [
+        "skylight-is-scattered-sunlight",
+        "rayleigh-inverse-fourth-power",
+        "skylight-spectrum-peaks-in-uv",
+        "why-the-sky-is-not-violet",
+        "sunset-red-air-mass",
+        "sky-gradient-horizon-white",
+        "mie-scattering-white-clouds",
+        "mars-sky-dust",
+        "multiple-scattering-ozone"
+      ]
+    },
+    {
+      "concept": "porcelain-translucency",
+      "page": "how-paint-colours-mix",
+      "taughtBy": [
+        "kubelka-munk-mixing",
+        "mixing-purple-paint",
+        "brown-as-dark-orange",
+        "tinting-strength",
+        "paint-primaries-gamut",
+        "paint-layer-opacity",
+        "paint-mixing-frontier"
+      ]
+    },
+    {
+      "concept": "glaze-fit-crazing",
+      "page": "materials-science",
+      "taughtBy": [
+        "stress-strain"
+      ]
+    },
+    {
+      "concept": "kiln-atmosphere-glaze-colour",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
+      "concept": "kiln-atmosphere-glaze-colour",
+      "page": "how-paint-colours-mix",
+      "taughtBy": [
+        "kubelka-munk-mixing",
+        "mixing-purple-paint",
+        "brown-as-dark-orange",
+        "tinting-strength",
+        "paint-primaries-gamut",
+        "paint-layer-opacity",
+        "paint-mixing-frontier"
+      ]
+    },
+    {
+      "concept": "ceramics-frontier",
+      "page": "how-money-changed-shape",
+      "taughtBy": [
+        "origin-of-money-ledgers",
+        "first-coins",
+        "coin-debasement",
+        "greshams-law",
+        "chinese-paper-money",
+        "price-specie-flow",
+        "money-history-frontier"
+      ]
+    },
+    {
       "concept": "pg-shared-buffers-clock",
       "page": "how-the-os-talks-to-hardware",
       "taughtBy": [
@@ -14318,6 +14831,94 @@
       ]
     },
     {
+      "concept": "tunnel-boring-shield",
+      "page": "why-bridges-stand",
+      "taughtBy": [
+        "static-equilibrium-truss",
+        "bending-moment-section",
+        "euler-buckling",
+        "arch-cable-form",
+        "square-cube-structural-scaling",
+        "structural-dynamics-damping",
+        "safety-factor-fatigue",
+        "structures-frontier"
+      ]
+    },
+    {
+      "concept": "tunnel-boring-shield",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "tunnel-face-pressure",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "immersed-tube-joint",
+      "page": "why-ships-float",
+      "taughtBy": [
+        "displacement-draught",
+        "metacentric-height",
+        "righting-arm-curve",
+        "free-surface-effect",
+        "watertight-subdivision",
+        "progressive-flooding",
+        "ship-stability-frontier"
+      ]
+    },
+    {
+      "concept": "immersed-tube-joint",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "immersed-tube-joint",
+      "page": "how-buildings-survive-earthquakes",
+      "taughtBy": [
+        "earthquake-response-spectrum",
+        "ductility-energy-dissipation",
+        "soft-storey-mechanism",
+        "soil-liquefaction-amplification",
+        "base-isolation",
+        "damper-wind-vs-earthquake",
+        "earthquake-engineering-frontier"
+      ]
+    },
+    {
+      "concept": "tunnel-water-inflow",
+      "page": "pressure",
+      "taughtBy": [
+        "pressure"
+      ]
+    },
+    {
+      "concept": "tunnel-settlement-trough",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "tunnel-frontier",
+      "page": "why-ships-float",
+      "taughtBy": [
+        "displacement-draught",
+        "metacentric-height",
+        "righting-arm-curve",
+        "free-surface-effect",
+        "watertight-subdivision",
+        "progressive-flooding",
+        "ship-stability-frontier"
+      ]
+    },
+    {
       "concept": "usb-storage-layers",
       "page": "what-a-drive-is-made-of",
       "taughtBy": [
@@ -14653,6 +15254,86 @@
       "taughtBy": [
         "positive-predictive-value",
         "epidemic-r0"
+      ]
+    },
+    {
+      "concept": "groove-modulation",
+      "page": "fourier",
+      "taughtBy": [
+        "fourier",
+        "spectrum",
+        "superposition"
+      ]
+    },
+    {
+      "concept": "groove-modulation",
+      "page": "electromagnetic-induction",
+      "taughtBy": [
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "concept": "stereo-groove-45-45",
+      "page": "how-instruments-make-sound",
+      "taughtBy": [
+        "instrument-body-radiation",
+        "plucked-string-model",
+        "piano-hammer-action",
+        "flute-air-jet",
+        "open-closed-pipe",
+        "drum-membrane-modes",
+        "attack-transient-recognition",
+        "instrument-frontier"
+      ]
+    },
+    {
+      "concept": "constant-angular-velocity",
+      "page": "projectile-circular",
+      "taughtBy": [
+        "projectile-circular"
+      ]
+    },
+    {
+      "concept": "riaa-equalisation",
+      "page": "frequency-response",
+      "taughtBy": [
+        "resonance",
+        "freqresp"
+      ]
+    },
+    {
+      "concept": "record-pressing",
+      "page": "why-notes-sound-good-together",
+      "taughtBy": [
+        "harmonics-and-timbre",
+        "simple-ratios-shared-harmonics",
+        "beats-and-roughness",
+        "dissonance-curve",
+        "timbre-moves-consonance",
+        "pythagorean-tuning-comma",
+        "why-twelve-notes",
+        "equal-temperament",
+        "consonance-culture"
+      ]
+    },
+    {
+      "concept": "vinyl-versus-digital",
+      "page": "sampling",
+      "taughtBy": [
+        "sampling"
+      ]
+    },
+    {
+      "concept": "vinyl-versus-digital",
+      "page": "how-everything-becomes-bits",
+      "taughtBy": [
+        "bits-name-things",
+        "hexadecimal-notation",
+        "character-encoding-mojibake",
+        "unicode-utf8",
+        "bitmap-pixels-channels",
+        "bits-need-interpretation",
+        "encoding-frontier-2026"
       ]
     },
     {
@@ -15526,6 +16207,216 @@
       "page": "electrochemistry",
       "taughtBy": [
         "electrochemistry"
+      ]
+    },
+    {
+      "concept": "axioms-choice-consequence",
+      "page": "why-achilles-catches-the-tortoise",
+      "taughtBy": [
+        "zeno-dichotomy-achilles",
+        "supertask",
+        "sorites-vagueness",
+        "identity-over-time",
+        "liar-self-reference",
+        "paradox-resolution-cost",
+        "paradox-frontier"
+      ]
+    },
+    {
+      "concept": "spherical-triangle-excess",
+      "page": "polygon-angles",
+      "taughtBy": [
+        "polygon-angles"
+      ]
+    },
+    {
+      "concept": "spherical-triangle-excess",
+      "page": "how-gravity-bends-time",
+      "taughtBy": [
+        "equivalence-principle",
+        "free-fall-longest-own-time",
+        "spacetime-curvature",
+        "einstein-field-equation",
+        "light-bending-two-halves",
+        "mercury-perihelion-43",
+        "general-relativity-frontier"
+      ]
+    },
+    {
+      "concept": "independent-statement",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "mathematical-platonism",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "access-problem-mathematics",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "effectiveness-of-mathematics",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "effectiveness-of-mathematics",
+      "page": "kepler-orbits",
+      "taughtBy": [
+        "kepler-orbits"
+      ]
+    },
+    {
+      "concept": "philosophy-of-math-frontier",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "pascals-wager",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "pascals-wager",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "infinite-expected-value",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "infinite-expected-value",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "many-gods-objection",
+      "page": "how-religions-spread",
+      "taughtBy": [
+        "counting-religious-affiliation",
+        "religious-growth-compounding",
+        "trade-route-diffusion-of-belief",
+        "buddhism-translation-china",
+        "state-and-conversion",
+        "religious-switching-retention",
+        "religion-demography-frontier"
+      ]
+    },
+    {
+      "concept": "belief-at-will",
+      "page": "how-habits-form",
+      "taughtBy": [
+        "habit-vs-goal-directed",
+        "striatum-dopamine-prediction-error",
+        "habit-formation-time",
+        "reinforcement-schedules-variable-reward",
+        "habit-context-discontinuity",
+        "habit-change-friction-if-then",
+        "habit-research-frontier"
+      ]
+    },
+    {
+      "concept": "belief-at-will",
+      "page": "why-we-believe-wrong-things",
+      "taughtBy": [
+        "confirmation-bias",
+        "motivated-reasoning",
+        "illusory-truth-effect",
+        "hindsight-bias",
+        "dunning-kruger-effect",
+        "backfire-effect",
+        "misinformation-frontier"
+      ]
+    },
+    {
+      "concept": "pascals-mugging",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "pascals-mugging",
+      "page": "what-carbon-should-cost",
+      "taughtBy": [
+        "pigouvian-carbon-tax",
+        "cap-and-trade-prices-vs-quantities",
+        "marginal-abatement-cost",
+        "social-cost-of-carbon-discounting",
+        "climate-tail-risk-pricing",
+        "carbon-leakage-border-adjustment",
+        "carbon-pricing-frontier"
+      ]
+    },
+    {
+      "concept": "wager-frontier",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
       ]
     },
     {
@@ -21725,6 +22616,137 @@
       ]
     },
     {
+      "concept": "imitation-game",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "imitation-game",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
+      "concept": "pass-rate-against-chance",
+      "page": "binomial-normal",
+      "taughtBy": [
+        "binomial-normal"
+      ]
+    },
+    {
+      "concept": "pass-rate-against-chance",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "eliza-effect",
+      "page": "how-a-chatbot-writes",
+      "taughtBy": [
+        "tokens-bpe",
+        "next-token-bigram",
+        "ngram-sparsity",
+        "word-vectors",
+        "attention-head",
+        "temperature-top-p",
+        "training-cross-entropy",
+        "generation-loop-scale",
+        "using-chatbots-wisely"
+      ]
+    },
+    {
+      "concept": "lookup-table-mind",
+      "page": "how-pretraining-works",
+      "taughtBy": [
+        "pretraining-data-pipeline",
+        "prediction-is-compression",
+        "distributed-training-parallelism",
+        "mlp-key-value-memory",
+        "long-tail-knowledge-cutoff",
+        "adding-knowledge-to-llm",
+        "pretraining-frontier"
+      ]
+    },
+    {
+      "concept": "chinese-room",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
+      "concept": "systems-reply",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
+      "concept": "systems-reply",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "turing-test-frontier",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
+      ]
+    },
+    {
+      "concept": "turing-test-frontier",
+      "page": "do-animals-have-language",
+      "taughtBy": [
+        "design-features-of-language",
+        "waggle-dance-code",
+        "referential-alarm-calls",
+        "animal-syntax-evidence",
+        "recursion-in-language",
+        "animal-communication-frontier"
+      ]
+    },
+    {
       "concept": "wheel-options-strategy",
       "page": "a-fair-price-for-a-bet",
       "taughtBy": [
@@ -23298,6 +24320,128 @@
       ]
     },
     {
+      "concept": "chicken-or-egg",
+      "page": "what-killed-the-dinosaurs",
+      "taughtBy": [
+        "signor-lipps-effect",
+        "iridium-layer",
+        "chicxulub-impact",
+        "impact-winter",
+        "five-mass-extinctions",
+        "background-extinction-rate",
+        "dinosaur-extinction-frontier"
+      ]
+    },
+    {
+      "concept": "definition-dependent-answer",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "no-first-member",
+      "page": "how-evolution-works",
+      "taughtBy": [
+        "sources-of-genetic-variation",
+        "selection-coefficient-fixation",
+        "genetic-drift",
+        "speciation-reproductive-isolation",
+        "common-ancestry-phylogeny",
+        "complex-trait-stepwise-evolution",
+        "evolution-frontier"
+      ]
+    },
+    {
+      "concept": "no-first-member",
+      "page": "why-achilles-catches-the-tortoise",
+      "taughtBy": [
+        "zeno-dichotomy-achilles",
+        "supertask",
+        "sorites-vagueness",
+        "identity-over-time",
+        "liar-self-reference",
+        "paradox-resolution-cost",
+        "paradox-frontier"
+      ]
+    },
+    {
+      "concept": "chicken-domestication",
+      "page": "why-farming-began",
+      "taughtBy": [
+        "foraging-return-rates",
+        "domestication-syndrome",
+        "independent-origins-agriculture",
+        "neolithic-health-cost",
+        "population-ratchet-farming",
+        "farming-spread-wave",
+        "agriculture-origins-frontier"
+      ]
+    },
+    {
+      "concept": "chicken-domestication",
+      "page": "how-carbon-dating-works",
+      "taughtBy": [
+        "radiocarbon-exchange-clock",
+        "radiocarbon-calibration",
+        "calibration-plateau-ambiguity",
+        "reservoir-effect",
+        "carbon-contamination-limit",
+        "bomb-carbon-pulse",
+        "radiocarbon-frontier"
+      ]
+    },
+    {
+      "concept": "circular-dependence",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
+      "concept": "circular-dependence",
+      "page": "why-inventions-spread-slowly",
+      "taughtBy": [
+        "bass-diffusion-model",
+        "adoption-depends-on-payoff",
+        "woodblock-versus-movable-type",
+        "factory-electrification-j-curve",
+        "s-curve-ceiling-problem",
+        "adoption-speed-right-censoring",
+        "adoption-without-results"
+      ]
+    },
+    {
+      "concept": "chicken-origin-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
       "concept": "tessellation-angle-condition",
       "page": "polygon-angles",
       "taughtBy": [
@@ -24212,6 +25356,137 @@
         "paradigm-shift",
         "demarcation-problem",
         "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "sexagesimal-system",
+      "page": "place-value",
+      "taughtBy": [
+        "place-value"
+      ]
+    },
+    {
+      "concept": "sexagesimal-system",
+      "page": "division-remainder",
+      "taughtBy": [
+        "division-remainder"
+      ]
+    },
+    {
+      "concept": "place-value-without-zero",
+      "page": "place-value",
+      "taughtBy": [
+        "place-value"
+      ]
+    },
+    {
+      "concept": "place-value-without-zero",
+      "page": "switches-that-compute",
+      "taughtBy": [
+        "relay-logic-gates",
+        "nand-universality",
+        "binary-numbers",
+        "ripple-carry-adder",
+        "twos-complement-overflow",
+        "latch-metastability",
+        "clock-counter",
+        "mux-alu",
+        "stored-program-machine",
+        "floating-point-rounding",
+        "real-processor-scale"
+      ]
+    },
+    {
+      "concept": "seasonal-hours",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "seasonal-hours",
+      "page": "day-night-rotation",
+      "taughtBy": [
+        "earth-rotation-day-night"
+      ]
+    },
+    {
+      "concept": "chinese-shichen-ke",
+      "page": "how-calendars-keep-time",
+      "taughtBy": [
+        "leap-year-rule",
+        "lunisolar-calendar",
+        "gregorian-reform-1582",
+        "islamic-lunar-calendar",
+        "twenty-four-solar-terms",
+        "chinese-leap-month",
+        "calendar-frontier"
+      ]
+    },
+    {
+      "concept": "decimal-time-1793",
+      "page": "what-caused-the-french-revolution",
+      "taughtBy": [
+        "fiscal-crisis-old-regime",
+        "bread-price-real-wage-1789",
+        "estates-voting-order-or-head",
+        "great-fear-rumour-spread",
+        "revolution-threshold-surprise",
+        "revolution-historiography",
+        "french-revolution-frontier"
+      ]
+    },
+    {
+      "concept": "decimal-time-1793",
+      "page": "clock-angles",
+      "taughtBy": [
+        "clock-angles"
+      ]
+    },
+    {
+      "concept": "history-of-zero",
+      "page": "place-value",
+      "taughtBy": [
+        "place-value"
+      ]
+    },
+    {
+      "concept": "history-of-zero",
+      "page": "how-carbon-dating-works",
+      "taughtBy": [
+        "radiocarbon-exchange-clock",
+        "radiocarbon-calibration",
+        "calibration-plateau-ambiguity",
+        "reservoir-effect",
+        "carbon-contamination-limit",
+        "bomb-carbon-pulse",
+        "radiocarbon-frontier"
+      ]
+    },
+    {
+      "concept": "time-division-frontier",
+      "page": "how-calendars-keep-time",
+      "taughtBy": [
+        "leap-year-rule",
+        "lunisolar-calendar",
+        "gregorian-reform-1582",
+        "islamic-lunar-calendar",
+        "twenty-four-solar-terms",
+        "chinese-leap-month",
+        "calendar-frontier"
+      ]
+    },
+    {
+      "concept": "time-division-frontier",
+      "page": "why-things-keep-spinning",
+      "taughtBy": [
+        "moment-of-inertia",
+        "angular-momentum-conservation",
+        "torque-angular-acceleration",
+        "rolling-without-slipping",
+        "gyroscope-precession",
+        "turning-without-torque",
+        "rotation-frontier"
       ]
     },
     {
@@ -28426,6 +29701,89 @@
       ]
     },
     {
+      "concept": "freezing-point-depression",
+      "page": "dissolution-saturation",
+      "taughtBy": [
+        "dissolution-saturation"
+      ]
+    },
+    {
+      "concept": "freezing-point-depression",
+      "page": "which-way-reactions-go",
+      "taughtBy": [
+        "spontaneity-total-entropy",
+        "entropy-counting-microstates",
+        "boltzmann-factor",
+        "gibbs-free-energy",
+        "chemical-potential",
+        "reaction-quotient-equilibrium-constant",
+        "kinetics-vs-thermodynamics",
+        "coupled-reactions-ellingham",
+        "haber-bosch",
+        "phase-separation-regular-solution",
+        "thermodynamic-minimum-frontier"
+      ]
+    },
+    {
+      "concept": "freezing-point-depression",
+      "page": "how-ocean-currents-work",
+      "taughtBy": [
+        "ekman-transport",
+        "ocean-gyres-western-boundary",
+        "thermohaline-circulation",
+        "coastal-upwelling",
+        "el-nino-bjerknes-feedback",
+        "overturning-tipping-point",
+        "ocean-circulation-frontier"
+      ]
+    },
+    {
+      "concept": "salt-ice-freezing-mixture",
+      "page": "particles-states",
+      "taughtBy": [
+        "particles-states"
+      ]
+    },
+    {
+      "concept": "ice-cream-frozen-fraction",
+      "page": "why-oil-and-water-dont-mix",
+      "taughtBy": [
+        "droplet-creaming-coalescence",
+        "hydrophobic-hydration-cost",
+        "emulsion-droplet-surface-area",
+        "emulsifier-film",
+        "mayonnaise-droplet-packing",
+        "soap-micelle",
+        "emulsion-frontier"
+      ]
+    },
+    {
+      "concept": "ice-cream-frozen-fraction",
+      "page": "how-rocks-form",
+      "taughtBy": [
+        "three-rock-types",
+        "cooling-rate-crystal-size",
+        "rock-cycle-paths",
+        "stratigraphy-relative-age",
+        "radiometric-dating-uranium-lead",
+        "geological-time-scale",
+        "geochronology-frontier"
+      ]
+    },
+    {
+      "concept": "deicing-salt-limits",
+      "page": "why-concrete-hardens",
+      "taughtBy": [
+        "cement-hydration",
+        "water-cement-ratio",
+        "concrete-curing",
+        "reinforced-concrete-section",
+        "concrete-carbonation-corrosion",
+        "roman-concrete-lime-clasts",
+        "concrete-frontier"
+      ]
+    },
+    {
       "concept": "displacement-draught",
       "page": "buoyancy-archimedes",
       "taughtBy": [
@@ -30019,6 +31377,95 @@
       ]
     },
     {
+      "concept": "childhood-amnesia",
+      "page": "why-we-forget",
+      "taughtBy": [
+        "forgetting-curve",
+        "mixture-of-exponentials",
+        "spacing-effect",
+        "optimal-review-gap",
+        "spaced-repetition-schedule",
+        "review-workload",
+        "testing-effect",
+        "illusion-of-learning"
+      ]
+    },
+    {
+      "concept": "childhood-amnesia",
+      "page": "how-attachment-works",
+      "taughtBy": [
+        "attachment-behavioural-system",
+        "secure-base-control-loop",
+        "strange-situation-patterns",
+        "sensitivity-transmission-gap",
+        "attachment-outcome-effect-sizes",
+        "attachment-stability-prototype",
+        "attachment-frontier"
+      ]
+    },
+    {
+      "concept": "earliest-memory-dating",
+      "page": "regression-correlation",
+      "taughtBy": [
+        "regression-correlation"
+      ]
+    },
+    {
+      "concept": "infant-episodic-encoding",
+      "page": "how-the-brain-divides-its-work",
+      "taughtBy": [
+        "brain-regions-overview",
+        "lesion-double-dissociation",
+        "cortical-maps-plasticity",
+        "hemisphere-lateralisation",
+        "fmri-bold-signal",
+        "distributed-brain-networks",
+        "brain-mapping-frontier"
+      ]
+    },
+    {
+      "concept": "forgetting-rate-in-childhood",
+      "page": "why-we-forget",
+      "taughtBy": [
+        "forgetting-curve",
+        "mixture-of-exponentials",
+        "spacing-effect",
+        "optimal-review-gap",
+        "spaced-repetition-schedule",
+        "review-workload",
+        "testing-effect",
+        "illusion-of-learning"
+      ]
+    },
+    {
+      "concept": "neurogenesis-forgetting",
+      "page": "neuroscience-basics",
+      "taughtBy": [
+        "action-potential",
+        "resting-potential"
+      ]
+    },
+    {
+      "concept": "reconstructed-first-memory",
+      "page": "memory-attention",
+      "taughtBy": [
+        "working-memory-attention"
+      ]
+    },
+    {
+      "concept": "infant-memory-frontier",
+      "page": "what-sleep-does",
+      "taughtBy": [
+        "sleep-stages-cycle",
+        "rem-vs-deep-sleep",
+        "sleep-memory-consolidation",
+        "chronic-sleep-restriction",
+        "sleep-duration-need",
+        "insomnia-cbt-evidence",
+        "sleep-function-frontier"
+      ]
+    },
+    {
       "concept": "anchoring-adjustment",
       "page": "why-markets-go-mad",
       "taughtBy": [
@@ -30583,6 +32030,122 @@
       ]
     },
     {
+      "concept": "division-by-zero",
+      "page": "division-remainder",
+      "taughtBy": [
+        "division-remainder"
+      ]
+    },
+    {
+      "concept": "division-by-zero",
+      "page": "inverse-proportion",
+      "taughtBy": [
+        "inverse-proportion"
+      ]
+    },
+    {
+      "concept": "zero-over-zero-indeterminate",
+      "page": "limits-epsilon",
+      "taughtBy": [
+        "limit-epsilon-delta"
+      ]
+    },
+    {
+      "concept": "zero-over-zero-indeterminate",
+      "page": "derivative",
+      "taughtBy": [
+        "derivative"
+      ]
+    },
+    {
+      "concept": "division-by-zero-in-computers",
+      "page": "how-a-cpu-does-math",
+      "taughtBy": [
+        "ieee754-bit-layout",
+        "ulp-spacing",
+        "rounding-modes",
+        "subnormals-nan-inf",
+        "cancellation-summation",
+        "fused-multiply-add",
+        "low-precision-formats",
+        "block-scaled-formats",
+        "simd-masks",
+        "auto-vectorization",
+        "latency-throughput-frequency",
+        "sve-sme-amx",
+        "cpu-math-frontier-2026"
+      ]
+    },
+    {
+      "concept": "uss-yorktown-divide-by-zero",
+      "page": "how-a-cpu-does-math",
+      "taughtBy": [
+        "ieee754-bit-layout",
+        "ulp-spacing",
+        "rounding-modes",
+        "subnormals-nan-inf",
+        "cancellation-summation",
+        "fused-multiply-add",
+        "low-precision-formats",
+        "block-scaled-formats",
+        "simd-masks",
+        "auto-vectorization",
+        "latency-throughput-frequency",
+        "sve-sme-amx",
+        "cpu-math-frontier-2026"
+      ]
+    },
+    {
+      "concept": "repeating-nines-equal-one",
+      "page": "real-number-line",
+      "taughtBy": [
+        "real-number-line"
+      ]
+    },
+    {
+      "concept": "repeating-nines-equal-one",
+      "page": "sequences-series",
+      "taughtBy": [
+        "sequences-series"
+      ]
+    },
+    {
+      "concept": "repeating-nines-equal-one",
+      "page": "limits-epsilon",
+      "taughtBy": [
+        "limit-epsilon-delta"
+      ]
+    },
+    {
+      "concept": "negative-times-negative",
+      "page": "negative-numbers",
+      "taughtBy": [
+        "negative-numbers"
+      ]
+    },
+    {
+      "concept": "zero-to-the-zero",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "extended-number-systems",
+      "page": "complex-numbers",
+      "taughtBy": [
+        "complex"
+      ]
+    },
+    {
+      "concept": "extended-number-systems",
+      "page": "trigonometry",
+      "taughtBy": [
+        "sine",
+        "unit-circle"
+      ]
+    },
+    {
       "concept": "hypothetical-bias",
       "page": "why-we-choose-badly",
       "taughtBy": [
@@ -30701,95 +32264,95 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 4703646,
+  "sizeBytes": 4853935,
   "questionsBytes": 173006,
-  "combinedBytes": 4876652,
-  "indexBytes": 89989,
+  "combinedBytes": 5026941,
+  "indexBytes": 93454,
   "chunkBytes": {
-    "math.nodes": 76353,
-    "math.edges": 231860,
+    "math.nodes": 81985,
+    "math.edges": 240962,
     "math.questions": 36438,
-    "waves.nodes": 143363,
-    "waves.edges": 248289,
+    "waves.nodes": 159517,
+    "waves.edges": 265541,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
-    "circuits.edges": 97283,
+    "circuits.edges": 98039,
     "circuits.questions": 12351,
-    "systems.nodes": 82952,
-    "systems.edges": 175087,
+    "systems.nodes": 87436,
+    "systems.edges": 180363,
     "systems.questions": 21577,
-    "measurement.nodes": 85834,
-    "measurement.edges": 294592,
+    "measurement.nodes": 103512,
+    "measurement.edges": 313950,
     "measurement.questions": 30126,
-    "matter.nodes": 115005,
-    "matter.edges": 131163,
+    "matter.nodes": 119030,
+    "matter.edges": 135539,
     "matter.questions": 7898,
-    "life.nodes": 201642,
-    "life.edges": 202181,
+    "life.nodes": 215258,
+    "life.edges": 213843,
     "life.questions": 2806,
     "earth.nodes": 112655,
-    "earth.edges": 157322,
+    "earth.edges": 159543,
     "earth.questions": 6822,
     "computing.nodes": 515667,
-    "computing.edges": 497788,
+    "computing.edges": 499668,
     "computing.questions": 2766,
-    "society.nodes": 470145,
-    "society.edges": 627256,
+    "society.nodes": 475074,
+    "society.edges": 633258,
     "society.questions": 3743,
     "tech.nodes": 90041,
-    "tech.edges": 149822,
+    "tech.edges": 150544,
     "trails": 16459,
     "question-list": 28915,
-    "titles.zh.math": 3345,
-    "titles.zh.waves": 5965,
+    "titles.zh.math": 3598,
+    "titles.zh.waves": 6739,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3832,
-    "titles.zh.measurement": 4357,
-    "titles.zh.matter": 5629,
-    "titles.zh.life": 10109,
+    "titles.zh.systems": 3986,
+    "titles.zh.measurement": 5457,
+    "titles.zh.matter": 5782,
+    "titles.zh.life": 10802,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 21369,
+    "titles.zh.society": 21514,
     "titles.zh.tech": 4325,
-    "titles.en.math": 3935,
-    "titles.en.waves": 7106,
+    "titles.en.math": 4262,
+    "titles.en.waves": 7959,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 4587,
-    "titles.en.measurement": 4910,
-    "titles.en.matter": 6752,
-    "titles.en.life": 12210,
+    "titles.en.systems": 4808,
+    "titles.en.measurement": 6040,
+    "titles.en.matter": 6954,
+    "titles.en.life": 13061,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 24712,
+    "titles.en.society": 24864,
     "titles.en.tech": 5175
   },
   "titleBytes": {
-    "titles.zh.math": 3345,
-    "titles.zh.waves": 5965,
+    "titles.zh.math": 3598,
+    "titles.zh.waves": 6739,
     "titles.zh.circuits": 1533,
-    "titles.zh.systems": 3832,
-    "titles.zh.measurement": 4357,
-    "titles.zh.matter": 5629,
-    "titles.zh.life": 10109,
+    "titles.zh.systems": 3986,
+    "titles.zh.measurement": 5457,
+    "titles.zh.matter": 5782,
+    "titles.zh.life": 10802,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 21369,
+    "titles.zh.society": 21514,
     "titles.zh.tech": 4325,
-    "titles.en.math": 3935,
-    "titles.en.waves": 7106,
+    "titles.en.math": 4262,
+    "titles.en.waves": 7959,
     "titles.en.circuits": 1871,
-    "titles.en.systems": 4587,
-    "titles.en.measurement": 4910,
-    "titles.en.matter": 6752,
-    "titles.en.life": 12210,
+    "titles.en.systems": 4808,
+    "titles.en.measurement": 6040,
+    "titles.en.matter": 6954,
+    "titles.en.life": 13061,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 24712,
+    "titles.en.society": 24864,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 117444
+  "upfrontBytes": 120909
 }

@@ -73,7 +73,7 @@ From repository root:
 `python3 -B scripts/register_leetcode_lesson.py 631 --validate-only`
 
 Observed exit code: 2.
-Output: `Metadata validation failed: [Errno 2] No such file or directory: '/home/songyy/projects/leetcode-hard-campaign-20261018/leetcode/631/lesson-entry.json'`
+Output: `Metadata validation failed: [Errno 2] No such file or directory: '~/projects/leetcode-hard-campaign-20261018/leetcode/631/lesson-entry.json'`
 
 This is an expected incomplete-candidate failure, not a passing metadata gate.
 No registry, campaign state, prior review, shared asset, or service was changed.
