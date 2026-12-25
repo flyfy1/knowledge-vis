@@ -6978,6 +6978,21 @@
       "path": "history/technology/how-sailors-found-longitude/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-to-split-things-fairly": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-to-split-things-fairly-20261225",
+      "kind": "original",
+      "sourceRevision": "1dfe9d51d29c82bca2cfc6206befe51c8fbf6b8b",
+      "previousSourceRevision": "1dfe9d51d29c82bca2cfc6206befe51c8fbf6b8b",
+      "scope": {
+        "zh": "整篇长文从零编写：你切我选，为什么管用？谁占便宜？；三个人怎么分一块蛋糕？；“够分”和“不眼红”是一回事吗？；四种公平能同时做到吗？分不开的东西怎么办？；三间大小不同的房，租金怎么分？；同路打车，车费怎么摊？；功劳怎么分？夏普利值是什么？；钱不够还债，怎么分？塔木德的三个例子；谁提规则，谁会撒谎？；截至 2026 年 12 月，还有什么没解决？；下次分东西，先问哪一句？",
+        "en": "Whole essay written from scratch: Cut and choose: why does it work, and who does better?; How do three people share a cake?; Proportional vs envy-free: is enough the same as no envy?; Can you have all four kinds of fairness? What if things can’t be cut?; How to split rent when the rooms are different; How do you split a taxi fare with several stops?; Shapley values explained: how do you share out credit?; When there isn’t enough to go round: the Talmud’s three cases; Who makes the rules, and who has a reason to lie?; What is still unsolved, as of December 2026?; What should you ask first, next time you split something?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/ethics/how-to-split-things-fairly/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

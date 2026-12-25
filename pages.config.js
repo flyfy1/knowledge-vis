@@ -513,6 +513,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-teeth-decay",
   "why-we-change-the-clocks",
   "how-sailors-found-longitude",
+  "how-to-split-things-fairly",
   "scarcity-moves"
 ];
 
@@ -3700,6 +3701,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一千行一千列的表，为什么常常只用几十个数就能说清楚？这篇从奇异值分解讲起：任何矩阵都是旋转、拉伸、再旋转；砍掉小的拉伸就是最好的低秩近似；主成分分析、最小二乘和伪逆是同一把刀的不同用法；推荐系统用它给一张填不满的表补空；纯噪声自己也有奇异值，分不清的时候要先知道噪声的地板在哪。最后是随机化 SVD、LoRA 选多大的秩、嵌入到底用了几维。七个可以动手的模型，其中一个是蒙娜丽莎。", en: "A table with a thousand rows and a thousand columns can often be described with a few dozen numbers. Why? Starting from the singular value decomposition: every matrix is a rotation, a stretch and another rotation; dropping the small stretches gives the best low-rank approximation; principal components, least squares and the pseudoinverse are the same tool used three ways; recommender systems use it to fill in a table that is mostly blank; and pure noise has singular values of its own, so you need to know where the noise floor is. Then the frontier: randomised SVD, how large a rank LoRA needs, and how many dimensions embeddings really use. Seven hands-on models, one of them the Mona Lisa." },
     tags: [{ zh: "线性代数", en: "Linear Algebra" }, { zh: "奇异值分解", en: "SVD" }, { zh: "主成分分析", en: "PCA" }, { zh: "长文", en: "Long-form Essay" }],
     category: "math", subtopic: "linear-algebra", stage: "university", status: "live", path: "math/linear-algebra/how-much-is-in-a-table/", created: "2026-12-02"
+  },
+  {
+    slug: "how-to-split-things-fairly",
+    title: { zh: "怎样分才公平？分蛋糕、分房租和夏普利值", en: "How to Split Things Fairly: Cake, Rent and Shapley Values Explained" },
+    desc: { zh: "分蛋糕怎样才公平？合租的房租、同路的车费怎么分？本文讲清“够分”“不眼红”“一样满意”“不浪费”四种公平的确切意思，它们什么时候打架，以及你切我选、夏普利值和塔木德的分法各守住了哪一条。", en: "How do you split a cake, the rent or a taxi fare fairly? Four exact meanings of fair, where they clash, and what cut and choose and the Shapley value guarantee." },
+    tags: [{ zh: "公平分配", en: "Fair Division" }, { zh: "伦理学", en: "Ethics" }, { zh: "博弈论", en: "Game Theory" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "ethics", stage: "senior", status: "live", path: "philosophy/ethics/how-to-split-things-fairly/", created: "2026-12-25"
   },
   {
     slug: "is-pascals-wager-a-good-bet",

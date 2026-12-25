@@ -1,6 +1,7 @@
 {
   "slug": "how-to-split-things-fairly",
   "kind": "essay",
+  "status": "live",
   "created": "2026-12-25",
   "category": "philosophy",
   "subtopic": "ethics",
@@ -31,7 +32,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261225a",
+  "version": "20261225b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；历史、定理和实验结果在写作时对照过公开论文，清单见 BRIEF.md，只读到摘要或转述的都有标明；人物、口味、估价和车费是编的；各实验由页面代码计算，并对小规模情形逐一验证。没有经过真人专家审阅。",
     "en": "Written by Claude Code (claude-opus-5-6). History, theorems and experimental results were checked against public papers while writing, listed in BRIEF.md, which says where only an abstract or a second-hand account was read. The people, tastes, values and fares are invented. The labs are computed by the page’s own code and verified on every small case. No human expert has reviewed it."

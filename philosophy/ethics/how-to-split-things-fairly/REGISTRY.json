@@ -146,13 +146,11 @@
       "aliases": {
         "zh": [
           "沙普利值",
-          "夏普利值计算",
-          "车费分摊"
+          "夏普利值计算"
         ],
         "en": [
           "Shapley values",
           "Shapley values explained",
-          "airport game",
           "marginal contribution"
         ]
       },
@@ -173,12 +171,10 @@
       },
       "aliases": {
         "zh": [
-          "塔木德破产问题",
-          "破产问题"
+          "塔木德破产问题"
         ],
         "en": [
           "Talmud bankruptcy problem",
-          "bankruptcy problem",
           "contested garment"
         ]
       },
