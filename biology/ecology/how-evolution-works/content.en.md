@@ -159,7 +159,7 @@ After the first hurdle things move fast. In a population of a million copies, an
 
 “Advantage” means one thing here: leaving a few more surviving offspring on average. It does not mean being stronger. Digesting milk as an adult is a trait that spread among humans in the last 10,000 years or so, and it is often given as the cleanest example. Yet a large 2022 study shook the obvious account of why it helped. How much milk people used in each place explained the spread no better than assuming the same advantage everywhere. The authors suggest that famine and infectious disease mattered more. Knowing that a trait was selected is not the same as knowing why.
 
-In the model s never changes, the population never grows or shrinks, and each gene is on its own. Real advantages switch sign as conditions change, and genes hitch rides on their neighbours. The rule of thumb “about 2s” holds only when s is small and N is large. Wild grasses became crops through selection of this kind, done by people who never planned it; see [[why-farming-began#ch4|The Neolithic Revolution, chapter 4]]. {.take}
+In the model s never changes, the population never grows or shrinks, and each gene is on its own. Real advantages switch sign as conditions change, and genes hitch rides on their neighbours. The rule of thumb “about 2s” holds only when s is small and N is large. Wild grasses became crops through selection of this kind, done by people who never planned it; see [[why-farming-began#ch4|The Neolithic Revolution, chapter 4]]. Selection of the same kind goes on inside one person’s body; see [[how-cancer-starts#ch4|How Does Cancer Start?, chapter 4]]. {.take}
 
 ## Genetic drift vs natural selection: can evolution happen without selection? {#ch4}
 

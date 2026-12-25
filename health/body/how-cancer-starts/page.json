@@ -1,6 +1,7 @@
 {
   "slug": "how-cancer-starts",
   "kind": "essay",
+  "status": "live",
   "created": "2026-12-24",
   "category": "health",
   "subtopic": "body",
@@ -14,7 +15,7 @@
   ],
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；每条事实都开过来源、记了年份，只读到摘要的在文中写明（清单见 BRIEF.md），模型数字由测试对着已发表的数字钉住；另有一个 AI 独立复核过事实与模型，没有医生审阅过。本文只解释道理，不提供诊断、预测或治疗建议。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; every claim was checked against a source and dated, claims read only in abstract say so in the text (the list is in BRIEF.md), and the model numbers are pinned by tests against published figures; a second AI checked the facts and the models independently, and no doctor has reviewed it. It explains; it does not diagnose, predict or advise treatment."

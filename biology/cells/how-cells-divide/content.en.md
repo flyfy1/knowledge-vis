@@ -386,7 +386,7 @@ Many people pieced this together, from three unglamorous creatures.
 
 Hartwell, Hunt and Nurse received the 2001 Nobel Prize in Physiology or Medicine.
 
-Textbooks often speak of three checkpoints: at the end of G1 (should I divide, is the DNA sound?), at the end of G2 (is the copying finished?) and in metaphase (is everything attached?). They are not three guards at three gates but a web of linked rules. If genes that decide whether to divide are damaged, a cell may keep dividing without being asked. That is one part of how cancer develops, and this essay leaves it there. {.take}
+Textbooks often speak of three checkpoints: at the end of G1 (should I divide, is the DNA sound?), at the end of G2 (is the copying finished?) and in metaphase (is everything attached?). They are not three guards at three gates but a web of linked rules. If genes that decide whether to divide are damaged, a cell may keep dividing without being asked. That is one part of how cancer develops, and this essay leaves it there. For how those genes fail, and why one damaged copy is enough for some and others need two, see [[how-cancer-starts#ch2|How Does Cancer Start?, chapter 2]]. {.take}
 
 ## Why does meiosis go wrong, and why does the mother's age matter? {#ch9}
 

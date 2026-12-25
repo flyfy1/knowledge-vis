@@ -527,6 +527,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-children-read-minds",
   "why-people-are-taller-than-before",
   "is-sign-language-universal",
+  "how-cancer-starts",
   "scarcity-moves"
 ];
 
@@ -3371,6 +3372,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "冰箱没有杀菌，只是把细菌按了慢放。这篇讲清腐败和食物中毒是两件事、温度怎么决定细菌长多快、盐糖酸和干燥在拦什么、冷冻停住了什么，以及各国的保质期和「此日期前食用」分别是什么意思，带四个可以拖动的模型。", en: "A fridge kills nothing; it only slows microbes down. Spoilage versus food poisoning, how temperature sets growth rate, what salt, sugar, acid and drying take away, what freezing pauses, and what best before and use by mean in the UK, EU, US and China. Four models you can drag." },
     tags: [{ zh: "食品安全", en: "Food safety" }, { zh: "保存", en: "Food preservation" }, { zh: "微生物", en: "Microbes" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "keeping", stage: "senior", status: "live", path: "food/keeping/why-food-goes-bad/", created: "2026-12-24"
+  },
+  {
+    slug: "how-cancer-starts",
+    title: { zh: "癌症是怎么开始的", en: "How Cancer Starts" },
+    desc: { zh: "癌症是怎么开始的？为什么老了才容易得？运气、遗传和环境各占多少，筛查的好处和坏处有多大，治疗为什么会复发——用五个可以动手的模型讲清楚，数字都注明来源和年份。", en: "How cancer starts, why it becomes commoner with age, how much is chance and how much is preventable, what screening gains and costs in absolute numbers, and why treatment relapses — with five hands-on models and dated sources." },
+    tags: [{ zh: "健康", en: "Health" }, { zh: "身体", en: "The Body" }, { zh: "癌症", en: "Cancer" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/how-cancer-starts/", created: "2026-12-24"
   },
   {
     slug: "how-digestion-works",

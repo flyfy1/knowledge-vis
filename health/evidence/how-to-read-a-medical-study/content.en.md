@@ -297,7 +297,7 @@ This is not just theory. In 2007 an American presidential candidate said in an a
 
 So screening is judged by randomised trials that compare deaths from the cancer, and ideally deaths from all causes, in two large groups: those invited to screening and those not. The breast-screening figures of chapter 3 come from such trials, and so does the estimate of overdiagnosis: the extra cancers diagnosed in the screened group compared with the control group over long follow-up.
 
-In the model every patient dies of the cancer, survival follows the simplest exponential distribution, lead time and overdiagnosis are independent, and length bias is not simulated. Real screening has real benefits as well: cervical screening finds precancerous changes and removes them before they become cancer, as colonoscopy does for the bowel, so these screens reduce how many people get the cancer, not just when it is diagnosed. {.take}
+In the model every patient dies of the cancer, survival follows the simplest exponential distribution, lead time and overdiagnosis are independent, and length bias is not simulated. Real screening has real benefits as well: cervical screening finds precancerous changes and removes them before they become cancer, as colonoscopy does for the bowel, so these screens reduce how many people get the cancer, not just when it is diagnosed. For what breast screening gains and costs per 10,000 women, see [[how-cancer-starts#ch9|How Does Cancer Start?, chapter 9]]. {.take}
 
 ## One line and many pieces: confidence intervals and subgroups {#ch6}
 

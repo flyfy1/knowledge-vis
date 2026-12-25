@@ -84,7 +84,7 @@
         "en": "Most mutations being copying errors and most cases being preventable are compatible; heritability, the share of cases and a carrier's risk are three different numbers."
       },
       "aliases": {
-        "zh": ["癌症是运气吗", "癌症能预防吗", "可预防比例", "癌症遗传度", "得癌是不是我的错"],
+        "zh": ["癌症是运气吗", "癌症能预防吗", "可预防比例", "癌症遗传度"],
         "en": ["is cancer just bad luck", "what share of cancer is preventable", "cancer heritability", "Tomasetti Vogelstein bad luck"]
       },
       "relatedPages": ["how-genes-become-traits", "how-we-know-what-causes-what", "numbers-lie"]

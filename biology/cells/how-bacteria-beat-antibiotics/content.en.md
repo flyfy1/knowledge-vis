@@ -148,7 +148,7 @@ Nine years later Joshua and Esther Lederberg gave more visible evidence with a p
 
 Resistance is also far older than medicine. Several resistance genes were found in ground frozen for 30,000 years. In a New Mexico cave cut off from the surface for more than four million years, some bacteria resist as many as 14 commercial antibiotics. This is less odd than it sounds. Many antibiotics were first made by moulds and bacteria in the soil, and microbes have been fighting this war for a very long time.
 
-“There before” is about where resistance comes from. It does not let drug use off the hook: with nothing to select them, resistant cells would stay very rare. It is also known now that some drugs make bacteria miscopy more often, so “no effect at all” would be too strong. And Luria and Delbrück measured resistance to a virus. Carrying that over to drugs rests on many later experiments. {.take}
+“There before” is about where resistance comes from. It does not let drug use off the hook: with nothing to select them, resistant cells would stay very rare. It is also known now that some drugs make bacteria miscopy more often, so “no effect at all” would be too strong. And Luria and Delbrück measured resistance to a virus. Carrying that over to drugs rests on many later experiments. In cancer, too, resistant cells are often there before the first dose; see [[how-cancer-starts#ch10|How Does Cancer Start?, chapter 10]]. {.take}
 
 ## How do bacteria resist antibiotics? Four ways {#ch4}
 
