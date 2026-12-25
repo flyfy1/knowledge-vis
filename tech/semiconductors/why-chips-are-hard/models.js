@@ -181,6 +181,15 @@
       else for (let i = 0; i < 2 * n; i++) pts.push(-sc + 2 * sc * (i + 0.5) / (2 * n));
       return (SRC[mode] = pts);
     },
+    // grating condition on the wafer side: sin θ of order m for period P (in air; a value above 1 means the order does not exist)
+    orderSin: (lam, pitch, m) => m * lam / pitch,
+    orderAngle(lam, pitch, m) { const s = litho.orderSin(lam, pitch, m); return Math.abs(s) > 1 ? null : Math.asin(s) * 180 / Math.PI; },
+    // where order m of one source pole lands in the pupil (n·sin θ), and the part of it that the lens collects
+    orderSpan(lam, na, pitch, mode, m) {
+      const [a, b] = mode === 'dipole' ? litho.SIGMA.dipole : [-litho.SIGMA.conv, litho.SIGMA.conv], sh = litho.orderSin(lam, pitch, m);
+      const lo = a * na + sh, hi = b * na + sh, inLo = Math.max(lo, -na), inHi = Math.min(hi, na);
+      return { lo, hi, inLo, inHi, share: Math.max(0, inHi - inLo) / (hi - lo) };
+    },
     // source points that collect the same set of orders give the same image, so they are grouped once per setting
     groups(lam, na, pitch, mode) {
       const key = [lam, na, pitch, mode].join('|');
