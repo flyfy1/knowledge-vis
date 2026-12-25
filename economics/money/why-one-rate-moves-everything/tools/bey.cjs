@@ -1,4 +1,4 @@
-const fs=require('fs');const M=require('/Users/songyy/fast/knowledge-vis/economics/money/why-one-rate-moves-everything/models.js');const D=require('/Users/songyy/fast/knowledge-vis/economics/money/why-one-rate-moves-everything/data.js');
+const fs=require('fs');const M=require('../models.js');const D=require('../data.js');
 const rd=id=>new Map(fs.readFileSync(__dirname+'/fred/'+id+'.csv','utf8').trim().split('\n').slice(1).map(l=>l.split(',')).filter(a=>a[1]!=='').map(a=>[a[0],+a[1]]));
 const g=rd('GS10'),b=rd('TB3MS');const bey=d=>100*365*(d/100)/(360-91*(d/100));
 const s=[];for(let i=0;i<D.spread.s.length;i++){const y=1960+Math.floor(i/12),m=i%12+1,k=`${y}-${String(m).padStart(2,'0')}-01`;s.push(Math.round((g.get(k)-bey(b.get(k)))*100)/100);}

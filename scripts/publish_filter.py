@@ -13,7 +13,7 @@ the IndexNow key file, vendor/.
 Stdlib only, so the Pi (no Node) can run it from stdin:
     python3 scripts/publish_filter.py DIR            # dry run: list internal paths under DIR
     python3 scripts/publish_filter.py DIR --apply    # delete them (and directories they leave empty)
-    ssh songyy-pi python3 - /home/songyy/projects/visual-site --apply < scripts/publish_filter.py
+    ssh HOST python3 - projects/visual-site --apply < scripts/publish_filter.py
 """
 import fnmatch
 import os

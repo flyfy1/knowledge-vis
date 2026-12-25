@@ -8,7 +8,7 @@ AssertionError [ERR_ASSERTION]: Expected values to be strictly deep-equal:
 +   'FIND-262-004 zh: missing 排除行不改变任何计数'
 + ]
 - []
-    at /home/songyy/projects/leetcode-hard-campaign-20261018/leetcode/262/tests/test_teaching.cjs:46:12 {
+    at ~/projects/leetcode-hard-campaign-20261018/leetcode/262/tests/test_teaching.cjs:46:12 {
   generatedMessage: true,
   code: 'ERR_ASSERTION',
   actual: [Array],

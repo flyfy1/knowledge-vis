@@ -1,77 +1,97 @@
 #!/usr/bin/env node
 'use strict';
-/* Docs, specs, briefs and authorship data name nobody.
+/* No text file in this repository names the owner or an account folder.
  *
  *   node tests/no-owner-name.cjs
  *
- * The owner has asked that their name appear nowhere in this repository's text, and that machine paths be
- * written as ~/ rather than as somebody's account folder. A sentence about who decided something says "the
- * owner" or 站长; a verbatim quote keeps its wording, minus the name.
+ * The owner has asked that their name appear nowhere: not on the site, not in the repository's text. A sentence
+ * about who decided something says "the owner" or 站长; a verbatim quote keeps its wording, minus the name. Paths
+ * are written as ~/, worked out from the file's own place or taken from the environment (deploy-pi.py: deploy_host).
  *
- * The needles are read at run time from the git config and the environment, so this file spells out neither
- * the name nor the account. Where none is configured - a clean CI checkout, another person's machine - there
- * is nothing to compare against and the test passes with a note. Note that the account part of the git e-mail
- * address is a public project handle, not a name, and is deliberately not looked for: it stands in the
- * provenance link of every built page.
+ * Read: every text file git tracks or would add, whatever its type and folder, vendor/ included. Only files with a
+ * zero byte (images, fonts, the compressed search index) are left out; what goes into the search index is page text,
+ * which is read here in its source.
  *
- * Git history, commit identities and LICENSE are out of scope and must not be rewritten.
+ * Looked for, in any case: the full name in either order, joined or apart; its less common part alone; the e-mail
+ * address; the account name of this machine. The other part of the name is also an everyday word (songs, a dynasty),
+ * so it counts only where it is written as a person's: with a possessive, or doing what an owner does.
+ * The forms are made at run time from the git config and the environment, so this file spells out none of them. Where
+ * nothing is configured - a clean CI checkout - there is nothing to compare with, and the test says so and passes.
+ *
+ * The project's public GitHub handle is not a name and stands in the provenance link of every built page. Git history
+ * and commit identities are out of scope.
  */
 const assert = require('node:assert/strict');
-const fs = require('fs'), path = require('path'), cp = require('child_process');
+const fs = require('fs'), os = require('os'), path = require('path'), cp = require('child_process');
 const root = path.join(__dirname, '..');
 
-function config(key) {
-  try { return cp.execFileSync('git', ['-C', root, 'config', '--get', key], { encoding: 'utf8' }).trim(); } catch (e) { return ''; }
-}
-const fullName = config('user.name');
-const email = config('user.email');
-const home = process.env.HOME || '';
-const account = home ? path.basename(home) : '';
+// Words that only look like one of the forms: { file, line contains, reason }. None so far.
+const LOOKALIKES = [];
 
-const needles = [];
-if (fullName) {
-  needles.push({ what: 'the full name', text: fullName });
-  const parts = fullName.split(/\s+/);
-  if (parts.length > 1) needles.push({ what: 'the family name', text: parts.slice(1).join(' ') });
-}
-if (email) needles.push({ what: 'the e-mail address', text: email });
-if (home) needles.push({ what: 'the account folder on this machine', text: home + '/' });
-if (account) needles.push({ what: "the account folder on the Pi", text: '/home/' + account + '/' });
+const git = (dir, ...a) => cp.execFileSync('git', ['-C', dir, ...a], { encoding: 'utf8', maxBuffer: 1e9 });
+function config(key) { try { return git(root, 'config', '--get', key).trim(); } catch (e) { return ''; } }
+const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 
-if (!needles.length) {
+function formsOf({ name, email, account }) {
+  const forms = [], [first, ...rest] = name.split(/\s+/).filter(Boolean), last = rest.join(' ');
+  if (first && last) {
+    forms.push({ what: 'the full name', re: new RegExp(`${esc(first)}[\\s_.-]*${esc(last)}|${esc(last)}[\\s_.-]*${esc(first)}`, 'i'), sample: `${last}${first}`.toUpperCase() });
+    forms.push({ what: 'one part of the name', re: new RegExp(esc(last), 'i'), sample: last.toLowerCase() });
+    forms.push({ what: 'the short name, as a person', re: new RegExp(`\\b${esc(first)}(?:['’]s\\b| ?的| (?:asked|wants|wanted|said|says|decided|prefers|approved|要求|决定|说))`), sample: `${first} asked` });
+  } else if (first) forms.push({ what: 'the name', re: new RegExp(esc(first), 'i'), sample: first });
+  if (email) forms.push({ what: 'the e-mail address', re: new RegExp(esc(email), 'i'), sample: email.toUpperCase() });
+  // A CI runner's or a container's account is a common word, not a person.
+  if (account && !/^(root|runner|user|admin|ubuntu|build|node|home)$/i.test(account)) forms.push({ what: 'the account name', re: new RegExp(esc(account), 'i'), sample: `/Users/${account}/x` });
+  return forms;
+}
+
+function scan(dir, forms) {
+  const bad = [], types = new Set(); let read = 0;
+  for (const f of new Set(git(dir, 'ls-files', '-z', '--cached', '--others', '--exclude-standard').split('\0').filter(Boolean))) {
+    let buf;
+    try { buf = fs.readFileSync(path.join(dir, f)); } catch (e) { continue; } // deleted in the working tree, or a link to a folder
+    if (buf.includes(0)) continue;
+    read++;
+    types.add(path.extname(f) || path.basename(f));
+    const s = buf.toString('utf8');
+    for (const form of forms) {
+      if (!form.re.test(s)) continue;
+      s.split('\n').forEach((line, i) => {
+        if (form.re.test(line) && !LOOKALIKES.some(x => x.file === f && line.includes(x.line))) bad.push(`${f}:${i + 1} contains ${form.what}`);
+      });
+    }
+    if (forms.some(form => form.re.test(f))) bad.push(`${f}: the file name itself`);
+  }
+  return { bad, read, types };
+}
+
+const forms = formsOf({ name: config('user.name'), email: config('user.email'), account: path.basename(process.env.HOME || '') });
+if (!forms.length) {
   console.log('SKIP owner name: no name, address or home directory configured here');
   process.exit(0);
 }
+const real = scan(root, forms);
+assert.ok(real.read > 5000, 'the scan found files to read');
 
-// Text that is written for people: docs, specs, briefs, the top-level notes and the authorship data. Page
-// content and generated files are not in the list because they carry no such text; vendor/ is a copy of
-// another repository and is kept in step with it there.
-const files = [];
-function walk(d, inScope) {
-  for (const e of fs.readdirSync(d, { withFileTypes: true })) {
-    const p = path.join(d, e.name);
-    const rel = path.relative(root, p);
-    if (/(^|\/)(\.git|node_modules|pagefind|vendor)(\/|$)/.test(rel)) continue;
-    if (e.isDirectory()) { walk(p, inScope || /^(specs|docs|authorship)$/.test(rel)); continue; }
-    const name = e.name;
-    const top = !rel.includes('/');
-    if (inScope ? /\.(md|json)$/i.test(name) : (top && /\.md$/i.test(name)) || name === 'BRIEF.md' || name === 'build-report.md') files.push(p);
-  }
-}
-walk(root, false);
-assert.ok(files.length > 50, 'the scan found documents to read');
+// The scan itself: an invented owner, one file of every type the repository holds, every form in each. All must be found.
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'owner-name-'));
+let tried = 0;
+try {
+  git(tmp, 'init', '-q');
+  const invented = formsOf({ name: 'Quill Zanterhof', email: 'q@zant.example', account: 'qzanter' });
+  const types = [...new Set([...real.types, '.js', '.cjs', '.css', '.py', '.txt', '.log', '.md', '.json', '.html'])];
+  const want = [];
+  types.forEach((t, i) => invented.forEach((form, k) => {
+    const f = `${i % 2 ? 'vendor/x' : 'a/tests'}/${i}-${k}${t.startsWith('.') ? t : '-' + t}`;
+    fs.mkdirSync(path.dirname(path.join(tmp, f)), { recursive: true });
+    fs.writeFileSync(path.join(tmp, f), `first line\n(${form.sample})\n`);
+    want.push(`${f}:2 contains ${form.what}`); tried++;
+  }));
+  fs.writeFileSync(path.join(tmp, 'clean.md'), 'A quill and an inkwell; the quill asked for ink.\n');
+  const got = scan(tmp, invented).bad;
+  assert.deepEqual(want.filter(w => !got.includes(w)), [], 'planted names the scan did not find');
+  assert.ok(!got.some(g => g.startsWith('clean.md')), 'an everyday word was taken for a name');
+} finally { fs.rmSync(tmp, { recursive: true, force: true }); }
 
-const bad = [];
-for (const p of files) {
-  let s = '';
-  try { s = fs.readFileSync(p, 'utf8'); } catch (e) { continue; }
-  for (const n of needles) {
-    const i = s.indexOf(n.text);
-    if (i < 0) continue;
-    const line = s.slice(0, i).split('\n').length;
-    bad.push(`${path.relative(root, p)}:${line} contains ${n.what}; write "the owner" / 站长, and ~/ for a home directory`);
-  }
-}
-
-assert.deepEqual(bad.slice(0, 20), [], `documents that name the owner or an account folder (${bad.length} in all)`);
-console.log(`PASS owner name: ${files.length} document(s) name nobody and write home directories as ~/ (${needles.length} needle(s) read from the environment)`);
+assert.deepEqual(real.bad.slice(0, 20), [], `text that names the owner or an account folder (${real.bad.length} in all): write "the owner" / 站长, and ~/ for a home directory`);
+console.log(`PASS owner name: ${real.read} text file(s) of ${real.types.size} types name nobody (${forms.length} forms, any case; ${LOOKALIKES.length} listed look-alikes); ${tried} planted names all found`);

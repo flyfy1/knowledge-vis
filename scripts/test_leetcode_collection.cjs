@@ -1,6 +1,6 @@
 'use strict';
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
-let pw;try{pw=require('playwright')}catch(_){pw=require('/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright')}
+let pw;try{pw=require('playwright')}catch(_){pw=require(require('path').join(require('os').homedir(),'.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright'))}
 const base=process.env.COLLECTION_URL||'http://127.0.0.1:18771/leetcode/';
 const out=process.env.COLLECTION_TEST_OUTPUT_DIR||'/tmp/leetcode-collection-evidence';fs.mkdirSync(out,{recursive:true});
 const report={checks:[],contrast:[],screenshots:[],errors:[],synthetic:[]};
