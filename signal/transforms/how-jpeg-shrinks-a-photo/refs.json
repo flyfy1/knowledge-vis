@@ -1,0 +1,131 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-jpeg-shrinks-a-photo",
+ "refs": [
+  {
+   "from": "ch1.p1",
+   "to": "how-everything-becomes-bits",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "fourier",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "how-much-is-in-a-table",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "what-colour-is",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "sampling",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-pixels-reach-a-screen",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "how-everything-becomes-bits",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "entropy",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p5",
+   "to": "how-everything-becomes-bits",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "wavelets",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "how-much-a-wire-can-carry",
+   "anchor": "ch13"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "fourier",
+  "wavelets",
+  "what-colour-is",
+  "how-pixels-reach-a-screen",
+  "how-much-a-wire-can-carry",
+  "how-everything-becomes-bits"
+ ],
+ "bindings": [
+  "ch1.nums",
+  "ch1.mb",
+  "ch1.lo",
+  "ch1.hi",
+  "ch1.raw",
+  "ch1.jpg",
+  "ch1.times",
+  "ch1.png",
+  "ch2.p4",
+  "ch2.p8",
+  "ch2.p16",
+  "ch2.d8",
+  "ch2.d32",
+  "ch4.sky",
+  "ch4.boat",
+  "ch4.letter",
+  "ch4.skym",
+  "ch5.full",
+  "ch5.col",
+  "ch5.colp",
+  "ch5.le1",
+  "ch5.le2",
+  "ch5.mm",
+  "ch6.sky",
+  "ch6.boat",
+  "ch6.letter",
+  "ch6.x",
+  "ch8.m1",
+  "ch8.o2",
+  "ch8.e30",
+  "ch8.c1",
+  "ch8.c30",
+  "ch8.ce30",
+  "ch8.t1",
+  "ch8.t30",
+  "ch8.tn",
+  "ch8.s1",
+  "ch8.s30",
+  "ch8.j1",
+  "ch8.j30",
+  "ch9.pp",
+  "ch9.pj",
+  "ch9.dp",
+  "ch9.dj",
+  "ch9.tp",
+  "ch9.tj",
+  "ch9.px",
+  "ch9.dx",
+  "ch9.tx"
+ ]
+}
