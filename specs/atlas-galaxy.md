@@ -80,7 +80,9 @@ and language do not change them, and they are rounded to 0.1.
   360 passes. Paths through other subjects do not count. All bodies have radius 1.25; a shade marks concepts of the
   same page.
 - **Subjects:** strongly linked subjects sit closer (links divided by the geometric mean of their sizes); no two
-  nebulae overlap seen from the front. Radius grows with the cube root of the concept count, one speck per concept.
+  nebulae overlap seen from the front, and no two names either: a name that would cover another one is left out, so
+  the placement keeps room for each (new relations move the subjects, on 25 December 2026 three names were lost that
+  way). Radius grows with the cube root of the concept count, one speck per concept.
   Lines: the two strongest links of each subject and every pair with at least 20 relations; the panel of an opened
   subject lists all of them.
 - Path tracing uses the whole graph (`map.json`) and is exact; steps in other subjects lead to their stub in the

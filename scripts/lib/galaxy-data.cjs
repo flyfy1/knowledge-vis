@@ -72,10 +72,15 @@ function overviewLayout(subjects, links) {
     }
     p.forEach((q, i) => { q[0] += Math.max(-2, Math.min(2, f[i][0] - q[0] * .004)); q[1] += Math.max(-2, Math.min(2, f[i][1] - q[1] * .012)); });
   }
-  // Last word to the picture: push apart whatever still touches, with room for a name in between.
-  for (let round = 0; round < 400; round++) for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
+  // Last word to the picture: push apart whatever still touches, clouds and names. A name stands on the middle of its
+  // cloud and is left out when it would cover another one, so two middles need NAME_W beside or NAME_H above each other
+  // (the widest name in two lines, at the scale of a 1280 px window).
+  const NAME_W = 30, NAME_H = 14;
+  for (let round = 0; round < 1200; round++) for (let i = 0; i < n; i++) for (let j = i + 1; j < n; j++) {
     const x = p[j][0] - p[i][0], y = p[j][1] - p[i][1], len = Math.sqrt(x * x + y * y) || .001, miss = subjects[i].r + subjects[j].r + 7 - len;
     if (miss > 0) for (const [q, sign] of [[p[i], -1], [p[j], 1]]) { q[0] += sign * x / len * miss * .5; q[1] += sign * y / len * miss * .5; }
+    const dx = p[j][0] - p[i][0], dy = p[j][1] - p[i][1], mx = NAME_W - Math.abs(dx), my = NAME_H - Math.abs(dy);
+    if (mx > 0 && my > 0) { const k = mx < my ? 0 : 1, by = (k ? my : mx) * .5 * ((k ? dy : dx) < 0 ? -1 : 1); p[i][k] -= by; p[j][k] += by; }
   }
   const mid = [0, 1].map(k => (Math.min(...p.map(q => q[k])) + Math.max(...p.map(q => q[k]))) / 2);
   return p.map(q => [q[0] - mid[0], q[1] - mid[1], q[2]].map(round));
