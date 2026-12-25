@@ -1,0 +1,121 @@
+{
+  "slug": "how-babies-learn-to-walk",
+  "path": "childhood/learning/how-babies-learn-to-walk/",
+  "category": "childhood",
+  "subtopic": "learning",
+  "stage": "senior",
+  "title": {
+    "zh": "宝宝是怎么学会走路的？一小时两千步和十几次摔跤",
+    "en": "How Do Babies Learn to Walk? Steps, Falls and Practice"
+  },
+  "desc": {
+    "zh": "宝宝是怎么学会走路的？靠的是一小时两千多步、又短又弯的练习，外加十几次摔跤。这篇讲走路和爬、斜坡、长个子、新生儿的踏步反射，以及不同地方抱孩子的办法。四个可以动手的模型，没有月龄表，也不是测验。",
+    "en": "How do babies learn to walk? By practising: thousands of short, crooked steps an hour, and many falls. What studies show about slopes, growth and culture."
+  },
+  "tags": [
+    { "zh": "儿童发展", "en": "Child Development" },
+    { "zh": "婴儿", "en": "Babies" },
+    { "zh": "学习", "en": "Learning" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "locomotor-practice-volume",
+      "anchor": "#ch1",
+      "title": { "zh": "学走路的练习量", "en": "How much babies practise walking" },
+      "desc": {
+        "zh": "自由玩耍时平均每小时两千多步，分成许多一小段一小段的路，将近一半只有一到三步。",
+        "en": "In free play, over two thousand steps an hour on average, split into many short bursts, nearly half of them one to three steps long."
+      },
+      "aliases": {
+        "zh": ["宝宝学走路", "宝宝怎么学会走路", "宝宝一天走多少步"],
+        "en": ["how do babies learn to walk", "how do toddlers learn to walk", "how many steps does a toddler take"]
+      },
+      "relatedPages": ["how-children-learn-to-talk"]
+    },
+    {
+      "id": "falling-as-practice",
+      "anchor": "#ch2",
+      "title": { "zh": "摔跤和练习", "en": "Falling while learning to walk" },
+      "desc": {
+        "zh": "在有大人看着的游戏室里，摔跤代价小，宝宝几秒后接着玩，走得也没有变少。",
+        "en": "In a playroom with adults close by, falls cost little: babies play on within seconds and do not walk any less."
+      },
+      "aliases": {
+        "zh": ["宝宝学走路摔跤", "学走路总是摔跤"],
+        "en": ["toddler falling", "why do toddlers fall so much"]
+      },
+      "relatedPages": ["bandit-arms", "mechanical-energy"]
+    },
+    {
+      "id": "learning-the-surface",
+      "anchor": "#ch4",
+      "title": { "zh": "判断路面要按姿势重新学", "en": "Judging a surface is relearned with each posture" },
+      "desc": {
+        "zh": "爬得熟的宝宝会避开陡坡，刚会走时又迈了出去；同一种姿势里，判断能带到新路面上。",
+        "en": "Expert crawlers avoid a steep slope, then step onto it as new walkers; within one posture the judgement carries over to new surfaces."
+      },
+      "aliases": {
+        "zh": ["宝宝怕高吗", "学会怎样去学"],
+        "en": ["infant slope experiments", "are babies afraid of heights", "affordances in infant walking"]
+      },
+      "relatedPages": ["bandit-arms"]
+    },
+    {
+      "id": "body-changes-relearning",
+      "anchor": "#ch5",
+      "title": { "zh": "身体变了，动作要重新估量", "en": "Moving in a growing body" },
+      "desc": {
+        "zh": "腿长一截摆得就慢，背上重物能走的坡就缓；走得熟的宝宝会马上改主意。",
+        "en": "A longer leg swings more slowly and a load makes slopes harder; experienced walkers adjust their judgement at once."
+      },
+      "aliases": {
+        "zh": ["长个子和平衡", "腿的摆动周期"],
+        "en": ["growth and balance", "leg swing period"]
+      },
+      "relatedPages": ["inverted-pendulum", "why-bicycles-stay-upright"]
+    },
+    {
+      "id": "newborn-stepping-reflex",
+      "anchor": "#ch6",
+      "title": { "zh": "新生儿踏步反射", "en": "The newborn stepping reflex" },
+      "desc": {
+        "zh": "竖着托住新生儿，腿会一上一下地迈，几个月后看不到了；加重量步子变少，放进水里变多，说明腿变重是一个重要原因。",
+        "en": "Newborns held upright make stepping movements that fade within months; added weight reduces them and water brings them back, which points to heavier legs."
+      },
+      "aliases": {
+        "zh": ["踏步反射", "新生儿踏步反射", "行走反射"],
+        "en": ["stepping reflex", "newborn stepping reflex", "walking reflex"]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "cradling-and-motor-onset",
+      "anchor": "#ch7",
+      "title": { "zh": "带法和学走路的早晚", "en": "Care customs and the timing of walking" },
+      "desc": {
+        "zh": "抱、按摩、绑摇篮改变宝宝练习的机会，也就改变早晚；早晚不等于好坏。",
+        "en": "Carrying, massage and cradling change what babies get to practise, and so the timing; earlier is not the same as better."
+      },
+      "aliases": {
+        "zh": ["绑摇篮", "宝宝按摩和走路"],
+        "en": ["gahvora cradle", "culture and motor development"]
+      },
+      "relatedPages": ["how-attachment-works"]
+    },
+    {
+      "id": "motor-development-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "学走路研究的前沿（2026）", "en": "The frontier of research on learning to walk (2026)" },
+      "desc": {
+        "zh": "是日子还是练习、该数步数还是转换、机器人能不能替宝宝做实验：截至 2026 年 12 月还没有答案的问题。",
+        "en": "Time or practice, steps or transitions, and whether robots can stand in for babies: questions open in December 2026."
+      },
+      "aliases": {
+        "zh": ["婴儿动作发展研究前沿"],
+        "en": ["infant motor development research 2026"]
+      },
+      "relatedPages": ["how-science-decides"]
+    }
+  ]
+}

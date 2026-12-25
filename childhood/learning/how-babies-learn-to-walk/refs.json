@@ -1,0 +1,88 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-babies-learn-to-walk",
+ "refs": [
+  {
+   "from": "ch1.p5",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "mechanical-energy",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.p6",
+   "to": "bandit-arms",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "why-babies-love-peekaboo",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "inverted-pendulum",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "why-bicycles-stay-upright",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "how-children-learn-to-count",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p7",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch9.p1",
+   "to": "what-newborns-can-see",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.back",
+   "to": "why-children-draw-that-way",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch11.back",
+   "to": "how-attachment-works",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-children-learn-to-talk",
+  "bandit-arms",
+  "mechanical-energy",
+  "inverted-pendulum",
+  "why-bicycles-stay-upright",
+  "how-attachment-works",
+  "how-science-decides"
+ ],
+ "bindings": [
+  "ch1.per",
+  "ch1.len",
+  "ch1.day",
+  "ch3.vc",
+  "ch3.vw",
+  "ch3.x3",
+  "ch3.e",
+  "ch4.c",
+  "ch4.w0",
+  "ch4.w9",
+  "ch5.t35",
+  "ch5.t85",
+  "ch5.n10",
+  "ch5.n3",
+  "ch5.p10"
+ ]
+}

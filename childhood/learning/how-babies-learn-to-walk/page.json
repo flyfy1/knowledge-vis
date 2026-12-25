@@ -1,0 +1,35 @@
+{
+  "slug": "how-babies-learn-to-walk",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "category": "childhood",
+  "subtopic": "learning",
+  "stage": "senior",
+  "path": "childhood/learning/how-babies-learn-to-walk/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261225a",
+  "dynamicKeys": {
+    "ch3.say": [
+      "time",
+      "effort",
+      "never",
+      "always"
+    ],
+    "ch4.cv": [
+      "ok",
+      "fell",
+      "no"
+    ],
+    "ch4.say": [
+      "fresh",
+      "some",
+      "full"
+    ]
+  }
+}
