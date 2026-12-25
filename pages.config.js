@@ -519,6 +519,7 @@ window.KNOWLEDGE_ESSAYS = [
   "when-crowds-are-wise",
   "are-some-infinities-bigger",
   "what-is-common-knowledge",
+  "how-kidneys-clean-blood",
   "scarcity-moves"
 ];
 
@@ -3335,6 +3336,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "冰箱没有杀菌，只是把细菌按了慢放。这篇讲清腐败和食物中毒是两件事、温度怎么决定细菌长多快、盐糖酸和干燥在拦什么、冷冻停住了什么，以及各国的保质期和「此日期前食用」分别是什么意思，带四个可以拖动的模型。", en: "A fridge kills nothing; it only slows microbes down. Spoilage versus food poisoning, how temperature sets growth rate, what salt, sugar, acid and drying take away, what freezing pauses, and what best before and use by mean in the UK, EU, US and China. Four models you can drag." },
     tags: [{ zh: "食品安全", en: "Food safety" }, { zh: "保存", en: "Food preservation" }, { zh: "微生物", en: "Microbes" }, { zh: "长文", en: "Long-form Essay" }],
     category: "food", subtopic: "keeping", stage: "senior", status: "live", path: "food/keeping/why-food-goes-bad/", created: "2026-12-24"
+  },
+  {
+    slug: "how-kidneys-clean-blood",
+    title: { zh: "肾脏是怎么工作的：先全倒掉，再捡回来", en: "How Do Kidneys Work? The Nephron, Step by Step" },
+    desc: { zh: "肾脏一天滤出约 180 升液体，再把 99% 捡回来。讲清肾单位怎样过滤、重吸收、省水、管血压，肾病为什么常常没感觉，透析替代了什么，哪些伤肾和养肾的说法有根据，带六个模型。", en: "Kidneys filter about 180 litres a day and take 99% back. How the nephron works, why kidney disease is often silent, and which kidney claims hold up. Six models." },
+    tags: [{ zh: "肾脏", en: "Kidneys" }, { zh: "人体生理", en: "Physiology" }, { zh: "慢性肾病", en: "Chronic Kidney Disease" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/how-kidneys-clean-blood/", created: "2026-12-24"
   },
   {
     slug: "how-the-immune-system-decides",

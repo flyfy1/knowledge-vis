@@ -126,7 +126,7 @@ nav4: 4 During exercise
 
 Step 4 · During exercise {#s4k .step-kicker i18n=text}
 
-This step asks: how is the extra cardiac output shared among organs during exercise? At rest 5 L/min is divided roughly among brain, heart, muscle, gut, kidneys and skin; in exercise the heart rate and stroke volume rise, the total can reach about 20 L/min, and most of it is redirected to skeletal muscle while gut and kidney flow actually drops. Drag the exercise intensity and watch each organ’s flow (L/min). {#s4e .explain}
+This step asks: how is the extra cardiac output shared among organs during exercise? At rest 5 L/min is divided roughly among brain, heart, muscle, gut, kidneys and skin; in exercise the heart rate and stroke volume rise, the total can reach about 20 L/min, and most of it is redirected to skeletal muscle while gut and kidney flow actually drops. Drag the exercise intensity and watch each organ’s flow (L/min). For what happens to the blood that goes through the kidneys, see [[how-kidneys-clean-blood#ch2|How Do Kidneys Work?, chapter 2]]. {#s4e .explain}
 
 ::: html step4-1
 s4stage: Blood flow to each organ (L/min): the bar is the current value, the tick is the resting value; the readout gives heart rate and stroke volume

@@ -322,7 +322,7 @@ The kidneys also protect themselves. Filtration stays roughly steady while blood
 
 Do the kidneys mainly decide long-term blood pressure? The physiologist Arthur Guyton argued that they do. The view has been very influential, but it is still a view, and how much vessels and nerves matter in the long run is debated. What is clearer is that the harm runs both ways: chronic kidney disease raises blood pressure, and high blood pressure damages the kidneys, so over time they feed each other. {#p.guyton}
 
-This chapter is only about the mechanism. How high is too high, and how much eating less salt helps, are separate questions, and no numbers are given here. {.take}
+This chapter is only about the mechanism. How high is too high, and how much eating less salt helps, are separate questions, and no numbers are given here. For how nerves, hormones and kidneys share the control of blood pressure, see [[what-blood-pressure-means#ch3|What Do Blood Pressure Numbers Mean?, chapter 3]]. {.take}
 
 ## What do kidneys do besides making urine? {#ch8}
 

@@ -183,7 +183,7 @@ Why would it settle higher?
 
 The vessels themselves change shape as well. A 1995 review says that in long-standing hypertension the small arteries have a narrower channel, largely because the same material is packed more tightly rather than because more has grown (abstract only). Narrower vessels then keep the pressure up, so cause and effect go round in a circle.
 
-"High blood pressure comes from stress and a short temper" is too simple. Tension raises pressure at the time; its long-term effect is harder to pin down. [[what-stress-does|The essay on stress]] sorts this out in more detail. {.take}
+"High blood pressure comes from stress and a short temper" is too simple. Tension raises pressure at the time; its long-term effect is harder to pin down. [[what-stress-does|The essay on stress]] sorts this out in more detail. For how kidneys act on blood pressure by passing more or less salt and water, see [[how-kidneys-clean-blood#ch7|How Do Kidneys Work?, chapter 7]]. {.take}
 
 ## Why does systolic pressure rise with age while diastolic falls? {#ch4}
 

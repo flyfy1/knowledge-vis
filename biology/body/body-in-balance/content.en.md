@@ -75,7 +75,7 @@ You should have noticed two things. First, the level settles at **inflow ÷ leak
 
 The time for the gap to halve is the **half-life** in the next chapter. The rule that the outflow is proportional to the amount stored is called **first-order kinetics**. It is the foundation of the whole essay: the drugs, alcohol, blood sugar and body temperature later on are all this same bucket with a little something added. {#ch1.p4}
 
-This bucket has only one store and one outlet. A real body has many connected “buckets” (blood, tissue, fat), and some outlets are actively regulated, as chapters 4 and 5 will cover. {#ch1.limit .take}
+This bucket has only one store and one outlet. A real body has many connected “buckets” (blood, tissue, fat), and some outlets are actively regulated, as chapters 4 and 5 will cover. The kidneys are one such outlet; for why they dump everything first and then take most of it back, see [[how-kidneys-clean-blood#ch1|How Do Kidneys Work?, chapter 1]]. {#ch1.limit .take}
 :::
 
 ::: strings

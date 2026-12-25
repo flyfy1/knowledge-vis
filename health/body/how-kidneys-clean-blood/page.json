@@ -1,6 +1,7 @@
 {
   "slug": "how-kidneys-clean-blood",
   "kind": "essay",
+  "status": "live",
   "created": "2026-12-24",
   "category": "health",
   "subtopic": "body",
@@ -39,7 +40,7 @@
       ]
     }
   ],
-  "version": "20261224",
+  "version": "20261224b",
   "provenanceNote": {
     "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成，没有医生审阅过；数字在 2026-12-24 逐条查过来源（部分只读到摘要或转述，见 BRIEF.md），模型拿教科书和已发表的数值检验过。",
     "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; no doctor has reviewed it. Figures were checked against sources on 24 December 2026 (some only in abstract or second-hand, see BRIEF.md) and the models were tested against textbook and published values."

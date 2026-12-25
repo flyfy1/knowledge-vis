@@ -7068,6 +7068,21 @@
       "path": "philosophy/reasoning/what-is-common-knowledge/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-kidneys-clean-blood": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-kidneys-clean-blood-20261224",
+      "kind": "original",
+      "sourceRevision": "3ca9ecded4d65eef8fd5953a372b714dfdb63c0a",
+      "previousSourceRevision": "3ca9ecded4d65eef8fd5953a372b714dfdb63c0a",
+      "scope": {
+        "zh": "整篇长文从零编写：血里的废物，为什么不能只挑出来扔掉？；肾脏一天滤多少升？筛子的孔有多大？；怎么把 99% 捡回来？；没滤出去的废物怎么办：分泌和\"清除率\"；尿为什么能比血还浓？；口渴的时候，身体怎么省水？；肾脏怎么帮着管血压？；除了排尿，肾脏还管什么？；肾单位少了一半，为什么常常没感觉？；透析和移植替代了什么？前沿在哪？；肾病靠什么查出来？哪些伤肾、养肾的说法有根据？",
+        "en": "Whole essay written from scratch: Why don’t kidneys just pick out the waste?; How do kidneys filter blood, and how much?; How do kidneys take 99% of it back?; What happens to waste that is not filtered? Secretion and clearance; How can urine be more concentrated than blood?; How does the body save water when you are thirsty?; How do kidneys regulate blood pressure?; What do kidneys do besides making urine?; Why does kidney disease often have no symptoms?; What do dialysis and a transplant replace, and what is new?; How is kidney disease found, and which kidney claims hold up?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "health/body/how-kidneys-clean-blood/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

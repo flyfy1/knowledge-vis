@@ -386,7 +386,7 @@ nav10: "Cotransport"
 k10: "Cotransport"
 :::
 
-After a meal the small intestine should take up every last bit of sugar, even when there is already more glucose inside its cells than in the gut. Its protein **SGLT1** couples two journeys: 2 Na⁺ run downhill into the cell and drag 1 glucose uphill with them. The protein itself uses no ATP; the energy comes from the sodium difference. This is **secondary active transport**, or **cotransport**. The kidney uses the same trick to take glucose back out of what becomes urine, mostly with **SGLT2**, which takes 1 Na⁺ per glucose. {#x10p1 .explain}
+After a meal the small intestine should take up every last bit of sugar, even when there is already more glucose inside its cells than in the gut. Its protein **SGLT1** couples two journeys: 2 Na⁺ run downhill into the cell and drag 1 glucose uphill with them. The protein itself uses no ATP; the energy comes from the sodium difference. This is **secondary active transport**, or **cotransport**. The kidney uses the same trick to take glucose back out of what becomes urine, mostly with **SGLT2**, which takes 1 Na⁺ per glucose. For how the kidney takes back filtered sugar this way, see [[how-kidneys-clean-blood#ch3|How Do Kidneys Work?, chapter 3]]. {#x10p1 .explain}
 
 Two things pull sodium in: it is scarcer inside, and the inside of the cell is electrically negative, by some tens of millivolts (mV), which attracts a positive ion. Added up, they set a ceiling for how much glucose can be piled up. {#x10p2 .explain}
 
@@ -454,7 +454,7 @@ Both. Some slips straight through the bilayer; cells that move a lot of water, s
 
 Why does seawater make you thirstier? {#x11h6 .sub tag=h3 i18n=text}
 
-Seawater holds more salt per litre than the kidneys can put into a litre of urine, because urine has to carry urea and other waste as well. To get rid of its salt the body has to pass more water than it drank. Meanwhile the fluid around the cells becomes hypertonic and draws water out of them. {#x11p6 .explain}
+Seawater holds more salt per litre than the kidneys can put into a litre of urine, because urine has to carry urea and other waste as well. To get rid of its salt the body has to pass more water than it drank. Meanwhile the fluid around the cells becomes hypertonic and draws water out of them. For how urine can be more concentrated than blood, see [[how-kidneys-clean-blood#ch5|How Do Kidneys Work?, chapter 5]]. {#x11p6 .explain}
 
 What is reverse osmosis? {#x11h7 .sub tag=h3 i18n=text}
 
