@@ -518,6 +518,26 @@ function sectionId(dir, prefix) {
   return short !== prefix && !html.includes(`id="${prefix}"`) && html.includes(`id="${short}"`) ? short : prefix;
 }
 
+/* The links of a page don't depend on its bound numbers, so the scan doesn't run its models (they took nine tenths of every
+   build): each {=name} stands as a plain 0. Only a page whose bindings.cjs writes links itself, or which has a bound number
+   inside a link target, is scanned with its real values. buildEssay holds every page it checks to this (linksHold). */
+const PLAIN_BINDINGS = new Proxy({}, { has: () => true, get: () => '0' });
+const LINK_IN_VALUE = /href|\[\[[^\s\d\[\]'"`(),.-]/, BOUND_IN_TARGET = /\[\[[^\]|]*\{=|href=\\?["'][^"']*\{=/;
+function scanBindings(d) {
+  const file = path.join(d, 'bindings.cjs');
+  if (!fs.existsSync(file)) return null;
+  const needs = LINK_IN_VALUE.test(fs.readFileSync(file, 'utf8')) || BOUND_IN_TARGET.test(fs.readFileSync(path.join(d, 'content.zh.md'), 'utf8'));
+  return needs ? loadBindings(d, []) : PLAIN_BINDINGS;
+}
+const LINK = /href=\\?["']([^"'\\]+)\\?["']/g;
+const linkTargets = v => [...String(v).matchAll(LINK)].map(m => m[1]);
+// zh: the page compiled with its real values. Returns the first key whose links differ from what the scan sees, or null.
+function linksHold(dir, zh, env) {
+  if (!env.bindings || scanBindings(dir) !== PLAIN_BINDINGS) return null;
+  const c = compileLang(dir, 'zh', { ...env, bindings: PLAIN_BINDINGS, errors: [] });
+  return zh.order.find(k => linkTargets(zh.copy[k]).join('\n') !== linkTargets(c.copy[k]).join('\n')) || null;
+}
+
 function scanLinks(site) {
   if (site._links) return site._links;
   const all = [];
@@ -547,15 +567,15 @@ function scanLinks(site) {
             entries = c.order.map(k => [c.stepOf[k] ? c.stepOf[k] + '.' + k : k, c.copy[k]]);
             for (const st of c.skel.steps) for (const b of st.blocks) if (b.kind === 'part') partStep.set('figures/' + b.name + '.html', st.id);
           } else {
-          const c = compileLang(d, 'zh', { site, page: p, bindings: loadBindings(d, []), errors: [] });
+          const c = compileLang(d, 'zh', { site, page: p, bindings: scanBindings(d), errors: [] });
           let ch = null;
           entries = c.order.map(k => { const m = /^(ch\d+)\./.exec(k); if (m) ch = m[1]; return [m ? k : (ch && !/^(hero|nav|toc|doc|footer)\b/.test(k) ? ch + '.' + k : k), c.copy[k]]; });
           }
         } catch (e) { continue; }
       } else if (f === 'copy.zh.js') { try { entries = Object.entries(loadCopy(file)); } catch (e) { continue; } }
       else entries = [[partStep.has(f) ? partStep.get(f) + '.' + f : null, fs.readFileSync(file, 'utf8')]];
-      for (const [k, v] of entries) for (const m of String(v).matchAll(/href=\\?["']([^"'\\]+)\\?["']/g)) {
-        const r = resolveHref(site, p.path, m[1]);
+      for (const [k, v] of entries) for (const href of linkTargets(v)) {
+        const r = resolveHref(site, p.path, href);
         if (!r || r[0] === p) continue;
         all.push({ src: p, dst: r[0], from: k && /^(ch|step)\d+\./.test(k) ? sectionId(d, k.split('.')[0]) : null, to: r[1] });
       }
@@ -718,6 +738,27 @@ function labelProblems(name, html, copy, lang) {
   return out;
 }
 
+// The D10 lint for one text (buildEssay, lesson.cjs). One pattern per page title, made once per site; a text without a title
+// mark can't match any of them.
+const MENTION_MARK = { zh: /《|<cite>/, en: /“|<cite>/ };
+function titlePatterns(site, l) {
+  const kept = site._titlePatterns || (site._titlePatterns = {});
+  if (kept[l]) return kept[l];
+  const en = s => reEsc(s).replace(/['’]/g, "['’]");
+  return (kept[l] = site.pages.map(p => [p, titleOf(p, l)]).filter(([, t]) => t).map(([p, t]) => [p, l === 'zh'
+    ? new RegExp('《' + reEsc(t) + '》|<cite>\\s*' + reEsc(t) + '\\s*</cite>')
+    : new RegExp('“' + en(t) + '[,.]?”|<cite>\\s*' + en(t) + '\\s*</cite>')]));
+}
+function mentions(site, page, l, k, value) {
+  const text = String(value).replace(/<a\b[\s\S]*?<\/a>/g, ''), out = [];
+  if (!MENTION_MARK[l].test(text)) return out;
+  for (const [p, re] of titlePatterns(site, l)) {
+    const m = p === page ? null : text.match(re);
+    if (m) out.push(`lint: ${l} ${k} mentions ${m[0]} without a link; consider [[${p.slug}]]`);
+  }
+  return out;
+}
+
 /* opts.site, opts.sources, opts.sitePath: given by the page renderer instead of the folder and the repository.
    opts.checks === false: leave out the checks that only warn or need other pages (they ran when the page was built). */
 function buildEssay(dir, opts = {}) {
@@ -754,6 +795,10 @@ function buildEssay(dir, opts = {}) {
     try { C[l] = compileLang(dir, l, env); } catch (e) { errors.push(e.message); }
   }
   if (!C.zh || !C.en) return { errors, warnings, outputs: {} };
+  if (CHECKS && !opts.sources && !errors.length) {
+    const k = linksHold(dir, C.zh, env);
+    if (k) errors.push(`content.zh.md: ${k}: a bound number changes the links of this text; write the link in the content, with the bound number only in its words`);
+  }
 
   /* parity: a translation may change words only */
   const hrefs = s => [...String(s).matchAll(/href=(["'])([^"']*)\1/g)].map(m => m[2]).sort().join(' ');
@@ -909,20 +954,7 @@ function buildEssay(dir, opts = {}) {
   /* D10 lint: a mention of another live page's title that is not a link -> suggest [[slug]]. It matches what the
      runtime linker (site-nav.js buildMatcher / citeMatch) linked on hand-written pages: zh 《title》, en “Title” with
      an optional , or . inside the closing quote and ' / ’ interchangeable, and <cite>Title</cite> in either language. */
-  const titleRe = s => reEsc(s).replace(/['’]/g, "['’]");
-  if (CHECKS) for (const l of LANGS) for (const k of C[l].order) {
-    if (k.startsWith('site.')) continue;
-    const text = String(C[l].copy[k]).replace(/<a\b[\s\S]*?<\/a>/g, '');
-    for (const p of site.pages) {
-      if (p === page) continue;
-      const t = titleOf(p, l);
-      if (!t) continue;
-      const re = l === 'zh' ? new RegExp('《' + reEsc(t) + '》|<cite>\\s*' + reEsc(t) + '\\s*</cite>')
-        : new RegExp('“' + titleRe(t) + '[,.]?”|<cite>\\s*' + titleRe(t) + '\\s*</cite>');
-      const m = text.match(re);
-      if (m) warnings.push(`lint: ${l} ${k} mentions ${m[0]} without a link; consider [[${p.slug}]]`);
-    }
-  }
+  if (CHECKS) for (const l of LANGS) for (const k of C[l].order) if (!k.startsWith('site.')) warnings.push(...mentions(site, page, l, k, C[l].copy[k]));
 
   /* render */
   const Z = C.zh.copy;
@@ -1031,7 +1063,7 @@ function migratedPages(root = REPO_ROOT) {
   return site.pages.filter(p => site.isMigrated(p));
 }
 
-module.exports = { markUrgent, dirSources, json,
+module.exports = { mentions, markUrgent, dirSources, json,
   REPO_ROOT, LANGS, loadCopy, loadPagesConfig, createSite, pick, titleOf, resolveHref, relHref, resolveRef,
   renderInline, codeSpans, unrenderInline, escapeInline, parseContent, parseAttrs, needsParaEscape, autoKey, i18nKeysIn,
   fillLayout, buildEssay, migratedPages, TemplateError, esc, prefill, unprefill, scanLinks, scanBacklinks, isTemplateDir,
