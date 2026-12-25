@@ -521,6 +521,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-is-common-knowledge",
   "how-kidneys-clean-blood",
   "how-digestion-works",
+  "what-newborns-can-see",
   "scarcity-moves"
 ];
 
@@ -2658,6 +2659,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "孩子黏人正常吗？安全型依恋怎么来，又能决定多少？这篇讲陌生情境测的是什么、各国比例、父母敏感度的分量（相关约 0.25）、依恋会不会跟一辈子，以及托班、老人带、爸爸带、哭着睡会不会伤到依恋，把早期剥夺和普通家庭分开讲。六个可以动手的模型。", en: "What is secure attachment, where does it come from, and does it last? Attachment theory, day care and sleep training, with real effect sizes and six models." },
     tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "依恋", en: "Attachment" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/how-attachment-works/", created: "2026-12-23"
+  },
+  {
+    slug: "what-newborns-can-see",
+    title: { zh: "新生儿能看见什么？", en: "What Can Newborns See?" },
+    desc: { zh: "新生儿看得见，但只看得见粗大、对比强的东西：细节糊，颜色淡。他认得脸吗？黑白卡片有用吗？用实测数据做成滤镜，附六个可动手的模型。", en: "Newborns can see, but only what is big and bold: detail is blurred, colour is weak. Do they know a face? Real measurements turned into filters you can try." },
+    tags: [{ zh: "婴儿", en: "Babies" }, { zh: "视觉", en: "Vision" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/what-newborns-can-see/", created: "2026-12-25"
   },
   {
     slug: "why-children-melt-down",

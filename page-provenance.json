@@ -7099,6 +7099,21 @@
       "path": "health/body/how-digestion-works/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-newborns-can-see": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-newborns-can-see-20261225",
+      "kind": "original",
+      "sourceRevision": "d4d86ecedf2bae4500b80cc4fd5ed3d8a74681ca",
+      "previousSourceRevision": "d4d86ecedf2bae4500b80cc4fd5ed3d8a74681ca",
+      "scope": {
+        "zh": "整篇长文从零编写：没法问他，怎么知道他看见了什么？；新生儿看得有多清楚？；为什么先看见边界和大块明暗？；婴儿看得见颜色吗？；刚出生就认得脸吗？；新生儿会模仿大人的表情吗？；模糊是眼睛的问题，还是大脑的问题？；黑白卡片有用吗？；视力要长到什么时候？；截至 2026 年 12 月，还有什么不清楚？；怎样看懂一张“宝宝眼中的世界”图片？",
+        "en": "Whole essay written from scratch: How do we know what a newborn can see?; How clearly can a newborn see?; Why do babies see edges and big shapes first?; Can babies see colour?; Do newborns recognise faces?; Do newborns imitate facial expressions?; Is it the eye or the brain that makes a newborn's vision blurry?; Do black and white cards help a newborn's vision?; When is a baby's vision fully developed?; What don't we know yet? (as of December 2026); How should you read a “what your baby sees” picture?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/mind/what-newborns-can-see/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -44,13 +44,10 @@
       },
       "aliases": {
         "zh": [
-          "优先注视",
-          "怎么测婴儿视力",
-          "婴儿视力测试原理"
+          "优先注视"
         ],
         "en": [
           "preferential looking",
-          "how do you test a baby's vision",
           "forced-choice preferential looking"
         ]
       },
@@ -76,7 +73,6 @@
           "条纹视力"
         ],
         "en": [
-          "how far can newborns see",
           "newborn visual acuity",
           "is newborn vision 20/400",
           "baby vision simulation"
@@ -166,7 +162,7 @@
       ]
     },
     {
-      "id": "vision-maturation-age",
+      "id": "black-white-cards", "anchor": "#ch8", "title": {"zh": "黑白卡和婴儿视力", "en": "Black-and-white cards and infant vision"}, "desc": {"zh": "粗大的黑白图案确实吸引小婴儿的目光；多看能不能让视力发育得更好，没有找到可靠的证据。", "en": "Bold black-and-white patterns do catch a young baby’s eye; no reliable evidence was found that looking at more of them makes vision develop better."}, "aliases": {"zh": ["黑白卡", "黑白卡片", "黑白卡有用吗"], "en": ["high contrast cards", "black and white cards for babies", "do black and white cards help babies"]}, "relatedPages": ["how-we-know-what-causes-what"] }, { "id": "vision-maturation-age",
       "anchor": "#ch9",
       "title": {
         "zh": "视力要长到什么时候",
