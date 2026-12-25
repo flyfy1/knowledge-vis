@@ -299,7 +299,7 @@ window.ESSAY_COPY.zh = {
   "ch10.li4": "<strong>数票之前的事有没有算进去？</strong>席位怎么分（第七章），选区怎么画（第八章），选民是不是各自判断（第九章）。",
   "ch10.li5": "<strong>规则是在知道结果之前定的，还是之后？</strong>在不知道自己会站在哪一边的时候挑规则，是让人信服的一个办法，<a href=\"../../../psychology/ethics/veil-of-ignorance/#step0\">无知之幕</a>那一页讲的就是这种思路。",
   "ch10.p3": "社会选择理论给不出一个完美的规则。它给的是一份说明书：每种规则在什么情形下会出什么怪事。选规则的人知道这份说明书，比假装有完美规则要诚实。",
-  "ch10.more": "相关的页面：<a href=\"../../../math/applied/game-theory/#step2\">博弈论 · 先看对手会怎么选</a> · <a href=\"../../../math/applied/mechanism-design/#s0\">机制设计与拍卖 · 报价如何改变结果</a> · <a href=\"../../../math/applied/auction-basics/#step1\">拍卖 · 报价与真话</a> · <a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a> · <a href=\"../../../psychology/ethics/veil-of-ignorance/#step0\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>",
+  "ch10.more": "相关的页面：<a href=\"../../../math/applied/game-theory/#step2\">博弈论 · 先看对手会怎么选</a> · <a href=\"../../../math/applied/mechanism-design/#s0\">机制设计与拍卖 · 报价如何改变结果</a> · <a href=\"../../../math/applied/auction-basics/#step1\">维克里拍卖（第二价格拍卖）：为什么报真实价格最划算</a> · <a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a> · <a href=\"../../../psychology/ethics/veil-of-ignorance/#step0\">无知之幕 · 不知道自己会是谁时，你选哪种社会</a>",
   "footer.models": "文中的模型：五种计票规则（相对多数、两轮决选、即时决选、波达计数、孔多塞两两对决）、一维与二维的空间投票模型、策略性退出（迪韦尔热）、中位选民与胜集（布莱克、麦凯尔维）、无偏文化下的循环概率（吉尔博）、群体操纵搜索（吉巴德–萨特斯韦特）、认可投票、最大余数法与亨廷顿–希尔法、选区与效率差距、带跟风的孔多塞陪审团定理。它们都是教学用的简化。",
   "footer.sources": "历史数字（1880 年各州人口、阿拉巴马悖论的应得席位、各定理的年份）的出处记在本目录的 BRIEF.md 里。",
   "footer.ai": "本页由 Claude Code（AI）写成。",

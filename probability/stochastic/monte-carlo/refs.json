@@ -172,6 +172,15 @@
    ]
   },
   {
+   "from": "statistical-inference",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "central-limit-theorem",
    "links": [
     {

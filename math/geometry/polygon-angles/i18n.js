@@ -100,7 +100,7 @@ const STR = {
     h1t: "四边形的内角和是多少？",
     nav1: "四边形",
     k1: "四边形",
-    x1p1: "<strong>360°。</strong>画一条对角线，四边形就分成两个三角形，2 × 180° = 360°。长方形最容易看出来：四个直角，4 × 90° = 360°。在<a href=\"#step2\">第一节的切割图</a>里把 n 拖到 4，可以看到一条对角线切出两个三角形。",
+    x1p1: "<strong>360°。</strong>画一条对角线，四边形就分成两个三角形，2 × 180° = 360°。长方形最容易看出来：四个直角，4 × 90° = 360°。在<a href=\"#step2\">「内角和公式」一节的切割图</a>里把 n 拖到 4，可以看到一条对角线切出两个三角形。",
     x1l2i0: "<strong>求第四个角：</strong>三个角是 80°、95°、110°，第四个角 = 360° − 285° = <strong>75°</strong>。",
     x1l2i1: "<strong>平行四边形：</strong>一个角是 70°，对角也是 70°，另外两个角各为 (360° − 140°) ÷ 2 = <strong>110°</strong>。",
     x1l2i2: "<strong>按比例分：</strong>四个角的比是 1 : 2 : 3 : 4，一份 = 360° ÷ 10 = 36°，四个角是 <strong>36°、72°、108°、144°</strong>。",
@@ -186,10 +186,10 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "几何",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">一张纸最多能对折几次：折纸里的数学</a>：<a href=\"../../../arts/visual/how-paper-folds/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.2": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch1\">该文第 1 章</a> → <a href=\"#step7\">本页第 7 步</a>；<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.3": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.4": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch4\">该文第 4 章</a> → <a href=\"#step6\">本页第 6 步</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">一张纸最多能对折几次：折纸里的数学</a>：<a href=\"../../../arts/visual/how-paper-folds/#ch6\">该文第 6 章</a> → <a href=\"#step2\">本页「内角和公式」</a>",
+    "site.bl.2": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch1\">该文第 1 章</a> → <a href=\"#step7\">本页「铺地砖」</a>；<a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页「内角和公式」</a>",
+    "site.bl.3": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页「内角和公式」</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch4\">该文第 4 章</a> → <a href=\"#step6\">本页「证明」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -290,7 +290,7 @@ const STR = {
     h1t: "What do the angles of a quadrilateral add up to?",
     nav1: "Quadrilateral",
     k1: "Quadrilateral",
-    x1p1: "<strong>360°.</strong> One diagonal splits a quadrilateral into two triangles, and 2 × 180° = 360°. A rectangle shows it at a glance: four right angles, 4 × 90° = 360°. Set n to 4 in <a href=\"#step2\">the cutting figure</a> to see one diagonal make two triangles.",
+    x1p1: "<strong>360°.</strong> One diagonal splits a quadrilateral into two triangles, and 2 × 180° = 360°. A rectangle shows it at a glance: four right angles, 4 × 90° = 360°. Set n to 4 in <a href=\"#step2\">the cutting figure of “Sum formula”</a> to see one diagonal make two triangles.",
     x1l2i0: "<strong>The fourth angle:</strong> if three angles are 80°, 95° and 110°, the fourth is 360° − 285° = <strong>75°</strong>.",
     x1l2i1: "<strong>Parallelogram:</strong> if one angle is 70°, the opposite one is 70° too, and the other two are (360° − 140°) ÷ 2 = <strong>110°</strong> each.",
     x1l2i2: "<strong>Angles in a ratio:</strong> if the four are in the ratio 1 : 2 : 3 : 4, one part is 360° ÷ 10 = 36°, and the angles are <strong>36°, 72°, 108° and 144°</strong>.",
@@ -376,10 +376,10 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Geometry",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">How Many Times Can You Fold a Piece of Paper? The Math of Origami</a>: <a href=\"../../../arts/visual/how-paper-folds/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.2": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch1\">its chapter 1</a> → <a href=\"#step7\">this page step 7</a>; <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.3": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.4": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch4\">its chapter 4</a> → <a href=\"#step6\">this page step 6</a>"
+    "site.bl.1": "<a href=\"../../../arts/visual/how-paper-folds/\">How Many Times Can You Fold a Piece of Paper? The Math of Origami</a>: <a href=\"../../../arts/visual/how-paper-folds/#ch6\">its chapter 6</a> → <a href=\"#step2\">this page’s “Sum formula”</a>",
+    "site.bl.2": "<a href=\"../../../arts/visual/which-shapes-tile-a-floor/\">What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats</a>: <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch1\">its chapter 1</a> → <a href=\"#step7\">this page’s “Tiling”</a>; <a href=\"../../../arts/visual/which-shapes-tile-a-floor/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page’s “Sum formula”</a>",
+    "site.bl.3": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page’s “Sum formula”</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch4\">its chapter 4</a> → <a href=\"#step6\">this page’s “Proof”</a>"
   }
 };
 let currentLang = 'en';

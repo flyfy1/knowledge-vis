@@ -524,7 +524,7 @@ window.KNOWLEDGE_ESSAYS = [
   "scarcity-moves"
 ];
 
-/* 默认版本开关（2026-11-19 增设，Yangyu：「让 Claude Code 开发的版本都作为默认版本」；细则 specs/claude-code-editions.md「默认版本」）。
+/* 默认版本开关（2026-11-19 增设，站长：「让 Claude Code 开发的版本都作为默认版本」；细则 specs/claude-code-editions.md「默认版本」）。
  *   "claude-code"  有 Claude Code 平行版（variants/claude-code/<slug>/）的课，页面级链接都指向平行版：
  *                  首页卡片、精选、分类/子主题视图（含 /<分类>/<子主题>/ 目录页）、首页搜索的页面结果和不带锚点的概念结果、
  *                  手写页上的《标题》自动链接、模板页里不带锚点的 [[slug]] 和「相关页面」。
@@ -1538,11 +1538,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "statistical-inference",
-    title: { zh: "统计推断 · 从样本到判断", en: "Statistical Inference · From Sample to Judgment" },
-    desc: { zh: "从抽样分布走到置信区间、z 分数和 p 值，区分“数据有多不确定”和“假设有多不寻常”。", en: "Move from sampling distributions to confidence intervals, z-scores and p-values, separating data uncertainty from how unusual a hypothesis looks." },
-    tags: [{ zh: "抽样分布", en: "Sampling Distribution" }, { zh: "置信区间", en: "Confidence Interval" }, { zh: "p 值", en: "p-value" }],
-    category: "probability", subtopic: "inference", stage: "senior", status: "live", path: "probability/inference/statistical-inference/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/statistical-inference/" }
+    title: { zh: "统计推断：标准误、置信区间和 p 值怎么算（附例题）", en: "Statistical Inference: Standard Error, Confidence Intervals and p-Values" },
+    desc: { zh: "标准误 SE = σ/√n 怎么算，置信区间 x̄ ± z*·SE 和 p 值分别回答什么问题，95% 和 p < 0.05 到底是什么意思。用一台灌装机的例子一步步算，附算例、对照表和常见问答。", en: "How to compute the standard error σ/√n, what a confidence interval x̄ ± z*·SE and a p-value each answer, and what “95%” and “p < 0.05” really mean — worked step by step on a bottling machine, with a comparison table and a Q&A." },
+    tags: [{ zh: "标准误", en: "Standard Error" }, { zh: "置信区间", en: "Confidence Interval" }, { zh: "p 值", en: "p-value" }, { zh: "抽样分布", en: "Sampling Distribution" }],
+    category: "probability", subtopic: "inference", stage: "senior", status: "live", path: "probability/inference/statistical-inference/", created: "2026-10-29"
   },
   {
     slug: "robot-kinematics",
@@ -3369,7 +3368,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "what-exercise-changes",
     title: { zh: "运动到底改变了身体什么", en: "What Exercise Changes in the Body" },
-    desc: { zh: "同样是累，为什么有的练法让人变强，有的只是累？从肌肉补充能量的三条路、最大摄氧量那条供氧链、训练后先来的疲劳和后到的适应讲起，再看耐力和力量各自改了身体的哪一部分、强度分区从哪来、停练后掉得多快、运动量和寿命的剂量曲线为什么要打折看、运动为什么减不了多少体重。六个可以动手的模型，一份哪些说法站住了的账本，最后是前沿和怎样读自己的训练计划。", en: "Why do some kinds of tiring training make you stronger while others only make you tired? Starting from the three ways muscle refuels, the oxygen chain behind VO2max, and the fatigue that comes first and the adaptation that comes later, then what endurance and strength training each change, where intensity zones come from, how fast fitness fades, why the dose curve of exercise and lifespan has to be discounted, and why exercise takes off so little weight. Six hands-on models, a ledger of which claims held up, then the frontier and how to read your own training plan." },
+    desc: { zh: "同样是累，为什么有的练法让人变强，有的只是累？从肌肉补充能量的三条路、最大摄氧量那条供氧链、训练后先来的疲劳和后到的适应讲起，再看耐力和力量各自改了身体的哪一部分、强度分区从哪来、停练后掉得多快、运动量和寿命的剂量曲线为什么要打折看、运动为什么减不了多少体重。六个可以动手的模型，一份哪些说法站住了的账本，最后是前沿和训练计划背后的道理。", en: "Why do some kinds of tiring training make you stronger while others only make you tired? Starting from the three ways muscle refuels, the oxygen chain behind VO2max, and the fatigue that comes first and the adaptation that comes later, then what endurance and strength training each change, where intensity zones come from, how fast fitness fades, why the dose curve of exercise and lifespan has to be discounted, and why exercise takes off so little weight. Six hands-on models, a ledger of which claims held up, then the frontier and the reasoning behind a training plan." },
     tags: [{ zh: "运动生理", en: "Exercise Physiology" }, { zh: "训练", en: "Training" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-exercise-changes/", created: "2026-12-10"
   },
@@ -3411,7 +3410,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "how-drugs-work",
     title: { zh: "药是怎么起作用的", en: "How Drugs Work" },
-    desc: { zh: "一粒几毫克的药，怎么知道该去身体的哪里、做什么？从靶点、占位曲线、激动与拮抗、选择性与副作用，到口服吸收与首过效应、肝酶相互作用（西柚汁与前药）、抗生素为什么对病毒没用、安慰剂与回归均值、三期临床试验与淘汰率账本，最后是前沿和怎样读一张药品说明书。", en: "How does a pill weighing a few milligrams know where to go in the body and what to do? From targets, occupancy curves, agonism and antagonism, selectivity and side effects, to oral absorption and first-pass metabolism, liver enzyme interactions (grapefruit juice and prodrugs), why antibiotics do not touch viruses, placebo and regression to the mean, Phase I–III trials and the attrition ledger, the 2026 frontier, and how to read a drug label." },
+    desc: { zh: "一粒几毫克的药，怎么知道该去身体的哪里、做什么？从靶点、占位曲线、激动与拮抗、选择性与副作用，到口服吸收与首过效应、肝酶相互作用（西柚汁与前药）、抗生素为什么对病毒没用、安慰剂与回归均值、三期临床试验与淘汰率账本，最后是前沿和药品说明书的六个栏目在说什么。", en: "How does a pill weighing a few milligrams know where to go in the body and what to do? From targets, occupancy curves, agonism and antagonism, selectivity and side effects, to oral absorption and first-pass metabolism, liver enzyme interactions (grapefruit juice and prodrugs), why antibiotics do not touch viruses, placebo and regression to the mean, Phase I–III trials and the attrition ledger, the 2026 frontier, and what a drug leaflet says." },
     tags: [{ zh: "药理学", en: "Pharmacology" }, { zh: "医学", en: "Medicine" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "medicine", stage: "senior", status: "live", path: "health/medicine/how-drugs-work/", created: "2026-12-10"
   },

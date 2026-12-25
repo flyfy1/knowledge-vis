@@ -113,6 +113,10 @@
    "from": "how-much-is-in-a-table",
    "links": [
     {
+     "from": "ch2",
+     "to": "step1"
+    },
+    {
      "from": "ch4",
      "to": "step1"
     }

@@ -5,7 +5,7 @@ Verified-By: self-check by builder (node model test, browser test zh at 1280/390
 Category: computing 计算机 / subtopic systems · Stage: university
 Format: long interactive essay; copy.zh.js written by builder; copy.en.js translated afterwards and corrected in review
 Files: index.html, copy.zh.js, copy.en.js (stub), models.js, app.js, REGISTRY.json, tests/models.cjs, tests/browser.cjs
-Task: specs/essay-briefs/TASK-storage-series.md § S1 (Yangyu, 2026-11-14)
+Task: specs/essay-briefs/TASK-storage-series.md § S1 (the owner, 2026-11-14)
 
 ## The one question
 

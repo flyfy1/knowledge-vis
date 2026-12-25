@@ -22,7 +22,7 @@ The completed observation records operator absence. Earlier waiting/adoption
 observations are retained as history and are not treated as completion.
 
 `handoff-dispatch.json` records the actual transfer's `--pins` argument:
-`/home/songyy/projects/leetcode-hard-campaign-state-20261018/995-copy-repair-20261026-9d027af3-dispatch/pins.json`.
+`~/projects/leetcode-hard-campaign-state-20261018/995-copy-repair-20261026-9d027af3-dispatch/pins.json`.
 Its actual bytes hash to
 `b8daf2ba46ff675f5cc14f6ddca7e1816d14348b3438b228f13c4e6fa60ff93c`, matching the
 reviewed handoff source. The actual operator bytes also match

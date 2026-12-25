@@ -60,7 +60,7 @@
   {
    "from": "ch8.p4",
    "to": "statistical-inference",
-   "anchor": "step1"
+   "anchor": "step4"
   },
   {
    "from": "ch8.p9",
@@ -178,6 +178,10 @@
     {
      "from": null,
      "to": "ch4"
+    },
+    {
+     "from": "ch3",
+     "to": "ch5"
     }
    ]
   },
@@ -196,6 +200,15 @@
     {
      "from": null,
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "statistical-inference",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch8"
     }
    ]
   },
@@ -251,7 +264,6 @@
  ],
  "related": [
   "how-a-cpu-does-math",
-  "statistical-inference",
   "binomial-normal",
   "why-probability-fools-us",
   "how-science-decides",

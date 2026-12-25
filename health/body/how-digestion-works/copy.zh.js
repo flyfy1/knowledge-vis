@@ -330,7 +330,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../../biology/cells/enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>：<a href=\"../../../biology/cells/enzymes/#step3\">该课第 3 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.3": "<a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/\">细菌耐药性是怎么产生的</a>：<a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/#ch1\">该文第 1 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.4": "<a href=\"../../../biology/cells/how-genes-become-traits/\">基因是怎么决定性状的</a>：<a href=\"../../../biology/cells/how-genes-become-traits/#ch3\">该文第 3 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.5": "<a href=\"../../../biology/cells/membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../../../biology/cells/membrane-transport/#step10\">该课第 10 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.5": "<a href=\"../../../biology/cells/membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../../../biology/cells/membrane-transport/#step10\">该课「协同转运」</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../why-weight-is-hard-to-lose/\">体重为什么难减</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/ph-scale/\">pH 标度</a>",

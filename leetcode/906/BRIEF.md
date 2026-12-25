@@ -1,6 +1,6 @@
 # #906 Super Palindromes — author candidate c2
 
-Author run: Codex, exact model identifier unavailable. Status: author self-checked; separate independent review pending. No submission, acceptance, publication or learner outcome claimed. Scope only leetcode/906. Product/design contract reused from specs/reviews/leetcode-all-hard-design-review.md and dispatcher adjudication; no new layout or shared renderer. Website-design skill read at /home/songyy/Documents/agent-skills/website-design/SKILL.md.
+Author run: Codex, exact model identifier unavailable. Status: author self-checked; separate independent review pending. No submission, acceptance, publication or learner outcome claimed. Scope only leetcode/906. Product/design contract reused from specs/reviews/leetcode-all-hard-design-review.md and dispatcher adjudication; no new layout or shared renderer. Website-design skill read at ~/Documents/agent-skills/website-design/SKILL.md.
 
 Category: leetcode / algorithms. Stage: university. Reader knows integer multiplication, strings and basic Python loops. Job: reconstruct a complete bounded enumeration and justify its completeness. Smallest useful output: exact count and an implementable Python submission. Learning loop: hand-square → identify necessary root condition → mirror → inspect every retained test → predict an unseen interval → map to code.
 

@@ -313,7 +313,7 @@ window.ESSAY_COPY.en = {
   "site.bl.1": "<a href=\"../attention-mechanism/\">Attention · Every Word Decides Where to Look</a>: <a href=\"../attention-mechanism/#step1\">its step 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.2": "<a href=\"../backpropagation/\">Backpropagation · Error Flows Back Through the Network</a>: <a href=\"../backpropagation/#step0\">its step 0</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.3": "<a href=\"../cnn-feature-maps/\">CNN Feature Maps · How a Small Window “Sees” an Image</a>: <a href=\"../cnn-feature-maps/#step5\">its step 5</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.4": "<a href=\"../decision-trees/\">Decision Tree Algorithm: Entropy, Information Gain, Example</a>: <a href=\"../decision-trees/#step9\">its step 9</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.4": "<a href=\"../decision-trees/\">Decision Tree Algorithm: Entropy, Information Gain, Example</a>: <a href=\"../decision-trees/#step9\">its “Q&A”</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.5": "<a href=\"../embeddings/\">Word Embeddings · Words as a Map</a>: <a href=\"../embeddings/#step0\">its step 0</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.6": "<a href=\"../gradient-descent/\">Gradient Descent · Feeling Your Way Downhill</a>: <a href=\"../gradient-descent/#step0\">its step 0</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.7": "<a href=\"../how-a-chatbot-writes/\">How a Chatbot Writes a Sentence</a>: <a href=\"../how-a-chatbot-writes/#ch7\">its chapter 7</a> → <a href=\"#ch3\">this page chapter 3</a>",

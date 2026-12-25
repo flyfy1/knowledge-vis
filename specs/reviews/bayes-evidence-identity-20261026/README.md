@@ -11,8 +11,8 @@ node --check bayes/app.js
 node --check bayes/i18n.js
 node atlas/tests/bayes-evidence-identity-core.cjs
 node atlas/tests/bayes-measurement-core.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18937 BAYES_ID_EVIDENCE=specs/reviews/bayes-evidence-identity-20261026/browser node atlas/tests/bayes-evidence-identity-browser.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18937 BAYES_MEAS_EVIDENCE=/tmp/bayes-s1-regression node atlas/tests/bayes-measurement-browser.cjs
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18937 BAYES_ID_EVIDENCE=specs/reviews/bayes-evidence-identity-20261026/browser node atlas/tests/bayes-evidence-identity-browser.cjs
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18937 BAYES_MEAS_EVIDENCE=/tmp/bayes-s1-regression node atlas/tests/bayes-measurement-browser.cjs
 ```
 
 Numerical checks passed: same-record plateau9.1743119%, independent new reading50.2512563%, valid dependent counterexample52.2975673%; preserved probability core/S2/S4–S6; prior input sweep and graph38/50/14 unchanged. Browser and independent final status recorded in verification.md after completion. Historical S1 preservation assertion deliberately narrowed around the authorized S3 increment, not deleted.

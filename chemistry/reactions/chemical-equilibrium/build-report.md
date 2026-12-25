@@ -6,7 +6,7 @@ Alberto 收尾修正（1 处，必须级）：常数 C.window 45→90。原值�
 待：Claude 独立复审（排队中，见 Overlord 批次卡）。
 
 ## Fix pass (independent review)
-Fixer: Claude (Opus via Claude Code), against /Users/songyy/claude-reviews/pair3.md §1. app.js rewritten in readable form (same four files, same i18n mechanism); i18n zh/en 115/115.
+Fixer: Claude (Opus via Claude Code), against ~/claude-reviews/pair3.md §1. app.js rewritten in readable form (same four files, same i18n mechanism); i18n zh/en 115/115.
 New constants: pForward .02 / pReverse .03 (K share still 0.40), chartParticles 240 for steps 1–4 (step-0 grid stays 120), rateWindow 30, settleSlope .003·N per frame (LS slope), catalyst ×2.5, tempForward .6 / tempReverse .2, crossFrac .8, addAt 150, pushWindow 60, endWindow 270.
 - M1: the two bet buttons record `s0Bet`; the reveal shows `trueGuess` / `falseGuess` (plain Reveal shows the neutral conclusion). The chosen bet is highlighted.
 - M2: particles now have identities (per-particle state arrays plus a `flips[frame]` list). Dots sit in fixed spots and change colour in place. A white ring is drawn only on the particles that converted this frame, and the full-canvas border is gone. The step0note text is corrected (zh/en).
@@ -19,5 +19,5 @@ New constants: pForward .02 / pReverse .03 (K share still 0.40), chartParticles 
 - M9: each frame's transitions are decided against the state at the start of the frame, with a per-particle draw, so there is no shrinking loop bound and no same-frame A→B→A. Large-N shares match pF/(pF+pR) within 0.2 pp. The catalyst endpoint shift is 0.15 pp.
 - M10: `onLangRefresh` re-renders every step. The toggle buttons keep their `data-i18n` key in sync with their state (Play/Pause, Show/Hide rates), so `applyLang` no longer resets them.
 - SHOULD-FIX done: S1 (B-rich 1/4-A start instead of the 72/48 mix, which was already at equilibrium), S2 (step-3 comparison of all three temperatures), S4, S5 (legends laid out by measureText), S7 (probe kept outside the page dir, see below). Skipped: S3 (badge idiom, structural), S6.
-Verification: `node --check` passes on app.js and i18n.js. The parity probe reports 115/115 keys, none missing or empty. The fix probe `/Users/songyy/claude-reviews/pair3-fix-probes/chem-fix.js` passes **38/38**: multi-seed checks (100–200 seeds) plus DOM/canvas-stub checks of the readouts, rings, growing curve, overlay and language refresh. Headless Chrome shows no console errors.
+Verification: `node --check` passes on app.js and i18n.js. The parity probe reports 115/115 keys, none missing or empty. The fix probe `~/claude-reviews/pair3-fix-probes/chem-fix.js` passes **38/38**: multi-seed checks (100–200 seeds) plus DOM/canvas-stub checks of the readouts, rings, growing curve, overlay and language refresh. Headless Chrome shows no console errors.
 Note: the reviewer's `pair3-probes/chem.js` hard-codes the old API (120 particles, addAt 50, `C.tempDelta`, end-of-run summary used as the frame-0 readout, 95% of 48). Its remaining FAILs come from those assumptions, not from page behaviour. chem-fix.js re-derives each claim against the current API.

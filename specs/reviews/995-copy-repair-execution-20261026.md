@@ -7,8 +7,8 @@ Completed and resumed at **2026-10-25 23:07:06 UTC**. The one approved operator 
 - Reviewed source: `fb06379bd5da1469c498f97d0e2efe2906e58f9a`.
 - Operator SHA256: `2cc99b2622895aaf3dc87c83131dfb4ab2b70e123a424845409dd428788fe280`; pins: `b8daf2ba46ff675f5cc14f6ddca7e1816d14348b3438b228f13c4e6fa60ff93c`.
 - Campaign helper: `f0c4ac708a4b0209c7a6522787b38a04923ac922d61d8afa0dbecf7b8ad61698`; reopen helper: `a268466fe6101841437c730e0e7448961be4637ee60d9fe4a760c0ea6fca3424`.
-- One exclusive transfer and dispatch, PID **1857482**, external directory `/home/songyy/projects/leetcode-hard-campaign-state-20261018/995-copy-repair-20261026-9d027af3-dispatch/`. No repeated dispatch.
-- Terminal receipt: `/home/songyy/projects/leetcode-hard-campaign-state-20261018/995-copy-repair-20261026-9d027af3.json`, raw SHA256 `86159f93f1a918035f10c47c6bbda09409b8a914c0320dfee40551b305eed343`.
+- One exclusive transfer and dispatch, PID **1857482**, external directory `~/projects/leetcode-hard-campaign-state-20261018/995-copy-repair-20261026-9d027af3-dispatch/`. No repeated dispatch.
+- Terminal receipt: `~/projects/leetcode-hard-campaign-state-20261018/995-copy-repair-20261026-9d027af3.json`, raw SHA256 `86159f93f1a918035f10c47c6bbda09409b8a914c0320dfee40551b305eed343`.
 
 Fresh read-only preflight at 22:58:29 UTC verified the frozen imported #995 entry, relocated runs, lesson tree/runtime files, queue, policy, launcher and prior completed-import receipt. Current state had naturally advanced from the historical #864 capture to `871-author-3c117e1396eb`, head `a3a3d5ef724394fb4ab04c9073daece67744f289`, runner 1851151/native 1855626, session `01a17546-bc0f-7163-b15b-5edac1aa0a29`. No pins were rewritten. The actual eligible set had eight IDs; the conservative upper bound was eight, below twenty. No pending release, STOP or active lane existed.
 

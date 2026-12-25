@@ -113,3 +113,10 @@ Verified-By: Claude Code (claude-opus-5-5) — independent review of models, ch8
 - **Sources opened:** Google PDLP blog (date, prize, 12 billion non-zeros, COPT/HiGHS), arXiv 2012.13349 abstract, cuOpt README (near real-time; MIP beta), Spielman–Teng arXiv cs/0111050 (title, 2001), Gasse arXiv 1906.01629. FunSearch via the DeepMind blog (14 Dec 2023, Nature, fewer bins); Wikipedia for Karush 1939 Chicago thesis / Kuhn–Tucker 1951 Berkeley Symposium, Robbins–Monro 1951 Annals (Σa = ∞, Σa² < ∞), Land–Doig 1960 Econometrica, Dantzig simplex mid-1947. Spielman–Teng's shadow-vertex rule not confirmed on an opened page (standard knowledge). en e4b now "up to 12 billion".
 - **Checks:** build OK; `--check` OK; models.cjs 1414/1414; google-analytics passed; en smoke at 1280/390 (own server 19028, closed): 0 console errors, no overflow, no placeholders, only CJK is the 中 toggle.
 - **For registrar/lead:** C2 now has "status": "live" in its page.json; convert the zh/en plain-text C2 mentions to [[how-much-is-in-a-table#ch4|…]] at registration (and relax the models.cjs "C2 only in plain text" test). tools/make-en-stub.cjs can be deleted (translation landed). No translator status section was found in this BRIEF.
+
+## Status 2026-12-25 (reviewer, formula explanations)
+
+Verified-By: Claude Code (claude-opus-5-6), independent review of the worked examples, zh and en.
+
+Worked examples recomputed with own code. ch8: the log term is added to the profit (maximisation); text, models.js, lab and a new stationarity test agree. Added why multiplier × slack is 1/t and why the sum bounds the missing profit.
+Paragraphs that existed before carry their old key explicitly (`{#pN}`), because an inserted paragraph shifts the automatic numbers. Give every new paragraph its own `{#key}`.

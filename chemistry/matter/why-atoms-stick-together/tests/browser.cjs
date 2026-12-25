@@ -24,7 +24,7 @@ let C = Z; // the copy the sentence checks compare against; switched per languag
 const base = (process.env.ESSAY_BASE_URL || 'http://127.0.0.1:19006').replace(/\/$/, '');
 const url = base + '/chemistry/matter/why-atoms-stick-together/';
 const SHOT = process.env.SHOT_DIR || '';
-const DIAGRAMS = 12, LABS = 11;
+const DIAGRAMS = 13, LABS = 11;
 const fails = [];
 let checks = 0;
 const ok = (cond, msg) => { checks++; if (!cond) fails.push(msg); };

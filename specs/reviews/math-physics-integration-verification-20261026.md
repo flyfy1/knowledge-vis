@@ -40,7 +40,7 @@ node frozen-bubble/tests/core.cjs
 # 把归档的准确测试脚本复制到可写临时位置，输出写该临时目录的browser/。
 mkdir -p /tmp/visual-math-physics-integration
 cp specs/reviews/math-physics-integration-verification-20261026/integration-browser.cjs /tmp/visual-math-physics-integration/integration-browser.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules node /tmp/visual-math-physics-integration/integration-browser.cjs
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules node /tmp/visual-math-physics-integration/integration-browser.cjs
 ```
 
 其余19条CLI完整命令/stdout/exit在cold-start/cli-checks.json；主入口[Run/check](../../atlas/README.md)可选既有单元/图谱/浏览器回归。零依赖静态站点没有npm build、lint配置或TypeScript步骤，未伪造这些检查。CLI/单元是科学边界证据，AI浏览器试走不是人类学习成效证明。

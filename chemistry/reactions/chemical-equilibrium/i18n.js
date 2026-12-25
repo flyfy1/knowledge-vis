@@ -243,16 +243,16 @@ const STR = {
     "site.crumb.cat": "化学",
     "site.crumb.sub": "化学反应",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>：<a href=\"../activation-energy/#step4\">该课第 4 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../activation-energy/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.1": "<a href=\"../activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>：<a href=\"../activation-energy/#step4\">该课「正反两向」</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../activation-energy/#step5\">该课「小结」</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.2": "<a href=\"../electrochemistry/\">电化学 · 电子沿导线跑，还是被电推着跑</a>：<a href=\"../electrochemistry/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../equation-balancing/\">化学方程式配平：方法、步骤与例题</a>：<a href=\"../equation-balancing/#step7\">该课第 7 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.3": "<a href=\"../equation-balancing/\">化学方程式配平：方法、步骤与例题</a>：<a href=\"../equation-balancing/#step7\">该课「常见问题」</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../reaction-rates/\">反应速率 · 数一数成功碰撞</a>：<a href=\"../reaction-rates/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.5": "<a href=\"../which-way-reactions-go/\">一个反应往哪边走，能走多远</a>：→ <a href=\"#step0\">本页第 0 步</a>；<a href=\"../which-way-reactions-go/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.6": "<a href=\"../why-batteries-hold-so-little/\">电池为什么就是装不下更多电</a>：<a href=\"../why-batteries-hold-so-little/#ch10\">该文第 10 章</a>",
     "site.bl.7": "<a href=\"../../solutions/acid-base-equilibrium/\">酸碱平衡 · 分子在两边来回走</a>：<a href=\"../../solutions/acid-base-equilibrium/#step0\">该课第 0 步</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../solutions/acid-base-equilibrium/#step3\">该课第 3 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../solutions/acid-base-equilibrium/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.8": "<a href=\"../../solutions/buffer-capacity/\">缓冲溶液：原理、pH 计算公式和算例</a>：<a href=\"../../solutions/buffer-capacity/#step4\">该课第 4 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.9": "<a href=\"../../solutions/dissolution-saturation/\">溶解与饱和</a>：<a href=\"../../solutions/dissolution-saturation/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.10": "<a href=\"../../solutions/titration-curves/\">酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择</a>：<a href=\"../../solutions/titration-curves/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.10": "<a href=\"../../solutions/titration-curves/\">酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择</a>：<a href=\"../../solutions/titration-curves/#step5\">该课「小结」</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Chemical Equilibrium: K, Le Chatelier and Worked Examples",
@@ -497,16 +497,16 @@ const STR = {
     "site.crumb.cat": "Chemistry",
     "site.crumb.sub": "Reactions",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>: <a href=\"../activation-energy/#step4\">its step 4</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../activation-energy/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.1": "<a href=\"../activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>: <a href=\"../activation-energy/#step4\">its “Both ways”</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../activation-energy/#step5\">its “Summary”</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.2": "<a href=\"../electrochemistry/\">Electrochemistry · Electrons Running Down the Wire, or Pushed Along</a>: <a href=\"../electrochemistry/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../equation-balancing/\">How to Balance Chemical Equations: Steps and Examples</a>: <a href=\"../equation-balancing/#step7\">its step 7</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.3": "<a href=\"../equation-balancing/\">How to Balance Chemical Equations: Steps and Examples</a>: <a href=\"../equation-balancing/#step7\">its “Q&A”</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../reaction-rates/\">Reaction Rates · Counting Successful Collisions</a>: <a href=\"../reaction-rates/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.5": "<a href=\"../which-way-reactions-go/\">Which Way a Reaction Goes, and How Far</a>: → <a href=\"#step0\">this page step 0</a>; <a href=\"../which-way-reactions-go/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.6": "<a href=\"../why-batteries-hold-so-little/\">Why Batteries Just Can't Hold More Charge</a>: <a href=\"../why-batteries-hold-so-little/#ch10\">its chapter 10</a>",
     "site.bl.7": "<a href=\"../../solutions/acid-base-equilibrium/\">Acid–Base Equilibrium · Molecules Move Both Ways</a>: <a href=\"../../solutions/acid-base-equilibrium/#step0\">its step 0</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../solutions/acid-base-equilibrium/#step3\">its step 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../solutions/acid-base-equilibrium/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.8": "<a href=\"../../solutions/buffer-capacity/\">Buffer Solutions: How They Work, pH Formula and Examples</a>: <a href=\"../../solutions/buffer-capacity/#step4\">its step 4</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.9": "<a href=\"../../solutions/dissolution-saturation/\">Dissolution & Saturation</a>: <a href=\"../../solutions/dissolution-saturation/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.10": "<a href=\"../../solutions/titration-curves/\">Titration Curve Explained: Equivalence Point, pKa, Indicator</a>: <a href=\"../../solutions/titration-curves/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.10": "<a href=\"../../solutions/titration-curves/\">Titration Curve Explained: Equivalence Point, pKa, Indicator</a>: <a href=\"../../solutions/titration-curves/#step5\">its “Summary”</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let _lang = null;

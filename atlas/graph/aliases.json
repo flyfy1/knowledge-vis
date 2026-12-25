@@ -398,5 +398,9 @@
   "real-number-line": {
     "zh": ["无理数", "实数"],
     "en": ["irrational number", "irrational numbers", "real numbers"]
+  },
+  "fourier": {
+    "zh": ["傅里叶变换", "傅里叶级数", "傅立叶变换", "快速傅里叶变换"],
+    "en": ["Fourier transform", "Fourier series", "FFT", "fast Fourier transform"]
   }
 }

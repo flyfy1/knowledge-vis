@@ -5,7 +5,7 @@ Author status: implementation planned; self-check pending. Independent lesson
 review: pending, separate run required. No independent acceptance or deployment.
 Approved reused product/layout: specs/reviews/leetcode-all-hard-design-review.md
 and dispatcher adjudication; no new layout or universal renderer. Website-design
-skill read at /home/songyy/Documents/agent-skills/website-design/SKILL.md.
+skill read at ~/Documents/agent-skills/website-design/SKILL.md.
 
 Product verdict: reuse /leetcode/<id>/ lesson, collection navigation, shared locale,
 source controls and five-section shell. User: basic Python reader with integer

@@ -82,7 +82,32 @@ ok(Math.abs(M.cabs(M.Hw(...Object.values(M.notch(1.2, 0.98)), 0.3)) - 1) < 0.03,
 ok(Math.abs(M.cabs(M.Hw(...Object.values(M.notch(1.2, 0.5)), 0.3)) - 1) > 0.2, 'ρ = 0.5: 0.3 tone changed');
 for (let rho = 0.5; rho <= 0.98; rho += 0.01) near(Math.pow(rho, M.settle(rho)), 0.01, 0.01, 'settle definition') && ok(Math.pow(rho, M.settle(rho) - 1) > 0.01, 'first below 1%');
 
+// ---- worked examples in the text (2026-12-25): each quoted value is recomputed ----
+{
+  const says = (key, value, digits) => both(key, (value < 0 ? '−' : '') + Math.abs(value).toFixed(digits)); // the text quotes this recomputed value
+  for (const n of [1, 2, 4]) says('s0w', M.seq0(.9, Math.PI / 6, n), 3); near(M.seq0(.9, Math.PI / 6, 3), 0, 1e-12, 'third power points straight up');
+  const s1 = M.partialSums(.8, [2, 0], 10); says('s1w', s1[10][0], 4); says('s1w', M.closed1(.8, [2, 0])[0], 3); says('s1w', M.closed1(.8, [.5, 0])[0], 3);
+  const e2 = M.s2z(-.3, 1); says('s2w', e2.r, 3); says('s2w', e2.z[0], 3); says('s2w', e2.z[1], 3); says('s2w', e2.r ** 5, 3); says('s2w', 1 + 2 * Math.PI, 3); says('s2w', 180 / Math.PI, 1);
+  const { A, B } = M.twoPole(.5, -1.25); says('s3ab', A, 3); says('s3ab', B, 3); near(A + B, 1, 1e-12, 'A + B'); near(A * -1.25 + B * .5, 0, 1e-12, 'the z^-1 parts cancel');
+  let left = 0, right = 0, two = 0; for (let n = 1; n < 400; n++) { left += Math.abs(M.seq3(.5, -1.25, 'ring', -n)); two -= 2 ** -n; } for (let n = 0; n < 400; n++) right += Math.abs(M.seq3(.5, -1.25, 'ring', n));
+  says('s3w', right, 3); says('s3w', left, 3); says('s3w', left + right, 2); near(two, -1, 1e-12, 'the left-running series at z = 1'); for (const n of [1, 2, 3]) says('s3w', Math.abs(M.seq3(.5, -1.25, 'ring', -n)), 3);
+  const f = M.res(.9); near(f.a[1], -.9, 1e-12, '2r cos'); near(f.a[2], .81, 1e-12, 'r squared');
+  const g0 = M.resGeometry(.9, 0), gp = M.resGeometry(.9, Math.PI / 3), g1 = M.resGeometry(.9, Math.PI); says('s4w', g0.d1, 3); says('s4w', g0.gain, 2); says('s4w', gp.d2, 3); says('s4w', gp.gain, 2); says('s4w', 20 * Math.log10(gp.gain), 1); says('s4w', g1.gain, 2); near(g1.d1, gp.d2, 1e-3, 'the same 1.646'); says('s4b', M.peakInfo(.9).width, 3); says('s4b', M.peakInfo(.9).at, 3); says('s4b', M.peakInfo(.9).peak, 2);
+  { const p = M.cpow(M.polar(.9, Math.PI / 6), 2); says('s0w', p[1], 3); near(M.cabs(p), .81, 1e-12, 'size of the square'); }
+  // step 1 off the axis: each term is a/ρ times the one before and turned back by 45°
+  { const z = M.polar(1.2, Math.PI / 4), S = M.partialSums(.8, z, 5), d = n => M.csub(S[n], S[n - 1]); says('s1z', .8 / 1.2, 3);
+    for (const n of [2, 3, 4]) { near(M.cabs(d(n)) / M.cabs(d(n - 1)), .8 / 1.2, 1e-12, 'length ratio'); const turn = Math.atan2(d(n)[1], d(n)[0]) - Math.atan2(d(n - 1)[1], d(n - 1)[0]); near(Math.cos(turn), Math.SQRT1_2, 1e-9, 'turn of 45°'); near(Math.sin(turn), -Math.SQRT1_2, 1e-9, 'turned back'); } }
+  // the sample table of step 5
+  const tone = Array.from({ length: 60 }, (_, n) => Math.cos(1.2 * n)), nz = M.notch(1.2, .9), zeros = M.filter(nz.b, [1], tone), full = M.filter(nz.b, nz.a, tone);
+  const page = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'), rows = [...page.matchAll(/<tr><td>(\d+)<\/td><td>([^<]+)<\/td><td>([^<]+)<\/td><td>([^<]+)<\/td><\/tr>/g)]; ok(rows.length === 8, 'eight sample rows');
+  for (const r of rows) [tone, zeros, full].forEach((s, i) => near(Number(r[i + 2].replace('−', '-')), s[+r[1]], 6e-4, 'sample ' + r[1] + ' column ' + i));
+  says('s5w', 2 * Math.cos(1.2), 3); const dist = (r, W) => M.cabs(M.csub(M.polar(1, .3), M.polar(r, W)));
+  for (const v of [dist(1, 1.2), dist(1, -1.2), dist(.9, 1.2), dist(.9, -1.2)]) says('s5v', v, 3); says('s5v', dist(1, 1.2) * dist(1, -1.2), 2); says('s5v', dist(.9, 1.2) * dist(.9, -1.2), 2); says('s5v', M.cabs(M.Hw(nz.b, nz.a, .3)), 2);
+}
+
 // ---- bilingual parity ----
+// a key written twice in one language would silently replace the first text
+for (const part of fs.readFileSync(path.join(dir, 'i18n.js'), 'utf8').split('\n  en: {')) { const seen = new Set(); for (const m of part.replace(/'(?:[^'\\]|\\.)*'/g, "''").matchAll(/([A-Za-z0-9_]+): ''/g)) { ok(!seen.has(m[1]), 'key written once: ' + m[1]); seen.add(m[1]); } }
 const zk = Object.keys(STRINGS.zh).sort(), ek = Object.keys(STRINGS.en).sort();
 assert.deepEqual(zk, ek, 'zh/en key sets match'); checks++;
 const ph = s => (s.match(/\{[a-zA-Z0-9]+\}/g) || []).sort().join();
@@ -106,7 +131,10 @@ for (const h of new Set(hrefs)) {
   const [rel, anchor] = h.split('#'), target = path.join(dir, rel, 'index.html');
   if (!fs.existsSync(target) && rel.startsWith('../') && !rel.startsWith('../../')) { pending.push(h); continue; } // sibling Claude edition written in the same batch
   ok(fs.existsSync(target), 'link target ' + h);
-  ok(fs.readFileSync(target, 'utf8').includes(`id="${anchor}"`), 'anchor ' + h);
+  // a retired edition is a stub that forwards the same #step to its new address
+  let body = fs.readFileSync(target, 'utf8'); const moved = body.match(/location\.replace\("([^"]+)" \+ location\.search \+ location\.hash\)/);
+  if (moved) body = fs.readFileSync(path.join(path.dirname(target), moved[1], 'index.html'), 'utf8');
+  ok(body.includes(`id="${anchor}"`), 'anchor ' + h);
 }
 ok(fs.existsSync(path.join(dir, ORIGINAL)), 'comparison link target exists');
 for (let i = 0; i <= 6; i++) ok(html.includes(`id="step${i}"`) && html.includes(`href="#step${i}"`), 'step ' + i);

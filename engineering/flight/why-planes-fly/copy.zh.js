@@ -320,7 +320,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch4\">该文第 4 章</a> → <a href=\"#ch1\">本页第 1 章</a>；<a href=\"../../../physics/mechanics/how-fluids-flow/#ch9\">该文第 9 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.6": "<a href=\"../../../physics/mechanics/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>：<a href=\"../../../physics/mechanics/mechanical-energy/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.7": "<a href=\"../../../physics/mechanics/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>：<a href=\"../../../physics/mechanics/newton-laws/#step4\">该课第 4 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.8": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../../../physics/thermal/carnot-cycle/#step7\">该课第 7 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.8": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../../../physics/thermal/carnot-cycle/#step7\">该课「问答」</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/momentum-collision/\">动量与碰撞 · 速度不是全部</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>"

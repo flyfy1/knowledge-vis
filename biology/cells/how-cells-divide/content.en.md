@@ -26,7 +26,7 @@ lt: under 0.1%
 kicker: Biology · The cell · A long read you can play with
 :::
 
-**An AI wrote this page, and no doctor has reviewed it.** It explains; it does not advise. For anything about pregnancy or tests, ask your doctor or midwife. {#nodoc .note}
+**This is popular science, not medical advice; an AI wrote it, and no doctor has checked it.** It explains how things work and cannot judge anyone's own case. {#nodoc .note}
 
 A cell must split 46 chromosomes into two identical sets.<br>How does it know when to divide, and whether it got it right? {.sub}
 
@@ -462,7 +462,7 @@ The table comes from a formula fitted to the national register for England and W
 
 Both of these are true: the chance at 40 is about {=age.ratio} times the chance at 25, and at every age in the table the great majority of babies are born without Down syndrome, about {=age.p40} at 40 and about {=age.p45} at 45.
 
-These are averages for large groups, not the answer for any one person. It can happen at any age, and it is nobody's fault. If this matters to you, ask your doctor or midwife. {.take}
+These are averages for large groups, not the answer for any one person. It can happen at any age, and it is nobody's fault. {.take}
 
 ## Why don't we grow, if hundreds of billions of cells are replaced a day? {#ch10}
 

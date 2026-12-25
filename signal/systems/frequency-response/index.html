@@ -5,8 +5,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>频率响应与滤波器：波特图、截止频率与算例</title>
-<link rel="stylesheet" href="style.css?v=3f346da9">
-<script src="i18n.js?v=67f5664d"></script>
+<link rel="stylesheet" href="style.css?v=95ce7307">
+<script src="i18n.js?v=f1704c2d"></script>
 <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
 <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31">
 
@@ -55,6 +55,7 @@
     <p class="step-kicker" data-i18n="s0k">第 0 步 · 钩子</p>
     <h2 data-i18n="s0t">什么是频率响应？</h2>
     <p class="explain" data-i18n-html="s0a"><strong>频率响应</strong>描述一个系统对每个频率的正弦波做了什么：把幅值缩放多少，即 |H(ω)|；在时间上推移多少，用相位 φ(ω) 表示。它适用于<strong>线性时不变（LTI）系统</strong>，这类系统对正弦的回答总是同频率的正弦。<strong>滤波器</strong>就是特意选定频率响应的系统：留下一些频率，拦下另一些。</p>
+    <p class="explain" data-i18n-html="s0sym"><strong>先认几个记号。</strong>f 是每秒来回几次，单位是赫兹（Hz）。ω（omega，角频率）是同一件事的另一种量法：把一个来回算作转一圈，一圈是 2π ≈ 6.28 弧度（rad），所以 ω = 2πf，1 Hz 就是 6.28 rad/s。|H(ω)| = 0.9，是说出来的波有进去的 90% 高。φ 是迟到的角度：一个周期算 360°，φ = −90° 就是迟到四分之一个周期。“线性”是说输入加倍，输出也加倍；两个输入一起送，输出就是各自输出之和。“时不变”是说今天送和明天送，回答一样。</p>
     <table class="cmp"><thead><tr><th scope="col" data-i18n="ftH1">滤波器</th><th scope="col" data-i18n="ftH2">放行</th><th scope="col" data-i18n="ftH3">拦下</th><th scope="col" data-i18n="ftH4">在哪一步试</th></tr></thead><tbody><tr><th scope="row" data-i18n-html="ft1">低通</th><td data-i18n-html="ft1a">慢变化</td><td data-i18n-html="ft1b">快变化，例如嘶嘶的噪声</td><td data-i18n-html="ft1c">第 1 步</td></tr><tr><th scope="row" data-i18n-html="ft2">高通</th><td data-i18n-html="ft2a">快变化</td><td data-i18n-html="ft2b">缓慢漂移和恒定偏移</td><td data-i18n-html="ft2c">第 5 步</td></tr><tr><th scope="row" data-i18n-html="ft3">带通</th><td data-i18n-html="ft3a">峰附近的一段频率</td><td data-i18n-html="ft3b">比这一段高得多或低得多的频率</td><td data-i18n-html="ft3c">第 5 步</td></tr><tr><th scope="row" data-i18n-html="ft4">移动平均</th><td data-i18n-html="ft4a">慢变化</td><td data-i18n-html="ft4b">快变化；其中几个频率会完全消失</td><td data-i18n-html="ft4c">第 3 步</td></tr></tbody></table>
     <h3 class="sub" data-i18n="s0h">盒子在按频率挑食</h3>
     <p class="explain" data-i18n-html="s0e">先看一个说不清原理的盒子。下图上半部分是一段波形：<strong>慢而干净的正弦</strong>，被一层<strong>快而细密的噪声</strong>糊住了。送进盒子之后再看输出——噪声大半消失，慢波几乎原样还在。盒子没见过这段波形，它只看频率。那么对它来说，多慢算“慢”，多快算“快”？<a class="fourier-link" href="../../transforms/fourier/#step5">这些频率成分是谁拆出来的：傅里叶页的频谱步 →</a></p>
@@ -66,7 +67,7 @@
     </div>
     <div class="stage"><canvas id="s0-gain" height="240" style="height:240px"></canvas></div>
     <p class="readout" id="s0-readout"></p>
-    <p class="hint" data-i18n-html="s0engNote">口径就近说明：上方<strong>输出波形</strong>由解析稳态叠加画出（两个分量各乘闭式 |H|、各加闭式 φ 再相加），下方<strong>放行率读数</strong>由 ODE 时域仿真实测——同屏两个引擎、口径不同，第 1 步会把它们并排成两张牌对账。</p>
+    <p class="hint" data-i18n-html="s0engNote">上方的<strong>输出波形</strong>是按公式画的；下方的<strong>放行率读数</strong>是让程序模拟这个电路，再从波形上量出来的。两种办法互不依赖，第 1 步会把它们并排对一对。</p>
     <p class="hint" data-i18n-html="s0hint">这个盒子其实就是后面整页的主角：一阶 <strong>RC 低通</strong>。它对每个频率的放行率排成的曲线，就叫<strong>频率响应 |H(ω)|</strong>；它让每个频率迟到多少，是另一条曲线 φ(ω)。这一页要做的事，就是把这两条曲线量出来、读懂、再反过来用它们设计滤波器。</p>
     <button class="btn primary" id="s0-start" data-i18n="start">开始探索 ↓</button>
   </div>
@@ -77,9 +78,19 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s1k">第 1 步 · 频率响应是什么</p>
     <h2 data-i18n="s1t">正弦进、正弦出：只改两件事</h2>
-    <p class="explain" data-i18n-html="s1e">把盒子打开：一个电阻 R 和一个电容 C，输出取电容两端的电压——最经典的一阶 <strong>RC 低通</strong>。电容要经过电阻慢慢充电，乘积 τ = RC（单位是秒）叫<strong>时间常数</strong>；变化太快，电容还没跟上就过去了。给它喂 cos(ωt)，等暂态过去，输出<strong>仍然是同频正弦</strong>，只改两件事：幅值乘上 |H(ω)|，相位被推迟 φ(ω)。下面两张牌并排记着同一个频率的答案：一张是<strong>公式算的</strong>（解析牌），一张是<strong>拿示波器从仿真波形上量的</strong>（实测牌：页面真的用 RK4 数值积分了电路方程，再从稳态波形投影量出幅值与相位）。两张牌对不上，任何一张都不可信。拖动 ω 一档档扫，扫过之处会在下方的 |H| 曲线上逐点点亮。</p>
+    <p class="explain" data-i18n-html="s1e">把盒子打开：一个电阻 R 和一个电容 C，输出取电容两端的电压——最经典的一阶 <strong>RC 低通</strong>。电容要经过电阻慢慢充电，乘积 τ = RC（单位是秒）叫<strong>时间常数</strong>；变化太快，电容还没跟上就过去了。给它喂 cos(ωt)，等<strong>暂态</strong>（刚接通、波形还没稳定的那一小段）过去，输出<strong>仍然是同频正弦</strong>，只改两件事：幅值乘上 |H(ω)|，相位被推迟 φ(ω)。下面两张牌并排记着同一个频率的答案：一张是<strong>公式算的</strong>（解析牌），一张是<strong>拿示波器从仿真波形上量的</strong>（实测牌：页面真的把电路方程一小步一小步往前算，用的是四阶龙格–库塔法，即 Runge–Kutta，简称 RK4；波形稳定后，再拿它和同频率的余弦、正弦比较，量出幅值与相位）。两张牌对不上，任何一张都不可信。拖动 ω 一档档扫，扫过之处会在下方的 |H| 曲线上逐点点亮。</p>
     <div class="stage"><canvas id="s1-circuit" height="150" style="height:150px"></canvas></div>
+    <h3 class="sub" data-i18n="s1fh">公式从哪里来？一支转圈的箭头</h3>
+    <p class="explain" data-i18n-html="s1f0">下面的公式回答：频率是 ω 时，出来的波有多高、晚了多少？起点是电容的脾气：它的电压总在追输入，差得越多追得越快。写出来就是 τ ×（输出每秒的变化）= 输入 − 输出。比如 τ = 1 s、输入 1 V、输出还是 0，此刻输出就以每秒 1 V 的速度上升。只有一个电容在存电，式子里就只有一个“每秒的变化”，这就是“一阶”的意思。</p>
+    <p class="explain work" data-i18n-html="s1f1">把余弦直接代进去会很乱，所以换成一支转圈的箭头。<strong>j</strong> 是“逆时针转 90°”的记号：向右的 1 乘 j，变成向上的 j；再乘一次，变成向左的 −1，所以 j² = −1。1 + 2j 就是向右 1、向上 2 的点。箭头 e<sup>jωt</sup> 长度是 1，每秒转 ω 弧度，它的横坐标正是 cos(ωt)。箭头转圈时，尖端移动的速度是 ω，方向总比箭头超前 90°，所以“每秒的变化”等于箭头乘 jω。输入是这支箭头。稳定以后，输出也以同样的速度转，所以它是输入乘一个固定的数 H；H 自己也是一支箭头，长度管高矮，角度管迟到。代进去，两边约掉箭头：jωτ·H = 1 − H，也就是 H·(1 + jωτ) = 1。除过去，再把 τ 写成 RC，就是：</p>
     <p class="formula" data-i18n="s1formula">H(jω) = 1 / (1 + jωRC)，τ = RC = 1 s，ωc = 1/τ = 1 rad/s</p>
+    <p class="explain" data-i18n-html="s1f2"><strong>一个 H 怎么给出两个读数。</strong>括号里的 jω 只是提醒：这是频率 ω 处的值。分母 1 + jωτ 是一支向右 1、向上 ωτ 的箭头。按勾股定理，它长 √(1 + (ωτ)²)；它和水平方向的夹角写作 atan(ωτ)，意思是“高 ÷ 底等于 ωτ 的那个角”。乘以 j 是转 90°；乘以任何一支箭头，都是长度相乘、角度相加。反过来，除以一支箭头，就是长度除以它的长度，角度减去它的角度。所以 |H| = 1/√(1 + (ωτ)²)，φ = −atan(ωτ)；负号表示迟到。</p>
+    <figure class="fig-static"><svg viewBox="0 0 320 226" role="img" aria-labelledby="tfT"><title id="tfT" data-i18n="tfT">ωτ 是 0.5、1、2 时，分母 1 + jωτ 这支箭头</title>
+  <path d="M30 200H120V20" stroke="#5b6b82" stroke-width="1.5" fill="none"/>
+  <path d="M30 200L120 155" stroke="#7ee2a8" stroke-width="2.4"/><path d="M30 200L120 110" stroke="#6ee7ff" stroke-width="2.4"/><path d="M30 200L120 20" stroke="#ffb454" stroke-width="2.4"/>
+  <g font-size="13"><text x="130" y="25" fill="#ffb454">ωτ = 2 : √5 = 2.236, 63.4°</text><text x="130" y="115" fill="#6ee7ff">ωτ = 1 : √2 = 1.414, 45°</text><text x="130" y="160" fill="#7ee2a8">ωτ = 0.5 : 1.118, 26.6°</text><text x="75" y="218" fill="#9aa7b8" text-anchor="middle">1</text></g></svg>
+<figcaption data-i18n="tfC">按比例画。底边总是 1，竖边是 ωτ，斜边的长度是 √(1 + (ωτ)²)。放行率是 1 ÷ 斜边：0.894、0.707、0.447。</figcaption></figure>
+    <p class="explain work" data-i18n-html="s1f3"><strong>算一个频率</strong>：ω = 2 rad/s，τ = 1 s。斜边是 √(1 + 4) = 2.236，|H| = 1/2.236 = 0.447；atan(2) = 63.4°，所以 φ = −63.4°。ω 很小时，箭头几乎就是底边 1，波几乎原样通过；ω 越大，竖边越长，出来的波就越矮，也越接近迟到 90°。ωc 的 c 是 cutoff（截止）：在 ω = 1/τ 处，竖边和底边一样长，斜边是 √2，角是 45°。换成真实的电阻、电容和赫兹数怎么算，见<a class="fourier-link" href="#step7">第 7 步的例 1</a>。</p>
     <div class="controls">
       <label><span><span data-i18n="s1wLab">输入角频率 ω</span> <span class="val" id="s1-w-val">1.00 rad/s</span></span>
         <input type="range" id="s1-w" min="-1.3" max="1.48" step="0.01" value="0"></label>
@@ -109,6 +120,7 @@
     <p class="step-kicker" data-i18n="s2k">第 2 步 · 波特图</p>
     <h2 data-i18n="s2t">波特图：工程师的读法</h2>
     <p class="explain" data-i18n-html="s2e">把第 1 步量出来的两条曲线换上<strong>对数频率轴</strong>、幅值改用<strong>分贝</strong>（dB = 20·log₁₀|H|)，就是工程师天天看的<strong>波特图</strong>。拖动 R、C，截止频率 ωc = 1/(RC) 跟着跑：−3 dB 点（|H| = 1/√2 处）标在幅值图上，高频段的渐近线以 <strong>−20 dB/dec</strong>（频率每涨 10 倍，幅值掉 20 dB）贴着曲线，相位图上 φ(ωc) = −45° 的点也标出来——三处标注全由当前 R、C 现场算。刻唱片时先把低音压小、放的时候再加回来，用的就是两条相反的曲线，见<a href="../../../arts/music/how-vinyl-records-work/#ch6">《黑胶唱片为什么能发出声音》第 6 章</a>。</p>
+    <p class="explain work" data-i18n-html="s2db"><strong>分贝怎么读。</strong>log₁₀ 问的是“10 的几次方”：log₁₀ 100 = 2，log₁₀ 0.1 = −1。所以 |H| = 1 是 0 dB；|H| = 0.1 是 20 × (−1) = −20 dB；|H| = 0.447 是 20 × (−0.35) = −7 dB。负数就是变弱。用对数，是因为信号常常一级接一级地通过，放行率要相乘，换成分贝只要相加：0.1 × 0.1 = 0.01，就是 −20 − 20 = −40 dB。系数是 20 而不是 10，是因为分贝原本用来量功率，功率和幅值的平方成正比，平方在对数里变成乘 2。dec 是 decade 的缩写，意思是频率变成 10 倍。<strong>渐近线</strong>是曲线越走越贴近的那条直线：ω = 10ωc 处，直线在 −20 dB，曲线在 −20.04 dB。</p>
     <div class="controls">
       <label><span><span data-i18n="s2rLab">电阻 R</span> <span class="val" id="s2-r-val">1.0</span></span>
         <input type="range" id="s2-r" min="-0.7" max="0.7" step="0.01" value="0"></label>
@@ -129,7 +141,7 @@
     </div>
     <h3 class="sub" data-i18n="s2h">一阶低通值得记住的几个值</h3>
     <table class="cmp"><thead><tr><th scope="col" data-i18n="btH1">ω / ωc</th><th scope="col" data-i18n="btH2">|H|</th><th scope="col" data-i18n="btH3">分贝</th><th scope="col" data-i18n="btH4">相位 φ</th></tr></thead><tbody><tr><th scope="row" data-i18n-html="bt1">0.1</th><td data-i18n-html="bt1a">0.995</td><td data-i18n-html="bt1b">−0.04 dB</td><td data-i18n-html="bt1c">−5.7°</td></tr><tr><th scope="row" data-i18n-html="bt2">0.5</th><td data-i18n-html="bt2a">0.894</td><td data-i18n-html="bt2b">−0.97 dB</td><td data-i18n-html="bt2c">−26.6°</td></tr><tr><th scope="row" data-i18n-html="bt3">1</th><td data-i18n-html="bt3a">0.707</td><td data-i18n-html="bt3b">−3.01 dB</td><td data-i18n-html="bt3c">−45.0°</td></tr><tr><th scope="row" data-i18n-html="bt4">2</th><td data-i18n-html="bt4a">0.447</td><td data-i18n-html="bt4b">−6.99 dB</td><td data-i18n-html="bt4c">−63.4°</td></tr><tr><th scope="row" data-i18n-html="bt5">10</th><td data-i18n-html="bt5a">0.100</td><td data-i18n-html="bt5b">−20.04 dB</td><td data-i18n-html="bt5c">−84.3°</td></tr></tbody></table>
-    <p class="hint" data-i18n-html="s2hint">读波特图的诀窍：低频段是平的 0 dB，过 ωc 后贴着 −20 dB/dec 的斜坡走——所以只要知道 ωc 在哪，用两条直线就能画出整条曲线的草图，误差最多约 3 dB，出现在 ωc 处。两级这样的电路理想级联，斜坡变成 −40 dB/dec（第 6 步会用到；说「理想」是因为真实无源级联有负载效应，级间要加缓冲）。</p>
+    <p class="hint" data-i18n-html="s2hint">读波特图的诀窍：低频段是平的 0 dB，过 ωc 后贴着 −20 dB/dec 的斜坡走——所以只要知道 ωc 在哪，用两条直线就能画出整条曲线的草图，误差最多约 3 dB，出现在 ωc 处。两级这样的电路理想级联，斜坡变成 −40 dB/dec（第 6 步会用到；说「理想」是因为真实无源级联有负载效应，级间要加缓冲）。级联就是一级接一级；负载效应是说后一级会从前一级取电，把它的输出拉低；缓冲放大器照抄电压，几乎不取电。</p>
   </div>
 </section>
 
@@ -138,8 +150,21 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s3k">第 3 步 · 数字滤波器</p>
     <h2 data-i18n="s3t">移动平均的零点：点名枪毙一个频率</h2>
+    <p class="explain" data-i18n-html="s3a">移动平均是最简单的数字滤波器：每次输出，都是最近 M 个数的平均。平均会让快变化变小，这不奇怪。奇怪的是，有几个频率会被它<strong>完全</strong>去掉。先用 M = 4 看。</p>
+    <p class="explain work" data-i18n-html="s3b">让输入每过一个样本转 90°（ω = π/2），样本是 1、0、−1、0、1、0、−1、0……任取相邻四个，加起来都是 0，平均是 0，这个频率就没了。每个样本转 180°（ω = π）时，样本是 1、−1、1、−1，加起来也是 0。但每个样本转满 360° 时，样本是 1、1、1、1，平均还是 1。把每个样本画成一支长 1 的箭头（第 1 步那种，样本就是它的横坐标），首尾相接，规律就看得见：四支箭头合起来转满整圈，就回到起点，和为 0；只有每支都朝同一方向时例外。</p>
+    <figure class="fig-static"><svg viewBox="0 0 320 190" role="img" aria-labelledby="arT"><title id="arT" data-i18n="arT">四支箭头首尾相接：每次转 90° 回到起点，每次转 45° 走出一段距离</title>
+  <defs><marker id="arHead" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6ee7ff"/></marker></defs>
+  <circle cx="217.5" cy="80.7" r="58.8" stroke="#5b6b82" fill="none"/><path d="M217.5 80.7L240 135" stroke="#5b6b82"/><circle cx="217.5" cy="80.7" r="2.5" fill="#9aa7b8"/><text x="217.5" y="124" font-size="11" fill="#9aa7b8" text-anchor="middle">45°</text>
+  <g stroke="#6ee7ff" stroke-width="2.4" marker-end="url(#arHead)"><path d="M55 135H100"/><path d="M100 135V90"/><path d="M100 90H55"/><path d="M55 90V135"/><path d="M195 135H240"/><path d="M240 135L271.8 103.2"/><path d="M271.8 103.2V58.2"/><path d="M271.8 58.2L240 26.4"/></g>
+  <path d="M195 135L240 26.4" stroke="#ffb454" stroke-width="2" stroke-dasharray="5 4"/><circle cx="55" cy="135" r="4" fill="#ffb454"/><circle cx="195" cy="135" r="4" fill="#ffb454"/>
+  <g font-size="13" text-anchor="middle"><text x="78" y="160" fill="#e8edf4" data-i18n="arA">每次转 90°</text><text x="232" y="160" fill="#e8edf4" data-i18n="arB">每次转 45°</text><text x="78" y="179" fill="#ffb454" data-i18n="arC">和 = 0</text><text x="232" y="179" fill="#ffb454" data-i18n="arD">和 = 2.61</text></g></svg>
+<figcaption data-i18n="arE">按比例画，每支箭头长 1。虚线是起点到终点，也就是四支箭头之和；除以 4 就是平均：0 和 0.653。细圆经过右边所有的接头，从圆心看，每支箭头占 45°。四支占 180°，所以这里的虚线正好是直径。</figcaption></figure>
     <p class="explain" data-i18n-html="s3e">换到离散时间：n 是整数样本索引，本步 ω 是数字角频率（rad/样本，也常记作 Ω），不是前面RC模型的 rad/s。若采样率 Fₛ 已知，则 ω = 2πf/Fₛ；未给 Fₛ 就不能指定对应的 Hz。移动平均把最近 M 个样本取平均；当 ω = 2πk/M 且 k 不是 M 的整数倍时，M项正负抵消，响应为零。ω=0或2π的整数倍处则 |H|=1，不是零点。先预测，再用首零点预设和实测样本对账。</p>
-    <p class="formula" data-i18n="s3formula">|H(ω)| = |sin(Mω/2)| / (M·|sin(ω/2)|)；零点 k 非 M 的倍数；ω=2πq 时 |H|=1</p>
+    <p class="explain" data-i18n-html="s3f"><strong>这几个字母的意思。</strong>k 是整数，数的是 M 支箭头一共转了几圈。M = 4 时，k = 1 是 ω = π/2，k = 2 是 ω = π，就是上面的两个零点；k = 4 是 M 的倍数，每支箭头各转满一圈，全都同向。换成赫兹：每秒取 Fₛ = 4000 个样本，f = 500 Hz 的波每个样本转 ω = 2π × 500/4000 = 0.785 弧度，也就是 45°。</p>
+    <p class="explain work" data-i18n-html="s3g"><strong>其余的频率放行多少？</strong>M 支一样长的箭头首尾相接，每支比前一支多转 ω，所有接头就落在同一个圆上（上图的细圆）。沿圆走，方向转过多少，从圆心看就走过多大的角，所以每支箭头占 ω，M 支一共占 Mω。连接圆上两点的线段叫弦。占角 θ 的弦有多长？从圆心向弦的中点连线，把图形分成两个直角三角形：斜边是半径，圆心处的角是 θ/2，所以半条弦 = 半径 × sin(θ/2)，整条弦 = 直径 × sin(θ/2)。于是一支箭头长 = 直径 × sin(ω/2)，从起点到终点 = 直径 × sin(Mω/2)。</p>
+    <p class="explain work" data-i18n-html="s3g2">两者相除，直径约掉，得到“和是一支箭头的几倍”；再除以 M，就是平均，也就是下面的公式。总和这支箭头也是每个样本转 ω，所以它的长度就是输出的高度。竖线表示只取大小：Mω/2 超过 180° 时 sin 会变负，长度不会。用 M = 4、ω = π/4（每次 45°）检验：Mω/2 = 90°，ω/2 = 22.5°；sin(90°) = 1，sin(22.5°) = 0.383，|H| = 1/(4 × 0.383) = 0.653。</p>
+    <p class="explain" data-i18n-html="s3g3">读数里“迟到 (M − 1)/2 个样本”也好懂：参加平均的数，最新的迟到 0，最旧的迟到 M − 1，平均就在正中间；M = 8 时是 3.5。</p>
+    <p class="formula" data-i18n="s3formula">|H(ω)| = |sin(Mω/2)| / (M·|sin(ω/2)|)；零点：ω = 2πk/M，k 是整数且非M的倍数；ω 是 0 或 2π 的整数倍时，|H| = 1。</p>
     <div class="controls">
       <label><span><span data-i18n="s3mLab">平均长度 M</span> <span class="val" id="s3-m-val">8</span></span>
         <input type="range" id="s3-m" min="2" max="32" step="1" value="8"></label>
@@ -154,7 +179,7 @@
     <div class="stage"><canvas id="s3-mag" height="250" style="height:250px"></canvas></div>
     <div class="stage"><canvas id="s3-tone" height="230" style="height:230px"></canvas></div>
     <p class="readout" id="s3-readout"></p>
-    <p class="hint" id="s3-frequency-help" data-i18n-html="s3hint">频率范围0.05到π rad/样本。滑杆←/→步长0.005，Shift加方向键0.05；Home到0.05，End到精确π。预设保留精确频率，不按显示小数舍入。M=2首零点在π，随后改成M=3时，预测幅值1/3并比较解析与实测。零响应不能用来测相位或延迟。旁瓣不是零：移动平均能平滑，却不是理想阻带滤波器。<a class="fourier-link" href="https://www.analog.com/media/en/technical-documentation/dsp-book/dsp_book_ch15.pdf">依据：Smith · 移动平均频率响应 →</a></p>
+    <p class="hint" id="s3-frequency-help" data-i18n-html="s3hint">频率范围0.05到π rad/样本。滑杆←/→步长0.005，Shift加方向键0.05；Home到0.05，End到精确π。预设保留精确频率，不按显示小数舍入。M=2首零点在π，随后改成M=3时，预测幅值1/3并比较解析与实测。零响应不能用来测相位或延迟。旁瓣是两个零点之间鼓起的小包，那里的放行率不是零：移动平均能平滑，却挡不干净高频。<a class="fourier-link" href="https://www.analog.com/media/en/technical-documentation/dsp-book/dsp_book_ch15.pdf">依据：Smith · 移动平均频率响应 →</a></p>
   </div>
 </section>
 
@@ -163,7 +188,10 @@
   <div class="step-inner">
     <p class="step-kicker" data-i18n="s4k">第 4 步 · 相位</p>
     <h2 data-i18n="s4t">相位也是性格：波形会被迟到毁掉</h2>
-    <p class="explain" data-i18n-html="s4e">前三步只盯着 |H|。现在看另一半性格：<strong>相位</strong>。两个盒子同场竞技：<strong>纯延迟</strong>（|H| 恒为 1、一个频率都不砍，相位 −ωτ<sub>d</sub> 随频率线性增长）和 <strong>RC 低通</strong>（|H| 砍高频，相位 −atan(ωτ) 是弯的）。同一段脉冲串送进去：纯延迟的输出只是整体迟到、<strong>形状一模一样</strong>；RC 的输出边沿被抹圆、拖尾。原因有两个：高频分量变弱了；各个分量迟到的量又不一样，不再对齐。下方画着两条相位曲线和 RC 的<strong>群延迟</strong> τ<sub>g</sub>(ω) = −dφ/dω（由相位公式数值微分算出）：它随频率变化，这就是相位造成的那一部分变形。反过来看，频率远低于 1/τ 的成分几乎不变弱，又都迟到大约 τ，所以变化缓慢的信号通过 RC，只是晚到，形状几乎不变。同一段延迟，频率越高，相位差得越多，这决定了降噪耳机能消到多高的声音，见<a href="../../../tech/home/how-noise-cancelling-works/#ch3">《降噪耳机原理》第 3 章</a>。</p>
+    <p class="explain" data-i18n-html="s4e">前三步只盯着 |H|。现在看另一半性格：<strong>相位</strong>。两个盒子同场竞技：<strong>纯延迟</strong>（|H| 恒为 1、一个频率都不砍，相位 −ωτ<sub>d</sub> 随频率线性增长）和 <strong>RC 低通</strong>（|H| 砍高频，相位 −atan(ωτ) 是弯的）。同一段脉冲串送进去：纯延迟的输出只是整体迟到、<strong>形状一模一样</strong>；RC 的输出边沿被抹圆、拖尾。原因有两个：高频分量变弱了；各个分量迟到的量又不一样，不再对齐。</p>
+    <p class="explain work" data-i18n-html="s4g"><strong>相位的斜率为什么就是迟到的时间。</strong>ω = 2 rad/s 的正弦每秒转 2 弧度；晚到 0.6 秒，就落后 2 × 0.6 = 1.2 弧度。ω = 4 时同样晚 0.6 秒，就落后 2.4 弧度。所以纯延迟的相位是 φ = −ω·τ<sub>d</sub>：ω 每加 1，φ 再低 0.6。这条直线的斜率是 −0.6，去掉负号，就是迟到的秒数。RC 的相位是弯的，每处斜率都不同，只好在每个 ω 附近单独量。<strong>dφ/dω</strong> 就是这个斜率：让 ω 增加一点点，看 φ 变了多少，两者相除。1 弧度约 57.3°。</p>
+    <p class="explain" data-i18n-html="s4e2">下方画着两条相位曲线和 RC 的<strong>群延迟</strong> τ<sub>g</sub>(ω) = −dφ/dω（由相位公式数值微分算出）：它随频率变化，这就是相位造成的那一部分变形。反过来看，频率远低于 1/τ 的成分几乎不变弱，又都迟到大约 τ，所以变化缓慢的信号通过 RC，只是晚到，形状几乎不变。同一段延迟，频率越高，相位差得越多，这决定了降噪耳机能消到多高的声音，见<a href="../../../tech/home/how-noise-cancelling-works/#ch3">《降噪耳机原理》第 3 章</a>。</p>
+    <p class="explain work" data-i18n-html="s4w"><strong>在 RC 上量一次斜率</strong>，τ = 0.6 s，ω = 2 rad/s 附近。ω = 1.9 时，φ = −atan(1.9 × 0.6) = −0.8507 弧度；ω = 2.1 时，φ = −atan(2.1 × 0.6) = −0.8999 弧度。φ 变了 −0.0492 弧度，ω 变了 0.2 rad/s，相除得斜率约 −0.246（弧度除以弧度/秒，剩下秒），群延迟约 0.246 s。ω 接近 0 时，同样的算法给出 0.6 s。“群”指一小群相邻的频率：它们叠在一起会鼓起一个包，群延迟是这个包迟到多久。单独一个稳定的正弦，迟到的时间是 −φ/ω，在 ω = 2 处是 0.876/2 = 0.438 s。纯延迟的这两个数相等，RC 的不相等。</p>
     <div class="controls">
       <label><span><span data-i18n="s4sigLab">测试信号</span></span>
         <span class="btn-row" style="margin:0">
@@ -181,7 +209,7 @@
     <div class="controls"><label for="s4p-f"><span><span data-i18n="s4pLab">较低的频率 f₁</span> <span class="val" id="s4p-v"></span></span><input type="range" id="s4p-f" min="1.7" max="3" step="0.02" value="1.7"></label></div>
     <div class="stage"><canvas id="s4p-wave" height="250" style="height:250px" role="img" data-i18n-aria="s4pAlt"></canvas></div>
     <p class="readout" id="s4p-ro" aria-live="polite"></p>
-    <p class="hint" data-i18n-html="s4hint">只看 |H| 会得出两个错觉：延迟「什么都没改」（它改了时间本身），RC「只是变安静」（它把波形弄散了）。音频里，丢了高频会让声音发闷，迟到不一则可能把鼓点这类短促的起音抹开。<strong>幅值决定每个频率还在不在，相位决定它们回来时还认不认得彼此</strong>。还一句口径：上方 RC 波形是从零状态先<strong>预积分 8 s</strong>、暂态基本过去后取出的 0–8 s 稳态段，不是上电瞬间从零爬起的暂态全过程——要比的是稳态下「保形 vs 变形」，先把开关刚合上那一段排除在外。</p>
+    <p class="hint" data-i18n-html="s4hint">只看 |H| 会得出两个错觉：延迟「什么都没改」（它改了时间本身），RC「只是变安静」（它把波形弄散了）。音频里，丢了高频会让声音发闷，迟到不一则可能把鼓点这类短促的起音抹开。<strong>幅值决定每个频率还在不在，相位决定它们回来时还认不认得彼此</strong>。还有一点：上方的 RC 波形，是让电路先跑 8 秒、稳定以后才画的，不含刚接通时从零爬起来的那一段。这里只比较稳定之后的形状。</p>
   </div>
 </section>
 
@@ -191,13 +219,17 @@
     <p class="step-kicker" data-i18n="s5k">第 5 步 · 换个接法</p>
     <h2 data-i18n="s5t">高通、带通与共振：同一套数学的三种挑食</h2>
     <p class="explain" data-i18n-html="s5e">还是 R 和 C，只把输出改取<strong>电阻两端</strong>的电压，低通当场变<strong>高通</strong>：|H(jω)| = ωτ/√(1+(ωτ)²)——低频被拦、高频放行，−3 dB 点还在同一个 ωc = 1/τ。拖 τ 看截止点左右跑，和第 2 步的低通波特图对照着记：一对镜像。</p>
+    <p class="explain work" data-i18n-html="s5w"><strong>这个式子怎么来的。</strong>电阻和电容分掉同一个输入，所以电阻上的电压 = 输入 − 电容上的电压：1 − 1/(1 + jωτ) = jωτ/(1 + jωτ)。分子长 ωτ，分母长 √(1 + (ωτ)²)，相除就是 |H|。分子多出一个 j，相位就比低通提前 90°，在 ωc 处是 −45° + 90° = +45°。代数字：ωτ = 0.1 时 |H| = 0.1/1.005 = 0.0995，约十分之一；ωτ = 1 时 1/√2 = 0.707；ωτ = 10 时 10/10.05 = 0.995。</p>
     <div class="controls">
       <label><span><span data-i18n="s5tauLab">RC 高通的 τ（ωc = 1/τ）</span> <span class="val" id="s5-tau-val">1.00 s · ωc = 1.00</span></span>
         <input type="range" id="s5-tau" min="-0.7" max="0.7" step="0.01" value="0"></label>
     </div>
     <div class="stage"><canvas id="s5-hp" height="240" style="height:240px"></canvas></div>
     <p class="readout" id="s5-hp-ro"></p>
-    <p class="explain" data-i18n-html="s5e2">再进一步：把低通和高通背靠背，只放行<strong>中间一段</strong>频率，就是<strong>带通</strong>。标准二阶带通 H(jω) = 1 / (1 + jQ(ω/ω₀ − ω₀/ω))：峰在 ω₀ 处、峰高 1，<strong>Q 品质因数</strong>决定峰的胖瘦——Q 越大峰越尖。一个真实的例子是电阻、电感 L、电容 C 串联，输出取电阻两端：在 f₀ = 1/(2π√(LC)) 处，电感和电容的作用正好抵消，信号全部通过。读数里有一项现场对账：从曲线上量出的半功率带宽 Δω（|H| 降到峰值 1/√2 的两点之距）应当满足 <strong>Q = ω₀/Δω</strong>，量出来的和滑杆设定的对不对得上，数字说了算。两个半功率点还满足 f₁·f₂ = f₀²：f₀ = 100 Hz、Q = 1 时，它们在约 61.8 Hz 和 161.8 Hz，按赫兹数算，离峰并不一样远。下图看上去左右对称，是因为横轴用了对数刻度。这里展示的是归一化带通输出；弹簧的位移/力响应有不同的分子，峰位和峰高不能直接照搬。<a class="fourier-link" href="../../../atlas/?trail=response&amp;node=resonance#response-lab">去知识地图对比：阻尼、位移峰与极点 →</a>把很多个共振器排在一起量地震，就得到反应谱，见<a href="../../../engineering/structures/how-buildings-survive-earthquakes/#ch3">《高楼怎么抗震》第 3 章</a>。</p>
+    <p class="explain" data-i18n-html="s5e3">再进一步：把低通和高通背靠背，只放行<strong>中间一段</strong>频率，就是<strong>带通</strong>。标准二阶带通 H(jω) = 1 / (1 + jQ(ω/ω₀ − ω₀/ω))：峰在 ω₀ 处、峰高 1，<strong>Q 品质因数</strong>决定峰的胖瘦——Q 越大峰越尖。</p>
+    <p class="explain work" data-i18n-html="s5q"><strong>怎么读这个公式。</strong>ω₀ 是峰所在的频率（换成赫兹就是 f₀），ω/ω₀ 是“当前频率是峰的几倍”。括号里是这个倍数减去它的倒数。正好在峰上是 1 − 1 = 0，分母只剩 1，全部通过。频率加倍，括号是 2 − 1/2 = 1.5；减半，是 1/2 − 2 = −1.5，大小一样。所以按倍数看，两边对称；对数轴上，同样的倍数就是同样的距离。Q 把这个偏离放大：Q = 5、频率加倍时，分母是 1 + j7.5，长 √(1 + 7.5²) = 7.57，|H| = 1/7.57 = 0.132；Q = 1 时，分母长 √(1 + 1.5²) = 1.80，|H| = 0.555。Q 越大，稍一偏离就被拦下，峰就越尖。</p>
+    <p class="explain" data-i18n-html="s5e2">一个真实的例子是电阻、电感 L、电容 C 串联，输出取电阻两端：在 f₀ = 1/(2π√(LC)) 处，电感和电容的作用正好抵消，信号全部通过。读数里有一项现场对账：从曲线上量出的半功率带宽 Δω（|H| 降到峰值 1/√2 的两点之距）应当满足 <strong>Q = ω₀/Δω</strong>，量出来的和滑杆设定的对不对得上，数字说了算。两个半功率点还满足 f₁·f₂ = f₀²：f₀ = 100 Hz、Q = 1 时，它们在约 61.8 Hz 和 161.8 Hz，按赫兹数算，离峰并不一样远。下图看上去左右对称，是因为横轴用了对数刻度。这里展示的是归一化带通输出；弹簧的位移/力响应有不同的分子，峰位和峰高不能直接照搬。<a class="fourier-link" href="../../../atlas/?trail=response&amp;node=resonance#response-lab">去知识地图对比：阻尼、位移峰与极点 →</a>把很多个共振器排在一起量地震，就得到反应谱，见<a href="../../../engineering/structures/how-buildings-survive-earthquakes/#ch3">《高楼怎么抗震》第 3 章</a>。</p>
+    <p class="explain work" data-i18n-html="s5r"><strong>上面三个结果的来历。</strong>一，f₀：电感对电流的阻碍是 ωL，随频率变大；电容的是 1/(ωC)，随频率变小（单位都是欧姆）；两者的作用方向相反，一样大时抵消。ωL = 1/(ωC) 给出 ω₀ = 1/√(LC)，除以 2π 就是 f₀。L = 0.1 H（亨利）、C = 25.3 µF（微法，百万分之一法拉）时，√(0.1 × 0.0000253) = 0.00159 秒，f₀ = 1/(6.283 × 0.00159) ≈ 100 Hz。这里存能量的有两样，电感和电容，所以叫“二阶”。二，带宽：|H| = 1/√2 要求分母长 √2，也就是 Q × 括号 = 1 或 −1。括号等于 1/Q 的那个倍数记作 r，等于 −1/Q 的就是 1/r，两者之差 r − 1/r 正好是 1/Q，所以 Δω = ω₀/Q。三，两个倍数互为倒数，相乘是 1，所以 f₁·f₂ = f₀²。检验 f₀ = 100 Hz、Q = 1：161.8 − 61.8 = 100，61.8 × 161.8 ≈ 10000。“归一化”是说把峰高定为 1。</p>
     <div class="controls">
       <label><span><span data-i18n="s5f0Lab">带通峰频 f₀</span> <span class="val" id="s5-f0-val">100 Hz</span></span>
         <input type="range" id="s5-f0" min="1.3" max="2.7" step="0.01" value="2"></label>
@@ -217,6 +249,7 @@
     <p class="step-kicker" data-i18n="s6k">第 6 步 · 终章</p>
     <h2 data-i18n="s6t">设计台：按指标造一个滤波器</h2>
     <p class="explain" data-i18n-html="s6e">这一步是考场。任务：一段信号里，<strong>50 Hz 是有用信号，500 Hz 是干扰</strong>。工具箱里有四件工具，参数归你调，点「验收」，页面按所选滤波器的 |H| 公式<strong>现场算</strong>两个频率处的衰减并判定——达标多少、差多少 dB，当场报数，不预置结论。先剧透一句：一阶 RC 无论怎么调都过不了（衰减斜坡太缓），这是第 2 步 −20 dB/dec 的直接后果；两级、四级的级联和移动平均各有活路——移动平均的活路藏在零点里：采样率 4000 Hz 时，零点在 k·(4000/M) Hz，想让 500 Hz 落在零点上，M 该取多少？</p>
+    <p class="explain work" data-i18n-html="s6a"><strong>衰减</strong>是损失了多少分贝，等于 −20·log₁₀|H|。损失 1 dB，还剩 89% 的高度（10 的 −1/20 次方 = 0.891）；损失 20 dB，只剩十分之一。零点的赫兹数来自第 3 步：零点在 ω = 2πk/M，而 ω = 2πf/Fₛ，两式相等，约掉 2π，得 f = k·Fₛ/M；Fₛ = 4000 时就是 k·(4000/M)。</p>
     <ul class="spec-list">
       <li data-i18n-html="s6spec1">保住 <b>50 Hz</b> 有用信号：衰减 <b>≤ 1 dB</b></li>
       <li data-i18n-html="s6spec2">杀掉 <b>500 Hz</b> 干扰：衰减 <b>≥ 20 dB</b></li>
@@ -241,7 +274,8 @@
     </div>
     <p class="readout" id="s6-verdict"></p>
     <p class="explain" data-i18n-html="s6ord">级数越多，斜坡越陡。如果 50 Hz 信号正好允许损失 1 dB，一级能把 500 Hz 干扰压低约 14 dB，两级约 22 dB，四级约 34 dB。代价是每多一级，有用的波就晚出来一些，看上面第二张图的波形就知道。</p>
-    <p class="hint" data-i18n-html="s6note">两句口径：一，两级和四级选项是<strong>理想级联</strong>——各级 RC 之间假定有缓冲放大器隔离，|H| 就是一阶的平方或四次方；真实无源级联有负载效应，后级会拖累前级，曲线形状会变（做硬件时要么加缓冲，要么按整体网络重算）。二，移动平均的衰减由 Dirichlet 公式按 Fs = 4000 Hz 折算数字频率 ω = 2πf/Fs 后真算；500 Hz 恰在零点上时，|H| 算出来就是零，衰减没有上限，读数以「＞120 dB」封顶显示。</p>
+    <p class="explain work" data-i18n-html="s6w"><strong>这几个数怎么算。</strong>|H|² = 1/(1 + (f/fc)²)，所以一级损失的分贝数是 10·log₁₀(1 + (f/fc)²)；20 变成 10，是因为开方在对数里等于除以 2。一级：50 Hz 损失 1 dB，要 1 + (50/fc)² = 10<sup>0.1</sup> = 1.259，fc = 50/√0.259 = 98.3 Hz；500 Hz 处 1 + (500/98.3)² = 26.9，损失 14.3 dB。两级：每级只许损失 0.5 dB，fc = 50/√0.12202 = 143.1 Hz；500 Hz 处每级损失 11.2 dB，两级 22.4 dB。</p>
+    <p class="hint" data-i18n-html="s6note">两句口径：一，两级和四级选项是<strong>理想级联</strong>——各级 RC 之间假定有缓冲放大器隔离，|H| 就是一阶的平方或四次方；真实无源级联有负载效应，后级会拖累前级，曲线形状会变（做硬件时要么加缓冲，要么按整体网络重算）。二，移动平均的衰减由第 3 步的公式（以数学家 Dirichlet 命名）按 Fs = 4000 Hz 折算数字频率 ω = 2πf/Fs 后真算；500 Hz 恰在零点上时，|H| 算出来就是零，衰减没有上限，读数以「＞120 dB」封顶显示。</p>
     <div class="app-cards">
       <div class="app-card">
         <h3 data-i18n="s6card1T">均衡器</h3>
@@ -276,13 +310,13 @@
     <p class="step-kicker" data-i18n="s7k">第 7 步 · 算例</p>
     <h2 data-i18n="s7t">频率响应怎么算？</h2>
     <h3 class="sub" data-i18n="s7h1">例 1：R = 1.6 kΩ、C = 1 µF 的 RC 低通，输入 50 Hz、幅值 2 V 的正弦</h3>
-    <ol class="calc"><li data-i18n-html="ex1">时间常数：τ = RC = 1600 × 0.000001 = 0.0016 s</li><li data-i18n-html="ex2">截止频率：fc = 1/(2πRC) ≈ 99.5 Hz</li><li data-i18n-html="ex3">50 Hz 的放行率：|H| = 1/√(1 + (50/99.5)²) ≈ 0.893，所以 2 V 输出约为 1.79 V</li><li data-i18n-html="ex4">50 Hz 的相位：−atan(50/99.5) ≈ −26.7°，相当于迟到 (26.7/360) × 20 ms ≈ 1.5 ms</li></ol>
+    <ol class="calc"><li data-i18n-html="ex1">时间常数：τ = RC = 1600 × 0.000001 = 0.0016 s</li><li data-i18n-html="ex2">截止频率：fc = 1/(2πRC) = 1/(6.283 × 0.0016) ≈ 99.5 Hz；ωc = 1/τ 是每秒的弧度数，除以一圈的 2π 就是每秒的圈数</li><li data-i18n-html="ex3">50 Hz 的放行率：|H| = 1/√(1 + (50/99.5)²) ≈ 0.893，所以 2 V 输出约为 1.79 V</li><li data-i18n-html="ex4">50 Hz 的相位：−atan(50/99.5) ≈ −26.7°，相当于迟到 (26.7/360) × 20 ms ≈ 1.5 ms（50 Hz 的一个周期是 1/50 s = 20 ms，算作 360°）</li></ol>
     <h3 class="sub" data-i18n="s7h2">例 2：为什么一级 RC 过不了第 6 步的验收</h3>
-    <ol class="calc"><li data-i18n-html="ex5">50 Hz 最多损失 1 dB：fc 至少要 98.3 Hz</li><li data-i18n-html="ex6">500 Hz 至少损失 20 dB：fc 最多 50.3 Hz</li><li data-i18n-html="ex7">没有 fc 能同时满足。取 fc = 100 Hz 时，损失是 0.97 dB 和仅仅 14.15 dB</li></ol>
+    <ol class="calc"><li data-i18n-html="ex5">50 Hz 最多损失 1 dB：fc 至少要 98.3 Hz：1 + (50/fc)² 最多是 10<sup>0.1</sup> = 1.259</li><li data-i18n-html="ex6">500 Hz 至少损失 20 dB：fc 最多 50.3 Hz：1 + (500/fc)² 至少是 10² = 100</li><li data-i18n-html="ex7">没有 fc 能同时满足。取 fc = 100 Hz 时，损失是 0.97 dB 和仅仅 14.15 dB</li></ol>
     <h3 class="sub" data-i18n="s7h3">例 3：两级带缓冲的 RC</h3>
-    <ol class="calc"><li data-i18n-html="ex8">取 fc = 150 Hz，每一级在 50 Hz 损失 0.46 dB，在 500 Hz 损失 10.83 dB</li><li data-i18n-html="ex9">两级共损失 0.92 dB 和 21.66 dB，两项都达标。fc 在约 143.2 到 166.6 Hz 之间都可以</li></ol>
+    <ol class="calc"><li data-i18n-html="ex8">取 fc = 150 Hz，每一级在 50 Hz 损失 0.46 dB，在 500 Hz 损失 10.83 dB：10·log₁₀(1 + (50/150)²) 和 10·log₁₀(1 + (500/150)²)</li><li data-i18n-html="ex9">两级共损失 0.92 dB 和 21.66 dB，两项都达标。fc 在约 143.2 到 166.6 Hz 之间都可以：每级在 50 Hz 最多损失 0.5 dB，在 500 Hz 至少损失 10 dB</li></ol>
     <h3 class="sub" data-i18n="s7h4">例 4：每秒 4000 个样本，8 点移动平均</h3>
-    <ol class="calc"><li data-i18n-html="ex10">零点在 4000/8 = 500 Hz 的整数倍，所以干扰被完全去掉</li><li data-i18n-html="ex11">50 Hz 处只损失 0.14 dB</li></ol>
+    <ol class="calc"><li data-i18n-html="ex10">零点在 4000/8 = 500 Hz 的整数倍，所以干扰被完全去掉</li><li data-i18n-html="ex11">50 Hz 处只损失 0.14 dB：ω = 2π × 50/4000 = 0.0785，|H| = sin(0.314)/(8 × sin(0.0393)) = 0.984</li></ol>
   </div>
 </section>
 
@@ -295,9 +329,9 @@
     <h3 class="sub" data-i18n="q2">一阶滤波器为什么每十倍频下降 20 dB？</h3>
     <p class="explain" data-i18n-html="a2">频率远高于截止频率时，|H| ≈ ωc/ω。频率变成十倍，幅值就变成十分之一，而 20·log₁₀(1/10) = −20 dB。每多一级理想的一阶滤波器，就再多 20 dB。</p>
     <h3 class="sub" data-i18n="q3">传递函数和频率响应有什么区别？</h3>
-    <p class="explain" data-i18n-html="a3">传递函数 H(s) 对复数 s 有定义。对稳定的系统，频率响应就是它在虚轴 s = jω 上的取值；<a href="../../transforms/laplace/#step2">拉普拉斯变换第 2 步</a>画出了这一刀。数字滤波器改用单位圆，见 <a href="../../transforms/z-transform/#step6">Z 变换第 6 步</a>。</p>
+    <p class="explain" data-i18n-html="a3">传递函数 H(s) 对复数 s 有定义。对稳定的系统，频率响应就是它在虚轴 s = jω 上的取值；<a href="../../transforms/laplace/#step2">拉普拉斯变换第 2 步</a>画出了这一刀。s 的实部管增长或衰减，令它为 0，就只剩稳定的来回摆动，也就是这里送进去的正弦。数字滤波器改用单位圆，见 <a href="../../transforms/z-transform/#step6">Z 变换第 6 步</a>。</p>
     <h3 class="sub" data-i18n="q4">它和冲激响应是什么关系？</h3>
-    <p class="explain" data-i18n-html="a4">两者包含同样的信息：频率响应是冲激响应的傅里叶变换。<a href="../lti-systems/#step2">冲激与 LTI 第 2 步</a>说明为什么有冲激响应就够了，<a href="../convolution/#step6">卷积第 6 步</a>说明为什么滤波在频率上就是相乘。</p>
+    <p class="explain" data-i18n-html="a4">冲激响应是系统被极短地敲一下之后的输出。两者包含同样的信息：频率响应是冲激响应的傅里叶变换。<a href="../lti-systems/#step2">冲激与 LTI 第 2 步</a>说明为什么有冲激响应就够了，<a href="../convolution/#step6">卷积第 6 步</a>说明为什么滤波在频率上就是相乘。</p>
     <h3 class="sub" data-i18n="q5">每个系统都有频率响应吗？</h3>
     <p class="explain" data-i18n-html="a5">按这里的意思，不是。会削顶的放大器把一个正弦变成好几个频率，每个频率配一个数就描述不了它。系统必须是线性的，而且不随时间改变。</p>
     <h3 class="sub" data-i18n="q6">共振也是频率响应吗？</h3>
@@ -320,7 +354,7 @@
       <li data-i18n-html="site.bl.8"><a href="../../../health/body/what-sleep-does/">睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么</a>：<a href="../../../health/body/what-sleep-does/#ch4">该文第 4 章</a> → <a href="#step5">本页第 5 步</a></li>
       <li data-i18n-html="site.bl.9"><a href="../../../physics/waves/resonance/">共振 · 踩中节拍，小推也能荡高</a>：<a href="../../../physics/waves/resonance/#step3">该课第 3 步</a> → <a href="#step5">本页第 5 步</a>；<a href="../../../physics/waves/resonance/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
       <li data-i18n-html="site.bl.10"><a href="../../sampling/modulation/">调制与频移 · 把信号搬上高频运走</a>：<a href="../../sampling/modulation/#step3">该课第 3 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../sampling/modulation/#step6">该课第 6 步</a> → <a href="#step5">本页第 5 步</a></li>
-      <li data-i18n-html="site.bl.11"><a href="../../sampling/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href="../../sampling/sampling/#step5">该课第 5 步</a> → <a href="#step2">本页第 2 步</a></li>
+      <li data-i18n-html="site.bl.11"><a href="../../sampling/sampling/">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href="../../sampling/sampling/#step5">该课「抗混叠滤波」</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.12"><a href="../how-radar-works/">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href="../how-radar-works/#ch4">该文第 4 章</a></li>
       <li data-i18n-html="site.bl.13"><a href="../../transforms/fourier/">傅里叶变换 · 一步一交互</a>：<a href="../../transforms/fourier/#step5">该课第 5 步</a> → <a href="#step0">本页第 0 步</a></li>
       <li data-i18n-html="site.bl.14"><a href="../../../tech/energy/how-electricity-reaches-you/">按下开关的那一刻，电是从哪儿来的</a>：<a href="../../../tech/energy/how-electricity-reaches-you/#ch1">该文第 1 章</a> → <a href="#step5">本页第 5 步</a></li>

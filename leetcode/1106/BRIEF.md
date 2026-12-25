@@ -1,6 +1,6 @@
 # #1106 Parsing A Boolean Expression — author candidate c1
 
-Author run only. Independent review pending; no independent acceptance, learner outcome, LeetCode submission or deployment claimed. Exact author model identifier unavailable. Own only leetcode/1106. Reuse the product/design review and dispatcher adjudication in specs/reviews/leetcode-all-hard-design-review.md and /home/songyy/Documents/agent-skills/website-design/SKILL.md. No new layout/framework gate is being opened.
+Author run only. Independent review pending; no independent acceptance, learner outcome, LeetCode submission or deployment claimed. Exact author model identifier unavailable. Own only leetcode/1106. Reuse the product/design review and dispatcher adjudication in specs/reviews/leetcode-all-hard-design-review.md and ~/Documents/agent-skills/website-design/SKILL.md. No new layout/framework gate is being opened.
 
 Product verdict: reuse the existing bilingual collection lesson. Category algorithms / collection leetcode; stage university. Target reader knows Python strings, loops and lists. Smallest outcome: evaluate a nested Boolean grammar with an explicit stack, explain why a close reduces exactly one group, and implement the official Python interface. Learning loop: hand !(f) → &(t,!(f)) → repeated substitution baseline → stack compression → reversible scan → fresh scope prediction → canonical Python.
 

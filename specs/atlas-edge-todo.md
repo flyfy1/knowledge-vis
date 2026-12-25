@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4450 linked page pairs · 2808 covered by an atlas edge · 14 with no concept on one side · **1628 to do**.
+4464 linked page pairs · 2816 covered by an atlas edge · 14 with no concept on one side · **1634 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -162,7 +162,7 @@ anchor; a link to the page top has no anchor).
 
 ## 混合注意力是怎么“记住”长文的 / How Hybrid Attention Models Remember → 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
 
-- `how-hybrid-attention-remembers` → `attention-mechanism#step1`
+- `how-hybrid-attention-remembers` → `attention-mechanism#step0`
 
 ## 混合注意力是怎么“记住”长文的 / How Hybrid Attention Models Remember → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
 
@@ -841,6 +841,14 @@ anchor; a link to the page top has no anchor).
 ## 无知之幕 · 不知道自己会是谁时，你选哪种社会 / The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be → 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In
 
 - `veil-of-ignorance#step5` → `risk-pooling#step1`: ? → risk-pooling
+
+## 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `statistical-inference#step2` → `binomial-normal#step3`: ? → binomial-normal
+
+## 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
+
+- `statistical-inference#step6` → `monte-carlo#step2`
 
 ## 血液循环 / Blood Circulation → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 
@@ -1711,9 +1719,9 @@ anchor; a link to the page top has no anchor).
 
 - `regression-correlation#step5` → `mean-median-mode#step0`
 
-## 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+## 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
-- `regression-correlation#step5` → `statistical-inference#step1`: ? → confidence-interval
+- `regression-correlation#step5` → `statistical-inference#step1`
 
 ## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → v-t 图像怎么看？斜率是加速度，面积是位移 / Velocity–Time Graph: Slope, Area, Distance and Examples
 
@@ -2103,7 +2111,7 @@ anchor; a link to the page top has no anchor).
 
 ## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
 
-- `how-bacteria-beat-antibiotics#ch11` → `how-the-immune-system-decides#ch7`
+- `how-bacteria-beat-antibiotics#ch11` → `how-the-immune-system-decides#ch8`: ? → allergy-ige-mast-cells
 
 ## 细胞是怎么分裂的 / How Cells Divide → 桥为什么不塌 / Why Bridges Stand
 
@@ -2339,6 +2347,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-batteries-hold-so-little#ch5` → `ohms-law#step4`: cc-cv-fast-charging → ?
 - `why-batteries-hold-so-little#ch10` → `ohms-law`
+
+## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
+
+- `why-batteries-hold-so-little#ch6` → `blackbody-radiation`: thermal-runaway → ?
 
 ## 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge → 反应速率 · 数一数成功碰撞 / Reaction Rates · Counting Successful Collisions
 
@@ -3560,7 +3572,7 @@ anchor; a link to the page top has no anchor).
 
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
-- `what-magnitude-means#ch3` → `sound-waves#step1`: intensity-attenuation → sound-waves
+- `what-magnitude-means#ch3` → `sound-waves#step7`: intensity-attenuation → ?
 - `what-magnitude-means#ch4` → `sound-waves#step1`: sp-location-early-warning → sound-waves
 
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 一部手机里的十个道理 / Ten Ideas Inside One Phone
@@ -4606,9 +4618,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-to-read-a-medical-study#ch1` → `why-spicy-is-not-a-taste#ch9`: study-designs-healthy-user → spicy-food-health-evidence
 
-## 一条健康新闻该信几分 / How to Read a Medical Study → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+## 一条健康新闻该信几分 / How to Read a Medical Study → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
-- `how-to-read-a-medical-study#ch6` → `statistical-inference#step1`: ? → confidence-interval
+- `how-to-read-a-medical-study#ch6` → `statistical-inference#step4`: ? → confidence-interval
 
 ## 一条健康新闻该信几分 / How to Read a Medical Study → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
@@ -4649,6 +4661,7 @@ anchor; a link to the page top has no anchor).
 ## 药是怎么起作用的 / How Drugs Work → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
 
 - `how-drugs-work#ch7` → `how-the-immune-system-decides#ch7`: antibiotics-vs-viruses-trials → ?
+- `how-drugs-work#ch11` → `how-the-immune-system-decides#ch8`: ? → allergy-ige-mast-cells
 
 ## 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money → 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492
 
@@ -4785,7 +4798,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-carbon-dating-works#ch3` → `exponents-logarithms#step2`: ? → exp-log
 
-## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
 - `how-carbon-dating-works#ch5` → `statistical-inference`: calibration-plateau-ambiguity → ?
 
@@ -5488,6 +5501,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-you-cannot-divide-by-zero#ch9` → `sequences-series#step3`: repeating-nines-equal-one → ?
 
+## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity
+
+- `the-best-under-constraints#ch1` → `what-is-eulers-number#ch3`: convexity-local-global → exponential-own-derivative
+
 ## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
 
 - `the-best-under-constraints#ch1` → `regression-correlation#step1`: convexity-local-global → regression-correlation
@@ -5521,6 +5538,10 @@ anchor; a link to the page top has no anchor).
 ## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
 
 - `what-is-eulers-number#ch10` → `is-the-golden-ratio-real#ch2`: e-pi-transcendence-frontier → ?
+
+## 一张大表里到底有多少信息 / How Much Is Really in a Big Table? → 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity
+
+- `how-much-is-in-a-table#ch2` → `what-is-eulers-number#ch4`: low-rank-approximation → natural-logarithm
 
 ## 一张大表里到底有多少信息 / How Much Is Really in a Big Table? → 分散投资 · 为什么不把鸡蛋放一个篮子里 / Diversification · Why Not Put All Eggs in One Basket
 
@@ -6074,6 +6095,10 @@ anchor; a link to the page top has no anchor).
 
 - `random-walks#ch4` → `how-much-risk-is-worth-taking#ch7`: ? → volatility-drag-geometric-return
 
+## 随机游走与布朗运动 / Random Walks and Brownian Motion → 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity
+
+- `random-walks#ch4` → `what-is-eulers-number#ch4`: ? → natural-logarithm
+
 ## 随机游走与布朗运动 / Random Walks and Brownian Motion → 风险与回报 · 为什么风险大承诺回报高 / Risk & Return · Why Do Riskier Things Usually Promise More
 
 - `random-walks#ch4` → `risk-return`
@@ -6490,7 +6515,7 @@ anchor; a link to the page top has no anchor).
 
 - `when-crowds-are-wise#ch3` → `mean-median-mode#step4`
 
-## 群体智慧什么时候可靠，什么时候一起错？ / The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails → 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+## 群体智慧什么时候可靠，什么时候一起错？ / The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
 - `when-crowds-are-wise#ch4` → `statistical-inference`: correlated-errors-limit → ?
 

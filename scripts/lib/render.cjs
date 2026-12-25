@@ -40,6 +40,15 @@ function siteOf(data) {
     navLines: path => navLines(path, data.keys.nav),
     rootKey: f => data.keys.root[f] || missing('key of ' + f),
     backlinksOf: page => (facts(page).backlinks || []).map(([slug, links]) => ({ p: bySlug.get(slug), links: links.map(([from, to]) => ({ from, to })) })),
+    /* What a link label may say about a section: the number the page prints there, that section's menu entry
+     * and its heading, collected by scripts/lib/render-data.cjs. A section nobody collected throws, so a label
+     * cannot go wrong quietly; "collected, but the page has no such section" comes back as undefined, which is
+     * not the same as num === null (printed no number). */
+    sectionInfo: (page, anchor, lang) => {
+      const at = (data.sections || {})[page.slug] || missing(`section ${page.slug}#${anchor}`);
+      const s = at[anchor] || missing(`section ${page.slug}#${anchor}`);
+      return s[lang] ? { num: s[lang][0], nav: s[lang][1], heading: s[lang][2] } : undefined;
+    },
   };
   SITES.set(data, site);
   return site;

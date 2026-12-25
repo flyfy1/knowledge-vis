@@ -34,21 +34,26 @@ Each: model · standard result and source · reader controls · what to discover
 
 ## Diagrams (STANDARD §4a, added 2026-11-18)
 
-Eleven static inline-SVG diagrams, one before each model in ch1–10 and one in ch11. Built in `app.js` (`DG.*`), two layouts (viewBox 720 wide at ≥ 600 px, 340 wide below; label text 14 units, so ≥ 11.8 px at 320), every label, caption and aria-label a `dg.*` key in `copy.zh.js`.
+Sixteen static inline-SVG diagrams (eleven until 2026-12-25), at least one before each model in ch1–10 and one in ch11. Built in `app.js` (`DG.*`), two layouts (viewBox 720 wide at ≥ 600 px, 340 wide below; label text 14 units, so ≥ 11.8 px at 320), every label, caption and aria-label a `dg.*` key in `copy.zh.js`.
 
 | Fig | Name | Chapter | Scale |
 |---|---|---|---|
-| 1 | `lattice` | ch1 | schematic (lattice flattened), said in caption |
-| 2 | `junction` | ch2 | depletion widths xp : xn from `junction.width(1e17, 1e16, 0)` (30 and 302 nm, pinned); the rest schematic |
-| 3 | `mosfet` | ch3 | schematic |
-| 4 | `scaling` | ch4 | the two devices at 1/κ = 0.71 from `dennard.kappa(1)` (pinned); oxide exaggerated, said in caption |
-| 5 | `abbe` | ch5 | schematic, angles not to scale |
-| 6 | `euvpath` | ch6 | schematic; 11 reflections and 70 / 24 / 17 / 2.0 % from `euv.PATH`, `euv.DEFAULTS` (pinned) |
-| 7 | `cell` | ch7 | to scale from `cells.NODES.g48m24` (144 × 144 nm, pinned) |
-| 8 | `shapes` | ch8 | schematic |
-| 9 | `wires` | ch9 | stack schematic; cross-section to scale from `wires.geom('cu', 24, 2)`, conducting share 61 % (pinned) |
-| 10 | `package` | ch10 | schematic |
-| 11 | `bspdn` | ch11 | schematic |
+| 1 | `hole` | ch1 | schematic: one row of bonds at four moments |
+| 2 | `seats` | ch1 | band gap and Fermi level to scale; half gap, kT count, occupation, Nc, Nv from `carriers` at 300 K; the seats themselves schematic, said in caption |
+| 3 | `lattice` | ch1 | schematic (lattice flattened), said in caption |
+| 4 | `junction` | ch2 | depletion widths xp : xn from `junction.width(1e17, 1e16, 0)` (30 and 302 nm, pinned); the rest schematic |
+| 5 | `mosfet` | ch3 | schematic |
+| 6 | `hill` | ch3 | schematic, heights not to scale, said in caption; 60 mV from `junction.perDecade(300)` |
+| 7 | `scaling` | ch4 | the two devices at 1/κ = 0.71 from `dennard.kappa(1)` (pinned); oxide exaggerated, said in caption |
+| 8 | `orders` | ch5 | to scale (0.17 units per nm): 400 and 250 nm periods at 193 nm, angles from `litho.orderSin` (pinned) |
+| 9 | `abbe` | ch5 | schematic, angles not to scale |
+| 10 | `mirror` | ch6 | schematic: angle exaggerated, refraction not drawn, said in caption; pair thickness λ/2 |
+| 11 | `euvpath` | ch6 | schematic; 11 reflections and 70 / 24 / 17 / 2.0 % from `euv.PATH`, `euv.DEFAULTS` (pinned) |
+| 12 | `cell` | ch7 | to scale from `cells.NODES.g48m24` (144 × 144 nm, pinned) |
+| 13 | `shapes` | ch8 | schematic |
+| 14 | `wires` | ch9 | stack schematic; cross-section to scale from `wires.geom('cu', 24, 2)`, conducting share 61 % (pinned) |
+| 15 | `package` | ch10 | schematic |
+| 16 | `bspdn` | ch11 | schematic |
 
 `tests/browser.cjs` checks at 1280/390/320: present, role and aria-label, caption, labels non-empty and not raw keys, each label inside the viewBox, no two labels overlapping, rendered size ≥ 11 px, wide layout at 1280 and narrow at 390/320, diagram before model in ch1–10. A second diagram for ch6 (the Mo/Si multilayer cross-section) was considered and not drawn.
 
@@ -135,6 +140,29 @@ All live in `models.js` `FRONTIER` (id, kind, asOf, src, url) with the sentence 
 ## Tuned or assumed parameters (all stated on the page)
 
 β in ch3; generation-0 process in ch4; contrast threshold 0.3 and source extents (σ ≤ 0.6; 0.7–0.95) in ch5; 11 reflections in ch6; IRDS track counts and Intel 14 nm cell width in ch7; n_long = 1.3 planar in ch8; R = 0.4, p = 0, C = 1.2, line height = 2 × width and 0.2 fF/µm in ch9; the 1 + 3 + 1 + 6 split of the reflections in ch6; chiplet overhead 10% and bond yield 99% in ch10.
+
+## Formula and abbreviation pass (2026-12-25)
+
+Built-By: Claude Code (claude-opus-5-6), self-check only; independent review to follow.
+
+- Every formula now has the question it answers, a list of its symbols with units, one worked example, and the reason for its form. New section `#tools` before ch1 (powers of ten and prefixes, eV, kelvin and kT, e^−x, ln). Every abbreviation is spelled out at or next to its first use. No chapter was renumbered: `#ch1` to `#ch12` are unchanged, and new sub-anchors are `#ch1-holes`, `#ch1-counting`, `#ch1-why-2`, `#ch1-doping`, `#ch2-wall`, `#ch3-swing`, `#ch5-orders`, `#ch5-aperture`, `#ch5-floor`.
+- Formulas moved out of running sentences into their own blocks: ch1.p2, ch2.p1, ch5.p1, ch5.p2. Other existing sentences are unchanged apart from expanded abbreviations and ch5.law.
+- New diagrams `hole`, `seats`, `hill`, `orders`, `mirror`; the ch5 lab has a third canvas `#c5Cv0` showing which part of the −1, 0 and +1 orders the lens collects (`litho.orderSpan`).
+- The kinetic-theory link no longer claims to derive the Boltzmann factor (it does not); it is offered for how temperature relates to jiggling. `chemistry/reactions/which-way-reactions-go/#ch3` does derive it by counting arrangements; a link there would add a backlink to that page, so it is left for a later round.
+- Corrected in English: ch10.p1 "thousands of process steps" is now "more than a thousand", as in the Chinese.
+- Worked numbers use unrounded inputs where rounding would show (ch1.two.p3 says so). All of them were recomputed by a separate Python script and are pinned in `tests/models.cjs`.
+- First ionisation energies: helium has the largest of all elements, 24.6 eV, which is the basis of "less than 25 electron volts" in ch6.photon.p3 (textbook value; opened by the reviewer, below).
+
+### Review of this pass (2026-12-25)
+
+Status 2026-12-25 (reviewer): READY.
+Verified-By: Claude Code (claude-opus-5-6), a separate session from the builder.
+
+- The open text had become too long, above all the opening list of units, the resistivity sums in ch1 and the lists of sums after each lab. Eleven closed parts (`details.work`) now hold the opening list and the long sums; what a number means, every symbol and the reason for each formula stay in the open text. No anchor sits inside a closed part.
+- Because the opening list is closed, ch1 explains the electron volt and e where they are first used. σ (ch5) and the dose (ch6) are explained where they are first needed, and ch2 shows how N_A·N_D/n_i² is the ratio of the two crowds.
+- Sources opened for claims made from general knowledge: first ionisation energies, NIST Atomic Spectra Database, https://physics.nist.gov/cgi-bin/ASD/ie.pl (helium 24.587 eV is the largest of the 98 neutral atoms listed; neon is next at 21.565); Murphy's yield model, B. T. Murphy, "Cost-size optima of monolithic integrated circuits", Proc. IEEE, 1964, https://doi.org/10.1109/proc.1964.3442 (catalogue record only, paper not opened); BSIM's full name, https://bsim.berkeley.edu/; CPP as contacted poly pitch, CoWoS, tape-out, imec and EKV, the Wikipedia articles "5 nm process", "Advanced packaging", "Tape-out", "IMEC", "EKV MOSFET model"; secondary electrons in resist, the article "EUV lithography", which supports "much of the chemistry", not "most".
+- Not opened: the meaning given for a single-diffusion break and for a scan flip-flop, and hybrid bonding (general knowledge).
+- Script addresses carry `?v=20261225`, since the text and code files changed.
 
 ## Prerequisites the site lacks
 

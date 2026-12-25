@@ -131,3 +131,9 @@ Footer issue/page numbers were written from memory and are flagged as such in bo
 
 No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`, the same sentence on every medical page).
 - Chapter 9: do not stop a medicine or skip a screening test because of this page. Same principle as medlineplus.gov on clopidogrel and warfarin; the aspirin page was not opened.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The sentences that sent the reader to a doctor about medicines and screening are gone.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

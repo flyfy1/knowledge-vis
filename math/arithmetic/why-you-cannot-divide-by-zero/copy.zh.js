@@ -355,7 +355,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../../algebra/sequences-series/\">数列与求和 · 叠砖与棋盘麦粒</a>：<a href=\"../../algebra/sequences-series/#step3\">该课第 3 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.4": "<a href=\"../negative-numbers/\">负数 · 0 以下的世界</a>：<a href=\"../negative-numbers/#step3\">该课第 3 步</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.5": "<a href=\"../../calculus/derivative/\">导数 · 把平均压成此刻</a>：<a href=\"../../calculus/derivative/#step1\">该课第 1 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.6": "<a href=\"../../geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../geometry/trigonometry/#step4\">该课第 4 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.6": "<a href=\"../../geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../geometry/trigonometry/#step4\">该课「正切」</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.7": "<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/\">无穷大有大小吗？希尔伯特旅馆讲清楚</a>：<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/#ch5\">该文第 5 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.8": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch3\">该文第 3 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.rel.title": "相关页面",

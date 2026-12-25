@@ -36,7 +36,7 @@
       "title": { "zh": "发脾气多长、多频繁算常见", "en": "How long and how often tantrums usually are" },
       "desc": { "zh": "最常见的发脾气只有半分钟到一分钟，四分之三在 5 分钟以内，分布有长尾；3 到 5 岁几乎人人有时发脾气，每天发的不到十分之一。", "en": "The most common tantrum lasts half a minute to a minute and three in four end within 5 minutes, with a long tail; nearly every 3-to-5-year-old has tantrums sometimes, but fewer than one in ten has them daily." },
       "aliases": {
-        "zh": ["发脾气多久算正常", "可怕的两岁", "每天发脾气", "发脾气持续多久", "什么时候该带孩子看医生"],
+        "zh": ["可怕的两岁", "每天发脾气", "发脾气持续多久", "发脾气的次数和时长"],
         "en": ["terrible twos", "how long do tantrums last", "daily tantrums", "tantrum frequency"]
       },
       "relatedPages": ["mean-median-mode", "numbers-lie"]
@@ -80,7 +80,7 @@
       "title": { "zh": "大人怎么回应孩子的情绪：情绪引导的证据", "en": "How adults respond to children's emotions: the evidence on emotion coaching" },
       "desc": { "zh": "不当回事和惩罚与孩子的问题有小的相关，支持和引导与更好的发展有小的相关；其中一部分是孩子的气质同时推动了大人和孩子。随机试验显示情绪引导课程能改变父母的做法，包括香港的试验。", "en": "Dismissing and punishing responses correlate weakly with children's problems and supportive coaching weakly with better outcomes, and part of that is the child's temperament driving both. Randomised trials, including one in Hong Kong, show emotion-coaching courses change what parents do." },
       "aliases": {
-        "zh": ["情绪引导", "情绪辅导", "情绪社会化", "孩子哭了要不要哄", "与孩子情绪同调"],
+        "zh": ["情绪引导", "情绪辅导", "情绪社会化", "与孩子情绪同调"],
         "en": ["emotion coaching", "emotion socialization", "Tuning in to Kids", "emotion dismissing"]
       },
       "relatedPages": ["how-we-know-what-causes-what"]

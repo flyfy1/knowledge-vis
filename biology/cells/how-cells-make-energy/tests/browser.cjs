@@ -102,7 +102,7 @@ async function sweep(page, tag, lang) {
       const tag = `${lang}@${w}${motion ? ' reduced motion' : ''}`;
       const page = await open(browser, base, w, lang, motion);
       ok(await page.evaluate(() => document.title.length > 5 && !!document.getElementById('c9Cv')), `${tag}: serves this page`);
-      ok(await page.evaluate(() => { const e = document.querySelector('.hero .note'); return !!e && /没有医生审阅过|no doctor has reviewed/.test(e.textContent) && e.getBoundingClientRect().bottom <= 844; }), `${tag}: the no-doctor line is on the first screen`);
+      ok(await page.evaluate(() => { const e = document.querySelector('.hero .note'); return !!e && /没有医生审阅过|no doctor has checked it/.test(e.textContent) && e.getBoundingClientRect().bottom <= 844; }), `${tag}: the no-doctor line is on the first screen`);
       if (SHOT) await page.screenshot({ path: path.join(SHOT, `${lang}-${w}-top.png`) });
       await sweep(page, tag, lang);
       if (SHOT) for (const el of await page.$$('figure.dia')) { const id = await el.getAttribute('id'); await el.scrollIntoViewIfNeeded(); await el.screenshot({ path: path.join(SHOT, `${lang}-${w}-${id}.png`) }); }

@@ -4,7 +4,7 @@ Product verdict: reuse the adjudicated bilingual lesson pattern from
 specs/reviews/leetcode-all-hard-design-review.md. Category computing; stage university.
 Reader knows Python functions and dictionaries. Outcome: parse one expression and explain
 why sequential bindings and nested scope require different lifetimes. No new shared UI.
-Design skill: /home/songyy/Documents/agent-skills/website-design/SKILL.md.
+Design skill: ~/Documents/agent-skills/website-design/SKILL.md.
 
 Chinese title is an authored translation, not a separately verified official Chinese title.
 

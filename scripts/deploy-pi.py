@@ -138,6 +138,7 @@ CHECKS = [
     # atlas/data.js, the atlas page's files and the 3D galaxy's subject files (specs/atlas-galaxy.md)
     ('scripts/build-atlas-data.cjs', '--check'),
     ('atlas/galaxy/tests/core.cjs',),
+    ('tests/links.cjs',),
     ('scripts/build-pagefind-index.cjs', '--check'),
     ('tests/page-provenance-core.cjs',), ('tests/google-analytics.cjs',), ('tests/site-meta.cjs',),
     ('tests/seo.cjs',), ('tests/lang-pages.cjs',), ('tests/offline.cjs',), ('tests/family-bar.cjs',),
@@ -147,8 +148,21 @@ CHECKS = [
     # 「缓存键」). Without one, the edge pairs an old script with a new table: molecules-atoms threw
     # a script error in Chinese on 2026-12-24 for four hours.
     ('tests/cache-keys.cjs',),
+    # A concept's anchor has to land on the section about that concept. Nothing else notices when
+    # a page is rewritten and its sections move: the merged statistical-inference lesson sent
+    # three essays and an atlas question to the wrong step for a day (2026-12-24).
+    ('tests/concept-anchors.cjs',),
     # A block with an emergency number is listed in page.json "urgent", so no button floats over it.
     ('tests/urgent-signs.cjs',),
+    # A generated label names something the reader finds at the anchor it points to: the number the
+    # target prints, or that section's own menu entry. Read from the built pages, not from the
+    # generator's own reader, which once agreed with the generator about 1,300 wrong labels.
+    ('tests/step-labels.cjs',),
+    # Docs, specs and briefs name "the owner", never a person, and write home directories as ~/.
+    ('tests/no-owner-name.cjs',),
+    # A link that names another page names it by a title that page has today. Retitling a merged
+    # lesson left 42 links reading "Population Growth · Where the S-Curve Comes From" (2026-12-25).
+    ('tests/link-titles.cjs',),
 ]
 
 # "All checks passed on commit X": written by full_checks() and by nothing else, kept inside .git, so it can't be committed or

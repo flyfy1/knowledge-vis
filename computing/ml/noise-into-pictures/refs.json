@@ -162,6 +162,15 @@
      "to": "ch1"
     }
    ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch2"
+    }
+   ]
   }
  ],
  "related": [

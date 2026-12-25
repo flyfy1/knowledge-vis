@@ -370,7 +370,7 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../biology/ecology/what-killed-the-dinosaurs/\">What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions</a>: <a href=\"../../../biology/ecology/what-killed-the-dinosaurs/#ch8\">its chapter 8</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.2": "<a href=\"../how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../how-rocks-form/#ch3\">its chapter 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.3": "<a href=\"../plate-tectonics/\">Plate Tectonics · Boundaries, Causes and Evidence</a>: <a href=\"../plate-tectonics/#step5\">its step 5</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.3": "<a href=\"../plate-tectonics/\">Plate Tectonics · Boundaries, Causes and Evidence</a>: <a href=\"../plate-tectonics/#step5\">its “Q&A”</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.4": "<a href=\"../what-magnitude-means/\">What “Magnitude 7” Really Means</a>: <a href=\"../what-magnitude-means/#ch8\">its chapter 8</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.bl.5": "<a href=\"../../../food/cooking/why-popcorn-pops/\">Why Does Popcorn Pop? A Pressure Cooker in Every Kernel</a>: <a href=\"../../../food/cooking/why-popcorn-pops/#ch4\">its chapter 4</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.6": "<a href=\"../../../food/drinks/why-soda-fizzes/\">Why Does Soda Fizz, and Why Does It Explode When You Shake It?</a>: <a href=\"../../../food/drinks/why-soda-fizzes/#ch6\">its chapter 6</a> → <a href=\"#ch2\">this page chapter 2</a>",

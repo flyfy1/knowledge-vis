@@ -329,7 +329,7 @@ window.ESSAY_COPY.en = {
   "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>, <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../../../food/cooking/why-cooking-times-vary/#ch7\">its chapter 7</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.5": "<a href=\"../../../food/cooking/why-popcorn-pops/\">Why Does Popcorn Pop? A Pressure Cooker in Every Kernel</a>: <a href=\"../../../food/cooking/why-popcorn-pops/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.6": "<a href=\"../../../food/keeping/why-food-goes-bad/\">Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does</a>: <a href=\"../../../food/keeping/why-food-goes-bad/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
-  "site.bl.7": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../../../physics/thermal/carnot-cycle/#step7\">its step 7</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.7": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../../../physics/thermal/carnot-cycle/#step7\">its “Q&A”</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../physics/thermal/frozen-bubble/\">How to Make Frozen Soap Bubbles, and Why They Freeze</a>",
   "site.rel.2": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",

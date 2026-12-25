@@ -22,7 +22,7 @@ These are browser simulations and an analytical ideal periodic CCM converter mod
 
 ## Production follow-through
 
-Release 9806e40 deployed from a Git archive to the existing Pi static root. All 17 existing touched runtime files matched their pre-release committed baselines; six files were additive. Backups and a receipt live outside the served root under `/home/songyy/projects/.visual-releases/9806e40/`. All 23 public response bodies matched committed SHA-256 hashes. Public legacy symptom regression passed 8/8.
+Release 9806e40 deployed from a Git archive to the existing Pi static root. All 17 existing touched runtime files matched their pre-release committed baselines; six files were additive. Backups and a receipt live outside the served root under `~/projects/.visual-releases/9806e40/`. All 23 public response bodies matched committed SHA-256 hashes. Public legacy symptom regression passed 8/8.
 
 The initial public map-link browser check failed its fixed 150ms URL assertion once. A separate instrumented fresh browser confirmed 31 nodes, correct Boost detail/link, and correct destination immediately after click and after settlement. No reproducible product link defect was found. The acceptance test now waits for the requested navigation event rather than assuming network completion after 150ms.
 

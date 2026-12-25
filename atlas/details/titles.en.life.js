@@ -242,7 +242,7 @@ The large intestine and fermentation
 Changing a habit: friction, substitution and if-then plans
 The frontier of happiness research (2026)
 Heritability: what it does and does not say
-Insomnia: what guidelines say and when to see a doctor
+Insomnia: what it is and what guidelines put first
 The MBTI: cutting scales into types
 Media multitasking and attention: a small link, cause unknown
 The frontier of medical evidence (2026)

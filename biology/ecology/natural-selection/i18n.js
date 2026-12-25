@@ -61,8 +61,8 @@ const STR={
     "site.crumb.sub": "生态与进化",
     "site.bl.title": "被这些页面引用",
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../../body/body-in-balance/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.2": "<a href=\"../../cells/meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../../cells/meiosis/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../food-web/\">食物链和食物网：区别、箭头方向、营养级与能量传递</a>：<a href=\"../food-web/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.2": "<a href=\"../../cells/meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../../cells/meiosis/#step5\">该课「小结」</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.3": "<a href=\"../food-web/\">食物链和食物网：区别、箭头方向、营养级与能量传递</a>：<a href=\"../food-web/#step5\">该课「小结」</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.4": "<a href=\"../how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../how-evolution-works/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../how-evolution-works/#ch4\">该文第 4 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.5": "<a href=\"../../../childhood/mind/how-attachment-works/\">依恋是怎么回事，它到底决定多少</a>：<a href=\"../../../childhood/mind/how-attachment-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.6": "<a href=\"../../../earth/geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../../earth/geo/how-rocks-form/#ch9\">该文第 9 章</a> → <a href=\"#step2\">本页第 2 步</a>",
@@ -73,7 +73,7 @@ const STR={
     "site.bl.11": "<a href=\"../../../language/origins/do-animals-have-language/\">动物有语言吗：从蜜蜂的舞蹈说起</a>：<a href=\"../../../language/origins/do-animals-have-language/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.12": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.13": "<a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/\">先有鸡还是先有蛋？科学怎么回答</a>：<a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.14": "<a href=\"../../../probability/basics/genetics-probability/\">孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）</a>：<a href=\"../../../probability/basics/genetics-probability/#step4\">该课第 4 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.14": "<a href=\"../../../probability/basics/genetics-probability/\">孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）</a>：<a href=\"../../../probability/basics/genetics-probability/#step4\">该课「自测与小结」</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.15": "<a href=\"../../../society/population/why-so-many-people-share-a-surname/\">为什么姓王的人那么多？姓氏会消失吗</a>：<a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch3\">该文第 3 章</a> → <a href=\"#step4\">本页第 4 步</a>"
   },
   en: {
@@ -137,8 +137,8 @@ const STR={
     "site.crumb.sub": "Ecology & Evolution",
     "site.bl.title": "Linked from",
     "site.bl.1": "<a href=\"../../body/body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../../body/body-in-balance/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.2": "<a href=\"../../cells/meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../../cells/meiosis/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../food-web/\">Food Chain vs Food Web: Arrows, Trophic Levels, Energy</a>: <a href=\"../food-web/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.2": "<a href=\"../../cells/meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../../cells/meiosis/#step5\">its “Summary”</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.3": "<a href=\"../food-web/\">Food Chain vs Food Web: Arrows, Trophic Levels, Energy</a>: <a href=\"../food-web/#step5\">its “Summary”</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.4": "<a href=\"../how-evolution-works/\">How Evolution Works</a>: <a href=\"../how-evolution-works/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../how-evolution-works/#ch4\">its chapter 4</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.5": "<a href=\"../../../childhood/mind/how-attachment-works/\">Attachment in Children: How It Works, and How Much It Decides</a>: <a href=\"../../../childhood/mind/how-attachment-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.6": "<a href=\"../../../earth/geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../../earth/geo/how-rocks-form/#ch9\">its chapter 9</a> → <a href=\"#step2\">this page step 2</a>",
@@ -149,7 +149,7 @@ const STR={
     "site.bl.11": "<a href=\"../../../language/origins/do-animals-have-language/\">Do Animals Have Language? What Bees, Birds and Whales Can Say</a>: <a href=\"../../../language/origins/do-animals-have-language/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.12": "<a href=\"../../../math/applied/prisoners-dilemma/\">The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives</a>: <a href=\"../../../math/applied/prisoners-dilemma/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.13": "<a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/\">Which Came First, the Chicken or the Egg? The Scientific Answer</a>: <a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.14": "<a href=\"../../../probability/basics/genetics-probability/\">Punnett Squares and Probability: Why 3:1 and 9:3:3:1?</a>: <a href=\"../../../probability/basics/genetics-probability/#step4\">its step 4</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.14": "<a href=\"../../../probability/basics/genetics-probability/\">Punnett Squares and Probability: Why 3:1 and 9:3:3:1?</a>: <a href=\"../../../probability/basics/genetics-probability/#step4\">its “Check & summary”</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.15": "<a href=\"../../../society/population/why-so-many-people-share-a-surname/\">Why Do So Many People Share a Surname?</a>: <a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch3\">its chapter 3</a> → <a href=\"#step4\">this page step 4</a>"
   }
 };

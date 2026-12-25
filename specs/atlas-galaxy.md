@@ -169,6 +169,11 @@ Commands: see `atlas/galaxy/README.md`. Automated evidence and screenshot inspec
 Parent owns independent review, integration, main merge, publication and production verification.
 No worker push/deploy. Original dirty checkout remains untouched.
 
+## The words of a relation (2026-12-25)
+
+The panel of a concept names and orders its relations as the atlas page does, and shows the sentence written for that
+concept without a click; the reason stays under "Why this connection?". `overview.json` carries the words. See `links.md`.
+
 ## Codex iteration — relation-type line legend (2026-10-28)
 
 The 3D scene now uses the existing relation types as a visual key: foundation, representation,

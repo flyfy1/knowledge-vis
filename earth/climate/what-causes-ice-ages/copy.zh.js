@@ -370,7 +370,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../biology/ecology/what-killed-the-dinosaurs/\">恐龙是怎么灭绝的：小行星、火山和五次大灭绝</a>：<a href=\"../../../biology/ecology/what-killed-the-dinosaurs/#ch9\">该文第 9 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.2": "<a href=\"../../astronomy/how-calendars-keep-time/\">农历是怎么算的：闰年、闰月和二十四节气</a>：<a href=\"../../astronomy/how-calendars-keep-time/#ch8\">该文第 8 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.3": "<a href=\"../../astronomy/seasons-orbit/\">地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度</a>：<a href=\"../../astronomy/seasons-orbit/#step4\">该课第 4 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.4": "<a href=\"../carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../carbon-cycle/#step7\">该课第 7 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.4": "<a href=\"../carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../carbon-cycle/#step7\">该课「问答」</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.5": "<a href=\"../how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../how-ocean-currents-work/#ch9\">该文第 9 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.6": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>：<a href=\"../why-the-planet-warms/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.7": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch3\">该文第 3 章</a> → <a href=\"#ch7\">本页第 7 章</a>",

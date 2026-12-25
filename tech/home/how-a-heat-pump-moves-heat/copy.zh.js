@@ -329,7 +329,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch1\">本页第 1 章</a>；<a href=\"../../../food/cooking/why-cooking-times-vary/#ch7\">该文第 7 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.5": "<a href=\"../../../food/cooking/why-popcorn-pops/\">爆米花为什么会爆开：一粒玉米里的高压锅</a>：<a href=\"../../../food/cooking/why-popcorn-pops/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.6": "<a href=\"../../../food/keeping/why-food-goes-bad/\">食物为什么会变质，保质期说的又是什么</a>：<a href=\"../../../food/keeping/why-food-goes-bad/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.7": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../../../physics/thermal/carnot-cycle/#step7\">该课第 7 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.7": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../../../physics/thermal/carnot-cycle/#step7\">该课「问答」</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../physics/thermal/frozen-bubble/\">冰冻泡泡怎么做，为什么会结出冰花</a>",
   "site.rel.2": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",

@@ -99,9 +99,9 @@ let checks=0;function ok(v,m){assert.ok(v,m);checks++;}
    await p.locator('[data-node=fourier]').focus();await p.keyboard.press('Enter');
    ok(new URL(p.url()).searchParams.get('node')==='fourier','keyboard selection');
    // Native disclosure keyboard access and language state retention.
-   const summary=p.locator('[data-edge="fourier:convolution"] summary');await summary.focus();
+   const summary=p.locator('[data-edge="sine:fourier"] .relation-reason>summary');await summary.focus();
    await p.keyboard.press('Enter');const opened=await summary.locator('..').getAttribute('open');
-   await p.locator(`[data-lang=${lang==='en'?'zh':'en'}]`).click();assert.equal(await p.locator('[data-edge="fourier:convolution"]').getAttribute('open'),opened);
+   await p.locator(`[data-lang=${lang==='en'?'zh':'en'}]`).click();assert.equal(await p.locator('[data-edge="sine:fourier"] .relation-reason').getAttribute('open'),opened);assert.equal(opened,'','a fold-out opens with the keyboard and stays open');
    await p.locator(`[data-lang=${lang}]`).click();
    await p.evaluate(()=>scrollTo(0,0));
    if([390,1512].includes(width))await p.screenshot({path:path.join(output,`${lang}-${width}.png`),fullPage:true});

@@ -321,7 +321,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.cat": "历史",
   "site.crumb.sub": "国家与王朝",
   "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step3\">该课「超过 K」</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.2": "<a href=\"../../../computing/ml/overfitting/\">过拟合</a>：<a href=\"../../../computing/ml/overfitting/#step3\">该课第 3 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.3": "<a href=\"../../../earth/geo/why-volcanoes-erupt/\">火山为什么会喷发，为什么有的流、有的炸</a>：<a href=\"../../../earth/geo/why-volcanoes-erupt/#ch9\">该文第 9 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.4": "<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/\">国家会破产吗</a>：<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",

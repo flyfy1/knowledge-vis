@@ -42,8 +42,8 @@ bound to unrelated copy. Add namespace-local uniqueness detection and representa
 visible semantic-binding verification in both locales; checking presence alone
 cannot prove that the learner sees the intended algorithm meaning.
 
-Read `WORKFLOW.md`, `/home/songyy/Documents/agent-skills/website-design/SKILL.md`
-and `/home/songyy/Documents/agent-skills/diagnosing-bugs/SKILL.md`.
+Read `WORKFLOW.md`, `~/Documents/agent-skills/website-design/SKILL.md`
+and `~/Documents/agent-skills/diagnosing-bugs/SKILL.md`.
 Website-design verdict: reuse the existing lesson contract for learners reconstructing
 an algorithm. No new feature/layout needs design work. P0 / highest-return slice:
 this concise prevention requirement, done when both specifications consistently

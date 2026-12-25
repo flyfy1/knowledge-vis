@@ -4,7 +4,7 @@ Candidate revision: bed2e3d724fb024efd46c65ad1ba52fc5fa20f9f
 Candidate URL: http://127.0.0.1:18796/leetcode/<id>/ (replace <id> with metadata id)
 Target reader: basic Python, lists, loops, functions, elementary recursion.
 Frozen rubric: specs/leetcode-review-gates.md, six weights 15,20,20,20,15,10.
-Repository: /home/songyy/projects/leetcode-hard-lane-987-20261026
+Repository: ~/projects/leetcode-hard-lane-987-20261026
 Your exact report path: specs/reviews/987-review-1-0d4cbd13.md
 
 Before reading ANY BRIEF, source, test output, author claims, prior findings, or

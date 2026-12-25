@@ -1,6 +1,6 @@
 # Site navigation: breadcrumb, subtopic views, auto-links
 
-Added 2026-11-15 by Claude Code (claude-opus-5-5) at Yangyu's request:
+Added 2026-11-15 by Claude Code (claude-opus-5-5) at the owner's request:
 
 1. 「我在一个部分的话，希望可以看到它的 parent 页面是什么样子的。比如看到"计算机系统"，我点到"计算机"可以看到计算机的所有内容，然后"系统"就是计算机系统下面的内容。」
 2. 「如果你的文章里有对应的链接，我希望你可以都加上。比如，这里提到"硬盘里到底是什么"，我希望在那个地方是可以点击对应的。你可以考虑做一个 template 来动态生成，而不是自己去写这些东西。」

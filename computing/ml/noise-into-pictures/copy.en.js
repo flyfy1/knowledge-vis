@@ -496,6 +496,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Machine Learning",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/\">How Does a Camera Make a Picture?</a>: <a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch10\">its chapter 10</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.2": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch7\">its chapter 7</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/probability-distribution/\">Probability Distributions · Randomness Has a Shape</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/monte-carlo/\">Monte Carlo · Counting π with Scattered Beans</a>",
@@ -507,5 +508,5 @@ window.ESSAY_COPY.en = {
   "site.rel.8": "<a href=\"../../../variants/claude-code/ode-phase-portraits/\">ODE Phase Portraits · Predators and Prey in a Loop</a>",
   "site.rel.9": "<a href=\"../../../variants/claude-code/llm-sampling/\">How an LLM Writes Word by Word</a>",
   "site.rel.10": "<a href=\"../../../variants/claude-code/overfitting/\">Overfitting</a>",
-  "site.rel.11": "<a href=\"../../../variants/claude-code/attention-mechanism/\">Attention · Every Word Decides Where to Look</a>"
+  "site.rel.11": "<a href=\"../attention-mechanism/\">Attention · Every Word Decides Where to Look</a>"
 };

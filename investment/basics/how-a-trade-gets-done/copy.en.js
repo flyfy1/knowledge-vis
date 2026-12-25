@@ -345,7 +345,7 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../index-or-active/\">Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers</a>: <a href=\"../index-or-active/#ch8\">its chapter 8</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.3": "<a href=\"../why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>: <a href=\"../why-markets-go-mad/#ch7\">its chapter 7</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.bl.4": "<a href=\"../../portfolio/how-leverage-cuts-both-ways/\">Leverage and Margin Calls Explained: How Traders Get Wiped Out</a>: <a href=\"../../portfolio/how-leverage-cuts-both-ways/#ch5\">its chapter 5</a> → <a href=\"#ch4\">this page chapter 4</a>",
-  "site.bl.5": "<a href=\"../../../math/applied/auction-basics/\">Vickrey Auction Explained: Second-Price vs First-Price Bids</a>: <a href=\"../../../math/applied/auction-basics/#step5\">its step 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.5": "<a href=\"../../../math/applied/auction-basics/\">Vickrey Auction Explained: Second-Price vs First-Price Bids</a>: <a href=\"../../../math/applied/auction-basics/#step5\">its “Winner’s curse”</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/supply-demand/\">Supply & Demand · Where the Market Clears</a>",
   "site.rel.2": "<a href=\"../../../economics/markets/how-prices-are-chosen/\">How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99</a>",

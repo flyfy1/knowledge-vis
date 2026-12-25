@@ -9,8 +9,8 @@ Created `leetcode-2916-rubric.md` before reading lesson source or BRIEF. Read re
 This is an expert reviewer simulating a novice's first-use path. Paraphrases and comprehension judgments are hypotheses about the target learner, **not observed human teach-back**. Automated checks support correctness and operability only.
 
 Evidence images (outside source control):
-- `/Users/songyy/.codex/visualizations/2026/10/17/01a1472a-f9ef-78a3-a4f9-32816fda17c7/2916-r1-tree-full.png`: desktop step 4, frame 6/10, actual lazy push.
-- `/Users/songyy/.codex/visualizations/2026/10/17/01a1472a-f9ef-78a3-a4f9-32816fda17c7/2916-r1-mobile-full.png`: same operation at 390px.
+- `~/.codex/visualizations/2026/10/17/01a1472a-f9ef-78a3-a4f9-32816fda17c7/2916-r1-tree-full.png`: desktop step 4, frame 6/10, actual lazy push.
+- `~/.codex/visualizations/2026/10/17/01a1472a-f9ef-78a3-a4f9-32816fda17c7/2916-r1-mobile-full.png`: same operation at 390px.
 - Raw interaction transcript retained at `/tmp/2916-walk.txt` for this session. Earlier viewport screenshots captured smooth-scroll transition positions; the two full-section images above are the authoritative visual evidence.
 
 ## First-use walk: what each interaction visibly teaches

@@ -37,7 +37,7 @@ UI-only最终窄复验通过，原F1已解决，已检查范围零剩余必须�
 运行修改限 complex-numbers/{index.html,app.js,i18n.js,style.css}；在原BRIEF追加本轮契约。新增本课tests/keyboard-core.cjs和keyboard-browser.cjs；atlas数据/控制器/路由注册/首页不改。按已有README/reviews索引维护覆盖与晨间文件。没有新依赖。
 
 ```sh
-# 从 /Users/songyy/Documents/knowledge-vis 运行
+# 从 ~/Documents/knowledge-vis 运行
 python3 -m http.server 18775 --bind 127.0.0.1
 node --check complex-numbers/app.js
 node --check complex-numbers/i18n.js
@@ -48,7 +48,7 @@ node atlas/tests/data-quality.cjs
 node atlas/tests/data-quality-core.cjs
 ```
 
-本机复用既有Playwright路径 /Users/songyy/Documents/integ-life/integ-games/node_modules 与已装Chrome，未安装依赖。其他累计命令见atlasREADME，Chrome套件串行，不重试此前被拒进程操作。无npm build/lint/TypeScript配置，未虚报这些检查。
+本机复用既有Playwright路径 ~/Documents/integ-life/integ-games/node_modules 与已装Chrome，未安装依赖。其他累计命令见atlasREADME，Chrome套件串行，不重试此前被拒进程操作。无npm build/lint/TypeScript配置，未虚报这些检查。
 
 预览：[任意复乘坐标输入](http://127.0.0.1:18775/complex-numbers/#step4) 或从atlas的complex节点打开课程，再Back返回路线/过滤/节点。
 

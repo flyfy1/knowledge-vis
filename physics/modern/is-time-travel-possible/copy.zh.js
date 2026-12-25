@@ -400,7 +400,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/\">先有鸡还是先有蛋？科学怎么回答</a>：<a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/#ch8\">该文第 8 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.5": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch7\">该文第 7 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.6": "<a href=\"../how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../how-gravity-bends-time/#ch11\">该文第 11 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.7": "<a href=\"../relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../relativity/#step6\">该课第 6 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.7": "<a href=\"../relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../relativity/#step6\">该课「双生子」</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/limits-epsilon/\">极限与 ε–δ · 你说多近，我就能多近</a>",
   "site.rel.2": "<a href=\"../what-entanglement-is/\">量子纠缠是什么意思：两个粒子是不是事先商量好的</a>",

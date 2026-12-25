@@ -3190,7 +3190,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 蓝眼睛谜题的解法 / Solving the blue eyes puzzle | ../philosophy/reasoning/what-is-common-knowledge/#ch2 | what-is-common-knowledge |
 | 标准差怎么算：六步 / How to calculate standard deviation | ../probability/statistics/what-standard-deviation-means/#ch2 | what-standard-deviation-means |
 | 蛋比鸡早几亿年 / Eggs are far older than chickens | ../philosophy/reasoning/which-came-first-chicken-or-egg/#ch2 | which-came-first-chicken-or-egg |
-| 置信区间与标准误 / Confidence intervals & standard error | ../probability/inference/statistical-inference/#step1 | statistical-inference#step1 |
+| 置信区间与标准误 / Confidence intervals & standard error | ../probability/inference/statistical-inference/#step4 | statistical-inference#step4 |
 | 你切我选 / Cut and choose | ../philosophy/ethics/how-to-split-things-fairly/#ch1 | how-to-split-things-fairly |
 | 估计与不确定度 / Estimation & uncertainty | ../chemistry/solutions/titration-curves/#step4 | titration-curves#step4 |
 | 可证伪性：说清什么会证明它错 / Falsifiability: say what would prove it wrong | ../philosophy/reasoning/how-science-decides/#ch1 | how-science-decides |
@@ -3317,7 +3317,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 交叉熵与 KL 散度 / Cross-entropy & KL divergence | ../probability/stochastic/entropy/#step5 | entropy#step5 |
 | 决策树与信息增益 / Decision trees & information gain | ../computing/ml/decision-trees/#step1 | decision-trees#step1 |
 | 正态分布与中心极限定理 / Normal distributions & CLT | ../probability/statistics/central-limit-theorem/#step2 | central-limit-theorem#step2 |
-| 假设检验与 p 值 / Hypothesis testing & p-values | ../probability/inference/hypothesis-testing/#step0 | hypothesis-testing#step0, statistical-inference#step2 |
+| 假设检验与 p 值 / Hypothesis testing & p-values | ../probability/inference/hypothesis-testing/#step0 | hypothesis-testing#step0, statistical-inference#step3 |
 | 信息熵 · 惊讶的平均值 / Information entropy · the average surprise | ../probability/stochastic/entropy/#step2 | entropy#step2, how-much-a-wire-can-carry |
 | 卡尔曼滤波 / Kalman filtering | ../signal/control/kalman/#step2 | kalman#step2 |
 | 大语言模型的逐词采样 / LLM next-word sampling | ../computing/ml/llm-sampling/#step1 | llm-sampling#step1 |
@@ -3755,7 +3755,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 改习惯：摩擦、替代和“如果—那么”计划 / Changing a habit: friction, substitution and if-then plans | ../psychology/behaviour/how-habits-form/#ch6 | how-habits-form |
 | 幸福研究的前沿（2026） / The frontier of happiness research (2026) | ../psychology/emotion/what-makes-people-happy/#ch10 | what-makes-people-happy |
 | 遗传率：说什么，不说什么 / Heritability: what it does and does not say | ../biology/cells/how-genes-become-traits/#ch7 | how-genes-become-traits |
-| 失眠：指南怎么说，何时看医生 / Insomnia: what guidelines say and when to see a doctor | ../health/body/what-sleep-does/#ch11 | what-sleep-does |
+| 失眠是什么，指南把什么放在首位 / Insomnia: what it is and what guidelines put first | ../health/body/what-sleep-does/#ch11 | what-sleep-does |
 | MBTI：把刻度切成类型 / The MBTI: cutting scales into types | ../psychology/individual/what-tests-measure/#ch9 | what-tests-measure |
 | 媒体多任务与注意力：差别很小，因果不明 / Media multitasking and attention: a small link, cause unknown | ../psychology/cognition/what-switching-tasks-costs/#ch8 | what-switching-tasks-costs |
 | 医学证据的前沿（2026） / The frontier of medical evidence (2026) | ../health/evidence/how-to-read-a-medical-study/#ch10 | how-to-read-a-medical-study |
@@ -6747,13 +6747,13 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 无知之幕 · 平均原则与最大最小原则 / The veil of ignorance · average rule vs maximin | `psychology/ethics/veil-of-ignorance/#step0` |
 
-### 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+### 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
 `probability/inference/statistical-inference/` · lesson
 
 | 概念 | 深链 |
 | --- | --- |
-| 置信区间与标准误 / Confidence intervals & standard error | `probability/inference/statistical-inference/#step1` |
+| 置信区间与标准误 / Confidence intervals & standard error | `probability/inference/statistical-inference/#step4` |
 
 ### 高阶机器人学 · 从角度到末端 / Advanced Robotics · From Angles to the End Effector
 
@@ -9639,7 +9639,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 睡眠与记忆巩固 / Sleep and memory consolidation | `health/body/what-sleep-does/#ch5` |
 | 连续少睡的代价 / The cost of chronic short sleep | `health/body/what-sleep-does/#ch7` |
 | 该睡多久，深度睡眠要多久 / How much sleep and deep sleep you need | `health/body/what-sleep-does/#ch8` |
-| 失眠：指南怎么说，何时看医生 / Insomnia: what guidelines say and when to see a doctor | `health/body/what-sleep-does/#ch11` |
+| 失眠是什么，指南把什么放在首位 / Insomnia: what it is and what guidelines put first | `health/body/what-sleep-does/#ch11` |
 | 人为什么要睡觉：已知、争议和未知（2026） / Why we sleep: known, disputed and open (2026) | `health/body/what-sleep-does/#ch10` |
 
 ### 蛀牙是怎么形成的：糖、酸和一直在修补的牙 / What Causes Cavities? How Teeth Dissolve and Repair Themselves

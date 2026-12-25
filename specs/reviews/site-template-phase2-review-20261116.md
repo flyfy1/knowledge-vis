@@ -9,13 +9,13 @@
 
 ## Verdict
 
-**Deploy after e0c9483b**, once Yangyu or Alberto approves the push. The inversion is exact:
+**Deploy after e0c9483b**, once the owner or Alberto approves the push. The inversion is exact:
 - the site the reader sees is the one that is live now;
 - registering a page works end to end both ways the docs describe;
 - concurrent registrations merge cleanly once regenerated.
 
 Three tooling defects were fixed. All three made the registration path an agent will now use unsafe or confusing. One
-authorship side effect cannot be repaired by a commit and goes to Yangyu (5).
+authorship side effect cannot be repaired by a commit and goes to the owner (5).
 
 ## 1. Equivalence
 
@@ -97,7 +97,7 @@ authorship side effect cannot be repaired by a commit and goes to Yangyu (5).
   71144070`, `claude-code (mechanical only)` (checked on physics/optics/lens/page.json), as §3b says.
   - No label or test reads page.json authorship: page-provenance-core passes 272, and the lens index.html primary is
     unchanged.
-  - The fix would be 227 overrides.json entries, only if Yangyu wants it.
+  - The fix would be 227 overrides.json entries, only if the owner wants it.
 - **5de49541 (found in this review).** The commit is `Authorship-Impact: authored`. Besides the CSS rule, it changed the
   include line (cache key) in all 227 hand-written index.html files, so every one of them gained "claude-code: 1 commit,
   +2 lines" authored.
@@ -106,7 +106,7 @@ authorship side effect cannot be repaired by a commit and goes to Yangyu (5).
     one unattributed authored line.
   - No label depends on it (kepler-orbits is not in page-provenance.json).
   - It cannot be fixed by a later commit. The rules forbid amend/rebase, even though the commit is unpushed.
-    Correcting it needs Yangyu: either an overrides.json entry confirming kepler-orbits' author, or, if he prefers,
+    Correcting it needs the owner: either an overrides.json entry confirming kepler-orbits' author, or, if he prefers,
     rewriting 5de49541 before the push into an authored CSS commit plus a mechanical include-line commit.
   - Next time, split a cache-key bump that touches many pages into its own `mechanical` commit.
 - Side note: `scripts/authorship.cjs --json` with many files truncates at 64 KB when piped (stdout is cut on exit);
@@ -117,7 +117,7 @@ authorship side effect cannot be repaired by a commit and goes to Yangyu (5).
 - **site-registry.json** (754 KB) would be published by the rsync exclude list. Everything in it is already public:
   titles and descs are in pages.config.js; concepts and aliases are in atlas/data.js and the search chunks; page.json
   is already served (`how-pcie-works/page.json` returns 200 live). No page loads it, so it costs bandwidth only on
-  request. No harm. Excluding it is Yangyu's call, as HANDOFF 1c says.
+  request. No harm. Excluding it is the owner's call, as HANDOFF 1c says.
 - **Workflow gap.** `.github/workflows/pages.yml` does not run `build-registry --check`, and its sparse checkout drops
   `specs/`, so the check would see atlas-edge-todo.md as missing. This is documented in §3b. The workflow is
   `workflow_dispatch` only and the live deploy is `git archive | rsync`. So until the workflow gains the check,
@@ -167,8 +167,8 @@ All pass. No evidence directory changed.
 
 ## 9. Residual
 
-- 5de49541's authored include-line change (kepler-orbits primary) needs Yangyu (5).
-- The seed's `created: claude-code` on 227 page.json files needs Yangyu, only if wanted (5).
+- 5de49541's authored include-line change (kepler-orbits primary) needs the owner (5).
+- The seed's `created: claude-code` on 227 page.json files needs the owner, only if wanted (5).
 - The Pages workflow does not run `build-registry --check` (6).
 - `--adopt` gives an adopted row `max order + 10`, so it sorts before pages registered without `order`. This is harmless
   and documented in §3b.

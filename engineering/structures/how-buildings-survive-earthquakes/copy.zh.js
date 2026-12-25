@@ -339,7 +339,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "结构工程",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../arts/architecture/how-brunelleschis-dome-was-built/\">圣母百花大教堂的穹顶是怎么建成的？</a>：<a href=\"../../../arts/architecture/how-brunelleschis-dome-was-built/#ch10\">该文第 10 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.2": "<a href=\"../../../earth/geo/seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>：<a href=\"../../../earth/geo/seismic-waves/#step5\">该课第 5 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../../../earth/geo/seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>：<a href=\"../../../earth/geo/seismic-waves/#step5\">该课「读地震图」</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.3": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../earth/geo/what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
   "site.bl.4": "<a href=\"../../materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>：<a href=\"../../materials/why-concrete-hardens/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.5": "<a href=\"../why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",

@@ -370,7 +370,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "技术史",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../earth/astronomy/seasons-orbit/\">地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度</a>：<a href=\"../../../earth/astronomy/seasons-orbit/#step2\">该课第 2 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.2": "<a href=\"../../../earth/geo/latitude-longitude/\">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href=\"../../../earth/geo/latitude-longitude/#step4\">该课第 4 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../../../earth/geo/latitude-longitude/\">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href=\"../../../earth/geo/latitude-longitude/#step4\">该课「经度与时间」</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.3": "<a href=\"../why-inventions-spread-slowly/\">创新扩散曲线：好发明为什么要几十年才普及</a>：<a href=\"../why-inventions-spread-slowly/#ch1\">该文第 1 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.4": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch9\">该文第 9 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.rel.title": "相关页面",

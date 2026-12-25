@@ -98,3 +98,9 @@ Not checked:
 
 No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`, the same sentence on every medical page).
 - Chapter 5, heat stroke (`ch5.heat`): nhs.uk/conditions/heat-exhaustion-heatstroke (28 May 2026).
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Heatstroke is now in the words of the NHS (reviewed 28 May 2026), without our own first aid; a missed dose is explained, not advised on.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

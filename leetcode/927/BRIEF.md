@@ -6,7 +6,7 @@ model identifier unavailable. Scope: only leetcode/927/. Reuse verdict: existing
 five-step lesson shell, shared locale, exact shared tokens and controls; no new
 product or universal visualization framework. Approved product/design contract:
 ../../specs/reviews/leetcode-all-hard-design-review.md and dispatcher adjudication.
-Skill: /home/songyy/Documents/agent-skills/website-design/SKILL.md.
+Skill: ~/Documents/agent-skills/website-design/SKILL.md.
 
 Category computing / algorithms; stage university. Reader knows Python loops,
 array indexing and elementary place values. Learning loop: calculate binary

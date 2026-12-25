@@ -90,9 +90,10 @@ const core = JSON.parse(fs.readFileSync(path.join(graphDir, 'core.json'), 'utf8'
 const decisions = JSON.parse(fs.readFileSync(path.join(graphDir, 'decisions.json'), 'utf8'));
 const overrides = JSON.parse(fs.readFileSync(path.join(graphDir, 'partition-overrides.json'), 'utf8'));
 const config = loadWindowJS(path.join(root, 'pages.config.js'));
-const pageBySlug = new Map();
+const { placedReason, WORDS } = require('./lib/links.cjs');
+const pageBySlug = new Map(), pageByPath = new Map();
 for (const p of (config.KNOWLEDGE_PAGES || [])) {
-  if (p && p.slug) pageBySlug.set(p.slug, p);
+  if (p && p.slug) { pageBySlug.set(p.slug, p); pageByPath.set(p.path, p); }
 }
 // Category -> region: defaults plus "categories" claimed in groups.json
 // (scripts/atlas-regions.cjs, shared with scripts/atlas-import-registry.cjs).
@@ -294,6 +295,34 @@ for (const { edge, owner } of newEdges) {
     report.conflicts.push({ kind: 'edge', id: edge.id, kept: prev.owner, dropped: owner });
   }
 }
+// ---- written relations (specs/links.md): sentences for both ends, and relations that have no fragment ----
+let written = null;
+if (!graphArg) {
+  written = require('./lib/links.cjs').loadLinks(root);
+  for (const l of written.links) {
+    const [from, to] = l.edge.split(':').map(rewrite), id = `${from}:${to}`, prev = edgesById.get(id);
+    const missing = [from, to].filter(x => !nodesById.has(x));
+    if (missing.length) { written.errors.push(`${l.package}: ${l.edge}: no concept ${missing.join(', ')}`); continue; }
+    if (!prev && !l.new) { written.errors.push(`${l.package}: ${l.edge}: the atlas has no such relation; add "new" with type and label${edgesById.has(`${to}:${from}`) ? ' (it has the reverse one)' : ''}`); continue; }
+    if (prev && l.new) { written.errors.push(`${l.package}: ${l.edge}: the atlas has this relation already; drop "new"`); continue; }
+    if (l.new && !types[l.new.type]) { written.errors.push(`${l.package}: ${l.edge}: unknown type ${l.new.type}`); continue; }
+    for (const [end, node] of [['from', nodesById.get(from)], ['to', nodesById.get(to)]]) {
+      const a = (l.at || {})[end];
+      if (a && !anchorExists(node.source.split('#')[0] + '#' + a)) written.errors.push(`${l.package}: ${l.edge}: ${node.source.split('#')[0]} has no #${a}`);
+    }
+    const e = prev || { id, from, to, type: l.new.type, label: l.new.label, reason: l.say.to, source: nodesById.get(to).source, owner: 'links' };
+    edgesById.set(id, { ...e, show: l.show, say: l.say, ...(l.at ? { at: l.at } : {}) });
+  }
+  for (const { edge, package: file } of written.uses) {
+    const id = edge.split(':').map(rewrite).join(':'), e = edgesById.get(id);
+    if (!e) written.errors.push(`${file}: ${edge}: the atlas has no such relation`); else if (!e.show) edgesById.set(id, { ...e, show: 'uses' });
+  }
+  if (written.errors.length) { console.error('ERROR: atlas/graph/links:\n  ' + written.errors.join('\n  ')); process.exit(1); }
+  if (written.pending.length) {
+    console.log(`WAITING for English, left out: ${written.pending.length} relations (${written.pending.slice(0, 5).join('; ')}${written.pending.length > 5 ? '; …' : ''})`);
+    if (args.has('--check')) process.exit(1);
+  }
+}
 const edgeSet = new Set();
 for (const [from, to] of [...edgesById.values()].map(e => [e.from, e.to])) {
   if (edgesById.has(`${to}:${from}`)) edgeSet.add([from, to].sort().join('<>'));
@@ -309,6 +338,9 @@ for (const e of edgesById.values()) {
     continue;
   }
   const { owner, ...rest } = e;
+  // "第 8 章：…" is read from both concepts: say of which page (scripts/lib/links.cjs)
+  const src = !graphArg && /^(?:\.\.\/)+(.+\/)#/.exec(rest.source || ''), srcPage = src && pageByPath.get(src[1]);
+  if (srcPage) rest.reason = placedReason(rest.reason, srcPage.title);
   edges.push(rest);
 }
 const adjacency = new Set();
@@ -583,6 +615,7 @@ if (!graphArg) {
   ix.push('  } }');
   ix.push('  window.ATLAS = {');
   ix.push('    partial: true,');
+  ix.push(`    words: ${emit(WORDS)},`);
   ix.push('    chunks: Object.fromEntries(Object.entries(H).map(([k, h]) => [k, `details/${k}.js?v=${h}`])),');
   ix.push('    groups,');
   if (core.defaultNode) ix.push(`    defaultNode: ${emit(core.defaultNode)},`);

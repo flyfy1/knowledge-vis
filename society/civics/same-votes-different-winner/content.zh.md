@@ -579,7 +579,7 @@ ch9.say.coin: 每个人正好是抛硬币（50%），人再多也还是 50%。
 :::
 
 ::: prose ch10-4
-相关的页面：<a href="../../../math/applied/game-theory/#step2">博弈论 · 先看对手会怎么选</a> · <a href="../../../math/applied/mechanism-design/#s0">机制设计与拍卖 · 报价如何改变结果</a> · <a href="../../../math/applied/auction-basics/#step1">拍卖 · 报价与真话</a> · <a href="../../../math/applied/prisoners-dilemma/">囚徒困境与演化博弈 · 合作怎样活下来</a> · <a href="../../../psychology/ethics/veil-of-ignorance/#step0">无知之幕 · 不知道自己会是谁时，你选哪种社会</a> {#ch10.more .take style="margin-top:1.6em"}
+相关的页面：<a href="../../../math/applied/game-theory/#step2">博弈论 · 先看对手会怎么选</a> · <a href="../../../math/applied/mechanism-design/#s0">机制设计与拍卖 · 报价如何改变结果</a> · <a href="../../../math/applied/auction-basics/#step1">维克里拍卖（第二价格拍卖）：为什么报真实价格最划算</a> · <a href="../../../math/applied/prisoners-dilemma/">囚徒困境与演化博弈 · 合作怎样活下来</a> · <a href="../../../psychology/ethics/veil-of-ignorance/#step0">无知之幕 · 不知道自己会是谁时，你选哪种社会</a> {#ch10.more .take style="margin-top:1.6em"}
 :::
 
 ::: prose footer

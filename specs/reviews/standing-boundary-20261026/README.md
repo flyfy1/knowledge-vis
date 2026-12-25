@@ -10,7 +10,7 @@ Run from repository root:
 node --check standing-wave/app.js
 node --check standing-wave/i18n.js
 node standing-wave/tests/boundary-core.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18943 BOUNDARY_EVIDENCE=specs/reviews/standing-boundary-20261026/browser node standing-wave/tests/boundary-browser.cjs
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18943 BOUNDARY_EVIDENCE=specs/reviews/standing-boundary-20261026/browser node standing-wave/tests/boundary-browser.cjs
 ```
 
 All passed. Numeric oracle independently enumerates candidates and samples endpoint time; original wave/illustrative-response core preserved. Chrome captures show invalid dashed candidate/red endpoint versus valid green mode. L6.1,n3 snap keeps12.2/3, no .05-grid quantization; native decimal serialization differs only a few ULPs, so numerical precision—not identical strings/bits—is the acceptance boundary. Longinput/commit/Back/reload and other scope details are in browser.json and verification.md.
