@@ -1,6 +1,13 @@
 {
   "slug": "why-hair-turns-grey",
   "kind": "essay",
+  "status": "live",
+  "tags": [
+    { "zh": "健康", "en": "Health" },
+    { "zh": "人体", "en": "Human Body" },
+    { "zh": "细胞", "en": "Cells" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "created": "2026-12-25",
   "category": "health",
   "subtopic": "body",
@@ -8,7 +15,7 @@
   "path": "health/body/why-hair-turns-grey/",
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261225a",
+  "version": "20261225b",
   "dynamicKeys": {
     "ch2.say": ["none", "mix", "sync0", "sync1", "all"],
     "ch3.say": ["end", "stuck", "keep"],

@@ -65,7 +65,7 @@ If cortisol arrives that late, what is it for? Mostly logistics. It keeps the li
 
 What pushes cortisol up the most? A standard laboratory method is the Trier Social Stress Test: about ten minutes to prepare, then a speech to a panel of stony-faced judges, then subtraction out loud. In the original 1993 report, cortisol in saliva rose to between two and four times its starting level. In 2004 Sally Dickerson and Margaret Kemeny pooled more than two hundred experiments and found that the most powerful tasks shared two features: **you cannot control the outcome, and someone is judging you**. Tasks that are merely mentally hard do much less. Both features return in Chapters 6 and 7.
 
-"Two systems" is a simplification. They influence each other, other hormones and transmitters take part, and people differ a great deal: give the same speech and a fair share of people show almost no cortisol change. A single cortisol reading cannot tell you how stressed someone is. {.take}
+"Two systems" is a simplification. They influence each other, other hormones and transmitters take part, and people differ a great deal: give the same speech and a fair share of people show almost no cortisol change. A single cortisol reading cannot tell you how stressed someone is. For whether stress has anything to do with grey hair, and how the evidence from mice and from people differs, see [[why-hair-turns-grey#ch5|Why Does Hair Turn Grey?, chapter 5]]. {.take}
 
 ## How Does Your Body Turn Cortisol Off? {#ch2}
 
@@ -493,7 +493,7 @@ They fall into three groups below. For the wider replication record of famous ps
 ### Still open (2026) {#h.open .sub3}
 
 - **Why do some people hold up?** After the same disaster, most people do not develop post-traumatic stress disorder. How much is genes, early life or support afterwards is still debated. {#c1}
-- **Can hair or a watch measure chronic stress?** Cortisol in hair reflects an average over months, and one pooled analysis found it about 22% higher in groups under stress, but with no consistent link to how stressed people say they are. The heart-rate variability a watch measures also depends on sleep, alcohol, exercise and age, and a "stress score" is the maker's algorithm, not a diagnosis. {#c2}
+- **Can hair or a watch measure chronic stress?** Cortisol in hair reflects an average over months, and one pooled analysis found it about 22% higher in groups under stress, but with no consistent link to how stressed people say they are. The heart-rate variability a watch measures also depends on sleep, alcohol, exercise and age, and a "stress score" is the maker's algorithm, not a diagnosis. For why a hair can be read as a timeline, and where that goes wrong, see [[why-hair-turns-grey#ch1|Why Does Hair Turn Grey?, chapter 1]]. {#c2}
 - **Is inflammation the link in the middle?** Chronic stress, low-grade inflammation and depression often occur together. Anti-inflammatory drugs may help some people with depression, but it is not clear which ones. {#c3}
 - **Does early stress leave lasting molecular marks?** The work on rat pups is elegant; the human results are mostly correlations in small samples. {#c4}
 

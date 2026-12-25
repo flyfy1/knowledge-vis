@@ -534,6 +534,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-is-the-raven-paradox",
   "does-praise-help-children",
   "why-concert-halls-sound-good",
+  "why-hair-turns-grey",
   "scarcity-moves"
 ];
 
@@ -3455,6 +3456,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "睡眠分哪几个阶段，深度睡眠和快速眼动睡眠各在做什么？用真实的整夜记录看周期是不是 90 分钟、手表准不准、少睡两周会怎样，以及哪些说法还在争论。", en: "Stages of sleep explained with real overnight recordings: what deep sleep and REM do, how long a cycle lasts, how accurate trackers are, what short nights cost." },
     tags: [{ zh: "睡眠", en: "Sleep" }, { zh: "健康", en: "Health" }, { zh: "脑电波", en: "Brain Waves" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-sleep-does/", created: "2026-12-23"
+  },
+  {
+    slug: "why-hair-turns-grey",
+    title: { zh: "头发为什么会变白？能不能变回去", en: "Why Does Hair Turn Grey, and Can It Turn Back?" },
+    desc: { zh: "白头发的原因是什么，为什么一根一根地白？白头发会越拔越多吗，压力大真的会白头吗，一夜白头是真的吗，头发变白还会变黑吗？从一根头发怎样上色讲起，分清哪些是在小鼠身上看到的，哪些在人身上量过。五个可以动手的模型。", en: "Why does hair turn gray with age, one strand at a time? Does stress do it, can it happen overnight, and can grey hair turn dark again? Mice, people, legends." },
+    tags: [{ zh: "健康", en: "Health" }, { zh: "人体", en: "Human Body" }, { zh: "细胞", en: "Cells" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/why-hair-turns-grey/", created: "2026-12-25"
   },
   {
     slug: "why-teeth-decay",

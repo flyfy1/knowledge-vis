@@ -313,7 +313,7 @@ Broadening the lens, telomeres and senescence are only part of a connected netwo
 
 - **Primary damage**: genomic instability (tens of thousands of daily DNA lesions with imperfect repair), telomere attrition, epigenetic alterations (drift in DNA methylation and histone marks that blurs cell identity), loss of proteostasis (misfolded protein aggregates outrunning chaperones and proteasomes), and disabled macroautophagy. {#b1}
 - **Antagonistic responses**: deregulated nutrient sensing (Chapter 7), mitochondrial dysfunction (leaky power plants producing less ATP and more reactive oxygen species), and cellular senescence. {#b2}
-- **Integrative consequences**: stem-cell exhaustion, altered intercellular communication, chronic inflammation (inflammaging), and—added more recently—gut microbiome dysbiosis. {#b3}
+- **Integrative consequences**: stem-cell exhaustion, altered intercellular communication, chronic inflammation (inflammaging), and—added more recently—gut microbiome dysbiosis. For how much grey hair has to do with stem cells running out in the follicle, see [[why-hair-turns-grey#ch3|Why Does Hair Turn Grey?, chapter 3]]. {#b3}
 
 Because these hallmarks form an interconnected web rather than a single linear chain, fixing one node in isolation often yields modest gains—whereas turning down a master nutrient-sensing switch affects many nodes at once.
 

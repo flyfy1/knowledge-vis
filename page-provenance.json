@@ -7279,6 +7279,21 @@
       "path": "arts/architecture/why-concert-halls-sound-good/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-hair-turns-grey": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-hair-turns-grey-20261225",
+      "kind": "original",
+      "sourceRevision": "df42b76d46ca437f716c61e73497c1b5319b544d",
+      "previousSourceRevision": "df42b76d46ca437f716c61e73497c1b5319b544d",
+      "scope": {
+        "zh": "整篇长文从零编写：一根头发的颜色是什么时候定的？；为什么是一根一根地白？；色素工厂的“存货”是怎么用完的？；拔一根会长出三根吗？；压力真的会让人变白吗？；“一夜白头”可能吗？；白了还能变回去吗？；为什么各处不同时、各人不同岁？；染发和“白发转黑”的产品在做什么？；截至 2026 年 12 月，还有什么不清楚？；读一条“治白发”的消息时，可以问什么？",
+        "en": "Whole essay written from scratch: When does a hair get its colour?; Why does hair go grey one strand at a time?; How does the store of pigment cells run out?; Do more grey hairs grow if you pluck one?; Does stress really turn hair grey?; Can hair turn white overnight?; Can grey hair turn dark again?; Why do some people go grey early and others late?; What do hair dye and “anti-grey” products do?; What do we still not know about grey hair? (December 2026); What should you ask of a story about reversing grey hair?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "health/body/why-hair-turns-grey/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

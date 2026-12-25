@@ -380,7 +380,7 @@ e: Places found so far, 2022
 
 A pooled analysis of more than 140,000 twin pairs put it between 69% and 84% for men born in different periods, and between 53% and 78% for women. Methods that read DNA directly gave much less at first, and the gap became known as the **missing heritability**. A study published in late 2025 read the complete genomes of almost 350,000 people. For height it arrived at 71%, while an estimate from relatives in the same data gave 88%. So for height, reading the DNA recovers about four fifths of what relatives suggest. Averaged over 34 traits it recovers about 88%, which matches the other 88% only by coincidence. Some of what is still missing may sit in very rare letters that were not counted. Some may be that estimates from relatives also pick up things such as a shared home, and were too high to begin with.
 
-The twin method also assumes that parents pair up at random and that genetic effects simply add. When that is not so, the estimate can be off in either direction. Every percentage in this chapter belongs to the group that was studied, at the time it was studied. {.take}
+The twin method also assumes that parents pair up at random and that genetic effects simply add. When that is not so, the estimate can be off in either direction. Every percentage in this chapter belongs to the group that was studied, at the time it was studied. For how greyness came out as 90% inherited in one study and 27% in another, see [[why-hair-turns-grey#ch8|Why Does Hair Turn Grey?, chapter 8]]. {.take}
 
 ## Can your environment change your genes? Is epigenetics inherited? {#ch8}
 
