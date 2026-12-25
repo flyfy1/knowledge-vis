@@ -15,6 +15,7 @@ const num = id => Number($(id).value);
 const fmt = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s.replace('-', '−'); };
 const fix = (v, d) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; return v.toFixed(d).replace('-', '−'); };
 const fmtP = p => (p < 0.0001 ? '< 0.0001' : p.toFixed(4));
+const relP = p => (p < 0.0001 ? '' : '= ') + fmtP(p);   // "p = 0.0455" but "p < 0.0001"
 const pct = v => fmt(v * 100, 0) + '%';
 
 function fitCanvas(canvas) {
@@ -246,7 +247,7 @@ function draw3() {
   const sim = M.simulatedP(x, n, shown.length ? shown : [500]);
   $('r3').textContent = t('s3readout', {
     prog: s3.show < all.length ? t('s3progress', { c: s3.show, N: all.length }) : '',
-    z: fix(z, 2), p: fmtP(p), N: shown.length, k: shown.length ? sim.k : 0, d: fix(d, 1), f: shown.length ? fmtP(sim.frac) : '—',
+    z: fix(z, 2), p: relP(p), N: shown.length, k: shown.length ? sim.k : 0, d: fix(d, 1), f: shown.length ? fmtP(sim.frac) : '—',
     verdict: s3.show < all.length ? '' : t(p < 0.05 ? 's3sig' : 's3ns')
   });
 }
@@ -326,7 +327,7 @@ function draw5() {
   }
   const d = 500 - mu;
   $('r5').textContent = t('s5readout', {
-    mu: fix(mu, 1), d: fix(d, 1), n, lo: fix(ty.lo, 2), hi: fix(ty.hi, 2), p: fmtP(ty.p), verdict: t(ty.p < 0.05 ? 's5sig' : 's5ns'),
+    mu: fix(mu, 1), d: fix(d, 1), n, lo: fix(ty.lo, 2), hi: fix(ty.hi, 2), p: relP(ty.p), verdict: t(ty.p < 0.05 ? 's5sig' : 's5ns'),
     star: Number.isFinite(ns) ? t('s5star', { ns, d: fix(d, 1) }) : t('s5never')
   });
 }

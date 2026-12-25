@@ -35,6 +35,11 @@ node scripts/convert-essay.cjs <page-dir>       # migration: write sources next 
 node tests/site-template.cjs                    # fixture build, failure modes, converter round trip, site-nav skip
 ```
 
+**Run `build-pages.cjs --all` a second time after the registry, navigation and atlas builds.** A page takes
+facts from other pages — their titles, their section numbers and names, the anchors a back link may point at —
+from data those builds write. When a change moves a section, the first pass builds some pages from the old
+data, and `--all --check` then reports drift that is not in the sources at all. The second pass settles it.
+
 - `--all` covers only registered live pages whose `page.json` has a `"layout"` (§3b). Untracked drafts and the
   fixture site are never included.
 - An unregistered draft is built by naming its directory. Its page.json has no `"status"`, so the build reads

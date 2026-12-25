@@ -2,7 +2,7 @@
 
 ## Repository and checkout evidence
 
-- Host: the Mac mini, over SSH on the tailnet.
+- Host: the Mac mini.
 - Existing checkout reused: `~/Documents/projects/knowledge-vis`.
 - `~/Documents/knowledge-vis` did not exist at the start. A temporary shallow clone of
   `flyfy1/knowledge-vis` was created while resolving the user's initial repository hint,

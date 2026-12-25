@@ -136,7 +136,7 @@ s3lgExt: "at least as far off as yours"
 s3lgTail: "formula: two tail areas = p"
 s3lgX: "your x̄ and its mirror across 500"
 replay3: "Replay these 4000 batches"
-s3readout: "{prog}z = {z}; p-value (formula) = {p}  |  simulation: {k} of {N} batches land at least {d} mL from 500, a share of {f}.{verdict}"
+s3readout: "{prog}z = {z}; p-value (formula) {p}  |  simulation: {k} of {N} batches land at least {d} mL from 500, a share of {f}.{verdict}"
 s3progress: "{c}/{N} batches pulled · "
 s3sig: " p < 0.05: at the 5% threshold this batch counts as unusual, so “μ = 500” is rejected."
 s3ns: " p ≥ 0.05: a gap like this is not rare when the label is true, so “μ = 500” is not rejected (which does not prove it)."
@@ -178,7 +178,7 @@ lv95: "95%"
 lv99: "99%"
 more4: "Pull 50 more batches"
 clear4: "Clear the tally"
-s4readout: "Set {s}: {c}/50 intervals capture the true 498 mL and {m}/50 contain 500 mL; each interval is x̄ ± {h} mL ({zs} × SE {se}).  |  {S} sets, {N} intervals in all: {cp}% capture 498 (nominal {lv}%)."
+s4readout: "Set {s}: {c}/50 intervals capture the true 498 mL and {m}/50 contain 500 mL; each interval is x̄ ± {h} mL ({zs} × SE {se}).  |  Sets so far: {S}, intervals in all: {N}, of which {cp}% capture 498 (nominal {lv}%)."
 c4b: "Running tally: share of intervals that capture 498"
 :::
 
@@ -205,7 +205,7 @@ s5lgAlpha: "threshold 0.05"
 s5lgStar: "n where 500 leaves the interval"
 muSlider: "Machine’s true average μ (mL)"
 nSlider5: "Bottles per batch n"
-s5readout: "μ = {mu} mL ({d} mL under 500), n = {n}: interval [{lo}, {hi}] mL, p = {p}, {verdict}. {star}"
+s5readout: "μ = {mu} mL ({d} mL under 500), n = {n}: interval [{lo}, {hi}] mL, p {p}, {verdict}. {star}"
 s5sig: "significant (p < 0.05)"
 s5ns: "not significant (p ≥ 0.05)"
 s5star: "500 drops out of the interval only from n = {ns} bottles on; the gap itself stays {d} mL."
@@ -228,7 +228,7 @@ The thread, step by step. **Step 0**: a batch average x̄ changes from batch to 
 formula: "SE = σ / √n\nz = (x̄ − μ₀) / SE\np = P(|Z| ≥ |z|)\nCI = x̄ ± z* · SE\n(95%: z* = 1.96)"
 :::
 
-Scope: the bottles on this page are simulated independent normal data with σ = 6 mL treated as known. In practice σ is usually unknown: you plug in the sample standard deviation s and swap z* for a t-distribution critical value, which widens the interval when n is small. If the data are not independent (bottles filled in the same run can be correlated), σ/√n understates how much x̄ wobbles. With strongly skewed data and a small n, the normal approximation also breaks down. p < 0.05 is a convention, not a line between truth and falsehood; run enough tests and a few will come out “significant” by chance. {#s6b .boundary}
+Scope: the bottles on this page are simulated independent normal data with σ = 6 mL treated as known. In practice σ is usually unknown: you plug in the sample standard deviation s and swap z* for a t-distribution critical value, which widens the interval when n is small. If the data are not independent (bottles filled in the same run tend to run high or low together), σ/√n understates how much x̄ wobbles. With strongly skewed data and a small n, the normal approximation also breaks down. p < 0.05 is a convention, not a line between truth and falsehood; run enough tests and a few will come out “significant” by chance. {#s6b .boundary}
 
 Where to go next: [[central-limit-theorem#step3|the central limit theorem]] (why σ/√n is the iron rule), [[hypothesis-testing#step5|hypothesis testing]] (what happens when you run many tests), [[bayes-updating#step6|Bayesian updating]] (“data given hypothesis” is not “hypothesis given data”), [[monte-carlo#step2|Monte Carlo methods]] (four times the samples, half the error), and [[what-standard-deviation-means#ch8|standard deviation versus variance]] (where the standard deviation and the standard error part ways). {#s6links .explain}
 
