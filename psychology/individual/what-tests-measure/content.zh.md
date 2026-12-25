@@ -356,7 +356,7 @@ inc: 收入
 key: 圆点：直接观察到的
 :::
 
-“工作表现”有两条，因为这个数字近年改了。多年来课本上写的是 0.51。2022 年，萨克特（Paul Sackett）等人认为前人校正得过头了，改为 0.31，还算出**结构化面试**（每个人问同样的问题、按同样的标准打分）是 0.42，排在前面。2023 年，他们又只看二十一世纪的研究，得到 0.22，直接观察到的只有 0.16。
+“工作表现”有两条，因为这个数字近年改了。多年来课本上写的是 0.51。2022 年，萨克特（Paul Sackett）等人认为前人校正得过头了，改为 0.31，还算出**结构化面试**（每个人问同样的问题、按同样的标准打分）是 0.42，排在前面。在 2024 年发表的一篇里，他们又只看二十一世纪的研究，得到 0.22，直接观察到的只有 0.16。
 
 这次修改也有人反对。2023 年，翁斯（Deniz Ones）和维斯韦斯瓦兰（Chockalingam Viswesvaran）撰文说，旧的校正方法是对的，新数字把智力测验的作用低估了。双方争的是怎样校正。校正后是多少，还取决于假定主管的评分有多可靠，而主管评分自己就不太可靠，[[why-performance-ratings-go-wrong#ch3|《绩效考核为什么常常不准》第 3 章]]专门讲这件事。
 
@@ -393,7 +393,7 @@ say.zero: 分数和结果没有关系，知道分数等于没知道。猜对的�
 
 还有两个提醒。第一，**相关不是原因。**分数高的孩子往往家里条件也好，学校也好。图 9 里学历、职业和收入三项来自 2007 年的一项汇总，它的结论是：预测日后的成就，智商并不比父母的社会地位或在校成绩强出多少。怎样区分，见[[how-we-know-what-causes-what#ch1|《怎么知道是 A 导致了 B》]]。第二，社会按分数和文凭挑人，这本身就会造出相关，见[[when-buyers-cant-see-quality#ch6|文凭作为信号]]。
 
-**这一章的边界。**这些数字来自能找到研究的国家和行业，多数是西方国家。不同工作之间差别很大，图里只是平均。 {.take}
+**这一章的边界。**这些数字来自能找到研究的国家和行业，多数是西方国家。不同工作之间差别很大，图里只是平均。结构化面试的 0.42 是怎么从 0.51 调下来的，为什么有人不同意，见[[do-job-interviews-predict-performance#ch5|《面试能看出一个人行不行吗》第 5 章]]。 {.take}
 
 ## 大五人格是什么，怎么数出来的？ {#ch8}
 
@@ -602,5 +602,5 @@ toc: 怎么读测评报告
 
 **主要来源。**斯皮尔曼 1904（<a href="https://psychclassics.yorku.ca/Spearman/chap5.htm">原文第五章</a>）；<a href="https://www.govinfo.gov/content/pkg/USREPORTS-572/pdf/USREPORTS-572-701.pdf">Hall v. Florida 2014</a>；<a href="https://www.supremecourt.gov/opinions/25pdf/24-872_ec8f.pdf">Hamm v. Smith 2026</a>；重测：Watkins 与 Smith 2013，<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11626988/">Breit 等 2024</a>，Deary 等 2013；g：<a href="https://doi.org/10.1037/0033-295X.113.4.842">van der Maas 等 2006</a>，<a href="https://doi.org/10.1016/S0160-2896(03)00062-X">Johnson 等 2004</a>，<a href="https://doi.org/10.3390/jintelligence9030034">Conway 等 2021</a>，<a href="https://doi.org/10.1177/10731911251412219">Canivez 等 2026</a>；弗林效应：<a href="https://doi.org/10.1177/1745691615577701">Pietschnig 与 Voracek 2015</a>，<a href="https://doi.org/10.1073/pnas.1718793115">Bratsberg 与 Rogeberg 2018</a>，Dworak 等 2023，Oberleiter 等 2026；教育：<a href="https://doi.org/10.1177/0956797618774253">Ritchie 与 Tucker-Drob 2018</a>。
 
-预测：Roth 等 2015，Strenze 2007，<a href="https://doi.org/10.1037/apl0000994">Sackett 等 2022</a> 和 <a href="https://doi.org/10.1037/apl0001159">2023</a>，反对意见 <a href="https://doi.org/10.1017/iop.2023.43">Ones 与 Viswesvaran 2023</a>；人格：<a href="https://doi.org/10.1177/0956797619831612">Soto 2019</a>，<a href="https://doi.org/10.1111/jopy.12683">Zell 与 Lesick 2022</a>，<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4104167/">Gurven 等 2013</a>；MBTI：<a href="https://doi.org/10.1111/j.1467-6494.1989.tb00759.x">McCrae 与 Costa 1989</a>，<a href="https://doi.org/10.1207/S15327752JPA7801_11">Bess 与 Harvey 2002</a>，<a href="https://www.myersbriggs.org/research-and-library/validity-reliability/">基金会</a>和<a href="https://www.themyersbriggs.com/en-US/Support/MBTI-Facts">出版方</a>的数据，<a href="https://doi.org/10.1037/1065-9293.57.3.210">Pittenger 2005</a>（转述 McCarley 与 Carskadon 1983 和 1998 年手册）；历史：<a href="https://encyclopediavirginia.org/entries/buck-carrie-1906-1983/">弗吉尼亚百科</a>，<a href="https://gwern.net/doc/iq/1983-snyderman.pdf">Snyderman 与 Herrnstein 1983</a>，反对意见 Samelson 1985、McPherson 1985、Gelb 等 1986（前两篇据 <a href="https://darkwing.uoregon.edu/~hubin/3_FINAL.pdf">Hubin 的论文第三章</a>转述）。完整清单和每条读到什么程度，见页面目录里的 BRIEF.md。
+预测：Roth 等 2015，Strenze 2007，<a href="https://doi.org/10.1037/apl0000994">Sackett 等 2022</a> 和 <a href="https://doi.org/10.1037/apl0001159">2024</a>，反对意见 <a href="https://doi.org/10.1017/iop.2023.43">Ones 与 Viswesvaran 2023</a>；人格：<a href="https://doi.org/10.1177/0956797619831612">Soto 2019</a>，<a href="https://doi.org/10.1111/jopy.12683">Zell 与 Lesick 2022</a>，<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4104167/">Gurven 等 2013</a>；MBTI：<a href="https://doi.org/10.1111/j.1467-6494.1989.tb00759.x">McCrae 与 Costa 1989</a>，<a href="https://doi.org/10.1207/S15327752JPA7801_11">Bess 与 Harvey 2002</a>，<a href="https://www.myersbriggs.org/research-and-library/validity-reliability/">基金会</a>和<a href="https://www.themyersbriggs.com/en-US/Support/MBTI-Facts">出版方</a>的数据，<a href="https://doi.org/10.1037/1065-9293.57.3.210">Pittenger 2005</a>（转述 McCarley 与 Carskadon 1983 和 1998 年手册）；历史：<a href="https://encyclopediavirginia.org/entries/buck-carrie-1906-1983/">弗吉尼亚百科</a>，<a href="https://gwern.net/doc/iq/1983-snyderman.pdf">Snyderman 与 Herrnstein 1983</a>，反对意见 Samelson 1985、McPherson 1985、Gelb 等 1986（前两篇据 <a href="https://darkwing.uoregon.edu/~hubin/3_FINAL.pdf">Hubin 的论文第三章</a>转述）。完整清单和每条读到什么程度，见页面目录里的 BRIEF.md。
 :::

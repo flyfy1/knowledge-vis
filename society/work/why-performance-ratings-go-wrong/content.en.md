@@ -182,7 +182,7 @@ This is often retold as "more than 60% of a performance rating measures the mana
 
 The real argument lies one level deeper. In 2000 Murphy and DeShon said that two managers see the same person in different settings, so a disagreement need not be an error, and this correlation should not be called reliability. Schmidt and colleagues answered in the same journal that, on that view, nothing could be measured at all (abstracts only for both papers). Jackson and colleagues tried a middle way. Borrowing an estimate from another kind of assessment, they counted a little over a third of the rater differences as true, and reliability came out a good deal higher. They call this a projection, and say the real share is not known.
 
-So both slogans are wrong. "The ratings are all made up by managers" is wrong, and so is "the rating is what you are worth". The model takes what raters see in common as the standard, but they can also be wrong together. For how much interviews and intelligence tests predict about job performance, see [[what-tests-measure#ch7|What Do IQ, Big Five and MBTI Tests Actually Measure?, chapter 7]]. {.take}
+So both slogans are wrong. "The ratings are all made up by managers" is wrong, and so is "the rating is what you are worth". The model takes what raters see in common as the standard, but they can also be wrong together. For how much interviews and intelligence tests predict about job performance, see [[what-tests-measure#ch7|What Do IQ, Big Five and MBTI Tests Actually Measure?, chapter 7]]. For why interviewers who sit together agree more without judging better, see [[do-job-interviews-predict-performance#ch7|Do Job Interviews Predict Performance?, chapter 7]]. {.take}
 
 ## Why does this year's top performer slip next year? {#ch4}
 
@@ -399,7 +399,7 @@ On race, McKay and McDaniel pooled 572 sets of data in 2006, on about 110,000 pe
 
 Why is it so hard to separate them? To prove bias you need two people whose performance is identical and only their identity differs. That is rare in life but possible in an experiment. Rivera and Tilcsik showed people the same lecture transcript and changed only the instructor's gender. They also used a university's switch in teaching evaluations between a 10-point and a 6-point scale. In the most male-dominated fields, **the number of points on the scale changed the size of the gender gap** (abstract only). These were students rating teachers, not managers rating staff, but it shows that the design of a form is no small matter.
 
-Averages can hide things. If the gap is large in some organisations and reversed in others, together they come out near zero. To know about your own workplace, you need its own data. For how much of the pay gap comes from negotiating, see [[how-negotiation-works#ch8|How Negotiation Works, chapter 8]]. {.take}
+Averages can hide things. If the gap is large in some organisations and reversed in others, together they come out near zero. To know about your own workplace, you need its own data. For how much of the pay gap comes from negotiating, see [[how-negotiation-works#ch8|How Negotiation Works, chapter 8]]. For how small differences in interview marks grow from round to round before anybody is hired, see [[do-job-interviews-predict-performance#ch8|Do Job Interviews Predict Performance?, chapter 8]]. {.take}
 
 ## Is the Peter principle true? Do the best workers make good managers? {#ch9}
 

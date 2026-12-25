@@ -322,7 +322,7 @@ Real jurors don't vote in isolation. They talk. So the model's {=ch7.usmiss1}% o
 
 How do juries compare with judges? Two US studies asked the presiding judge to write down "how I would have decided". In the classic study, published in the 1960s, the two agreed in 80% of cases, leaving out hung juries. When they differed, it was mostly the judge who would have convicted and the jury that didn't (17.9% against 2.3%). A later repeat with 290 cases found 77%. Chance alone would give 62%, so the agreement isn't very high. It also shows only that they differ, not who was right.
 
-Nobody has measured directly how accurate juries are, because there is no answer key to check against. {.take}
+Nobody has measured directly how accurate juries are, because there is no answer key to check against. When several people have heard the same words, agreement isn’t accuracy. The same holds in job interviews; see [[do-job-interviews-predict-performance#ch7|Do Job Interviews Predict Performance?, chapter 7]]. {.take}
 
 ## What do appeals and retrials check? {#ch8}
 

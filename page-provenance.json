@@ -7309,6 +7309,21 @@
       "path": "arts/craft/how-knitting-and-weaving-work/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "do-job-interviews-predict-performance": {
+      "developer": "Claude Code",
+      "edition": "claude-code-do-job-interviews-predict-performance-20261225",
+      "kind": "original",
+      "sourceRevision": "1ad1957141e279226ac33223d48e831ca29d612b",
+      "previousSourceRevision": "1ad1957141e279226ac33223d48e831ca29d612b",
+      "scope": {
+        "zh": "整篇长文从零编写：面试有多准？相关系数 0.4 是什么意思；为什么“我看人很准”不算证据？；结构化面试是什么？和半结构化、随便聊有什么不同；“结构”加了什么？什么样的问题更能看出人；2022 年为什么把面试的准确度调低了？；只追踪录取的人，会看到什么？；需要几个面试官？该坐在一起，还是分开谈？；面试里的偏见从哪里来？；有比面试更准的办法吗？凭判断，还是按公式？；还在争论什么？截至 2026 年 12 月的研究；关于面试，哪三个发现值得记住？",
+        "en": "Whole essay written from scratch: How accurate is a job interview? What a correlation of 0.4 means; Why is \"I am a good judge of people\" not evidence?; What is a structured interview? An example; What does structure add? Which interview questions tell you more; Why was the validity of interviews revised in 2022?; What happens when you only study the people who were hired?; How many interviewers do you need, and should they sit together?; Where does bias in job interviews come from?; What predicts job performance better than an interview: judgement or a formula?; What is still disputed? The state of research in December 2026; What is worth remembering about job interviews?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "psychology/individual/do-job-interviews-predict-performance/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

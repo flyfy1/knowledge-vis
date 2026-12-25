@@ -536,6 +536,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-concert-halls-sound-good",
   "why-hair-turns-grey",
   "how-knitting-and-weaving-work",
+  "do-job-interviews-predict-performance",
   "scarcity-moves"
 ];
 
@@ -4080,6 +4081,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "压力对身体和脑有什么影响？肾上腺素几秒就到，皮质醇半小时才到顶；长期压力会改变什么，为什么能控制的压力没那么伤人，哪些著名说法没站住。", en: "What stress does to your body and brain: adrenaline in seconds, cortisol in half an hour, what chronic stress may change, and which famous claims failed." },
     tags: [{ zh: "压力", en: "Stress" }, { zh: "情绪", en: "Emotion" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "psychology", subtopic: "emotion", stage: "senior", status: "live", path: "psychology/emotion/what-stress-does/", created: "2026-12-22"
+  },
+  {
+    slug: "do-job-interviews-predict-performance",
+    title: { zh: "面试能看出一个人行不行吗？结构化面试改变了什么", en: "Do Job Interviews Predict Performance? What Structured Interviews Change" },
+    desc: { zh: "面试到底准不准？结构化面试是什么，和随便聊有什么差别，2022 年为什么把它的准确度调低，几个面试官才够，面试里的偏见从哪里来。", en: "How well do job interviews predict performance? What a structured interview is, why its validity was revised in 2022, and where interviewer bias comes in." },
+    tags: [{ zh: "面试", en: "Job Interviews" }, { zh: "测量", en: "Measurement" }, { zh: "统计", en: "Statistics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "psychology", subtopic: "individual", stage: "senior", status: "live", path: "psychology/individual/do-job-interviews-predict-performance/", created: "2026-12-25"
   },
   {
     slug: "what-tests-measure",

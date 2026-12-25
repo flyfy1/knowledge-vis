@@ -222,7 +222,7 @@ With a likeness of just 10%, {=ch4.n100} people are worth only {=ch4.w100} indep
 
 These conditions are demanding. People who look at the same evidence are not independent, even if they never talk. The Stanford Encyclopedia of Philosophy’s entry on jury theorems describes a tension between independence and competence: the more common causes you allow for, the easier it is to believe in independence, and the harder to believe that every person is right more than half of the time. Courts show the problem clearly, since everyone hears the same testimony; see [[how-courts-decide#ch7|chapter 7 of Beyond a Reasonable Doubt]]. And if each person is right less than half of the time, a bigger crowd is only more reliably wrong.
 
-**The limit of this chapter.** The likeness of a real crowd is hard to measure in advance. The model shows how much it matters. It does not say what it is for any given group. {.take}
+**The limit of this chapter.** The likeness of a real crowd is hard to measure in advance. The model shows how much it matters. It does not say what it is for any given group. For why three interviewers hearing one conversation are worth less than three separate conversations, see [[do-job-interviews-predict-performance#ch7|Do Job Interviews Predict Performance?, chapter 7]]. {.take}
 
 ## Do people guess better after talking it over? {#ch5}
 
