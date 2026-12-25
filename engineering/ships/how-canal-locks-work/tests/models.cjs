@@ -31,6 +31,9 @@ for (const H of [2, 5, 9, 25]) for (const a of [10, 30, 60]) for (const tv of [6
 /* the slope of the surface: sum the forces on slices of water filled from one end */
 { const q = M.fill(9, 30, 240), Ac = 34 * 14, L = 300, N = 3000; let dh = 0; for (let i = 0; i < N; i++) { const x = (i + 0.5) / N; dh += q.start / 240 / Ac * (1 - x) / G * L / N; } near(dh / L, q.slope, 1e-9, 'mean slope'); }
 
+/* ── ch7: layers of the worked example: n basins, each fills one layer; e + e/m from upstream ── */
+{ const n = 3, m = 1, e = 9 / (n + 1 + 1 / m); near(e, 1.8, 1e-12, 'layer'); near(n * e, 5.4, 1e-12, 'saved height'); near(n * e / 9, M.basins(n, m).saved, 1e-12, 'share'); }
+
 /* ── the flight ── */
 for (let k = 1; k <= 6; k++) for (const g of [1, 2, 3, 6]) { const q = M.flight(k, g); near(q.per, (2 * g - 2 + k) / (2 * g), 1e-9, `chamberfuls ${k} ${g}`); near(q.water, q.per * M.FLIGHT.A * M.FLIGHT.lift / k, 1e-6, 'water'); near(q.against, 2 * q.per / k, 1e-9, 'against one lock taking turns');
   ok({ one: q.against === 1, same: Math.abs(q.against - 1) < 1e-9, more: q.against > 1, less: q.against < 1 }[q.state], `message ${k} ${g}`); ok(q.take.length === 12, 'twelve ships'); }
