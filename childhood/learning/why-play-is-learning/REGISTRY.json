@@ -1,0 +1,224 @@
+{
+  "slug": "why-play-is-learning",
+  "path": "childhood/learning/why-play-is-learning/",
+  "category": "childhood",
+  "subtopic": "learning",
+  "stage": "senior",
+  "title": {
+    "zh": "玩真的是在学习吗？没人教的时候，孩子学到什么",
+    "en": "Is Play Really Learning? What Children Find Out When Nobody Teaches Them"
+  },
+  "desc": {
+    "zh": "常听人说“玩就是学习”。这句话有多少证据？这篇讲孩子玩的时候怎样自己试出规则，示范为什么会让他们少试，假装游戏的研究说了什么，以及各地的孩子怎么玩。五个可以动手的模型。",
+    "en": "Is play really learning, and how important is it for child development? What children work out alone, why being shown makes them try less, and how weak some of the evidence is."
+  },
+  "tags": [
+    {
+      "zh": "玩",
+      "en": "Play"
+    },
+    {
+      "zh": "探索",
+      "en": "Exploration"
+    },
+    {
+      "zh": "儿童发展",
+      "en": "Child Development"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "confounded-evidence-drives-play",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "没看明白的，孩子更爱试",
+        "en": "Children play more with what they have not figured out"
+      },
+      "desc": {
+        "zh": "看不清是哪个原因在起作用时，学前的孩子更爱玩那件玩具，并把原因拆开来试。",
+        "en": "When it is unclear which cause did it, preschoolers prefer that toy and take the causes apart as they play."
+      },
+      "aliases": {
+        "zh": [
+          "孩子的探索",
+          "孩子是在乱玩吗",
+          "孩子像科学家"
+        ],
+        "en": [
+          "exploratory play",
+          "children as scientists",
+          "confounded evidence"
+        ]
+      },
+      "relatedPages": [
+        "bayes-updating"
+      ]
+    },
+    {
+      "id": "instruction-narrows-exploration",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "教学的双刃剑：示范一样，其余的少试",
+        "en": "The double-edged sword of teaching: shown one use, children try fewer others"
+      },
+      "desc": {
+        "zh": "懂行的大人只示范一种用法，孩子会推想没有别的，于是少试、少发现；全教了就没有这个代价。",
+        "en": "When a knowledgeable adult shows one use, children infer there are no others and find fewer; teaching everything removes the cost."
+      },
+      "aliases": {
+        "zh": [
+          "教学的双刃剑",
+          "示范会减少探索",
+          "发现式学习"
+        ],
+        "en": [
+          "double-edged sword of pedagogy",
+          "discovery learning",
+          "teaching and exploration"
+        ]
+      },
+      "relatedPages": [
+        "bayes-updating"
+      ]
+    },
+    {
+      "id": "unusual-rule-advantage",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "少见的规则，小孩更容易接受",
+        "en": "Young children accept unusual rules more readily"
+      },
+      "desc": {
+        "zh": "证据指向“两块一起才行”时，四五岁的孩子比大人更常跟着证据走；常见的规则则一样好。",
+        "en": "When evidence points to an odd \"two together\" rule, four- and five-year-olds follow it more often than adults; with a common rule they do equally well."
+      },
+      "aliases": {
+        "zh": [
+          "布利克特实验",
+          "会亮灯的盒子"
+        ],
+        "en": [
+          "blicket detector",
+          "children learn better than adults",
+          "causal learning in children"
+        ]
+      },
+      "relatedPages": [
+        "bayes-updating"
+      ]
+    },
+    {
+      "id": "wide-search-in-childhood",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "童年像一段多试的日子",
+        "en": "Childhood as a time for wide searching"
+      },
+      "desc": {
+        "zh": "试新的先付代价后有好处；剩下的时间越长越值得。这是论证，配有孩子选得比大人更散的实验。",
+        "en": "Trying costs now and pays later, the more so the more time is left; an argument, supported by experiments in which children sample more widely than adults."
+      },
+      "aliases": {
+        "zh": [
+          "童年为什么这么长",
+          "学习陷阱"
+        ],
+        "en": [
+          "why is childhood so long",
+          "learning trap",
+          "childhood exploration"
+        ]
+      },
+      "relatedPages": [
+        "bandit-arms",
+        "can-children-wait"
+      ]
+    },
+    {
+      "id": "pretend-play-evidence",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "假装游戏到底有什么证据",
+        "en": "What the evidence on pretend play shows"
+      },
+      "desc": {
+        "zh": "爱假装的孩子有些本事更好；是非它不可、许多路之一，还是只是一起出现，2013 年的综述说证据分不清。",
+        "en": "Children who pretend a lot are better at some things; whether pretending is essential, one route of many or just goes along, a 2013 review could not settle."
+      },
+      "aliases": {
+        "zh": [
+          "假装游戏",
+          "过家家",
+          "角色扮演游戏的好处"
+        ],
+        "en": [
+          "pretend play",
+          "make-believe play",
+          "benefits of pretend play"
+        ]
+      },
+      "relatedPages": [
+        "why-children-draw-that-way",
+        "how-we-know-what-causes-what"
+      ]
+    },
+    {
+      "id": "guided-play-evidence",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "带着玩、放手玩和直接教",
+        "en": "Guided play, free play and direct teaching"
+      },
+      "desc": {
+        "zh": "合并 17 项研究：带着玩在几项早期数学本事上略好，多数项目和直接教分不出高下，研究质量也不高。",
+        "en": "Seventeen studies combined: guided play is slightly ahead on a few early maths skills and level with teaching on most outcomes, in studies of modest quality."
+      },
+      "aliases": {
+        "zh": [
+          "引导式游戏",
+          "自由玩耍",
+          "玩中学"
+        ],
+        "en": [
+          "guided play",
+          "free play",
+          "play-based learning",
+          "learning through play"
+        ]
+      },
+      "relatedPages": [
+        "how-to-read-a-medical-study",
+        "how-we-know-what-causes-what"
+      ]
+    },
+    {
+      "id": "play-research-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "玩的研究前沿（2026 年 12 月）",
+        "en": "Research on play: the frontier (December 2026)"
+      },
+      "desc": {
+        "zh": "玩过以后能不能留下来、是玩还是陪伴、测的人知不知道分组，以及教规律还是教答案。",
+        "en": "Whether gains last, whether it is the play or the company, whether testers know the groups, and passing on rules rather than answers."
+      },
+      "aliases": {
+        "zh": [
+          "玩的研究还在争什么"
+        ],
+        "en": [
+          "play research 2026",
+          "is play important debate"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what",
+        "how-science-decides"
+      ]
+    }
+  ]
+}

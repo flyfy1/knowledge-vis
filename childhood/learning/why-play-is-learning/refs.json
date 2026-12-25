@@ -1,0 +1,73 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-play-is-learning",
+ "refs": [
+  {
+   "from": "ch2.p6",
+   "to": "why-babies-love-peekaboo",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch2.p7",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "bayes-updating",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "bandit-arms",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch7.p1",
+   "to": "why-children-draw-that-way",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "how-to-read-a-medical-study",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "does-praise-help-children",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch11.p5",
+   "to": "what-keeps-us-going",
+   "anchor": "ch1"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "bayes-updating",
+  "bandit-arms",
+  "can-children-wait",
+  "why-children-draw-that-way",
+  "how-we-know-what-causes-what",
+  "how-to-read-a-medical-study",
+  "how-science-decides"
+ ],
+ "bindings": [
+  "ch2.r3",
+  "ch2.r5",
+  "ch3.t",
+  "ch3.a",
+  "ch3.n",
+  "ch4.p1",
+  "ch4.p2",
+  "ch4.o1",
+  "ch5.x",
+  "ch5.g"
+ ]
+}
