@@ -331,20 +331,7 @@ function buildLesson(dir, opts = {}) {
     else if (r[1] && !site.anchors(r[0]).has(r[1])) warnings.push(`link: ${k} links to ${m[2]}, but that page has no #${r[1]}`);
   }
   /* D10 lint, as for essays: a mention of another live page's title that is not a link */
-  const titleRe = s => t.reEsc(s).replace(/['’]/g, "['’]");
-  if (CHECKS) for (const l of LANGS) for (const k of C[l].order) {
-    if (k.startsWith('site.')) continue;
-    const text = String(C[l].copy[k]).replace(/<a\b[\s\S]*?<\/a>/g, '');
-    for (const p of site.pages) {
-      if (p === page) continue;
-      const ti = t.titleOf(p, l);
-      if (!ti) continue;
-      const re = l === 'zh' ? new RegExp('《' + t.reEsc(ti) + '》|<cite>\\s*' + t.reEsc(ti) + '\\s*</cite>')
-        : new RegExp('“' + titleRe(ti) + '[,.]?”|<cite>\\s*' + titleRe(ti) + '\\s*</cite>');
-      const m = text.match(re);
-      if (m) warnings.push(`lint: ${l} ${k} mentions ${m[0]} without a link; consider [[${p.slug}]]`);
-    }
-  }
+  if (CHECKS) for (const l of LANGS) for (const k of C[l].order) if (!k.startsWith('site.')) warnings.push(...t.mentions(site, page, l, k, C[l].copy[k]));
 
   /* render */
   const Z = C.zh.copy;
