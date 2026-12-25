@@ -413,7 +413,7 @@ That is how a [[why-a-few-firms-win#ch6|contest between standards]] tends to go.
 
 World Braille Usage, the 2013 survey, covers 142 countries. Its foreword is clear on the aim: people once hoped for a single reading worldwide, and the goal today is agreement within each language.
 
-"Nearly the same" needs care. Even among languages with Latin letters, accented letters, punctuation, capitals and contractions can all differ. The survey was compiled from what each country reported, and some entries may be out of date. {.take}
+"Nearly the same" needs care. Even among languages with Latin letters, accented letters, punctuation, capitals and contractions can all differ. The survey was compiled from what each country reported, and some entries may be out of date. Sign language isn’t the same everywhere either; see [[is-sign-language-universal#ch1|Is Sign Language Universal?, chapter 1]]. {.take}
 
 ## Will screens and speech replace braille? As of December 2026 {#ch10}
 

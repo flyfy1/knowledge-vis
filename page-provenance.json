@@ -7174,6 +7174,21 @@
       "path": "health/evidence/why-people-are-taller-than-before/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "is-sign-language-universal": {
+      "developer": "Claude Code",
+      "edition": "claude-code-is-sign-language-universal-20261225",
+      "kind": "original",
+      "sourceRevision": "7a211202335a2cde1925fe209854227dcaad87e2",
+      "previousSourceRevision": "7a211202335a2cde1925fe209854227dcaad87e2",
+      "scope": {
+        "zh": "整篇长文从零编写：手语是世界通用的吗？一共有多少种？；手语是把口语比画出来吗？；手语词既然像它的意思，为什么还是猜不到？；那么手语到底是不是图画？；一个手语词由哪几部分组成？；为什么美国手语更像法国的，不像英国的？；手语怎样说清“谁对谁做了什么”？；没有人教，手语会自己出现吗？；学校当年为什么不让打手语？；能不能统一成一种？国际手语和中国手语；截至 2026 年 12 月，机器能翻译手语吗？；遇到聋人，怎样开始交流？",
+        "en": "Whole essay written from scratch: Is sign language universal, and how many are there?; Is a sign language the spoken language put on the hands?; If signs look like their meaning, why can't I guess them?; Then are signs pictures or not?; What is a sign made of?; Why is American Sign Language closer to French than to British?; How does a sign language say who did what to whom?; Can a sign language arise with nobody teaching it?; Why was signing pushed out of schools?; Couldn't there be one standard? International Sign and China; Can machines translate sign language? As of December 2026; You meet a deaf person: how do you begin?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "language/change/is-sign-language-universal/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

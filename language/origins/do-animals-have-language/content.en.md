@@ -425,7 +425,7 @@ He got {=k.right} of the 40 sentences right, which luck doesn't explain, so he u
 
 **What were their lives like?** Nim was taken from his mother within days of his birth. In four years he had about 60 carers, few of them fluent signers. When the project ended he was sent back to Oklahoma, and later sold to a laboratory that did medical experiments. After public protest he was out again in less than a month. In the end he went to a sanctuary in Texas, and he died there in 2000, aged 26. (I have Nim's life from news reports and an encyclopedia.) The 2014 report also says that several of Koko's former keepers were worried about her weight, her diet and her medical care. The foundation that kept her denied that she was overweight or neglected. Kanzi died in March 2025, aged 44.
 
-These studies taught us a good deal, and they leave a question: was the answer worth taking a baby ape from its mother? Most research today has turned to listening, in the wild, to the signals animals already have. {.take}
+These studies taught us a good deal, and they leave a question: was the answer worth taking a baby ape from its mother? Most research today has turned to listening, in the wild, to the signals animals already have. The sign languages of deaf people have full grammars; see [[is-sign-language-universal#ch7|Is Sign Language Universal?, chapter 7]]. {.take}
 
 ## What makes human language different? {#ch9}
 

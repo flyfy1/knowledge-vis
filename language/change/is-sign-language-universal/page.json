@@ -1,6 +1,7 @@
 {
   "slug": "is-sign-language-universal",
   "kind": "essay",
+  "status": "live",
   "category": "language",
   "subtopic": "change",
   "stage": "senior",
@@ -32,7 +33,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261225a",
+  "version": "20261225b",
   "dynamicKeys": {
     "u": [
       "pct",

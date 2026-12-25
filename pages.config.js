@@ -526,6 +526,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-babies-learn-to-walk",
   "how-children-read-minds",
   "why-people-are-taller-than-before",
+  "is-sign-language-universal",
   "scarcity-moves"
 ];
 
@@ -3671,6 +3672,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "世界上有多少种语言？大约 7000 种，可两本权威目录有八百多个条目对不上。语言和方言怎么分，最古老的语言是哪一种，语言消失得有多快。六个可以动手的模型。", en: "How many languages are there in the world? About 7,000, yet the two main catalogues disagree on over 800. Language or dialect, the oldest, how fast they go." },
     tags: [{ zh: "语言数量", en: "Counting Languages" }, { zh: "语言与方言", en: "Language or Dialect" }, { zh: "语言多样性", en: "Language Diversity" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "change", stage: "senior", status: "live", path: "language/change/how-many-languages-are-there/", created: "2026-12-24"
+  },
+  {
+    slug: "is-sign-language-universal",
+    title: { zh: "手语是世界通用的吗？", en: "Is Sign Language Universal?" },
+    desc: { zh: "手语是世界通用的吗？不是。目录里列着两百多种手语，美国聋人看不懂英国手语。猜一猜真实的手语照片，看看手语像在哪里、又为什么猜不到，还有中国手语统不统一。", en: "Is sign language universal? No. Catalogues list more than 200, and American signers do not follow British ones. Guess real signs and see why." },
+    tags: [{ zh: "手语", en: "Sign Language" }, { zh: "聋人历史", en: "Deaf History" }, { zh: "语言结构", en: "Structure of Language" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "change", stage: "senior", status: "live", path: "language/change/is-sign-language-universal/", created: "2026-12-25"
   },
   {
     slug: "why-learning-a-language-is-hard",

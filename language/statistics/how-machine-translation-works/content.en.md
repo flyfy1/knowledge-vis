@@ -360,7 +360,7 @@ In real life the two problems tend to come together. In 2022 a team at Meta buil
 
 Google Translate added 110 languages in 2024 and by April 2026 said that it supported almost 250. **Being on the menu doesn't mean being translated equally well.** WMT 2026 included Ligurian, a small language of Italy. The human translation scored 84.7 and the best system 66.0. The judges reported that several systems used unnatural or archaic forms. The organisers suspect the training text: some of the Ligurian online is copied from medieval manuscripts, and some was written by learners for Wikipedia.
 
-My toy language has 40 words and doesn't care about order, so a thousand sentences are enough. Real languages have tens of thousands of words, in many forms. Real systems can also carry over what they learned from a big language to a related small one, a help that my model doesn't have. For which languages have many speakers and which have few, see [[how-many-languages-are-there#ch6|How Many Languages Are There?, chapter 6]]. {.take}
+My toy language has 40 words and doesn't care about order, so a thousand sentences are enough. Real languages have tens of thousands of words, in many forms. Real systems can also carry over what they learned from a big language to a related small one, a help that my model doesn't have. For which languages have many speakers and which have few, see [[how-many-languages-are-there#ch6|How Many Languages Are There?, chapter 6]]. For sign languages there is far less data still; see [[is-sign-language-universal#ch11|Is Sign Language Universal?, chapter 11]]. {.take}
 
 ## Why is a whole document harder than a sentence? {#ch9}
 
