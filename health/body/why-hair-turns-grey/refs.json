@@ -1,0 +1,77 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-hair-turns-grey",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "what-colour-is",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch1.limit",
+   "to": "what-stress-does",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "how-cells-divide",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "why-we-age",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "what-stress-does",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "how-genes-become-traits",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-genes-become-traits",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch11.q5",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch11.q6",
+   "to": "how-to-read-a-medical-study",
+   "anchor": "ch11"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "what-colour-is",
+  "how-cells-divide",
+  "why-we-age",
+  "what-stress-does",
+  "how-to-read-a-medical-study"
+ ],
+ "bindings": [
+  "ch1.m",
+  "ch2.year",
+  "ch2.w",
+  "ch2.f",
+  "ch3.net",
+  "ch3.n",
+  "ch3.free",
+  "ch5.b",
+  "ch5.n",
+  "ch6.b",
+  "ch6.l"
+ ]
+}

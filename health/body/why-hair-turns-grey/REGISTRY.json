@@ -1,0 +1,220 @@
+{
+  "slug": "why-hair-turns-grey",
+  "path": "health/body/why-hair-turns-grey/",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "title": {
+    "zh": "头发为什么会变白？能不能变回去",
+    "en": "Why Does Hair Turn Grey, and Can It Turn Back?"
+  },
+  "desc": {
+    "zh": "白头发的原因是什么，为什么一根一根地白？白头发会越拔越多吗，压力大真的会白头吗，一夜白头是真的吗，头发变白还会变黑吗？从一根头发怎样上色讲起，分清哪些是在小鼠身上看到的，哪些在人身上量过。五个可以动手的模型。",
+    "en": "Why does hair turn gray with age, one strand at a time? Does stress do it, can it happen overnight, and can grey hair turn dark again? Mice, people, legends."
+  },
+  "tags": [
+    {
+      "zh": "健康",
+      "en": "Health"
+    },
+    {
+      "zh": "人体",
+      "en": "Human Body"
+    },
+    {
+      "zh": "细胞",
+      "en": "Cells"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "hair-as-a-timeline",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "一根头发就是一条时间线",
+        "en": "A hair as a timeline"
+      },
+      "desc": {
+        "zh": "颜色在头皮下面加进去，长出来就不再有活细胞；按每月约 1 厘米，离头皮的距离能换成时间。",
+        "en": "Colour goes in under the scalp and a grown hair has no living cells, so at about 1 cm a month distance from the scalp becomes time."
+      },
+      "aliases": {
+        "zh": [
+          "头发的颜色怎么来的",
+          "头发每个月长多少",
+          "双色头发"
+        ],
+        "en": [
+          "how fast does hair grow",
+          "where does hair colour come from",
+          "two-coloured hair"
+        ]
+      },
+      "relatedPages": [
+        "what-colour-is"
+      ]
+    },
+    {
+      "id": "follicular-pigment-cycle",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "毛发周期与上色",
+        "en": "The hair cycle and pigment"
+      },
+      "desc": {
+        "zh": "头发只在生长期上色；每长一根新头发，造色素的细胞都要从存货里重新补上。",
+        "en": "Hair is coloured only while it grows, and each new hair needs a fresh crew of pigment cells."
+      },
+      "aliases": {
+        "zh": [
+          "毛发周期",
+          "头发生长周期",
+          "毛球"
+        ],
+        "en": [
+          "hair cycle",
+          "anagen catagen telogen",
+          "hair bulb"
+        ]
+      },
+      "relatedPages": [
+        "how-cells-divide"
+      ]
+    },
+    {
+      "id": "melanocyte-stem-cell-store",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "黑素干细胞：染坊的存货",
+        "en": "Melanocyte stem cells: the store"
+      },
+      "desc": {
+        "zh": "毛囊高处的一小批干细胞，供每根新头发用；在小鼠身上看到它们会耗尽，也会卡住。",
+        "en": "A small group of stem cells high in the follicle supplies each new hair; in mice they are seen to run out and to get stuck."
+      },
+      "aliases": {
+        "zh": [
+          "黑素干细胞",
+          "色素干细胞"
+        ],
+        "en": [
+          "melanocyte stem cells",
+          "pigment stem cells in hair"
+        ]
+      },
+      "relatedPages": [
+        "why-we-age",
+        "how-cells-divide"
+      ]
+    },
+    {
+      "id": "stress-and-pigment-loss",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "压力与白发：小鼠和人",
+        "en": "Stress and grey hair: mice and people"
+      },
+      "desc": {
+        "zh": "在小鼠身上，剧烈刺激经交感神经耗尽黑素干细胞；在人身上只有线索。",
+        "en": "In mice a violent shock empties the store through sympathetic nerves; in people there are only hints."
+      },
+      "aliases": {
+        "zh": [
+          "压力大会长白头发吗",
+          "压力白发"
+        ],
+        "en": [
+          "does stress cause grey hair",
+          "gray hair from stress"
+        ]
+      },
+      "relatedPages": [
+        "what-stress-does"
+      ]
+    },
+    {
+      "id": "overnight-white-hair",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "一夜白头：传说和可能的解释",
+        "en": "White hair overnight: legends and what could look like it"
+      },
+      "desc": {
+        "zh": "长出来的头发不会按已知的道理一夜变白；深色头发大量脱落能造出同样的样子，有些老病例仍没有解释。",
+        "en": "Grown hair is not known to whiten in a night; a sudden loss of dark hairs can look the same, and some old reports remain unexplained."
+      },
+      "aliases": {
+        "zh": [
+          "一夜白头",
+          "一夜白头是真的吗",
+          "愁白了头",
+          "伍子胥一夜白头"
+        ],
+        "en": [
+          "hair turning white overnight",
+          "marie antoinette syndrome",
+          "canities subita"
+        ]
+      },
+      "relatedPages": [
+        "how-to-read-a-medical-study"
+      ]
+    },
+    {
+      "id": "greying-reversal",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "白发变黑：一根，不是一头",
+        "en": "Grey hair turning back: a hair, not a head"
+      },
+      "desc": {
+        "zh": "2021 年的研究在约十个人身上找到白了又恢复颜色的头发；没有哪一种办法被证明能让整头白发变回去。",
+        "en": "A 2021 study found hairs that had regained colour in about ten people; no treatment is proven to turn a whole head back."
+      },
+      "aliases": {
+        "zh": [
+          "头发变白还会变黑吗",
+          "白发转黑",
+          "白头发能变黑吗"
+        ],
+        "en": [
+          "can grey hair turn back",
+          "grey hair reversal",
+          "hair repigmentation"
+        ]
+      },
+      "relatedPages": [
+        "how-to-read-a-medical-study"
+      ]
+    },
+    {
+      "id": "hair-pigment-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "白发研究的前沿（2026）",
+        "en": "The frontier of grey hair research (2026)"
+      },
+      "desc": {
+        "zh": "人身上先变的是哪一环、平常的压力占多少、有多少白发还回得来，都还没有答案。",
+        "en": "Which part changes first in people, how much everyday stress does, and how many white hairs could still turn back are all open."
+      },
+      "aliases": {
+        "zh": [
+          "白发研究前沿",
+          "白头发 最新研究"
+        ],
+        "en": [
+          "grey hair research 2026",
+          "new research on gray hair"
+        ]
+      },
+      "relatedPages": [
+        "why-we-age"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "why-hair-turns-grey",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "path": "health/body/why-hair-turns-grey/",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261225a",
+  "dynamicKeys": {
+    "ch2.say": ["none", "mix", "sync0", "sync1", "all"],
+    "ch3.say": ["end", "stuck", "keep"],
+    "ch5.say": ["zero", "next", "sooner"],
+    "ch6.say": ["none", "zero", "show", "bald"],
+    "ch6.cv": ["a", "b"]
+  }
+}
