@@ -1,0 +1,96 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "are-some-infinities-bigger",
+ "refs": [
+  {
+   "from": "ch2.p5",
+   "to": "number-combinatorics",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "fractions",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.o3",
+   "to": "why-you-cannot-divide-by-zero",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch5.p6",
+   "to": "real-number-line",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "limits-epsilon",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "why-you-cannot-divide-by-zero",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "is-pascals-wager-a-good-bet",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.h1",
+   "to": "why-achilles-catches-the-tortoise",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "is-math-invented-or-discovered",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch9.p5",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch9"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-arguments-work",
+  "why-achilles-catches-the-tortoise",
+  "number-combinatorics",
+  "fractions",
+  "what-computers-cannot-compute",
+  "why-you-cannot-divide-by-zero",
+  "real-number-line",
+  "limits-epsilon",
+  "is-pascals-wager-a-good-bet",
+  "is-math-invented-or-discovered"
+ ],
+ "bindings": [
+  "ch2.pow",
+  "ch4.cells",
+  "ch4.pos",
+  "ch4.far",
+  "ch5.w"
+ ]
+}
