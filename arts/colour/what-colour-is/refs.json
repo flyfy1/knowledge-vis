@@ -70,7 +70,7 @@
   {
    "from": "ch3.p2",
    "to": "exponents-logarithms",
-   "anchor": "step2"
+   "anchor": "step3"
   },
   {
    "from": "ch3.p6",
@@ -130,7 +130,7 @@
   {
    "from": "ch6.p2",
    "to": "blackbody-radiation",
-   "anchor": "step5"
+   "anchor": "step2"
   },
   {
    "from": "ch6.p2",

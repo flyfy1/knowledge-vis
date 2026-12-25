@@ -81,3 +81,9 @@ Not checked by the reviewer: real phone or screen reader; the IgG half-life sour
 ## Safety reading, 2026-12-24
 
 No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`, the same sentence on every medical page).
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The two sentences that sent the reader to a programme or a doctor are gone.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

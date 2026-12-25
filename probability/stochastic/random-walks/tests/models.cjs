@@ -133,6 +133,35 @@ assert.strictEqual(B['ch1.abs100'], '7.96'); assert.strictEqual(B['ch1.ratio'], 
   assert(fs.readFileSync(path.join(dir, 'content.zh.md'), 'utf8').includes('[[markov-chains#' + step + '|'), 'random-walks links to markov-chains#' + step); ok();
 }
 
+/* worked examples written out in the text (2026-12-25): recomputed here, and the printed result must stand in both languages */
+{
+  const T = ['zh', 'en'].map(l => fs.readFileSync(path.join(dir, `content.${l}.md`), 'utf8'));
+  const both = (...ss) => ss.forEach(q => T.forEach((t, i) => assert(t.includes(q), (i ? 'en' : 'zh') + ' lacks ' + q)));
+  const f = (x, d) => M.fmt(x, d, 'en').replace('-', '−');
+  // ch1: mean square after 2 and 4 steps, from the exact distribution
+  const ms = k => M.walkPmf(k).reduce((t, o) => t + o.s * o.s * o.p, 0); close(ms(2), 2, 1e-12, 'two steps'); close(ms(4), 4, 1e-12, 'four steps'); close((2 * 16 + 8 * 4) / 16, ms(4), 1e-12, 'by routes'); ok();
+  // ch2: the lopsided step, term by term
+  const a = Math.sqrt(3), b = 1 / a; both(f(a, 3), f(b, 3), f(a ** 3, 3), f(b ** 3, 3), '= ' + f(M.STEPS.lopsided.skew, 3)); ok();
+  // ch3: one bead with a table viscosity of 1.002e-3 Pa s, against the model's formula
+  const kT = 1.381e-23 * 293.15, drag = 6 * Math.PI * 1.002e-3 * 5e-7, Db = kT / drag * 1e12;
+  close(kT, 4.05e-21, 5e-24, 'kT'); close(drag, 9.44e-9, 5e-12, 'drag'); both('9.44×10⁻⁹ N·s/m', '1 m² = 10¹² µm²'); close(Db, 0.429, 5e-4, 'D'); close(Db, M.stokesEinstein(5e-7, 20) * 1e12, 1e-3, 'D against the model');
+  close(Math.sqrt(2 * Db), 0.93, 5e-3, 'one second'); close(Math.sqrt(2 * Db * 60), 7.2, 0.05, 'one minute'); close(2 * 0.429 * 60, 51.5, 0.05, '51.5'); close(100 / (2 * 0.429), 117, 0.5, '10 µm'); close(8.314 / 1.381e-23, 6.02e23, 5e20, 'Avogadro'); assert.strictEqual(B['ch3.t10'], '117'); ok();
+  // ch4: one day, the log correction, the loss table, annualising
+  close(7 / 252, 0.028, 5e-4, 'daily drift %'); close(20 / Math.sqrt(252), 1.26, 5e-3, 'daily noise %'); close((20 / Math.sqrt(252)) / (7 / 252), 45, 0.5, 'noise / drift');
+  both(f(Math.log(1.1), 5), f(-Math.log(0.9), 5), '= ' + f((Math.log(1.1) + Math.log(0.9)) / 2, 5)); close((Math.log(1.1) + Math.log(0.9)) / 2, -0.005, 5e-5, 'half variance'); close((0.09531 - 0.10536) / 2, -0.00503, 6e-6, 'as printed');
+  close(0.5 / (0.2 * Math.sqrt(10)), 0.79, 5e-3, 'ten years'); assert.strictEqual(B['ch4.loss1'], '40%'); assert.strictEqual(B['ch4.loss10'], '21%'); assert.strictEqual(B['ch4.tStar'], '16'); assert.strictEqual(B['ch4.med10'], '165'); assert.strictEqual(B['ch4.mean10'], '201'); assert.strictEqual(B['ch4.med10s40'], '90');
+  close(Math.sqrt(252), 15.87, 5e-3, '√252'); assert.strictEqual(B['ch4.perYear'], '252'); ok();
+  // ch5: tail arithmetic
+  close(4 / 2 ** 1.5, 1.41, 5e-3, 'alpha 1.5'); close(2 ** 1.5, 2.83, 5e-3, '2^1.5'); close(100 ** (1 / 1.5), 21.5, 0.05, 'width'); ok();
+  // ch6: gambler's ruin by the ratio, rounds by the average loss, bold play from 20
+  const p = 18 / 37, r = 19 / 18, w = 1 / (1 + r ** 50); close(r ** 50, 14.93, 5e-3, 'r^50'); close(w, M.ruin(50, 100, p).timid, 1e-9, 'success'); close(100 * w, 6.28, 5e-3, 'left at the end'); close((50 - 100 * w) * 37, M.ruin(50, 100, p).timidBets, 1e-6, 'rounds');
+  close(p * p, 0.237, 5e-4, 'two wins'); close(M.ruin(80, 100, p).bold, 0.785, 5e-4, 'bold from 80'); close(p * p * M.ruin(80, 100, p).bold, M.ruin(20, 100, p).bold, 1e-9, 'bold from 20');
+  { const q = 1 - p, up = p + q * p, back = q * q, s = p * p * up / (1 - p * p * back); close(s, M.ruin(20, 100, p).bold, 1e-9, 'bold from 20, solved for s'); both(f(p, 4), f(q, 4), '= ' + f(up, 4), '= ' + f(back, 4), f(p * p, 4) + ' × (', '= ' + f(p * p * up, 4) + ' + ' + f(p * p * back, 4) + ' × s', f(1 - p * p * back, 4) + ' = ' + f(100 * s, 1) + '%'); } ok();
+  // ch7: the forward step at t = 100 and the merging step
+  const ab = M.alphaBar(100); both(f(ab, 3), f(Math.sqrt(ab), 3), f(Math.sqrt(1 - ab), 3)); close(0.947 * 2 - 0.321, 1.573, 1e-9, 'x_100'); close(ab * ab + (1 - ab) ** 2, 0.815, 1e-3, 'without roots');
+  const F = M.forward(395); assert(M.TOY.mu0 === 2 && M.TOY.s0 === 0.3); close(F.mu, 0.901, 5e-4, 'half distance'); close(F.sd, 0.903, 5e-4, 'hill SD'); both(f(F.signal, 4)); close(2 * 0.4507, F.mu, 5e-4, 'printed half distance'); both('= ' + f(100 * w, 2) + '%'); ok();
+}
+
 /* language hygiene: no CJK in code or English copy; no advice wording */
 {
   const cjk = /[一-鿿]/;

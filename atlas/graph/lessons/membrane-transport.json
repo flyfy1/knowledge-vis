@@ -1,7 +1,7 @@
 {
  "schema": 2,
  "slug": "membrane-transport",
- "note": "The concept is the whole lesson, so it links to the page root; #step0 to #step11 exist.",
+ "note": "The concept is the whole lesson: it links to #step6, the overview at the top of the page (its steps run 6, 0, 7, 1, …).",
  "nodes": [
   {
    "id": "membrane-transport",
@@ -16,11 +16,11 @@
     "zh": "分子在膜两侧随机来回穿越，浓度高的一侧穿过来的更多，于是出现顺着浓度差的净流动（扩散）；水跟着溶质浓度走（渗透），细胞随之胀大或皱缩；想逆着浓度差搬运，就要消耗 ATP 让泵来做。",
     "en": "Molecules cross a membrane at random in both directions, but more come from the crowded side, giving a net flow down the concentration difference (diffusion); water follows the solute concentration (osmosis), swelling or shrinking the cell; moving things against the difference takes ATP-powered pumps."
    },
-   "source": "../biology/cells/membrane-transport/",
+   "source": "../biology/cells/membrane-transport/#step6",
    "lessons": [
     {
      "slug": "membrane-transport",
-     "step": null,
+     "step": 6,
      "category": "biology",
      "stage": "senior",
      "primary": true
@@ -79,7 +79,7 @@
     "zh": "粒子在膜两侧随机向两个方向穿越，浓的一侧过来的更多，于是出现顺浓度差的净流动；这种随机运动正是布朗运动与扩散一章的内容。",
     "en": "Particles cross the membrane at random in both directions, more from the crowded side, giving a net flow down the concentration difference; that random motion is the subject of the Brownian motion and diffusion chapter."
    },
-   "source": "../biology/cells/membrane-transport/"
+   "source": "../biology/cells/membrane-transport/#step0"
   },
   {
    "from": "cell-structure",
@@ -93,7 +93,7 @@
     "zh": "细胞靠一层膜把内外分开；膜对不同物质的通透性不同，内外浓度才能维持差异，也才谈得上谁进谁出。",
     "en": "A cell keeps inside and outside apart with a membrane; because the membrane lets different substances through to different degrees, inside and outside can hold different concentrations, and it makes sense to ask what goes in and what comes out."
    },
-   "source": "../biology/cells/membrane-transport/"
+   "source": "../biology/cells/membrane-transport/#step6"
   },
   {
    "from": "particles-states",
@@ -107,7 +107,7 @@
     "zh": "分子一直在乱动，单个分子往哪边跑都可能；只是浓度高的一侧分子更多，统计上穿过去的更多，净通量才顺着浓度差。",
     "en": "Molecules are always jostling, and any single one may go either way; there are simply more on the crowded side, so statistically more cross from there, and the net flux runs down the gradient."
    },
-   "source": "../biology/cells/membrane-transport/"
+   "source": "../biology/cells/membrane-transport/#step0"
   },
   {
    "from": "membrane-transport",

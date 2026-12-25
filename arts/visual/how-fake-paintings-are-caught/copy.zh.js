@@ -424,6 +424,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.1": "<a href=\"../how-perspective-works/\">一张平的画，为什么看着有远近？</a>",
   "site.rel.2": "<a href=\"../how-a-camera-makes-a-picture/\">相机是怎么拍出一张照片的？</a>",
   "site.rel.3": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.4": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/overfitting/\">过拟合</a>"
 };

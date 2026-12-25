@@ -1,43 +1,7 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "bayes-updating",
- "refs": [
-  {
-   "from": "s1e",
-   "to": "how-arguments-work",
-   "anchor": "ch5"
-  },
-  {
-   "from": "s1e",
-   "to": "are-we-living-in-a-simulation",
-   "anchor": "ch4"
-  },
-  {
-   "from": "s2e",
-   "to": "why-probability-fools-us",
-   "anchor": "ch2"
-  },
-  {
-   "from": "s2e",
-   "to": "how-science-decides",
-   "anchor": "ch4"
-  },
-  {
-   "from": "s2hint",
-   "to": "what-is-the-raven-paradox",
-   "anchor": "ch4"
-  },
-  {
-   "from": "s2hint",
-   "to": "when-is-a-true-belief-knowledge",
-   "anchor": "ch11"
-  },
-  {
-   "from": "s5e",
-   "to": "what-is-common-knowledge",
-   "anchor": "ch7"
-  }
- ],
+ "refs": [],
  "backlinks": [
   {
    "from": "what-makes-a-story-suspenseful",
@@ -54,15 +18,6 @@
     {
      "from": "ch7",
      "to": "step3"
-    }
-   ]
-  },
-  {
-   "from": "which-way-reactions-go",
-   "links": [
-    {
-     "from": "ch2",
-     "to": "step0"
     }
    ]
   },
@@ -143,15 +98,6 @@
     {
      "from": "ch4",
      "to": "step1"
-    }
-   ]
-  },
-  {
-   "from": "what-a-neural-network-is",
-   "links": [
-    {
-     "from": null,
-     "to": "step0"
     }
    ]
   },
@@ -259,15 +205,6 @@
     {
      "from": "ch4",
      "to": "step4"
-    }
-   ]
-  },
-  {
-   "from": "why-a-few-words-do-most-of-the-work",
-   "links": [
-    {
-     "from": "ch1",
-     "to": "step0"
     }
    ]
   },
@@ -410,6 +347,19 @@
    ]
   },
   {
+   "from": "statistical-inference",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step6"
+    },
+    {
+     "from": "step9",
+     "to": "step6"
+    }
+   ]
+  },
+  {
    "from": "bandit-arms",
    "links": [
     {
@@ -516,15 +466,6 @@
     {
      "from": "ch5",
      "to": "step6"
-    }
-   ]
-  },
-  {
-   "from": "how-small-choices-become-big-patterns",
-   "links": [
-    {
-     "from": "ch6",
-     "to": "step0"
     }
    ]
   },

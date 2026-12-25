@@ -81,7 +81,11 @@ function diagramCheck() {
     const dg = await page.evaluate(diagramCheck);
     ok(!dg.length, `${tag}: diagrams: ${dg.slice(0, 8).join(' | ')}`);
     const nDia = await page.$$eval('figure.dia svg', x => x.length);
-    ok(nDia === 11, `${tag}: eleven diagrams, got ${nDia}`);
+    ok(nDia === 16, `${tag}: sixteen diagrams, got ${nDia}`);
+    // the closed parts: eleven, each with a title, closed at first, readable and inside the page when opened
+    const work = await page.evaluate(() => { const d = [...document.querySelectorAll('details.work')], bad = []; for (const x of d) { const s = x.querySelector('summary'), id = s.dataset.i18n; if (x.open) bad.push(id + ' open'); if (!s.textContent.trim()) bad.push(id + ' no title'); if (s.getBoundingClientRect().height < 48) bad.push(id + ' small'); s.click(); if (!x.open) bad.push(id + ' stays shut'); for (const e of x.querySelectorAll('p,li')) { const r = e.getBoundingClientRect(); if (!r.height || !e.textContent.trim() || r.right > innerWidth + 1 || e.scrollWidth > e.clientWidth + 1) bad.push(id + ' ' + e.textContent.slice(0, 30)); } } const wide = document.documentElement.scrollWidth > innerWidth; for (const x of d) x.open = false; return { n: d.length, bad, wide }; });
+    ok(work.n === 11 && !work.bad.length && !work.wide, `${tag}: closed parts: ${JSON.stringify(work)}`);
+    ok(await page.evaluate(() => ['tools', 'ch1-holes', 'ch1-counting', 'ch1-why-2', 'ch1-doping', 'ch2-wall', 'ch3-swing', 'ch5-orders', 'ch5-aperture', 'ch5-floor', ...Array.from({ length: 12 }, (_, i) => 'ch' + (i + 1))].every(id => document.querySelectorAll('#' + id).length === 1)), `${tag}: every chapter and section anchor exists once`);
     const layouts = await page.$$eval('figure.dia svg', x => x.map(e => e.getAttribute('class')).join(''));
     ok(width >= 1280 ? /^w+$/.test(layouts) : /^n+$/.test(layouts), `${tag}: diagram layouts ${layouts}`);
     // each of the first ten chapters shows its diagram before its model
@@ -201,6 +205,12 @@ function diagramCheck() {
     ok((await text(page, '#c5Po')) === '80 nm' && (await text(page, '#c5hp')) === '40.0 nm', 'ch5 default pitch label 80 nm and half-pitch tile 40.0 nm agree, got ' + await text(page, '#c5Po') + ' / ' + await text(page, '#c5hp'));
     for (const v of [1.0, 1.137, 1.3, 1.52, 1.905, 2.333, 2.6]) { await setRange(page, 'c5P', v); const lab = parseFloat(await text(page, '#c5Po')), hp = parseFloat(await text(page, '#c5hp')); ok(Math.abs(lab / 2 - hp) < 0.051, `ch5 label ${lab} nm is twice the tile ${hp} nm at slider ${v}`); }
     await setRange(page, 'c5P', 1.905);
+    // the lens plot: gold (collected light) on the row of each order that the model says is collected
+    const gold = () => page.evaluate(async () => { await new Promise(r => setTimeout(r, 120)); const cv = document.querySelector('#c5Cv0'), k = cv.width / cv.clientWidth, h = cv.clientHeight, T = 26, B = h - 38; return [-1, 0, 1].map((o, i) => { const y = Math.round((T + (B - T) * (i + 0.5) / 3) * k), d = cv.getContext('2d').getImageData(Math.round(70 * k), y, cv.width - Math.round(70 * k), 1).data; for (let j = 0; j < d.length; j += 4) if (Math.abs(d[j] - 233) < 6 && Math.abs(d[j + 1] - 185) < 6 && Math.abs(d[j + 2] - 73) < 6) return 1; return 0; }).join(''); });
+    await show(page, '#c5Cv0'); ok(await gold() === '110', 'ch5 lens plot at 80 nm: −1 and 0 collected, got ' + await gold());
+    await setRange(page, 'c5P', Math.log10(60).toFixed(4)); ok(await gold() === '010', 'ch5 lens plot at 60 nm: only 0 collected, got ' + await gold());
+    await pick(page, 'c5Ill', 'on'); await setRange(page, 'c5P', Math.log10(150).toFixed(4)); ok(await gold() === '111', 'ch5 lens plot at 150 nm, conventional: all three collected, got ' + await gold());
+    await pick(page, 'c5Ill', 'dipole'); await setRange(page, 'c5P', 1.905); await show(page, '#c5Cv');
     ok((await text(page, '#c5Say')).includes('能印出来'), 'ch5 default pitch prints: ' + await text(page, '#c5Say'));
     await setRange(page, 'c5P', Math.log10(24).toFixed(3)); ok((await text(page, '#c5Say')).includes('什么也印不出'), 'ch5 24 nm single exposure is dark');
     await pick(page, 'c5Split', '4'); ok((await text(page, '#c5Say')).includes('能印出来'), 'ch5 24 nm in four exposures prints');
@@ -352,5 +362,5 @@ function diagramCheck() {
 
   await browser.close();
   if (fails.length) { console.error(fails.map(f => 'FAIL ' + f).join('\n')); process.exit(1); }
-  console.log(`PASS: browser smoke test (${hasEn ? 'zh and en' : 'zh'} at 1280/390/320: overflow, clipped text, 48px targets, raw keys, drawn canvases; eleven static diagrams; toggle, ten models by mouse with their live-sentence branches, English live sentences and dates, every control by keyboard with a focus ring in both languages, frontier filter, reduced motion)`);
+  console.log(`PASS: browser smoke test (${hasEn ? 'zh and en' : 'zh'} at 1280/390/320: overflow, clipped text, 48px targets, raw keys, drawn canvases; sixteen static diagrams; eleven closed work-it-out parts; toggle, ten models by mouse with their live-sentence branches, English live sentences and dates, every control by keyboard with a focus ring in both languages, frontier filter, reduced motion)`);
 })().catch(e => { console.error(e); process.exit(1); });

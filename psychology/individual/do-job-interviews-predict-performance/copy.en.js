@@ -307,7 +307,7 @@ window.ESSAY_COPY.en = {
   "site.rel.1": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>",
   "site.rel.2": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
+  "site.rel.4": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
   "site.rel.5": "<a href=\"../../cognition/why-we-believe-wrong-things/\">Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things</a>",
   "site.rel.6": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>"
 };

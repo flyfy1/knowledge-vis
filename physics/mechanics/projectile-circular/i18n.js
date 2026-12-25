@@ -14,7 +14,7 @@ const STR = {
     nav0: "0 水平与竖直互不干扰",
     s0step: "第 0 步 · ",
     s0k: "两个方向各走各的",
-    s0e: "这一步要回答：水平方向的速度会不会影响下落？从 20 m 高的塔顶，青球以水平速度 v₀ 扔出，橙球同一时刻直接松手下落。重力只在竖直方向起作用，所以竖直方向两球一样：位移 ½gt²（g = 9.8 m/s²，<a href=\"../velocity-vt/#step3\">加速运动</a>的位移）；水平方向没有力，青球匀速前进 v₀·t。每隔 0.25 s 画一次位置，虚线连接同一时刻的两个球。<strong>观察：</strong>拖动 v₀，青球的水平间距均匀变大，但每条虚线始终水平——两球高度永远一样；v₀ = 0 时两球重合。这是忽略空气阻力的理想模型。动画里的球落得像不像真的，靠的就是这些间距，见<a href=\"../../../arts/film/how-animation-works/#ch3\">《动画的原理》第 3 章</a>。",
+    s0e: "这一步要回答：水平方向的速度会不会影响下落？从 20 m 高的塔顶，青球以水平速度 v₀ 扔出，橙球同一时刻直接松手下落。重力只在竖直方向起作用，所以竖直方向两球一样：位移 ½gt²（g = 9.8 m/s²，<a href=\"../velocity-vt/#step2\">加速运动</a>的位移）；水平方向没有力，青球匀速前进 v₀·t。每隔 0.25 s 画一次位置，虚线连接同一时刻的两个球。<strong>观察：</strong>拖动 v₀，青球的水平间距均匀变大，但每条虚线始终水平——两球高度永远一样；v₀ = 0 时两球重合。这是忽略空气阻力的理想模型。动画里的球落得像不像真的，靠的就是这些间距，见<a href=\"../../../arts/film/how-animation-works/#ch3\">《动画的原理》第 3 章</a>。",
     s0cv: "频闪图：青球水平抛出，橙球同时直接下落，虚线连接同一时刻的位置",
     replay: "▶ 重放（真实 2 秒）",
     speedL: "水平速度 v（m/s）",
@@ -107,8 +107,8 @@ const STR = {
     "site.bl.2": "<a href=\"../../../engineering/machines/why-bicycles-stay-upright/\">自行车为什么骑起来不会倒：平衡、转弯、变速和刹车</a>：<a href=\"../../../engineering/machines/why-bicycles-stay-upright/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.3": "<a href=\"../../../engineering/rail/how-trains-stay-on-track/\">火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮</a>：→ <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../../engineering/rail/how-trains-stay-on-track/#ch4\">该文第 4 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.4": "<a href=\"../../../math/linear-algebra/vectors/\">向量 · 有方向的量</a>：<a href=\"../../../math/linear-algebra/vectors/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../../electromagnetism/magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../../electromagnetism/magnetic-force/#step1\">该课第 1 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../electromagnetism/magnetic-force/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step7\">该课第 7 步</a> → <a href=\"#step5\">本页第 5 步</a>"
+    "site.bl.5": "<a href=\"../../electromagnetism/magnetic-force/\">洛伦兹力：公式、左手定则、圆周运动半径与周期</a>：<a href=\"../../electromagnetism/magnetic-force/#step1\">该课「半径」</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../../electromagnetism/magnetic-force/#step5\">该课「小结」</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../../modern/relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../../modern/relativity/#step7\">该课「小结」</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -123,7 +123,7 @@ const STR = {
     nav0: "0 Two independent directions",
     s0step: "STEP 0 · ",
     s0k: "Two directions, each on its own",
-    s0e: "This step asks: does horizontal speed change how fast something falls? From a 20 m tower the cyan ball is thrown out horizontally at v₀ while the orange ball is let go at the same instant. Gravity acts only vertically, so vertically the balls match: displacement ½gt² (g = 9.8 m/s², see <a href=\"../velocity-vt/#step3\">accelerated motion</a>); horizontally nothing pushes, so the cyan ball moves at constant v₀·t. A position is drawn every 0.25 s and dashed lines join the two balls at the same instant. <strong>What to do:</strong> drag v₀: the cyan balls spread evenly farther apart but every dashed line stays level — both balls are always at the same height; at v₀ = 0 they coincide. This is an ideal model with no air resistance. In a cartoon, the same spacing decides whether a falling ball looks real; see <a href=\"../../../arts/film/how-animation-works/#ch3\">How Does Animation Work?, chapter 3</a>.",
+    s0e: "This step asks: does horizontal speed change how fast something falls? From a 20 m tower the cyan ball is thrown out horizontally at v₀ while the orange ball is let go at the same instant. Gravity acts only vertically, so vertically the balls match: displacement ½gt² (g = 9.8 m/s², see <a href=\"../velocity-vt/#step2\">accelerated motion</a>); horizontally nothing pushes, so the cyan ball moves at constant v₀·t. A position is drawn every 0.25 s and dashed lines join the two balls at the same instant. <strong>What to do:</strong> drag v₀: the cyan balls spread evenly farther apart but every dashed line stays level — both balls are always at the same height; at v₀ = 0 they coincide. This is an ideal model with no air resistance. In a cartoon, the same spacing decides whether a falling ball looks real; see <a href=\"../../../arts/film/how-animation-works/#ch3\">How Does Animation Work?, chapter 3</a>.",
     s0cv: "Stroboscopic picture: cyan ball thrown sideways, orange ball dropped; dashes join same-time positions",
     replay: "▶ Replay (real 2 s)",
     speedL: "Horizontal speed v (m/s)",
@@ -216,8 +216,8 @@ const STR = {
     "site.bl.2": "<a href=\"../../../engineering/machines/why-bicycles-stay-upright/\">How Do Bicycles Stay Upright, and How Do Gears Work?</a>: <a href=\"../../../engineering/machines/why-bicycles-stay-upright/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.3": "<a href=\"../../../engineering/rail/how-trains-stay-on-track/\">How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev</a>: → <a href=\"#step3\">this page step 3</a>; <a href=\"../../../engineering/rail/how-trains-stay-on-track/#ch4\">its chapter 4</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.4": "<a href=\"../../../math/linear-algebra/vectors/\">Vectors · Quantities With a Direction</a>: <a href=\"../../../math/linear-algebra/vectors/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../../electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../../electromagnetism/magnetic-force/#step1\">its step 1</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../electromagnetism/magnetic-force/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step7\">its step 7</a> → <a href=\"#step5\">this page step 5</a>"
+    "site.bl.5": "<a href=\"../../electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>: <a href=\"../../electromagnetism/magnetic-force/#step1\">its “Radius”</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../../electromagnetism/magnetic-force/#step5\">its “Summary”</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../../modern/relativity/\">Special Relativity and Time Dilation, Explained Visually</a>: <a href=\"../../modern/relativity/#step7\">its “Summary”</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };
 let currentLang = 'en';

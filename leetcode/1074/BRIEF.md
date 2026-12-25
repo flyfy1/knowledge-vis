@@ -7,7 +7,7 @@ exact model identifier unavailable. Only this lesson directory is owned.
 ## Product and approved contract
 Reuse the bilingual static lesson pattern approved in
 `specs/reviews/leetcode-all-hard-design-review.md` and dispatcher adjudication.
-Website-design skill read at `/home/songyy/Documents/agent-skills/website-design/SKILL.md`.
+Website-design skill read at `~/Documents/agent-skills/website-design/SKILL.md`.
 Verdict: reuse, one problem-local page in the existing LeetCode collection.
 Category computing / collection leetcode; stage university. Reader knows arrays,
 loops, addition, and basic Python dictionaries, but not prefix-frequency counting.

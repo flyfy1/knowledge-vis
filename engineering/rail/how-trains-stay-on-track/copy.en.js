@@ -369,7 +369,7 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../../../signal/control/inverted-pendulum/#step5\">its step 5</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.6": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">How Car Engines and Electric Motors Work: Gas vs Electric</a>: <a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch4\">its chapter 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
+  "site.rel.1": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/eigenvectors/\">Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/magnets/\">Magnets · Iron Filings Reveal Unseen Lines</a>",

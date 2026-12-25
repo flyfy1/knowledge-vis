@@ -363,7 +363,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Technology",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../earth/astronomy/how-calendars-keep-time/\">Why Do We Have Leap Years? How Solar and Lunar Calendars Work</a>: <a href=\"../../../earth/astronomy/how-calendars-keep-time/#ch10\">its chapter 10</a> → <a href=\"#ch10\">this page chapter 10</a>",
-  "site.bl.2": "<a href=\"../../../earth/geo/latitude-longitude/\">Latitude and Longitude: How to Read and Write Coordinates</a>: <a href=\"../../../earth/geo/latitude-longitude/#step6\">its step 6</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.2": "<a href=\"../../../earth/geo/latitude-longitude/\">Latitude and Longitude: How to Read and Write Coordinates</a>: <a href=\"../../../earth/geo/latitude-longitude/#step6\">its “Read a point”</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.3": "<a href=\"../../../math/arithmetic/division-remainder/\">Division & Remainders · What Is Left Over</a>: <a href=\"../../../math/arithmetic/division-remainder/#step1\">its step 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.4": "<a href=\"../../../math/arithmetic/place-value/\">Place Value & the Counting Frame · Ten Makes One</a>: <a href=\"../../../math/arithmetic/place-value/#step3\">its step 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.5": "<a href=\"../../../math/geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../../math/geometry/clock-angles/#step0\">its step 0</a> → <a href=\"#ch2\">this page chapter 2</a>",

@@ -1,0 +1,3290 @@
+{
+ "schema": 1,
+ "package": "signal-probability",
+ "links": [
+  {
+   "edge": "counting-permutations:birthday-problem",
+   "show": "used",
+   "at": {
+    "from": "step5"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "23 个人有 253 对，那里一个一个请进房间，看机会怎样第一次过半。",
+     "en": "23 people make 253 pairs. Over there, let people into a room one at a time and see when a match first passes 50%."
+    },
+    "to": {
+     "zh": "253 对是怎么数出来的？那里先数两两组合，再算 23 人撞上的 50.7%。",
+     "en": "How were the 253 pairs counted? Over there, count the pairs as combinations first, then get the 50.7% chance of a collision among 23 people."
+    }
+   }
+  },
+  {
+   "edge": "counting-permutations:entropy-counting-microstates",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "四个小球扔进盒子，左右各两个有 6 种扔法。那里用排法数解释香味为什么散开。",
+     "en": "Four balls dropped into a box, two on each side, have 6 ways to land. Read there how counting arrangements explains why a smell spreads out."
+    },
+    "to": {
+     "zh": "左右各两个为什么是 6 种？那里学会从几样里挑几样，不管先后。",
+     "en": "Why are there 6 ways with two on each side? Over there, learn to choose some items from a group when order does not matter."
+    }
+   }
+  },
+  {
+   "edge": "counting-permutations:vdj-recombination",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "40 × 23 × 6：三类基因片段各挑一段。那里看身体怎样拼出上亿种抗体。",
+     "en": "40 × 23 × 6: pick one segment from each of three gene groups. Over there, see how the body builds hundreds of millions of antibody types."
+    },
+    "to": {
+     "zh": "为什么是相乘，不是相加？那里拿几段路各有几种走法来数。",
+     "en": "Why multiply, not add? There, the ways to walk several stretches of road are counted one by one."
+    }
+   }
+  },
+  {
+   "edge": "counting-permutations:binomial-normal",
+   "show": "used",
+   "at": {
+    "to": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "小球落进哪一格，要数有几条路通到那里。那里让小球一排排落下来。",
+     "en": "Which slot a ball lands in depends on how many paths lead to that slot. Over there, watch balls drop row by row."
+    },
+    "to": {
+     "zh": "通到一格的路有几条？就是从几排里挑出几次向右，那里教你数。",
+     "en": "How many paths lead to one slot? It means choosing which of the rows step right. Read there to learn how to count."
+    }
+   }
+  },
+  {
+   "edge": "counting-permutations:noisy-channel-translation",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "几个词换好以后，能排出多少种顺序？那里让机器挑读着最顺的一种。",
+     "en": "Once a few words are swapped in, how many orders can they form? Over there, the machine picks the most fluent one to read."
+    },
+    "to": {
+     "zh": "词越多，排法涨得越快。那里一个位置一个位置地数清楚。",
+     "en": "The number of orders grows fast as words are added. There they are counted carefully, one position at a time."
+    }
+   }
+  },
+  {
+   "edge": "counting-permutations:probability",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "一封封数过去，符合的占几成，就是机会。那里报警的信只有 8% 是真垃圾。",
+     "en": "Go through the emails one by one: the share that fits is the chance. Over there, only 8% of the flagged ones are real spam."
+    },
+    "to": {
+     "zh": "数得清有多少种，才算得出机会。那里把几样东西的挑法一种种数清。",
+     "en": "You can work out the chance only if you can count all the ways. Over there, count the ways to pick several items, one by one."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:infinite-expected-value",
+   "show": "used",
+   "at": {
+    "from": "step5"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "圣彼得堡赌局的期望没有上限。那里更怪：抛一次硬币决定，期望还是无穷大。",
+     "en": "The St. Petersburg game’s expected value has no upper limit. Over there, one coin toss decides, and the expected value is still infinite."
+    },
+    "to": {
+     "zh": "另一个期望无穷大的赌局，封顶以后值多少？那里给庄家的钱设一个上限试试。",
+     "en": "Another game with infinite expected value: once capped, how much is it worth? Over there, try setting a limit on the house’s money."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:certainty-equivalent-insurance",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "20 万元家底，2% 的机会损失 10 万。那里拖动怕风险的程度，看你肯付多少保费。",
+     "en": "You have 200,000 yuan in savings, a 2% chance of losing 100,000. Over there, drag the risk control to see the premium you’d pay."
+    },
+    "to": {
+     "zh": "保费比平均损失贵，为什么还有人买？那里先把失火的账按机会加一遍。",
+     "en": "Why do people buy insurance that costs more than the average loss? Over there, first add up the fire loss weighted by its chance."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:gamblers-ruin-first-passage",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "轮盘每局都亏一点。那里比较每局押 1 元和一把押上，哪种更可能翻倍。",
+     "en": "Roulette costs you a little every spin. Read there whether 1 yuan a spin or everything at once is likelier to double your money."
+    },
+    "to": {
+     "zh": "轮盘押 10 元，平均亏 0.27 元。那里看庄家的优势是怎么算出来的。",
+     "en": "Betting 10 yuan on roulette loses 0.27 yuan on average. Read there how the house edge is worked out."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:kelly-criterion",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "正面机会 60% 的硬币该押多少？平均赚钱还不够，那里算出每次押两成。",
+     "en": "What should you bet on a coin with a 60% chance of heads? An average gain is not enough. Over there, the math gives 20% per bet."
+    },
+    "to": {
+     "zh": "押注先要会算平均赚多少。那里把一场赌局玩很多次，看平均停在哪里。",
+     "en": "To bet well, first work out how much you earn on average. Over there, play one game many times and see where the average settles."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:credit-spread-triangle",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "公司每年有 2% 的机会还不上钱，还不上就亏六成。那里算债券该多给多少利息。",
+     "en": "A company has a 2% yearly chance of default and loses 60% if it defaults. Over there, work out the extra interest the bond should pay."
+    },
+    "to": {
+     "zh": "机会小、损失大的事怎么定价？那里用一间可能失火的房子来算。",
+     "en": "How do you price things that are unlikely but costly? Over there, use a house that might catch fire."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:montecarlo",
+   "show": "used",
+   "at": {
+    "to": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "重复很多次取平均，误差会慢慢变小。那里撒 4 倍的点，误差减半。",
+     "en": "Repeat many times and average, and the error slowly shrinks. Over there, scatter 4 times as many points and the error halves."
+    },
+    "to": {
+     "zh": "平均值为什么会靠拢？那里把同一件事重复很多次，看平均怎样停在期望附近。",
+     "en": "Why does an average settle down? Over there, repeat the same thing many times and see how the average sits near the expected value."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:risk-pooling",
+   "show": "used",
+   "at": {
+    "from": "step4",
+    "to": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "每人出 100 元，就能分担一万元的损失。那里看人越多，每人摊的钱越稳。",
+     "en": "Each person puts in 100 yuan to share a 10,000 yuan loss. Over there, see how the cost per person gets steadier as more people join."
+    },
+    "to": {
+     "zh": "保费为什么从 100 元算起？那里把机会和损失相乘，再加起来。",
+     "en": "Why does the premium start at 100 yuan? Over there, multiply each chance by its loss and add them up."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:bessel-correction",
+   "show": "used",
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "平均起来不偏",
+     "en": "averages out with no bias"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "抽两张票，四种结果平均起来正好等于真值。那里看为什么要除以 n−1。",
+     "en": "Draw two tickets: the four outcomes average exactly to the true value. Read there why you divide by n−1."
+    },
+    "to": {
+     "zh": "对上的是平均，不是每一次。那里看重复很多次，平均会停在哪里。",
+     "en": "What matches is the average, not each single try. There, see where the average settles after many repeats."
+    }
+   }
+  },
+  {
+   "edge": "mendelian-inheritance:epistasis-gene-interaction",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "拉布拉多犬有黑、巧克力、黄三种。那里看一个基因怎样把另一个盖住。",
+     "en": "Labradors come in black, chocolate and yellow. Over there, see how one gene can hide another."
+    },
+    "to": {
+     "zh": "一个基因说了算时，3:1 怎么来？那里在四格里一格一格数。",
+     "en": "How does 3:1 arise when one gene decides? There, count it box by box in a grid of four."
+    }
+   }
+  },
+  {
+   "edge": "mendelian-inheritance:polygenic-trait-bell-curve",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一个基因分成几档，许多基因加起来呢？那里往上加基因，身高慢慢长成钟形。",
+     "en": "One gene gives a few classes. What about many genes added together? Over there, add more genes and watch height slowly take a bell shape."
+    },
+    "to": {
+     "zh": "每个基因照样按孟德尔的规矩传。那里先看只有一对基因的四格表。",
+     "en": "Each gene is still passed on by Mendel’s rules. Over there, first look at the four-box table for just one pair of genes."
+    }
+   }
+  },
+  {
+   "edge": "meiosis:mendelian-inheritance",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每对染色体朝哪边是随机的，两种配子各占一半。那里拿两边的配子拼出 3:1。",
+     "en": "Each chromosome pair splits at random, so the two kinds of gamete are half each. Over there, combine both parents’ gametes to get 3:1."
+    },
+    "to": {
+     "zh": "配子为什么各占一半？那里看成对的染色体怎样分开，23 对有 8,388,608 种分法。",
+     "en": "Why are the gametes split half and half? Over there, see how paired chromosomes separate, giving 8,388,608 ways for 23 pairs."
+    }
+   }
+  },
+  {
+   "edge": "bayes:mendelian-inheritance",
+   "show": "used",
+   "at": {
+    "to": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "已知开紫花，它是杂合子的机会是 2/3。那里划掉一格，再重新数。",
+     "en": "Knowing the flower is purple, the chance it is heterozygous is 2/3. Over there, cross out one box and count again."
+    },
+    "to": {
+     "zh": "划掉不可能的再重新数，就是贝叶斯更新。那里换成垃圾邮件，再算一次。",
+     "en": "Crossing out what is impossible and counting again is Bayesian updating. Over there, switch to spam emails and work it out once more."
+    }
+   }
+  },
+  {
+   "edge": "mendelian-inheritance:boy-or-girl-paradox",
+   "show": "same",
+   "at": {
+    "from": "step3"
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "同样划格再数",
+     "en": "cross out boxes and count again"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两个孩子至少一个是男孩，都是男孩的机会是 1/3 还是 1/2？那里也靠划格子。",
+     "en": "Given that at least one of two children is a boy, is the chance both are boys 1/3 or 1/2? Over there, too, you cross out cells."
+    },
+    "to": {
+     "zh": "豌豆也能这样倒推：看到紫花，划掉一格，是 Aa 的机会变成 2/3。",
+     "en": "Peas can be reasoned backward the same way: seeing purple, cross out one box, and the chance of Aa becomes 2/3."
+    }
+   }
+  },
+  {
+   "edge": "bayes:bertrands-box-paradox",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用倍数解箱子谜题",
+     "en": "solve the box puzzle with ratios"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "看见一枚金币，另一枚也是金币的机会是 2/3。那里数的是金币，不是箱子。",
+     "en": "Seeing one gold coin, the chance the other is gold too is 2/3. Over there, you count coins, not boxes."
+    },
+    "to": {
+     "zh": "金金箱给出金币的机会是金银箱的两倍。那里用一个倍数，就能改好旧看法。",
+     "en": "A gold-gold box gives gold coins twice as often as a gold-silver box. Over there, one ratio is enough to update an old belief."
+    }
+   }
+  },
+  {
+   "edge": "probability-distribution:gaussian",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "两粒骰子的和，7 最容易出现。那里把更多粒加起来，看条形怎样连成钟形。",
+     "en": "For two dice, the sum 7 is most likely. Over there, add more dice and watch the bars join into a bell shape."
+    },
+    "to": {
+     "zh": "钟形的前身是一排条形。那里从两粒骰子数起，7 有 6 种掷法。",
+     "en": "The bell shape grows out of a row of bars. Over there, start counting with two dice, where 7 has 6 ways to roll."
+    }
+   }
+  },
+  {
+   "edge": "probability-distribution:variance",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "散得多开可以用一个数说。那里看它的单位为什么很怪，是平方小时。",
+     "en": "How far things spread out can be stated as one number. Read there why its unit is odd: squared hours."
+    },
+    "to": {
+     "zh": "有了每个结果的机会，也能算方差。那里把离重心的距离平方，再按机会平均。",
+     "en": "With a chance for each outcome, you can work out the variance. There, square each distance from the centre and average by chance."
+    }
+   }
+  },
+  {
+   "edge": "probability-distribution:critical-path-method",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "三条线各有快慢，要等齐才能往下走。那里算按计划 19 天做完的机会有多小。",
+     "en": "Three lines run at their own speeds, and work waits for all of them. Over there, see how unlikely it is to finish in the planned 19 days."
+    },
+    "to": {
+     "zh": "工期不是一个数，是一排有高有低的机会。那里从两粒骰子学会看这种图。",
+     "en": "The project duration is not one number but a row of chances, some high and some low. Learn there to read this chart from two dice."
+    }
+   }
+  },
+  {
+   "edge": "probability-vs-frequency:ensemble-probability-forecast",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "天气预报说 70%，是什么意思？那里把 200 次预报收在一起，看准不准。",
+     "en": "A forecast says 70% chance of rain. What does that mean? Over there, gather 200 forecasts and see whether they were accurate."
+    },
+    "to": {
+     "zh": "说 70%，就该十次里约七次发生。那里转一个 12 格的转盘，看比例怎样靠拢。",
+     "en": "A 70% forecast should come true about 7 times in 10. Over there, spin a wheel with 12 slots and watch the share settle."
+    }
+   }
+  },
+  {
+   "edge": "probability-vs-frequency:monty-hall-problem",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "换门赢的机会是 2/3，不信就各玩 1000 局。那里能亲手换门试试。",
+     "en": "Switching doors wins with a 2/3 chance. If you doubt it, play 1000 rounds each. Over there, you can switch doors yourself and try."
+    },
+    "to": {
+     "zh": "玩得越多，赢的比例越靠近 2/3。那里用转盘看次数少的时候会晃多大。",
+     "en": "The more you play, the closer the win share gets to 2/3. Read there how much a small number of tries can wobble, using the wheel."
+    }
+   }
+  },
+  {
+   "edge": "probability-vs-frequency:small-sample-variability",
+   "show": "first",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "学校越小，平均分晃得越厉害。那里 400 所学校毫无差别，前几名却多是小学校。",
+     "en": "Smaller schools swing more in average score. Over there, 400 schools are alike, yet most of the top ranks go to small schools."
+    },
+    "to": {
+     "zh": "人数多 4 倍，晃动只小一半。那里转转盘，看比例的漏斗怎样收窄。",
+     "en": "With 4 times as many people, the swing is only half as big. Over there, spin the wheel and watch the share funnel narrow."
+    }
+   }
+  },
+  {
+   "edge": "probability-vs-frequency:confidence-interval",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "转了几百次，真实的机会在哪个范围里？那里每批圈一个区间，看圈不圈得住。",
+     "en": "After hundreds of spins, what range holds the true chance? Over there, draw an interval for each batch and see if it captures the value."
+    },
+    "to": {
+     "zh": "想让误差小一半，要多转几倍？那里用转盘算多少次才够。",
+     "en": "To halve the error, do you need several times more spins? Over there, use the wheel to work out how many are enough."
+    }
+   }
+  },
+  {
+   "edge": "kalman:data-assimilation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "把一辆小车换成整个大气，上亿个数要一起修正。那里看天气预报的起点怎么来。",
+     "en": "Swap a small car for the whole atmosphere: hundreds of millions of numbers to correct together. Read there how a forecast gets its start."
+    },
+    "to": {
+     "zh": "预报和观测，该信谁多一点？那里用一辆小车手算四步，误差小的更有分量。",
+     "en": "Trust the forecast or the observation more? Over there, work four steps by hand with a small car; the smaller error counts for more."
+    }
+   }
+  },
+  {
+   "edge": "kalman:indoor-positioning-fusion",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "手机进了隧道，卫星没了，靠步子和 Wi-Fi 猜位置。那里看几条线索怎样合成一个点。",
+     "en": "A phone enters a tunnel and loses satellites, so it guesses position from steps and Wi-Fi. Over there, see how clues combine into one point."
+    },
+    "to": {
+     "zh": "几条都不准的线索怎么合？那里每秒猜一次、改一次，误差一升一降。",
+     "en": "How do you combine several clues that are each inaccurate? Over there, guess and correct once a second, so the error rises and falls."
+    }
+   }
+  },
+  {
+   "edge": "bayes:kalman",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "小车在哪，也是先有看法再看证据。那里每秒预测一次，再用测量改一次。",
+     "en": "Where the car is, too, starts with a belief, then comes the evidence. Over there, predict once a second, then correct with a measurement."
+    },
+    "to": {
+     "zh": "先猜再改，是一条通用的规矩。那里用垃圾邮件看旧看法怎样乘上证据。",
+     "en": "Guessing first, then correcting, is a general rule. There, spam email shows how an old belief is multiplied by the evidence."
+    }
+   }
+  },
+  {
+   "edge": "kalman:dead-reckoning-drift",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "手机静止时，也读得出重力。那里看光靠它推算位置，为什么越走越偏。",
+     "en": "Even when still, a phone can read gravity. Over there, see why working out position from this alone drifts further and further off."
+    },
+    "to": {
+     "zh": "光靠推算会越跑越偏。那里每推一步就用测量改一次，误差不再一直长。",
+     "en": "Working out position alone drifts further off. Over there, correct with a measurement at each step, so the error stops growing."
+    }
+   }
+  },
+  {
+   "edge": "regression-to-the-mean:difference-in-differences",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "想扣掉本来就会变的部分，要有一组没动过的。那里用两个州的快餐店来比。",
+     "en": "To subtract what would have changed anyway, you need a group that was left alone. Over there, compare fast-food stores in two states."
+    },
+    "to": {
+     "zh": "最糟的时候才出手，下一次多半会好一点。那里 500 个学生没人管，分数也回升。",
+     "en": "Step in only at the worst moment and next time is usually a bit better. Over there, 500 untouched students’ scores rose too."
+    }
+   }
+  },
+  {
+   "edge": "regression-to-the-mean:dunning-kruger-effect",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "成绩最低的四分之一，猜自己在中等以上。那里看原来的图，没有网上那座山。",
+     "en": "The lowest-scoring quarter guess they are above the middle. Over there, see the original chart, which has no mountain like the one online."
+    },
+    "to": {
+     "zh": "按一次成绩挑出的最低组，下一个数会往中间靠。那里让 500 个学生考两次。",
+     "en": "The lowest group picked by one score will move toward the middle next time. Over there, 500 students take the test twice."
+    }
+   }
+  },
+  {
+   "edge": "regression-to-the-mean:test-reliability-validity",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同一个人再考一次，会差多少？那里把一个分数画成一段范围。",
+     "en": "How much would the same person differ if they sat the test again? Over there, draw one score as a range."
+    },
+    "to": {
+     "zh": "第一次考得最高的，下次多半低一点。那里把运气拖到 0，看回落怎样消失。",
+     "en": "Whoever scored highest the first time will likely score lower next time. Over there, drag luck down to 0 and watch the drop-back vanish."
+    }
+   }
+  },
+  {
+   "edge": "small-sample-variability:forced-distribution-ranking",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "十人小组必须交出一个最差的。那里算出，超过三分之一的组本来没有这样的人。",
+     "en": "A team of ten must hand over one worst person. Over there, the math shows over a third of teams have no such person to begin with."
+    },
+    "to": {
+     "zh": "人少的小组更容易冲到两头。那里看前 10 名的学校，中间那所只有十几个人。",
+     "en": "Smaller groups more often hit both extremes. Over there, the median school in the top 10 has only a dozen or so pupils."
+    }
+   }
+  },
+  {
+   "edge": "small-sample-variability:randomised-controlled-trial",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "抛硬币分组，剩下的差别只来自运气。那里拖动人数，看运气怎样变小。",
+     "en": "Split people by coin toss, and only luck makes the remaining differences. Over there, drag the group size and watch the luck shrink."
+    },
+    "to": {
+     "zh": "人少的时候，运气有多大？那里 16 人学校的晃动，是 1,600 人学校的十倍。",
+     "en": "How big is luck when the group is small? Over there, a 16-person school swings ten times as much as a 1,600-person school."
+    }
+   }
+  },
+  {
+   "edge": "small-sample-variability:behavioural-replication-record",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "几十个人做出的有名结论，放大重做还在吗？那里分成站住、缩小、没重现三栏。",
+     "en": "Do famous findings from a few dozen people survive a bigger rerun? There, they are sorted into three: held, shrank, or did not replicate."
+    },
+    "to": {
+     "zh": "样本一小，平均数就容易摆到两头。那里按一次下一年，看前 10 名掉到哪里。",
+     "en": "Small samples push averages easily to the extremes. Over there, follow the top 10 into the next year and see where they drop."
+    }
+   }
+  },
+  {
+   "edge": "survivorship-bias:active-management-arithmetic",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "关掉的基金不算，剩下的就显得厉害。那里把所有人的钱放在一起，扣费前只等于市场。",
+     "en": "Closed funds are left out, so the survivors look strong. There, pool everyone’s money: before fees, it simply matches the market."
+    },
+    "to": {
+     "zh": "宣传册上的平均是 5.8%，全部基金却只有 4.0%。那里让你看见被关掉的那些。",
+     "en": "The brochure’s average is 5.8%, but all funds together get only 4.0%. Over there, you can see the ones that were closed."
+    }
+   }
+  },
+  {
+   "edge": "survivorship-bias:observation-selection-effect",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "能问“生命常见吗”的人，脚下必定有生命。那里看地球这一个样本能说明多少。",
+     "en": "Anyone who can ask “is life common?” must be standing on life. Over there, see how much one sample, Earth, can tell us."
+    },
+    "to": {
+     "zh": "只看得见回来的飞机，就会把装甲加错地方。那里用 1000 只基金演一遍。",
+     "en": "Only planes that came back get seen, so armour goes in the wrong places. Over there, run it through once with 1,000 funds."
+    }
+   }
+  },
+  {
+   "edge": "survivorship-bias:adoption-speed-right-censoring",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "2000 年的发明，要等 26 年以上的现在还没到。那里看普及为什么显得越来越快。",
+     "en": "For an invention of 2000, any spread that takes over 26 years has not happened yet. Over there, see why spread seems ever faster."
+    },
+    "to": {
+     "zh": "没到的和没回来的，都不在数据里。那里把关掉的基金一条条画出来。",
+     "en": "What has not arrived or did not come back is missing from the data. Over there, draw the closed funds one by one."
+    }
+   }
+  },
+  {
+   "edge": "survivorship-bias:friendship-paradox",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "朋友多的人，出现在更多人的名单里。那里看为什么你的朋友总比你朋友多。",
+     "en": "People with many friends appear on more people’s lists. Over there, see why your friends always have more friends than you do."
+    },
+    "to": {
+     "zh": "被看见的，常是挑过的一部分。那里只剩活下来的基金，平均就好看了。",
+     "en": "What gets seen is often a picked part. Over there, only the surviving funds remain, and the average looks good."
+    }
+   }
+  },
+  {
+   "edge": "survivorship-bias:medieval-mortality-estimates",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "有名册的地方才数得出死亡率。那里看黑死病的死亡人数隔着几层猜测。",
+     "en": "Death rates can only be counted where registers exist. Over there, see how the Black Death toll sits behind several layers of guesswork."
+    },
+    "to": {
+     "zh": "留下记录的不等于全部。那里跑十年基金，1000 只只剩 726 只。",
+     "en": "Having a record does not mean having everything. Over there, run the funds for ten years, and 726 of the original 1,000 remain."
+    }
+   }
+  },
+  {
+   "edge": "hypothesis-testing:multiple-comparisons",
+   "show": "first",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "每次定罪线是 5%，连查二十样呢？那里全是没用的东西，也有 64% 的机会冒出一个显著。",
+     "en": "Each test convicts at 5%. What if you check 20 things? Over there, all are useless, yet there is a 64% chance one turns up significant."
+    },
+    "to": {
+     "zh": "单独查一次，冤枉的机会是多少？那里拖动定罪线看一看。",
+     "en": "What is the chance of a wrong conviction from a single test? Over there, drag the cutoff and see."
+    }
+   }
+  },
+  {
+   "edge": "law-of-truly-large-numbers:multiple-comparisons",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "试的次数够多，碰巧就会出现。那里检验二十样没用的东西，看哪个会亮。",
+     "en": "Try enough times and a coincidence will appear. Over there, test 20 useless things and see which one lights up."
+    },
+    "to": {
+     "zh": "百万分之一的巧合，一百万人里今天就可能有人碰上。那里把人数拖大拖小看看。",
+     "en": "Among a million people, a one-in-a-million coincidence may well hit someone today. Over there, drag the number of people up and down."
+    }
+   }
+  },
+  {
+   "edge": "multiple-comparisons:genome-wide-association",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "几百万处 DNA 一处处试，门槛要收到一亿分之五。那里可以自己定门槛。",
+     "en": "Millions of DNA sites are tested one by one, so the bar drops to 5 in 100 million. Over there, you can set your own bar."
+    },
+    "to": {
+     "zh": "为什么试得越多，门槛要越严？那里一次做二十项检验，数碰巧显著的有几个。",
+     "en": "Why does the bar get stricter the more you test? Over there, run 20 tests at once and count how many come up significant by chance."
+    }
+   }
+  },
+  {
+   "edge": "multiple-comparisons:fmri-bold-signal",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一条死鲑鱼的扫描图上亮了 16 个点。那里看脑图上的颜色是怎么涂出来的。",
+     "en": "A dead salmon’s scan lit up 16 spots. Over there, see how the colours on a brain map get painted."
+    },
+    "to": {
+     "zh": "亮起来的点里，有多少是碰巧？那里把门槛按次数收紧，看还剩几个。",
+     "en": "How many of the lit spots are chance? Over there, tighten the bar by the number of tests and see how many remain."
+    }
+   }
+  },
+  {
+   "edge": "multiple-comparisons:optional-stopping-peeking",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "不是试二十样，而是每天看一眼，看到赢就停。那里看误报怎样越看越多。",
+     "en": "It is not testing 20 things, but looking once a day and stopping at the first win. Over there, see how false alarms pile up."
+    },
+    "to": {
+     "zh": "换着东西试，和反复偷看一样，都多给了运气机会。那里试二十种颜色的软糖。",
+     "en": "Trying different things is like peeking over and over: both give luck more chances. Over there, test 20 colours of gummy sweets."
+    }
+   }
+  },
+  {
+   "edge": "regression-correlation:simpsons-paradox",
+   "show": "same",
+   "at": {
+    "from": "step5"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "背后的原因藏在表格里时，每组都赢，合起来却输。那里比两种肾结石手术。",
+     "en": "When the hidden cause sits in the table, every group wins, yet the total loses. Over there, compare two kidney stone surgeries."
+    },
+    "to": {
+     "zh": "脚越长，阅读越好？背后是年龄。那里把同一件事画成散点图。",
+     "en": "Do longer feet mean better reading? Age is behind it. Over there, the same thing is drawn as a scatter plot."
+    }
+   }
+  },
+  {
+   "edge": "simpsons-paradox:confounding-causal-diagram",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "大结石又难治，又多做 A 手术。那里用箭头把这种两头推的原因画出来。",
+     "en": "Big stones are hard to treat, and more of them get surgery A. Over there, arrows show the hidden cause that pushes on both sides."
+    },
+    "to": {
+     "zh": "藏着的原因能让结论整个翻过来。那里每组都是 A 好，合计却是 B 好。",
+     "en": "A hidden cause can flip a conclusion completely. Over there, each group favours A, yet the total favours B."
+    }
+   }
+  },
+  {
+   "edge": "bayes:base-rate-neglect",
+   "show": "first",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "只有 1% 的人得病，很准的检测也会多半报错。那里把一万个人画成格子数一遍。",
+     "en": "Only 1% of people have the disease, so even an accurate test is mostly wrong. Over there, draw 10,000 people as a grid and count."
+    },
+    "to": {
+     "zh": "九成会报警，怎么只有 8% 是真的？那里也数人头，换成了垃圾邮件。",
+     "en": "The test catches nine cases in ten, so why are only 8% of alarms real? Over there, count heads again, this time with spam emails."
+    }
+   }
+  },
+  {
+   "edge": "base-rate-neglect:vaccinated-share-of-cases",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "病例里 66% 打过疫苗，疫苗却很有效。那里看 95% 的接种率怎样造出这个数。",
+     "en": "66% of cases were vaccinated, yet the vaccine works well. Over there, see how a 95% uptake rate produces this number."
+    },
+    "to": {
+     "zh": "别只看结果里谁多。那里 585 个阳性，真病人只有 90 个。",
+     "en": "Do not look only at which group is bigger in the result. Over there, 585 positive results, but only 90 are real patients."
+    }
+   }
+  },
+  {
+   "edge": "base-rate-neglect:wearable-alert-predictive-value",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同一块手表，提醒年轻人和老人，可信的程度不一样。那里数每 100 次提醒有几次是真的。",
+     "en": "The same watch’s alert is not equally trustworthy for young and old. Over there, count how many of every 100 alerts are real."
+    },
+    "to": {
+     "zh": "检测没变，换一群人，答案就变。那里真病人能从约 15% 变成约 89%。",
+     "en": "The test stays the same; change the group and the answer changes. Over there, the chance an alert is real goes from 15% to 89%."
+    }
+   }
+  },
+  {
+   "edge": "base-rate-neglect:earthquake-prediction",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "大地震很少来，报警就多半是虚惊。那里请你猜下一次 7 级什么时候到。",
+     "en": "Big earthquakes are rare, so most alarms are false alarms. Over there, guess when the next magnitude 7 will strike."
+    },
+    "to": {
+     "zh": "事情越罕见，报警越容易是误报。那里拖动患病率，看阳性里真的还剩多少。",
+     "en": "The rarer the event, the more likely an alarm is false. Over there, drag the disease rate and see how many positives are really left."
+    }
+   }
+  },
+  {
+   "edge": "relative-vs-absolute-risk:vaccine-efficacy-relative-risk",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "疫苗有效 95%，也是一个比值。那里看 162 例对 8 例，每一万人里差多少。",
+     "en": "A vaccine’s 95% efficacy is also a ratio. Over there, look at 162 cases against 8, and how big the gap is per 10,000 people."
+    },
+    "to": {
+     "zh": "只说少了几成，还缺一半。那里同样翻倍，一万人里可以多 1 个，也可以多 1,000 个。",
+     "en": "Saying only how much it fell still leaves half the story. Over there, the same doubling can mean 1 more in 10,000, or 1,000 more."
+    }
+   }
+  },
+  {
+   "edge": "relative-vs-absolute-risk:blood-pressure-thresholds-trials",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "收缩压每高 20，中风和冠心病的死亡率约翻一倍。那里看各国把线画在哪里。",
+     "en": "Each 20-point rise in systolic pressure roughly doubles stroke and coronary death rates. Over there, see where each country draws its line."
+    },
+    "to": {
+     "zh": "翻一倍之前是多少？那里用避孕药的例子，把倍数换成每一万人多几个。",
+     "en": "What was it before it doubled? Over there, use the contraceptive pill example to turn the ratio into extra cases per 10,000 people."
+    }
+   }
+  },
+  {
+   "edge": "relative-vs-absolute-risk:attachment-outcome-effect-sizes",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "差 0.31 个标准差，听着不小。那里画出 200 个孩子，看两组差几个。",
+     "en": "A gap of 0.31 standard deviations sounds big. Over there, draw 200 children and see how many the two groups differ by."
+    },
+    "to": {
+     "zh": "比较出来的数，要换成人头才看得清。那里左右各画一万人。",
+     "en": "A comparison figure must be turned into people to be clear. Over there, draw 10,000 people on each side."
+    }
+   }
+  },
+  {
+   "edge": "mean-median-mode:mean-vs-median-long-tail",
+   "show": "first",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "一个极端值就能拖走平均数。那里搬来一位富豪，看 1000 人的平均怎样跳。",
+     "en": "One extreme value can drag the average away. Over there, bring in a rich person and watch the average of 1,000 people jump."
+    },
+    "to": {
+     "zh": "为什么中位数不动？那里用 11 位同学上学的时间，把一个数拉到 120 分钟。",
+     "en": "Why does the median stay put? Over there, use the commute times of 11 classmates and pull one number up to 120 minutes."
+    }
+   }
+  },
+  {
+   "edge": "mean-vs-median-long-tail:cost-overrun-long-tail",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "中间的项目正好花完预算，平均却是 1.8 倍。那里看少数大灾难怎样拉高平均。",
+     "en": "The middle project spends exactly its budget, yet the average is 1.8 times over. Over there, see how a few big disasters pull it up."
+    },
+    "to": {
+     "zh": "平均数为什么会离开普通的那个？那里拖动收入差距，看两条线分开。",
+     "en": "Why does the average move away from the typical one? Over there, drag the income gap and watch the two lines split."
+    }
+   }
+  },
+  {
+   "edge": "mean-vs-median-long-tail:gini-calculation",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "五个人平均挣 10 元，四个人挣不到。那里用一个数说出分得多不均。",
+     "en": "Five people average 10 yuan, and four of them earn less than that. Over there, one number says how unequal the split is."
+    },
+    "to": {
+     "zh": "平均数会遮住差距。那里看收入拉开以后，为什么 69% 的人低于平均。",
+     "en": "The average hides the gap. Over there, see why 69% of people are below average once incomes spread apart."
+    }
+   }
+  },
+  {
+   "edge": "mean-vs-median-long-tail:robust-spread-mad",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "平均数怕极端值，标准差也怕。那里把 5 错输成 50，看哪把尺子抓得到它。",
+     "en": "The average fears extreme values, and so does the standard deviation. Over there, type 5 as 50 by mistake and see which ruler can catch it."
+    },
+    "to": {
+     "zh": "中位数为什么稳？那里富豪搬进来，平均数从 7,800 跳到 12,800，中位数几乎不动。",
+     "en": "Why is the median steady? Over there, a rich person moves in, the average jumps from 7,800 to 12,800, and the median barely moves."
+    }
+   }
+  },
+  {
+   "edge": "mean-vs-median-long-tail:zipf-law",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "第二名的词约是第一名的一半，后面拖着几千个少见的词。那里数了两本书。",
+     "en": "The second word is about half as common as the first, with thousands of rare words trailing behind. Over there, two books were counted."
+    },
+    "to": {
+     "zh": "长尾里，平均和普通是两回事。那里用小镇的收入看它们差多远。",
+     "en": "In a long tail, average and typical are two different things. Over there, use small-town incomes to see how far apart they are."
+    }
+   }
+  },
+  {
+   "edge": "goodharts-law:bleu-score",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "狗咬人译成人咬狗，分数照样不低。那里比五个译文，看分数怎样被骗过。",
+     "en": "“Dog bites man” translated as “man bites dog” scores high. Over there, compare five translations to see how the score is fooled."
+    },
+    "to": {
+     "zh": "分数一旦当成目标，就会走样。那里 200 个客服学会了刷单。",
+     "en": "Once a score becomes a target, it goes off track. Over there, 200 customer service agents learned to fake orders."
+    }
+   }
+  },
+  {
+   "edge": "goodharts-law:eight-legged-essay",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "格式定死，考官好比较，考生也好背题。那里看八股文怎样从考学问变成考套路。",
+     "en": "A fixed format helps examiners compare and candidates memorise. There, see the eight-legged essay turn a test of learning into set patterns."
+    },
+    "to": {
+     "zh": "考什么就练什么，不只是科举。那里看结单数越来越漂亮，问题却没解决。",
+     "en": "Imperial exams are not the only place where people practise to the test. There, tickets get closed in ever nicer numbers, problems unsolved."
+    }
+   }
+  },
+  {
+   "edge": "goodharts-law:earnings-quality",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "奖金挂在利润上，利润就会被修饰。那里把 20 的费用换一格记，看三张表怎么变。",
+     "en": "When bonuses hang on profit, profit gets dressed up. Over there, move a 20 expense to another line and see how the three statements change."
+    },
+    "to": {
+     "zh": "一个数字为什么越考核越不准？那里让客服互相模仿，看它慢慢脱节。",
+     "en": "Why does a number get less accurate the more it is used for assessment? Over there, let staff copy each other and watch it drift off."
+    }
+   }
+  },
+  {
+   "edge": "goodharts-law:goal-setting-effects",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "定目标能让人多做一点，也会让人只盯着它。那里看 100 个人谁被拉高，谁放手。",
+     "en": "Goals make people do a bit more, but also fixate on the goal. Over there, see among 100 people who is pushed up and who gives up."
+    },
+    "to": {
+     "zh": "盯着数字的人多了，数字就不再可信。那里把奖惩力度拖到 0 试试。",
+     "en": "The more people watch a number, the less it can be trusted. Over there, drag the strength of rewards and penalties down to 0 and try."
+    }
+   }
+  },
+  {
+   "edge": "questions-to-ask-of-a-number:informal-fallacies",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "没有数字的话也能一条条查。那里列出常见的坏理由，还说明什么时候不算错。",
+     "en": "Even without numbers, you can check claims one by one. Over there, common bad reasons are listed, and when they are not mistakes."
+    },
+    "to": {
+     "zh": "遇到数字怎么查？那里只有六问，先问它是怎么来到你面前的。",
+     "en": "How do you check when there are numbers? There are just six questions there, starting with how the claim reached you."
+    }
+   }
+  },
+  {
+   "edge": "confidence-interval:rule-of-three-zero-events",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "20 个人里一个都没买，真实比例最高能到多少？那里用 3 除以人数就有答案。",
+     "en": "None of 20 people bought. What is the highest the true rate could be? Over there, divide 3 by the number of people to get the answer."
+    },
+    "to": {
+     "zh": "95% 是什么意思？那里抽一批又一批，数有几个区间圈住了真值。",
+     "en": "What does 95% mean? Over there, take batch after batch and count how many intervals hold the true value."
+    }
+   }
+  },
+  {
+   "edge": "gaussian:confidence-interval",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "民调的 ±3% 是一段范围。那里每批圈一次，看大约 95% 的范围圈得住。",
+     "en": "A poll’s ±3% is a range. Over there, draw a range for each batch and see whether about 95% of the ranges hold the value."
+    },
+    "to": {
+     "zh": "1.96 从哪来？平均值会变成钟形。那里问约 1068 个人，就能做到 ±3%。",
+     "en": "Where does 1.96 come from? Averages turn into a bell shape. Over there, asking about 1,068 people gets you ±3%."
+    }
+   }
+  },
+  {
+   "edge": "sd-vs-standard-error:confidence-interval",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "有了标准误，就能给平均数圈出范围。那里真值是 498 毫升，看圈得准不准。",
+     "en": "With standard error you can draw a range around the average. Over there, the true value is 498 ml; see how accurately the range captures it."
+    },
+    "to": {
+     "zh": "标准误和标准差只差一个 √n。那里拖动人数，看哪个变小、哪个不动。",
+     "en": "Standard error and standard deviation differ only by √n. Over there, drag the sample size and see which one shrinks and which stays put."
+    }
+   }
+  },
+  {
+   "edge": "confidence-interval:hypothesis-testing",
+   "show": "same",
+   "at": {
+    "to": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "区间里没有 500，就等于定了罪。那里换成法庭，硬币是被告。",
+     "en": "If 500 is not in the interval, that counts as a conviction. Over there, swap in a court, with the coin as the defendant."
+    },
+    "to": {
+     "zh": "除了定不定罪，还能给出一段范围。那里圈出真值大概在哪里。",
+     "en": "Apart from whether to convict, you can also get a range. Over there, draw a range where the true value probably sits."
+    }
+   }
+  },
+  {
+   "edge": "modulation:qam-adaptive-modulation",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "不只搬信号，还让幅度和相位一起变。那里看一个符号怎样带上 10 个比特。",
+     "en": "It does not only carry the signal; it also changes amplitude and phase together. Over there, see how one symbol carries 10 bits."
+    },
+    "to": {
+     "zh": "那些点是怎么发出去的？那里乘一列高频的波，把声音搬到高处。",
+     "en": "How are those dots sent out? Over there, multiply by a high-frequency wave to shift the sound up to high frequencies."
+    }
+   }
+  },
+  {
+   "edge": "modulation:path-loss-shannon-capacity",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "搬上高频以后能传多快？那里拖动到基站的距离，看上限怎样往下掉。",
+     "en": "Once moved up to high frequency, how fast can data travel? Over there, drag the distance to the base station and watch the ceiling fall."
+    },
+    "to": {
+     "zh": "高频的波里怎么藏着声音？那里看幅度跟着声音起伏。",
+     "en": "How is sound hidden in a high-frequency wave? Over there, see the amplitude rise and fall with the sound."
+    }
+   }
+  },
+  {
+   "edge": "spectrum:modulation",
+   "show": "first",
+   "at": {
+    "from": "step1",
+    "to": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "看得见频率以后，就能把它整体搬家。那里乘一个载波，整段频谱挪到高处。",
+     "en": "Once you can see the frequency, you can move the whole thing. Over there, multiply by a carrier wave and shift the whole spectrum up high."
+    },
+    "to": {
+     "zh": "信号里有哪些频率，要一个个试出来。那里用正弦当探针。",
+     "en": "Which frequencies a signal has must be found by trying them one by one. Over there, use sine waves as probes."
+    }
+   }
+  },
+  {
+   "edge": "modulation:sampling",
+   "show": "same",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "频谱也会自己撞在一起。那里采样太慢，7 Hz 的波冒充成 3 Hz。",
+     "en": "Spectra can also collide by themselves. Over there, sampling too slowly makes a 7 Hz wave pass for 3 Hz."
+    },
+    "to": {
+     "zh": "两段频谱挨得太近就会串。那里给每个电台留出 2B 的宽度。",
+     "en": "If two spectra sit too close, they bleed into each other. Over there, each station is given a width of 2B."
+    }
+   }
+  },
+  {
+   "edge": "convolution:gaussian",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "一粒骰子加一粒骰子，机会就是这样算的。那里加到 6 粒，看条形长成钟形。",
+     "en": "This is how the chances of one die plus another die are worked out. Over there, add up to 6 dice and watch the bars grow into a bell."
+    },
+    "to": {
+     "zh": "几粒骰子加起来的机会，要翻转、滑动、相乘。那里一列一列地算。",
+     "en": "The chance of several dice summed must be flipped, slid, and multiplied. Over there, work it out column by column."
+    }
+   }
+  },
+  {
+   "edge": "gaussian:geometric-brownian-motion",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "股价每天乘一个小小的数，很多天以后取对数，也是钟形。那里画出 30 条可能的路。",
+     "en": "A stock price is multiplied by a tiny number each day. After many days, its log is also a bell shape. Over there, draw 30 possible paths."
+    },
+    "to": {
+     "zh": "许多小涨跌加起来为什么总是钟形？那里拿四种随机的东西来试。",
+     "en": "Why do many small ups and downs add up to a bell shape? Over there, try four kinds of random things."
+    }
+   }
+  },
+  {
+   "edge": "gaussian:performance-bell-or-long-tail",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "许多次加起来才像钟形。那里假设人人一样能干，看名次怎样照样拉开。",
+     "en": "Only after many additions does it look like a bell. Over there, assume everyone is equally capable; ranks still spread apart."
+    },
+    "to": {
+     "zh": "324 名客服的平均通话时长更像钟形。那里看平均为什么总往钟形走。",
+     "en": "The average call length of 324 customer service staff looks more like a bell. Over there, see why averages tend toward the bell shape."
+    }
+   }
+  },
+  {
+   "edge": "gaussian:random-walk-sqrt-t",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "每步随机往左或往右，走 n 步大约散开 √n。那里换三种步子试一试。",
+     "en": "Each step goes randomly left or right, so after n steps the spread is about √n. Over there, try three kinds of steps."
+    },
+    "to": {
+     "zh": "平均的个数越多，分布越窄，也按平方根走。那里看窄了多少。",
+     "en": "The more numbers you average, the narrower the distribution, again by a square root. Over there, see how much narrower it gets."
+    }
+   }
+  },
+  {
+   "edge": "averaging-leveling:mean-median-mode",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "匀平以后的高度就是平均数。那里把它当支点，看 60 分钟的那位怎样把它拉走。",
+     "en": "The height after levelling out is the average. Over there, treat it as a fulcrum and see how the person at 60 minutes pulls it away."
+    },
+    "to": {
+     "zh": "平均数还可以想成倒果汁：全倒进长管子，再切成一样长。那里动手试试。",
+     "en": "The average can also be thought of as pouring juice: pour it all into a long tube, then cut it into equal lengths. Try it yourself there."
+    }
+   }
+  },
+  {
+   "edge": "mean-median-mode:tantrum-duration-distribution",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "发脾气多数只有几分钟，偶尔拖到二三十分钟。那里看一般多久该用哪个平均。",
+     "en": "Most tantrums last only a few minutes, sometimes 20 or 30. Over there, see how long they usually last and which average suits that."
+    },
+    "to": {
+     "zh": "一半比它短，一半比它长，这个数怎么找？那里看排在正中间的同学要走几分钟。",
+     "en": "How do you find the number with half shorter and half longer? Over there, see how many minutes the student in the exact middle has to walk."
+    }
+   }
+  },
+  {
+   "edge": "mean-median-mode:ppp-balassa-samuelson-gini",
+   "show": "used",
+   "at": {
+    "from": "step5"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "人均涨了两成，普通人却未必多拿。那里看一个国家的平均数会遮住什么。",
+     "en": "Per-person income rose 20%, but ordinary people may not get more. Over there, see what a country’s average can hide."
+    },
+    "to": {
+     "zh": "平均数被少数人拉高时，该看哪一个？那里把三种平均摆在一起选。",
+     "en": "When a few people pull the average up, which one should you look at? Over there, put the three averages side by side and choose."
+    }
+   }
+  },
+  {
+   "edge": "regression-correlation:capm-beta",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "一只股票跟着市场动多少，也是一条线的斜率。那里看 β 为 1.5 是什么意思。",
+     "en": "How much a stock moves with the market is also the slope of a line. Over there, see what a beta of 1.5 means."
+    },
+    "to": {
+     "zh": "那条线是怎么定出来的？那里让误差的平方和变到最小。",
+     "en": "How is that line decided? Over there, make the sum of squared errors as small as possible."
+    }
+   }
+  },
+  {
+   "edge": "regression-correlation:test-reliability-validity",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "让同一批人考两次，r 就成了测验稳不稳的尺子。那里把 0.82 拖到 0.98 看看。",
+     "en": "Test the same group twice, and r measures how stable the test is. Over there, drag 0.82 up to 0.98 and see."
+    },
+    "to": {
+     "zh": "0.82 是多高？那里先看点云，再看 r 从哪来。",
+     "en": "How high is 0.82? Over there, look at the scatter of points first, then see where r comes from."
+    }
+   }
+  },
+  {
+   "edge": "regression-correlation:diversification",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "雨伞店和冰淇淋店不一起亏。那里拖动比例，各买一半时波动最小。",
+     "en": "Umbrella shops and ice cream shops do not lose money together. Over there, drag the mix; the swings are smallest when you buy half of each."
+    },
+    "to": {
+     "zh": "两家店是同涨还是反着来，用一个 r 就能说。那里气温和文具销量的 r 是 −0.21。",
+     "en": "One r says whether two shops rise together or move oppositely. Over there, the r between temperature and stationery sales is −0.21."
+    }
+   }
+  },
+  {
+   "edge": "artificial-neuron-perceptron:regression-correlation",
+   "show": "same",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "去掉最后那道门，神经元就只报一个数。那里看怎样选出最贴的那条直线。",
+     "en": "Remove the last gate and the neuron only reports one number. Over there, see how to choose the line that fits best."
+    },
+    "to": {
+     "zh": "同样是乘系数再相加，多一道门就会做判断。那里用两样分数挑西瓜。",
+     "en": "Multiplying by weights and adding is the same, but one more gate lets it make decisions. Over there, pick watermelons using two scores."
+    }
+   }
+  },
+  {
+   "edge": "regression-correlation:drawing-as-test-validity",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "画人得分和智力的 r 只有 0.27。那里看它放在一个孩子身上，为什么几乎没用。",
+     "en": "The r between drawing-a-person score and intelligence is only 0.27. Over there, see why it is almost useless when applied to one child."
+    },
+    "to": {
+     "zh": "0.27 算强还是弱？那里看点云越散，r 越靠近 0。",
+     "en": "Is 0.27 strong or weak? Over there, see that the more scattered the points, the closer r is to 0."
+    }
+   }
+  },
+  {
+   "edge": "markov-chains:statistical-word-segmentation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "婴儿听两分钟没有空格的声音，就能找出词。那里看下一个音节有多好猜。",
+     "en": "Babies can find words in two minutes of speech without gaps between words. Over there, see how well you can guess the next syllable."
+    },
+    "to": {
+     "zh": "只看眼前猜下一步，也能算到很远。那里三个站的车，份额最后不再变。",
+     "en": "Guessing the next step from the present alone can still reach far. Over there, bikes at three stations settle into fixed shares."
+    }
+   }
+  },
+  {
+   "edge": "markov-chains:intergenerational-income-mobility",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "父母在哪一档，孩子有多大机会在哪一档？那里把五档排成一张表。",
+     "en": "Given which tier the parents are in, how likely is the child to land in each tier? Over there, lay the five tiers out in a table."
+    },
+    "to": {
+     "zh": "一代接一代传下去，最后会停在哪里？那里用三个站的车来算。",
+     "en": "Passed down generation after generation, where does it finally settle? Over there, work it out with bikes moving between three stations."
+    }
+   }
+  },
+  {
+   "edge": "markov-chains:religious-switching-retention",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每代有人离开，有人加入，人数往哪走？那里比较留下 85% 和 99% 的差别。",
+     "en": "Each generation some people leave and some join; where do the numbers go? Over there, compare keeping 85% with keeping 99%."
+    },
+    "to": {
+     "zh": "进出相等，份额就停住。那里每天都有车流动，三站的比例却不变。",
+     "en": "When inflow equals outflow, the shares stop changing. Over there, bikes move every day, yet each of three stations keeps its share."
+    }
+   }
+  },
+  {
+   "edge": "markov-chains:sleep-stages-cycle",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "照一张转移表跑出的夜晚，和真人的对不上。那里看脑除了现在，还记着什么。",
+     "en": "A night generated from a transition table does not match a real one. Over there, see whether the brain remembers more than the present."
+    },
+    "to": {
+     "zh": "只凭现在这一段猜下一段，会走到哪里？那里先看最简单的规矩。",
+     "en": "Guessing the next stage from only the current one, where does it lead? Over there, first look at the simplest rule."
+    }
+   }
+  },
+  {
+   "edge": "impulse:convolution",
+   "show": "used",
+   "at": {
+    "from": "step1",
+    "to": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "每一下都留下一个回声，全加起来就是输出。那里把五次拍手一格一格相加。",
+     "en": "Each clap leaves an echo, and adding them all gives the output. Over there, add five claps together one cell at a time."
+    },
+    "to": {
+     "zh": "只拍一下，就能猜出盒子对任何输入的回答。那里先猜，再让它真跑一遍。",
+     "en": "One clap is enough to guess how the box answers any input. Over there, guess first, then run it for real."
+    }
+   }
+  },
+  {
+   "edge": "convolution:spread-spectrum-correlation",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "手机拿 1,023 位的码滑着对，对齐时突然变大。那里看信号怎样从噪声里站出来。",
+     "en": "A phone slides a 1,023-bit code along to match it; when aligned, the value suddenly jumps. Over there, see the signal rise out of noise."
+    },
+    "to": {
+     "zh": "滑动、相乘、相加，这三步怎么走？那里按列算给你看。",
+     "en": "Slide, multiply, add: how do these three steps go? Over there, it is worked out column by column for you."
+    }
+   }
+  },
+  {
+   "edge": "convolution:pulse-compression-chirp",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "拿发出去的滑音去对回波，10 微秒的长脉冲压成一个尖。那里看两个目标怎样分开。",
+     "en": "Match the outgoing sweep against the echo, and a 10-microsecond pulse compresses into a sharp spike. Over there, see how targets separate."
+    },
+    "to": {
+     "zh": "一边滑一边量重叠，是什么算法？那里先用一串小数手算。",
+     "en": "What is this slide-and-measure-the-overlap algorithm? Over there, first work it out by hand with a row of decimals."
+    }
+   }
+  },
+  {
+   "edge": "convolution:adaptive-filter-lms",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "每个邻居占几分，机器可以自己学。那里耳机每秒改 16,000 次。",
+     "en": "A machine can learn for itself how much weight each neighbour gets. Over there, earphones update it 16,000 times a second."
+    },
+    "to": {
+     "zh": "几个数各乘一个权重再相加，也能去噪。那里看窗口越宽，剩下的噪声越小。",
+     "en": "Several numbers, each multiplied by a weight and added, can also remove noise. Over there, see the noise left shrink as the window widens."
+    }
+   }
+  },
+  {
+   "edge": "convolution:fmri-bold-signal",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "每次脑活动都留下一条慢慢的血流尾巴。那里看两次活动怎样糊成一次。",
+     "en": "Each brain activity leaves a slow blood-flow tail. Over there, see how two activities blur into one."
+    },
+    "to": {
+     "zh": "尾巴叠尾巴，该怎么加？那里用五次拍手的回响来练。",
+     "en": "How do you add tails onto tails? Over there, practise with the echoes of five claps."
+    }
+   }
+  },
+  {
+   "edge": "fourier:wavelets",
+   "show": "first",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "看得清频率，就看不清时间。那里让窗口自己伸缩，两头都照顾。",
+     "en": "Seeing frequency clearly means seeing time poorly. Over there, the window stretches and shrinks by itself, serving both ends."
+    },
+    "to": {
+     "zh": "窗口越长，频率分得越细。那里先用固定的窗口试一遍。",
+     "en": "The longer the window, the finer the frequency split. Over there, first try a fixed window."
+    }
+   }
+  },
+  {
+   "edge": "wavelets:block-cosine-transform",
+   "show": "contrast",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "小波只占一小块。那里换成 64 种铺满方块的花纹，JPG 就是这样拆照片的。",
+     "en": "A wavelet covers only a small patch. Over there, switch to 64 patterns that tile the whole block, which is how JPG splits a photo."
+    },
+    "to": {
+     "zh": "突然的一跳，用铺满的花纹很费事。那里换一种只占一小块的波来记。",
+     "en": "A sudden jump is costly to record with patterns that cover everything. Over there, switch to a wave that covers only a small patch."
+    }
+   }
+  },
+  {
+   "edge": "wavelets:gravitational-wave-chirp",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "两个黑洞越绕越快，频率从 35 赫兹扫到 250。那里可以慢放这一声。",
+     "en": "Two black holes circle faster and faster, with frequency sweeping from 35 Hz to 250. Over there, you can slow down this sound."
+    },
+    "to": {
+     "zh": "频率一直在变的声音怎么画？那里把时间和频率放在同一张图上。",
+     "en": "How do you draw a sound whose frequency keeps changing? Over there, put time and frequency on one chart."
+    }
+   }
+  },
+  {
+   "edge": "laplace:z-transform",
+   "show": "first",
+   "at": {
+    "from": "step0",
+    "to": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "每隔 T 秒记一次，连续的波就变成一串乘方。那里看平面怎样卷成圆。",
+     "en": "Every T seconds a reading is taken, and the continuous wave becomes a string of powers. Over there, see how the plane rolls into a circle."
+    },
+    "to": {
+     "zh": "没采样之前，点住在另一张平面上。那里拖动一个点，看波怎样变大变小。",
+     "en": "Before sampling, the point lives on another plane. Over there, drag one point and see how the wave gets bigger or smaller."
+    }
+   }
+  },
+  {
+   "edge": "poles:z-transform",
+   "show": "same",
+   "at": {
+    "to": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "采样以后，稳不稳要看单位圆。那里换三块区域，看序列收住还是冲出去。",
+     "en": "After sampling, stability depends on the unit circle. Over there, switch between three regions and see whether it settles or shoots out."
+    },
+    "to": {
+     "zh": "连续的信号，稳不稳看在左边还是右边。那里把极点拖过中线试试。",
+     "en": "For a continuous signal, stability depends on whether the pole is on the left or the right. Over there, drag a pole past the middle line."
+    }
+   }
+  },
+  {
+   "edge": "sampling:z-transform",
+   "show": "used",
+   "at": {
+    "to": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "两个频率采样后分不开，在那里会落到同一个点：转满一圈，又回到原处。",
+     "en": "Two frequencies cannot be told apart once sampled. Over there, they land on one point: after a full turn you are back where you started."
+    },
+    "to": {
+     "zh": "转一圈又回来，就是混叠。那里 7 Hz 的波，采样后看着像 3 Hz。",
+     "en": "Going round a full turn and returning is aliasing. Over there, a 7 Hz wave looks like 3 Hz once sampled."
+    }
+   }
+  },
+  {
+   "edge": "probability:availability-representativeness",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "琳达是出纳，还是出纳又参加运动？那里约 85% 的人选了不可能更大的那个。",
+     "en": "Is Linda a bank teller, or a teller who also joins a movement? Over there, about 85% chose the option that cannot be more likely."
+    },
+    "to": {
+     "zh": "“像”不等于“多”。那里先数一堆邮件里本来有多少垃圾。",
+     "en": "“Looking like” is not “being common.” Over there, first count how much spam a pile of emails really holds."
+    }
+   }
+  },
+  {
+   "edge": "bayes:information-cascade-herding",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "前面两个人都进了同一家店，你还信自己的判断吗？那里看一整串人怎样一起走错。",
+     "en": "Two people ahead of you chose the same shop; do you still trust your own judgment? Over there, watch a line of people go wrong together."
+    },
+    "to": {
+     "zh": "几条证据怎样合成一个看法？那里把每条证据的倍数乘起来。",
+     "en": "How do several pieces of evidence combine into one view? Over there, multiply each piece of evidence’s ratio together."
+    }
+   }
+  },
+  {
+   "edge": "bayes:ldpc-belief-propagation",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "译码时，每个比特一遍遍听别人的意见。那里看被噪声弄糊的 0 和 1 怎样救回来。",
+     "en": "When decoding, each bit hears others’ opinions again and again. Over there, see how 0s and 1s blurred by noise are rescued."
+    },
+    "to": {
+     "zh": "证据一条条来，旧看法就一次次改。那里换成邮件里的词，乘上倍数。",
+     "en": "Evidence arrives piece by piece and the old view is revised again and again. Over there, use words in an email and multiply by the ratio."
+    }
+   }
+  },
+  {
+   "edge": "bayes:motivated-reasoning",
+   "show": "used",
+   "at": {
+    "from": "step5"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "读同一份证据，两边都动了一点，差距还在。那里看支持和反对死刑的人怎样打分。",
+     "en": "Read the same evidence: both sides move a little, but the gap remains. Over there, see how death-penalty supporters and opponents score it."
+    },
+    "to": {
+     "zh": "起点不同的两个人，看够多数据会靠拢吗？那里差距从 0.53 缩到 0.02。",
+     "en": "Do two people starting from different points come together with enough data? Over there, the gap shrinks from 0.53 to 0.02."
+    }
+   }
+  },
+  {
+   "edge": "bayes:bandit-arms",
+   "show": "used",
+   "at": {
+    "from": "step4",
+    "to": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "每来一个结果就改一次看法。那里用它在几台老虎机里挑下一台。",
+     "en": "Each new result revises your view. Over there, use it to pick the next machine among several slot machines."
+    },
+    "to": {
+     "zh": "一台机器的中奖率，怎么越看越准？那里看 400 位访客，曲线越来越窄。",
+     "en": "How does the estimate of one machine’s win rate sharpen? Over there, as 400 visitors come in, the curve narrows."
+    }
+   }
+  },
+  {
+   "edge": "bayes:sleeping-beauty-problem",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "她醒来时，硬币是正面的机会是 1/2 还是 1/3？那里两种数法都能试。",
+     "en": "When she wakes, is the chance the coin landed heads 1/2 or 1/3? Over there, you can try both ways of counting."
+    },
+    "to": {
+     "zh": "按谁来数，答案就不同。那里竖着看是 90%，横着看就小得多。",
+     "en": "The answer depends on who does the counting. Over there, read down and it is 90%; read across and it is much smaller."
+    }
+   }
+  },
+  {
+   "edge": "bayes:information-protocol",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "同样看见一只羊，主持人知不知情，答案就不同。那里换一个主持人再数。",
+     "en": "Seeing the same sheep, whether the host knows or not changes the answer. Over there, swap in another host and count again."
+    },
+    "to": {
+     "zh": "在每种真相下，看见这件事的机会各多大？那里把它变成一个倍数。",
+     "en": "Under each version of the truth, how likely is it that you see this? Over there, turn that into a ratio."
+    }
+   }
+  },
+  {
+   "edge": "problem-of-induction:bayes",
+   "show": "used",
+   "at": {
+    "to": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "证明不了，还能更有把握。那里看一条证据怎样把看法推动一段。",
+     "en": "You cannot prove it, but you can become more confident. Over there, see how one piece of evidence pushes a view a step."
+    },
+    "to": {
+     "zh": "见过一千只白天鹅，能断定都是白的吗？那里看证据再多，也差最后一步。",
+     "en": "Having seen a thousand white swans, can you conclude they are all white? Over there, see that even more evidence still lacks the last step."
+    }
+   }
+  },
+  {
+   "edge": "bayes:hypothesis-testing",
+   "show": "contrast",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "“无辜却这么巧”和“这么巧就不无辜”是两回事。那里抛 20 次，15 次正面。",
+     "en": "“This rare, if innocent” and “this rare, so not innocent” are two different things. Over there, 20 coin flips give 15 heads."
+    },
+    "to": {
+     "zh": "p 值小，不等于被告有罪的机会大。那里把两个方向的问题分开算。",
+     "en": "A small p-value does not mean the defendant is likely guilty. Over there, work out the two directions separately."
+    }
+   }
+  },
+  {
+   "edge": "lti:superposition",
+   "show": "used",
+   "at": {
+    "from": "step2",
+    "to": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "声音叠在一起，只是一刻一刻相加。那里把三段正弦加成一条曲线。",
+     "en": "Sounds overlapping are just adding moment by moment. Over there, add three sine waves into one curve."
+    },
+    "to": {
+     "zh": "先加再送，和分开送再加，什么盒子才一样？那里给盒子做体检。",
+     "en": "Add then send, versus send separately then add: which kind of box makes them the same? Over there, give the box a checkup."
+    }
+   }
+  },
+  {
+   "edge": "lti:step-response",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "推一下看反应",
+     "en": "push once and watch the response"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "推一下不松手，系统会冲过头吗？那里看冲高多少只由一个数决定。",
+     "en": "Push and keep pushing: will the system overshoot? Over there, see that one number alone decides how far it goes past."
+    },
+    "to": {
+     "zh": "一直推着和只敲一下，藏着同样的消息。那里把敲一下的回答一格格累加。",
+     "en": "A steady push and a single tap carry the same information. Over there, add up the tap’s response one cell at a time."
+    }
+   }
+  },
+  {
+   "edge": "impulse:adaptive-filter-lms",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "不用拍一下，机器边听边学，也能学到这个回答。那里看权重怎样长成耳罩的样子。",
+     "en": "Without a single tap, a machine learns this response by listening as it goes. Over there, see how weights grow into earmuff shapes."
+    },
+    "to": {
+     "zh": "它学到的权重是什么？那里拍盒子一下，录下的回答就是它。",
+     "en": "What weights has it learned? Over there, tap the box once and the response you record is it."
+    }
+   }
+  },
+  {
+   "edge": "impulse:freqresp",
+   "show": "same",
+   "at": {
+    "from": "step5"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "把每个频率都送进盒子试一遍。那里一档一档调高，看放行多少。",
+     "en": "Send every frequency into the box to test. Over there, raise them one band at a time and see how much passes through."
+    },
+    "to": {
+     "zh": "正弦进去，出来还是同频率的正弦。那里从拍一下的回答直接算出放行多少。",
+     "en": "Send in a sine wave, and the same frequency comes out. Over there, work out how much passes straight from the response to a single tap."
+    }
+   }
+  },
+  {
+   "edge": "laplace:fourier",
+   "show": "same",
+   "at": {
+    "from": "step2",
+    "to": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "沿着中线切一刀，地形就成了频谱。那里用正弦当探针，把几种频率找出来。",
+     "en": "Cut along the middle line and the terrain becomes a spectrum. Over there, use sine waves as probes to find several frequencies."
+    },
+    "to": {
+     "zh": "正弦量不了越来越大的信号。那里给每个频率再配一个增长的快慢。",
+     "en": "Sine waves cannot measure a signal that keeps growing. Over there, each frequency is given its own rate of growth."
+    }
+   }
+  },
+  {
+   "edge": "exponential-decay-equation:laplace",
+   "show": "used",
+   "at": {
+    "to": "step0"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "衰减变成一个点",
+     "en": "decay becomes a single point"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "茶越凉越慢，这种变小的样子可以写成平面上的一个点。那里拖动它。",
+     "en": "Tea cools more slowly as it gets colder; this kind of shrinking can be written as one point on a plane. Over there, drag it."
+    },
+    "to": {
+     "zh": "慢慢变小的信号哪里有？那里茶在变凉，咖啡因在散，碘在衰变。",
+     "en": "Where do slowly shrinking signals appear? Over there, tea cools, caffeine fades, and iodine decays."
+    }
+   }
+  },
+  {
+   "edge": "complex:poles",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "转多少、伸多少，两个数就够。那里拖动一对点，看振动是消失还是变大。",
+     "en": "Two numbers set how much to turn and how much to stretch. Over there, drag a pair of points and see whether vibration dies or grows."
+    },
+    "to": {
+     "zh": "一个点怎么又管大小又管转动？那里乘一个复数，图案一边转一边伸缩。",
+     "en": "How can one point control both size and turning? Over there, multiply by a complex number; the picture turns while it stretches or shrinks."
+    }
+   }
+  },
+  {
+   "edge": "poles:step-response",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "极点离中线近，振动久久不停。那里看推一下以后，会冲过头多少。",
+     "en": "A pole close to the middle line lets vibration last a long time. Over there, see how much it overshoots after a push."
+    },
+    "to": {
+     "zh": "冲多高、晃多久，都写在两个点的位置上。那里拖动它们看看。",
+     "en": "How high it overshoots and how long it wobbles are all written in the positions of the two points. Over there, drag them and see."
+    }
+   }
+  },
+  {
+   "edge": "poles:multiplier-accelerator-cycle",
+   "show": "same",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "经济也会自己摆：根是复数，产出就一高一低。那里看它收住还是散开。",
+     "en": "The economy also swings by itself: when the roots are complex, output goes up and down. Over there, see whether it settles or spreads out."
+    },
+    "to": {
+     "zh": "为什么看两个根就知道会不会发散？那里把极点从左边拖到右边。",
+     "en": "Why can you tell from two roots whether it will diverge? Over there, drag a pole from the left side to the right."
+    }
+   }
+  },
+  {
+   "edge": "poles:freqresp",
+   "show": "same",
+   "at": {
+    "from": "step5",
+    "to": "step5"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "走到极点旁边，增益就冒尖。那里换成滤波器，看它放行哪一段频率。",
+     "en": "Walk close to a pole and the gain spikes. Over there, switch to a filter and see which section of frequencies it lets through."
+    },
+    "to": {
+     "zh": "滤波器的尖峰从哪来？那里沿着一条线走过去，越靠近极点越高。",
+     "en": "Where does the filter’s peak come from? Over there, walk along a line and see that it gets higher the closer you are to a pole."
+    }
+   }
+  },
+  {
+   "edge": "rounding-modes:quantisation-table",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "取整丢掉零头",
+     "en": "rounding drops the leftover part"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "取整也能让照片变小。那里把细花纹的强度除以 40，约 18 就变成了 0。",
+     "en": "Rounding can also make a photo smaller. Over there, divide the strength of fine patterns by 40, and about 18 becomes 0."
+    },
+    "to": {
+     "zh": "正好一半，该进还是该舍？那里看几种舍入规则，哪一种不偏心。",
+     "en": "Exactly halfway, should it round up or down? Over there, see several rounding rules and which one is not biased."
+    }
+   }
+  },
+  {
+   "edge": "quantisation-table:quantization",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都把数存粗一点",
+     "en": "both store numbers more coarsely"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "模型的权重也可以存得粗一点。那里把每个权重压成更少的位，读得更快。",
+     "en": "Model weights can also be stored a bit coarser. Over there, squeeze each weight into fewer bits, so it reads faster."
+    },
+    "to": {
+     "zh": "照片也这样省地方。那里每种花纹除以一个数再取整，细的先变成零。",
+     "en": "Photos save space this way too. Over there, divide each pattern by a number and round, so the fine ones turn into zero first."
+    }
+   }
+  },
+  {
+   "edge": "rounding-modes:generation-loss",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "反复取整攒误差",
+     "en": "repeated rounding builds up error"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "舍入一次不要紧，反复舍入呢？那里把同一张图存三十次。",
+     "en": "One rounding does not matter, but what about repeated rounding? Over there, save the same image 30 times."
+    },
+    "to": {
+     "zh": "每次都重新舍入，误差会不会朝一边攒？那里用超市抹零头来说。",
+     "en": "Each time it is rounded again, does the error build up in one direction? Over there, a supermarket rounding off the change explains it."
+    }
+   }
+  },
+  {
+   "edge": "predictive-compression-entropy:jpeg-or-png",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "先猜再存差别",
+     "en": "guess first, store the difference"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "猜得准，文件就小，PNG 也是这个办法。那里同一张图，比 JPG 和 PNG 谁小。",
+     "en": "Good guesses make a file smaller, and PNG works this way too. Over there, take the same picture and compare whether JPG or PNG is smaller."
+    },
+    "to": {
+     "zh": "天空为什么好压，草地为什么难压？那里先猜左边那个点，只存猜错多少。",
+     "en": "Why is sky easy to compress and grass hard? Over there, guess each pixel from the one on its left, and store only how far off you were."
+    }
+   }
+  },
+  {
+   "edge": "fourier:block-cosine-transform",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "正弦能拼出方波，也能拼出照片。那里用 64 种花纹拼一个小方块。",
+     "en": "Sine waves can build a square wave, and also a photo. Over there, use 64 patterns to build a small block."
+    },
+    "to": {
+     "zh": "先看一条线怎么用波拼出来。那里用一列列正弦，慢慢凑出方方的波。",
+     "en": "First see how a line is built from waves. Over there, sine after sine is added, gradually shaping a square wave."
+    }
+   }
+  },
+  {
+   "edge": "low-rank-approximation:block-cosine-transform",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "留下几层就认得出画。那里的 64 种花纹是固定的，每张照片都用同一套。",
+     "en": "Keeping a few layers is enough to recognise the picture. Over there, the 64 patterns are fixed, and every photo uses the same set."
+    },
+    "to": {
+     "zh": "也可以让每张图自己挑花纹。那里把蒙娜丽莎拆成层，只留前几层。",
+     "en": "You can also let each image pick its own patterns. Over there, split the Mona Lisa into layers and keep only the first few."
+    }
+   }
+  },
+  {
+   "edge": "dsc-chroma:jpeg-coarse-colour",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "照片文件也这样省颜色。那里把明暗和颜色各存粗一次，看哪个看得出来。",
+     "en": "Photo files save colour this way too. Over there, store brightness and colour each more coarsely once, and see which one you notice."
+    },
+    "to": {
+     "zh": "接显示器的线也会少送颜色。那里看蓝底红字怎样糊掉。",
+     "en": "Display cables also send less colour. Over there, see how red text on a blue background gets blurred."
+    }
+   }
+  },
+  {
+   "edge": "cone-response-trichromacy:jpeg-coarse-colour",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "借眼睛省颜色",
+     "en": "borrow eye limits to save colour"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "眼睛用三个数看颜色，太细的彩纹却分不清。那里看 JPG 怎样借这一点省下一半。",
+     "en": "Eyes read colour with three numbers, but fine coloured stripes cannot be told apart. Over there, see how JPG uses this to save half."
+    },
+    "to": {
+     "zh": "眼睛到底怎么看颜色？那里一整条光谱，最后只剩三个数。",
+     "en": "How do eyes actually see colour? Over there, a whole spectrum ends up as just three numbers."
+    }
+   }
+  },
+  {
+   "edge": "source-coding-huffman-arithmetic:zigzag-run-length",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "常见的给短码，JPG 也这么收尾。那里把 64 个数写成一小串 0 和 1。",
+     "en": "Common things get short codes, and JPG ends this way too. Over there, write 64 numbers as a short string of 0s and 1s."
+    },
+    "to": {
+     "zh": "“后面全是零”只用 4 位，凭什么这么短？那里用一棵树给符号排长短。",
+     "en": "“All the rest are zero” takes only 4 bits. How can it be so short? Over there, a tree assigns symbols short or long codes."
+    }
+   }
+  },
+  {
+   "edge": "compression-is-prediction:image-coding-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "图片也能先猜再存。那里新格式用旁边的点猜出这一块，只记猜错的。",
+     "en": "Images can also guess first and then store. Over there, the new format uses nearby dots to guess this block and records only the misses."
+    },
+    "to": {
+     "zh": "为什么猜得准就存得少？那里让同一个编码器换几个预测器来比。",
+     "en": "Why does a good guess mean less storage? Over there, one encoder is tried with several predictors in turn."
+    }
+   }
+  },
+  {
+   "edge": "law-of-truly-large-numbers:prosecutors-fallacy",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "百万分之一的巧合，放到一千万人里就不稀奇。那里看它怎样误导法庭。",
+     "en": "A one-in-a-million coincidence is not rare among ten million people. Over there, see how it can mislead a court."
+    },
+    "to": {
+     "zh": "稀奇事落在某个人头上，和落在你头上，是两个问题。那里拖动人数看看。",
+     "en": "A rare event hitting some person and hitting you are two different questions. Over there, drag the number of people and see."
+    }
+   }
+  },
+  {
+   "edge": "birthday-problem:isonymy",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两两碰上的机会",
+     "en": "chance that any two match"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "不比生日，比姓氏呢？那里介绍一千对陌生人，看几对同姓。",
+     "en": "Not birthdays, but surnames? Over there, introduce 1,000 pairs of strangers and see how many pairs share a surname."
+    },
+    "to": {
+     "zh": "两个人碰巧一样不难，人多了更容易。那里 23 个人就有 253 对。",
+     "en": "Two people matching by chance is not hard, and more people makes it easier. Over there, 23 people make 253 pairs."
+    }
+   }
+  },
+  {
+   "edge": "cancellation-summation:calculate-standard-deviation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "标准差要把许多平方加起来，计算机会在这里出错。那里先用五个数手算一遍。",
+     "en": "Standard deviation adds up many squares, which is where a computer can go wrong. Over there, first work it out by hand with five numbers."
+    },
+    "to": {
+     "zh": "同一组数，计算机换个算法会算错。那里比三种求方差的办法。",
+     "en": "Change the method, and a computer can get the same numbers wrong. Over there, compare three ways to find the variance."
+    }
+   }
+  },
+  {
+   "edge": "empirical-rule-chebyshev:fat-tails-levy-stable",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "钟形说几乎不会发生的大涨大跌，市场里多得多。那里看纳斯达克的真实涨跌。",
+     "en": "The bell curve says big rises and falls almost never happen, yet they are far more common in markets. Over there, see Nasdaq’s real moves."
+    },
+    "to": {
+     "zh": "钟形的 95% 换个形状就不准。那里选一条重尾巴，看外面多出多少。",
+     "en": "The bell curve’s 95% is off once the shape changes. Over there, pick a heavy tail and see how much more lies outside."
+    }
+   }
+  },
+  {
+   "edge": "independent-errors-in-quadrature:random-walk-sqrt-t",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "误差 3 和 4，合起来是 5。走很多步也一样，那里看 n 步只散开 √n。",
+     "en": "Errors of 3 and 4 combine to 5, and the same goes for many steps. Over there, see that n steps spread only by √n."
+    },
+    "to": {
+     "zh": "为什么不是直接相加？那里用一个直角三角形，把两份误差合起来。",
+     "en": "Why not just add them directly? Over there, use a right-angled triangle to combine the two errors."
+    }
+   }
+  },
+  {
+   "edge": "independent-errors-in-quadrature:mean-variance-efficient-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "两样东西不一起涨跌，合起来就更稳。那里混合四只资产，找最平稳的搭配。",
+     "en": "Two things that do not rise and fall together are steadier together. Over there, mix four assets and find the steadiest combination."
+    },
+    "to": {
+     "zh": "合起来的波动为什么比相加小？那里拖动 r，看三角形的第三边。",
+     "en": "Why is combined volatility smaller than simply adding? Over there, drag r and watch the third side of the triangle."
+    }
+   }
+  },
+  {
+   "edge": "binomial-normal:pass-rate-against-chance",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "30 位评判里骗过几位，才算通过？那里看纯靠扔硬币能得几分。",
+     "en": "How many of 30 judges must be fooled to pass? Over there, see what score pure coin tossing can get."
+    },
+    "to": {
+     "zh": "全靠瞎猜，会猜对几次？那里让小球落下，数每一格的机会。",
+     "en": "If you are only guessing, how many times will you be right? Over there, drop balls and count the chance for each slot."
+    }
+   }
+  },
+  {
+   "edge": "binomial-normal:iq-score-norms",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "智商 115 就是比平均高一个标准差。那里看名次怎样换成分数。",
+     "en": "An IQ of 115 is one standard deviation above the average. Over there, see how a rank turns into a score."
+    },
+    "to": {
+     "zh": "不同的钟形怎样放到一把尺子上？那里减去平均，再除以宽度。",
+     "en": "How do different bell curves go on one ruler? Over there, subtract the average, then divide by the width."
+    }
+   }
+  },
+  {
+   "edge": "binomial-normal:crr-binomial-tree",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "先涨后跌和先跌后涨，走到同一个价。那里用这棵树给期权定价。",
+     "en": "Going up then down and going down then up reach the same price. Over there, use this tree to price options."
+    },
+    "to": {
+     "zh": "走到同一格有几条路？那里先数清每一排的路。",
+     "en": "How many paths lead to the same node? Over there, first count each row of paths."
+    }
+   }
+  },
+  {
+   "edge": "feedback:bicycle-self-stability",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "没人骑的自行车，也会往倒的那边拐。那里推它一把，看它倒不倒。",
+     "en": "A riderless bicycle still turns toward the side it is falling. Over there, push it and see whether it stays up."
+    },
+    "to": {
+     "zh": "往哪边倒就往哪边追，是一条通用的规矩。那里调大力气，看小车站不站得住。",
+     "en": "Chasing whichever way you fall is a general rule. Over there, turn up the force and see whether the little cart stays standing."
+    }
+   }
+  },
+  {
+   "edge": "feedback:pid-controller",
+   "show": "used",
+   "at": {
+    "to": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "只按差多少来推，会停在目标下面一截。那里让无人机飞到 5 米高试试。",
+     "en": "Pushing only by the size of the error stops short of the target. Over there, try flying a drone to 5 metres."
+    },
+    "to": {
+     "zh": "同一条规矩也能让双轮车不倒。那里往哪边倾，就往哪边开。",
+     "en": "The same rule can also keep a two-wheeled cart upright. Over there, it steers toward whichever side it leans."
+    }
+   }
+  },
+  {
+   "edge": "feedback:climate-feedback",
+   "show": "contrast",
+   "at": {
+    "to": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "有的反馈不往回拉，反而放大。那里冰雪融化，地面变暗，又暖一点。",
+     "en": "Some feedback does not pull back; it amplifies. Over there, melting ice and snow leave darker ground, which warms a bit more."
+    },
+    "to": {
+     "zh": "反馈也能往回拉。那里车往右倾，轮子就往右追，把它扶正。",
+     "en": "Feedback can also pull back. Over there, when the cart leans right, the wheels steer right to set it upright."
+    }
+   }
+  },
+  {
+   "edge": "feedback:hpa-axis-cortisol-feedback",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "身体里也有自己关自己的圈。那里皮质醇升高，就回头叫上面少发命令。",
+     "en": "The body also has loops that switch themselves off. Over there, when cortisol rises, it tells the top to send fewer orders."
+    },
+    "to": {
+     "zh": "量一量，差了就改，再量一量。那里用一辆双轮车，看这个圈怎样跑。",
+     "en": "Measure, correct if off, measure again. Over there, use a two-wheeled cart to see how this loop runs."
+    }
+   }
+  },
+  {
+   "edge": "positive-predictive-value:statistical-power-replication",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "把“显著”当成一次阳性，有多少是真的？那里拿 1,000 个想法来数。",
+     "en": "Taking “significant” as one positive result, how many are real? Over there, count with 1,000 ideas."
+    },
+    "to": {
+     "zh": "阳性里有几成是真的，先用人来数。那里 1000 个圆点代表 1000 个人。",
+     "en": "What share of positive results is real? Count it in people first. Over there, 1,000 dots stand for 1,000 people."
+    }
+   }
+  },
+  {
+   "edge": "positive-predictive-value:combined-evidence-attribution",
+   "show": "used",
+   "at": {
+    "from": "step5"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "一项检测说不准，就再来一项。那里六幅画，最多选三项检测来认来历。",
+     "en": "If one test is not conclusive, add another. Over there are six paintings: pick up to three tests to work out their origins."
+    },
+    "to": {
+     "zh": "再测一次，把握能升到多少？那里从 27% 到 87%，再到 99%。",
+     "en": "How much more confident after testing again? Over there, it rises from 27% to 87%, then to 99%."
+    }
+   }
+  },
+  {
+   "edge": "confounding-causal-diagram:age-order-confound",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "老大总比老二大几岁，差别是排行还是年龄？那里换成同一岁数再比。",
+     "en": "The eldest is always a few years older than the second. Is a difference down to birth order or age? Over there, compare at the same age."
+    },
+    "to": {
+     "zh": "年龄藏在背后，排行看着就像原因。那里用箭头画出四种来路。",
+     "en": "Age hides in the background, so birth order looks like a cause. Over there, arrows draw four possible sources."
+    }
+   }
+  },
+  {
+   "edge": "conditional-reasoning-forms:confounding-causal-diagram",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "排队不一定因为好吃，也可能在打折。那里看两样东西一起变，有几种来路。",
+     "en": "Queues need not mean good food; there may be a discount. Over there, see how many sources there are when two things change together."
+    },
+    "to": {
+     "zh": "看到结果就倒推原因，哪里会错？那里用一家排队的面馆，列出四种推法。",
+     "en": "When you see a result and reason back to its cause, where can you go wrong? Over there, a noodle shop queue lays out four ways to reason."
+    }
+   }
+  },
+  {
+   "edge": "confounding-causal-diagram:physical-punishment-evidence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "挨打多的孩子问题也多，是打出来的吗？那里看研究排除了多少别的解释。",
+     "en": "Children spanked more also have more problems. Is spanking the cause? Over there, see which other explanations were ruled out."
+    },
+    "to": {
+     "zh": "两样东西一起出现，有四种来路。那里先用冰淇淋和溺水来分。",
+     "en": "Two things appearing together can come from four sources. Over there, first separate them using ice cream and drowning."
+    }
+   }
+  },
+  {
+   "edge": "randomised-controlled-trial:vaccine-efficacy-relative-risk",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "三万多人随机分两组，一组 8 例，一组 162 例。那里拖动数字，看区间怎么变。",
+     "en": "Over 30,000 people split at random: 8 cases in one group, 162 in the other. Over there, drag the numbers and watch the interval change."
+    },
+    "to": {
+     "zh": "为什么要随机分组？那里比一比自己选和抛硬币，结果差在哪里。",
+     "en": "Why must groups be randomised? Over there, compare letting people choose with tossing a coin, and see how the results differ."
+    }
+   }
+  },
+  {
+   "edge": "randomised-controlled-trial:bandit-arms",
+   "show": "contrast",
+   "at": {
+    "to": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "一半人一直用差的那种，值得吗？那里先试几次再定，看总共亏多少。",
+     "en": "Half the people keep using the worse one. Is it worth it? Over there, try a few times before deciding, and see how much is lost in total."
+    },
+    "to": {
+     "zh": "老虎机想多赢，试验想看清。那里坚持抛硬币分组，才知道是谁的功劳。",
+     "en": "A slot machine wants to win more; an experiment wants to see clearly. Over there, keep to coin-toss grouping to know whose credit it is."
+    }
+   }
+  },
+  {
+   "edge": "difference-in-differences:measuring-tariff-pass-through",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "加了关税，涨的价里有多少算关税的？那里减去没加税的商品也涨的部分。",
+     "en": "After a tariff, how much of the price rise is due to the tariff? Over there, subtract the part that rose even on goods without a tariff."
+    },
+    "to": {
+     "zh": "减掉对照组这一招，从两个州的快餐店看最清楚。那里工资涨了，雇员没少。",
+     "en": "The control-group trick is clearest with fast-food shops in two states. Over there, wages rose, and employment did not fall."
+    }
+   }
+  },
+  {
+   "edge": "difference-in-differences:monopsony-minimum-wage",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "涨了最低工资，每家店反而多了近 3 个人。那里看只有一家雇主时，工资会怎样。",
+     "en": "After the minimum wage rose, each shop actually gained nearly 3 workers. Over there, see how wages behave when there is only one employer."
+    },
+    "to": {
+     "zh": "怎么知道是工资的作用？那里拿没涨工资的邻州来比。",
+     "en": "How do you know it was the wage that did it? Over there, compare with a neighbouring state where wages did not rise."
+    }
+   }
+  },
+  {
+   "edge": "instrumental-variables:institutions-growth-evidence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "制度让不让国家变富？也要借一样东西来分。那里借的是殖民的历史。",
+     "en": "Do institutions make a country rich? You also need something to separate them out. Over there, the thing borrowed is colonial history."
+    },
+    "to": {
+     "zh": "借来的变量要满足什么？那里用出生的季度，算多读一年书值多少。",
+     "en": "What must a borrowed variable satisfy? Over there, use the birth quarter to work out what one extra year of school is worth."
+    }
+   }
+  },
+  {
+   "edge": "statistical-power-replication:marshmallow-replication",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "人多了，棉花糖的预言就缩水。那里 552 个孩子，联系小了将近一半。",
+     "en": "With more people, the marshmallow prediction shrinks. Over there, with 552 children, the link is nearly halved."
+    },
+    "to": {
+     "zh": "小研究为什么常把效果说大？那里一口气做 100 项研究来看。",
+     "en": "Why do small studies often overstate effects? Over there, look at 100 studies run in one go."
+    }
+   }
+  },
+  {
+   "edge": "hypothesis-testing:statistical-power-replication",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "人数不够，真的也测不出。那里把一个领域的研究放在一起，看有几成可信。",
+     "en": "Too few people, and even a real effect cannot be detected. Over there, put one field’s studies together and see how many can be trusted."
+    },
+    "to": {
+     "zh": "要试多少次才看得出差别？那里算出一枚偏心的硬币要抛 49 次。",
+     "en": "How many tries does it take before a difference shows? Over there, it works out that a biased coin needs 49 tosses."
+    }
+   }
+  },
+  {
+   "edge": "hypothesis-testing:standard-of-proof",
+   "show": "same",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "法官也要定一道线。那里 124 位美国法官，把排除合理怀疑说成约 90%。",
+     "en": "Judges must also draw a line. Over there, 124 US judges put “beyond reasonable doubt” at about 90%."
+    },
+    "to": {
+     "zh": "线定得严，冤枉的少，放过的多。那里用抛硬币把它算出来。",
+     "en": "A strict line means fewer innocent people wrongly convicted and more guilty people let go. Over there, coin tossing works it out."
+    }
+   }
+  },
+  {
+   "edge": "falsifiability:hypothesis-testing",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "多离谱才算推翻？先要说好。那里用抛 20 次硬币来定。",
+     "en": "How far off must it be to count as refuted? Settle that first. Over there, use 20 coin tosses to decide."
+    },
+    "to": {
+     "zh": "先说好什么结果算错，才经得起检验。那里比三句关于下雨的话。",
+     "en": "Say first which result would count as wrong, so it can stand up to testing. Over there, compare three statements about rain."
+    }
+   }
+  },
+  {
+   "edge": "signal-detection-theory:hypothesis-testing",
+   "show": "same",
+   "at": {
+    "to": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "检验也在分信号和噪声。那里看硬币真的偏了，有几成机会抓得到。",
+     "en": "Testing also separates signal from noise. Over there, see how likely you are to catch it if the coin really is biased."
+    },
+    "to": {
+     "zh": "眼力好和爱说“有”，是两回事。那里拖动两条曲线的距离，看命中和虚报。",
+     "en": "Good eyesight and readily saying “yes” are different things. Over there, drag the gap between two curves; watch hits and false alarms."
+    }
+   }
+  },
+  {
+   "edge": "sampling:range-velocity-ambiguity",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "雷达隔一会儿看一次雨，也会看反方向。那里调脉冲，看得远就测不快。",
+     "en": "Radar checks rain every so often, and can misread direction. Over there, tune the pulses: seeing far means you cannot measure fast."
+    },
+    "to": {
+     "zh": "两次之间走得太多，就分不清方向。那里每秒记 10 次，7 Hz 看成了 3 Hz。",
+     "en": "If it moves too far between two looks, you cannot tell which way it went. Over there, at 10 samples a second, 7 Hz looks like 3 Hz."
+    }
+   }
+  },
+  {
+   "edge": "sampling:bayer-demosaicing",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "衬衫上的假彩纹，是相机猜颜色猜错了。那里把条纹放粗，看它什么时候消失。",
+     "en": "The fake colour on a shirt is the camera guessing colour wrong. Over there, widen the stripes and see when they vanish."
+    },
+    "to": {
+     "zh": "细纹冒充粗纹，先在一条波上看清楚。那里看要记得多密，才还原得回来。",
+     "en": "Fine stripes pass as coarse ones; first see this clearly on one wave. Over there, see how densely you must record to restore it."
+    }
+   }
+  },
+  {
+   "edge": "sampling:photoplethysmography",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "手表每秒记 64 个点来数心跳。那里看绿光怎样照出每一跳。",
+     "en": "A watch takes 64 points a second to count heartbeats. Over there, see how green light shows each beat."
+    },
+    "to": {
+     "zh": "每秒记几次才够？那里的规矩是，要比最快的变化快两倍还多。",
+     "en": "How many times a second must you sample? Over there, the rule is to sample more than twice as fast as the fastest change."
+    }
+   }
+  },
+  {
+   "edge": "bandit-arms:experiment-portfolio-fat-tails",
+   "show": "used",
+   "at": {
+    "from": "step5"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "想法很多、客人很少，该试几个？那里把来访者分给不同数目的想法。",
+     "en": "Many ideas but few visitors: how many ideas should you try? Over there, visitors are split among different numbers of ideas."
+    },
+    "to": {
+     "zh": "试多了亏，试少了会错过。那里把几种办法放在一起，比谁亏得少。",
+     "en": "Trying too much wastes; trying too little misses out. Over there, put several methods side by side and see which loses least."
+    }
+   }
+  },
+  {
+   "edge": "cross-entropy:language-redundancy-entropy-rate",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "猜得越准，付得越少。那里看英文字母，懂了前后文，每个只要约 1 比特。",
+     "en": "The better you guess, the less you pay. Over there, once context is understood, English letters need only about 1 bit each."
+    },
+    "to": {
+     "zh": "按错的机会去猜，要多花多少？那里算给你看：每次多付 0.862 比特。",
+     "en": "Guessing with the wrong chances, how much more do you pay? Over there, the calculation shows: 0.862 extra bits each time."
+    }
+   }
+  },
+  {
+   "edge": "information-entropy:source-coding-huffman-arithmetic",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "平均至少要几位，有一个底。那里输入一段你写的话，看哈夫曼码离底多远。",
+     "en": "The average number of bits has a floor. Over there, type in a passage you wrote and see how far the Huffman code sits above it."
+    },
+    "to": {
+     "zh": "这个底是怎么来的？那里给常见的短码、少见的长码，看能压到哪里。",
+     "en": "Where does this floor come from? Over there, give common symbols short codes and rare ones long codes, and see how far it can be squeezed."
+    }
+   }
+  },
+  {
+   "edge": "information-entropy:unicity-distance-decipherment",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "密信太短，能读通的办法不止一种。那里算出，要约 30 个字母才只剩一种。",
+     "en": "A secret message that is too short can be decoded in more than one way. Over there, about 30 letters are needed before only one way is left."
+    },
+    "to": {
+     "zh": "一个字母带多少消息，怎么量？那里从一枚不公平的硬币开始。",
+     "en": "How do you measure how much information one letter carries? Over there, start with an unfair coin."
+    }
+   }
+  },
+  {
+   "edge": "information-entropy:binary-symmetric-channel-capacity",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "线路会把 0 和 1 弄反。那里一成被弄反时，每位还能带 0.531 比特。",
+     "en": "The line can flip 0s and 1s. Over there, when one in ten is flipped, each bit still carries 0.531 bits."
+    },
+    "to": {
+     "zh": "0.531 是 1 减掉了什么？那里不公平的硬币，每次只有 0.469 比特。",
+     "en": "What is subtracted from 1 to get 0.531? Over there, an unfair coin carries only 0.469 bits each time."
+    }
+   }
+  },
+  {
+   "edge": "exp-log:information-entropy",
+   "show": "used",
+   "at": {
+    "to": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "2 的几次方是 8？答 3。那里 8 张牌里猜一张，也只要问 3 次。",
+     "en": "2 to what power is 8? The answer is 3. Over there, guessing one of 8 cards also takes only 3 questions."
+    },
+    "to": {
+     "zh": "为什么 8 张对应 3 问？那里把乘了几次 2 反过来问。",
+     "en": "Why do 8 cards match 3 questions? Over there, ask in reverse: how many times was 2 multiplied?"
+    }
+   }
+  },
+  {
+   "edge": "montecarlo:fermi-paradox-uncertainty",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "九个数都说不准，就反复抽。那里约五次里有一次，整个天空是空的。",
+     "en": "Nine numbers are all uncertain, so draw them again and again. Over there, about one time in five the whole sky is empty."
+    },
+    "to": {
+     "zh": "随机抽很多次，也能算出一个数。那里先撒点估 π。",
+     "en": "Random draws many times can also give a number. Over there, scatter points first to estimate π."
+    }
+   }
+  },
+  {
+   "edge": "montecarlo:withdrawal-rate-depletion",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "每年回报忽高忽低，存款能花多久？那里抽出许多种未来来数。",
+     "en": "Returns rise and fall each year; how long can savings last? Over there, draw many possible futures and count them."
+    },
+    "to": {
+     "zh": "要抽多少次才够准？那里次数乘 4，误差减半。",
+     "en": "How many draws are enough to be accurate? Over there, multiply the count by 4, and the error halves."
+    }
+   }
+  },
+  {
+   "edge": "montecarlo:ensemble-probability-forecast",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "天气也能算五十遍。那里每遍起点差一点点，看几成会下雨。",
+     "en": "Weather can also be run 50 times. Over there, each run starts slightly differently: see what share of them bring rain."
+    },
+    "to": {
+     "zh": "只算 50 遍够不够？那里看误差怎样随次数变小。",
+     "en": "Is 50 runs enough? Over there, see how the error shrinks as the number of runs grows."
+    }
+   }
+  },
+  {
+   "edge": "poisson-process:luria-delbruck-fluctuation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "细菌不怕药，是逼出来的，还是早就有？那里看 20 份里的起伏来分。",
+     "en": "Do bacteria resist drugs because they are forced to, or were they already resistant? Over there, check the spread across 20 samples to tell."
+    },
+    "to": {
+     "zh": "纯粹碰巧，起伏该有多大？那里的规矩是，方差等于平均。",
+     "en": "If it were purely chance, how big should the spread be? Over there, the rule is that variance equals the mean."
+    }
+   }
+  },
+  {
+   "edge": "poisson-process:shot-noise-frame-stacking",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "光子也是一颗颗随机来的。那里拍 16 张叠起来，噪声只剩四分之一。",
+     "en": "Photons also arrive one by one at random. Over there, stack 16 frames, and the noise is only a quarter."
+    },
+    "to": {
+     "zh": "数到 N 颗，为什么会晃 √N？那里数每个窗口来了几个，看方差。",
+     "en": "Why does a count of N wobble by √N? Over there, count how many arrive in each window and look at the variance."
+    }
+   }
+  },
+  {
+   "edge": "poisson-process:omori-aftershocks",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "余震越来越少，每次何时来却说不准。那里选一段时间，算至少来一次的机会。",
+     "en": "Aftershocks grow fewer, but when each comes is never certain. Over there, pick a span of time and work out the chance of at least one."
+    },
+    "to": {
+     "zh": "来的快慢不变时，一段时间里来几个？那里先看这个简单的情形。",
+     "en": "When the rate of arrival does not change, how many come in a period? Over there, first look at this simple case."
+    }
+   }
+  },
+  {
+   "edge": "poisson-process:signor-lipps-effect",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "化石少的动物，看起来总是先消失。那里 20 种一起灭绝，却排成一道斜坡。",
+     "en": "Animals with few fossils always look like they vanish first. Over there, 20 species die out together, yet they line up as a slope."
+    },
+    "to": {
+     "zh": "随机落下的点，也会空出一大段。那里数每个窗口有几个，常碰上零个。",
+     "en": "Randomly dropped points can also leave a large empty stretch. Over there, count how many fall in each window; often you get zero."
+    }
+   }
+  },
+  {
+   "edge": "random-walk-sqrt-t:genetic-drift",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每一代随机偏一点，没有谁来拉回。那里 104 瓶果蝇，有的只剩一种基因。",
+     "en": "Each generation drifts a little at random, with nothing to pull it back. Over there, 104 fruit fly bottles: some keep only one gene type."
+    },
+    "to": {
+     "zh": "偏一步再偏一步，会走多远？那里让 4,000 个人各走 n 步。",
+     "en": "How far can a drift go, step after step? Over there, let 4,000 people each walk n steps."
+    }
+   }
+  },
+  {
+   "edge": "random-walk-sqrt-t:efficient-markets-random-walk",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "消息一来就被买卖掉，剩下的涨跌猜不到。那里看价格为什么像乱走。",
+     "en": "Once news arrives it is traded away, so the next moves cannot be guessed. Over there, see why prices look like they wander at random."
+    },
+    "to": {
+     "zh": "乱走的人离起点多远？那里看宽度按 √n 长，不按 n 长。",
+     "en": "How far from the start does a random walker get? Over there, see that the width grows with √n, not with n."
+    }
+   }
+  },
+  {
+   "edge": "brownian-motion-diffusion:farming-spread-wave",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "农业每年推进约 1 千米，像墨水散开。那里看是人走过去，还是主意传过去。",
+     "en": "Farming advanced about 1 km a year, like ink spreading. Over there, see whether people walked there or the idea was passed on."
+    },
+    "to": {
+     "zh": "没人指挥，也会慢慢散开。那里三百个小颗粒在水里乱抖。",
+     "en": "It spreads out slowly with no one directing it. Over there, 300 tiny particles jiggle around in water."
+    }
+   }
+  },
+  {
+   "edge": "brownian-motion-diffusion:solid-state-diffusion-particle",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "锂离子也靠乱走挤进电池颗粒。那里半径减半，时间只要四分之一。",
+     "en": "Lithium ions also get packed into battery particles by wandering. Over there, halve the radius and the time needed is only a quarter."
+    },
+    "to": {
+     "zh": "路远一倍，时间为什么要四倍？那里看散开的距离怎样随时间长。",
+     "en": "Why does twice the distance take four times as long? Over there, see how the spread distance grows with time."
+    }
+   }
+  },
+  {
+   "edge": "kinetic-theory:brownian-motion-diffusion",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "分子撞墙成了压强，撞小颗粒呢？那里看颗粒被撞得乱抖。",
+     "en": "Molecules hitting a wall become pressure; what about hitting a small particle? Over there, see the particle get jostled around."
+    },
+    "to": {
+     "zh": "一次撞击有多大力？那里让一个分子在两面墙之间来回弹。",
+     "en": "How big is the force of one impact? Over there, let one molecule bounce back and forth between two walls."
+    }
+   }
+  },
+  {
+   "edge": "fat-tails-levy-stable:gutenberg-richter",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "地震大一级，次数约少到十分之一。那里用 2000 到 2021 年的记录来数。",
+     "en": "One magnitude higher means about a tenth as many earthquakes. Over there, count them in records from 2000 to 2021."
+    },
+    "to": {
+     "zh": "大事比钟形说的多，股市也这样。那里看日涨跌的两头有多厚。",
+     "en": "Big events are more common than the bell curve says, and so in the stock market. Over there, see how thick the two ends of daily moves are."
+    }
+   }
+  },
+  {
+   "edge": "fat-tails-levy-stable:implied-volatility-smile-fat-tails",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "大跌比钟形说的多，期权的价钱里也看得出来。那里有一天的真实报价。",
+     "en": "Big drops happen more than the bell curve says, and option prices show this too. Over there, see one day’s real quotes."
+    },
+    "to": {
+     "zh": "市场为什么把大跌看得这么重？那里把多年的日涨跌和钟形比一比。",
+     "en": "Why does the market weigh big falls so heavily? Over there, compare many years of daily moves with a bell curve."
+    }
+   }
+  },
+  {
+   "edge": "gamblers-ruin-first-passage:margin-call-first-passage",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "方向看对了也会出局，因为中途碰过一次线。那里画出 40 条价格路线。",
+     "en": "You can get knocked out even with the right direction, because you touched the line along the way. Over there, draw 40 price paths."
+    },
+    "to": {
+     "zh": "碰一次就算输，机会怎么算？那里让赌徒带 50 元，走到 0 或 100 元。",
+     "en": "Touching the line once counts as a loss; how is that chance worked out? Over there, let a gambler with 50 yuan walk until reaching 0 or 100."
+    }
+   }
+  },
+  {
+   "edge": "gamblers-ruin-first-passage:limits-to-arbitrage",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "借钱赌价格会回来，也可能先被逼出场。那里贵了 10 个点，看哪条线先碰到。",
+     "en": "Borrow to bet a price will come back, and you may be forced out first. There, it is 10 points too dear: see which line is hit first."
+    },
+    "to": {
+     "zh": "两头各有一堵墙，先撞上哪一堵？那里换成轮盘，一局一局地走。",
+     "en": "Two walls, one on each side: which one is hit first? Over there, switch to roulette and walk one spin at a time."
+    }
+   }
+  },
+  {
+   "edge": "diffusion-models-forward-process:generation-as-sampling",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "从噪声抽出新图",
+     "en": "draw new images from noise"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "学会倒着走，就能造出新图。那里先看生成一张图到底在做什么。",
+     "en": "Learn to walk backward and you can make new images. Over there, first see what generating one picture really does."
+    },
+    "to": {
+     "zh": "数据怎样一步步变成噪声？那里两座山慢慢并成一座。",
+     "en": "How does data turn into noise step by step? Over there, two hills slowly merge into one."
+    }
+   }
+  },
+  {
+   "edge": "risk-pooling:insurance-death-spiral",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "健康的人先退出，保费就一涨再涨。那里 1,000 个人，一轮一轮看谁走。",
+     "en": "Healthy people leave first, so premiums keep rising. Over there, with 1,000 people, watch round after round to see who leaves."
+    },
+    "to": {
+     "zh": "只剩高风险的人，池子会怎样？那里先看保费和人数怎样变。",
+     "en": "If only high-risk people remain, what happens to the pool? Over there, first look at how premiums and numbers change."
+    }
+   }
+  },
+  {
+   "edge": "risk-pooling:longevity-risk-annuity",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "不知道自己活多久，就把钱放在一起。那里比较一个人存和大家一起存，每年能领多少。",
+     "en": "Not knowing how long you will live, you pool money. Over there, compare saving alone with saving together, and what each can draw yearly."
+    },
+    "to": {
+     "zh": "人越多，平均越稳。那里看稳多少，按的是平方根。",
+     "en": "The more people, the steadier the average. Over there, see how much steadier it gets, which follows a square root."
+    }
+   }
+  },
+  {
+   "edge": "diversification:risk-pooling",
+   "show": "same",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "把钱分到两家店，和许多人分担一场火，道理一样。那里看人多了稳多少。",
+     "en": "Spreading money over two shops is like many people sharing one fire; same principle. Over there, see how much steadier with more people."
+    },
+    "to": {
+     "zh": "没有一万人，只有两家店也行。那里雨伞店和冰淇淋店，各买一半最稳。",
+     "en": "You do not need 10,000 people; two shops will do. Over there, umbrella and ice cream shops, with half in each, are steadiest."
+    }
+   }
+  },
+  {
+   "edge": "resonance:earthquake-response-spectrum",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每栋楼都有自己爱晃的节奏。那里拖动周期，看同一场地震对谁最狠。",
+     "en": "Every building has its own rhythm it likes to sway to. Over there, drag the period and see which building the same earthquake hits hardest."
+    },
+    "to": {
+     "zh": "节奏对上，晃动就冒尖。那里调尖峰的胖瘦，看它只挑哪一段。",
+     "en": "When the rhythm matches, the sway peaks. Over there, make the peak wider or narrower and see which band it picks out."
+    }
+   }
+  },
+  {
+   "edge": "resonance:instrument-body-radiation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "琴箱也偏爱某个频率，吉他约在 F♯2 到 A2。那里看木板怎样帮弦出声。",
+     "en": "A guitar body also favours certain frequencies, roughly F♯2 to A2. Over there, see how the wood helps the string sound."
+    },
+    "to": {
+     "zh": "只对某一段频率特别响，画成曲线是什么样？那里拖动尖峰试试。",
+     "en": "What curve describes something loud over only one band of frequencies? Over there, drag the peak and try it."
+    }
+   }
+  },
+  {
+   "edge": "resonance:structural-dynamics-damping",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "人走路每秒约两步，正好碰上桥的节奏。那里加一个小重物，看桥怎样安静下来。",
+     "en": "People walk about two steps per second, which matches the bridge’s rhythm. Over there, add a small weight and see how the bridge calms down."
+    },
+    "to": {
+     "zh": "阻力越小，尖峰越高越瘦。那里拖动阻力，看同样的推力能晃出多大。",
+     "en": "Less damping makes the peak taller and thinner. Change the damping there and see how far the same push can swing it."
+    }
+   }
+  },
+  {
+   "edge": "freqresp:riaa-equalisation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "唱片故意把低音刻小，放的时候再抬回来。那里两条曲线加起来是平的。",
+     "en": "Records cut the bass small on purpose and lift it back on playback. Over there, the two curves added together are flat."
+    },
+    "to": {
+     "zh": "每个频率放行多少，画出来就是一条曲线。那里一档一档量给你看。",
+     "en": "How much each frequency gets through can be drawn as a curve. Over there, it is measured band by band for you."
+    }
+   }
+  },
+  {
+   "edge": "radar-pulse-ranging:ultrasound-echo-doppler",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "等回声算距离",
+     "en": "work out distance from echo timing"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "声音也能等回声。那里用每秒 1540 米的声速，算出身体里有多深。",
+     "en": "Sound can also time an echo. Over there, at 1,540 m/s of sound speed, work out how deep something is in the body."
+    },
+    "to": {
+     "zh": "换成无线电，也是等回波。那里每晚 1 微秒，目标就远 150 米。",
+     "en": "Switching to radio is also waiting for echoes. Over there, each microsecond later means the target is 150 metres farther."
+    }
+   }
+  },
+  {
+   "edge": "friis-link-budget:radar-equation-fourth-power",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "信号弹回来，还要再摊开一次。那里距离翻倍，回波只剩 1/16。",
+     "en": "The signal bounces back and must spread out once more. Over there, double the distance and the echo is only 1/16."
+    },
+    "to": {
+     "zh": "只走一程时，信号怎样变弱？那里用天线和距离，算出能收到多少。",
+     "en": "How does signal weaken over only one trip? Over there, use the antennas and distance to work out how much can be received."
+    }
+   }
+  },
+  {
+   "edge": "doppler-effect:range-velocity-ambiguity",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "雨滴朝你来，回波会变高一点。那里用它测雨滴和汽车有多快。",
+     "en": "Raindrops coming toward you make the echo a bit higher. Over there, use this to measure how fast raindrops and cars are moving."
+    },
+    "to": {
+     "zh": "为什么横着开的车测不出速度？那里绕着声源走半圈，听音调怎样变。",
+     "en": "Why can’t you measure a car’s speed when it drives across? Over there, walk half a circle around the sound source and hear the pitch change."
+    }
+   }
+  },
+  {
+   "edge": "radar-rain-rate:data-assimilation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "雷达送进预报",
+     "en": "feed radar into the forecast"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "单靠雷达，雨量能差好几倍。那里把雷达和别的观测合起来，算出今天的天气。",
+     "en": "Radar alone can be off by several times in rainfall. Over there, combine radar with other observations to work out today’s weather."
+    },
+    "to": {
+     "zh": "雷达报的雨量有多准？那里两团雨的回波一样强，水却差 8 倍。",
+     "en": "How accurate is the rainfall radar reports? Over there, two rain clouds give the same echo strength, yet the water differs eightfold."
+    }
+   }
+  },
+  {
+   "edge": "diffraction-limit-rayleigh:insar-ground-motion",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "天线造不了几千米长，卫星就边飞边拼。那里看它怎样量出地面动了几厘米。",
+     "en": "No antenna is thousands of metres long, so the satellite stitches views as it flies. Over there, see how it finds ground moving a few cm."
+    },
+    "to": {
+     "zh": "天线为什么越大越清楚？那里看两个光点怎样从一团分成两个。",
+     "en": "Why is a bigger antenna sharper? Over there, see how two points of light split from one blob into two."
+    }
+   }
+  },
+  {
+   "edge": "diffraction-limit-rayleigh:radar-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "许多小天线排成板，不转头也能指方向。那里看它一分钟扫完天空。",
+     "en": "Many small antennas arranged on a panel can point a direction without turning. Over there, see how it scans the whole sky in one minute."
+    },
+    "to": {
+     "zh": "波束为什么总有点宽？那里看口子多大，波就散开多少。",
+     "en": "Why is the beam always a little wide? Over there, see how the size of the opening sets how far the wave spreads."
+    }
+   }
+  },
+  {
+   "edge": "fourier:hundred-thousand-year-problem",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "冰期的记录也能拆成快慢不同的节奏。那里十万年的一拍最强，却没有公认的解释。",
+     "en": "Ice age records also split into rhythms of different speeds. Over there, the 100,000-year beat is strongest, with no agreed explanation."
+    },
+    "to": {
+     "zh": "节奏怎么从一条乱线里找出来？那里拿正弦一个个去试。",
+     "en": "How do you find a rhythm in a messy line? Over there, try sine waves one by one."
+    }
+   }
+  },
+  {
+   "edge": "fourier:harmonics-and-timbre",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "吉他的一个音，是一叠音。那里一个个加上泛音，听音色怎么变。",
+     "en": "One guitar note is actually a stack of tones. Over there, add overtones one by one and hear how the timbre changes."
+    },
+    "to": {
+     "zh": "一条复杂的波，拆开就是几段正弦。那里用 2、5、9 赫兹来看。",
+     "en": "A complex wave, once broken apart, is several sine waves. Over there, use 2, 5 and 9 Hz to see this."
+    }
+   }
+  },
+  {
+   "edge": "spectrum:attack-transient-recognition",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "把声音倒着放，频率一个没少，却听不出是什么。那里剪掉开头试试。",
+     "en": "Play the sound backwards and no frequency is lost, yet you cannot tell what it is. Over there, cut off the start and try."
+    },
+    "to": {
+     "zh": "每种频率多强都一样，波形也能不同。那里只改相位，看曲线变样。",
+     "en": "Each frequency can be equally strong while the waveform differs. Over there, change only the phase and watch the curve change."
+    }
+   }
+  },
+  {
+   "edge": "superposition:active-noise-cancellation",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "加上一条反过来的波，声音就没了。那里看耳机怎样放出反相声。",
+     "en": "Add a wave that is the opposite of a sound and the sound disappears. Over there, see how earphones play the antiphase sound."
+    },
+    "to": {
+     "zh": "两条波怎么相加？那里把三段正弦一刻一刻加起来。",
+     "en": "How are two waves added? Over there, add three sine waves up moment by moment."
+    }
+   }
+  },
+  {
+   "edge": "superposition:spring-neap-tides",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "月亮的潮和太阳的潮，节拍差一点。那里看它们约半个月对上一次。",
+     "en": "The moon’s tide and the sun’s tide beat at slightly different rhythms. Over there, see how they line up about once every half month."
+    },
+    "to": {
+     "zh": "快慢不同的波叠在一起，会时大时小。那里用三段正弦试试。",
+     "en": "Waves of different speeds stacked together swell and shrink in turn. Over there, try three sine waves."
+    }
+   }
+  }
+ ]
+}

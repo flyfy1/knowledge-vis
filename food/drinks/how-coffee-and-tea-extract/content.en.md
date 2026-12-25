@@ -28,7 +28,7 @@ u.now: at once
 kicker: Food · Drinks · A hands-on essay
 :::
 
-**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+**This is popular science, not medical advice; an AI wrote it, and no doctor has checked it.** It explains how things work and cannot judge anyone's own case. {#nodoc .note}
 
 The same bag of beans.<br>Why is it sour one day, bitter the next, and now and then just right? {.sub}
 
@@ -300,7 +300,7 @@ Temperature mainly changes speed. Match the strength and the yield, and a few de
 
 **Does it have to be 93 °C (199 °F)?** The Davis group made drip coffee at 87, 90 and 93 °C (189, 194 and 199 °F), adjusting the grind and the time so that strength and yield matched, and served every cup at the same temperature. Of 31 flavours only one, nuttiness, differed, and by about 1 point on a scale of 100. So don't worry if your kettle isn't exact. But **if you lower the temperature and change nothing else, less comes out**, and that you will taste.
 
-The data in chapter 2 show how strong the effect is. From 22 to 94 °C, a medium roast's insides came out about {=ch6.kx} times as fast. Hotter molecules move faster and get out sooner. [[reaction-rates#step0|Chemical reactions]] speed up with heat as well, but here the molecules are mostly travelling, not reacting.
+The data in chapter 2 show how strong the effect is. From 22 to 94 °C, a medium roast's insides came out about {=ch6.kx} times as fast. Hotter molecules move faster and get out sooner. [[reaction-rates#step2|Chemical reactions]] speed up with heat as well, but here the molecules are mostly travelling, not reacting.
 
 ### Two ways to ask how acidic cold brew is {#h.acid .sub3}
 
@@ -350,11 +350,11 @@ Why don't they agree? The beans, ratios and times all differed. Strength may be 
 
 Put together: “cold brew tastes gentler” has experimental support. “Cold brew has less acid” depends on how you measure and on whether the strengths were matched. Cold brew isn't acid-free either: in both studies its pH was within about 0.3 of hot coffee's.
 
-### Safety: don't keep it too long, don't drink it too hot {#h.safe .sub3}
+### Too cold and too hot: two findings about health {#h.safe .sub3}
 
-Cold brew is never heated, so bacteria can grow in it. Guidance from the state of Wisconsin tells food businesses to brew, store and serve it at or below 5 °C (41 °F) and to keep it no longer than seven days. A small German survey bought 23 cold brews from coffee shops, found raised bacterial counts in two, and advised drinking it the day it is made. At home, do the same: brew it in the fridge and finish it soon. {#cold}
+Cold brew is never heated, so bacteria can grow in it. Guidance from the state of Wisconsin tells food businesses to brew, store and serve it at or below 5 °C (41 °F) and to keep it no longer than seven days. A small German survey bought 23 cold brews from coffee shops, found raised bacterial counts in two, and advised drinking it the day it is made. {#cold}
 
-At the other end of the scale, in 2016 the International Agency for Research on Cancer (IARC), part of the World Health Organization, classed **drinking beverages hotter than 65 °C (149 °F)** as “probably carcinogenic” (Group 2A, for cancer of the oesophagus). That is about heat, not coffee; the evidence on coffee itself was judged insufficient to classify it. The grade also describes how strong the evidence is, not how large the risk is. Letting the cup stand for a few minutes takes care of it. {#hot65}
+At the other end of the scale, in 2016 the International Agency for Research on Cancer (IARC), part of the World Health Organization, classed **drinking beverages hotter than 65 °C (149 °F)** as “probably carcinogenic” (Group 2A, for cancer of the oesophagus). That is about heat, not coffee; the evidence on coffee itself was judged insufficient to classify it. The grade also describes how strong the evidence is, not how large the risk is. {#hot65}
 
 Each of the two cold-brew studies used its own beans and recipe, and neither looked at whether cold brew is easier on the stomach. {.take}
 
@@ -366,7 +366,7 @@ toc: The six types of tea
 
 Green, black and dark tea all come from one species of plant. What separates them is which step after picking does the deciding. The degree of oxidation explains some of the types, but not yellow tea or dark tea. {.law}
 
-[[why-onions-make-you-cry#ch7|A cut apple turns brown]], and so does a crushed tea leaf. Once the cells break, an enzyme called **polyphenol oxidase** meets the leaf's **polyphenols** (mostly a family of molecules called catechins) and the oxygen in the air, and turns them into new yellow and red-brown molecules. [[enzymes#step1|Enzymes]] are proteins, and high heat puts them out of action. What tea makers call **fixing**, or “kill-green”, is a quick blast of heat that does exactly that.
+[[why-onions-make-you-cry#ch7|A cut apple turns brown]], and so does a crushed tea leaf. Once the cells break, an enzyme called **polyphenol oxidase** meets the leaf's **polyphenols** (mostly a family of molecules called catechins) and the oxygen in the air, and turns them into new yellow and red-brown molecules. [[enzymes#step2|Enzymes]] are proteins, and high heat puts them out of action. What tea makers call **fixing**, or “kill-green”, is a quick blast of heat that does exactly that.
 
 One research group made all six types from a single tea variety and tested the leaf at every step. For each type there was one step after which the leaf was already very close to the finished tea.
 
@@ -490,13 +490,13 @@ Even one shop isn't consistent. In 2003 researchers bought the same coffee from 
 
 ### Reference figures from public agencies {#h.limits .sub3}
 
-These are what public agencies say about people in general. They are not advice for you in particular. If you are pregnant, have a heart condition or anxiety, or take medicines, ask a doctor.
+These are what public agencies say about people in general.
 
 {.ex}
 - **Adults**: the European Food Safety Authority (EFSA, 2015) found that up to 200 mg at one time and up to 400 mg over a day raise no safety concerns for healthy adults. The FDA (2024) also cites 400 mg a day, and adds that people vary widely. {#l1}
-- **Pregnancy and breastfeeding**: EFSA's figure is up to 200 mg a day from all sources. For pregnancy, the UK's National Health Service (NHS, page reviewed June 2026) also says no more than 200 mg a day. The World Health Organization (WHO, page updated August 2023) recommends that pregnant women who take more than 300 mg a day cut down. The FDA suggests talking to your own health care provider. {#l2}
+- **Pregnancy and breastfeeding**: EFSA's figure is up to 200 mg a day from all sources. For pregnancy, the UK's National Health Service (NHS, page reviewed June 2026) also says no more than 200 mg a day. The World Health Organization (WHO, page updated August 2023) recommends that pregnant women who take more than 300 mg a day cut down. {#l2}
 - **Children and teenagers**: EFSA uses 3 mg per kilogram of body weight a day (about 1.4 mg per pound) as a reference, a figure carried over from adults. The NHS (page reviewed in 2022) says tea and coffee are not suitable for babies or young children. The FDA says medical experts advise against energy drinks for them, and that children under two should avoid caffeinated drinks. {#l3}
-- **Pure caffeine powder and concentrated liquid are dangerous.** The FDA says that about 1,200 mg taken quickly can bring on toxic effects such as seizures, and that less than half a teaspoon of pure caffeine holds that much. If someone has taken too much and has a seizure, confusion, trouble breathing or an irregular heartbeat, call the emergency number (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China), and do not make them vomit. {#l4}
+- **Pure caffeine powder and concentrated liquid are dangerous.** The FDA, on its <a href="https://www.fda.gov/consumers/consumer-updates/spilling-beans-how-much-caffeine-too-much" rel="noopener">page on caffeine</a> (28 August 2024), says that about 1,200 mg taken quickly can bring on toxic effects such as seizures, and that less than half a teaspoon of pure caffeine holds that much. Such poisoning is an emergency; the numbers are 911 in the US, 999 in the UK, 112 in the EU and 120 in mainland China. {#l4}
 
 ### How long it stays: the half-life {#h.half .sub3}
 

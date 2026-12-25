@@ -2,7 +2,7 @@
 
 Reuse verdict: extend the approved LeetCode lesson pattern, as adjudicated in
 specs/reviews/leetcode-all-hard-design-review.md (D3, D6, D8). Website-design
-skill read at /home/songyy/Documents/agent-skills/website-design/SKILL.md.
+skill read at ~/Documents/agent-skills/website-design/SKILL.md.
 No new layout/service or independent acceptance is claimed. Author run only.
 Category: computing / collection leetcode. Stage: university.
 Reader: knows strings, loops and Python; new to interval dynamic programming.

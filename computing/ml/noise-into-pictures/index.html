@@ -257,7 +257,7 @@
     <p class="say" id="fwSay" aria-live="polite"></p>
   </figure></div>
   <div class="wrap">
-    <p data-i18n-html="ch2.p3">你应该看到：前 100 步几乎没动（<span class="m">ᾱ</span><sub>100</sub> ≈ 0.90），到第 250 步原图只剩 √ᾱ ≈ 0.72，第 500 步只剩 0.28；到第 660 步左右，这团点离标准正态的距离已经和纯噪声点本身差不多；第 1000 步，<span class="m">ᾱ</span> 只有 4.0×10⁻⁵。不管一开始是螺旋、人脸还是猫，终点都是同一团毫无特征的正态噪声（正态分布本身见<a href="../../../probability/basics/binomial-normal/#step3">二项分布到正态 · 钉板上长出的钟形</a>，它为什么到处出现见<a href="../../../probability/statistics/central-limit-theorem/#step2">正态分布与中心极限定理</a>，“方差”见<a href="../../../probability/statistics/what-standard-deviation-means/#ch4">方差</a>）。</p>
+    <p data-i18n-html="ch2.p3">你应该看到：前 100 步几乎没动（<span class="m">ᾱ</span><sub>100</sub> ≈ 0.90），到第 250 步原图只剩 √ᾱ ≈ 0.72，第 500 步只剩 0.28；到第 660 步左右，这团点离标准正态的距离已经和纯噪声点本身差不多；第 1000 步，<span class="m">ᾱ</span> 只有 4.0×10⁻⁵。不管一开始是螺旋、人脸还是猫，终点都是同一团毫无特征的正态噪声（正态分布本身见<a href="../../../probability/basics/binomial-normal/#step3">二项分布到正态 · 钉板上长出的钟形</a>，它为什么到处出现见<a href="../../../probability/statistics/central-limit-theorem/#step1">正态分布与中心极限定理</a>，“方差”见<a href="../../../probability/statistics/what-standard-deviation-means/#ch4">方差</a>）。</p>
     <p data-i18n-html="ch2.p4">这个前向过程<strong>不需要学习</strong>，没有任何参数。它的价值在于：如果能把它倒过来走，就有了一台抽样机器。起点是最好抽的正态噪声，终点是数据。2015 年 Sohl-Dickstein 等人第一次把这个想法写成生成模型（灵感来自非平衡热力学里的扩散），所以这一类模型叫<strong>扩散模型</strong>。（每一步加一点独立噪声，就是一次随机游走，所以散开的幅度按 √t 增长，见<a href="../../../probability/stochastic/random-walks/#ch2">随机游走与 √t 定律</a>；墨水在水里散开是同一回事，见<a href="../../../probability/stochastic/random-walks/#ch3">布朗运动与扩散</a>；同一个加噪过程的入门版在<a href="../../../probability/stochastic/random-walks/#ch7">AI 扩散模型的加噪过程</a>。）倒着走需要知道每一步该往哪个方向去噪，这就是下一章的箭头。</p>
     <p class="take" data-i18n-html="ch2.limit">β 的线性排法是 DDPM 的选择，后来的工作提出过别的排法（例如余弦形），本页不比较。数据被缩放到坐标大约在 −1.6 到 1.6 之间，和论文把像素缩放到 [−1, 1] 是同一个意思。</p>
   </div>
@@ -654,6 +654,7 @@
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../../../arts/visual/how-a-camera-makes-a-picture/">相机是怎么拍出一张照片的？</a>：<a href="../../../arts/visual/how-a-camera-makes-a-picture/#ch10">该文第 10 章</a> → <a href="#ch1">本页第 1 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../probability/stochastic/random-walks/">随机游走与布朗运动</a>：<a href="../../../probability/stochastic/random-walks/#ch7">该文第 7 章</a> → <a href="#ch2">本页第 2 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -667,7 +668,7 @@
       <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/ode-phase-portraits/">微分方程相图 · 捕食者与猎物的回路</a></li>
       <li data-i18n-html="site.rel.9"><a href="../../../variants/claude-code/llm-sampling/">大语言模型如何逐词生成</a></li>
       <li data-i18n-html="site.rel.10"><a href="../../../variants/claude-code/overfitting/">过拟合</a></li>
-      <li data-i18n-html="site.rel.11"><a href="../../../variants/claude-code/attention-mechanism/">注意力机制 · 每个词决定看谁</a></li>
+      <li data-i18n-html="site.rel.11"><a href="../attention-mechanism/">注意力机制 · 每个词决定看谁</a></li>
     </ul>
   </div>
 </section>
@@ -677,8 +678,8 @@
 
 <script src="models.js?v=ede64182"></script>
 <script src="weights.js?v=5048369d"></script>
-<script src="copy.zh.js?v=d13613ea"></script>
-<script src="copy.en.js?v=528743fc" onerror="void 0"></script>
+<script src="copy.zh.js?v=8378d53f"></script>
+<script src="copy.en.js?v=b077a8bd" onerror="void 0"></script>
 <script src="app.js?v=0316eba9"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

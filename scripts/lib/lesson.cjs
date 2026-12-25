@@ -57,6 +57,21 @@ function splitI18n(text) {
   }
   return null;
 }
+// Converter only: a STRINGS table with computed values (`${LINK.x}`, ...SPREAD). The file is run, and the values it
+// exports replace the object literal.
+function splitComputed(text) {
+  const m = /\bconst\s+STRINGS\s*=\s*\{/.exec(text);
+  if (!m) return null;
+  const open = m.index + m[0].length - 1, end = literalEnd(text, open);
+  if (end < 0) return null;
+  const sandbox = { module: { exports: {} } };
+  vm.runInNewContext(text, sandbox);
+  const table = sandbox.module.exports.STRINGS;
+  if (!table) return null;
+  const o = JSON.parse(JSON.stringify(table));
+  if (!isTable(o)) return null;
+  return { shell: text.slice(0, open) + MARK + text.slice(end), tables: { zh: o.zh, en: o.en }, literal: text.slice(open, end) };
+}
 // Every other `NAME = { zh: {…}, en: {…} }` string table in the page's runtime (i18n.shell.js), e.g. a shared
 // COMMON table merged into STR at run time: the keys it defines in both languages. page.json runtimeKeys names the
 // ones the markup uses (§3c).
@@ -73,8 +88,8 @@ function shellKeys(shell) {
   return keys;
 }
 const IDENT = /^[A-Za-z_$][\w$]*$/;
-function serializeTables(tables, order) {
-  const one = l => '  ' + l + ': {\n' + order[l].map(k => `    ${IDENT.test(k) ? k : JSON.stringify(k)}: ${JSON.stringify(tables[l][k])}`).join(',\n') + '\n  }';
+function serializeTables(tables, order, only) { // only: the other language keeps an empty table, so a script that adds to it still runs
+  const one = l => only && l !== only ? '  ' + l + ': {}' : '  ' + l + ': {\n' + order[l].map(k => `    ${IDENT.test(k) ? k : JSON.stringify(k)}: ${JSON.stringify(tables[l][k])}`).join(',\n') + '\n  }';
   return '{\n' + LANGS.map(one).join(',\n') + '\n}';
 }
 
@@ -84,6 +99,13 @@ function serializeTables(tables, order) {
  * (legacyLayout.filled, "key" or "key#2" for the second element with that key, "aria:key" for an aria-label),
  * so a build without pre-fill puts back exactly those (fillSome) and reproduces the page byte for byte. */
 const OPEN = /<(\w+)\b[^<>]*?\bdata-i18n(-html)?="([^"]+)"[^<>]*>/g;
+// page.json keyOrder { zh, en }: the order of a converted page's own tables, where the content's order differs.
+// Readers of the table (the search index) take a page's text in this order. New keys go to the end.
+function inOrder(order, wanted) {
+  if (!wanted) return order;
+  const have = new Set(order), first = wanted.filter(k => have.has(k)), seen = new Set(first);
+  return first.concat(order.filter(k => !seen.has(k)));
+}
 const occ = (k, n) => (n > 1 ? `${k}#${n}` : k);
 function unfill(html, Z) {
   const filled = [], seen = new Map();
@@ -219,22 +241,28 @@ function provenanceFrom(site, page, dir, meta, errors) {
 function buildLesson(dir, opts = {}) {
   const t = T();
   const site = opts.site || t.createSite(opts.root || t.REPO_ROOT);
-  const CHROME = opts.chrome !== false, errors = [], warnings = [];
+  const errors = [], warnings = [];
   if (!opts.sources) dir = path.resolve(dir);
   const S = opts.sources || t.dirSources(dir), CHECKS = opts.checks !== false;
   const sitePath = opts.sitePath || path.relative(site.root, dir).split(path.sep).join('/') + '/';
   const meta = t.json(S, 'page.json');
-  const page = site.bySlug.get(meta.slug);
+  // "standalone": a parallel edition (variants/…). It is not in the registry (its slug is the original's), and it
+  // keeps the frame it was written with: no chrome, no pre-fill, links stay as written.
+  const STANDALONE = meta.standalone === true;
+  const CHROME = !STANDALONE && opts.chrome !== false;
+  const MARKS = opts.chrome !== false; // the GENERATED comments
+  const page = STANDALONE ? { slug: meta.slug, path: sitePath } : site.bySlug.get(meta.slug);
   if (!page) return { errors: [`page.json slug "${meta.slug}" is not a live page in the registry (a lesson is converted from, or registered as, a live page)`], warnings, outputs: {} };
   if (page.path.replace(/\/?$/, '/') !== sitePath) return { errors: [`page.json slug "${meta.slug}" is registered at ${page.path}, not ${sitePath}`], warnings, outputs: {} };
-  const PREFILL = opts.prefill != null ? opts.prefill : meta.prefill !== false;
+  const PREFILL = !STANDALONE && (opts.prefill != null ? opts.prefill : meta.prefill !== false);
   const up = '../'.repeat(sitePath.split('/').filter(Boolean).length);
   const legacy = meta.legacyLayout || {};
 
   const C = {};
-  for (const l of LANGS) {
+  for (const l of opts.only ? [opts.only] : LANGS) {
     try { C[l] = compileLesson(dir, l, { site, page, errors, sources: S }); } catch (e) { errors.push(e.message); }
   }
+  if (opts.only) C.zh = C.en = C[opts.only];
   if (!C.zh || !C.en) return { errors, warnings, outputs: {} };
 
   /* runtime keys (page.json runtimeKeys): keys the markup names that another table in i18n.shell.js defines (a shared
@@ -256,12 +284,14 @@ function buildLesson(dir, opts = {}) {
   // page.json placeholderRepeats: keys whose translations use the same placeholders a different number of times
   // (zh 「读作 {q} 又 {d} 分之 {r}」 repeats {q}); the set of placeholders must still be equal
   const repeats = new Set(meta.placeholderRepeats || []);
+  // page.json placeholderDiffers (parallel editions): keys whose hand-written translations name different values
+  const differs = new Set(STANDALONE ? meta.placeholderDiffers || [] : []);
   const tset = (s, re) => [...new Set(String(s).match(re) || [])].sort().join(' ');
   for (const k of repeats) if (!(k in C.zh.copy)) errors.push(`page.json placeholderRepeats names ${k}, which content.zh.md does not define`);
   if (JSON.stringify(C.zh.skel) !== JSON.stringify(C.en.skel)) errors.push('parity: zh and en differ in structure (steps, blocks, keys)');
   for (const k of C.zh.order) {
     if (!(k in C.en.copy)) { errors.push('parity: en lacks ' + k); continue; }
-    if (tok(C.zh.copy[k], t.RUNTIME) !== tok(C.en.copy[k], t.RUNTIME) && !(repeats.has(k) && tset(C.zh.copy[k], t.RUNTIME) === tset(C.en.copy[k], t.RUNTIME)))
+    if (!differs.has(k) && tok(C.zh.copy[k], t.RUNTIME) !== tok(C.en.copy[k], t.RUNTIME) && !(repeats.has(k) && tset(C.zh.copy[k], t.RUNTIME) === tset(C.en.copy[k], t.RUNTIME)))
       errors.push('parity: runtime placeholders differ in ' + k + (repeats.has(k) ? ' (placeholderRepeats allows a different count, not a different set)' : ''));
     if (hrefs(C.zh.copy[k]) !== hrefs(C.en.copy[k])) errors.push('parity: link targets differ in ' + k);
   }
@@ -272,7 +302,7 @@ function buildLesson(dir, opts = {}) {
   {
     const allow = new Set(meta.enCjk || []);
     const bad = C.en.order.filter(k => !allow.has(k) && (t.CJK.test(C.en.copy[k]) || /\[en pending\]/i.test(C.en.copy[k])));
-    if (bad.length) errors.push(`en: ${bad.length} string(s) hold Chinese text or [EN pending] (${bad.slice(0, 6).join(', ')}${bad.length > 6 ? ', …' : ''}); translate them, or list a deliberately bilingual key in page.json enCjk`);
+    if (CHECKS && bad.length) errors.push(`en: ${bad.length} string(s) hold Chinese text or [EN pending] (${bad.slice(0, 6).join(', ')}${bad.length > 6 ? ', …' : ''}); translate them, or list a deliberately bilingual key in page.json enCjk`);
     for (const k of allow) if (!(k in C.en.copy)) errors.push(`page.json enCjk names ${k}, which content.en.md does not define`);
   }
 
@@ -299,7 +329,7 @@ function buildLesson(dir, opts = {}) {
   // A lesson that prints its sections in another order than its anchors run declares the printed numbers
   // in page.json: "stepNumbers": {"6": 7, "7": 6}. tests/step-labels.cjs checks them against the built page.
   const shownStep = n => (page.stepNumbers && page.stepNumbers[n] != null) ? page.stepNumbers[n] : n;
-  if (CHROME) for (const l of LANGS) {
+  if (CHROME) for (const l of opts.only ? [opts.only] : LANGS) {
     const tx = t.CHROME_TEXT[l], cp = C[l].copy, o = C[l].order;
     const add = (k, v) => { if (k in cp) errors.push(`${l}: chrome key ${k} is also defined in content`); cp[k] = v; o.push(k); };
     add('site.crumb.aria', tx.aria); add('site.crumb.home', tx.home);
@@ -310,10 +340,14 @@ function buildLesson(dir, opts = {}) {
       BL.forEach((r, i) => {
         const href = t.relHref(page.path, r.p.path), groups = new Map();
         for (const x of r.links) { const g = groups.get(x.from || '') || []; if (x.to && !g.includes(x.to)) g.push(x.to); groups.set(x.from || '', g); }
-        // This page's own sections: name the number the page prints, which page.json may remap (stepNumbers).
-        const here = to => `${tx.here}${l === 'zh' ? '' : ' '}${stepIds.has(to) && /\d+$/.test(to) ? tx.step(shownStep(to.match(/\d+$/)[0])) : '#' + to}`;
-        const parts = [...groups].map(([from, tos]) => (from ? `<a href="${href}#${from}">${t.srcLabel(tx, from, r.p.stepNumbers)}</a>` : '') +
-          (tos.length ? (from ? ' → ' : '→ ') + tos.map(to => `<a href="#${to}">${here(to)}</a>`).join(l === 'zh' ? '、' : ', ') : ''));
+        // This page's own sections: the number the page prints beside them, which page.json may remap
+        // (stepNumbers), or else the section's own menu entry (本页「两波相加」; scripts/lib/sections.cjs).
+        const here = to => (stepIds.has(to) && /^step\d+$/.test(to)
+          ? t.hereLabel(tx, to, page.stepNumbers, site.sectionInfo(page, to, l) || null, l)
+          : `${tx.here}${l === 'zh' ? '' : ' '}#${to}`);
+        const lab = from => t.srcLabel(tx, from, r.p.stepNumbers, (/^step\d+$/.test(from) ? site.sectionInfo(r.p, from, l) : null) || null);
+        const parts = [...groups].map(([from, tos]) => (from && lab(from) ? `<a href="${href}#${from}">${lab(from)}</a>` : '') +
+          (tos.length ? (from && lab(from) ? ' → ' : '→ ') + tos.map(to => `<a href="#${to}">${here(to)}</a>`).join(l === 'zh' ? '、' : ', ') : ''));
         add('site.bl.' + (i + 1), `<a href="${href}">${t.titleOf(r.p, l)}</a>` + (parts.some(Boolean) ? (l === 'zh' ? '：' : ': ') + parts.filter(Boolean).join(l === 'zh' ? '；' : '; ') : ''));
       });
     }
@@ -321,13 +355,13 @@ function buildLesson(dir, opts = {}) {
   }
 
   /* raw links: warn when they point at no live page or a missing anchor */
-  if (CHECKS) for (const k of C.zh.order) for (const m of String(C.zh.copy[k]).matchAll(/href=(["'])(\.\.\/[^"']*)\1/g)) {
+  if (CHECKS && !STANDALONE) for (const k of C.zh.order) for (const m of String(C.zh.copy[k]).matchAll(/href=(["'])(\.\.\/[^"']*)\1/g)) {
     const r = t.resolveHref(site, page.path, m[2]);
     if (!r) warnings.push(`link: ${k} links to ${m[2]}, which is not a live page`);
     else if (r[1] && !site.anchors(r[0]).has(r[1])) warnings.push(`link: ${k} links to ${m[2]}, but that page has no #${r[1]}`);
   }
   /* D10 lint, as for essays: a mention of another live page's title that is not a link */
-  if (CHECKS) for (const l of LANGS) for (const k of C[l].order) if (!k.startsWith('site.')) warnings.push(...t.mentions(site, page, l, k, C[l].copy[k]));
+  if (CHECKS && !STANDALONE) for (const l of LANGS) for (const k of C[l].order) if (!k.startsWith('site.')) warnings.push(...t.mentions(site, page, l, k, C[l].copy[k]));
 
   /* render */
   const Z = C.zh.copy;
@@ -375,17 +409,17 @@ function buildLesson(dir, opts = {}) {
     if (related.length) xrefs += `    <h2 ${T1('site.rel.title')}h2>\n    <ul class="xref-list">\n` + related.map((r, i) => `      <li ${TH('site.rel.' + (i + 1))}li>\n`).join('') + '    </ul>\n';
     xrefs += '  </div>\n</section>';
   }
-  const navIncl = site.navLines(page.path);
-  const editions = site.editionsOf(page); // null once the parallel edition is retired
+  const navIncl = STANDALONE ? { link: '', script: '' } : site.navLines(page.path);
+  const editions = STANDALONE ? null : site.editionsOf(page); // null once the parallel edition is retired
   let html = fillFrame(frame, {
-    generated: CHROME ? `<!-- GENERATED by scripts/build-pages.cjs from content.zh.md, content.en.md, page.json, ${ownLayout ? 'layout.html, ' : ''}figures/ and ${SHELL}. Edit those and rebuild; do not edit this file. -->\n` : '',
+    generated: MARKS ? `<!-- GENERATED by scripts/build-pages.cjs from content.zh.md, content.en.md, page.json, ${ownLayout ? 'layout.html, ' : ''}figures/ and ${SHELL}. Edit those and rebuild; do not edit this file. -->\n` : '',
     htmlAttrs: CHROME ? ' data-template="lesson"' : '',
     title: meta.titleKey ? esc(Z[meta.titleKey] != null ? Z[meta.titleKey] : '') : '',
     v: meta.version ? '?v=' + meta.version : '',
     up,
     siteNavCss: navIncl.link, siteNavJs: navIncl.script,
     crumbs: crumbsFor(),
-    provenance: provenanceFrom(site, page, dir, meta, errors),
+    provenance: STANDALONE ? '' : provenanceFrom(site, page, dir, meta, errors),
     badges: frame.includes('{{badges}}') && editions && editions['claude-code'] ? `<p class="edition-compare"><a href="${up}variants/claude-code/${page.slug}/"><span class="ec-zh" lang="zh-CN">对照 Claude Code 版 →</span><span class="ec-en" lang="en">Compare with the Claude Code edition →</span></a></p>\n` : '',
     stepNav: nav,
     steps: stepsHtml,
@@ -407,8 +441,8 @@ function buildLesson(dir, opts = {}) {
   else {
     const shell = S.text(SHELL);
     if (shell.split(MARK).length !== 2) errors.push(`${SHELL} must hold ${MARK} exactly once`);
-    else i18n = (CHROME ? `/* GENERATED by scripts/build-pages.cjs from content.zh.md, content.en.md and ${SHELL}. Edit those and rebuild; do not edit this file. */\n` : '') +
-      shell.replace(MARK, () => serializeTables({ zh: C.zh.copy, en: C.en.copy }, { zh: C.zh.order, en: C.zh.order }));
+    else i18n = (MARKS ? `/* GENERATED by scripts/build-pages.cjs from content.zh.md, content.en.md and ${SHELL}. Edit those and rebuild; do not edit this file. */\n` : '') +
+      shell.replace(MARK, () => serializeTables({ zh: C.zh.copy, en: C.en.copy }, { zh: inOrder(C.zh.order, (meta.keyOrder || {}).zh), en: inOrder(C.zh.order, (meta.keyOrder || {}).en) }, opts.only));
   }
   const refs = C.zh.refs.map(r => ({ from: r.key, to: r.to, anchor: r.anchor }));
   // the page's own scripts and stylesheets get a key taken from their content (template.cjs 「cache keys」)
@@ -466,9 +500,12 @@ function convertLesson(dir, opts = {}) {
   const site = t.createSite(root);
   dir = path.resolve(dir);
   const sitePath = path.relative(root, dir).split(path.sep).join('/') + '/';
-  const page = site.byPath.get(sitePath);
+  // a parallel edition is converted as a standalone page (page.json "standalone", see buildLesson)
+  const STANDALONE = sitePath.startsWith('variants/');
+  const page = STANDALONE ? { slug: path.basename(dir), path: sitePath } : site.byPath.get(sitePath);
   const fail = msg => { throw new t.TemplateError(`convert ${page ? page.slug : sitePath}: ${msg}`); };
   if (!page) fail('not a live page in the registry');
+  if (STANDALONE && ED.redirectTarget(path.join(dir, 'index.html'))) fail('forwards to another page (retired edition)');
   const pjFile = path.join(dir, 'page.json');
   const pjBefore = fs.existsSync(pjFile) ? fs.readFileSync(pjFile, 'utf8') : null;
   const pjOld = pjBefore != null ? JSON.parse(pjBefore) : null;
@@ -476,7 +513,7 @@ function convertLesson(dir, opts = {}) {
 
   const H = fs.readFileSync(path.join(dir, 'index.html'), 'utf8');
   const I = fs.readFileSync(path.join(dir, 'i18n.js'), 'utf8');
-  const split = splitI18n(I);
+  const split = splitI18n(I) || (STANDALONE ? splitComputed(I) : null);
   if (!split) fail('i18n.js has no `const NAME = { zh: {…}, en: {…} }` table of strings');
   if (split.shell.includes('{{') ) fail(`${SHELL} would contain "{{"`);
   if (H.includes('{{')) fail('index.html contains "{{", which the layout uses for its slots');
@@ -497,8 +534,10 @@ function convertLesson(dir, opts = {}) {
   const once = (re, what) => { const m = frame.match(new RegExp(re.source, 'g')) || []; if (m.length !== 1) fail(`expected one ${what}, found ${m.length}`); };
   const includes = require(path.join(t.REPO_ROOT, 'scripts', 'build-site-nav.cjs'));
   const nav = includes.includeLines(page.path);
-  once(new RegExp(t.reEsc(nav.link)), 'current site-nav.css include'); frame = frame.replace(nav.link, '{{siteNavCss}}');
-  once(new RegExp(t.reEsc(nav.script)), 'current site-nav.js include'); frame = frame.replace(nav.script, '{{siteNavJs}}');
+  if (!STANDALONE) {
+    once(new RegExp(t.reEsc(nav.link)), 'current site-nav.css include'); frame = frame.replace(nav.link, '{{siteNavCss}}');
+    once(new RegExp(t.reEsc(nav.script)), 'current site-nav.js include'); frame = frame.replace(nav.script, '{{siteNavJs}}');
+  }
   // <html lang="…"> stays as written (79 lessons declare "en", their no-JS language); the chrome adds data-template
   once(/<html lang="[\w-]+">/, '<html lang="…">'); frame = frame.replace(/<html lang="([\w-]+)">/, (all, l) => `{{generated}}<html lang="${l}"{{htmlAttrs}}>`);
   // <title>: from the key whose zh value it is (docTitle, title), else it stays literal
@@ -520,7 +559,7 @@ function convertLesson(dir, opts = {}) {
   }
   // the provenance label: its shape stays (page.json legacyLayout.label), its values come from page-provenance.json
   let labelTpl = null;
-  {
+  if (!STANDALONE) { // a parallel edition's label stays in layout.html as written
     const at = frame.indexOf('<details class="page-provenance"');
     if (at >= 0) {
       const end = frame.indexOf('</details>', at) + '</details>'.length;
@@ -540,7 +579,7 @@ function convertLesson(dir, opts = {}) {
     }
   }
   // the breadcrumb goes where site-nav.js mounted it: before the <h1>, or before the eyebrow/kicker line above it
-  {
+  if (!STANDALONE) {
     const h1 = frame.indexOf('<h1');
     if (h1 < 0 || frame.indexOf('<h1', h1 + 1) >= 0) fail('expected one <h1>');
     let at = h1;
@@ -619,7 +658,8 @@ function convertLesson(dir, opts = {}) {
   steps.forEach(st => { if (st.nav) owner.set(st.nav, st.id); });
 
   const ctxFor = lang => ({ site, page, lang, ownAnchors: new Set(steps.map(s => s.id)), key: null });
-  const V = (lang, k) => { const c = ctxFor(lang); c.key = k; return t.unrenderInline((lang === 'zh' ? Z : E)[k], c); };
+  // a parallel edition keeps its links as written: a [[slug]] would follow later moves and change the page
+  const V = (lang, k) => { const c = ctxFor(lang); c.key = k; return (STANDALONE ? t.unrenderPlain : t.unrenderInline)((lang === 'zh' ? Z : E)[k], c); };
   const exprOk = (lang, k) => { try { V(lang, k); return true; } catch (e) { return false; } };
   // a paragraph line round-trips through the content parser exactly
   const paraLine = (text, attrs) => (t.needsParaEscape(text) ? '\\' : '') + text + ' {' + attrs.join(' ') + '}';
@@ -753,6 +793,7 @@ function convertLesson(dir, opts = {}) {
   const metaOut = {};
   if (pjOld) for (const [k, v] of Object.entries(pjOld)) metaOut[k] = v;
   Object.assign(metaOut, { slug: page.slug, kind: 'lesson', layout: 'lesson' });
+  if (STANDALONE) metaOut.standalone = true;
   if (version) metaOut.version = version;
   if (titleKey) metaOut.titleKey = titleKey;
   if (enCjk.length) metaOut.enCjk = enCjk;
@@ -762,7 +803,10 @@ function convertLesson(dir, opts = {}) {
     const R = t.RUNTIME, ms = v => (String(v).match(R) || []).sort().join(' '), st = v => [...new Set(String(v).match(R) || [])].sort().join(' ');
     const rep = keysZ.filter(k => ms(Z[k]) !== ms(E[k]) && st(Z[k]) === st(E[k]));
     if (rep.length) metaOut.placeholderRepeats = rep;
+    const diff = STANDALONE ? keysZ.filter(k => st(Z[k]) !== st(E[k])) : [];
+    if (diff.length) metaOut.placeholderDiffers = diff;
   }
+  if (STANDALONE) metaOut.keyOrder = { zh: Object.keys(Z), en: Object.keys(E) };
   metaOut.legacyLayout = L;
   const written = [];
   const write = (rel, s) => { fs.mkdirSync(path.dirname(path.join(dir, rel)), { recursive: true }); fs.writeFileSync(path.join(dir, rel), s); written.push(rel); };
@@ -818,4 +862,4 @@ function convertLesson(dir, opts = {}) {
   };
 }
 
-module.exports = { compileLesson, buildLesson, convertLesson, splitI18n, shellKeys, serializeTables, unfill, fillSome, MARK, SHELL, LAYOUT_FILE, DEFAULTS };
+module.exports = { inOrder, compileLesson, buildLesson, convertLesson, splitI18n, shellKeys, serializeTables, unfill, fillSome, MARK, SHELL, LAYOUT_FILE, DEFAULTS };

@@ -35,7 +35,7 @@
   {
    "from": "ch6.p4",
    "to": "central-limit-theorem",
-   "anchor": "step4"
+   "anchor": "step5"
   },
   {
    "from": "ch6.p7",
@@ -60,7 +60,7 @@
   {
    "from": "ch8.p4",
    "to": "statistical-inference",
-   "anchor": "step1"
+   "anchor": "step4"
   },
   {
    "from": "ch8.p9",
@@ -187,6 +187,10 @@
     {
      "from": null,
      "to": "ch4"
+    },
+    {
+     "from": "ch3",
+     "to": "ch5"
     }
    ]
   },
@@ -203,8 +207,17 @@
    "from": "probability-distribution",
    "links": [
     {
-     "from": null,
+     "from": "step2",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "statistical-inference",
+   "links": [
+    {
+     "from": "step6",
+     "to": "ch8"
     }
    ]
   },
@@ -212,7 +225,7 @@
    "from": "central-limit-theorem",
    "links": [
     {
-     "from": "step1",
+     "from": "step0",
      "to": "ch1"
     },
     {
@@ -260,7 +273,6 @@
  ],
  "related": [
   "how-a-cpu-does-math",
-  "statistical-inference",
   "binomial-normal",
   "why-probability-fools-us",
   "how-science-decides",

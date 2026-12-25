@@ -345,5 +345,5 @@ window.ESSAY_COPY.zh = {
   "site.rel.2": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">什么是“计算”，有什么是永远算不出来的</a>",
   "site.rel.3": "<a href=\"../../../society/religion/how-religions-spread/\">世界主要宗教是怎么传开的，各有多少人</a>",
   "site.rel.4": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>"
+  "site.rel.5": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>"
 };

@@ -72,7 +72,7 @@
       "id": "predictive-compression-entropy",
       "title": { "zh": "压缩：只存猜不中的部分", "en": "Compression: store only the surprise" },
       "desc": { "zh": "先预测再存残差，图像越好猜文件越小；噪声猜不中，所以暗光照片文件更大。", "en": "Predict each pixel and store the residual: predictable images are small, and noise cannot be compressed away." },
-      "aliases": { "zh": ["为什么天空照片文件小", "图像压缩原理", "噪声能压缩吗", "预测编码", "熵"], "en": ["why is a sky photo small", "image compression", "predictive coding", "can noise be compressed"] },
+      "aliases": { "zh": ["为什么天空照片文件小", "图像压缩原理", "噪声能压缩吗", "预测编码"], "en": ["why is a sky photo small", "image compression", "predictive coding", "can noise be compressed"] },
       "anchor": "#compress",
       "relatedPages": ["entropy"]
     },

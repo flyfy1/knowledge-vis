@@ -307,7 +307,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.1": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>",
   "site.rel.2": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.4": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.5": "<a href=\"../../cognition/why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>",
   "site.rel.6": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"
 };

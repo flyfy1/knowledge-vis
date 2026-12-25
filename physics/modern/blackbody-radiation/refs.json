@@ -44,7 +44,16 @@
    "links": [
     {
      "from": "ch6",
-     "to": "step5"
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-batteries-hold-so-little",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
     }
    ]
   },

@@ -234,7 +234,7 @@ window.ESSAY_COPY.en = {
   "toc.ch8": "Drums and pitch",
   "ch8.law": "A string's partials stand at 1, 2, 3, 4, and the ear hears them as one note. A round skin's stand at 1, 1.59, 2.14, 2.30. They make no family, so you hear a thud and cannot name the note.",
   "ch8.p1": "Ask people to hum along with a piano note: easy. Ask ten people to hum along with a snare drum and you may get ten notes.",
-  "ch8.p2": "A string is a line and can divide only into lengths. A skin is a surface. It can divide by circles, by lines across, or both at once, and each way has its own speed. The drumhead in <a href=\"../../../physics/waves/sound-vibration/#step2\">Sound Begins with Vibration</a> has just one simple motion. Strike a real one and many start together.",
+  "ch8.p2": "A string is a line and can divide only into lengths. A skin is a surface. It can divide by circles, by lines across, or both at once, and each way has its own speed. The drumhead in <a href=\"../../../physics/waves/sound-vibration/#step0\">Sound Begins with Vibration</a> has just one simple motion. Strike a real one and many start together.",
   "dg.modes.cap": "Figure 8: The six slowest ways an ideal round skin can move. Gold and cyan areas move in opposite directions, and the lines between them stay still. Each number is the speed compared with the first, computed by this page from the zeros of Bessel functions.",
   "dg.modes.aria": "Diagram: six circles in order of frequency, with two colours marking areas that move in opposite directions and the ratio written under each",
   "dg.modes.t": "when gold goes up, cyan goes down",
@@ -370,10 +370,10 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../why-rhythm-moves-us/\">Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move</a>: <a href=\"../why-rhythm-moves-us/#ch10\">its chapter 10</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.4": "<a href=\"../../../language/phonology/vowel-space/\">Vowel Formants: F1 and F2 Chart for American English Vowels</a>: <a href=\"../../../language/phonology/vowel-space/#step1\">its step 1</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.5": "<a href=\"../../../physics/waves/sound-vibration/\">Sound from Vibration · A Drum with Jumping Rice</a>: <a href=\"../../../physics/waves/sound-vibration/#step2\">its step 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
-  "site.bl.6": "<a href=\"../../../physics/waves/sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../../../physics/waves/sound-waves/#step3\">its step 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.6": "<a href=\"../../../physics/waves/sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../../../physics/waves/sound-waves/#step3\">its “Timbre”</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.7": "<a href=\"../../../physics/waves/standing-wave/\">Standing Waves: Nodes, Antinodes, Equations and Examples</a>: <a href=\"../../../physics/waves/standing-wave/#step3\">its step 3</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
+  "site.rel.1": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
   "site.rel.2": "<a href=\"../../../signal/systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/fourier/\">The Fourier Transform · One Interaction at a Time</a>"
 };

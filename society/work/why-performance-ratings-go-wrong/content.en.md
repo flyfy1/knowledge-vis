@@ -239,7 +239,7 @@ In 2012 O'Boyle and Aguinis published an influential paper with 198 sets of data
 
 Beck, Beatty and Sackett replied that many long tails are **made by the measuring**. Count only awards, include only the top people, or look at one rare kind of behaviour, and you will get a long tail. With call times for 324 staff at an insurance company's call centre, laboratory tasks and other data, they showed that a bell fits better once many behaviours are added up and everybody is included. In 2017 another paper, with Aguinis as an author again, tried more shapes on 229 sets of data and revised the picture: three quarters of them looked most like an "exponential" kind of tail, longer than a bell but shorter than a pure power law.
 
-The critics' point is the [[central-limit-theorem#step2|central limit theorem]]: add up many scattered results and the total looks more and more like a bell.
+The critics' point is the [[central-limit-theorem#step1|central limit theorem]]: add up many scattered results and the total looks more and more like a bell.
 
 The model below takes this to the extreme: **everyone is equally good, and all the differences are luck.**
 
@@ -262,7 +262,7 @@ say.stars: The top 5% take <em>{top5}</em> of the output, and they look like sta
 say.flat: With {k} results a year, the top 5% have only <em>{top5}</em> of the output (perfect equality would be 5%). Luck cancels out and the stars disappear.
 :::
 
-With one chance a year and an occasional win, the top 5% have {=ch5.w1}% of the output. With one a month it is {=ch5.w12}%, and with fifty a year {=ch5.w50}%. If each result is a rare jackpot, the top 5% have {=ch5.j1}%, although nobody here is better than anyone else. **It equals the paper's 26% because I set the size of the jackpots to land there, not because the model predicted it.** With a shorter tail it is {=ch5.thin}%, and with a longer one {=ch5.fat}%. So this shows that luck **can** do it, not that researchers got there by luck. After 12 results it is still {=ch5.j12}%. The tail I chose is so long that its variance is infinite. The central limit theorem then does not apply, and no number of results will make a bell: see [[central-limit-theorem#step4|step 4 of that lesson]]. Real output always has a ceiling, so it is never this extreme.
+With one chance a year and an occasional win, the top 5% have {=ch5.w1}% of the output. With one a month it is {=ch5.w12}%, and with fifty a year {=ch5.w50}%. If each result is a rare jackpot, the top 5% have {=ch5.j1}%, although nobody here is better than anyone else. **It equals the paper's 26% because I set the size of the jackpots to land there, not because the model predicted it.** With a shorter tail it is {=ch5.thin}%, and with a longer one {=ch5.fat}%. So this shows that luck **can** do it, not that researchers got there by luck. After 12 results it is still {=ch5.j12}%. The tail I chose is so long that its variance is infinite. The central limit theorem then does not apply, and no number of results will make a bell: see [[central-limit-theorem#step5|step 5 of that lesson]]. Real output always has a ceiling, so it is never this extreme.
 
 Do not read this backwards. It does not prove that stars are only lucky. It shows that **the shape of the output alone cannot separate skill from luck.** To separate them, see whether the same people are ahead again next year.
 

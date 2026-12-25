@@ -28,5 +28,6 @@
     "ch5.say": ["rush", "between", "ample"],
     "ch8.say": ["some", "most", "same", "less", "none"]
   },
-  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }],
+  "urgent": ["ch8.p8", "ch8.p9"]
 }

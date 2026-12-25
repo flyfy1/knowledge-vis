@@ -6,8 +6,8 @@ Root authorized one exact dispatch after source commit `f090946dfb330ae3eb4a423b
 - Pins: `f728f0c4b959caea85112e4bac606a4dab5f3e1db6f91dccf30988c03a75442b`.
 - Helper: `f0c4ac708a4b0209c7a6522787b38a04923ac922d61d8afa0dbecf7b8ad61698`.
 - Operator PID: **1810489**.
-- External directory: `/home/songyy/projects/leetcode-hard-campaign-state-20261018/import992995-only-20261026-bac505d8`.
-- Receipt: `/home/songyy/projects/leetcode-hard-campaign-state-20261018/import992995-only-20261026-888bb6ac.json`.
+- External directory: `~/projects/leetcode-hard-campaign-state-20261018/import992995-only-20261026-bac505d8`.
+- Receipt: `~/projects/leetcode-hard-campaign-state-20261018/import992995-only-20261026-888bb6ac.json`.
 - Log: same receipt stem with `.log`.
 
 The original handle is retained. `dispatch.json` records the command and exact transfer hashes. `preflight-comparison.json` distinguishes the pre-dispatch read-only capture from subsequent execution. Timestamped observations preserve actual receipt, STOP, reservations, runtime identity and log. No retry is allowed after this dispatch.

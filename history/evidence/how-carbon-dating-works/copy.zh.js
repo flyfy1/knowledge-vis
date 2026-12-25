@@ -62,7 +62,7 @@ window.ESSAY_COPY.zh = {
   "toc.ch2": "碳 14 从哪来",
   "ch2.law": "宇宙射线在高空不停地造出碳 14，它变成二氧化碳，混进空气，再进入所有活物。",
   "ch2.p1": "碳 14 寿命这么短，地球又这么老，它早该没了。它还在，是因为有人不停地往里添。",
-  "ch2.p2": "宇宙射线打进高层大气，撞出中子。中子撞上氮原子，把氮变成碳 14（多出来的中子为什么会让原子核不稳，见<a href=\"../../../chemistry/matter/atomic-structure/\">原子结构：质子、中子、电子和电子层排布</a>）。碳 14 很快和氧结合成二氧化碳，跟普通的二氧化碳混在一起，被植物吸收，被动物吃下，大部分最后溶进海里（<a href=\"../../../earth/climate/carbon-cycle/#step2\">碳在哪些地方之间搬家</a>）。",
+  "ch2.p2": "宇宙射线打进高层大气，撞出中子。中子撞上氮原子，把氮变成碳 14（多出来的中子为什么会让原子核不稳，见<a href=\"../../../chemistry/matter/atomic-structure/\">原子结构：质子、中子、电子和电子层排布</a>）。碳 14 很快和氧结合成二氧化碳，跟普通的二氧化碳混在一起，被植物吸收，被动物吃下，大部分最后溶进海里（<a href=\"../../../earth/climate/carbon-cycle/#step0\">碳在哪些地方之间搬家</a>）。",
   "dg.make.cap": "图 3  碳 14 的一生：高空生成，变成二氧化碳，进入植物、动物和海洋。死后它一个个变回氮。",
   "dg.make.aria": "上面是高空：宇宙射线打出中子，中子撞上氮，生成碳 14。碳 14 变成二氧化碳，向下进入植物，再到动物，另一支进入海洋。",
   "dg.make.ray": "宇宙射线",
@@ -175,7 +175,7 @@ window.ESSAY_COPY.zh = {
   "dg.flat.steep": "陡：一个年龄，",
   "dg.flat.steep2": "几十年",
   "dg.flat.flat": "平：几百年",
-  "ch5.p5": "那个 <strong>95%</strong> 该怎么读？它说的是：如果测量没有毛病，曲线是对的，而且事先每个年份机会均等，那么真实年份落在这几段里的可能性是 95%。能直接谈“年份的可能性”，是因为用了贝叶斯定理和“事先机会均等”这个假设。这和<a href=\"../../../variants/claude-code/statistical-inference/\">《统计推断》</a>第 4 步的置信区间不同，那里的 95% 说的是一种做法长期有多常圈对，不是某一个区间圈对的可能性。有三件事它没有说。它没有说中间的年份比两头更可能，要看小山的形状。它没有说外面不可能，二十次里大约有一次真的在外面。它也管不到样品选错、污染这类毛病。另外，±27 是一个标准差，只管大约 68%，见<a href=\"../../../probability/statistics/what-standard-deviation-means/#ch6\">68–95–99.7 法则</a>。上面的 95% 不是把 ±27 翻倍得来的，而是在换算之后的小山上圈出来的。",
+  "ch5.p5": "那个 <strong>95%</strong> 该怎么读？它说的是：如果测量没有毛病，曲线是对的，而且事先每个年份机会均等，那么真实年份落在这几段里的可能性是 95%。能直接谈“年份的可能性”，是因为用了贝叶斯定理和“事先机会均等”这个假设。这和<a href=\"../../../probability/inference/statistical-inference/\">《统计推断》</a>第 4 步的置信区间不同，那里的 95% 说的是一种做法长期有多常圈对，不是某一个区间圈对的可能性。有三件事它没有说。它没有说中间的年份比两头更可能，要看小山的形状。它没有说外面不可能，二十次里大约有一次真的在外面。它也管不到样品选错、污染这类毛病。另外，±27 是一个标准差，只管大约 68%，见<a href=\"../../../probability/statistics/what-standard-deviation-means/#ch6\">68–95–99.7 法则</a>。上面的 95% 不是把 ±27 翻倍得来的，而是在换算之后的小山上圈出来的。",
   "ch5.limit": "有些新闻只写最高的那一段，或者只写中间那个数，这会让年代看起来比证据更准。这个模型用的是 IntCal20 的原表，对照过三篇论文里用专业程序 OxCal 算出的二十二个年代，其中六个落在哈尔施塔特平台上，范围的两头相差都在 5 年以内。正式工作请用 OxCal 或 CALIB。",
   "ch6.title": "夏商周断代工程是怎么测年的？几个样品放在一起为什么更准？",
   "toc.ch6": "排好队就更准",
@@ -390,7 +390,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.11": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../../probability/statistics/what-standard-deviation-means/#ch6\">该文第 6 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.2": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.3": "<a href=\"../../../earth/climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>",
   "site.rel.4": "<a href=\"../../../language/change/how-languages-change/\">语言为什么会变</a>"
 };

@@ -5,7 +5,7 @@
   {
    "from": "ch1.p2",
    "to": "fourier",
-   "anchor": "step0"
+   "anchor": "step5"
   },
   {
    "from": "ch3.limit",
@@ -118,6 +118,15 @@
    ]
   },
   {
+   "from": "number-combinatorics",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "resonance",
    "links": [
     {
@@ -146,8 +155,7 @@
   }
  ],
  "related": [
-  "how-habits-form",
-  "number-combinatorics"
+  "how-habits-form"
  ],
  "bindings": [
   "ch2.b120",

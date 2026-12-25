@@ -271,7 +271,7 @@ window.ESSAY_COPY.zh = {
   "ch9.title": "下多大注：凯利公式",
   "toc.ch9": "凯利公式",
   "ch9.law": "让长期财富增长最快的风险资产比例是 f* = (μ − r)/σ²。下注少于它，增长慢一点但稳得多；超过它，增长更慢而且更颠簸；超过它的两倍，长期增长率还不如完全不冒险。可 f* 里的 μ，正是第 6 章说估不准的那个数。",
-  "ch9.p1": "一枚硬币，正面朝上的概率 60%，押多少赢多少。每次押全部？只要一次反面就归零。每次押 1%？太保守。约翰·凯利 1956 年在贝尔实验室算出：要让长期财富增长最快，每次要押当前财富的 p − q = 20%。依据就是上一章：长期看，增长的是对数财富，要最大化的是每期的期望对数增长（对数见<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>，期望见<a href=\"../../../variants/claude-code/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>）。",
+  "ch9.p1": "一枚硬币，正面朝上的概率 60%，押多少赢多少。每次押全部？只要一次反面就归零。每次押 1%？太保守。约翰·凯利 1956 年在贝尔实验室算出：要让长期财富增长最快，每次要押当前财富的 p − q = 20%。依据就是上一章：长期看，增长的是对数财富，要最大化的是每期的期望对数增长（对数见<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>，期望见<a href=\"../../../variants/claude-code/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>）。",
   "ch9.p2": "连续时间版本（Merton 1969，对数效用）：把比例 f 放在风险资产上，其余按 r 存入或借入，财富的复利增长率是第 7 章那个式子：",
   "ch9.eq": "g(f) = r + f(μ − r) − ½f²σ²　→　f* = (μ − r)/σ²，g(f<em>) = r + (μ − r)²/(2σ²)，g(2f</em>) = r",
   "ch9.p3": "g(f) 是一条抛物线，顶点在 f<em>，在 0 和 2f</em> 处都等于 r。",
@@ -373,5 +373,5 @@ window.ESSAY_COPY.zh = {
   "site.rel.5": "<a href=\"../../../variants/claude-code/monte-carlo/\">蒙特卡洛 · 撒豆子算 π</a>",
   "site.rel.6": "<a href=\"../../rates/compound-interest/\">复利与贴现 · 时间是钱的形状</a>",
   "site.rel.7": "<a href=\"../../../variants/claude-code/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>",
-  "site.rel.8": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>"
+  "site.rel.8": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>"
 };

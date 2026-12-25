@@ -71,7 +71,7 @@ s60: 60
 s0: 0
 :::
 
-That is also why people float in the space station. At about 420 km up, gravity is still {=ch1.iss}% of what it is on the ground. It hasn’t gone away. The crew and the station are falling together, but moving sideways so fast that they keep missing the Earth (see [[gravity-orbits#step4|gravity and orbits]]).
+That is also why people float in the space station. At about 420 km up, gravity is still {=ch1.iss}% of what it is on the ground. It hasn’t gone away. The crew and the station are falling together, but moving sideways so fast that they keep missing the Earth (see [[gravity-orbits#step1|gravity and orbits]]).
 
 In 1907 Albert Einstein, still working at the patent office in Bern, noticed that a person in free fall does not feel their own weight. He later called it the happiest thought of his life. It matters because no other force behaves like this. A magnet pulls iron and ignores wood. Gravity makes a hammer and a feather fall equally fast in a vacuum, so things that fall together show no sign of gravity among themselves.
 

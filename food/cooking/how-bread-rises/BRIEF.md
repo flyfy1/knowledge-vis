@@ -95,3 +95,9 @@ concept the chapter uses (moromi-microbial-relay, cooking-time-thickness, surfac
 essay is about koji. The tag Fermentation became Bread, so that a search for "bread" or 面包 opens this page and "fermentation" stays with fermented tofu.
 Back-links added on why-browning-tastes-good (ch3), why-cooking-times-vary (ch2), how-soy-sauce-gets-its-flavor (ch4), enzymes (step 2) and
 logistic-growth (step 0). No safety wording was touched.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Raw flour, starters and coeliac disease: what the agencies say, reported as theirs.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

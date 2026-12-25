@@ -34,7 +34,7 @@ window.ESSAY_COPY.zh = {
   "dg.chain.a": "乙烯：气体，每个 2 个碳",
   "dg.chain.b": "石蜡：20 到 40 个碳",
   "dg.chain.c": "聚乙烯：成千上万个碳",
-  "ch1.p2": "重复的那个小零件叫<strong>单体</strong>，连成的长链叫<strong>聚合物</strong>，也叫高分子。换一种单体，就换了一种塑料：乙烯连成聚乙烯，丙烯连成聚丙烯，苯乙烯连成聚苯乙烯。原子怎样结成分子，见<a href=\"../molecules-atoms/#step2\">原子和分子</a>；一节折线为什么有固定的角度，见<a href=\"../molecular-shapes/#step0\">分子的形状</a>。",
+  "ch1.p2": "重复的那个小零件叫<strong>单体</strong>，连成的长链叫<strong>聚合物</strong>，也叫高分子。换一种单体，就换了一种塑料：乙烯连成聚乙烯，丙烯连成聚丙烯，苯乙烯连成聚苯乙烯。原子怎样结成分子，见<a href=\"../molecules-atoms/#step0\">原子和分子</a>；一节折线为什么有固定的角度，见<a href=\"../molecular-shapes/#step0\">分子的形状</a>。",
   "ch1.p3": "今天的单体大多来自石油和天然气。但这不是塑料的定义：聚乳酸（PLA）的原料可以来自玉米一类的植物，它照样是塑料。",
   "ch1.p4": "一件塑料制品也不全是高分子。Geyer 等人 2017 年统计全世界的产量，发现不算纤维，塑料里平均约 93% 是高分子，7% 是<strong>添加剂</strong>：让它变软的、填充体积的、阻燃的，这三类合起来约占添加剂的四分之三。",
   "ch1.p5": "“高分子”这个想法并不老。1920 年代初，化学家施陶丁格提出这些材料是真正连在一起的长链，当时不少同行认为只是小分子抱成了团。他因此获得 1953 年的诺贝尔化学奖。",
@@ -374,9 +374,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.8": "<a href=\"../../../food/cooking/why-popcorn-pops/\">爆米花为什么会爆开：一粒玉米里的高压锅</a>：<a href=\"../../../food/cooking/why-popcorn-pops/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.9": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>：<a href=\"../../../health/evidence/how-to-read-a-medical-study/#ch1\">该文第 1 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.10": "<a href=\"../../../math/applied/externalities/\">外部性与庇古税 · 账记在谁头上</a>：<a href=\"../../../math/applied/externalities/#step3\">该课第 3 步</a> → <a href=\"#ch12\">本页第 12 章</a>",
+  "site.bl.11": "<a href=\"../../../physics/matter/materials-science/\">材料科学 · 应力如何变成断裂</a>：<a href=\"../../../physics/matter/materials-science/#step1\">该课第 1 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../molecules-atoms/\">分子与原子</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
-  "site.rel.3": "<a href=\"../../reactions/activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>",
-  "site.rel.4": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>"
+  "site.rel.2": "<a href=\"../../reactions/activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>",
+  "site.rel.3": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>"
 };

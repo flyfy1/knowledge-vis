@@ -71,8 +71,8 @@
         "en": "Pyrazines, furans and thiazoles are intermediates (P → A → C); when burning has a higher activation energy than aroma formation, hotter pans peak lower and leave a narrower window before bitter char and acrylamide."
       },
       "aliases": {
-        "zh": ["锅气原理", "焦苦味", "丙烯酰胺", "土豆不能放冰箱", "杂环胺", "吡嗪", "香气窗口"],
-        "en": ["wok hei", "aroma window", "acrylamide", "dont refrigerate potatoes", "heterocyclic amines", "pyrazines"]
+        "zh": ["锅气原理", "焦苦味", "丙烯酰胺", "土豆冷藏后为什么炸得更黑", "杂环胺", "吡嗪", "香气窗口"],
+        "en": ["wok hei", "aroma window", "acrylamide", "why chilled potatoes brown faster", "heterocyclic amines", "pyrazines"]
       },
       "relatedPages": ["why-fermented-tofu-tastes-good", "reaction-rates", "activation-energy"]
     },

@@ -126,6 +126,15 @@
    ]
   },
   {
+   "from": "memory-attention",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "what-switching-tasks-costs",
    "links": [
     {
@@ -137,7 +146,6 @@
  ],
  "related": [
   "sampling",
-  "memory-attention",
   "signal-detection",
   "why-some-things-go-viral"
  ],

@@ -80,7 +80,7 @@
    "from": "attention-mechanism",
    "links": [
     {
-     "from": "step5",
+     "from": "step7",
      "to": "step1"
     }
    ]
@@ -189,6 +189,15 @@
     {
      "from": "ch6",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "exponents-logarithms",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step1"
     }
    ]
   },

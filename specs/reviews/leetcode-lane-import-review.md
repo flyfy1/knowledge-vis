@@ -69,7 +69,7 @@ The debugging skill was read for this follow-up. The existing Pi invocation esta
 
 ### Independently observed diagnosis
 
-Read-only inspection used `/home/songyy/projects/leetcode-hard-parallel-20261018/lesson-68` and its sibling `state-68/progress.json`. Candidate: `9cb2e5e32c75cde4be6eec1ee9e4f6a65e144c76`. Every one of its 524 candidate files had Git mode `100644` but actual filesystem mode `0o100664`.
+Read-only inspection used `~/projects/leetcode-hard-parallel-20261018/lesson-68` and its sibling `state-68/progress.json`. Candidate: `9cb2e5e32c75cde4be6eec1ee9e4f6a65e144c76`. Every one of its 524 candidate files had Git mode `100644` but actual filesystem mode `0o100664`.
 
 | Reconstruction | SHA-256 |
 | --- | --- |

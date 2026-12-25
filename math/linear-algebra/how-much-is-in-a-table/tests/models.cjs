@@ -146,6 +146,38 @@ near('Gavish–Donoho 4/√3', 4 / Math.sqrt(3), 2.309, 5e-4);
   ok('ch7 binds', B['ch7.r1'] === '1.005' && B['ch7.r0'] === '1.33');
 }
 
+/* worked examples written out in the text (2026-12-25): recomputed here, and the printed result must stand in both languages */
+{
+  const en = fs.readFileSync(path.join(DIR, 'content.en.md'), 'utf8'), f = (x, d) => M.fmt(x, d);
+  const both = (name, ...ss) => ss.forEach(s => ok(name + ' printed: ' + s, md.includes(s) && en.includes(s)));
+  // ch1: A(1,1), A(−1,1), the two layers
+  const s = M.svd2(3, 0, 4, 5), cell = (sg, u, v) => u.map(x => v.map(y => Math.round(sg * x * y * 1e9) / 1e9)), L1 = cell(s.s1, s.u1, s.v1), L2 = cell(s.s2, s.u2, s.v2);
+  ok('A(1,1) = (3,9), A(−1,1) = (−3,1)', JSON.stringify([M.mv([[3, 0], [4, 5]], [1, 1]), M.mv([[3, 0], [4, 5]], [-1, 1])]) === '[[3,9],[-3,1]]');
+  near('σ1 = √90/√2', s.s1, Math.sqrt(90) / Math.sqrt(2), 1e-12); near('σ2 = √10/√2', s.s2, Math.sqrt(10) / Math.sqrt(2), 1e-12);
+  ok('layers of [[3,0],[4,5]]', JSON.stringify([L1, L2]) === '[[[1.5,1.5],[4.5,4.5]],[[1.5,-1.5],[-0.5,0.5]]]'); both('ch1', '[[1.5, 1.5], [4.5, 4.5]]', '[[1.5, −1.5], [−0.5, 0.5]]', '≈ ' + f(s.s1, 3), '≈ ' + f(s.s2, 3));
+  // ch2: error of one layer, another rank-1 candidate, storage, effective rank
+  near('dropping layer 2 costs 5', M.frob2(L2), 5, 1e-12); near('whole table 50', M.frob2([[3, 0], [4, 5]]), 50, 1e-12); both('ch2 relative error', f(100 * M.tailErr([s.s1, s.s2], 1), 1) + '%');
+  ok('storage', M.storage(96, 64, 10) === 1610 && M.storage(96, 64, 38) === 6118 && M.storage(96, 64, 39) === 6279); both('storage', '1,610', '6,118', '6,279');
+  const q = s.s1 / (s.s1 + s.s2), H = -(q * Math.log(q) + (1 - q) * Math.log(1 - q)); near('shares 0.75', q, 0.75, 1e-12); near('effective rank of the 2 × 2', M.effRank([s.s1, s.s2]), Math.exp(H), 1e-12); both('entropy', '= ' + f(H, 3), '≈ ' + f(Math.exp(H), 2), '= ' + f(Math.log(2), 3));
+  // ch3: three points
+  const X = [[1, 2], [-2, -1], [1, -1]], sv = M.svd(X).s; ok('XᵀX', JSON.stringify(M.mul(M.T(X), X)) === '[[6,3],[3,6]]'); near('σ1² = 9', sv[0] ** 2, 9, 1e-9); near('σ2² = 3', sv[1] ** 2, 3, 1e-9);
+  const pc = M.pca2(X); near('λ1 = 4.5', pc.l1, 4.5, 1e-9); near('λ2 = 1.5', pc.l2, 1.5, 1e-9); near('share 75 %', pc.share, 0.75, 1e-9);
+  // ch4: three points and a line; leverage; the pseudoinverse; the ill-conditioned pair; ridge factors
+  const F = M.lineFit([[0, 1], [1, 1], [2, 4]]); near('a = 0.5', F.a, 0.5, 1e-9); near('b = 1.5', F.b, 1.5, 1e-9); near('RSS 1.5', F.rss, 1.5, 1e-9); both('ch4 line', 'y = 0.5 + 1.5x', '18 = 16.5 + 1.5');
+  const xs = M.lsPoints(D.ch4, D.ch4.mx, D.ch4.my).map(p => p[0]), sq = xs.reduce((t, x) => t + (x - 5.5) ** 2, 0); near('82.5', sq, 82.5, 1e-9); near('leverage formula', 0.1 + 4.5 ** 2 / sq, M.lineFit(M.lsPoints(D.ch4, 10, 2)).lev[9], 1e-12); both('leverage', '0.245 = ' + f(0.1 + 4.5 ** 2 / sq, 3));
+  const xh = M.lstsq([[3, 0], [4, 5]], [0, 10]); near('A⁺b = (0, 2)', Math.hypot(xh[0], xh[1] - 2), 0, 1e-9); both('u·b', f(30 / Math.sqrt(10), 3), f(10 / Math.sqrt(10), 3), f(30 / Math.sqrt(10) / s.s1, 3));
+  const c = M.svd([[1, 1], [1, 1.01]]).s, rf = c.map(x => x / (x * x + 0.01)); both('ridge factors', f(1 / c[0], 3), f(1 / c[1], 1), f(c[1], 7)); ok('both ridge factors 0.498', f(rf[0], 3) === '0.498' && f(rf[1], 3) === '0.498');
+  near('they agree because λ = σ1σ2', c[0] * c[1], 0.01, 1e-12); { const g = c.map(x => x / (x * x + 0.001)); both('λ = 0.001', f(g[0], 3), f(g[1], 2)); }
+  { const z = M.svd2(1, 1, 1, 1.01), part = Math.abs(0.01 * z.u2[1]); near('part of the shift along u2', part, 0.00705, 5e-6); both('shift, jump, damped', f(part, 5), f(part / c[1], 2), f(part * rf[1], 4)); near('the jump is √2', part / c[1], Math.SQRT2, 1e-4); }
+  // ch5: the λ example, degrees of freedom, growth of the threshold
+  near('ridge user number', 0.15 / 1.01, 0.1485, 1e-4); ok('prediction 3.65', f(3.5 + 0.15 / 1.01, 2) === '3.65'); ok('72 − 4', 2 * 36 - 4 === M.dof(20, 16, 2)); ok('threshold grows about 21 times', Math.round(10 ** 1.2 * Math.log(1e4) / Math.log(1e3)) === 21); ok('λ = 1 in the model', D.ch5.lam === 1);
+  // ch6: band for n = 640, density at 1, the spike, finance, threshold
+  const e2 = M.mpEdges(80 / 640); both('band n = 640', f(e2[0], 2), f(e2[1], 2)); near('(√n + √p)²/n', (Math.sqrt(320) + Math.sqrt(80)) ** 2 / 320, 2.25, 1e-12); both('density at 1', '= ' + f(M.mpDensity(1, 0.25), 2));
+  const sp = M.spike(1.5, 0.25); both('spike', '= ' + f(sp.lam, 2), '= ' + f(sp.ov, 2), f(Math.acos(Math.sqrt(sp.ov)) * 180 / Math.PI, 0) + '°'); both('finance', f(M.mpEdges(0.5)[0], 4), f(1 / M.mpEdges(0.5)[0], 1)); both('threshold', f(10 * 4 / Math.sqrt(3), 1)); near('noise top of 100 × 100', M.noiseTop(100, 100, 1), 20, 1e-12);
+  // ch7: LoRA count
+  ok('LoRA 1/256', 4096 * 4096 / (2 * 4096 * 8) === 256); both('LoRA', '16,777,216', '65,536');
+}
+
 /* every remaining prose number pinned to its value, and the literals in the prose that come from DEFAULTS */
 {
   const want = { 'ch2.s1': '6,569', 'ch2.s10': '259', 'ch2.ns2': '1,266', 'ch2.nsl': '132', 'ch2.eff': '12.8', 'ch2.neff': '41.6', 'ch2.ne10': '39.5%', 'ch2.nk10': '48',
@@ -172,10 +204,10 @@ near('Gavish–Donoho 4/√3', 4 / Math.sqrt(3), 2.309, 5e-4);
 /* page hygiene: no CJK in code; every must-link of the brief is present in the Chinese text */
 for (const f of ['models.js', 'app.js', 'bindings.cjs']) ok('no CJK in ' + f, !/[㐀-鿿]/.test(fs.readFileSync(path.join(DIR, f), 'utf8').replace(/\/\*[\s\S]*?\*\/|\/\/.*$/gm, '')));
 for (const f of fs.readdirSync(path.join(DIR, 'figures'))) ok('no CJK in figures/' + f, !/[㐀-鿿]/.test(fs.readFileSync(path.join(DIR, 'figures', f), 'utf8')));
-const MUST = ['linear-transform#step0', 'linear-transform#step2', 'eigenvectors#step1', 'regression-correlation#step1', 'what-standard-deviation-means#ch4', 'central-limit-theorem#step2',
-  'embeddings#step1', 'how-a-chatbot-writes#ch4', 'what-a-frontier-model-takes#ch7', 'how-hybrid-attention-remembers#ch3', 'how-hybrid-attention-remembers#ch2', 'what-the-yield-curve-says#ch8',
+const MUST = ['linear-transform#step0', 'linear-transform#step2', 'eigenvectors#step1', 'regression-correlation#step1', 'what-standard-deviation-means#ch4', 'central-limit-theorem#step1',
+  'embeddings#step0', 'how-a-chatbot-writes#ch4', 'what-a-frontier-model-takes#ch7', 'how-hybrid-attention-remembers#ch3', 'how-hybrid-attention-remembers#ch2', 'what-the-yield-curve-says#ch8',
   'what-a-stock-is-worth#ch7', 'diversification#step1', 'how-much-risk-is-worth-taking#ch6', 'how-much-risk-is-worth-taking#ch2', 'pagerank#step2', 'inside-a-phone#compress',
-  'how-pixels-reach-a-screen#ch7', 'kalman#step2', 'what-a-frontier-model-takes#ch9', 'pythagoras#step1'];
+  'how-pixels-reach-a-screen#ch7', 'kalman#step2', 'kalman#step5', 'what-a-frontier-model-takes#ch9', 'pythagoras#step1'];
 for (const m of MUST) ok('must-link ' + m, md.includes('[[' + m));
 // every {=binding} in the prose exists and every binding is used
 const used = new Set((md.match(/\{=([\w.]+)\}/g) || []).map(s => s.slice(2, -1)));

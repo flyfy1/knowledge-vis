@@ -70,7 +70,7 @@ window.ATLAS.addDetails("question-list",{questionList:[
 {"id":"q-fees-compounding-0","question":{"zh":"每年 1% 的费率，30 年下来到底吃掉多少？","en":"What does a 1% annual fee really cost over 30 years?"},"stage":"senior","chain":["fees-compounding","compound-interest"],"group":"society"},
 {"id":"q-gravity-orbits-0","question":{"zh":"为什么卫星不会掉下来？","en":"Why don’t satellites fall down?"},"stage":"senior","chain":["gravity-orbits","net-force","work-energy"],"group":"systems"},
 {"id":"q-interest-rates-bonds-0","question":{"zh":"为什么利率一升，债券价格就跌？","en":"Why do bond prices fall when interest rates rise?"},"stage":"senior","chain":["interest-rates-bonds","compound-interest"],"group":"society"},
-{"id":"q-isomers-0","question":{"zh":"同样的原子能拼出几种分子？","en":"How many different molecules can the same atoms make?"},"stage":"senior","chain":["probability","isomers","molecular-shapes"],"group":"math"},
+{"id":"q-isomers-0","question":{"zh":"同样的原子能拼出几种分子？","en":"How many different molecules can the same atoms make?"},"stage":"senior","chain":["counting-permutations","isomers","molecular-shapes"],"group":"math"},
 {"id":"q-logistic-growth-0","question":{"zh":"种群数量为什么会长成 S 形，而不是一直指数增长？","en":"Why does a population grow in an S-shape instead of exponentially forever?"},"stage":"senior","chain":["logistic-growth","exp-log"],"group":"life"},
 {"id":"q-magnetic-force-0","question":{"zh":"磁场怎样让粒子转圈？","en":"How does a magnetic field make a particle circle?"},"stage":"senior","chain":["vectors","magnetic-force","oscillation"],"group":"circuits"},
 {"id":"q-meiosis-0","question":{"zh":"为什么同一对父母的孩子都不一样？","en":"Why are children of the same parents all different?"},"stage":"senior","chain":["probability","meiosis","montecarlo"],"group":"measurement"},

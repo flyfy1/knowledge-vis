@@ -298,7 +298,7 @@
   <p class="how" data-i18n="ch4.model.note">我设一个人的典型错误是 20。“相像”是任意两人错误的相关系数，对每一对都一样，真实的人群里有的像、有的不像。点按钟形曲线均匀放置，不是抽签。</p>
 </figure></div>
   <div class="wrap">
-    <p data-i18n-html="ch4.p3">只要相像 10%，100 个人就只抵得上 9.2 个独立的人，无论多少人都超不过 10 个。规律很简单：上限等于 1 除以相像的程度。同样的算术出现在<a href="../../../investment/basics/diversification/#step4">分散投资</a>里：一起涨跌的部分，资产再多也分散不掉。各错各的那一部分则按人数的平方根缩小，见<a href="../../../probability/statistics/central-limit-theorem/#step3">中心极限定理</a>；怎样从问到的一部分人推断全体，见<a href="../../../variants/claude-code/statistical-inference/">统计推断</a>。<span class="g g1">已确立</span></p>
+    <p data-i18n-html="ch4.p3">只要相像 10%，100 个人就只抵得上 9.2 个独立的人，无论多少人都超不过 10 个。规律很简单：上限等于 1 除以相像的程度。同样的算术出现在<a href="../../../investment/basics/diversification/#step4">分散投资</a>里：一起涨跌的部分，资产再多也分散不掉。各错各的那一部分则按人数的平方根缩小，见<a href="../../../probability/statistics/central-limit-theorem/#step3">中心极限定理</a>；怎样从问到的一部分人推断全体，见<a href="../../../probability/inference/statistical-inference/">统计推断</a>。<span class="g g1">已确立</span></p>
     <p data-i18n-html="ch4.p4"><strong>投票呢？</strong>只有“对”和“错”两种答案时，与平均数对应的是多数票。孔多塞 1785 年证明：如果每人猜对的机会都一样、都超过一半，而且各人猜对与否互相独立，那么人越多，多数越可能对，最后趋近必然。计算和模型在<a href="../../civics/same-votes-different-winner/#ch9">《同样的选票，不同的赢家》第 9 章</a>。</p>
     <p data-i18n-html="ch4.p5">这些条件都很苛刻。看同一份证据的人，即使从不交谈，也不是互相独立的；斯坦福哲学百科的“陪审团定理”条目讲到独立和能力这两个条件之间的紧张：越把共同的原因算进去，独立性越可信，“每人都过半”就越不可信。法庭上人人听的是同一套证词，这个问题特别明显，见<a href="../../law/how-courts-decide/#ch7">《法庭怎样作出判断》第 7 章</a>。每人猜对的机会要是低于一半，人越多，反而错得越稳。</p>
     <p class="take" data-i18n-html="ch4.limit"><strong>这一章的边界。</strong>真实人群的“相像”很难事先量出来。模型说明它有多要紧，没有说某一群人是多少。三个面试官听同一场谈话，为什么抵不上分开谈三场，见<a href="../../../psychology/individual/do-job-interviews-predict-performance/#ch7">《面试能看出一个人行不行吗》第 7 章</a>。</p>
@@ -479,8 +479,8 @@
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/averaging-leveling/">平均数 · 移多补少</a></li>
       <li data-i18n-html="site.rel.2"><a href="../../../probability/statistics/what-standard-deviation-means/">标准差和方差的区别：数据散得有多开</a></li>
-      <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/central-limit-theorem/">中心极限定理 · 平均值总会变成钟形</a></li>
-      <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/statistical-inference/">统计推断 · 从样本到判断</a></li>
+      <li data-i18n-html="site.rel.3"><a href="../../../probability/statistics/central-limit-theorem/">中心极限定理 · 平均值总会变成钟形</a></li>
+      <li data-i18n-html="site.rel.4"><a href="../../../probability/inference/statistical-inference/">统计推断：标准误、置信区间和 p 值怎么算（附例题）</a></li>
       <li data-i18n-html="site.rel.5"><a href="../../networks/why-some-things-go-viral/">为什么有的东西会火，大多数不会</a></li>
       <li data-i18n-html="site.rel.6"><a href="../../../earth/climate/how-weather-is-forecast/">天气预报是怎么算出来的</a></li>
       <li data-i18n-html="site.rel.7"><a href="../../../philosophy/reasoning/how-science-decides/">可证伪性是什么意思：科学和伪科学怎么区分</a></li>
@@ -492,8 +492,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>出处。</strong> 标“摘要”的只读了摘要，标“标题”的只查到标题，没有标的读了全文或相关部分。</p><p>牛：F. Galton, Vox Populi, Nature 75, 1907 年 3 月 7 日，和 3 月 28 日的来信栏 The Ballot-Box（含 F. H. Perry-Coste 的信）；K. F. Wallis, Statistical Science 29, 2014。</p><p>抵消和多样性：A. Krogh, J. Vedelsby, NIPS 7, 1995；L. Hong, S. Page, PNAS 101, 2004（摘要）；A. Thompson, Notices of the AMS 61, 2014；反驳她的有 D. Kuehn, Critical Review 29, 2017，和 D. J. Singer, Philosophy of Science 86, 2019（都只见标题和引述）。“多样性预测定理”这个名字，Á. Romaniega 2023 年的预印本 arXiv 2307.04709 归于洪和佩奇；他们的原书我没有读到。陪审团定理：Stanford Encyclopedia of Philosophy, Jury Theorems, 2021。</p><p>讨论：J. Lorenz et al., PNAS 108, 2011；S. Farrell, PNAS 108, 2011（没能打开）；H. Rauhut et al., Reply to Farrell, PNAS 108, 2011（开头一段）；J. Becker, D. Brackbill, D. Centola, PNAS 114, 2017（作者手稿）；J. Navajas et al., arXiv 1703.00045, 2017；M. Kontalexi, A. Gelastopoulos, P. Analytis, arXiv 2612.17048, 2026（前半部分）。</p><p>专家、少数派和市场：A. Mannes, J. Soll, R. Larrick, J Pers Soc Psychol 107, 2014（摘要）；D. Prelec, H. S. Seung, J. McCoy, Nature 541, 2017；A. Dreber et al., PNAS 112, 2015；M. Gordon et al., arXiv 2102.00517, 2021（摘要）；J. Wolfers, E. Zitzewitz, NBER Working Paper 12200, 2006，读的是同年的 IZA Discussion Paper 2092；B. Mellers et al., Psychol Sci 25, 2014（摘要）。</p><p>AI：P. Schoenegger et al., arXiv 2402.19379, 2024（摘要）；E. Kim et al., arXiv 2506.07962, 2025（摘要）；Forecasting Research Institute, 2026 年 7 月 16 日的文章；Good Judgment, 2026 年 7 月 24 日的文章。</p><p><strong>模型。</strong> 第 2 章：别人的估计是真数 × 0.95 × e 的（0.38 × 正态随机数）次方，种子固定。第 3 章：高尔顿登出的 19 个百分位数。第 4 章：平均数的标准差是 20 × √(相像 ＋ (1 − 相像) ÷ 人数)，再和共同的偏差按平方相加。第 5 章：每轮的新数字 ＝ 保留的比例 × 自己的数 ＋ 其余 × 听到的平均。第 7 章：两种世界、一条私人线索，用贝叶斯规则精确计算。本文由 Claude（Anthropic 的 AI）写成，尚未经人审阅。</p></div></footer>
 
 <script src="models.js?v=8625dbdf"></script>
-<script src="copy.zh.js?v=933edd60"></script>
-<script src="copy.en.js?v=c1eecb05" onerror="void 0"></script>
+<script src="copy.zh.js?v=bfc81804"></script>
+<script src="copy.en.js?v=d2275c7c" onerror="void 0"></script>
 <script src="app.js?v=0ac089d3"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

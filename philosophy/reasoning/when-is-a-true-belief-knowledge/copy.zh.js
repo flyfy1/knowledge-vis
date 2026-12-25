@@ -418,7 +418,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../are-we-living-in-a-simulation/\">我们是不是活在模拟世界里：缸中之脑和睡美人</a>：<a href=\"../are-we-living-in-a-simulation/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.3": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../how-arguments-work/#ch2\">该文第 2 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.4": "<a href=\"../what-is-the-raven-paradox/\">乌鸦悖论：看见一个绿苹果，能证明乌鸦是黑的吗？</a>：<a href=\"../what-is-the-raven-paradox/#ch5\">该文第 5 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
-  "site.bl.5": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step2\">该课第 2 步</a> → <a href=\"#ch11\">本页第 11 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/probability-frequency/\">概率与频率 · 转得越多，越贴近概率</a>"
 };

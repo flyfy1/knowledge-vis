@@ -4,7 +4,7 @@ Status: author implementation; independent lesson review pending. No acceptance,
 submission or publication claimed. Scope only leetcode/857. Author: Codex;
 exact model identifier unavailable. Reused design approval and dispatcher:
 ../../specs/reviews/leetcode-all-hard-design-review.md. Applied website-design
-skill at /home/songyy/Documents/agent-skills/website-design/SKILL.md.
+skill at ~/Documents/agent-skills/website-design/SKILL.md.
 
 Product verdict: reuse the collection lesson pattern. Category computing;
 stage university. Reader knows basic Python loops/lists, not heaps. Outcome:

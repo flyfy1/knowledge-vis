@@ -19,4 +19,4 @@
 
 ## 阻塞
 
-原始 checkout `/Users/songyy/Documents/Codex/2026-10-29/task-3/knowledge-vis` 对当前执行环境返回 `Operation not permitted`，因此本轮完整产物保存在可写隔离 workspace `/Users/songyy/Documents/Codex/2026-10-29/task-10`，尚未回写或 commit 到原始 checkout。
+原始 checkout `~/Documents/Codex/2026-10-29/task-3/knowledge-vis` 对当前执行环境返回 `Operation not permitted`，因此本轮完整产物保存在可写隔离 workspace `~/Documents/Codex/2026-10-29/task-10`，尚未回写或 commit 到原始 checkout。

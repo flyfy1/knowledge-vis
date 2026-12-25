@@ -15,12 +15,12 @@
   {
    "from": "hero.note",
    "to": "inequalities",
-   "anchor": "step3"
+   "anchor": "step1"
   },
   {
    "from": "hero.note",
    "to": "simultaneous-equations",
-   "anchor": "step4"
+   "anchor": "step1"
   },
   {
    "from": "hero.note",
@@ -35,12 +35,17 @@
   {
    "from": "ch1.p4",
    "to": "taylor-series",
-   "anchor": "step2"
+   "anchor": "step7"
   },
   {
    "from": "ch1.p4",
    "to": "gradient-descent",
    "anchor": "step5"
+  },
+  {
+   "from": "ch1.bowl",
+   "to": "what-is-eulers-number",
+   "anchor": "ch3"
   },
   {
    "from": "ch1.p6",
@@ -105,7 +110,7 @@
   {
    "from": "ch4.p3",
    "to": "simultaneous-equations",
-   "anchor": "step4"
+   "anchor": "step2"
   },
   {
    "from": "ch4.p8",
@@ -140,7 +145,7 @@
   {
    "from": "ch5.p7",
    "to": "auction-basics",
-   "anchor": "step2"
+   "anchor": "step1"
   },
   {
    "from": "ch5.p7",

@@ -100,7 +100,7 @@
   {
    "from": "ch9.limit",
    "to": "central-limit-theorem",
-   "anchor": "step5"
+   "anchor": "step2"
   },
   {
    "from": "ch9.limit",
@@ -150,7 +150,7 @@
    "from": "exponents-logarithms",
    "links": [
     {
-     "from": "step3",
+     "from": "step4",
      "to": "ch4"
     }
    ]
@@ -165,11 +165,38 @@
    ]
   },
   {
+   "from": "the-best-under-constraints",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-much-is-in-a-table",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "poisson-process",
    "links": [
     {
      "from": "step2",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "random-walks",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
     }
    ]
   }

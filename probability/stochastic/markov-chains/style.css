@@ -30,3 +30,9 @@
 .sub{font-size:19px;line-height:1.4;margin:30px 0 8px}.calc{color:#c9d5e3;font-size:16px;margin:10px 0 18px;padding-left:1.4em}.calc li{margin:4px 0}.hint{margin-bottom:12px}
 .tbl{overflow-x:auto;margin:10px 0 18px}.tbl table{border-collapse:collapse;width:100%;font-size:15px;color:#c9d5e3}.tbl th,.tbl td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.tbl th{background:var(--panel2);color:var(--text)}
 @media(max-width:640px){.tbl table{font-size:13.5px}.tbl th,.tbl td{padding:6px 7px}}
+
+/* closed worked sums (2026-12-25) */
+details.work{margin:14px 0 18px;border:1px solid var(--line);border-radius:12px;background:var(--panel);padding:0 16px}
+details.work>summary{cursor:pointer;min-height:48px;padding:12px 0;box-sizing:border-box;color:var(--cyan);line-height:1.5;overflow-wrap:anywhere}
+details.work>summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+details.work .calc{margin:0 0 14px}.calc li{overflow-wrap:anywhere}

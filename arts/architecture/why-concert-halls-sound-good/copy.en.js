@@ -122,7 +122,7 @@ window.ESSAY_COPY.en = {
   "ch3.p8": "For the concert-hall box with 25% absorption and rough walls, Sabine gives 2.7 seconds, Eyring 2.3, and counting 2.4. At 80% the three are 0.83, 0.41 and 0.52: Sabine is far too long, and Eyring now about a fifth too short.",
   "ch3.p9": "Now press \"Only the floor absorbs\" and leave the walls rough. With a floor that swallows everything, the average is 23%. Sabine gives 2.9 seconds, Eyring 2.6, and counting only 2.1: this time both are too long. A ray that leaves a wall can't hit the same flat wall next. The rays that are left all come from somewhere other than the floor, so they meet it more often than the average says.",
   "ch3.p10": "Smooth walls do the opposite, and that experiment matters most. In a concert hall much of the absorption is on the floor, where people sit, while the walls tend to be hard. If those walls are parallel and also smooth, sound runs back and forth between them and neither formula works. The niches, statues and coffered ceilings of old halls break it up. Between two parallel walls some frequencies also form <a href=\"../../../physics/waves/standing-wave/\">standing waves</a>, which the model leaves out.",
-  "ch3.limit": "The average path in the box is 16.5 metres, and the rays in the model come out almost exactly at four times volume over area, which is one way I checked it. For estimating with random draws in general, see <a href=\"../../../variants/claude-code/monte-carlo/\">the lesson on Monte Carlo</a>; for the logarithms, <a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponents and Logarithms</a>.",
+  "ch3.limit": "The average path in the box is 16.5 metres, and the rays in the model come out almost exactly at four times volume over area, which is one way I checked it. For estimating with random draws in general, see <a href=\"../../../variants/claude-code/monte-carlo/\">the lesson on Monte Carlo</a>; for the logarithms, <a href=\"../../../math/algebra/exponents-logarithms/\">Exponents and Logarithms</a>.",
   "ch4.title": "What is a good reverberation time? Churches, halls and studios",
   "toc.ch4": "Good times for churches, halls and studios",
   "ch4.law": "There is no best length. Speech wants it short, a symphony longer, and organ music or chant can take longer still.",
@@ -337,12 +337,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Architecture",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../music/how-instruments-make-sound/\">How Do Instruments Make Sound? Strings, Pipes and Drums</a>: <a href=\"../../music/how-instruments-make-sound/#ch4\">its chapter 4</a> → <a href=\"#ch6\">this page chapter 6</a>",
-  "site.bl.2": "<a href=\"../../../physics/waves/sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../../../physics/waves/sound-waves/#step4\">its step 4</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../../../physics/waves/sound-waves/\">What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness</a>: <a href=\"../../../physics/waves/sound-waves/#step4\">its “Echo and thunder”</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.3": "<a href=\"../../../signal/systems/lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../../../signal/systems/lti-systems/#step6\">its step 6</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.4": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">its chapter 6</a> → <a href=\"#ch9\">this page chapter 9</a>; <a href=\"../../../tech/home/how-noise-cancelling-works/#ch8\">its chapter 8</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../physics/waves/interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
+  "site.rel.2": "<a href=\"../../../math/algebra/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/monte-carlo/\">Monte Carlo · Counting π with Scattered Beans</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>"
 };

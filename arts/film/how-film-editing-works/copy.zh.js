@@ -374,10 +374,10 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../visual/how-perspective-works/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.5": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>：<a href=\"../../../computing/systems/how-pixels-reach-a-screen/#ch9\">该文第 9 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.6": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch5\">该文第 5 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.7": "<a href=\"../../../psychology/cognition/what-switching-tasks-costs/\">一心多用真的行吗：切换任务要付多少代价</a>：<a href=\"../../../psychology/cognition/what-switching-tasks-costs/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.7": "<a href=\"../../../psychology/cognition/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>：<a href=\"../../../psychology/cognition/memory-attention/#step0\">该课第 0 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.8": "<a href=\"../../../psychology/cognition/what-switching-tasks-costs/\">一心多用真的行吗：切换任务要付多少代价</a>：<a href=\"../../../psychology/cognition/what-switching-tasks-costs/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>",
-  "site.rel.3": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>",
-  "site.rel.4": "<a href=\"../../../society/networks/why-some-things-go-viral/\">为什么有的东西会火，大多数不会</a>"
+  "site.rel.2": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>",
+  "site.rel.3": "<a href=\"../../../society/networks/why-some-things-go-viral/\">为什么有的东西会火，大多数不会</a>"
 };

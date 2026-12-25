@@ -1,6 +1,6 @@
 # Common brief for essay reviewers (batch 2026-11-11)
 
-Repo: /Users/songyy/Documents/projects/knowledge-vis. Read `AGENTS.md`, then
+Repo: ~/Documents/projects/knowledge-vis. Read `AGENTS.md`, then
 `/tmp/agent-tasks/standard/STANDARD.md` (the quality bar, derived from `demos/scarcity-moves`), then
 `/tmp/agent-tasks/essays/BRIEF-COMMON.md` (what the builder was asked to do).
 

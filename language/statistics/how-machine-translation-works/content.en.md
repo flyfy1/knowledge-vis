@@ -190,7 +190,7 @@ For the first two sentences, reading two lines of English is enough. With the th
 
 It is also the kind of mistake to watch for most in translation software. The more fluent it is, the less it looks like a mistake.
 
-There's another difficulty hiding here. Five different words can go in {=o.eat} [[counting-permutations#step3|orders]], and ten in {=o.ten}. In 1999 Kevin Knight proved that, even for the simplest model of this family, finding the guaranteed best translation belongs to a class of problems that computer science regards as intractable. Real systems never tried them all. They followed a few promising paths and could miss something better.
+There's another difficulty hiding here. Five different words can go in {=o.eat} [[counting-permutations#step1|orders]], and ten in {=o.ten}. In 1999 Kevin Knight proved that, even for the simplest model of this family, finding the guaranteed best translation belongs to a class of problems that computer science regards as intractable. Real systems never tried them all. They followed a few promising paths and could miss something better.
 
 My model looks only at neighbouring words, and it has read 12 sentences that I wrote. Its percentages mean something only when you compare orders of these same words. A pairing it has never seen isn't ruled out either: 0.05 is added to every count. Systems of the time worked in phrases and charged a penalty for moving a phrase far from its original place. I left out both. {.take}
 

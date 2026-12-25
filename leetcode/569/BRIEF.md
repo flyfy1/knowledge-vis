@@ -13,7 +13,7 @@ Verdict: reuse the approved lesson pattern within `leetcode/569/` once its
 contract is available. References: `../../specs/reviews/leetcode-all-hard-design-review.md`
 (including dispatcher adjudication), `../../UI-I18N-SPEC.md`, and the explainer,
 Hard trace, review gate, and rendered-state specifications. Website-design skill
-read at `/home/songyy/Documents/agent-skills/website-design/SKILL.md`.
+read at `~/Documents/agent-skills/website-design/SKILL.md`.
 No new layout, shared renderer, registry change, or independent design review is
 needed for this approved reuse. Shared token values and controls will be inherited
 exactly from `../style.css` and `../common.js`; no CSS or UI has been implemented.

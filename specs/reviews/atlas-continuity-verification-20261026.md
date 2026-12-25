@@ -1,6 +1,6 @@
 # Round5 verification and handoff — learning continuity
 
-Local iteration2026-10-26 (UTC2026-10-25); confirmed repository `/Users/songyy/Documents/knowledge-vis`. Scope: first-visitor audit → priority → minimal repair → cumulative checks → independent recheck. Local only; no commits/push/deployment/fees/credentials/system changes. Main index remains [atlas/README](../../atlas/README.md).
+Local iteration2026-10-26 (UTC2026-10-25); confirmed repository `~/Documents/knowledge-vis`. Scope: first-visitor audit → priority → minimal repair → cumulative checks → independent recheck. Local only; no commits/push/deployment/fees/credentials/system changes. Main index remains [atlas/README](../../atlas/README.md).
 
 ## Outcome / concrete learner loop
 
@@ -43,7 +43,7 @@ An optional read-only `ps -p69578 -o pid,ppid,command` inspection was denied by 
 
 ## Reproducible commands / final results
 
-From repo, existing Playwright at `/Users/songyy/Documents/integ-life/integ-games/node_modules`; installed Chrome used. No dependencies installed. No npm build,lint configuration or TypeScript step exists; syntax/model tests are the relevant static checks.
+From repo, existing Playwright at `~/Documents/integ-life/integ-games/node_modules`; installed Chrome used. No dependencies installed. No npm build,lint configuration or TypeScript step exists; syntax/model tests are the relevant static checks.
 
 ```sh
 node --check atlas/app.js
@@ -65,7 +65,7 @@ git diff --check
 
 All15 commands passed; rechecked after the visible-focus repair. Travel retains6107 counted checks and independent physical-time quadrature error6.56e-8m; no numerical model altered. Current source/physical assumptions remain those documented in rounds1–4; this round changes navigation only.
 
-Set `NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules`, `ATLAS_BASE_URL=http://127.0.0.1:18775`, and the suite-specific evidence folder variable (atlas/README). Run browser commands serially:
+Set `NODE_PATH=~/Documents/integ-life/integ-games/node_modules`, `ATLAS_BASE_URL=http://127.0.0.1:18775`, and the suite-specific evidence folder variable (atlas/README). Run browser commands serially:
 
 ```sh
 node atlas/tests/browser.cjs

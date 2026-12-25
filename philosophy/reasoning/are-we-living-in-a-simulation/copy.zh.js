@@ -382,5 +382,5 @@ window.ESSAY_COPY.zh = {
   "site.bl.6": "<a href=\"../is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../is-math-invented-or-discovered/#ch11\">该文第 11 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.7": "<a href=\"../what-is-newcombs-paradox/\">纽科姆悖论：拿一个盒子，还是两个都拿？</a>：<a href=\"../what-is-newcombs-paradox/#ch11\">该文第 11 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.8": "<a href=\"../when-is-a-true-belief-knowledge/\">停了的钟也有对的时候：什么才算“知道”</a>：<a href=\"../when-is-a-true-belief-knowledge/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.9": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step1\">该课第 1 步</a> → <a href=\"#ch4\">本页第 4 章</a>"
+  "site.bl.9": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step5\">该课第 5 步</a> → <a href=\"#ch4\">本页第 4 章</a>"
 };

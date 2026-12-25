@@ -6,7 +6,7 @@
 
 The [second capacity-failure capture](../reviews/1092-fix-capacity-failure-20261026/capture.json) at 2026-10-26 14:23:48 UTC records HEAD/expected_head `093440bf6df89b6a5dbc7a958ae3aef588b9acff`, failed run `1092-fix-7beee2677431`, exited workers, no STOP, no tracked diff and exactly 19 untracked experiment files. “Stopped” describes process inactivity: saved status is **failed**, not `stopped`. #1092 remains `changes_required` / `fix`, round 1, with required `1092-R1` and its original report. Ledger SHA is `acfe8d78b6c416364ef04aa35bc3e825f26ca2bdbddd57417b1d8f9b6b6e962e`, 158 released, pending null. Earlier audit found 19 digest-qualified eligible lessons; recompute this before adoption/restart rather than assume it remains current.
 
-Source worktree: `/Users/songyy/.codex/worktrees/leetcode-1092-header-fit/knowledge-vis`, based on that review commit. The [approved design](../reviews/1092-header-fit-design-review-20261026.md), recorded by root at main `7db336f2`, constrains header fitting; it is not implementation acceptance.
+Source worktree: `~/.codex/worktrees/leetcode-1092-header-fit/knowledge-vis`, based on that review commit. The [approved design](../reviews/1092-header-fit-design-review-20261026.md), recorded by root at main `7db336f2`, constrains header fitting; it is not implementation acceptance.
 
 ## Narrow transaction and recovery order
 

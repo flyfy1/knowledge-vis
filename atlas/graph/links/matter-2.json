@@ -1,0 +1,2331 @@
+{
+ "schema": 1,
+ "package": "matter-2",
+ "links": [
+  {
+   "edge": "cooling-rate-crystal-size:chocolate-tempering",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里也用温度挑晶体：巧克力先降到 27 至 29 °C，再回温，只留下想要的那一种。",
+     "en": "There, temperature also picks out crystals: chocolate is first cooled to 27 to 29 °C, then warmed again, leaving only the wanted kind."
+    },
+    "to": {
+     "zh": "岩浆凉得慢，晶体少而大；凉得快，晶体多而小。那里讲冷却快慢怎样定下晶体的样子。",
+     "en": "Lava that cools slowly forms few, large crystals; cooled fast, many small ones. There, the cooling speed sets the crystal shape."
+    }
+   }
+  },
+  {
+   "edge": "kinetics-vs-thermodynamics:chocolate-tempering",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "不够稳的晶体也可能先长出来。那里做巧克力，一降温就混进这样一种，得回温把它化掉。",
+     "en": "Less stable crystals can form first. There, in chocolate making, one such kind slips in as soon as it cools and must be warmed to melt away."
+    },
+    "to": {
+     "zh": "最稳的那种晶体，为什么不一定先出现？那里的例子是钻石：它“应该”变成石墨，却没人见它变。",
+     "en": "Why does the most stable crystal not appear first? There, diamond “should” turn into graphite, yet no one has seen it change."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "先长出的未必最稳",
+     "en": "The first to form is not the most stable"
+    }
+   }
+  },
+  {
+   "edge": "glass-transition-crystallinity:cocoa-butter-polymorphs",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "可可脂的分子短得多，也有排得齐和排不齐之分：码得越紧，熔点越高，从十几度到三十六度左右。",
+     "en": "Cocoa butter molecules are much shorter; the tighter they pack, the higher the melting point, from the teens to about 36 °C."
+    },
+    "to": {
+     "zh": "塑料的长链也要排队：直的链容易排进晶体，做成硬瓶子；带分叉的排不齐，做成软袋子。",
+     "en": "Long plastic chains also line up: straight ones pack into crystals to make hard bottles; branched ones pack poorly, making soft bags."
+    }
+   }
+  },
+  {
+   "edge": "intermolecular-forces:cocoa-butter-polymorphs",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "分子间这点微弱的吸引，管着巧克力在手里化不化：可可脂码得越贴合，化开就要越热。",
+     "en": "This weak attraction decides whether chocolate melts in the hand: the tighter cocoa butter packs, the hotter it must be to melt."
+    },
+    "to": {
+     "zh": "为什么码得越紧越难化？那里讲分子之间靠什么互相拉住，拉力又为什么这样弱。",
+     "en": "Why is it harder to melt when packed tighter? There, it explains what holds molecules together and why that pull is so weak."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "吸引力定下熔点",
+     "en": "Attraction sets the melting point"
+    }
+   }
+  },
+  {
+   "edge": "starch-gelatinisation-crumb-set:fat-bloom",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "巧克力放久了也会重新结晶：受热时一部分油脂化开，凉了再凝固，表面就出现白霜。",
+     "en": "Chocolate stored a long time recrystallises: warmed, some fat melts, and as it sets again, white bloom forms on the surface."
+    },
+    "to": {
+     "zh": "面包放着变硬，也是里面的东西重新排成晶体。那里是淀粉，在 4 °C 的冰箱里反而最快。",
+     "en": "Bread goes hard in storage because its contents re-form crystals. There, starch is the example; it is fastest in a 4 °C fridge."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "放着又重新结晶",
+     "en": "Recrystallises when stored"
+    }
+   }
+  },
+  {
+   "edge": "fat-bloom:freezing-quality-loss",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "冷冻食品也怕忽冷忽热：小冰晶化掉，水又冻到大冰晶上，冰晶越长越大。",
+     "en": "Frozen food also dislikes swings between hot and cold: small ice crystals melt, water refreezes onto large crystals, and they grow bigger."
+    },
+    "to": {
+     "zh": "巧克力也怕温度来回变：一直 20 °C 很难起霜，在 20 和 32 °C 间来回就快了。",
+     "en": "Chocolate dislikes temperature swings: held at a steady 20 °C it rarely blooms, but swinging between 20 and 32 °C makes it quick."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "忽冷忽热晶体变坏",
+     "en": "Hot and cold swings ruin crystals"
+    }
+   }
+  },
+  {
+   "edge": "chocolate-seizing:sledge-wet-sand-friction",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "拉木橇的沙地也看水量：一点水让沙粒互相拉住，拉起来省力；水太多，沙又松了。",
+     "en": "Sledge runs on sand also depend on water: a little water binds the grains so dragging is easier; too much, and the sand loosens."
+    },
+    "to": {
+     "zh": "化巧克力时滴进一滴水，整锅会结成硬块，也是水在颗粒之间搭桥。水多了反而又能流动。",
+     "en": "One drop of water in melting chocolate makes the whole pot seize into a lump, as water bridges the particles. More water, and it flows."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一点水搭起小桥",
+     "en": "A little water makes a bridge"
+    }
+   }
+  },
+  {
+   "edge": "chocolate-seizing:mayonnaise-droplet-packing",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "同样是一小勺水，巧克力会结块，太稠的蛋黄酱却能得救：那里油滴太挤，缺的正是水。",
+     "en": "The same spoon of water makes chocolate seize, yet rescues thick mayonnaise: there, the oil droplets are crowded and need water."
+    },
+    "to": {
+     "zh": "这里加一小勺水能救酱。巧克力正相反，一滴水就结块，因为那里包着颗粒的是油，不是水。",
+     "en": "Here, a small spoon of water rescues the sauce. Chocolate is the opposite: one drop seizes it, as oil, not water, wraps its particles."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一勺水两种结果",
+     "en": "One spoon of water, two outcomes"
+    }
+   }
+  },
+  {
+   "edge": "emulsifier-film:chocolate-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "蛋黄里那类磷脂还有别的本事：那里往巧克力里加 0.1% 的近亲，晶体就自己长成想要的一种。",
+     "en": "Egg yolk phospholipids have another trick: adding 0.1% of a close relative makes chocolate crystals grow right by themselves."
+    },
+    "to": {
+     "zh": "加进巧克力的磷脂和蛋黄里的卵磷脂是一类。那里看这类分子怎样围住一滴油。",
+     "en": "The phospholipid added to chocolate and egg-yolk lecithin are one class. There, you see how such molecules wrap around an oil droplet."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "磷脂帮晶体长对",
+     "en": "Lecithin helps crystals grow right"
+    }
+   }
+  },
+  {
+   "edge": "aggregate-demand-supply-shocks:chocolate-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一种原料能涨多猛？那里的可可一年里从每吨 4415 美元涨到 11000 美元以上。",
+     "en": "How much can one ingredient’s price rise? There, cocoa went from 4,415 US dollars a tonne to over 11,000 US dollars in a single year."
+    },
+    "to": {
+     "zh": "可可涨价，做巧克力的成本跟着涨。如果许多东西的成本一起涨，物价和产量会怎样？",
+     "en": "Dearer cocoa means dearer chocolate. If the costs of many things rise together, what happens to prices and output?"
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一种原料突然涨价",
+     "en": "One ingredient suddenly gets dearer"
+    }
+   }
+  },
+  {
+   "edge": "water-cycle:sugar-bloom-dew-point",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "冰箱里拿出来的巧克力为什么会出汗，还会变白？空气碰到它的冷表面，也凉过了露点。",
+     "en": "Why does chocolate taken out of the fridge sweat and turn white? Air touching its cold surface also cools below the dew point."
+    },
+    "to": {
+     "zh": "露点是什么？那里把一团空气推上山，看它凉到哪一刻，水汽开始变成水滴。",
+     "en": "What is the dew point? There, air is pushed up a mountain to see when it cools enough for water vapour to turn into droplets."
+    }
+   }
+  },
+  {
+   "edge": "empirical-rule-chebyshev:popcorn-critical-temperature",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里有 125 粒玉米：平均 183.5 °C 爆开，多数相差不到 8 度。",
+     "en": "There are 125 kernels: they pop at 183.5 °C on average, and most differ by less than 8 degrees."
+    },
+    "to": {
+     "zh": "“多数相差不到 8 度”里的“多数”是多少？那里讲，钟形的数据，离平均多远就占多少。",
+     "en": "How much is “most” when most kernels pop within 8 degrees? There, for bell-shaped data, the share depends on distance from the average."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "读懂爆开的温度",
+     "en": "Reading the temperature at which popcorn pops"
+    }
+   }
+  },
+  {
+   "edge": "unpopped-kernel-leak:lawson-triple-product",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "聚变也有这样的赛跑：反应放出的热要跟得上漏掉的热，火才能自己烧下去。",
+     "en": "Fusion has a race like this too: the heat released by the reaction must keep up with the heat lost, or the fire cannot burn on by itself."
+    },
+    "to": {
+     "zh": "厨房里也有这种赛跑：机器先预热，1.5% 没爆；没预热，水汽边热边漏，8.4% 没爆。",
+     "en": "The kitchen has this race too: preheated, 1.5% of kernels stay unpopped; not preheated, steam leaks out and 8.4% stay unpopped."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "产热和漏失赛跑",
+     "en": "Heat gain races heat loss"
+    }
+   }
+  },
+  {
+   "edge": "popcorn-moisture-optimum:water-cement-ratio",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "水泥也挑水量：太少，水泥没法全部和水反应；太多，留下的小孔连成片，就不结实了。",
+     "en": "Cement also cares about water: too little and not all of it reacts; too much and leftover tiny pores join into sheets, weakening it."
+    },
+    "to": {
+     "zh": "爆米花也挑水量：太干蒸汽不够，太湿壳又太软，一碗装得最满的是 12.5% 到 14%。",
+     "en": "Popcorn cares about water too: too dry, too little steam; too wet, the shell is too soft. The bowl that fills the most is at 12.5% to 14%."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "水多水少都不行",
+     "en": "Too much or too little water fails"
+    }
+   }
+  },
+  {
+   "edge": "domestication-syndrome:popcorn-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里有挖出来的玉米棒，最早的约 6700 年。发掘者认为，它们属于原始的爆裂玉米。",
+     "en": "There, corncobs have been dug up, the earliest about 6,700 years old. Excavators think they belong to primitive popping corn."
+    },
+    "to": {
+     "zh": "野草怎样变成庄稼？那里看谷粒从一熟就掉，变成留在穗上等人收，前后花了两千多年。",
+     "en": "How does a wild grass become a crop? There, grains that fell off when ripe stay on the cob until people harvest them, over 2,000 years."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "爆裂玉米很古老",
+     "en": "Popping corn is very old"
+    }
+   }
+  },
+  {
+   "edge": "new-world-crops-population:popcorn-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "玉米传到中国以前，在美洲已经种了几千年。那里讲秘鲁挖出的玉米棒，还有它的基因组。",
+     "en": "Corn had been grown in the Americas for thousands of years before reaching China. There, Peruvian cobs and their genome are discussed."
+    },
+    "to": {
+     "zh": "玉米离开美洲以后去了哪里？那里讲它在 16 世纪传进中国，又怎样一府一府地种开。",
+     "en": "Where did corn go after the Americas? There, it reached China in the 16th century and spread prefecture by prefecture."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "玉米的前后两段路",
+     "en": "Corn’s two stretches of road"
+    }
+   }
+  },
+  {
+   "edge": "popcorn-hull-pressure-vessel:henrys-law-carbonation",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "汽水瓶也是封住的容器：从 4 °C 热到 20 °C，水留不住那么多气，瓶里的压力就升上去。",
+     "en": "A soda bottle is also a sealed container: heated from 4 °C to 20 °C, water can hold less gas, and the pressure inside rises."
+    },
+    "to": {
+     "zh": "玉米壳也是封住的小容器，关的是水蒸气。那里看压力怎样越涨越快，直到壳撑不住。",
+     "en": "A popcorn hull is also a sealed container, holding in water vapour. There, pressure rises faster and faster until the hull gives way."
+    }
+   }
+  },
+  {
+   "edge": "popcorn-hull-pressure-vessel:cutting-droplet-spray",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "洋葱也有一层会憋住压力的皮：刀越钝，皮陷得越深才破，汁液喷得又多又快。",
+     "en": "Onions have a skin that traps pressure too: the blunter the knife, the deeper the skin dents before it breaks, spraying more juice."
+    },
+    "to": {
+     "zh": "玉米壳也是先憋后破：里外要差约 7 个大气压，壳才裂开，里面的东西一下子冲出来。",
+     "en": "Popcorn shells trap pressure first, then burst: the inside must be about 7 atmospheres above outside before the shell cracks."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "皮不破压力先攒着",
+     "en": "Pressure builds before the skin breaks"
+    }
+   }
+  },
+  {
+   "edge": "glass-transition-crystallinity:starch-foam-expansion",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "淀粉也有这样的软硬之变：玉米粒里的淀粉又热又潮，软得能拉伸，才被蒸汽吹成泡沫。",
+     "en": "Starch also softens and hardens: starch in hot, damp corn kernels becomes soft and stretchy, and steam blows it into foam."
+    },
+    "to": {
+     "zh": "硬粒里的淀粉为什么能被吹开？那里讲塑料的长链受热后动得起来，整块就由硬变软。",
+     "en": "Why can starch in a hard kernel be blown open? There, long chains start to move when heated, and the mass turns from hard to soft."
+    }
+   }
+  },
+  {
+   "edge": "conservation-of-mass:cheese-yield-balance",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "十公斤奶只做出一公斤左右的奶酪，少掉的去了哪里？那里的账对得上：九公斤在乳清里。",
+     "en": "Ten kilograms of milk make only about one kilogram of cheese. Where did the rest go? There, nine kilograms are in the whey."
+    },
+    "to": {
+     "zh": "奶酪加乳清，正好是原来的奶。那里用天平看化学反应：原子换了伙伴，总质量也不变。",
+     "en": "Cheese plus whey equals the original milk. There, a scale shows a reaction: atoms swap partners and total mass stays the same."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "十斤奶去了哪里",
+     "en": "Where did ten kilograms of milk go?"
+    }
+   }
+  },
+  {
+   "edge": "cheese-yield-balance:coffee-extraction-yield-strength",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "咖啡也有留水的账：300 克水冲下去，50 克留在粉渣里。算不算它，萃取率就不一样。",
+     "en": "Coffee has a water-left-behind ledger: 300 grams run through, 50 grams stay in the grounds. Counting it changes the extraction rate."
+    },
+    "to": {
+     "zh": "奶酪也要看留了多少水：同样的奶，做得湿一点就重出一截，多出来的只是水。",
+     "en": "Cheese also depends on how much water is kept: with the same milk, making it wetter gives noticeably more weight, all of it water."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "留下的水怎么算",
+     "en": "How to count the water left behind"
+    }
+   }
+  },
+  {
+   "edge": "gluten-network:cheese-stretch-calcium",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "披萨上的奶酪也靠一张蛋白质网：桥太多拉不动，太酸一拉就碎，中间一小段才有长丝。",
+     "en": "Pizza cheese relies on a protein network. Too many bridges and it will not stretch; too acidic and it breaks; a middle range gives strands."
+    },
+    "to": {
+     "zh": "面团里也有一张能拉长的网：一种蛋白质给弹性，另一种让它能流动，两样都要有。",
+     "en": "Dough also has a network that can stretch: one protein gives elasticity, another lets it flow, and both must be present."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "能拉长的蛋白质网",
+     "en": "A stretchable protein network"
+    }
+   }
+  },
+  {
+   "edge": "protein-set-temperatures:cheese-stretch-calcium",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "奶也怕煮过头：做奶酪前把奶从 72 °C 热到 82 °C，做出来就不太流、不太拉丝。",
+     "en": "Milk also dislikes overheating: heating it from 72 °C to 82 °C before making cheese makes the product less flowing and less stretchy."
+    },
+    "to": {
+     "zh": "奶为什么怕先煮得太热？那里看蛋白质到了几度会散开、缠住，蛋清有一种 62 °C 就开始。",
+     "en": "Why does milk dislike overheating? There, proteins unfold and tangle at set temperatures; one egg-white protein starts at 62 °C."
+    }
+   }
+  },
+  {
+   "edge": "definition-dependent-answer:cheese-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "“奶酪”也得先说好怎么算：欧盟法院 2017 年判决，这个词只能用在奶做的东西上。",
+     "en": "“Cheese” needs a settled meaning: in 2017 the EU Court of Justice ruled the word may only be used for products made from milk."
+    },
+    "to": {
+     "zh": "先有鸡还是先有蛋，也卡在一个词上：“鸡蛋”算鸡下的，还是孵出鸡的，答案正好反过来。",
+     "en": "Which came first, the chicken or the egg, hinges on a word too: is an egg what a chicken lays, or what hatches one? The answers reverse."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "答案看词怎么用",
+     "en": "The answer depends on how the word is used"
+    }
+   }
+  },
+  {
+   "edge": "cheese-frontier:brewed-vs-hydrolysed-soy-sauce",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "酱油也有这条线：用盐酸几天做成的调味液，按中国现行的规定，不能叫酱油。",
+     "en": "Soy sauce has this line too: a seasoning made with hydrochloric acid in a few days may not be called soy sauce under Chinese rules."
+    },
+    "to": {
+     "zh": "奶酪也在争名字：微生物造出酪蛋白，不用牛也能做一块，那它还叫不叫奶酪？",
+     "en": "Cheese is also disputed over its name: if microbes make casein, cheese can be made without cows. Should it still be called cheese?"
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "名字由规定划线",
+     "en": "Names drawn by rules"
+    }
+   }
+  },
+  {
+   "edge": "casein-micelle:soap-micelle",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "肥皂分子也会抱成小球：怕水的尾巴藏在里面，喜水的头朝外，肥皂够多才突然出现。",
+     "en": "Soap molecules gather into little balls: water-hating tails hide inside, water-loving heads face out, once there is enough soap."
+    },
+    "to": {
+     "zh": "牛奶里也有小球，由成千上万的蛋白质抱成，里面靠磷酸钙粘住，外面长着一层毛。",
+     "en": "Milk also has little balls of thousands of clumped proteins, held together inside by calcium phosphate and wearing a fuzzy outer coat."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两种不同的小球",
+     "en": "Two different little balls"
+    }
+   }
+  },
+  {
+   "edge": "casein-micelle:coagulation-flocculation",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "河水里的黏土也这样悬着：都带负电，靠近就推开。水厂要先抵消这层电，它们才抱团。",
+     "en": "River clay also hangs this way: the particles all carry a negative charge and push apart. Water works cancel it before they clump."
+    },
+    "to": {
+     "zh": "牛奶里的小球也不沉底，因为外面有一层毛，两个一靠近就被推开。那里看它们长什么样。",
+     "en": "The little balls in milk do not sink either: a fuzzy coat pushes two that come close apart. There, you see what they look like."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "互相推开才不沉",
+     "en": "Pushing apart keeps them from sinking"
+    }
+   }
+  },
+  {
+   "edge": "enzymes:rennet-clotting",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "say": {
+    "from": {
+     "zh": "做奶酪的凝乳酶是个好例子：酶加倍，剪得快一倍，牛奶凝住的时间却没有缩短一半。",
+     "en": "Rennet used for making cheese is a good example: double the enzyme and it cuts twice as fast, yet milk does not clot in half the time."
+    },
+    "to": {
+     "zh": "凝乳酶为什么只剪那一个位置，剪完还能接着用？那里从酶和它认得的分子讲起。",
+     "en": "Why does rennet cut only at one spot and keep working after cutting? There, it starts from the enzyme and the molecules it recognises."
+    }
+   }
+  },
+  {
+   "edge": "ph-scale:rennet-clotting",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step4"
+   },
+   "say": {
+    "from": {
+     "zh": "差几格有多要紧？牛奶从 6.6 左右酸到 4.6，酪蛋白就不再散在水里，凝成一块。",
+     "en": "How much does a few pH steps matter? Milk goes from about 6.6 to 4.6, and casein stops staying spread and sets into a solid."
+    },
+    "to": {
+     "zh": "鲜奶约 6.6，凝住约 4.6。只差两格，酸却浓了约一百倍，那里把酸一点点中和掉来看。",
+     "en": "Fresh milk is about 6.6, curdled milk about 4.6: two pH units, yet about a hundred times more acid. There, acid is neutralised bit by bit."
+    }
+   }
+  },
+  {
+   "edge": "cheese-eye-formation:bubble-nucleation-site",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "汽水的气泡也要起点：杯壁上一小段空心纤维里藏着一点空气，气泡就从那里一串串冒出来。",
+     "en": "Soda bubbles also need a start: a tiny pocket of air hides in a short hollow fibre on the glass wall, and bubbles stream out."
+    },
+    "to": {
+     "zh": "奶酪的洞也从现成的小气包开始：奶里混进一点干草屑，二氧化碳钻进去，才撑成洞。",
+     "en": "Cheese holes start from ready-made tiny gas pockets: a little dry grass dust in the milk gives carbon dioxide a place to puff up."
+    }
+   }
+  },
+  {
+   "edge": "similarity-scaling:cheese-eye-formation",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "同样多的气，洞的个数变成八倍，每个洞就只有一半宽。那里可以拖动洞的个数，看奶酪怎么变。",
+     "en": "The same gas: eight times the holes, each half as wide. There, you can drag the number of holes and watch how the cheese changes."
+    },
+    "to": {
+     "zh": "洞变成八倍，为什么宽度只缩一半？那里把小方块一层层堆起来：棱长 2 倍，体积 8 倍。",
+     "en": "Eight times the holes, why does the width only halve? There, small blocks are stacked layer by layer: edge length 2 times, volume 8 times."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "八倍的洞一半的宽",
+     "en": "Eight times the holes, half the width"
+    }
+   }
+  },
+  {
+   "edge": "greenhouse-one-layer:building-heat-loss",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "房子也靠一层层挡住热：墙加了保温，同样冷的天，漏出去的热少得多。",
+     "en": "Houses also hold in heat layer by layer: when walls get insulation, far less heat leaks out on equally cold days."
+    },
+    "to": {
+     "zh": "大气也像给地球盖了一层，却不靠挡风：它吸收地面的红外，再把一半送回来。",
+     "en": "The atmosphere also covers the Earth like a layer, but does not block wind: it absorbs infrared from the ground and sends half of it back."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "多一层多一道关",
+     "en": "One more layer, one more barrier"
+    }
+   }
+  },
+  {
+   "edge": "emission-height:thundercloud-charging",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每升高 1 千米约冷 6.5 °C，雷雨云里就有冻成冰的一段。冰粒在那里相撞，云才带上电。",
+     "en": "Every 1 km up cools air by about 6.5 °C, so a thundercloud has a frozen section. Ice grains collide there, and the cloud picks up charge."
+    },
+    "to": {
+     "zh": "云里为什么到了高处就有冰？那里讲空气越高越冷，大约每升高 1 千米降 6.5 °C。",
+     "en": "Why is there ice high up in a cloud? There, the higher the air, the colder it gets: about 6.5 °C less for every 1 km climbed."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "高处的冷造出雷电",
+     "en": "High ground makes lightning"
+    }
+   }
+  },
+  {
+   "edge": "sensitivity-uncertainty:fermi-paradox-uncertainty",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "估算外星文明时也这样：平均数是 2700 万，一半的情况却不到 1，全被少数大数拉高了。",
+     "en": "Estimating alien civilisations is like this too: the average is 27 million, yet half the cases are under 1; a few large numbers lift it."
+    },
+    "to": {
+     "zh": "气候也有拖着长尾巴的估计：中间是 3.39 度，低的一头近，高的一头一直伸到 7 度多。",
+     "en": "Climate estimates also have a long tail: the middle is 3.39 °C, the low end is close, and the high end stretches past 7 °C."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一个数盖不住范围",
+     "en": "One number cannot cover the range"
+    }
+   }
+  },
+  {
+   "edge": "sensitivity-uncertainty:cost-overrun-long-tail",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "工程超支也往一头偏：中间那个差不多按预算完成，少数几个超得厉害，平均成了 1.8 倍。",
+     "en": "Engineering overruns also lean one way: the middle finishes close to budget, but a few overrun badly, pulling the average to 1.8 times."
+    },
+    "to": {
+     "zh": "升温的估计也偏向一头：下沿只比中间低 1.22 度，上沿却高出 4.35 度。",
+     "en": "Warming estimates also lean one way: the low end is only 1.22 °C below the middle, while the high end is 4.35 °C above it."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "坏的一头拖得更长",
+     "en": "The bad end stretches further"
+    }
+   }
+  },
+  {
+   "edge": "blackbody-radiation:planetary-energy-balance",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "地球也这样发光，只是发的是看不见的红外。那里让它一直放热，看温度最后停在哪里。",
+     "en": "The Earth also glows, but in invisible infrared. There, it is left to keep giving off heat, to see where its temperature finally stops."
+    },
+    "to": {
+     "zh": "为什么热一点就多放出很多热？那里可以拖动温度，看放出的能量怎样按四次方往上涨。",
+     "en": "Why does a little more heat give off so much more? There, drag the temperature and see energy rise with the fourth power of temperature."
+    }
+   }
+  },
+  {
+   "edge": "planetary-energy-balance:body-weight-energy-dynamics",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "体重也会停在收支相等的地方：吃得少了，身子轻了，消耗也跟着少，缺口就慢慢合上。",
+     "en": "Body weight also stops where intake and spending balance: eat less, the body gets lighter, spending falls too, and the gap slowly closes."
+    },
+    "to": {
+     "zh": "地球的温度也是这样停住的：吸收的阳光不变，越暖放出的热越多，直到两边相等。",
+     "en": "Earth’s temperature settles this way: absorbed sunlight stays the same, but warmer means more heat given off, until the two balance."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "停在收支相等处",
+     "en": "Stopping where income and spending balance"
+    }
+   }
+  },
+  {
+   "edge": "co2-saturation-log-forcing:burn-log-dose",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "吃辣也是这样：辣椒素每翻一倍，辣的感觉只加差不多的一小步，不会跟着翻倍。",
+     "en": "Chilli works the same way: each doubling of capsaicin adds only a similar small step to the burning feeling, not a doubling of it."
+    },
+    "to": {
+     "zh": "二氧化碳也走这种步子：浓度第一次加倍和再加倍一次，多留住的热几乎一样多。",
+     "en": "Carbon dioxide also takes this kind of step: each doubling of its concentration traps about the same extra heat."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "每翻一倍加一小步",
+     "en": "Each doubling adds a small step"
+    }
+   }
+  },
+  {
+   "edge": "climate-feedback:climate-feedbacks",
+   "show": "same",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "那里换了一个听得见的例子：话筒和音箱一轮轮放大，像水汽和冰雪把 1.22 度放大成 3 度多。",
+     "en": "There, a more audible example: a microphone and speaker amplify round after round, as water vapour and ice turn 1.22 °C into over 3 °C."
+    },
+    "to": {
+     "zh": "那里把这本账拆开来记：先看只有放热时停在哪里，再把水汽、冰雪、云一笔一笔加进去。",
+     "en": "There, this account is split: first see where it stops with only heat given off, then add water vapour, ice, and clouds one by one."
+    }
+   }
+  },
+  {
+   "edge": "climate-feedbacks:fiscal-multiplier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "政府花的一笔钱也这样传：有人挣到，花掉一部分，别人又挣到，一轮比一轮少。",
+     "en": "Government spending passes down this way: someone earns it, spends part, another earns it, and each round is smaller."
+    },
+    "to": {
+     "zh": "变暖也有这样的一轮轮：先暖 1.22 度，水汽变多，又添一截，最后停在 3 度多。",
+     "en": "Warming has rounds like this too: first it warms 1.22 °C, more water vapour adds a further step, and it finally stops at over 3 °C."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一轮一轮往下传",
+     "en": "Round after round passes down"
+    }
+   }
+  },
+  {
+   "edge": "thermohaline-circulation:ocean-lag",
+   "show": "used",
+   "at": {
+    "from": "ch5"
+   },
+   "say": {
+    "from": {
+     "zh": "海水走一圈要约一千年，所以热到深处也很慢。那里算气温因此要晚多少年才追上。",
+     "en": "Sea water takes about a thousand years to go round, so heat reaches the depths slowly. There, the lag in air temperature is calculated."
+    },
+    "to": {
+     "zh": "热怎样进到深海？那里看冷水在北大西洋沉下去，绕地球一圈再回来，大约要一千年。",
+     "en": "How does heat reach the deep sea? There, cold water sinks in the North Atlantic and takes about a thousand years to circle back."
+    }
+   }
+  },
+  {
+   "edge": "ocean-lag:carry-over-cooking",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "离火的牛排也会接着升温：外层比中心热，热还在往里走。这里拖住脚步的是整片海。",
+     "en": "A steak off the heat keeps warming: the outside is hotter than the centre, so heat keeps moving inward. Here the whole sea slows it."
+    },
+    "to": {
+     "zh": "地球也有余温：就算二氧化碳不再增加，海洋还没热透，气温也要再升一段。",
+     "en": "The Earth also has residual warmth: even if carbon dioxide stops rising, the ocean is not fully warm, so air keeps warming a while."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "停火以后还在升",
+     "en": "Still rising after the fire is off"
+    }
+   }
+  },
+  {
+   "edge": "ocean-lag:cooking-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "有人利用这种慢来煮蛋：在沸水和温水间来回换，蛋清跟着变，蛋黄却来不及跟。",
+     "en": "Some cook eggs with this slowness: switching between boiling and warm water, the white follows but the yolk cannot keep up."
+    },
+    "to": {
+     "zh": "海洋也是外快里慢：上层几年就跟上气温，深处要几百年。那里把它当成一口锅来算。",
+     "en": "The ocean is fast outside, slow inside: the top follows air in a few years, the depths in hundreds. There, it is a pot to calculate."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "里外快慢不一样",
+     "en": "Fast outside, slow inside"
+    }
+   }
+  },
+  {
+   "edge": "bakers-percentage-hydration:water-cement-ratio",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "水泥的配方也这样写：水的重量除以水泥的重量。这个数定了，结不结实就定了大半。",
+     "en": "Cement recipes are written this way too: water weight divided by cement weight. Once this number is set, much of the strength is decided."
+    },
+    "to": {
+     "zh": "做面包也用这个算法：水除以面粉。65% 的水做法式面包，73% 的做更湿软的夏巴塔。",
+     "en": "Bread making uses this same method: water divided by flour. 65% water makes a French baguette, and 73% makes the wetter, softer ciabatta."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都拿粉当分母",
+     "en": "Both use flour as the denominator"
+    }
+   }
+  },
+  {
+   "edge": "time-temperature-pasteurisation:bread-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每种微生物怕热的程度不同：那里有一株酵母，到 77 °C 还有 42% 活着，面包也胀得最高。",
+     "en": "Each microbe tolerates heat differently: there is one yeast strain that still has 42% alive at 77 °C, and the bread rises highest too."
+    },
+    "to": {
+     "zh": "77 °C 时有的酵母死了大半，有的还剩四成。那里算温度和时间怎样一起决定活下来多少。",
+     "en": "At 77 °C, some yeasts have mostly died, others still keep 40%. There, how temperature and time together decide survival is calculated."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "耐热的酵母活更久",
+     "en": "Heat-tolerant yeast lives longer"
+    }
+   }
+  },
+  {
+   "edge": "emulsifier-film:bread-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "面团里的气泡外面，可能也有一层脂质和蛋白质的薄膜，帮着把气兜住。",
+     "en": "Around the bubbles in dough there may also be a thin film of lipids and proteins that helps hold the gas in."
+    },
+    "to": {
+     "zh": "气泡外的薄膜是怎么撑住的？那里看蛋黄里的分子怎样围住油滴，不让它们合到一起。",
+     "en": "How is the film round the bubble held up? There, it is seen how molecules in egg yolk wrap around oil droplets to keep them from merging."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "气泡外也有一层膜",
+     "en": "A film around the bubbles too"
+    }
+   }
+  },
+  {
+   "edge": "yeast-dough-fermentation:bubble-nucleation-site",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "汽水里的二氧化碳也不会自己开泡：太小的气泡一出现就被水挤没，得从现成的小气包长起。",
+     "en": "Soda’s carbon dioxide does not form bubbles alone: tiny ones are crushed by water, so they grow from ready-made pockets."
+    },
+    "to": {
+     "zh": "面团也一样：酵母放出的气先溶在水里，再钻进揉面时裹进去的小气泡，把它们撑大。",
+     "en": "Dough is the same: gas from yeast first dissolves in water, then enters tiny bubbles trapped in kneading, and inflates them."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "气要进现成的泡",
+     "en": "Gas must enter existing bubbles"
+    }
+   }
+  },
+  {
+   "edge": "moromi-microbial-relay:sourdough-yeast-lab-balance",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "面种里的乳酸菌和酵母不排队，住在同一罐里一起长，温度决定谁长得更快。",
+     "en": "Lactic acid bacteria and sourdough yeast do not queue; they grow together in one jar, and temperature decides which grows faster."
+    },
+    "to": {
+     "zh": "酿酱油时，这两种小东西是接力：乳酸菌先把盐水变酸，酵母才长得起来，要等约一个月。",
+     "en": "In soy sauce brewing, the two take turns: lactic acid bacteria first make the brine sour, then yeast grows, about a month later."
+    }
+   }
+  },
+  {
+   "edge": "henrys-law-carbonation:oven-spring",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "面团进炉也这样：水一热，留不住那么多二氧化碳，气跑进气泡，面包又长高一截。",
+     "en": "Dough in the oven works this way too: once water heats, it cannot hold as much carbon dioxide; the gas enters bubbles and the bread rises."
+    },
+    "to": {
+     "zh": "为什么一热，二氧化碳就跑出来？那里把同一瓶汽水从 4 °C 热到 20 °C 来看。",
+     "en": "Why does carbon dioxide escape when heated? There, the same bottle of soda is followed from 4 °C to 20 °C."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "热了留不住气",
+     "en": "Heat cannot hold the gas"
+    }
+   }
+  },
+  {
+   "edge": "independent-errors-in-quadrature:coffee-extraction-yield-strength",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "冲咖啡就用得上：秤每次差 0.1 克，称两次大约差 0.14 克，不是 0.2 克。",
+     "en": "Making coffee needs this too: the scale is off by 0.1 g each time, so weighing twice gives a combined error of about 0.14 g, not 0.2 g."
+    },
+    "to": {
+     "zh": "称两次，误差为什么不是翻倍？那里讲误差怎样合起来：3 和 4 合成 5，不是 7。",
+     "en": "Why is the error from two weighings not doubled? There, it explains how errors combine: 3 and 4 combine to 5, not 7."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "称两次误差多大",
+     "en": "How much error when weighing twice"
+    }
+   }
+  },
+  {
+   "edge": "espresso-channelling:preferential-attachment-hubs",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "网络也会这样偏：新来的爱连到朋友已经很多的人，于是少数几个人的朋友越来越多。",
+     "en": "Networks also tilt this way: newcomers like to link to people who already have many friends, so a few people’s friend counts keep growing."
+    },
+    "to": {
+     "zh": "水也会这样挑路：咖啡粉里哪条路水多，那里就先被冲松，水就更爱往那里走。",
+     "en": "Water also chooses its paths: wherever more water flows through the coffee grounds, that path loosens first, and water favours it more."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "多的越来越多",
+     "en": "The many get more"
+    }
+   }
+  },
+  {
+   "edge": "hagen-poiseuille-law:espresso-channelling",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "磨咖啡也遇到这件事：粉磨得太细，缝窄得几乎不通，水全挤到剩下的几条路上去。",
+     "en": "Grinding coffee also meets this: grind too fine, and the gaps narrow almost shut, so all the water squeezes into the few channels left."
+    },
+    "to": {
+     "zh": "缝窄一点，水为什么慢那么多？那里讲，管子细一半，同样的压力下流量只剩十六分之一。",
+     "en": "Why is water so much slower through a narrower gap? There, a pipe half as thin passes one sixteenth of the flow at the same pressure."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "细缝把水堵住",
+     "en": "A thin gap blocks water"
+    }
+   }
+  },
+  {
+   "edge": "odour-activity-value:coffee-tea-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "咖啡里的酸也要过这道门槛：五种酸里，只有柠檬酸的量明确高过能察觉的程度。",
+     "en": "Acids in coffee must also pass this threshold: of five acids, only citric acid is clearly above the level at which it can be sensed."
+    },
+    "to": {
+     "zh": "量到了，不等于闻得到。那里有一种分子，量只有别人的十几分之一，闻起来却强几百倍。",
+     "en": "Measurable does not mean smellable. One molecule there, at a tenth or less of others’ amount, smells hundreds of times stronger."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "量要够才尝得出",
+     "en": "Enough to be tasted"
+    }
+   }
+  },
+  {
+   "edge": "amino-acid-nitrogen-label:coffee-tea-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "咖啡也有这样的总数：两杯萃取率都是 22%，一杯磨得细一杯磨得粗，里面的成分却不一样。",
+     "en": "Coffee has totals like this too: two cups both have 22% extraction, one ground fine, one coarse, yet their contents differ."
+    },
+    "to": {
+     "zh": "酱油瓶上也有一个总数：它只数有多少氨基，说不出是酿出来的，还是加进去的。",
+     "en": "The soy sauce bottle also carries a total: it counts only how many amino groups there are, and cannot tell whether it was brewed or added."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一个总数盖住成分",
+     "en": "One total hides the parts"
+    }
+   }
+  },
+  {
+   "edge": "cooking-time-thickness:coffee-extraction-kinetics",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "咖啡粉也守这个规律，只是走的不是热，是分子：粉细一半，搅着泡，大约快到四倍。",
+     "en": "Coffee grounds follow this rule too, but molecules move, not heat: halve the grind and stir, and it speeds up about fourfold."
+    },
+    "to": {
+     "zh": "换成肉也一样：厚一倍，煮的时间要四倍左右。那里往里走的是热，这里往外走的是味道。",
+     "en": "Switch to meat and it is the same: twice as thick, about four times as long to cook. There, heat moves inward; here, flavour moves outward."
+    }
+   }
+  },
+  {
+   "edge": "polyphenol-oxidase-browning:six-tea-types-processing",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "苹果变褐让人心烦，做红茶却要的就是它：故意把茶叶揉破，让同一种酶充分干活。",
+     "en": "Apple browning is a nuisance, yet for black tea it is wanted: tea leaves are deliberately bruised so the same enzyme can work fully."
+    },
+    "to": {
+     "zh": "茶叶揉破了为什么会变红褐？那里用苹果讲：要有多酚、酶和氧气，三样缺一样都不变。",
+     "en": "Why do bruised tea leaves turn reddish-brown? There, apples explain it: polyphenols, enzyme and oxygen must all be present."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用同一种酶做红茶",
+     "en": "Same enzyme makes black tea"
+    }
+   }
+  },
+  {
+   "edge": "koji-making-heat:six-tea-types-processing",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "做熟普洱也用到曲霉：茶叶洒上水堆起来，堆里起初最多的真菌就是它们这一类。",
+     "en": "Ripe pu-erh also uses Aspergillus moulds: leaves are sprinkled with water and piled up, and early in the pile these fungi dominate."
+    },
+    "to": {
+     "zh": "酱油也从养曲霉开始：霉长得越快越热，过了 40 °C 反而坏事，得翻一翻散热。",
+     "en": "Soy sauce also starts with growing Aspergillus: the faster it grows, the hotter it gets; above 40 °C it harms, so the pile is turned."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "曲霉在堆里干活",
+     "en": "Moulds work in the pile"
+    }
+   }
+  },
+  {
+   "edge": "enzymes:six-tea-types-processing",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "做绿茶的第一步就用这一点：280 °C 的锅炒几分钟，把茶叶里的酶停住，叶子才留得住绿。",
+     "en": "Green tea’s first step uses this: leaves are fried in a 280 °C wok for a few minutes to stop the enzymes, so the leaves keep their green."
+    },
+    "to": {
+     "zh": "为什么高温一炒，茶叶就不再变红？那里把温度往上拖：酶先变快，过了某一点突然失效。",
+     "en": "Why does high heat in the wok stop tea turning red? There, temperature rises: enzymes first speed up, then suddenly fail past a point."
+    }
+   }
+  },
+  {
+   "edge": "capsaicin-trpv1:tea-astringency",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "茶的涩也不是一种味道：茶里的分子粘住唾液里的蛋白质，嘴里不滑了，就觉得粗糙。",
+     "en": "Astringency in tea is not a taste: tea molecules latch onto saliva proteins, the mouth loses its slipperiness, and it feels rough."
+    },
+    "to": {
+     "zh": "辣也不归味蕾管：辣椒素打开的是管“烫”的开关，所以吃辣像着了火。",
+     "en": "Heat is not managed by the taste buds either: capsaicin opens the switch that senses “hot”, so eating chilli feels like being on fire."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不是味道的感觉",
+     "en": "A feeling, not a taste"
+    }
+   }
+  },
+  {
+   "edge": "burn-log-dose:income-wellbeing-log",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "钱和满意度也按倍数走：从 2 万涨到 4 万，和从 20 万涨到 40 万，添的满意差不多。",
+     "en": "Money and satisfaction also follow multiples: going from 20,000 to 40,000 adds about as much satisfaction as going from 200,000 to 400,000."
+    },
+    "to": {
+     "zh": "辣椒也这样：从 1 份加到 2 份，和从 2 份加到 4 份，辣的感觉各多差不多的一小步。",
+     "en": "Chilli works this way too: going from one portion to two, and from two to four, each adds about the same small step in the burning feeling."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "倍数才算一步",
+     "en": "Only multiples count as a step"
+    }
+   }
+  },
+  {
+   "edge": "fitness-fatigue-model:capsaicin-desensitisation",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "舌头上也有一快一慢：一次次点辣椒素，越来越辣；停五分钟，留下来的反而是迟钝。",
+     "en": "The tongue has a fast and a slow force too: each dose of capsaicin burns more, but after five minutes what stays is numbness."
+    },
+    "to": {
+     "zh": "锻炼也是两股力叠在一起：疲劳来得快退得快，体能退得慢，所以歇几天反而更强。",
+     "en": "Training works the same way: fatigue comes and goes fast, fitness fades slowly, so a few days of rest can leave you stronger."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一快一慢两股力",
+     "en": "Two forces, one fast, one slow"
+    }
+   }
+  },
+  {
+   "edge": "capsaicin-desensitisation:hedonic-adaptation",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "开心也会变淡：中了大奖的人，过一阵子再问，并没有比别人开心多少。",
+     "en": "Happiness fades too: people who won the lottery are, a while later, no happier than others."
+    },
+    "to": {
+     "zh": "舌头也会习惯：每天用淡淡的辣椒素水漱口，两星期后再尝，辣感降了四分之一左右。",
+     "en": "The tongue gets used to it too: rinse daily with mild capsaicin water, and after two weeks the burn drops by about a quarter."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "习惯了就淡下去",
+     "en": "Used to it, it fades"
+    }
+   }
+  },
+  {
+   "edge": "heritability:capsaicin-desensitisation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "爱不爱吃辣也能这样估：芬兰的双胞胎研究说，人和人的差别有 18% 到 58% 可归到遗传。",
+     "en": "Chilli tolerance can be estimated this way too: a Finnish twin study says 18% to 58% of differences between people come from genes."
+    },
+    "to": {
+     "zh": "“18% 到 58% 归到遗传”是什么意思？那里讲它说的是一群人的差别，不是某个人的几成。",
+     "en": "What does “18% to 58% from genes” mean? There, it is about differences across a group, not a share for any one person."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "爱吃辣有多少天生",
+     "en": "How much chilli taste is inborn"
+    }
+   }
+  },
+  {
+   "edge": "columbian-exchange:spicy-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "辣椒也是坐船来的。它哪一年、从哪里进的中国，书的版本还在核对，至今没有定论。",
+     "en": "Chilli also came by ship. Which year and from where it entered China is still being checked across book editions, with no firm answer."
+    },
+    "to": {
+     "zh": "辣椒的老家在美洲。那里讲 1492 年以后，还有哪些庄稼、牲口和疾病跟着船渡过大洋。",
+     "en": "Chilli’s home is the Americas. There, it covers which crops, animals and diseases crossed the ocean by ship after 1492."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "辣椒哪年到中国",
+     "en": "When chilli reached China"
+    }
+   }
+  },
+  {
+   "edge": "capsaicin-trpv1:onion-lachrymatory-factor",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "洋葱用的是另一招：它的分子会飞，飘进眼睛，让管刺痛的神经响起来，眼泪就来了。",
+     "en": "Onion uses another trick: its molecules fly, drift into the eyes, set off the stinging nerves, and tears follow."
+    },
+    "to": {
+     "zh": "辣椒也靠一个分子按响神经，不过它不会飞，要碰到嘴才行，按响的是管“烫”的那条线。",
+     "en": "Chilli also sets off a nerve with one molecule, but it does not fly; it must touch the mouth, and it rings the “hot” line."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "分子骗过痛觉",
+     "en": "Molecule fools the pain sense"
+    }
+   }
+  },
+  {
+   "edge": "sichuan-pepper-tingle:tactile-dot-spacing",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "管轻触的神经还能读书：盲文相邻两点只隔两毫米多，全靠指尖一个个分清。",
+     "en": "The light-touch nerves can also read Braille: two dots only a little over two millimetres apart are told apart by fingertips alone."
+    },
+    "to": {
+     "zh": "花椒能让嘴唇以为自己在抖，每秒约 50 次，其实什么也没碰到它。",
+     "en": "Sichuan pepper can make the lips feel they are trembling, about 50 times a second, though nothing has touched them."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "嘴唇和指尖的触觉",
+     "en": "Lips and fingertips feel touch"
+    }
+   }
+  },
+  {
+   "edge": "signal-detection-theory:scoville-scale",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "量辣椒也撞上这件事：同样淡的辣椒水，有人稍有感觉就说辣，有人要很肯定才说。",
+     "en": "Measuring chilli runs into this too: the same faint chilli water, some people call it hot at a slight feeling, others only when sure."
+    },
+    "to": {
+     "zh": "五个人尝同一份辣椒，结果能差几倍。那里把“灵不灵”和“肯不肯说有”分成两件事来量。",
+     "en": "Five people taste the same chilli and results can differ several times over. There, sensing and willingness to say so are measured apart."
+    }
+   }
+  },
+  {
+   "edge": "scoville-scale:interrater-reliability-ratings",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "给员工打分也这样：同一个人，两位上司打出来的分常常对不上，因为尺子就是人。",
+     "en": "Scoring staff works this way too: the same person, rated by two bosses, often gets different marks, because the ruler is a person."
+    },
+    "to": {
+     "zh": "用舌头量辣椒也这样：换一组人，结果就跳来跳去，后来才改用仪器去数分子。",
+     "en": "Measuring chilli by tongue works this way too: change the group and results jump, so instruments now count molecules instead."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "换个人分数就变",
+     "en": "Change the person, change the score"
+    }
+   }
+  },
+  {
+   "edge": "study-designs-healthy-user:spicy-food-health-evidence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "拿一条新闻练手：48.7 万人的研究里，常吃辣的人死亡风险低 14%。为什么还不能说是辣的功劳？",
+     "en": "Take one news item: in a study of 487,000 people, those who often ate chilli had 14% lower risk of death. Why not credit chilli yet?"
+    },
+    "to": {
+     "zh": "没有人被指派去吃辣，只是跟着看。那里讲这样的研究能说明什么，又容易漏掉什么。",
+     "en": "Nobody was assigned to eat chilli; they were only watched. There, what such studies show, and what they easily miss, is explained."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "读懂吃辣的新闻",
+     "en": "Reading chilli health news"
+    }
+   }
+  },
+  {
+   "edge": "searing-juices-reverse-sear:carry-over-cooking",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "先慢烤还有个好处：里外温差小，离火后中心升不了几度，不容易一下子过头。",
+     "en": "Slow roasting first has another gain: the inside and outside differ less, so the centre barely climbs after leaving the heat."
+    },
+    "to": {
+     "zh": "先用低温慢慢烤，余温就小。那里看表面烤干以后再下热锅，几十秒就能煎出焦壳。",
+     "en": "Roast slowly at low heat first and the carry-over heat stays small. There, a hot pan after the surface dries gives a crust in seconds."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "先慢烤余温就小",
+     "en": "Slow oven, smaller rise"
+    }
+   }
+  },
+  {
+   "edge": "searing-juices-reverse-sear:illusory-truth-effect",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "“煎一下能锁住肉汁”从十九世纪传到今天，称一称就不成立。为什么听多了就觉得对？",
+     "en": "“Searing locks in juices” dates from the 1800s and fails when steaks are weighed. Why does hearing it often make it feel right?"
+    },
+    "to": {
+     "zh": "厨房里就有一句：“先煎能锁住肉汁”。人人都听过，把两块牛排称一称，却站不住。",
+     "en": "A kitchen saying: “Searing first locks in the juices.” Everyone has heard it, yet weigh two steaks and it falls apart."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "听多了像真的",
+     "en": "Heard so often it seems true"
+    }
+   }
+  },
+  {
+   "edge": "enzymes:browning-frontier",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "say": {
+    "from": {
+     "zh": "只认一种分子很有用：食品厂用一种酶先拿走天冬酰胺，薯条照样变黄，有害物却少很多。",
+     "en": "Removing one molecule helps: food makers use an enzyme to take out asparagine first, so fries brown with far fewer harmful substances."
+    },
+    "to": {
+     "zh": "为什么能只拿走天冬酰胺，别的都不碰？那里看酶的小口袋怎样只收形状合适的分子。",
+     "en": "Why can only asparagine be removed and nothing else touched? There, it is seen how the enzyme’s pocket takes only fitting molecules."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "先用酶拿掉原料",
+     "en": "Remove the ingredient first"
+    }
+   }
+  },
+  {
+   "edge": "cut-plant-frontier:browning-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "炸薯条也有抽掉一样的办法：下锅前用酶拿走一种原料，颜色还在，有害的东西少了。",
+     "en": "Fried chips have this fix too: before frying, an enzyme takes out one ingredient; the colour stays, but less harm forms."
+    },
+    "to": {
+     "zh": "不变褐的苹果也是从源头下手：把那种酶压低，切开以后变褐就推迟了。",
+     "en": "Apples that do not brown also start at the source: press that enzyme down, and browning after cutting is delayed."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "从源头抽掉一样",
+     "en": "Remove one thing at the source"
+    }
+   }
+  },
+  {
+   "edge": "maillard-vs-caramelisation:polyphenol-oxidase-browning",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "苹果变褐是第三条路：不用加热，细胞一破，一种酶碰到氧气就开工。",
+     "en": "Apple browning is a third route: no heat needed; once cells break, an enzyme meets oxygen and gets to work."
+    },
+    "to": {
+     "zh": "煎肉、熬糖也会变褐，却用不着酶，靠的是高温。那里把两条路分开讲。",
+     "en": "Searing meat and cooking sugar also brown, but without enzymes; heat does it. There, the two routes are explained apart."
+    }
+   }
+  },
+  {
+   "edge": "latent-heat-refrigerant:surface-drying-water-wall",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "煎牛排也要付这笔热：表面的水没烧干，温度就停在 100 °C，怎么煎都不上色。",
+     "en": "Searing a steak has this cost too: while surface water is not burned off, the temperature stays at 100 °C, and no colour forms."
+    },
+    "to": {
+     "zh": "烧干一点水为什么这么费热？那里从游完泳身上发冷讲起：水变成气，要带走很多热。",
+     "en": "Why does burning off a little water cost so much heat? There, a swimmer feeling cold shows that water turning to vapour takes heat."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "先烧干水才变色",
+     "en": "Burn off water before colour"
+    }
+   }
+  },
+  {
+   "edge": "ph-scale:alkali-maillard-ph",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "炒洋葱时撒一点小苏打，十几分钟就变棕。数字只升一点，肯反应的那部分却成倍地多起来。",
+     "en": "A pinch of baking soda in fried onions makes them brown within ten minutes. The number barely rises, but the reactive part multiplies."
+    },
+    "to": {
+     "zh": "为什么撒一丁点小苏打就差这么多？那里把酸一次次冲淡十倍，数字每次才加 1。",
+     "en": "Why does a pinch make such a difference? There, the acid is diluted tenfold each time, so the number rises by only 1 each time."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一点碱多出许多倍",
+     "en": "A little alkali, many times more"
+    }
+   }
+  },
+  {
+   "edge": "alkali-maillard-ph:century-egg-alkali",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "碱还能不用火就把蛋“煮熟”：鸭蛋泡在很强的碱里，几个星期后蛋清凝成透明的胶。",
+     "en": "Alkali can also “cook” an egg without fire: duck eggs soaked in strong alkali for weeks turn their white into clear jelly."
+    },
+    "to": {
+     "zh": "厨房里还有一种用碱的办法：炒洋葱时加一点小苏打，变棕要快得多。",
+     "en": "Another kitchen use of alkali: add a pinch of baking soda when frying onions, and browning comes much faster."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "碱换一种做法",
+     "en": "Another way to use alkali"
+    }
+   }
+  },
+  {
+   "edge": "aroma-window-overcooking:therapeutic-window",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "药在血里也有这样一段：太低不起作用，太高会伤身，得停在中间。",
+     "en": "Medicine in the blood has this kind of range too: too low does nothing, too high harms, so it must stay in the middle."
+    },
+    "to": {
+     "zh": "煎肉的香气也有这样一段：火候不到还没香，过了头又苦又焦，中间那段很短。",
+     "en": "Meat aroma has such a range too: too little heat and it is not yet fragrant; too far and it turns bitter and burnt. The middle is narrow."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "太少没用太多坏事",
+     "en": "Too little does nothing, too much harms"
+    }
+   }
+  },
+  {
+   "edge": "carry-over-cooking:decay-heat",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "关掉的反应堆也还热着，原因却不同：里面的东西自己还在放热，一小时后仍有约 1%。",
+     "en": "A switched-off reactor is also still hot, but for another reason: the material inside still gives off heat, about 1% an hour later."
+    },
+    "to": {
+     "zh": "牛排离火以后也会升温，不过它自己不放热，只是外层存下的热还在往里走。",
+     "en": "A steak keeps warming off the heat, but it gives off no heat itself; only the heat stored on the outside keeps moving inward."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "关掉以后还在热",
+     "en": "Still hot after switching off"
+    }
+   }
+  },
+  {
+   "edge": "similarity-scaling:cooking-time-thickness",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "烤肉也用得上：整块按比例放大，重 8 倍，厚只有 2 倍，要烤的时间是 4 倍，不是 8 倍。",
+     "en": "Roasting meat uses this too: scale a whole piece up, 8 times the weight but only 2 times thick, so roasting takes 4 times, not 8."
+    },
+    "to": {
+     "zh": "重 8 倍的肉，厚为什么只有 2 倍？那里用小方块堆大方块：棱长 2 倍，块数就是 8 倍。",
+     "en": "Why is 8 times the weight only 2 times the thickness? There, small cubes stack into a big one: edge 2 times, cube count 8 times."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "大一号要煮多久",
+     "en": "How long for a bigger one"
+    }
+   }
+  },
+  {
+   "edge": "protein-set-temperatures:century-egg-alkali",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "不用火，蛋也能凝固：松花蛋靠的是碱，蛋清变成透明的胶，不是白色的。",
+     "en": "Eggs can set without fire: century eggs use alkali, and the white turns clear jelly, not white."
+    },
+    "to": {
+     "zh": "煮蛋靠的是温度：蛋清 62 °C 左右开始发白，80 °C 左右变硬。那里一度一度地看。",
+     "en": "Boiling relies on temperature: egg white turns white around 62 °C and firms near 80 °C. Watch it there degree by degree."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不加热也能凝固",
+     "en": "Sets without heat"
+    }
+   }
+  },
+  {
+   "edge": "activation-energy:collagen-gelatin-time",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "炖牛腩也守这个规律：胶原要几小时才化开，温度高一点，就快上许多。",
+     "en": "Braised beef brisket follows this too: collagen takes hours to melt, and a few degrees higher, it gets much faster."
+    },
+    "to": {
+     "zh": "只高几度，为什么能快这么多？那里可以拖动温度，看有多少分子刚好够得着那道门槛。",
+     "en": "Why does a few degrees matter so much? There, drag the temperature to see how many molecules just reach the threshold."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "炖肉也怕差十度",
+     "en": "Stewing also fears a ten-degree gap"
+    }
+   }
+  },
+  {
+   "edge": "collagen-gelatin-time:endo-exo-peptidase",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "不用火也能拆开蛋白质的长链：做腐乳时，霉菌留下的酶一刀一刀地切，要切几个月。",
+     "en": "Protein long chains can also be cut without fire: in making fermented tofu, enzymes left by mould cut them bit by bit over months."
+    },
+    "to": {
+     "zh": "炖肉是用热来拆：三股拧在一起的胶原慢慢松开、断开，几个小时就化成胶冻。",
+     "en": "Stewing breaks protein with heat: three strands of collagen twisted together slowly loosen and snap, turning to jelly in a few hours."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "用热拆和用酶拆",
+     "en": "Heat breaks it, enzymes break it"
+    }
+   }
+  },
+  {
+   "edge": "growth-rate-temperature:time-temperature-pasteurisation",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "冷只能让细菌长得慢。要杀死它们得靠热，而且温度低一点也行，只要时间够长。",
+     "en": "Cold can only slow bacteria down. Killing them takes heat, and a lower temperature also works if the time is long enough."
+    },
+    "to": {
+     "zh": "这里是热怎样杀死细菌。冰箱做的是另一件事：细菌还活着，只是长得慢了许多。",
+     "en": "Here is how heat kills bacteria. A fridge does something else: the bacteria stay alive, only growing much more slowly."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "冷是拖住热是杀死",
+     "en": "Cold slows, heat kills"
+    }
+   }
+  },
+  {
+   "edge": "dynamic-equilibrium:going-flat",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "剩半瓶汽水就是例子：盖紧以后，气还往瓶子上半截跑，直到出去的和回来的一样多。",
+     "en": "A half-empty bottle of soda shows it: once capped, gas still moves up into the top half until the outflow and return are equal."
+    },
+    "to": {
+     "zh": "盖好盖子，气为什么跑一阵就停？其实没停：那里看两个方向的来往怎样变得一样快。",
+     "en": "Capped, why does gas soon stop escaping? It never really stops: see there how traffic both ways comes to run equally fast."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "盖紧了还在出气",
+     "en": "Sealed, yet gas still leaves"
+    }
+   }
+  },
+  {
+   "edge": "going-flat:generation-loss",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "照片也会一次次变差：改一次、存一次，就再丢一点，丢掉的找不回来。",
+     "en": "Photos also get worse over time: each edit and save loses a bit more, and what is lost cannot be recovered."
+    },
+    "to": {
+     "zh": "汽水也这样：每开一次盖，瓶子空处的气就跑掉一份，盖紧以后又得从水里补出来。",
+     "en": "Soda works the same way: each opening lets some gas out of the headspace, and it must be refilled from the liquid after capping."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "每次都丢掉一点",
+     "en": "Lose a little each time"
+    }
+   }
+  },
+  {
+   "edge": "bubble-frontier:starch-foam-expansion",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "爆米花也看外面的气压：把锅里的空气几乎抽光，每朵会胀得更大。",
+     "en": "Popcorn also depends on outside pressure: pump almost all the air out of the pot and each kernel would puff up even bigger."
+    },
+    "to": {
+     "zh": "汽水也这样：山越高，泡沫越多，多到只用气压低还解释不了。",
+     "en": "Soda works this way too: the higher the mountain, the more bubbles, more than low pressure alone can explain."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "外面压力低泡更多",
+     "en": "Less outside pressure, more bubbles"
+    }
+   }
+  },
+  {
+   "edge": "bubble-frontier:contact-population-estimates",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "历史也有这样的难题：1492 年以前美洲有多少人？有人说三四千万，有人说一亿多。",
+     "en": "History has the same kind of puzzle: how many people lived in the Americas before 1492? Some say 30 to 40 million, others over 100 million."
+    },
+    "to": {
+     "zh": "数糖上的起点也这么难：一种算法得 500 万到 6000 万，另一种只有 5 万到 30 万。",
+     "en": "Counting starting points on a sweet is just as hard: one method gives 5 to 60 million, another only 50,000 to 300,000."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两种算法差很远",
+     "en": "Two methods, far apart"
+    }
+   }
+  },
+  {
+   "edge": "volatile-exsolution:soda-geyser",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "一瓶可乐也能喷上天：丢进一颗表面全是小坑的糖，气泡同时冒出来，把饮料推出瓶口。",
+     "en": "A cola can shoot up too: drop in a sweet with a surface full of tiny pits, and bubbles form at once, pushing the drink out of the bottle."
+    },
+    "to": {
+     "zh": "火山喷发也靠气泡推：岩浆升上来，压力变小，溶在里面的气一起冒出来。",
+     "en": "Volcanic eruptions are driven by bubbles too: magma rises, pressure drops, and the gas dissolved in it bursts out together."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "厨房里的小喷发",
+     "en": "A kitchen mini eruption"
+    }
+   }
+  },
+  {
+   "edge": "critical-bubble-radius:emulsion-droplet-surface-area",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "小油滴也这样硬：半径 3 微米的一滴，里面比外面高出将近五分之一个大气压。",
+     "en": "Small oil droplets are tight too: a droplet of 3 micrometres radius has nearly one-fifth of an atmosphere more pressure inside."
+    },
+    "to": {
+     "zh": "气泡也是越小勒得越紧：半径 1 微米的小泡，要多出 1.4 巴才撑得住，不然就被挤没。",
+     "en": "Bubbles are squeezed tighter as they get smaller too: a 1-micrometre bubble needs 1.4 bar more to hold up, or it is crushed."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "越小里面压力越大",
+     "en": "Smaller, higher inside pressure"
+    }
+   }
+  },
+  {
+   "edge": "critical-path-method:soy-sauce-process-timeline",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "酿酱油是一条没法并着做的线：先养两三天霉，再在盐水里放半年，最后加热几十分钟。",
+     "en": "Soy sauce is a line that cannot run side by side: two or three days of mould, then half a year in brine, then tens of minutes of heating."
+    },
+    "to": {
+     "zh": "多派几个人，酱油能快一点吗？那里看一串活里，哪几件拖一天，整件事就晚一天。",
+     "en": "Would more people make soy sauce faster? See there which tasks in a chain, if one day late, make the whole job one day late."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一段等一段的活",
+     "en": "Tasks that wait on each other"
+    }
+   }
+  },
+  {
+   "edge": "fermented-food-family:soy-sauce-process-timeline",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "酱油也是请微生物来干活，而且请了三种，一种做完，另一种才接得上。",
+     "en": "Soy sauce also invites microbes to work, three kinds of them, each one finishing before the next can take over."
+    },
+    "to": {
+     "zh": "腐乳、奶酪和酱油，哪里一样，哪里不一样？那里排成一张表：谁来切，切什么，怎么挡住坏菌。",
+     "en": "How are fermented tofu, cheese and soy sauce alike, and how different? There, a table shows who cuts what and how bad germs are kept out."
+    }
+   }
+  },
+  {
+   "edge": "yeast-dough-fermentation:soybean-wheat-ratio",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "酱油里也有酵母，也吃淀粉剪成的糖。少放小麦，糖就少，最后的酒精和香气也少。",
+     "en": "Soy sauce has yeast too, eating sugar cut from starch. Less wheat means less sugar, and less alcohol and aroma at the end."
+    },
+    "to": {
+     "zh": "面团里的酵母也这样：它吃不动淀粉，要等面粉里的酶先剪成糖，才放得出气。",
+     "en": "Dough yeast works the same way: it cannot eat starch directly, and must wait for enzymes in the flour to cut sugar before it gives off gas."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "淀粉先剪成糖",
+     "en": "Cut starch into sugar first"
+    }
+   }
+  },
+  {
+   "edge": "endo-exo-peptidase:brewed-vs-hydrolysed-soy-sauce",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "这里的酶要切几个月。换成热的盐酸，几天就拆完，可是少了微生物，也多出不想要的东西。",
+     "en": "The enzymes here take months to cut. Swap in hot hydrochloric acid and it is done in days, but microbes are lost and unwanted things appear."
+    },
+    "to": {
+     "zh": "不用盐酸，蛋白质是怎么一点点切开的？那里看两种酶：一种从中间下刀，一种从两头剪。",
+     "en": "Without hydrochloric acid, how are protein chains cut bit by bit? There, two enzymes are seen: one cuts from the middle, one from both ends."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "酶慢慢切酸快快拆",
+     "en": "Enzymes cut slowly, acid breaks fast"
+    }
+   }
+  },
+  {
+   "edge": "koji-making-heat:thermal-runaway",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "电池也会这样：越热反应越快，反应越快越热，散热一跟不上，温度就自己冲上去。",
+     "en": "Batteries do this too: the hotter, the faster the reaction; the faster it runs, the hotter it gets, until cooling cannot keep up."
+    },
+    "to": {
+     "zh": "养霉菌也有这种危险：铺 4 厘米厚还好，铺 10 厘米厚又不翻，自己就热过了 40 °C。",
+     "en": "Growing mould carries this danger: 4 cm thick is fine, but 10 cm unturned overheats itself past 40 °C."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "发热快过散热",
+     "en": "Heat builds faster than it leaves"
+    }
+   }
+  },
+  {
+   "edge": "odour-activity-value:soy-sauce-aroma-sources",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "酱油里测到过近 300 种香气成分。哪些真的闻得到，还得这样一种一种地比。",
+     "en": "Nearly 300 aroma components have been measured in soy sauce. Which can really be smelled takes a one-by-one comparison like this."
+    },
+    "to": {
+     "zh": "近 300 种成分，哪些真闻得到？那里不看谁最多，看谁超过鼻子的门槛最多倍。",
+     "en": "Of nearly 300 components, which can you smell? Not the most plentiful: see there which beats the nose’s threshold by the most times."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "近三百种谁闻得到",
+     "en": "Which of about 300 can be smelled?"
+    }
+   }
+  },
+  {
+   "edge": "protein-hydrolysis-taste:amino-acid-nitrogen-label",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "切开了多少，能量出来吗？酱油瓶上有一个数，数的就是切开以后露出来的氨基。",
+     "en": "Can you measure how much got cut? A number on the soy sauce bottle does: it counts the amino groups that cutting exposed."
+    },
+    "to": {
+     "zh": "数氨基为什么能看出酿得够不够？那里把长链随机切开，看有多少切成了尝得到的小块。",
+     "en": "Why do amino groups show whether brewing was good enough? There, chains are cut at random to count pieces small enough to taste."
+    }
+   }
+  },
+  {
+   "edge": "titration-curves:amino-acid-nitrogen-label",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "酱油标签上的数就是滴出来的：加进甲醛以后，再滴碱，看又用掉多少，就知道有多少氨基。",
+     "en": "The number on the soy sauce label is measured by dripping: after adding formaldehyde, add alkali and see how much is used up."
+    },
+    "to": {
+     "zh": "滴碱怎么能量出东西？那里一滴一滴地加，看酸碱度在哪一刻突然跳上去。",
+     "en": "How can dripping alkali measure something? There, it is added drop by drop to see when acidity suddenly jumps."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "滴一滴量出氨基",
+     "en": "Drops measure amino groups"
+    }
+   }
+  },
+  {
+   "edge": "umami-synergy:amino-acid-nitrogen-label",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "酱油瓶上也标了一个和鲜有关的数。可它数的是所有氨基，不只是带来鲜味的那一种。",
+     "en": "The soy sauce bottle also gives a number linked to umami. But it counts all amino groups, not only the one that brings the savoury taste."
+    },
+    "to": {
+     "zh": "哪种氨基酸才鲜？那里讲谷氨酸，还有它和肉里的东西碰在一起，鲜味为什么成倍地涨。",
+     "en": "Which amino acid tastes savoury? There, glutamic acid is discussed, and why its umami multiplies when it meets things in meat."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "标签上的鲜有多少",
+     "en": "How much umami is on the label"
+    }
+   }
+  },
+  {
+   "edge": "salt-water-activity:soy-sauce-sodium",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "酱油那么咸，就是这个缘故：17% 的盐水里，大多数让人生病的菌已经长不了。",
+     "en": "This is why soy sauce is so salty: in 17% brine, most of the bacteria that make people ill cannot grow."
+    },
+    "to": {
+     "zh": "盐浓到多少，坏菌才长不了？那里可以拖动盐的多少，看一种种细菌怎样停下来。",
+     "en": "How much salt stops harmful bacteria growing? Drag the salt level there and watch one kind of bacterium after another stop."
+    }
+   }
+  },
+  {
+   "edge": "why-stinky-smells:consonance-culture",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "声音的好听也有一部分是学来的：有个很少听西方音乐的族群，并不觉得刺耳的和弦难听。",
+     "en": "Part of how a sound is liked is learned too: people who rarely hear Western music do not find harsh chords unpleasant."
+    },
+    "to": {
+     "zh": "气味也这样：同一块臭豆腐，吃惯的人闻到香，第一次闻的人只觉得臭。",
+     "en": "Smell works the same way: the same stinky tofu smells good to those who eat it often, but to first-timers it just smells bad."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "喜好是学来的",
+     "en": "Liking is learned"
+    }
+   }
+  },
+  {
+   "edge": "striatum-dopamine-prediction-error:why-stinky-smells",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "臭豆腐也能变成好消息：先闻到怪味，接着吃到鲜，几次以后，光闻味就让人想吃。",
+     "en": "Stinky tofu can become good news too: a strange smell, then fresh flavour; after a few times, the smell alone makes you hungry."
+    },
+    "to": {
+     "zh": "大脑怎样把一种气味和后来的好吃连起来？那里看信号怎样从吃到的那一刻，挪到提示出现时。",
+     "en": "How does the brain link a smell with the good taste that comes later? There, the signal is seen shifting from eating to the cue appearing."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "气味变成好消息",
+     "en": "Smell becomes good news"
+    }
+   }
+  },
+  {
+   "edge": "fermented-tofu-safety:hurdle-preservation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "盐放少了，就得有别的东西来挡细菌，比如酒、酸和冷。那里看几道栅栏怎样一起用。",
+     "en": "With less salt, something else must block bacteria, such as alcohol, acid or cold. There, the barriers used together are shown."
+    },
+    "to": {
+     "zh": "腐乳就是几道栅栏一起上：盐、汤料里的酒，还有先长满的霉。盐太少，它就会变酸。",
+     "en": "Fermented tofu stacks barriers: salt, wine in the seasoning, and mould grown over it first. Too little salt and it turns sour."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "少了盐要别的栅栏",
+     "en": "Less salt needs other barriers"
+    }
+   }
+  },
+  {
+   "edge": "dissolution-saturation:salt-water-activity",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "水里能溶进这么多盐，细菌就遭殃了：盐越浓，它们能用的水越少，多数就长不了。",
+     "en": "Salt dissolves so well that bacteria suffer: the saltier it gets, the less water they can use, and most cannot grow."
+    },
+    "to": {
+     "zh": "盐水最浓能有多浓？那里一点点往 100 克水里加盐，加到 36 克，就再也化不开了。",
+     "en": "How salty can brine get? There, salt is added to 100 grams of water a little at a time until, at 36 grams, it no longer dissolves."
+    }
+   }
+  },
+  {
+   "edge": "boltzmann-factor:emulsion-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一粒细粉停在油滴边上，要很大一份能量才拔得下来，靠分子乱撞几乎凑不齐，所以不走。",
+     "en": "A fine powder sitting on an oil droplet needs a big packet of energy to pull free, which random molecular bumps rarely gather, so it stays."
+    },
+    "to": {
+     "zh": "为什么细粉停住就不走，肥皂分子却来来去去？那里算凑到一大份能量的机会有多小。",
+     "en": "Why does powder stay stuck while soap molecules come and go? There, the chance of gathering that much energy is worked out."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "粘住了就下不来",
+     "en": "Stuck on, hard to pull off"
+    }
+   }
+  },
+  {
+   "edge": "settling-velocity-stokes:droplet-creaming-coalescence",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "反过来也成立：油比水轻，油滴往上浮，也是越小越慢，半径减半，速度只剩四分之一。",
+     "en": "The reverse also holds: oil is lighter than water, so droplets float up, slower the smaller they are; halve the radius, a quarter the speed."
+    },
+    "to": {
+     "zh": "泥沙往下沉也守这条规律：越小沉得越慢。水厂嫌它太慢，做沙拉汁却盼着它慢。",
+     "en": "Sediment sinks by the same rule: smaller means slower. Water works find that too slow, while salad dressing makers want it slow."
+    }
+   }
+  },
+  {
+   "edge": "intermolecular-forces:hydrophobic-hydration-cost",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "油和水之间也有一点吸引，为什么还是分开？那里讲，难处在水和水之间。",
+     "en": "Oil and water do attract a little, so why separate? The hard part lies between water and water, as explained there."
+    },
+    "to": {
+     "zh": "油和水之间到底有没有吸引？那里从头讲分子怎样互相拉住，连油也不例外。",
+     "en": "Is there any attraction between oil and water at all? There, molecules are shown pulling each other, oil included, from the start."
+    }
+   }
+  },
+  {
+   "edge": "entropy-counting-microstates:hydrophobic-hydration-cost",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "油水分层也能这样数：水分子挨着油，能转的方向变少，把油赶到一起，排法才更多。",
+     "en": "Oil-water layering can be counted too: water next to oil has fewer ways to turn, so pushing the oil together gives more arrangements."
+    },
+    "to": {
+     "zh": "水少了自由，为什么就要把油赶走？那里数一数排法：哪种样子的排法多，就常看见哪种。",
+     "en": "Why must oil be pushed away when water loses freedom? There, count arrangements: the one with the most ways is the one you see most."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "油让水少了自由",
+     "en": "Oil takes away water’s freedom"
+    }
+   }
+  },
+  {
+   "edge": "cutting-droplet-spray:stick-slip-elastic-rebound",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "地震也是先憋后放：两边的岩石卡住，慢慢变弯，攒了很多年，几秒钟里一下子弹开。",
+     "en": "Earthquakes also hold then release: two rock sides catch, bend slowly over years, and spring apart in seconds."
+    },
+    "to": {
+     "zh": "洋葱皮也这样：钝刀压下去，皮先不破，里面越压越紧，破开的一刻汁液冲出来。",
+     "en": "Onion skin works this way too: a blunt knife presses, the skin holds, the inside grows tighter, and juice bursts out at the break."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先憋住再放开",
+     "en": "Hold back, then release"
+    }
+   }
+  },
+  {
+   "edge": "epistasis-gene-interaction:cut-plant-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "洋葱也有这样的接力：关掉第一步，后面全没了，不催泪也没有香味；只关第二步，香气还在。",
+     "en": "Onions have a relay too: switch off the first step and all later ones vanish; switch off only the second, and the smell remains."
+    },
+    "to": {
+     "zh": "毛色也靠接力：狗身上一个基因坏了，另一个再好也看不出来，毛就成了黄的。",
+     "en": "Fur colour is a relay too: in dogs, if one gene is broken, however good another is it cannot show, and the coat is yellow."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "前一步断了后面停",
+     "en": "Break the early step, stop later"
+    }
+   }
+  },
+  {
+   "edge": "cell-structure:enzyme-substrate-compartments",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "隔间还能当机关：洋葱把酶和原料分开放，刀一切破，两样碰到一起，才做出催泪的东西。",
+     "en": "Compartments can work as machinery too: onion keeps enzyme and ingredient apart; cutting breaks the wall and they meet, making tear gas."
+    },
+    "to": {
+     "zh": "细胞里都有哪些隔间？那里可以一块一块地点，中间最大的那个水袋就是液泡。",
+     "en": "What compartments are in a cell? There, you can point to them one by one; the largest water sac in the middle is the vacuole."
+    }
+   }
+  },
+  {
+   "edge": "collision-theory:enzyme-substrate-compartments",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step4"
+   },
+   "say": {
+    "from": {
+     "zh": "切洋葱也是把东西弄碎：碎得越细，破掉的细胞越多，碰到一起的原料也越多。",
+     "en": "Cutting onion also breaks things up: the finer the cut, the more cells break and the more ingredients meet."
+    },
+    "to": {
+     "zh": "切得越碎，为什么反应越多？那里把一整块切成小块，看有多少原来藏在里面的露了出来。",
+     "en": "Why does finer cutting give more reaction? There, a whole piece is cut into small pieces to see how much hidden inside gets exposed."
+    }
+   }
+  },
+  {
+   "edge": "enzymes:onion-tear-tips",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "洋葱放进冰箱，酶也会变慢，催泪的气也许会少。可真的边切边量的，还没找到。",
+     "en": "Put an onion in the fridge and the enzyme slows, so the tear gas may drop; yet no one has measured it while cutting."
+    },
+    "to": {
+     "zh": "冷了以后，酶到底慢多少？那里把温度往下拖就能看到，再热起来，它又会快回去。",
+     "en": "How much slower is the enzyme when cold? There, drag the temperature down to see it; warm it up again and it speeds up once more."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "冰过的洋葱会慢吗",
+     "en": "Does cold onion make less tear gas?"
+    }
+   }
+  },
+  {
+   "edge": "buffer-solution:antioxidant-lag",
+   "show": "same",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "苹果泥里的维生素 C 也这样撑着：颜色先几乎不变，等它用完，才照常变褐。",
+     "en": "Vitamin C in apple puree also holds this way: colour barely changes at first, then browns as normal once the stock is used up."
+    },
+    "to": {
+     "zh": "还有一种“先撑住再突然变”：往缓冲液里加酸，酸碱度先不怎么动，存货用完就一路变下去。",
+     "en": "Another “holds then suddenly changes”: add acid to a buffer, pH barely moves at first, then falls steadily once the reserve runs out."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "撑到用完突然变",
+     "en": "Holds, then suddenly changes"
+    }
+   }
+  },
+  {
+   "edge": "enzymes:antioxidant-lag",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "切好的苹果就能试：柠檬汁一酸，让它变褐的酶就慢下来，可也只是慢，没有停。",
+     "en": "Cut apples can be tested: lemon juice acidifies, slowing the enzyme that browns them; slow, but not stopped."
+    },
+    "to": {
+     "zh": "酸为什么能让酶变慢？那里换三种酶来试，每一种都有自己最喜欢的酸碱度。",
+     "en": "Why does acid slow an enzyme? There, three enzymes are tried, each with its own favourite acidity."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "柠檬汁让酶变慢",
+     "en": "Lemon juice slows the enzyme"
+    }
+   }
+  },
+  {
+   "edge": "maillard-vs-caramelisation:soy-sauce-browning",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "不用上火也走得通：酱油在常温下放几个月，糖和氨基酸慢慢反应，颜色一点点变深。",
+     "en": "No flame needed: soy sauce held at room temperature for months, sugar and amino acids react slowly, and the colour deepens bit by bit."
+    },
+    "to": {
+     "zh": "酱油变深和煎肉变褐是同一条路。那里讲糖和氨基酸怎样变成棕色，又和熬糖有什么不同。",
+     "en": "Darkening soy sauce and searing meat share a route. See there how sugar and amino acids turn brown, and how sugar alone differs."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "常温下慢慢变褐",
+     "en": "Slow browning at room temperature"
+    }
+   }
+  },
+  {
+   "edge": "cyp-drug-interactions:caffeine-half-life",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "咖啡因也要靠肝脏里的酶来拆：同一杯咖啡，有人几小时就清掉一半，有人要慢上好几倍。",
+     "en": "Caffeine is also broken down by liver enzymes: the same cup may clear half in a few hours for one person, several times slower for another."
+    },
+    "to": {
+     "zh": "为什么有人清得快，有人清得慢？那里看肝脏里的酶怎样拆药，又怎样被别的东西拖慢或催快。",
+     "en": "Why do some clear it fast and others slowly? There, it is seen how liver enzymes break down drugs, and what slows or speeds them."
+    }
+   }
+  }
+ ]
+}

@@ -427,5 +427,5 @@ window.ESSAY_COPY.en = {
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../physics/matter/density/\">Density: Formula, Units, Table and How to Calculate It</a>",
   "site.rel.2": "<a href=\"../../climate/water-cycle/\">The Water Cycle: Steps in Order, From Evaporation to Runoff</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>"
+  "site.rel.3": "<a href=\"../../../math/algebra/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>"
 };

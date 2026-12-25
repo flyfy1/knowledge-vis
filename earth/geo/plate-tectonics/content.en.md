@@ -271,7 +271,7 @@ Continental drift is the older idea, put forward by Alfred Wegener in 1912: the 
 
 Do the plates float on liquid magma? {#q2 .sub tag=h3 i18n=text}
 
-No. The mantle under the plates is almost entirely solid and flows only over very long times. We know because S waves, which cannot cross a liquid, travel through it; they stop only at the [[seismic-waves#step3|liquid outer core]]. Magma forms in limited places, mainly under ridges, above subduction zones and at hotspots. For how solid rock turns into magma, see [[why-volcanoes-erupt#ch1|Why Do Volcanoes Erupt?, chapter 1]]. {#a2 .explain}
+No. The mantle under the plates is almost entirely solid and flows only over very long times. We know because S waves, which cannot cross a liquid, travel through it; they stop only at the [[seismic-waves#step6|liquid outer core]]. Magma forms in limited places, mainly under ridges, above subduction zones and at hotspots. For how solid rock turns into magma, see [[why-volcanoes-erupt#ch1|Why Do Volcanoes Erupt?, chapter 1]]. {#a2 .explain}
 
 Is a plate the same as a continent? {#q3 .sub tag=h3 i18n=text}
 

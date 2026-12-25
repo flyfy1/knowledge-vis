@@ -170,9 +170,10 @@ const STR = {
     "site.bl.13": "<a href=\"../fees-compounding/\">费率与复利 · 1% 的费率怎么吃掉回报</a>：<a href=\"../fees-compounding/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.14": "<a href=\"../interest-rates-bonds/\">利率与债券 · 利率升为什么债价跌</a>：<a href=\"../interest-rates-bonds/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.15": "<a href=\"../what-the-yield-curve-says/\">收益率曲线在说什么</a>",
-    "site.bl.16": "<a href=\"../../../math/calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../../math/calculus/what-is-eulers-number/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../math/calculus/what-is-eulers-number/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.17": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.18": "<a href=\"../../../society/religion/how-religions-spread/\">世界主要宗教是怎么传开的，各有多少人</a>：<a href=\"../../../society/religion/how-religions-spread/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.16": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>：<a href=\"../../../math/algebra/exponents-logarithms/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.17": "<a href=\"../../../math/calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../../math/calculus/what-is-eulers-number/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../math/calculus/what-is-eulers-number/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.18": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">基尼系数是什么意思：贫富差距是怎么拉开的</a>：<a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.19": "<a href=\"../../../society/religion/how-religions-spread/\">世界主要宗教是怎么传开的，各有多少人</a>：<a href=\"../../../society/religion/how-religions-spread/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -343,9 +344,10 @@ const STR = {
     "site.bl.13": "<a href=\"../fees-compounding/\">Fees & Compounding · How Does a 1% Fee Eat Returns</a>: <a href=\"../fees-compounding/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.14": "<a href=\"../interest-rates-bonds/\">Interest Rates & Bonds · Why Do Bond Prices Fall When Rates Rise</a>: <a href=\"../interest-rates-bonds/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.15": "<a href=\"../what-the-yield-curve-says/\">What the Yield Curve Says</a>",
-    "site.bl.16": "<a href=\"../../../math/calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../../math/calculus/what-is-eulers-number/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../math/calculus/what-is-eulers-number/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.17": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.18": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.16": "<a href=\"../../../math/algebra/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>: <a href=\"../../../math/algebra/exponents-logarithms/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.17": "<a href=\"../../../math/calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../../math/calculus/what-is-eulers-number/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../math/calculus/what-is-eulers-number/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.18": "<a href=\"../../../society/inequality/why-the-rich-get-richer/\">Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer</a>: <a href=\"../../../society/inequality/why-the-rich-get-richer/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.19": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>: <a href=\"../../../society/religion/how-religions-spread/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

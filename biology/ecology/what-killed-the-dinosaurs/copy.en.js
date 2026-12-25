@@ -393,7 +393,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Biology",
   "site.crumb.sub": "Ecology & Evolution",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../food-web/\">Food Chain vs Food Web: Arrows, Trophic Levels, Energy</a>: <a href=\"../food-web/#step1\">its step 1</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.1": "<a href=\"../food-web/\">Food Chain vs Food Web: Arrows, Trophic Levels, Energy</a>: <a href=\"../food-web/#step1\">its “Energy”</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.2": "<a href=\"../how-evolution-works/\">How Evolution Works</a>: <a href=\"../how-evolution-works/#ch6\">its chapter 6</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.3": "<a href=\"../../../earth/astronomy/how-the-solar-system-formed/\">How Did the Solar System Form? From Gas Cloud to Planets</a>: <a href=\"../../../earth/astronomy/how-the-solar-system-formed/#ch9\">its chapter 9</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.4": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../../../earth/climate/carbon-cycle/#step3\">its step 3</a> → <a href=\"#ch9\">this page chapter 9</a>",

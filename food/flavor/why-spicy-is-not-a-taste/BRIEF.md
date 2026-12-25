@@ -120,3 +120,9 @@ how-drugs-work (ch1) and how-to-read-a-medical-study (ch1); not on how-we-know-w
 There was no draft check in the tests to flip.
 Compared with the live soy sauce, fermented tofu, neuroscience-basics and action-potential pages: no contradiction. One wording point: the tofu essay
 (ch5, ch8) quotes a paper that describes the smell of decadienal as "spicy" (辛香); that is the smell of spices, not the burn.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Ch7 and ch9: our own advice is gone; the poison centre's words stay, now linked in the text.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

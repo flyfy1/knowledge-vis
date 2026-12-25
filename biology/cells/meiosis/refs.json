@@ -87,6 +87,15 @@
    ]
   },
   {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "genetics-probability",
    "links": [
     {

@@ -32,10 +32,10 @@ S4原生slider全周0–360、stepany保留pointer，方向键0.1°/Shift1°；S
 trig四件套；原无本地BRIEF，新trig/BRIEF仅记录当前有界修复；新增trig/tests/tangent-core.cjs、tangent-browser.cjs；已有atlas/覆盖/晨间索引及本报告/证据。无其它课程运行代码、框架、图谱数据或依赖变更。
 
 ```sh
-# /Users/songyy/Documents/knowledge-vis；已有服务器运行时不重复启动
+# ~/Documents/knowledge-vis；已有服务器运行时不重复启动
 python3 -m http.server 18775 --bind 127.0.0.1
 node trig/tests/tangent-core.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules \
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules \
   ATLAS_BASE_URL=http://127.0.0.1:18775 TANGENT_EVIDENCE=/tmp/tangent-domain \
   node trig/tests/tangent-browser.cjs
 ```

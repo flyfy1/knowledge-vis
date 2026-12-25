@@ -325,7 +325,7 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../how-bread-rises/#ch7\">its chapter 7</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.3": "<a href=\"../why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../why-cooking-times-vary/#ch7\">its chapter 7</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.4": "<a href=\"../../drinks/why-soda-fizzes/\">Why Does Soda Fizz, and Why Does It Explode When You Shake It?</a>: <a href=\"../../drinks/why-soda-fizzes/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../../../physics/matter/materials-science/\">Materials Science · When Stress Becomes Fracture</a>: <a href=\"../../../physics/matter/materials-science/#step1\">its step 1</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>"
 };

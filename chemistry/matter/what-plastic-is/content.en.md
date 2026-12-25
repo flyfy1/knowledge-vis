@@ -54,7 +54,7 @@ b: Paraffin: 20 to 40 carbons
 c: Polyethylene: many thousands
 :::
 
-The small repeated part is a **monomer**, and the long chain is a **polymer**. Change the monomer and you change the plastic: ethylene gives polyethylene, propylene gives polypropylene, styrene gives polystyrene. [[molecules-atoms#step2|Atoms and Molecules]] explains how atoms join up, and [[molecular-shapes#step0|Molecular Shapes]] why the zigzag keeps a fixed angle.
+The small repeated part is a **monomer**, and the long chain is a **polymer**. Change the monomer and you change the plastic: ethylene gives polyethylene, propylene gives polypropylene, styrene gives polystyrene. [[molecules-atoms#step0|Atoms and Molecules]] explains how atoms join up, and [[molecular-shapes#step0|Molecular Shapes]] why the zigzag keeps a fixed angle.
 
 Today's monomers come mostly from oil and gas, but that is not what makes something a plastic. Polylactic acid (PLA) can be made from plants such as maize, and it is a plastic all the same.
 

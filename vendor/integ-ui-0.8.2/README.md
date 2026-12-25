@@ -48,7 +48,7 @@ Host applications can pass `actions` for existing workspace controls and `appear
 ## Compact family chrome (0.6.0)
 
 From 0.6.0 the header shows a visible product wordmark beside the logo in both
-React and static adapters, following Yangyu’s 2026-10-14 decision (UX-14/19).
+React and static adapters, following the owner’s 2026-10-14 decision (UX-14/19).
 This replaces the 0.5.0 rule that kept product names out of the header. At
 viewport widths of 400px or less, the wordmark is hidden and the logo remains.
 The existing `name` prop/attribute supplies the wordmark; the component API is
@@ -67,7 +67,7 @@ current language or account action. Existing `account` opens its detailed menu.
 
 ## Logo opens the switcher, wordmark goes home (0.6.5)
 
-From 0.6.5 (Yangyu, 2026-12-10) the top-left identity has two jobs in every
+From 0.6.5 (the owner, 2026-12-10) the top-left identity has two jobs in every
 product: the Integ.Life/product logo is the product-switch button, and the
 product name beside it is a link to the current product's home.
 
@@ -93,7 +93,7 @@ version; it had stayed at 0.6.0 through 0.6.4.
 
 ## One shell for every app (0.8.0)
 
-Yangyu, 2026-12-10: "every app should have a top menu bar where you can switch
+The owner, 2026-12-10: "every app should have a top menu bar where you can switch
 between my apps. On the right, if you're signed in it's an account dropdown,
 otherwise language switching and so on. All my apps should use the same layout."
 
@@ -165,7 +165,7 @@ add them to `labels.js` without the lead (it drives the public catalogs).
 
 ## Registry 0.8.1: every public product in the switcher
 
-Yangyu, 2026-12-10: the switcher was incomplete (Knowledge was missing). Live
+The owner, 2026-12-10: the switcher was incomplete (Knowledge was missing). Live
 `*.integ.life` sites were classified (source: second-brain
 `config/integ-sites.json`, the platform docs and each site loaded live):
 
@@ -186,7 +186,7 @@ Yangyu, 2026-12-10: the switcher was incomplete (Knowledge was missing). Live
 - On phones the switcher shows two columns of names (no descriptions) so all
   18 entries fit one 390×844 screen; wider screens keep descriptions.
 
-0.8.2 (Yangyu's decisions, 2026-12-10): Lab is not shown in the switcher (the
+0.8.2 (the owner’s decisions, 2026-12-10): Lab is not shown in the switcher (the
 entry stays, with `switcher:false`, so lab's own bar keeps its name and mark;
 the site stays online). Todo and Notes are part of App, not separate entries:
 App's description now reads "Todo · Notes, plus money and calendar" (People
@@ -198,7 +198,7 @@ those catalogs add them.
 
 ## 48px bar on phones, `--integ-familybar-height` (0.7.0)
 
-From 0.7.0 (Yangyu, 2026-12-10: "on phones use 48px everywhere — save space")
+From 0.7.0 (the owner, 2026-12-10: "on phones use 48px everywhere — save space")
 the family bar is exactly 48px tall, border included, at viewport widths of
 700px or less, in every product. Wider screens are unchanged (57px: 44px
 controls, 6px padding, 1px border).

@@ -332,7 +332,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../biology/body/blood-circulation/\">血液循环</a>：<a href=\"../../../biology/body/blood-circulation/#step4\">该课第 4 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.2": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../../../biology/body/body-in-balance/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.3": "<a href=\"../../../biology/cells/membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../../../biology/cells/membrane-transport/#step10\">该课第 10 步</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../../../biology/cells/membrane-transport/#step11\">该课第 11 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.3": "<a href=\"../../../biology/cells/membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../../../biology/cells/membrane-transport/#step10\">该课「协同转运」</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../../../biology/cells/membrane-transport/#step11\">该课「问答」</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.4": "<a href=\"../what-blood-pressure-means/\">高压和低压是什么意思：血压的两个数字</a>：<a href=\"../what-blood-pressure-means/#ch3\">该文第 3 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../medicine/how-drugs-work/\">药是怎么起作用的</a>",

@@ -249,7 +249,7 @@
    "from": "bayes-updating",
    "links": [
     {
-     "from": "step1",
+     "from": "step2",
      "to": "ch5"
     }
    ]
@@ -273,6 +273,15 @@
    ]
   },
   {
+   "from": "ethics-decisions",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
    "from": "how-courts-decide",
    "links": [
     {
@@ -284,7 +293,6 @@
  ],
  "related": [
   "why-we-go-along",
-  "ethics-decisions",
   "probability-frequency"
  ],
  "bindings": [

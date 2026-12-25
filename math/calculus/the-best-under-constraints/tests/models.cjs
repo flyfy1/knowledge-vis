@@ -189,6 +189,39 @@ ok('ch7 binds', B['ch7.cap'] === '583' && B['ch7.best'] === '763' && B['ch7.lp']
 }
 ok('ch8 binds', B['ch8.t1'] === '0.064' && B['ch8.g1'] === '78.1' && B['ch8.d1'] === '31.4' && B['ch8.t0'] === '0.001' && B['ch8.tmax'] === '16.384' && B['ch8.newt'] === '58', B['ch8.newt']);
 
+/* worked examples written out in the text (2026-12-25): recomputed here, and the printed result must stand in both languages */
+{
+  const en = fs.readFileSync(path.join(DIR, 'content.en.md'), 'utf8'), f = (x, d) => M.fmt(x, d);
+  const both = (name, ...ss) => ss.forEach(s => ok(name + ' printed: ' + s, md.includes(s) && en.includes(s)));
+  // ch1: the chord inequality for x²; the Hessian of x² + 3y²; the bowl's height
+  for (const [th, gap] of [[0.5, 1], [0.75, 0.75]]) { const x = th + 3 * (1 - th); near('chord − graph for x², θ=' + th, th + 9 * (1 - th) - x * x, gap, 1e-12); near('= θ(1−θ)(a−b)²', th * (1 - th) * 4, gap, 1e-12); }
+  { const e = M.eig2([[2, 0], [0, 6]]); ok('Hessian eigenvalues 2 and 6', e[0] === 2 && e[1] === 6); near('½hᵀHh = f(h) = 13', (2 * 1 + 6 * 4) / 2, 1 + 3 * 4, 1e-12); }
+  near('bowl height by hand', (2 * Math.SQRT1_2 + Math.SQRT2) * Math.exp(-0.1), M.SURF.convex.f(-Math.LN2 / 2, 0), 1e-12); both('bowl', '0.693', '2.828 × 0.905 = 2.559');
+  // ch2: output at three input pairs, marginal cups per yuan at two splits, one extra yuan
+  near('60 cups', M.prod(p2, 12, 12), 60, 1e-9); near('120 cups', M.prod(p2, 24, 24), 120, 1e-9); ok('about 91 cups', f(M.prod(p2, 24, 12), 0) === '91'); both('2^0.6', f(2 ** 0.6, 3));
+  { const g6 = M.prodGrad(p2, 12, 12), s4 = M.budgetAt(p2, 0.4), g4 = M.prodGrad(p2, s4.x, s4.y); near('∂Q/∂x = 3', g6[0], 3, 1e-9); near('∂Q/∂y = 2', g6[1], 2, 1e-9); ok('split 0.4 is (8, 18)', Math.abs(s4.x - 8) < 1e-9 && Math.abs(s4.y - 18) < 1e-9); both('cups per yuan at 0.4', f(g4[0] / 30, 3), f(g4[1] / 20, 3), f(g4[0] / 30 - g4[1] / 20, 3)); }
+  { const o1 = M.budgetOpt(Object.assign({}, p2, { I: 601 })); near('601 yuan: x = y = 12.02', Math.hypot(o1.x - 12.02, o1.y - 12.02), 0, 1e-9); both('601', '12.02 = ' + f(o1.Q, 1)); }
+  // ch3: the three conditions at the default optimum, the failing point, one whole machine hour
+  { const p = Object.assign({}, p2, D.ch3), r = M.capOpt(p), g = M.prodGrad(p, r.x, r.y);
+    both('KKT', f(r.x, 3), f(r.Q, 2), f(g[0], 3) + ' = λ × 30', 'λ = ' + f(r.lam, 5), f(g[1], 3) + ' = λ × 20 + μ = ' + f(20 * r.lam, 3), 'μ = ' + f(r.my, 3)); near('2.877 − 1.569 = 1.308', 2.877 - 1.569, r.my, 5e-4); near('staff slack 5.33', r.slack.X, 5.33, 5e-3);
+    near('nothing balances 2.74', M.prodGrad(p, 10, 8)[0], 2.74, 5e-3); const r9 = M.capOpt(Object.assign({}, p, { Y: 9 })); near('x = 14 at 9 machine hours', r9.x, 14, 1e-9); both('one more hour', f(r9.Q, 2)); near('gain 1.12', r9.Q - r.Q, 1.12, 5e-3); }
+  // ch5: plant table, cost and emissions, abatement
+  { const P = M.PLANTS; ok('plant table', JSON.stringify(P.map(q => [q.cap, q.cost, q.co2])) === '[[8,40,0],[20,300,0.9],[12,450,0.4],[6,700,0.55]]'); near('9,020', 8 * 40 + 20 * 300 + 6 * 450, M.dispatch(34, null).cost, 1e-9); near('20.4', 20 * 0.9 + 6 * 0.4, M.dispatch(34, null).co2, 1e-9);
+    near('4.8 GW move', (20.4 - 18) / 0.5, 20 - M.dispatch(34, 18).g[1], 1e-9); near('720', 4.8 * 150, M.dispatch(34, 18).cost - M.dispatch(34, null).cost, 1e-6); near('300 yuan/t', 150 / 0.5, M.dispatch(34, 18).carbon, 1e-6); }
+  // ch6: Σ1/t², jitter ratios
+  near('Σ 1/t² ≈ 1.645', Math.PI ** 2 / 6, 1.645, 5e-4); { const Dt = M.sgdData(D.ch6), F = (b, e) => M.sgdFloorExact(Dt, b, e); both('jitter', f(F(8, 0.2) / F(8, 0.1), 1), '1/' + f(F(8, 0.1) / F(64, 0.1), 1)); near('0.0015625', 0.1 / 64, 0.0015625, 1e-15); }
+  // ch7: the three-item truck by brute force; growth of 2ⁿ
+  { const it = [[6, 60], [5, 45], [5, 44]]; let best = 0, with1 = 0; for (let b = 0; b < 8; b++) { const pick = it.filter((_, i) => b >> i & 1), w = pick.reduce((s, q) => s + q[0], 0), v = pick.reduce((s, q) => s + q[1], 0); if (w <= 10) { best = Math.max(best, v); if (b & 1) with1 = Math.max(with1, v); } } ok('truck: best 89, with A 60, bound 96', best === 89 && with1 === 60 && 60 + 45 * 4 / 5 === 96); }
+  ok('2^20 and 2^40', 2 ** 20 > 1e6 && 2 ** 40 > 1e12);
+  // ch8: the barrier penalty, multiplier × slack = 1/t, the gap after 14 doublings; the log term is ADDED to a profit
+  near('−72', Math.log(0.01) / 0.064, -72, 0.1); near('−108', Math.log(0.001) / 0.064, -108, 0.1); near('36 per factor 10', Math.log(10) / 0.064, 36, 0.05); near('7.2', -Math.log(0.01) / 0.64, 7.2, 0.01); near('10.8', -Math.log(0.001) / 0.64, 10.8, 0.01);
+  { const r = M.centralPoint(D.ch4.c, 0.064, [10, 10]), A = M.barrierRows(); A.forEach((q, i) => near('multiplier × slack = 1/t, row ' + i, r.lam[i] * (q.b - q.a[0] * r.x[0] - q.a[1] * r.x[1]), 1 / 0.064, 1e-6)); both('gaps', f(5 / 0.064, 1), f(5 / 0.128, 1)); near('0.3 yuan', 5 / 16.384, 0.3, 0.01); }
+  // stationarity of c·x + Σ log(slack)/t, with the plus sign, at every t of the lab; the wrong sign is far off
+  { const A = M.barrierRows(), cc = D.ch4.c; for (const t of [0.001, 0.064, 0.64, 16.384]) { const x = M.centralPoint(cc, t, [10, 10]).x, s = [0, 1].map(j => A.reduce((u, q) => u - q.a[j] / (t * (q.b - q.a[0] * x[0] - q.a[1] * x[1])), 0)); near('gradient of profit + barrier is 0, t = ' + t, Math.hypot(cc[0] + s[0], cc[1] + s[1]), 0, 1e-5); ok('with a minus sign it is not, t = ' + t, Math.hypot(cc[0] - s[0], cc[1] - s[1]) > 50);
+    const lam = A.map(q => 1 / (t * (q.b - q.a[0] * x[0] - q.a[1] * x[1]))); near('price of the resources − profit = 5/t, t = ' + t, A.reduce((u, q, i) => u + lam[i] * q.b, 0) - cc[0] * x[0] - cc[1] * x[1], 5 / t, 1e-4 / t); } }
+  ok('barrier is added to the profit', md.includes('在利润上加上 Σ log') && en.includes('add Σ log(distance to each boundary) / t to the profit'));
+}
+
 /* lab partial defaults match DEFAULTS */
 {
   const part = f => fs.readFileSync(path.join(DIR, 'figures', f), 'utf8'), v = (html, id) => +(html.match(new RegExp('id="' + id + '"[^>]*value="([^"]+)"')) || [])[1];
@@ -205,12 +238,12 @@ ok('ch8 binds', B['ch8.t1'] === '0.064' && B['ch8.g1'] === '78.1' && B['ch8.d1']
 /* page hygiene: no CJK in code; every must-link of the brief is present; C3 stays out of C16's and C2's territory */
 for (const f of ['models.js', 'app.js', 'bindings.cjs']) ok('no CJK in ' + f, !/[㐀-鿿]/.test(fs.readFileSync(path.join(DIR, f), 'utf8').replace(/\/\*[\s\S]*?\*\/|\/\/.*$/gm, '')));
 for (const f of fs.readdirSync(path.join(DIR, 'figures'))) ok('no CJK in figures/' + f, !/[㐀-鿿]/.test(fs.readFileSync(path.join(DIR, 'figures', f), 'utf8')));
-const MUST = ['gradient-descent#step0', 'gradient-descent#step4', 'gradient-descent#step5', 'newton-method#step2', 'contour-lines#step1', 'taylor-series#step2',
+const MUST = ['gradient-descent#step0', 'gradient-descent#step4', 'gradient-descent#step5', 'newton-method#step2', 'contour-lines#step1', 'taylor-series#step7',
   'scarcity-moves#c2', 'scarcity-moves#c1', 'supply-demand#step0', 'how-electricity-is-priced#ch2', 'how-electricity-is-priced#ch7', 'how-electricity-is-priced#ch4',
   'how-much-risk-is-worth-taking#ch2', 'how-much-risk-is-worth-taking#ch3', 'how-much-risk-is-worth-taking#ch9', 'why-a-few-firms-win#ch1',
   'how-a-chatbot-writes#ch7', 'backpropagation#step2', 'overfitting#step1', 'shortest-path#step1', 'how-postgresql-runs-a-query#ch2', 'how-llvm-compiles-your-code#ch8',
-  'sorting#step4', 'auction-basics#step2', 'mechanism-design', 'where-taxes-fall#ch8', 'derivative#step2', 'linear-functions#step2', 'inequalities#step3',
-  'simultaneous-equations#step4', 'eigenvectors#step1', 'regression-correlation#step1'];
+  'sorting#step4', 'auction-basics#step1', 'mechanism-design', 'where-taxes-fall#ch8', 'derivative#step2', 'linear-functions#step2', 'inequalities#step1',
+  'simultaneous-equations#step1', 'simultaneous-equations#step2', 'eigenvectors#step1', 'regression-correlation#step1'];
 for (const m of MUST) ok('must-link ' + m, md.includes('[[' + m));
 ok('no Bellman / dynamic programming (C16 owns them)', !/贝尔曼|动态规划|Bellman|dynamic programming/i.test(md));
 ok('C2 linked at its ch4 (live since w2)', md.includes('[[how-much-is-in-a-table#ch4|') && !md.replace(/\[\[[^\]]*\]\]/g, '').includes('一张大表里到底有多少信息'));

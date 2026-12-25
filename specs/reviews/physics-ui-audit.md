@@ -156,19 +156,19 @@ The narrow header's flex composition and intrinsic title width warrant the propo
 Original commands actually run (temporary evidence paths may be cleared by the OS):
 
 ```sh
-NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-red.cjs
-NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-mobile-nav.cjs
-NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-anchor-red.cjs
-NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-sampling-fix-test.cjs
-NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-sweep.cjs
-NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-locale-flow.cjs
+NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-red.cjs
+NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-mobile-nav.cjs
+NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-anchor-red.cjs
+NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-sampling-fix-test.cjs
+NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-sweep.cjs
+NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-locale-flow.cjs
 ```
 
 For a durable reproduction independent of those temporary scripts, save the following block as `/tmp/lesson-shell-repro.cjs` and run the command below. This reproduces F1–F4 against the running source; it exits nonzero while a checked symptom remains. `UI_AUDIT_PROOF=1` applies only the previously validated browser-local F1/F2/F3 cause interventions; header and target-size failures are intentionally still reported.
 
 ```sh
-NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/lesson-shell-repro.cjs
-UI_AUDIT_PROOF=1 NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/lesson-shell-repro.cjs
+NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/lesson-shell-repro.cjs
+UI_AUDIT_PROOF=1 NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/lesson-shell-repro.cjs
 ```
 
 ```js
@@ -303,12 +303,12 @@ c86fdfd8edfa28d98349e25fab95a54470bb56dd75e1f6dfc07533490a1c3353  lesson-shell.j
 Commands executed for the narrow re-review:
 
 ```sh
-NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/lesson-shell-repro.cjs
-NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-rereview-routes.cjs
-NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-locale-flow.cjs
-NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-rereview-tabs-settled.cjs
-NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-convolution-compare.cjs
-NODE_PATH=/Users/songyy/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-rereview-access.cjs
+NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/lesson-shell-repro.cjs
+NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-rereview-routes.cjs
+NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-locale-flow.cjs
+NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-rereview-tabs-settled.cjs
+NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-convolution-compare.cjs
+NODE_PATH=~/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node /tmp/physics-ui-rereview-access.cjs
 ```
 
 Temporary detailed evidence: `/tmp/physics-ui-rereview-baseline.jsonl`, `/tmp/physics-ui-rereview-routes.json`, `/tmp/physics-ui-rereview-routes-summary.json`, `/tmp/physics-ui-rereview-locales-summary.json`, `/tmp/physics-ui-rereview-tabs.json`, `/tmp/physics-ui-rereview-tabs-summary.json`, `/tmp/physics-ui-rereview-access.json`, `/tmp/physics-ui-final-fourier.png`, and `/tmp/physics-ui-final-eigen-phone.png`. The symptom-loop source remains embedded above for durable reproduction.

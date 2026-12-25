@@ -57,7 +57,7 @@ Safe mandatory preflight, run at repository root:
 python3 -B scripts/register_leetcode_lesson.py 37 --validate-only
 ```
 
-Exit **2**: `Metadata validation failed: [Errno 2] No such file or directory: '/home/songyy/projects/leetcode-hard-campaign-20261018/leetcode/37/lesson-entry.json'`. There is no complexity field to validate in that missing file. No repair or registration was attempted.
+Exit **2**: `Metadata validation failed: [Errno 2] No such file or directory: '~/projects/leetcode-hard-campaign-20261018/leetcode/37/lesson-entry.json'`. There is no complexity field to validate in that missing file. No repair or registration was attempted.
 
 ### Interaction, accessibility and device observations
 

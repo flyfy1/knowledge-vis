@@ -1,0 +1,2219 @@
+{
+ "schema": 1,
+ "package": "matter-1",
+ "links": [
+  {
+   "edge": "gravitational-lensing:black-hole-shadow",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "离得远，光只偏一点。那里把光瞄得离黑洞越来越近，近到某一处，它就再也回不来。",
+     "en": "Far away, light bends only a little. There, aim light closer and closer to a black hole: at one point it can never come back."
+    },
+    "to": {
+     "zh": "这里的光弯得能绕圈。那里先看只弯一点点的时候：一颗背景星被看成两个像。",
+     "en": "Light here bends so much it circles. There, first look at the case of a small bend: one background star seen as two images."
+    }
+   }
+  },
+  {
+   "edge": "gravitational-lensing:cluster-missing-mass",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "光弯多少，能称出看不见的东西。那里去称两个撞过的星系团，质量竟不在气体上。",
+     "en": "How much light bends reveals invisible things. There, two colliding galaxy clusters are weighed, and their mass is not in the gas."
+    },
+    "to": {
+     "zh": "看背景星系的形状就能称质量，靠的是质量让光拐弯。那里拖动质量，看光环变大。",
+     "en": "The shapes of background galaxies reveal mass, because mass bends light. There, drag the mass and watch the ring grow."
+    }
+   }
+  },
+  {
+   "edge": "gravitational-lensing:dark-matter",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "暗天体从前面经过，背后的星会变亮。那里盯了 700 万颗星，只等到 1 次。",
+     "en": "A dark object passing in front makes a star behind it brighten. There, 7 million stars were watched, and only one event was caught."
+    },
+    "to": {
+     "zh": "看不见的天体经过时，背后的星为什么先变亮再变暗？那里跟着时间把亮度画出来。",
+     "en": "Why does a star behind an invisible object brighten first and then dim? There, the brightness is plotted against time."
+    }
+   },
+   "at": {
+    "from": "step3"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "靠变亮找暗天体",
+     "en": "Find dark objects by brightening"
+    }
+   }
+  },
+  {
+   "edge": "snell:gravitational-lensing",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "光进水里拐弯，是因为两边快慢不同。那里没有水也没有玻璃，质量自己就让光拐弯。",
+     "en": "Light bends in water because the speed differs on each side. There, there is no water or glass: mass itself bends light."
+    },
+    "to": {
+     "zh": "光进水里也会拐弯，原因却不一样。那里拖动光线，看它在水面怎样折。",
+     "en": "Light bends in water too, but for a different reason. There, drag a light ray and see how it bends at the surface."
+    }
+   }
+  },
+  {
+   "edge": "gravity-orbits:kepler-orbits",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这里量出，一圈多久只看轨道大小。那里拖动扁度，看行星什么时候近、什么时候远。",
+     "en": "Measured here: a lap’s time depends only on the size of the orbit. There, drag its flatness and see when the planet is near or far."
+    },
+    "to": {
+     "zh": "轨道再扁，一圈的时间也只看大小？那里一次次发射卫星，一圈一圈量出来。",
+     "en": "Does a flatter orbit still have a lap time set only by size? There, satellites are launched again and again, lap by lap."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "gravity-orbits:sgr-a-star-s2",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "知道一圈多久、轨道多大，就能称出中心。那里有颗星 16 年一圈，称出四百多万个太阳。",
+     "en": "Knowing the lap time and orbit size lets you weigh the centre. There, a star with a 16-year lap weighs over 4 million suns."
+    },
+    "to": {
+     "zh": "一圈的时间怎么能称出中心的重量？那里用发射的卫星，把这条规律一点点量出来。",
+     "en": "How can a lap time weigh the centre? There, launched satellites measure this rule bit by bit."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "gravity-orbits:black-holes-dont-suck",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "算一圈多久，只用到中心的质量。那里把太阳换成一样重的黑洞，地球一年还是 365.3 天。",
+     "en": "A lap uses only the centre’s mass. There, swap the Sun for an equal-mass black hole: Earth still takes 365.3 days."
+    },
+    "to": {
+     "zh": "一年的长短，只看中心多重、轨道多大。那里发射几颗卫星，就能看出这条规律。",
+     "en": "A year’s length depends only on how heavy the centre is and how big the orbit is. There, a few satellites show this rule."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "gravity-orbits:schwarzschild-radius",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "快到一定程度，东西就不再回来。那里把地球压到 8.87 毫米，连光都逃不走。",
+     "en": "Past a certain point, things no longer come back. There, Earth is squeezed to 8.87 mm, and even light cannot escape."
+    },
+    "to": {
+     "zh": "每秒 11.2 千米是怎么来的？那里往天上打东西，越打越快，看什么时候它不再回头。",
+     "en": "Where does 11.2 km per second come from? There, things are shot upward, ever faster, to see when they no longer turn back."
+    }
+   },
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "gravity-orbits:isco-photon-sphere",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "在这里，速度合适就能一直绕下去。那里离黑洞太近，根本没有稳定的圆圈可走。",
+     "en": "Here, at the right speed one can keep circling forever. There, so close to a black hole, no stable circle exists to ride."
+    },
+    "to": {
+     "zh": "平常的卫星为什么能一直绕下去？那里从高塔打炮弹，速度合适，它就永远落不到地。",
+     "en": "Why can ordinary satellites keep circling? There, a cannonball fired from a tower at the right speed never reaches the ground."
+    }
+   },
+   "at": {
+    "from": "step1"
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "太近就绕不住",
+     "en": "Too close to stay in orbit"
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "gravity-orbits:tidal-force-differential",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "离得远一点，拉力就弱一点。那里比较地球两面受到的拉力，差的那一点造成了涨潮。",
+     "en": "Farther away, the pull is weaker. There, the pull on Earth’s two sides is compared; that small difference causes the tides."
+    },
+    "to": {
+     "zh": "近的一面为什么拉得重？那里拖动距离：远到两倍，拉力只剩四分之一。",
+     "en": "Why does the near side get pulled harder? There, drag the distance: at twice the distance, the pull is only a quarter."
+    }
+   },
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "mercury-perihelion-43:isco-photon-sphere",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "水星每圈只多转一点点。那里把物体放到黑洞边上，它一圈就多转了一百五十多度。",
+     "en": "Mercury turns only a little extra each lap. There, an object at a black hole’s edge turns over 150 degrees extra per lap."
+    },
+    "to": {
+     "zh": "最近的那一点每圈往前转，在水星上早就量到了：一百年多出 43 角秒。那里一步步算。",
+     "en": "The nearest point moves forward each lap, measured on Mercury: 43 arcseconds extra per century. There, the steps are worked out."
+    }
+   }
+  },
+  {
+   "edge": "tidal-force-differential:spaghettification",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "让海水涨落的，是两处拉力的差。搬到黑洞旁边，这个差大得能把人拉断。",
+     "en": "Sea tides come from a difference in pull between two points. Beside a black hole, that difference can pull a person apart."
+    },
+    "to": {
+     "zh": "头和脚的拉力差，和涨潮是同一回事。那里把月亮拉近一半，这个差变成大约 8 倍。",
+     "en": "Head-to-foot pull difference is the same thing as tides. There, bring the Moon half as close: the difference grows about 8 times."
+    }
+   }
+  },
+  {
+   "edge": "density:black-hole-size-density",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "质量除以体积，用到黑洞上会出怪事：有几十亿个太阳重的那颗，算下来比水还稀。",
+     "en": "Mass divided by volume gives strange results for a black hole: one of billions of suns works out thinner than water."
+    },
+    "to": {
+     "zh": "比水还稀，是怎么算出来的？那里先用同样的办法称一称：一间教室的空气有 173 千克。",
+     "en": "How is it worked out to be thinner than water? There, the same method first weighs a classroom’s air: 173 kg."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用密度量黑洞",
+     "en": "Use density to weigh a black hole"
+    }
+   }
+  },
+  {
+   "edge": "black-hole-size-density:dark-matter",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "黑洞越轻就越小。那里有人猜，看不见的物质是一群和小行星一样重、比细菌还小的黑洞。",
+     "en": "The lighter a black hole, the smaller it is. There, invisible matter is guessed to be black holes of asteroid mass, smaller than bacteria."
+    },
+    "to": {
+     "zh": "和小行星一样重的黑洞，为什么比细菌还小？那里拖动质量，看黑洞跟着变大变小。",
+     "en": "Why is an asteroid-mass black hole smaller than bacteria? There, drag the mass and watch the hole grow or shrink."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "算候选黑洞多大",
+     "en": "Size a candidate black hole"
+    }
+   }
+  },
+  {
+   "edge": "pulse-compression-chirp:gravitational-wave-chirp",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "从低滑到高的信号，天上也有。那里两个黑洞合并前，频率从 35 赫兹一路扫到 250 赫兹。",
+     "en": "A signal sliding from low to high is found in the sky too. There, before two black holes merge, frequency sweeps 35 to 250 hertz."
+    },
+    "to": {
+     "zh": "两个黑洞越绕越快，频率越扫越高。雷达故意发出这样的信号，那里讲它为什么好用。",
+     "en": "Two black holes circle faster and faster, and the frequency sweeps up. Radar sends such signals on purpose; there, why they work."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "频率都从低滑到高",
+     "en": "Frequency slides from low to high"
+    }
+   }
+  },
+  {
+   "edge": "gravitational-wave-chirp:stellar-nucleosynthesis",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "2017 年，同样的波来自两颗中子星。那里讲望远镜跟着看过去，看到了新造的重元素。",
+     "en": "In 2017, the same waves came from two neutron stars. There, telescopes following it saw newly made heavy elements."
+    },
+    "to": {
+     "zh": "两颗中子星相撞，人们是怎么知道的？那里拖动两个天体的质量，看信号怎样越扫越快。",
+     "en": "How did people know two neutron stars collided? There, drag the two masses and see how the signal sweeps faster and faster."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "发现重元素的产地",
+     "en": "Find where heavy elements come from"
+    }
+   }
+  },
+  {
+   "edge": "gravitational-wave-chirp:stellar-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一次合并，就称出两个黑洞。那里把许多次放在一起问：有没有一段重量，黑洞很少落在里面？",
+     "en": "One merger weighs two black holes. There, many are pooled to ask whether black holes rarely fall in some mass range."
+    },
+    "to": {
+     "zh": "黑洞的重量是怎么量的？那里把 36 个和 29 个太阳重的一对，重新合并一次。",
+     "en": "How is a black hole’s mass measured? There, a pair of 36 and 29 solar-mass black holes is merged again."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "攒起来数黑洞",
+     "en": "Count black holes together"
+    }
+   }
+  },
+  {
+   "edge": "core-collapse-supernova:schwarzschild-radius",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "如果连中子也撑不住，核心会一直塌下去。那里亲手压一颗星，看压到多小，光也出不来。",
+     "en": "If even neutrons cannot hold, the core keeps collapsing. There, press a star yourself to see how small light stays trapped."
+    },
+    "to": {
+     "zh": "谁能把一颗星压得这么小？那里真有一次：不到一秒，地球大的铁核塌成几十公里。",
+     "en": "What can squeeze a star so small? It happened there: in under a second, an Earth-sized iron core collapsed to tens of kilometres."
+    }
+   }
+  },
+  {
+   "edge": "blackbody-radiation:hawking-radiation-limits",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "有温度的东西都会发光，黑洞也一样吗？那里说，和太阳一样重的黑洞冷得几乎不发光。",
+     "en": "Warm things glow. Does a black hole? One as heavy as the Sun is too cold to glow at all, as explained there."
+    },
+    "to": {
+     "zh": "说黑洞有温度，就是说它像热东西那样发光。那里讲光为什么是一份一份发出来的。",
+     "en": "Saying a black hole has temperature means it glows like a hot thing. There, why light comes out in packets is explained."
+    }
+   }
+  },
+  {
+   "edge": "relativity:gravitational-time-dilation",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "跑得快，钟会变慢。那里还有另一个原因：卫星离地高，它的钟每天反而快 45.7 微秒。",
+     "en": "Moving fast slows clocks. There, another cause: a satellite high above Earth runs 45.7 microseconds fast each day."
+    },
+    "to": {
+     "zh": "卫星跑得快，钟每天又慢 7.2 微秒。运动怎么会改变时间？那里画一张图，比较两个人的记录。",
+     "en": "Motion slows a satellite’s clock by 7.2 microseconds a day. How can motion change time? There, a chart compares two records."
+    }
+   }
+  },
+  {
+   "edge": "gravitational-time-dilation:closed-timelike-curve",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "在黑洞边等一阵，就到了别人的未来。能不能回到过去？那里照着公式绕一圈试试。",
+     "en": "Wait by a black hole for a while, and you reach others’ future. Can one go back to the past? There, try a loop by the formula."
+    },
+    "to": {
+     "zh": "去别人的未来，倒是有办法。那里把钟放到黑洞边上：它走 1 小时，远处过了约 10 小时。",
+     "en": "Reaching another’s future is possible. There, a clock by a black hole ticks 1 hour while about 10 pass far away."
+    }
+   }
+  },
+  {
+   "edge": "kepler-orbits:sgr-a-star-s2",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "管行星的规律，到银河系中心也管用。那里照着它算，看不见的中心有四百多万个太阳重。",
+     "en": "The laws for planets also hold at the centre of the Milky Way. There, using them, the unseen centre is over 4 million suns."
+    },
+    "to": {
+     "zh": "轨道大一倍，一圈要多久？那里先用太阳系的行星把这条规律对一遍。",
+     "en": "Double the orbit: how long a lap? There, Solar System planets check this rule first."
+    }
+   },
+   "at": {
+    "from": "step3"
+   }
+  },
+  {
+   "edge": "blackbody-radiation:hertzsprung-russell-diagram",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "热东西发多少光，由温度定。那里靠这一点看出，又冷又亮的星一定大得惊人。",
+     "en": "A hot thing’s light output depends on temperature. There, from this, a star that is cool yet bright must be enormously large."
+    },
+    "to": {
+     "zh": "为什么越热，每一小块表面发的光越多？那里看热的能量怎样分给每一种颜色的光。",
+     "en": "Why does each small surface patch give more light when hotter? There, see how heat energy is shared among each colour of light."
+    }
+   }
+  },
+  {
+   "edge": "stellar-nucleosynthesis:cmb-acoustic-peaks",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "宇宙刚开始，只造了最轻的几种元素。那里量剩下的一点氘，算出普通物质一共有多少。",
+     "en": "Only the lightest elements formed at the start. There, leftover deuterium is measured to work out how much ordinary matter exists."
+    },
+    "to": {
+     "zh": "头几分钟造出了氘和氦。碳、氧、铁是后来谁造的？那里一种一种列出来。",
+     "en": "Deuterium and helium were made in the first few minutes. Who made carbon, oxygen and iron later? There, each is listed."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用氘称普通物质",
+     "en": "Weigh ordinary matter with deuterium"
+    }
+   }
+  },
+  {
+   "edge": "core-collapse-supernova:dark-energy",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "有一种爆炸特别亮，能用来量距离。那里的人量着量着发现，宇宙胀得越来越快。",
+     "en": "One kind of explosion is bright enough to measure distance. There, measuring found the universe expanding faster and faster."
+    },
+    "to": {
+     "zh": "远处的这种爆炸，比预计的暗。它是怎么炸的？那里讲一颗白矮星怎样被点燃。",
+     "en": "Distant blasts of this kind look dimmer than predicted. How do they go off? See there how a white dwarf is ignited."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用爆炸量距离",
+     "en": "Measure distance by explosions"
+    }
+   }
+  },
+  {
+   "edge": "stellar-frontier:dark-energy",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "白矮星怎样点着，还在争。这件事要紧，那里发现宇宙在加速，靠的就是这种爆炸。",
+     "en": "How a white dwarf ignites is still disputed. It matters: the acceleration of the universe was found using these blasts, there."
+    },
+    "to": {
+     "zh": "拿来当尺子的爆炸，怎样点着还没有定论。那里讲一颗白矮星，像是被连着引爆了两次。",
+     "en": "How the ruler-explosion is lit has no settled answer. There, a white dwarf is described as apparently set off twice in a row."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "尺子怎样点着",
+     "en": "How the ruler is lit"
+    }
+   }
+  },
+  {
+   "edge": "hydrostatic-equilibrium-star:negative-temperature-coefficient",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "一热就把自己压下去，反应堆也这样。那里把这个脾气反过来，看功率怎样冲上去。",
+     "en": "Heat it and it presses itself down, as a reactor does too. There, this temper is reversed: watch how power surges up."
+    },
+    "to": {
+     "zh": "恒星热过了头，也会自己凉回来。那里没有控制棒，靠的是整颗星膨胀。",
+     "en": "A star that overheats cools itself back down. It has no control rods there; the swelling of the whole star does the job."
+    }
+   }
+  },
+  {
+   "edge": "binding-energy-fusion-yield:main-sequence-lifetime",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "质量少一点点，就换来很多能量。那里用燃料除以亮度，算出一颗星能亮多久。",
+     "en": "A little less mass gives a lot of energy. There, fuel divided by brightness gives how long a star can shine."
+    },
+    "to": {
+     "zh": "烧氢的能量是从哪里来的？那里画出每种原子核绑得多紧，看质量少掉了多少。",
+     "en": "Where does the energy of burning hydrogen come from? There, each nucleus’s binding is plotted, to see how much mass is lost."
+    }
+   }
+  },
+  {
+   "edge": "confinement-kinetic-energy:white-dwarf-degeneracy",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "电子关得越紧，动得越凶。那里整颗星就靠这股劲撑着，冷了也不塌。",
+     "en": "The tighter electrons are held, the harder they move. There, this push holds up a whole star, so it does not collapse as it cools."
+    },
+    "to": {
+     "zh": "冷掉的星，凭什么不塌？那里把电子关进窄一半的盒子，它的能量就变成四倍。",
+     "en": "Why does a cooled star not collapse? There, electrons are shut in a box half as narrow, and their energy becomes four times."
+    }
+   }
+  },
+  {
+   "edge": "angular-momentum-conservation:nebular-hypothesis-disc",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "收拢手臂，人就转得快。那里换成一大团气体往里缩，转得太快，最后摊成一个盘。",
+     "en": "Pull your arms in and you spin faster. There, a big gas cloud shrinks inward, spins too fast, and spreads into a disc."
+    },
+    "to": {
+     "zh": "云越缩越小，为什么越转越快？那里站上转台，把手里的重物收进来试一次。",
+     "en": "Why does a shrinking cloud spin faster and faster? There, stand on a turntable and pull a heavy weight inward to test it."
+    }
+   }
+  },
+  {
+   "edge": "planetary-energy-balance:snow-line-condensation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "收到的热等于放出的热，就算得出温度。那里用同一笔账，找出离太阳多远才能结冰。",
+     "en": "When heat received equals heat given off, temperature follows. There, the same ledger finds how far from the Sun ice can form."
+    },
+    "to": {
+     "zh": "那么远的地方有多冷，怎么算？那里先算一个没有空气的地球，它停在零下 18 度。",
+     "en": "How cold is it that far out? There, first an Earth with no air is worked out: it sits at minus 18 degrees."
+    }
+   }
+  },
+  {
+   "edge": "kepler-orbits:planetesimal-accretion",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "离太阳多远，就该走多快。那里的气体偏偏慢一点，石块一直顶着风，最后掉进太阳。",
+     "en": "Each distance from the Sun has its proper speed. Gas there is a bit slower, so rocks face a headwind and finally fall into the Sun."
+    },
+    "to": {
+     "zh": "石块自己想走多快？那里拖动位置，看行星在每一点该有的速度。",
+     "en": "How fast should a rock itself move? There, drag the position and see the speed each point of a planet should have."
+    }
+   },
+   "at": {
+    "from": "step2"
+   }
+  },
+  {
+   "edge": "seismic-waves:giant-impact-moon",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "地震波量出，地球的铁核很大。那里拿月球来比，它的铁核小得多，这是一条破案线索。",
+     "en": "Seismic waves show Earth’s iron core is large. There, the Moon is compared: its core is much smaller, a clue to the case."
+    },
+    "to": {
+     "zh": "没有人去过地心，怎么知道铁核多大？那里看有一片地面，地震波总是到不了。",
+     "en": "No one has been to Earth’s centre. How is the core’s size known? There, a patch of ground seismic waves never reach is shown."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "量出铁核多大",
+     "en": "Measure the size of the iron core"
+    }
+   }
+  },
+  {
+   "edge": "radiometric-dating-uranium-lead:meteorite-age-solar-system",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "有种晶体长出来时几乎不收铅，一颗就能定年。那里的陨石不行，得把五块画成一条线。",
+     "en": "One crystal takes in almost no lead as it grows, so one dates it. There, meteorites need five pieces plotted as a line."
+    },
+    "to": {
+     "zh": "不知道原来有多少铅，才要画线。那里有一种晶体，长出来时几乎没有铅，省了这一步。",
+     "en": "A line is drawn only when the original lead is unknown. There, a crystal forms with almost no lead, which skips that step."
+    }
+   }
+  },
+  {
+   "edge": "planet-formation-frontier:drake-equation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "已经找到很多别的行星了。那里要算银河系有多少文明，“几成恒星有行星”是其中一项。",
+     "en": "Many other planets are known. There, counting the galaxy’s civilisations needs the share of stars with planets as one term."
+    },
+    "to": {
+     "zh": "有行星的恒星占几成？那里说，像太阳的恒星，约三成在近处就有地球大小或更大的行星。",
+     "en": "How many stars have planets? There, about a third of Sun-like stars have Earth-sized or larger planets close in."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "量出其中一项",
+     "en": "Measure one term"
+    }
+   }
+  },
+  {
+   "edge": "slippery-slope-probability:drake-equation",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "一步步乘下去，机会掉得很快。那里也是一串乘法，算的是银河系里有几个文明。",
+     "en": "Multiplied step by step, chances fall fast. There, too, a chain of products counts how many civilisations the galaxy holds."
+    },
+    "to": {
+     "zh": "七个数连着乘，差一点就差很多。那里 100 个人走五步，每步留下八成，只剩 33 个。",
+     "en": "Seven numbers multiplied: a little off each, and the total drops a lot. There, 100 people take five steps, keeping 80% each: 33 remain."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一串机会连着乘",
+     "en": "A chain multiplied"
+    }
+   }
+  },
+  {
+   "edge": "hypothesis-testing:life-elsewhere-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "结果很反常，不等于结论很可能对。那里一颗行星上像有生命的气体，就常被这样读错。",
+     "en": "An odd result does not make the conclusion likely right. There, gas on a planet that looks alive is often misread this way."
+    },
+    "to": {
+     "zh": "3σ 不是“只有千分之三会弄错”。那里抛硬币，看一个反常的结果到底说明了什么。",
+     "en": "3σ does not mean “only a 0.3% chance of error”. There, a coin is tossed to see what an odd result really shows."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "读懂一次“迹象”",
+     "en": "Read a sign correctly"
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "complex-trait-stepwise-evolution:great-filter",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "看着很难的眼睛，拆成小步就不难。那里反过来问：从石头到群星，有没有一步几乎过不去？",
+     "en": "An eye that looks hard is easy once split into small steps. There, the question turns: is there one step almost no one passes?"
+    },
+    "to": {
+     "zh": "看着过不去的一步，拆开也许不难。那里把眼睛拆成 1,829 个小步，每步只变 1%。",
+     "en": "A step that looks impossible may be easy once split. There, the eye is split into 1,829 small steps, each changing by 1%."
+    }
+   }
+  },
+  {
+   "edge": "bayes:observation-selection-effect",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一条证据有多重，要看两种说法下它各有多常见。那里用它称：生命出现得早，说明什么？",
+     "en": "A clue’s weight depends on how common it is under each view. There, weigh it: life appearing early shows what?"
+    },
+    "to": {
+     "zh": "同一条证据，有时很有用，有时几乎没用。那里用一封被拦下的邮件，讲怎么称它的分量。",
+     "en": "The same clue is sometimes very useful, sometimes almost useless. There, a blocked email shows how to weigh its strength."
+    }
+   },
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "kepler-orbits:galaxy-rotation-curve",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "离得越远，行星走得越慢。那里的星系却不听话，外面的气体转得和里面一样快。",
+     "en": "The farther from the centre, the slower a planet goes. There, galaxies do not obey: gas far out spins as fast as gas inside."
+    },
+    "to": {
+     "zh": "按太阳系的样子，外面本该慢。那里把八颗行星放在一起，看越远一圈要多久。",
+     "en": "By the Solar System’s pattern, outer parts should be slower. There, eight planets are placed together, showing lap times by distance."
+    }
+   },
+   "at": {
+    "from": "step3"
+   }
+  },
+  {
+   "edge": "doppler-effect:galaxy-rotation-curve",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "朝你来的波变短，离你去的变长。那里靠这一点，一圈一圈量出远处的气体转得多快。",
+     "en": "Waves coming toward you shorten; going away, they lengthen. There, this measures how fast far gas spins, lap by lap."
+    },
+    "to": {
+     "zh": "隔这么远，怎么知道气体转多快？那里绕着声源走半圈，听音调怎样从高降到低。",
+     "en": "How do we know gas speeds that far away? There, walk half a circle around a sound source and hear the pitch fall from high to low."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "量出气体转多快",
+     "en": "Measure how fast gas spins"
+    }
+   }
+  },
+  {
+   "edge": "cosmic-expansion:dark-energy",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "宇宙在变大，快慢一直不变吗？那里的爆炸比预计的暗，说明它胀得越来越快。",
+     "en": "Does the universe expand at a steady pace? There, explosions dimmer than predicted show it expands faster and faster."
+    },
+    "to": {
+     "zh": "先弄清变大是什么意思：不是往外飞散，是所有距离一起变长。那里换个星系看也一样。",
+     "en": "What does expanding mean? Not flying out from one spot, but all distances growing together. There, another galaxy sees the same."
+    }
+   }
+  },
+  {
+   "edge": "spectrum:cmb-acoustic-peaks",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一条乱糟糟的线，能拆成几层整齐的波。那里把整片天空的冷热斑点，也按大小拆开。",
+     "en": "A jumble of lines can be split into neat layers of waves. There, the sky’s cold and hot spots are split by size too."
+    },
+    "to": {
+     "zh": "按斑点大小排开看强弱，就是把图案拆成一层层波。那里先用一条线练手，里面藏着三层。",
+     "en": "Sorting spots by size and strength splits a pattern into layers of waves. There, practice on a line with three hidden layers."
+    }
+   },
+   "at": {
+    "from": "step0"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "把斑点按大小拆开",
+     "en": "Split spots by size"
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "harmonics-and-timbre:cmb-acoustic-peaks",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "听声音，能听出是哪种乐器。那里也这样听早期宇宙，听出里面有看不见的东西。",
+     "en": "Hearing tells which instrument it is. There, the early universe is listened to the same way, revealing hidden things."
+    },
+    "to": {
+     "zh": "灌了水的铜锣，声音会变。乐器的声音为什么各有味道？那里拨一根弦，一层层加给你听。",
+     "en": "A water-filled gong sounds different. Why does each instrument have its flavour? There, a string’s layers are added one by one."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "听声音知道里面",
+     "en": "Hear inside a sound"
+    }
+   }
+  },
+  {
+   "edge": "auxiliary-hypotheses-duhem:modified-gravity-mond",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "预测落空，是漏了东西，还是定律错了？那里星系转得太快，两派人正为这个争。",
+     "en": "A prediction fails: is something missing, or is the law wrong? There, galaxies spin too fast, and two camps argue over it."
+    },
+    "to": {
+     "zh": "海王星是漏了东西，水星是定律要改。那里把两次失败放在一起，看怎么分辨。",
+     "en": "Neptune was something missing; Mercury, a law to change. There, the two failures sit side by side, to see how to tell them apart."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "添东西还是改定律",
+     "en": "Add things or change the law"
+    }
+   }
+  },
+  {
+   "edge": "mercury-perihelion-43:modified-gravity-mond",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "水星这一次，要改的是引力定律。那里有人想再改一次，看不见的物质就用不着了。",
+     "en": "Mercury this time needs the gravity law changed. There, some want to change it again, so invisible matter is not needed."
+    },
+    "to": {
+     "zh": "改引力定律，真的成功过一次。那里水星多转的一点点，牛顿算不出，新公式算准了。",
+     "en": "Changing the gravity law has worked once. There, Mercury’s extra turn, out of Newton’s reach, is matched by a new formula."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "再改一次引力定律",
+     "en": "Change the gravity law once more"
+    }
+   }
+  },
+  {
+   "edge": "simplicity-model-choice:modified-gravity-mond",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "可以随便调的数越少，猜中就越了不起。那里只用一个数，就对上了许多星系。",
+     "en": "The fewer numbers one may freely tune, the more impressive a hit. There, one number alone fits many galaxies."
+    },
+    "to": {
+     "zh": "只有一个可调的数，该加多少分？那里拿几条曲线去猜后来才发现的行星，看谁猜得准。",
+     "en": "How much credit for one tunable number? There, curves guess planets found later, to see who guesses best."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "只用一个可调的数",
+     "en": "Use just one tunable number"
+    }
+   }
+  },
+  {
+   "edge": "seasons-orbit:leap-year-rule",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "四季走完一圈，不是整数天。那里把多出来的零头攒起来，算哪一年该多一天。",
+     "en": "The seasons do not cycle in whole days. There, the leftover fractions are saved up to work out which year gets an extra day."
+    },
+    "to": {
+     "zh": "四季走一圈，到底是谁在走？那里跟着斜着的地轴，绕太阳转一年。",
+     "en": "What makes the seasons go round? There, follow the tilted axis as Earth circles the Sun for a year."
+    }
+   },
+   "at": {
+    "from": "step1"
+   }
+  },
+  {
+   "edge": "earth-rotation-day-night:leap-year-rule",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "自转一圈，就是一天。一年里装不下整数个这样的圈，那里看多出来的零头怎么还。",
+     "en": "One turn is one day. A year cannot hold a whole number of such turns; there, see how the leftover is paid back."
+    },
+    "to": {
+     "zh": "一天是怎么来的？那里跟着地球转一圈，从亮的一面走进暗的一面。",
+     "en": "How does a day come about? There, follow Earth turning once, passing from the bright side into the dark."
+    }
+   }
+  },
+  {
+   "edge": "moon-phases:lunisolar-calendar",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "月亮圆缺十二轮，还凑不满一年。那里比较三种日历，各守住了什么，又放弃了什么。",
+     "en": "Twelve phase cycles of the Moon do not fill a year. There, three calendars are compared: what each keeps and what each gives up."
+    },
+    "to": {
+     "zh": "一个月，本来就是月亮圆缺一轮。那里拖着月亮走一圈，看亮的部分怎样变多变少。",
+     "en": "A month is one cycle of the Moon’s phases. There, the Moon is taken round its orbit, and the lit part is watched growing and shrinking."
+    }
+   }
+  },
+  {
+   "edge": "polyrhythm-lcm:lunisolar-calendar",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "两个拍子各走各的，多久再碰头？那里太阳和月亮也在打拍子，19 年差不多碰上一次。",
+     "en": "Two beats keep their own pace: when do they meet? There, Sun and Moon also keep time, nearly coinciding every 19 years."
+    },
+    "to": {
+     "zh": "两种节拍怎样算出碰头的时刻？那里可以听着三下对两下的鼓点来数格子。",
+     "en": "How is the moment of meeting worked out for two rhythms? There, you can count the grid from a three-against-two drum pattern."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两种节拍何时碰头",
+     "en": "When two beats meet"
+    }
+   }
+  },
+  {
+   "edge": "coordinated-switch:gregorian-reform-1582",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "规则难在一起改。那里换的是日历：意大利 1582 年就改，希腊 1923 年才改。",
+     "en": "Rules are hard to change together. There, the calendar is what changed: Italy switched in 1582, Greece only in 1923."
+    },
+    "to": {
+     "zh": "各国换日历，谁也没等谁。那里有个国家约好凌晨五点，全国的车一起换到路的另一边。",
+     "en": "Countries changed calendars without waiting. There, a nation agreed on five o’clock, when all cars switched sides."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "改规则要一起改",
+     "en": "Change rules together"
+    }
+   }
+  },
+  {
+   "edge": "decimal-time-1793:gregorian-reform-1582",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "一天十小时，很快就没人用了。那里同样是改时间，删掉十天的新日历却一直用到今天。",
+     "en": "A ten-hour day soon fell out of use. There, a new calendar that dropped ten days has been used to this day."
+    },
+    "to": {
+     "zh": "不是每次改时间都能成。那里法国把一天改成十小时，强制了没多久就停了。",
+     "en": "Not every time-change succeeds. There, France changed the day to ten hours, enforced it, and it was dropped soon after."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一次成了一次没成",
+     "en": "Done once, not done once"
+    }
+   }
+  },
+  {
+   "edge": "kepler-orbits:chinese-leap-month",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "离太阳近时走得快。就这一点快慢，让 2033 年该闰哪个月变得特别难排。",
+     "en": "Near the Sun, it moves fast. This small change in speed makes it hard to arrange which month gets a leap in 2033."
+    },
+    "to": {
+     "zh": "冬天的中气为什么挤得近？因为这时地球走得快。那里拖动位置，看它一路快慢怎么变。",
+     "en": "Why are winter’s mid-qi bunched closer? Because Earth moves faster then. There, drag the position and see its speed changes."
+    }
+   },
+   "at": {
+    "from": "step2"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "快慢弄乱了中气",
+     "en": "Speed scrambles the mid-qi"
+    }
+   }
+  },
+  {
+   "edge": "moon-phases:chinese-leap-month",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "月亮平均 29.53 天圆缺一轮。那里把它和太阳的刻度排在一起，排着排着就多出一个月。",
+     "en": "The Moon’s phase cycle averages 29.53 days. There, set beside the Sun’s scale, an extra month appears as rows pile up."
+    },
+    "to": {
+     "zh": "一个月为什么有时 29 天，有时 30 天？那里一天天播放月亮，看它走完一轮。",
+     "en": "Why is a month sometimes 29 days and sometimes 30? There, the Moon is played day by day, to see it complete one cycle."
+    }
+   },
+   "at": {
+    "from": "step2"
+   },
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "给闰月提供月份",
+     "en": "Supply months for a leap month"
+    }
+   }
+  },
+  {
+   "edge": "moon-phases:islamic-lunar-calendar",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "新月那一刻，亮的一面全背着我们。那里的新月份，要等看见细细的月牙才开始。",
+     "en": "At the moment of new moon, the lit side faces away. There, the new month starts only once the thin crescent is seen."
+    },
+    "to": {
+     "zh": "月初那天，月亮为什么看不见？那里从头慢慢拖，看月牙从哪里露出来。",
+     "en": "Why can’t the Moon be seen on the first day of the month? There, drag it slowly to see where the crescent first shows."
+    }
+   }
+  },
+  {
+   "edge": "seasons-orbit:twenty-four-solar-terms",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "太阳的高低，一年走一个来回。那里把这一年切成 24 格，每格就是一个节气。",
+     "en": "The Sun’s height goes up and down once a year. There, the year is cut into 24 slots, each slot being a solar term."
+    },
+    "to": {
+     "zh": "为什么夏至白天最长？那里选一座城市，拖动日期，看正午的太阳升到多高。",
+     "en": "Why is the summer solstice day the longest? There, pick a city, drag the date, and see how high the noon Sun climbs."
+    }
+   }
+  },
+  {
+   "edge": "tide-frontier:calendar-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "月亮的潮汐一直在给地球刹车。那里的钟已经决定，几百年里不再停下来等地球。",
+     "en": "The Moon’s tides keep braking Earth. There, clocks have already decided not to wait for Earth for hundreds of years."
+    },
+    "to": {
+     "zh": "地球为什么越转越慢？那里讲一件怪事：一天可能曾经停在 19 小时，停了十亿年。",
+     "en": "Why is Earth slowing down? There, a strange fact: a day may once have been 19 hours, and held so for a billion years."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "地球越转越慢",
+     "en": "Earth turns more slowly"
+    }
+   }
+  },
+  {
+   "edge": "earth-rotation-day-night:two-tidal-bulges",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一天只转一圈，海水却涨两次。那里看背着月亮的那一面，为什么也会高起来。",
+     "en": "Earth turns once a day, yet the sea rises twice. There, the side facing away from the Moon is also seen to bulge."
+    },
+    "to": {
+     "zh": "有了两头高的水，还要有人把海岸带过去。那里跟着地球转一圈，看谁在转动。",
+     "en": "Two high bulges of water still need the shore carried round. There, follow Earth once round and see what is turning."
+    }
+   }
+  },
+  {
+   "edge": "spacetime-curvature:two-tidal-bulges",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "石头自由下落，上下会慢慢拉开。那里换成一圈石子朝月亮掉，涨潮就是这个样子。",
+     "en": "Stones in free fall slowly drift apart, upper from lower. There, a ring of pebbles falls toward the Moon, and that is the shape of the tides."
+    },
+    "to": {
+     "zh": "石子只是自由下落，圆圈就被拉长。那里有人在没有窗的房间里，靠它发现下面有颗星球。",
+     "en": "Pebbles falling freely stretch the circle out. There, someone in a room without windows used this to find a planet below."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "下落时被拉长",
+     "en": "Stretched when falling"
+    }
+   }
+  },
+  {
+   "edge": "resonance:tidal-resonance-bay",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "有些东西只对一个节奏特别起劲。那里的海湾也这样，潮汐来得合拍，水就涨得特别高。",
+     "en": "Some things respond strongly to one rhythm only. There, a bay is like this too: tides in step make the water rise very high."
+    },
+    "to": {
+     "zh": "合拍时，回应会特别大。那里把这种挑剔画成一座尖峰，可以拖着看它变尖变平。",
+     "en": "When in step, the response is especially large. There, this pickiness is a sharp peak; drag it to see it sharpen or flatten."
+    }
+   }
+  },
+  {
+   "edge": "open-closed-pipe:tidal-resonance-bay",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "一头堵着的管子，波要跑四趟才复原。那里的海湾也是一头封闭，长度合适就会晃得很高。",
+     "en": "A pipe closed at one end: a wave takes four trips to reset. There, a bay closed at one end swings high at the right length."
+    },
+    "to": {
+     "zh": "海湾一头封闭一头开口，和单簧管一样。那里放慢了看，一团空气要跑几趟才复原。",
+     "en": "A bay closed at one end and open at the other is like a clarinet. There, slowed down, air needs several trips to reset."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一头封闭的通道",
+     "en": "A channel closed at one end"
+    }
+   }
+  },
+  {
+   "edge": "superposition:tidal-constituents-prediction",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "几层波加起来，就是一条乱线。那里把十来层加在一起，拼出了一个港口整个月的潮。",
+     "en": "Layers of waves added together make a tangled line. There, a dozen layers are summed to build a harbour’s tides for a month."
+    },
+    "to": {
+     "zh": "每一层潮都有大小，也有早晚。怎样从乱线里同时读出这两个数？那里派两个探针去问。",
+     "en": "Each tide layer has a size and a timing. How to read both from the tangle at once? There, two probes are sent to ask."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "moon-phases:spring-neap-tides",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "新月和满月时，太阳、地球、月亮排成一线。那里看这时候的潮为什么特别大。",
+     "en": "At new and full moon, Sun, Earth and Moon line up. There, see why the tides are especially large then."
+    },
+    "to": {
+     "zh": "哪天是新月，哪天是上弦？那里转动月亮，看它和太阳隔开多大的角度。",
+     "en": "Which day is new moon, which first quarter? There, turn the Moon and see how wide an angle it sits from the Sun."
+    }
+   }
+  },
+  {
+   "edge": "capacity-factor-insolation:tide-frontier",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "太阳能板发多少电，要看天气。潮水发的电不一样，那里能提前很多年说出钟点。",
+     "en": "How much a solar panel makes depends on the weather. Tidal power is different: there, its timing can be stated years ahead."
+    },
+    "to": {
+     "zh": "潮水哪天几点有电，早就算得出来。阳光不行，那里得把天气一小时一小时加起来。",
+     "en": "When tide power flows, down to the hour, is long calculable. Sunlight is not; there, weather is summed hour by hour."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "能不能提前算出",
+     "en": "Can it be forecast ahead?"
+    }
+   }
+  },
+  {
+   "edge": "coriolis-geostrophic-wind:amphidromic-rotating-tides",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "在转动的地面上，动着的东西会偏。那里的潮水因此绕着圈跑，圈心的水几乎不涨不落。",
+     "en": "On spinning ground, moving things veer. There, tides circle because of this, and the water at the centre barely rises or falls."
+    },
+    "to": {
+     "zh": "潮水为什么会打转？地球在转，动着的东西就偏向一边。那里拖动纬度，看它偏得多急。",
+     "en": "Why do tides swirl? Earth spins, and moving things veer to one side. There, drag the latitude and see how sharply they veer."
+    }
+   }
+  },
+  {
+   "edge": "atmospheric-circulation:ocean-gyres-western-boundary",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "低纬的风往西，中纬的风往东。那里像两只手搓球，把整个大洋的水搓成一个大圈。",
+     "en": "Low-latitude winds blow west, mid-latitude winds east. There, like two hands rolling a ball, an ocean’s water turns in a big circle."
+    },
+    "to": {
+     "zh": "搓动大圈的是两条方向相反的风带。那里拖动纬度，看每一处的风吹向哪里。",
+     "en": "Two wind belts blowing in opposite directions turn the big circle. There, drag the latitude and see where each wind blows."
+    }
+   },
+   "at": {
+    "from": "step3"
+   }
+  },
+  {
+   "edge": "coriolis-geostrophic-wind:ocean-gyres-western-boundary",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "越靠近两极，拐弯的力越强。那里就靠这一点差别，把大洋的急流全挤到了西岸。",
+     "en": "The nearer the poles, the stronger the bending force. There, this difference alone pushes the ocean’s fast currents to the western shore."
+    },
+    "to": {
+     "zh": "要是各处拐得一样急，大圈就左右对称。那里拖动纬度，看拐弯的急缓差多少。",
+     "en": "If every place bent equally fast, the circle would be symmetrical. There, drag the latitude and see how much bending differs."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "偏得不一样急",
+     "en": "Veering at different rates"
+    }
+   }
+  },
+  {
+   "edge": "coriolis-geostrophic-wind:ekman-transport",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "动着的空气会拐弯，海水也一样。那里风往前推，整层水却往旁边走。",
+     "en": "Moving air veers, and so does sea water. There, wind pushes forward, yet the whole water layer moves sideways."
+    },
+    "to": {
+     "zh": "水为什么不顺着风走？那里让一团空气从静止出发，看它怎样一路拐到旁边去。",
+     "en": "Why doesn’t water follow the wind? There, a lump of air starts at rest, and its curve off to the side is watched."
+    }
+   }
+  },
+  {
+   "edge": "photosynthesis:coastal-upwelling",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "缺了一样原料，光再强也造不快。海里常缺的是养分，那里看风怎样把它从深处拉上来。",
+     "en": "Short of one ingredient, even bright light cannot speed things up. The sea often lacks nutrients; see there how wind pulls them up."
+    },
+    "to": {
+     "zh": "海里的植物有光，还得有养分。那里把它想成一只木桶，看哪块短板拖了后腿。",
+     "en": "Sea plants need light and also nutrients. There, picture a barrel, and see which short stave holds it back."
+    }
+   },
+   "at": {
+    "from": "step4"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "补上缺的养分",
+     "en": "Add the missing nutrients"
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "food-web:coastal-upwelling",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "最底下的藻类多了，上面才养得起。那里一股冷水，就养出了世界最大的单种鱼渔场。",
+     "en": "When bottom algae grow more, the levels above can be fed. There, one cold stream fed the world’s largest single-species fishery."
+    },
+    "to": {
+     "zh": "养分多了，鱼为什么也跟着多？那里从藻类一级级往上算，每上一级大约只剩一成。",
+     "en": "More nutrients, more fish? There, counted up from algae level by level: each step up keeps about a tenth."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "养分一级级传给鱼",
+     "en": "Nutrients pass up to fish"
+    }
+   }
+  },
+  {
+   "edge": "coastal-upwelling:wind-shear-cold-wake",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "风能把深处的冷水弄上来。那里的台风也会，翻上来的凉水却让它自己变弱。",
+     "en": "Wind can bring cold deep water up. There, a typhoon does too, and the cooler water it brings weakens it."
+    },
+    "to": {
+     "zh": "冷水翻上来，对台风是坏事。对鱼却是好事，那里讲风怎样引来深处的水和养分。",
+     "en": "Cold water rising is bad for typhoons, but good for fish. There, see how wind brings deep water and nutrients up."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "深处冷水翻上来",
+     "en": "Cold deep water rises"
+    }
+   }
+  },
+  {
+   "edge": "difference-in-differences:ocean-circulation-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "先减去大家都有的变化，剩下的才算数。那里量厄尔尼诺，也先减去整个热带的变暖。",
+     "en": "Subtract the change everyone shares first; only the rest counts. There, El Niño is measured by subtracting tropical-wide warming."
+    },
+    "to": {
+     "zh": "先减去共同的那一份，再看这一片海。那里用两个州的快餐店，把同样的减法做了一遍。",
+     "en": "Subtract the shared part, then look at this patch of sea. There, the same subtraction was done with fast-food outlets in two states."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "减去共同的变化",
+     "en": "Subtract what all share"
+    }
+   }
+  },
+  {
+   "edge": "climate-feedback:el-nino-bjerknes-feedback",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "结果反过来推原因，就越推越大。那里信风一弱，东边的海变暖，信风就更弱。",
+     "en": "A loop where results push causes can grow bigger and bigger. There, weaker trade winds warm the eastern sea, weakening them more."
+    },
+    "to": {
+     "zh": "风弱让海变暖，海暖又让风更弱。这样绕圈会推到多大？那里一轮一轮地加给你看。",
+     "en": "Weak winds warm the sea, and warm sea weakens the winds more. How far does this loop push? There, it is added round by round."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "climate-feedback:overturning-tipping-point",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一轮轮放大，有时会停在一个数上。那里却可能过头：深海的环流一弱，自己就更弱。",
+     "en": "Round after round of amplification may stop at one number. There, it can overshoot: a weaker deep circulation weakens itself."
+    },
+    "to": {
+     "zh": "越弱就越弱的圈，什么时候停得住？那里把放大的力度调高，看每一轮还要再加多少。",
+     "en": "When does a loop that weakens itself stop? There, turn up the amplifying strength and see how much each round adds."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "thermohaline-circulation:carbon-cycle",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "冷水沉得慢，深海收东西也慢。那里让排放突然停下，看空气里的碳多久才降下来。",
+     "en": "Cold water sinks slowly, so the deep sea takes in carbon slowly. There, stop emissions and see how long air carbon takes to fall."
+    },
+    "to": {
+     "zh": "剩下的碳要靠深海慢慢收。那里看水要多冷、多咸，才沉得进深海。",
+     "en": "The leftover carbon must be taken up slowly by the deep sea. There, see how cold and salty water must be to sink into the deep."
+    }
+   },
+   "at": {
+    "to": "step4"
+   }
+  },
+  {
+   "edge": "freezing-point-depression:thermohaline-circulation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "盐水结冰，冰里几乎不带盐。那里的海水因此越来越咸，重到沉进几千米深的海底。",
+     "en": "Salt water freezes, but the ice holds almost no salt. There, seawater grows saltier and heavier, until it sinks thousands of metres."
+    },
+    "to": {
+     "zh": "海水结冰，盐为什么留在外面？那里看水分子怎样一个个被冰抓住，盐又怎样碍事。",
+     "en": "Why does salt stay out when seawater freezes? There, ice grabs water molecules one by one, and salt gets in the way."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "结冰把盐留下",
+     "en": "Freezing leaves the salt behind"
+    }
+   }
+  },
+  {
+   "edge": "thermohaline-circulation:ice-sheet-asymmetry",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "水太淡，就沉不下去。那里的大冰盖一融化，正好往北大西洋灌进大量淡水。",
+     "en": "Water too fresh will not sink. There, a large ice sheet melting pours a lot of fresh water into the North Atlantic."
+    },
+    "to": {
+     "zh": "融化的冰为什么会扰乱深海？那里比较几处海水，看哪里的水重得能沉下去。",
+     "en": "Why does melting ice upset the deep sea? There, several seas are compared, to see where water is heavy enough to sink."
+    }
+   }
+  },
+  {
+   "edge": "climate-energy:climate-feedback",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "进来的热多，出去的少，地球就变暖。那里再加一笔：变暖本身，又会让进来的更多。",
+     "en": "More heat comes in than goes out, so Earth warms. There, one more entry is added: warming itself lets more come in."
+    },
+    "to": {
+     "zh": "这里的账本有进有出。那里从头记起：阳光进来多少，雪地和海洋各留下多少。",
+     "en": "This ledger has money in and out. There, start from the top: how much sunlight enters, and how much snow and ocean keep."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "combustion-triangle:carbon-cycle",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "烧东西，要有东西可烧。那里算的是全世界一起烧煤和油，空气里的碳一年多出多少。",
+     "en": "Burning needs something to burn. There, worldwide coal and oil burning is totalled, and how much carbon the air gains yearly."
+    },
+    "to": {
+     "zh": "每年排出的碳，多半是烧出来的。火要什么才烧得起来？那里拆掉一样，火就灭。",
+     "en": "Most carbon emitted each year comes from burning. What does fire need to start? There, remove one thing and the fire goes out."
+    }
+   }
+  },
+  {
+   "edge": "photosynthesis:carbon-cycle",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "叶子拿空气里的碳造糖。那里把全世界的植物加起来，看它们一年搬走多少，又还回多少。",
+     "en": "Leaves make sugar from air carbon. There, all the world’s plants are added up: how much they take away and give back a year."
+    },
+    "to": {
+     "zh": "植物从空气里拿走碳，用来做什么？那里一个原子一个原子对账，拼出一块糖。",
+     "en": "What do plants use carbon from the air for? There, the account is kept atom by atom, to build a lump of sugar."
+    }
+   },
+   "at": {
+    "to": "step1"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "bomb-carbon-pulse:carbon-cycle",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "核试验造出的碳 14，后来混进了海洋和植物。那里算烧煤烧油的碳，最后各去了哪里。",
+     "en": "Nuclear-test carbon-14 later mixed into oceans and plants. There, carbon from burned coal and oil is traced to where each part ends up."
+    },
+    "to": {
+     "zh": "空气里的碳真的会跑进海里吗？核试验给它做过记号，那里看记号怎样一年年变淡。",
+     "en": "Does carbon in the air really run into the sea? Nuclear tests tagged it; there, see how the tag fades year by year."
+    }
+   },
+   "at": {
+    "to": "step3"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "给碳做了记号",
+     "en": "Carbon tagged"
+    }
+   }
+  },
+  {
+   "edge": "carbon-cycle:glacial-co2-amplifier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "海洋能收下碳，也能放出来。那里讲冰期里它收得多，天一暖又放回空气里。",
+     "en": "The ocean can take in carbon and also release it. There, in ice ages it takes in more, and gives it back to the air once warm."
+    },
+    "to": {
+     "zh": "冷的时候，碳都藏到哪里去了？那里分成空气、陆地、海洋三份来数。",
+     "en": "When it is cold, where is the carbon hidden? There, it is counted in three shares: air, land and ocean."
+    }
+   },
+   "at": {
+    "from": "step3"
+   }
+  },
+  {
+   "edge": "carbon-cycle:ice-age-frontier",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "今天的二氧化碳几十年就变了样。那里有人从古老的蓝冰里量出，它一百多万年才降一点。",
+     "en": "Today’s carbon dioxide changes within decades. There, old blue ice shows it dropped only a little over a million years."
+    },
+    "to": {
+     "zh": "一百多万年才降一点，那今天涨得有多快？那里拖动每年的排放，看曲线往上走。",
+     "en": "It fell only a little in a million years; how fast does it rise now? There, drag each year’s emissions and watch the curve climb."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "从前变得慢得多",
+     "en": "Once much slower"
+    }
+   }
+  },
+  {
+   "edge": "greenhouse-one-layer:ice-age-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "挡热的气体少一点，地面就冷一点。那里翻出百万年前的冰，查二氧化碳当时降了没有。",
+     "en": "With less heat-trapping gas, ground gets colder. There, ice millions of years old is checked for carbon dioxide dropping then."
+    },
+    "to": {
+     "zh": "二氧化碳少了，为什么会更冷？那里给地球盖上一层只挡热的空气，看它暖到几度。",
+     "en": "Why is less carbon dioxide colder? There, Earth gets a layer that only traps heat, and we see how warm it gets."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "查毯子变薄没有",
+     "en": "Is the blanket thinner?"
+    }
+   }
+  },
+  {
+   "edge": "planetary-energy-balance:summer-insolation-threshold",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "算全年，进出的热要相等。那里说冰期不看全年，只看夏天够不够把冬雪化完。",
+     "en": "Over a year, heat in equals heat out. There, ice ages depend not on the whole year, but on whether summer melts winter snow."
+    },
+    "to": {
+     "zh": "全年的阳光几乎不变，冰却大起大落。那里先算全年的账，地球该停在多少度。",
+     "en": "Yearly sunlight barely changes, yet ice swings hugely. There, the yearly ledger is worked out: where should Earth settle?"
+    }
+   }
+  },
+  {
+   "edge": "seasons-orbit:milankovitch-orbital-cycles",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "地轴现在斜着约 23.4 度。那里说这个角度也会慢慢变，约 4.1 万年一个来回。",
+     "en": "Earth’s axis now tilts about 23.4 degrees. There, the angle also changes slowly, one swing per roughly 41,000 years."
+    },
+    "to": {
+     "zh": "地轴斜一点，夏天就强一点。那里拖动日期，看斜着的地轴怎样带来四季。",
+     "en": "A tilt a bit more means a stronger summer. There, drag the date and see how the tilted axis brings the seasons."
+    }
+   }
+  },
+  {
+   "edge": "stick-slip-elastic-rebound:magnetotail-substorm",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "慢慢攒，一下子放，天上也有。那里平稳的太阳风，隔几小时就放出一阵极光。",
+     "en": "Slow build-up and sudden release happen in the sky too. There, steady solar wind releases an aurora burst every few hours."
+    },
+    "to": {
+     "zh": "匀匀地来，一阵阵地放。那里用皮筋拉一块砖，讲地震为什么也是这个脾气。",
+     "en": "They come in slowly and release in bursts. There, a brick pulled by a rubber band shows why earthquakes behave the same way."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "攒够了才放",
+     "en": "Save up, then release"
+    }
+   }
+  },
+  {
+   "edge": "latitude-longitude:auroral-oval-kp",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "地图上的纬度，从地轴量起。看极光要换一套，从磁极量起，那里选座城市就知道。",
+     "en": "Map latitude is measured from Earth’s axis. Auroras need another set, from the magnetic poles; there, choosing a city shows it."
+    },
+    "to": {
+     "zh": "看极光的纬度，和地图上的不一样。那里先讲地图上那一套，一度是多少千米。",
+     "en": "The latitude for auroras differs from the one on maps. There, the map set is explained first: how many kilometres is a degree?"
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "另一套纬度",
+     "en": "Another latitude"
+    }
+   }
+  },
+  {
+   "edge": "atomic-structure:auroral-emission-lines",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "原子挨了撞，会发出自己的光。那里的绿光和红光，都来自氧，差别只在等了多久。",
+     "en": "Struck atoms give off their own light. There, the green and red lights both come from oxygen; only the wait differs."
+    },
+    "to": {
+     "zh": "极光的绿和红都来自氧。凭什么说它是氧，不是氮？那里加一个质子试试。",
+     "en": "Both green and red auroras come from oxygen. How do we know it is oxygen, not nitrogen? There, add one proton and try."
+    }
+   }
+  },
+  {
+   "edge": "magnetic-force:magnetosphere-mirror",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "带电的粒子在磁场里会转圈。那里的磁场越往下越密，它转着转着就被弹回去。",
+     "en": "Charged particles circle in a magnetic field. There, the field gets denser lower down, and the particle is turned back."
+    },
+    "to": {
+     "zh": "粒子为什么绕着磁力线打转？那里改磁场的强弱，看圈变大还是变小。",
+     "en": "Why do particles circle around field lines? There, change the field’s strength and see whether the circle grows or shrinks."
+    }
+   }
+  },
+  {
+   "edge": "forecast-cone-meaning:cme-travel-forecast",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "圆圈说的是中心可能到哪。那里报的是太阳风暴几点到，前后平均要差约 13 小时。",
+     "en": "The cone shows where the centre may go. There, a solar storm arrival forecast is about 13 hours off on average, either way."
+    },
+    "to": {
+     "zh": "预报会差十几个小时，该怎么读？那里讲台风图上的圆圈，也是照过去的误差画的。",
+     "en": "A forecast may be off by over ten hours: how to read it? There, the hurricane cone is drawn from past errors too."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "误差也是预报",
+     "en": "Error is also a forecast"
+    }
+   }
+  },
+  {
+   "edge": "electromagnetic-induction:geomagnetic-storm-grid",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "磁场一变，线圈里就有电压。那里磁场一乱，几百公里长的电线里，也冒出了电流。",
+     "en": "A changing field makes voltage in a coil. There, a disturbed field brings current into power lines hundreds of km long."
+    },
+    "to": {
+     "zh": "电线没接电池，电从哪来？那里让磁场变快变慢，看线圈的电压跟着变高变低。",
+     "en": "Power lines have no battery: where does current come from? There, speed the field up and down; watch the coil’s voltage follow."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "cascading-blackout-ufls:geomagnetic-storm-grid",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一处断开，别处跟着倒。那里的起因在太阳上：59 秒里，七台设备接连跳开。",
+     "en": "One break, and others fall. There, the cause is in the Sun: within 59 seconds, seven devices tripped one after another."
+    },
+    "to": {
+     "zh": "几台设备跳开，为什么整个电网都会垮？那里有个小电网，你可以亲手压垮它。",
+     "en": "Why would the whole grid collapse when a few devices trip? There, a small grid is shown, which you can bring down yourself."
+    }
+   }
+  },
+  {
+   "edge": "mars-sky-dust:aurora-frontier",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "火星白天的天是黄褐色。那里说，火星车还从地面拍到过发绿光的天。",
+     "en": "Mars’ sky by day is tan-brown. There, rover cameras have even photographed a sky glowing green from the ground."
+    },
+    "to": {
+     "zh": "火星的天，平常是什么颜色？那里拖动空中的尘埃，看它变成黄褐色。",
+     "en": "What colour is the Martian sky usually? There, drag the dust in the air and watch it turn tan-brown."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "火星天空的两种颜色",
+     "en": "Two colours of Mars’ sky"
+    }
+   }
+  },
+  {
+   "edge": "simple-circuits:stepped-leader-return-stroke",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "缺口里放进能导电的东西，灯才亮。那里的闪电先在空气里开路，两头一接上，才最亮。",
+     "en": "A conductor in the gap lights the lamp. There, lightning first opens a gap in the air, and it is brightest once both ends join."
+    },
+    "to": {
+     "zh": "为什么要先开路，电才涌得过去？那里在圈上留一个缺口，一样样试什么能让电通过。",
+     "en": "Why must a path open first for current to surge through? There, a broken circle is tried with each material to see what passes it."
+    }
+   },
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "simple-circuits:rolling-sphere-protection",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "断开一处，电就走不通。那里的避雷装置也这样：杆子、导线、接地，少一样都不行。",
+     "en": "Break one spot and current cannot pass. There, lightning protection is the same: pole, wire and earth; miss one and it fails."
+    },
+    "to": {
+     "zh": "杆子为什么一定要接到地里？那里把一个圈从不同地方断开，看灯会不会灭。",
+     "en": "Why must a pole be connected into the ground? There, a circle is broken at different spots to see whether the light goes out."
+    }
+   },
+   "at": {
+    "from": "step1"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "路要接完整",
+     "en": "The path must be complete"
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "electric-fields:thundercloud-charging",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "两个电荷的推拉，可以加在一起。那里把一朵雷雨云当成三团电荷，算地面感到什么。",
+     "en": "Pulls from charges add up. There, a thundercloud is three charge blobs, and the ground’s feel is worked out."
+    },
+    "to": {
+     "zh": "三团电荷一起推拉，怎么算？那里先从两个开始，把两支箭头接起来。",
+     "en": "How is the pull of three charges together worked out? There, begin with two and join the two arrows."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "water-cycle:thundercloud-charging",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "湿空气升高变冷，就成了云。那里的云长得更高，冰粒在里面相撞，撞出了电。",
+     "en": "Moist air rises, cools, and becomes cloud. There, clouds grow taller, and ice bits colliding inside make charge."
+    },
+    "to": {
+     "zh": "这么高的云是怎么堆起来的？那里把一团湿空气推上山，看它在哪个高度变成云。",
+     "en": "How do such tall clouds build up? There, moist air is pushed up a mountain to see the height where it turns to cloud."
+    }
+   },
+   "at": {
+    "from": "step1"
+   }
+  },
+  {
+   "edge": "sound-waves:thunder-rumble-geometry",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "声音一秒只走三百多米。那里几千米长的闪电同时响，声音却一段段到，成了隆隆声。",
+     "en": "Sound goes only about 300 metres a second. There, a kilometres-long flash sounds in pieces, arriving as a rumble."
+    },
+    "to": {
+     "zh": "远处的声音为什么晚到？那里盯住一处挤紧的空气，看它一步步往前走。",
+     "en": "Why does distant sound arrive late? There, watch one spot of compressed air, and see how it moves forward step by step."
+    }
+   }
+  },
+  {
+   "edge": "sp-location-early-warning:flash-to-bang",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "一快一慢两个信号，差几秒就知道多远。打雷也这样，那里从闪光数到雷声。",
+     "en": "A fast and a slow signal, a few seconds apart, give the distance. Thunder works the same; there, count from flash to rumble."
+    },
+    "to": {
+     "zh": "数秒能算出闪电多远，地震也能。那里用三个台站各数各的，圈出了地震在哪里。",
+     "en": "Counting seconds gives lightning’s distance, and quakes too. There, three stations each count, and circle where the quake was."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "数秒算出多远",
+     "en": "Seconds give the distance"
+    }
+   }
+  },
+  {
+   "edge": "capacity-factor-insolation:lightning-energy",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "一块太阳能板看着不起眼。那里拿它和一平方千米全年的闪电比，闪电居然输了。",
+     "en": "A solar panel looks unimpressive. There, it is set against a square kilometre of a year’s lightning, and lightning loses."
+    },
+    "to": {
+     "zh": "闪电输给了一套不大的太阳能板。那里按太阳的位置和天气，算这样一套板全年发多少电。",
+     "en": "Lightning loses to a modest solar set. There, from the sun’s position and weather, a year’s output is worked out."
+    }
+   }
+  },
+  {
+   "edge": "fission-chain-reaction-k:lightning-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "一个中子撞出两三个，越变越多。那里的电子也可能这样滚大，点着闪电的第一个火花。",
+     "en": "A neutron knocks out two or three, and the count grows. There, electrons may grow this way too, sparking lightning."
+    },
+    "to": {
+     "zh": "一个变几个，什么时候停不下来？那里放出 40 条链，看哪些熄灭，哪些越长越大。",
+     "en": "When does one become several and never stop? There, 40 chains are released to see which die out and which grow."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一个撞出更多个",
+     "en": "One makes more"
+    }
+   }
+  },
+  {
+   "edge": "latent-heat-refrigerant:tropical-cyclone-ingredients",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "水变成汽，会带走很多热。那里温暖的海面就这样把热交给空气，这是台风的第一样原料。",
+     "en": "Water turning to vapour takes much heat away. There, a warm sea hands heat to air this way: the first ingredient of a typhoon."
+    },
+    "to": {
+     "zh": "海水暖，热怎样到空气里去？那里用游完泳发冷来讲：水蒸发时，把热一起带走了。",
+     "en": "How does warm sea pass heat to the air? There, feeling cold after a swim explains it: evaporating water takes heat along."
+    }
+   }
+  },
+  {
+   "edge": "carnot-cycle:maximum-potential-intensity",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "冷热差得越多，机器的效率越高。那里的台风也是机器，海面和高空的温差定下它的上限。",
+     "en": "The bigger the temperature gap, the more efficient the machine. A typhoon is one too: the sea-to-upper-air gap sets its limit."
+    },
+    "to": {
+     "zh": "热只有一部分能变成风，最多是多少？那里拖动冷热两头的温度，看上限怎么变。",
+     "en": "Only part of the heat becomes wind; what is the most? There, drag the temperatures of both ends and see how the limit changes."
+    }
+   }
+  },
+  {
+   "edge": "spring-neap-tides:storm-surge-setup",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "新月和满月，潮涨得特别高。那里的台风要是赶在这时登陆，风堆起的水就更高。",
+     "en": "At new and full moon, the tide rises especially high. There, a typhoon landing at that time piles the wind-driven water even higher."
+    },
+    "to": {
+     "zh": "同一场台风，赶上哪天来差很多。那里看一个月里，哪几天的潮最大。",
+     "en": "The same typhoon differs a lot depending on the day it arrives. There, see which days of the month have the biggest tides."
+    }
+   }
+  },
+  {
+   "edge": "ensemble-probability-forecast:forecast-cone-meaning",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "预报说的是机会，不是一口咬定。那里把机会画在地图上，圆圈里装下三分之二的可能。",
+     "en": "A forecast gives odds, not a flat claim. There, odds are drawn on a map: the circle holds two-thirds of the possibilities."
+    },
+    "to": {
+     "zh": "为什么不直接画一条线？那里同一天算五十遍，看结果怎样越散越开。",
+     "en": "Why not draw just one line? There, the same day is computed fifty times, to see how the results spread out."
+    }
+   }
+  },
+  {
+   "edge": "climate-feedbacks:tropical-cyclone-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "空气越暖，装的水汽越多。那里接着问：台风的雨和风，会跟着变多少？",
+     "en": "Warmer air holds more water vapour. There, the next question: how much more rain and wind will typhoons bring?"
+    },
+    "to": {
+     "zh": "每暖 1 °C，空气能多装约 7% 的水汽。那里讲多出来的水汽，怎样让地球再暖一点。",
+     "en": "Each 1 °C of warming lets air hold about 7% more vapour. There, the extra vapour is shown warming Earth a bit more."
+    }
+   }
+  },
+  {
+   "edge": "earth-rotation-day-night:coriolis-geostrophic-wind",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "地球在转，我们也跟着转。那里站在转动的地面上看风，直走的空气会自己拐弯。",
+     "en": "Earth spins, and so do we. There, looking at wind from the spinning ground, straight-moving air curves by itself."
+    },
+    "to": {
+     "zh": "拐弯的根源，是地球每天转一圈。那里从太空看一圈，再站回地面看太阳。",
+     "en": "The root of the bending is Earth turning once a day. There, see one turn from space, then look at the Sun from the ground."
+    }
+   }
+  },
+  {
+   "edge": "kinetic-theory:fronts-midlatitude-cyclones",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "越热，分子跑得越快。那里暖空气因此比冷空气撑得高，高空就有了大风。",
+     "en": "The hotter the molecules, the faster they run. There, warm air therefore stands taller than cold air, and strong winds form aloft."
+    },
+    "to": {
+     "zh": "暖空气为什么更占地方？那里看温度升高时，分子快了多少。",
+     "en": "Why does warm air take up more room? There, see how much faster molecules move as temperature rises."
+    }
+   },
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "turbulence-navier-stokes-frontier:numerical-weather-prediction",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "大漩涡会拉出越来越小的漩涡。那里算天气时，比格子小的全看不见，只能估一估。",
+     "en": "Big swirls throw off smaller ones. There, anything smaller than the grid is unseen in weather models and only estimated."
+    },
+    "to": {
+     "zh": "比格子小的漩涡，为什么不能不管？那里搅一杯加了奶的咖啡，看大漩涡怎样变小。",
+     "en": "Why can’t swirls smaller than the grid be ignored? There, stir a cup of coffee with milk and see how big swirls shrink."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "小漩涡算不过来",
+     "en": "Small swirls cannot be computed"
+    }
+   }
+  },
+  {
+   "edge": "positive-predictive-value:ensemble-probability-forecast",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "病越少见，阳性里误报越多。那里的天气也一样，越罕见的灾害，空喊的警报越多。",
+     "en": "The rarer the disease, the more false alarms among positives. There, weather too: the rarer the hazard, the more empty warnings."
+    },
+    "to": {
+     "zh": "少见的天气，预警常常落空。那里用 1000 个人做检查来数，看误报为什么会占多数。",
+     "en": "Rare weather is often missed by warnings. There, 1,000 people are tested, to count why false alarms make up the majority."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "carnot-cycle:tropical-cyclone-heat-engine",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "从热处拿热，到冷处放热，中间就能做功。那里的台风，把温暖的海面当成了锅炉。",
+     "en": "Take heat from hot, release it cold, and work comes between. There, a typhoon treats the warm sea as its boiler."
+    },
+    "to": {
+     "zh": "台风像一台机器：海面吸热，高空放热。那里拖动两头的温度，看最多有几成能变成功。",
+     "en": "A typhoon is like a machine: the sea takes heat, upper air releases it. There, drag both temperatures to see how much becomes work."
+    }
+   }
+  },
+  {
+   "edge": "attention-mechanism:weather-forecast-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "句子里每个词，都要决定看谁多一点。那里有的天气模型也用这一招，看的是一格格大气。",
+     "en": "Every word in a sentence decides whom to look at more. There, some weather models use the same trick, looking at grid cells of air."
+    },
+    "to": {
+     "zh": "机器怎么知道该多看哪一处？那里用一句话做例子，看每个词把目光分给谁。",
+     "en": "How does a machine know where to look more? There, one sentence shows how each word shares its attention."
+    }
+   }
+  },
+  {
+   "edge": "moon-phases:unit-circle",
+   "show": "uses",
+   "say": {
+    "from": {
+     "zh": "月亮转过多大角度，就露出几成亮面。那里拖着一个点绕圈，看它左右的位置怎么变。",
+     "en": "The angle the Moon turns through sets how much lit face shows. There, a point circles, and its left-right position changes."
+    },
+    "to": {
+     "zh": "点绕着圈走，左右的位置来回变。那里月亮露出几成亮面，就是用它算的。",
+     "en": "A point circling moves left and right back and forth. There, the Moon’s lit share is worked out with this."
+    }
+   }
+  },
+  {
+   "edge": "buoyancy-archimedes:atmospheric-circulation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "比周围轻，就会往上浮。那里赤道的热空气也是这样升起来，带动了半个地球的风。",
+     "en": "Lighter than surroundings, it floats up. There, hot equatorial air rises the same way, driving winds across half the Earth."
+    },
+    "to": {
+     "zh": "热空气为什么会往上走？那里把铝块、铁块放进水里，看托它的力等于什么。",
+     "en": "Why does hot air rise? There, aluminium and iron blocks go into water, to see what the lifting force equals."
+    }
+   },
+   "at": {
+    "to": "step1"
+   }
+  },
+  {
+   "edge": "particles-states:water-cycle",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "杯里的水不烧也会变少。那里跟着跑掉的水走，看它怎样变成云，再变成雨。",
+     "en": "Water in a cup dwindles without boiling. There, follow the escaping water and see how it becomes cloud, then rain."
+    },
+    "to": {
+     "zh": "水没有烧开，为什么也会干？那里盯住水面，看跑得最快的粒子怎样先离开。",
+     "en": "Why does water dry up without boiling? There, watch the surface and see the fastest particles leave first."
+    }
+   },
+   "at": {
+    "from": "step4",
+    "to": "step0"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "steady-state-set-point:water-cycle",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "桶里的水越深，漏得越快，水位就会停住。那里空气里的水也这样，越多，雨就越多。",
+     "en": "The deeper water sits in a bucket, the faster it leaks, so the level stops. Air’s water is the same: more means more rain."
+    },
+    "to": {
+     "zh": "空气里的水为什么不会越积越多？那里有一只漏水的桶，看水位自己停在哪里。",
+     "en": "Why does air’s water not pile up forever? There, a leaking bucket shows where the water level settles by itself."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "越多就流走越快",
+     "en": "More means faster outflow"
+    }
+   }
+  },
+  {
+   "edge": "rule-of-three-zero-events:dark-matter-searches-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "20 个人没一个买，只能排除“很多人想要”。那里的探测器也一次没等到，同样排除了一些说法。",
+     "en": "Not one of 20 people bought: that rules out only “many want it”. There, detectors that caught nothing also rule out some ideas."
+    },
+    "to": {
+     "zh": "一次也没看到，能说明什么？那里用池塘撒网来讲：没捞到鱼，只能排除一网就有的情况。",
+     "en": "What does never seeing show? There, a net in a pond: catching no fish rules out only cases a single net would catch."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "用“没看到”来排除",
+     "en": "Excluded by not seeing"
+    }
+   }
+  },
+  {
+   "edge": "poisson-process:lightning-striking-distance",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "等了很久，下一次也不会来得更快。那里的闪电同样没有记性，打过的高处还会再挨打。",
+     "en": "Waiting long does not make the next arrival sooner. There, lightning has no memory: a struck height can be struck again."
+    },
+    "to": {
+     "zh": "打过一次的地方，就安全了吗？那里看等待的时间：已经等了多久，对后面毫无影响。",
+     "en": "Once struck, is a spot safe? There, see waiting time: how long it has already waited has no effect on what comes after."
+    }
+   },
+   "at": {
+    "from": "step3"
+   }
+  },
+  {
+   "edge": "kinetic-theory:hydrostatic-equilibrium-star",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "越热，分子撞得越猛。那里的气体就靠这股往外推的力，托住了整个太阳的重量。",
+     "en": "The hotter, the harder molecules strike. There, the gas pushes outward with this force, holding up the weight of the whole Sun."
+    },
+    "to": {
+     "zh": "气体越热，为什么越往外推？那里把温度调高，看分子跑得快了多少。",
+     "en": "Why does hotter gas push harder outward? There, the temperature is raised, and see how much faster the molecules run."
+    }
+   },
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "bayes:data-assimilation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "证据一条接一条来，看法就一次次改。那里每 6 小时改一次整个地球的天气，证据是观测。",
+     "en": "Evidence arrives one by one, and views keep changing. There, the whole Earth’s weather is revised every 6 hours using observations."
+    },
+    "to": {
+     "zh": "新的观测来了，旧的预报怎么改？那里一封邮件里接连出现几个可疑的词，看法一步步变。",
+     "en": "When new observations arrive, how do old forecasts change? There, odd words in an email appear one by one, shifting the view."
+    }
+   },
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "xray-attenuation:lightning-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "医院里的 X 光是用机器造的。那里的闪电自己也会放出 X 光，2001 年起反复测到了。",
+     "en": "Hospital X-rays are made by machines. There, lightning itself gives off X-rays, detected again and again since 2001."
+    },
+    "to": {
+     "zh": "闪电放出的 X 光，和医院用的是一类东西。那里讲它怎样穿过手，照出骨头的影子。",
+     "en": "The X-rays lightning gives off are the same kind hospitals use. There, see how they pass through a hand to cast a bone’s shadow."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "同一类 X 光",
+     "en": "Same kind of X-ray"
+    }
+   }
+  },
+  {
+   "edge": "farming-spread-wave:galactic-settlement-time",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "一代代往外搬几十千米，农业就走过了欧洲。那里换成恒星，看走遍银河要多久。",
+     "en": "Moving tens of kilometres per generation, farming crossed Europe. There, stars are used instead: how long to cross the galaxy?"
+    },
+    "to": {
+     "zh": "每次只搬一小段，真能走那么远吗？那里有真事：农业每年只推进约 0.6 到 1.1 千米。",
+     "en": "Moving a short step at a time: could it really go that far? There, farming advanced only 0.6 to 1.1 km a year."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一步步往外搬",
+     "en": "Step outward"
+    }
+   }
+  },
+  {
+   "edge": "radiometric-dating-uranium-lead:ice-core-sediment-record",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "石头里的铀，可以当钟用。那里洞里的石笋也带着这样的钟，记下几十万年的气候。",
+     "en": "Uranium in rock works as a clock. There, cave stalagmites carry one too, recording climate for hundreds of thousands of years."
+    },
+    "to": {
+     "zh": "石笋每一层几岁，自己就说得出来。那里讲石头里的铀怎样按固定的快慢变少。",
+     "en": "How old is each layer of a stalagmite? It can say for itself. There, see how uranium in rock shrinks at a fixed rate."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "石笋自带的钟",
+     "en": "A clock the stalagmite carries"
+    }
+   }
+  }
+ ]
+}

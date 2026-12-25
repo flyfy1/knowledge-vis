@@ -1,0 +1,2668 @@
+{
+ "schema": 1,
+ "package": "computing-3",
+ "links": [
+  {
+   "edge": "pseudo-terminal:container-pid1-signals-zombies",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "信号送进容器",
+     "en": "send signals into the container"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里 Ctrl+C 变成信号发给程序。那里看容器的 1 号进程怎样把信号丢掉。",
+     "en": "Here, Ctrl+C becomes a signal sent to the program. Over there, see how container PID 1 drops signals."
+    },
+    "to": {
+     "zh": "信号从哪来？那里看你按下 Ctrl+C，内核怎样把它翻成一个信号。",
+     "en": "Where do signals come from? Read there how the kernel turns your Ctrl+C press into a signal."
+    }
+   }
+  },
+  {
+   "edge": "bits-need-interpretation:pseudo-terminal",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "同一字节两种读法",
+     "en": "one byte, two ways to read it"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "Ctrl+C 送出一个字节：平时打断程序，在 vim 里只是普通字节。那里可以关掉开关试。",
+     "en": "Ctrl+C sends one byte. Usually it stops a program, but in vim it is just a normal byte. Over there, you can turn the switch off and try."
+    },
+    "to": {
+     "zh": "Ctrl+C 有时只是一个普通字节。字节换个约定就换个意思，那里拿四个字节读了五遍。",
+     "en": "Sometimes Ctrl+C is only an ordinary byte. A byte means something else under another convention. Over there, four bytes get read five ways."
+    }
+   }
+  },
+  {
+   "edge": "nginx-master-worker-reload:tmux-client-server",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "分叉后交接描述符",
+     "en": "fork, then pass on file descriptors"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里的服务器也靠分叉脱身，还让客户端把自己的终端递过来。",
+     "en": "Over there, the server also detaches by forking. It also lets the client hand over its own terminal."
+    },
+    "to": {
+     "zh": "那里新旧两代进程同时守着一个入口，换配置时一条连接都不断。",
+     "en": "Over there, old and new processes guard one entry together, so no connection drops during a config change."
+    }
+   }
+  },
+  {
+   "edge": "git-refs-head-reflog:tmux-session-window-pane",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "只改一个指针",
+     "en": "change only one pointer"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里的客户端也只是一个指针：断开再连上，改的只是它指向哪个会话。",
+     "en": "Over there, the client is also just a pointer. Disconnect and reconnect, and only the session it points to changes."
+    },
+    "to": {
+     "zh": "分支也只是一个指针：建一个新分支，只写 40 个字符加一个换行。",
+     "en": "A branch is also just a pointer. Creating a new branch writes only 40 characters plus one newline."
+    }
+   }
+  },
+  {
+   "edge": "v8-orinoco-gc:tmux-session-window-pane",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "扫描还是计数",
+     "en": "scan or count to free things"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里换了一种办法：数一数还有几处在用，降到零就关掉，不用扫一遍。",
+     "en": "Over there, a different method counts how many places still use it. At zero it closes, with no scan needed."
+    },
+    "to": {
+     "zh": "窗口靠计数决定去留。那里不计数，而是给对象涂白、灰、黑三色，没扫到的清掉。",
+     "en": "Windows are kept or freed by counting. Over there, objects get colored white, gray or black. Unreached ones are cleared."
+    }
+   }
+  },
+  {
+   "edge": "http-cookie-session:tmux-detach-survival",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "会话留在服务器",
+     "en": "the session stays on the server"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里的会话也留在服务器：断线几小时后换个终端连上，程序还在跑。",
+     "en": "Over there, the session also stays on the server. Hours after a disconnect, reconnect from any terminal and the program still runs."
+    },
+    "to": {
+     "zh": "断线后会话留在服务器里。网站登录也这样：浏览器只拿一张写着编号的 Cookie。",
+     "en": "After a disconnect, the session stays on the server. Website login works alike: the browser holds only a cookie with an ID number."
+    }
+   }
+  },
+  {
+   "edge": "descriptor-ring:tmux-detach-survival",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "没人读时怎么办",
+     "en": "what happens when nobody reads"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "没人取数据，环就满，新包只能丢。那里没人看屏幕时，服务器照样读，程序不会卡住。",
+     "en": "No reader means the ring fills and new packets get dropped. Over there, the server keeps reading with no one watching, so nothing stalls."
+    },
+    "to": {
+     "zh": "如果没人来读会怎样？那里的网卡把包放进一圈格子，格子满了，新来的只能丢。",
+     "en": "What if nobody reads? Over there, the network card puts packets into a ring of slots. When full, new arrivals can only be dropped."
+    }
+   }
+  },
+  {
+   "edge": "unicode-utf8:tmux-terminal-emulation-grid",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "把字节填进格子",
+     "en": "put bytes into cells"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里把字节一个个填进格子：一个汉字三个字节，在屏幕上占两格。",
+     "en": "Over there, bytes are put into cells one by one. A Chinese character takes three bytes and fills two cells on screen."
+    },
+    "to": {
+     "zh": "格子里的中文在字节流里是什么样？那里把一个汉字拆成三个字节，看开头几位的记号。",
+     "en": "How does Chinese look as bytes? Over there, one character splits into three bytes, and you can see the leading bits of each."
+    }
+   }
+  },
+  {
+   "edge": "framebuffer:tmux-terminal-emulation-grid",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "存像素还是存字",
+     "en": "store pixels or store characters"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里的屏幕不存像素，只存一格格的字和颜色，断线后照着它重画。",
+     "en": "Over there, the screen does not store pixels. It stores characters and colors cell by cell, and redraws from them after a disconnect."
+    },
+    "to": {
+     "zh": "这里一格记一个字。显卡记的是每个像素的颜色，画面没变也要从头读到尾。",
+     "en": "Here, each cell holds one character. A graphics card stores each pixel’s color, and reads the whole frame even if nothing changed."
+    }
+   }
+  },
+  {
+   "edge": "react-two-phase-render-commit:tmux-redraw-resize",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先算好再改屏幕",
+     "en": "compute everything before touching the screen"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也先在内存里算好一张格子表，再把改动翻译给每台终端。",
+     "en": "Over there, a table of cells is also worked out in memory first. Then the changes are translated for each terminal."
+    },
+    "to": {
+     "zh": "那里先在内存里算完整棵草稿树，再一口气改网页，不让人看到改了一半。",
+     "en": "Over there, the full draft tree is worked out in memory first. Then the web page changes all at once, so no one sees it half done."
+    }
+   }
+  },
+  {
+   "edge": "bitmap-pixels-channels:tmux-redraw-resize",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "换成最近的颜色",
+     "en": "swap in the nearest color"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有的终端只认 256 种颜色。那里把 24 位的颜色换成最接近的一种再送过去。",
+     "en": "Some terminals only know 256 colors. Over there, a 24-bit color is swapped for the nearest one before it is sent."
+    },
+    "to": {
+     "zh": "24 位真彩色怎么数出来的？那里红绿蓝各 8 位，可以一位位减掉看色带。",
+     "en": "How is 24-bit true color counted? Over there, red, green and blue each take 8 bits. Strip bits one at a time and watch the bands."
+    }
+   }
+  },
+  {
+   "edge": "latency-bandwidth:tmux-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "打字也等来回",
+     "en": "typing still waits for round trips"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "远程打字时每个字都要等一个来回。那里的 mosh 先在本地猜着显示。",
+     "en": "When you type remotely, every character waits for a round trip. Over there, mosh shows guesses locally first."
+    },
+    "to": {
+     "zh": "网慢时带宽再大也没用，每个字仍要等一个来回。那里有两个旋钮，分开看延迟和带宽。",
+     "en": "On a slow network, more bandwidth does not help. Each character still waits a round trip. Over there, two knobs split latency and bandwidth."
+    }
+   }
+  },
+  {
+   "edge": "tmux-frontier:nginx-http3-pingora-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都改走 UDP",
+     "en": "everything is moving to UDP"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "mosh 换了一种叫 UDP 的传法。网页也在换，那里的新协议就建在它上面。",
+     "en": "Mosh moved to a transport called UDP. The web is moving too. Over there, its new protocol is built on top of UDP."
+    },
+    "to": {
+     "zh": "远程登录也有人换成 UDP：那里的 mosh 换了 IP 地址也能接着用。",
+     "en": "Some remote logins have moved to UDP too. Over there, mosh keeps working after your IP address changes."
+    }
+   }
+  },
+  {
+   "edge": "quorum-replication:proof-of-stake-bft",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "这里的副本只会宕机，不会撒谎。碰上会撒谎的，那里把门槛提到超过三分之二。",
+     "en": "Here, replicas can crash but never lie. Over there, a threshold above two thirds handles replicas that can lie."
+    },
+    "to": {
+     "zh": "“读写必有重叠”是怎么来的？那里拖动副本数、写和读的个数，看它们何时碰头。",
+     "en": "Where does “reads and writes must overlap” come from? Over there, drag the replica, write and read counts to see when they meet."
+    }
+   }
+  },
+  {
+   "edge": "quorum-replication:quorums-and-paxos",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "重叠才能拍板",
+     "en": "overlap lets a decision stand"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两个过半数的集合总有一台机器重合。那里靠这台机器，让拍了板的事不被推翻。",
+     "en": "Two majority sets always share at least one machine. Over there, that shared machine keeps a settled decision from being overturned."
+    },
+    "to": {
+     "zh": "先看最简单的情形：一份数据存几份，写等几个确认，读问几个，才能读到最新的。",
+     "en": "First the simplest case: with several copies, how many must confirm a write, and a read ask, for the read to get the newest value?"
+    }
+   }
+  },
+  {
+   "edge": "quorum-replication:cap-pacelc-leases",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "断网时二选一",
+     "en": "pick one when the network breaks"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网络断成两半时怎么选？那里两边各有一个客户端不停地写，看两种选法的结果。",
+     "en": "What do you pick when the network splits in two? Over there, a client on each side keeps writing. You can see what each choice produces."
+    },
+    "to": {
+     "zh": "断网时确认数凑不齐，写入就过不了。那里用三个数把这个取舍算清楚。",
+     "en": "With the network down, too few machines confirm, so a write fails. There, three numbers make the trade-off clear."
+    }
+   }
+  },
+  {
+   "edge": "quorums-and-paxos:proof-of-stake-bft",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "会坏还是会撒谎",
+     "en": "machines that crash or lie"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "过半数只防机器坏掉。那里 7 个人里只要 1 个撒谎，过半数就会出两个结果。",
+     "en": "A majority only guards against machines that crash. Over there, if just 1 of 7 people lies, a majority can produce two results."
+    },
+    "to": {
+     "zh": "如果只会坏、不会撒谎，过半数就够了。那里看两个过半数为什么总有一台重合。",
+     "en": "If machines only fail and never lie, a majority is enough. Over there, see why two majorities always share one machine."
+    }
+   }
+  },
+  {
+   "edge": "v8-tiered-pipeline:sqlite-vdbe-bytecode",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "升级还是到此为止",
+     "en": "upgrade the code, or stop there"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里的热代码会一层层升级成机器码。SQLite 只走到字节码，靠一台很笨的机器跑完。",
+     "en": "Here, hot code is upgraded layer by layer into machine code. SQLite stops at bytecode and runs it all on a very simple machine."
+    },
+    "to": {
+     "zh": "这里编译一次就定了。V8 会盯着哪段跑得多，再换更重的编译器，那里可以改调用次数看。",
+     "en": "Here, code is compiled once. V8 watches which code runs a lot and moves it to a heavier compiler. There, change the call count."
+    }
+   }
+  },
+  {
+   "edge": "hashing:v8-hidden-classes-map",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "退成一张哈希表",
+     "en": "fall back to a hash table"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里的对象删掉一个属性，就退成一张哈希表，每次读写都要算一次指纹。",
+     "en": "Over there, deleting one property turns an object into a hash table. Every read and write must compute a hash."
+    },
+    "to": {
+     "zh": "删掉属性后，对象退成一张哈希表。那里输入文字，看它怎样压成一个固定长度的数。",
+     "en": "Once a property is deleted, the object falls back to a hash table. Over there, type text and see it become a fixed-length number."
+    }
+   }
+  },
+  {
+   "edge": "v8-hidden-classes-map:composite-covering-index",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先后次序有别",
+     "en": "order of keys makes a difference"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "属性写的先后换了，就成了另一种形状。索引的列也讲先后，那里拿十万人来试。",
+     "en": "Reorder properties and the object takes another shape. Index columns care about order too. Over there, the test uses 100,000 people."
+    },
+    "to": {
+     "zh": "先后有别的不只索引：那里的对象先写 y 再写 x，引擎就当成另一种对象。",
+     "en": "Order matters beyond indexes. Over there, an object that writes y before x is treated by the engine as a different kind of object."
+    }
+   }
+  },
+  {
+   "edge": "v8-ignition-bytecode:sqlite-vdbe-bytecode",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "写不写明寄存器",
+     "en": "whether to name registers"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里多数指令默认读写同一个累加器。SQLite 的指令要写明用几号格子，可以单步看。",
+     "en": "Here, most instructions read and write one accumulator by default. SQLite names each cell it uses, and you can step through."
+    },
+    "to": {
+     "zh": "这里每条指令都写明用几号寄存器。V8 大多只用一个累加器，指令更短，那里能单步比较。",
+     "en": "Here, each instruction names its register. V8 mostly uses one accumulator, so its code is shorter. Over there, step through and compare."
+    }
+   }
+  },
+  {
+   "edge": "stored-program-machine:v8-ignition-bytecode",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用软件做的机器",
+     "en": "a machine built in software"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也有一台一条条取指令的机器，只是用软件做的：五条指令就算完一次加法。",
+     "en": "That is also a machine fetching one instruction at a time, but built in software: it takes five instructions to finish one addition."
+    },
+    "to": {
+     "zh": "一条条取出指令照做，真机器也是这样。那里只有十六个格子，可以一步步走。",
+     "en": "It fetches and runs instructions one by one, as real machines do. Over there, the machine has only sixteen cells to step through."
+    }
+   }
+  },
+  {
+   "edge": "mispredict-cost-wide-core:v8-deoptimization-osr",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "那里的引擎也押注：赌类型不变，先插一条便宜的检查，赌输就退回慢路。",
+     "en": "Over there, the engine bets the type will not change. It adds a cheap check first, and if the bet loses, it falls back to the slow path."
+    },
+    "to": {
+     "zh": "CPU 也先猜再说。那里拖动准确率，看猜错一次要白干多少。",
+     "en": "CPUs guess first too. Over there, drag the accuracy and see how much work one wrong guess wastes."
+    }
+   }
+  },
+  {
+   "edge": "rob-precise:v8-deoptimization-osr",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "猜错了退回原样",
+     "en": "undo a wrong guess cleanly"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "猜错后怎样回到没出错的样子？那里的引擎按记录把现场拼回去，再接着跑。",
+     "en": "After a wrong guess, how does it return to the state before the error? Over there, the engine rebuilds state from records, then runs on."
+    },
+    "to": {
+     "zh": "退回去时不能留下痕迹。那里的 CPU 只让排到队头的指令生效，猜错的全部作废。",
+     "en": "Going back must leave no trace. Over there, only the instruction at the head of the queue takes effect. Wrong guesses are thrown away."
+    }
+   }
+  },
+  {
+   "edge": "v8-elements-kind:redis-embstr-listpack-encodings",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "数据变了换存法",
+     "en": "change layout when data changes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数据简单就用紧凑的存法，变复杂就换。Redis 也这样：字符串到了 45 字节，存法就变。",
+     "en": "Simple data gets a compact layout, and complex data switches. Redis does this too: a string reaching 45 bytes changes its layout."
+    },
+    "to": {
+     "zh": "那里的数组也会换存法，而且只降不升：混进一个小数，再删掉也回不去。",
+     "en": "Over there, arrays change layout too, but only one way. Once a decimal gets mixed in, even deleting it does not bring the old layout back."
+    }
+   }
+  },
+  {
+   "edge": "ieee754-bit-layout:v8-elements-kind",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "整组改存小数",
+     "en": "the whole array switches to floats"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里的整数数组混进一个 1.5，整组都改存 64 位小数。",
+     "en": "Over there, an integer array gets a 1.5 mixed in, and the whole group switches to storing 64-bit floats."
+    },
+    "to": {
+     "zh": "混进小数后，每格存的是 64 位浮点数。那里输入一个数，看它拆成哪三段。",
+     "en": "After a decimal is mixed in, each slot holds a 64-bit float. Over there, enter a number and see which three parts it splits into."
+    }
+   }
+  },
+  {
+   "edge": "ieee754-bit-layout:v8-pointer-tagging-compression",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "网页脚本里一个 0.5 放不进普通的格子，引擎要另开一块内存，专门装这 64 位。",
+     "en": "In web scripts, a 0.5 does not fit in a normal slot. The engine must open a separate block of memory just to hold those 64 bits."
+    },
+    "to": {
+     "zh": "那块单独的内存里装着 64 位浮点数。那里把一个小数拆成符号、指数和尾数。",
+     "en": "That separate block holds 64-bit floats. Over there, a decimal is split into its sign, exponent and significand."
+    }
+   }
+  },
+  {
+   "edge": "cache-levels-why:v8-pointer-tagging-compression",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "缓存小，数据就得瘦。那里把 64 位的指针缩成 32 位，同样的缓存能装下更多对象。",
+     "en": "Caches are small, so data must be slim. Over there, 64-bit pointers shrink to 32 bits, so the same cache holds more objects."
+    },
+    "to": {
+     "zh": "省下几个字节为什么值得？那里比较各级缓存，越大就越慢。",
+     "en": "Why is saving a few bytes worth it? Over there, the cache levels are compared. The bigger a cache is, the slower it gets."
+    }
+   }
+  },
+  {
+   "edge": "btb-ras:v8-inline-caches",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "记住上次的去处",
+     "en": "remember where it went last"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也记住上次的去处：同一行代码再读同一种对象，直接按记下的位置取。",
+     "en": "Over there, the last destination is remembered too. When the same line reads the same kind of object, it fetches from that spot."
+    },
+    "to": {
+     "zh": "记住上次去了哪里，CPU 也这么做。那里看它怎样提前知道跳到哪，又为什么在返回时记错。",
+     "en": "CPUs also remember where they last went. Over there, see how the CPU knows where to jump ahead of time, and why it can get returns wrong."
+    }
+   }
+  },
+  {
+   "edge": "v8-orinoco-gc:flash-translation-layer-gc",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "搬走活的再清空",
+     "en": "move live objects out, then clear"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "只搬走还活着的，再整片清空。硬盘里的闪存也这样回收，那里可以一页页写来看。",
+     "en": "Move out only live objects, then clear the whole area. Drive flash is reclaimed this way too. Over there, write it page by page."
+    },
+    "to": {
+     "zh": "把有用的搬走、再整块清掉，网页的内存也这么打扫。那里看停顿为什么多半不到一毫秒。",
+     "en": "Move out live parts, then clear the block. Web memory works this way too. Over there, see why pauses are usually under 1 ms."
+    }
+   }
+  },
+  {
+   "edge": "v8-turboshaft-sandbox-jspi-frontier:container-seccomp-capabilities",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "把危险关在里面",
+     "en": "lock the danger inside"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "沙箱把出事的内存关在一块地方。容器也设了闸门，那里放行哪些系统调用有一张白名单。",
+     "en": "A sandbox keeps faulty memory locked in one area. Containers have a gate too. Over there, a whitelist decides which system calls pass."
+    },
+    "to": {
+     "zh": "除了在内核门口设闸，浏览器还有一招：把脚本引擎的内存关在一段隔离的地址里。",
+     "en": "Besides a gate at the kernel door, browsers have one more trick. They lock the script engine’s memory in an isolated range of addresses."
+    }
+   }
+  },
+  {
+   "edge": "v8-turboshaft-sandbox-jspi-frontier:sqlite-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "数据库搬进网页",
+     "en": "database moves into the web page"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "真例子是 SQLite：它有 WebAssembly 版，网页能在本地存下整个数据库。",
+     "en": "A real example is SQLite. It has a WebAssembly version, so a web page can store a whole database locally."
+    },
+    "to": {
+     "zh": "数据库也能在网页里跑。那里讲 WebAssembly 代码怎样停下来等结果。",
+     "en": "Databases can run inside a web page too. Over there, see how WebAssembly code pauses to wait for results."
+    }
+   }
+  },
+  {
+   "edge": "key-distribution-problem:network-effects-critical-mass",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "每人都连所有人",
+     "en": "everyone connected to everyone"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每来一个新人，就要和所有旧人各配一把。电话也是这样，只是那里每多一人都更值钱。",
+     "en": "Each new person needs a key for every old person. Phones work this way too, except over there, each extra person is worth more."
+    },
+    "to": {
+     "zh": "人数一多，两两之间的线涨得飞快。那里数的是钥匙：10 万人的城市要近 50 亿把。",
+     "en": "As people grow in number, the links between pairs climb fast. Over there, the count is keys: 100,000 people need nearly 5 billion."
+    }
+   }
+  },
+  {
+   "edge": "key-distribution-problem:hybrid-encrypted-container",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "同一把钥匙开锁",
+     "en": "one key both locks and unlocks"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "大量数据仍用对称密码。那里的图片只锁开头 1024 字节，其余用更轻的办法。",
+     "en": "Large data still uses symmetric ciphers. Over there, the image locks only its first 1,024 bytes, and the rest uses a lighter method."
+    },
+    "to": {
+     "zh": "上锁和开锁用同一把钥匙。那里问：两个人从没见过面，这把钥匙怎样送过去？",
+     "en": "The same key locks and unlocks. The question there: if two people have never met, how does the key get to the other one?"
+    }
+   }
+  },
+  {
+   "edge": "key-distribution-problem:entanglement-uses",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用光子送钥匙",
+     "en": "send keys with photons"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "还有一种送法不靠数学题：那里用纠缠的光子，给相隔 1,120 公里的两地发了钥匙。",
+     "en": "Another way to send keys skips math problems. Over there, entangled photons delivered a key between two places 1,120 km apart."
+    },
+    "to": {
+     "zh": "为什么要费这么大劲送一把钥匙？那里拖动人数，看两两之间要多少把。",
+     "en": "Why go to such trouble to send one key? There, drag the number of people and see how many keys it takes for every pair."
+    }
+   }
+  },
+  {
+   "edge": "division-remainder:modular-arithmetic-finite-fields",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "只留下余数，也能做加法和乘法。那里 9 点加 5 小时是 2 点，密码就建在这种算术上。",
+     "en": "Keeping only remainders still lets you add and multiply. Over there, 9 o’clock plus 5 hours is 2 o’clock. Ciphers use this arithmetic."
+    },
+    "to": {
+     "zh": "余数为什么总比除数小？那里拖动每人分几颗糖，看到什么时候才算分完。",
+     "en": "Why is a remainder always smaller than the divisor? Over there, drag how many candies each person gets and see when the sharing is complete."
+    }
+   }
+  },
+  {
+   "edge": "euclidean-algorithm:modular-arithmetic-finite-fields",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "最大公因数是 1 时，余数的世界里才做得了除法。那里拖动两个数，看谁能当除数。",
+     "en": "Division works in the remainder world only if the greatest common divisor is 1. Over there, drag two numbers to see which can divide."
+    },
+    "to": {
+     "zh": "能不能当除数，看两个数的最大公因数是不是 1。那里不用试遍因数就能求出它。",
+     "en": "Whether a number can divide depends on whether the greatest common divisor is 1. There it is found without trying every factor."
+    }
+   }
+  },
+  {
+   "edge": "modular-arithmetic-finite-fields:reed-solomon",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里用只有 16 个数的算术改错：7 × 9 = A，丢了几个数也能算回来。",
+     "en": "Over there, error correction uses arithmetic on just 16 numbers, such as 7 × 9 = A. Lost numbers can still be worked back out."
+    },
+    "to": {
+     "zh": "只有 16 个数，为什么除法还做得通？那里从钟面讲起，说清什么时候能除。",
+     "en": "With only 16 numbers, how does division still work? Over there, the explanation starts with a clock face and shows when you can divide."
+    }
+   }
+  },
+  {
+   "edge": "modular-arithmetic-finite-fields:qr-error-correction-levels",
+   "show": "used",
+   "at": {
+    "to": "ch12"
+   },
+   "say": {
+    "from": {
+     "zh": "二维码脏了也能读，靠的是一套 256 个数的算术。那里看它怎样算出错在哪里。",
+     "en": "A QR code still reads when it is dirty. It relies on arithmetic over 256 numbers. Over there, see how it works out where the errors are."
+    },
+    "to": {
+     "zh": "这套 256 个数的算术叫有限域。那里从最小的说起：拖动 n，看哪些数能当除数。",
+     "en": "This arithmetic over 256 numbers is a finite field. Over there, start with the smallest case: drag n and see which numbers can divide."
+    }
+   }
+  },
+  {
+   "edge": "diffie-hellman-key-exchange:rsa-encryption",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "商量还是公开锁",
+     "en": "agree on a key or publish a lock"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里两个人一起算出钥匙。RSA 不用商量：公开一把锁，谁都能锁，只有主人能打开。",
+     "en": "Here, two people work out a key together. RSA needs no agreement. Anyone can lock with a public lock, and only the owner can open it."
+    },
+    "to": {
+     "zh": "那里不送锁也不送钥匙：两人各藏一个数，交换两个结果，就得到同一个秘密。",
+     "en": "Over there, no lock or key is sent. Each person hides a number, the two swap results, and both get the same secret."
+    }
+   }
+  },
+  {
+   "edge": "diffie-hellman-key-exchange:entanglement-uses",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "靠难题还是靠物理",
+     "en": "rely on hard math or physics"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "偷听的人只是算不动。那里换成物理：有人偷听，两边的结果就会对不上。",
+     "en": "An eavesdropper simply cannot compute it. Over there, switch to physics: if someone eavesdrops, the results on the two sides will not match."
+    },
+    "to": {
+     "zh": "量子发钥匙也确认不了对面是谁。那里把这种骗局演了一遍：有人站在中间，两头都骗。",
+     "en": "Quantum key sending cannot confirm who is on the other end. Over there, the scam plays out: someone in the middle fools both ends."
+    }
+   }
+  },
+  {
+   "edge": "elliptic-curve-cryptography:hash-chain-tamper-evidence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "比特币和以太坊的签名就用椭圆曲线，因为钥匙短得多。那里看签名怎样写进账本。",
+     "en": "Bitcoin and Ethereum use elliptic curves because their keys are much shorter. Over there, see how a signature enters the ledger."
+    },
+    "to": {
+     "zh": "比特币的签名用哪种算术？那里可以在曲线上把点加来加去，看正着快、倒着难。",
+     "en": "What arithmetic do Bitcoin signatures use? There you can add points on a curve again and again: easy forwards, hard backwards."
+    }
+   }
+  },
+  {
+   "edge": "elliptic-curve-cryptography:passkeys-webauthn",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "登录用的短钥匙",
+     "en": "short keys for sign-in"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "用指纹登录网站，背后也是一对曲线上的钥匙。那里换成假网站试试看。",
+     "en": "Signing in to a site with a fingerprint is also backed by a pair of keys on a curve. Over there, try it on a fake site."
+    },
+    "to": {
+     "zh": "这对钥匙很短却很难破。那里看为什么 256 位的曲线抵得上 3072 位的 RSA。",
+     "en": "This pair of keys is short yet hard to break. Over there, see why a 256-bit curve is as strong as 3072-bit RSA."
+    }
+   }
+  },
+  {
+   "edge": "big-o-notation:bits-of-security",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "增长的形状决定密码安不安全。那里把几种攻击的代价画在一起，看钥匙加长后谁涨得快。",
+     "en": "The shape of growth decides if a cipher is safe. Over there, attack costs are plotted together. Which grows fastest as keys lengthen?"
+    },
+    "to": {
+     "zh": "为什么不用秒，而是数要算多少次？那里讲怎样只看增长的形状。",
+     "en": "Why count how many operations it takes instead of seconds? Over there, you learn how to look only at the shape of growth."
+    }
+   }
+  },
+  {
+   "edge": "bits-of-security:password-hashing-salting",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "要猜多少次",
+     "en": "how many guesses it takes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人自己取的密码远没有 128 位。那里换一种密码和存法，看多久会被猜中。",
+     "en": "Passwords people pick have far fewer than 128 bits. Over there, try another password and storage method and see how long it lasts."
+    },
+    "to": {
+     "zh": "猜一个密码要试多少次，钥匙也这么算。那里看 RSA 为什么要几千位才够。",
+     "en": "Counting the tries to guess a password works the same way for keys. Over there, see why RSA needs thousands of bits to be safe."
+    }
+   }
+  },
+  {
+   "edge": "quantum-frontier-2026:post-quantum-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "机器没到先换锁",
+     "en": "switch locks before the machines arrive"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "机器还差得远，换锁已经开始。那里列出已定的新标准，和浏览器部署到了哪一步。",
+     "en": "Machines are still far off, but switching locks has begun. Over there, finalized standards are listed, with browser rollout progress."
+    },
+    "to": {
+     "zh": "量子计算机走到哪了？那里核对了各家的纪录，离破解 RSA 还差两到三个数量级。",
+     "en": "How far have quantum computers got? Over there, records are checked. Still two to three orders of magnitude short of breaking RSA."
+    }
+   }
+  },
+  {
+   "edge": "merkle-proof:post-quantum-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用树省签名",
+     "en": "use a tree to save signature space"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "新签名太大，有人想用同样的树来省：那里列着“Merkle 树证书”这类新设计。",
+     "en": "New signatures are too big, so some want a tree to save space. Over there, designs like “Merkle tree certificates” are listed."
+    },
+    "to": {
+     "zh": "“Merkle 树证书”里的树是什么？那里用 10 个指纹就证明一千笔里有这一笔。",
+     "en": "What is the tree in “Merkle tree certificates”? Over there, 10 hashes prove that one entry is among a thousand."
+    }
+   }
+  },
+  {
+   "edge": "exp-log:one-way-function-discrete-log",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "每一步只留余数，对数就突然难算了。那里让几种倒推的办法真的赛跑。",
+     "en": "Keep only the remainder at each step, and the logarithm suddenly becomes hard. Over there, several ways to work backward race each other."
+    },
+    "to": {
+     "zh": "平常倒推指数并不难，沿着曲线一找就到。那里先看没有取余时的样子。",
+     "en": "Normally, working backward from an exponent is easy: search along a curve and find it. Over there, first see it without remainders."
+    }
+   }
+  },
+  {
+   "edge": "prime-factorization:rsa-signatures-padding",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "拆开一个小数很容易。那里的锁靠的是拆不开，按一下还能看小锁怎样被试出来。",
+     "en": "Small numbers are easy to split. Over there, the lock relies on being unsplittable. Press a button and watch a small lock get tested."
+    },
+    "to": {
+     "zh": "一个数为什么只有一种拆法？那里拖动数字，看它由哪些质数乘成。",
+     "en": "Why does a number have only one way to split into primes? Over there, drag a number and see which primes multiply to make it."
+    }
+   }
+  },
+  {
+   "edge": "rsa-signatures-padding:hash-chain-tamper-evidence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一笔付款是不是本人写的，靠签名。那里看签名之外还缺什么：谁先谁后。",
+     "en": "Whether a payment was written by its owner depends on a signature. Over there, see what a signature alone cannot tell you: who came first."
+    },
+    "to": {
+     "zh": "怎么证明是 A 本人写的？那里把锁倒过来用：只有他能签，谁都能核对。",
+     "en": "How do you prove that A personally wrote it? Over there, the key runs in reverse: only A can sign, and anyone can check."
+    }
+   }
+  },
+  {
+   "edge": "rsa-signatures-padding:secure-boot-chain",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "开机时每一级都先验下一级的签名。那里改掉一个字节，看启动断在哪一环。",
+     "en": "At boot, each stage checks the next stage’s signature first. Over there, change one byte and see at which link the boot chain breaks."
+    },
+    "to": {
+     "zh": "这里只用到核对签名的公式。那里讲公式直接用会出什么事，比如开个立方根就破了。",
+     "en": "Here, only the signature-checking formula is used. Over there, see what breaks when it is used directly, such as by taking a cube root."
+    }
+   }
+  },
+  {
+   "edge": "rsa-signatures-padding:jwt-id-token",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "签了名的身份票",
+     "en": "signed identity tickets"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "用别家账号登录时，网站收到的也是一段签了名的话。那里六张票，只有一张能过。",
+     "en": "When you sign in with another company’s account, the site also gets a signed piece of text. There, of six tickets only one passes."
+    },
+    "to": {
+     "zh": "为什么有公钥就能验、却造不出签名？那里选两个质数，亲手签一次。",
+     "en": "Why can a public key verify a signature but not create one? Over there, choose two primes and sign once yourself."
+    }
+   }
+  },
+  {
+   "edge": "certificates-chain-of-trust:hardware-root-of-trust",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "信任要有起点",
+     "en": "trust needs a starting point"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "签名一级级往上，总要有个起点。电脑开机时，起点是芯片里谁也改不了的代码。",
+     "en": "Signatures chain upward, so there must be a starting point. When a computer boots, it is code in a chip that no one can change."
+    },
+    "to": {
+     "zh": "网站证书也要一个不用再查的起点。那里自己做一张假的根证书，看它怎样被拒绝。",
+     "en": "Website certificates also need a starting point that is never checked further. Over there, make a fake root certificate and see it rejected."
+    }
+   }
+  },
+  {
+   "edge": "hashing:certificates-chain-of-trust",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "签名只能签不太长的数，所以先压成指纹再签。那里改掉一个名字，看哪一环对不上。",
+     "en": "Signatures only sign short numbers, so data is first pressed into a hash, then signed. Over there, change a name and see which link breaks."
+    },
+    "to": {
+     "zh": "为什么先压成指纹？那里多长的文字都压成一样长，差一个字就面目全非。",
+     "en": "Why press data into a hash first? Over there, any length squeezes to one size, and one letter changed makes it unrecognizable."
+    }
+   }
+  },
+  {
+   "edge": "certificates-chain-of-trust:hash-chain-tamper-evidence",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "这里的信任来自上级机构。区块链没有上级，那里用一页记住前一页的办法来查账。",
+     "en": "Here, trust comes from a higher authority. Blockchains have none. Over there, each page remembers the one before to check the ledger."
+    },
+    "to": {
+     "zh": "网站证书走的是另一条路：一级签一级，最后落在浏览器预装的名单上。",
+     "en": "Website certificates take a different route: each level signs the next, and the chain ends at a list installed in the browser."
+    }
+   }
+  },
+  {
+   "edge": "certificates-chain-of-trust:web-single-sign-on",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都信同一个中心",
+     "en": "everyone trusts the same center"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "大家都信同一个机构，就不用两两核对。公司里的几个产品也这样，共用一个登录中心。",
+     "en": "When everyone trusts the same authority, no pairwise checks are needed. Several products in a company do this too, sharing one login center."
+    },
+    "to": {
+     "zh": "一个大家都信的中心，网站证书也靠它。那里试着在中间造假，看哪一环露馅。",
+     "en": "Website certificates rely on one trusted center too. Over there, forge something in the middle and see which link gives it away."
+    }
+   }
+  },
+  {
+   "edge": "certificates-chain-of-trust:boot-frontier-2026",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "过期了还能用",
+     "en": "still works after it expires"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "开机也用证书。那里有三张 2026 年到期了，电脑却照样能启动，讲的是为什么。",
+     "en": "Booting also uses certificates. Over there, three of them expired in 2026, yet the computer still boots. It explains why."
+    },
+    "to": {
+     "zh": "证书为什么要一级签一级？那里改掉一个字，看整条链断在哪。",
+     "en": "Why must each certificate be signed by the level above? Over there, change one character and see where the whole chain breaks."
+    }
+   }
+  },
+  {
+   "edge": "shor-factoring:quantum-threat-shor-grover",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "能分解大数以后，哪些密码会倒，哪些没事？那里还能算现在该不该换。",
+     "en": "Once big numbers can be factored, which ciphers fall and which are safe? Over there, you can also work out whether to switch now."
+    },
+    "to": {
+     "zh": "找周期那一步，量子计算机怎么做到的？那里在模拟器里把 15 和 21 真的分解了。",
+     "en": "How does a quantum computer do the period-finding step? Over there, 15 and 21 were actually factored in a simulator."
+    }
+   }
+  },
+  {
+   "edge": "grover-search:quantum-threat-shor-grover",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "次数开平方",
+     "en": "tries become a square root"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "要试的次数能开平方，钥匙的长度就像减了一半。那里说明为什么对称密码加长就够了。",
+     "en": "Tries become a square root, so the key length is as if halved. Over there, see why lengthening symmetric ciphers is enough."
+    },
+    "to": {
+     "zh": "开平方是怎么来的？那里 64 个选项只转 6 轮就找到，转过头反而会错过。",
+     "en": "Where does the square root come from? Over there, a 64-option search finds the answer in only 6 rounds. Going past that makes you miss it."
+    }
+   }
+  },
+  {
+   "edge": "quantum-threat-shor-grover:blockchain-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "比特币的签名也在受影响之列。那里写着一份更抗量子的提案，还没有激活计划。",
+     "en": "Bitcoin’s signatures are among those affected. Over there, a quantum-resistant proposal is written up, with no activation plan yet."
+    },
+    "to": {
+     "zh": "从公钥倒推私钥，量子计算机凭什么做得到？那里用周期把一个数拆给你看。",
+     "en": "How can a quantum computer work backward from a public key to a private key? Over there, a period is used to split a number for you."
+    }
+   }
+  },
+  {
+   "edge": "graphics-pipeline:threejs-render-call",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "谁来下命令",
+     "en": "who issues the draw commands"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "矩阵和像素之外，还要有人决定先画谁。那里看一行 render 每帧都做了什么。",
+     "en": "Beyond matrices and pixels, something must decide what gets drawn first. Over there, see what one render line does every frame."
+    },
+    "to": {
+     "zh": "画像素的事由 GPU 来做。那里先转动一个点，再看线段怎样落到格子上。",
+     "en": "The GPU does the pixel drawing. Over there, first rotate a point, then see how a line segment lands on the grid cells."
+    }
+   }
+  },
+  {
+   "edge": "matrix-transform:scene-graph-world-matrix",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "变换可以一个接一个地乘。那里月亮绕地球、地球绕太阳，位置就是一串矩阵乘下来的。",
+     "en": "Transforms chain by multiplication. Over there, the Moon orbits Earth, which orbits the Sun; each position is a chain of matrix products."
+    },
+    "to": {
+     "zh": "一个矩阵怎样搬动整个平面？那里拖动四个数，看网格跟着变。",
+     "en": "How does one matrix move the whole plane? Over there, drag four numbers and watch the grid change with them."
+    }
+   }
+  },
+  {
+   "edge": "robot-kinematics:scene-graph-world-matrix",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一节挂着一节",
+     "en": "each segment hangs on the last"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "末端的位置要把前面每个关节都算进去。那里月亮挂在地球上，也是一层层算下来的。",
+     "en": "The end’s position must account for every joint before it. Over there, the Moon hangs off Earth, also worked out layer by layer."
+    },
+    "to": {
+     "zh": "机械臂也是一节挂一节，前一节转动，手跟着走。那里拖两个角度看末端落在哪。",
+     "en": "A robot arm is also linked segment by segment. When one turns, the hand follows. Over there, drag two angles to see where the end lands."
+    }
+   }
+  },
+  {
+   "edge": "bloom-filter:frustum-culling-render-order",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "宁可多留不错扔",
+     "en": "keep extras, never wrongly drop"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "宁可多查一次，也不能漏掉。那里挡掉看不见的物体，也是只会多留，不会错扔。",
+     "en": "Better to check one extra time than miss something. Over there, skipping invisible objects only keeps extras and never wrongly discards."
+    },
+    "to": {
+     "zh": "只会多留、不会错扔，数据库也爱用这种检查：那里每个键只花约 10 个比特。",
+     "en": "Databases also like checks that only keep extras and never wrongly drop. Over there, each key costs about 10 bits."
+    }
+   }
+  },
+  {
+   "edge": "shader-program-cache:container-oci-layer-chainid",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "钥匙变了就重做",
+     "en": "rebuild when the key changes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "钥匙里任何一段变了，就得重做一份。容器镜像也这样，而且底层一变，上面全要换。",
+     "en": "If any part of the key changes, it must be rebuilt. Container images work alike: a lower layer change replaces every layer above it."
+    },
+    "to": {
+     "zh": "内容不变就共用，三维画面也这么省：参数完全一样的材质，共用一个程序。",
+     "en": "If the content does not change, it is shared. 3D graphics saves this way too: materials with exactly the same parameters share one program."
+    }
+   }
+  },
+  {
+   "edge": "shader-program-cache:chromium-jank-troubleshooting",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "第一次出现会卡",
+     "en": "stutters the first time it appears"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "新材质第一次出现，画面会卡一下。那里教你怎样看出卡在哪一段。",
+     "en": "When a new material first appears, the picture stutters. Over there, you learn how to see which stage causes the stall."
+    },
+    "to": {
+     "zh": "网页里有三维画面时，还有一种卡法：加一盏灯，受光的材质全要重新编译。",
+     "en": "Web pages with 3D graphics have another kind of stutter. Add a light, and every material that receives light must be recompiled."
+    }
+   }
+  },
+  {
+   "edge": "snell:standard-material-brdf",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "水面上一部分光弹回，一部分折进去。那里把这笔账写进公式：斜着看，弹回的更多。",
+     "en": "On water, some light bounces back and some bends in. Over there, the balance is a formula: at a slant, more light bounces back."
+    },
+    "to": {
+     "zh": "光碰到表面怎样分成两路？那里在水面上拖动光线，看弹回去和折进去的各往哪走。",
+     "en": "How does light split at a surface? Over there, drag a ray across water and see where the bounced and bent light go."
+    }
+   }
+  },
+  {
+   "edge": "standard-material-brdf:colour-constancy",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "这里用光源的颜色乘材质的颜色。你的大脑要反过来除，猜错光源，同一条裙子就有两种颜色。",
+     "en": "Here, light color is multiplied by material color. Your brain must divide back, and a wrong light guess makes one dress look like two."
+    },
+    "to": {
+     "zh": "正着乘是怎么算的？那里拖动粗糙度和金属度，看一个球的颜色怎样变。",
+     "en": "How is the forward multiplication worked out? Over there, drag roughness and metalness and watch how a sphere’s color changes."
+    }
+   }
+  },
+  {
+   "edge": "gamma-perceptual-lightness:mipmap-texture-filtering",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "平均颜色要先还原成真实的亮度。那里把贴图一级级缩小，用的就是平均。",
+     "en": "Average colors must first be restored to true brightness. Over there, a texture is shrunk level by level, and that is exactly averaging."
+    },
+    "to": {
+     "zh": "为什么颜色不能直接平均？那里两条渐变用同样多的数字，看暗处怎样断成台阶。",
+     "en": "Why can’t colors just be averaged directly? Over there, two gradients use the same number of values, and dark areas break into steps."
+    }
+   }
+  },
+  {
+   "edge": "sampling:mipmap-texture-filtering",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "样点太稀，细节会变成假的花纹。那里的地板远处会闪，办法是先备好一串缩小的图。",
+     "en": "Sparse samples turn detail into fake patterns. Over there, the distant floor flickers. The fix: prepare a series of shrunken images first."
+    },
+    "to": {
+     "zh": "隔得太开地取点为什么出错？那里每秒取 10 次，7 赫兹的波看成了 3 赫兹。",
+     "en": "Why do samples taken too far apart go wrong? Over there, sampling 10 times a second makes a 7 Hz wave look like 3 Hz."
+    }
+   }
+  },
+  {
+   "edge": "pixel-quads:mipmap-texture-filtering",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "四个像素一起算，是为了知道图案变化多快。那里就靠它挑用哪一张缩小的图。",
+     "en": "Four pixels are computed together to find how fast the pattern changes. Over there, the GPU uses that to pick a shrunken image."
+    },
+    "to": {
+     "zh": "GPU 怎么知道旁边像素取到哪里？那里看它总是四个像素一起算，小三角形因此很浪费。",
+     "en": "How does a GPU know where neighbors sample? Over there, it always computes four pixels together, so small triangles waste work."
+    }
+   }
+  },
+  {
+   "edge": "pixel-quads:rasterization-depth-test",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里先用三条边判断一个像素在不在三角形里，还能看两块玻璃互相穿过时怎样画错。",
+     "en": "Over there, three edges decide if a pixel is inside a triangle. You can also see how two intersecting glass panes draw wrong."
+    },
+    "to": {
+     "zh": "真正的 GPU 不是一个个像素画，而是四个一组。那里看小三角形因此多费多少。",
+     "en": "Real GPUs do not draw pixels one at a time. They work in groups of four. Over there, see how much extra work small triangles cause."
+    }
+   }
+  },
+  {
+   "edge": "cuda-grid-block-warp:webgpu-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "网页里也能计算",
+     "en": "web pages can run GPU computing"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网页里也能让 GPU 做计算：那里的新接口可以把粒子模拟搬上显卡。",
+     "en": "Web pages can also have the GPU compute: over there, the new interface can move a particle simulation onto the graphics card."
+    },
+    "to": {
+     "zh": "在显卡上做通用计算是什么样？那里把一张图拆给两百万个线程，每 32 个一排。",
+     "en": "What does general computing on a graphics card look like? Over there, one image is split across two million threads, in rows of 32."
+    }
+   }
+  },
+  {
+   "edge": "graphics-pipeline:buffer-geometry",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "送进管线的是什么？那里看一个立方体：只有 8 个角，却要 24 个顶点。",
+     "en": "What goes into the pipeline? Over there, look at a cube. It has only 8 corners, yet it needs 24 vertices."
+    },
+    "to": {
+     "zh": "这些数送进显卡以后怎么走？那里拖动角度和缩放，看点怎样一起移动。",
+     "en": "What happens to these numbers once they reach the graphics card? Over there, drag the angle and scale and watch the points move together."
+    }
+   }
+  },
+  {
+   "edge": "pinhole-ratio:projection-depth-precision",
+   "show": "same",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "像的大小随距离缩小。三维画面也这么算：那里每个点都要除以它到相机的距离。",
+     "en": "An image shrinks as distance grows. 3D graphics does the same: over there, every point is divided by its distance to the camera."
+    },
+    "to": {
+     "zh": "除以距离为什么就有近大远小？那里拖动蜡烛和屏，看像跟着变。",
+     "en": "Why does dividing by distance make near things look bigger? Over there, drag the candle and the screen, and watch the image change."
+    }
+   }
+  },
+  {
+   "edge": "vanishing-point-horizon:projection-depth-precision",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都除以距离",
+     "en": "all divide by distance"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "画上的间距是用距离除出来的。那里的显卡对每个点做同一次除法。",
+     "en": "Spacing on a picture comes from dividing by distance. Over there, the graphics card does the same division for every point."
+    },
+    "to": {
+     "zh": "一直除下去会怎样？那里两根铁轨在画上越走越近，指向同一个点。",
+     "en": "What happens if you keep dividing? Over there, two railroad tracks get closer on the picture and converge on the same point."
+    }
+   }
+  },
+  {
+   "edge": "three-views:shadow-mapping",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "三视图是从三个方向看过去的样子。那里从灯的方向再看一遍，就知道谁在阴影里。",
+     "en": "Three views show a shape from three directions. Over there, look again from the light’s direction, and you can tell what is in shadow."
+    },
+    "to": {
+     "zh": "只从一两个方向看会漏掉什么？那里只给两个视图，积木还有别的堆法。",
+     "en": "What do you miss from only one or two directions? Over there, only two views are given, and the blocks can still stack other ways."
+    }
+   }
+  },
+  {
+   "edge": "syscall-cost:draw-call-cost",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一次多办几件事",
+     "en": "do several things per call"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一次多带几件事，画图也靠这招：那里一千个方块，合起来只喊一次显卡。",
+     "en": "Doing several things per call is also how drawing works. Over there, a thousand blocks are combined into a single call to the graphics card."
+    },
+    "to": {
+     "zh": "每喊一次都有固定的开销，进出系统内核也一样。那里量出了一次来回要多少周期。",
+     "en": "Every call has a fixed cost, and so does entering and leaving the kernel. Over there, the cycles for one round trip were measured."
+    }
+   }
+  },
+  {
+   "edge": "complex:quaternion-slerp",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "乘一个数就能转动平面。转动立体要用四个数，那里看它怎样走最短的弧。",
+     "en": "Multiplying by a number turns a plane. Turning in 3D takes four numbers. Over there, see how it takes the shortest arc."
+    },
+    "to": {
+     "zh": "用乘法来转动，先从平面看：那里乘上一个数，箭头就转一个角度。",
+     "en": "Rotation by multiplication starts with the flat plane. Over there, multiply by a number, and the arrow turns through an angle."
+    }
+   }
+  },
+  {
+   "edge": "keyframes-inbetweening:quaternion-slerp",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "补转动的中间画",
+     "en": "fill in frames for a rotation"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "机器怎样补转动的中间画？那里比较两种补法：一种走最短的弧，一种绕远路。",
+     "en": "How does a machine fill in a turn’s in-between frames? Over there, two methods compare: one takes the shortest arc, one the long way."
+    },
+    "to": {
+     "zh": "两个姿势之间由谁来补？那里讲手绘时代的分工，和机器补画出的洋相。",
+     "en": "Who fills in frames between two poses? Over there, the hand-drawn era’s division of labor is covered, plus awkward machine mistakes."
+    }
+   }
+  },
+  {
+   "edge": "hashing:oauth-oidc-authorization-code",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "先交摘要后交原文",
+     "en": "send the digest, then the text"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "登录也用指纹：那里网站先交摘要，后交原文，证明换票的就是当初那一家。",
+     "en": "Sign-in also uses hashes. Over there, the site sends a digest first, then the original text, to prove the same party swaps the ticket."
+    },
+    "to": {
+     "zh": "摘要为什么能对上原文？那里同样的输入总得到同样的指纹，差一个字就大变。",
+     "en": "Why can a digest match the original text? Over there, the same input always gives the same hash, and one changed letter changes it a lot."
+    }
+   }
+  },
+  {
+   "edge": "http-cookie-session:ad-tracking-value",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同一张小纸条，广告公司也能放。那里看它怎样认出同一个浏览器，又值多少钱。",
+     "en": "Ad companies can set the same little note too. Over there, see how it recognizes the same browser, and how much that is worth."
+    },
+    "to": {
+     "zh": "浏览器怎样决定带不带 Cookie？那里换几种设置，看哪些请求会带上。",
+     "en": "How does a browser decide whether to send a cookie? Over there, switch a few settings and see which requests carry it."
+    }
+   }
+  },
+  {
+   "edge": "ad-tracking-value:web-login-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "登录按钮也受影响",
+     "en": "sign-in buttons are affected too"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "第三方 Cookie 被拦，受影响的不只广告：那里嵌在网页里的登录按钮也要换做法。",
+     "en": "When third-party cookies are blocked, not only ads suffer. Over there, sign-in buttons embedded in pages must change their approach too."
+    },
+    "to": {
+     "zh": "第三方 Cookie 为什么惹争议？那里看它让网站多赚多少，读者又付出什么。",
+     "en": "Why are third-party cookies controversial? Over there, see how much more money they bring websites, and what readers pay for it."
+    }
+   }
+  },
+  {
+   "edge": "hashing:password-hashing-salting",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "只存密码的指纹",
+     "en": "store only a password’s hash"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网站存的是密码的指纹，不是密码。那里看只存指纹为什么还不够。",
+     "en": "Websites store a hash of the password, not the password itself. Over there, see why storing only the hash is still not enough."
+    },
+    "to": {
+     "zh": "指纹是怎么压出来的？那里打几个字，看长短不同的输入都变成 32 个格子。",
+     "en": "How is a hash squeezed out? Over there, type a few characters and watch inputs of different lengths all become 32 cells."
+    }
+   }
+  },
+  {
+   "edge": "passkeys-webauthn:qr-link-fraud",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "假网址骗得过眼睛，骗不过浏览器。那里教你怎样自己看网址。",
+     "en": "A fake address can fool your eyes but not the browser. Over there, you learn how to check an address yourself."
+    },
+    "to": {
+     "zh": "有一种登录不用你认网址：那里换成仿冒网站，浏览器当场就拒绝。",
+     "en": "One kind of sign-in does not require you to check the address. Over there, switch to a fake site, and the browser refuses on the spot."
+    }
+   }
+  },
+  {
+   "edge": "git-blob-content-addressing:secure-boot-revocation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "按指纹拉黑",
+     "en": "block files by their hash"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "只认指纹也有麻烦：那里要拉黑有漏洞的旧程序，每个版本都得单独记一条。",
+     "en": "Trusting only hashes also causes trouble. Over there, blocking vulnerable old programs means a separate entry for every version."
+    },
+    "to": {
+     "zh": "按指纹拉黑，一次只管一个文件。那里改一个比特，指纹就全变了。",
+     "en": "Blocking by hash covers one file at a time. Over there, change one bit and the hash changes completely."
+    }
+   }
+  },
+  {
+   "edge": "measured-boot-tpm:hash-chain-tamper-evidence",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "新值由旧值算出，账只能往前记。区块链把同一招用在账本上，那里改一页看后面全断。",
+     "en": "New values come from old ones; the ledger only grows forward. Blockchains use this too. Over there, change a page and watch the rest break."
+    },
+    "to": {
+     "zh": "电脑开机也记这样一本账：那里看升级一次固件，哪几格数字会变。",
+     "en": "Computers also keep a ledger like this at boot. Over there, see which cells change when the firmware is upgraded once."
+    }
+   }
+  },
+  {
+   "edge": "container-oci-layer-chainid:measured-boot-tpm",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "旧值拼新值再算",
+     "en": "combine old value with new, hash"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "层层相扣的指纹，电脑开机也用：那里把两步的先后对调，最后的数就不同。",
+     "en": "Chained hashes are also used at boot. Over there, swap the order of two steps and the final number comes out different."
+    },
+    "to": {
+     "zh": "旧值拼上新的再算一次，容器镜像也这样给每层编号。那里改动一层，看谁跟着变。",
+     "en": "Container images number each layer this way too: old value plus new, hashed again. There, change one layer and see what follows."
+    }
+   }
+  },
+  {
+   "edge": "isa-contract:arm-apple-boot",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "同一合同两种开机",
+     "en": "one contract, two boot methods"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "同样照 Arm 的合同造芯片，开机却各走各的路。那里对照服务器和苹果。",
+     "en": "Chips built to the same Arm contract still boot in different ways. Over there, server and Apple machines are compared."
+    },
+    "to": {
+     "zh": "同是 Arm，为什么开机不一样？那里讲它是一份合同：规定指令，不规定芯片怎么造。",
+     "en": "Both are Arm, so why boot differently? Over there, the ISA is explained as a contract: it sets instructions, not how chips are built."
+    }
+   }
+  },
+  {
+   "edge": "logic-level-restoration:power-sequencing",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "电压到位才算数",
+     "en": "voltages count only once in range"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电压靠近两头，门才认得清。那里电源要等每路电压都进到范围，才让 CPU 开始。",
+     "en": "Gates read clearly only when voltages sit near the two ends. Over there, power waits until every rail is in range before the CPU starts."
+    },
+    "to": {
+     "zh": "电压不上不下时会怎样？那里看一个门怎样把偏了的电压拉回来，夹在中间时却会放大偏差。",
+     "en": "What happens when a voltage sits in between? Over there, see how a gate pulls a drifted voltage back, yet amplifies error mid-range."
+    }
+   }
+  },
+  {
+   "edge": "stored-program-machine:reset-vector",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "第一条指令在哪",
+     "en": "where the first instruction lives"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "计数器记着下一条指令的地址。刚通电时第一条在哪？那里的地址是刻在芯片里的。",
+     "en": "A counter tracks the next instruction’s address. Where is the first one at power-on? Over there, it is burned into the chip."
+    },
+    "to": {
+     "zh": "“下一条指令在哪”由谁记？那里有一台 16 格的小机器，可以一步步走。",
+     "en": "Who keeps track of “where the next instruction is”? Over there, a tiny 16-cell machine lets you step through."
+    }
+   }
+  },
+  {
+   "edge": "i2c-pull-up:spi-flash-firmware",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "主板上还有一条小总线，存着开机的第一段程序。那里算它读一行要多久。",
+     "en": "The motherboard also has a small bus that holds the first boot program. Over there, work out how long it takes to read one line."
+    },
+    "to": {
+     "zh": "线少就慢，为什么还在用？那里只有两根线，却挂得下几十个器件。",
+     "en": "Few wires means slow, so why keep using it? Over there, there are only two wires, yet dozens of devices can hang off them."
+    }
+   }
+  },
+  {
+   "edge": "latency-bandwidth:spi-flash-firmware",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "开场白和搬数据",
+     "en": "setup cost versus moving data"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里每读一次都要先送命令和地址，读得少，时间就大半花在开场白上。",
+     "en": "Over there, each read first sends a command and an address. So if you read little, most of the time goes to the preamble."
+    },
+    "to": {
+     "zh": "开场白和搬数据是两笔账，上网也一样。那里两个旋钮，一个管等待，一个管快慢。",
+     "en": "The preamble and the data transfer are two separate costs, and networks work the same way. Over there, two knobs control waiting and speed."
+    }
+   }
+  },
+  {
+   "edge": "dimms-per-channel-training:cache-as-ram-boot-time",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每根线都要校准，所以第一次开机特别慢。那里看训练在开机时间里占多大一块。",
+     "en": "Each line has to be calibrated, so the first boot is very slow. Over there, see how much of boot time training takes up."
+    },
+    "to": {
+     "zh": "内存为什么要训练？那里看线一长、内存条一多，信号怎样对不齐。",
+     "en": "Why does memory need training? Over there, see how signals fall out of alignment as lines get longer and more memory sticks are added."
+    }
+   }
+  },
+  {
+   "edge": "pcie-enumeration:uefi-phases-acpi",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "点名只是开机的一步。那里看它前后还有哪些步骤，最后交出一份硬件地图。",
+     "en": "Enumeration is just one step in boot. Over there, see which steps come before and after it, and how a hardware map is finally handed over."
+    },
+    "to": {
+     "zh": "给设备编号是怎么编的？那里从总线 0 一个个问，还有一个问出大小的小把戏。",
+     "en": "How are devices numbered? Over there, the bus is queried one by one from bus 0, plus a small trick that asks for each device’s size."
+    }
+   }
+  },
+  {
+   "edge": "block-device-lba-sectors:gpt-partition-table",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "编号有了，哪几格归哪个分区？那里把表头改坏一个字节，看备份怎样救场。",
+     "en": "With numbers set, which sectors belong to which partition? Over there, corrupt one header byte and see how the backup saves the day."
+    },
+    "to": {
+     "zh": "这些扇区号是谁编的？那里看硬盘怎样只认编号，没对齐时一次写要多读多写。",
+     "en": "Who assigned these sector numbers? Over there, see how a drive recognizes only numbers, and how an unaligned write must read and write more."
+    }
+   }
+  },
+  {
+   "edge": "x86-64-page-walk:kernel-handoff-smp",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "第一张页表是谁装上的？那里固件先打开翻译，内核再换成自己的表。",
+     "en": "Who installed the first page table? Over there, the firmware turns translation on first, then the kernel swaps in its own table."
+    },
+    "to": {
+     "zh": "从此每个地址都要翻译。那里输入一个地址，看它怎样查四张表。",
+     "en": "From then on, every address must be translated. Over there, enter an address and see how it walks four tables."
+    }
+   }
+  },
+  {
+   "edge": "dimms-per-channel-training:boot-troubleshooting",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "换内存条后黑屏",
+     "en": "black screen after swapping memory"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "换了内存条，第一次开机黑屏特别久。那里教你分清该等一等，还是真的坏了。",
+     "en": "After swapping memory, the first boot can stay black a very long time. Over there, learn to tell if you should wait or something is broken."
+    },
+    "to": {
+     "zh": "内存训练为什么会失败？那里看每条通道多插一根，速度就要降。",
+     "en": "Why does memory training fail? Over there, see how adding one more stick per channel forces the speed to drop."
+    }
+   }
+  },
+  {
+   "edge": "pagerank:search-visibility-chain",
+   "show": "used",
+   "at": {
+    "to": "ch7"
+   },
+   "say": {
+    "from": {
+     "zh": "链接投的票今天还算数吗？那里看搜索引擎除了链接，还拿什么证据来排先后。",
+     "en": "Do link votes still count today? Over there, see what evidence search engines use besides links to rank pages."
+    },
+    "to": {
+     "zh": "重要的网页投的票更值钱，这个分怎么算出来？那里让分数沿着链接一轮轮地传。",
+     "en": "A vote from an important page is worth more. How is that score computed? Over there, the scores flow along links, round after round."
+    }
+   }
+  },
+  {
+   "edge": "search-visibility-chain:publisher-revenue-chain",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一关一关往下漏",
+     "en": "leak through one gate after another"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一关一关往下漏，最后剩多少？广告的钱也这样，那里看一块钱到网站手里还剩几毛。",
+     "en": "It leaks through gate after gate. How much is left? Ads work this way too. Over there, see how much of each yuan reaches the site."
+    },
+    "to": {
+     "zh": "层层减少的还有读者：那里把几道关的比例乘起来，看访问是怎样漏掉的。",
+     "en": "Readers also shrink at each step. Over there, multiply the rates at each gate and see how visits leak away."
+    }
+   }
+  },
+  {
+   "edge": "search-visibility-chain:virality-frontier",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "搜索的人知道自己要找什么。推荐不等人来找，那里看平台怎样把东西送给陌生人。",
+     "en": "People who search know what they want. Recommendations do not wait to be sought. Over there, see how platforms deliver to strangers."
+    },
+    "to": {
+     "zh": "没有人推荐时，文章靠搜索被找到。那里只要有一道关是零，就没有人来。",
+     "en": "Without recommendations, articles are found through search. Over there, if any one gate is zero, no one comes."
+    }
+   }
+  },
+  {
+   "edge": "click-position-bias:position-auction-gsp",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "位置能卖钱",
+     "en": "a position can be sold"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "位置靠前点击就多，所以有人出钱买。那里排第二有时反而更赚。",
+     "en": "Higher positions get more clicks, so people pay for them. Over there, second place sometimes earns more."
+    },
+    "to": {
+     "zh": "每个位置能拿到多少点击？那里并排放着几家的数字，能差出好几倍。",
+     "en": "How many clicks does each position get? Over there, several sources’ numbers sit side by side, and they can differ by several times."
+    }
+   }
+  },
+  {
+   "edge": "chromium-renderingng-pipeline:web-crawling-indexing",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "搜索引擎也得像浏览器一样画一遍网页，才读得到脚本写出的字，有时还要排队。",
+     "en": "Search engines must also render a page as a browser does, to read text that scripts write, and sometimes they wait in a queue."
+    },
+    "to": {
+     "zh": "把网页“渲染一遍”要做多少事？那里跟着一帧走完整条流水线。",
+     "en": "How much work does it take to “render” a page? Over there, follow one frame through the whole pipeline."
+    }
+   }
+  },
+  {
+   "edge": "graph-algorithms:web-crawling-indexing",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "顺着链接走",
+     "en": "follow links from page to page"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "顺着链接一个个访问，搜索引擎就是这样认识新网页的。那里看链接放在哪一页发现得更快。",
+     "en": "Visiting pages one by one along links is how search engines find new pages. Over there, see where a link gets found faster."
+    },
+    "to": {
+     "zh": "从已知的点走到没去过的点，有两种走法。那里一步步看谁先被走到。",
+     "en": "From known points to unvisited ones, there are two ways to walk. Over there, step through and see which point gets reached first."
+    }
+   }
+  },
+  {
+   "edge": "hashing:inverted-index",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "搜索引擎也用它：那里先找到每个词的网页名单，再把几份名单对一对。",
+     "en": "Search engines use it too. Over there, first find the list of pages for each word, then match several lists against each other."
+    },
+    "to": {
+     "zh": "怎样不翻遍词典就找到一个词？那里把任意文字压成一个数，直接当位置用。",
+     "en": "How do you find a word without scanning the dictionary? Over there, any text is squeezed into a number and used as a position."
+    }
+   }
+  },
+  {
+   "edge": "heaps-law-vocabulary-growth:inverted-index",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "希普斯当年想知道图书馆的索引要留多大。那里的搜索引擎碰上同一个问题。",
+     "en": "Heaps once wanted to know how big a library index must be. Over there, search engines run into the same question."
+    },
+    "to": {
+     "zh": "网页越来越多，词典却涨得慢。那里一边读书一边数新词，看它怎样越来越少。",
+     "en": "Pages keep multiplying, but the dictionary grows slowly. Over there, count new words as you read and watch the rate of new words fall."
+    }
+   }
+  },
+  {
+   "edge": "zipf-law:bm25-term-weighting",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "人人都用的词说明不了什么。那里给词打分，越少见的词分量越重。",
+     "en": "Words everyone uses prove little. Over there, words are scored, and rarer words carry more weight."
+    },
+    "to": {
+     "zh": "为什么常见词不值钱？那里把两本书里的词排了名次，看头几名有多常见。",
+     "en": "Why are common words worth little? Over there, words from two books are ranked, and you can see how common the top ones are."
+    }
+   }
+  },
+  {
+   "edge": "embeddings:semantic-search",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "词能比方向，网页也能。那里搜“单车”，能找到只写了“自行车”的那一页。",
+     "en": "Words can be compared by direction, and so can pages. Over there, a search for “bike” finds the page that only says “bicycle.”"
+    },
+    "to": {
+     "zh": "怎样量两个词有多像？那里选两个词，只看它们的夹角。",
+     "en": "How do you measure how similar two words are? Over there, pick two words and look only at the angle between them."
+    }
+   }
+  },
+  {
+   "edge": "low-rank-approximation:semantic-search",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "只留几个方向",
+     "en": "keep only a few directions"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "只留几个方向，换了说法的词就会靠到一起。那里拿十二个网页试了一遍。",
+     "en": "Keep only a few directions, and words with different wording move closer together. Over there, the method was tried on twelve pages."
+    },
+    "to": {
+     "zh": "“只留几个方向”为什么行得通？那里拿一幅画来砍，看砍到几层还认得出。",
+     "en": "Why does “keep only a few directions” work? There, a picture is cut down to see how few layers still leave it recognisable."
+    }
+   }
+  },
+  {
+   "edge": "ai-search-answers-frontier:online-ads-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "点进来的人少了，广告收入会怎样？那里列出还没人能回答的几个问题。",
+     "en": "If fewer people click through, what happens to ad revenue? Over there, a few questions that no one can answer yet are listed."
+    },
+    "to": {
+     "zh": "读者看完 AI 答案就不点了。那里有一个随机实验，量出外部点击少了约四成。",
+     "en": "Readers stop clicking once they’ve read the AI answer. Over there, a randomized experiment measured about a 40% drop in outside clicks."
+    }
+   }
+  },
+  {
+   "edge": "two-sided-platforms:ai-search-answers-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "搜索连着读者和写网页的人。答案直接给出后，写的那一边少了多少访问，那里有实验。",
+     "en": "Search connects readers and writers. When answers are given directly, how many visits do writers lose? There, an experiment shows it."
+    },
+    "to": {
+     "zh": "平台为什么能让一边吃亏？那里拖动两边互相需要的程度，看谁被补贴。",
+     "en": "Why can a platform make one side lose out? Over there, drag how much each side needs the other and see who gets subsidized."
+    }
+   }
+  },
+  {
+   "edge": "deadlock-four-conditions:sqlite-locking-single-writer",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "两个连接互相等",
+     "en": "two connections wait on each other"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两个人各拿一半、互相等。那里的数据库让后来的那个马上失败，重新来过。",
+     "en": "Two people each hold half and wait on each other. Over there, the database makes the later one fail at once and start over."
+    },
+    "to": {
+     "zh": "为什么两个连接会互相卡住？那里列出四个条件，拆掉一个就不会发生。",
+     "en": "Why can two connections get stuck on each other? Over there, four conditions are listed. Break any one of them and it cannot happen."
+    }
+   }
+  },
+  {
+   "edge": "coherence-invariants:sqlite-locking-single-writer",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一人写或大家读",
+     "en": "one writer or many readers"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "要么一个人写，要么大家都只读，数据库文件也守这条规矩。那里用五级锁来保证。",
+     "en": "Either one person writes, or everyone only reads. The database file follows this rule too. Over there, five lock levels enforce it."
+    },
+    "to": {
+     "zh": "CPU 的缓存也守同一条规矩：要么一个核心能写，要么大家只读。那里看它防的是什么错。",
+     "en": "CPU caches follow the same rule: either one core can write, or everyone only reads. Over there, see what error it guards against."
+    }
+   }
+  },
+  {
+   "edge": "bits-need-interpretation:sqlite-file-format-pages",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "开头写明身份",
+     "en": "the start declares the file type"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "文件开头的几个字节说明自己是谁。那里把一个数据库文件的前一百个字节拆开来读。",
+     "en": "The first few bytes of a file say what it is. Over there, the first hundred bytes of a database file are split apart and read."
+    },
+    "to": {
+     "zh": "开头那句“SQLite format 3”是给程序看的。那里看图片和压缩包各用什么暗号。",
+     "en": "The opening line “SQLite format 3” is meant for programs. Over there, see what magic numbers images and zip files use."
+    }
+   }
+  },
+  {
+   "edge": "sqlite-file-format-pages:pg-slotted-page-hot",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "从两头往中间长",
+     "en": "fill from both ends inward"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一页从两头往中间填，别家数据库也这样。那里改一行不擦旧的，而是再写一行。",
+     "en": "A page fills from both ends toward the middle, as other databases do. Over there, changing a row writes a new one, leaving the old."
+    },
+    "to": {
+     "zh": "同样的页，那里可以逐字节看：整个数据库只是一个文件，开头一百字节是说明。",
+     "en": "Over there, you can look at the same kind of page byte by byte. The whole database is one file, and its first hundred bytes are a header."
+    }
+   }
+  },
+  {
+   "edge": "b-tree-fanout:sqlite-btree-cells",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "树在文件里长高",
+     "en": "the tree grows a level"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "真的文件里树长什么样？那里一行行加数据，看树在哪一刻长高一层。",
+     "en": "What does the tree look like in a real file? Over there, add rows one by one and see the moment the tree grows a level taller."
+    },
+    "to": {
+     "zh": "为什么树这么矮？那里算一亿行要几层，每次从几百条路里选一条。",
+     "en": "Why is the tree so short? Over there, work out how many levels 100 million rows need. Each step chooses one path from hundreds."
+    }
+   }
+  },
+  {
+   "edge": "pg-nbtree-lehman-yao:sqlite-btree-cells",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "许多人写或一人写",
+     "en": "many writers or just one"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "只有一个人写时，树可以简单得多。那里按顺序加行，旧页一个字节都不动。",
+     "en": "When only one person writes, the tree can be much simpler. Over there, rows are added in order, and no old page has a single byte changed."
+    },
+    "to": {
+     "zh": "很多人同时改这棵树怎么办？那里给每页多加一个指向右边邻居的箭头。",
+     "en": "What if many people change this tree at once? Over there, each page gets an extra arrow pointing to its right neighbor."
+    }
+   }
+  },
+  {
+   "edge": "sqlite-vdbe-bytecode:pg-query-pipeline",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "编成指令或搭成树",
+     "en": "compile to instructions or build a tree"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里把查询编成一串指令。PostgreSQL 搭成一棵树，上面要一行，下面才算一行。",
+     "en": "Here, a query becomes a string of instructions. PostgreSQL builds a tree: the top asks for a row, and only then the bottom makes one."
+    },
+    "to": {
+     "zh": "同一句查询还能编成一段小程序。那里只有 9 条指令，可以一步步执行。",
+     "en": "The same query can also be compiled into a small program. Over there, it has only 9 instructions, and you can run them step by step."
+    }
+   }
+  },
+  {
+   "edge": "write-ahead-log-recovery:sqlite-rollback-journal-atomic-commit",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "记改动或存旧页",
+     "en": "log changes or save old pages"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "还有反过来的做法：先把旧页抄一份，断电就抄回去。那里拖动断电时刻试试。",
+     "en": "The reverse approach copies the old page first, and after a power cut copies it back. Over there, drag the moment of power loss."
+    },
+    "to": {
+     "zh": "另一种办法只往后记日志，断电后先重做、再撤销。那里也能拖动断电的时刻。",
+     "en": "Another method only writes logs forward. After a power cut, it redoes, then undoes. Over there, you can drag the power-loss moment too."
+    }
+   }
+  },
+  {
+   "edge": "sqlite-wal-checkpoint:pg-mvcc-snapshot",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "读自己那份快照",
+     "en": "read from your own snapshot"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "读的人只看自己开始时的样子。那里换一种记法：每一行都写着谁建的、谁废的。",
+     "en": "A reader sees only how things looked when it started. Over there, every row records who created it and who deleted it."
+    },
+    "to": {
+     "zh": "不给每行记版本也行：那里让读者记住自己看到日志第几帧为止。",
+     "en": "You can also skip per-row versions. Over there, a reader remembers up to which log frame it has read."
+    }
+   }
+  },
+  {
+   "edge": "sqlite-wal-checkpoint:pg-wal-full-page-writes",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "每次存整页吗",
+     "en": "store a whole page every time?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里的日志总是存整页。那里平时只记改动，检查点后第一次才存整页，防的是写了一半。",
+     "en": "Here the log always holds whole pages. There only changes are logged, except the first after a checkpoint, to survive half writes."
+    },
+    "to": {
+     "zh": "那里的日志每次都存一整页，靠一串校验数看出哪一帧没写完。",
+     "en": "Over there, the log stores a whole page every time. A chain of checksums shows which frame was not fully written."
+    }
+   }
+  },
+  {
+   "edge": "nic-anatomy:cxl-device-types",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "网卡也想有缓存",
+     "en": "network cards want caches too"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网卡读一次主机内存要半微秒以上。那里的智能网卡可以自己存一份。",
+     "en": "A network card reading host memory takes more than half a microsecond. Over there, a smart NIC can keep its own copy."
+    },
+    "to": {
+     "zh": "智能网卡为什么想缓存主机内存？那里每三十纳秒来一个包，等不起。",
+     "en": "Why does a smart NIC want to cache host memory? Over there, a packet arrives every 30 nanoseconds, and it cannot afford to wait."
+    }
+   }
+  },
+  {
+   "edge": "cache-coherence-problem:cxl-device-types",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "插卡也有抄本",
+     "en": "add-in cards keep copies too"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有旧抄本的不只是 CPU 核心。那里让插卡也存一份，按按钮看消息怎样来回。",
+     "en": "Not only CPU cores hold stale copies. Over there, an add-in card keeps one too. Press the buttons and watch messages travel."
+    },
+    "to": {
+     "zh": "为什么要通知别人作废？那里只要四步，一个核心就读到了旧值。",
+     "en": "Why notify others to invalidate? Over there, four steps are enough for one core to read an old value."
+    }
+   }
+  },
+  {
+   "edge": "variance:memory-pooling-switch",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "起伏有多大",
+     "en": "how big the swings are"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "标准差除以平均数，能比较大小不同的波动。那里用它算几台机器合用内存能省多少。",
+     "en": "Standard deviation over the mean compares swings of different sizes. Over there, it works out memory saved by sharing across machines."
+    },
+    "to": {
+     "zh": "需求的起伏拿什么量？那里用大象和老鼠说明，为什么要拿标准差除以平均数。",
+     "en": "What measures the swings in demand? Over there, elephants and mice explain why you divide the standard deviation by the mean."
+    }
+   }
+  },
+  {
+   "edge": "distributed-training-parallelism:ring-all-reduce",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "梯度怎样加起来",
+     "en": "how gradients are summed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每走一步，各张卡要把梯度加到一起。那里看它们怎样围成一圈来传。",
+     "en": "At each step, the cards must add their gradients together. Over there, see how they form a ring to pass them along."
+    },
+    "to": {
+     "zh": "为什么每一步都要加一次？那里讲怎样把一个装不下的模型分到几万张卡上。",
+     "en": "Why add them at every step? Over there, it is explained how to split a model too big to fit across tens of thousands of cards."
+    }
+   }
+  },
+  {
+   "edge": "memory-wall-littles-law:copy-or-share",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "路上同时有多少个请求，决定了能跑多快。那里用它算：整块搬快，还是用到哪读哪快。",
+     "en": "Requests in flight at once set how fast things run. Over there, work out whether moving whole blocks beats reading only what is used."
+    },
+    "to": {
+     "zh": "同时发出很多请求，为什么能变快？那里拖动请求数，看带宽什么时候到顶。",
+     "en": "Why does sending many requests at once make things faster? Over there, drag the number of requests and see when bandwidth hits its ceiling."
+    }
+   }
+  },
+  {
+   "edge": "pcie-dma-msi:copy-or-share",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "设备自己搬数据，每次都有一笔固定开销。那里看什么时候干脆不搬更划算。",
+     "en": "When a device moves data itself, each move has a fixed cost. Over there, see when it is simply better not to move the data at all."
+    },
+    "to": {
+     "zh": "“整块复制”是谁在搬？那里看设备怎样自己读写内存，做完再喊 CPU。",
+     "en": "Who does the “whole block copy”? Over there, see how a device reads and writes memory itself, then calls the CPU when done."
+    }
+   }
+  },
+  {
+   "edge": "snooping-msi-mesi-moesi:coherence-over-a-link",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "同一条总线上，喊一声大家都听得见。那里隔着一根线，改成先问主机。",
+     "en": "On one shared bus, a shout is heard by everyone. Over there, across a link, the design asks the host first."
+    },
+    "to": {
+     "zh": "缓存之间怎样互相通知？那里每个缓存听到别人的请求，就按一张表改自己的状态。",
+     "en": "How do caches notify each other? Over there, each cache hears the others’ requests and changes its own state from a table."
+    }
+   }
+  },
+  {
+   "edge": "numa-two-socket:coherence-over-a-link",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "两颗 CPU 之间的线，两头一样懂规矩。那里的线只让主机做主，别家的设备才插得上。",
+     "en": "Both ends of a CPU-to-CPU link follow the same rules. Over there, only the host is in charge, so other vendors’ devices can plug in."
+    },
+    "to": {
+     "zh": "换成两颗 CPU 就不同了：那里两头各管各的内存，读对面的要更久。",
+     "en": "With two CPUs it is different. Over there, each side manages its own memory, and reading the other side’s memory takes longer."
+    }
+   }
+  },
+  {
+   "edge": "pcie-tlp:cxl-protocols",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "同一根线上还能跑别的包。那里三种协议装进同样大小的帧，轮流上路。",
+     "en": "Other packets can also run on the same wire. Over there, three protocols are packed into frames of the same size and take turns on the link."
+    },
+    "to": {
+     "zh": "三种协议里有一种就是 PCIe 自己的包。那里把包头一个比特一个比特地拆开。",
+     "en": "One of the three protocols is PCIe’s own packet. Over there, the packet header is taken apart one bit at a time."
+    }
+   }
+  },
+  {
+   "edge": "ddr5-burst-subchannel:cxl-protocols",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "内存也能走插槽的线。那里算出一根宽线大约顶几条内存通道。",
+     "en": "Memory can also run over slot wiring. Over there, work out how many memory channels one wide link roughly matches."
+    },
+    "to": {
+     "zh": "一条内存通道有多快？那里看 64 字节怎样一口气传完。",
+     "en": "How fast is one memory channel? Over there, see how 64 bytes are sent in one go."
+    }
+   }
+  },
+  {
+   "edge": "dimms-per-channel-training:cxl-memory-expansion",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "插得越多跑得越慢，容量怎么再加？那里把内存装到插卡上，慢一档却能多装。",
+     "en": "The more you plug in, the slower it runs. How can capacity grow? Over there, memory goes onto add-in cards: one tier slower, but more fits."
+    },
+    "to": {
+     "zh": "为什么不多插几根内存条？那里线上挂得越多，信号就越糊，速度只好降。",
+     "en": "Why not plug in more memory sticks? Over there, the more you hang on the line, the blurrier the signal, so speed has to drop."
+    }
+   }
+  },
+  {
+   "edge": "directory-coherence:back-invalidate",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "名单上的从核心换成了一台台电脑。那里看写得越多，要发多少通知。",
+     "en": "The list now holds computers instead of cores. Over there, see how many notifications are sent as writes increase."
+    },
+    "to": {
+     "zh": "记一份“谁手里有”的名单，先在一颗芯片里用过。那里算名单要占多少地方。",
+     "en": "A list of “who holds what” was first used inside one chip. Over there, work out how much space the list takes up."
+    }
+   }
+  },
+  {
+   "edge": "data-movement-energy-hbm:nvlink-nvswitch",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一张卡装不下时，数据只好出门。那里把 72 块 GPU 全部两两接通。",
+     "en": "When one card cannot hold it, the data has to leave. There, 72 GPUs are connected, every one to every other."
+    },
+    "to": {
+     "zh": "数据跑出芯片要付什么代价？那里算过：从外面搬一个数，比算一次贵几百倍。",
+     "en": "What does data leaving a chip cost? Over there, moving a number from outside costs hundreds of times more than computing it once."
+    }
+   }
+  },
+  {
+   "edge": "rdma-roce-lossless:scale-up-scale-out",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "几千块卡连成一片，也用这招。那里看多少字节留在柜子里，多少走网线。",
+     "en": "Thousands of linked cards use this trick too. Over there, see how many bytes stay inside the cabinet and how many go over the cable."
+    },
+    "to": {
+     "zh": "网卡怎样把数据直接写进对面的内存？那里还讲丢一个包要重发多少。",
+     "en": "How does a network card write straight into a peer’s memory? Over there, it also explains how much is resent when one packet is lost."
+    }
+   }
+  },
+  {
+   "edge": "die-to-die-links:in-package-coherence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "芯片拆成小块后，CPU 和 GPU 也能封在一起。那里两者共用同一块内存，谁也不用搬。",
+     "en": "Once chips split into small pieces, a CPU and GPU can share a package. Over there, both share one memory, so neither moves data."
+    },
+    "to": {
+     "zh": "封装里的线为什么省电？那里比较几种连法，看每个比特花多少能量。",
+     "en": "Why do the wires inside a package save power? Over there, several linking methods are compared, to see how much energy each bit uses."
+    }
+   }
+  },
+  {
+   "edge": "memory-wall-frontier-2026:interconnect-frontier",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "内存变快了，芯片之间的线呢？那里列出哪些已经出货，哪些还在纸上。",
+     "en": "Memory got faster. What about the wires between chips? Over there, see which ones already ship and which are still on paper."
+    },
+    "to": {
+     "zh": "那里讲另一半：新一代内存有多宽，哪些厂商已经出货。",
+     "en": "Over there, the other half is covered: how wide the new generation of memory is, and which vendors already ship it."
+    }
+   }
+  },
+  {
+   "edge": "judge-an-interconnect:reading-a-system",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "三个问题看机器",
+     "en": "three questions for reading a machine"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里换三个问题来看整台电脑：挂在谁下面，和谁共用，要跨几道边界。",
+     "en": "Over there, three questions look at a whole computer: what it hangs under, what it shares with, and how many boundaries it must cross."
+    },
+    "to": {
+     "zh": "看芯片之间的连接，要换三个问题：那里先问共享的是什么，再问谁负责通知。",
+     "en": "To look at chip links, use three questions instead. Over there, first ask what is shared, then ask who is responsible for notifying."
+    }
+   }
+  },
+  {
+   "edge": "hashing:hash-chain-tamper-evidence",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "把前一页的指纹写进下一页，改了旧账就会露馅。那里改一笔试试。",
+     "en": "Write each page’s hash into the next page, and altering old records gives it away. Over there, try changing one entry."
+    },
+    "to": {
+     "zh": "指纹是怎么回事？那里打几个字，看只差一个字母，32 个格子怎样大变。",
+     "en": "How does a hash work? Over there, type a few words and see how 32 cells change a lot when only one letter differs."
+    }
+   }
+  },
+  {
+   "edge": "git-commit-dag:hash-chain-tamper-evidence",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "改一个旧提交，后面全要换指纹。账本也靠这一点查改动，那里可以改一页看看。",
+     "en": "Change an old commit, and every later hash changes. Ledgers rely on this to detect changes. Over there, change a page and look."
+    },
+    "to": {
+     "zh": "写程序的人每天都在用这样的链：那里每次提交都记着上一次的指纹。",
+     "en": "Programmers use chains like this every day. Over there, each commit records the hash of the one before."
+    }
+   }
+  },
+  {
+   "edge": "git-tree-snapshots:merkle-proof",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "那里用同样的树办另一件事：一千笔交易里，只给 10 个指纹就能证明有这一笔。",
+     "en": "Over there, the same kind of tree does another job: among a thousand transactions, 10 hashes are enough to prove one is included."
+    },
+    "to": {
+     "zh": "同一种树还能省地方：那里改一个文件，没动过的文件夹照旧共用。",
+     "en": "The same kind of tree also saves space. Over there, when one file changes, folders that have not changed are still shared as before."
+    }
+   }
+  },
+  {
+   "edge": "poisson-process:proof-of-work-difficulty",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "挖矿像不停抽签，出块也是一阵一阵的。那里平均 10 分钟一块，有时一小时都没有。",
+     "en": "Mining is like drawing lots nonstop, so blocks come in bursts. There they average one every 10 minutes, but an hour may pass with none."
+    },
+    "to": {
+     "zh": "为什么有时很久都没有新块？那里拖动快慢，看一段时间里会来几个。",
+     "en": "Why are there sometimes no new blocks for a long time? Over there, drag the rate and see how many arrive in a given period."
+    }
+   }
+  },
+  {
+   "edge": "gamblers-ruin-first-passage:double-spend-confirmation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每局都吃亏的人，很难翻本。那里想赖账的人要追上大家的账本，算的是同一笔账。",
+     "en": "Someone who loses out on every round rarely wins it back. A cheater trying to catch up with everyone’s ledger faces the same sums."
+    },
+    "to": {
+     "zh": "落后的人能不能追平？那里每局只吃一点亏，玩得越久越难翻本。",
+     "en": "Can someone who is behind catch up? Over there, each round loses only a little, but the longer you play, the harder it is to recover."
+    }
+   }
+  },
+  {
+   "edge": "double-spend-confirmation:payment-rails-settlement-finality",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "这里的付款只会越来越难推翻。银行之间的结算不一样，那里一旦结清就不能撤回。",
+     "en": "Here, a payment only gets harder to reverse over time. Bank settlement differs. Over there, once settled, it cannot be taken back."
+    },
+    "to": {
+     "zh": "没有银行的账本怎样算结清？那里看等几块才够，攻击者越强要等越久。",
+     "en": "How does a bankless ledger count as settled? Over there, see how many blocks to wait for. The stronger the attacker, the longer the wait."
+    }
+   }
+  },
+  {
+   "edge": "mechanism-auction:consensus-incentives-51-attack",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "交易想先进账本，也要出价。那里把基础费直接销毁，让人不用猜该出多少。",
+     "en": "A transaction that wants to enter the ledger first must bid too. Over there, the base fee is burned, so no one guesses what to offer."
+    },
+    "to": {
+     "zh": "出价要不要照实说？那里换一条付款规则，看赢家付多少。",
+     "en": "Should bids be truthful? Over there, switch to a different payment rule and see how much the winner pays."
+    }
+   }
+  },
+  {
+   "edge": "externalities:consensus-incentives-51-attack",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "挖矿的电费矿工自己付，排放却由别人承担。那里看矿工为什么还守规矩。",
+     "en": "Miners pay their own electricity, but the emissions fall on others. Over there, see why miners still follow the rules."
+    },
+    "to": {
+     "zh": "代价由别人承担时该怎么办？那里拖动税率，看定多高最合适。",
+     "en": "What should be done when others bear the cost? Over there, drag the tax rate and see how high it should be set."
+    }
+   }
+  },
+  {
+   "edge": "game-theory:consensus-incentives-51-attack",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "别人都守规矩，你守也最划算。那里看算力超过多少，藏着不说反而更赚。",
+     "en": "When others play by the rules, playing by them is also best for you. Over there, see how much hash power makes hiding blocks pay more."
+    },
+    "to": {
+     "zh": "怎样看一种做法稳不稳？那里把两个人的选择排成格子，逐格比较。",
+     "en": "How do you tell whether a strategy is stable? Over there, two players’ choices are laid out in a grid and compared cell by cell."
+    }
+   }
+  },
+  {
+   "edge": "stored-program-machine:smart-contract-state-machine",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "程序存在内存里，也能存在账本上。那里每台电脑都跑同一段程序，得到同样的结果。",
+     "en": "Programs stored in memory can also be stored on a ledger. Over there, every computer runs the same program and gets the same result."
+    },
+    "to": {
+     "zh": "程序就是存着的数，这个想法怎么来的？那里的小机器只有 16 格，程序和数据放在一起。",
+     "en": "A program is just stored numbers. Where did this idea come from? Over there, the small machine has 16 cells, with program and data together."
+    }
+   }
+  },
+  {
+   "edge": "simultaneous-equations:lattices-lwe-ml-kem",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "加点误差就难解",
+     "en": "add a little error to make it hard"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "没有误差，方程组一步步就能解。那里给每个等号加一点小误差，它就成了锁住秘密的难题。",
+     "en": "With no error, equations solve step by step. Over there, a little error added to each equation makes a hard problem that locks a secret."
+    },
+    "to": {
+     "zh": "去掉误差，剩下的就是中学的方程组。那里拖动两条直线，看它什么时候只有一个解。",
+     "en": "Remove the error, and what remains is a school-level set of equations. Over there, drag two lines and see when they have only one solution."
+    }
+   }
+  }
+ ]
+}

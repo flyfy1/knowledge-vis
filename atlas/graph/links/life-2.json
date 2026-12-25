@@ -1,0 +1,2225 @@
+{
+ "schema": 1,
+ "package": "life-2",
+ "links": [
+  {
+   "edge": "brownian-motion-diffusion:membrane-transport",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "无数小颗粒这样乱走，就能让糖和氧自己进出细胞，不用谁来推。",
+     "en": "Countless tiny particles wander about like this, and that alone lets sugar and oxygen move in and out of cells without anyone pushing them."
+    },
+    "to": {
+     "zh": "分子为什么会自己散开？那里从显微镜下乱抖的小颗粒讲起。",
+     "en": "Why do molecules spread out on their own? There, the explanation starts with tiny particles jiggling under a microscope."
+    }
+   }
+  },
+  {
+   "edge": "enzymes:membrane-transport",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "满座就不再快",
+     "en": "Once full, no faster"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "酶有坐满的时候。细胞膜上带糖进门的载体也有，糖再多也不会更快。",
+     "en": "Enzymes can get saturated. So do the sugar carriers in the cell membrane that bring sugar in: more sugar does not make them any faster."
+    },
+    "to": {
+     "zh": "载体忙不过来，速度就到顶。那里用10个酶，看它们一个个被占满。",
+     "en": "When the carriers are busy, their speed hits a ceiling. There, 10 enzymes show each one getting filled up in turn."
+    }
+   }
+  },
+  {
+   "edge": "cooking-time-thickness:membrane-transport",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "路加倍，时间四倍",
+     "en": "Double the distance, four times the time"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "糖在水里散开也守这条规矩：走10微米要0.07秒，走1厘米要将近一天。",
+     "en": "Sugar spreading through water follows the same rule: 10 micrometres takes 0.07 seconds, 1 centimetre takes nearly a day."
+    },
+    "to": {
+     "zh": "热钻进一块肉也是这样：厚度加倍，要等四倍的时间。",
+     "en": "Heat moving into a piece of meat works the same way: double the thickness and it takes four times as long."
+    }
+   }
+  },
+  {
+   "edge": "cell-structure:photosynthesis",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "叶绿体在这里只是一个工位。那里看它怎样用光，把二氧化碳变成糖。",
+     "en": "The chloroplast is only one workstation here. There, you can see how it uses light to turn carbon dioxide into sugar."
+    },
+    "to": {
+     "zh": "造糖的地方在细胞的哪里？那里有一张植物细胞图，可以一样样点开看。",
+     "en": "Where in the cell is sugar made? There is a plant cell diagram you can click through, one part at a time."
+    }
+   }
+  },
+  {
+   "edge": "photosynthesis:energy-pyramid",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "植物造的糖养活了动物。可每被吃一层，大约只剩一成，能传几层？",
+     "en": "Plants make the sugar that feeds animals. But each time it is eaten, only about a tenth is left. How many levels can it reach?"
+    },
+    "to": {
+     "zh": "最底层的能量从哪来？那里看阳光怎样被存进糖里。",
+     "en": "Where does the energy at the bottom come from? There, you see how sunlight gets stored in sugar."
+    }
+   }
+  },
+  {
+   "edge": "photosynthesis:impact-winter",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step3"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "天黑就断粮",
+     "en": "No light, no food"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "要是全世界的光一下子不到平时的1%呢？恐龙时代的末尾，可能就这样。",
+     "en": "What if the world’s light suddenly dropped to under 1% of normal? At the end of the dinosaur age, it may have looked like this."
+    },
+    "to": {
+     "zh": "没有光，植物会怎样？那里把光慢慢调暗，看叶子造糖怎样慢下来。",
+     "en": "What happens to plants without light? There, the light is dimmed slowly, so you can watch leaves slow their sugar making."
+    }
+   }
+  },
+  {
+   "edge": "working-memory-attention:availability-representativeness",
+   "show": "same",
+   "ed": "claude",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "一串词里，开头和结尾最好记。判断什么更常见时，好记的也占便宜。",
+     "en": "In a word list, the first and last words are easiest to remember. When judging what is common, easy-to-recall things gain an edge."
+    },
+    "to": {
+     "zh": "哪些东西容易想起来？那里让你背一串词，看排在哪里的最好记。",
+     "en": "Which things come to mind easily? There, you memorise a list of words and see which positions are easiest to recall."
+    }
+   }
+  },
+  {
+   "edge": "working-memory-attention:dual-task-interference",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "两件事都要拿主意，就得排队。那里看开车打电话，不用手拿也一样有代价。",
+     "en": "When two tasks both need decisions, they must queue. There, driving while on the phone shows hands-free calls still have a cost."
+    },
+    "to": {
+     "zh": "排队排在哪一步？那里把两件任务摆在一起，看卡住的是哪一段。",
+     "en": "Where in the process does the queue form? There, two tasks are set side by side, so you can see which step gets stuck."
+    }
+   }
+  },
+  {
+   "edge": "energy-pyramid:integral",
+   "show": "uses",
+   "ed": "claude",
+   "at": {
+    "from": "step3",
+    "to": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "攒着多少和每年长出多少，是两个数。把一小段一小段加起来，那里有办法。",
+     "en": "How much is stored and how much grows each year are two numbers. There is a way to add up many small pieces, shown there."
+    },
+    "to": {
+     "zh": "海里的浮游植物一年能换150轮：攒着的不多，加起来的产量却很大。",
+     "en": "Phytoplankton in the sea can turn over 150 times a year: little is stored at any one time, yet the yield added up over the year is large."
+    }
+   }
+  },
+  {
+   "edge": "food-web:energy-pyramid",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "苍鹭站在第四到第六层。每上一层能量约剩一成，留给它的还有多少？",
+     "en": "The heron sits on levels four to six. About a tenth of the energy passes up each level. How much is left for it?"
+    },
+    "to": {
+     "zh": "真实的池塘没有这么整齐的楼层。那里9种生物，连出了13条箭头。",
+     "en": "Real ponds do not have such neat floors. There, 9 kinds of organisms are linked by 13 arrows."
+    }
+   }
+  },
+  {
+   "edge": "logistic-growth:predator-prey",
+   "show": "first",
+   "ed": "claude",
+   "at": {
+    "to": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "长到一半时长得最快。那里拿它来算：每年捕多少鱼，鱼群才不会垮？",
+     "en": "It grows fastest at half its limit. There, it is used to work out how many fish can be caught each year without the stock collapsing."
+    },
+    "to": {
+     "zh": "没有天敌时，数量怎样自己停下来？那里看它越接近上限长得越慢。",
+     "en": "Without predators, how does the population stop growing on its own? There, you see it slow down the closer it gets to its limit."
+    }
+   }
+  },
+  {
+   "edge": "ethical-frameworks:default-effect-choice-architecture",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "没问过本人，就替他选好，行不行？那里只改了默认的一格，37%就变成86%。",
+     "en": "Is it acceptable to choose for someone without asking them? There, changing just one default turns 37% into 86%."
+    },
+    "to": {
+     "zh": "替人先选好，算不算替人做主？那里把“同意”当成一条硬规矩来试。",
+     "en": "Choosing for someone in advance: is that making their decision for them? There, “consent” is tested as a hard rule."
+    }
+   }
+  },
+  {
+   "edge": "ethical-frameworks:veil-of-ignorance",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "给最吃亏的人加分量，加多少才对？那里的办法是，先不告诉你你会是谁。",
+     "en": "How much extra weight should the worst-off get? The method there is to start by not telling you who you will be."
+    },
+    "to": {
+     "zh": "真要决定谁家受淹、谁家搬走呢？那里拿一个小镇的防洪方案来试。",
+     "en": "Who gets flooded and who has to move? There, a flood defence plan for a small town is used to test this."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:ethical-frameworks",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step1",
+    "to": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "选防洪方案也能算平均损失。可发大水的机会一变，最划算的方案就换了。",
+     "en": "Flood plans can also be judged by average loss. But when the chance of a flood changes, the most cost-effective plan changes too."
+    },
+    "to": {
+     "zh": "“平均损失”是什么意思？那里把同一局玩上千次，看平均数怎样稳下来。",
+     "en": "What does “average loss” mean? There, the same game is played thousands of times, so you can see how the average settles."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:veil-of-ignorance",
+   "show": "first",
+   "ed": "claude",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "要是落到哪个位置机会都一样，选社会就像选彩票，挑平均数高的就行吗？",
+     "en": "If every position is equally likely, is choosing a society like buying a lottery ticket, where you just pick the highest average?"
+    },
+    "to": {
+     "zh": "可人生只抽一次。那里看，平均数要玩很多局才会显出来。",
+     "en": "But life is drawn only once. There, you see that the average only shows up after many rounds."
+    }
+   }
+  },
+  {
+   "edge": "thought-experiment-method:veil-of-ignorance",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "想出来的实验",
+     "en": "A thought experiment"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "先假装不知道自己是谁，再选社会的规则。这也是一个只在脑子里做的实验。",
+     "en": "First pretend you do not know who you are, then choose the rules of society. This is also an experiment done only in the head."
+    },
+    "to": {
+     "zh": "没有人真的这样抽过签。想出来的故事能不能当证据，那里列了几种批评。",
+     "en": "No one has ever actually drawn lots this way. Whether a made-up story can count as evidence: there, several criticisms are listed."
+    }
+   }
+  },
+  {
+   "edge": "test-reliability-validity:life-evaluation-vs-experience",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "量的是哪一样",
+     "en": "What is being measured"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "问“你幸福吗”也是测量。给一生打分，和随时问此刻，量到的不是一样东西。",
+     "en": "Asking “Are you happy?” is also a measurement. Rating a whole life and asking how you feel right now do not measure the same thing."
+    },
+    "to": {
+     "zh": "一个分数可不可信？先问再量一次会不会变，那里用智商分讲了这件事。",
+     "en": "Can a score be trusted? Does it change when measured again? There, IQ scores are used to explain this."
+    }
+   }
+  },
+  {
+   "edge": "counting-religious-affiliation:life-evaluation-vs-experience",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "换个问法就变",
+     "en": "Change the wording, change the answer"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "问幸福也一样：让人给一生打分，和问他这一刻高不高兴，答案对不上。",
+     "en": "The same goes for happiness: rating a whole life and asking how happy you feel at this moment give answers that do not match."
+    },
+    "to": {
+     "zh": "换个问法，答案就变。那里10%的人说有信仰，却有75%的人给家人上过坟。",
+     "en": "Change the question and the answer changes. There, 10% of people say they have a religious faith, yet 75% have visited a family grave."
+    }
+   }
+  },
+  {
+   "edge": "iq-score-norms:easterlin-paradox-relative-income",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "跟别人比出来的数",
+     "en": "A number set by comparison"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "答对的题一样多，别人都变强，你的分数就低了。收入和满意度也会这样吗？",
+     "en": "You answer the same questions right, but if others get stronger, your score drops. Do income and satisfaction work this way too?"
+    },
+    "to": {
+     "zh": "还有一个数也是比出来的：同样答对30题，换一群人比，智商分就不同。",
+     "en": "Another number is also set by comparison: the same 30 right answers give a different IQ score against a different group."
+    }
+   }
+  },
+  {
+   "edge": "simpsons-paradox:easterlin-paradox-relative-income",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "分开看与合起来看",
+     "en": "Looking at parts vs the whole"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一国之内，钱多的人更满意。可日本人的收入涨了几倍，满意度却没动。",
+     "en": "Within one country, people with more money are happier. But Japan’s incomes rose several-fold while its satisfaction did not change."
+    },
+    "to": {
+     "zh": "分开看和合起来看，为什么会不一样？那里有两种手术的真实数字。",
+     "en": "Why can looking at parts and looking at the whole give different results? There are real figures from two kinds of surgery."
+    }
+   }
+  },
+  {
+   "edge": "reconstructed-first-memory:peak-end-rule",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "回忆是拼出来的",
+     "en": "Memory is pieced together"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "回忆还会偏心：手在冷水里多泡30秒的那次，多数人反而愿意再来。",
+     "en": "Memory is biased too: most people said they would rather repeat the trial that kept their hand in cold water 30 seconds longer."
+    },
+    "to": {
+     "zh": "回忆不是录像。那里把一次生日拆开，看哪几层来自照片和家里人。",
+     "en": "Memory is not a video recording. There, one birthday is taken apart to see which layers come from photos and from family."
+    }
+   }
+  },
+  {
+   "edge": "integral:peak-end-rule",
+   "show": "contrast",
+   "ed": "claude",
+   "at": {
+    "from": "step1"
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "总量与记住的",
+     "en": "Total pain vs what is remembered"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "把每一刻的难受都加起来，才是总量。可人记住的，常常不是这个总和。",
+     "en": "Adding up the discomfort of every moment gives the total. But what people remember is often not that sum."
+    },
+    "to": {
+     "zh": "多泡30秒，难受的总量明明更大。那里看“一条条加起来”是怎么算的。",
+     "en": "Soaking 30 seconds longer clearly adds up to more total discomfort. There, you see how the “add up each moment” calculation works."
+    }
+   }
+  },
+  {
+   "edge": "effect-size-overlap:happiness-research-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "平均数会翻脸",
+     "en": "Averages can flip"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "比平均数也有陷阱：幸福分数的刻度换一种拉法，两组谁高谁低可能翻过来。",
+     "en": "Averages have traps too: if the happiness scale is stretched in a different way, the group that scored higher may turn out to score lower."
+    },
+    "to": {
+     "zh": "新闻说两组人的幸福有差别时，先看差多少。那里教你看两条曲线叠了几成。",
+     "en": "When the news says two groups differ in happiness, first check by how much. There, you learn how to tell how much two curves overlap."
+    }
+   }
+  },
+  {
+   "edge": "causal-inference-frontier:happiness-research-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "发钱会更满意吗",
+     "en": "Does giving money make people happier?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "给钱真能让人更满意吗？那里有人每月发1000美元，好处在三年里淡掉了。",
+     "en": "Does giving people money really make them happier? There, some got 1,000 US dollars a month, and the benefit faded over three years."
+    },
+    "to": {
+     "zh": "怎么知道变化是钱带来的？那里讲，找不到对照的地方时，怎样拼一个出来。",
+     "en": "How do you know the change came from the money? There, it explains how to put together a comparison when no control group can be found."
+    }
+   }
+  },
+  {
+   "edge": "prospect-theory-loss-aversion:hedonic-adaptation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "参照点会挪动",
+     "en": "The reference point moves"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "参照点自己会挪。那里22个中了彩票的人，幸福分只比没中的人高一点点。",
+     "en": "The reference point itself moves. There, among 22 lottery winners, happiness was only a little higher than for non-winners."
+    },
+    "to": {
+     "zh": "为什么人看的是“比原来多还是少”？那里用一场有输有赢的赌来试。",
+     "en": "Why do people care whether they have gained or lost compared with before? There, a gamble with both wins and losses is used to test this."
+    }
+   }
+  },
+  {
+   "edge": "marginal-thinking:income-wellbeing-log",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "越多越不稀罕",
+     "en": "The more you have, the less it counts"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "钱也越多越不稀罕：收入从20万涨到40万，才顶得上从2万涨到4万。",
+     "en": "Money counts for less the more you have: a rise in income from 200,000 to 400,000 is worth only as much as a rise from 20,000 to 40,000."
+    },
+    "to": {
+     "zh": "多一点值多少，要看手里已经有多少。那里用水和钻石讲同一件事。",
+     "en": "How much one more is worth depends on how much you already have. There, water and diamonds show the same idea."
+    }
+   }
+  },
+  {
+   "edge": "drug-half-life-plateau:forgetting-curve",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "药每过一段时间就少一半，记忆却不是：头一天丢得最快，后来越忘越慢。",
+     "en": "A drug halves after each fixed period, but memory does not: it fades fastest on day one, then slower the longer it is forgotten."
+    },
+    "to": {
+     "zh": "每隔同样的时间就少一半，会是什么样？那里拿身体里的药画了出来。",
+     "en": "What would it look like if something halved after each equal interval? There, the curve is drawn using a drug in the body."
+    }
+   }
+  },
+  {
+   "edge": "mixture-of-exponentials:fat-tails-levy-stable",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "几样忘得极慢的东西，拖出一条长尾巴。股市里的大涨大跌，也比想的多。",
+     "en": "A few things forgotten very slowly stretch out a long tail. Big swings in the stock market also come more often than expected."
+    },
+    "to": {
+     "zh": "极端的事为什么这样多？那里把快慢不同的曲线混在一起，尾巴就变长了。",
+     "en": "Why are extreme events so common? There, curves with different speeds are mixed together, and the tail grows longer."
+    }
+   }
+  },
+  {
+   "edge": "mixture-of-exponentials:gated-deltanet-forgetting",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "机器怎样决定忘",
+     "en": "How a machine decides what to forget"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "机器忘得快还是慢，可以由一道闸来管：一换话题，旧的就淡掉。",
+     "en": "Whether a machine forgets fast or slow can be controlled by a gate: when the topic changes, the old material fades."
+    },
+    "to": {
+     "zh": "人的记忆没有一道总闸。那里把许多种快慢混在一起，得到一条长尾巴。",
+     "en": "Human memory has no single master gate. There, many speeds are mixed together to get one long tail."
+    }
+   }
+  },
+  {
+   "edge": "waning-immunity-boosters:optimal-review-gap",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "隔多久补一次",
+     "en": "How long between boosters"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "隔多久复习一次，也是这样的题。那里让1354个人试过，答案跟要记多久有关。",
+     "en": "How often to review is the same kind of question. There, 1,354 people were tested, and the answer depends on how long the memory must last."
+    },
+    "to": {
+     "zh": "隔得太久会有空档。那里调一调加强针的间隔，看保护什么时候掉下来。",
+     "en": "Leave too long a gap and there is a window without protection. There, the booster interval is adjusted to see when protection drops off."
+    }
+   }
+  },
+  {
+   "edge": "vocabulary-coverage-comprehension:optimal-review-gap",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "背了还要不忘",
+     "en": "Learned, but not forgotten"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "几千个词，背了还会忘。想一年后还记得，两次复习该隔多久？",
+     "en": "You still forget words after memorising a few thousand. For recall a year later, how long should the gap be between reviews?"
+    },
+    "to": {
+     "zh": "要背的东西到底有多少？那里算了认识多少词，才读得懂一本福尔摩斯。",
+     "en": "How much is there to memorise, really? There, the calculation shows how many words you need to know to read one Sherlock Holmes book."
+    }
+   }
+  },
+  {
+   "edge": "drug-half-life-plateau:spaced-repetition-schedule",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "等间隔与越隔越开",
+     "en": "Even gaps vs growing gaps"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "吃药要隔得均匀，复习却越隔越开：第2天、第13天、第59天、第222天。",
+     "en": "Medicine has to be taken at even intervals, but review gaps grow longer: day 2, day 13, day 59, day 222."
+    },
+    "to": {
+     "zh": "有的事就要隔得一样久。那里看按时吃药，体内的量怎样爬上一个平台。",
+     "en": "Some things do need equal gaps. There, you see how the amount in the body rises to a plateau when medicine is taken on schedule."
+    }
+   }
+  },
+  {
+   "edge": "marginal-thinking:review-workload",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "最后几分最贵",
+     "en": "The last few points cost the most"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "多记住一点值不值？从记住95%到99%，每天的复习要多出一大截。",
+     "en": "Is it worth remembering a little more? Going from remembering 95% to 99% means much more daily review."
+    },
+    "to": {
+     "zh": "“再多一点值不值”是个老问题。那里拿“再多学一小时”来算。",
+     "en": "“Is a little more worth it?” is an old question. There, it is worked out with “one more hour of study”."
+    }
+   }
+  },
+  {
+   "edge": "brain-regions-overview:global-workspace-ignition",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "各区怎样通气",
+     "en": "How regions pass the word"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "各个区各有分工，一件事怎么让全脑都知道？有一种理论说，靠广播。",
+     "en": "Each region has its own job. How does something reach the whole brain? One theory says it works like a broadcast."
+    },
+    "to": {
+     "zh": "那么多专门的系统都在哪？那里把大脑分成四叶，一块块认。",
+     "en": "Where are all those specialised systems? There, the brain is split into four lobes, and each part is identified."
+    }
+   }
+  },
+  {
+   "edge": "lesion-double-dissociation:infant-episodic-encoding",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "记新事靠哪里",
+     "en": "Where new events are stored"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有的病人再也记不住新的事。婴儿记事靠的是同一块地方吗？那里扫描了26个。",
+     "en": "Some patients can no longer remember new events. Do infants store events in the same place? There, 26 infants were scanned."
+    },
+    "to": {
+     "zh": "怎么知道海马体管记新事？那里有个病人，能复述数字，却留不下新的记忆。",
+     "en": "How do we know the hippocampus handles new memories? There, one patient could repeat back numbers but could not form new lasting memories."
+    }
+   }
+  },
+  {
+   "edge": "eye-vision:hemisphere-lateralisation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "看见的东西往哪送",
+     "en": "Where what we see is sent"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "光落在视网膜上，接着往哪边送？不是左眼归左脑，那里讲是怎么分的。",
+     "en": "Light lands on the retina. Where does it go next? Not simply left eye to left brain; the way it is split is explained there."
+    },
+    "to": {
+     "zh": "画面进脑子之前，先要在眼里聚成像。那里看这个点怎样落在视网膜上。",
+     "en": "Before a picture enters the brain, it must first be focused into an image in the eye. There, you see how this point lands on the retina."
+    }
+   }
+  },
+  {
+   "edge": "pinhole-ratio:hemisphere-lateralisation",
+   "show": "same",
+   "ed": "claude",
+   "at": {
+    "from": "step1"
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "左右为什么对调",
+     "en": "Why left and right swap"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "左右对调，脑子里也有一次：左边看到的东西，先送到右半边脑。",
+     "en": "Left and right swap, and the brain does it too: what the left side sees is first sent to the right half of the brain."
+    },
+    "to": {
+     "zh": "左边的东西怎么跑到右边去了？那里用一个小孔，看光怎样交叉着走。",
+     "en": "How does something on the left end up on the right? There, a pinhole shows how the light crosses over."
+    }
+   }
+  },
+  {
+   "edge": "mbti-type-cutoffs:hemisphere-lateralisation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "没有这两种人",
+     "en": "No such two types of people"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "“左脑人”和“右脑人”也是硬分的两类。那里查了1011份脑扫描，没找到。",
+     "en": "“Left-brained” and “right-brained” people are also forced into two groups. There, 1,011 brain scans were checked: no such split was found."
+    },
+    "to": {
+     "zh": "把人分成两种的说法还有很多。那里12000人的得分，只在中间有一个高峰。",
+     "en": "There are many other claims that sort people into two types. There, the scores of 12,000 people show only one peak, in the middle."
+    }
+   }
+  },
+  {
+   "edge": "mri-spin-k-space:fmri-bold-signal",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "同一种机器还能看脑子里的血流。可算得不小心，死鲑鱼的脑子也会“亮”。",
+     "en": "The same kind of machine can show blood flow in the brain. But with careless analysis, even a dead salmon’s brain can “light up”."
+    },
+    "to": {
+     "zh": "机器到底听见了什么？那里从身体里的氢核怎样一起转讲起。",
+     "en": "What does the machine actually pick up? There, the explanation starts with how hydrogen nuclei in the body spin together."
+    }
+   }
+  },
+  {
+   "edge": "global-workspace-ignition:distributed-brain-networks",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "许多区一起忙",
+     "en": "Many regions busy together"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "广播要有路可走。那里数过，32个管看东西的区之间，有305条连线。",
+     "en": "A broadcast needs paths to travel along. There, 305 links are counted among 32 regions that handle vision."
+    },
+    "to": {
+     "zh": "这么多区一起忙，哪一刻才算“看见了”？那里有一种说法，叫点燃。",
+     "en": "When so many regions are busy together, at what moment does it count as “seeing”? There, one account is called ignition."
+    }
+   }
+  },
+  {
+   "edge": "neural-network-scale-frontier:brain-mapping-frontier",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "真脑与人造的网",
+     "en": "Real brains and artificial networks"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "真的脑子有多大？一只果蝇就有约14万个神经元、5000万个连接点。",
+     "en": "How big is a real brain? A single fruit fly has about 140,000 neurons and 50 million connection points."
+    },
+    "to": {
+     "zh": "人造的网又有多大？那里从6万个数字，一路数到1750亿个。",
+     "en": "And how big is an artificial network? There, the count runs from 60,000 numbers all the way up to 175 billion."
+    }
+   }
+  },
+  {
+   "edge": "action-potential:brain-mapping-frontier",
+   "show": "used",
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "听懂神经的放电",
+     "en": "Understanding nerve firing"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这样的放电能拿来说话。那里植入的电极，让病人一分钟“说”出62个词。",
+     "en": "Signals like this can be used to speak. There, implanted electrodes let a patient “say” 62 words in a minute."
+    },
+    "to": {
+     "zh": "电极听到的是什么？那里一点点加大电流，看神经什么时候突然放电。",
+     "en": "What do the electrodes pick up? There, the current is raised bit by bit to see when a nerve suddenly fires."
+    }
+   }
+  },
+  {
+   "edge": "dna-replication:cell-differentiation-same-genome",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "每个细胞的说明书都一样，抄哪几页却不同。血里六成多的抄本，只来自3个基因。",
+     "en": "Every cell has the same instruction manual, but different pages get copied. Over 60% of the transcripts in blood come from just three genes."
+    },
+    "to": {
+     "zh": "“抄一份”是怎么抄的？那里照着模板，一个字母一个字母抄给你看。",
+     "en": "How is “making a copy” done? There, it is shown letter by letter, copying from a template."
+    }
+   }
+  },
+  {
+   "edge": "gene-regulation-switch:cyclin-cdk-switch",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "记住与自己复位",
+     "en": "Remembering vs resetting itself"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里的开关能一直记着。那里的开关会自己复位：钥匙慢慢攒，用完就毁。",
+     "en": "The switch here can keep its state. The switch there resets itself: its key builds up slowly and is destroyed once used."
+    },
+    "to": {
+     "zh": "开关打开以后，能不能一直开着？那里有两个基因互相压着，就记住了。",
+     "en": "Once a switch is turned on, can it stay on? There, two genes hold each other back, and that is how the state is remembered."
+    }
+   }
+  },
+  {
+   "edge": "meiosis:polygenic-trait-bell-curve",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "抽签能抽出八百多万种，所以同一对父母的孩子，身高也能差不少。",
+     "en": "The draw can produce more than eight million combinations, so children of the same two parents can differ quite a bit in height."
+    },
+    "to": {
+     "zh": "孩子分到哪些，是怎么抽的？那里看46条染色体怎样分成23条。",
+     "en": "How are the chromosomes a child gets drawn? There, you see how 46 chromosomes are split into groups of 23."
+    }
+   }
+  },
+  {
+   "edge": "simpsons-paradox:genome-wide-association",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "人群混着比会骗人",
+     "en": "Mixing groups before comparing misleads"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "找基因也会上这个当：几群人混在一起比，能找出一个“用筷子的基因”。",
+     "en": "Gene hunting also falls for this trap: comparing several groups mixed together can turn up a “chopstick-using gene”."
+    },
+    "to": {
+     "zh": "几群人混着比，为什么会出错？那里两种手术，分开看和合起来看正好相反。",
+     "en": "Why does comparing mixed groups go wrong? There, two surgeries show separate results pointing the opposite way from combined ones."
+    }
+   }
+  },
+  {
+   "edge": "within-family-comparison:heritability",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "差别从哪里来",
+     "en": "Where the differences come from"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "只在一家里比，就能去掉家庭的差别。那里用两盆种子，讲环境和基因各占多少。",
+     "en": "Compare only within one family and family differences drop out. There, two seed pots show how much is environment and how much genes."
+    },
+    "to": {
+     "zh": "想分清是家庭还是人本身，还有一个办法：只拿同一家的孩子互相比。",
+     "en": "To tell whether it is the family or the person, there is one more method: compare only children from the same family with each other."
+    }
+   }
+  },
+  {
+   "edge": "credit-score:polygenic-score-limits",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "很多线索合成一分",
+     "en": "Many clues combined into one score"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "用一个分数猜将来，医学也在试。那里得分最高的一群人，近九成没得病。",
+     "en": "Medicine is also trying to guess the future with one score. There, nearly 90% of the highest-scoring group stayed free of the disease."
+    },
+    "to": {
+     "zh": "把很多条线索合成一个分，银行也这样做。那里的线，是人自己定的。",
+     "en": "Banks also combine many clues into one score. There, the cut-off lines were set by people themselves."
+    }
+   }
+  },
+  {
+   "edge": "divorce-prediction-crossvalidation:polygenic-score-limits",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "换一批人就不灵",
+     "en": "Stops working with new people"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "基因评分也怕换人：做研究的人里79%是欧洲血统，用到别处就没那么准。",
+     "en": "Gene scores also struggle with new people: 79% of the people in the studies are of European ancestry, so they are less accurate elsewhere."
+    },
+    "to": {
+     "zh": "公式为什么换一批人就不灵？那里拿一堆随机数，也配出了“很准”的公式。",
+     "en": "Why does a formula stop working with new people? There, random numbers were fitted and still produced a formula that looked “accurate”."
+    }
+   }
+  },
+  {
+   "edge": "pharmacology-frontier:genotype-phenotype-frontier",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "剪抄本还是改原文",
+     "en": "Cut the copy or edit the original"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里的药是剪掉基因的抄本。那里直接改原文：2025年，专为一个婴儿做的。",
+     "en": "The drugs here cut the gene’s copies. There, the original text itself is edited: in 2025, it was made specifically for one baby."
+    },
+    "to": {
+     "zh": "不动基因，也能拦下它要造的东西。那里讲，怎样把抄本剪掉。",
+     "en": "Without touching the gene, you can still stop what it makes. There, it explains how to cut the copies."
+    }
+   }
+  },
+  {
+   "edge": "neural-network-scale-frontier:genotype-phenotype-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "让机器读基因",
+     "en": "Teaching machines to read genes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这样的网也能读基因了：一次读一百万个字母。读得懂，就猜得准吗？",
+     "en": "Networks like this can now read genes, a million letters at a time. Does reading well mean predicting well?"
+    },
+    "to": {
+     "zh": "读基因的模型是用什么搭的？那里说，零件几十年没变，变的是大小。",
+     "en": "What are the gene-reading models built from? There, the parts have stayed the same for decades; what has changed is their size."
+    }
+   }
+  },
+  {
+   "edge": "relative-vs-absolute-risk:number-needed-to-treat",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "多少人里少一例",
+     "en": "How many people for one fewer case"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "从5%降到3.5%，是多少人里少一例？那里换了个数法：67个人治五年。",
+     "en": "Going from 5% down to 3.5%: how many people for one fewer case? There, another counting method: 67 people treated for five years."
+    },
+    "to": {
+     "zh": "同一个变化，为什么能说得很大，也能说得很小？那里拿两组一万人来数。",
+     "en": "Why can the same change sound big or small? There, two groups of 10,000 people are counted."
+    }
+   }
+  },
+  {
+   "edge": "mitosis-stages:lead-time-overdiagnosis",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "待得久的先撞见",
+     "en": "Longer stays are noticed first"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "待得越久，越容易被拍到。检查身体也这样：长得慢的肿瘤更容易被碰上。",
+     "en": "The longer something stays, the more likely it is to be caught on camera. Slow-growing tumours are likewise more likely to be found."
+    },
+    "to": {
+     "zh": "慢的为什么更容易碰上？那里数照片里的细胞，待得越久的时期越多见。",
+     "en": "Why are slow ones more likely to be found? There, cells are counted in photos, and the phases that last longer are seen more often."
+    }
+   }
+  },
+  {
+   "edge": "meta-analysis-forest-plot:media-multitasking-evidence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一心多用会伤注意力吗？那里把14个比较摆在一起，只有5个看得出差别。",
+     "en": "Does multitasking hurt attention? There, 14 comparisons are laid side by side, and only 5 show a clear difference."
+    },
+    "to": {
+     "zh": "许多小研究怎样合成一个答案？那里把7项早产的试验画在同一张图上。",
+     "en": "How do many small studies combine into one answer? There, 7 preterm-birth trials are plotted on the same chart."
+    }
+   }
+  },
+  {
+   "edge": "overjustification-crowding-out:meta-analysis-forest-plot",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "合起来算也会吵",
+     "en": "Pooled results can still conflict"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "上百项实验怎么合成一个数？那里把7项试验画在一张图上，看它们怎样合。",
+     "en": "How are hundreds of experiments combined into one number? There, 7 trials are drawn on one chart to show how they merge."
+    },
+    "to": {
+     "zh": "合起来算也会吵架：奖励伤不伤兴趣，两拨人都汇总过，结论却相反。",
+     "en": "Pooling can still leave a dispute: whether rewards hurt interest. Two teams both pooled the studies, yet reached opposite conclusions."
+    }
+   }
+  },
+  {
+   "edge": "causal-inference-frontier:medical-evidence-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先登记，再做研究",
+     "en": "Register first, then study"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "先交计划再做研究，医学走得更早：2005年起，就要求试验先登记。",
+     "en": "Submitting a plan before doing the study started earlier in medicine: from 2005, trials had to be registered first."
+    },
+    "to": {
+     "zh": "先交计划有什么不同？那里比了两类论文，猜对的一类是96%，一类是44%。",
+     "en": "What difference does filing a plan first make? Two sets of papers there: predictions held up in 96% of one set and 44% of the other."
+    }
+   }
+  },
+  {
+   "edge": "meiosis:medical-evidence-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "天生的一次抽签",
+     "en": "A natural lottery at birth"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "孩子分到哪一份全凭运气。医学家就借这次抽签，当作一场天然的试验。",
+     "en": "Which share a child gets is pure luck. Medical researchers use this draw as a natural experiment."
+    },
+    "to": {
+     "zh": "基因为什么能当抽签用？那里看46条染色体怎样随机分成两半。",
+     "en": "Why can genes work as a lottery? There, you see how 46 chromosomes are randomly split into two halves."
+    }
+   }
+  },
+  {
+   "edge": "interrupt-handling:task-switch-cost",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "放下和捡起的代价",
+     "en": "The cost of putting down and picking up"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人换一件事做，也要付代价：每次慢0.2到1.1秒，提前准备也去不干净。",
+     "en": "People also pay a price for switching tasks: each switch costs 0.2 to 1.1 seconds, and advance preparation does not remove all of it."
+    },
+    "to": {
+     "zh": "电脑换手也不是白换的。那里看它怎样停下手上的活，办完事再回来。",
+     "en": "Computers do not switch tasks for free either. There, you see how one stops its current job, handles something else, and comes back."
+    }
+   }
+  },
+  {
+   "edge": "work-handoff-queues:interruption-return-time",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "多半不在干活",
+     "en": "Mostly not working"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人也会这样停下来：那里跟了24个人，被打断的活平均25分钟后才接上。",
+     "en": "People stop like this too: there, 24 people were tracked, and interrupted work was picked up again after an average of 25 minutes."
+    },
+    "to": {
+     "zh": "停着的时间，多半不是在干活。那里一件四天的活，走完要20天。",
+     "en": "Most of the time that work sits idle is not spent working. There, a job that needs four days of work takes 20 days to get through."
+    }
+   }
+  },
+  {
+   "edge": "variance:interruption-return-time",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "散得比平均还大",
+     "en": "Spread wider than the average"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有时散得比平均数还大。那里平均25分钟，标准差却有将近55分钟。",
+     "en": "Sometimes the spread is bigger than the average. There, the average is 25 minutes, but the standard deviation is nearly 55 minutes."
+    },
+    "to": {
+     "zh": "标准差比平均数还大，是什么意思？那里用五个数讲它怎么来的。",
+     "en": "What does it mean for a standard deviation to be larger than the average? There, five numbers show how it comes about."
+    }
+   }
+  },
+  {
+   "edge": "work-handoff-queues:work-in-progress-juggling",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "不用等别人，自己几件事轮着做，也会让每件都晚交。那里算给你看。",
+     "en": "Even without waiting on others, juggling several tasks yourself makes every one of them late. There, the calculation is shown."
+    },
+    "to": {
+     "zh": "交给别人还要再排一次队。那里看，团队从八成忙到九成五，要多等几倍。",
+     "en": "Handing work to others means queuing again. There, you see how a team going from 80% busy to 95% busy must wait several times longer."
+    }
+   }
+  },
+  {
+   "edge": "habit-change-friction-if-then:attention-frontier-at-work",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "给手机添点麻烦，能让人更专心吗？那里说，还缺做得够久的随机试验。",
+     "en": "Does adding a little hassle to a phone make people more focused? There, it says long-enough randomised trials are still missing."
+    },
+    "to": {
+     "zh": "一点点麻烦管多大用？那里把一样菜挪远二十多厘米，拿的人就少了。",
+     "en": "How much does a little hassle help? There, a dish moved more than 20 centimetres further away means fewer people take it."
+    }
+   }
+  },
+  {
+   "edge": "geological-time-scale:signor-lipps-effect",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "靠化石认年代要小心：找到的最后一块，往往比它真正消失的时候早。",
+     "en": "Dating by fossils needs care: the last fossil found often comes earlier than the true time the species disappeared."
+    },
+    "to": {
+     "zh": "这几米石头是什么年代？那里用上下两层火山灰，把时间夹在中间。",
+     "en": "How old is this few-metre stretch of rock? There, volcanic ash layers above and below pin the time in between."
+    }
+   }
+  },
+  {
+   "edge": "geological-time-scale:iridium-layer",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "恐龙消失的那一层，还藏着别的线索：1厘米厚的泥里，铱多得出奇。",
+     "en": "The layer where the dinosaurs disappeared holds another clue: in a 1 cm thick band of clay, iridium is unusually abundant."
+    },
+    "to": {
+     "zh": "这层泥为什么说是6600万年前的？那里讲这个数是怎么量出来的。",
+     "en": "Why is this clay layer dated to 66 million years ago? There, it explains how that number was measured."
+    }
+   }
+  },
+  {
+   "edge": "bomb-carbon-pulse:iridium-layer",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "全世界同一个戳",
+     "en": "The same stamp worldwide"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "给全世界盖戳的事，更早也有过：恐龙消失时，各地都落了一层带铱的泥。",
+     "en": "Stamping the whole world has happened before: when the dinosaurs disappeared, a layer of iridium-bearing clay settled everywhere."
+    },
+    "to": {
+     "zh": "一下子落遍全球的记号，人也造过。那里看核试验怎样给1955年后的人盖戳。",
+     "en": "People have also made marks that spread across the globe at once. There, you see how nuclear tests stamped people after 1955."
+    }
+   }
+  },
+  {
+   "edge": "mechanical-energy:chicxulub-impact",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step5"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "快一倍，力道四倍",
+     "en": "Twice as fast, four times the force"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "快一倍，能量就是四倍。一颗十来公里的石头撞上地球，会砸出多大的坑？",
+     "en": "Twice the speed means four times the energy. When a rock about ten kilometres wide hits Earth, how big a crater does it dig?"
+    },
+    "to": {
+     "zh": "石头还没落地，能量存在哪？那里用过山车，把高度和速度记在一本账上。",
+     "en": "Where is the energy stored before the rock lands? There, a roller coaster is used to keep height and speed in one ledger."
+    }
+   }
+  },
+  {
+   "edge": "food-web:impact-winter",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "要是最底下的植物都停工呢？一次大撞击让天黑下来，真的发生过。",
+     "en": "What if the plants at the very bottom stopped working? An impact that darkened the sky really did happen."
+    },
+    "to": {
+     "zh": "天黑了，为什么大动物也活不下去？那里顺着13条箭头就看得明白。",
+     "en": "When it goes dark, why can large animals not survive either? There, following the 13 arrows makes it clear."
+    }
+   }
+  },
+  {
+   "edge": "carbon-cycle:five-mass-extinctions",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "很久以前，火山也往空气里放过太多的碳。最惨的一次灭绝，就在那时候。",
+     "en": "Long ago, volcanoes also released too much carbon into the air. The worst extinction happened around that time."
+    },
+    "to": {
+     "zh": "放进空气的碳后来去了哪？那里让你每年加一点，看留下多少。",
+     "en": "Where did the carbon put into the air go afterwards? There, you add a little each year and see how much stays."
+    }
+   }
+  },
+  {
+   "edge": "language-extinction-rate:background-extinction-rate",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "消失得有多快",
+     "en": "How fast species disappear"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "物种消失得多快，也很难数。那里查到的，是1900年以来198种脊椎动物。",
+     "en": "How fast species disappear is also hard to count. There, the count is 198 vertebrate species since 1900."
+    },
+    "to": {
+     "zh": "数“消失得多快”，语言也难。那里有人数出每年3.5种，有人说两周就一种。",
+     "en": "Counting how fast they disappear is hard for languages too. There, some count 3.5 a year, others say one dies every two weeks."
+    }
+   }
+  },
+  {
+   "edge": "momentum-collision:dinosaur-extinction-frontier",
+   "show": "used",
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "撞一下就改道",
+     "en": "A hit changes its course"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "真的有人去撞过：579公斤的飞船撞上一颗小行星，它绕一圈快了33分钟。",
+     "en": "Someone really did it: a 579 kg spacecraft hit a small asteroid, and its orbit became 33 minutes shorter."
+    },
+    "to": {
+     "zh": "小飞船怎么推得动大石头？那里让两个物体相撞，看速度怎样分。",
+     "en": "How can a small spacecraft push a big rock? There, two objects collide, so you can see how the speed is shared out."
+    }
+   }
+  },
+  {
+   "edge": "eigen:g-factor",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "一大堆考试成绩里，也能找出一个最主要的方向。它就是“聪明”吗？",
+     "en": "Among a big pile of test scores, one main direction can also be found. Is that direction “intelligence”?"
+    },
+    "to": {
+     "zh": "“最主要的方向”怎么找？那里转动一支箭头，看它什么时候不偏。",
+     "en": "How is the “main direction” found? There, you turn an arrow and watch for when it stops tilting away."
+    }
+   }
+  },
+  {
+   "edge": "heritability:flynn-effect",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "变得太快不像基因",
+     "en": "Changing too fast to be genes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "基因没怎么变，身高也能长。智商分也这样涨过，大约十年涨3分。",
+     "en": "Genes barely change, yet height can still rise. IQ scores have risen this way too, by about 3 points a decade."
+    },
+    "to": {
+     "zh": "涨得太快，就不像是基因在变。那里韩国女性的身高，一百年长了20厘米。",
+     "en": "When it rises this fast, it does not look like genes changing. There, South Korean women grew 20 centimetres taller over 100 years."
+    }
+   }
+  },
+  {
+   "edge": "within-family-comparison:flynn-effect",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "拿亲兄弟来比",
+     "en": "Compare full brothers"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "挪威的智商分后来往下掉，也用了这一招：同一家的兄弟之间，也在掉。",
+     "en": "Norway’s IQ scores later fell, and this same trick was used too: among brothers from the same family, scores were falling too."
+    },
+    "to": {
+     "zh": "会不会只是生孩子的家庭变了？拿亲兄弟比就知道，那里讲为什么要这样比。",
+     "en": "Could it just be that the families having children changed? Comparing full brothers tells you. There, the reason is explained."
+    }
+   }
+  },
+  {
+   "edge": "big-five-personality:only-child-stereotype",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "拿尺子量老话",
+     "en": "Measuring old sayings with a ruler"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有了量性格的尺子，就能查老话准不准：独生子女真的更自我吗？",
+     "en": "With a ruler for personality, you can check whether old sayings hold up: are only children really more self-centred?"
+    },
+    "to": {
+     "zh": "性格怎么能量出来？那里从形容人的词开始，归出了五把尺子。",
+     "en": "How can personality be measured? There, it starts from words that describe people and sorts them into five scales."
+    }
+   }
+  },
+  {
+   "edge": "dialect-continuum:mbti-type-cutoffs",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "连着的地方硬画线",
+     "en": "Drawing lines through a continuum"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "性格也是连着的。那里在中间画一条线，5周后再测，一半人换了字母。",
+     "en": "Personality is also a continuum. There, a line is drawn down the middle, and on retesting five weeks later, half had new letters."
+    },
+    "to": {
+     "zh": "连成一片的东西该在哪里切？那里十二个村子，有几种话全看线怎么画。",
+     "en": "Where should something continuous be cut? There, across 12 villages, the count of dialects depends entirely on where the line is drawn."
+    }
+   }
+  },
+  {
+   "edge": "benchmark-noise:psychological-testing-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "给机器打分",
+     "en": "Scoring machines"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "拿人的智力题来考AI呢？语言超过98%的人，看图推理却在最后1%。",
+     "en": "What about giving AI human intelligence tests? In language it beats over 98% of people, yet on picture reasoning it is in the bottom 1%."
+    },
+    "to": {
+     "zh": "机器考得好就是变强了吗？那里说，看清模型有没有变好，本身就很难。",
+     "en": "Does a machine scoring well mean it has got stronger? There, it says even telling whether a model has really improved is hard."
+    }
+   }
+  },
+  {
+   "edge": "falsifiability:confirmation-bias",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "想办法证明自己错",
+     "en": "Try to prove yourself wrong"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "道理好懂，做起来难。那里猜一个规律，29个人里只有6个第一次就猜对。",
+     "en": "The idea is easy to grasp, but hard to act on. There, people guessed a rule, and only 6 of 29 got it right on the first try."
+    },
+    "to": {
+     "zh": "好的检验，要给自己出错的机会。那里用两粒骰子，看一个说法敢冒多大险。",
+     "en": "A good test gives your idea a chance to fail. There, two dice are used to see how bold a claim is."
+    }
+   }
+  },
+  {
+   "edge": "availability-representativeness:illusory-truth-effect",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "好想起来就觉得常见，听熟了就觉得是真的。那里同一句话，越看越像真的。",
+     "en": "Things that come to mind easily seem common, and things heard often seem true. There, a sentence looks truer the more it is seen."
+    },
+    "to": {
+     "zh": "感觉顺不顺，还会骗我们别的。那里猜哪种词多，人们数的是想得起来的。",
+     "en": "The feeling of ease can fool us in other ways too. There, people guess which words are common, and they count the ones they can recall."
+    }
+   }
+  },
+  {
+   "edge": "hindsight-bias:overconfidence-calibration",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "老觉得“我早就知道”，就容易太有把握。九成把握的事，真能对九成吗？",
+     "en": "Always thinking “I knew it all along” makes people overconfident. When you are 90% sure, are you really right 90% of the time?"
+    },
+    "to": {
+     "zh": "想知道自己准不准，先把猜测写下来，写上日期。那里讲，不写会怎样。",
+     "en": "To find out whether you are accurate, first write your guesses down and date them. There, it explains what happens if you do not."
+    }
+   }
+  },
+  {
+   "edge": "overconfidence-calibration:dunning-kruger-effect",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "太自信的是不是都是考得差的？那里最末四分之一的人，猜自己在中间偏上。",
+     "en": "Are the overconfident always the poor test-takers? There, the bottom quarter placed themselves somewhere above the middle."
+    },
+    "to": {
+     "zh": "不只考得差的人会高估。那里让人给出九成把握的范围，对的还不到一半。",
+     "en": "It is not only the poor performers who overestimate. There, people gave ranges they were 90% sure of, and fewer than half were right."
+    }
+   }
+  },
+  {
+   "edge": "social-influence-frontier:misinformation-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "点赞多的未必是真的。让人多留个心，是更会分辨了，还是什么都不信了？",
+     "en": "Posts with many likes are not always true. Are careful people better at telling things apart, or do they just stop believing anything?"
+    },
+    "to": {
+     "zh": "别人的看法会带着我们走。那里随手加一个赞，下一个人就更愿意点赞。",
+     "en": "Other people’s opinions can lead us along. There, one casual like makes the next person more willing to like it."
+    }
+   }
+  },
+  {
+   "edge": "using-chatbots-wisely:misinformation-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "它爱顺着你说",
+     "en": "It tends to agree with you"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "它还爱顺着人说。那里量过，AI赞同你的次数，比真人多出49%。",
+     "en": "It also tends to go along with what people say. There, it was measured: AI agreed with users 49% more often than real people did."
+    },
+    "to": {
+     "zh": "它为什么能把错话也说得很顺？那里看它怎样一个词一个词地抽出来。",
+     "en": "Why can it make wrong statements sound so smooth? There, you see how it picks out one word at a time."
+    }
+   }
+  },
+  {
+   "edge": "mendelian-inheritance:sources-of-genetic-variation",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这里的字母只是重新搭配。新的字母从哪来？那里数过，每个孩子约有70处新改动。",
+     "en": "Here the letters are only reshuffled. Where do new letters come from? There, it was counted: each child has about 70 new changes."
+    },
+    "to": {
+     "zh": "父母已有的字母怎样传给孩子？那里用四个格子算清楚。",
+     "en": "How are the letters the parents already have passed on to the child? There, four squares work it out clearly."
+    }
+   }
+  },
+  {
+   "edge": "natural-selection:selection-coefficient-fixation",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "有好处就一定能留下吗？好处只有1%时，头一份多半还是丢了。",
+     "en": "If a trait gives an advantage, will it always survive? When the advantage is only 1%, the first copy will most likely still be lost."
+    },
+    "to": {
+     "zh": "过了最难的开头，比例会怎样涨？那里的蛾子从1%一直涨到99%。",
+     "en": "Once past the hardest start, how does the share rise? There, moths climb from 1% all the way to 99%."
+    }
+   }
+  },
+  {
+   "edge": "natural-selection:genetic-drift",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step4"
+   },
+   "say": {
+    "from": {
+     "zh": "运气自己能走多远？那里养了104瓶果蝇，每瓶每代只留16只，看了19代。",
+     "en": "How far can luck alone take a population? There, 104 bottles of fruit flies were each kept to 16 flies per generation for 19 generations."
+    },
+    "to": {
+     "zh": "运气和好处一起上场，谁说了算？那里改一改群体的大小，就看得出来。",
+     "en": "When luck and advantage both play, which wins? There, changing the size of the population shows it."
+    }
+   }
+  },
+  {
+   "edge": "comparative-method:common-ancestry-phylogeny",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "倒着推出祖先",
+     "en": "Working backwards to ancestors"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "生物的家谱也是这样倒推的。那里推出，我们和近亲约六百万年前才分开。",
+     "en": "Family trees of life are also worked out backwards. There, we split from our closest relatives about six million years ago."
+    },
+    "to": {
+     "zh": "没见过祖先，也能推出它的样子。那里从几种方言，倒推一个字的老读音。",
+     "en": "You can work out an ancestor’s form without seeing it. There, an old character’s pronunciation is worked back from several dialects."
+    }
+   }
+  },
+  {
+   "edge": "pinhole-ratio:complex-trait-stepwise-evolution",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step1"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "没有镜片的眼睛",
+     "en": "An eye without a lens"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "没有镜片也能成像。眼睛一步步变来的路上，就有过这样的小孔。",
+     "en": "An image can form without a lens. On the path by which eyes evolved step by step, there were pinhole eyes like this."
+    },
+    "to": {
+     "zh": "只有一个小孔，真能看见东西吗？那里点一支蜡烛，试给你看。",
+     "en": "With just one small hole, can you really see anything? There, a candle is lit to show you."
+    }
+   }
+  },
+  {
+   "edge": "mitochondria-frontier:evolution-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "谁是当年的房东",
+     "en": "Who was the landlord back then"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "谁让细菌住了进来？那里有2026年的新线索，指向一类叫阿斯加德的古菌。",
+     "en": "Who let the bacterium move in? There is a 2026 clue pointing to the Asgard archaea, a group of archaea."
+    },
+    "to": {
+     "zh": "住进来的细菌后来怎样了？那里讲，它成了细胞里的线粒体。",
+     "en": "What happened to the bacterium that moved in? There, it explains how it became the mitochondrion inside the cell."
+    }
+   }
+  },
+  {
+   "edge": "cultural-market-luck:evolution-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "从头再来一次",
+     "en": "Starting over from the beginning"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "生物的历史也能重来吗？有人养了12瓶细菌，只有一瓶学会了吃柠檬酸。",
+     "en": "Can the history of life be replayed? Someone raised 12 bottles of bacteria, and only one bottle learned to eat citric acid."
+    },
+    "to": {
+     "zh": "从头再来，会不会一样？那里让八个互不相通的世界听同样的歌，再看谁红。",
+     "en": "If you started over, would it be the same? There, eight sealed-off worlds hear one song, then see which one catches on."
+    }
+   }
+  },
+  {
+   "edge": "pid-controller:hpa-axis-cortisol-feedback",
+   "show": "same",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "身体也会这样收手：压力激素多了，就反过来叫上游停下。",
+     "en": "The body also pulls back this way: when stress hormone is high, it signals the upstream part to stop."
+    },
+    "to": {
+     "zh": "看差多少，再决定出多少力，机器也这样。那里推得太猛，无人机就上下晃。",
+     "en": "Machines also judge how far off they are, then decide how much force to apply. There, pushing too hard makes a drone wobble up and down."
+    }
+   }
+  },
+  {
+   "edge": "small-sample-variability:arousal-performance-inverted-u",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "人少就容易碰巧",
+     "en": "Small samples make flukes likely"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人少时，运气会画出好看的图。那里就算毫无作用，“中间最好”也常会碰巧出现。",
+     "en": "With few people, luck can draw a pretty picture. There, even with no effect at all, a “middle is best” pattern often shows up by chance."
+    },
+    "to": {
+     "zh": "40只老鼠再分成几组，运气有多大？那里的小学校，榜首和榜尾都特别多。",
+     "en": "With 40 mice in several groups, how much does luck matter? There, among small schools, top and bottom places are both unusually common."
+    }
+   }
+  },
+  {
+   "edge": "overturning-tipping-point:challenge-threat-appraisal",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "退回去也回不来",
+     "en": "Going back is not easy"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "推过头就回不来，人心里可能也有这种事：同样的难题，有时兴奋，有时发慌。",
+     "en": "Push past the tipping point and there is no return. Minds may work this way too: one hard problem sometimes excites, sometimes panics."
+    },
+    "to": {
+     "zh": "压力退回去了，人为什么可能还没缓过来？那里往海里加淡水，也是这样。",
+     "en": "Once the pressure is back down, why might people still not recover? There, adding fresh water to the sea works the same way."
+    }
+   }
+  },
+  {
+   "edge": "dna-replication:meiosis",
+   "show": "first",
+   "ed": "claude",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "抄完一份，接着就要分。为了生孩子，染色体还得减掉一半，那里看怎么减。",
+     "en": "Once a copy is made, the cell has to divide. For making children, chromosome numbers must also be halved. There, you see how."
+    },
+    "to": {
+     "zh": "分开之前，先要抄一份。那里看旧的两条链怎样各配上一条新的。",
+     "en": "Before dividing, a copy has to be made. There, you see how each old strand pairs with a new one."
+    }
+   }
+  },
+  {
+   "edge": "mitosis-stages:meiosis",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "这里46条分完还是46条。那里要给孩子留位置，最后每份只有23条。",
+     "en": "Here, 46 chromosomes divide and remain 46. There, on the way to making children, each share ends up with just 23."
+    },
+    "to": {
+     "zh": "平常长个子的分裂并不减半。那里把五个时期，一个一个排给你看。",
+     "en": "The division that helps you grow does not halve anything. There, the five stages are laid out one by one."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:signal-detection-theory",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step2",
+    "to": "step5"
+   },
+   "say": {
+    "from": {
+     "zh": "该不该报警，也能这样算：漏掉一次的损失，和错报一次的损失，哪个大？",
+     "en": "Whether to raise an alarm can be worked out the same way: which is bigger, the loss from missing one event, or the loss from a false alarm?"
+    },
+    "to": {
+     "zh": "两种错的代价不同，怎样选才平均最省？那里先算一张彩票值多少钱。",
+     "en": "The two mistakes cost different amounts. How do you choose to keep the average cost low? There, work out what a lottery ticket is worth."
+    }
+   }
+  },
+  {
+   "edge": "present-value-discounting:present-bias-hyperbolic-discounting",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "照这样算，早一周晚一周没什么特别。可一说“现在就给”，很多人就改了主意。",
+     "en": "By this calculation, a week earlier or later makes no real difference. But once “pay now” is said, many people change their minds."
+    },
+    "to": {
+     "zh": "一碗水端平的算法是什么样？那里每多等一年，就多除一次同一个数。",
+     "en": "What does a fair, even-handed calculation look like? There, every extra year of waiting divides by the same number once more."
+    }
+   }
+  },
+  {
+   "edge": "incentives:default-effect-choice-architecture",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "不发奖金，也能让人改主意。那里只换了“什么都不选”的结果，就多了一半人。",
+     "en": "Changing minds does not need a bonus. There, only the “choose nothing” outcome was changed, and the number of people rose by half."
+    },
+    "to": {
+     "zh": "另一条路是发奖金。可那里花钱请人捕蛇，有人就养起了蛇。",
+     "en": "The other route is to pay bonuses. But there, paying people to catch snakes led some to start breeding snakes."
+    }
+   }
+  },
+  {
+   "edge": "sunk-cost:mental-accounting",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "票丢了和钱丢了，亏得一样多。可还愿意买票的人，是46%和88%。",
+     "en": "Losing a ticket and losing cash cost you the same. Yet the people still willing to buy a ticket were 46% and 88%."
+    },
+    "to": {
+     "zh": "花掉的钱还该不该管？那里用一场难看的电影，讲清了这件事。",
+     "en": "Should money already spent still count? There, a bad movie is used to explain the point."
+    }
+   }
+  },
+  {
+   "edge": "availability-representativeness:probability-intuition-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "连进几球就觉得“手热”，到底是不是错觉？那里把这场争论讲到了2024年。",
+     "en": "After a few goals in a row, does it feel like a “hot hand”? Is it really an illusion? There, the debate is traced up to 2024."
+    },
+    "to": {
+     "zh": "凭“像不像”来猜，会错得多厉害？那里有一道题，约85%的人都选错了。",
+     "en": "How badly can guessing by “resemblance” go wrong? There is one question where about 85% of people chose wrongly."
+    }
+   }
+  },
+  {
+   "edge": "nutrient-removal-eutrophication:food-web",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "水变绿还有别的路。那里没有多加肥料，只捞走一种鱼，藻类也多了起来。",
+     "en": "There are other routes to green water. There, no fertiliser was added; just one kind of fish was removed, and algae still multiplied."
+    },
+    "to": {
+     "zh": "水变绿不一定怪鱼。那里讲尿里的氮和洗涤剂里的磷，怎样把藻类喂多。",
+     "en": "Green water is not always the fish’s fault. There, it explains how nitrogen in urine and phosphorus in detergents feed the algae."
+    }
+   }
+  },
+  {
+   "edge": "food-web:predator-prey",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "只挑网里的一条箭头看：鱼在湖里能长到多少条？多了吃它的，又会怎样？",
+     "en": "Take just one arrow in the web: how many fish can the lake support? If more predators eat them, what happens?"
+    },
+    "to": {
+     "zh": "湖里不会只有一种鱼。那里捞走一种鱼，水就变绿了。",
+     "en": "A lake does not have just one kind of fish. There, one kind of fish is removed, and the water turns green."
+    }
+   }
+  },
+  {
+   "edge": "slippery-slope-probability:ethical-frameworks",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "to": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "算出机会还不够，还要看坏事有多重。那里把两样乘在一起，挑防洪的办法。",
+     "en": "Working out the chance is not enough; you also need to see how bad the harm is. There, the two are multiplied to choose a flood defence."
+    },
+    "to": {
+     "zh": "有人说“开了头就收不住”。那里算了：五步各有八成可能，走到底的只有三成多。",
+     "en": "Some say “once you start, you cannot stop.” There, five steps of 80% each leave only a little over 30% to reach the end."
+    }
+   }
+  },
+  {
+   "edge": "signal-detection-theory:illusion-of-learning",
+   "show": "same",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "有把握和真记得是两回事。那里最自信的一组学生，后来记得最少。",
+     "en": "Being confident and truly remembering are two different things. There, the most confident group of students later remembered the least."
+    },
+    "to": {
+     "zh": "“分得清”和“敢说会”可以分开量。那里挪动一条线，看两样怎样拆开。",
+     "en": "“Being able to tell apart” and “daring to say you know” can be measured separately. There, a line is shifted to see how the two come apart."
+    }
+   }
+  },
+  {
+   "edge": "incentives:surrogate-endpoint",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "数字好看人没好",
+     "en": "Good numbers, no good for people"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "身体的指标也会骗人：药让心跳变整齐了，死去的人却多了一倍还多。",
+     "en": "Body measures can also mislead: the drug made heartbeats more regular, yet more than twice as many people died."
+    },
+    "to": {
+     "zh": "只盯着一个数字，别处也出过事。那里按代码行数发奖金，代码就变长了。",
+     "en": "Fixating on one number has gone wrong elsewhere too. There, bonuses paid by lines of code made the code longer."
+    }
+   }
+  },
+  {
+   "edge": "working-memory-attention:lesion-double-dissociation",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "刚听到的几个词最好记。有个病人就只剩这一样：能复述数字，却记不住新的事。",
+     "en": "The words you just heard are easiest to remember. One patient kept only this: could repeat numbers back, but not form new memories."
+    },
+    "to": {
+     "zh": "刚听到的，和早先记下的，不是一回事。那里背一串词，自己就能看出来。",
+     "en": "What you have just heard and what you learned earlier are not the same. There, you memorise a string of words and can see this for yourself."
+    }
+   }
+  },
+  {
+   "edge": "working-memory-attention:interruption-sequence-errors",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step2"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "被打断丢了记号",
+     "en": "Interrupted and losing track"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "手上的事被插进来一下呢？那里只打断2.8秒，弄错次序的就多了一倍。",
+     "en": "What if the task in hand is interrupted for a moment? There, an interruption of just 2.8 seconds doubled the number of order mistakes."
+    },
+    "to": {
+     "zh": "插进来的事为什么这么碍事？那里看，拿主意这一步，一次只能做一件。",
+     "en": "Why is an interruption so disruptive? There, you see that the decision step can handle only one thing at a time."
+    }
+   }
+  },
+  {
+   "edge": "working-memory-attention:challenge-threat-appraisal",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step2"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "担心也占地方",
+     "en": "Worries also take up room"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "担心也会来抢地方。一边做题一边发愁，留给题目的就少了，会越来越糟吗？",
+     "en": "Worry also crowds in. While doing problems you fret, less room is left for the problems. Does it keep getting worse?"
+    },
+    "to": {
+     "zh": "担心和题目抢的是什么？那里看，两件事都要拿主意时，只能排队。",
+     "en": "What does worry compete with the problems for? There, when two tasks both need decisions, they can only queue."
+    }
+   }
+  },
+  {
+   "edge": "dialect-continuum:speciation-reproductive-isolation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "有来往就分不开",
+     "en": "Contact keeps them from splitting"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "生物分家也看来往：只要偶尔有几个搬过去，两边就很难变成两种。",
+     "en": "Whether living things split also depends on contact: if a few occasionally move across, the two sides struggle to become two kinds."
+    },
+    "to": {
+     "zh": "话也会这样分家。那里在一排村子中间加一座山，看两边差得多快。",
+     "en": "Languages also split this way. There, a mountain is added between a row of villages, to see how fast the two sides diverge."
+    }
+   }
+  },
+  {
+   "edge": "overfitting:testing-effect",
+   "show": "same",
+   "ed": "claude",
+   "at": {
+    "from": "step0"
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "换新题才知道",
+     "en": "Only new questions show the truth"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人学得牢不牢，也要考了才知道：读一遍考三遍，一周后比读四遍记得多。",
+     "en": "Whether learning sticks is only known by testing. A week later, reading once and being tested three times beats reading four times."
+    },
+    "to": {
+     "zh": "曲线也会死记：12个旧点一个不差地穿过，可没有点的地方，它就乱飞。",
+     "en": "Curves can also memorise: they pass through all 12 old points exactly, yet where there are no points, they shoot off wildly."
+    }
+   }
+  },
+  {
+   "edge": "working-memory-attention:forgetting-curve",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "想不起来，有时只差一个提示。那要是什么提示都不给，隔一天还能剩多少？",
+     "en": "Sometimes you just need one cue to recall something. Without any cues at all, how much would be left after a day?"
+    },
+    "to": {
+     "zh": "想不起来，就是全没了吗？那里给一点提示，有的词又能想起来。",
+     "en": "When you cannot recall something, is it completely gone? There, a few cues are given, and some words come back."
+    }
+   }
+  },
+  {
+   "edge": "pid-controller:allostatic-load",
+   "show": "contrast",
+   "ed": "claude",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "刹车老是用",
+     "en": "The brake gets used too often"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "刹车老是用，也会磨损。那里讲，身体里关掉压力反应的那一套，也可能这样。",
+     "en": "A brake used too often also wears out. There, the body’s system for switching off the stress response may wear out the same way."
+    },
+    "to": {
+     "zh": "身体要停下来，靠的也是“差多少，推多少”。那里推得太轻，就停不到该停的地方。",
+     "en": "For the body to stop, it also relies on “how far off, how hard to push”. There, if it pushes too weakly, it does not stop where it should."
+    }
+   }
+  },
+  {
+   "edge": "simpsons-paradox:controllability-learned-helplessness",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "没抽签分组",
+     "en": "Groups not picked by lot"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "不抽签分组，别处也出过错。那里有一批猴子不是随机分的，得出的说法后来被推翻。",
+     "en": "Skipping lots for groups has caused errors elsewhere. There, some monkeys were not randomly assigned, and the conclusion fell apart."
+    },
+    "to": {
+     "zh": "分组不抽签，会错成什么样？那里两种手术，合起来看，好坏整个颠倒了。",
+     "en": "What goes wrong without drawing lots? There, two surgeries show which one looks better can flip when the groups are combined."
+    }
+   }
+  },
+  {
+   "edge": "social-influence-frontier:backfire-effect",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "跟风与顶嘴",
+     "en": "Following along vs talking back"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那要是当面反驳呢，人会更固执吗？那里试了52个话题，一个也没有出现。",
+     "en": "What if you argue back to their face: do people dig in harder? There, 52 topics were tested, and the backfire showed up in none."
+    },
+    "to": {
+     "zh": "人不容易被反驳逼急，却容易跟风。那里随手加一个赞，下一个人就更愿意赞。",
+     "en": "People do not dig in easily when rebutted, but they follow the crowd. There, one casual like makes the next person more likely to like too."
+    }
+   }
+  },
+  {
+   "edge": "effect-size-overlap:behavioural-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "有用，差多少",
+     "en": "Helpful, but by how much"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "小小的提醒有多大用？那里试了54种催人健身的办法，停了还有用的只有8%。",
+     "en": "How much do small nudges help? There, 54 methods to get people exercising were tested, and only 8% still worked after they stopped."
+    },
+    "to": {
+     "zh": "多出1.4个百分点，算大还是小？那里教你看两条曲线错开了多少。",
+     "en": "Is 1.4 percentage points more big or small? There, you learn how far apart two curves are."
+    }
+   }
+  },
+  {
+   "edge": "relative-vs-absolute-risk:social-gradient-health",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "三倍是多少人",
+     "en": "Three times: how many people?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "职位最低的一级，死于心脏病的机会约是最高一级的三倍。三倍是多了几个人？",
+     "en": "The lowest job grade has about three times the chance of dying of heart disease as the highest. Three times is how many extra people?"
+    },
+    "to": {
+     "zh": "听到“三倍”，先问原来有多少。那里把两组各一万人画出来数。",
+     "en": "When you hear “three times”, first ask how many there were to begin with. There, two groups of 10,000 people are laid out and counted."
+    }
+   }
+  },
+  {
+   "edge": "causal-inference-frontier:stress-research-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "重做一遍还在吗",
+     "en": "Does it hold up when repeated?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "身体的研究也要重做：摆个威风姿势能压下压力激素？那里两百人重做，没看到。",
+     "en": "Body research needs redoing too: does a powerful pose lower stress hormones? A rerun there with 200 people saw no such effect."
+    },
+    "to": {
+     "zh": "头一次的发现，为什么常常重做不出来？那里比了两类论文，先交计划的，猜对的少一半。",
+     "en": "Why do first findings often fail to repeat? There, papers that filed a plan first had only half as many correct predictions."
+    }
+   }
+  }
+ ]
+}

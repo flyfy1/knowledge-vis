@@ -318,7 +318,7 @@ window.ESSAY_COPY.zh = {
   "ch9.c4": "<strong>会淡。</strong>有用的更正要重复说，说一次不够。",
   "ch9.h.mmr": "一个已经有定论的例子",
   "ch9.p4": "1998 年，一篇只研究了 12 个孩子的论文，让许多家长担心麻疹、腮腺炎、风疹联合疫苗和自闭症有关。2010 年，刊登它的《柳叶刀》撤回了全文。2019 年，丹麦一项研究追踪了 657,461 个孩子，接种过的和没接种过的相比，被诊断为自闭症的风险之比是 0.93（误差范围 0.85 到 1.02），没有升高。2025 年 12 月，世界卫生组织的疫苗安全咨询委员会审阅了 2010 年以来的 31 项研究，重申疫苗与自闭症之间不存在因果关系。",
-  "ch9.p5": "当年担心的家长并不愚蠢。孩子在某个年龄接种，自闭症的迹象也常在相近的年龄被注意到，一前一后，看起来就像因果。这正是第 1 章的陷阱：只看见两件事都发生的孩子。要看清楚，得把没有接种的孩子也数进来。疫苗怎样起作用，见<a href=\"../../../biology/body/how-vaccines-work/\">《疫苗是怎么保护人的》</a>；自己孩子的情况，请问医生。",
+  "ch9.p5": "当年担心的家长并不愚蠢。孩子在某个年龄接种，自闭症的迹象也常在相近的年龄被注意到，一前一后，看起来就像因果。这正是第 1 章的陷阱：只看见两件事都发生的孩子。要看清楚，得把没有接种的孩子也数进来。疫苗怎样起作用，见<a href=\"../../../biology/body/how-vaccines-work/\">《疫苗是怎么保护人的》</a>。",
   "ch9.limit": "<strong>这一章的边界。</strong>没有逆火，不等于人人被说服。接受了一个事实，态度和选择不一定跟着变。实验里的更正又清楚又及时，生活里的常常迟到，还不一定送到需要的人面前。",
   "ch10.title": "能不能提前打预防针？AI 又带来了什么？",
   "toc.ch10": "预防针和 AI（2026）",
@@ -421,7 +421,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.17": "<a href=\"../../../society/networks/why-some-things-go-viral/\">为什么有的东西会火，大多数不会</a>：<a href=\"../../../society/networks/why-some-things-go-viral/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.18": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">绩效考核为什么常常不准：评分者、强制分布和彼得原理</a>：<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.1": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.2": "<a href=\"../../../biology/body/how-vaccines-work/\">疫苗是怎么保护人的</a>",
   "site.rel.3": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>",
   "site.rel.4": "<a href=\"../../../computing/ml/how-a-chatbot-writes/\">聊天 AI 是怎么“写”出一句话的</a>"

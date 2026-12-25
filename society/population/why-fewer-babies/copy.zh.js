@@ -358,7 +358,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.cat": "社会与公共选择",
   "site.crumb.sub": "人口与家庭",
   "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step9\">该课第 9 步</a>",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step9\">该课「问答」</a>",
   "site.bl.2": "<a href=\"../../../childhood/mind/does-birth-order-shape-personality/\">老大、老二、老三，性格真的不一样吗？</a>：<a href=\"../../../childhood/mind/does-birth-order-shape-personality/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.3": "<a href=\"../../../health/evidence/why-people-are-taller-than-before/\">现在的人为什么比以前高？</a>：<a href=\"../../../health/evidence/why-people-are-taller-than-before/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.4": "<a href=\"../../../history/economy/what-the-columbian-exchange-changed/\">哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界</a>：<a href=\"../../../history/economy/what-the-columbian-exchange-changed/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>",

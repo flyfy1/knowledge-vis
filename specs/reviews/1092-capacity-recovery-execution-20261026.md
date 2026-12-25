@@ -2,7 +2,7 @@
 
 Confirmed cause: the original reviewer returned **“Selected model is at capacity. Please try a different model.”** Its terminal `error` / `turn.failed` events, missing final.json, partial cold walkthrough and failed run are preserved. No lesson defect or rejection was inferred.
 
-Following root authorization, a single recovery ran at 2026-10-26 14:08:06 UTC under the existing state, checkout and release locks. It revalidated frozen state/ledger/policy/HEAD and absent workers/STOP, copied immutable before-state and original failed-run evidence into exclusive external directory `/home/songyy/projects/leetcode-hard-campaign-state-20261018/1092-capacity-recovery-20261026-1409/`, then **moved only the three exact untracked partial-review files** into its `partial-review/` tree with matching SHA-256 hashes. The original failed-run directory was untouched. Clean checkout, same candidate and byte-identical state/ledger were verified before launch.
+Following root authorization, a single recovery ran at 2026-10-26 14:08:06 UTC under the existing state, checkout and release locks. It revalidated frozen state/ledger/policy/HEAD and absent workers/STOP, copied immutable before-state and original failed-run evidence into exclusive external directory `~/projects/leetcode-hard-campaign-state-20261018/1092-capacity-recovery-20261026-1409/`, then **moved only the three exact untracked partial-review files** into its `partial-review/` tree with matching SHA-256 hashes. The original failed-run directory was untouched. Clean checkout, same candidate and byte-identical state/ledger were verified before launch.
 
 The unchanged `launch.py --continuous --max-rounds 6` was invoked exactly once. It returned runner **2448642**. At 14:09:25 UTC, the observed state was:
 

@@ -373,6 +373,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.8": "<a href=\"../../../probability/stochastic/monte-carlo/\">蒙特卡洛 · 撒豆子算 π</a>：<a href=\"../../../probability/stochastic/monte-carlo/#step3\">该课第 3 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../how-stars-live-and-die/\">恒星的一生</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.2": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.3": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>"
 };

@@ -156,3 +156,9 @@ Verified-By: Claude Code (claude-opus-5-6, thinking: on, effort unavailable), in
 
 No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`, the same sentence on every medical page).
 - Chapter 8, lead: epa.gov basic information about lead (28 November 2026: cold water only, boiling does not remove lead, certified filter), cdc.gov/lead-prevention drinking water (20 August 2025: formula, certified filters, bottled water).
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Two sentences that sent the reader to a doctor now say what the page cannot judge.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

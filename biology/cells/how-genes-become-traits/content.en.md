@@ -476,7 +476,7 @@ A firm rule follows. The average scores of two groups cannot be compared to see 
 
 Tests sold straight to consumers add another problem. In 2018 a laboratory rechecked samples from 49 people whose raw data had reported a particular change, and 40% of those changes were false alarms. These were samples sent in to be checked, not a fair sample of all results. Still, it is enough to show that raw data need to be confirmed by a specialist laboratory.
 
-The accuracy slider squeezes every kind of error into one number. The 3.0% in the study is the share of volunteers who already had the disease, not a lifetime chance. Risk also depends on age, smoking and blood pressure, which the score cannot see. Whether to take a test, and what to do about a result, are questions for a doctor or a genetic counsellor. {.take}
+The accuracy slider squeezes every kind of error into one number. The 3.0% in the study is the share of volunteers who already had the disease, not a lifetime chance. Risk also depends on age, smoking and blood pressure, which the score cannot see. So this page cannot say whether to take a test, and it cannot read anyone's result. {.take}
 
 ## What do we still not know? {#ch10}
 

@@ -384,6 +384,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.9": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>",
   "site.rel.10": "<a href=\"../../cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>",
   "site.rel.11": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
-  "site.rel.12": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.12": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.13": "<a href=\"../../../variants/claude-code/hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>"
 };

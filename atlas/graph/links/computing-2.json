@@ -1,0 +1,3771 @@
+{
+ "schema": 1,
+ "package": "computing-2",
+ "links": [
+  {
+   "edge": "chromium-renderingng-pipeline:react-two-phase-render-commit",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "网页程序为什么不边算边改？那里先在内存里算完，再一次改好，才轮到这条流水线来画。",
+     "en": "Why not change the page while it computes? There, the work finishes in memory, the page changes once, and this pipeline draws it."
+    },
+    "to": {
+     "zh": "改完网页之后，还要算样式、排版、上色、合成。那里看这条流水线怎么把改动送上屏幕。",
+     "en": "After the change, styles, layout, painting and compositing still remain. Read there how this pipeline sends the change to the screen."
+    }
+   }
+  },
+  {
+   "edge": "acid-transaction:react-two-phase-render-commit",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "要么全改要么不改",
+     "en": "apply all changes or none"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "转账不能只做一半，网页更新也一样：那里先在草稿上算完，再一口气改好。",
+     "en": "A money transfer cannot be done halfway, and neither can a page update. Over there, the draft is finished first, then applied in one go."
+    },
+    "to": {
+     "zh": "那里用一笔转账说明：做到一半停住最糟，所以要么全成，要么当没发生。",
+     "en": "There, a money transfer shows that stopping halfway is worst: either it all happens, or it counts as never having happened."
+    }
+   }
+  },
+  {
+   "edge": "react-jsx-element-object:k8s-declarative-api-objects",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "只写想要的样子",
+     "en": "write only the wanted shape"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里只写界面该长什么样；那里只写“要三份副本”，动手的同样是别人。",
+     "en": "Here you only write what the interface should look like. There you only write “we need three copies,” and someone else does the work too."
+    },
+    "to": {
+     "zh": "网页也能这么写：那里只交一张描述单，真正的网页元素由 React 去建。",
+     "en": "Web pages can work this way too. Over there, you hand over one description, and React builds the real page elements."
+    }
+   }
+  },
+  {
+   "edge": "react-jsx-element-object:v8-orinoco-gc",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用完就扔的对象",
+     "en": "throw away objects after use"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "描述单用过一次就扔。那里看浏览器怎么把这类短命的对象很快收走。",
+     "en": "A description is thrown away after one use. Read there to see how the browser quickly collects objects this short-lived."
+    },
+    "to": {
+     "zh": "谁在不停地造短命对象？那里每次更新界面都新建一批描述单，用完就扔。",
+     "en": "Who keeps creating short-lived objects? Each update there builds a new batch of descriptions and throws them away after use."
+    }
+   }
+  },
+  {
+   "edge": "recursion-divide:react-fiber-double-buffer",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "停不下来与随时停",
+     "en": "pause at any moment, not just finish"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "递归一层套一层，中途不好停。那里把树串成链表，每算 5 毫秒就能歇一下。",
+     "en": "Recursion nests one layer in another, so it is hard to stop midway. There the tree becomes a linked list that can pause every 5 ms."
+    },
+    "to": {
+     "zh": "走完一棵树，最常见的写法是递归。那里看它怎么把大问题层层拆小，再合起来。",
+     "en": "Walking a whole tree is usually written with recursion. Read there how a big problem is split layer by layer, then combined."
+    }
+   }
+  },
+  {
+   "edge": "react-fiber-double-buffer:redis-incremental-rehash",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "长活切成小段做",
+     "en": "cut long jobs into small pieces"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数据库也怕一件事做太久：那里要搬上千万个键，就每条命令顺手搬一格。",
+     "en": "A database fears long jobs too. There, tens of millions of keys must move, so each command moves one slot along the way."
+    },
+    "to": {
+     "zh": "网页也会被长活卡住。那里每干 5 毫秒就让出来，先去响应你的点击。",
+     "en": "Web pages also get stuck behind long tasks. There, work yields every 5 ms so that your click is answered first."
+    }
+   }
+  },
+  {
+   "edge": "react-fiber-double-buffer:chromium-tiling-checkerboarding",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两棵树轮流上场",
+     "en": "two trees take turns on screen"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "浏览器内部也这么干：新画面先在备用的树上画，画好才换下正在用的那棵。",
+     "en": "The browser does the same inside: a new frame is drawn on a spare tree first, and only once finished does it replace the tree in use."
+    },
+    "to": {
+     "zh": "React 也有两棵树：草稿那棵算完之前，屏幕上一直是旧的那棵。",
+     "en": "React also has two trees: until the draft tree is finished, the screen keeps showing the old one."
+    }
+   }
+  },
+  {
+   "edge": "hashing:react-key-reconciliation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "按名字直接查到",
+     "en": "find it directly by name"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "列表打乱以后，怎么马上找到原来那一项？那里给每项一个名字，再按名字查表。",
+     "en": "After a list is shuffled, how do you find an item at once? There, each item gets a name and is looked up by it in a table."
+    },
+    "to": {
+     "zh": "按名字查旧的那一项，为什么不用从头翻？那里看一段文字怎样变成固定长度的数。",
+     "en": "Why not search from the top to find the old item by name? There, see how a piece of text turns into a number of fixed length."
+    }
+   }
+  },
+  {
+   "edge": "big-o-notation:react-key-reconciliation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "从三次方降到一次方",
+     "en": "drop from cubic to linear growth"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一个真实的省法：比对 1,000 个节点，要约 10 亿次，那里只要约 1,000 次。",
+     "en": "One real saving: comparing 1,000 nodes takes about 1 billion steps, while there it takes only about 1,000."
+    },
+    "to": {
+     "zh": "涨得慢的办法一定更快吗？那里让数据变多，看两条线什么时候换位置。",
+     "en": "Is a method that grows more slowly always faster? Let the data grow there and watch when the two lines cross."
+    }
+   }
+  },
+  {
+   "edge": "git-three-way-merge:react-key-reconciliation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "找出哪里变了",
+     "en": "find where things changed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网页更新也要找不同：那里给列表每一项起名字，中间插进一项也不会认错。",
+     "en": "Page updates need to find differences too: there, each list item gets a name, so one inserted in the middle causes no mix-up."
+    },
+    "to": {
+     "zh": "找不同的不只是网页。那里比较文件的不同版本，还要把两个人的改动合起来。",
+     "en": "Web pages are not the only ones that find differences. There, file versions are compared and two people’s changes merged."
+    }
+   }
+  },
+  {
+   "edge": "write-ahead-log-recovery:react-hooks-linked-list",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "照着记录重做一遍",
+     "en": "redo recorded changes in order"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "重做记录要讲顺序。那里从 10 开始，先加 1 再翻倍得 22，反过来得 21。",
+     "en": "Redo records must keep their order. There, starting from 10, adding 1 then doubling gives 22, and the other order gives 21."
+    },
+    "to": {
+     "zh": "那里的数据库断电以后，也是拿出旧数据，把记下的改动按顺序重做一遍。",
+     "en": "After a power cut, the database there also takes the old data and redoes the recorded changes in order."
+    }
+   }
+  },
+  {
+   "edge": "redis-bgsave-cow-aof:react-hooks-linked-list",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "旧值加一串改动",
+     "en": "old value plus a chain of changes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "界面的状态也这么存：一个旧值，加一串排好队的改动，要用时再算。",
+     "en": "Interface state is stored this way too: an old value plus a queue of ordered changes, worked out only when needed."
+    },
+    "to": {
+     "zh": "那里的数据库存盘也分两份：一份是某一刻的全部数据，一份是之后的改动。",
+     "en": "The database there also saves to disk in two parts: all the data as of one moment, and the changes made afterwards."
+    }
+   }
+  },
+  {
+   "edge": "git-tree-snapshots:react-subtree-flags",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "没变的整块跳过",
+     "en": "skip unchanged blocks entirely"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里看指纹就知道子目录没变；那里看一个往上传的标记，就能跳过整棵子树。",
+     "en": "Here a fingerprint shows that a subdirectory is unchanged. There, a flag passed upward lets a whole subtree be skipped."
+    },
+    "to": {
+     "zh": "那里存一整个目录也这么省：子目录没改，就直接用旧的那份，不再存一遍。",
+     "en": "Storing a whole directory saves space the same way there: an unchanged subdirectory reuses its old copy instead of being stored again."
+    }
+   }
+  },
+  {
+   "edge": "react-subtree-flags:chromium-style-invalidation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "只重做受影响的",
+     "en": "recompute only what is affected"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "浏览器也只挑该重算的：改了一个类名，那里先查清会影响谁，再去重算样式。",
+     "en": "The browser also recomputes only what it must: when a class name changes, there it first checks who is affected, then recomputes styles."
+    },
+    "to": {
+     "zh": "那里也在躲开白费的功夫：每个节点记着下面有没有改动，没有就整片跳过。",
+     "en": "Wasted work is avoided there too: each node records whether anything below it changed, and if not, all of it is skipped."
+    }
+   }
+  },
+  {
+   "edge": "binary-numbers:react-subtree-flags",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "每一位是一个开关",
+     "en": "each bit is one switch"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一个数的每一位都能当开关。那里用不同的位记“要插入”“要删除”，一个数全装下。",
+     "en": "Each bit of a number can act as a switch. There, different bits mark “insert” and “delete”, all held in one number."
+    },
+    "to": {
+     "zh": "一个整数怎么同时装下许多开关？那里从每一位代表多少讲起，可以自己拨。",
+     "en": "How can one integer hold many switches at once? There it starts from what each bit stands for, and you can flip them yourself."
+    }
+   }
+  },
+  {
+   "edge": "v8-eventloop-microtasks:react-event-delegation-batching",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这里的规则有个大用处：那里一次点击里改了几次状态，网页只更新一次。",
+     "en": "The rule here has a big use: there, several state changes made within one click update the page only once."
+    },
+    "to": {
+     "zh": "“等这一轮忙完再更新”究竟是什么时候？那里把浏览器的排队规则一步步走给你看。",
+     "en": "When exactly is “update after this round finishes”? There, the browser’s queueing rules are walked through step by step."
+    }
+   }
+  },
+  {
+   "edge": "react-event-delegation-batching:kafka-record-batch-producer",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "攒一批再办",
+     "en": "gather a batch, then act"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里的消息也不一条一条寄：先攒成一批再发，跑一趟能送很多条。",
+     "en": "Over there, messages are not sent one at a time either: they are batched first, so one trip carries many."
+    },
+    "to": {
+     "zh": "网页里也在攒：一次点击里改了好几次状态，那里合成一次更新。",
+     "en": "Web pages batch too: several state changes in one click are merged into one update there."
+    }
+   }
+  },
+  {
+   "edge": "rice-theorem-undecidability:react-compiler-rsc-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "只改有把握的代码",
+     "en": "change only code it is sure of"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这条定理管得到日常工具：那里的编译器只优化守规矩的代码，别的原样放过。",
+     "en": "Everyday tools feel this theorem too: the compiler there only optimizes code that follows the rules and leaves the rest untouched."
+    },
+    "to": {
+     "zh": "编译器能不能看懂所有程序？那里证明了不可能，所以它只能挑有把握的来改。",
+     "en": "Can a compiler understand every program? It is proven there that it cannot, so it only changes code it is sure about."
+    }
+   }
+  },
+  {
+   "edge": "llvm-licm-aliasing-vectorize:react-compiler-rsc-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "没变就别重算",
+     "en": "don’t recompute what has not changed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网页界面也能这么省：那里的编译器自动记住上次的结果，数据没变就直接拿来用。",
+     "en": "Web interfaces save work this way too: the compiler there remembers the last result and reuses it when the data has not changed."
+    },
+    "to": {
+     "zh": "那里把循环里每圈都一样的计算提到外面，只算一次，和这里自动记住结果是一个想法。",
+     "en": "Over there, a calculation that is the same on every loop pass moves out and runs once, the same idea as remembering results here."
+    }
+   }
+  },
+  {
+   "edge": "chromium-layoutng-thrashing:react-layout-vs-passive-effect",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "用 React 时什么时候会踩到它？那里在画面出来之前量尺寸，浏览器就得当场重排。",
+     "en": "When does this trap show up in React? Over there, sizes are measured before the picture appears, so the browser must re-lay out on the spot."
+    },
+    "to": {
+     "zh": "量一次元素的高度为什么会慢？那里拿两种写法比较，看改和量轮着来要多花多少时间。",
+     "en": "Why is measuring an element’s height slow? Compare two approaches there, and see how much extra time alternating changes and reads costs."
+    }
+   }
+  },
+  {
+   "edge": "tearing-vsync:react-layout-vs-passive-effect",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每一帧只有 16.67 毫秒。那里看一段抢在出画前运行的代码怎样把它占掉。",
+     "en": "Each frame has only 16.67 milliseconds. Read there how code that runs before the frame is drawn can use up that time."
+    },
+    "to": {
+     "zh": "画面为什么不能多等一会儿？那里看画得有快有慢时，屏幕上怎么一顿一顿。",
+     "en": "Why can’t a frame just wait a little longer? There, see how the screen stutters when frames are drawn at an uneven pace."
+    }
+   }
+  },
+  {
+   "edge": "twos-complement-overflow:react-lanes-scheduler",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "取反加一挑出一位",
+     "en": "negate and add one to pick a bit"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "取反再加一不只用来表示负数：那里靠它一步挑出最着急的那件事。",
+     "en": "Negating and then adding one does more than store negative numbers. Over there, it picks out the most urgent task in one step."
+    },
+    "to": {
+     "zh": "一个数和它的负数逐位比，为什么只剩最低的那个 1？那里讲负数是怎么存的。",
+     "en": "When a number is compared bit by bit with its negative, why does only the lowest 1 remain? Read there how negative numbers are stored."
+    }
+   }
+  },
+  {
+   "edge": "scheduling-turnaround-response:react-lanes-scheduler",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "急事短活先办",
+     "en": "urgent and short jobs go first"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网页里也在排队：一个长列表还没画完，按键来了，那里让按键先走。",
+     "en": "The web also queues up work: a long list is still being drawn when a key press arrives, and there the key press goes first."
+    },
+    "to": {
+     "zh": "先来的先做，还是短的先做？那里算同一批活换个顺序，平均要等多久。",
+     "en": "Who goes first: the earliest arrival or the shortest job? There, the same batch is reordered and the average wait worked out."
+    }
+   }
+  },
+  {
+   "edge": "react-lanes-scheduler:display-latency",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "按键到亮屏的一段",
+     "en": "the stretch from key to screen"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "按键处理得快，屏幕就亮得快吗？那里把从点鼠标到亮起来的时间一段段拆开。",
+     "en": "Does faster key handling light the screen sooner? There, the time from mouse click to light is split into pieces."
+    },
+    "to": {
+     "zh": "中间有一段花在网页程序里。那里看按键怎样插到一个慢更新的前面。",
+     "en": "Part of the time is spent in web program code. Read there to see how a key press gets in ahead of a slow update."
+    }
+   }
+  },
+  {
+   "edge": "v8-pointer-tagging-compression:redis-embstr-listpack-encodings",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "小数字塞进指针",
+     "en": "store small numbers inside pointers"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数据库也会这招：那里把整数直接放进本该存地址的格子，省掉一块内存。",
+     "en": "Databases do this too: over there, an integer goes straight into a slot meant for an address, saving a block of memory."
+    },
+    "to": {
+     "zh": "浏览器里的小整数也不另占地方。那里看它怎样用最后一位区分数字和地址。",
+     "en": "Small integers in the browser take no extra space either. Read there how it tells a number from an address by the last bit."
+    }
+   }
+  },
+  {
+   "edge": "cache-latency-staircase:redis-embstr-listpack-encodings",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "少跳一次更快",
+     "en": "one fewer jump is faster"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里的字符串从 44 字节长到 45 字节，就得放到另一块内存，读它要多跳一次。",
+     "en": "Over there, a string that grows from 44 to 45 bytes must go into another block of memory, so reading it takes one more jump."
+    },
+    "to": {
+     "zh": "为什么要把两块内存挤成一块？那里量出数据离得越远，读一次要等多久。",
+     "en": "Why squeeze two blocks of memory into one? There, the wait for one read is measured as the data sits farther away."
+    }
+   }
+  },
+  {
+   "edge": "redis-embstr-listpack-encodings:nginx-memory-pool",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "少向系统要内存",
+     "en": "ask the system for less memory"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里省得更彻底：每个请求先拿一大块，用完整块还掉，不再一小份一小份地要。",
+     "en": "Over there, the saving goes further: each request takes one large block and returns it whole, instead of asking for small pieces."
+    },
+    "to": {
+     "zh": "那里把说明和内容放进同一个 64 字节的格子，本来要两次内存，现在一次就够。",
+     "en": "Over there, the header and the content share one 64-byte cell, so what took two memory allocations now takes one."
+    }
+   }
+  },
+  {
+   "edge": "hashing:redis-incremental-rehash",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "表快装满时要换一张大的。那里有上千万个键，看它怎么不停下服务就搬完。",
+     "en": "A nearly full table needs a bigger one. There, see how tens of millions of keys move without stopping the service."
+    },
+    "to": {
+     "zh": "先看懂一个键怎样算成一个固定的数，才知道它该放进哪一格、搬家时去哪里。",
+     "en": "Understand first how a key becomes a fixed number, and then you know which slot it belongs in and where it goes during a move."
+    }
+   }
+  },
+  {
+   "edge": "redis-incremental-rehash:k8s-rolling-update",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "新旧并存慢慢换",
+     "en": "swap old and new gradually"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "换程序版本也能这样搬：那里新旧两版一起服务，先上几个新的，再撤几个旧的。",
+     "en": "A version change can work the same way: old and new versions serve together, with a few new ones started before old ones go."
+    },
+    "to": {
+     "zh": "那里搬的是数据：新旧两张表同时留着，每来一条命令只搬一格。",
+     "en": "Over there, data is what gets moved: the old and new tables are both kept, and each command moves one slot."
+    }
+   }
+  },
+  {
+   "edge": "redis-zset-skiplist:kafka-partitioned-log-segments",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用跳表找到那一段",
+     "en": "find the segment with a skiplist"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也用跳表：一条日志切成许多段，要找某个位置，先靠它找到是哪一段。",
+     "en": "A skiplist is used there too: a log is cut into many segments, and it first finds which segment holds a given position."
+    },
+    "to": {
+     "zh": "这里的许多段是用跳表管着的。那里看跳表怎样先大步跳，再小步走。",
+     "en": "The many segments here are managed by a skip list. Read there how a skip list first jumps far, then walks in small steps."
+    }
+   }
+  },
+  {
+   "edge": "redis-zset-skiplist:nginx-rbtree-timers",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两种排好序的办法",
+     "en": "two ways to stay sorted"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "要让数据一直有序，还有别的路：那里用红黑树，马上能找到最早到期的那个。",
+     "en": "Keeping data in order has other routes: a red-black tree there finds the earliest-due item at once."
+    },
+    "to": {
+     "zh": "排好序不一定要用会调平衡的树。那里靠随机的层数，也能走得很快。",
+     "en": "Keeping data sorted does not require a tree that rebalances itself. Over there, random levels also make it fast to walk."
+    }
+   }
+  },
+  {
+   "edge": "amdahl-gustafson-bus-cap:redis-io-threads",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "能分的才能变快",
+     "en": "only splittable work gets faster"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里大半时间花在收发上。把这部分分给几个线程，看能快多少。",
+     "en": "Most of the time there goes to sending and receiving. Split that part among several threads and see how much faster it gets."
+    },
+    "to": {
+     "zh": "线程加倍，速度为什么不加倍？那里算不能分的那段活怎样封住上限。",
+     "en": "Why doesn’t doubling the threads double the speed? Read there how the part that cannot be split caps the speed."
+    }
+   }
+  },
+  {
+   "edge": "syscall-cost:redis-io-threads",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "收发比查找还贵",
+     "en": "sending costs more than lookups"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "查一次内存很快，大半时间却耗在收发上。那里看怎么把收发分给别的线程。",
+     "en": "A memory lookup is fast; most of the time goes to sending and receiving. There, see how that work goes to other threads."
+    },
+    "to": {
+     "zh": "收发为什么这么贵？那里量一次进出操作系统要花多久。",
+     "en": "Why is sending and receiving so costly? There, the time to cross into and out of the operating system is measured."
+    }
+   }
+  },
+  {
+   "edge": "montecarlo:redis-active-expire",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "抽几个估全部",
+     "en": "sample a few to estimate the whole"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数据库也抽样：那里每轮随便抽 20 个键，看过期的多不多，再决定要不要接着抽。",
+     "en": "Databases sample too. Over there, each round picks 20 keys at random to see how many have expired, then decides whether to keep sampling."
+    },
+    "to": {
+     "zh": "只抽 20 个，能猜准全部吗？那里随机撒点，没有公式的心形也量得出面积。",
+     "en": "Can picking just 20 guess the whole correctly? There, random dots measure the area of a heart shape that has no formula."
+    }
+   }
+  },
+  {
+   "edge": "redis-active-expire:nginx-rbtree-timers",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "抽查还是排队",
+     "en": "sample or queue"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里不抽查，把所有到期时间排好，每次先看最早的那个，一个也不漏。",
+     "en": "Over there, nothing is sampled: all expiry times are sorted, and the earliest is checked first each time, so none is missed."
+    },
+    "to": {
+     "zh": "东西太多时排队也费劲。那里每次只抽 20 个，允许一些过期的晚点再清。",
+     "en": "With too much data, queueing gets hard too. Over there, each round samples only 20, and some expired items may wait a bit longer."
+    }
+   }
+  },
+  {
+   "edge": "page-replacement:redis-approx-lru-morris-lfu",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "该丢掉哪一个",
+     "en": "pick which one to evict"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数据库内存满了也要挑一个扔。那里不看全部，只随便抽 5 个，扔最久没用的。",
+     "en": "A database must evict something when memory is full. Over there, it samples 5 at random and evicts the least recently used."
+    },
+    "to": {
+     "zh": "先看不抽样会怎样：那里一步步地换，比较几种“该扔谁”的规则。",
+     "en": "First see what happens without sampling. There, several rules for “what to evict” are compared step by step."
+    }
+   }
+  },
+  {
+   "edge": "redis-approx-lru-morris-lfu:pg-shared-buffers-clock",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "抽样还是转圈",
+     "en": "sample or sweep around"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里不抽样，用一根转圈的指针：每经过一次减一分，减到零的让出位置。",
+     "en": "Over there, nothing is sampled. A hand goes round the clock, taking one point off each pass, and whatever reaches zero gives up its place."
+    },
+    "to": {
+     "zh": "不转圈也能挑：那里随便抽 5 个来比，扔掉其中最久没用的。",
+     "en": "You can choose without a rotating hand too: there, 5 are picked at random and the least recently used one is thrown out."
+    }
+   }
+  },
+  {
+   "edge": "exp-log:redis-approx-lru-morris-lfu",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "越大越难加一",
+     "en": "make each increment harder as it grows"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一个最大只能到 255 的数，怎么记下一百万次访问？那里让它越往后加得越慢。",
+     "en": "How can a number capped at 255 record a million accesses? Over there, each increment becomes slower as the count goes up."
+    },
+    "to": {
+     "zh": "越往后越难加一，涨得就像对数。那里反过来问：2 的几次方是 32？",
+     "en": "Each step up gets harder to add one to, growing like a logarithm. Over there, the question is turned around: 2 to what power is 32?"
+    }
+   }
+  },
+  {
+   "edge": "redis-hash-slots:kafka-record-batch-producer",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "扩容时谁要搬",
+     "en": "who has to move when scaling out"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里没有这层格子，直接按分区个数来分。分区一加，同一个名字就可能去了别处。",
+     "en": "Kafka has no such layer of slots: it splits directly by the number of partitions. Add one, and the same name may land elsewhere."
+    },
+    "to": {
+     "zh": "那里多隔了一层：先分进 16,384 个固定的格子，加机器时整格搬走就行。",
+     "en": "Redis adds one more layer: keys first go into 16,384 fixed slots, and when machines are added, whole slots simply move."
+    }
+   }
+  },
+  {
+   "edge": "rss:redis-hash-slots",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先分格再分人",
+     "en": "slot first, then core"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里先算格子再查表；那里把 16,384 个格子分给几台机器，也是改表就能搬家。",
+     "en": "Here the slot is computed, then looked up in a table. Over there, the 16,384 slots are shared among machines; moving them is a table change."
+    },
+    "to": {
+     "zh": "网卡分包也这么做：先算出格子，再查表看归哪个核心，忙不过来就改表。",
+     "en": "Network cards split packets this way too: compute the slot, look up in a table which core it goes to, and change the table when overloaded."
+    }
+   }
+  },
+  {
+   "edge": "binary-numbers:redis-scan-reverse-cursor",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "把二进制倒着加",
+     "en": "count in reversed binary"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "把二进制倒着加会数出什么？那里的顺序是 0、4、2、6，表变大时也不漏。",
+     "en": "What do you count if you add in binary in reverse? Over there the order is 0, 4, 2, 6, and no key is missed even as the table grows."
+    },
+    "to": {
+     "zh": "这里的 4 为什么排在 0 后面？先去那里看每一位代表多少，再倒过来加就懂了。",
+     "en": "Why does 4 come right after 0 here? First look there at what each bit stands for, then add in reverse and it makes sense."
+    }
+   }
+  },
+  {
+   "edge": "embeddings:redis-vector-sets-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "有了这些坐标，怎么在一大堆里很快找到最像的？那里把这件事做进了数据库。",
+     "en": "With these coordinates, how do you quickly find the closest match in a huge pile? Over there, the database itself does this job."
+    },
+    "to": {
+     "zh": "意思相近怎么能算出来？那里把词变成一串数，意思近的词，位置也近。",
+     "en": "How can closeness of meaning be calculated? There, words become lists of numbers, and words close in meaning sit close together."
+    }
+   }
+  },
+  {
+   "edge": "quantization:redis-vector-sets-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "少用几位省内存",
+     "en": "save memory with fewer bits"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "除了模型，存向量也能这样省：那里每个数只用 8 位，内存只要四分之一。",
+     "en": "Besides models, storing vectors can save space the same way: over there, each number uses only 8 bits, so memory needs only a quarter."
+    },
+    "to": {
+     "zh": "每个数只用 8 位够不够？那里看位数减少以后，省下多少，又差了多少。",
+     "en": "Is 8 bits per number enough? There, see how much is saved as the bit count falls, and how much accuracy is lost."
+    }
+   }
+  },
+  {
+   "edge": "redis-vector-sets-frontier:pg-aio-skipscan-pgvector-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "在库里找最像的",
+     "en": "find the closest match in a database"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "另一种数据库也能做同样的查找：那里靠一个插件，用的也是分层跳着找的图。",
+     "en": "Another kind of database can do the same lookup. Over there, a plugin uses a layered graph that is also searched by skipping."
+    },
+    "to": {
+     "zh": "放在内存里的数据库也加了这种查找。那里还把每个数压到 8 位来省内存。",
+     "en": "An in-memory database has this kind of lookup too. Over there it also squeezes each number down to 8 bits to save memory."
+    }
+   }
+  },
+  {
+   "edge": "epoll-io-uring:redis-event-loop",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里只用一个线程就管住许多连接，靠的正是这里的“谁好了叫我”。",
+     "en": "Over there, one thread manages many connections, relying on exactly the “tell me when someone is ready” idea used here."
+    },
+    "to": {
+     "zh": "一个线程怎么知道谁有话说？那里比较挨个去问和只等通知，差多少。",
+     "en": "How does one thread know who has something to say? There, asking each in turn is compared with just waiting for notice."
+    }
+   }
+  },
+  {
+   "edge": "redis-event-loop:nginx-epoll-reuseport",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "那里开了几个这样的循环，每个进程一个。新问题来了：一个新连接该由谁接？",
+     "en": "Over there, several such loops are run, one per process. A new problem follows: which one should accept a new connection?"
+    },
+    "to": {
+     "zh": "那里只有一个循环。看它怎么做到不用锁，以及一条慢命令怎样卡住所有人。",
+     "en": "Over there, there is only one loop. See how it avoids locks, and how one slow command can hold everyone up."
+    }
+   }
+  },
+  {
+   "edge": "mutex-critical-section:redis-event-loop",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "上锁还是排队",
+     "en": "lock or queue up"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "不用锁还有一条路：那里所有命令排成一队，由一个线程做，根本没有人争。",
+     "en": "Another path avoids locks: over there, all commands line up and one thread runs them, so no one competes."
+    },
+    "to": {
+     "zh": "要是让很多线程一起改同一份数据呢？那里看为什么要上锁，锁又挡住了谁。",
+     "en": "What if many threads change the same data together? Read there why locks are needed, and whom they hold back."
+    }
+   }
+  },
+  {
+   "edge": "redis-event-loop:v8-eventloop-microtasks",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一件慢全都等",
+     "en": "one slow job makes everyone wait"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网页也是这样排队的。那里有一队小任务，一直清不空，别的事就永远轮不到。",
+     "en": "The web queues the same way. Over there, if a queue of small tasks never empties, other work never gets its turn."
+    },
+    "to": {
+     "zh": "数据库里也有同样的毛病：那里一条命令翻遍所有的键，后面的人全在等。",
+     "en": "The database has the same flaw: over there, one command scans all keys, and everyone behind it has to wait."
+    }
+   }
+  },
+  {
+   "edge": "latency-bandwidth:redis-resp-pipelining",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "少等几个来回",
+     "en": "skip a few round trips"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里一问一答来回要 200 微秒。看把许多问题一次寄出去能省多少。",
+     "en": "Over there, one question and answer takes 200 microseconds for the round trip. See how much is saved by sending many questions at once."
+    },
+    "to": {
+     "zh": "网速快，为什么一问一答还是慢？那里把“路上要多久”和“一次能运多少”分开看。",
+     "en": "The network is fast, so why is one question and answer still slow? There, travel time and capacity are looked at separately."
+    }
+   }
+  },
+  {
+   "edge": "nas-file-protocols:redis-resp-pipelining",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "慢在一趟趟来回",
+     "en": "slowed by round trip after round trip"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也被来回拖慢：命令一条条等回答就慢，把一批一起发出去就快了。",
+     "en": "Over there, round trips slow things down too: waiting for the reply to each command is slow, while sending a batch together is fast."
+    },
+    "to": {
+     "zh": "那里复制一千个小文件也慢在同一处：每个文件都要来回问好几趟。",
+     "en": "Copying a thousand small files over there is slow for the same reason: each file takes several round trips of asking and answering."
+    }
+   }
+  },
+  {
+   "edge": "fork-copy-on-write:redis-bgsave-cow-aof",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "数据库边干活边存盘，靠的就是它。那里看写得越猛，要多占多少内存。",
+     "en": "This is how a database saves to disk while it keeps working. There, see how much extra memory heavier writing takes."
+    },
+    "to": {
+     "zh": "“写的时候才复制”是什么意思？那里看两个进程怎样先共用内存，改哪页抄哪页。",
+     "en": "What does “copy only when written” mean? Read there how two processes first share memory, and copy each page only when it is changed."
+    }
+   }
+  },
+  {
+   "edge": "huge-pages:redis-bgsave-cow-aof",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "改几个字抄一大页",
+     "en": "copy a whole page to change a few words"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "大页也有坏处：那里存盘的时候只改几个字，却要抄走整整 2 MiB。",
+     "en": "Huge pages have a downside too: over there, saving to disk may change just a few words but still copy a whole 2 MiB."
+    },
+    "to": {
+     "zh": "一页为什么会有 2 MiB 那么大？那里看大页本来是用来省什么的。",
+     "en": "Why is one page as big as 2 MiB? Read there to see what huge pages were originally meant to save."
+    }
+   }
+  },
+  {
+   "edge": "redis-bgsave-cow-aof:pg-mvcc-snapshot",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "留住那一刻的样子",
+     "en": "keep a moment’s state"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也要留住某一刻的样子，不过不抄内存，而是让每一行多留几个版本。",
+     "en": "Over there, the goal is also to keep the state of one moment, but without copying memory: each row keeps several versions."
+    },
+    "to": {
+     "zh": "那里用另一种办法定住那一刻：整份内存先共用，谁要改就先抄一页。",
+     "en": "Over there, the moment is pinned another way: all memory is shared at first, and whoever wants to change a page copies it first."
+    }
+   }
+  },
+  {
+   "edge": "block-file-object-storage:git-repository-regions",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "按名字整件存取",
+     "en": "fetch whole objects by name"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "你电脑里就可能有一个小的对象仓库：那里提交过的内容按名字存进去，再也不改。",
+     "en": "Your computer may already hold a small object store: over there, what was committed is saved under its name and never changed again."
+    },
+    "to": {
+     "zh": "那里把三种存法摆在一起：按格子、按文件夹，还有像这里这样按名字整件存取。",
+     "en": "Over there, the three ways of storing sit side by side: by block, by folder, and by whole object fetched by name, as this repository does."
+    }
+   }
+  },
+  {
+   "edge": "git-repository-regions:kafka-consumer-groups-rebalance",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "数据不动书签动",
+     "en": "data stays put, bookmark moves"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也是数据不动，只挪书签：谁读到了哪里，就记下一个数。",
+     "en": "Over there, the data stays put and only the bookmark moves: whoever has read up to where is recorded as a number."
+    },
+    "to": {
+     "zh": "那里换到新版本也很轻：存好的内容都不动，改的只是一张几十字节的小纸条。",
+     "en": "Switching versions over there is light too: stored content does not move; only a small note of a few dozen bytes changes."
+    }
+   }
+  },
+  {
+   "edge": "git-tree-snapshots:container-oci-layer-chainid",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "改一处要重做多少",
+     "en": "how much a change makes you redo"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也共用没变的部分，可是一层叠一层：底下一层变了，上面的都得重来。",
+     "en": "Over there, unchanged parts are shared too, but layers stack on layers: if a bottom layer changes, every layer above must be redone."
+    },
+    "to": {
+     "zh": "那里不叠层，用的是树：改一个文件，只重写从它到最上面的那几个目录。",
+     "en": "There, no layers are stacked: it uses a tree. Change one file, and only the folders from it up to the top are rewritten."
+    }
+   }
+  },
+  {
+   "edge": "fork-copy-on-write:git-tree-snapshots",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "没改的就共用",
+     "en": "share whatever has not changed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里把这个想法用在文件夹上：新旧两个版本共用没改的部分，只重写改过的。",
+     "en": "Over there, this idea is applied to folders: old and new versions share the unchanged parts, and only the changed ones are rewritten."
+    },
+    "to": {
+     "zh": "内存也这样省：那里两个进程先共用同样的页，谁改了哪页才抄哪页。",
+     "en": "Memory is saved this way too: over there, two processes first share the same pages, and a page is copied only when one of them changes it."
+    }
+   }
+  },
+  {
+   "edge": "system-call:git-index-stat-cache",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "问系统文件变没变",
+     "en": "ask the system if a file changed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里要检查很多文件，每个只向系统问一次大小和时间，不用打开来读。",
+     "en": "Over there, many files are checked, and each is asked only once for its size and time, without being opened and read."
+    },
+    "to": {
+     "zh": "问一个文件的大小和时间，也得请操作系统代劳。那里看这一趟是怎么进出的。",
+     "en": "Asking for a file’s size and time also needs the operating system to do it. Read there how each trip in and out works."
+    }
+   }
+  },
+  {
+   "edge": "nas-file-protocols:git-index-stat-cache",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先看修改时间",
+     "en": "check the modified time first"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也先看修改时间，再决定信不信旧记录，还会碰上同一秒里改两次的麻烦。",
+     "en": "There too, the modification time helps decide whether to trust the old record, and two edits within one second cause trouble."
+    },
+    "to": {
+     "zh": "那里的文件在别的机器上，也靠修改标记判断手里的旧副本还能不能用。",
+     "en": "The files over there live on another machine, and change markers also show whether the old copy in hand can still be used."
+    }
+   }
+  },
+  {
+   "edge": "git-index-stat-cache:lock-free-cas-aba",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "看着没变却变过",
+     "en": "looks unchanged but was changed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "看起来没变，其实变过又变回来：那里几个线程同时干活，也栽在这上面。",
+     "en": "Something looks unchanged, yet it changed and changed back. Over there, several threads working at once also fall into this trap."
+    },
+    "to": {
+     "zh": "文件也会骗人：那里同一秒里改了内容，大小又正好一样，就看不出变过。",
+     "en": "Files can deceive too: there, content changed within the same second, at exactly the same size, goes unnoticed."
+    }
+   }
+  },
+  {
+   "edge": "v8-orinoco-gc:git-refs-head-reflog",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "没人指着才回收",
+     "en": "reclaim what nothing points to"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也从几个起点顺着找，找不到的才清，不过会先留 30 天，让你能反悔。",
+     "en": "Over there, the search starts from several roots and follows links. Only unreachable items are cleared, but kept 30 days so you can undo."
+    },
+    "to": {
+     "zh": "网页里的内存也这样清：从起点找不到的对象就收走。那里看它怎样收得快。",
+     "en": "Web page memory is cleared this way too: objects unreachable from the roots are collected. Read there how it does this quickly."
+    }
+   }
+  },
+  {
+   "edge": "git-refs-head-reflog:pg-vacuum-xid-wraparound",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "旧的先留一阵",
+     "en": "keep old things a while"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里的旧数据也不立刻扔：只要还有人可能要看旧样子，就得一直留着。",
+     "en": "Old data there is not thrown away right away either: as long as someone may still need to see an old version, it must be kept."
+    },
+    "to": {
+     "zh": "那里误删的版本也能找回来：没人指着的提交，先留 30 天再清。",
+     "en": "Over there, a version deleted by mistake can be recovered: commits that nothing points to are kept 30 days before being cleared."
+    }
+   }
+  },
+  {
+   "edge": "git-three-way-merge:k8s-declarative-api-objects",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "三份放在一起比",
+     "en": "compare three copies together"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "你现在写的、上次交的、系统里的，三份放在一起比：那里更新配置用的也是这招。",
+     "en": "Compare three copies: what you wrote, what you submitted last time, and what the system holds. Over there, config updates use this."
+    },
+    "to": {
+     "zh": "为什么更新配置要比三份？那里看只比两份时，为什么分不清是谁改的。",
+     "en": "Why compare three copies to update a configuration? Read there why comparing only two copies cannot tell who made the change."
+    }
+   }
+  },
+  {
+   "edge": "common-ancestry-phylogeny:git-three-way-merge",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先找共同的祖先",
+     "en": "find the common ancestor first"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "合并两个人的改动，也得先找共同的祖先。那里看找到以后怎么知道谁改了什么。",
+     "en": "To merge two people’s changes, you must first find a common ancestor. Over there, see how to know who changed what once it is found."
+    },
+    "to": {
+     "zh": "生物也这样认亲：人不是黑猩猩变的，往回找，两边会碰到同一个祖先。",
+     "en": "Living things trace relatives this way too. Humans did not evolve from chimpanzees; going back far enough, the lines meet at one ancestor."
+    }
+   }
+  },
+  {
+   "edge": "predictive-compression-entropy:git-packfile-delta",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "存代码也只存不一样的地方：那里两个版本很像，就只记下改了哪几处。",
+     "en": "Code storage also keeps only what differs: over there, when two versions are very alike, only the changed spots are recorded."
+    },
+    "to": {
+     "zh": "照片和声音也这样省：那里先猜下一个是什么，只把猜不中的部分存下来。",
+     "en": "Photos and sound are saved this way too: over there, the next value is first guessed, and only the part that misses the guess is stored."
+    }
+   }
+  },
+  {
+   "edge": "binary-search:git-packfile-delta",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一半一半地找",
+     "en": "search by halves"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里要从很多指纹里找一个，先看开头缩小范围，再一半一半地找。",
+     "en": "Over there, to find one among many fingerprints, first use the beginning to narrow the range, then search by halves."
+    },
+    "to": {
+     "zh": "一半一半地找有多快？那里看每比一次，剩下的就少一半。",
+     "en": "How fast is searching by halves? There, see how each comparison cuts what remains in half."
+    }
+   }
+  },
+  {
+   "edge": "git-packfile-delta:kafka-partitioned-log-segments",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "大文件配小目录",
+     "en": "a small index for a big file"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也是大文件配小目录，不过目录隔一段才记一笔，剩下的往后翻几步。",
+     "en": "Over there too, a big file gets a small directory that records only every so often, and a few steps are walked for the rest."
+    },
+    "to": {
+     "zh": "那里的大文件也配一个小目录，每样东西都记了位置，还先按开头分了 256 格。",
+     "en": "Over there, big files get a small directory. Each item’s position is recorded, and entries are first split into 256 buckets by first byte."
+    }
+   }
+  },
+  {
+   "edge": "lsm-tree-compaction:git-reftable-sha256-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "删除也是写一笔",
+     "en": "record deletions as entries too"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "存代码的工具也学了它：那里删一个分支，也是写一条“已删除”，旧文件先不动。",
+     "en": "The code storage tool learned this too: over there, deleting a branch writes a “deleted” entry, and old files are left alone for now."
+    },
+    "to": {
+     "zh": "那里整个数据库都这样做：只往后写，删除也写一笔，过后再合并。",
+     "en": "Over there, the whole database works this way: it only writes forward, deletions are written as entries too, and merging happens later."
+    }
+   }
+  },
+  {
+   "edge": "bits-of-security:git-reftable-sha256-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "旧指纹还安全吗",
+     "en": "are old fingerprints still safe"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "旧的指纹算法已经被人造出过两份撞在一起的文件。那里看一个老工具怎么换新的。",
+     "en": "Old fingerprint algorithms are already broken: two different files were made to share one fingerprint. See how an old tool moved on."
+    },
+    "to": {
+     "zh": "“安全”也能用数说清楚：那里看破解一次大约要算多少遍，差几位又差多少。",
+     "en": "Security can be stated in numbers. Over there, see roughly how many computing steps a break takes, and how a few extra bits change that."
+    }
+   }
+  },
+  {
+   "edge": "hashing:git-blob-content-addressing",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "那里直接拿指纹当名字：内容一样，名字就一样，同一份只存一次。",
+     "en": "Over there, the fingerprint is used directly as the name: same content, same name, so an identical copy is stored only once."
+    },
+    "to": {
+     "zh": "内容为什么能变成一个名字？那里可以自己输入一段字，看它变成多长的指纹。",
+     "en": "How can content become a name? There, type in a string yourself and see how long a fingerprint it becomes."
+    }
+   }
+  },
+  {
+   "edge": "certificates-chain-of-trust:git-blob-content-addressing",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "这里签的是指纹，不是原文。那里给内容起名也用指纹，改一个字，名字就全变了。",
+     "en": "Here the fingerprint is signed, not the original text. There, names come from fingerprints too: change one character and the name changes."
+    },
+    "to": {
+     "zh": "指纹还能用来签名：那里看网站怎样只签一小段指纹，就证明整段话没被改过。",
+     "en": "A fingerprint can also be signed: over there, see how a website signs just a short fingerprint to prove the whole text is unchanged."
+    }
+   }
+  },
+  {
+   "edge": "git-blob-content-addressing:container-oci-layer-chainid",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "用指纹当名字",
+     "en": "use a fingerprint as the name"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "装软件用的镜像也这样起名：那里两个镜像有相同的一层，硬盘上只存一份。",
+     "en": "Software images are named this way too: over there, two images share an identical layer, and only one copy is stored on disk."
+    },
+    "to": {
+     "zh": "那里给每个文件的内容都这样起名，还能看到算名字之前要在前面加上什么。",
+     "en": "Over there, every file’s content is named this way, and you can also see what gets added in front before the name is computed."
+    }
+   }
+  },
+  {
+   "edge": "graph-algorithms:git-commit-dag",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里的历史就是一张图：每次提交指向上一次，箭头只往回指。",
+     "en": "Over there, the history is a graph: each commit points back to the previous one, and the arrows point only backward."
+    },
+    "to": {
+     "zh": "要在这样的图里一步步走遍所有点，那里有现成的办法，可以看着它走。",
+     "en": "Walking through every point of a graph like this one takes a ready-made method. Over there, you can watch it run."
+    }
+   }
+  },
+  {
+   "edge": "git-commit-dag:pg-slotted-page-hot",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "改就写一份新的",
+     "en": "write a new copy on each change"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数据库改一行也不擦旧的：那里在旁边写一个新的，再让旧的指向它。",
+     "en": "A database does not erase the old row when it changes one. Over there, the new version is written beside it, and the old one points to it."
+    },
+    "to": {
+     "zh": "那里改历史也不擦旧的：改一句说明，就生成一个新的提交，旧的还在。",
+     "en": "Over there, rewriting history does not erase the old either: change one commit message, and a new commit is created while the old one stays."
+    }
+   }
+  },
+  {
+   "edge": "page-faults:git-protocol-partial-clone",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "用到才去取",
+     "en": "fetch when first used"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里下载代码也这样：先不拿旧文件的内容，打开哪个才去取哪个。",
+     "en": "Over there, downloading code works the same way: old files’ contents are not fetched first, and each is fetched only when it is opened."
+    },
+    "to": {
+     "zh": "程序的内存也是用到才给：那里看第一次碰一页时发生了什么。",
+     "en": "Program memory is also given only when used. Read there what happens the first time a page is touched."
+    }
+   }
+  },
+  {
+   "edge": "git-protocol-partial-clone:container-frontier-microvm-erofs-wasi",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先跑起来再下载",
+     "en": "run first, download later"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里启动程序也不等全部下载完：有人量过，开头只读到 6.4% 的数据。",
+     "en": "Over there, a program starts without waiting for the full download: someone measured that just 6.4% of the data is read at the start."
+    },
+    "to": {
+     "zh": "那里下载一大段历史也不全拿：先要目录，旧文件的内容等用到时再取。",
+     "en": "Over there, a long history is not fully fetched either: directories come first, and old contents are fetched only when needed."
+    }
+   }
+  },
+  {
+   "edge": "compile-a-loop:llvm-three-phase-ir",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "从一行代码到机器指令，中间还隔着一种通用的语言。那里看它有什么用。",
+     "en": "From one line of code to machine instructions, there is still a general language in between. Over there, see what it is for."
+    },
+    "to": {
+     "zh": "先看一个小循环编译完长什么样：那里把每条指令和原来的代码对上。",
+     "en": "First see what a small loop looks like once compiled: over there, each machine instruction is matched to the original code."
+    }
+   }
+  },
+  {
+   "edge": "isa-contract:llvm-three-phase-ir",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "中间放一份约定",
+     "en": "put a shared agreement in between"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里在语言和芯片之间也放了一份约定，几种语言、几种芯片就不用一对一对地写。",
+     "en": "Over there, an agreement also sits between languages and chips, so several languages and several chips need not be written pair by pair."
+    },
+    "to": {
+     "zh": "芯片和程序之间也有这样一份约定：那里看换了芯片，老程序为什么还能跑。",
+     "en": "Chips and programs have such an agreement too. Read there why old programs still run after a chip is swapped."
+    }
+   }
+  },
+  {
+   "edge": "llvm-three-phase-ir:pg-query-pipeline",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "文字变成树再执行",
+     "en": "text becomes a tree and then runs"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "查数据库的一句话也走这条路：先拆成树，再挑一个省力的做法，最后执行。",
+     "en": "A database query takes this path too: it is parsed into a tree, an efficient plan is picked, and then it runs."
+    },
+    "to": {
+     "zh": "那里把程序代码也先拆开，再改得省力，最后变成芯片能跑的指令。",
+     "en": "Over there, program code is split apart first, made more efficient, and finally turned into instructions a chip can run."
+    }
+   }
+  },
+  {
+   "edge": "llvm-three-phase-ir:v8-tiered-pipeline",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先编好还是边跑边编",
+     "en": "compile first or compile while running"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网页脚本没工夫先编译好。那里先凑合着跑，发现哪段常用，再仔细编译。",
+     "en": "Web scripts have no time to compile fully first. Over there, code is first run roughly, then the hot parts are compiled carefully."
+    },
+    "to": {
+     "zh": "那里在运行之前就把程序编译好，可以慢慢优化，不怕用户在等。",
+     "en": "Over there, the program is compiled before it runs, so it can be optimized slowly without the user having to wait."
+    }
+   }
+  },
+  {
+   "edge": "llvm-o0-alloca-stack:v8-ignition-bytecode",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先出一个简单版",
+     "en": "ship a simple version first"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网页脚本也先来个简单版：那里先翻成一串短小的步骤，马上就能跑。",
+     "en": "Web scripts also start with a simple version: over there, the code is first turned into a series of short steps that can run at once."
+    },
+    "to": {
+     "zh": "那里的编译器也有“先别优化”的一档：变量全放在内存里，编译快，又好查错。",
+     "en": "Over there, the compiler has a level that does not optimize: variables stay in memory, so compiling is quick and errors are easy to find."
+    }
+   }
+  },
+  {
+   "edge": "compile-a-loop:llvm-o0-alloca-stack",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "放寄存器还是放内存",
+     "en": "keep in registers or memory"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "要是让编译器别优化呢？那里每个变量都要进出内存，看会多出几条指令。",
+     "en": "What if the compiler is told not to optimize? Over there, every variable goes in and out of memory; see how many extra instructions appear."
+    },
+    "to": {
+     "zh": "那里是另一副样子：变量留在芯片里，循环短了很多。拿来和这里对比。",
+     "en": "Over there it looks quite different: variables stay in the chip, and the loop is much shorter. Compare it with the one here."
+    }
+   }
+  },
+  {
+   "edge": "mux-alu:llvm-ssa-mem2reg-phi",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两个里挑一个",
+     "en": "pick one of two"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "编译器里也有这样的选择：两条路汇到一处，那里看你从哪边来，就取哪个值。",
+     "en": "The compiler makes a similar choice: two paths meet at one point, and over there you see which side you came from, then take that value."
+    },
+    "to": {
+     "zh": "芯片里真有一个专管“二选一”的小电路，那里看它怎么挑。",
+     "en": "A chip really does have a small circuit that handles “pick one of two.” Read there how it chooses."
+    }
+   }
+  },
+  {
+   "edge": "llvm-ssa-mem2reg-phi:ooo-renaming",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "每次写都换新名",
+     "en": "new name on every write"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "芯片自己也会改名：那里每写一次就换一个新格子，免得后写的盖住先写的。",
+     "en": "Chips rename too: over there, each write moves to a new cell, so a later write does not overwrite an earlier one."
+    },
+    "to": {
+     "zh": "编译器更早就这么做了：那里每个名字只写一次，谁用了它一眼看清。",
+     "en": "The compiler did this earlier: over there, each name is written only once, so anyone can see at a glance who used it."
+    }
+   }
+  },
+  {
+   "edge": "pagerank:llvm-pass-pipeline-fixed-point",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "反复做到不再变",
+     "en": "repeat until nothing changes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也是一遍遍重来：每化简一次又露出新的机会，直到再也没有变化。",
+     "en": "Over there too, it goes round and round: each simplification reveals new chances, until nothing changes anymore."
+    },
+    "to": {
+     "zh": "那里给网页打分也要一遍遍算，算到分数几乎不动为止。",
+     "en": "Over there, scores for web pages are also computed again and again, until the scores barely move."
+    }
+   }
+  },
+  {
+   "edge": "llvm-pass-pipeline-fixed-point:k8s-controller-reconcile-loop",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "反复做到没有差别",
+     "en": "repeat until no difference"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里的循环一直不停：每次看看还差什么，补上一点，直到没有差别。",
+     "en": "The loop there never stops: each time it checks what is still missing, fills in a bit, until there is no difference."
+    },
+    "to": {
+     "zh": "编译器里也有这样的循环：那里反复化简一段代码，直到一遍下来什么都没改。",
+     "en": "Compilers have a loop like this too: over there, a piece of code is simplified again and again, until one full pass changes nothing."
+    }
+   }
+  },
+  {
+   "edge": "twos-complement-overflow:llvm-ub-nsw-poison",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "最大的数再加一",
+     "en": "add one to the largest number"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "最大的数再加一会变成负的。可那里的编译器假定你从不这样做，连检查都删了。",
+     "en": "Adding one to the largest number turns it negative. But over there, the compiler assumes you never do this, and it even deletes the checks."
+    },
+    "to": {
+     "zh": "先看最大的整数加一为什么会变成负数，才明白编译器假定了什么。",
+     "en": "First see why adding one to the largest integer turns it negative, and then you will understand what the compiler assumes."
+    }
+   }
+  },
+  {
+   "edge": "llvm-ub-nsw-poison:v8-deoptimization-osr",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "猜错了怎么办",
+     "en": "what to do when a guess is wrong"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也靠假定来提速，但一路留着检查，猜错了就退回慢的那版。",
+     "en": "Over there, speed also comes from assumptions, but checks are kept all along; if a guess is wrong, it falls back to the slower version."
+    },
+    "to": {
+     "zh": "那里的编译器假定了就不再检查。你要是违反约定，它可能把你写的检查也删掉。",
+     "en": "Over there, the compiler stops checking once it has assumed something. If you break the rule, it may delete the checks you wrote too."
+    }
+   }
+  },
+  {
+   "edge": "v8-ignition-bytecode:llvm-thinlto-pgo",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先看它怎么跑",
+     "en": "first see how it runs"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "提前编译的程序也能用这招：那里先试跑一遍，记下哪里常走，再重新编译。",
+     "en": "Ahead-of-time programs can use this trick: over there, a trial run comes first, frequent paths are recorded, then the program is recompiled."
+    },
+    "to": {
+     "zh": "网页脚本天天这么干：那里一边跑一边记下每处见过什么，留着给优化用。",
+     "en": "Web scripts do this every day: over there, the engine records what it has seen at each spot while running, and keeps it for optimization."
+    }
+   }
+  },
+  {
+   "edge": "cache-tiling-blocking:llvm-mlir-bolt-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "让编译器来切小块",
+     "en": "let the compiler cut blocks"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "切小块也能交给编译器做。那里看一种记得住矩阵形状的中间语言怎样帮上忙。",
+     "en": "Cutting into small blocks can also be left to the compiler. Over there, see how an intermediate language that knows matrix shape helps."
+    },
+    "to": {
+     "zh": "为什么要切小块？那里 B = 8 时，缓存里没找到的次数从 4,035 降到 534。",
+     "en": "Why cut into small blocks? Over there, at B = 8, the number of cache misses falls from 4,035 to 534."
+    }
+   }
+  },
+  {
+   "edge": "tlb-and-reach:llvm-mlir-bolt-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "常用代码放一起",
+     "en": "keep hot code together"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "代码放得太散，也会查表查不到。那里把常跑的代码搬到一起，程序就快了。",
+     "en": "Code spread too far apart also makes lookups miss. Over there, the frequently run code is moved together, and the program gets faster."
+    },
+    "to": {
+     "zh": "把常用代码搬到一起为什么会快？那里看查地址的小表一共能管多大一片内存。",
+     "en": "Why does moving frequently used code together make things faster? Read there how far the small address table can reach in memory."
+    }
+   }
+  },
+  {
+   "edge": "auto-vectorization:llvm-licm-aliasing-vectorize",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里看编译器动手前最怕什么：两个指针也许指着同一块内存，它就不敢改。",
+     "en": "Over there, see what the compiler fears most: two pointers may point at the same memory block, so it does not dare to change anything."
+    },
+    "to": {
+     "zh": "知道两个数组不重叠以后，那里看编译器怎样让一条指令同时算好几个数。",
+     "en": "Once it knows two arrays do not overlap, see there how the compiler makes one instruction compute several numbers at once."
+    }
+   }
+  },
+  {
+   "edge": "cisc-risc-micro-ops:llvm-instruction-selection",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同一件事，有的芯片一条指令就行，有的要几条。那里看编译器怎么挑。",
+     "en": "The same job takes one instruction on some chips and several on others. Over there, see how the compiler chooses."
+    },
+    "to": {
+     "zh": "为什么指令有繁有简？那里看复杂的指令到了芯片里，又被拆成几小步。",
+     "en": "Why are instructions simple in some chips and complex in others? Read there how a complex instruction is split into small steps in the chip."
+    }
+   }
+  },
+  {
+   "edge": "integer-programming-hardness:llvm-register-allocation-spill",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "分配芯片里的小格子也是这种难题。那里不求最好，只求很快找到一个够好的。",
+     "en": "Assigning small cells inside a chip is this kind of hard problem too. Over there, the aim is a good enough answer, found fast, not the best."
+    },
+    "to": {
+     "zh": "想求最好的分法为什么这么难？那里看东西一多，可能的方案会涨得多快。",
+     "en": "Why is finding the best assignment so hard? There, see how fast the number of possible plans grows as things are added."
+    }
+   }
+  },
+  {
+   "edge": "llvm-register-allocation-spill:ooo-renaming",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "名字少格子多",
+     "en": "few names, many cells"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "编译器能用的名字很少，芯片里真正的格子却多得多。那里看它悄悄怎么换。",
+     "en": "A compiler has very few names to use, while the chip has far more real cells. Over there, see how it quietly swaps them."
+    },
+    "to": {
+     "zh": "那里看编译器的难处：名字只有这么几个，放不下的变量就得先送去内存。",
+     "en": "There, see the compiler’s problem: it has only so many names, and variables that do not fit must first go to memory."
+    }
+   }
+  },
+  {
+   "edge": "page-replacement:llvm-register-allocation-spill",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "地方不够谁先走",
+     "en": "who leaves first when space runs out"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "编译器也要决定谁先让位：那里格子不够时，挑出最不值得留的变量送去内存。",
+     "en": "The compiler must also decide who gives up its place first: over there, when cells run short, the least worthwhile variable goes to memory."
+    },
+    "to": {
+     "zh": "内存不够时也要挑谁走。那里比较几种规则，看哪种要请回来的次数最少。",
+     "en": "When memory runs short, one must choose who leaves. There, several rules are compared to see which fetches things back least often."
+    }
+   }
+  },
+  {
+   "edge": "threejs-render-call:chromium-renderingng-pipeline",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "画好的三维画面也只是网页的一块。那里看整个网页怎么经过几道工序变成一张图。",
+     "en": "A finished 3D picture is also just one part of a web page. Read there how the whole page goes through several stages to become one image."
+    },
+    "to": {
+     "zh": "页面里的三维画面又是谁画的？那里看一次 render 调用里都做了什么。",
+     "en": "Who draws the 3D picture inside a page? Read there what one render call does."
+    }
+   }
+  },
+  {
+   "edge": "process-thread-model:chromium-renderingng-pipeline",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "浏览器为何多进程",
+     "en": "why browsers use many processes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一个浏览器为什么要开好几个进程？那里看网页、调度和显卡各归谁管。",
+     "en": "Why does a browser run several processes? Over there, see who manages the web pages, the scheduling, and the graphics card."
+    },
+    "to": {
+     "zh": "进程和线程差在哪里？那里看哪些内存是共用的，哪些各有一份。",
+     "en": "What is the difference between a process and a thread? Read there which memory is shared and which each has its own copy of."
+    }
+   }
+  },
+  {
+   "edge": "bloom-filter:chromium-style-invalidation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "先排除不可能的",
+     "en": "rule out what cannot match"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "它在浏览器里天天用：那里先靠它排除不可能符合的规则，剩下的再细查。",
+     "en": "The browser uses it every day. Over there, it first rules out rules that cannot match, then checks the rest in detail."
+    },
+    "to": {
+     "zh": "一张小表怎么敢说“肯定没有”？那里把名字一个个放进去，看它什么时候会猜错。",
+     "en": "How can a small table dare to say “definitely not there”? There, names go in one by one; see when it guesses wrong."
+    }
+   }
+  },
+  {
+   "edge": "redis-resp-pipelining:chromium-layoutng-thrashing",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "成批做少折返",
+     "en": "batch work to cut back-and-forth"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网页也怕来回折腾：那里改一下、量一下轮着来就慢，先量完再改就快。",
+     "en": "Web pages also suffer back-and-forth: over there, changing and measuring in turn is slow, but measuring everything before changing is fast."
+    },
+    "to": {
+     "zh": "那里的折返发生在网上：一条条等回答很慢，攒成一批寄出去就快了。",
+     "en": "The back-and-forth there happens over the network: waiting for each reply one by one is slow, while sending a batch together is fast."
+    }
+   }
+  },
+  {
+   "edge": "scene-graph-world-matrix:chromium-property-trees",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "改一个全都跟着动",
+     "en": "change one, and all move with it"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网页里也有这样的树：那里滚动页面只改一个位移，下面的内容都跟着动。",
+     "en": "Web pages have trees like this too: over there, scrolling a page changes only one offset, and everything under it moves along."
+    },
+    "to": {
+     "zh": "三维场景也是一棵树：那里上面的东西一动，挂在它下面的全跟着走。",
+     "en": "A 3D scene is a tree too: over there, when something above moves, everything hanging under it moves along."
+    }
+   }
+  },
+  {
+   "edge": "matrix-transform:chromium-property-trees",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用矩阵移动画面",
+     "en": "move the picture with a matrix"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网页里的移动、旋转也用它：那里看为什么只改一个矩阵，就不用重新排版。",
+     "en": "Web pages use moving and rotating this way too: over there, see why changing just one matrix means no relayout is needed."
+    },
+    "to": {
+     "zh": "几个数怎么能让图形旋转、放大？那里可以拖动四个数，看整片网格跟着变。",
+     "en": "How can a few numbers rotate or enlarge a shape? Over there, drag four numbers and watch the whole grid follow."
+    }
+   }
+  },
+  {
+   "edge": "draw-call-cost:chromium-paint-layer-explosion",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "合起来画才省",
+     "en": "merge draws to save time"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网页里的图层也不是越多越好。那里看几百个重叠的层怎样把显存吃光。",
+     "en": "Layers on a web page are not better the more there are. Over there, see how hundreds of stacked layers can use up all video memory."
+    },
+    "to": {
+     "zh": "那里也要数次数：东西一样多，分很多次去画，比合起来一次画慢得多。",
+     "en": "Over there, the number of calls matters too: with the same amount of things, drawing in many passes is much slower than one merged draw."
+    }
+   }
+  },
+  {
+   "edge": "framebuffer:chromium-paint-layer-explosion",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "每层都占一块内存",
+     "en": "each layer takes a block of memory"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一张画面占多少内存，乘一下就知道。那里每个图层都要占这么一块。",
+     "en": "Multiply it out to see how much memory one frame takes. Over there, each layer must take up a block like this."
+    },
+    "to": {
+     "zh": "一个图层占多大？那里教你算：像素的个数，乘以每个像素 4 字节。",
+     "en": "How big is one layer? There you can work it out: the number of pixels times 4 bytes per pixel."
+    }
+   }
+  },
+  {
+   "edge": "keyframes-inbetweening:chromium-compositor-isolation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "中间画面由谁来补",
+     "en": "who fills in the middle frames"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "中间的画面由谁来补？那里有一个专门的线程在补，网页卡住了动画也不停。",
+     "en": "Who fills in the frames in between? Over there, a dedicated thread does it, so animations keep moving even when the web page freezes."
+    },
+    "to": {
+     "zh": "动画只写了开头和结尾。那里看中间那些画面是怎么一张张算出来的。",
+     "en": "An animation only writes the start and the end. Read there how the frames in between are computed one by one."
+    }
+   }
+  },
+  {
+   "edge": "webgpu-frontier:chromium-graphite-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "浏览器自己也用上",
+     "en": "the browser uses it too"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "不光网页作者能用新接口：那里浏览器自己的画图程序也改用了它。",
+     "en": "Not only web authors can use the new interface: over there, the browser’s own drawing program has also switched to it."
+    },
+    "to": {
+     "zh": "浏览器画图用的新接口，网页作者也能用。那里看它怎样让显卡做画图以外的计算。",
+     "en": "The new drawing interface the browser uses can also be used by web authors. Read there how it lets the graphics card do work beyond drawing."
+    }
+   }
+  },
+  {
+   "edge": "rasterization-depth-test:chromium-graphite-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "先挡掉看不见的",
+     "en": "block out what cannot be seen"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "画平面网页也用得上“谁在前面”：那里靠它先挡掉看不见的像素。",
+     "en": "Even flat web pages use “which one is in front”: over there, it is used first to block out pixels that cannot be seen."
+    },
+    "to": {
+     "zh": "一个像素怎么知道自己被挡住了？那里给每个点记下远近，近的留下。",
+     "en": "How does a pixel know it is hidden? There, each point records its distance, and the nearer one is kept."
+    }
+   }
+  },
+  {
+   "edge": "cache-prefetch:chromium-html-parser-blocking",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先猜到再去取",
+     "en": "guess next, fetch early"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "浏览器也会抢先：那里网页卡在一段脚本上，另一个扫描器先往后找要下载的文件。",
+     "en": "The browser also gets ahead of itself: over there, the page is stuck on a script, so another scanner looks ahead for files to download."
+    },
+    "to": {
+     "zh": "芯片也这样抢先一步：那里看它怎样猜出下一个要用的数据，提前搬过来。",
+     "en": "Chips get ahead this way too: read there how it guesses the next data needed, and fetches it early."
+    }
+   }
+  },
+  {
+   "edge": "cache-prefetch:chromium-tiling-checkerboarding",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "猜接下来要什么",
+     "en": "guess what comes next"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "滚动网页时也要猜：那里先画好你快要看到的几块，来不及就露出空格子。",
+     "en": "Guessing also happens when scrolling: over there, the blocks you are about to see are drawn first, and if time runs out, empty squares show."
+    },
+    "to": {
+     "zh": "猜你接下来要什么，芯片里也有。那里看什么样的读法它猜得中，什么样的猜不中。",
+     "en": "Guessing what you will want next is done in the chip too. Read there which read patterns it can guess correctly and which it cannot."
+    }
+   }
+  },
+  {
+   "edge": "tearing-vsync:chromium-viz-surface-aggregation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "刷新之前要拼好",
+     "en": "assemble before each refresh"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每次刷新前，浏览器要把好几块画面拼好。那里看网页自己卡住时，为什么还能滚动。",
+     "en": "Before each refresh, the browser must put several frames together. Over there, see why a page can still scroll even when it is itself stuck."
+    },
+    "to": {
+     "zh": "拼好的画面要赶上屏幕刷新。那里看赶不上时，是断开一截，还是一顿一顿。",
+     "en": "Assembled frames must keep up with the screen’s refresh. There, see whether a late one gives a torn picture or a stutter."
+    }
+   }
+  },
+  {
+   "edge": "chromium-viz-surface-aggregation:display-engine",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "把几层叠成一张",
+     "en": "stack several layers into one"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "屏幕那头也在叠画面：那里有一块硬件，出画的时候才把几层叠起来。",
+     "en": "The screen end also stacks pictures: over there, a hardware block stacks several layers only at the moment the picture is output."
+    },
+    "to": {
+     "zh": "浏览器先叠过一次：那里把网页、标题栏和别家的小窗口拼成一张。",
+     "en": "The browser stacks them once first: over there, the web page, title bar and other apps’ small windows are combined into one image."
+    }
+   }
+  },
+  {
+   "edge": "chromium-jank-troubleshooting:display-troubleshoot",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先问卡在哪一段",
+     "en": "ask which stage is stuck"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "画面不对，也可能不怪网页。那里从电脑到屏幕，一段一段地问。",
+     "en": "A bad picture may not be the web page’s fault. Over there, ask step by step from the computer all the way to the screen."
+    },
+    "to": {
+     "zh": "要是只有网页卡呢？那里接着往里查，先问是哪一步超了时间。",
+     "en": "What if only the web page stutters? There the digging goes on, starting with which step ran over its time."
+    }
+   }
+  },
+  {
+   "edge": "nginx-http-phases-location:container-seccomp-capabilities",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一道一道地过关",
+     "en": "pass checks one after another"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "程序向系统提要求时也要过关：那里哪一道说不行，事情就停在哪里。",
+     "en": "A program asking the system for something must also pass checks. Over there, wherever one step says no, things stop right there."
+    },
+    "to": {
+     "zh": "网页请求也这样过关：那里一个请求要按固定的顺序走 11 步。",
+     "en": "Web requests also pass checks this way: over there, a request goes through 11 steps in a fixed order."
+    }
+   }
+  },
+  {
+   "edge": "nginx-http-phases-location:k8s-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "按网址分路的新写法",
+     "en": "new ways to route by URL"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "在大集群里，这类按网址分路的规则正在换写法。那里看旧写法为什么不再加新功能。",
+     "en": "In large clusters, this kind of routing by URL is being rewritten. Over there, see why the old way no longer gets new features."
+    },
+    "to": {
+     "zh": "按网址分路，网页服务器早就在做。那里看几条规则都符合时，该听谁的。",
+     "en": "Routing by URL is something web servers have done for a long time. Read there which rule wins when several rules all match."
+    }
+   }
+  },
+  {
+   "edge": "why-virtual-addresses:nginx-memory-pool",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "零碎借还与整块还",
+     "en": "borrow in pieces vs return whole"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "来回借还小块，内存会留下许多小洞。那里干脆整块借、整块还，不留碎片。",
+     "en": "Borrowing and returning small blocks again and again leaves holes. Over there, blocks are borrowed and returned whole, with no fragments."
+    },
+    "to": {
+     "zh": "小块内存借来借去会怎样？那里看空地加起来够，却放不下一个大的。",
+     "en": "What happens when small blocks are borrowed again and again? There, the free space adds up, yet cannot hold one large block."
+    }
+   }
+  },
+  {
+   "edge": "nginx-memory-pool:v8-orinoco-gc",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "整块还与挑着收",
+     "en": "return whole or pick and collect"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网页脚本不会说什么时候用完了。那里只好找出还活着的，搬到别处。",
+     "en": "A web script cannot say when it is finished with something. Over there, the collector has to find what is still alive and move it elsewhere."
+    },
+    "to": {
+     "zh": "要是知道什么时候全都没用了，就不用找了：那里请求一结束，整块还掉。",
+     "en": "If you knew when everything was no longer used, you would not have to search. Over there, when a request ends, the whole block is returned."
+    }
+   }
+  },
+  {
+   "edge": "proportional-share-scheduling:nginx-smooth-weighted-round-robin",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "按份额轮流来",
+     "en": "take turns by share"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里按份额分活：三台机器 5、1、1，排成 A A B A C A A，A 不会一直忙。",
+     "en": "Over there, work is split by weight: three machines weighted 5, 1 and 1 line up as A A B A C A A, so A is not kept busy all the time."
+    },
+    "to": {
+     "zh": "分处理器的时间也讲份额：那里每人步子大小不同，走得最少的先来。",
+     "en": "Processor time is also divided by share. Over there, each one takes steps of a different size, and whoever has walked the least goes first."
+    }
+   }
+  },
+  {
+   "edge": "nginx-smooth-weighted-round-robin:k8s-service-kube-proxy",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "轮着分与随便挑",
+     "en": "round-robin or random pick"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里不按顺序轮，新连接来了随便挑一个，挑完就一直跟着它。",
+     "en": "Not in fixed order: over there, a new connection picks one at random, then stays with it."
+    },
+    "to": {
+     "zh": "想按比例又排得匀，可以一个个请求轮着分。那里看 5、1、1 怎么排。",
+     "en": "To keep proportions and evenness, requests can be handed out one by one in turn. Read there how 5, 1 and 1 are arranged."
+    }
+   }
+  },
+  {
+   "edge": "nginx-limit-req-leaky-bucket:container-cgroups-cpu-throttling",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "匀速漏与定时发",
+     "en": "steady leak or timed release"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里每 100 毫秒发一次份额，用完就冻住，到点再给，不像这里一点点地漏。",
+     "en": "Over there, a share is handed out every 100 milliseconds; once used up, work freezes until the next slot, unlike the steady leak here."
+    },
+    "to": {
+     "zh": "限速也可以不冻住：那里像一个漏水的桶，一直匀速往外放。",
+     "en": "Rate limiting does not have to freeze: over there, it works like a leaking bucket, releasing things at a steady pace."
+    }
+   }
+  },
+  {
+   "edge": "nginx-limit-req-leaky-bucket:tcp-congestion-control",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "被拒绝与自己慢下来",
+     "en": "reject or slow down yourself"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里没有人说“不行”：发送的一方看见丢了包，自己放慢。",
+     "en": "Over there, no one says “not allowed”: the sender sees that a packet was lost and slows down on its own."
+    },
+    "to": {
+     "zh": "要是发送的一方不肯慢下来呢？那里的服务器直接拒绝超出的请求。",
+     "en": "What if the sender will not slow down? There, the server simply rejects requests beyond the limit."
+    }
+   }
+  },
+  {
+   "edge": "atomic-instructions:nginx-limit-req-leaky-bucket",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "几个进程共用一个数",
+     "en": "several processes share one count"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里几个进程共用一个计数的桶。看同时来的请求为什么不会漏算。",
+     "en": "Over there, several processes share one bucket that counts. See why simultaneous requests are not miscounted."
+    },
+    "to": {
+     "zh": "几个人同时改一个数，怎样才不会少算？那里看处理器怎样让读、加、写一口气做完。",
+     "en": "How do you change one number from several places without miscounting? Read there how read, add and write finish in one go."
+    }
+   }
+  },
+  {
+   "edge": "epoll-io-uring:nginx-rbtree-timers",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "该睡到什么时候",
+     "en": "how long to sleep"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "等通知时该睡多久？那里看一眼最早到期的定时器，就知道几点该醒。",
+     "en": "How long should a process sleep while waiting for notice? Over there, one glance at the earliest timer shows what time to wake up."
+    },
+    "to": {
+     "zh": "定好闹钟以后，进程睡在哪里？那里看它怎样等通知，又不白占处理器。",
+     "en": "Once the alarm is set, where does the process sleep? Read there how it waits for notice without wasting the processor."
+    }
+   }
+  },
+  {
+   "edge": "tcp-congestion-control:nginx-http3-pingora-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "新协议自己管快慢",
+     "en": "protocol manages its own speed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "新的网络协议搬进了程序里，这一套也得自己带上。那里的新版刚加进了它。",
+     "en": "New network protocols are built into programs, so this whole set must come with them. Over there, the newest version has just added it."
+    },
+    "to": {
+     "zh": "发多快才不会堵？那里看发送的一方怎样试着加速，丢了包又怎样慢下来。",
+     "en": "How fast can one send without jamming? Read there how the sender tries to speed up, and how it slows down after a packet is lost."
+    }
+   }
+  },
+  {
+   "edge": "process-thread-model:nginx-http3-pingora-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "线程能共用连接",
+     "en": "threads can share connections"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "选进程还是线程，后果很实在：那里换成线程以后，大家能共用已经连好的线路。",
+     "en": "Choosing processes or threads has real consequences: over there, switching to threads lets everyone share already-open connections."
+    },
+    "to": {
+     "zh": "为什么几个进程不能共用连接，几个线程就行？那里看它们各自能看到哪些内存。",
+     "en": "Why can’t several processes share a connection, while several threads can? Read there which memory each one can see."
+    }
+   }
+  },
+  {
+   "edge": "process-thread-model:nginx-c10k-architecture",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一人一个线程行吗",
+     "en": "is one thread per user fine?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "来一个人就开一个线程，来一万个呢？那里算这笔账，再换一种办法。",
+     "en": "A new thread for each visitor: what about ten thousand of them? There, the cost is added up, and then another way is tried."
+    },
+    "to": {
+     "zh": "多开一个线程要多占些什么？那里把进程和线程各自拥有的东西摆开来看。",
+     "en": "What does one more thread cost? There, what processes and threads each own is laid out side by side."
+    }
+   }
+  },
+  {
+   "edge": "why-virtual-addresses:nginx-c10k-architecture",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "看着占了其实没有",
+     "en": "looks taken but is not"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一万个线程看起来要占 78 GiB。那里看为什么真正用掉的内存没有这么多。",
+     "en": "Ten thousand threads look as if they take 78 GiB. Over there, see why the memory really used is not that large."
+    },
+    "to": {
+     "zh": "说占了 78 GiB 却没真用掉，怎么可能？那里看程序见到的地址为什么不是真的内存。",
+     "en": "How can it take 78 GiB yet not really use it? Read there why the addresses a program sees are not real memory."
+    }
+   }
+  },
+  {
+   "edge": "nginx-master-worker-reload:k8s-rolling-update",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先上新的再撤旧的",
+     "en": "start new before removing old"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一台机器换得，一群机器也换得：那里先起几个新的，能干活了再撤旧的。",
+     "en": "One machine can be swapped, and so can a whole group: there, new ones start first, and old ones go once the new ones can work."
+    },
+    "to": {
+     "zh": "那里在一台机器上换配置也不停：旧的做完手上的活才走，新的已经接班。",
+     "en": "Over there, configuration changes without stopping: old ones finish their work before leaving, and new ones have already taken over."
+    }
+   }
+  },
+  {
+   "edge": "fork-copy-on-write:nginx-master-worker-reload",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一下变出几个进程",
+     "en": "create several processes at once"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里换配置时要马上造出几个新的进程来接班，靠的就是它。",
+     "en": "Over there, a configuration change must create several new processes at once to take over, and fork makes that possible."
+    },
+    "to": {
+     "zh": "主进程怎么一下子变出几个帮手？那里看复制一个进程为什么不用抄一遍内存。",
+     "en": "How does a master process create several helpers at once? Read there why copying a process does not mean copying its memory again."
+    }
+   }
+  },
+  {
+   "edge": "nginx-master-worker-reload:container-pid1-signals-zombies",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "信号有人理没人理",
+     "en": "some signals are ignored"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "“做完再走”的信号，在容器里可能没人理。那里等 10 秒，就被强行关掉。",
+     "en": "A “finish your work first” signal may be ignored inside a container. Over there, after 10 seconds the process is forcibly shut down."
+    },
+    "to": {
+     "zh": "那里是正常的样子：收到信号就不接新活，把手上的做完再退出。",
+     "en": "Over there is the normal behavior: when the signal arrives, it takes no new work and exits after finishing what it holds."
+    }
+   }
+  },
+  {
+   "edge": "epoll-io-uring:nginx-epoll-reuseport",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "几个进程都在等同一个门口的通知，来一个人会吵醒几个？那里接着讲。",
+     "en": "Several processes all wait on the same doorway notice. When one person arrives, how many get woken? Over there, the story continues."
+    },
+    "to": {
+     "zh": "先看一个进程怎样同时等许多连接，再回来看几个进程怎么分。",
+     "en": "First see how one process waits on many connections at once, then come back to how several processes divide the work."
+    }
+   }
+  },
+  {
+   "edge": "rss:nginx-epoll-reuseport",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "包分给了各个核心，新连接也得分给各个进程。那里由系统替它们分好。",
+     "en": "Packets are spread across the cores, and new connections must also be spread across processes. Over there, the system does that for them."
+    },
+    "to": {
+     "zh": "再往前一步，网卡也在分活：那里按地址算一个数，决定包归哪个核心。",
+     "en": "One step back, the network card also divides work: over there, it computes a number from the address to pick the core for a packet."
+    }
+   }
+  },
+  {
+   "edge": "copy-or-share:nginx-sendfile-proxy-buffering",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里发一个文件，数据不经过自己的程序。看能省掉几次搬运。",
+     "en": "Over there, a file is sent without the data passing through its own program. See how many transfers that saves."
+    },
+    "to": {
+     "zh": "数据在内存里多搬一次要花多少？那里比较抄一份和共用一份。",
+     "en": "What does one extra copy of data in memory cost? There, making a copy is compared with sharing one."
+    }
+   }
+  },
+  {
+   "edge": "tcp-congestion-control:nginx-sendfile-proxy-buffering",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "客户的网很慢，后面的机器就一直陪着等吗？那里先把内容收好，慢慢发给客户。",
+     "en": "If the customer’s connection is slow, must machines behind wait the whole time? Over there, content is collected first, then sent slowly."
+    },
+    "to": {
+     "zh": "慢网为什么快不起来？那里看路上的队列一满，发送的一方就得慢下来。",
+     "en": "Why can’t a slow network speed up? Read there how, once the queue on the path fills up, the sender has to slow down."
+    }
+   }
+  },
+  {
+   "edge": "nginx-sendfile-proxy-buffering:kafka-page-cache-zero-copy",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "数据不进自己的程序",
+     "en": "data never enters your own program"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "存消息的系统也用同一招：那里发出去的数据不进自己的程序，读的人多也不怕。",
+     "en": "Message storage systems use the same trick: over there, data sent out never enters their own program, so many readers are no problem."
+    },
+    "to": {
+     "zh": "网页服务器发文件也走这条近路。那里把少掉的几次搬运数给你看。",
+     "en": "Web servers also take this shortcut when sending files. Over there, the transfers saved are counted out for you."
+    }
+   }
+  },
+  {
+   "edge": "feedback:k8s-controller-reconcile-loop",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "量一量再动一动",
+     "en": "measure, then nudge"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "管一大群程序也靠它：那里不停地数还剩几个，少了就补。",
+     "en": "Managing a large group of programs also relies on this: over there, the system keeps counting how many are left and adds more if too few."
+    },
+    "to": {
+     "zh": "量一量，差多少就推多少：那里靠这个让一根倒立的杆子不倒，看推得太猛会怎样。",
+     "en": "Measure, and push as hard as the gap: over there, this keeps an upright pole from falling, and shows what happens when you push too hard."
+    }
+   }
+  },
+  {
+   "edge": "integer-programming-hardness:k8s-scheduler-filter-score",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不求最好只求够好",
+     "en": "good enough, not the best"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "哪个程序放哪台机器，也是装箱的难题。那里不试遍所有放法，只给每台打个分。",
+     "en": "Which program goes on which machine is also a packing problem. Over there, the system does not try every placement; it only scores machines."
+    },
+    "to": {
+     "zh": "要是真想找出最好的放法呢？那里看可能的方案会多到算不完。",
+     "en": "What if you really want the best placement? Read there how the possible plans grow too many to count."
+    }
+   }
+  },
+  {
+   "edge": "k8s-scheduler-filter-score:pg-cost-planner",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先打分再挑",
+     "en": "score, then choose"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数据库也先打分再动手：那里给几种查法估个价，选最便宜的。",
+     "en": "Databases also score before acting: over there, several ways to look up data are given a cost estimate, and the cheapest is chosen."
+    },
+    "to": {
+     "zh": "挑机器也这么做：那里先划掉放不下的，再给剩下的打分。",
+     "en": "There, machines are chosen the same way: first cross off those without room, then score the rest."
+    }
+   }
+  },
+  {
+   "edge": "scheduling-turnaround-response:k8s-scheduler-filter-score",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "谁先做与去哪做",
+     "en": "who goes first versus where it runs"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里排的不是谁先做，而是去哪台机器做。看它怎么筛掉不合适的。",
+     "en": "Over there, what is ordered is not who goes first, but which machine does the work. See how it filters out the unsuitable ones."
+    },
+    "to": {
+     "zh": "那里只问谁先做：同一批活换个顺序，大家等的时间就不一样。",
+     "en": "Over there, only who goes first is asked: the same batch in a different order makes everyone wait a different amount of time."
+    }
+   }
+  },
+  {
+   "edge": "container-cgroups-cpu-throttling:k8s-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "上限能边跑边改",
+     "en": "limits can change while running"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这个上限以前改一次就得重建。那里的新版可以边跑边改。",
+     "en": "This limit used to require a rebuild for every change. Over there, the newer version lets it change while running."
+    },
+    "to": {
+     "zh": "边跑边改的到底是什么？那里看一个程序每 100 毫秒能用多少处理器时间。",
+     "en": "What exactly is changed while running? Read there how much processor time a program can use every 100 milliseconds."
+    }
+   }
+  },
+  {
+   "edge": "raft-consensus:k8s-declarative-api-objects",
+   "show": "used",
+   "at": {
+    "to": "ch2"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "集群的账本放哪里",
+     "en": "where the cluster’s ledger is kept"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里把整个集群的记录都交给它保管，所以常放 3 台或 5 台。",
+     "en": "Over there, the whole cluster’s records are handed to it to keep, so 3 or 5 machines are common."
+    },
+    "to": {
+     "zh": "存记录的那几台要是坏了一台呢？那里看剩下的怎样选出新的带头人。",
+     "en": "What if one of the machines storing the records breaks? Read there how the remaining ones choose a new leader."
+    }
+   }
+  },
+  {
+   "edge": "lock-free-cas-aba:k8s-declarative-api-objects",
+   "show": "same",
+   "at": {
+    "to": "ch2"
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "没人动过才写",
+     "en": "write only if untouched"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里在网上也这样改：带上读到的版本号，别人先改过就不让写，得重来。",
+     "en": "Changes sent over the network work this way too: include the version you read, and if someone changed it first, the write is refused."
+    },
+    "to": {
+     "zh": "芯片里也有同样的办法：那里一条指令先看值变没变，没变才写进去。",
+     "en": "Chips use the same method too: over there, one instruction first checks whether the value has changed, and writes only if it has not."
+    }
+   }
+  },
+  {
+   "edge": "container-linux-namespaces:k8s-kubelet-sync-loop",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "先搭隔间再放程序",
+     "en": "build compartments before starting programs"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里的管家每启动一组程序，都要先搭好这样的隔间，还让组里几个共用网络。",
+     "en": "Over there, the manager builds a compartment like this every time it starts a group of programs, and lets some in the group share a network."
+    },
+    "to": {
+     "zh": "把程序关在隔间里是什么意思？那里看它为什么只看得见自己人。",
+     "en": "What does it mean to shut a program inside a compartment? Read there why it can only see its own members."
+    }
+   }
+  },
+  {
+   "edge": "container-pid1-signals-zombies:k8s-kubelet-sync-loop",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "先打招呼再关掉",
+     "en": "warn first, then shut it down"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也是先发信号，再等 30 秒才强行关掉。可要是没人理信号，等也是白等。",
+     "en": "Over there, a signal is sent first, and only after 30 seconds is the program forcibly closed. If no one heeds the signal, waiting is futile."
+    },
+    "to": {
+     "zh": "说好 30 秒内收拾好，程序却毫无反应？那里看信号为什么会被忽略。",
+     "en": "The plan is to clean up within 30 seconds, but the program does not react at all? Read there why signals get ignored."
+    }
+   }
+  },
+  {
+   "edge": "container-cgroups-memory-oom:k8s-kubelet-sync-loop",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "被关掉之后谁来管",
+     "en": "who handles a program after a shutdown"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "被关掉之后谁来收拾？那里的管家隔一会儿把它拉起来，越失败隔得越久。",
+     "en": "Who takes over after a program is shut down? Over there, the manager restarts it after a while, and the more it fails, the longer the wait."
+    },
+    "to": {
+     "zh": "程序没报错就突然没了？那里看内存超过上限的那一刻发生了什么。",
+     "en": "A program vanishes suddenly with no error message? Read there what happens at the moment its memory goes over the limit."
+    }
+   }
+  },
+  {
+   "edge": "container-veth-bridge-nat:k8s-service-kube-proxy",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "在路上改写地址",
+     "en": "rewrite addresses on the way"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "程序搬走，地址就换了。那里给一组程序一个不变的地址，再在路上改写。",
+     "en": "When programs move, their addresses change. Over there, a group of programs gets one fixed address, rewritten along the way."
+    },
+    "to": {
+     "zh": "在路上改写地址是怎么做的？那里看一个包怎样从隔间里走到外面。",
+     "en": "How is the address rewritten on the way? Read there how a packet travels from inside a compartment to the outside."
+    }
+   }
+  },
+  {
+   "edge": "rss:k8s-service-kube-proxy",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "整条连接跟一个走",
+     "en": "each connection sticks to one target"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也是一条连接认准一个目的地，所以几条很忙的长连接会分得很不匀。",
+     "en": "Over there too, a connection sticks to one destination, so a few busy long connections are spread very unevenly."
+    },
+    "to": {
+     "zh": "网卡也有同样的烦恼：那里一条很忙的连接只归一个核心，别的核心帮不上。",
+     "en": "Network cards have the same trouble: over there, one busy connection belongs to a single core, and the other cores cannot help."
+    }
+   }
+  },
+  {
+   "edge": "hash-chain-tamper-evidence:container-oci-layer-chainid",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "下面一变上面全变",
+     "en": "change below, everything above changes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "软件镜像也这样串起来：那里一层的编号里含着下面所有层，底层一改就全变。",
+     "en": "Software images are chained this way too: each layer’s ID contains all layers beneath it, so changing a bottom layer changes everything."
+    },
+    "to": {
+     "zh": "那里的账本也一环扣一环：偷改中间一块，后面的全都对不上。",
+     "en": "Over there, the ledger is also chained link by link: if someone secretly changes a middle block, all the ones after it stop matching."
+    }
+   }
+  },
+  {
+   "edge": "why-virtual-addresses:container-linux-namespaces",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "各看各的编号",
+     "en": "each sees its own numbering"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "不光地址能各看各的：那里的程序以为自己是 1 号，外面看它是 4821 号。",
+     "en": "Not only addresses can each see their own: over there, a program thinks it is ID 1, while from outside it is seen as ID 4821."
+    },
+    "to": {
+     "zh": "内存地址也是这样：那里看每个程序怎么都以为自己独占一整片内存。",
+     "en": "Memory addresses work this way too: read there how each program believes it alone owns a whole stretch of memory."
+    }
+   }
+  },
+  {
+   "edge": "proportional-share-scheduling:container-cgroups-cpu-throttling",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "按份额与死上限",
+     "en": "shares versus a hard cap"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里不管闲不闲都有上限：4 个线程 12.5 毫秒用完份额，就冻住 87.5 毫秒。",
+     "en": "Over there, there is a cap whether or not the machine is busy: 4 threads use up their share in 12.5 ms, then freeze for 87.5 ms."
+    },
+    "to": {
+     "zh": "那里是另一种分法：大家都抢时才按份额分，别人闲着你就能多用。",
+     "en": "Over there is another way of dividing: shares apply only when everyone is competing, so you can use more when others are idle."
+    }
+   }
+  },
+  {
+   "edge": "nested-paging:container-frontier-microvm-erofs-wasi",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "很小的虚拟机",
+     "en": "very small virtual machines"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "想隔得牢又启动快，那里做出了很小的虚拟机，内存照样靠这里的两层查表。",
+     "en": "To isolate tightly and still start fast, tiny virtual machines were built over there; their memory still uses the two lookup layers here."
+    },
+    "to": {
+     "zh": "小虚拟机为什么关得更牢？那里看它的内存要查两层表，里外各管一层。",
+     "en": "Why are small virtual machines locked down tighter? Read there how their memory needs two lookup tables, one inside and one outside."
+    }
+   }
+  },
+  {
+   "edge": "nested-paging:container-process-not-vm",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "那里没有第二个系统，所有容器共用一个，也就不用查两层表。",
+     "en": "Over there, there is no second system: all containers share one, so the two-table lookup is not needed."
+    },
+    "to": {
+     "zh": "真正的虚拟机是什么样？那里每读一次内存，要翻两套对照表。",
+     "en": "What does a real virtual machine look like? There, every memory read goes through two sets of translation tables."
+    }
+   }
+  },
+  {
+   "edge": "privilege-levels:container-process-not-vm",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "很多容器共用一个系统。那里看它们凭什么互相看不见，又该防着什么。",
+     "en": "Many containers share one system. Over there, see why they cannot see each other, and what needs guarding against."
+    },
+    "to": {
+     "zh": "容器里的程序为什么不能自己碰硬件？那里看处理器怎样分出两种权限。",
+     "en": "Why can’t a program in a container touch the hardware directly? Read there how the processor separates two kinds of privilege."
+    }
+   }
+  },
+  {
+   "edge": "fork-copy-on-write:container-overlayfs-copyup",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "文件也能改了才抄，不过那里一抄就是整个文件：哪怕只改一点，也抄走 100 MiB。",
+     "en": "Files too are copied only when changed, but over there the whole file is copied at once: even a tiny change copies 100 MiB."
+    },
+    "to": {
+     "zh": "内存里也这么做，但抄得细：那里只抄被改的那一页，别的继续共用。",
+     "en": "Memory works this way too, but with finer copying: over there, only the page that is changed is copied, and the others stay shared."
+    }
+   }
+  },
+  {
+   "edge": "lsm-tree-compaction:container-overlayfs-copyup",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "删除只是盖住",
+     "en": "deletion only covers it up"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里删文件也只是盖上一张条子，下面的数据还在，镜像一点没变小。",
+     "en": "Over there, deleting a file just puts a tag on it; the data underneath stays, and the image does not shrink at all."
+    },
+    "to": {
+     "zh": "那里的数据库删东西也先写一张条子，真正腾出地方要等合并。",
+     "en": "The database there also writes a tag first when deleting, and the space is freed only at merge time."
+    }
+   }
+  },
+  {
+   "edge": "rx-path:container-veth-bridge-nat",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "进门以后还有几步",
+     "en": "a few more steps after the door"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "包到了机器还没完：那里再过一道虚拟的线和桥，才到隔间里的程序。",
+     "en": "A packet reaching the machine is not the end: over there, it crosses another virtual wire and bridge before reaching the program."
+    },
+    "to": {
+     "zh": "先看包怎样从网卡进到系统，再回来看它在这里多走了哪几步。",
+     "en": "First see how a packet goes from the network card into the system, then come back to see which extra steps it takes here."
+    }
+   }
+  },
+  {
+   "edge": "container-veth-bridge-nat:xdp",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "想抄近路的一段路",
+     "en": "a stretch of road worth a shortcut"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "多走这几步要花时间。那里在包刚进门时就动手，能省掉后面的路。",
+     "en": "These extra steps take time. Over there, action is taken the moment the packet enters, which saves the rest of the trip."
+    },
+    "to": {
+     "zh": "那里的包要过虚拟的线、桥，还要改地址。看看这段路有多长，才知道近路省在哪儿。",
+     "en": "Over there, packets cross virtual wires and bridges and have addresses rewritten. See how long that path is to see where the shortcut saves."
+    }
+   }
+  },
+  {
+   "edge": "io-stack:container-cgroups-memory-oom",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "读过的文件也算内存",
+     "en": "read files count as memory"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "读过的文件会留一份在内存里。那里这些也算进容器的份额，看起来像快满了。",
+     "en": "A file that has been read leaves a copy in memory. Over there, these also count toward the container’s share, so it looks almost full."
+    },
+    "to": {
+     "zh": "程序没多要内存，数字却一直涨？那里看读过的文件为什么会留一份在内存里。",
+     "en": "The program has not asked for more memory, yet the number keeps climbing? Read there why a read file leaves a copy in memory."
+    }
+   }
+  },
+  {
+   "edge": "page-faults:container-cgroups-memory-oom",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "真用到才算数",
+     "en": "counts only when really used"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "内存用到才给，账也从那时算起。那里看用过了头，程序怎么被关掉。",
+     "en": "Memory is given only when used, and the account starts from then. Over there, see what happens to a program once it goes beyond its share."
+    },
+    "to": {
+     "zh": "申请时不报错，为什么用的时候才出事？那里看内存是什么时候真正给的。",
+     "en": "No error when asking, so why does it fail only when used? Read there when memory is really given out."
+    }
+   }
+  },
+  {
+   "edge": "system-call:container-seccomp-capabilities",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "程序能请系统做几百件事。那里看容器默认禁掉了其中 44 件。",
+     "en": "A program can ask the system to do hundreds of things. Over there, see that containers block 44 of them by default."
+    },
+    "to": {
+     "zh": "请系统帮忙是怎么一回事？那里跟着一次请求从程序走进系统，再走回来。",
+     "en": "What does it mean to ask the system for help? Read there how one request goes from the program into the system and back out."
+    }
+   }
+  },
+  {
+   "edge": "flash-translation-layer-gc:pg-slotted-page-hot",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不在原地改",
+     "en": "never update in place"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数据库也不在原地改：那里把新的一行写在旁边，旧的做个记号等人收。",
+     "en": "A database does not update in place either: over there, the new row is written beside it, and the old one is marked to be collected later."
+    },
+    "to": {
+     "zh": "固态硬盘也从不在原地改：那里看它为什么只能写到新地方，再回头收旧的。",
+     "en": "Solid-state drives never update in place either. Read there why they can only write to a new place, then come back to collect the old ones."
+    }
+   }
+  },
+  {
+   "edge": "isolation-anomalies:pg-mvcc-snapshot",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用快照躲开怪事",
+     "en": "avoid oddities with snapshots"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "怎样躲开这些怪事？那里给每个人一张快照，别人后来改的一律看不见。",
+     "en": "How do you avoid these odd problems? Over there, each person gets a snapshot, and changes made by others afterwards are all invisible."
+    },
+    "to": {
+     "zh": "没有快照会出什么乱子？那里一个个演示，几个人同时读写时能错成什么样。",
+     "en": "What goes wrong without snapshots? There, one case at a time shows the errors when several people read and write at once."
+    }
+   }
+  },
+  {
+   "edge": "snapshot-isolation-write-skew:pg-mvcc-snapshot",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "快照是怎么拍的",
+     "en": "how snapshots are taken"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里看真正的数据库怎么拍这张快照：每一行都记着是谁写的、谁删的。",
+     "en": "Over there, see how a real database takes this snapshot: each row records who wrote it and who deleted it."
+    },
+    "to": {
+     "zh": "人人都看快照，也会一起犯错。那里看两个人各自都对，合起来却错了。",
+     "en": "Everyone reading snapshots can still make the same mistake together. Read there how two people can each be right, yet be wrong together."
+    }
+   }
+  },
+  {
+   "edge": "twos-complement-overflow:pg-vacuum-xid-wraparound",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "数到头又绕回来",
+     "en": "count wraps back around"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里给每次改动编号，数到头又绕回来。怎么分清谁新谁旧？",
+     "en": "Over there, each change is numbered, and when the count reaches its end it wraps back around. How do you tell which is newer?"
+    },
+    "to": {
+     "zh": "位数固定的数为什么会绕回去？那里看一个数加到头，下一个是什么。",
+     "en": "Why does a fixed-width number wrap back around? Read there what comes after a number when adding goes past its maximum."
+    }
+   }
+  },
+  {
+   "edge": "flash-translation-layer-gc:pg-vacuum-xid-wraparound",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "回头收拾旧地方",
+     "en": "clean up old places later"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数据库也有这样的打扫：那里清掉没人再看的旧行，把地方留给新的。",
+     "en": "Databases also have this kind of clean-up: over there, old rows that nobody looks at any more are removed, leaving room for new ones."
+    },
+    "to": {
+     "zh": "那里的硬盘也要收拾旧地方，还得先把有用的搬走，所以写得比你要求的多。",
+     "en": "The drive there also has to tidy old places, and must first move the useful data away, so it writes more than you asked for."
+    }
+   }
+  },
+  {
+   "edge": "hashing:pg-hash-join-work-mem",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "两张表要按名字对上，那里先把小的那张按哈希分好格，再拿大的来查。",
+     "en": "To match two tables by name, over there the smaller one is first sorted into slots by hash, then the larger one is looked up."
+    },
+    "to": {
+     "zh": "分格靠的是哈希。那里看一个名字怎样变成固定长度的数。",
+     "en": "Sorting into slots relies on hashing. Read there how a name turns into a number of fixed length."
+    }
+   }
+  },
+  {
+   "edge": "sorting-algorithms:pg-hash-join-work-mem",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "两张排好序的表怎么对？那里像拉拉链一样，从头到尾走一遍就行。",
+     "en": "How do two sorted tables get matched? Over there, you simply walk through from start to end, like closing a zipper."
+    },
+    "to": {
+     "zh": "不分格，先排序也行。那里看怎样把一大堆数拆小、排好，再像拉链一样合起来。",
+     "en": "Sorting first works without slotting too. Read there how a large pile of numbers is split up and sorted, then merged like a zipper."
+    }
+   }
+  },
+  {
+   "edge": "cache-tiling-blocking:pg-hash-join-work-mem",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "装不下就分几份",
+     "en": "split into parts if it does not fit"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数据库也会切小块：那里内存装不下整张表，就先分成几份，一份份地对。",
+     "en": "Databases cut into small blocks too: over there, when memory cannot hold the whole table, it is split and matched one part at a time."
+    },
+    "to": {
+     "zh": "算矩阵也这样切：那里切成小块以后，每次要用的数都还在手边。",
+     "en": "Matrix calculation is cut this way too: read there how, once cut into small blocks, the numbers needed each time stay at hand."
+    }
+   }
+  },
+  {
+   "edge": "hdd-seek-rotation-latency:pg-cost-planner",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "跳着读比接着读贵多少？那里的数据库默认记成 4 比 1，再决定要不要用索引。",
+     "en": "How much more does jumping around cost than reading in order? There, the database assumes 4 to 1, then decides whether to use an index."
+    },
+    "to": {
+     "zh": "跳着读为什么贵？那里看硬盘的磁头要先移动，再等盘转过来。",
+     "en": "Why is jumping around expensive? Read there how the disk head must first move, then wait for the disk to turn."
+    }
+   }
+  },
+  {
+   "edge": "b-tree-fanout:pg-cost-planner",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "有索引也未必用",
+     "en": "an index is not always used"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有了索引也不一定用：那里命中的行太散，从头扫完反而更便宜。",
+     "en": "Having an index does not mean it is used: over there, matching rows are so scattered that scanning from start to end is actually cheaper."
+    },
+    "to": {
+     "zh": "索引到底省了什么？那里一亿行只要走三四层，就能找到一行。",
+     "en": "What does an index actually save? There, finding one row among 100 million takes only three or four levels."
+    }
+   }
+  },
+  {
+   "edge": "page-replacement:pg-shared-buffers-clock",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "真实的数据库这样挑：那里给每页记 0 到 5 分，指针经过一次减一分。",
+     "en": "This is how a real database chooses: over there, each page gets a score from 0 to 5, and the hand subtracts one point each time it passes."
+    },
+    "to": {
+     "zh": "为什么不直接扔最久没用的？那里比较几种规则各要多取几次。",
+     "en": "Why not just evict the least recently used? Read there how many extra fetches each of several rules leads to."
+    }
+   }
+  },
+  {
+   "edge": "pg-shared-buffers-clock:kafka-page-cache-zero-copy",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "自己管还是交给系统",
+     "en": "manage it yourself or leave it to the OS"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里干脆不自己管，全交给操作系统的缓存，程序重启了，数据还在内存里。",
+     "en": "Over there, the database does not manage this itself: everything goes to the OS cache, and after a restart the data is still in memory."
+    },
+    "to": {
+     "zh": "那里的数据库自己管一块内存，自己决定扔哪页。同一页有时会存两份。",
+     "en": "The database there manages a block of memory itself and decides which page to evict. The same page is sometimes stored twice."
+    }
+   }
+  },
+  {
+   "edge": "b-tree-fanout:pg-nbtree-lehman-yao",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "很多人同时往树里加东西，正分到一半有人来查怎么办？那里多加了一条向右的路。",
+     "en": "Many people add things to the tree at once: what if someone searches while a split is halfway done? Over there, a rightward link is added."
+    },
+    "to": {
+     "zh": "先看这棵树为什么矮：那里一页放几百个键，一亿行只要三四层。",
+     "en": "First see why this tree is short: there one page holds hundreds of keys, so 100 million rows need only three or four levels."
+    }
+   }
+  },
+  {
+   "edge": "binary-search:pg-nbtree-lehman-yao",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "到了索引的一页里，还得再找一次。那里也是每次砍掉一半。",
+     "en": "Inside one index page, you must search once more. Over there, the search also halves each time."
+    },
+    "to": {
+     "zh": "一页里有许多排好的键，怎么不用挨个看？那里每比一次就少一半。",
+     "en": "A page holds many sorted keys; why not check them one by one? There, each comparison cuts away half."
+    }
+   }
+  },
+  {
+   "edge": "block-device-lba-sectors:pg-wal-full-page-writes",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里一页 8 KiB，比硬盘的一格大。写到一半停电，看数据库怎么救回来。",
+     "en": "Over there, a page is 8 KiB, bigger than one cell on the disk. Look at how the database recovers when power fails halfway through a write."
+    },
+    "to": {
+     "zh": "为什么一页会只写成一半？那里看硬盘一次读写的最小格子有多大。",
+     "en": "Why can a page be written only halfway? Read there how big the smallest cell on a disk is for one read or write."
+    }
+   }
+  },
+  {
+   "edge": "write-ahead-log-recovery:pg-wal-full-page-writes",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "日志还要抄整页",
+     "en": "the log must also copy whole pages"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "光有日志还不够：那里一页可能只写了一半，所以要先把整页抄进日志。",
+     "en": "A log alone is not enough: over there, a page may be only half written, so the whole page must first be copied into the log."
+    },
+    "to": {
+     "zh": "先看日志为什么要写在数据前面，断电以后又怎么靠它补回来。",
+     "en": "First see why the log must be written before the data, and how it is used to recover after a power cut."
+    }
+   }
+  },
+  {
+   "edge": "epoll-io-uring:pg-aio-skipscan-pgvector-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "读硬盘也不用干等",
+     "en": "no idle waiting on disk reads"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "读硬盘也能不干等：那里一次交出去好几个读的请求，好了再来取。",
+     "en": "Disk reads need not be waited on either: over there, several read requests are handed out at once, and results are picked up when ready."
+    },
+    "to": {
+     "zh": "“交出去，好了再来取”是怎么做到的？那里看两条队伍，一条交活，一条取结果。",
+     "en": "How is “hand it out, come back when it’s ready” done? Read there about two lines of work: one hands out jobs, the other collects results."
+    }
+   }
+  },
+  {
+   "edge": "composite-covering-index:pg-aio-skipscan-pgvector-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "缺了最左列也能查",
+     "en": "can search without the leftmost column"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "少了最左边那一列，索引就没用了吗？那里的新版会把它的每个值跳着试一遍。",
+     "en": "Is an index useless without its leftmost column? Over there, the newer version tries each value of that column, skipping through them."
+    },
+    "to": {
+     "zh": "索引有好几列时，为什么要从最左边用起？那里拿排好的名单演示给你看。",
+     "en": "Why must a multi-column index be used from the leftmost column? There, a sorted list shows why."
+    }
+   }
+  },
+  {
+   "edge": "amdahl-gustafson-bus-cap:kafka-consumer-groups-rebalance",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "加人也有上限",
+     "en": "adding workers has a ceiling"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里 6 个分区来了 8 个人干活，有 2 个只能闲着。",
+     "en": "Over there, six partitions meet eight workers, so two of them have to sit idle."
+    },
+    "to": {
+     "zh": "加人不一定更快。那里算有一小段不能分开做时，最多能快几倍。",
+     "en": "Adding workers is not always faster. Read there how many times faster it can get at most, when a small part cannot be done in parallel."
+    }
+   }
+  },
+  {
+   "edge": "kafka-consumer-groups-rebalance:raft-consensus",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "靠心跳认人",
+     "en": "recognize each other by heartbeat"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里几台机器也靠心跳认人：带头的没了声音，就重新选一个。",
+     "en": "Over there too, machines recognize each other through heartbeats: if the leader falls silent, another is elected."
+    },
+    "to": {
+     "zh": "那里也靠心跳：哪个干活的没了声音，它手上的活就交给别人。",
+     "en": "Over there too, heartbeats are used: when one worker goes silent, the work it holds is handed to someone else."
+    }
+   }
+  },
+  {
+   "edge": "two-generals-flp:kafka-idempotence-transactions",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "没回音就编号重发",
+     "en": "number messages and resend safely"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "没收到回信，是信丢了还是回信丢了？那里给每条消息编号，放心重发。",
+     "en": "No reply came back: was the message lost, or was the reply lost? Over there, each message is numbered, so it can be resent without worry."
+    },
+    "to": {
+     "zh": "为什么没法确定对方收到没有？那里看两个将军约时间，再多回信也不够。",
+     "en": "Why can’t you be sure the other side got it? There, two generals try to agree on a time, and no number of replies is enough."
+    }
+   }
+  },
+  {
+   "edge": "acid-transaction:kafka-idempotence-transactions",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "几条消息一起算数",
+     "en": "several messages count together"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "消息系统也想要“要么全有，要么全无”：那里把几条消息和读到哪里绑在一起。",
+     "en": "Message systems also want “all or nothing”: over there, several messages are tied together with how far a reader has read."
+    },
+    "to": {
+     "zh": "“要么全做，要么不做”本来是为账本想的。那里看做到一半停电会怎样。",
+     "en": "“Either all or none” was first meant for ledgers. Read there what happens if the power fails halfway through."
+    }
+   }
+  },
+  {
+   "edge": "raft-consensus:kafka-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "自己选人自己记账",
+     "en": "elect and keep books themselves"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里以前靠另一套系统来记账，现在自己用它来记，少养一套。",
+     "en": "Over there, it used to rely on a separate system for bookkeeping; now it uses this itself, so there is one less system to run."
+    },
+    "to": {
+     "zh": "那几台管事的机器由谁带头？那里看没了心跳以后，怎样投票选出新的一台。",
+     "en": "Who leads the few machines in charge? Read there how, once the heartbeat stops, they vote to pick a new one."
+    }
+   }
+  },
+  {
+   "edge": "block-file-object-storage:kafka-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "旧消息搬进便宜仓库",
+     "en": "move old messages to cheap storage"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "旧消息放哪儿便宜？那里把老的一段段搬去这种按名字存取的仓库。",
+     "en": "Where is old data cheaper to keep? Over there, older segments are moved bit by bit into this kind of store, which fetches by name."
+    },
+    "to": {
+     "zh": "那种仓库和硬盘差在哪里？那里看三种存法各能做什么、不能做什么。",
+     "en": "How does that kind of store differ from a disk? Read there what each of the three ways of storing can and cannot do."
+    }
+   }
+  },
+  {
+   "edge": "binary-search:kafka-partitioned-log-segments",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "先查目录再往后翻",
+     "en": "check the directory, then walk on"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里的目录隔一段才记一笔。先一半一半地找到最近的一笔，再往后翻几步。",
+     "en": "Over there, the directory records only every so often. First halve the search to find the nearest entry, then walk a few steps further on."
+    },
+    "to": {
+     "zh": "在目录里怎么找得快？那里看每看一眼，就能排除剩下的一半。",
+     "en": "How can searching a directory be fast? Read there how each look rules out the remaining half."
+    }
+   }
+  },
+  {
+   "edge": "hashing:kafka-record-batch-producer",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "按名字分队",
+     "en": "pick a queue by name"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "同一个人的消息怎样总排在同一队？那里拿名字算个数，按它分队。",
+     "en": "How do one person’s messages always end up in the same queue? Over there, a number is computed from the name, and it picks the queue."
+    },
+    "to": {
+     "zh": "名字怎么变成队号？那里看同样的字为什么总算出同样的数。",
+     "en": "How does a name become a queue number? Read there why the same text always yields the same number."
+    }
+   }
+  },
+  {
+   "edge": "copy-or-share:kafka-page-cache-zero-copy",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "少搬几次",
+     "en": "fewer copies"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里发一份数据，原来要搬 4 次。看它怎么做到不经过自己的程序。",
+     "en": "Over there, sending one batch of data used to take 4 copies. See how it avoids passing through its own program."
+    },
+    "to": {
+     "zh": "“少搬几次”值不值？那里比较抄过去和共用一块，各在什么时候划算。",
+     "en": "Is saving a few copies worth it? There, see when copying the data over pays off, and when sharing one block does."
+    }
+   }
+  },
+  {
+   "edge": "hdd-seek-rotation-latency:kafka-page-cache-zero-copy",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "接着写不跳着写",
+     "en": "write in order, not with jumps"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "接着写比跳着写快得多。那里整个系统就靠这点差别，只在末尾往后写。",
+     "en": "Writing in sequence is much faster than writing with jumps. Over there, the whole system relies on this gap, writing only at the end."
+    },
+    "to": {
+     "zh": "接着写为什么快这么多？那里看跳一下，磁头和盘面各要等多久。",
+     "en": "Why is writing in sequence so much faster? Read there how long the head and the disk surface each have to wait for a jump."
+    }
+   }
+  },
+  {
+   "edge": "quorum-replication:kafka-isr-high-watermark",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "过半数与全名单",
+     "en": "a majority versus the full list"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里要名单里的都写好才算数。慢的那台会先被请出名单，名单变短了又有什么风险？",
+     "en": "Over there, a write counts only once everyone on the list has written. The slow one is removed first; what risk comes when the list shrinks?"
+    },
+    "to": {
+     "zh": "那里写要等几台、读要问几台都能自己调。看它们怎样保证读到新的。",
+     "en": "Over there, the machines a write must wait for, and the number asked on a read, can be adjusted. See how reads still get the newest data."
+    }
+   }
+  },
+  {
+   "edge": "raft-consensus:kafka-isr-high-watermark",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "旧带头人要认输",
+     "en": "the old leader must step down"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里换了带头的，也会给新的一任编号。旧的回来以后，得把多写的删掉。",
+     "en": "Over there, when the leader changes, the new one gets a new term number. When the old one returns, whatever it wrote extra must be deleted."
+    },
+    "to": {
+     "zh": "那里的选举也给每一任编号。看旧的带头人回来，为什么会听新的。",
+     "en": "Over there, each election also gets a term number. See why the old leader, when it returns, obeys the new one."
+    }
+   }
+  },
+  {
+   "edge": "kafka-isr-high-watermark:replication-vs-erasure-coding",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "整份存还是切开存",
+     "en": "store whole copies or split pieces"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "存几份就要几倍的地方。那里切开再加校验，一样不怕坏，却省得多。",
+     "en": "Storing full copies costs many times the space. Over there, data is split and parity added: losing a piece is survivable, with less space."
+    },
+    "to": {
+     "zh": "那里是存整份的做法：几台各有一份，看少了一台时怎么继续收。",
+     "en": "Over there is the whole-copy approach: several machines each keep one, and you see how things carry on when one machine is lost."
+    }
+   }
+  }
+ ]
+}

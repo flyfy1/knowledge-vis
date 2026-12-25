@@ -277,11 +277,11 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../craft/how-knitting-and-weaving-work/\">针织和梭织有什么区别？T 恤为什么能拉长</a>：<a href=\"../../craft/how-knitting-and-weaving-work/#ch12\">该文第 12 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.2": "<a href=\"../which-shapes-tile-a-floor/\">密铺：哪些图形能铺满地面，为什么只有 17 种花纹</a>：<a href=\"../which-shapes-tile-a-floor/#ch2\">该文第 2 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.3": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>：<a href=\"../../../math/algebra/exponents-logarithms/#step0\">该课第 0 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.4": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>：<a href=\"../../../math/geometry/conic-sections/#step1\">该课第 1 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.5": "<a href=\"../../../math/geometry/polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../../../math/geometry/polygon-angles/#step2\">该课第 2 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.4": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>：<a href=\"../../../math/geometry/conic-sections/#step1\">该课「离心率」</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.5": "<a href=\"../../../math/geometry/polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../../../math/geometry/polygon-angles/#step2\">该课「内角和公式」</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.6": "<a href=\"../../../math/geometry/symmetry-rotation/\">对称与旋转 · 对折与转圈</a>：<a href=\"../../../math/geometry/symmetry-rotation/#step0\">该课第 0 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.7": "<a href=\"../../../physics/matter/materials-science/\">材料科学 · 应力如何变成断裂</a>：<a href=\"../../../physics/matter/materials-science/#step1\">该课第 1 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/sequences-series/\">数列与求和 · 叠砖与棋盘麦粒</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
-  "site.rel.3": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">什么是“计算”，有什么是永远算不出来的</a>"
+  "site.rel.2": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">什么是“计算”，有什么是永远算不出来的</a>"
 };

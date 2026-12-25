@@ -50,7 +50,7 @@
   {
    "from": "ch5.p1",
    "to": "natural-selection",
-   "anchor": "step2"
+   "anchor": "step4"
   },
   {
    "from": "ch6.p6",
@@ -107,7 +107,7 @@
    "from": "natural-selection",
    "links": [
     {
-     "from": "step1",
+     "from": "step4",
      "to": "ch5"
     }
    ]

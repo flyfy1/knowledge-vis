@@ -92,6 +92,8 @@
   .btn { min-height:48px; min-width:48px; padding:0 18px; border:1px solid var(--line); border-radius:999px; background:var(--card2); color:var(--ink); font:500 14px/1.2 var(--sans); cursor:pointer; }
   .btn:hover { border-color:var(--gold); color:var(--gold); }
   .formula { font:400 16px/1.9 var(--mono); color:var(--ink) !important; background:#0f1219; border:1px solid var(--line); border-radius:10px; padding:12px 16px; overflow-wrap:anywhere; }
+  /* worked calculations: one block per step, tables never broken across lines */
+  .formula .st { display:block; } .formula .st + .st { margin-top:.45em; } .formula .nb { white-space:nowrap; }
   footer { margin:100px 0 0; padding:40px 0 70px; border-top:1px solid var(--line); color:var(--mute); font-size:14px; line-height:1.8; }
   footer a { color:var(--mute); }
   @media (max-width:640px) {

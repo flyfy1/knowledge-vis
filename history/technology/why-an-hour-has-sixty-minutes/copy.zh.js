@@ -363,7 +363,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "技术史",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../earth/astronomy/how-calendars-keep-time/\">农历是怎么算的：闰年、闰月和二十四节气</a>：<a href=\"../../../earth/astronomy/how-calendars-keep-time/#ch10\">该文第 10 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
-  "site.bl.2": "<a href=\"../../../earth/geo/latitude-longitude/\">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href=\"../../../earth/geo/latitude-longitude/#step6\">该课第 6 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.2": "<a href=\"../../../earth/geo/latitude-longitude/\">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href=\"../../../earth/geo/latitude-longitude/#step6\">该课「读坐标」</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.3": "<a href=\"../../../math/arithmetic/division-remainder/\">除法与余数 · 分不完的那一点</a>：<a href=\"../../../math/arithmetic/division-remainder/#step1\">该课第 1 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.4": "<a href=\"../../../math/arithmetic/place-value/\">位值与计数器 · 满十进一</a>：<a href=\"../../../math/arithmetic/place-value/#step3\">该课第 3 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.5": "<a href=\"../../../math/geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../../math/geometry/clock-angles/#step0\">该课第 0 步</a> → <a href=\"#ch2\">本页第 2 章</a>",

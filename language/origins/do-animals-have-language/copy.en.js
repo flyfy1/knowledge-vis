@@ -355,7 +355,7 @@ window.ESSAY_COPY.en = {
   "site.bl.8": "<a href=\"../../../probability/stochastic/entropy/\">Entropy · The Average of Surprise</a>: <a href=\"../../../probability/stochastic/entropy/#step2\">its step 2</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.9": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step5\">its step 5</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>",
+  "site.rel.1": "<a href=\"../../../biology/ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>",
   "site.rel.2": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">What Computing Is, and What Can Never Be Computed</a>",
   "site.rel.3": "<a href=\"../../../computing/ml/how-a-chatbot-writes/\">How a Chatbot Writes a Sentence</a>"
 };

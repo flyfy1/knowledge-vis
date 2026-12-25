@@ -30,7 +30,7 @@
   {
    "from": "ch4.p9",
    "to": "eigenvectors",
-   "anchor": "step1"
+   "anchor": "step5"
   },
   {
    "from": "ch6.n5",
@@ -143,6 +143,15 @@
     {
      "from": "ch7",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "memory-attention",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch6"
     }
    ]
   },

@@ -2,7 +2,7 @@
 // Minimal browser test: starts its own static server on port 18933, opens the page in Chinese at 1280 and
 // 390 px and in English at 1280 px, blocks every third-party request, and checks for console errors,
 // overflow, diagram labels and that each lab responds to its controls.
-// Usage: NODE_PATH=/Users/songyy/fast/integ-life/integ-games/node_modules \
+// Usage: NODE_PATH=~/fast/integ-life/integ-games/node_modules \
 //   node computing/systems/how-a-database-keeps-its-promises/tests/browser.cjs
 // Optional SHOT_DIR=<dir> saves one desktop and one phone screenshot.
 const { chromium } = require('playwright');

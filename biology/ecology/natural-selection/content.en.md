@@ -4,141 +4,165 @@ lang: en
 
 ::: strings
 pageTitle: Natural Selection · Why the Peppered Moth Flipped Colour
-tagline: One species of moth comes in light and dark forms; birds eat what they can see, the survivors breed, and when the bark colour changes the colour ratio flips within a few generations.
-:::
-
-## Birds eat only what they can see: colour decides survival {#step0 h2=s0t pre=1}
-
-::: strings
+back: ← Knowledge Index
+navLabel: Natural selection steps
+tagline: In the industrial towns of nineteenth-century Britain, soot blackened the tree bark, and the once-rare black peppered moth became the majority within decades; after the air was cleaned up, the pale moths came back. Nobody “decided” to change colour: birds simply ate the moths they could see. This page uses a model you can take apart to ask what conditions are needed, how fast the change runs, whether it can run backwards, and how much is down to luck.
 nav0: 0 Who gets eaten
+nav1: 1 Three conditions
+nav2: 2 How fast
+nav3: 3 Going back
+nav4: 4 Luck
+nav5: 5 Wrap-up
 :::
+
+## On the same bark, which colour of moth is easier for a bird to find? {#step0 h2=s0t}
+
+STEP 0 · ONE SEASON {#s0k .step-kicker i18n=text}
+
+This step answers: how the surroundings give moths of different colour different chances of surviving. Peppered moths rest on tree trunks by day, and birds hunt them by sight. This page describes colour as a **tone** from 0 (very pale) to 1 (black): pale moths are 0.2, black moths 0.85, and the bark’s tone is set by the slider (lichen-covered bark is about 0.15, soot-blackened bark about 0.85). Model assumption: the bigger the tone difference between moth and bark, the more it stands out, and the chance of being eaten in one season = 0.6 × tone difference. So each kind’s **survival rate** (the share still alive after a season) = 1 − 0.6 × |moth tone − bark tone|. The colour difference itself first arose from a DNA mutation (<a class="xlink" href="../../../biology/cells/dna-replication/#step4">→ DNA Replication: what one changed base does</a>). Press “A season of birds” and each of 60 moths draws its fate by its survival rate. People can be the environment without meaning to: sickles and baskets turned wild grasses into crops; see <a class="xlink" href="../../../history/economy/why-farming-began/#ch4">The Neolithic Revolution, chapter 4</a>. {#s0e .explain}
 
 ::: html step0-1
+c0title: 60 moths resting on the bark
+s0lgL: Pale moth (tone 0.2)
+s0lgD: Black moth (tone 0.85)
+s0lgX: Red cross: eaten
+barkSlider: Bark tone (0 pale → 1 black)
+hunt0: A season of birds
+reset0: Put all moths back
 :::
 
-This step answers: why does the environment decide which individuals survive? The moth has two heritable colours: light and dark. Birds hunt by sight, and the more a moth contrasts with the bark the easier it is to spot. Let the bark darkness be b (0 is pale, 1 is black). A light moth survives with probability w_light = 1 − k·b and a dark moth with w_dark = 1 − k·(1 − b), with k = 0.5 the predation strength (the chance of being eaten when fully visible). Press "let the birds hunt one round": each moth survives at random with its own survival probability. People can be the environment without meaning to: sickles and baskets turned wild grasses into crops; see [[why-farming-began#ch4|The Neolithic Revolution, chapter 4]]. {#s0e .explain}
-
-::: html step0-2
-s0o: Set the bark pale first (b = 0.2) and hunt a few rounds (resetting before each): light moths survive better; then set the bark dark (b = 0.9): the result reverses; compare the measured survival rates in the readout with the formula values (random, so they deviate).
-lBark: Bark darkness (0 pale to 1 dark)
-bHunt: Let the birds hunt one round
-bRestore: Reset: restore the 60 moths
-:::
+What to watch: set the bark to 0.15 (lichen) and press “A season of birds” a few times; most of the eaten moths are black. Set it to 0.85 (soot), put the moths back and hunt again: it flips. {#s0hint .hint i18n=text}
 
 ::: strings
-r0: Bark b = {b}: light moths {n1}/{t1} survived ({s1}%, formula {e1}%), dark moths {n2}/{t2} survived ({s2}%, formula {e2}%).
-notYet: not hunted yet
+s0readout: Bark tone {bark}: by the model, pale moths survive {wl}% of the time and black moths {wd}%.
+s0hunted: This season’s actual survivors: pale {sl}/{nl} ({pl}%), black {sd}/{nd} ({pd}%). With only 30 of each, the counts wobble around the model values.
+s0equal: At a bark tone of {eq} both kinds stand out equally and survive equally.
 :::
 
-## Generation after generation: the survivors breed and the colour ratio shifts {#step1 h2=s1t pre=1}
+## What does it take for black moths to increase generation after generation — and can you drop one condition? {#step1 h2=s1t}
 
-::: strings
-nav1: 1 A few generations on
-:::
+STEP 1 · THREE CONDITIONS {#s1k .step-kicker i18n=text}
+
+This step answers: what is needed to add one season’s difference up into a change in the whole population. Each generation, birds hunt once, the survivors breed, and every survivor leaves the same number of offspring. The **black share** (called p below) goes from one generation to the next as p′ = p·w_black ÷ (p·w_black + (1 − p)·w_pale), where w is the survival rate from step 0. The population is assumed to be very large, so chance plays no part here. The three switches are the three conditions for natural selection: **variation** (both colours exist), **inheritance** (offspring match their parents; when off, whether an offspring is black depends only on a fixed background chance, not on its parents), and **unequal survival** (when off, both kinds survive equally). The chart keeps the last few runs for comparison. The same mix of random change and selection runs inside your body, where antibodies improve this way within weeks; see <a class="xlink" href="../../../health/body/how-the-immune-system-decides/#ch6">How the Immune System Works, chapter 6</a>. {#s1e .explain}
 
 ::: html step1-1
-:::
-
-This step answers: how do survival differences add up to change in a population? Each generation: first predation (with the survival probabilities above), then the survivors breed and offspring keep their parents' colour (colour is heritable), and the population is topped back up to 200. The dark share p changes as p′ = p·w_dark / (p·w_dark + (1 − p)·w_light). Press play, one generation at a time; the line tallies the dark share, and the dashed line is the no-randomness theory (with 200 moths the solid line still wobbles). A new word can also spread either because it is preferred or by luck; see [[how-languages-change#ch5|Why Languages Change, chapter 5]]. {#s1e .explain}
-
-::: html step1-2
-s1o: With dark bark (b = 0.9) and 10% dark moths to start, watch the dark share climb toward 100% in a few generations; set pale bark (b = 0.1) and replay: the share falls; at b = 0.5 both do equally well and the share just wanders at random.
-lP0: Starting share of dark moths
-bPlay: Play / Pause
-bReset: Reset: back to generation 0
+condVar: Variation
+condHer: Inheritance
+condSel: Unequal survival
+c1title: Black share p (across: generation)
+s1lgNow: Bright line: this run
+s1lgOld: Dim lines: earlier runs
+light: Pale moths
+dark: Black moths
+p0Slider: Starting black share p₀
+barkSlider1: Bark tone
+play1: Breed 40 generations
 :::
 
 ::: strings
-r1: Generation {g}: {n} of {N} are dark, share {p}%; theory predicts {pt}%.
+c1strip: This generation: each moth stands for 5%
+s1readout: Generation {g}: black moths are {p}% (started at {p0}%). {why}
+s1all: All three conditions hold: survival black {wd}% vs pale {wl}%, so the share moves {dir}.
+s1noVar: No variation: every moth is pale, so there is nothing to select between.
+s1noHer: No inheritance: more black moths survive each generation, but their offspring’s colour ignores the parents, so the next generation is back at {p0}%.
+s1noSel: Equal survival: both kinds are eaten equally, so the share stays put.
+s1equal: At this bark tone the two survival rates are almost equal, so the share barely moves.
+dirUp: up
+dirDown: down
+s1hint: What to watch: with all three switches on, press “Breed 40 generations” and watch the curve climb from {p0}%. Then switch off one condition at a time and rerun: each time the line goes flat. Finally drag the bark below 0.3 and the curve heads down: the environment sets the direction.
 :::
 
-## How strong is the selection? The per-generation advantage sets the speed {#step2 h2=s2t pre=1}
+## How many generations to go from 1% black to 99%, and what decides it? {#step2 h2=s2t}
 
-::: strings
-nav2: 2 How strong
-:::
+STEP 2 · HOW FAST {#s2k .step-kicker i18n=text}
+
+This step answers: what sets the pace. Call the ratio of the two survival rates the **advantage** r = w_black ÷ w_pale (r = 1.2 means a black moth’s chance of surviving is 1.2 times a pale one’s). The share p itself traces an S-curve. Switch to the **log-odds** ln(p ÷ (1 − p)) (how many times more black moths than pale, then the natural log) and the step-1 formula shows that it rises by exactly ln r every generation, so the lower chart is a straight line of slope ln r. From 1% to 99% the log-odds must climb from −4.6 to +4.6, a total of 9.19, so the generations needed = 9.19 ÷ ln r. {#s2e .explain}
 
 ::: html step2-1
+s2lgNow: Bright line: current bark
+s2lgOld: Dim lines: barks tried earlier
+barkSlider2: Bark tone (darker = bigger advantage for black)
 :::
 
-This step answers: what decides how fast the colour ratio changes? Each generation dark has an advantage ratio r = w_dark / w_light over light. The log-odds of the dark share, logit(p) = ln(p/(1 − p)), rises by exactly ln r per generation, so going from p₀ to p takes [logit(p) − logit(p₀)] / ln r generations. The bigger the ratio the faster the change. The orange line is the dark-share curve for the current settings (starting at 1%) and the readout gives the generations needed to reach 50% and 90%. The same mix of random change and selection runs inside your body, where antibodies improve this way within weeks; see [[how-the-immune-system-decides#ch6|How the Immune System Works: Telling Friend from Foe, chapter 6]]. {#s2e .explain}
-
-::: html step2-2
-s2o: Move the bark from 0.5 to 1: r grows from 1 and the generations needed fall sharply; raise the predation strength k for the same effect; at b = 0.5, r = 1 and nothing ever changes.
-lK: Predation strength k (largest chance that a fully visible moth is eaten)
-:::
+What to watch: drag the bark from 0.6 to 1. The S-curve steepens and the straight line tilts more; the generations needed shrink from over 80 to the teens. Note that even an r just above 1 flips the outcome, given enough time. {#s2hint .hint i18n=text}
 
 ::: strings
-r2: w_light = {wl}, w_dark = {wd}, advantage ratio r = {r}: 1% to 50% takes {t50} generations and to 90% takes {t90}.
-never: never (r ≤ 1)
+c2top: Black share p (starting at 1%, across: generation)
+c2bot: Log-odds ln(p ÷ (1 − p))
+s2readout: Bark {bark}: survival black {wd}% ÷ pale {wl}% = advantage r = {r}, ln r = {lnr}. Going from 1% to 99% takes 9.19 ÷ {lnr} ≈ {gens} generations.
+s2history: Against history: in Manchester the black form was first recorded in 1848 and made up about 98% by around 1895 (a commonly quoted figure), roughly {g} generations (peppered moths breed once a year). Assuming about 1% in 1848, this page’s one-gene model needs r ≈ {rn}, i.e. black moths surviving about {pct}% more often each generation.
 :::
 
-## A changing world: the population follows, but with a lag {#step3 h2=s3t pre=1}
+## Once the air was clean, why did the pale moths come back? {#step3 h2=s3t}
 
-::: strings
-nav3: 3 A changing world
-:::
+STEP 3 · GOING BACK {#s3k .step-kicker i18n=text}
 
 ::: html step3-1
+s3lgBark: Top: bark tone and its colour
+s3lgEq: Dashes: the equally-visible tone / 50% share
+s3lgP: Orange line: black share
+yearSlider: Year
+kSlider: Predation strength (eaten chance = strength × tone difference)
+play3: Play from 1800
 :::
 
-This step answers: when the environment changes, how does selection keep up? Take the industrial revolution: soot blackened the bark, and later cleaner air made it pale again. The bark darkness varies by generation (grey line: 0.4 at first, rising to 0.9 over generations 10–40, falling to 0.15 over generations 60–90) and the dark share (orange line) updates each generation by the formula of the last step (plus 0.1% of individuals changing to the other colour by mutation each generation, in both directions, so a rare colour never vanishes completely), starting at 2% (at b = 0.5 both colours do equally well, and selection reverses only once b crosses 0.5). Drag the generation slider and the dot moves along both curves. You will see the population always trails the environment, since each generation can change only part of the way. Resistant bacteria also decline slowly once an antibiotic is no longer used; see [[how-bacteria-beat-antibiotics#ch6|How Antibiotic Resistance Works, chapter 6]]. {#s3e .explain}
-
-::: html step3-2
-s3o: Drag the generation from 0 to 110: use the readout to see how many generations after the bark crosses 0.5 the dark share crosses 50%, and likewise on the way down; raise the predation strength k and the lag shortens.
-lGen: Generation
-:::
+What to watch: press “Play”. The orange line only shoots up decades after the bark darkens, and only falls after the bark pales. Drag predation strength from 0.6 down to 0.2 and play again: the lag gets much longer. {#s3hint .hint i18n=text}
 
 ::: strings
-r3: Generation {g}: bark b = {b}, dark share {p}%; the bark rises past 0.5 at generation {bu} and falls below it at {bd}; the dark share rises past 50% at generation {up} and falls below it at {dn}.
+s3e: This step answers: if the surroundings darken and then lighten again, does the population follow both ways, and how far behind? The upper chart is a **sketch** of bark tone by year (not measurements): lichen-pale before 1850, blackened by soot from 1850 to 1900, and lightening after the UK Clean Air Act of 1956. The lower chart applies the step-1 formula year by year (peppered moths breed once a year), plus one moth in ten thousand switching colour by mutation each generation, so the rarer colour never vanishes completely. “Predation strength” is the 0.6 in the step-0 formula: the choosier the birds, the bigger the difference. The **lag** is how many years pass after the bark crosses the “equally visible” tone ({eq}) before the share crosses one half. Resistant bacteria also decline slowly once an antibiotic is no longer used; see <a class="xlink" href="../../../biology/cells/how-bacteria-beat-antibiotics/#ch6">How Antibiotic Resistance Works, chapter 6</a>.
+c3top: Bark tone (sketch)
+c3bot: Black share
+s3readout: {year}: bark tone {bark}, black moths {p}%.
+s3lag: The bark started to favour black in {bu}; black moths passed one half in {pu} ({lu} years later). The bark turned back in {bd}; black moths fell below one half in {pd} ({ld} years later).
+s3lagNoDown: The bark started to favour black in {bu}; black moths passed one half in {pu} ({lu} years later). The bark turned back in {bd}, but by 2020 black moths were still above one half.
 :::
 
-## Chance vs selection: in small populations the ratio drifts even with no selection {#step4 h2=s4t pre=1}
+## In a small population, can the favoured colour still lose? {#step4 h2=s4t}
 
-::: strings
-nav4: 4 Chance vs selection
-:::
+STEP 4 · LUCK {#s4k .step-kicker i18n=text}
+
+This step answers: the earlier sums assumed an infinite population — how much does chance matter when it is finite? Each generation black moths leave s times more offspring than pale ones (s = 0.02 means 2% more), then N moths are drawn **at random** from all the offspring to form the next generation. Wobble that comes purely from this sampling is **genetic drift**. Starting from p = 10%, every population eventually ends with black taking over completely (**fixed**) or vanishing (**lost**). Each line is one population; the readout compares the running tally with the approximate formula (1 − e^(−2Nsp)) ÷ (1 − e^(−2Ns)). Rule of thumb: when N·s is much bigger than 1 selection rules; when it is much smaller than 1 luck does. Someone has counted this drift in bottles of real fruit flies; see <a class="xlink" href="../../../biology/ecology/how-evolution-works/#ch4">How Does Evolution Work?, chapter 4</a>. The number of surnames in a village shrinks for the same reason; see <a class="xlink" href="../../../society/population/why-so-many-people-share-a-surname/#ch3">Why Do So Many People Share a Surname?, chapter 3</a>. A new word can also spread either because it is preferred or by luck; see <a class="xlink" href="../../../language/change/how-languages-change/#ch5">Why Languages Change, chapter 5</a>. {#s4e .explain}
 
 ::: html step4-1
+c4title: Black share in 20 populations (across: generation)
+s4lgFix: Orange: black ends up fixed
+s4lgLost: Grey: black ends up lost
+s4lgStart: Dashes: starting share, 10%
+nSlider4: Population size N
+sSlider4: Breeding advantage of black s
+run4: Run 20 more populations
+clear4: Clear the tally
 :::
 
-This step answers: is a change in the colour ratio always caused by selection? No. Each generation draws N offspring at random from the previous one; even when both colours are equally fit (no selection, 50% each at the start) the ratio fluctuates by chance, which is **genetic drift**; the smaller the population the larger the fluctuation, and one colour can vanish altogether (**fixation**). The variance of one generation's sampling is p(1 − p)/N. The plot shows the 100-generation trajectories of 5 independent populations. The readout uses 40 repeats to find the standard deviation of the share at generation 100 and compares it with theory. Someone has counted this drift in bottles of real fruit flies; see [[how-evolution-works#ch4|How Evolution Works, chapter 4]]. The number of surnames in a village shrinks for the same reason; see [[why-so-many-people-share-a-surname#ch3|Why Do So Many People Share a Surname?, chapter 3]]. {#s4e .explain}
-
-::: html step4-2
-s4o: Increase N from 10 to 1000: the paths go from wild to almost flat; the number "fixed" in the statistics falls; press "run 5 new random populations" for a fresh batch and compare.
-lLogN: Population size N = 10^x
-bNewPops: Run 5 new random populations
-:::
+What to watch: with N = 1000 and s = 0.02 (N·s = 20) nearly every line climbs to 100%. Drop N to 10 (N·s = 0.2): the lines jump about, black is mostly lost, and the result looks much like s = 0. {#s4hint .hint i18n=text}
 
 ::: strings
-r4: N = {N}: of these 5 populations {fx} have fixed (0 or 100%) by generation 100; over 40 repeats the standard deviation of the share after 100 generations is {sd}, theory ≈ {th}.
+s4lgOpen: White: undecided within {T} generations
+s4readout: N = {N}, s = {s}, N·s = {ns}. {runs} populations so far: black fixed in {fix} ({pf}%), lost in {lost}{open}. The approximate formula gives a fixation chance of {u}%; with no advantage (s = 0) it would equal the starting share, 10%.
+s4open: , undecided within {T} generations in {o}
+s4empty: N = {N}, s = {s}, N·s = {ns}: the approximate formula gives a fixation chance of {u}%. Press “Run 20 more populations”.
 :::
 
-## Recap and self-check {#step5 h2=s5t pre=1}
+## Natural selection, taken apart {#step5 h2=s5t}
 
-::: strings
-nav5: 5 Recap & check
-:::
+STEP 5 · WRAP-UP {#s5k .step-kicker i18n=text}
 
 ::: html step5-1
-:::
-
-**Recap**: (1) individuals differ in a heritable way (light and dark); (2) the environment (birds, bark) gives different individuals different survival; (3) survivors breed and the ratio shifts generation by generation, with logit(p) rising by ln(w_dark/w_light) each generation; (4) stronger selection means faster change, and a population lags a changing environment; (5) in small populations chance alone can make the ratio drift even without selection. For how fossils are dated, see [[how-rocks-form#ch9|The Rock Cycle, chapter 9]]. {#s5e .explain}
-
-::: html step5-2
-qq: After soot blackened the bark, why did dark moths become more common?
-qo0: Light moths turned themselves dark to hide from birds
-qo1: Dark moths were less likely to be eaten, survived and bred more, and passed on their dark colour
-qo2: Birds preferred light moths and drove the dark ones back
-s5m: This is a teaching model: just two colours, set by a single haploid gene (no dominance) and inherited faithfully, with no migration or mating (step 3 only adds a fixed 0.1% two-way mutation); survival w is a simple linear formula with fixed generations and constant population size; the bark curve in step 3 is a sketch, not measured data; the real peppered-moth studies (Kettlewell and others) have been debated and revised for effects such as bird feeding behaviour and where moths rest; drift uses the standard random-sampling (Wright–Fisher) model.
-lk0: DNA replication and translation: mutation is the source of new colour variants
-lk1: Genetics & probability: how genes and alleles pass to offspring
-lk2: Population ecology: how population size is limited by resources and predation
+s5fin: **Conditions:** variation, inheritance, and unequal survival or breeding; drop any one and the share stops moving in a direction. **Direction:** set by the surroundings: black wins on dark bark, pale wins on pale bark, and when the surroundings turn back, so does the population, with a lag. **Pace:** log-odds rise by ln r per generation, so 1% to 99% takes about 9.19 ÷ ln r generations. **Luck:** in small populations drift can swamp a weak advantage; selection only acts reliably when N·s is much bigger than 1. No moth “wants” to change colour: the change is a statistical result of who survives and breeds. Change over much longer times is recorded in fossils; for how fossils are dated, see <a class="xlink" href="../../../earth/geo/how-rocks-form/#ch9">The Rock Cycle, chapter 9</a>.
+quizPrompt: Quick check: which is the most accurate explanation for black moths increasing in industrial areas?
+quizA: Moths darkened themselves to hide from birds and passed that change on.
+quizB: Black moths on black bark were eaten less, so more of them survived and bred, and their offspring were black too.
+quizC: Soot turned each moth’s wings black directly.
+check: Check
+boundary: Where the model stops: colour is treated as one gene with two types, ignoring dominance and paired chromosomes; eaten chance proportional to tone difference is this page’s assumption; the step-3 bark curve is a sketch, not measured data; the historical figures are commonly quoted records, and “about 1% in 1848” is this page’s assumption; details of the classic peppered-moth experiments were disputed, and later repeat studies supported bird predation as the main cause. The step-4 formula is an approximation that drifts from the simulation when N is very small.
+linksTitle: Where to next
+lk1: → DNA Replication, step 4: where variation starts — mutation
+lk2: → Meiosis, step 2: how the same parents produce different offspring
+lk3: → Genetics & Probability, step 0: where offspring alleles come from
+lk4: → Population Ecology, step 2: predator and prey numbers rising and falling
 :::
 
 ::: strings
-lblGen: generation
-lblBark: grey: bark darkness b
-lblDark: orange: dark share p
-qwhy: The change happens at the population level: no individual changes colour, but different colours have different chances to survive and breed, so the dark share rises generation by generation (step 1).
+correct: Right: the change happens at the level of which individuals survive and breed, not individuals changing themselves.
+wrong: Look at step 1 again: switch off inheritance or unequal survival and the share stops changing. Individuals do not change colour because they need to.
 :::

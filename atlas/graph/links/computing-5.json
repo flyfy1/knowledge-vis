@@ -1,0 +1,3231 @@
+{
+ "schema": 1,
+ "package": "computing-5",
+ "links": [
+  {
+   "edge": "halting-problem:two-generals-flp",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都证明做不到",
+     "en": "both proven impossible"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里证明，没有程序总能判断停不停。那里也有一件做不到的事：保证机器一定谈拢。",
+     "en": "Here it is proved that no program can always decide whether another halts. Over there is another impossibility: making sure machines agree."
+    },
+    "to": {
+     "zh": "停了还是只是慢，远处看不出来。那里更彻底：程序会不会停，根本没有通用的判法。",
+     "en": "Whether it halted or is just slow cannot be seen from afar. Over there it goes further: no general way exists to decide if a program halts."
+    }
+   }
+  },
+  {
+   "edge": "two-generals-flp:proof-of-stake-bft",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "只敢保证安全",
+     "en": "guarantee only safety"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "既然没法保证一定谈完，记账的网络怎么办？那里先保证不出两个矛盾的结果。",
+     "en": "If agreement cannot always be guaranteed, what is a ledger network to do? There, safety comes first: no two contradictory results."
+    },
+    "to": {
+     "zh": "为什么只敢保证不出错，不敢保证一定做完？那里从两位将军送信讲起。",
+     "en": "Why guarantee only safety, not that it always finishes? The answer there starts with two generals sending messages."
+    }
+   }
+  },
+  {
+   "edge": "equal-coordination-game:two-generals-flp",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "要确信别人也会",
+     "en": "be sure the others will too"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "要先确信别人也换边，你才敢换。那里两位将军来回送信，送多少封都不能确信。",
+     "en": "You dare switch only once sure the others will. There, two generals send messages back and forth, yet no number of them brings certainty."
+    },
+    "to": {
+     "zh": "送信再多也不敢出兵。靠左靠右也这样：两边一样好，可没人敢先换。",
+     "en": "No number of messages makes the generals dare to attack. Left or right is the same: both are equally good, but no one dares to move first."
+    }
+   }
+  },
+  {
+   "edge": "proof-of-work-difficulty:raft-consensus",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "谁来当这一轮",
+     "en": "who leads this round"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "谁都能来，才要花电抽签。机器彼此认识就省事：那里各等一段随机时间，先醒的参选。",
+     "en": "Because anyone may join, lots are drawn with electricity. Known machines need less: there, each waits a random time and the first up runs."
+    },
+    "to": {
+     "zh": "随机等一会儿，免得一起抢着当。没有名单的网络不能投票，那里改成花电抽签。",
+     "en": "Waiting a random time avoids a fight over who leads. A network without a list cannot vote, so there the lottery uses electricity instead."
+    }
+   }
+  },
+  {
+   "edge": "consensus-frontier:proof-of-stake-bft",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "只会坏还是会撒谎",
+     "en": "fail-stop or lie"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "同一家公司的机器很少撒谎，过半数就够。要是有人撒谎呢？那里要超过三分之二。",
+     "en": "Machines in one company seldom lie, so a majority is enough. What if someone lies? There, more than two thirds is required."
+    },
+    "to": {
+     "zh": "数据中心里为什么少用这种投票？那里说：机器都归一家管，防撒谎常被认为不值得。",
+     "en": "Why are such votes rare in data centres? There: one owner runs all machines, so guarding against lies is often not worth it."
+    }
+   }
+  },
+  {
+   "edge": "rice-theorem-undecidability:consensus-frontier",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "人写证明机器核对",
+     "en": "people prove, machines check"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "没有通用的查错程序。那里换了条路：为一个协议单独写出证明，证它不会出错。",
+     "en": "No general program checks for bugs. There a different path is taken: write a proof for one protocol alone, showing it cannot go wrong."
+    },
+    "to": {
+     "zh": "既然能证明一个程序对，为什么不造个工具查所有程序？那里证明这做不到。",
+     "en": "If one program can be proved correct, why not build a tool that checks all programs? There it is proved that this cannot be done."
+    }
+   }
+  },
+  {
+   "edge": "gps-pseudorange-clock-bias:consensus-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "钟都不准",
+     "en": "no clock is accurate"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里把钟差当成未知数解出来。那里换个办法：钟上再加一个计数器，先后就不颠倒。",
+     "en": "Here the clock offset is solved as an unknown. There another method is used: add a counter to the clock, so the order of events cannot flip."
+    },
+    "to": {
+     "zh": "机器自己的钟信不过。那里算给你看：手机的钟差一微秒，距离就错三百米。",
+     "en": "A machine’s own clock cannot be trusted. The sums there show that a phone clock one microsecond off puts the distance 300 metres out."
+    }
+   }
+  },
+  {
+   "edge": "condorcet-jury-theorem:quorums-and-paxos",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "多数更可靠",
+     "en": "majority is more reliable"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人各自判断，多数比一个人可靠。那里的机器也靠多数：五台坏两台，照样能做决定。",
+     "en": "Judging alone, a majority beats one person. Machines there rely on a majority too: two of five can break and they still decide."
+    },
+    "to": {
+     "zh": "多数为什么更可靠？那里每人只有六成把握，十一人的多数就对了约七成五。",
+     "en": "Why is a majority more reliable? Each person there has a 60% chance of being right; a majority of eleven is right about 75% of the time."
+    }
+   }
+  },
+  {
+   "edge": "replication-vs-erasure-coding:quorums-and-paxos",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "坏几台还能用",
+     "en": "keep working when some break"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "存三份，坏两份也不丢。可要投票就不同，那里三台只能坏一台，再坏就停下来。",
+     "en": "Three copies lose nothing even if two break. Voting differs: with three machines only one may break, and a second break stops the system."
+    },
+    "to": {
+     "zh": "只求不丢，三份能坏两份；要投票，只能坏一台。那里还有更省地方的存法。",
+     "en": "To merely avoid losing data, three copies can lose two; to vote, only one may fail. There, storage that uses less space is also described."
+    }
+   }
+  },
+  {
+   "edge": "lock-free-cas-aba:linearizability-consistency",
+   "show": "same",
+   "at": {
+    "from": "ch6"
+   },
+   "say": {
+    "from": {
+     "zh": "这里管一台机器里的几个线程。那里换成几台机器，还能亲手把操作拖一拖，看排不排得通。",
+     "en": "This is about threads inside one machine. There it is several machines, and you can drag operations by hand to see whether they line up."
+    },
+    "to": {
+     "zh": "同一把尺子也量一台机器里的程序。那里有四段小历史，其中一件东西被取走两次。",
+     "en": "The same ruler also measures a program on one machine. There are four short histories there, in one of which an item is taken out twice."
+    }
+   }
+  },
+  {
+   "edge": "serializability-conflict-graph:linearizability-consistency",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一组还是一个",
+     "en": "a group or a single one"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里管一整组操作，任选一种先后都行。那里管单个操作，先做完的必须排在前面。",
+     "en": "This is about whole groups of operations; any serial order will do. There it is single operations: one that finished first must come first."
+    },
+    "to": {
+     "zh": "数据库也说“像排成一队”，意思不同。那里不管谁先谁后，只看图上有没有绕圈。",
+     "en": "Databases also say “like a queue,” with a different meaning. There, it does not matter who goes first; only whether the graph has loops."
+    }
+   }
+  },
+  {
+   "edge": "git-three-way-merge:linearizability-consistency",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "合并会不会打架",
+     "en": "does merging clash"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两边改了同一行，这里只好停下来问人。那里让每台机器只记自己的一格，合并从不打架。",
+     "en": "Both sides changed one line, so here it must stop and ask a person. There each machine keeps its own cell; merging never clashes."
+    },
+    "to": {
+     "zh": "不是什么数据都合得拢。那里两个人改了同一行字，机器只能停下来让人挑。",
+     "en": "Not all data can be merged cleanly. There, if two people change the same line, the machine must stop and let a person choose."
+    }
+   }
+  },
+  {
+   "edge": "acid-transaction:cap-pacelc-leases",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两个不同的 C",
+     "en": "two different Cs"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里的 C 是数据守规矩。那里的 C 是另一回事：许多台机器看起来像只有一份数据。",
+     "en": "The C here means data follows the rules. The C there is something else: many machines look as if they hold just one copy of the data."
+    },
+    "to": {
+     "zh": "别和数据库的那个 C 弄混。那里说的是守规矩，比如转账前后总额不变。",
+     "en": "Do not mix it up with the database’s C. There it means following the rules, such as the total staying the same across a transfer."
+    }
+   }
+  },
+  {
+   "edge": "trilemma-exchange-rate-regimes:cap-pacelc-leases",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不能全都要",
+     "en": "cannot have all three"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "三样最多占两样。那里也逃不掉：网断成两半时，要一致还是要有求必应，只能选一个。",
+     "en": "At most two of the three can be had. No escape there either: when the network splits, choose consistency or always answering."
+    },
+    "to": {
+     "zh": "国家也要做这种选择。那里固定汇率、钱自由进出、自己定利率，最多同时占两样。",
+     "en": "Countries face this choice too. There, a fixed exchange rate, free capital flows and an independent interest rate: at most two at once."
+    }
+   }
+  },
+  {
+   "edge": "apparent-motion-flicker:tearing-vsync",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "帧数放不匀",
+     "en": "frames that do not divide evenly"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "24 张画放不匀 60 次刷新。那里换成 48 帧，看停留时间一长一短，动作怎样变卡。",
+     "en": "24 pictures cannot be spread evenly over 60 refreshes. There, switch to 48 frames and see how movement turns jerky when holds are uneven."
+    },
+    "to": {
+     "zh": "停得一长一短，为什么就觉得卡？动作本来是大脑补出来的，那里讲它怎么补。",
+     "en": "Why does it feel jerky when holds are uneven? Movement is really filled in by the brain; there it explains how the brain fills it in."
+    }
+   }
+  },
+  {
+   "edge": "chromium-compositor-isolation:tearing-vsync",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "错过这一拍",
+     "en": "missing this beat"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "主线程一堵，新画面就赶不上。那里看赶不上会怎样：旧的一帧只好再停一整拍。",
+     "en": "When the main thread is blocked, the new picture cannot arrive in time. There, if it misses, the old frame must hold for a whole beat more."
+    },
+    "to": {
+     "zh": "网页动画为什么也会错过一拍？那里一段五十毫秒的脚本，就让动画停了摆。",
+     "en": "Why can a web animation also miss a beat? There, a 50-millisecond script stops the animation in its tracks."
+    }
+   }
+  },
+  {
+   "edge": "react-fiber-double-buffer:tearing-vsync",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "画好再换上",
+     "en": "draw first, then swap in"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "新树算好了才换上去。屏幕也是两块内存轮流：一块在显示，一块在画，画完对调。",
+     "en": "The new tree is swapped in only once finished. Screens also take turns with two blocks of memory: one shows, one is drawn, then they swap."
+    },
+    "to": {
+     "zh": "画完再对调，网页框架也用这一招。那里在草稿上慢慢改，改完才一下子换掉旧的。",
+     "en": "Web frameworks use this draw-then-swap trick too. There, changes are made bit by bit on a draft, which then replaces the old one at once."
+    }
+   }
+  },
+  {
+   "edge": "polyrhythm-lcm:tearing-vsync",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两种拍子叠起来",
+     "en": "two rhythms stacked"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "五下对四下，合起来间隔长短不一。屏幕也会这样：60 次刷新里放 48 帧，就一顿一顿。",
+     "en": "Five beats against four: together the gaps are uneven. Screens do this too: 48 frames in 60 refreshes means stutter."
+    },
+    "to": {
+     "zh": "60 和 48 正好是五比四。那里用鼓点教你算，两层拍子多久才碰一次头。",
+     "en": "The ratio of 60 to 48 is exactly five to four. There, drum beats show how long two layers of rhythm take to meet again."
+    }
+   }
+  },
+  {
+   "edge": "usb-host-scheduling-microframe:variable-refresh",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "谁等谁",
+     "en": "who waits for whom"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里按固定的格子点名，没准备好就等下次。那里反过来：屏幕把空档拉长，专等这一帧。",
+     "en": "Here devices are polled on a fixed grid; if one isn’t ready, it waits. There it is reversed: the screen stretches the gap for that frame."
+    },
+    "to": {
+     "zh": "屏幕肯等人，是件新鲜事。那里的 U 盘没这待遇：每 125 微秒一格，过时不候。",
+     "en": "A screen willing to wait is something new. The USB drive there gets no such favour: one slot every 125 microseconds, missed is missed."
+    }
+   }
+  },
+  {
+   "edge": "apparent-motion-flicker:variable-refresh",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "让屏幕跟着画走",
+     "en": "let the screen follow the picture"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "60 次刷新放 24 张画，总有几张停得久些。那里让屏幕改自己的节拍，每张停得一样久。",
+     "en": "Showing 24 pictures in 60 refreshes means some stay longer. There the screen changes its own beat, so each picture holds for the same time."
+    },
+    "to": {
+     "zh": "帧数太低时，屏幕把同一张重放几遍。那里能看到：重放的次数不一样，就会不匀。",
+     "en": "When the frame rate is too low, the screen repeats the same picture. There you can see that uneven repeats make the motion uneven."
+    }
+   }
+  },
+  {
+   "edge": "dram-refresh:panel-rows",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "开关加小电容",
+     "en": "a switch and a capacitor"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "开关一开，给小电容充电，就记下一位。屏幕的每个点也这样，充多少电决定多亮。",
+     "en": "When the switch turns on, a tiny capacitor charges and one bit is kept. Each screen point works alike; the charge sets its brightness."
+    },
+    "to": {
+     "zh": "开关加小电容，也能拿来记数。那里充电只分有和无，还要赶在漏光前重写。",
+     "en": "A switch plus a tiny capacitor can also store numbers. There, charge is only on or off, and it must be rewritten before it leaks away."
+    }
+   }
+  },
+  {
+   "edge": "interconnect-rc-delay:panel-rows",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "充电要时间",
+     "en": "charging takes time"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "导线要先充上电，信号才到。屏幕更赶：那里一整行的点，要在几微秒里全部充好。",
+     "en": "A wire must be charged before the signal arrives. Screens are even more rushed: there, a whole row of points must charge in microseconds."
+    },
+    "to": {
+     "zh": "为什么不能一下充满？那里把细线看成电阻加电容：线长一倍，要等四倍的时间。",
+     "en": "Why can’t it charge all at once? There a thin wire is treated as resistance plus capacitance: twice the length takes four times as long."
+    }
+   }
+  },
+  {
+   "edge": "capacitive-touch-interpolation:panel-rows",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "同一块屏两张网",
+     "en": "two grids in one screen"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里靠电容的微小变化找手指。玻璃下面还有另一张网：那里给电容充电，让每个点发亮。",
+     "en": "Here tiny changes in capacitance find your finger. There, another grid under the glass charges capacitors to light each point."
+    },
+    "to": {
+     "zh": "同一块屏里还有一张网，不管亮暗，只找手指。电极隔 5 毫米，却能准到零点几毫米。",
+     "en": "Another grid in the same screen finds only fingers, not light or dark. Its electrodes are 5 mm apart, yet accurate to a fraction of a mm."
+    }
+   }
+  },
+  {
+   "edge": "gamma-perceptual-lightness:hdr-pq",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "这里按“看得出的差别”分配数字。那里的亮度高到一万尼特，这条曲线不够用，换了一条。",
+     "en": "Here numbers are shared out by visible differences. There brightness reaches 10,000 nits, so this curve falls short and another replaces it."
+    },
+    "to": {
+     "zh": "为什么暗的地方要多分些数字？那里的灰卡只反射 18% 的光，看着却像一半亮。",
+     "en": "Why give dark areas more numbers? There a grey card reflects only 18% of the light, yet looks about half as bright."
+    }
+   }
+  },
+  {
+   "edge": "exposure-stops:hdr-pq",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "亮度按倍数数",
+     "en": "count brightness in doublings"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "晴天和夜里的家，亮度差几百倍。屏幕要装下这么宽的范围，那里看数字怎样分。",
+     "en": "A sunny day and a home at night differ in brightness hundreds of times. To fit that range on a screen, see there how numbers are shared out."
+    },
+    "to": {
+     "zh": "亮度为什么按倍数数？那里相机的一档就是一倍，晴天比家里灯下多出 8 到 10 档。",
+     "en": "Why count brightness in doublings? There one camera stop is a doubling; a sunny day is 8 to 10 stops brighter than indoor light."
+    }
+   }
+  },
+  {
+   "edge": "bitmap-pixels-channels:hdr-pq",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "亮度要分多少级",
+     "en": "how many brightness levels"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每种颜色分 256 级，普通屏刚够。那里的屏亮得多，要 1024 级，还得挑着分。",
+     "en": "Each colour has 256 levels, just enough for a normal screen. There a brighter screen needs 1024 levels, and they must be spaced carefully."
+    },
+    "to": {
+     "zh": "级数不够会怎样？那里把位数拖到 4，平滑的天空就断成一道道色带。",
+     "en": "What happens with too few levels? There, cutting the bit depth to 4 breaks a smooth sky into bands of colour."
+    }
+   }
+  },
+  {
+   "edge": "work-handoff-queues:display-latency",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "时间花在排队",
+     "en": "time goes to queueing"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一天的活拖一周，因为在排队。点一下鼠标也是：那里几段等待里，排队常常最长。",
+     "en": "A day of work stretches to a week because it waits in queues. A mouse click is the same: there the queue is often the longest wait."
+    },
+    "to": {
+     "zh": "为什么排队最拖时间？那里算过：空闲从两成减到一成，等的时间就翻倍。",
+     "en": "Why does queueing delay so much? There the calculation shows: when idle time drops from 20% to 10%, the waiting time doubles."
+    }
+   }
+  },
+  {
+   "edge": "scheduling-turnaround-response:display-latency",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "按下到看见",
+     "en": "from press to sight"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里的响应只算到程序轮上 CPU。你真正看见反应还要再等几段，那里一段段加起来。",
+     "en": "Response here counts only until the program gets the CPU. You see a reaction only after several more waits, added up one by one there."
+    },
+    "to": {
+     "zh": "轮上 CPU 之前也要等。那里只把短活提到长活前面，平均等待就少了一半多。",
+     "en": "There is waiting before a program even gets the CPU. There, just moving short jobs ahead of long ones cuts the average wait by over half."
+    }
+   }
+  },
+  {
+   "edge": "latency-bandwidth:display-latency",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "快不等于早",
+     "en": "fast is not early"
+    }
+   },
+   "ed": "claude",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "带宽加倍，小网页也早不了多少。玩游戏也一样：那里帧率再高，排着队就来得晚。",
+     "en": "Doubling bandwidth barely speeds up a small web page. Games are the same: there, however high the frame rate, queued frames arrive late."
+    },
+    "to": {
+     "zh": "每秒帧数多，不等于来得早。那里把网速从 1 拖到 1000，小网页很快就不再变快。",
+     "en": "More frames per second does not mean earlier arrival. Drag network speed there from 1 to 1000: a small page soon stops getting faster."
+    }
+   }
+  },
+  {
+   "edge": "usb4-pam3-asymmetric:display-frontier",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "同样 80 Gb/s",
+     "en": "also 80 Gb/s"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "显示器的线也到了 80 Gb/s。那里的难处是长度：普通线只有约一米，带芯片的到三米。",
+     "en": "Monitor cables have reached 80 Gb/s too. The difficulty there is length: an ordinary cable is about a metre, one with a chip reaches three."
+    },
+    "to": {
+     "zh": "另一种线也到了 80 Gb/s。那里不再一次送一位，改用三种电平，7 个符号装 11 位。",
+     "en": "Another kind of cable also reaches 80 Gb/s. There, instead of one bit at a time, three voltage levels are used: 7 symbols carry 11 bits."
+    }
+   }
+  },
+  {
+   "edge": "c-states:display-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "没事就睡",
+     "en": "sleep when nothing to do"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "CPU 一闲就睡。显卡也能偷懒了：那里画面不动时，屏幕自己记住最后一帧。",
+     "en": "A CPU sleeps when idle. Graphics chips can slack off too: there, when the picture does not change, the screen keeps the last frame itself."
+    },
+    "to": {
+     "zh": "画面不动，显卡就能歇。那里看 CPU 怎么歇：睡得越深越省，醒来也越慢。",
+     "en": "When the picture is still, the graphics chip can rest. See there how a CPU rests: deeper sleep saves more but wakes more slowly."
+    }
+   }
+  },
+  {
+   "edge": "gamma-perceptual-lightness:framebuffer",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "图片里存的不是亮度，是弯过的数字。那里看它们怎样在显存里排好，等屏幕来读。",
+     "en": "What a picture stores is not brightness but numbers bent by a curve. There you see how they sit in video memory for the screen to read."
+    },
+    "to": {
+     "zh": "显存里 128 这个数，看着是一半，真正的亮度差得远。那里讲为什么要这样存。",
+     "en": "The number 128 in video memory looks like half, yet the real brightness is far from half. There it explains why it is stored this way."
+    }
+   }
+  },
+  {
+   "edge": "rasterization-depth-test:framebuffer",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "颜色写进内存，屏幕上还没有画面。那里接着讲：每次刷新都要把整块重新读一遍。",
+     "en": "Writing colours into memory does not yet put anything on the screen. The story goes on there: every refresh must read the whole block again."
+    },
+    "to": {
+     "zh": "这块内存里的颜色是谁写的？那里 GPU 逐个像素问：你的中心在三角形里吗？",
+     "en": "Who wrote the colours in this block? There the GPU asks each pixel: is your centre inside the triangle?"
+    }
+   }
+  },
+  {
+   "edge": "lpddr-gddr-mrdimm:framebuffer",
+   "show": "uses",
+   "say": {
+    "from": {
+     "zh": "显存为什么要这么快？光是让屏幕一遍遍重读画面，就已经占掉一份，那里算给你看。",
+     "en": "Why must video memory be so fast? Just having the screen re-read the picture over and over already takes a share; there the sum is shown."
+    },
+    "to": {
+     "zh": "画面放在哪种内存里？那里比较手机、显卡和服务器用的内存，各把线缩到多短。",
+     "en": "Which memory holds the picture? There phone, graphics and server memory are compared, and how short each makes its wires."
+    }
+   }
+  },
+  {
+   "edge": "chromium-viz-surface-aggregation:framebuffer",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "拼好的一帧写到哪里去？那里是一块内存，哪怕画面不动，屏幕也要一遍遍读它。",
+     "en": "Where does the assembled frame get written? To a block of memory, which the screen reads over and over even when the picture is still."
+    },
+    "to": {
+     "zh": "网页这一帧是谁拼的？那里几个进程各交一份图块清单，到最后才拼成一张。",
+     "en": "Who assembles this web frame? There several processes each hand in a list of tiles, and only at the end is one image made."
+    }
+   }
+  },
+  {
+   "edge": "display-over-usb-c:pixel-clock",
+   "show": "uses",
+   "say": {
+    "from": {
+     "zh": "显示器要多少带宽，第一步是数像素。那里讲为什么连看不见的空档也要算进去。",
+     "en": "The first step in working out a monitor’s bandwidth is counting pixels. There it explains why even invisible blank gaps must be counted."
+    },
+    "to": {
+     "zh": "算出每秒多少像素，有什么用？那里拿它判断：第二台屏幕接上去亮不亮。",
+     "en": "What is the use of knowing pixels per second? There it is used to check whether a second screen will light up when connected."
+    }
+   }
+  },
+  {
+   "edge": "device-gamut-colour-management:display-engine",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "这里算出一张 3×3 的表。那里看谁来用它：画面送出去之前，每个像素都要乘一遍。",
+     "en": "Here a 3×3 table is worked out. There it is used: every pixel is multiplied by it once before the picture is sent out."
+    },
+    "to": {
+     "zh": "这张 3×3 的表怎么来的？那里把屏幕的三种原色排成三列，一步步算出来。",
+     "en": "Where does this 3×3 table come from? There the screen’s three primaries become three columns, and it is worked out step by step."
+    }
+   }
+  },
+  {
+   "edge": "metamerism-rgb-subpixels:display-engine",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "红点加绿点，看着就是黄。可每块屏的红和绿不一样，那里看显卡怎样替它们换算。",
+     "en": "A red dot plus a green dot looks yellow. But red and green differ between screens; see there how the graphics chip converts for each one."
+    },
+    "to": {
+     "zh": "只换三个数，就能换颜色吗？能，那里讲眼睛本来就只对颜色量三个数。",
+     "en": "Can changing just three numbers change the colour? Yes: there it explains that the eye itself only measures colour with three numbers."
+    }
+   }
+  },
+  {
+   "edge": "pcie-channel-loss:display-link",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "线越长，高频丢得越多。显示器线也这样：那里两头先试几种强弱，调好才送画面。",
+     "en": "The longer the cable, the more high frequencies are lost. Monitor cables are the same: there both ends try several strengths before sending."
+    },
+    "to": {
+     "zh": "为什么换根好线，高刷新率就有了？那里算信号走过一段线，还剩多少。",
+     "en": "Why does a better cable allow a higher refresh rate? The sum there shows how much signal is left after travelling along a length of cable."
+    }
+   }
+  },
+  {
+   "edge": "display-link:gamma-perceptual-lightness",
+   "show": "uses",
+   "say": {
+    "from": {
+     "zh": "10 位颜色比 8 位多占四分之一带宽。多花这些换来什么？那里看暗处的台阶变浅。",
+     "en": "10-bit colour takes a quarter more bandwidth than 8-bit. What does the extra buy? There you see finer steps in the dark areas."
+    },
+    "to": {
+     "zh": "想每种颜色多两位，数据就多四分之一。那里看一根线装不装得下。",
+     "en": "Two more bits per colour means a quarter more data. There you can see whether one cable can carry it."
+    }
+   }
+  },
+  {
+   "edge": "8b10b-encoding:display-link",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "线上交两成税",
+     "en": "a 20% tax on the wire"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每 8 位多发 2 位。显示器线也交过这笔税：那里算老一代的线，只有八成能装画面。",
+     "en": "For every 8 bits, 2 extra are sent. Monitor cables paid this tax too: the sums there leave older ones only 80% for the picture."
+    },
+    "to": {
+     "zh": "为什么只有八成能用？那里把 8 位换成 10 位，好让接收端总能跟上节拍。",
+     "en": "Why is only 80% usable? There 8 bits are turned into 10, so the receiver can always keep pace with the clock."
+    }
+   }
+  },
+  {
+   "edge": "low-rank-approximation:dsc-chroma",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "扔掉影响最小的几层，表几乎不变。显示器线也这样偷懒：那里四个像素合用一份颜色。",
+     "en": "Dropping the least important layers hardly changes the table. Monitor cables are lazy in the same way: there four pixels share one colour."
+    },
+    "to": {
+     "zh": "丢掉什么才不心疼？那里把一幅图拆成许多层，扔掉小的，还能算出差了多少。",
+     "en": "What can be thrown away without regret? There a picture is split into layers, small ones are dropped, and the error can still be worked out."
+    }
+   }
+  },
+  {
+   "edge": "display-over-usb-c:dsc-chroma",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "带宽不够还有一招：压。那里看画面压到三分之一，还有为什么红字会发虚。",
+     "en": "If bandwidth is short there is one more trick: compression. There you can see a picture squeezed to a third, and why red text looks blurry."
+    },
+    "to": {
+     "zh": "什么时候非压不可？那里算 4K、5K、8K 各要多少，再看一根线装不装得下。",
+     "en": "When is compression unavoidable? There 4K, 5K and 8K are each worked out, then whether one cable can carry them."
+    }
+   }
+  },
+  {
+   "edge": "motion-blur:apparent-motion-flicker",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "屏幕上的糊，来自眼睛跟着走。电影为什么会动？那里说，靠的不是残影留在眼里。",
+     "en": "Blur on screen comes from the eye following motion. Why do films move at all? The answer there: not through afterimages left in the eye."
+    },
+    "to": {
+     "zh": "画会动了，为什么还发糊？那里算：糊掉的宽度，等于速度乘每帧亮着的时间。",
+     "en": "The picture moves, so why is it still blurred? The sum there: blur width equals speed times how long each frame stays lit."
+    }
+   }
+  },
+  {
+   "edge": "shutter-motion-blur:motion-blur",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "时间乘速度",
+     "en": "time times speed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "拖影等于速度乘曝光时间。屏幕也有这条算式，那里把曝光换成每帧亮多久。",
+     "en": "Motion trail equals speed times exposure time. Screens have this formula too; there exposure is replaced by how long each frame stays lit."
+    },
+    "to": {
+     "zh": "照相机也有这条算式。那里的老照片曝光好几分钟，大街上走动的人全不见了。",
+     "en": "Cameras have this formula too. There an old photo was exposed for several minutes, and people walking in the street vanished."
+    }
+   }
+  },
+  {
+   "edge": "motion-blur:squash-stretch-volume",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "这里的糊想去掉，那里的糊却是画上去的：球飞得快就拉长，动作反而更顺。",
+     "en": "Here the blur is to be removed, but there the blur is painted on: a fast ball is stretched, and the motion looks smoother."
+    },
+    "to": {
+     "zh": "这里故意把球拉长。屏幕还会自己添一份糊，那里试试缩短每帧亮的时间。",
+     "en": "Here the ball is stretched on purpose. The screen also adds its own blur; there, try shortening the time each frame stays lit."
+    }
+   }
+  },
+  {
+   "edge": "governor-droop-agc:load-line-decoupling",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "故意让它降一点",
+     "en": "let it drop on purpose"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "发得越多，频率就让它低一点。芯片供电也这样：那里电流越大，电压故意越低。",
+     "en": "The more power a generator gives, the lower the frequency is let sit. Chip power is alike: more current there, deliberately lower voltage."
+    },
+    "to": {
+     "zh": "故意让电压往下滑，发电厂也有这一手。那里频率降一点，几百台机组就一起多发。",
+     "en": "Letting voltage slide on purpose is a power plant trick too. There, when frequency drops a little, hundreds of units generate more together."
+    }
+   }
+  },
+  {
+   "edge": "grid-inertia-swing-equation:load-line-decoupling",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先吃存货",
+     "en": "draw on the stored energy"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "全城一开灯，先靠转子里的存货顶几秒。芯片旁边也有存货，那里是一层层电容。",
+     "en": "When a whole city switches lights on, energy stored in rotors covers the first seconds. Chips have a store too: there, layers of capacitors."
+    },
+    "to": {
+     "zh": "来不及发电，先用存货。那里的存货是又大又重的转子，一共能顶几秒？可以拖着看。",
+     "en": "When generation cannot keep up, stored energy is used. There the store is big heavy rotors; how many seconds can they hold? Drag to see."
+    }
+   }
+  },
+  {
+   "edge": "structural-dynamics-damping:load-line-decoupling",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "踩中自己的节拍",
+     "en": "hit its own beat"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "推的节拍对上桥自己的节拍，就越晃越大。那里少放一种电容，电压也会这样晃。",
+     "en": "When the push matches the bridge’s own beat, the swaying grows. There, with one kind of capacitor left out, the voltage sways the same way."
+    },
+    "to": {
+     "zh": "为什么有个节拍特别凶？那里的桥有自己的节拍，一个人踩准了走，也能让它晃起来。",
+     "en": "Why is one beat so dangerous? There the bridge has its own beat, and one person walking in time with it can set it swaying."
+    }
+   }
+  },
+  {
+   "edge": "inductor:load-line-decoupling",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "电流不能突变",
+     "en": "current cannot jump"
+    }
+   },
+   "ed": "claude",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "电感里的电流只能一点点爬。那里芯片突然多要约一百安，就得靠电容先垫上。",
+     "en": "Current in an inductor can only climb gradually. There, when the chip suddenly needs about 100 more amps, capacitors must cover it first."
+    },
+    "to": {
+     "zh": "稳压模块为什么跟不上？那里按一下加一段电压，看电流只能一级一级往上爬。",
+     "en": "Why can’t a voltage regulator keep up? There each press adds a spell of voltage, and the current can only climb step by step."
+    }
+   }
+  },
+  {
+   "edge": "interconnect-rc-delay:current-into-die",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "越细越挡路",
+     "en": "thinner means more resistance"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "导线越细，电阻越大。送电更怕这个，所以那里用一千多个触点，把电流分开走。",
+     "en": "The thinner a wire, the higher its resistance. It matters even more for power, so there over a thousand contacts split the current."
+    },
+    "to": {
+     "zh": "芯片里的线为什么这么挡电？那里算：一根最细的铜线，每微米就有约 816 欧。",
+     "en": "Why do wires inside a chip resist current so much? There it is worked out: the thinnest copper wire has about 816 ohms per micrometre."
+    }
+   }
+  },
+  {
+   "edge": "high-voltage-line-loss:current-into-die",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "几十万伏和一伏",
+     "en": "hundreds of kilovolts and one volt"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电网用几十万伏，是为了让电流变小。芯片只能用一伏左右，那里看大电流怎么挤进去。",
+     "en": "Grids run at hundreds of kilovolts so the current stays small. A chip uses about one volt; see there how a huge current is squeezed in."
+    },
+    "to": {
+     "zh": "大电流最费电，电网干脆躲开它。那里把电压升高一倍，路上的损耗只剩四分之一。",
+     "en": "Large currents waste the most, so the grid avoids them. There doubling the voltage leaves only a quarter of the loss on the way."
+    }
+   }
+  },
+  {
+   "edge": "dvfs-race-to-idle:heat-pump-cold-climate",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "芯片常常冲完就睡更省。热泵正相反：那里说，慢慢地一直转才最省。",
+     "en": "A chip often runs flat out and then sleeps, which saves more. A heat pump is the opposite: turning slowly and steadily is cheapest there."
+    },
+    "to": {
+     "zh": "热泵慢慢转最省，芯片却不一定。那里拖一拖频率，能找到最省电的那一点。",
+     "en": "A heat pump is cheapest turning slowly, but a chip is not always. There, adjust the frequency to find the most power-saving point."
+    }
+   }
+  },
+  {
+   "edge": "container-cgroups-cpu-throttling:dvfs-race-to-idle",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "跑一阵停一阵",
+     "en": "run a while, then stop"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "半个核不是半速的核，是全速跑一半时间。那里的芯片也爱这样，不过是为了省电。",
+     "en": "Half a core is not a half-speed core; it runs at full speed half the time. The chips there like doing this too, though to save power."
+    },
+    "to": {
+     "zh": "跑一阵、停一阵，有时是被迫的。那里的程序十几毫秒花光额度，剩下的时间全在等。",
+     "en": "Running a while, then stopping, is sometimes forced. There a program uses up its quota in a dozen milliseconds, and waits for the rest."
+    }
+   }
+  },
+  {
+   "edge": "cop-carnot-limit:power-limits-thermal",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "这里把热从冷处搬到热处，要花电。芯片散热是顺着走：那里算热一路过几道坎。",
+     "en": "Moving heat from cold to hot takes power. Chip cooling runs downhill: see there the hurdles that heat crosses on the way."
+    },
+    "to": {
+     "zh": "热自己只从热处流向冷处。想让它反着走，就得花功，那里算一份电最多搬多少。",
+     "en": "Heat on its own flows only from hot to cold. Reversing it takes work; the sum there shows the most heat one unit of electricity can move."
+    }
+   }
+  },
+  {
+   "edge": "building-heat-loss:power-limits-thermal",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "漏热都看温差",
+     "en": "heat loss follows the difference"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "漏多少热，看温差和漏的本事。芯片也用这笔账，只是那里盼它漏得越快越好。",
+     "en": "Heat leak depends on the temperature gap and on how leaky the house is. Chips use the same sum, but there they want heat to leak out fast."
+    },
+    "to": {
+     "zh": "房子也这样算热。那里把墙、窗和门缝漏的热，合成一个数。",
+     "en": "A house’s heat is worked out this way too. There the heat lost through walls, windows and door gaps is added into one number."
+    }
+   }
+  },
+  {
+   "edge": "container-cgroups-cpu-throttling:power-limits-thermal",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先超支后还账",
+     "en": "overspend, then pay back"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "额度花完就停。芯片也有额度：那里准它先超一阵，约一分钟后压回平常的功率。",
+     "en": "Here work stops once quota runs out. Chips have one too: there a chip may exceed its power limit, but is reined in after about a minute."
+    },
+    "to": {
+     "zh": "先跑得猛，后来被压住，不一定是热。那里的额度每 100 毫秒发一次，花光就得等。",
+     "en": "Running hard then being held back is not always from heat. There the quota is given every 100 milliseconds, and once used up you wait."
+    }
+   }
+  },
+  {
+   "edge": "high-voltage-line-loss:power-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "机房也升电压",
+     "en": "data centres also raise voltage"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "升高电压，路上就少丢电。机房也学会了：那里打算用 800 伏直流给机柜供电。",
+     "en": "Raising the voltage loses less power on the way. Data centres have learned this too: there they plan to power racks with 800-volt DC."
+    },
+    "to": {
+     "zh": "机房为什么要升到 800 伏？那里可以拖电压，看路上丢掉的电怎样少下去。",
+     "en": "Why raise a data centre to 800 volts? There you can vary the voltage and watch how much less power is lost on the way."
+    }
+   }
+  },
+  {
+   "edge": "interconnect-rc-delay:power-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "供电搬到背面",
+     "en": "move power to the back"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "最底层的线又细又挡电。那里想出个办法：供电的线搬到芯片背面，不和信号抢地方。",
+     "en": "The lowest-level wires are thin and resist current. The idea there: move power wires to the back of the chip, out of the signals’ way."
+    },
+    "to": {
+     "zh": "正面的线挤成什么样？那里说，宽和高都减半，电阻就变成四倍。",
+     "en": "How crowded are the front wires? There it says: halve both width and height and resistance becomes four times as large."
+    }
+   }
+  },
+  {
+   "edge": "transformer-ac-dc:power-frontier",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "直流又回来了",
+     "en": "DC is back"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "当年交流赢了，因为变压器认它。直流如今又回来了：那里的机房想用 800 伏直流。",
+     "en": "Alternating current won because transformers handle it. DC is back today: there data centres want 800-volt DC."
+    },
+    "to": {
+     "zh": "直流当年为什么输给交流？那里讲，变压器只认变化的电流，那时直流升不了压。",
+     "en": "Why did DC lose to AC? There it is explained: transformers only work with changing current, and DC could not be stepped up then."
+    }
+   }
+  },
+  {
+   "edge": "transformer-ac-dc:power-delivery-chain",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电到了插座，路还没走完。那里从 220 伏接着降，一直降到芯片用的一伏左右。",
+     "en": "Power has reached the socket, but the path is not over. There it steps down from 220 volts until it reaches about one volt for the chip."
+    },
+    "to": {
+     "zh": "插座前面还有一长段路。那里看两组线圈怎样不碰面，就把一万伏降成几百伏。",
+     "en": "A long stretch of path lies before the socket. There you see how two coils that never touch bring 10,000 volts down to a few hundred."
+    }
+   }
+  },
+  {
+   "edge": "ohms-law:power-delivery-chain",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "电流越大越烫",
+     "en": "more current, hotter"
+    }
+   },
+   "ed": "claude",
+   "at": {
+    "from": "step5"
+   },
+   "say": {
+    "from": {
+     "zh": "电流越大，发热涨得越快。那里因此先用高电压送电，快到芯片了才降下来。",
+     "en": "Heat rises faster as current grows. So there power is sent at high voltage, and only stepped down when it nears the chip."
+    },
+    "to": {
+     "zh": "路上丢的热为什么跟着电流走？那里让两个电阻比谁更烫，把算式推给你看。",
+     "en": "Why does the heat lost on the way follow the current? There two resistors compete over which gets hotter, and the formula is worked through."
+    }
+   }
+  },
+  {
+   "edge": "amdahl-gustafson-bus-cap:dynamic-power",
+   "show": "uses",
+   "say": {
+    "from": {
+     "zh": "频率为什么停在 4 到 5 GHz？那里拖一拖就知道：频率一高，电压也得加，功率猛涨。",
+     "en": "Why do clocks stop at 4 to 5 GHz? Drag there to see: a higher frequency needs more voltage, so power climbs steeply."
+    },
+    "to": {
+     "zh": "频率加不动，就多放几个核。那里算 64 个核能快多少：常常只有十几倍。",
+     "en": "When frequency cannot rise, add more cores. The sum there shows how much faster 64 cores are: often only a dozen or so times."
+    }
+   }
+  },
+  {
+   "edge": "mosfet-subthreshold-swing:dynamic-power",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "漏电要少到十分之一，至少得降 60 毫伏。所以电压省不下去，那里看它的代价。",
+     "en": "To cut leakage tenfold, the voltage must drop at least 60 millivolts. So voltage cannot keep falling; there you can see the cost."
+    },
+    "to": {
+     "zh": "电压为什么降到一伏左右就卡住了？那里说，再低，开关就关不严了。",
+     "en": "Why does voltage stop near one volt? There it explains: lower than that, the switch cannot be shut off properly."
+    }
+   }
+  },
+  {
+   "edge": "clock-counter:dynamic-power",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "鼓敲得越快，数得越快，也越费电。那里算每敲一下，要花掉多少电。",
+     "en": "The faster the drum beats, the faster the count runs, and the more power it uses. There it works out how much power each beat costs."
+    },
+    "to": {
+     "zh": "一拍里到底是什么在翻？那里一个小计数器就有 185 个门，你能让它一拍拍走。",
+     "en": "What flips within one beat? There a small counter has 185 gates, and you can step it one beat at a time."
+    }
+   }
+  },
+  {
+   "edge": "power-sequencing:psu-efficiency",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电源站稳了，才放 CPU 开工。那里看站稳以后的事：每一百瓦，路上还要丢掉十来瓦。",
+     "en": "The CPU is let loose only once the power supply is steady. There you see what follows: about ten watts in every hundred are lost on the way."
+    },
+    "to": {
+     "zh": "按下开关，电源并不马上算数。那里看它要先等几路电压都站稳，才说“好了”。",
+     "en": "Pressing the switch doesn’t make the power usable at once. There the supply waits for several voltage rails to settle before saying “ready.”"
+    }
+   }
+  },
+  {
+   "edge": "buck:multiphase-vrm",
+   "show": "first",
+   "ed": "claude",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "一个开关、一个电感就能降压。那里让十二组轮流干活，彼此的波动正好抵消掉。",
+     "en": "One switch and one inductor can step voltage down. There twelve phases take turns, and their ripples cancel each other."
+    },
+    "to": {
+     "zh": "单独一组是怎么降压的？那里拖动开关开着的比例，看 12 伏变成多少。",
+     "en": "How does a single phase step voltage down? There, drag the share of time the switch stays on and see what 12 volts becomes."
+    }
+   }
+  },
+  {
+   "edge": "c-states:sata-link-power-hotplug",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "睡得越深，醒得越慢。硬盘的线也分几档睡，那里最深的一档要 20 毫秒才醒。",
+     "en": "The deeper the sleep, the slower the wake. Disk cables have sleep levels too; there the deepest level takes 20 milliseconds to wake."
+    },
+    "to": {
+     "zh": "睡多深才划算？CPU 也算这笔账：那里先猜会闲多久，再决定睡哪一档。",
+     "en": "How deep is it worth sleeping? The CPU does this sum too: there it first guesses how long it will be idle, then picks a level."
+    }
+   }
+  },
+  {
+   "edge": "cache-as-ram-boot-time:c-states",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "整台电脑能睡，CPU 自己也能睡。那里它在两件事的空隙里打盹，不到一毫秒就醒。",
+     "en": "The whole computer can sleep, and so can the CPU. There it dozes between tasks and wakes in under a millisecond."
+    },
+    "to": {
+     "zh": "整台机器也分几种睡法。那里比睡眠、休眠和关机，看哪一种醒来最省事。",
+     "en": "A machine also has several kinds of sleep. There it compares sleep, hibernation and shutdown to see which wakes most easily."
+    }
+   }
+  },
+  {
+   "edge": "datacenter-power:electricity-markets-frontier-2026",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一个机柜就要一兆瓦，电网怎么接得住？那里看新机房给电价带来什么。",
+     "en": "One rack draws a megawatt; how can the grid cope? There you see what new data centres do to electricity prices."
+    },
+    "to": {
+     "zh": "机房怎么会吃掉这么多电？那里从一颗一千瓦的芯片算起，一直算到整个机柜。",
+     "en": "How do data centres eat so much power? There it is worked out from a single 1,000-watt chip up to a whole rack."
+    }
+   }
+  },
+  {
+   "edge": "gpu-frontier-2026:datacenter-power",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一块卡里拼进两颗大芯片，电从哪来？那里算：一颗就要约一千瓦，供电的线也得改。",
+     "en": "Two large chips packed into one card: where does the power come from? There one chip draws about 1,000 watts, and supply wires must change."
+    },
+    "to": {
+     "zh": "这么多电喂给了谁？那里看新一代 GPU：两块芯片封在一起，显存也更宽。",
+     "en": "What is all this power feeding? There you can see the new generation of GPUs: two chips in one package, with wider memory too."
+    }
+   }
+  },
+  {
+   "edge": "high-voltage-line-loss:datacenter-power",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "从 12 伏到 48 伏",
+     "en": "from 12 volts to 48"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电压加倍，损耗剩四分之一。机房里也灵：那里从 12 伏换成 48 伏，只剩十六分之一。",
+     "en": "Doubling the voltage leaves a quarter of the loss. It works in data centres too: there, going from 12 volts to 48 leaves one sixteenth."
+    },
+    "to": {
+     "zh": "换成 48 伏，和高压线是一个道理。那里比 110 和 500 千伏，路上各丢多少电。",
+     "en": "Moving to 48 volts follows the same logic as high-voltage lines. There the losses on the way at 110 and at 500 kilovolts are compared."
+    }
+   }
+  },
+  {
+   "edge": "container-cgroups-cpu-throttling:throttle-checklist",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "卡住的两种原因",
+     "en": "two causes of stalls"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "平均才用三成却卡住，要查额度。整台机器都慢，那里先看是撞了功率，还是撞了温度。",
+     "en": "Stalling at only 30% average use calls for a quota check. If the whole PC slows, see there first whether a power or heat limit was hit."
+    },
+    "to": {
+     "zh": "只有一个程序卡，别急着怪散热。那里的程序平均只用三成 CPU，照样会停住。",
+     "en": "If only one program stalls, do not blame the cooling. There a program averages just 30% of the CPU and still stops."
+    }
+   }
+  },
+  {
+   "edge": "pg-cost-planner:composite-covering-index",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "怎样少翻几页",
+     "en": "fewer page turns"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "行太散时，走索引反而更贵。那里有个补救：把要的列也放进索引，就不用回去翻表。",
+     "en": "When rows are scattered, using the index costs more. One remedy there: put the wanted columns in the index, so the table isn’t revisited."
+    },
+    "to": {
+     "zh": "数据库有时放着索引不用。那里拿送包裹打比方：收件人太散，不如挨街走一遍。",
+     "en": "Sometimes a database leaves the index unused. A parcel round is the comparison there: with recipients scattered, better walk every street."
+    }
+   }
+  },
+  {
+   "edge": "inverted-index:composite-covering-index",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "按什么排就按什么查",
+     "en": "search by how it is sorted"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "按词排好，才能从词查到页。那里按姓再按名排，只知道名，照样难找。",
+     "en": "Only sorting by word gets you from word to page. Names sorted there by surname, then first name, are still hard to find by first name."
+    },
+    "to": {
+     "zh": "换一种排法，就能换一种查法。那里把“这页有哪些词”，倒成“这个词在哪几页”。",
+     "en": "A different sort allows a different lookup. There, “which words are on this page” is turned into “which pages hold this word.”"
+    }
+   }
+  },
+  {
+   "edge": "ssd-write-amplification-trim:rum-amplification-tradeoff",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "改一点点，盘里却要搬好几份。数据库自己也这样，那里看省了写，又赔上什么。",
+     "en": "A small change makes the drive move several times as much data. Databases do this too; see there what saving on writes costs."
+    },
+    "to": {
+     "zh": "数据库多写几遍，到了固态盘里还要再搬几遍。那里看盘越满，搬得越凶。",
+     "en": "A database writes things several times, and the drive moves them yet again. See there why a fuller solid-state drive has to move more."
+    }
+   }
+  },
+  {
+   "edge": "trilemma-exchange-rate-regimes:rum-amplification-tradeoff",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "三样顾两样",
+     "en": "keep two of three"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "固定、自由、独立，三样丢一样。存数据也有三样：那里读得快、写得少、占地小。",
+     "en": "Fixed rate, free capital, own rates: one must go. Storing data has three aims too; there they are fast reads, few writes, little space."
+    },
+    "to": {
+     "zh": "三样顾不全的事，别处也有。那里香港要了固定汇率，利率就只好跟着别人走。",
+     "en": "Trade-offs like this occur elsewhere. There Hong Kong keeps a fixed exchange rate, so its interest rate must follow others."
+    }
+   }
+  },
+  {
+   "edge": "smr-shingled-recording-hamr:rum-amplification-tradeoff",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "拿重写换地方",
+     "en": "trade rewriting for space"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "磁道叠着放，多装两成，改一条却要重写一串。那里的数据库也拿重写换地方。",
+     "en": "Tracks stacked like tiles add 20% capacity, but changing one record means rewriting a run. Databases there also trade rewriting for space."
+    },
+    "to": {
+     "zh": "用重写换地方，硬盘也这么干。那里磁道像瓦片一样压着，改一条就得动后面几条。",
+     "en": "Hard drives trade rewriting for space too. There the tracks overlap like tiles, so changing one record means redoing the next few."
+    }
+   }
+  },
+  {
+   "edge": "binary-search:b-tree-fanout",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "一百万个数，看 20 次就找到。换成磁盘，20 次也太慢，那里一页装几百个数来补救。",
+     "en": "One number among a million takes 20 looks to find. On disk even 20 is too slow, so there each page holds several hundred numbers."
+    },
+    "to": {
+     "zh": "每次砍一半，要看几次？那里把数的个数拖到十亿，看的次数也才 30。",
+     "en": "How many halvings are needed? There the count is raised to a billion, and the number of looks is still only 30."
+    }
+   }
+  },
+  {
+   "edge": "hdd-seek-rotation-latency:b-tree-fanout",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "找一次地方要十几毫秒，那就少找几次。那里一亿行的表，也只要找三四次。",
+     "en": "A single seek takes over ten milliseconds, so make fewer of them. There a table of 100 million rows needs only three or four seeks."
+    },
+    "to": {
+     "zh": "为什么宁可一页塞几百个？那里看磁头挪过去、再等盘转过来，一次要多久。",
+     "en": "Why prefer hundreds per page? There it is shown how long it takes to move the head over and wait for the disk to come round."
+    }
+   }
+  },
+  {
+   "edge": "redis-zset-skiplist:b-tree-fanout",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "数据全在内存，跳几步不心疼。到了磁盘，每一步都贵，那里就改用又矮又胖的树。",
+     "en": "With all the data in memory, a few extra hops cost little. On disk each step is dear, so there a short, wide tree is used instead."
+    },
+    "to": {
+     "zh": "不用这种树也能排好序。那里掷骰子决定谁长高几层，连第几名都能马上答出来。",
+     "en": "Sorting is possible without this kind of tree. There dice decide how many levels each item rises, and the rank can be given at once."
+    }
+   }
+  },
+  {
+   "edge": "flash-translation-layer-gc:lsm-tree-compaction",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "旧页不改，只往新的一页写。数据库也这样省事，那里还得时不时把旧的合起来。",
+     "en": "Old pages are never changed; writes go only to new ones. Databases save effort this way too, though there old data must be merged at times."
+    },
+    "to": {
+     "zh": "只写新的、回头再收拾旧的，盘里也这样。那里像本只能整章撕掉的笔记本。",
+     "en": "Drives too only write new and tidy up old later. There it is like a notebook whose pages can only be torn out a whole chapter at a time."
+    }
+   }
+  },
+  {
+   "edge": "sorting-algorithms:lsm-tree-compaction",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "两段排好的数，每次比开头，就并成一段。那里的数据库天天用它合并大文件。",
+     "en": "Two sorted runs are merged by comparing their heads each time. There databases merge large files with it every day."
+    },
+    "to": {
+     "zh": "合并为什么比重新排省事？那里一层层并起来，还数着一共比了几次。",
+     "en": "Why is merging easier than sorting again? There runs are merged layer by layer, and the comparisons are counted."
+    }
+   }
+  },
+  {
+   "edge": "write-ahead-log-recovery:lsm-tree-compaction",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "先写日志，改动就不怕断电。那里因此敢把新数据先攒在内存里，攒够才写成文件。",
+     "en": "With a write-ahead log, changes survive a power cut. There data may sit in memory first and go to a file only once enough has built up."
+    },
+    "to": {
+     "zh": "数据先放内存，断电不就没了？那里先把它记进日志，断电后照着重做。",
+     "en": "If data sits in memory, isn’t it lost when power fails? There it is logged first, then redone from the log after a crash."
+    }
+   }
+  },
+  {
+   "edge": "hashing:bloom-filter",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "几个键会挤进同一个格子。那里因此只敢说“可能有”，说“没有”倒是一定准。",
+     "en": "Several keys can squeeze into one slot. So there one only dares to say “may be there,” while “not there” is always right."
+    },
+    "to": {
+     "zh": "一个键怎么变成格子的号码？那里拿指纹除以格子数取余，还能看几个键怎样挤到一处。",
+     "en": "How does a key become a slot number? There a fingerprint is divided by the slot count for the remainder, and you see keys crowd together."
+    }
+   }
+  },
+  {
+   "edge": "one-over-e-rule:bloom-filter",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "总有一些没中",
+     "en": "some always miss"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "百分之一的机会抽一百次，超过三分之一落空。那里往格子里做标记，还剩多少空格也这么算。",
+     "en": "Draw 100 times at 1 in 100 odds and over a third still miss. Empty slots left after marking are counted the same way there."
+    },
+    "to": {
+     "zh": "做了这么多标记，为什么还有空格？那里拿抽奖讲：总有人一次也没抽中。",
+     "en": "With this many marks, why are slots still empty? The lottery there explains: some people never win even once."
+    }
+   }
+  },
+  {
+   "edge": "semantic-search:storage-engine-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "找最相近的",
+     "en": "find the closest match"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "意思成了一串数字，还得很快找出最近的。那里先迈大步，再迈小步，不用全比一遍。",
+     "en": "Meaning becomes a string of numbers; the nearest must be found fast. The search there takes big steps, then small, without comparing all."
+    },
+    "to": {
+     "zh": "为什么要找“相近”的？那里搜“单车”，能找到只写了“自行车”的网页。",
+     "en": "Why look for things that are “close”? There, searching for “bicycle” finds a page that only says “bike.”"
+    }
+   }
+  },
+  {
+   "edge": "small-world-network:storage-engine-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "几步就到",
+     "en": "reach in a few hops"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "加几条远路，几步就到任何人。那里找相近的数据也靠远路：先跨大步，再走近。",
+     "en": "Add a few long links and anyone is a few hops away. Finding similar data there relies on long links too: a big stride first, then closer in."
+    },
+    "to": {
+     "zh": "远路少几条也够用吗？那里一圈 400 人，只改接百分之一的关系，路就短了一大截。",
+     "en": "Are just a few long links enough? There, in a circle of 400 people, rewiring only 1% of ties shortens the paths a lot."
+    }
+   }
+  },
+  {
+   "edge": "redis-zset-skiplist:storage-engine-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "分层迈大步",
+     "en": "big leaps in layers"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "高层步子大，低层步子小。那里把这个主意搬去找相近的图片和文字。",
+     "en": "Big steps at the top, small steps at the bottom. There this idea is carried over to finding similar pictures and text."
+    },
+    "to": {
+     "zh": "分层迈步的主意从哪来？那里给排好队的数加几层捷径，层数由掷骰子决定。",
+     "en": "Where does the idea of stepping in layers come from? There a sorted list gets a few layers of shortcuts, with dice deciding how many."
+    }
+   }
+  },
+  {
+   "edge": "cache-address-split:dram-address-mapping",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "地址切成几段",
+     "en": "split an address into parts"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "地址切三段，就找到缓存里的格子。去内存条还得再切，那里连走哪条通道都写在里面。",
+     "en": "Splitting an address in three finds its slot in the cache. Memory splits it again: there even the channel to take is written into it."
+    },
+    "to": {
+     "zh": "地址在进内存条之前，已经被切过一次。那里看两个数组怎样互相把对方挤出去。",
+     "en": "An address has already been split once before it reaches the module. There you see how two arrays keep evicting each other."
+    }
+   }
+  },
+  {
+   "edge": "shared-memory-bank-conflicts:dram-address-mapping",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "别挤在一个窗口",
+     "en": "do not crowd one window"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "全去一个窗口，就得排长队。内存条想躲开它，那里把地址的几位混一混再分。",
+     "en": "If everyone rushes one window, the queue is long. Memory modules there avoid this by mixing some address bits before dividing them up."
+    },
+    "to": {
+     "zh": "不混会怎样？那里 32 个人的号码全是 32 的倍数，全挤到同一个收银台。",
+     "en": "What if nothing is mixed? There all 32 people’s numbers are multiples of 32, so everyone crowds at the same cashier."
+    }
+   }
+  },
+  {
+   "edge": "ssd-nand-channel-parallelism:bank-groups",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "轮着用才不空",
+     "en": "keep busy by taking turns"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一颗芯片很慢，就让 32 颗一起干。内存条也这样：那里八组轮着读，线才不空着。",
+     "en": "One chip is slow, so let 32 work together. Memory modules do the same: there eight groups are read in turn, so the wires stay busy."
+    },
+    "to": {
+     "zh": "靠轮流来填满一条线，固态盘也这样。那里 32 颗芯片同时开工，快了 32 倍。",
+     "en": "Solid-state drives also keep a line full by taking turns. There 32 chips work at once, making it 32 times faster."
+    }
+   }
+  },
+  {
+   "edge": "five-stage-pipeline:bank-groups",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不等上一件做完",
+     "en": "do not wait for the last job"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "洗衣机不必等烘干机忙完。那里读内存也这样排：换着组读，数据就能一个接一个。",
+     "en": "The washer need not wait for the dryer to finish. Memory reads are lined up like that there: alternate groups, and data comes back to back."
+    },
+    "to": {
+     "zh": "上一次没忙完，就开始下一次。那里用洗衣房说明：每筐没变快，筐数却多了。",
+     "en": "The next job starts before the last one finishes. A laundry shows it there: each basket is no faster, but more baskets get done."
+    }
+   }
+  },
+  {
+   "edge": "hamming-code:ddr5-ecc",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "三个圆就能揪出错的那一位。内存条里也装着它，那里还试了错两位时会怎样。",
+     "en": "Three circles can pinpoint the one wrong bit. Memory modules carry this too; there they also test what happens when two bits are wrong."
+    },
+    "to": {
+     "zh": "怎么知道错在哪一位？那里点一下让一位翻错，再看哪几个圆变红。",
+     "en": "How do you know which bit is wrong? There a bit is flipped on purpose and you watch which circles turn red."
+    }
+   }
+  },
+  {
+   "edge": "qr-error-correction-levels:ddr5-ecc",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "改过头更糟",
+     "en": "a wrong fix is worse"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "备用数太少时，宁可说读不出，也不乱改。那里的内存条没这么谨慎，错两位常会改错。",
+     "en": "With too few spare bits, saying “cannot read” beats guessing. Memory modules are less careful; there two wrong bits often get fixed wrongly."
+    },
+    "to": {
+     "zh": "改错不如认输。那里的小二维码特意少改一个，免得把内容改成另一句话。",
+     "en": "A wrong fix is worse than giving up. There the small QR code deliberately fixes one error fewer, so the content can’t become something else."
+    }
+   }
+  },
+  {
+   "edge": "spectre:rowhammer",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "没越界也出事",
+     "en": "trouble without trespassing"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "程序没写错，秘密还是漏了。内存也有这种洞：那里反复读一行，隔壁的数就变了。",
+     "en": "The program is not wrong, yet the secret leaks. Memory has such a hole too; there, reading one row over and over changes the next row."
+    },
+    "to": {
+     "zh": "这里不碰它也能改它。那里不许读的秘密，也能靠看谁读得快，一点点猜出来。",
+     "en": "Here data changes untouched. There a secret the reader may not see is still guessed bit by bit, by timing which reads are faster."
+    }
+   }
+  },
+  {
+   "edge": "why-virtual-addresses:rowhammer",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "墙隔不住隔壁",
+     "en": "the wall does not stop neighbours"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "翻译地址，程序就碰不到别人的内存。那里却绕了过去：只读自己的一行，隔壁也会变。",
+     "en": "Address translation keeps a program out of others’ memory. There that is got round: reading only its own row can still change the next one."
+    },
+    "to": {
+     "zh": "程序本来碰不到别人的内存。那里看这道墙怎么砌：同一个门牌号，各走各的门。",
+     "en": "A program cannot normally reach others’ memory. There, see how this wall is built: the same house number leads to different doors."
+    }
+   }
+  },
+  {
+   "edge": "memory-hierarchy-cache-walk:dram-refresh",
+   "show": "uses",
+   "say": {
+    "from": {
+     "zh": "又大又便宜的内存，每一位只是一点电。那里看这点电怎样漏掉，又怎样赶着重写。",
+     "en": "Big and cheap memory holds only a little charge in each bit. There, see how the charge leaks away and how it is rewritten in a hurry."
+    },
+    "to": {
+     "zh": "会漏又慢，为什么还用它？那里比了另一种内存：快得多，可一位要六个晶体管。",
+     "en": "Why use memory that leaks and is slow? There another kind is compared: much faster, but each bit needs six transistors."
+    }
+   }
+  },
+  {
+   "edge": "latch-metastability:dram-refresh",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不漏和会漏",
+     "en": "does not leak versus leaks"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两个门互相撑着，就一直记得住。那里省掉这些门，只存一点电，结果隔一会儿就忘。",
+     "en": "Two gates prop each other up, so the value stays. There the gates are dropped and only a little charge is kept, so it soon forgets."
+    },
+    "to": {
+     "zh": "不会漏的记法也有。那里两个门头尾相接，松开手，灯还亮着。",
+     "en": "There is also a way of remembering that does not leak. There two gates are joined head to tail, and the light stays on after letting go."
+    }
+   }
+  },
+  {
+   "edge": "nand-cell-levels-slc-qlc:dram-refresh",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "同样是存电",
+     "en": "both store charge"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电关进绝缘层，断了电源也还在。那里的电没关严，几十毫秒就得重写一遍。",
+     "en": "Charge is locked inside an insulating layer and survives a power cut. There it leaks slightly, so it is rewritten every few tens of ms."
+    },
+    "to": {
+     "zh": "同样是存电，闪存关得严得多。那里还把电的多少分成 16 层，一格记四位。",
+     "en": "Both store charge, but flash locks it in far more tightly. There the charge is split into 16 levels, so one cell holds four bits."
+    }
+   }
+  },
+  {
+   "edge": "cache-levels-why:dram-commands-timing",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "少去几次内存就快得多。去一次为什么这么贵？那里把它拆开，看先开行、再读列。",
+     "en": "Fewer trips to memory make things much faster. Why is one trip so costly? There it is broken down: open a row first, then read a column."
+    },
+    "to": {
+     "zh": "这么多步，怎么躲？那里用三级缓存挡在前面，大部分访问根本到不了内存。",
+     "en": "So many steps: how can they be avoided? There three cache levels stand in front, so most accesses never reach memory."
+    }
+   }
+  },
+  {
+   "edge": "memory-wall-littles-law:cas-latency-ns",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "等待缩不短，只好多派些请求上路。那里看内存条：标签上的数变大了，等的时间没变。",
+     "en": "The wait cannot be shortened, so more requests go out. There, on a memory module, the number on the label rises but the wait does not."
+    },
+    "to": {
+     "zh": "等内存有多伤？那里只有 2% 的读要去内存，算力就只剩四成。",
+     "en": "How badly does waiting for memory hurt? There only 2% of reads go to memory, yet computing power falls to 40%."
+    }
+   }
+  },
+  {
+   "edge": "latency-bandwidth:cas-latency-ns",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "带宽涨等待不变",
+     "en": "bandwidth rises, wait stays"
+    }
+   },
+   "ed": "claude",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "网速加倍，等的时间不变。内存条也这样：那里新一代快一倍，第一个数还是等 10 纳秒。",
+     "en": "Doubling network speed leaves the wait as is. Memory there is alike: the new generation is twice as fast, yet the first value takes 10 ns."
+    },
+    "to": {
+     "zh": "搬得快不等于来得早，网络也这样。那里拖一拖带宽，看等待那一段纹丝不动。",
+     "en": "Moving a lot fast isn’t arriving early, on networks too. There, drag the bandwidth: the waiting part doesn’t budge."
+    }
+   }
+  },
+  {
+   "edge": "bus-loading-reflected-wave:dimms-per-channel-training",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "线上挂得越多，信号越慢。内存条今天还这样：那里一条通道插两根，反而要降速。",
+     "en": "The more that hangs on a line, the slower the signal. Memory is still like this: there, two modules on one channel force a lower speed."
+    },
+    "to": {
+     "zh": "多插一根，为什么要降速？那里看信号走到线头又弹回来，耽误了多少时间。",
+     "en": "Why must speed drop when another module is added? There the signal is followed to the line’s end, and the time lost bouncing back is shown."
+    }
+   }
+  },
+  {
+   "edge": "parallel-ata-timing-skew:dimms-per-channel-training",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "并排的线快了就对不齐。硬盘线干脆不并排了，内存条没换：那里开机先给每根线对时。",
+     "en": "Parallel wires slip out of step at speed. Disk cables gave them up; memory didn’t: there each wire is time-aligned at power-on."
+    },
+    "to": {
+     "zh": "硬盘线也被对齐难住过。那里算留给它的窗口有多窄，最后只好改成一位接一位地送。",
+     "en": "Disk cables were stumped by alignment too. There you see how narrow their window became, until bits had to be sent one after another."
+    }
+   }
+  },
+  {
+   "edge": "pcie-pam4:lpddr-gddr-mrdimm",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "四种电平一次带两位，可是挤。显存挑了三种电平，那里看它少带一点、换来什么。",
+     "en": "Four levels carry two bits at once, but they are crowded. Graphics memory chose three levels; see there what carrying a bit less buys."
+    },
+    "to": {
+     "zh": "再加一种电平行不行？那里用了四种，一次带两位，每级的空隙就只剩三分之一。",
+     "en": "Would one more level help? There four levels are used, carrying two bits at once, and the gap between levels shrinks to a third."
+    }
+   }
+  },
+  {
+   "edge": "usb4-pam3-asymmetric:lpddr-gddr-mrdimm",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "三种电平，这里 7 个符号装 11 位。显存也用三种，那里换了装法：两个符号装三位。",
+     "en": "Here 7 symbols carry 11 bits with three levels. Graphics memory also uses three levels, packed differently: two symbols carry three bits."
+    },
+    "to": {
+     "zh": "三种电平不止一种装法。那里 7 个一组装 11 位，比两个一组装三位更满。",
+     "en": "Three levels can be packed in more than one way. There 7 symbols carry 11 bits, which is denser than two symbols carrying three bits."
+    }
+   }
+  },
+  {
+   "edge": "data-movement-energy-hbm:lpddr-gddr-mrdimm",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "把内存搬近",
+     "en": "move memory closer"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "搬一个数比算一次贵几百倍，所以要靠近。那里看手机和显卡，各把内存搬到多近。",
+     "en": "Moving a number costs hundreds of times more than computing with it, so keep memory close. There phones and graphics cards show how close."
+    },
+    "to": {
+     "zh": "线短为什么省电？那里翻出一本账：从远处取一个数，抵得上几百次乘法。",
+     "en": "Why does short wiring save power? The accounts there show that fetching one number from afar costs as much as hundreds of multiplications."
+    }
+   }
+  },
+  {
+   "edge": "cxl-memory-expansion:memory-frontier-2026",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "加卡还是加速",
+     "en": "add a card or speed up"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里插张卡来加内存，就是慢一倍。另一条路是让内存条自己更快，那里看走到了哪。",
+     "en": "Adding memory on a plug-in card makes access about twice as slow. The other route is faster modules; see there how far that has got."
+    },
+    "to": {
+     "zh": "插槽插满了怎么办？那里换个口插内存卡，慢约一倍，就专放不常用的东西。",
+     "en": "What if every slot is full? There a memory card in another port is about half as fast, used only for rarely needed data."
+    }
+   }
+  },
+  {
+   "edge": "roofline-model:reading-a-memory-module",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "等搬数还是等算数",
+     "en": "waiting to move or to calculate"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "程序卡在搬数上，才值得换更快的内存。那里教你看懂内存条上的那几个数。",
+     "en": "Only when a program is stuck moving data is a faster memory worth buying. There the few numbers on a memory module are explained."
+    },
+    "to": {
+     "zh": "换快内存，程序就快吗？那里先算一件事：每搬来一个字节，要拿它算几次。",
+     "en": "Does faster memory make a program faster? There one thing is worked out first: for each byte moved, how many calculations use it."
+    }
+   }
+  },
+  {
+   "edge": "usb-host-scheduling-microframe:port-multiplier-esata-msata",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一个口挂很多设备",
+     "en": "many devices on one port"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "许多设备挂一个口，得有人点名。硬盘也能这样挂：那里一个口后面接到 15 块。",
+     "en": "Many devices on one port need someone to call on them. Hard disks can be attached this way too; there one port serves up to 15 drives."
+    },
+    "to": {
+     "zh": "一个口后面许多设备，谁先说话？那里由电脑按格子点名，设备不能自己开口。",
+     "en": "With many devices behind one port, who speaks first? There the computer calls them in turn by slot; devices cannot speak on their own."
+    }
+   }
+  },
+  {
+   "edge": "chipset-uplink:port-multiplier-esata-msata",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "口多路只有一条",
+     "en": "many ports, one road"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "口有十几个，通向 CPU 的路只有一条。硬盘也会这样挤，那里数几块盘就把一根线占满。",
+     "en": "There are a dozen ports, but only one road to the CPU. Hard disks are squeezed the same way; there a few drives fill a whole cable."
+    },
+    "to": {
+     "zh": "口多不等于路多，主板上也一样。那里插满设备，全要挤过同一条上行的路。",
+     "en": "More ports do not mean more roads; the motherboard is the same. There, with every slot full, all devices squeeze through one upstream road."
+    }
+   }
+  },
+  {
+   "edge": "storage-interface-layer-map:port-multiplier-esata-msata",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "形状和线是两回事",
+     "en": "shape and wire differ"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "M.2 只说形状，不说线。那里看它的前身：小卡片插进主板，走的还是 SATA。",
+     "en": "M.2 names only the shape, not the wire. There, its predecessor is shown: a small card that plugs into the board but still uses SATA."
+    },
+    "to": {
+     "zh": "插得进，不等于认得出。那里把一块盘拆成五层，看插错时卡在哪一层。",
+     "en": "Fitting in does not mean being recognised. There a drive is split into five layers, to see at which layer a wrong fit gets stuck."
+    }
+   }
+  },
+  {
+   "edge": "smr-shingled-recording-hamr:sata-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "盘怎样越装越多",
+     "en": "how drives keep growing"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "磁道叠着放，写时用激光加热盘面，都为了多装。那里看成果：一块盘已经到 44 TB。",
+     "en": "Overlapped tracks and a laser heating the platter during writes both store more. See the result there: one drive already holds 44 TB."
+    },
+    "to": {
+     "zh": "一块盘怎么装下 44 TB？那里先看磁道像瓦片一样叠起来，再看为什么要加热。",
+     "en": "How does one drive hold 44 TB? There, first see how tracks overlap like tiles, then why heating is needed."
+    }
+   }
+  },
+  {
+   "edge": "hdd-seek-rotation-latency:sata-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "再装一组磁头",
+     "en": "add a second set of heads"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一根磁臂，一次只能去一个地方。那里有家厂商打算再装一组，各找各的。",
+     "en": "One arm can visit only one place at a time. There a maker plans to fit a second set, each finding its own location."
+    },
+    "to": {
+     "zh": "为什么想多装一组磁头？那里看一次随机读：时间几乎全花在挪过去和等它转来。",
+     "en": "Why add a second set of heads? There a random read shows that nearly all the time goes to moving over and waiting for the disk to turn."
+    }
+   }
+  },
+  {
+   "edge": "storage-interface-layer-map:sata-protocol-layers",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "五层的地图看完，挑一条路走一遍。那里跟着一块 SATA 盘，看线、帧和命令各管什么。",
+     "en": "Having seen the five-layer map, walk one route through it. Follow a SATA drive there: what the wire, frames and commands each do."
+    },
+    "to": {
+     "zh": "SATA 只是许多接口里的一种。那里把几种盘并排拆成五层，看哪层一样、哪层不同。",
+     "en": "SATA is only one of many interfaces. There several kinds of drive are split into five layers side by side, to see which layers match."
+    }
+   }
+  },
+  {
+   "edge": "sata-protocol-layers:nvme-64k-queues",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "32 格和六万多格",
+     "en": "32 slots versus 64 thousand"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "命令表只有 32 格，给慢硬盘用正好。闪存嫌它窄，那里每个核心都有自己的一条队。",
+     "en": "A command table with 32 slots suits slow hard disks. Flash finds it too narrow, so there each core gets its own queue."
+    },
+    "to": {
+     "zh": "一条队、32 个格子，是给谁定的？那里看那张老表，每一格里写着什么。",
+     "en": "Who was one queue of 32 slots meant for? There the old table is shown, with what each slot holds."
+    }
+   }
+  },
+  {
+   "edge": "parallel-ata-timing-skew:pcie-topology",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "并排的线太难对齐，硬盘改成一位接一位。显卡和网卡后来也改了，那里看线怎样连成树。",
+     "en": "Parallel wires are too hard to align, so hard disks went serial. Graphics and network cards changed later; there wires form a tree."
+    },
+    "to": {
+     "zh": "不再用一排并行线，硬盘也走过这一步。那里算十几根线快到什么程度就对不齐。",
+     "en": "Hard disks also took this step, giving up parallel wires. The sum there shows how fast a dozen wires can go before falling out of step."
+    }
+   }
+  },
+  {
+   "edge": "8b10b-encoding:pcie-lanes-generations",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "8 位变 10 位，稳是稳，太费。那里换了更省的写法：128 位才加 2 位。",
+     "en": "Eight bits become ten: stable, but costly. There a cheaper method is used: only 2 extra bits per 128."
+    },
+    "to": {
+     "zh": "从前每 8 位要多发 2 位，图什么？那里看没有它，接收端会数错拍子。",
+     "en": "Why send 2 extra bits for every 8? Without them, as shown there, the receiver would lose count of the beat."
+    }
+   }
+  },
+  {
+   "edge": "sata-fis-frames:ssp-connection-overhead",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "线只伺候一块盘，盘慢点也没关系。那里许多盘共用，等数据时先挂断电话，让给别人。",
+     "en": "A line serves one drive, so a slow drive is fine. There many drives share it, so a drive hangs up while fetching data and lets others in."
+    },
+    "to": {
+     "zh": "家里的硬盘不用挂电话。那里一次读只有五个帧，看线上忙多久、盘让它等多久。",
+     "en": "A home drive never has to hang up. There one read takes five frames; see how long the line is busy and how long the drive keeps it waiting."
+    }
+   }
+  },
+  {
+   "edge": "hdd-seek-rotation-latency:ncq-rotational-scheduling",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "挪磁头、等盘转，加起来十几毫秒。那里先看一批请求，挑最顺路的，每秒能多做一倍。",
+     "en": "Moving the head and waiting for the turn take over ten milliseconds. There a batch is checked and the handiest taken, doubling throughput."
+    },
+    "to": {
+     "zh": "顺不顺路，差多少？那里把一次读拆开：挪过去多久，等它转过来又多久。",
+     "en": "How much does order matter? There one read is split up: how long the move takes, and how long the wait for the turn takes."
+    }
+   }
+  },
+  {
+   "edge": "ncq-rotational-scheduling:elevator-dispatch",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "硬盘挑顺路的先读。电梯也想顺路：那里让去同一层的人坐同一部，少停几次。",
+     "en": "The disk takes whatever is on its way first. Lifts want that too: there people bound for one floor share a car, so it stops less."
+    },
+    "to": {
+     "zh": "少停几站就快，硬盘也这么想。那里磁头专挑顺路的，还要防着远的一直等。",
+     "en": "Stopping less often is faster, and hard disks think the same. There the head picks handy requests but must not leave far ones waiting."
+    }
+   }
+  },
+  {
+   "edge": "why-sata-stopped-at-6g:sas-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "机械盘喂不饱这根线，提速就没人催。服务器那边也一样，那里看下一代卡在哪。",
+     "en": "Mechanical drives cannot fill this wire, so nobody pushed for speed. Servers face the same; see there what holds back the next generation."
+    },
+    "to": {
+     "zh": "线不再提速，家用这边早就停了。那里说明：盘面密四倍，读得才快一倍。",
+     "en": "On the home side, the wire stopped getting faster long ago. The reason there: four times the density only reads twice as fast."
+    }
+   }
+  },
+  {
+   "edge": "why-sata-stopped-at-6g:nvme-pcie-lanes-littles-law",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "闪存换了条路",
+     "en": "flash took another route"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "闪存等不及，自己换了条路。那里从一条窄道换成四条，每秒从五百多 MB 涨到几千。",
+     "en": "Flash could not wait, so it found another route. There one narrow lane became four, and speed rose from over 500 MB/s to several thousand."
+    },
+    "to": {
+     "zh": "SATA 为什么不自己加宽？那里说，机械盘最快也只用得上一半左右，没人催。",
+     "en": "Why didn’t SATA make itself wider? There it explains that a mechanical drive uses at most about half of it, so nobody pushed."
+    }
+   }
+  },
+  {
+   "edge": "ssd-nand-channel-parallelism:reading-a-drive-spec-sheet",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "队列多深时测的",
+     "en": "queue depth when measured"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一次给它 32 件活，快了 32 倍。所以那里提醒你：规格表上的数，先问队列多深。",
+     "en": "Give it 32 jobs at once and it is 32 times faster. So you are warned there: with a spec-sheet figure, first ask how deep the queue was."
+    },
+    "to": {
+     "zh": "同一块盘，数字怎么差这么多？那里一次给一件活，和一次给 32 件，差出 32 倍。",
+     "en": "Why do one drive’s figures differ so much? There, one job at a time and 32 at once come out 32 times apart."
+    }
+   }
+  },
+  {
+   "edge": "gpt-partition-table:scsi-cdb-lun",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "同一堵 2 TB 的墙",
+     "en": "the same 2 TB wall"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "32 位的扇区号，管不了更大的盘。硬盘命令也撞过这堵墙，那里看它怎样换成 64 位。",
+     "en": "A 32-bit sector number cannot address a bigger drive. Hard disk commands hit this wall too; see there how they moved to 64 bits."
+    },
+    "to": {
+     "zh": "2 TB 的墙不止这一堵。那里的老分区表也只有 32 位，大硬盘得换一张新表。",
+     "en": "The 2 TB wall is not the only one. There the old partition table is also 32-bit, so big drives need a new table."
+    }
+   }
+  },
+  {
+   "edge": "bits-name-things:scsi-cdb-lun",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "几位能编多少号",
+     "en": "how many numbers n bits give"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每多一位，能编的号翻一倍。那里硬盘的扇区号从 21 位、32 位，一路加到 64 位。",
+     "en": "Each extra bit doubles the numbers you can assign. There, a hard disk’s sector numbers grew from 21 bits and 32 bits all the way to 64."
+    },
+    "to": {
+     "zh": "21 位够编多少个号？那里从猜数字讲起：每多一位，能分清的东西就翻一倍。",
+     "en": "How many numbers can 21 bits cover? It starts there with guessing a number: each extra bit doubles what can be told apart."
+    }
+   }
+  },
+  {
+   "edge": "series-parallel:dual-port-multipath",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "断一条还有一条",
+     "en": "one path left"
+    }
+   },
+   "ed": "claude",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "并着接，拧下一个，别的照样亮。服务器给硬盘也接两条路，那里算一年能少断多久。",
+     "en": "Wired in parallel, remove one and the rest still light. Servers give disks two paths too; see there how much yearly downtime that saves."
+    },
+    "to": {
+     "zh": "断了一条，为什么还能用？那里拧下一个灯泡：串着的全灭，并着的照亮。",
+     "en": "Why still usable after one path breaks? There one bulb is unscrewed: in series all go dark, in parallel the rest still light."
+    }
+   }
+  },
+  {
+   "edge": "replication-vs-erasure-coding:dual-port-multipath",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "护数据还是护路",
+     "en": "protect data or the path"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "多存几份，防的是盘坏。盘好好的、路断了呢？那里给同一块盘接上两条路。",
+     "en": "Storing several copies guards against a bad disk. What if the disk is fine but the path breaks? There the same disk gets two paths."
+    },
+    "to": {
+     "zh": "两条路护不住盘本身。那里把数据存三份，或切碎散开，坏几块盘也不丢。",
+     "en": "Two paths cannot protect the disk itself. There data is stored three times, or cut up and spread, so losing some disks loses nothing."
+    }
+   }
+  },
+  {
+   "edge": "rss:sas-wide-port",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一个人只走一条道",
+     "en": "one person uses one lane"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "同一条连接，总归一个核心管。硬盘的线也这样：那里有四条道，一块盘只能走一条。",
+     "en": "One connection is always handled by one core. Hard disk cables work the same way; there four lanes exist, but one drive uses only one."
+    },
+    "to": {
+     "zh": "网卡也有这毛病。那里几十个队随便分，一条大流还是全压在一个核心上。",
+     "en": "Network cards have this flaw too. There connections are spread freely over dozens of queues, yet one big flow still lands on a single core."
+    }
+   }
+  },
+  {
+   "edge": "pcie-lanes-generations:sas-wide-port",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "合起来还是分开走",
+     "en": "combined or separate"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一块显卡能同时用 16 条道。那里的四条却是分开的，一块盘再快也只占一条。",
+     "en": "A graphics card can use 16 lanes at once. There the four lanes are separate, so even a fast drive uses only one."
+    },
+    "to": {
+     "zh": "几条道能不能合起来给一个人用？那里能，道数减半，换快一代的就补回来。",
+     "en": "Can several lanes be combined for one user? There they can: halve the lanes, and a faster generation makes up the difference."
+    }
+   }
+  },
+  {
+   "edge": "storage-interface-layer-map:sas-protocol-layers",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "命令是一层，线是另一层。那里看同一套命令，怎样走三种完全不同的线。",
+     "en": "Commands are one layer and the wire another. There the same command set is shown travelling over three quite different wires."
+    },
+    "to": {
+     "zh": "SAS 和 SATA 长得像，差在哪？那里把每种盘都拆成五层，一层层对着看。",
+     "en": "SAS and SATA look alike; what differs? There each kind of drive is split into five layers and compared layer by layer."
+    }
+   }
+  },
+  {
+   "edge": "sas-protocol-layers:iscsi",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "命令换条路走",
+     "en": "commands take another route"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这套命令不挑线。那里把它原样装进网络包，盘放在另一台机器里也能读。",
+     "en": "This command set does not care which wire it uses. There it is packed unchanged into network packets, to read a drive in another machine."
+    },
+    "to": {
+     "zh": "命令为什么一个字都不用改？那里把它和线拆成两层，换线不换话。",
+     "en": "Why does the command need no change at all? There it is split from the wire into two layers: change the wire, keep the words."
+    }
+   }
+  },
+  {
+   "edge": "poisson-process:sas-expander-fanout",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "随机来的事，有时扎堆、有时冷清。那里的请求也这样到，算算四条道够不够用。",
+     "en": "Random events bunch up at times and thin out at others. Requests there arrive like that too; it works out whether four lanes are enough."
+    },
+    "to": {
+     "zh": "请求什么时候来，谁也说不准。那里数每段时间来了几个，扎堆的机会也能算。",
+     "en": "No one can say when requests will come. There it counts how many come in each period, and works out the chance of a bunch."
+    }
+   }
+  },
+  {
+   "edge": "sata-protocol-layers:sata-tunneling-protocol",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "家用硬盘的这套话，服务器也听得懂。那里把它原样装进另一种线里送过去。",
+     "en": "This home drive language is understood by servers too. There it is packed unchanged into another kind of wire and sent on."
+    },
+    "to": {
+     "zh": "装在里面的是什么话？那里把家用硬盘的三层拆开，看线、帧、命令各管什么。",
+     "en": "What is carried inside? There a home hard disk is split into its three layers, to see what the wire, frames and commands each do."
+    }
+   }
+  },
+  {
+   "edge": "storage-interface-layer-map:sata-tunneling-protocol",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "这里说 SATA 盘能插 SAS 的位子。那里讲插上以后：插头怎么防反，话又怎么传。",
+     "en": "Here a SATA drive is said to fit a SAS slot. There, once plugged in: how the plug stops backwards insertion, and how the words get through."
+    },
+    "to": {
+     "zh": "还有哪些插得进却用不了的盘？那里选一块盘、一个插槽，看卡在哪一层。",
+     "en": "Which other drives fit but cannot be used? There one drive and one slot are chosen, to see at which layer it gets stuck."
+    }
+   }
+  },
+  {
+   "edge": "flash-endurance-ecc-tbw:t10-pi-dif",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "纠错码能改读错的位，可写错了地方它不知道。那里每块多写 8 个字节，专查这个。",
+     "en": "Error correction fixes misread bits but never notices a write to the wrong place. There each block gets 8 extra bytes to catch just that."
+    },
+    "to": {
+     "zh": "盘自己会改错，为什么还要这 8 个字节？那里只改得了读错的位，管不了放错地方。",
+     "en": "Why keep these 8 bytes when a drive corrects its own errors? There correction only fixes misread bits, and cannot catch a misplaced write."
+    }
+   }
+  },
+  {
+   "edge": "ethernet-frame:t10-pi-dif",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "尾巴上带校验",
+     "en": "a check on the tail"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每帧末尾带个校验，对不上就扔。硬盘也这样，那里还多写一笔：这块该放在哪。",
+     "en": "Each frame ends with a check, and mismatches are dropped. Hard disks do the same, and also record one more thing: where this block belongs."
+    },
+    "to": {
+     "zh": "这种校验怎么算？那里把一整帧看成一个很大的数去除，余数就写在末尾。",
+     "en": "How is such a check worked out? There a whole frame is treated as one huge number and divided; the remainder is written at the end."
+    }
+   }
+  },
+  {
+   "edge": "hamming-code:sas4-fec",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "这里改一位还行，错两位就越改越错。线上的错爱连成串，那里改成一组一组地修。",
+     "en": "Here one wrong bit can be fixed, but with two the fix makes it worse. Errors on a wire tend to come in runs, so there groups are fixed."
+    },
+    "to": {
+     "zh": "最早的改错码只改一位。那里三个圆画出来，你可以点两下，看它怎样改坏。",
+     "en": "The earliest error-correcting code fixed only one bit. There it is drawn as three circles; click twice to see it repair the wrong one."
+    }
+   }
+  },
+  {
+   "edge": "reed-solomon:sas4-fec",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "按组改错",
+     "en": "correct by group"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一组里坏一位还是全坏，都只算一个错。那里 30 组能修好 2 组，就装在硬盘的线上。",
+     "en": "One bad bit or a whole bad group counts as one error. There any 2 bad groups in 30 can be repaired, and this runs on the drive’s wire."
+    },
+    "to": {
+     "zh": "为什么按组修更划算？那里从两点定一条直线讲起：多给几个点，丢了也找得回。",
+     "en": "Why is correcting by group a better deal? The story there starts with a line through two points: extra points let a lost one be found."
+    }
+   }
+  },
+  {
+   "edge": "nvme-polling-vs-interrupts:epoll-io-uring",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "等通知，还是自己盯着？那里一个接口两样都会，还能把一批请求一次交上去。",
+     "en": "Wait to be told, or keep checking yourself? There one interface offers both, and lets a batch of requests be handed over at once."
+    },
+    "to": {
+     "zh": "不等通知、自己盯着，划算吗？那里的盘 10 微秒就读完，光叫醒程序就要 6 微秒。",
+     "en": "Is it worth skipping the signal and checking constantly? There a disk finishes a read in 10 microseconds, but waking the program takes 6."
+    }
+   }
+  },
+  {
+   "edge": "redis-resp-pipelining:epoll-io-uring",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "攒一批一次送",
+     "en": "send in batches"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一趟只送一条，时间全花在路上。进出内核也这样，那里把一批请求写好，一次交掉。",
+     "en": "Send one item at a time and the time all goes on the road. Entering the kernel is alike: there a batch is written and handed over at once."
+    },
+    "to": {
+     "zh": "攒一批再送，隔着网更划算。那里 20 条命令打一个包，只跑一个来回。",
+     "en": "Sending in batches is better across a network. There 20 commands go in one packet, needing just one round trip."
+    }
+   }
+  },
+  {
+   "edge": "rdma-roce-lossless:kernel-bypass",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "网卡直接写对方的内存，不惊动系统。那里比几种绕开系统的办法，各自赔了什么。",
+     "en": "The network card writes straight into the other side’s memory, skipping the system. There, see what each way of bypassing it gives up."
+    },
+    "to": {
+     "zh": "绕开系统还有个麻烦：没人补丢掉的包。那里丢一个，后面发出去的全要重来。",
+     "en": "Bypassing the system brings a problem: nobody resends a lost packet for you. There, after one loss, everything sent later must go again."
+    }
+   }
+  },
+  {
+   "edge": "kernel-bypass:rdma-nic",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "没有内核谁把门",
+     "en": "no kernel guards the door"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "绕开内核，谁来把门？那里交给网卡：内存先登记，拿着对的钥匙才让写。",
+     "en": "With the kernel bypassed, who guards the door? There the card does: memory is registered first, and only a correct key lets a write in."
+    },
+    "to": {
+     "zh": "为什么连系统都要绕开？那里算省下的时间，也算代价：有个核心得一直忙着盯。",
+     "en": "Why bypass even the system? There the time saved is worked out, and so is the cost: one core must stay busy watching."
+    }
+   }
+  },
+  {
+   "edge": "container-seccomp-capabilities:os-hardware-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "名单外的不许用",
+     "en": "not on the list, not allowed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里按名单放行，别的一律退回。那里有个新接口漏洞太多，手机也把它挡在外面。",
+     "en": "Here only calls on a list get through. A new interface there had so many holes that phones shut it out too."
+    },
+    "to": {
+     "zh": "手机怎样挡住一个接口？那里有张名单：几百个系统调用，哪些能用、哪些直接退回。",
+     "en": "How does a phone block an interface? A list there covers several hundred system calls: which may be used and which are sent straight back."
+    }
+   }
+  },
+  {
+   "edge": "lock-free-cas-aba:os-hardware-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "读到已归还的内存",
+     "en": "read memory already returned"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "读到已经还掉的内存，这种错很难抓。那里的系统部件改用 Rust 重写，想把它挡在门外。",
+     "en": "Reading memory already given back is a hard error to catch. There parts of the system are being rewritten in Rust to keep it out."
+    },
+    "to": {
+     "zh": "内存出错是怎么发生的？那里两个线程、三个节点，就能读到已经还掉的那块。",
+     "en": "How does a memory error happen? There two threads and three nodes are enough to read a block that was already given back."
+    }
+   }
+  },
+  {
+   "edge": "x86-64-page-walk:privilege-levels",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "表里有一位写着“用户不能碰”。谁是用户、谁不是？那里看 CPU 怎样分出这两档。",
+     "en": "One bit in the table says “users may not touch.” Who is a user, and who is not? See there how the CPU tells these two levels apart."
+    },
+    "to": {
+     "zh": "程序为什么读不到内核的内存？那里看地址表的每一项，都有一位专管这件事。",
+     "en": "Why can a program not read kernel memory? There every entry of the address table has one bit dedicated to exactly this."
+    }
+   }
+  },
+  {
+   "edge": "privilege-levels:spectre",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "门没开秘密却漏了",
+     "en": "door shut, secret leaks"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有了门禁，秘密就安全吗？那里让 CPU 猜错一步，事后量量时间，就把秘密读了出来。",
+     "en": "With access control, are secrets safe? There the CPU is made to guess one step wrong; timing things afterwards reveals the secret."
+    },
+    "to": {
+     "zh": "这道门平时怎么守？那里程序一伸手碰不该碰的，CPU 就立刻停下它。",
+     "en": "How is this door usually guarded? There, the moment a program reaches for what it may not touch, the CPU stops it at once."
+    }
+   }
+  },
+  {
+   "edge": "kernel-handoff-smp:system-call",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "内核接过机器，要先装好一扇门。那里看程序怎样把号码放好，再从这扇门进去。",
+     "en": "On taking over the machine, the kernel first fits a door. There a program puts its call number in place and goes in through it."
+    },
+    "to": {
+     "zh": "这扇门是谁装的？那里看内核怎样从固件手里接过机器，再叫醒别的核心。",
+     "en": "Who set up this door? There it is shown how the kernel takes the machine from the firmware, then wakes the other cores."
+    }
+   }
+  },
+  {
+   "edge": "context-switch-tlb:syscall-cost",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "换一次地址表，要约一百个周期。那里看它怎样让每次进出内核都变贵。",
+     "en": "Switching the address table takes about a hundred cycles. There it is shown how this makes every entry into and exit from the kernel dearer."
+    },
+    "to": {
+     "zh": "补了一个漏洞，进内核为什么就慢了？那里讲，每次进出都得换一套地址表。",
+     "en": "Why did entering the kernel get slower after a patch? There it explains that every entry and exit must switch address tables."
+    }
+   }
+  },
+  {
+   "edge": "syscall-cost:nginx-sendfile-proxy-buffering",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "少进几次内核",
+     "en": "enter the kernel fewer times"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每进一次内核，都要交过路费。那里送一个 16 MB 的文件，看怎样少进几次。",
+     "en": "Each entry into the kernel costs a toll. There, sending a 16 MB file shows how to enter it less often."
+    },
+    "to": {
+     "zh": "进一次内核到底要多久？那里数给你看，还有攒一批再进能省多少。",
+     "en": "How long does one entry into the kernel take? There the time is added up for you, as is the saving from batching calls."
+    }
+   }
+  },
+  {
+   "edge": "pcie-enumeration:mmio",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "每个设备都分到一段地址。那里看 CPU 往这段地址写几个字节，设备就动起来。",
+     "en": "Each device is given a stretch of address space. There, when the CPU writes a few bytes to that range, the device starts moving."
+    },
+    "to": {
+     "zh": "这段地址是谁发的？那里开机时挨个点名，问清每个设备要多大，再分给它。",
+     "en": "Who assigns these addresses? There at boot every device is checked one by one for how big a range it needs, and is then given it."
+    }
+   }
+  },
+  {
+   "edge": "mmio:nvme-ring-doorbell-dma",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "只写不读",
+     "en": "write only, never read"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "写给设备可以不等，读就得等一个来回。那里的硬盘干脆一次也不读，只按门铃。",
+     "en": "A write to a device need not wait, but a read takes a round trip. There the drive is never read; the CPU only rings its doorbell."
+    },
+    "to": {
+     "zh": "为什么宁可按门铃，也不去问硬盘？那里看问一次，CPU 要干等多久。",
+     "en": "Why ring a doorbell rather than ask the drive? There it is shown how long the CPU must wait idle for a single question."
+    }
+   }
+  },
+  {
+   "edge": "pcie-dma-msi:interrupt-handling",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "设备喊人，就是往一个地址写几个字节。喊完之后，那里看 CPU 怎样放下手里的活。",
+     "en": "A device calls for attention by writing a few bytes to an address. After the call, see there how the CPU sets down its work."
+    },
+    "to": {
+     "zh": "设备没有专门的线，拿什么喊 CPU？那里看，它和送数据用的是同一种包。",
+     "en": "With no dedicated wire, how does a device call the CPU? With the same kind of packet that carries data, as shown there."
+    }
+   }
+  },
+  {
+   "edge": "interruption-sequence-errors:interrupt-handling",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "打断后还记得吗",
+     "en": "still remember after interruption"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人被打断几秒，就忘了做到哪步。CPU 不会，那里看它先记下做到哪，再去应门。",
+     "en": "A person interrupted for a few seconds forgets where they were. A CPU does not: there it notes its place first, then answers the door."
+    },
+    "to": {
+     "zh": "CPU 被打断，回来接着做，一步不差。人就不行：那里打断不到三秒，错的机会翻倍。",
+     "en": "A CPU can be interrupted and resume with no step lost. People cannot: there, an interruption under three seconds doubles the error chance."
+    }
+   }
+  },
+  {
+   "edge": "nvme-polling-vs-interrupts:napi",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "活多的时候，自己盯着更省。网卡也这样，那里忙起来就关掉门铃，一次收一批。",
+     "en": "When work piles up, checking for yourself is cheaper. A network card does this too: once busy, it mutes its doorbell and takes a batch."
+    },
+    "to": {
+     "zh": "硬盘忙起来，也不再等人喊。那里拖一拖活的多少，看什么时候该换办法。",
+     "en": "A busy drive also stops waiting to be called. There, vary the load and see when it pays to switch methods."
+    }
+   }
+  },
+  {
+   "edge": "napi:rss",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一个核心不够",
+     "en": "one core is not enough"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一个核心再会收，也有收不完的时候。那里开几十个队，把包分给不同的核心。",
+     "en": "One core cannot always keep up with receiving. There dozens of queues are opened, spreading packets across different cores."
+    },
+    "to": {
+     "zh": "包分到了核心手里，还没完。那里看包来得太猛时，CPU 光顾着应门，什么也没干成。",
+     "en": "A packet reaching a core is not the end of it. There, when packets pour in, the CPU only answers the door and gets nothing done."
+    }
+   }
+  },
+  {
+   "edge": "nvme-ring-doorbell-dma:descriptor-ring",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "圈里的格子用完再用。网卡也用这种圈，那里看圈太小、包来得猛，会丢掉多少。",
+     "en": "Ring slots are reused once finished with. Network cards use such rings too; see there how many packets a too-small ring drops in a flood."
+    },
+    "to": {
+     "zh": "硬盘也用这种圈。那里只有 8 个格子，可以一步步点着走，看谁在什么时候挪。",
+     "en": "Drives use such rings too. There only 8 slots exist, and you can step through to see who moves when."
+    }
+   }
+  },
+  {
+   "edge": "tso-weak-ordering-fences:descriptor-ring",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "先写数据、再竖旗子，别人可能先看见旗子。那里网卡就靠旗子认货，顺序错不得。",
+     "en": "Write the data first, then raise the flag, and others may see the flag first. There a network card relies on flags, so order matters."
+    },
+    "to": {
+     "zh": "先写内容、再交出去，对方看到的也是这个顺序吗？那里说，有的芯片会颠倒。",
+     "en": "Write the content, then hand it over: will the other side see the same order? Some chips swap it, as explained there."
+    }
+   }
+  },
+  {
+   "edge": "thunderbolt-dma-iommu:dma-remapping",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "外面插进来的东西能直接碰内存。那里看系统怎样拦：每个设备发一张表，表外不许去。",
+     "en": "Outside devices can reach memory directly. See there how the system stops it: each device gets a table and may go nowhere outside it."
+    },
+    "to": {
+     "zh": "有了这张表，就万无一失吗？那里一块假网卡，还是读到了不该读的内存。",
+     "en": "With this table, is everything safe? There a fake network card still reads memory it should not."
+    }
+   }
+  },
+  {
+   "edge": "nested-paging:dma-remapping",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "虚拟机的地址，要再翻译一遍。设备报的地址也要翻译，那里每台设备各有一张表。",
+     "en": "An address in a virtual machine must be translated again. A device’s address must be translated too; there each device has its own table."
+    },
+    "to": {
+     "zh": "给设备看的地址也是假的。虚拟机里更绕：那里查一个地址，最多要读 24 次内存。",
+     "en": "Addresses given to devices are fake too. Inside a virtual machine it is even more tangled: there one address may need up to 24 memory reads."
+    }
+   }
+  },
+  {
+   "edge": "pcie-enumeration:driver-model",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "点名时，每个设备报出自己是哪一类。那里拿这个去配，哪家的硬盘都认得。",
+     "en": "When roll is called, each device reports its class. There this is used to match it, so any maker’s drive is recognised."
+    },
+    "to": {
+     "zh": "系统怎么知道插了什么？那里从总线 0 开始，一个个问“你是谁”。",
+     "en": "How does the system know what is plugged in? There it starts from bus 0 and asks each one, “who are you?”"
+    }
+   }
+  },
+  {
+   "edge": "uefi-phases-acpi:driver-model",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "固件留下一张硬件地图。那里看内核拿到地图以后，怎样给每样硬件配上驱动。",
+     "en": "Firmware leaves a map of the hardware. There it is shown how the kernel, once it has the map, matches a driver to each piece of hardware."
+    },
+    "to": {
+     "zh": "有的硬件不会自己报名。那里固件在开机时画好一张地图，交给内核照着找。",
+     "en": "Some hardware does not announce itself. There the firmware draws up a map at boot and hands it to the kernel to follow."
+    }
+   }
+  },
+  {
+   "edge": "block-device-lba-sectors:io-stack",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "在电脑眼里，硬盘是一排编号。那里看读一个文件，怎样一层层变成读这些编号。",
+     "en": "To a computer, a drive is a row of numbers. There it is shown how reading one file turns, layer by layer, into reading these numbers."
+    },
+    "to": {
+     "zh": "走到最底下，只剩一个编号。那里看硬盘怎样把盘片和芯片，都装成一排格子。",
+     "en": "At the very bottom only a number is left. See there how drives present platters and chips alike as one row of cells."
+    }
+   }
+  },
+  {
+   "edge": "io-stack:kafka-page-cache-zero-copy",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "让系统替它记着",
+     "en": "the system remembers for it"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "读过的东西，系统会留在内存里。那里有个软件自己不留，全靠系统替它记着。",
+     "en": "The system keeps what has been read in memory. A program there keeps no copy of its own and counts on the system to remember it."
+    },
+    "to": {
+     "zh": "“页缓存”在哪一层？那里跟着一次读往下走，看走到哪一层就能提前返回。",
+     "en": "Which layer holds the page cache? There one read is followed downward, to see at which layer it can return early."
+    }
+   }
+  },
+  {
+   "edge": "ethernet-frame:pcie-tlp",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "包越小越亏",
+     "en": "small packets lose out"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "包越小，零头越亏。电脑里的线也一样，那里看每包多带的字节，吃掉了多少速度。",
+     "en": "The smaller the packet, the more its extras cost. Wires inside a computer are alike; see there how much speed the extra bytes eat."
+    },
+    "to": {
+     "zh": "每个包都要带零头，网线也是。那里最短的帧 64 字节，线上还要多占 20 字节。",
+     "en": "Every packet carries overhead, on network wire too. There the shortest frame is 64 bytes, and it takes up 20 more on the line."
+    }
+   }
+  },
+  {
+   "edge": "usb-bulk-only-transport:pcie-tlp",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "编号有没有用",
+     "en": "do numbers help"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每条命令都带个号，可一次只办一件，号白带了。那里一次问很多件，全靠号认领。",
+     "en": "Each command carries a number, but only one job runs at a time, so it is wasted. There many are requested at once and claimed by number."
+    },
+    "to": {
+     "zh": "不靠号码会怎样？那里的 U 盘办完一件才接下一件，读得越碎越吃亏。",
+     "en": "What happens without numbers? There a USB drive finishes one job before taking the next, so the smaller the reads, the worse it fares."
+    }
+   }
+  },
+  {
+   "edge": "qam-adaptive-modulation:pcie-pam4",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "点越多，一次带得越多，也越怕吵。电脑里的线也走了这一步，那里只敢分四级。",
+     "en": "More points carry more, but they fear noise more. Wires inside a computer took this step too; there they only dare use four levels."
+    },
+    "to": {
+     "zh": "分四级就这么难，无线电却敢分几千个点。那里算：每多带两位，信号要干净多少。",
+     "en": "Four levels are already hard, yet radio uses thousands of points. The sum there: how much cleaner the signal must be for each 2 extra bits."
+    }
+   }
+  },
+  {
+   "edge": "karnaugh-map-minimisation:pcie-pam4",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "挨着的只差一位",
+     "en": "neighbours differ by one bit"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "格子按 00、01、11、10 排，挨着的只差一位。那里的电平也这样编，认错一级只错一位。",
+     "en": "Cells run 00, 01, 11, 10, so neighbours differ by one bit. Levels there are coded the same way, so mistaking one level costs only one bit."
+    },
+    "to": {
+     "zh": "为什么不按 00、01、10、11 编？那里用同样的顺序排格子，相邻的总能圈到一起。",
+     "en": "Why not code 00, 01, 10, 11? There the cells are arranged in the same order, so neighbours can always be circled together."
+    }
+   }
+  },
+  {
+   "edge": "nand-cell-levels-slc-qlc:pcie-pam4",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "分得越细越易错",
+     "en": "finer splits, more errors"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一格分四层，就能存两位。线上也这么干：那里把电压分成四级，看空隙缩到多小。",
+     "en": "Four levels in one cell store two bits. The wire does the same: there voltage is split into four levels, and you see how the gaps shrink."
+    },
+    "to": {
+     "zh": "分级越多越容易认错，存数据也这样。那里从两层分到 32 层，看错误怎样暴涨。",
+     "en": "More levels make misreading easier, in storage too. There it goes from two levels up to 32, to see how errors surge."
+    }
+   }
+  },
+  {
+   "edge": "bus-loading-reflected-wave:pcie-topology",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一根线上挂得越多，跑得越慢。那里干脆不共用了：两头之间各拉各的线。",
+     "en": "The more attached to one wire, the slower it runs. There sharing is dropped: each pair of ends gets a wire of its own."
+    },
+    "to": {
+     "zh": "从前大家共用一排线，为什么走不下去？那里看时钟快一倍，能挂的设备就少一半。",
+     "en": "Why did sharing one row of wires stop working? There, doubling the clock halves how many devices can be attached."
+    }
+   }
+  },
+  {
+   "edge": "fibre-channel-credits:pcie-flow-control",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "有空位才发",
+     "en": "send only with room"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "对面有几个空位，就只发几帧。电脑里的线也守这条规矩，那里看空位太少会怎样。",
+     "en": "Send only as many frames as the far side has free slots. Computer wires follow this rule too; see there what too few slots do."
+    },
+    "to": {
+     "zh": "先问有没有空位再发，几十公里的光纤也这样。那里线越长，要备的空位就越多。",
+     "en": "Asking for room before sending works on tens of kilometres of fibre too. There the longer the line, the more slots must be set aside."
+    }
+   }
+  },
+  {
+   "edge": "rdma-roce-lossless:pcie-ack-nak",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "丢一个全重来",
+     "en": "one lost, all resent"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "丢一个包，后面的全重发。电脑里的线也这样，那里线很短、错很少，才不算浪费。",
+     "en": "Lose one packet and everything after it is resent. Wires inside a computer do the same, but there wires are short and errors rare."
+    },
+    "to": {
+     "zh": "从丢的那个起全部重发，网络上也这么干。那里路一长，丢包的代价就大得吓人。",
+     "en": "Everything from the lost one onward is sent again, and networks do this too. There a lost packet grows very costly once the path is long."
+    }
+   }
+  },
+  {
+   "edge": "spectrum:pcie-channel-loss",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step4"
+   },
+   "say": {
+    "from": {
+     "zh": "带棱角的方波，靠很多高频撑着。那里的线专吃高频，看 0 和 1 怎样变得分不清。",
+     "en": "A square wave’s sharp corners rely on many high frequencies. The wire there eats them; watch 0 and 1 become hard to tell apart."
+    },
+    "to": {
+     "zh": "线吃掉高频，方波为什么就塌了？那里一层层加高频，看棱角是怎么长出来的。",
+     "en": "The wire eats high frequencies, so why does a square wave collapse? Add them layer by layer there and see how the corners appear."
+    }
+   }
+  },
+  {
+   "edge": "hamming-code:pcie-flit",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "这里错两位就改坏了。那里把一包数据分三股轮着排，连着坏的一小片就能拆开修。",
+     "en": "Here two wrong bits make the fix go wrong. There a packet’s data is split into three streams, so a short run of bad bits can be taken apart."
+    },
+    "to": {
+     "zh": "只能改一处的码，够用吗？那里试试点坏两位，看它怎样把好的也改坏。",
+     "en": "Is a code that can fix only one spot enough? There, click two bits wrong and watch it spoil a good one too."
+    }
+   }
+  },
+  {
+   "edge": "sas4-fec:pcie-flit",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "太快就得会改错",
+     "en": "too fast, must correct errors"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "线太快，光靠重发不够，得自己改错。那里也走到这一步，还把包改成一样大。",
+     "en": "The wire is too fast for resending alone, so it must correct errors itself. It came to that there too, and packets were made one fixed size."
+    },
+    "to": {
+     "zh": "硬盘的线也学会了改错。那里连着错 7 位就可能修不好，办法也是把它们拆开排。",
+     "en": "Drive cables have learned to correct errors too. There seven bad bits in a row may be beyond repair, so again they are split apart."
+    }
+   }
+  },
+  {
+   "edge": "cxl-protocols:pcie-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "三种话轮流上同一根线。这根线自己也在变快，那里看下一代走到了哪一步。",
+     "en": "Three kinds of traffic take turns on one wire. The wire itself keeps getting faster; see there how far the next generation has got."
+    },
+    "to": {
+     "zh": "线快了给谁用？那里让内存也走这根线，和普通的包轮流上路。",
+     "en": "Who uses a faster wire? There memory also runs on this wire, taking turns with ordinary packets on the road."
+    }
+   }
+  }
+ ]
+}

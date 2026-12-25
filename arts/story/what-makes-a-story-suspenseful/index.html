@@ -421,7 +421,7 @@
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
-      <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
+      <li data-i18n-html="site.rel.1"><a href="../../../probability/inference/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
       <li data-i18n-html="site.rel.2"><a href="../../../probability/statistics/what-standard-deviation-means/">标准差和方差的区别：数据散得有多开</a></li>
       <li data-i18n-html="site.rel.3"><a href="../../../probability/inference/how-we-know-what-causes-what/">怎么知道是 A 导致了 B</a></li>
       <li data-i18n-html="site.rel.4"><a href="../../../philosophy/reasoning/how-science-decides/">可证伪性是什么意思：科学和伪科学怎么区分</a></li>
@@ -433,8 +433,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>出处。</strong> 标“摘要”的只读了摘要，标“转述”的是从别的论文里读到的，没有标的读了全文或全文里相关的部分。</p><p>定义和总账：J. Ely, A. Frankel, E. Kamenica, Suspense and Surprise, J Polit Econ 123(1), 215–260, 2015, doi 10.1086/677350（作者主页上的正式版）。抽牌实验：Z.-W. Li, N. Bramley, T. Gureckis, Proc Cogn Sci Soc 41, 2019。好人越可能倒霉、看的人越紧张：P. Comisky, J. Bryant, 1982（转述自上一篇）。</p><p>讲的次序：W. Brewer, E. Lichtenstein, Stories Are to Entertain, 1982（读的是伊利诺伊大学阅读研究中心 1982 年 10 月的第 265 号技术报告，同名论文发表于 J Pragmatics 6, 473–486）。悖论：《斯坦福哲学百科》The Paradox of Suspense 条，卡罗尔、斯马茨、格里格、亚纳尔的看法都转述自这里。知道结局再读：P. Delatorre et al., Front Psychol 9:1392, 2018。</p><p>剧透：J. Leavitt, N. Christenfeld, Psychol Sci 22, 1152–1154, 2011；B. Johnson, J. Rosenbaum, Commun Res 42, 1068–1088, 2015（摘要）；W. Levine, S. Raines, Sci Study Lit 14(1), 27–44, 2025。以下转述自最后这篇：W. Levine et al., 2016；J. Rosenbaum, B. Johnson, 2016；D. Yan, A. Tsang, 2016（只说结局和说出经过的区别）；T. Daniel, J. Katz, 2019（剧透对短篇没有影响，对整集电视剧有减分）。2013 年的重做（J. Leavitt, N. Christenfeld, Sci Study Lit 3(1)）也转述自这里。2025 年这篇说 2011 年的剧透是写进故事里才加分，2011 年的原文说的是单独放在故事前面才加分，这里依原文。</p><p>炸弹：F. Truffaut, Hitchcock, 1967 年版第 52 页，转引自 D. Bordwell, Hitchcock, Lessing, and the bomb under the table, 2013；G. E. Lessing, Hamburgische Dramaturgie, 第 48 篇，1767 年 10 月 13 日（古登堡计划的德文本，中文是我译的）。</p><p>中国的说书：鲁迅《中国小说的历史的变迁》，1924 年讲（中国作家网转载）；叶楚炎《论宋元话本小说的连环结构》，《文艺研究》2016 年第 4 期（爱思想网转载）；《水浒后传》第二十一回及回末评语（维基文库）。</p><p>机器读悬念：D. Wilmot, F. Keller, ACL 2020（摘要）；arXiv 2508.15794, 2025（摘要）。</p><p><strong>模型。</strong> 都只问一个“会不会”的问题，估计是一个 0 到 100% 的数。悬念是下一步估计的标准差，惊讶是估计移动的距离。论文把“会”和“不会”两边的平方都加进去，数值因此大 √2 倍；这里只算一边，论文讲惊讶的那一节也是这样算的。第 5 章：“悬念最多”用论文的公式，“惊讶最多”按论文的递推，把估计分成半个百分点一格来算；论文说一次说完时两样都“绝对最少”，惊讶总是这样，悬念按本文的计算在开头很悬殊时会有例外，比如从 5% 先到 0 或 50% 再揭晓，平均是 20 点，一次说完是 22 点。线索七成可靠。第 6 章：剧透是一条可靠程度为 r 的消息，留下的悬念是原来的 2√(r(1−r)) 倍。第 7 章：没人发现时，还剩 m 分钟，读者的估计是（1 − 每分钟被发现的机会）的 m 次方；合计只算没人发现的那条走法，把有人发现的也平均进去，默认是 127 点，最多时的机会约为每分钟 3%。第 8 章：二十三幕的可靠程度从 53% 到 80%，每个故事重新洗牌，最后一幕揭晓；断处在允许的范围里逐幕比较，取摆动最大的。随机数固定。本文由 Claude Code（claude-opus-5-6）写成，由另一个没有参与写作的 Claude Code 会话独立评审并修改；还没有心理学或文学研究者看过。</p></div></footer>
 
 <script src="models.js?v=61f76745"></script>
-<script src="copy.zh.js?v=f4d42822"></script>
-<script src="copy.en.js?v=6976bd02" onerror="void 0"></script>
+<script src="copy.zh.js?v=b41b1636"></script>
+<script src="copy.en.js?v=f8eb08b0" onerror="void 0"></script>
 <script src="app.js?v=662cd7bf"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

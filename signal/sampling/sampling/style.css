@@ -27,3 +27,5 @@ sub,sup{line-height:0}
 .tbl{overflow-x:auto;margin:10px 0 18px}.tbl table{border-collapse:collapse;width:100%;font-size:15px;color:#c9d5e3}.tbl th,.tbl td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}.tbl th{background:var(--panel2);color:var(--text)}
 @media(max-width:640px){.tbl table{font-size:13.5px}.tbl th,.tbl td{padding:6px 7px}}
 .quiz + .hint{margin-top:12px}
+/* enlarged text on a phone: a long word or formula breaks instead of widening the page */
+.site-head h1,.formula{overflow-wrap:anywhere}

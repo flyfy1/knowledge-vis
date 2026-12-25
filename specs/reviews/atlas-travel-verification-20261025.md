@@ -2,7 +2,7 @@
 
 ## Scope and outcome
 
-Implemented locally in the confirmed `/Users/songyy/Documents/knowledge-vis` repository. One existing MotionModel/Bridge now supports projection, rates and signed-accumulation views with one phase, controller and session key. Atlas now has34 concepts,43 sourced relations,7 editorial routes. One added integral node/edge/trail provides entry; integral's existing nonnegative slicing course links back. No root routing/config changes, no LeetCode answer edits, commits, push or deployment.
+Implemented locally in the confirmed `~/Documents/knowledge-vis` repository. One existing MotionModel/Bridge now supports projection, rates and signed-accumulation views with one phase, controller and session key. Atlas now has34 concepts,43 sourced relations,7 editorial routes. One added integral node/edge/trail provides entry; integral's existing nonnegative slicing course links back. No root routing/config changes, no LeetCode answer edits, commits, push or deployment.
 
 The task is a complete return: x(a)=x(b)=+0.6m, signed integral/displacement0m, distance2.4m. Outward, equal-limit and reversed-limit presets contrast it. All signed contributions, endpoints, chronological displacement and oriented speed integral are numeric equivalents of the chart. Bounds remain0..2periods. Playback advances original b with a fixed; a shrinking selection is not a cumulative physical-distance counter. Parameters retain phase bounds and recompute the hypothetical curve.
 
@@ -40,7 +40,7 @@ node laplace/tests/pole-boundaries.cjs
 git diff --check
 ```
 
-With `NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules` and `ATLAS_BASE_URL=http://127.0.0.1:18775`:
+With `NODE_PATH=~/Documents/integ-life/integ-games/node_modules` and `ATLAS_BASE_URL=http://127.0.0.1:18775`:
 
 ```sh
 node atlas/tests/browser.cjs

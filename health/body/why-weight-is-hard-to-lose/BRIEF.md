@@ -65,3 +65,9 @@ Draft complete (`content.zh.md` ≈ 27,800 chars, `content.en.md` ≈ 13,000 wor
 No doctor has reviewed this page. The first screen now says so in both languages (key `hero.nodoc`, the same sentence on every medical page).
 - Chapter 8: gov.uk (MHRA), GLP-1 medicines: what you need to know (23 November 2026) for pancreatitis, pregnancy and the two months; acc.org SELECT summary for 8.0% and 6.5%, 40 months, 16.6% and 8.2%; the FDA label of Wegovy (accessdata.fda.gov, 215256s023lbl.pdf, revised November 2025, opened), section 5.4, for low blood sugar with insulin or a sulfonylurea.
 - Chapter 11: nimh.nih.gov eating disorders (December 2024). The list of groups who should ask a doctor first is our wording.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Ch8: the risks of the medicines are reported; acute pancreatitis in the words of the NHS (reviewed 11 March 2026). Ch11: no instructions on what to eat; Dansinger and others 2005 (abstract) for keeping to a diet against type of diet.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

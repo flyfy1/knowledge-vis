@@ -8,7 +8,7 @@ Official statement and Python3 interface verified on 2026-10-26 via the official
 The lesson derives counting boardings from [1,7] then [7,6], contrasts an incorrect hop-based route choice, gives a complete runnable pairwise-route BFS baseline, derives stop indexing and once-only route expansion, retains stop distances plus route causes and cumulative scan counts, uses a fresh predict-before-reveal map, then maps the visible transition to Python. A full-layer browser simulation is explicitly distinguished from Python's early return. Canonical expected costs and tutorial snapshot costs are separate.
 
 ## Commands actually executed
-From `/home/songyy/projects/leetcode-hard-campaign-20261018`:
+From `~/projects/leetcode-hard-campaign-20261018`:
 
 - `python3 -B leetcode/815/tests/test_solution.py` — pass: 7,592 canonical calls, official examples, exhaustive tiny families, seed815 random cases, maximum total length100000 / route count500, a500-bus chain, absent endpoints, equal endpoints, cyclic wraparound, input immutability, exact mirror, duplicate bilingual-copy-key detection. Independent small-input oracle: Floyd-Warshall over route intersections. Displayed graph-BFS baseline also agrees.
 - `node leetcode/815/tests/test_core.cjs` — pass: 6,295 cases and12,851 frames, independently checked minimum distances, frontier membership, route activation layers and causes, scan accounting, deep history and deterministic reconstruction.

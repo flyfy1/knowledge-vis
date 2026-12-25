@@ -8,7 +8,7 @@
 
 透明记录：首跳一次正文提取未限区，工具返回过整页文字；随即把后续读取和所有操作限定为 `#step1`。没有评审或操作 S2–S6，也不以其内容作本结论的依据。归因共享头的计划中工作不纳入本轮。
 
-适用审阅规则沿用先前已读的 `/Users/songyy/Documents/agent-skills/website-design/SKILL.md`，只使用本任务相关的可理解性、手机阅读、控件、状态和双语边界。
+适用审阅规则沿用先前已读的 `~/Documents/agent-skills/website-design/SKILL.md`，只使用本任务相关的可理解性、手机阅读、控件、状态和双语边界。
 
 ## 不依赖原文复述
 

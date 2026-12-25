@@ -155,11 +155,37 @@
    ]
   },
   {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-we-know-what-causes-what",
    "links": [
     {
      "from": null,
      "to": "step0"
+    }
+   ]
+  },
+  {
+   "from": "statistical-inference",
+   "links": [
+    {
+     "from": "step3",
+     "to": "step0"
+    },
+    {
+     "from": "step5",
+     "to": "step3"
+    },
+    {
+     "from": "step6",
+     "to": "step5"
     }
    ]
   },

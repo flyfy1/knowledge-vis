@@ -113,7 +113,7 @@ ch1.say.freqZ: 测了 {n} 次，“{o0}”出现 {k} 次，频率 <em>{f}%</em>�
 
 把一个光子射向一块半透半反的镜子（分束器），它分成上下两路，两路在第二块分束器会合，后面各放一个探测器。光子最后落在哪个探测器？ {#ch2.p1}
 
-按经典的想法，每块分束器相当于抛一次硬币，两个探测器应该各占一半，怎么调都一样。实际不是这样。这个装置叫**马赫–曾德尔干涉仪**。用量子计算的语言，它就是三个门：H（分束器），一个相位门（让一条路多走一点光程，相位转过 φ），再一个 H。每个门是一个 2×2 的矩阵，作用在 (α, β) 这对振幅上，而且不改变 |α|² + |β|² 的总和，像一次旋转（矩阵怎样挪动平面，见<a href="../../../math/linear-algebra/linear-transform/">二维线性变换 · 矩阵如何挪动平面</a>）。 {#ch2.p2}
+按经典的想法，每块分束器相当于抛一次硬币，两个探测器应该各占一半，怎么调都一样。实际不是这样。这个装置叫**马赫–曾德尔干涉仪**。用量子计算的语言，它就是三个门：H（分束器），一个相位门（让一条路多走一点光程，相位转过 φ），再一个 H。每个门是一个 2×2 的矩阵，作用在 (α, β) 这对振幅上，而且不改变 |α|² + |β|² 的总和，像一次旋转（矩阵怎样挪动平面，见<a href="../../../math/linear-algebra/linear-transform/">线性变换（线性映射）</a>）。 {#ch2.p2}
 :::
 
 ::: strings
@@ -143,7 +143,7 @@ ch2.read.coin: 两次抛硬币（经典）
 
 再把“偷看程度”拖到 100%，干涉完全消失，两边永远各 50%；偷看 30% 时，条纹对比度降到 70%，正好是 1 减去偷看的程度。这里的“偷看”不需要有人在看，只要环境里留下了路径的记录（一个被撞动的原子、一个散射出去的光子）就够了。这叫**退相干**（decoherence），它是第九章的主角。 {#ch2.p4}
 
-一个量子算法要做的，就是安排一大堆路径，让通往错误答案的振幅互相抵消，通往正确答案的振幅互相加强。光的干涉和水波的干涉是同一件事（见<a href="../../../physics/waves/interference/">波的干涉 · 闹与静的图样</a>），一个粒子一个粒子地做也一样（见<a href="../../../physics/modern/double-slit/">双缝实验 · 一颗一颗的粒子，也走出干涉条纹</a>）。 {#ch2.p5}
+一个量子算法要做的，就是安排一大堆路径，让通往错误答案的振幅互相抵消，通往正确答案的振幅互相加强。光的干涉和水波的干涉是同一件事（见<a href="../../../physics/waves/interference/">波的干涉</a>），一个粒子一个粒子地做也一样（见<a href="../../../physics/modern/double-slit/">双缝实验 · 一颗一颗的粒子，也走出干涉条纹</a>）。 {#ch2.p5}
 
 两块分束器都是理想的 50/50，没有光的损耗。“偷看”用的是最简单的退相干模型：以一定概率给其中一条路添一个负号（退相位通道），平均下来就抹掉了两条路之间的相位。 {#ch2.limit .take}
 :::
@@ -815,7 +815,7 @@ ch11.say.far: Λ = {lam} 太接近 1，要达到 {target} 需要超过 401 的�
 
 *一句话的回答*：量子计算机能高效地分解大数和求离散对数（所以今天的公钥密码需要更换），能模拟分子和材料（这是它最自然的用途），在搜索类问题上有平方加速（实际中很难划算）。它不能“同时试所有答案”，也没有已知的办法高效解决一般的 NP 完全问题。这些用途离落地还隔着纠错这道坎：要把千分之一的物理错误率变成万亿分之一的逻辑错误率，每个逻辑比特要几百到上千个物理比特，而今天最好的机器只有一百个左右高质量的物理比特。 {#ch12.sum .sum tag=div}
 
-相关页面：<a href="../../../math/algebra/complex-numbers/">复数 · 平面上的旋转</a> · <a href="../../../math/linear-algebra/linear-transform/">二维线性变换 · 矩阵如何挪动平面</a> · <a href="../../../math/linear-algebra/eigenvectors/">特征值与特征向量 · 矩阵不转的那些方向</a> · <a href="../../../signal/transforms/fourier/">傅里叶变换 · 一步一交互</a> · <a href="../../../physics/modern/quantum-basics/">量子基础 · 可能性先于结果</a> · <a href="../../../physics/modern/double-slit/">双缝实验 · 一颗一颗的粒子，也走出干涉条纹</a> · <a href="../../../computing/systems/rsa-encryption/">RSA 公钥加密 · 乘起来容易，拆开来难</a> · <a href="../../../computing/systems/a-secret-in-public/">当着所有人的面约定一个秘密</a> {#ch12.links style="margin-top:2em"}
+相关页面：<a href="../../../math/algebra/complex-numbers/">复数 · 平面上的旋转</a> · <a href="../../../math/linear-algebra/linear-transform/">线性变换（线性映射）：矩阵、行列式与算例</a> · <a href="../../../math/linear-algebra/eigenvectors/">特征值与特征向量 · 矩阵不转的那些方向</a> · <a href="../../../signal/transforms/fourier/">傅里叶变换 · 一步一交互</a> · <a href="../../../physics/modern/quantum-basics/">量子基础 · 可能性先于结果</a> · <a href="../../../physics/modern/double-slit/">双缝实验 · 一颗一颗的粒子，也走出干涉条纹</a> · <a href="../../../computing/systems/rsa-encryption/">RSA 公钥加密 · 乘起来容易，拆开来难</a> · <a href="../../../computing/systems/a-secret-in-public/">当着所有人的面约定一个秘密</a> {#ch12.links style="margin-top:2em"}
 :::
 
 ::: prose footer

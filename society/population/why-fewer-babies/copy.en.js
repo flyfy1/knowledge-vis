@@ -358,7 +358,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Society & Collective Choice",
   "site.crumb.sub": "Population & Family",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step9\">its step 9</a>",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step9\">its “Q&A”</a>",
   "site.bl.2": "<a href=\"../../../childhood/mind/does-birth-order-shape-personality/\">Does Birth Order Affect Personality?</a>: <a href=\"../../../childhood/mind/does-birth-order-shape-personality/#ch8\">its chapter 8</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.3": "<a href=\"../../../health/evidence/why-people-are-taller-than-before/\">Why Are People Taller Than in the Past?</a>: <a href=\"../../../health/evidence/why-people-are-taller-than-before/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.4": "<a href=\"../../../history/economy/what-the-columbian-exchange-changed/\">What Was the Columbian Exchange? Crops, Diseases and People After 1492</a>: <a href=\"../../../history/economy/what-the-columbian-exchange-changed/#ch7\">its chapter 7</a> → <a href=\"#ch5\">this page chapter 5</a>",

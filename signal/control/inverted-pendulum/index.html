@@ -5,11 +5,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>PID 控制入门：自平衡机器人（倒立摆）怎么用反馈站住，P、I、D 各做什么</title>
-<link rel="stylesheet" href="style.css?v=c93a56c8">
+<link rel="stylesheet" href="style.css?v=3a4dfb12">
 <script src="../../../canvas-label-guard.js"></script>
 <script src="sim-core.js?v=21e23664"></script>
 <script src="analysis.js?v=e684bbfc"></script>
-<script src="i18n.js?v=61895c62"></script>
+<script src="i18n.js?v=f2f9affc"></script>
 <link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
 <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31">
 <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224b">
@@ -22,7 +22,7 @@
     <nav class="site-nav" data-no-autolink data-i18n-aria="site.crumb.aria"><ol><li><a href="../../../" data-crumb="home" data-i18n="site.crumb.home">首页</a></li><li><a href="../../../?category=signal" data-crumb="cat" data-i18n="site.crumb.cat">信号与系统</a></li><li><a href="../../../?category=signal&amp;subtopic=control" data-crumb="sub" data-i18n="site.crumb.sub">控制与估计</a></li></ol></nav>
     <h1 data-i18n="pageTitle">反馈与控制</h1>
     <p class="tagline" data-i18n="tagline">一辆双轮车，天生站不住。让它站住的不是更大的电机，而是一个每秒转几百圈的圈：量一下、算一下、推一下。这一页把这个圈一层层拆开——先让你亲手当一回控制器。</p>
-    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-inverted-pendulum-20261224" data-source-revision="50024305e760997964389d638b9d14d65ff3db8a" data-model="claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5)" data-thinking="on, effort unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 改进版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Revised edition</span></summary><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5) · 思考深度：on, effort unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5) · Thinking: on, effort unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：2026-12-24 由 claude-opus-5-6 并入已退役的 Claude Code 平行版（claude-opus-5-5，2026-11-09）：第 1 步的 τ = √(L/g)、翻倍时间与杆长平方根定律，第 4 步的特征方程、极点与阻尼比表，第 7 步电机极限的硬边界，以及新增的第 6 步「车也要回家」（位置回路、极点配置、非最小相位）；平行版的 model.js 改名 analysis.js 留在本页。原版七个实验与其余行文不在此列，作者未记录。</span><span class="provenance-en" lang="en">Scope: Merged on 2026-12-24 by claude-opus-5-6 from the retired Claude Code parallel edition (claude-opus-5-5, 2026-11-09): the time constant and doubling times in step 1, the characteristic equation with the pole and damping tables in step 4, the hard motor-limit bound in step 7, and the new step 6 on the cart running away (position loop, pole placement, non-minimum phase); the parallel edition’s model.js stayed as analysis.js. The original seven labs and the rest of the prose are not covered here, and their author is not recorded.</span></p><p>claude-code-inverted-pendulum-20261224 · <a href="https://github.com/flyfy1/knowledge-vis/commit/50024305e760997964389d638b9d14d65ff3db8a"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · 50024305</a></p></details>
+    <details class="page-provenance" data-developer="Claude Code" data-edition="claude-code-inverted-pendulum-20261224" data-source-revision="d49e8fd883477679c4e5f4ee24e8e156a5517385" data-model="claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5)" data-thinking="on, effort unavailable"><summary><span class="provenance-zh" lang="zh-CN">Claude Code 开发 · 改进版本</span><span class="provenance-en" lang="en">Developed with Claude Code · Revised edition</span></summary><p><span class="provenance-zh" lang="zh-CN">模型：claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5) · 思考深度：on, effort unavailable</span><span class="provenance-en" lang="en">Model: claude-opus-5-6 (2026-12-24 merge; the merged material by claude-opus-5-5) · Thinking: on, effort unavailable</span></p><p><span class="provenance-zh" lang="zh-CN">范围：2026-12-24 由 claude-opus-5-6 并入已退役的 Claude Code 平行版（claude-opus-5-5，2026-11-09）：第 1 步的 τ = √(L/g)、翻倍时间与杆长平方根定律，第 4 步的特征方程、极点与阻尼比表，第 7 步电机极限的硬边界，以及新增的第 6 步「车也要回家」（位置回路、极点配置、非最小相位）；平行版的 model.js 改名 analysis.js 留在本页。原版七个实验与其余行文不在此列，作者未记录。</span><span class="provenance-en" lang="en">Scope: Merged on 2026-12-24 by claude-opus-5-6 from the retired Claude Code parallel edition (claude-opus-5-5, 2026-11-09): the time constant and doubling times in step 1, the characteristic equation with the pole and damping tables in step 4, the hard motor-limit bound in step 7, and the new step 6 on the cart running away (position loop, pole placement, non-minimum phase); the parallel edition’s model.js stayed as analysis.js. The original seven labs and the rest of the prose are not covered here, and their author is not recorded.</span></p><p>claude-code-inverted-pendulum-20261224 · <a href="https://github.com/flyfy1/knowledge-vis/commit/d49e8fd883477679c4e5f4ee24e8e156a5517385"><span class="provenance-zh" lang="zh-CN">源码修订</span><span class="provenance-en" lang="en">Source revision</span> · d49e8fd8</a></p></details>
 
   </div>
   <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
@@ -100,6 +100,8 @@
     </div>
     <h3 class="sub-h" data-i18n="s1tt">它倒得有多快？τ = √(L/g)</h3>
     <p class="explain" data-i18n-html="s1te">初始倾角决定它从哪儿开始倒，倒得多快则只由一个数定：<strong>时间常数 τ = √(L/g)</strong>，L 是摆长、g = 9.8 m/s²。小角度下倾角按 e^(t/τ) 放大——每过 τ 秒放大 e ≈ 2.7 倍。从静止松手时第一次翻倍要 τ·arccosh 2 ≈ 1.32 τ，之后每次翻倍的时间很快缩短到 τ·ln 2 ≈ 0.69 τ。本页的车 L = 0.5 m：τ = 0.23 s，从 3° 到 6° 用 0.30 s，再往后 6°→12° 用 0.17 s，12°→24° 用 0.16 s。</p>
+    <p class="explain work" data-i18n-html="s1tw"><strong>τ = √(L/g) 从哪里来。</strong>杆歪得越多，重力把它往外拉得越狠：倾角的“加速度”（变化的快慢又在以多快变化）等于 (g/L)·θ，角度不大时很准。θ 用弧度量，半圈 180° 是 3.14 弧度，3° 就是 0.052。所以要找一种变化，它的加速度总是自己的 g/L 倍。e<sup>t/τ</sup> 就是这样（e 是一个固定的数，约 2.718）：每求一次变化的快慢，等于自己乘 1/τ；求两次，乘 1/τ²。于是 1/τ² = g/L，τ = √(L/g)，根号就是这么来的。代入本页的车：0.5/9.8 = 0.0510（单位是秒的平方），开方得 0.226 秒。L 在上面，杆越长倒得越慢；g 在下面，重力越大倒得越快。</p>
+    <p class="explain work" data-i18n-html="s1tx"><strong>两个翻倍时间。</strong>e<sup>t/τ</sup> 翻一倍要 t/τ = ln 2。ln 2 ≈ 0.693，它问的是“e 的多少次方等于 2”；0.693 × 0.226 = 0.16 秒。第一次翻倍更慢，因为松手时杆还没有速度：这时的倾角是一半变大的 e<sup>t/τ</sup> 加一半变小的 e<sup>−t/τ</sup>，这个组合叫 cosh。arccosh 2 ≈ 1.317 问的是“t/τ 到多少时它等于 2”，检验：e<sup>1.317</sup> = 3.73，e<sup>−1.317</sup> = 0.27，加起来的一半正好是 2。1.317 × 0.226 = 0.30 秒。</p>
     <div class="tbl">
       <table>
         <thead><tr><th data-i18n="tbL">摆长 L</th><th data-i18n="tbTau">τ = √(L/g)</th><th data-i18n="tbDbl1">从静止第一次翻倍</th><th data-i18n="tbDbl">之后每次翻倍</th><th data-i18n="tbFall">3° 倒到 60°</th></tr></thead>
@@ -153,6 +155,7 @@
     <p class="readout" id="s2-readout"></p>
     <div class="finale">
       <p data-i18n-html="s2reveal">点破一下：这条「出力与倾斜程度成比例」的规则有个名字——<strong>比例控制，P</strong>。写成公式是 u = Kp·e，其中 e = 目标角度 − 当前角度（目标是竖直，0°）。车往右倾时 e 为负，u 为负，轮子就按这个符号向右加速去追倾倒的方向——方向由误差的符号自动搞定，你拖的 Kp 决定追得有多凶。后面三步，我们给它陆续加上 D 和 I。</p>
+      <p data-i18n-html="s2w" style="margin-top:12px"><strong>读一遍这条公式。</strong>u 是控制器要的出力，也就是轮子的加速度（米/秒²）；这里的 e 是误差（error），和第 1 步的 2.718 无关。Kp 是“每歪 1 弧度，要多大的加速度”。滑杆在 26、车歪 5°（0.087 弧度）时，要 26 × 0.087 = 2.3 m/s²；歪 10° 就加倍，这就是“成比例”。三个字母合起来叫 <strong>PID</strong> 控制：P 是 proportional（比例），看现在差多少；I 是 integral（积分），把过去的误差累加起来；D 是 derivative（微分），看误差正在以多快变化。</p>
     </div>
   </div>
 </section>
@@ -182,7 +185,21 @@
       <button class="btn" id="s3-stand" data-i18n="btnStand">扶起来</button>
     </div>
     <p class="readout" id="s3-readout"></p>
+    <p class="explain" data-i18n-html="s3why"><strong>先用话说，再看式子。</strong>杆一歪，就有两股作用在抢它。重力往外推，歪得越多推得越狠，强度是 g·θ。轮子往歪的那边追，等于把杆往回拉，强度是 Kp·θ。谁大，杆就听谁的。两者之差除以杆长 L，就是转动加快或减慢的程度，记作 θ″。撇号的意思：θ′ 是倾角变化的快慢，也就是角速度；θ″ 是 θ′ 变化的快慢，也就是角加速度。</p>
+    <figure class="fig-wrap">
+  <svg viewBox="0 0 320 184" role="img" aria-labelledby="pdTitle" class="fig-svg" style="max-width:420px">
+  <title id="pdTitle" data-i18n="pdT">两根歪着的杆：Kp = 8 时往外的作用更大，Kp = 20 时往回的作用更大</title>
+  <defs><marker id="pdO" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ffb454"/></marker><marker id="pdB" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="4" markerHeight="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6ee7ff"/></marker></defs>
+  <g font-size="13" fill="none"><g><path d="M16 150H134" stroke="#5b6b82"/><path d="M75 150V44" stroke="#5b6b82" stroke-dasharray="3 4"/><path d="M75 150L97 66" stroke="#e8edf4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M97 66H126.4" stroke="#ffb454" stroke-width="3" marker-end="url(#pdO)"/><path d="M97 66H73" stroke="#6ee7ff" stroke-width="3" marker-end="url(#pdB)"/><circle cx="97" cy="66" r="7" fill="#e8edf4"/>
+  <text x="124" y="54" fill="#ffb454" text-anchor="middle">9.8</text><text x="75" y="54" fill="#6ee7ff" text-anchor="middle">8</text><text x="75" y="24" fill="#e8edf4" text-anchor="middle">Kp = 8</text><text x="75" y="172" fill="#9aa7b8" text-anchor="middle" data-i18n="pdA">往外更大：倒</text></g><g><path d="M184 150H302" stroke="#5b6b82"/><path d="M243 150V44" stroke="#5b6b82" stroke-dasharray="3 4"/><path d="M243 150L265 66" stroke="#e8edf4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M265 66H294.4" stroke="#ffb454" stroke-width="3" marker-end="url(#pdO)"/><path d="M265 66H205" stroke="#6ee7ff" stroke-width="3" marker-end="url(#pdB)"/><circle cx="265" cy="66" r="7" fill="#e8edf4"/>
+  <text x="292" y="54" fill="#ffb454" text-anchor="middle">9.8</text><text x="207" y="54" fill="#6ee7ff" text-anchor="middle">20</text><text x="243" y="24" fill="#e8edf4" text-anchor="middle">Kp = 20</text><text x="243" y="172" fill="#9aa7b8" text-anchor="middle" data-i18n="pdB">往回更大：站住，来回摆</text></g></g>
+  </svg>
+  <figcaption data-i18n="pdC">箭头长短按比例画：橙色是重力往外的 9.8，蓝色是轮子往回拉的 Kp，都是每弧度倾角的强度（m/s²）。杆的倾角画大了。</figcaption>
+</figure>
     <p class="hint" data-i18n="s3note">「太软」和「站得住」的分界线正好是 g。小角度下 θ″ = ((g − Kp)/L)·θ（Kp 的单位是 m/s² 每弧度）：Kp 小于 9.8，杆照样越倒越快，只是慢一些；大于 9.8，它才会被拉回来，以角频率 √((Kp − g)/L) 来回摆，Kp 越大摆得越快。本页模型没有摩擦，所以纯 P 的摆动是真的等幅、不衰减——不是画错了。真实小车上那点摩擦会让摆动慢慢收掉，但收得有多慢，取决于运气。</p>
+    <p class="explain work" data-i18n-html="s3w"><strong>代数字，看正负号。</strong>Kp = 8：(9.8 − 8)/0.5 = +3.6（单位是 1/秒²），θ″ = +3.6·θ。正号表示往哪边歪就往哪边加速，所以倒。Kp = 20：(9.8 − 20)/0.5 = −20.4。负号表示加速度总是指回竖直，和弹簧一样，所以来回摆。摆得多快？一条正弦求两次变化的快慢，等于自己乘“负的角频率平方”，所以角频率的平方是 20.4，角频率是 √20.4 = 4.52 弧度/秒，来回一趟要 2π/4.52 = 1.39 秒。Kp = 70 时是 √120.4 = 10.97 弧度/秒，一趟只要 0.57 秒。</p>
   </div>
 </section>
 
@@ -213,7 +230,9 @@
     <p class="readout" id="s4-readout"></p>
     <p class="hint" data-i18n="s4note">Kd 也不是越大越好：它对「变化」太敏感，传感器稍微有点噪声就会被放大成抽搐——第 7 步会兑现这个伏笔。在这里先把 Kd 拉满试试：车身会变得神经质地僵硬，一有风吹草动就猛踩刹车。</p>
     <h3 class="sub-h" data-i18n="s4pt">Kd 到底改了什么：两个极点在复平面上搬家</h3>
-    <p class="explain" data-i18n-html="s4pe">把小角度下的闭环写成方程：L·θ″ + Kd·θ′ + (Kp − g)·θ = 0。它的解由 e^(st) 组合而成，s 要满足 L·s² + Kd·s + (Kp − g) = 0，这两个根就是系统的<strong>极点</strong>。实部是衰减速度（越靠左收敛越快），虚部是摆动频率。无阻尼频率 ωn = √((Kp − g)/L)，<strong>阻尼比 ζ = Kd / (2L·ωn)</strong>。Kd = 0 时两个极点正好落在虚轴上——这就是第 3 步那条不衰减的等幅摆动；Kd 一加，它们沿着半径 ωn 的圆弧向左移，到 ζ = 1 时在实轴上会合，再往上一个往左跑、一个却向原点靠回来，于是回正反而变慢。下表是本步默认的 Kp = 25（ωn = 5.51 rad/s，无阻尼周期 1.14 s）：</p>
+    <p class="explain" data-i18n-html="s4pe2">把小角度下的闭环写成方程：L·θ″ + Kd·θ′ + (Kp − g)·θ = 0。</p>
+    <p class="explain" data-i18n-html="s4pa">这就是第 3 步那个式子，多了刹车项 Kd·θ′：θ′ 是角速度，这一项总和当前的转动对着干，转得越快顶得越狠。各项都移到一边，加起来等于 0，意思是角加速度 θ″ 由另外两项决定。怎么找出满足它的 θ？试一个 θ = e<sup>st</sup>，s 是待定的数。它求一次变化的快慢，等于自己乘 s；求两次，等于自己乘 s²。代进去，三项都带着同一个 e<sup>st</sup>，它永远不是 0，可以约掉，剩下的就只是一个二次方程。</p>
+    <p class="explain" data-i18n-html="s4pe">它的解由 e^(st) 组合而成，s 要满足 L·s² + Kd·s + (Kp − g) = 0，这两个根就是系统的<strong>极点</strong>。实部是衰减速度（越靠左收敛越快），虚部是摆动频率。无阻尼频率 ωn = √((Kp − g)/L)，<strong>阻尼比 ζ = Kd / (2L·ωn)</strong>。Kd = 0 时两个极点正好落在虚轴上——这就是第 3 步那条不衰减的等幅摆动；Kd 一加，它们沿着半径 ωn 的圆弧向左移，到 ζ = 1 时在实轴上会合，再往上一个往左跑、一个却向原点靠回来，于是回正反而变慢。下表是本步默认的 Kp = 25（ωn = 5.51 rad/s，无阻尼周期 1.14 s）：</p>
     <div class="tbl">
       <table>
         <thead><tr><th>Kd</th><th data-i18n="pbZeta">阻尼比 ζ</th><th data-i18n="pbPoles">两个极点（1/s）</th><th data-i18n="pbSettle">实测收敛时间（±2%）</th></tr></thead>
@@ -229,6 +248,8 @@
         </tbody>
       </table>
     </div>
+    <p class="explain work" data-i18n-html="s4pw"><strong>算出 Kd = 2 这一行。</strong>二次方程的求根公式给出 s = (−Kd ± √(Kd² − 4L(Kp − g)))/(2L)。L = 0.5、Kp = 25 时，4L(Kp − g) = 4 × 0.5 × 15.2 = 30.4，2L = 1。根号里是 2² − 30.4 = −26.4。负数开方，写成 √26.4 = 5.14 乘虚数单位 i（i² = −1；有的页写作 j）。所以 s = −2 ± 5.14i（单位是 1/秒）。指数相加可以拆成相乘：e<sup>(−2 + 5.14i)t</sup> = e<sup>−2t</sup>·e<sup>5.14i·t</sup>，后一半是一个离原点 1、每秒转 5.14 弧度的点，从侧面看就是来回摆。实部 −2 管大小：摆幅按 e<sup>−2t</sup> 缩小，1 秒后剩 14%；缩到 2% 大约要 ln 50/2 = 3.91/2 = 1.96 秒，实测是 1.89 秒。虚部 5.14 管摆动：每秒 5.14 弧度，来回一趟 2π/5.14 = 1.22 秒。</p>
+    <p class="explain work" data-i18n-html="s4px"><strong>Kd = 7 为什么反而慢。</strong>根号里是 49 − 30.4 = 18.6，是正数，没有虚部，也就不摆了。两个根是 −7 ± 4.31，即 −11.31 和 −2.69。两部分都在缩小，慢的那个 −2.69 拖到最后。<strong>ζ</strong>（zeta）是“现在的刹车 ÷ 刚好不摆所需的刹车”：刚好不摆，就是根号里等于 0，Kd = √30.4 = 5.51；Kd = 2 时 ζ = 2/5.51 = 0.36。<strong>为什么沿着圆走：</strong>一对共轭的根，到原点的距离平方是实部² + 虚部²，2² + 5.14² = 30.4，换成别的 Kd，实部² 多出多少 Kd²，虚部² 就正好少多少，和还是 (Kp − g)/L = 30.4，也就是 ωn²。</p>
     <figure class="fig-wrap">
   <svg viewBox="0 0 360 208" role="img" aria-labelledby="poleTitle" class="fig-svg" style="max-width:520px">
   <title id="poleTitle" data-i18n="plTitle">Kp = 25 时两个极点随 Kd 从 0 涨到 13 的轨迹</title>
@@ -245,7 +266,7 @@
   </svg>
   <figcaption data-i18n="plCap">Kp = 25 时两个极点的轨迹。Kd = 0 时这对极点落在虚轴上（杆会一直摆下去）；Kd 变大，它们沿半径 ωn = 5.51 的圆往左走，到 Kd = 5.51（ζ = 1）在实轴上相遇；再往后一个极点一路向左跑，另一个反而往原点挪回去——这就是 Kd 太大反而收敛变慢的原因。</figcaption>
 </figure>
-    <p class="hint" data-i18n-html="s4pn">收敛最快的不是 Kd 最大，而是 <strong>ζ 在 0.6 到 1 之间</strong>：表里 ζ = 0.63 用 1.03 s、ζ = 0.91 用 0.93 s，而 ζ = 2.18 要 3.00 s。欠阻尼摆得久，过阻尼回得慢——调参的手感，其实就是在复平面上搬这两个点。收敛时间是用本页同一套仿真测出来的，连它身上的东西也一起算进去了：倾角进入初值 ±2% 且不再出来，Kp = 25、初始 5°、平地、无噪声无延迟（上面实验的读数用的是另一把尺：踢一脚后，倾角回到 1° 以内并保持 1.5 秒，所以同样的 Kd = 5 显示约 0.75 s），但带着和上面各实验相同的 12 ms 微分低通和 25 m/s² 推力上限。表里的极点则是理想线性模型的，两样都不含。同一张复平面图换个角度看，见<a href="../../../engineering/control/step-response/#step4">《阶跃响应》第 4 步</a>；D 项为什么能提前刹车，见<a href="../../../engineering/control/pid-control/#step3">《反馈控制》第 3 步</a>。</p>
+    <p class="hint" data-i18n-html="s4pn">收敛最快的不是 Kd 最大，而是 <strong>ζ 在 0.6 到 1 之间</strong>：表里 ζ = 0.63 用 1.03 s、ζ = 0.91 用 0.93 s，而 ζ = 2.18 要 3.00 s。欠阻尼摆得久，过阻尼回得慢——调参的手感，其实就是在复平面上搬这两个点。收敛时间是用本页同一套仿真测出来的，连它身上的东西也一起算进去了：倾角进入初值 ±2% 且不再出来，Kp = 25、初始 5°、平地、无噪声无延迟（上面实验的读数用的是另一把尺：踢一脚后，倾角回到 1° 以内并保持 1.5 秒，所以同样的 Kd = 5 显示约 0.75 s），但带着和上面各实验相同的 12 ms 微分低通（把角速度的读数在约 12 毫秒内抹平，压住毛刺）和 25 m/s² 推力上限。表里的极点则是理想线性模型的，两样都不含。同一张复平面图换个角度看，见<a href="../../../engineering/control/step-response/#step4">《阶跃响应》第 4 步</a>；D 项为什么能提前刹车，见<a href="../../../engineering/control/pid-control/#step3">《反馈控制》第 3 步</a>。</p>
   </div>
 </section>
 
@@ -255,6 +276,7 @@
     <p class="step-kicker" data-i18n="s5k">第 5 步 · 加上 I 与扰动</p>
     <h2 data-i18n="s5t">站得稳，还要站得直</h2>
     <p class="explain" data-i18n-html="s5e">把车开上斜坡：PD 能站住，却会永远<strong>歪着一个固定的角度</strong>——这叫稳态误差：P 的出力要靠「留一点误差」来维持，就像弹簧总得压着一点才有力。打开 <strong>Ki</strong>：它把误差一笔一笔记账，攒够了就把车多推一把，直到误差被吃光、车回到真正的竖直。但 Ki 太大（试着拉过 250）会矫枉过正：积分攒过了头，车身陷入慢悠悠的大幅摆动，停不下来。磁悬浮列车也靠不停地调电流才浮得稳，见<a href="../../../engineering/rail/how-trains-stay-on-track/#ch9">《火车为什么不会脱轨》第 9 章</a>。</p>
+    <p class="explain work" data-i18n-html="s5w"><strong>会歪多少，可以算。</strong>坡度 3° 时，重力相当于多推了 3°。杆停着不动，D 项是 0，只剩两边相等：往外的 g·(θ + 3°) = 往回的 Kp·θ。Kp = 30 时，θ = 9.8 × 3°/(30 − 9.8) = 1.46°。Kp 越大歪得越少，但不会是 0：θ 若是 0，P 就一点力也不出，挡不住那 3°。I 能补上这个缺口，因为它记的是过去的账，误差回到 0 以后账还在。</p>
     <div class="stage">
       <canvas id="s5-canvas" height="280" style="height:280px"></canvas>
     </div>
@@ -290,6 +312,7 @@
     <div class="formula-box">
       <p class="formula big">u = Kp·e + Ki·∫e dt + Kd·de/dt</p>
       <p class="explain small" data-i18n="s5formulaNote">完整公式：u = Kp·e + Ki·∫e dt + Kd·de/dt，e = 目标角度 − 当前角度。积分项带防饱和钳制：电机顶到上限时，积分不会继续无脑累积。</p>
+      <p class="explain small" data-i18n-html="s5fw" style="margin-top:12px">逐项读：<strong>∫e dt</strong> 是误差乘时间，从头累加；误差一直是 2°、过了 0.5 秒，就记下 1 度·秒。<strong>de/dt</strong> 是误差每秒变多少。Kp、Ki、Kd 是三项各自的分量，角度都用弧度。用“均衡”预设 Kp = 30、Ki = 6、Kd = 6 算一次：误差 2°（0.0349 弧度），已经持续 0.5 秒，正以每秒 10°（0.1745 弧度）变大。P：30 × 0.0349 = 1.05 m/s²；I：6 × 0.0349 × 0.5 = 0.10 m/s²；D：6 × 0.1745 = 1.05 m/s²。合计 2.20 m/s²。P 看现在，I 看过去，D 看趋势。防饱和钳制，就是给 I 的账本设一个上限。</p>
     </div>
   </div>
 </section>
@@ -300,7 +323,12 @@
     <p class="step-kicker" data-i18n="s7k">第 6 步 · 把位置也管起来</p>
     <h2 data-i18n="s7t">杆站住了，车却一路开走</h2>
     <p class="explain" data-i18n-html="s7e">到这里的控制器只认识两件事：倾角 θ 和它的变化率。可是把杆扶正的那一刻，车往往还带着速度——于是它<strong>一路匀速开走</strong>，杆笔直地立着，控制器满意得很。用一套只看杆的 PD（Kp = 19.6 = 2g，Kd = 3.1，即 ζ = 0.7 对应的值）从 5° 救起，1.35 秒就把杆扶正了，8 秒时车已经开出 <strong>2.18 m</strong>，还在以 0.27 m/s 前进。要让车也回家，就得把车的位置 x 和速度 v 一起放进反馈：u = Kp·θ + Kd·ω + Kx·x + Kv·v（这里的 u 直接就是车的加速度，向右为正；第 2 步写的是 u = Kp·e、e = −θ，所以符号相反）。</p>
-    <p class="explain" data-i18n-html="s7f">四个增益怎么定？把线性化后闭环的四个极点<strong>全部放在 −p</strong> 上（p 越大回得越快、也越费劲），这叫<strong>极点配置</strong>：Kx = p⁴L/g，Kv = 4p³L/g，Kp = 6p²L + g + L·Kx，Kd = 4pL + L·Kv。下表是「停在 0.5 m，叫它回原点」这个情形下算出来的：</p>
+    <p class="explain" data-i18n-html="s7u"><strong>四项各管什么。</strong>θ 是倾角，ω 是角速度（前面写的 θ′），x 是车离原点多少米，v 是车速。每个 K 是“这一项差一个单位，要多少加速度”，所以 Kx 的单位是 1/秒²（每米要多少 m/s²），Kv 是 1/秒，Kp 是每弧度多少 m/s²，Kd 是每弧度/秒多少 m/s²。上面的 Kd = 3.1 来自第 4 步的阻尼比：Kd = ζ·2L·√((Kp − g)/L) = 0.7 × 2 × 0.5 × √(9.8/0.5) = 0.7 × 4.43 = 3.1。</p>
+    <p class="explain" data-i18n-html="s7f">四个增益怎么定？把线性化后闭环的四个极点<strong>全部放在 −p</strong> 上（p 越大回得越快、也越费劲），这叫<strong>极点配置</strong>：Kx = p⁴L/g，Kv = 4p³L/g，Kp = 6p²L + g + L·Kx，Kd = 4pL + L·Kv。</p>
+    <p class="explain work" data-i18n-html="s7d"><strong>四个式子从哪里来。</strong>线性化是说：角度小，就把 sin θ 当作 θ。这时杆的方程是 L·θ″ = g·θ − u，车的方程是 x″ = u。和第 4 步一样，让每个量都按 e<sup>st</sup> 变化，一撇就是乘 s，两撇就是乘 s²：u = s²·x；杆的方程变成 (L·s² − g)·θ = −s²·x，所以 θ = −s²·x/(L·s² − g)。</p>
+    <p class="explain work" data-i18n-html="s7d2">放回 u = Kp·θ + Kd·ω + Kx·x + Kv·v（其中 ω = s·θ，v = s·x），约掉 x，两边同乘 (L·s² − g)：s²·(L·s² − g) = −s²·(Kp + Kd·s) + (Kx + Kv·s)·(L·s² − g)。乘开，全部移到左边，把 s 的同次项归在一起，再除以 L：s⁴ + ((Kd − L·Kv)/L)·s³ + ((Kp − g − L·Kx)/L)·s² + (g·Kv/L)·s + g·Kx/L = 0。</p>
+    <p class="explain work" data-i18n-html="s7g">我们想要的是四个根都在 −p，也就是 (s + p)⁴ = 0。先平方：(s + p)² = s² + 2p·s + p²；再平方一次：s⁴ + 4p·s³ + 6p²·s² + 4p³·s + p⁴。1、4、6、4、1 就是乘开时出现的个数。两个方程要一样，同一位置的系数就得相等：g·Kx/L = p⁴，g·Kv/L = 4p³，(Kp − g − L·Kx)/L = 6p²，(Kd − L·Kv)/L = 4p。各自移项，就是上面四个式子。<strong>代入 p = 3</strong>（单位 1/秒）：Kx = 81 × 0.5/9.8 = 4.1；Kv = 4 × 27 × 0.5/9.8 = 5.5；Kp = 6 × 9 × 0.5 + 9.8 + 0.5 × 4.13 = 38.9；Kd = 4 × 3 × 0.5 + 0.5 × 5.51 = 8.8，正是下表第二行。p 的四次方也说明了为什么费劲：p 从 3 加倍到 6，Kx 变成 16 倍。</p>
+    <p class="explain" data-i18n-html="s7f2">下表是「停在 0.5 m，叫它回原点」这个情形下算出来的：</p>
     <div class="tbl">
       <table>
         <thead><tr><th data-i18n="xbP">极点位置 p</th><th>Kp / Kd</th><th>Kx / Kv</th><th data-i18n="xbWrong">先朝反方向走</th><th data-i18n="xbTilt">最大倾角</th></tr></thead>
@@ -345,7 +373,7 @@
     </div>
     <p class="readout" id="s7-readout" aria-live="polite"></p>
     <p class="hint" data-i18n-html="s7lab">打开上面的开关自己看一遍：关着的时候杆站得笔直，车却一路开走；打开以后车被叫回原点，而且 p 调得越大，回得越快、<strong>先朝反方向走的那一步也越大</strong>。</p>
-    <p class="hint" data-i18n="s7src">本节的数字和上图出自同一辆车的第二套模型：方程一样（点质量 + 轻杆，电机直接给加速度），但额外跟踪车的位置与速度，而且没有推力上限：p = 6 一开始就要 33 m/s²，已经超过上面实验里电机的 25 m/s²。上面那些可交互实验背后的仿真把车身的左右移动只当作出力示意，不反馈进动力学——这正是本步要补的那块盲区。</p>
+    <p class="hint" data-i18n="s7src">本节的数字和上图出自同一辆车的第二套模型：方程一样（点质量 + 轻杆，电机直接给加速度），但额外跟踪车的位置与速度，而且没有推力上限：p = 6 一开始就要 33 m/s²（Kx·x = 66.1 × 0.5），已经超过上面实验里电机的 25 m/s²。上面那些可交互实验背后的仿真把车身的左右移动只当作出力示意，不反馈进动力学——这正是本步要补的那块盲区。</p>
   </div>
 </section>
 
@@ -373,11 +401,13 @@
         <input type="range" id="s6-sat" min="3" max="25" step="0.5" value="25">
       </label>
     </div>
-    <p class="hint" data-i18n-html="s6delayNote">信号晚到，控制器就永远在纠正「过去的姿势」：踢一脚试试：到 90 ms 左右，摆动就不再衰减，而是自己维持下去；到 125 ms 左右直接倒。这里的毫秒数是实打实的：延迟步数 × 仿真步长（1/480 秒）。工程解法：用模型做预测、给相位留裕度，或者把增益调低——回正慢一些，但能容忍更长的延迟。</p>
+    <p class="hint" data-i18n-html="s6delayNote">信号晚到，控制器就永远在纠正「过去的姿势」：踢一脚试试：到 90 ms 左右，摆动就不再衰减，而是自己维持下去；到 125 ms 左右直接倒。这里的毫秒数是实打实的：延迟步数 × 仿真步长（1/480 秒）。工程解法：用模型做预测、给相位留裕度（调参时预留一点余地，再晚一些也不至于失控），或者把增益调低——回正慢一些，但能容忍更长的延迟。</p>
     <p class="hint" data-i18n-html="s6noiseNote">角度读数毛毛糙糙，D 项第一个遭殃——它专盯变化，而噪声全是假变化：电机出力长满毛刺，车身高频细抖。工程解法：滤波，或者让 D 只看模型估计的变化率。</p>
     <p class="hint" data-i18n-html="s6satNote">把推力上限拉到 4 附近再踢一脚：不是控制器算不出来，是电机给不出来——再聪明的算法也变不出力气。工程解法：留裕度；接近饱和时先停积分（防饱和）。</p>
     <h3 class="sub-h" data-i18n="s6bt">电机极限给扰动划了一条硬线：ω₀ &lt; a_max/(g·τ)</h3>
+    <p class="explain" data-i18n-html="s6bs">这个式子回答：推得多猛，就再也救不回来？ω₀ 是刚被推完那一刻的角速度；a_max 是电机能给的最大加速度，也就是上面的滑杆 ③；g 是重力加速度 9.8 m/s²，τ 是第 1 步的时间常数 0.226 秒。</p>
     <p class="explain" data-i18n-html="s6be">这条线可以算出来。小角度下，真正会倒的那部分运动是 <strong>z = θ + τ·ω</strong>（τ = √(L/g)，第 1 步那个时间常数）：它自己按 z′ = z/τ 放大，而车的加速度最多把它往回拉 a_max/g。所以只有 |z| < a_max/g 时才有救；对一辆站得笔直、被人横推一下的车（θ = 0，获得角速度 ω₀），这就是 <strong>ω₀ < a_max/(g·τ)</strong>。这不是某个控制器的毛病：在这个小角度线性模型里，<strong>任何</strong>控制器、怎么调都越不过这条线。想把这条线抬高，就换更有劲的电机。换更长的杆呢？ω₀ 的上限反而更低，但这不等于长杆更怕推：同样一推让杆顶获得同样的速度 v，杆越长，角速度 ω₀ = v/L 就越小。换成 v 来写，这条线是 v < a_max·τ，长杆能接住更猛的推。</p>
+    <p class="explain work" data-i18n-html="s6bw"><strong>为什么看 θ + τ·ω。</strong>没人管时，倾角总是一个越来越大的部分加一个越来越小的部分：θ = A·e<sup>t/τ</sup> + B·e<sup>−t/τ</sup>，A 和 B 由起始姿势决定。它的变化快慢乘 τ，就是 τ·ω = A·e<sup>t/τ</sup> − B·e<sup>−t/τ</sup>。两式相加，越来越小的部分抵消，只剩会倒的 2A·e<sup>t/τ</sup>，这就是 z。z′ 是 z 每秒变多少：自己长 z/τ；电机能让 ω 每秒最多变 a_max/L（第 6 步的杆方程），z 就最多变 τ·a_max/L，而 τ² = L/g，所以这就是 a_max/(g·τ)。长得比减得快，就追不回来了；两边乘 τ，得 |z| < a_max/g。<strong>算下表第一行</strong>：a_max = 4 时，4/(9.8 × 0.226) = 1.81 弧度/秒，1 弧度是 57.3°，所以是 104 °/s。换成杆顶的速度，v = ω₀·L，而 L/g = τ²，所以上限是 a_max·τ = 4 × 0.226 = 0.90 m/s。</p>
     <div class="tbl">
       <table>
         <thead><tr><th data-i18n="sbA">推力上限 a_max</th><th data-i18n="sbLin">线性上限 ω₀</th><th data-i18n="sbMeas">本页控制器实测</th><th data-i18n="sbShare">实测／上限</th></tr></thead>
@@ -389,7 +419,8 @@
         </tbody>
       </table>
     </div>
-    <p class="hint" data-i18n="s6bn">推力小的时候，实测边界几乎贴着这条线（4 m/s² 时是它的 97%）；推力大的时候反而只用到七成（25 m/s² 时 71%）——因为那时车要在大角度下救场，同样的推力只剩 cos θ 那一份在扶杆，小角度公式就过于乐观了。这不是 PID 偷懒：不作小角度近似，从头到尾顶满推力，能救回的最大 ω₀ 是 √(2(√(g² + a_max²) − g)/L)，四行依次是 102、193、326、473 °/s，这个 PID 已经做到了其中的 97%～99%。实测用的是本页「均衡」预设 {30, 6, 6}、平地、无噪声、无延迟，二分找到能救回来的最大 ω₀。</p>
+    <p class="hint" data-i18n="s6bn">推力小的时候，实测边界几乎贴着这条线（4 m/s² 时是它的 97%）；推力大的时候反而只用到七成（25 m/s² 时 71%）——因为那时车要在大角度下救场，同样的推力只剩 cos θ 那一份在扶杆，小角度公式就过于乐观了。这不是 PID 偷懒：不作小角度近似，从头到尾顶满推力，能救回的最大 ω₀ 是 √(2(√(g² + a_max²) − g)/L)，四行依次是 102、193、326、473 °/s，这个 PID 已经做到了其中的 97%～99%。实测用的是本页「均衡」预设 {30, 6, 6}、平地、无噪声、无延迟，用二分法（每次把范围缩一半）找到能救回来的最大 ω₀。</p>
+    <p class="explain work" data-i18n-html="s6bv"><strong>那条带根号的式子</strong>是按能量算的。站在加速的车上看，重力 g 和车的加速度 a_max 合成一股斜着的“重力”；两者互相垂直，合起来的大小是 √(g² + a_max²)。杆要倒，就得越过这股斜重力的“山顶”；以轮轴为起点算，每千克在山顶的能量是 L·√(g² + a_max²)，在竖直位置是 L·g，所以要多花 L·(√(g² + a_max²) − g)。推一下给了每千克 ½(L·ω₀)² 的动能，不够翻过山顶，就救得回来。两者相等时解出 ω₀，就是上面的式子。a_max = 4 时：√(9.8² + 4²) = 10.585，减 9.8 得 0.785，乘 2 再除以 0.5 得 3.14，开方得 1.77 弧度/秒，也就是 102 °/s。</p>
     <div class="btn-row">
       <button class="btn" id="s6-kick" data-i18n="btnKick">踢一脚</button>
       <button class="btn" id="s6-stand" data-i18n="btnStand">扶起来</button>
@@ -401,13 +432,13 @@
       <p data-i18n-html="s6fin">收个尾：<strong>同一个圈，正在别处转着</strong>——你的体温（下丘脑是传感器、汗腺与血管是执行器）、空调、无人机的悬停、汽车的定速巡航、正在着陆的火箭，骨架全是这一页的圈：量一下、算一下、推一下。你亲手调过的 P、I、D 三个字母，就是它们的共同语言。</p>
       <p style="margin-top:12px">
         <a class="fourier-link" href="../../transforms/laplace/#step4" data-i18n="s6lkLap">调参就是在搬极点：极点位置决定系统性格 →</a> ·
-        <a class="fourier-link" href="../kalman/#step6" data-i18n="s6lkKal">先估计、再行动：卡尔曼与控制合体的 LQG →</a> ·
+        <a class="fourier-link" href="../kalman/#step6" data-i18n="s6lkKal">先估计、再行动：卡尔曼与控制合体的 LQG（线性二次型高斯控制）→</a> ·
         <a class="fourier-link" href="../../systems/lti-systems/#step3" data-i18n="s6lkLti">这台机器守的两条公理：线性与时不变 →</a>
       </p>
     </div>
     <div class="formula-box">
       <p class="stage-title" data-i18n="s6assumpT">本页的简化模型（如实标注）</p>
-      <p class="explain small" data-i18n="s6assump">车身看作一点质量，摆长 L = 0.5 m；无摩擦、轮子不打滑；基座加速度由电机直接给出（忽略电机与轮子自身的动力学）；坡度以「重力方向在小车坐标中偏转」建模；控制器与仿真同频 480 Hz，导数带 12 ms 低通、积分带防饱和钳制；仿真固定步长 1/480 s、半隐式欧拉积分，与屏幕刷新率无关。基座在画面中的左右移动只是出力大小的示意，不反馈进角度动力学。</p>
+      <p class="explain small" data-i18n="s6assump">车身看作一点质量，摆长 L = 0.5 m；无摩擦、轮子不打滑；基座加速度由电机直接给出（忽略电机与轮子自身的动力学）；坡度以「重力方向在小车坐标中偏转」建模；控制器与仿真同频 480 Hz，导数带 12 ms 低通、积分带防饱和钳制；仿真固定步长 1/480 s、半隐式欧拉积分（一小步一小步往前推算的常用方法），与屏幕刷新率无关。基座在画面中的左右移动只是出力大小的示意，不反馈进角度动力学。</p>
     </div>
   </div>
 </section>
@@ -440,7 +471,7 @@
       <li data-i18n-html="site.bl.21"><a href="../../../physics/mechanics/why-things-keep-spinning/">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href="../../../physics/mechanics/why-things-keep-spinning/#ch9">该文第 9 章</a></li>
       <li data-i18n-html="site.bl.22"><a href="../../../physics/modern/how-a-reactor-stays-critical/">核反应堆怎么做到既不灭也不炸</a>：<a href="../../../physics/modern/how-a-reactor-stays-critical/#ch4">该文第 4 章</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.23"><a href="../../../psychology/emotion/what-stress-does/">压力对身体和脑做了什么</a>：→ <a href="#step2">本页第 2 步</a>；<a href="../../../psychology/emotion/what-stress-does/#ch2">该文第 2 章</a> → <a href="#step2">本页第 2 步</a></li>
-      <li data-i18n-html="site.bl.24"><a href="../kalman/">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href="../kalman/#step8">该课第 8 步</a></li>
+      <li data-i18n-html="site.bl.24"><a href="../kalman/">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href="../kalman/#step8">该课「问答」</a></li>
       <li data-i18n-html="site.bl.25"><a href="../../systems/lti-systems/">冲激与 LTI · 给系统一巴掌</a>：<a href="../../systems/lti-systems/#step6">该课第 6 步</a> → <a href="#step2">本页第 2 步</a></li>
       <li data-i18n-html="site.bl.26"><a href="../../transforms/laplace/">拉普拉斯与 ROC · 给频率配一个寿命</a>：<a href="../../transforms/laplace/#step4">该课第 4 步</a> → <a href="#step2">本页第 2 步</a>；<a href="../../transforms/laplace/#step6">该课第 6 步</a> → <a href="#step3">本页第 3 步</a></li>
       <li data-i18n-html="site.bl.27"><a href="../../../tech/energy/how-electricity-reaches-you/">按下开关的那一刻，电是从哪儿来的</a>：<a href="../../../tech/energy/how-electricity-reaches-you/#ch2">该文第 2 章</a> → <a href="#step2">本页第 2 步</a></li>

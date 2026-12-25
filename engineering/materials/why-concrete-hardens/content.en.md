@@ -116,7 +116,7 @@ The heat is considerable. With the data used in chapter 5, one gram of cement gi
 
 Hoover Dam in the United States has cooling pipes in it for this reason. According to the US Bureau of Reclamation, more than 582 miles (about 937 km) of one-inch steel pipe were laid in the dam, and ice water running through them carried off the heat of the cement. Cooling was finished in March 1935, and the gaps left as the concrete cooled and shrank were filled with grout.
 
-Temperature also sets the pace. As with most reactions, [[reaction-rates#step0|warmer means more effective collisions and a faster reaction]]. So concrete hardens slowly in winter and quickly in summer.
+Temperature also sets the pace. As with most reactions, [[reaction-rates#step2|warmer means more effective collisions and a faster reaction]]. So concrete hardens slowly in winter and quickly in summer.
 
 **Limits of this chapter.** Real cement contains at least four minerals, each with its own speed, and I have followed only the main path. How the gel holds things together at the scale of nanometres is outside this essay. The grains in the figure are round. Real ones aren't. {.take}
 
@@ -381,7 +381,7 @@ c: Rust swells
 c2: cover splits
 :::
 
-Rusting is [[electrochemistry#step2|a small electric cell]]. One place on the bar gives up electrons, another takes them, and the wet concrete between them carries ions. So rusting needs both water and oxygen. If either is missing, it can't go fast.
+Rusting is [[electrochemistry#step0|a small electric cell]]. One place on the bar gives up electrons, another takes them, and the wet concrete between them carries ions. So rusting needs both water and oxygen. If either is missing, it can't go fast.
 
 Rust takes up 2 to 4 times the volume of the iron it came from (second-hand, from the introduction of a paper of 2025). It pushes outwards, the concrete is stretched and cracks along the bar, and the cracks let water and salt in faster.
 

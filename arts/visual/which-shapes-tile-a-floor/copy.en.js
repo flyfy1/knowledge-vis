@@ -335,7 +335,7 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>: <a href=\"../../../chemistry/matter/why-atoms-stick-together/#ch4\">its chapter 4</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.4": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">What Computing Is, and What Can Never Be Computed</a>: <a href=\"../../../computing/foundations/what-computers-cannot-compute/#ch10\">its chapter 10</a> → <a href=\"#ch10\">this page chapter 10</a>",
   "site.bl.5": "<a href=\"../../../math/arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../../math/arithmetic/is-the-golden-ratio-real/#ch4\">its chapter 4</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.6": "<a href=\"../../../math/geometry/polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../../../math/geometry/polygon-angles/#step7\">its step 7</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.6": "<a href=\"../../../math/geometry/polygon-angles/\">Interior Angles of a Polygon: Sum Formula, Table, Examples</a>: <a href=\"../../../math/geometry/polygon-angles/#step7\">its “Tiling”</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.7": "<a href=\"../../../math/geometry/symmetry-rotation/\">Symmetry & Rotation · Folding and Turning</a>: <a href=\"../../../math/geometry/symmetry-rotation/#step3\">its step 3</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/perimeter-area/\">Perimeter vs Area · One Rope, Two Ledgers</a>",

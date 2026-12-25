@@ -210,3 +210,7 @@ Haiku translation into `copy.en.js`, which must cover the new `dg*`, `ch2.p5`, `
   - ch1.p5 had overstated "cannot be attributed to sleep"; it now says "cannot on this evidence". ch5.p1 now names Woźniak alone as the author of SuperMemo.
 - **tests/browser.cjs.** The two no-copy.en.js checks now test the real English: html lang `en`, h1 and document.title from copy.en.js, no visible CJK, and h1 restored after switching back to 中. Run with `.agent/graph-r3/b6-review/run-browser-18994.cjs` (an unref'd in-process server on port 18994): PASS, including real-en diagrams at 1280/390/320.
 - **Unchecked.** Which data trained the FSRS defaults. The Fig. 3a digitisation. Pavlik & Anderson 2005 (abstract only).
+
+## Drawing repair, 2026-12-25
+
+- **Chart labels at 320 px in English (app.js only).** The canvas sweep found 9 places on the learning chart (`jlCv`) where condition names ran into each other or out of the canvas, or the title of the vertical axis did. Long names now break into lines by measured width, and a long axis title starts further left. On the recall chart the English tick "After 1 week" was left out at 320 px; the ticks now use two rows when they don't fit in one. No text and no numbers changed; no content review was done.

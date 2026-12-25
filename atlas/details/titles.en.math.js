@@ -52,6 +52,7 @@ Molecular shapes and polarity
 Musical intervals & frequency ratios
 Periodic trends
 Sequences & Series
+Vectors & linear maps
 eˣ is its own slope
 Fibonacci sequence: ratios of neighbours approach the golden ratio
 The natural logarithm ln: the time to grow to b
@@ -79,7 +80,6 @@ Sine & cosine
 The SVD: rotate, stretch, rotate
 Taylor Series
 Unit circle
-Vectors & linear maps
 Lagrange multipliers: what a constraint is worth
 Low-rank approximation and Eckart–Young
 KKT conditions: which constraints bind

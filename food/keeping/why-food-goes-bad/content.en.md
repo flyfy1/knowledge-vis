@@ -50,12 +50,12 @@ cap: Figure 1 — Two roads: spoilage on the left, food poisoning on the right. 
 aria: Two columns. Left: spoilage bacteria grow to huge numbers, produce odour and slime, and can be smelled. Right: pathogens or toxins are present in small amounts, do not change appearance or smell, and are handled by agency rules rather than by the senses.
 a: Spoilage
 b: Food poisoning
-a1: Spoilage bacteria, moulds
-b1: Pathogens or their toxins
+a1: Spoilage microbes
+b1: Pathogens, toxins
 a2: Millions per cm²
-b2: A small amount is enough
+b2: A little is enough
 a3: Slime, sour, bad odour
-b3: Looks and smells normal
+b3: May look and smell fine
 a4: Your senses can find it
 b4: Your senses cannot
 foot: Left road: ch. 2–3, 5–9. Right road: ch. 4, 11

@@ -67,7 +67,7 @@ One person says, "The dishes aren't done again." The other could say, "I forgot,
 - **Defensiveness**: not answering, but first proving that it is not your fault. {#c3}
 - **Stonewalling**: shutting the door. No look, no answer, no reaction. {#c4}
 
-His 1993 theory paper gives the correlations between these and divorce, from the same 73 couples. For husbands: defensiveness 0.42, stonewalling 0.29, contempt 0.25. For wives: defensiveness 0.38, contempt 0.34, criticism 0.26. A correlation of about 0.3 means you can see a tendency in a crowd but will often be wrong about one couple ([[regression-correlation#step1|Regression & Correlation]] shows how to read one). In the same data, **plain anger did not predict divorce**. Their own 2000 paper added a twist. Negative behaviour in arguments went only with earlier divorces; couples who divorced later had shown less that was positive. With 22 divorces in all, that is a lead, not a law.
+His 1993 theory paper gives the correlations between these and divorce, from the same 73 couples. For husbands: defensiveness 0.42, stonewalling 0.29, contempt 0.25. For wives: defensiveness 0.38, contempt 0.34, criticism 0.26. A correlation of about 0.3 means you can see a tendency in a crowd but will often be wrong about one couple ([[regression-correlation#step0|Regression & Correlation]] shows how to read one). In the same data, **plain anger did not predict divorce**. Their own 2000 paper added a twist. Negative behaviour in arguments went only with earlier divorces; couples who divorced later had shown less that was positive. With 22 divorces in all, that is a lead, not a law.
 
 "Five to one" comes from these couples too. While discussing a disagreement, stable couples showed about five positive moments for every negative one. Couples who turned out unstable showed 0.8. Some of the stable couples argued a lot, some were mild, some avoided the subject altogether, and yet their ratios were about the same.
 
@@ -490,7 +490,7 @@ More forgiveness is not always better either. In 2011 McNulty followed newlyweds
 
 Hitting, threatening, forcing sex, or controlling you by checking your phone, holding the money, keeping you from seeing people or making you afraid: **these are not communication problems, and they are not something for both sides to meet halfway on.** The World Health Organization counts physical aggression, sexual coercion, psychological abuse and controlling behaviour as intimate partner violence. It can happen to people of any gender, married or not.
 
-What this essay says about communicating, making up and seeing the other side **does not apply here**, and the two large course trials in the last chapter screened out couples with violence. Speaking more gently will not make another person stop, and stopping them is not your responsibility. Nor is going to couples therapy together the default first step: a review that pooled six studies considered it workable only in select situations.
+What this essay says about communicating, making up and seeing the other side **does not apply here**, and the two large course trials in the last chapter screened out couples with violence. Speaking more gently will not make another person stop, and stopping them is not your responsibility. For couples therapy the evidence here is still preliminary: a review that pooled six studies considered it workable only in select situations.
 
 Where to turn:
 

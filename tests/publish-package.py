@@ -56,7 +56,7 @@ def copy_order():
     last = ['index.html', 'x/new/index.html', 'en/x/new/index.html', 'sitemap.xml', 'offline-pages.json',
             'pages.config.js', 'home-data.js', 'site-nav-data.js', 'llms.txt', 'pagefind/pagefind-entry.json',
             'analytics-release.json']
-    end = ['sw.mjs', 'offline-pack.json']
+    end = ['sw.mjs', 'offline-pack.json', 'offline-pack.zh.json', 'offline-pack.en.json']
     first = ['x/new/app.js', 'x/new/style.css', 'x/new/page.json', 'x/new/sw.mjs', 'x/new/sitemap.xml',
              'pagefind/fragment/a.pf_fragment', 'offline-sync.mjs']
     tasks = pathlib.Path('/tmp/agent-tasks')
@@ -128,6 +128,22 @@ def package(directory):
     for name, digest in pack.items():
         file = root / (urllib.parse.unquote(name).lstrip('/') + ('index.html' if name.endswith('/') else ''))
         check(file.is_file() and hashlib.sha256(file.read_bytes()).hexdigest()[:16] == digest, 'offline-pack.json: %s differs' % name)
+    # The source pack of each language (specs/offline.md): true hashes, every page there as sources, the rest as in the full list.
+    pages = json.loads((root / 'offline-src/site.json').read_text())['pages']
+    for lang, other in (('zh', 'en'), ('en', 'zh')):
+        small = {name: digest for name, _, digest, _ in json.loads((root / ('offline-pack.%s.json' % lang)).read_text())['files']}
+        for name, digest in small.items():
+            file = root / (urllib.parse.unquote(name).lstrip('/') + ('index.html' if name.endswith('/') else ''))
+            check(file.is_file() and hashlib.sha256(file.read_bytes()).hexdigest()[:16] == digest, 'offline-pack.%s.json: %s differs' % (lang, name))
+        check(sum(name.startswith('/offline-src/') for name in small) == len(pages) + 2, 'offline-pack.%s.json lacks sources' % lang)
+        for name in ('/offline-src/renderer.js', '/offline-src/site.json', '/search/offline-search.mjs', '/search/text-search.mjs', '/offline/', '/site-nav.js'):
+            check(name in small, 'offline-pack.%s.json lacks %s' % (lang, name))
+        made = re.compile(r'(/|/copy\.(zh|en)\.js|/i18n(\.shell)?\.js|/refs\.json|/page\.css|/figures/[^/]+\.html)$')
+        for name in set(pack) - set(small):
+            shared = re.sub(r'^/en/', '/', name)
+            known = made.search(name) and any(shared.startswith('/' + p) for p in pages) if name.count('/') > 2 else False
+            check(known or re.match(r'/(pagefind|thumbs/%s)/|/thumbs/[^/]+\.json$' % other, name) or re.search(r'\.(py|sql|ts)$|/copy\.%s\.js$' % other, name)
+                  or (name.endswith(('/', '.html')) and name.startswith('/en/') == (other == 'en')), 'offline-pack.%s.json lacks %s' % (lang, name))
     saved |= {'atlas/data.js', 'my-reading/', 'reader/main.mjs', 'reader/notes.mjs'}
     saved |= {p.relative_to(root).as_posix() for folder in ('thumbs', 'search', 'atlas') for p in (root / folder).rglob('*.*') if p.suffix in ('.js', '.mjs', '.jpg', '.css')}
     for name in saved:

@@ -8,5 +8,6 @@
   "how-qr-codes-work": { "selector": "#dg-parts svg" },
   "why-oil-and-water-dont-mix": { "selector": "#dg-yolk svg" },
   "how-the-pyramids-were-built": { "selector": "#dg-evol svg" },
-  "what-entanglement-is": { "selector": "#dg-angles svg" }
+  "what-entanglement-is": { "selector": "#dg-angles svg" },
+  "how-to-split-things-fairly": { "selector": "#dg-waste svg" }
 }

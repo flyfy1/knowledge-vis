@@ -1,43 +1,7 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "natural-selection",
- "refs": [
-  {
-   "from": "s0e",
-   "to": "why-farming-began",
-   "anchor": "ch4"
-  },
-  {
-   "from": "s1e",
-   "to": "how-languages-change",
-   "anchor": "ch5"
-  },
-  {
-   "from": "s2e",
-   "to": "how-the-immune-system-decides",
-   "anchor": "ch6"
-  },
-  {
-   "from": "s3e",
-   "to": "how-bacteria-beat-antibiotics",
-   "anchor": "ch6"
-  },
-  {
-   "from": "s4e",
-   "to": "how-evolution-works",
-   "anchor": "ch4"
-  },
-  {
-   "from": "s4e",
-   "to": "why-so-many-people-share-a-surname",
-   "anchor": "ch3"
-  },
-  {
-   "from": "s5e",
-   "to": "how-rocks-form",
-   "anchor": "ch9"
-  }
- ],
+ "refs": [],
  "backlinks": [
   {
    "from": "body-in-balance",
@@ -146,7 +110,7 @@
    "links": [
     {
      "from": "ch5",
-     "to": "step2"
+     "to": "step4"
     }
    ]
   },

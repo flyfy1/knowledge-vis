@@ -60,7 +60,11 @@
    "from": "attention-mechanism",
    "links": [
     {
-     "from": "step5",
+     "from": "step2",
+     "to": "step0"
+    },
+    {
+     "from": "step7",
      "to": "step1"
     }
    ]

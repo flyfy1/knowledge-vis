@@ -1,6 +1,6 @@
 # Site template: pages from Markdown + components, one registry, generated links
 
-- **Status: adopted 2026-11-16.** Yangyu approved the proposal with every recommended default (D1–D10), verbatim:
+- **Status: adopted 2026-11-16.** the owner approved the proposal with every recommended default (D1–D10), verbatim:
   「OK，就按照你的方案来吧。补设计图的话，你可以先通过 SVG 生成的方式去；如果需要画图的话，你可以通过我的 LLM proxy 去调用其他的 API 做图片生成」.
 - Background, measurements and the prototype: [proposals/site-template.md](proposals/site-template.md).
   Where the two differ, this file wins.
@@ -34,6 +34,11 @@ node scripts/build-pages.cjs --print-budgets <dir>    # inline-SVG diagram label
 node scripts/convert-essay.cjs <page-dir>       # migration: write sources next to a live essay and prove equivalence
 node tests/site-template.cjs                    # fixture build, failure modes, converter round trip, site-nav skip
 ```
+
+**Run `build-pages.cjs --all` a second time after the registry, navigation and atlas builds.** A page takes
+facts from other pages — their titles, their section numbers and names, the anchors a back link may point at —
+from data those builds write. When a change moves a section, the first pass builds some pages from the old
+data, and `--all --check` then reports drift that is not in the sources at all. The second pass settles it.
 
 - `--all` covers only registered live pages whose `page.json` has a `"layout"` (§3b). Untracked drafts and the
   fixture site are never included.
@@ -117,6 +122,11 @@ slugs and orders are unique; title, desc, tags are bilingual. Not scanned: `.git
 used 10 × the old position); a page without one goes after every ordered page, by path. So a new registration leaves
 `order` out.
 
+**Anchors are recorded.** A page that concepts, edges or atlas questions point into has its sections in
+`atlas/graph/anchors.lock.json`. After registering a page, run `node tests/concept-anchors.cjs --add` (it records what is
+new and changes nothing else) and commit the file; an unrecorded anchor fails the test (since 2026-12-25). When a recorded
+section was renamed or moved, check by hand where each concept lands, then `--update <page>/`.
+
 **Hand edits.** `--check` compares the block with what the page.json files give and says what happened: a row with
 no page.json (pasted by hand: "write page.json, or run --adopt"), a field that differs from its page.json, a
 page.json not yet in the block, or `KNOWLEDGE_PAGES` changed outside the fence. `--adopt` moves rows that have no
@@ -148,7 +158,7 @@ language checks; 5de49541 the linked-from colon at 320 px (site-nav.css, include
 - **Authorship gap (cannot be repaired by a commit):** 71144070's `Built-By` reads `script (…; run by Claude Code
   claude-opus-5-5)`, and the registry matches "Claude Code" in it, so `node scripts/authorship.cjs` shows the 227 new
   page.json files as `created: claude-code`, `primary: unattributed` (mechanical). They should read `created: script`;
-  §10 warns about exactly this. Content is unaffected (no label credits a page.json). If Yangyu wants it corrected,
+  §10 warns about exactly this. Content is unaffected (no label credits a page.json). If the owner wants it corrected,
   227 `authorship/overrides.json` entries would be needed; only he may confirm them. Name the operating agent in
   the body or Verified-By next time.
 - **Not in the Pages workflow:** `.github/workflows/pages.yml` runs `build-pages --all --check` but not
@@ -358,7 +368,26 @@ label (runtime translates `data-i18n-aria`) is left alone.
 
 **Backlinks.** A link in a lesson is credited to its step: the linked-from row on the target reads
 `《课名》：该课第 N 步 → 本页第 M 章` / `Title: its step N → this page chapter M`, and a lesson's own linked-from block
-names steps (`本页第 N 步` / `this page step N`). A link inside a step's `::: html` partial (`figures/<name>.html`) is
+names steps (`本页第 N 步` / `this page step N`).
+
+A label has to name something the reader finds on the page it points into, so it says what that page prints beside
+the section (`scripts/lib/sections.cjs`, read from the target's `content.<lang>.md`, or from its hand-written
+`index.html` where there is none - never from a built page, so that a `--all` run does not depend on build order):
+
+- the section's kicker prints a number (`第 6 步 · 小结`, `第 2 / 6 · 电容`, `STEP 2 · 平衡态`, `Step 2 · Capacitors`)
+  and the label names that number. A lesson that prints its sections in another order than its anchors run declares
+  the printed numbers in `page.json` (`"stepNumbers": {"6": 7}`);
+- the section prints no number - most lessons print none, carrying a heading and a menu entry and nothing else -
+  and the label quotes the menu entry instead: `该课「两波相加」`, `its “Adding two waves”`, `本页「小结」`. A long
+  entry is cut at its first break (`1 Discounting: what future money is worth today` → `1 Discounting`) and then at
+  a word boundary, so that a row of labels stays a row.
+
+`tests/step-labels.cjs` fails on a label that names a number its target does not print, and on a quoted name the
+target does not use. Before 2026-12-24 every label named a number: 2,936 of the 4,564 named one that was nowhere on
+the page they point into, and 54 of those contradicted a number the menu does print (frozen-bubble's `#step1` is
+`02 看冰晶移动`).
+
+A link inside a step's `::: html` partial (`figures/<name>.html`) is
 credited to the step that names the partial, like a keyed paragraph (`scanLinks`, template.cjs). Until the Phase 3a
 review it was not: about 37 links in the 17 converted lessons' partials (mostly the step-6 "where next" cards) gave
 source-less rows (`《课名》：→ 本页第 N 步`), next to a credited row for the same target in kalman ↔ eigenvectors.
@@ -973,7 +1002,7 @@ passed (4516 checks). The full build failed only the CJK-in-`index.html` check o
   owners' call); integral and frequency-response link to `atlas/?trail=…` (reported as not a live page).
 
 **Phase 3 batch C: the five lessons batch B skipped (2026-11-17, committed, not pushed or deployed until reviewed).**
-- **Which version first.** Each of the five has a Claude Code twin in `variants/claude-code/<slug>/`. Per Yangyu
+- **Which version first.** Each of the five has a Claude Code twin in `variants/claude-code/<slug>/`. Per the owner
   (2026-11-17, "where more than one agent wrote the same lesson, use the better version") both were compared as a reader
   is served (science, depth, interaction, bilingual text, own tests, canvas sweep, screenshots, incoming links);
   comparison and reasons in specs/reviews/lesson-version-choice-20261117.md. The Claude Code edition replaced

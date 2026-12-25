@@ -322,7 +322,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../../probability/stochastic/entropy/\">熵 · 惊讶的平均值</a>：<a href=\"../../../probability/stochastic/entropy/#step1\">该课第 1 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.6": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.1": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.2": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>",
   "site.rel.3": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
   "site.rel.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"

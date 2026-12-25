@@ -545,7 +545,7 @@ window.KNOWLEDGE_ESSAYS = [
   "scarcity-moves"
 ];
 
-/* 默认版本开关（2026-11-19 增设，Yangyu：「让 Claude Code 开发的版本都作为默认版本」；细则 specs/claude-code-editions.md「默认版本」）。
+/* 默认版本开关（2026-11-19 增设，站长：「让 Claude Code 开发的版本都作为默认版本」；细则 specs/claude-code-editions.md「默认版本」）。
  *   "claude-code"  有 Claude Code 平行版（variants/claude-code/<slug>/）的课，页面级链接都指向平行版：
  *                  首页卡片、精选、分类/子主题视图（含 /<分类>/<子主题>/ 目录页）、首页搜索的页面结果和不带锚点的概念结果、
  *                  手写页上的《标题》自动链接、模板页里不带锚点的 [[slug]] 和「相关页面」。
@@ -952,18 +952,16 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "bayes-updating",
     title: { zh: "贝叶斯 · 先查底子，再看证据", en: "Bayes · Check the Base Rate Before the Evidence" },
-    desc: { zh: "检测说你阳性，你真中招的概率只有 9%——检测没骗你，是底子太薄。先验、似然比、证据连乘：信念更新其实是一本流水账。", en: "The test says positive, yet your chance of actually having it is 9% — the test didn't lie; the base rate is thin. Priors, likelihood ratios and chained evidence: belief updating as a running ledger." },
+    desc: { zh: "垃圾邮件过滤器报警了，这封邮件是垃圾的概率有多大？答案取决于两样东西：报警之前垃圾邮件本来有多常见，以及报警这件事对垃圾和正常邮件各有多常见。", en: "The spam filter fires. How likely is it that this email really is spam? It depends on two things: how common spam was before the alarm, and how common the alarm is for spam versus normal mail." },
     tags: [{ zh: "贝叶斯更新", en: "Bayesian Updating" }, { zh: "先验与后验", en: "Prior & Posterior" }, { zh: "基础率", en: "Base Rate" }],
-    category: "probability", subtopic: "inference", stage: "university", status: "live", path: "probability/inference/bayes-updating/", created: "2026-10-16",
-    editions: { "claude-code": "variants/claude-code/bayes-updating/" }
+    category: "probability", subtopic: "inference", stage: "university", status: "live", path: "probability/inference/bayes-updating/", created: "2026-10-16"
   },
   {
     slug: "central-limit-theorem",
     title: { zh: "中心极限定理 · 平均值总会变成钟形", en: "Central Limit Theorem · Averages Always Turn Bell-Shaped" },
     desc: { zh: "单颗骰子毫无钟形可言，平均起来钟形却拔地而起。不管原料长什么样，均值的分布总是正态——只要方差有限：精度按 σ/√n 定价，民调的 ±3% 也从这里来。", en: "A single die has nothing bell-shaped about it, yet average enough dice and the bell rises. Whatever the raw material looks like, means turn normal — as long as the variance is finite. Precision is priced at σ/√n, and polling's ±3% is born here too." },
     tags: [{ zh: "中心极限定理", en: "Central Limit Theorem" }, { zh: "抽样分布", en: "Sampling Distribution" }, { zh: "正态逼近", en: "Normal Approximation" }],
-    category: "probability", subtopic: "statistics", stage: "university", status: "live", path: "probability/statistics/central-limit-theorem/", created: "2026-10-16",
-    editions: { "claude-code": "variants/claude-code/central-limit-theorem/" }
+    category: "probability", subtopic: "statistics", stage: "university", status: "live", path: "probability/statistics/central-limit-theorem/", created: "2026-10-16"
   },
   {
     slug: "z-transform",
@@ -1148,8 +1146,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "指数与对数 · 翻倍与逆问", en: "Exponentials & Logarithms · Doubling and the Reverse Question" },
     desc: { zh: "每小时翻一倍，24 小时就是一千六百多万——指数增长为什么这么猛？反过来问「2 的几次方等于 6」，那个答案就是对数：它不是没算完的小数，而是一个准确的名字。在对数尺上，乘法会变成加法——这就是对数尺的本事。", en: "Doubling every hour gives over sixteen million in a day — why is exponential growth so fierce? Ask the question backwards — 2 to what power makes 6? — and the answer is a logarithm: not an unfinished decimal, but an exact name for the exponent. And on a log scale, multiplication turns into addition." },
     tags: [{ zh: "指数增长", en: "Exponential Growth" }, { zh: "对数", en: "Logarithms" }, { zh: "对数尺", en: "Log Scale" }],
-    category: "math", subtopic: "algebra", stage: "senior", status: "live", path: "math/algebra/exponents-logarithms/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/exponents-logarithms/" }
+    category: "math", subtopic: "algebra", stage: "senior", status: "live", path: "math/algebra/exponents-logarithms/", created: "2026-10-20"
   },
   {
     slug: "circle-angles",
@@ -1559,11 +1556,10 @@ window.KNOWLEDGE_PAGES = [
   },
   {
     slug: "statistical-inference",
-    title: { zh: "统计推断 · 从样本到判断", en: "Statistical Inference · From Sample to Judgment" },
-    desc: { zh: "从抽样分布走到置信区间、z 分数和 p 值，区分“数据有多不确定”和“假设有多不寻常”。", en: "Move from sampling distributions to confidence intervals, z-scores and p-values, separating data uncertainty from how unusual a hypothesis looks." },
-    tags: [{ zh: "抽样分布", en: "Sampling Distribution" }, { zh: "置信区间", en: "Confidence Interval" }, { zh: "p 值", en: "p-value" }],
-    category: "probability", subtopic: "inference", stage: "senior", status: "live", path: "probability/inference/statistical-inference/", created: "2026-10-29",
-    editions: { "claude-code": "variants/claude-code/statistical-inference/" }
+    title: { zh: "统计推断：标准误、置信区间和 p 值怎么算（附例题）", en: "Statistical Inference: Standard Error, Confidence Intervals and p-Values" },
+    desc: { zh: "标准误 SE = σ/√n 怎么算，置信区间 x̄ ± z*·SE 和 p 值分别回答什么问题，95% 和 p < 0.05 到底是什么意思。用一台灌装机的例子一步步算，附算例、对照表和常见问答。", en: "How to compute the standard error σ/√n, what a confidence interval x̄ ± z*·SE and a p-value each answer, and what “95%” and “p < 0.05” really mean — worked step by step on a bottling machine, with a comparison table and a Q&A." },
+    tags: [{ zh: "标准误", en: "Standard Error" }, { zh: "置信区间", en: "Confidence Interval" }, { zh: "p 值", en: "p-value" }, { zh: "抽样分布", en: "Sampling Distribution" }],
+    category: "probability", subtopic: "inference", stage: "senior", status: "live", path: "probability/inference/statistical-inference/", created: "2026-10-29"
   },
   {
     slug: "robot-kinematics",
@@ -1778,8 +1774,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "自然选择 · 胡椒蛾的颜色为什么翻转", en: "Natural Selection · Why the Peppered Moth Flipped Colour" },
     desc: { zh: "同一种蛾有浅色和深色两种；鸟看得见的先被吃掉，剩下的繁殖——树皮颜色一变，几代之后种群的颜色比例就跟着翻转。", en: "One species of moth comes in light and dark forms; birds eat what they can see, the survivors breed, and when the bark colour changes the colour ratio flips within a few generations." },
     tags: [{ zh: "生物", en: "Biology" }],
-    category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/natural-selection/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/natural-selection/" }
+    category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/natural-selection/", created: "2026-10-30"
   },
   {
     slug: "patterns-sequences",
@@ -1823,8 +1818,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "共振 · 踩中节拍，小推也能荡高", en: "Resonance · Push in Time and a Small Force Goes a Long Way" },
     desc: { zh: "从弹簧的固有节拍出发，看阻尼怎样让振动衰减，再看周期性的推力在什么频率下把振幅推到最高。", en: "Start from a spring’s natural beat, see how damping makes oscillations die away, then find the driving frequency at which periodic pushes build the largest swing." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/resonance/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/resonance/" }
+    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/resonance/", created: "2026-10-30"
   },
   {
     slug: "seasons-orbit",
@@ -1843,10 +1837,10 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "attention-mechanism",
     title: { zh: "注意力机制 · 每个词决定看谁", en: "Attention · Every Word Decides Where to Look" },
-    desc: { zh: "从「查询与键的点积」到 softmax 权重、加权求和，再到整句的注意力矩阵：每个词怎样决定「看谁多一点」。", en: "From the dot product of query and key, through softmax weights and a weighted sum, to a whole-sentence attention matrix: how each word decides whom to look at." },
+    desc: { zh: "句子里的「它」指谁？用很小的数，一步一步手算注意力：查询、键和值，softmax，为什么除以 √d，因果遮罩，以及多个注意力头。", en: "What does “it” point to? Attention worked out by hand with small numbers: query, key and value, softmax, why divide by √d, the causal mask and several heads." },
     tags: [{ zh: "计算与智能", en: "Computing & AI" }],
     category: "computing", subtopic: "ml", stage: "university", status: "live", path: "computing/ml/attention-mechanism/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/attention-mechanism/" }
+    editions: { "claude-code": "variants/claude-code/attention-mechanism/" }, defaultEdition: "original"
   },
   {
     slug: "averaging-leveling",
@@ -3481,7 +3475,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "what-exercise-changes",
     title: { zh: "运动到底改变了身体什么", en: "What Exercise Changes in the Body" },
-    desc: { zh: "同样是累，为什么有的练法让人变强，有的只是累？从肌肉补充能量的三条路、最大摄氧量那条供氧链、训练后先来的疲劳和后到的适应讲起，再看耐力和力量各自改了身体的哪一部分、强度分区从哪来、停练后掉得多快、运动量和寿命的剂量曲线为什么要打折看、运动为什么减不了多少体重。六个可以动手的模型，一份哪些说法站住了的账本，最后是前沿和怎样读自己的训练计划。", en: "Why do some kinds of tiring training make you stronger while others only make you tired? Starting from the three ways muscle refuels, the oxygen chain behind VO2max, and the fatigue that comes first and the adaptation that comes later, then what endurance and strength training each change, where intensity zones come from, how fast fitness fades, why the dose curve of exercise and lifespan has to be discounted, and why exercise takes off so little weight. Six hands-on models, a ledger of which claims held up, then the frontier and how to read your own training plan." },
+    desc: { zh: "同样是累，为什么有的练法让人变强，有的只是累？从肌肉补充能量的三条路、最大摄氧量那条供氧链、训练后先来的疲劳和后到的适应讲起，再看耐力和力量各自改了身体的哪一部分、强度分区从哪来、停练后掉得多快、运动量和寿命的剂量曲线为什么要打折看、运动为什么减不了多少体重。六个可以动手的模型，一份哪些说法站住了的账本，最后是前沿和训练计划背后的道理。", en: "Why do some kinds of tiring training make you stronger while others only make you tired? Starting from the three ways muscle refuels, the oxygen chain behind VO2max, and the fatigue that comes first and the adaptation that comes later, then what endurance and strength training each change, where intensity zones come from, how fast fitness fades, why the dose curve of exercise and lifespan has to be discounted, and why exercise takes off so little weight. Six hands-on models, a ledger of which claims held up, then the frontier and the reasoning behind a training plan." },
     tags: [{ zh: "运动生理", en: "Exercise Physiology" }, { zh: "训练", en: "Training" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-exercise-changes/", created: "2026-12-10"
   },
@@ -3537,7 +3531,7 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "how-drugs-work",
     title: { zh: "药是怎么起作用的", en: "How Drugs Work" },
-    desc: { zh: "一粒几毫克的药，怎么知道该去身体的哪里、做什么？从靶点、占位曲线、激动与拮抗、选择性与副作用，到口服吸收与首过效应、肝酶相互作用（西柚汁与前药）、抗生素为什么对病毒没用、安慰剂与回归均值、三期临床试验与淘汰率账本，最后是前沿和怎样读一张药品说明书。", en: "How does a pill weighing a few milligrams know where to go in the body and what to do? From targets, occupancy curves, agonism and antagonism, selectivity and side effects, to oral absorption and first-pass metabolism, liver enzyme interactions (grapefruit juice and prodrugs), why antibiotics do not touch viruses, placebo and regression to the mean, Phase I–III trials and the attrition ledger, the 2026 frontier, and how to read a drug label." },
+    desc: { zh: "一粒几毫克的药，怎么知道该去身体的哪里、做什么？从靶点、占位曲线、激动与拮抗、选择性与副作用，到口服吸收与首过效应、肝酶相互作用（西柚汁与前药）、抗生素为什么对病毒没用、安慰剂与回归均值、三期临床试验与淘汰率账本，最后是前沿和药品说明书的六个栏目在说什么。", en: "How does a pill weighing a few milligrams know where to go in the body and what to do? From targets, occupancy curves, agonism and antagonism, selectivity and side effects, to oral absorption and first-pass metabolism, liver enzyme interactions (grapefruit juice and prodrugs), why antibiotics do not touch viruses, placebo and regression to the mean, Phase I–III trials and the attrition ledger, the 2026 frontier, and what a drug leaflet says." },
     tags: [{ zh: "药理学", en: "Pharmacology" }, { zh: "医学", en: "Medicine" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "medicine", stage: "senior", status: "live", path: "health/medicine/how-drugs-work/", created: "2026-12-10"
   },

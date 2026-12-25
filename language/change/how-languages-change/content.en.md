@@ -265,7 +265,7 @@ toc: Preference or luck
 
 Copying alone makes proportions wander at random, and a random walk that hits the bottom is the end of a form. So winning does not prove that a form is better. First ask whether luck could have done it. {.law}
 
-Biologists met this problem long ago. A gene may become common because it helps, or because its carriers happened to leave more offspring. The second is called drift, and [[natural-selection#step2|the natural selection lesson]] shows both. In language, reproduction is speech: each time somebody picks up a form, it has one more descendant.
+Biologists met this problem long ago. A gene may become common because it helps, or because its carriers happened to leave more offspring. The second is called drift, and [[natural-selection#step4|the natural selection lesson]] shows both. In language, reproduction is speech: each time somebody picks up a form, it has one more descendant.
 
 The model is chapter 4's, run in 200 separate communities at once. Each has {=ch5.N} people, {=ch5.i0} of whom start with the new form.
 

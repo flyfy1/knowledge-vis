@@ -29,7 +29,7 @@ Reuse the lesson pattern already approved in
 ../../specs/reviews/leetcode-all-hard-design-review.md and its dispatcher
 adjudication. Follow ../../WORKFLOW.md, ../../UI-I18N-SPEC.md, the explainer,
 Hard-trace, review-gate and rendered-state specifications, and the requested
-/home/songyy/Documents/agent-skills/website-design/SKILL.md. No new design review
+~/Documents/agent-skills/website-design/SKILL.md. No new design review
 or separate agent review has been performed by this author run.
 
 Once the source is available, reuse exact shared style.css tokens and common.js

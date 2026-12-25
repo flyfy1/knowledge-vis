@@ -100,6 +100,8 @@ say.even: At {T}, the two entries nearly balance. This is the dividing point ({T
 
 Drag the ice temperature to −10 °C: the surroundings lose {=ch1.iceSurrCold} J/K, more than the {=ch1.iceS} gained by the system, so the total is {=ch1.iceTotCold}; the ice does not melt, and water would freeze instead. Drag it to +10 °C: the surroundings lose only {=ch1.iceSurrWarm}, the total is +{=ch1.iceTotWarm}, and the ice melts. The temperature at which the two entries balance is the melting point, 273.15 K. Switch to limestone (CaCO<sub>3</sub> → CaO + CO<sub>2</sub>): it absorbs far more heat and only flips at about {=ch1.limeT} K, which is why lime and cement are made in a kiln.
 
+**Where these numbers come from.** Add 273.15 to a Celsius temperature and you have the absolute temperature, in kelvin (K). −10 °C is 263.15 K: the surroundings lose "heat ÷ temperature" = 6010 joules ÷ 263.15 K ≈ 22.8 J/K, the system gains only 22.0, and the total is −0.8. +10 °C is 283.15 K: 6010 ÷ 283.15 ≈ 21.2, and the total is +0.8. J/K, "joules per kelvin", is the unit of entropy. In the model, ΔH ("delta H") is the heat the system takes from its surroundings and ΔS is the system's change of entropy. Limestone takes 179.17 kJ of heat per mole and gains 160.185 J/K, so its two entries balance at 179,170 ÷ 160.185 ≈ 1,119 K. {#ch1.k1 .work}
+
 Why exothermic processes often happen is clear now too: they hand heat to the surroundings, which raises the surroundings' entropy. Releasing heat is one way to increase the total entropy, not the only way.
 
 This model treats ΔH and ΔS as constants taken from table values at 298 K (for ice, at its melting point). So the calculated dividing point for evaporating water is {=ch1.vapT} K, not the measured 373.15 K; for limestone the calculation gives {=ch1.limeC} °C, while the industrial decomposition temperature is around 900 °C. The gap comes from heat capacity, which chapter 9 adds back. For how limestone becomes cement after it breaks down in a kiln, see [[why-concrete-hardens#ch2|Why Does Concrete Harden?, chapter 2]]. {.take}
@@ -112,7 +114,7 @@ toc: Entropy is counting arrangements
 
 Entropy is the logarithm of the number of arrangements: S = k ln W. Systems always move toward the state with the most arrangements, for one reason: that state takes up almost all the possibilities. {.law}
 
-Toss four balls at random into a box with a dashed line down the middle. All four on the left: 1 way. Three on the left and one on the right: 4 ways (which ball is on the right). Two on each side: 6 ways. In total there are 16 ways to toss them, each equally likely. So the chance of seeing an even split is 6/16, and the chance of seeing all four on the left is 1/16. No force pushes the balls toward an even split; an even split just has more arrangements. Counting these arrangements uses [[counting-permutations#step3|permutations and combinations]]; the phrase "each equally likely" turns counting into [[bayes-updating#step0|probability]]; and with more balls the distribution narrows into the bell curve of [[binomial-normal#step3|the binomial becoming normal]].
+Toss four balls at random into a box with a dashed line down the middle. All four on the left: 1 way. Three on the left and one on the right: 4 ways (which ball is on the right). Two on each side: 6 ways. In total there are 16 ways to toss them, each equally likely. So the chance of seeing an even split is 6/16, and the chance of seeing all four on the left is 1/16. No force pushes the balls toward an even split; an even split just has more arrangements. Counting these arrangements uses [[counting-permutations#step3|permutations and combinations]]; the phrase "each equally likely" turns counting into [[probability-frequency#step0|probability]]; and with more balls the distribution narrows into the bell curve of [[binomial-normal#step3|the binomial becoming normal]].
 
 ::: diagram dg-count keys=dg.count
 cap: Figure 2. The {=ch2.w4} arrangements of four balls across two halves, grouped into five by how many are on the left. Bar heights are drawn to the number of arrangements.
@@ -125,7 +127,14 @@ With four balls the difference is only a factor of six. With 100 balls, the chan
 
 Boltzmann wrote this as a formula: **S = k ln W**. W is the number of arrangements, and k is Boltzmann's constant. The logarithm is there because when two systems are put together their arrangements multiply, while we want their entropies to add. If one mole each of two gases are mixed, each molecule now has twice as many places to be, and the entropy rises by 2R ln 2, which is R ln 2 = {=ch2.rln2} J/K per mole of gas. This is the **entropy of mixing**, which chapter 5 needs.
 
+{.work}
+- **Symbol by symbol.** S is the entropy. ln is the natural logarithm; it asks "e (about 2.718) to what power gives this number?" k = 1.381×10⁻²³ J/K, a tiny number because it is counted per molecule. Multiply it by the 6.022×10²³ molecules in a mole and it becomes the gas constant R = 8.314 J/(mol·K). k and R are the same yardstick, one for a single molecule, one for a mole. {#ch2.k1}
+- **Worked for four balls.** All on the left: W = 1, ln 1 = 0, entropy 0. Two on each side: W = 6, ln 6 ≈ 1.792, S ≈ 2.47×10⁻²³ J/K. Now put a second box of balls beside the first: together they have 6 × 6 = 36 arrangements, and ln 36 ≈ 3.584, exactly twice 1.792. Arrangements multiply, entropies add; that is what the logarithm is for. {#ch2.k2}
+- **R ln 2 comes about the same way.** Twice as many places for each molecule multiplies the arrangements by 2; for a mole of molecules that is 6.022×10²³ factors of 2. The logarithm turns the multiplication into a sum, 6.022×10²³ × ln 2, and multiplying by k gives R ln 2 = 8.314 × 0.693 ≈ 5.76 J/K. {#ch2.k3}
+
 Energy can also be counted as arrangements. Treat a solid as a row of tiny springs, with energy coming in packets (quanta) and any packet able to sit on any spring. Sharing q packets among N springs can be done in (q + N − 1)! / [q! (N − 1)!] ways: three springs sharing three packets give {=ch2.w33} arrangements. This model is called the **Einstein solid**. Put two such solids next to each other, let energy pass back and forth, and see what happens.
+
+The exclamation mark reads "factorial": multiply all the way down to 1, so 5! = 5 × 4 × 3 × 2 × 1 = 120. You can draw where the formula comes from. Make the 3 packets 3 dots and put 2 dividers between the 3 springs, 5 places in a row; the number of arrangements is the number of ways to choose which 3 of the 5 places hold dots. Put in the numbers: 5! ÷ (3! × 2!) = 120 ÷ (6 × 2) = 10. {#ch2.k4 .work}
 
 ::: lab ch2-model
 model.title: Two solids share a pile of energy
@@ -148,7 +157,9 @@ say.eq: A holds {now} packets, wobbling around the most likely {mode} (a normal 
 
 However you set it, the energy ends up near "the same average on each oscillator". This is heat flowing from hot to cold, and it is also the definition of temperature: two systems exchange energy until moving one more packet changes the arrangement count by the same fraction on either side. In formula, 1/T = dS/dE: something at a lower temperature gains a lot of entropy from one packet of energy. More oscillators make the peak narrower and the chance of straying from it smaller; with the default settings, the chance that all the energy returns to A is {=ch2.pAll}.
 
-The [[entropy#step2|information entropy]] on this site is the entropy of information theory, the "average surprise". The two share one mathematics: both are −Σ p ln p, which reduces to ln W when every arrangement is equally likely, and both take the logarithm of a count. The difference is that the entropy here is multiplied by k, has units, and is tied to energy and temperature, so heat can be converted into it; information entropy is a pure number measuring uncertainty about a message. [[entropy#step5|Cross-entropy]] is also this logarithm, and measures the extra cost of guessing with the wrong probabilities. [[thermodynamics#step1|The first law of thermodynamics]] and the [[carnot-cycle#step4|Carnot cycle]] treat the second law from the viewpoint of heat engines. Entropy from counting can also pull directly: when a rubber band is stretched, the polymer chains have fewer arrangements, and it springs back when released; see [[why-atoms-stick-together#ch8|polymer chains and entropic elasticity]].
+**1/T = dS/dE as a sentence:** dE is a little extra energy, dS the little extra entropy it brings, and their quotient is "how much the entropy rises per joule". At 300 K it rises by 1 ÷ 300 ≈ 0.00333 J/K per joule; at 400 K by only 1 ÷ 400 = 0.00250 J/K. Let 1 joule flow from a 400 K side to a 300 K side: one side loses 0.00250, the other gains 0.00333, and the total rises by 0.00083 J/K. Flowing the other way, the total would have to fall, so heat goes only toward the colder side. That is what the temperature in the denominator says. {#ch2.k5 .work}
+
+The [[entropy#step2|information entropy]] on this site is the entropy of information theory, the "average surprise". The two share one mathematics: both are −Σ p ln p, which reduces to ln W when every arrangement is equally likely, and both take the logarithm of a count. The difference is that the entropy here is multiplied by k, has units, and is tied to energy and temperature, so heat can be converted into it; information entropy is a pure number measuring uncertainty about a message. [[entropy#step5|Cross-entropy]] is also this logarithm, and measures the extra cost of guessing with the wrong probabilities. [[thermodynamics#step3|The efficiency limit in the thermodynamics lesson]] and the [[carnot-cycle#step4|Carnot cycle]] treat the second law from the viewpoint of heat engines. Entropy from counting can also pull directly: when a rubber band is stretched, the polymer chains have fewer arrangements, and it springs back when released; see [[why-atoms-stick-together#ch8|polymer chains and entropic elasticity]].
 
 In this model every oscillator's energy packet has the same size, and packets move from one oscillator to another at random. Real solids have many vibration frequencies, but the logic of counting arrangements is the same. {.take}
 
@@ -173,6 +184,11 @@ factor: Upper ÷ lower = e^(−ε/kT)
 :::
 
 The derivation takes three steps. First, the chance of the small system being in a given state is proportional to how many arrangements the reservoir has at that moment (the small system itself has only one). Second, when the small system takes energy ε, the reservoir's entropy falls by ε/T, which is 1/T = dS/dE from the previous chapter. Third, entropy is k ln W, so the reservoir's arrangement count is multiplied by e<sup>−ε/kT</sup>. This is the **Boltzmann factor**. The model below does not use the formula; it counts directly. It treats one of the solids from the previous chapter as the reservoir, keeps only one oscillator on the other side, and asks how likely that single oscillator is to hold 0, 1, 2, … packets of energy.
+
+{.work}
+- **The third step written out.** Say the reservoir had W arrangements and has W′ after lending ε. Its entropy fell by ε/T, so k ln W′ − k ln W = −ε/T. Divide by k and join the two logarithms: ln( W′/W ) = −ε/(kT). Undo the logarithm: W′/W = e<sup>−ε/kT</sup>. {#ch3.k1}
+- **The symbols.** ε is the energy one molecule borrows, T the absolute temperature, k the Boltzmann constant of the last chapter. k × T is itself an energy, roughly what one molecule has in hand from thermal motion. So ε/kT is a number without units: how many times the money in hand is this loan? {#ch3.k2}
+- **With numbers.** Borrow one kT and the chance is 1 ÷ 2.718 ≈ 37%; borrow two and it is 37% of 37%, about 13.5%; borrow ten and it is about 4.5 in 100,000. Every further kT multiplies by 0.37 once more, which is why this is an exponential and not a straight line. At a higher temperature kT is larger, the same ε looks smaller, and the chance rises. {#ch3.k3}
 
 ::: lab ch3-model
 model.title: Counted chances, compared with e<sup>−ε/kT</sup>
@@ -213,7 +229,9 @@ say.frozen: ΔE is {x} times kT: upper ÷ lower is only <em>{r}</em>, and roughl
 
 At room temperature (300 K), kT is {=ch3.kT300} meV, or RT = {=ch3.RT300} kJ/mol per mole. Remember this number: set an energy in chemistry against it and you know whether thermal motion can afford it. An energy gap of 0.5 eV (about {=ch3.half} kJ/mol) gives an upper-to-lower ratio of {=ch3.r300} at 300 K; heating to 600 K raises it to {=ch3.r600}, a factor of {=ch3.rX} more. The temperature only doubled.
 
-This factor keeps coming back. It is the equilibrium constant of chapter 5 and the reaction rate of chapter 7; it sets how many electrons in a semiconductor are thermally lifted into conducting states; and it is the Nernst equation in [[why-batteries-hold-so-little#ch1|Why Batteries Just Can't Hold More Charge]], which makes battery voltage depend on concentration. The distribution of gas molecular speeds ([[kinetic-theory#step0|the microscopic picture of gas pressure]]) is also this factor. In stars, two nuclei must get over the [[why-fusion-is-hard#ch2|Coulomb barrier]], and they rely on the small fast tail of this same exponential ([[why-fusion-is-hard#ch3|the Gamow peak]]).
+**How these numbers are worked out.** An eV (electronvolt) is the energy one electron gains across 1 volt, 1.602×10⁻¹⁹ joules; a meV is a thousandth of that. Times the number of particles in a mole, 1 eV is 96.5 kJ per mole. 0.5 eV = 500 meV, which at 300 K is 500 ÷ 25.85 ≈ 19.34 times kT, and e<sup>−19.34</sup> ≈ 4.0×10⁻⁹. At 600 K kT is twice as large, so only 9.67 times kT is needed, and e<sup>−9.67</sup> ≈ 6.3×10⁻⁵. The exponent was only halved, yet the result differs more than ten-thousandfold. That is how exponentials behave. {#ch3.k4 .work}
+
+This factor keeps coming back. It is the equilibrium constant of chapter 6 and the reaction rate of chapter 7; it sets how many electrons in a semiconductor are thermally lifted into conducting states; and it is the Nernst equation in [[why-batteries-hold-so-little#ch3|Why Batteries Just Can't Hold More Charge]], which makes battery voltage depend on concentration. The distribution of gas molecular speeds ([[kinetic-theory#step3|the kinetic theory of gases]]) is also this factor. In stars, two nuclei must get over the [[why-fusion-is-hard#ch2|Coulomb barrier]], and they rely on the small fast tail of this same exponential ([[why-fusion-is-hard#ch3|the Gamow peak]]).
 
 The second model has only two levels, with one state per level. Real molecules have many levels, and higher levels often have more states (more arrangements); then the ratio must also be multiplied by the ratio of state counts. That is exactly the ΔS term of the next chapter. {.take}
 
@@ -230,6 +248,10 @@ The ledger in chapter 1 has two entries, one for the system and one for the surr
 −T × ΔS (total) = ΔH − TΔS.
 
 The American physicist Gibbs gave the right-hand side a name in the 1870s; today it is the change in **Gibbs free energy**, written **ΔG**. A total entropy increase means ΔG is below zero. It introduces no new physics; it simply folds the surroundings' entry in, so a chemist need only look up the system's ΔH (enthalpy change, the heat absorbed or released at constant pressure) and ΔS (entropy change) to judge direction. ΔG has units of energy, but it is not energy stored in the system: it is the total entropy change multiplied by −T.
+
+**Limestone, worked twice.** ΔH = 179.17 kJ/mol and ΔS = 160.185 J/K. Tables give ΔH in kilojoules and ΔS in joules, so make them match first: 0.160185 kJ/K. At 300 K: 179.17 − 300 × 0.160185 = 179.17 − 48.06 ≈ +131.1 kJ/mol; it does not go by itself. At 1,200 K: 179.17 − 1,200 × 0.160185 = 179.17 − 192.22 ≈ −13.05 kJ/mol; it goes. The temperature multiplies ΔS, so the hotter it is, the louder the entropy term speaks. Why "below zero" and not "above"? We multiplied by −T, and multiplying by a negative number turns "greater than" into "less than". {#ch4.k1 .work}
+
+From here on you will see ΔG°, ΔH° and ΔS°. The small raised circle reads "standard" and means that every gas is taken at 1 bar, about one atmosphere. {#ch4.k2 .work}
 
 Each of the two quantities can be positive or negative, which gives four cases.
 
@@ -289,11 +311,18 @@ Looking only at ΔG° from the last chapter, a reaction either goes all the way 
 
 It is the mixing entropy of chapter 2. In pure N<sub>2</sub>O<sub>4</sub>, as soon as even a little turns into NO<sub>2</sub>, the two kinds of molecules mix and the number of arrangements rises sharply. This benefit is especially large at the start (the slope of x ln x is infinite as x approaches 0), so no reaction can stay completely still; likewise, none goes all the way to nothing left.
 
+x is the share of one kind of molecule; write out the entropy of mixing from chapter 2, multiply by −T, and the term it adds to G is RT·x ln x, which is negative. The "infinite slope" can be seen in numbers: the slope of x ln x is ln x + 1. At x = 0.01 it is −3.6, at x = 0.0001 it is −8.2; the closer x is to 0, the steeper, without end. {#ch5.k1 .work}
+
 To make this exact, G has to be divided among the substances. The change in G per extra mole of one substance is called that substance's **chemical potential**, written μ. For an ideal gas,
 
 μ = μ° + RT ln(p / p°),
 
 where p is the gas's own partial pressure and p° is 1 bar. The first term is the substance's value in its standard state (the ΔG° of the last chapter is built by adding and subtracting these). The second term is the entropy of dilution: the lower the partial pressure, the more places the molecules have relative to one another, and the lower μ. Substances always flow from higher μ to lower μ, from the high-μ form to the low-μ form. For a substance, μ plays the role that temperature plays for heat and pressure plays for volume.
+
+{.work}
+- **Partial pressure** is the total pressure times the share of this gas: if it makes up three tenths of a 1 bar mixture, its partial pressure is 0.3 bar. Dividing by p° only removes the unit, because a logarithm can be taken only of a plain number. {#ch5.k2}
+- **With numbers.** At 25 °C, RT = 8.314 × 298.15 ≈ 2,479 J/mol = 2.479 kJ/mol. At exactly 1 bar, ln 1 = 0 and μ is μ°. At 0.5 bar the second term is 2.479 × ln 0.5 ≈ −1.72 kJ/mol; at 0.1 bar it is 2.479 × ln 0.1 ≈ −5.71 kJ/mol. {#ch5.k3}
+- **Why a logarithm.** Each halving of the pressure gives every molecule twice the room, adds the R ln 2 of chapter 2 to the entropy, and lowers μ by another 1.72 kJ/mol. From 1 to 0.5 it is that much, and from 0.02 to 0.01 it is again that much. "Multiply once, add one share" is exactly what a logarithm does. {#ch5.k4}
 
 ::: diagram dg-mu keys=dg.mu
 cap: Figure 5. Chemical potential drawn as height. Before reaction, one mole of N<sub>2</sub>O<sub>4</sub> has a higher chemical potential than the two moles of NO<sub>2</sub> it can become, so matter flows downhill. As NO<sub>2</sub> increases and N<sub>2</sub>O<sub>4</sub> decreases, the two sides move until they are level (schematic, not to scale).
@@ -333,6 +362,8 @@ say.at: You placed the system at ξ = {xi}, almost exactly at the bottom of the 
 
 At 298 K and 1 bar, this reaction's ΔG° is +{=ch5.dG} kJ/mol, positive, so by the previous chapter's rule it "does not happen". But the bottom of the curve sits at ξ = {=ch5.xi}: {=ch5.xiPct} of the N<sub>2</sub>O<sub>4</sub> has decomposed, and {=ch5.yPct} of the gas is NO<sub>2</sub>. The bottom is {=ch5.gmin} kJ lower than the start, and this comes entirely from mixing entropy. A positive ΔG° only means the bottom sits toward the left; it does not mean the reaction will not run.
 
+**Where the 32% comes from.** At ξ = 0.19, 1 − 0.19 = 0.81 mole of N<sub>2</sub>O<sub>4</sub> is left and there are 2 × 0.19 = 0.38 mole of NO<sub>2</sub> (one splits into two), 1.19 moles in all. 0.38 ÷ 1.19 ≈ 32%. {#ch5.k5 .work}
+
 Raise the pressure from 1 bar to 10 bar and the bottom moves back to ξ = {=ch5.xi10}; lower it to 0.1 bar and it moves forward to {=ch5.xi01}. Raise the temperature to 350 K and the bottom goes to {=ch5.xi350}. Equilibrium is nudged and shifts in the direction that undoes the nudge. This is **Le Chatelier's principle**, which the next chapter gives a quantitative form.
 
 Here both gases are treated as ideal, and ΔH° and ΔS° are fixed at their 298 K values. The error is small across 250–400 K; N<sub>2</sub>O<sub>4</sub> liquefies below 294 K, and that case needs a separate calculation. In liquids and solutions the chemical potential has the same form, with concentrations or "activities" in place of partial pressures. For why salt water has to get colder before it freezes, see [[why-salt-melts-ice#ch3|Why Does Salt Melt Ice?, chapter 3]]. {.take}
@@ -351,13 +382,25 @@ The slope of the curve in the last chapter is how much G changes per small step 
 
 **Q is called the reaction quotient**: multiply the partial pressures of the products (in bar), each raised to its stoichiometric coefficient, and divide by those of the reactants. For N<sub>2</sub>O<sub>4</sub> ⇌ 2NO<sub>2</sub>, Q = p(NO<sub>2</sub>)² / p(N<sub>2</sub>O<sub>4</sub>). ΔG° is the reaction's own temperament; RT ln Q is its present circumstance. When little product has formed, Q is small and ln Q is a large negative number, so even a reluctant reaction moves forward a little.
 
+{.work}
+- **Where the equation comes from.** Each small step forward makes two shares of NO<sub>2</sub> and uses up one of N<sub>2</sub>O<sub>4</sub>, so G changes by 2 μ(NO<sub>2</sub>) − μ(N<sub>2</sub>O<sub>4</sub>). Put in μ = μ° + RT ln p from the last chapter. The terms with the small circle combine into ΔG°, and what remains is RT × [ 2 ln p(NO<sub>2</sub>) − ln p(N<sub>2</sub>O<sub>4</sub>) ]. The 2 in front of a logarithm can move inside as a square, and subtracting logarithms is dividing, so the bracket is ln Q. That is why the coefficients of the equation become powers in Q. {#ch6.k1}
+- **Both gases at 1 bar.** Q = 1² ÷ 1 = 1, ln 1 = 0, Δ<sub>r</sub>G = +4.74 kJ/mol, positive: it runs back. {#ch6.k2}
+- **NO<sub>2</sub> at only 0.1 bar, N<sub>2</sub>O<sub>4</sub> at 0.9 bar.** Q = 0.1² ÷ 0.9 ≈ 0.0111, ln Q ≈ −4.50, Δ<sub>r</sub>G = 4.74 + 2.479 × (−4.50) ≈ −6.4 kJ/mol, negative: it runs forward. The same reaction in different circumstances goes in different directions. {#ch6.k3}
+
 It stops where the slope is zero. The value of Q at that point is the **equilibrium constant** K, from 0 = ΔG° + RT ln K, so K = e<sup>−ΔG°/RT</sup>. The driving force can therefore also be written Δ<sub>r</sub>G = RT ln(Q/K): if Q is less than K the reaction goes right, and if Q is greater than K it goes left. The three sentences of the last chapter's explanation are exactly this. Each decrease of ΔG° by {=ch6.decade} kJ/mol (at room temperature) makes K ten times larger.
+
+{.work}
+- **K, worked once.** ΔG° ÷ RT = 4.735 ÷ 2.479 ≈ 1.91, and K = e<sup>−1.91</sup> ≈ 0.148. {#ch6.k4}
+- **Checked against the bottom of the valley.** At the bottom, NO<sub>2</sub> has 0.318 bar of the 1 bar and N<sub>2</sub>O<sub>4</sub> has 0.682 bar: 0.318² ÷ 0.682 ≈ 0.148. One comes from energies in a table, the other from the lowest point of a curve, and they are the same number. {#ch6.k5}
+- **Where "ten times" comes from.** e to the power 2.303 is 10, so each change of ΔG° by 2.303 × 2.479 ≈ 5.71 kJ/mol multiplies or divides K by 10. {#ch6.k6}
 
 Le Chatelier's principle is now a consequence. Add pressure to the decomposition of N<sub>2</sub>O<sub>4</sub>: all partial pressures double together, the numerator of Q is squared, so Q doubles while K does not change. Q is now greater than K, and the reaction runs back toward the side with fewer molecules. Add product and Q grows, so the reaction runs back. Remove product and Q falls, so it keeps going forward; industry often uses this trick to drag a reluctant reaction along. Only a change in temperature changes K itself. Substituting ΔG° = ΔH° − TΔS° gives
 
 ln K = −ΔH°/(RT) + ΔS°/R.
 
 Plotting ln K against 1/T gives a straight line with slope −ΔH°/R. This is the **van 't Hoff equation**. For an endothermic reaction (ΔH° greater than zero), raising the temperature makes K larger; for an exothermic one, raising the temperature makes K smaller.
+
+**N<sub>2</sub>O<sub>4</sub> → 2NO<sub>2</sub> again, at two temperatures.** ΔH° = 57.12 kJ/mol = 57,120 J/mol and ΔS° = 175.7 J/(mol·K). The second term does not depend on temperature: 175.7 ÷ 8.314 ≈ 21.13. At 298.15 K the first term is 57,120 ÷ (8.314 × 298.15) ≈ 23.04, so ln K = −23.04 + 21.13 = −1.91, the same as above. At 350 K the first term shrinks to 19.63, ln K = 1.50 and K ≈ 4.5. Some fifty degrees warmer, and K is about 30 times larger. The temperature is in the denominator: warming makes 1/T smaller, and with it the amount an endothermic reaction has to subtract. {#ch6.k7 .work}
 
 ::: lab ch6-model
 model.title: How temperature changes K
@@ -398,6 +441,12 @@ They cannot, because there is a hill in the path. Atoms must rearrange, and firs
 k = (k<sub>B</sub>T / h) × e<sup>−ΔG‡/RT</sup>.
 
 This is the **Eyring equation**. The prefactor k<sub>B</sub>T/h is about {=ch7.pref} per second at room temperature, and can be read as how many times per second a molecule "tries"; the exponential is the fraction of tries that succeed. It is the same thing as the older empirical **Arrhenius equation** k = A e<sup>−Ea/RT</sup> (the [[activation-energy]] and [[reaction-rates]] pages on this site cover activation energy and collisions).
+
+{.work}
+- **First, two different k's.** The k on the left, without a subscript, is the rate constant, in units of "per second": k = 0.06 per second means that about 6% of the molecules cross in each second. The k<sub>B</sub> on the right is Boltzmann's constant (written k in the earlier chapters). h is Planck's constant, 6.626×10⁻³⁴ joule-seconds; it turns an energy into "times per second". The double dagger on ΔG<sup>‡</sup> means "from the start to the top of the hill". {#ch7.k1}
+- **Worked once.** Hill 80 kJ/mol, 298 K: 6.21×10¹² tries a second; the exponent is 80,000 ÷ (8.314 × 298) ≈ 32.29 and e<sup>−32.29</sup> ≈ 9.5×10⁻¹⁵, about one success in a hundred trillion tries; multiplied, k ≈ 0.059 per second. {#ch7.k2}
+- **Why a product.** Tries × the share that succeed = successes per second. Warming makes the same hill look lower, so a larger share succeeds. {#ch7.k3}
+- **The two letters in the Arrhenius equation.** A and E<sub>a</sub> (the activation energy) are both obtained by fitting experiments. E<sub>a</sub> is roughly the "energy" (enthalpy) part of the hill; the entropy part of the hill goes into A, together with the tries per second. {#ch7.k4}
 
 ::: diagram dg-barrier keys=dg.barrier
 cap: Figure 6. Energy along the reaction path. The red line is the path without a catalyst; the violet dashed line is the path with a catalyst. Both paths start and end at the same height (schematic, not to scale).
@@ -441,6 +490,8 @@ say.slow: The hill is {b} high: halfway takes <em>{half}</em>. Within 60 seconds
 
 At the default settings the hill is 80 kJ/mol high, and halfway takes {=ch7.half} seconds. Let a catalyst remove 10 kJ/mol and it is {=ch7.cat10} times faster; every {=ch6.decade} kJ/mol removed makes it ten times faster. The dashed line does not move. Raise the hill to 100 kJ/mol and halfway takes {=ch7.half100} hours, and the curve sits flat on the floor. All three cases have exactly the same ΔG°.
 
+**Where the 9 seconds come from.** In the model B lies 3 kJ/mol below A, so the hill on the way back is 83 kJ/mol, and the same sum gives k ≈ 0.018 per second. Both directions work at closing the gap, so the rates add: 0.059 + 0.018 ≈ 0.077 per second. The gap to equilibrium shrinks exponentially and is halved when the exponent reaches ln 2 ≈ 0.693, so the time is 0.693 ÷ 0.077 ≈ 9 seconds. {#ch7.k5 .work}
+
 The biological catalysts are enzymes ([[enzymes]]). An enzyme cannot make a reaction with ΔG greater than zero happen; it only makes a reaction that would happen anyway fast enough at body temperature. To make a "will not happen" reaction happen, you need the method of the next chapter.
 
 The model treats the reaction as a single step with one hill, with each molecule independent. Real reactions often involve several steps, and catalyst surfaces have limited sites. The Eyring equation may carry a transmission factor close to 1; here it is taken as 1. {.take}
@@ -456,6 +507,8 @@ toc: Coupling: ATP, batteries and iron smelting
 Water does not flow uphill on its own, but a water wheel can lift some water if more water flows downhill. Chemistry works the same way. Life, batteries and metallurgy all use this trick; only the way of "tying" them differs.
 
 **In the cell: ATP.** The cell needs to attach a phosphate group to glucose. This step has a ΔG°′ of +{=ch8.glu} kJ/mol (a textbook value; the prime marks the standard state for biochemistry, pH 7) and does not go on its own. The cell ties it to the hydrolysis of ATP. ATP hydrolysis has a ΔG°′ of {=ch8.atp0} kJ/mol, but the value in the cell is more negative, for the reason in chapter 6, RT ln Q: the cell keeps far more ATP than ADP. Taking ATP at 10 times ADP, phosphate at 10 millimolar and 37 °C, the value comes out to {=ch8.atp} kJ/mol. A measured example: E. coli growing aerobically has −47.7 kJ/mol (Tran and Unden, 1998). Plants pay an even larger uphill bill to turn carbon dioxide and water into sugar, and the money comes from sunlight; see [[photosynthesis#step1|photosynthesis]].
+
+**The value in the cell, worked through.** ATP (adenosine triphosphate) is split by water into ADP (adenosine diphosphate) and phosphate, so Q = [ADP] × [phosphate] ÷ [ATP], where square brackets mean concentrations in moles per liter. ADP ÷ ATP = 0.1 and phosphate is 10 millimolar = 0.01, so Q = 0.1 × 0.01 = 0.001 and ln 0.001 ≈ −6.91. 37 °C is 310.15 K, where RT ≈ 2.579 kJ/mol; the product is −17.8. So ΔG = −30.5 − 17.8 = −48.3 kJ/mol. Add the +13.8 of the glucose step and the total is −34.5 kJ/mol: downhill. {#ch8.k1 .work}
 
 ::: diagram dg-couple keys=dg.couple
 cap: Figure 7. Adding ΔG. Attaching phosphate to glucose is uphill; ATP hydrolysis is downhill and more so; the enzyme ties the two into one reaction, and together the result is downhill. Bar heights are drawn to kJ/mol; the numbers come from the page's model.
@@ -478,6 +531,8 @@ Tying is not just putting two reactions in the same test tube. An enzyme (hexoki
 ΔG = −nFE.
 
 Here n is the number of electrons transferred per mole of reaction, F is the charge of one mole of electrons (the Faraday constant, {=ch8.F} C/mol), and E is the voltage. For hydrogen and oxygen forming liquid water, ΔG° is {=ch8.h2g} kJ per mole of hydrogen, with 2 electrons transferred, so the upper limit of the voltage of a hydrogen fuel cell is {=ch8.erev} V. Conversely, applying a voltage higher than this splits water: electricity pushes the uphill reaction up. [[why-batteries-hold-so-little#ch1|Why Batteries Just Can't Hold More Charge]] starts from this equation to explain battery voltage and capacity.
+
+**Where 1.23 volts comes from.** E = −ΔG ÷ (nF) = 237,140 ÷ (2 × 96,485) ≈ 1.229 V. One volt is one joule carried by each coulomb, so energy divided by charge is voltage. The minus sign says that the battery gives electricity out when the free energy of the reaction goes down. {#ch8.k2 .work}
 
 **In the furnace: make carbon compete for oxygen.** Most metals in ores are oxides. To get the metal, the oxygen has to be taken away, which is uphill. The method is to find something that wants oxygen more. The diagram below is the 1944 version by the metallurgist Ellingham: each oxidation is written as consuming one mole of O<sub>2</sub>, and ΔG° is plotted against temperature. Whichever line is lower wants oxygen more, and can take it from the one above.
 
@@ -505,7 +560,11 @@ say.lose: At {T}, the {m} line is {d} below the carbon line. {m} holds onto oxyg
 
 Why does the carbon line fall? 2C + O<sub>2</sub> → 2CO turns one mole of gas into two, so ΔS° is positive, and the higher the temperature, the more negative −TΔS becomes. Oxidation of metals consumes gas, so ΔS° is negative and their lines slope upward. One line goes down and the others up, so they must cross eventually. Iron's crossing is at {=ch8.feT} K ({=ch8.feC} °C), which an ordinary furnace can reach, which is why people have been smelting iron for some three thousand years (in a blast furnace the CO also does real work; that is not broken down here). Silicon needs {=ch8.siT} K. Aluminium needs {=ch8.alT} K, above two thousand degrees, by which point aluminium is close to boiling and would form carbides with the carbon, so this route fails.
 
+**How a crossing is worked out.** Both lines are ΔG° = ΔH° − TΔS°, per mole of O<sub>2</sub>, in kJ. Iron: −544.1 + 0.1383 × T. Carbon: −221.1 − 0.1787 × T. They cross where the two are equal: 544.1 − 221.1 = (0.1383 + 0.1787) × T, so T = 323.0 ÷ 0.3170 ≈ 1,019 K. In plain words, iron starts 323 kJ ahead, and carbon catches up by 0.317 kJ with every degree. {#ch8.k3 .work}
+
 So aluminium is made by electrolysis. In an electrolytic cell at 960 °C, splitting alumina into aluminium and oxygen needs at least {=ch8.alV} V. In practice the carbon is used as the anode, letting the carbon take the oxygen away and burn to CO<sub>2</sub>, and this downhill help lowers the minimum voltage to {=ch8.alVc} V. This is a double coupling of electricity and carbon. Aluminium became an everyday metal only once cheap electricity was available, in 1886, and the reason is on this diagram.
+
+**How the two voltages are worked out.** An O<sub>2</sub> molecule has two oxygen atoms, and in alumina each holds 2 extra electrons, so each mole of O<sub>2</sub> means moving n = 4 moles of electrons. At 960 °C the climb per mole of O<sub>2</sub> is 859.5 kJ: 859,500 ÷ (4 × 96,485) ≈ 2.23 V. Carbon taking up the same oxygen goes 397.1 kJ downhill, which leaves 859.5 − 397.1 = 462.4 kJ: 462,400 ÷ 385,940 ≈ 1.20 V. {#ch8.k4 .work}
 
 The lines on the Ellingham diagram are straight here, using ΔH° and ΔS° at 298 K, and the kinks where metals melt or boil are not drawn. The crossing temperatures are therefore accurate only to a few tens of degrees; on a real diagram the aluminium–carbon crossing is a little over two thousand degrees, and the conclusion stands. The "minimum voltage" for electrolysis is a thermodynamic lower limit; real cells must also overcome resistance and the barriers at the electrodes (textbook aluminium cells run at around 4 V). For why the energy of ATP is not “stored in a bond”, see [[how-cells-make-energy#ch2|Cellular Respiration Explained, chapter 2]]. When a kiln is short of oxygen, the same glaze turns another colour; see [[how-porcelain-is-made#ch9|How Is Porcelain Made?, chapter 9]]. {.take}
 
@@ -522,6 +581,8 @@ Four-fifths of the air is nitrogen, yet crops often lack nitrogen. The two nitro
 N<sub>2</sub> + 3H<sub>2</sub> ⇌ 2NH<sub>3</sub>, and the previous chapters have already mapped out its behaviour. At room temperature ΔG° is {=ch9.dG298} kJ/mol and K = {=ch6.nh3K298}, so thermodynamically a 1 bar mixture of nitrogen and hydrogen at room temperature should convert {=ch9.y298} into ammonia. But without a catalyst it does not move in ten thousand years, because the triple bond has to be broken first (chapter 7). An iron catalyst helps, but it still needs above four hundred degrees to be fast enough. And heating ruins K (chapter 6): at 450 °C, K is only {=ch9.K723}, and at 1 bar the equilibrium ammonia is only {=ch9.y723p1}.
 
 What remains to adjust is pressure. Four gas molecules become two, so pressure favours the product: in Q, pressure enters to the power of minus two. At 200 bar and 450 °C, the equilibrium ammonia is {=ch9.y723p200}. That is still only the equilibrium ceiling; gas has limited time in the catalyst bed, so the ceiling is not reached. The factory's answer is not to aim for complete conversion in one pass. Let the gas pass the catalyst, cool it to condense the ammonia out as a liquid, and send the unreacted gas back for another pass.
+
+**Where the "power of minus two" comes from.** For this reaction Q = p(NH<sub>3</sub>)² ÷ [ p(N<sub>2</sub>) × p(H<sub>2</sub>)³ ]. Keep the shares of the gases and raise the total pressure 200-fold: the top is multiplied by 200², the bottom by 200 × 200³ = 200⁴, so Q becomes 1/200² = 1/40,000 of what it was. K has not changed; if the gas was at equilibrium before, Q is now far below K, and the reaction goes on toward ammonia. At equilibrium the 200 bar are about 37.3 bar nitrogen, 112.0 bar hydrogen and 50.7 bar ammonia: 50.7² ÷ (37.3 × 112.0³) ≈ 4.9×10⁻⁵, which is K at 450 °C. {#ch9.k1 .work}
 
 ::: diagram dg-loop keys=dg.loop
 cap: Figure 8. The ammonia loop. Each pass through the reactor turns only a small part into ammonia; the ammonia is condensed out (chapter 6: removing product lowers Q), and the remaining gas is recycled (schematic).
@@ -541,6 +602,8 @@ recN2: back
 :::
 
 Now you run the plant. The equilibrium uses NIST's full heat-capacity data; the rate uses the **Temkin–Pyzhev equation**, proposed in 1940 and still used in industry, which describes the synthesis rate on iron catalysts: the forward rate is proportional to p(N<sub>2</sub>) p(H<sub>2</sub>)<sup>1.5</sup> / p(NH<sub>3</sub>), and the reverse rate is proportional to p(NH<sub>3</sub>) / p(H<sub>2</sub>)<sup>1.5</sup>.
+
+**How to read the two expressions.** More nitrogen and hydrogen make the forward direction faster; the power 1.5 means that twice the partial pressure of hydrogen gives 2<sup>1.5</sup> ≈ 2.83 times the rate. Why ammonia stands in the denominator of the forward rate, in outline: the slowest step is nitrogen splitting into atoms on the iron surface, and the more ammonia there is, the more of that surface is already covered with nitrogen atoms and the harder it is for new nitrogen to find a free place. The powers also have to agree with the equilibrium: forward divided by reverse is p(N<sub>2</sub>) p(H<sub>2</sub>)³ / p(NH<sub>3</sub>)², which is 1/Q. Each expression has a rate constant in front, and the forward one is K times the reverse one; so when the two directions are equally fast, K × 1/Q = 1, that is, Q = K. {#ch9.k2 .work}
 
 ::: lab ch9-model
 model.title: Run an ammonia reactor
@@ -567,6 +630,8 @@ At the default setting (200 bar, catalyst amount 1), the best temperature is {=c
 
 The cost is energy. The energy stored in ammonia (lower heating value) is {=ch9.lhv} GJ per tonne. The IEA's 2021 roadmap gives an average of about {=ch9.avg} GJ per tonne worldwide, and about {=ch9.bat} GJ for the best natural-gas plants. Global ammonia synthesis uses about {=ch9.ej} EJ, around {=ch9.share}% of final energy consumption, with direct emissions of about {=ch9.co2} million tonnes of CO<sub>2</sub>. Most of this is not in the synthesis step but in making the hydrogen: more than seven tenths of ammonia uses natural gas to make hydrogen, and both the energy in the hydrogen and the carbon emitted come from the gas.
 
+The units: 1 GJ (gigajoule) is a billion joules, about 278 kWh, and 1 EJ (exajoule) is a billion GJ. The lower heating value is the heat a fuel gives when burned, with the water formed leaving as steam, so without the extra heat that condensing it would give. Final energy consumption is the energy actually delivered to and used in factories, vehicles and homes. {#ch9.k3 .work}
+
 The model's equilibrium treats the gas as ideal. At one or two hundred bar real gases deviate, and textbooks note that measured equilibrium ammonia is slightly higher than the ideal-gas prediction. The activation energy of the rate equation is taken from Dyson and Simon's 1968 paper (about {=ch9.ea} kJ/mol); the prefactor was tuned by hand, chosen so that "catalyst amount 1" corresponds to a reasonable bed size. So the shape of the gold line, and how it moves with pressure and catalyst amount, are credible, but the absolute numbers are only of the right order. The model also assumes the whole bed is at one temperature; a real reactor, heated by the reaction, is cooled in stages. {.take}
 
 ## To mix or not: phase separation {#ch10}
@@ -586,6 +651,11 @@ The simplest model is the **regular solution**. Molecules A and B mix at random,
 ΔG<sub>mix</sub> / RT = x ln x + (1 − x) ln(1 − x) + χ x (1 − x).
 
 χ is that number, per mole, divided by RT. If the cost itself stays the same, as in the lab below, χ grows as the temperature falls. The first two terms form a downward bowl; the third term is an upward arch. When χ is less than 2, the bowl wins and every proportion mixes uniformly. When χ is greater than 2, the middle arches up and the curve has two valleys. A mixture lying between the two valleys can then split into two portions, one sitting in the left valley and the other in the right; the total G lies on the common tangent of the two valleys, lower than without splitting. This line is the **common tangent**, and its two touching points give the compositions of the two coexisting phases.
+
+{.work}
+- **Watch the hump rise.** Compare the middle, x = 0.5, with a point beside it, x = 0.4. The first two terms are 2 × 0.5 × ln 0.5 ≈ −0.693 in the middle and −0.673 beside it; the third is χ × 0.25 and χ × 0.24. With χ = 1.5 the middle is at −0.318 and its neighbour at −0.313: the middle is lower, the bottom of a bowl. With χ = 2.5 the middle is at −0.068 and its neighbour at −0.073: now the middle is higher, a hump. {#ch10.k1}
+- **Why the border is exactly 2.** Look at how strongly the curve bends in the middle. The first two terms bend by 1/x + 1/(1 − x), which at 0.5 is 2 + 2 = 4, upward; the third bends by −2χ, downward. Together that is 4 − 2χ, which vanishes at χ = 2. {#ch10.k2}
+- **χ and temperature.** With a fixed cost, χ goes as one over the temperature. The critical temperature T<sub>c</sub> is where χ = 2; at 0.8 T<sub>c</sub>, χ = 2 ÷ 0.8 = 2.5. {#ch10.k3}
 
 The common tangent expresses the sentence from chapter 5: each substance has equal chemical potential in both phases. The tangent at any point on the curve has intercepts at the two ends equal to the two substances' chemical potentials; two phases sharing one tangent means their chemical potentials are equal.
 
@@ -664,13 +734,17 @@ sayE.high: Voltage {v}: electricity per kg of hydrogen is <em>{kwh}</em>, which 
 sayD.t: Concentration {c}: separating one mole of CO₂ needs at least {w}, or <em>{wt}</em> per tonne. Each tenfold dilution adds only {dec} to the limit. If the actual energy use is {e}, the thermodynamic limit is only {eff} of it.
 :::
 
-Drag the concentration to air's {=ch11.ppm} ppm and the minimum work is {=ch11.w} kJ/mol, or {=ch11.wt} kWh per tonne of carbon dioxide. At the 12% of a power plant's flue gas it is {=ch11.wFlue} kJ/mol. Air is nearly three hundred times more dilute than flue gas, yet the limit is only a bit under three times higher, because the limit depends on the logarithm of concentration. Real gaps are much bigger, and the reason is engineering rather than thermodynamics: moving enormous volumes of air through a sorbent, then heating the sorbent to drive the carbon dioxide out. How much this recovered carbon matters in the large carbon cycle is covered in [[carbon-cycle#step2|the carbon cycle]].
+Drag the concentration to air's {=ch11.ppm} ppm and the minimum work is {=ch11.w} kJ/mol, or {=ch11.wt} kWh per tonne of carbon dioxide. At the 12% of a power plant's flue gas it is {=ch11.wFlue} kJ/mol. Air is nearly three hundred times more dilute than flue gas, yet the limit is only 3.7 times as high, because the limit depends on the logarithm of concentration. Real gaps are much bigger, and the reason is engineering rather than thermodynamics: moving enormous volumes of air through a sorbent, then heating the sorbent to drive the carbon dioxide out. How much this recovered carbon matters in the large carbon cycle is covered in [[carbon-cycle#step2|the carbon cycle]].
+
+**How these numbers are worked out.** Carbon dioxide in air has a partial pressure of 0.000425 bar, and it is to be collected as pure gas at 1 bar. By chapter 5, μ has to be raised by RT ln(1 ÷ 0.000425) = 2.479 × 7.763 ≈ 19.24 kJ/mol, and that is the minimum work (only a very small part is taken, so the concentration of the air stays the same). Per tonne: 1,000,000 g ÷ 44.01 ≈ 22,722 moles, times 19.24 kJ is about 437,000 kJ, and divided by 3,600 that is 121 kWh. Flue gas: 2.479 × ln(1 ÷ 0.12) = 2.479 × 2.120 ≈ 5.3 kJ/mol. The concentrations differ 282-fold, the two logarithms only by 7.763 ÷ 2.120 ≈ 3.7. {#ch11.k1 .work}
 
 Below, today's situation is sorted into three categories. Each item carries a date; sources and access dates are in this page's folder, in BRIEF.md.
 
 ### Established {#h.est .sub3}
 
 - Splitting water into hydrogen and oxygen needs at least {=ch11.minKwh} kWh of electricity per kg of hydrogen at 25 °C (corresponding to {=ch8.erev} V). If the cell does not draw heat from its surroundings, it needs {=ch11.hhvKwh} kWh ({=ch11.etn} V). This is ΔG = −nFE from chapter 8, which no electrolyser can avoid. {#e1}
+
+- **How that number is worked out.** 1 kg of hydrogen is 1,000 ÷ 2.016 ≈ 496 moles, and each needs 2 moles of electrons, so the charge is 496 × 2 × 96,485 ≈ 9.57×10⁷ coulombs. Times 1.229 V that is 1.176×10⁸ joules, and divided by 3.6×10⁶ (the joules in 1 kWh) about 32.7 kWh. The 1.48 V comes from using ΔH = 285.8 kJ/mol in place of ΔG: the heat that could have come from the surroundings is then paid for in electricity too. {#e1k}
 - Nitrogen plus hydrogen to ammonia has a negative ΔG° at room temperature ({=ch9.dG298} kJ/mol). The synthesis step itself needs no energy input; what is missing is hydrogen and a good enough catalyst. So the energy budget of "green ammonia" is almost entirely the budget of making hydrogen. {#e2}
 - Separating carbon dioxide from air at {=ch11.ppm} ppm needs a minimum work of about {=ch11.w} kJ/mol, or about {=ch11.wt} kWh per tonne. {#e3}
 - A catalyst does not change equilibrium, only the rate (chapter 7). Looking for a new catalyst means looking for a path with a lower hill that leads only to the desired product. {#e4}

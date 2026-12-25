@@ -325,8 +325,8 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../how-science-decides/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.3": "<a href=\"../when-is-a-true-belief-knowledge/\">When Is a True Belief Knowledge? The Gettier Problem Explained</a>: <a href=\"../when-is-a-true-belief-knowledge/#ch11\">its chapter 11</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.4": "<a href=\"../../../probability/basics/why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../../../probability/basics/why-probability-fools-us/#ch2\">its chapter 2</a> → <a href=\"#ch5\">this page chapter 5</a>",
-  "site.bl.5": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step2\">its step 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
-  "site.bl.6": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things</a>: <a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch2\">its chapter 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things</a>: <a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch2\">its chapter 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>"
+  "site.rel.1": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
+  "site.rel.2": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>"
 };

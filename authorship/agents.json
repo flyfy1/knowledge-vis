@@ -7,7 +7,7 @@
     { "id": "codex", "name": "Codex (OpenAI)", "match": "\\bcodex\\b|gpt-[0-9][0-9.]*" },
     { "id": "alberto", "name": "Alberto (Muse) — orchestrator and its subagents", "match": "\\balberto\\b|\\bmuse\\b|dev agent" },
     { "id": "script", "name": "Deterministic script (no model)", "match": "deterministic|no model" },
-    { "id": "human", "name": "Yangyu, by hand", "match": "\\byangyu\\b.*\\b(by hand|manual)\\b" }
+    { "id": "human", "name": "The owner, by hand", "match": "\\b(by hand|manual)\\b" }
   ],
   "models": [
     { "id": "claude-opus-5-6", "match": "opus 5\\.6|claude-opus-5-6" },

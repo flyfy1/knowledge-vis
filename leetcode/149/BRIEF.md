@@ -2,7 +2,7 @@
 
 Product verdict: reuse the existing LeetCode collection lesson, for a reader who knows Python loops, integer arithmetic and dictionaries. Category computing / algorithms; stage university. Smallest outcome: hand-count a line, derive exact direction buckets, predict a new case and reconstruct `Solution.maxPoints`.
 
-The approved pattern and dispatcher decisions are in ../../specs/reviews/leetcode-all-hard-design-review.md. Apply the website-design skill read from /home/songyy/Documents/agent-skills/website-design/SKILL.md; no new product/layout gate is opened. Author run only; separate review remains pending. Only this folder is owned. Related concepts are proposed in lesson-entry.json; shared registration is left to the dispatcher.
+The approved pattern and dispatcher decisions are in ../../specs/reviews/leetcode-all-hard-design-review.md. Apply the website-design skill read from ~/Documents/agent-skills/website-design/SKILL.md; no new product/layout gate is opened. Author run only; separate review remains pending. Only this folder is owned. Related concepts are proposed in lesson-entry.json; shared registration is left to the dispatcher.
 
 Official verified 2026-10-18 through public GraphQL and official page. Full response and exact Python3 selector template are in provenance/. n=1..300, integer coordinates -10000..10000, unique points, return integer maximum, no mutation. Empty/duplicate inputs excluded. Official examples return 3 and 4. Python is a faithful official interface.
 

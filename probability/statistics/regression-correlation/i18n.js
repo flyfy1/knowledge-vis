@@ -118,7 +118,7 @@ const STR = {
     "site.bl.18": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">钱能买到多少快乐</a>：<a href=\"../../../psychology/emotion/what-makes-people-happy/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.19": "<a href=\"../../../psychology/individual/do-job-interviews-predict-performance/\">面试能看出一个人行不行吗？结构化面试改变了什么</a>：<a href=\"../../../psychology/individual/do-job-interviews-predict-performance/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.20": "<a href=\"../../../psychology/individual/what-tests-measure/\">智商测试和 MBTI 准吗：它们量的到底是什么</a>：<a href=\"../../../psychology/individual/what-tests-measure/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.21": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.21": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">该文第 2 章</a> → <a href=\"#step0\">本页第 0 步</a>",
     "site.bl.22": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">绩效考核为什么常常不准：评分者、强制分布和彼得原理</a>：<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch4\">该文第 4 章</a> → <a href=\"#step5\">本页第 5 步</a>"
   },
   en: {
@@ -238,7 +238,7 @@ const STR = {
     "site.bl.18": "<a href=\"../../../psychology/emotion/what-makes-people-happy/\">How Much Happiness Money Buys</a>: <a href=\"../../../psychology/emotion/what-makes-people-happy/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.19": "<a href=\"../../../psychology/individual/do-job-interviews-predict-performance/\">Do Job Interviews Predict Performance? What Structured Interviews Change</a>: <a href=\"../../../psychology/individual/do-job-interviews-predict-performance/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.20": "<a href=\"../../../psychology/individual/what-tests-measure/\">What Do IQ, Big Five and MBTI Tests Actually Measure?</a>: <a href=\"../../../psychology/individual/what-tests-measure/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.21": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.21": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../../psychology/social/what-couples-arguments-predict/#ch2\">its chapter 2</a> → <a href=\"#step0\">this page step 0</a>",
     "site.bl.22": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle</a>: <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch4\">its chapter 4</a> → <a href=\"#step5\">this page step 5</a>"
   }
 };

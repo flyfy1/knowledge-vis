@@ -22,13 +22,13 @@ na: —
 kicker: Health & the Body · The Body · An Interactive Essay
 :::
 
-**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#nodoc .note}
+**This is popular science, not medical advice; an AI wrote it, and no doctor has checked it.** It explains how things work and cannot judge anyone's own case. {#nodoc .note}
 
 How does your body recognise a virus<br>it has never met? {.sub}
 
 It does not know the virus in advance. **The immune system makes an enormous number of receptors with random shapes, removes most of those that grab your own body, and then copies the few cells that happen to fit the invader.** An older and faster line of defence, which looks for features common to microbes and absent from human cells, holds the ground during the days this takes. So “friend” and “foe” are not entries on a list. They are the result of a filter, and when the filter slips, the immune system hits the wrong target. Chapters 1 to 6 show how the filter works. Chapter 7 is about inflammation and fever, chapters 8 and 9 about two kinds of mistake, allergy and autoimmune disease, and chapter 10 about the frontier. Chapter 11 picks up a routine blood test and asks what each white cell count is counting. {.lead}
 
-This essay was written by an AI. The models are toys: most parameters are round numbers chosen to make a mechanism visible, and each chapter ends by saying what was left out. **This page explains mechanisms. It is not medical advice and cannot tell you what your own symptoms or test results mean; for that, see a doctor.** How a vaccine makes the second response faster is covered in [[how-vaccines-work#ch1|How Vaccines Protect People]], so it is linked here rather than retold. {.note}
+This essay was written by an AI. The models are toys: most parameters are round numbers chosen to make a mechanism visible, and each chapter ends by saying what was left out. How a vaccine makes the second response faster is covered in [[how-vaccines-work#ch1|How Vaccines Protect People]], so it is linked here rather than retold. {.note}
 
 ## How does the immune system work? {#ch1}
 
@@ -133,7 +133,7 @@ seam: seams: random letters added
 one: one unique heavy chain
 :::
 
-In round numbers that fit the counts in the IMGT gene database, humans have about 40 usable V, 23 D and 6 J segments for the heavy chain, which gives 40 × 23 × 6 = {=ch3.heavy} combinations. The light chain comes in two sets, κ and λ, with {=ch3.light} combinations between them. Pair any heavy chain with any light chain and there are {=ch3.pairs} possibilities, from only {=ch3.pieces} segments in total. This is the multiplication rule from [[counting-permutations#step3|permutations and combinations]].
+In round numbers that fit the counts in the IMGT gene database, humans have about 40 usable V, 23 D and 6 J segments for the heavy chain, which gives 40 × 23 × 6 = {=ch3.heavy} combinations. The light chain comes in two sets, κ and λ, with {=ch3.light} combinations between them. Pair any heavy chain with any light chain and there are {=ch3.pairs} possibilities, from only {=ch3.pieces} segments in total. This is the multiplication rule from [[counting-permutations#step0|permutations and combinations]].
 
 A larger gain comes from the seams. As the segments are joined, enzymes nibble off a few letters and add a few random ones. Every added letter multiplies the number of possible sequences by 4.
 
@@ -227,7 +227,7 @@ toc: Why do lymph nodes swell?
 
 The virus itself picks out the cells that can grip it, and those cells multiply furiously. This step works by amplification, not by learning. {.law}
 
-When you have a sore throat, you can often feel a tender lump or two under your jaw. Those are lymph nodes, where fragments picked up in the throat are delivered. Cells that recognise the virus meet and divide there, and many others are held back to help, so the node swells. Most shrink again as the infection clears. A lump that stays, keeps growing or appears without an infection should be seen by a doctor.
+When you have a sore throat, you can often feel a tender lump or two under your jaw. Those are lymph nodes, where fragments picked up in the throat are delivered. Cells that recognise the virus meet and divide there, and many others are held back to help, so the node swells. Most shrink again as the infection clears. Lymph nodes can swell for other reasons too; this chapter covers only swelling from an infection. The UK's National Health Service (NHS), on its <a href="https://www.nhs.uk/symptoms/swollen-glands/" rel="noopener">page on swollen glands</a> (reviewed 29 September 2023), says that they are “rarely caused by anything more serious, like cancer of the blood (leukaemia) or lymph system (lymphoma)”, and gives “getting bigger or they've not gone down within 1 week” as one of its reasons to see a GP.
 
 Around 1957 Macfarlane Burnet proposed **clonal selection**. The antigen does not teach a cell how to make an antibody. It only selects suitable cells from those already present and makes them multiply. All the descendants of one cell carry the same receptor and are called a **clone**. The logic is that of [[natural-selection#step2|natural selection]]: random differences first, then the environment chooses.
 
@@ -337,7 +337,7 @@ neu: neutrophils arrive
 ves: vessel: wider and leaky
 :::
 
-Fever is the same set of signals reaching the brain. The hypothalamus raises the body’s temperature set point, so you first feel cold and shiver until your temperature catches up. [[body-in-balance#ch5|Body in Balance, chapter 5]] has a model of this to play with. Animal and laboratory studies suggest that a moderate rise helps somewhat against infection. How much it helps, and whether to bring it down, depends on the person and the illness, and is a doctor’s call.
+Fever is the same set of signals reaching the brain. The hypothalamus raises the body’s temperature set point, so you first feel cold and shiver until your temperature catches up. [[body-in-balance#ch5|Body in Balance, chapter 5]] has a model of this to play with. Animal and laboratory studies suggest that a moderate rise helps somewhat against infection. How much it helps in people, these studies cannot say.
 
 Against viruses, innate immunity holds a special card: **interferon**. Infected cells release it to put themselves and their neighbours on alert. They make less protein, and so less virus. To see what that is worth, here is a model often used in influenza research: virus infects healthy cells, infected cells release new virus, and then they die.
 
@@ -370,11 +370,9 @@ Notice that with the 90% cut the red line does not fall to the bottom. It only l
 
 The model holds a warning too. With no immunity at all, the virus still falls, because there are no cells left to infect. So a falling virus level does not by itself prove that immunity, or a drug, brought it down. You need a comparison.
 
-Inflammation can also go too far. Too weak and it cannot contain the infection; too strong or too long and it damages your own lungs, vessels and organs. On bacteria versus viruses and when antibiotics matter, see [[how-drugs-work#ch7|why antibiotics do not work on viruses]].
+Inflammation can also go too far. Too weak and it cannot contain the infection; too strong or too long and it damages your own lungs, vessels and organs. Why antibiotics act on bacteria only is explained in [[how-drugs-work#ch7|why antibiotics do not work on viruses]].
 
-**During an infection, call the emergency number at once (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China) for any one of these:** difficulty breathing or very fast breathing; confusion, slurred speech or being very hard to wake; blue, grey, very pale or blotchy lips or skin; a rash that does not fade when you press a glass against it; a stiff neck; a severe headache that keeps getting worse; a seizure. {#p.emerg}
-
-**For a baby or young child, also call, or go to an emergency department now, for any one of these:** not feeding; being floppy or unusually sleepy; a weak, high-pitched or continuous cry; no urine for 12 hours; a temperature below 36 °C (96.8 °F); 38 °C (100.4 °F) or more under 3 months old, or 39 °C (102.2 °F) or more at 3 to 6 months. This list comes from the UK’s National Health Service and is not complete: if something seems wrong, do not wait for more signs. {#p.baby}
+**One way the reaction gets out of control is sepsis, and it is an emergency.** The UK's National Health Service (NHS), on its <a href="https://www.nhs.uk/conditions/sepsis/" rel="noopener">page on sepsis</a> (reviewed 14 May 2026), says to call 999 or go to A&E if an adult or child aged 5 or over “is breathing very fast”; “is confused, has slurred speech, or is not making sense”; “has blue, pale or blotchy skin – on black or brown skin, this may be easier to see on the palms of the hands or soles of the feet”; “has a very high or very low temperature, feels hot or cold to the touch, or is shivery”; “has a rash that does not fade when you press it”; or “has symptoms you're worried might be sepsis”. The page has a separate list for children under 5. Emergency numbers: 911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China. {#p.emerg}
 
 The equations are the simplest of those that Baccam and colleagues fitted in 2006 to volunteers infected with influenza. The parameter values were recalled from memory and could not be checked against the paper’s table, so treat them as illustrative. The authors preferred a version in which a cell waits about 6 hours before releasing virus, and it gives about 22 new infections per cell, not {=ch7.r0}. The cut from interferon and its starting day were chosen. The model has only cells that can be infected, with none of chapter 5’s T cells or antibodies, and no regrowth. “Hardly any healthy cells left” refers to the model’s effective target cells, not to a destroyed airway. {.take}
 
@@ -405,9 +403,9 @@ So “I have eaten it before without trouble” does not rule out an allergy. Th
 
 Why does the body keep such a risky weapon? The usual explanation is that IgE and mast cells evolved against parasites, and perhaps venoms. A streaming nose, coughing and diarrhoea are good ways to flush out an enemy too large to swallow. Parasites have become rare, but the system remains. That much is **fairly well supported**, though not the whole answer. Another popular idea is that too little contact with microbes in childhood leaves the immune system poorly calibrated. Comparisons of cities, countryside and farms support part of it, but which microbes matter, and when, is **still disputed**. It does not mean that poor hygiene prevents allergies.
 
-Test results need care too. A positive skin prick or blood test for IgE shows sensitisation. It does not mean that eating the food will certainly cause a reaction. How much a positive result means depends on the history and on how likely an allergy was to begin with, which is exactly the subject of [[bayes-diagnostics#step3|positive predictive value]]. Whether to avoid a food or have a supervised challenge test is for a doctor to decide. Do not test yourself at home.
+Test results need care too. A positive skin prick or blood test for IgE shows sensitisation. It does not mean that eating the food will certainly cause a reaction. How much a positive result means depends on the history and on how likely an allergy was to begin with, which is exactly the subject of [[bayes-diagnostics#step3|positive predictive value]].
 
-One situation calls for action at once. After contact with a possible allergen, any of these may be **anaphylaxis**: trouble breathing or wheezing, swollen lips, face, tongue or throat, a tight throat or trouble swallowing, faintness or confusion, blue, grey or pale skin or lips, or a widespread rash together with vomiting. There may be no rash at all. It can become life-threatening within minutes. **If the person has been prescribed an adrenaline (epinephrine) auto-injector, use it straight away. Then call the emergency number (911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China), even if they start to feel better. If there is no injector, call straight away. They should lie down, or sit up if breathing is hard, and should not stand or walk. If they are no better after 5 minutes and there is a second injector, use it.** Antihistamines are not a substitute. This follows the advice of the UK’s National Health Service; if a doctor has given you an emergency plan, follow that plan.
+The most severe form is **anaphylaxis**: mast cells all over the body release histamine and other substances at once, blood vessels widen, airways tighten, and life can be in danger within minutes. The UK's National Health Service (NHS), on its <a href="https://www.nhs.uk/conditions/anaphylaxis/" rel="noopener">page on anaphylaxis</a> (reviewed 21 June 2023), says to call 999 if “your lips, mouth, throat or tongue suddenly become swollen”; “you're breathing very fast or struggling to breathe”; “your throat feels tight or you're struggling to swallow”; “your skin, tongue or lips turn blue, grey or pale (if you have black or brown skin, this may be easier to see on the palms of your hands or soles of your feet)”; “you suddenly become very confused, drowsy or dizzy”; “someone faints and cannot be woken up”; or “a child is limp, floppy or not responding like they normally do”. Emergency numbers: 911 in the US, 999 in the UK, 112 in the EU, 120 in mainland China. Adrenaline saves lives because it does the opposite: it <a href="https://medlineplus.gov/druginfo/meds/a603002.html" rel="noopener">relaxes the muscles of the airways and tightens the blood vessels</a>. Antihistamines block only histamine, which is why they are no substitute.
 
 This chapter covers only rapid, IgE-driven allergy. Why one person becomes sensitised and another does not depends on genes, the skin barrier, and the route and timing of contact. No model can yet work that out for an individual, which is why there is none here. {.take}
 
@@ -445,7 +443,7 @@ The target gives the disease its name. Against the insulin-making cells of the p
 
 Allergy and autoimmune disease are often described as immunity that is “too strong”. It is more accurate to call it **poorly aimed**: one hits harmless outsiders, the other hits the body itself. That is why “boosting your immune system” across the board is not obviously a good thing. Chapter 10 comes back to it.
 
-A self-directed antibody in the blood does not by itself mean autoimmune disease, since healthy people can have them too. This chapter explains only the mechanism. Diagnosis rests on symptoms, tests and a doctor’s judgement together, and nobody should stop or change a medicine because of an essay. {.take}
+A self-directed antibody in the blood does not by itself mean autoimmune disease, since healthy people can have them too. This chapter explains only the mechanism. Diagnosis rests on symptoms, tests and history taken together; one antibody result alone says little. {.take}
 
 ## What is new in immunology? {#ch10}
 
@@ -474,7 +472,7 @@ The items below are sorted by strength of evidence. The recent results were chec
 - **Whether “self or foreign” is the right question.** In the 1990s Polly Matzinger proposed the danger model, in which the immune system responds mainly to damage rather than foreignness. It explains why the second signal matters. Whether it can replace the self/non-self picture is still not agreed. {#c2}
 - **Products that “boost immunity”.** Immunity is not one number that can be turned up. People who lack a particular nutrient can benefit from getting it. For everyone else, most supplements sold as immune boosters have no solid evidence behind them. {#c3}
 
-This list picks only topics tied to earlier chapters, and the sorting is the author’s judgement. The field moves fast. “Demonstrated” does not mean available, or right for any one person; treatment is a matter for you and a doctor. {.take}
+This list picks only topics tied to earlier chapters, and the sorting is the author’s judgement. The field moves fast. “Demonstrated” means that it has been done in a study. It does not mean available, or that it works for everyone. {.take}
 
 ## What do white blood cell counts measure? {#ch11}
 
@@ -513,24 +511,22 @@ The lymphocyte share drops from {=ch11.lymA}% to {=ch11.lymB}% while the actual 
 
 The second common misreading is the little arrow. A reference range often covers the middle 95% of healthy people, which means that one healthy person in twenty falls outside it. If a report had twenty independent items, a perfectly healthy person would have a {=ch11.out}% chance of at least one arrow. Real items are not independent, so the true figure is lower, but the point stands: a small arrow is common. Equally, a report with no arrows does not guarantee that nothing is wrong.
 
-Other things move the numbers as well: age, pregnancy, recent hard exercise, stress, medicines, the time of day, and each laboratory’s own machines and ranges. That is why this page lists no “normal values” and does not say what a high or low result means. **Use the reference range printed on your own report, and leave the interpretation to a doctor, who will weigh it with your symptoms, history, medicines and earlier results, and repeat the test if needed.**
+Other things move the numbers as well: age, pregnancy, recent hard exercise, stress, medicines, the time of day, and each laboratory’s own machines and ranges. That is why this page lists no “normal values” and does not say what a high or low result means. **The same number can mean different things on two reports: each laboratory sets its own range, and what a number means also depends on symptoms, history, medicines and earlier results.**
 
-Questions worth taking to that appointment:
+So a result makes sense only alongside a few other things:
 
 {.qs}
-- For this item, does the absolute count or the percentage matter more? {#q1}
-- Compared with my earlier results, is this new, or has it always been like this? {#q2}
-- Could a recent infection, medicine or vaccine have affected it? {#q3}
-- Should it be repeated, and when? What should bring me back sooner? {#q4}
-
-**If you are having chemotherapy, or have been told that your neutrophils are very low or your immunity very weak, a temperature of 38 °C (100.4 °F) or more is an emergency: call the number your hospital gave you at once. If you cannot get through, go to an emergency department and tell them about the chemotherapy or the weak immunity.** For anyone else with a lasting fever, unexplained weight loss, easy bleeding or bruising, repeated infections or a lump that does not go away: do not wait to study the numbers. See a doctor soon. {#p.doctor}
+- Do the count and the percentage tell the same story? In the example above they do not. {#q1}
+- Compared with the same person's earlier results, is this new, or has it always been like this? {#q2}
+- A recent infection, medicine or vaccine shifts the counts. {#q3}
+- Counts change over time, and one report shows a single moment. {#q4}
 
 A blood count is a snapshot. It counts cells in the blood, while most lymphocytes sit in lymph nodes, the spleen and other tissues, out of its sight. The example above is invented and shows only the arithmetic. {.take}
 
 In one sentence: the immune system does not know its enemies; it makes random receptors, deletes those that hit the body, multiplies those that hit the invader and improves them as it goes. Allergy and autoimmune disease are the errors of that filter, and a blood count shows how many soldiers there are, not whom they recognise. {#sum .sum}
 
 ::: footer
-**Sources opened, in whole or in part, during review (December 2026).** IMGT, numbers of human antibody genes; Sender et al. on the number of immune cells in the body (2023, PNAS); Yates on thymic selection (2014, Front Immunol); UK National Health Service pages on anaphylaxis and sepsis; US CDC page on flu warning signs; ASCO Post on the melanoma vaccine trial (2026).
+**Sources opened, in whole or in part, during review (December 2026).** IMGT, numbers of human antibody genes; Sender et al. on the number of immune cells in the body (2023, PNAS); Yates on thymic selection (2014, Front Immunol); UK National Health Service pages on anaphylaxis and sepsis; MedlinePlus page on epinephrine (adrenaline); ASCO Post on the melanoma vaccine trial (2026).
 
 **Checked only through an abstract, a catalogue record or a search summary.** Baccam et al. on influenza virus kinetics (2006, J Virol); Hozumi and Tonegawa on rearranged antibody genes (1976, PNAS); Perelson and Oster on repertoire size (1979, J Theor Biol); Matzinger’s danger model (1994, Annu Rev Immunol); Pilzecker and Jacobs on somatic hypermutation (2019, Front Immunol); the Nobel Prizes of 1987, 2018 and 2025; US guidelines on diagnosing food allergy (2010); the 2025 HIV vaccine trials; CAR-T in autoimmune disease; Long et al. on the phase 3 trial of a personal melanoma vaccine (2026, NEJM 395(24):2401–2411).
 

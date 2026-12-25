@@ -228,7 +228,7 @@ s6replay: 用同一种子重演
 
 ::: html step6-2
 s6retry: 换种子重新挑战
-s6fin: 收个尾：蒙特卡洛不是某一道题的解法，是一台**通用机器**——把「算不出来的量」改写成「某个随机事件的概率」，剩下的交给重复。电影里的路径追踪在撒光线，期权定价在撒未来股价的路径，粒子输运在撒中子，天气预报的集合预报在撒几十个平行的天气。它算得慢，但它什么都敢算。本页立起的另两块地基——大数定律（第 1 步）与误差的正态面孔（第 2 步的轨迹束）——是概率线接下来<a class="fourier-link" href="../../inference/bayes-updating/#step4">贝叶斯</a>与<a class="fourier-link" href="../../statistics/central-limit-theorem/#step0">中心极限定理</a>两页的入口。
+s6fin: 收个尾：蒙特卡洛不是某一道题的解法，是一台**通用机器**——把「算不出来的量」改写成「某个随机事件的概率」，剩下的交给重复。电影里的路径追踪在撒光线，期权定价在撒未来股价的路径，粒子输运在撒中子，天气预报的集合预报在撒几十个平行的天气。它算得慢，但它什么都敢算。本页立起的另两块地基——大数定律（第 1 步）与误差的正态面孔（第 2 步的轨迹束）——是概率线接下来<a class="fourier-link" href="../../inference/bayes-updating/#step4">贝叶斯</a>与<a class="fourier-link" href="../../statistics/central-limit-theorem/#step1">中心极限定理</a>两页的入口。
 s6linkIdx: ← 回知识索引，看概率线的下一站
 :::
 

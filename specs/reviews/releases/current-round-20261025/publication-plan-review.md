@@ -16,13 +16,13 @@ Read-only independent source review. Publisher SHA-256: `f5937fc02c2603dfbba395c
 On Pi, after the checks above, set `eligible_count` to that recorded positive integer. Recheck the retained runtime paths exist; the following are the established first-100 environment paths, not a new live discovery:
 
 ```sh
-env PATH=/home/songyy/.local/node-v22.23.2-linux-arm64/bin:/home/songyy/.local/bin:/usr/local/bin:/usr/bin:/bin \
-  NODE_PATH=/home/songyy/projects/integ-games/node_modules \
-  PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH=/home/songyy/.cache/ms-playwright/chromium-1248/chrome-linux-arm64/chrome \
-  python3 /home/songyy/projects/leetcode-hard-campaign-20261018/scripts/leetcode_publish.py \
-  --repo /home/songyy/projects/leetcode-hard-campaign-20261018 \
-  --state-dir /home/songyy/projects/leetcode-hard-campaign-state-20261018 \
-  --publish-root /home/songyy/projects/visual-site \
+env PATH=~/.local/node-v22.23.2-linux-arm64/bin:~/.local/bin:/usr/local/bin:/usr/bin:/bin \
+  NODE_PATH=~/projects/integ-games/node_modules \
+  PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH=~/.cache/ms-playwright/chromium-1248/chrome-linux-arm64/chrome \
+  python3 ~/projects/leetcode-hard-campaign-20261018/scripts/leetcode_publish.py \
+  --repo ~/projects/leetcode-hard-campaign-20261018 \
+  --state-dir ~/projects/leetcode-hard-campaign-state-20261018 \
+  --publish-root ~/projects/visual-site \
   --public-base https://visual.integ.life \
   --batch-size "$eligible_count"
 ```

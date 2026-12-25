@@ -89,7 +89,7 @@
     "zh": "坐标系用两个数给平面上的点定地址；经纬网用经度、纬度两个角度给球面上的点定地址，同样是先定基准线、再报两个数。",
     "en": "A coordinate system gives a point on a plane a two-number address; latitude and longitude give a point on the sphere a two-angle address — the same idea of fixing reference lines and then reporting two numbers."
    },
-   "source": "../earth/geo/latitude-longitude/#step1"
+   "source": "../earth/geo/latitude-longitude/#step0"
   }
  ]
 }

@@ -8,7 +8,7 @@ Date: 2026-10-18. Reviewer: this fresh Codex review run, gpt-6.1-sol, medium, di
 
 ## Scope and independent basis
 
-Read `WORKFLOW.md`, `/home/songyy/Documents/agent-skills/website-design/SKILL.md`, `UI-I18N-SPEC.md`, the exact parent-to-candidate diff, and surrounding explainer/review-gate contracts. Applied the design skill's readability, bilingual/accessibility, and evidence-boundary requirements to the existing contract. This is a documentation consistency review, not a new feature/layout design gate or lesson walkthrough.
+Read `WORKFLOW.md`, `~/Documents/agent-skills/website-design/SKILL.md`, `UI-I18N-SPEC.md`, the exact parent-to-candidate diff, and surrounding explainer/review-gate contracts. Applied the design skill's readability, bilingual/accessibility, and evidence-boundary requirements to the existing contract. This is a documentation consistency review, not a new feature/layout design gate or lesson walkthrough.
 
 Independently read the original Git blob using:
 
@@ -18,7 +18,7 @@ git show 90defbad97ab0adfd070fcc0ec4de1608e87be43:specs/reviews/37-review-1-807e
 
 The historical report reviews lesson candidate `1b54881e0f4731ceddcf383f288620d55781fe9a`, records **changes_required**, **72.5/100**, and open **37-R01–37-R04**. Its R04 identifies official Sudoku preset event 12, `candidates_at_entry` / `["9"]`, EN and shared untranslated variable labels in ZH, and 320/390 px. It reports the label ending at x=179.72 and the value beginning at x=126.33/149.66 despite no page overflow. These coordinates are historical reviewer measurements, not measurements performed here.
 
-Exported four original PNG blobs from that same immutable commit to `/home/songyy/projects/leetcode-state-readability-review-state-4af63192` and opened each with `view_image`: `state-overlap-320.png`, `state-overlap-390.png`, `zh-state-overlap-320.png`, `undo-state-code.png`. The images visibly show the label/value intersection; the expanded operation/history image also preserves the undo context. Screenshot visual inspection supports the source report's description but cannot independently establish its DOM measurements or replay actions. Cropped board/navigation at viewport edges is not treated as additional DOM clipping evidence. Event/input provenance comes from the archived report, not an inference from screenshot pixels alone.
+Exported four original PNG blobs from that same immutable commit to `~/projects/leetcode-state-readability-review-state-4af63192` and opened each with `view_image`: `state-overlap-320.png`, `state-overlap-390.png`, `zh-state-overlap-320.png`, `undo-state-code.png`. The images visibly show the label/value intersection; the expanded operation/history image also preserves the undo context. Screenshot visual inspection supports the source report's description but cannot independently establish its DOM measurements or replay actions. Cropped board/navigation at viewport edges is not treated as additional DOM clipping evidence. Event/input provenance comes from the archived report, not an inference from screenshot pixels alone.
 
 **No new browser reproduction was performed.** None is necessary for this documentation-only consistency decision. No server, runtime test suite, metadata fixture, screenshot generator, or current evolved lesson content was used as substitute evidence. The historical report itself distinguishes CSS zoom=2 from unverified native browser-menu zoom; this review preserves that limit.
 

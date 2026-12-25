@@ -25,7 +25,7 @@
   {
    "from": "ch4.p5",
    "to": "counting-permutations",
-   "anchor": "step3"
+   "anchor": "step1"
   },
   {
    "from": "ch5.p2",
@@ -84,6 +84,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "attention-mechanism",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch5"
+    }
+   ]
+  },
   {
    "from": "how-a-chatbot-writes",
    "links": [

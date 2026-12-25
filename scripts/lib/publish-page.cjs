@@ -123,7 +123,8 @@ function localize(html, strings) {
   html = out + html.slice(last);
   html = html.replace(/<([a-zA-Z][\w-]*)\b([^<>]*?)\bdata-i18n-aria="([^"<>]+)"([^<>]*)>/g, (all, tag, a, key, b) => {
     const value = strings[key];
-    if (!isText(value) || HAS_RUNTIME.test(value)) return all;
+    // a label with a live number is left to the page's script, unless the file already holds it, in the default language
+    if (!isText(value) || (HAS_RUNTIME.test(value) && !/\baria-label="[^"]*\{/.test(all))) return all;
     const strip = s => s.replace(/\s*\baria-label="[^"]*"/, '');
     return '<' + tag + strip(a) + 'data-i18n-aria="' + key + '" aria-label="' + esc(value) + '"' + strip(b) + '>';
   });

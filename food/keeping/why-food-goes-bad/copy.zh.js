@@ -376,7 +376,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "保存",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/\">细菌耐药性是怎么产生的</a>：<a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.2": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step9\">该课第 9 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step9\">该课「问答」</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.3": "<a href=\"../../cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../cooking/why-cooking-times-vary/#ch9\">该文第 9 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.4": "<a href=\"../../flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.5": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">冰箱和空调是怎么把热「搬」走的</a>：<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch2\">该文第 2 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
@@ -386,6 +386,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.3": "<a href=\"../../../variants/claude-code/ph-scale/\">pH 标度</a>",
   "site.rel.4": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>",
   "site.rel.5": "<a href=\"../../cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>",
+  "site.rel.6": "<a href=\"../../../probability/statistics/central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>",
   "site.rel.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"
 };

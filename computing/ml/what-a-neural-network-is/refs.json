@@ -14,7 +14,7 @@
   },
   {
    "from": "hero.note",
-   "to": "bayes-updating",
+   "to": "probability-frequency",
    "anchor": "step0"
   },
   {

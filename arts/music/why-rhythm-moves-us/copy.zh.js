@@ -32,7 +32,7 @@ window.ESSAY_COPY.zh = {
   "dg.pulse.beat": "节拍：心里数的 1、2、3、4",
   "dg.pulse.with": "这一拍有声音",
   "dg.pulse.silent": "这一拍没有声音，你照样数得到",
-  "ch1.p2": "拍子可以完全由听的人补出来。有一项研究让人跟着复杂的节奏打拍子，把声音的强弱起伏<a href=\"../../../signal/transforms/fourier/#step0\">拆成一个个频率</a>，里面根本没有拍子那一个，参加的人还是在模型预测的那个频率上感到了拍子（Large 等，2015，我只读了摘要）。",
+  "ch1.p2": "拍子可以完全由听的人补出来。有一项研究让人跟着复杂的节奏打拍子，把声音的强弱起伏<a href=\"../../../signal/transforms/fourier/#step5\">拆成一个个频率</a>，里面根本没有拍子那一个，参加的人还是在模型预测的那个频率上感到了拍子（Large 等，2015，我只读了摘要）。",
   "ch1.p3": "更简单的例子是钟。秒针每一下的声音都一样，我们却常常听成“滴、答”。2003 年有人给听者放完全相同的一串音，再偶尔改动其中一个。改在单数位和双数位上，大脑的反应不一样，说明听的人已经悄悄把声音分成了两个一组（Brochard 等，摘要）。",
   "ch1.limit": "所以“找到拍子”是听的人做的一件事。同一段声音，可以有不止一种找法。",
   "ch2.title": "多快的拍子最舒服？",
@@ -370,7 +370,7 @@ window.ESSAY_COPY.zh = {
   "ch11.p2": "<strong>三个还开着的问题。</strong>",
   "ch11.q1": "<strong>脑子里的拍子是怎么来的？</strong> 一派认为神经活动像秋千，会被声音带着荡起来，和拍子锁在一起；另一派更强调大脑主动预测、不断改错。两种说法都能解释不少现象，也可能说的是同一件事的两面。",
   "ch11.q2": "<strong>为什么有人天生更准？</strong> 2022 年一项有 606,825 人参加的遗传研究，找到 69 个和“能不能跟着拍子拍手”有关的位置，常见遗传差异合起来约占 13% 到 16%。每个位置的作用都很小，没有什么“节奏基因”；而且参加者大多只是自己回答能不能，并没有真的测。",
-  "ch11.q3": "<strong>能不能拿节奏帮病人？</strong> 帕金森病人跟着节拍练走路，1996 年的一项小研究里，三周后走得更快、步子更大（15 人练习，另有两组对照，摘要）。这是康复师在用的方法，不过人数很少；自己有需要，请问医生。",
+  "ch11.q3": "<strong>能不能拿节奏帮病人？</strong> 帕金森病人跟着节拍练走路，1996 年的一项小研究里，三周后走得更快、步子更大（15 人练习，另有两组对照，摘要）。这是康复师在用的方法，不过这项研究人数很少。",
   "ch11.p3": "<strong>给一首歌数拍子，四步。</strong>",
   "dg.count.cap": "图 10：从身体开始，最后才是数字。",
   "dg.count.aria": "示意图：四个上下相连的方框，依次是找脉搏、找第一拍、看每拍切几份、看哪里错开",
@@ -401,10 +401,10 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../why-notes-sound-good-together/\">为什么有些音放在一起好听</a>：<a href=\"../why-notes-sound-good-together/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.3": "<a href=\"../../../childhood/mind/why-babies-love-peekaboo/\">宝宝为什么爱玩躲猫猫？客体永久性是怎么回事</a>：<a href=\"../../../childhood/mind/why-babies-love-peekaboo/#ch1\">该文第 1 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.4": "<a href=\"../../../language/poetry/how-poems-keep-time/\">平仄怎么分：格律诗和英文诗的节奏是怎么来的</a>：<a href=\"../../../language/poetry/how-poems-keep-time/#ch1\">该文第 1 章</a> → <a href=\"#ch3\">本页第 3 章</a>、<a href=\"#ch1\">本页第 1 章</a>；<a href=\"../../../language/poetry/how-poems-keep-time/#ch2\">该文第 2 章</a> → <a href=\"#ch10\">本页第 10 章</a>；<a href=\"../../../language/poetry/how-poems-keep-time/#ch9\">该文第 9 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.5": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.6": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">该文第 11 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.7": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.5": "<a href=\"../../../math/arithmetic/number-combinatorics/\">数论与组合 · 把结构算出来</a>：<a href=\"../../../math/arithmetic/number-combinatorics/#step1\">该课第 1 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.6": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.7": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">该文第 11 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.8": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/number-combinatorics/\">数论与组合 · 把结构算出来</a>"
+  "site.rel.1": "<a href=\"../../../psychology/behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>"
 };

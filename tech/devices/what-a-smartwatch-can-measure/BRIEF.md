@@ -130,3 +130,9 @@ Verified-By: Claude Code (claude-opus-5-6, thinking unavailable), independent re
 
 No doctor has reviewed this page. The first screen now says so (key `hero.nodoc`, the same sentence on every medical page).
 - Chapters 5 and 11: nhs.uk shortness of breath (30 January 2024), heart palpitations (17 March 2026), chest pain; cdc.gov stroke signs (15 December 2026).
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Ch11 asks what the readings can and cannot show; the triage list is gone; palpitations in the words of the NHS (reviewed 17 March 2026). Ch5 and ch9 no longer tell the reader what to do.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

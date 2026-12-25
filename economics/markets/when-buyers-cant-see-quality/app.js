@@ -170,7 +170,7 @@ function label(c, s, x, y, color, placed, f, align) {
       const px = f.X(H.p); line(c, [[px, f.T - 4], [px, f.B]], C.gold, 2);
       const placed = []; label(c, t('ch3.cv.offer', { p: fmt(H.p, 2) }), px + 6, f.T + 4, C.gold, placed, f);
       // price by round
-      const g = frame(w, h, [split + 26, 14, 30, 44], 0, Math.max(6, r.hist.length - 1), 0, hi * 1.25);
+      const g = frame(w, h, [split + 26, 14, 40, 44], 0, Math.max(6, r.hist.length - 1), 0, hi * 1.25);
       axes(c, g, t('ch3.cv.round'), t('ch3.cv.price'));
       const rt = []; for (let k = 0; k <= g.x1; k += g.x1 > 20 ? 5 : 2) rt.push([k, String(k)]); xTicks(c, g, rt);
       yTicks(c, g, [[0, '0'], [5, '5'], [10, '10']]);

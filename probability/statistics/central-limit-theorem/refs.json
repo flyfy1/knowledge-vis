@@ -1,30 +1,14 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "central-limit-theorem",
- "refs": [
-  {
-   "from": "s1e",
-   "to": "what-standard-deviation-means",
-   "anchor": "ch1"
-  },
-  {
-   "from": "s3e",
-   "to": "what-standard-deviation-means",
-   "anchor": "ch8"
-  },
-  {
-   "from": "s4e",
-   "to": "why-performance-ratings-go-wrong",
-   "anchor": "ch5"
-  }
- ],
+ "refs": [],
  "backlinks": [
   {
    "from": "noise-into-pictures",
    "links": [
     {
      "from": "ch2",
-     "to": "step2"
+     "to": "step1"
     }
    ]
   },
@@ -33,7 +17,7 @@
    "links": [
     {
      "from": "ch6",
-     "to": "step2"
+     "to": "step1"
     }
    ]
   },
@@ -59,7 +43,7 @@
    "links": [
     {
      "from": "ch9",
-     "to": "step5"
+     "to": "step2"
     }
    ]
   },
@@ -68,7 +52,7 @@
    "links": [
     {
      "from": "step5",
-     "to": "step0"
+     "to": "step1"
     }
    ]
   },
@@ -77,11 +61,11 @@
    "links": [
     {
      "from": null,
-     "to": "step2"
+     "to": "step1"
     },
     {
      "from": "ch6",
-     "to": "step2"
+     "to": "step1"
     }
    ]
   },
@@ -90,7 +74,7 @@
    "links": [
     {
      "from": "step5",
-     "to": "step2"
+     "to": "step1"
     }
    ]
   },
@@ -99,7 +83,7 @@
    "links": [
     {
      "from": "step5",
-     "to": "step0"
+     "to": "step1"
     }
    ]
   },
@@ -122,11 +106,24 @@
    ]
   },
   {
+   "from": "statistical-inference",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step3"
+    },
+    {
+     "from": "step6",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "mean-median-mode",
    "links": [
     {
      "from": "step5",
-     "to": "step0"
+     "to": "step1"
     }
    ]
   },
@@ -135,7 +132,7 @@
    "links": [
     {
      "from": "ch6",
-     "to": "step4"
+     "to": "step5"
     },
     {
      "from": "ch8",
@@ -152,7 +149,7 @@
    "links": [
     {
      "from": "step5",
-     "to": "step2"
+     "to": "step1"
     }
    ]
   },
@@ -161,7 +158,7 @@
    "links": [
     {
      "from": "step6",
-     "to": "step0"
+     "to": "step1"
     }
    ]
   },
@@ -170,7 +167,7 @@
    "links": [
     {
      "from": "step6",
-     "to": "step0"
+     "to": "step1"
     }
    ]
   },
@@ -188,7 +185,7 @@
    "links": [
     {
      "from": "ch2",
-     "to": "step2"
+     "to": "step1"
     }
    ]
   },
@@ -232,11 +229,11 @@
    "links": [
     {
      "from": "ch5",
-     "to": "step2"
+     "to": "step1"
     },
     {
      "from": "ch5",
-     "to": "step4"
+     "to": "step5"
     }
    ]
   },
@@ -254,7 +251,7 @@
    "links": [
     {
      "from": "ch5",
-     "to": "step2"
+     "to": "step1"
     },
     {
      "from": "ch5",

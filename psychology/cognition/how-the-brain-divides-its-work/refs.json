@@ -104,6 +104,15 @@
    ]
   },
   {
+   "from": "neuroscience-basics",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-children-learn-to-read",
    "links": [
     {
@@ -188,6 +197,15 @@
    ]
   },
   {
+   "from": "memory-attention",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "what-switching-tasks-costs",
    "links": [
     {
@@ -216,9 +234,7 @@
   }
  ],
  "related": [
-  "neuroscience-basics",
   "eye-vision",
-  "memory-attention",
   "how-we-know-what-causes-what",
   "how-children-learn-to-talk",
   "bayes-diagnostics"

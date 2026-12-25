@@ -394,7 +394,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.6": "<a href=\"../where-is-everybody/\">费米悖论：宇宙这么大，外星人在哪里</a>：<a href=\"../where-is-everybody/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.7": "<a href=\"../../geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../geo/how-rocks-form/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.8": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch11\">该文第 11 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.9": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.9": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>：<a href=\"../../../physics/modern/blackbody-radiation/#step2\">该课「峰的位置」</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.10": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch5\">该文第 5 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.11": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>；<a href=\"../../../physics/modern/why-fusion-is-hard/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",

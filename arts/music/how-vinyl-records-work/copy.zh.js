@@ -360,7 +360,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../how-instruments-make-sound/\">乐器发声原理：琴弦、笛子和鼓怎么发出声音</a>：<a href=\"../how-instruments-make-sound/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.2": "<a href=\"../../../computing/foundations/how-everything-becomes-bits/\">一切是怎么变成 0 和 1 的</a>：<a href=\"../../../computing/foundations/how-everything-becomes-bits/#ch7\">该文第 7 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.3": "<a href=\"../../../physics/electromagnetism/electromagnetic-induction/\">电磁感应 · 磁通量一变，电压就来</a>：<a href=\"../../../physics/electromagnetism/electromagnetic-induction/#step1\">该课第 1 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.4": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../../signal/sampling/sampling/#step3\">该课第 3 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.4": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../../signal/sampling/sampling/#step3\">该课「奈奎斯特条件」</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.5": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step2\">该课第 2 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/fourier/\">傅里叶变换 · 一步一交互</a>",

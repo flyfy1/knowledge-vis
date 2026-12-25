@@ -383,7 +383,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../astronomy/what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：<a href=\"../../astronomy/what-causes-tides/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.3": "<a href=\"../atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>：<a href=\"../atmospheric-circulation/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>、<a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.4": "<a href=\"../carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../carbon-cycle/#step3\">该课第 3 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.5": "<a href=\"../climate-feedback/\">气候反馈 · 一笔一笔对上能量账</a>：→ <a href=\"#ch8\">本页第 8 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.5": "<a href=\"../climate-feedback/\">气候反馈 · 一笔一笔对上能量账</a>：<a href=\"../climate-feedback/#step2\">该课第 2 步</a> → <a href=\"#ch8\">本页第 8 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.6": "<a href=\"../how-hurricanes-form/\">台风是怎么形成的，和飓风有什么区别</a>：<a href=\"../how-hurricanes-form/#ch7\">该文第 7 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.7": "<a href=\"../how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../how-weather-is-forecast/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>；<a href=\"../how-weather-is-forecast/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.8": "<a href=\"../what-causes-ice-ages/\">冰河时期是怎么来的：米兰科维奇循环</a>：<a href=\"../what-causes-ice-ages/#ch5\">该文第 5 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../what-causes-ice-ages/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>",

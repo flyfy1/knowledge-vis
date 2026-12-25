@@ -234,3 +234,9 @@ changed, no test was touched.
   every Chinese change mirrored. Footer's last sentence now states what this review was.
 - Left: BabyView "868 hours" against a "June 2024" preprint may mix versions (not checked); Kuhl 2006 r/l figures
   still from the 1997 abstract; the CDC "losing skills" wording is from the reviewer's memory of the Act Early pages.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. The CDC milestones are reported as signals; when to take a child to a doctor is no longer advised.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

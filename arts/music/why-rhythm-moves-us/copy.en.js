@@ -32,7 +32,7 @@ window.ESSAY_COPY.en = {
   "dg.pulse.beat": "Beat: the 1, 2, 3, 4 you count",
   "dg.pulse.with": "a sound falls on this beat",
   "dg.pulse.silent": "no sound here, but you still count it",
-  "ch1.p2": "A listener can supply the beat entirely. In one study people tapped along to complex rhythms whose loudness, once <a href=\"../../../signal/transforms/fourier/#step0\">split into its frequencies</a>, contained nothing at the speed of the beat, and they still felt a pulse at the speed a model had predicted (Large and colleagues, 2015; I read only the abstract).",
+  "ch1.p2": "A listener can supply the beat entirely. In one study people tapped along to complex rhythms whose loudness, once <a href=\"../../../signal/transforms/fourier/#step5\">split into its frequencies</a>, contained nothing at the speed of the beat, and they still felt a pulse at the speed a model had predicted (Large and colleagues, 2015; I read only the abstract).",
   "ch1.p3": "A clock is a simpler case. Every tick sounds the same, yet we often hear \"tick, tock\". In 2003 researchers played people a row of identical tones and now and then changed one. The brain reacted differently to changes on odd and on even positions, so the listeners had quietly been grouping the tones in twos (Brochard and colleagues, abstract).",
   "ch1.limit": "So finding the beat is something a listener does. The same sounds may allow more than one answer.",
   "ch2.title": "What tempo feels most natural?",
@@ -370,7 +370,7 @@ window.ESSAY_COPY.en = {
   "ch11.p2": "<strong>Three open questions.</strong>",
   "ch11.q1": "<strong>Where does the beat in the brain come from?</strong> One camp thinks brain activity is like a swing: sound sets it going and the two lock together. Another stresses that the brain actively predicts and keeps correcting itself. Both explain a good deal, and they may be two sides of one thing.",
   "ch11.q2": "<strong>Why are some people more accurate?</strong> A 2022 genetic study of 606,825 people found 69 places in the genome linked to clapping in time with a beat. Common genetic differences together account for about 13% to 16%. Each place has a tiny effect, so there is no \"rhythm gene\", and most people only answered whether they could do it; they were not tested.",
-  "ch11.q3": "<strong>Can rhythm help patients?</strong> In a small study from 1996, people with Parkinson's disease who practised walking to a beat for three weeks walked faster and with longer steps (15 people trained, with two comparison groups; abstract). Therapists do use this method, but the study was very small. If it concerns you, please ask a doctor.",
+  "ch11.q3": "<strong>Can rhythm help patients?</strong> In a small study from 1996, people with Parkinson's disease who practised walking to a beat for three weeks walked faster and with longer steps (15 people trained, with two comparison groups; abstract). Therapists do use this method, but the study was very small.",
   "ch11.p3": "<strong>Counting a song, in four steps.</strong>",
   "dg.count.cap": "Figure 10: Start with the body. The numbers come last.",
   "dg.count.aria": "Diagram: four connected boxes from top to bottom: find the pulse, find the first beat, see how each beat splits, find what is off the beat",
@@ -401,10 +401,10 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../why-notes-sound-good-together/\">Why Some Notes Sound Good Together</a>: <a href=\"../why-notes-sound-good-together/#ch2\">its chapter 2</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.3": "<a href=\"../../../childhood/mind/why-babies-love-peekaboo/\">Why Do Babies Like Peekaboo? Object Permanence Explained</a>: <a href=\"../../../childhood/mind/why-babies-love-peekaboo/#ch1\">its chapter 1</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.4": "<a href=\"../../../language/poetry/how-poems-keep-time/\">What Is Iambic Pentameter? How Poems Keep Time in English and Chinese</a>: <a href=\"../../../language/poetry/how-poems-keep-time/#ch1\">its chapter 1</a> → <a href=\"#ch3\">this page chapter 3</a>, <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../../../language/poetry/how-poems-keep-time/#ch2\">its chapter 2</a> → <a href=\"#ch10\">this page chapter 10</a>; <a href=\"../../../language/poetry/how-poems-keep-time/#ch9\">its chapter 9</a> → <a href=\"#ch2\">this page chapter 2</a>",
-  "site.bl.5": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.6": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">its chapter 11</a> → <a href=\"#ch8\">this page chapter 8</a>",
-  "site.bl.7": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">its chapter 7</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.5": "<a href=\"../../../math/arithmetic/number-combinatorics/\">Number Theory & Counting · Compute the Structure</a>: <a href=\"../../../math/arithmetic/number-combinatorics/#step1\">its step 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.6": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.7": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch11\">its chapter 11</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.8": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">How Does Noise Cancelling Work? Headphones That Subtract Sound</a>: <a href=\"../../../tech/home/how-noise-cancelling-works/#ch7\">its chapter 7</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../psychology/behaviour/how-habits-form/\">Habit Formation: How Habits Form, and How Long It Takes</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/number-combinatorics/\">Number Theory & Counting · Compute the Structure</a>"
+  "site.rel.1": "<a href=\"../../../psychology/behaviour/how-habits-form/\">Habit Formation: How Habits Form, and How Long It Takes</a>"
 };

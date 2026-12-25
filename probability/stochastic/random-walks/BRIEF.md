@@ -160,3 +160,10 @@ Verified-By: fc-walks (claude-opus-5-5). Targets: the "from memory / not checked
   from Wikipedia (nobelprize.org blocked); Perrin start page 1 vs 5.
 - Checks: "built … 24 refs, 63 bound numbers"; "OK probability/stochastic/random-walks: outputs match the sources";
   "random-walks tests/models.cjs: 34 groups passed" (tests take no RAW option).
+
+## Status 2026-12-25 (reviewer, formula explanations)
+
+Verified-By: Claude Code (claude-opus-5-6), independent review of the worked examples, zh and en.
+
+Worked examples recomputed with own code. Added the units of the drag, D, dW and σ, the step from one move to a year in −σ²/2, and the full sum for bold play from ¥20.
+Paragraphs that existed before carry their old key explicitly (`{#pN}`), because an inserted paragraph shifts the automatic numbers. Give every new paragraph its own `{#key}`.

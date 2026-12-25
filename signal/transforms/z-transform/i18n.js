@@ -174,8 +174,8 @@ const STR = {
     "site.crumb.cat": "信号与系统",
     "site.crumb.sub": "变换",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../math/linear-algebra/eigenvectors/\">特征值与特征向量 · 矩阵不转的那些方向</a>：<a href=\"../../../math/linear-algebra/eigenvectors/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../../sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../sampling/sampling/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.1": "<a href=\"../../../math/linear-algebra/eigenvectors/\">特征值与特征向量 · 矩阵不转的那些方向</a>：<a href=\"../../../math/linear-algebra/eigenvectors/#step6\">该课第 6 步</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.2": "<a href=\"../../sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../sampling/sampling/#step6\">该课「小结」</a> → <a href=\"#step5\">本页第 5 步</a>",
     "site.bl.3": "<a href=\"../../systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../systems/frequency-response/#step8\">该课第 8 步</a> → <a href=\"#step6\">本页第 6 步</a>；<a href=\"../../systems/frequency-response/#step6\">该课第 6 步</a> → <a href=\"#step6\">本页第 6 步</a>",
     "site.bl.4": "<a href=\"../../systems/lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../../systems/lti-systems/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
@@ -345,8 +345,8 @@ const STR = {
     "site.crumb.cat": "Signals & Systems",
     "site.crumb.sub": "Transforms",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../math/linear-algebra/eigenvectors/\">Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn</a>: <a href=\"../../../math/linear-algebra/eigenvectors/#step6\">its step 6</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../../sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>: <a href=\"../../sampling/sampling/#step6\">its step 6</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.1": "<a href=\"../../../math/linear-algebra/eigenvectors/\">Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn</a>: <a href=\"../../../math/linear-algebra/eigenvectors/#step6\">its step 6</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.2": "<a href=\"../../sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>: <a href=\"../../sampling/sampling/#step6\">its “Summary”</a> → <a href=\"#step5\">this page step 5</a>",
     "site.bl.3": "<a href=\"../../systems/frequency-response/\">Frequency Response & Filters · A Box That Eats by Frequency</a>: <a href=\"../../systems/frequency-response/#step8\">its step 8</a> → <a href=\"#step6\">this page step 6</a>; <a href=\"../../systems/frequency-response/#step6\">its step 6</a> → <a href=\"#step6\">this page step 6</a>",
     "site.bl.4": "<a href=\"../../systems/lti-systems/\">Impulse & LTI · Slap the System</a>: <a href=\"../../systems/lti-systems/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>"
   }

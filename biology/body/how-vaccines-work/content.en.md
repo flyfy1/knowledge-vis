@@ -16,13 +16,13 @@ Biology · the body and drugs · a long essay you can play with {#hero.kicker .k
 # How Vaccines Protect You and the People Around You {#hero.title}
 
 ::: prose hero-2
-**An AI wrote this page, and no doctor has reviewed it.** Get medical help for symptoms, and do not change your medicines because of this page. {#hero.nodoc .note}
+**This is popular science, not medical advice; an AI wrote it, and no doctor has checked it.** It explains how things work and cannot judge anyone's own case. {#hero.nodoc .note}
 
 Take a shot to protect yourself,<br>and protect the people around you who can't get one {#hero.sub .sub}
 
 A vaccine contains no drug that kills the virus, and it doesn't stay in your body for long after the shot. So how does it keep you from getting sick, and how can it keep a baby who hasn't been vaccinated from getting sick too? This essay answers just one question: **how does a vaccine protect you, and how does it protect the people around you?** The first three chapters look inside one person's body: how the virus and the immune system race each other, how the first shot differs from the second, and what happens when that person meets the virus months later. The last four chapters pull back to a whole population: what "95% effective" actually says, why vaccinated people may account for most of the cases, how many people must be vaccinated to stop an outbreak, and what happens when protection wanes. {#hero.lead .lead}
 
-An AI wrote this page. The models are textbook simplifications: the numbers in the immune model are relative amounts, not fitted to any particular vaccine or disease; the population models assume everyone mixes evenly. Real immune responses vary widely from person to person, disease to disease, and vaccine to vaccine. **This page explains mechanisms only and is not medical advice**: whether a person should be vaccinated, when, and with which vaccine should be decided by local immunization programs and a doctor. Each real-world number cited in the essay (trial results, R₀, vaccine efficacy) states the conditions it applies to; sources are listed at the bottom of the page. {#hero.note .note}
+An AI wrote this page. The models are textbook simplifications: the numbers in the immune model are relative amounts, not fitted to any particular vaccine or disease; the population models assume everyone mixes evenly. Real immune responses vary widely from person to person, disease to disease, and vaccine to vaccine. **This page explains mechanisms only**; it does not answer whether a person should be vaccinated, when, or with which vaccine. Each real-world number cited in the essay (trial results, R₀, vaccine efficacy) states the conditions it applies to; sources are listed at the bottom of the page. {#hero.note .note}
 :::
 
 ::: strings
@@ -391,7 +391,7 @@ With these three questions in mind, you can now explain these things yourself: {
 
 Put together, the message is this: a vaccine does not kill the virus. It *teaches* the immune system, so you start the real race earlier; and when enough people have learned the lesson, the virus *cannot be passed on*, and those who have not learned it are protected too. {#ch8.sum .sum tag=div}
 
-This page explains mechanisms only. For your own or your family's vaccination, check your local immunization program or ask a doctor. Related pages on this site: <a href="../body-in-balance/#ch9">How the Body Keeps Things Steady</a> (grid simulation of herd immunity), <a href="../public-health/#step0">Public Health</a> (R₀ and transmission curves), <a href="../../../probability/everyday/numbers-lie/#c6">Every Number Was True, and the Conclusion Was Still Wrong</a> (base rates and relative risk), <a href="../../../probability/inference/bayes-diagnostics/">Bayes Diagnostics · What Does a Positive Mean?</a> (what a positive test result means). For how many deaths linked to antibiotic resistance childhood vaccines could prevent, see [[how-bacteria-beat-antibiotics#ch8|How Antibiotic Resistance Works, chapter 8]]. {#ch8.links style="margin-top:2em"}
+This page explains mechanisms only. Related pages on this site: <a href="../body-in-balance/#ch9">How the Body Keeps Things Steady</a> (grid simulation of herd immunity), <a href="../public-health/#step0">Public Health</a> (R₀ and transmission curves), <a href="../../../probability/everyday/numbers-lie/#c6">Every Number Was True, and the Conclusion Was Still Wrong</a> (base rates and relative risk), <a href="../../../probability/inference/bayes-diagnostics/">Bayes Diagnostics · What Does a Positive Mean?</a> (what a positive test result means). For how many deaths linked to antibiotic resistance childhood vaccines could prevent, see [[how-bacteria-beat-antibiotics#ch8|How Antibiotic Resistance Works, chapter 8]]. {#ch8.links style="margin-top:2em"}
 :::
 
 ::: prose footer

@@ -13,7 +13,7 @@ the IndexNow key file, vendor/.
 Stdlib only, so the Pi (no Node) can run it from stdin:
     python3 scripts/publish_filter.py DIR            # dry run: list internal paths under DIR
     python3 scripts/publish_filter.py DIR --apply    # delete them (and directories they leave empty)
-    ssh songyy-pi python3 - /home/songyy/projects/visual-site --apply < scripts/publish_filter.py
+    ssh HOST python3 - projects/visual-site --apply < scripts/publish_filter.py
 """
 import fnmatch
 import os
@@ -34,7 +34,8 @@ def _is_any_dir(parts, idx):
     # health/evidence/ and history/evidence/ (and their en/ twins) are real public subtopics, not internal evidence/ notes.
     if part == 'evidence' and (
         (idx == 1 and parts[0] in ('health', 'history')) or
-        (idx == 2 and parts[0] == 'en' and parts[1] in ('health', 'history'))
+        (idx == 2 and parts[0] == 'en' and parts[1] in ('health', 'history')) or
+        (idx == 3 and parts[0] == 'offline-src' and parts[2] in ('health', 'history'))  # their sources, offline-src/<lang>/…
     ):
         return False
     return True

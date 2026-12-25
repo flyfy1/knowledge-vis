@@ -13,7 +13,7 @@ review and dispatcher adjudication are already recorded in
 reopens that approval nor claims independent lesson acceptance.
 
 The website-design skill at
-/home/songyy/Documents/agent-skills/website-design/SKILL.md was read. No frontend
+~/Documents/agent-skills/website-design/SKILL.md was read. No frontend
 implementation has started. Exact shared tokens will be recorded from shared CSS
 before implementation; no new design values have been introduced.
 

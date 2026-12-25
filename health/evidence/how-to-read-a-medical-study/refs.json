@@ -85,12 +85,12 @@
   {
    "from": "ch6.p1",
    "to": "statistical-inference",
-   "anchor": "step1"
+   "anchor": "step4"
   },
   {
    "from": "ch6.p1",
    "to": "central-limit-theorem",
-   "anchor": "step2"
+   "anchor": "step1"
   },
   {
    "from": "ch6.p5",

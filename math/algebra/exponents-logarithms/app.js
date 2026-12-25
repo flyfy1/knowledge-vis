@@ -1,546 +1,404 @@
 'use strict';
-/* exp-log 页 · 红线与范式照 fractions / derivative 页：
-   · 全部数值由 Math.pow / Math.log 当场实算：指数值 powB(b,x)=Math.pow(b,x)，
-     对数 logB(b,y)（底数 2/10 走 Math.log2/Math.log10，其余 Math.log 商）。
-   · 显示口径：整数（1e-9 内吸附）与 3 位内可写尽的小数是精确值、原样显示；
-     写不尽的一律「≈ + 3 位小数」，绝不把近似写成等号——fmtShow 是唯一出口。
-   · 几何（曲线、目标线交点、探针点）全部由函数值算出，读数与画布同源。
-   · 状态一致性：动画中拖探针立即停动画；底数跨越 1 时结论句与图形同帧翻转；
-     答题后改任何参数不清判定；切语言只换文案、底层 state 对象不变。 */
+// Exponentials & logarithms lesson (Claude Code edition). Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Every bar, curve and readout comes from window.EXPLOG_MODEL (model.js). Canvas text goes through a
+// small label placer that tries several spots, keeps every label inside the canvas and never lets two overlap.
+(function () {
 
-/* ================= PURE-BEGIN ================= */
-function powB(b, x){ return Math.pow(b, x); }
-function logB(b, y){ return b === 2 ? Math.log2(y) : (b === 10 ? Math.log10(y) : Math.log(y) / Math.log(b)); }
-/* 整数吸附：距最近整数 < 1e-9 视为精确整数（吸收 Math.log 的浮点尾巴） */
-function snapInt(v){ var r = Math.round(v); return Math.abs(v - r) < 1e-9 ? r : null; }
-function fmtInt(n){ return n < 0 ? '−' + Math.abs(n) : String(n); }
-function trimDecStr(s){ if (s.indexOf('.') >= 0) s = s.replace(/0+$/, '').replace(/\.$/, ''); return s; }
-function fmtPlain(v, dec){ /* 无 ≈ 口径：固定小数位后去尾零，负号用 U+2212 */
-  var s = trimDecStr(v.toFixed(dec === undefined ? 3 : dec));
-  return s.replace('-', '−');
+const $ = id => document.getElementById(id);
+const M = window.EXPLOG_MODEL;
+const t = (...a) => window.LESSON_I18N.t(...a);
+const lang = () => window.LESSON_I18N.getLang();
+const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', violet: '#b79cff', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', ghost: '#7d8ca0', white: '#e8edf4' };
+const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const num = id => Number($(id).value);
+// Trim trailing zeros; show −0 as 0; use the true minus sign.
+const fmt = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; let s = v.toFixed(d); if (s.includes('.')) s = s.replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, ''); return s.replace('-', '−'); };
+const big = v => (Math.abs(v) >= 1e4 ? Math.round(v).toLocaleString('en-US') : fmt(v, Math.abs(v) >= 100 ? 1 : 3));
+const SUP = { '0': '⁰', '1': '¹', '2': '²', '3': '³', '4': '⁴', '5': '⁵', '6': '⁶', '7': '⁷', '8': '⁸', '9': '⁹', '-': '⁻' };
+const sup = n => String(n).split('').map(c => SUP[c] || c).join('');
+const SUB = { '0': '₀', '1': '₁', '2': '₂', '3': '₃', '4': '₄', '5': '₅', '6': '₆', '7': '₇', '8': '₈', '9': '₉' };
+const logName = b => 'log' + String(b).split('').map(c => SUB[c] || c).join('');
+// b raised to e: superscript digits for whole exponents, a caret for decimals (Unicode has no superscript point).
+const pw = (b, e) => (Number.isInteger(e) ? b + sup(e) : b + '^' + fmt(e, 4));
+// Compact tick labels: 万 / 亿 in Chinese, k / M / B in English.
+function compact(v) {
+  const r3 = x => String(Number(x.toPrecision(3)));
+  if (lang() === 'zh') { if (v >= 1e8) return r3(v / 1e8) + '亿'; if (v >= 1e4) return r3(v / 1e4) + '万'; return r3(v); }
+  if (v >= 1e9) return r3(v / 1e9) + 'B'; if (v >= 1e6) return r3(v / 1e6) + 'M'; if (v >= 1e4) return r3(v / 1e3) + 'k'; return r3(v);
 }
-function isExactVal(v){ /* 整数或 3 位内可写尽的小数 → 精确 */
-  if (snapInt(v) !== null) return true;
-  return Math.abs(v - Math.round(v * 1000) / 1000) < 1e-9;
+
+function fitCanvas(canvas) {
+  const dpr = Math.min(3, window.devicePixelRatio || 1);
+  const width = Math.max(240, canvas.clientWidth || 600);
+  if (!canvas.dataset.h) { canvas.dataset.h = canvas.getAttribute('height') || 300; canvas.style.height = canvas.dataset.h + 'px'; }
+  const height = Number(canvas.dataset.h);
+  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) { canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr); }
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, width, height);
+  return { ctx, W: width, H: height };
 }
-function fmtShow(v){ /* 唯一显示出口：精确值原样，写不尽的一律 ≈ */
-  var si = snapInt(v);
-  if (si !== null) return fmtInt(si);
-  if (isExactVal(v)) return fmtPlain(v);
-  return '≈ ' + fmtPlain(v);
-}
-/* 第 0 步两列：翻倍 2^t 与直线 1 + 2t */
-function dblAt(t){ return powB(2, t); }
-function linAt(t){ return 1 + 2 * t; }
-/* 第 2 步问答表四组（问句 → 答案），答案由 logB 实算 */
-var QA_ROWS = [ [2, 8], [2, 32], [10, 1000], [3, 81] ];
-function qaAnswer(b, y){ return logB(b, y); }
-/* 第 3 步三把尺子的对账量（全部实算） */
-function ruleVals(){
+
+// Label placer: each label tries its candidate anchors (and smaller sizes) until it fits inside the canvas
+// without touching an earlier label; a label that fits nowhere is skipped rather than drawn on top of another.
+function labeler(ctx, W, H) {
+  const boxes = [];
+  const hit = b => boxes.some(o => b.x0 < o.x1 && b.x1 > o.x0 && b.y0 < o.y1 && b.y1 > o.y0);
   return {
-    l8: logB(2, 8), l4: logB(2, 4), l32: logB(2, 32), l64: logB(2, 64),
-    pow43: powB(4, 3), p3: 3 * logB(2, 4),
-    l32b10: logB(10, 32)
+    reserve(x0, y0, x1, y1) { boxes.push({ x0, y0, x1, y1 }); },
+    put(text, cands, o = {}) {
+      const size0 = o.size || 11, minSize = o.minSize || Math.min(size0, 9);
+      for (let s = size0; s >= minSize; s -= 0.5) {
+        ctx.font = `${o.weight || ''} ${s}px system-ui,"PingFang SC",sans-serif`;
+        const w = ctx.measureText(text).width, asc = s * 0.92, desc = s * 0.28;
+        for (const [ax, ay, align] of cands) {
+          let x0 = align === 'center' ? ax - w / 2 : align === 'right' ? ax - w : ax;
+          if (o.clamp !== false) x0 = Math.max(3, Math.min(W - 3 - w, x0));
+          const y = Math.max(asc + 3, Math.min(H - 3 - desc, ay));
+          const b = { x0: x0 - 2, y0: y - asc - 1, x1: x0 + w + 2, y1: y + desc + 1 };
+          if (b.x0 < 0 || b.x1 > W || hit(b)) continue;
+          boxes.push(b);
+          ctx.save();
+          if (o.bg !== false) { ctx.fillStyle = 'rgba(13,22,33,0.82)'; ctx.fillRect(b.x0, b.y0, b.x1 - b.x0, b.y1 - b.y0); }
+          ctx.fillStyle = o.color || C.text; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic'; ctx.fillText(text, x0, y);
+          ctx.restore();
+          return b;
+        }
+      }
+      return null;
+    }
   };
 }
-/* 自测答案（实算口径） */
-var QUIZ = {
-  q1Answer: logB(2, 1 / 8),   /* −3 */
-  q2Answer: logB(3, 81),      /* 4 */
-  q3Diff: logB(2, 32) - logB(2, 8) /* 2，不是 24 */
-};
-/* ================= PURE-END ================= */
 
-/* ================= 画布基础设施（照 derivative） ================= */
-function fitCanvas(cv){
-  var dpr = Math.min(window.devicePixelRatio || 1, 3);
-  var w = cv.clientWidth;
-  if (!w) return;
-  var cssH = parseFloat(cv.dataset.cssH);
-  if (!cssH){
-    cssH = cv.clientHeight || parseInt(cv.getAttribute('height'), 10) || 320;
-    cv.dataset.cssH = cssH;
-  }
-  cv.style.height = cssH + 'px';
-  var bw = Math.round(w * dpr), bh = Math.round(cssH * dpr);
-  if (cv.width !== bw) cv.width = bw;
-  if (cv.height !== bh) cv.height = bh;
+function niceStep(raw) { const p = Math.pow(10, Math.floor(Math.log10(raw))); for (const m of [1, 2, 2.5, 5, 10]) if (m * p >= raw) return m * p; return 10 * p; }
+function niceTicks(max, n) { const s = niceStep(max / n); const out = []; for (let v = 0; v <= max + s * 0.999; v += s) out.push(v); return out; }
+
+function line(ctx, pts, color, w = 2, dash = null, alpha = 1) {
+  ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = w; ctx.globalAlpha = alpha; if (dash) ctx.setLineDash(dash);
+  ctx.beginPath(); pts.forEach(([x, y], i) => (i ? ctx.lineTo(x, y) : ctx.moveTo(x, y))); ctx.stroke(); ctx.restore();
 }
-var _canvases = [], _refitFns = [];
-function regCanvas(cv){ if (_canvases.indexOf(cv) < 0) _canvases.push(cv); return cv; }
-function onRefit(fn){ _refitFns.push(fn); }
-(function(){
-  var pending = false;
-  window.addEventListener('resize', function(){
-    if (pending) return;
-    pending = true;
-    requestAnimationFrame(function(){
-      pending = false;
-      _canvases.forEach(fitCanvas);
-      _refitFns.forEach(function(fn){ fn(); });
+function dot(ctx, x, y, r, color, ring) {
+  ctx.save(); ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x, y, r, 0, 7); ctx.fill();
+  if (ring) { ctx.strokeStyle = ring; ctx.lineWidth = 2; ctx.stroke(); } ctx.restore();
+}
+function arrow(ctx, x0, y0, x1, y1, color, w = 2.5) {
+  const a = Math.atan2(y1 - y0, x1 - x0), L = Math.hypot(x1 - x0, y1 - y0), hd = Math.min(9, L * 0.5);
+  ctx.save(); ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = w;
+  ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1 - Math.cos(a) * hd * 0.7, y1 - Math.sin(a) * hd * 0.7); ctx.stroke();
+  if (L > 2) { ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x1 - hd * Math.cos(a - 0.45), y1 - hd * Math.sin(a - 0.45)); ctx.lineTo(x1 - hd * Math.cos(a + 0.45), y1 - hd * Math.sin(a + 0.45)); ctx.closePath(); ctx.fill(); }
+  ctx.restore();
+}
+function clipRect(ctx, P) { ctx.save(); ctx.beginPath(); ctx.rect(P.l, P.t, P.r - P.l, P.b - P.t); ctx.clip(); }
+
+/* ---------- shared animation runner (respects reduced motion and hidden pages) ---------- */
+const anims = {};
+function animate(name, ms, frame, done) {
+  stopAnim(name);
+  if (reduceMotion()) { frame(1); if (done) done(); return; }
+  const start = performance.now();
+  const tick = now => {
+    const p = Math.min(1, (now - start) / ms);
+    frame(p);
+    if (p < 1) anims[name] = { id: requestAnimationFrame(tick), frame, done };
+    else { delete anims[name]; if (done) done(); }
+  };
+  anims[name] = { id: requestAnimationFrame(tick), frame, done };
+}
+function stopAnim(name) { if (anims[name]) { cancelAnimationFrame(anims[name].id); delete anims[name]; } }
+function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frame(1); if (a.done) a.done(); }); }
+
+/* ---------- step 0: +3 per hour vs ×2 per hour ---------- */
+const s0 = { playing: false };
+function draw0() {
+  const T = num('t0');
+  $('t0v').textContent = String(T);
+  const { ctx, W, H } = fitCanvas($('c0')), L = labeler(ctx, W, H);
+  const P = { l: 58, r: W - 12, t: 34, b: H - 30 };
+  const xMax = Math.max(T, 6) + 0.5, unit = (P.r - P.l) / (xMax + 0.5);
+  const x = h => P.l + (h + 0.5) * unit;
+  const ticks = niceTicks(Math.max(M.addPlan(T), M.doublePlan(T)), 4), yMax = ticks[ticks.length - 1];
+  const y = v => P.b - v / yMax * (P.b - P.t);
+  L.put(t('c0title'), [[8, 18]], { size: 12, weight: 600, bg: false });
+  ctx.save(); ctx.lineWidth = 1;
+  for (const v of ticks) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, y(v)); ctx.lineTo(P.r, y(v)); ctx.stroke(); }
+  ctx.restore();
+  for (const v of ticks) L.put(compact(v), [[P.l - 6, y(v) + 4, 'right']], { color: C.muted, bg: false });
+  const xs = [1, 2, 4, 6].find(s => s * unit >= 24) || 6;
+  for (let h = 0; h <= T; h += xs) L.put(String(h), [[x(h), P.b + 16, 'center']], { color: C.muted, bg: false });
+  const bw = Math.max(1.5, Math.min(16, unit * 0.36));
+  for (let h = 0; h <= T; h++) {
+    const a = M.addPlan(h), b = M.doublePlan(h);
+    ctx.fillStyle = C.orange; ctx.fillRect(x(h) - bw - 1, y(a), bw, Math.max(1, P.b - y(a)));
+    ctx.fillStyle = C.cyan; ctx.fillRect(x(h) + 1, y(b), bw, Math.max(1, P.b - y(b)));
+    // labels must not sit on any bar
+    L.reserve(x(h) - bw - 1, Math.min(y(a), P.b - 1), x(h) - 1, P.b); L.reserve(x(h) + 1, Math.min(y(b), P.b - 1), x(h) + 1 + bw, P.b);
+  }
+  const over = M.overtakeHour();
+  if (T >= over) {
+    const X = x(over) + 1 + bw / 2, Y = y(M.doublePlan(over)) - 4;
+    ctx.save(); ctx.fillStyle = C.green; ctx.beginPath(); ctx.moveTo(X, Y); ctx.lineTo(X - 5, Y - 8); ctx.lineTo(X + 5, Y - 8); ctx.closePath(); ctx.fill(); ctx.restore();
+    L.reserve(X - 6, Y - 9, X + 6, Y);
+    L.put(t('c0over'), [[X, Y - 12, 'center'], [X + 8, Y - 2], [X, Y - 26, 'center']], { color: C.green });
+  }
+  const aTop = y(M.addPlan(T)), bTop = y(M.doublePlan(T)), xa = x(T) - bw - 1, xb = x(T) + 1 + bw;
+  L.put(t('c0B'), [[xb - bw / 2, bTop - 6, 'center'], [xb - bw - 4, bTop + 14, 'right'], [xb + 4, bTop + 12], [P.l + 8, P.t + 14]], { color: C.cyan, weight: 600 });
+  L.put(t('c0A'), [[xa + bw / 2, aTop - 6, 'center'], [xa - 4, aTop - 6, 'right'], [xa - 4, aTop - 22, 'right'], [P.l + 8, P.t + 30], [P.l + 8, P.t + 46]], { color: C.orange, weight: 600 });
+  // ledger: the last four hours, one column per hour
+  const hs = []; for (let h = Math.max(0, T - (W < 360 ? 1 : W < 420 ? 2 : 3)); h <= T; h++) hs.push(h);
+  const row = (head, cls, f) => `<tr><th>${head}</th>${hs.map(h => `<td class="${cls}">${f(h)}</td>`).join('')}</tr>`;
+  $('tab0').innerHTML = row(t('thHour'), '', h => h) +
+    row(t('thA'), 'a', h => big(M.addPlan(h))) + row(t('thdA'), 'chg', h => (h ? '+' + fmt(M.stepChange(h).dA) : '—')) +
+    row(t('thB'), 'b', h => big(M.doublePlan(h))) + row(t('thrB'), 'chg', h => (h ? '×' + fmt(M.stepChange(h).rB) : '—'));
+  const A = M.addPlan(T), B = M.doublePlan(T);
+  const lead = A > B ? t('leadA', { d: big(A - B) }) : A === B ? t('leadTie') : t('leadB', { ratio: B / A >= 100 ? big(B / A) : fmt(B / A, 2), over });
+  $('r0').textContent = (s0.playing ? t('playing', { t: T }) + ' ' : '') + t('s0readout', { t: T, A: big(A), B: big(B), Bx: pw(2, T), lead });
+}
+
+/* ---------- step 1: y = a^x ---------- */
+const s1 = { ghosts: [] };
+const X1 = { min: -3.2, max: 3.2 }, Y1 = { max: 8 };
+function recordGhost(a) { if (!s1.ghosts.some(g => Math.abs(g - a) < 1e-9)) { s1.ghosts.push(a); if (s1.ghosts.length > 8) s1.ghosts.shift(); } }
+function draw1() {
+  const a = num('a1'), x0 = num('x1');
+  $('a1v').textContent = fmt(a); $('x1v').textContent = fmt(x0, 1);
+  const { ctx, W, H } = fitCanvas($('c1')), L = labeler(ctx, W, H);
+  const P = { l: 36, r: W - 12, t: 32, b: H - 28 };
+  const X = v => P.l + (v - X1.min) / (X1.max - X1.min) * (P.r - P.l), Y = v => P.b - v / Y1.max * (P.b - P.t);
+  L.put(t('c1title'), [[8, 18]], { size: 12, weight: 600, bg: false });
+  ctx.save(); ctx.lineWidth = 1;
+  for (let v = 0; v <= Y1.max; v += 2) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, Y(v)); ctx.lineTo(P.r, Y(v)); ctx.stroke(); }
+  ctx.strokeStyle = C.axis; ctx.beginPath(); ctx.moveTo(X(0), P.t); ctx.lineTo(X(0), P.b); ctx.stroke(); ctx.restore();
+  for (let v = 0; v <= Y1.max; v += 2) L.put(String(v), [[P.l - 6, Y(v) + 4, 'right']], { color: C.muted, bg: false });
+  for (let v = -3; v <= 3; v++) L.put(fmt(v), [[X(v), P.b + 16, 'center']], { color: C.muted, bg: false });
+  const curve = b => { const pts = []; for (let i = 0; i <= 240; i++) { const v = X1.min + i / 240 * (X1.max - X1.min); pts.push([X(v), Y(Math.min(M.pow(b, v), Y1.max * 1.5))]); } return pts; };
+  clipRect(ctx, P);
+  s1.ghosts.filter(g => Math.abs(g - a) > 1e-9).forEach(g => line(ctx, curve(g), C.ghost, 1.3, [5, 4], 0.75));
+  line(ctx, curve(a), C.cyan, 2.6);
+  const y0 = M.pow(a, x0), y1 = M.pow(a, x0 + 1);
+  line(ctx, [[X(x0), Y(0)], [X(x0), Y(y0)]], C.cyan, 1.2, [3, 4], 0.7);
+  line(ctx, [[X(x0), Y(y0)], [X(x0 + 1), Y(y0)], [X(x0 + 1), Y(y1)]], C.orange, 2.4);
+  ctx.restore();
+  dot(ctx, X(0), Y(1), 4.5, C.white);
+  if (y0 <= Y1.max) dot(ctx, X(x0), Y(y0), 5.5, C.cyan, C.white);
+  if (y1 <= Y1.max) dot(ctx, X(x0 + 1), Y(y1), 4.5, C.orange);
+  // labels: the fixed point, the probe and the step factor
+  const yy0 = Math.max(P.t + 10, Y(Math.min(y0, Y1.max))), yy1 = Math.max(P.t + 10, Y(Math.min(y1, Y1.max)));
+  L.put('(0, 1)', [[X(0) + 8, Y(1) + 16], [X(0) - 8, Y(1) + 16, 'right'], [X(0) + 8, Y(1) - 8], [X(0) - 8, Y(1) - 8, 'right']], { color: C.white });
+  L.put(`×${fmt(a)}`, [[X(x0 + 1) + 7, (yy0 + yy1) / 2 + 4], [X(x0 + 1) - 7, (yy0 + yy1) / 2 + 4, 'right'], [X(x0 + 1) + 7, yy1 + 16]], { color: C.orange, weight: 600 });
+  L.put(`${fmt(a)}^${fmt(x0, 1)} ≈ ${fmt(y0, 3)}`, [[X(x0) - 8, yy0 - 8, 'right'], [X(x0) + 8, yy0 - 10], [X(x0) - 8, yy0 + 18, 'right'], [X(x0) + 8, yy0 + 18]], { color: C.cyan });
+  const tr = M.trend(a);
+  $('r1').textContent = t('s1readout', { a: fmt(a), x: fmt(x0, 1), p0: fmt(a) + '^' + fmt(x0, 1), p1: fmt(a) + '^' + fmt(x0 + 1, 1), y: fmt(y0, 3), y1: fmt(y1, 3), ratio: fmt(M.unitRatio(a, x0), 3), trend: t(tr === 'up' ? 'trendUp' : tr === 'down' ? 'trendDown' : 'trendFlat') });
+}
+
+/* ---------- step 2: the reverse question ---------- */
+const s2 = { base: 2, y: 6, shown: -1 };   // shown: how many bracket rows are visible (−1 = none yet)
+const HALVINGS = 8;
+function draw2() {
+  const b = s2.base, yT = s2.y, xs = M.log(b, yT), exact = M.isWhole(xs);
+  $('y2v').textContent = fmt(yT, 3);
+  ['b2', 'b3', 'b10'].forEach(id => $(id).setAttribute('aria-pressed', String(Number(id.slice(1)) === b)));
+  const { ctx, W, H } = fitCanvas($('c2')), L = labeler(ctx, W, H);
+  const P = { l: 40, r: W - 14, t: 32, b: H - 30 };
+  const xMin = Math.min(-1, Math.floor(xs) - 1), xMax = Math.max(4, Math.ceil(xs) + 1);
+  const yTicks = niceTicks(Math.max(2, yT * 1.5), 4), yMax = yTicks[yTicks.length - 1];
+  const X = v => P.l + (v - xMin) / (xMax - xMin) * (P.r - P.l), Y = v => P.b - v / yMax * (P.b - P.t);
+  L.put(t('c2title'), [[8, 18]], { size: 12, weight: 600, bg: false });
+  ctx.save(); ctx.lineWidth = 1;
+  for (const v of yTicks) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(P.l, Y(v)); ctx.lineTo(P.r, Y(v)); ctx.stroke(); }
+  if (xMin < 0) { ctx.strokeStyle = C.axis; ctx.beginPath(); ctx.moveTo(X(0), P.t); ctx.lineTo(X(0), P.b); ctx.stroke(); }
+  ctx.restore();
+  // bracket band and the x values tried so far
+  const br = M.bracket(b, yT, HALVINGS);
+  if (!exact && s2.shown >= 0) {
+    const rows = br.rows.slice(0, s2.shown + 1), cur = rows[rows.length - 1];
+    const lo = cur.mid === null ? cur.lo : (cur.big ? cur.lo : cur.mid), hi = cur.mid === null ? cur.hi : (cur.big ? cur.mid : cur.hi);
+    ctx.save(); ctx.fillStyle = 'rgba(255,180,84,0.2)'; ctx.fillRect(X(lo), P.t, Math.max(1.5, X(hi) - X(lo)), P.b - P.t);
+    ctx.strokeStyle = C.orange; ctx.lineWidth = 1; ctx.strokeRect(X(lo), P.t, Math.max(1.5, X(hi) - X(lo)), P.b - P.t); ctx.restore();
+    rows.forEach(r => { if (r.mid !== null) line(ctx, [[X(r.mid), P.b - 9], [X(r.mid), P.b]], r.big ? C.pink : C.green, 2); });
+  }
+  for (const v of yTicks) L.put(compact(v), [[P.l - 6, Y(v) + 4, 'right']], { color: C.muted, bg: false });
+  for (let v = xMin; v <= xMax; v++) L.put(fmt(v), [[X(v), P.b + 16, 'center']], { color: C.muted, bg: false });
+  const pts = []; for (let i = 0; i <= 300; i++) { const v = xMin + i / 300 * (xMax - xMin); pts.push([X(v), Y(Math.min(M.pow(b, v), yMax * 1.5))]); }
+  clipRect(ctx, P); line(ctx, pts, C.cyan, 2.6);
+  line(ctx, [[P.l, Y(yT)], [P.r, Y(yT)]], C.orange, 1.6, [6, 4]);
+  line(ctx, [[X(xs), Y(yT)], [X(xs), P.b]], C.orange, 1.6, [3, 3]);
+  ctx.restore();
+  dot(ctx, X(xs), Y(yT), 5.5, C.orange, C.white);
+  dot(ctx, X(xs), P.b, 4, C.orange);
+  const xTxt = exact ? fmt(xs, 0) : '≈ ' + fmt(xs, 3);
+  L.put(`y = ${fmt(yT, 3)}`, [[P.r - 4, Y(yT) - 7, 'right'], [P.l + 6, Y(yT) - 7], [P.r - 4, Y(yT) + 16, 'right']], { color: C.orange });
+  L.put(`x ${exact ? '= ' : ''}${xTxt}`, [[X(xs) + 7, P.b - 12], [X(xs) - 7, P.b - 12, 'right'], [X(xs) + 7, P.b - 28], [X(xs) - 7, P.b - 28, 'right']], { color: C.orange, weight: 600 });
+  L.put(`${logName(b)} ${fmt(yT, 3)}`, [[X(xs) + 8, Y(yT) - 9], [X(xs) - 8, Y(yT) - 9, 'right'], [X(xs) + 8, Y(yT) + 18], [X(xs) - 8, Y(yT) + 18, 'right']], { color: C.text });
+  // readouts
+  const P2 = { a: b, y: fmt(yT, 3), L: logName(b) };
+  let txt;
+  if (exact) txt = xs < 0 ? t('s2readoutExactNeg', { ...P2, x: fmt(xs, 0), pabs: pw(b, Math.round(-xs)) }) : t('s2readoutExact', { ...P2, x: fmt(xs, 0) });
+  else { const lo = Math.floor(xs), hi = lo + 1; txt = t('s2readout', { ...P2, x: fmt(xs, 3), lo: fmt(lo), hi: fmt(hi), Plo: pw(b, lo), Phi: pw(b, hi), plo: fmt(M.pow(b, lo), 3), phi: fmt(M.pow(b, hi), 3) }); }
+  const list = $('guesses2'); list.innerHTML = '';
+  if (s2.shown >= 0) {
+    if (exact) { const li = document.createElement('li'); li.textContent = t('guessExact', P2); list.appendChild(li); }
+    else br.rows.slice(0, s2.shown + 1).forEach((r, i, arr) => {
+      const li = document.createElement('li');
+      if (i === 0) li.textContent = t('guess0', { ...P2, lo: fmt(r.lo), hi: fmt(r.hi), Plo: pw(b, r.lo), Phi: pw(b, r.hi), plo: fmt(M.pow(b, r.lo), 3), phi: fmt(M.pow(b, r.hi), 3) });
+      else if (r.mid === null) li.textContent = t('guessEnd', { ...P2, k: HALVINGS, w: fmt(br.hi - br.lo, 4), mid: fmt((br.lo + br.hi) / 2, 4), x: fmt(xs, 4) });
+      else li.textContent = t(r.big ? 'guessBig' : 'guessSmall', { ...P2, mid: fmt(r.mid, 4), Pmid: pw(b, r.mid), p: fmt(r.p, 3), lo: fmt(r.lo, 4), hi: fmt(r.hi, 4) });
+      if (i === arr.length - 1) li.className = 'cur';
+      list.appendChild(li);
     });
+    if (!exact) txt = t('bisectProgress', { k: Math.min(s2.shown, HALVINGS), N: HALVINGS }) + ' ' + txt;
+  }
+  $('r2').textContent = txt;
+}
+function setTarget(v) { stopAnim('s2'); s2.y = v; s2.shown = -1; $('y2').value = v; draw2(); }
+
+/* ---------- step 3: the log ruler ---------- */
+function ruler(ctx, L, W, yBase, xOf, maxPos) {
+  ctx.save(); ctx.strokeStyle = C.axis; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(xOf(0), yBase); ctx.lineTo(xOf(maxPos), yBase); ctx.stroke();
+  ctx.lineWidth = 1; ctx.strokeStyle = C.muted;
+  for (let v = 2; v <= 32; v++) if ((v & (v - 1)) !== 0) { const X = xOf(M.rulerPos(v)); ctx.beginPath(); ctx.moveTo(X, yBase); ctx.lineTo(X, yBase + 5); ctx.stroke(); }
+  ctx.strokeStyle = C.text; ctx.lineWidth = 1.5;
+  for (let k = 0; k <= maxPos; k++) { const X = xOf(k); ctx.beginPath(); ctx.moveTo(X, yBase - 4); ctx.lineTo(X, yBase + 9); ctx.stroke(); }
+  ctx.restore();
+  // power-of-two labels, the sparse ones first so narrow screens keep an even spread
+  for (const k of [0, 2, 4, 6, 8, 10, 1, 3, 5, 7, 9]) L.put(String(Math.pow(2, k)), [[xOf(k), yBase + 22, 'center']], { color: C.muted, bg: false, size: 10.5 });
+}
+function draw3() {
+  const m = num('m3'), n = num('n3'), k = num('k3');
+  $('m3v').textContent = m; $('n3v').textContent = n; $('k3v').textContent = k;
+  const { ctx, W, H } = fitCanvas($('c3')), L = labeler(ctx, W, H);
+  const pad = 18, xOf = p => pad + p / M.RULER_MAX * (W - 2 * pad);
+  const lm = M.rulerPos(m), ln = M.rulerPos(n), mn = m * n, mk = Math.pow(m, k), kl = k * lm;
+  L.put(t('c3top'), [[8, 18]], { size: 12, weight: 600, bg: false });
+  L.put(t('c3bot'), [[8, 164]], { size: 12, weight: 600, bg: false });
+  const y1 = 100, y2 = 248;
+  ruler(ctx, L, W, y1, xOf, M.RULER_MAX); ruler(ctx, L, W, y2, xOf, M.RULER_MAX);
+  // top: m then n, end to end
+  if (lm > 0) arrow(ctx, xOf(0), y1 - 18, xOf(lm), y1 - 18, C.orange);
+  if (ln > 0) arrow(ctx, xOf(lm), y1 - 18, xOf(lm + ln), y1 - 18, C.cyan);
+  dot(ctx, xOf(lm + ln), y1, 5, C.white);
+  line(ctx, [[xOf(lm + ln), y1 - 30], [xOf(lm + ln), y1]], C.white, 1, [2, 3]);
+  L.reserve(xOf(0) - 2, y1 - 24, xOf(lm + ln) + 2, y1 - 12);
+  L.put(`${m} × ${n} = ${mn}`, [[xOf(lm + ln), y1 - 36, 'center'], [xOf(lm + ln) - 4, y1 - 36, 'right'], [xOf(lm + ln) + 4, y1 - 36]], { color: C.white, weight: 600 });
+  if (lm > 0) L.put('log₂ ' + m, [[xOf(lm / 2), y1 - 50, 'center'], [xOf(lm / 2), y1 - 64, 'center']], { color: C.orange, size: 10.5 });
+  if (ln > 0) L.put('log₂ ' + n, [[xOf(lm + ln / 2), y1 - 50, 'center'], [xOf(lm + ln / 2), y1 - 64, 'center']], { color: C.cyan, size: 10.5 });
+  // bottom: k copies of the same length
+  const end = Math.min(kl, M.RULER_MAX);
+  for (let i = 0; i < k; i++) {
+    const a0 = i * lm, a1 = Math.min((i + 1) * lm, M.RULER_MAX);
+    if (a0 >= M.RULER_MAX || lm === 0) break;
+    arrow(ctx, xOf(a0), y2 - 18, xOf(a1), y2 - 18, i % 2 ? '#4fb989' : C.green);
+  }
+  dot(ctx, xOf(end), y2, 5, C.white);
+  L.reserve(xOf(0) - 2, y2 - 24, xOf(end) + 2, y2 - 12);
+  const off = kl > M.RULER_MAX + 1e-9;
+  L.put(`${m}${sup(k)} = ${big(mk)}${off ? ' →' : ''}`, [[xOf(end), y2 - 36, 'center'], [xOf(end) - 4, y2 - 36, 'right'], [xOf(end) + 4, y2 - 36]], { color: C.white, weight: 600 });
+  $('r3').textContent = t('s3readout', { m, n, k, lm: fmt(lm, 3), ln: fmt(ln, 3), sum: fmt(lm + ln, 3), psum: M.isWhole(lm + ln) ? pw(2, Math.round(lm + ln)) : '2^' + fmt(lm + ln, 3), pk: pw(m, k), mn, kl: fmt(kl, 3), mk: big(mk), off: off ? t('offRuler') : '' });
+}
+
+/* ---------- step 4: log scale ---------- */
+const s4 = { log: false, tick: 2 };
+function draw4() {
+  const r = num('r4'); $('r4v').textContent = fmt(r);
+  $('axLin').setAttribute('aria-pressed', String(!s4.log)); $('axLog').setAttribute('aria-pressed', String(s4.log));
+  $('tk2').setAttribute('aria-pressed', String(s4.tick === 2)); $('tk10').setAttribute('aria-pressed', String(s4.tick === 10));
+  $('tk2').disabled = $('tk10').disabled = !s4.log;
+  const { ctx, W, H } = fitCanvas($('c4')), L = labeler(ctx, W, H);
+  const P = { l: 56, r: W - 14, t: 32, b: H - 40 };
+  const Tmax = 24, top = Math.max(M.growth(r, Tmax), M.addPlan(Tmax));
+  const X = v => P.l + v / Tmax * (P.r - P.l);
+  let Y, ticks = [];
+  if (s4.log) {
+    const L2max = Math.log2(top);
+    Y = v => P.b - Math.log2(Math.max(v, 1)) / L2max * (P.b - P.t);
+    const base = s4.tick, kmax = Math.floor(Math.log(top) / Math.log(base) + 1e-9);
+    const minPx = 20, pxPer = (P.b - P.t) / L2max * Math.log2(base);
+    const every = Math.max(1, Math.ceil(minPx / pxPer));
+    for (let k = 0; k <= kmax; k += every) ticks.push({ v: Math.pow(base, k), s: k === 0 ? '1' : base + sup(k) });
+  } else {
+    const tk = niceTicks(top, 4), yMax = tk[tk.length - 1];
+    Y = v => P.b - v / yMax * (P.b - P.t);
+    ticks = tk.map(v => ({ v, s: compact(v) }));
+  }
+  L.put(t(s4.log ? 'c4titleLog' : 'c4titleLin'), [[8, 18]], { size: 12, weight: 600, bg: false });
+  ctx.save(); ctx.lineWidth = 1;
+  for (const k of ticks) { ctx.strokeStyle = C.grid; ctx.beginPath(); ctx.moveTo(P.l, Y(k.v)); ctx.lineTo(P.r, Y(k.v)); ctx.stroke(); }
+  ctx.strokeStyle = C.axis; ctx.beginPath(); ctx.moveTo(P.l, P.b); ctx.lineTo(P.r, P.b); ctx.stroke(); ctx.restore();
+  for (const k of ticks) L.put(k.s, [[P.l - 6, Y(k.v) + 4, 'right']], { color: C.muted, bg: false });
+  for (let h = 0; h <= 24; h += 6) L.put(String(h), [[X(h), P.b + 16, 'center']], { color: C.muted, bg: false });
+  L.put(t('c4x'), [[P.r, P.b + 32, 'right']], { color: C.muted, bg: false, size: 10.5 });
+  const ptsE = [], ptsA = [];
+  for (let i = 0; i <= 240; i++) { const v = i / 240 * Tmax; ptsE.push([X(v), Y(M.growth(r, v))]); ptsA.push([X(v), Y(M.addPlan(v))]); }
+  clipRect(ctx, P); line(ctx, ptsA, C.orange, 2.2); line(ctx, ptsE, C.cyan, 2.6); ctx.restore();
+  const T = M.doublingTime(r);
+  for (let k = 1; k * T <= Tmax + 1e-9; k++) dot(ctx, X(k * T), Y(Math.pow(2, k)), 3.2, C.white);
+  const y24 = M.growth(r, Tmax), l2 = Math.log2(y24), l10 = Math.log10(y24);
+  for (let i = 200; i < 240; i += 4) { L.reserve(ptsE[i][0] - 2, ptsE[i + 4][1] - 2, ptsE[i + 4][0] + 2, ptsE[i][1] + 2); L.reserve(ptsA[i][0] - 2, ptsA[i + 4][1] - 2, ptsA[i + 4][0] + 2, ptsA[i][1] + 2); }
+  L.put(`${fmt(r)}²⁴`, [[X(Tmax) - 8, Y(y24) + 16, 'right'], [X(Tmax) - 14, Y(y24) + 4, 'right'], [X(Tmax) - 30, Y(y24) + 20, 'right']], { color: C.cyan, weight: 600 });
+  L.put('1 + 3t', [[X(Tmax) - 6, Y(M.addPlan(Tmax)) - 8, 'right'], [X(Tmax) - 6, Y(M.addPlan(Tmax)) + 16, 'right'], [X(16), Y(M.addPlan(16)) - 10, 'center'], [X(16), Y(M.addPlan(16)) + 16, 'center']], { color: C.orange });
+  $('out4').textContent = t('s4readout', { r: fmt(r), T: fmt(T, 2), r72: fmt(M.rule72(r), 2), note: t(M.rule72Close(r) ? 'r72good' : 'r72bad'), y24: big(y24), l2: fmt(l2, 2), l10: fmt(l10, 2), ratio: fmt(l2 / l10, 3) });
+}
+
+/* ---------- step 5: quiz ---------- */
+function checkQuiz() {
+  [['q1', 'f1', M.QUIZ.q1, v => fmt(v, 0)], ['q2', 'f2', M.QUIZ.q2, v => fmt(v, 0)], ['q3', 'f3', M.QUIZ.q3, v => big(v)]].forEach(([q, f, v, show]) => {
+    const pick = document.querySelector(`input[name="${q}"]:checked`), el = $(f);
+    if (!pick) { el.textContent = t('q0'); el.className = 'quiz-feedback bad'; el.dataset.state = 'empty'; return; }
+    const ok = pick.value === M.quizKey(q);
+    el.textContent = t(q + (ok ? 'ok' : 'no'), { v: show(v), pick: t(q + pick.value) });
+    el.className = 'quiz-feedback' + (ok ? '' : ' bad'); el.dataset.state = ok ? 'correct' : 'wrong';
   });
+}
+
+function refresh() {
+  draw0(); draw1(); draw2(); draw3(); draw4();
+  ['f1', 'f2', 'f3'].forEach(id => { if ($(id).dataset.state) checkQuiz(); });
+}
+
+function setup() {
+  $('t0').addEventListener('input', () => { stopAnim('s0'); s0.playing = false; draw0(); });
+  $('play0').addEventListener('click', () => {
+    s0.playing = true;
+    animate('s0', 24 * 280, p => { $('t0').value = Math.round(p * 24); draw0(); }, () => { s0.playing = false; draw0(); });
+  });
+
+  $('a1').addEventListener('input', draw1);
+  $('a1').addEventListener('change', () => { recordGhost(num('a1')); draw1(); });
+  $('x1').addEventListener('input', draw1);
+  [['a1p2', 2], ['a1p1', 1], ['a1ph', 0.5]].forEach(([id, v]) => $(id).addEventListener('click', () => { recordGhost(num('a1')); $('a1').value = v; recordGhost(v); draw1(); }));
+  $('clear1').addEventListener('click', () => { s1.ghosts = []; draw1(); });
+  recordGhost(num('a1'));
+
+  [['b2', 2], ['b3', 3], ['b10', 10]].forEach(([id, v]) => $(id).addEventListener('click', () => { stopAnim('s2'); s2.base = v; s2.shown = -1; draw2(); }));
+  $('y2').addEventListener('input', () => { stopAnim('s2'); s2.y = num('y2'); s2.shown = -1; draw2(); });
+  [['p8', 8], ['p32', 32], ['p6', 6], ['p18', 1 / 8]].forEach(([id, v]) => $(id).addEventListener('click', () => setTarget(v)));
+  $('bisect2').addEventListener('click', () => {
+    const steps = HALVINGS + 1;
+    s2.shown = 0; draw2();
+    animate('s2', steps * 650, p => { s2.shown = Math.min(steps, Math.floor(p * (steps + 1))); draw2(); });
+  });
+
+  ['m3', 'n3', 'k3'].forEach(id => $(id).addEventListener('input', draw3));
+  $('r4').addEventListener('input', draw4);
+  $('axLin').addEventListener('click', () => { s4.log = false; draw4(); });
+  $('axLog').addEventListener('click', () => { s4.log = true; draw4(); });
+  $('tk2').addEventListener('click', () => { s4.tick = 2; draw4(); });
+  $('tk10').addEventListener('click', () => { s4.tick = 10; draw4(); });
+  $('checkQuiz').addEventListener('click', checkQuiz);
+
+  const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) links.forEach((l, i) => l.classList.toggle('active', i === steps.indexOf(e.target)));
+    }), { rootMargin: '-25% 0px -60% 0px' });
+    steps.forEach(s => io.observe(s));
+  }
+  let rz = null;
+  window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
+  window.refreshLesson = refresh;
+  refresh();
+}
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
 })();
-
-/* ============ 步骤导航高亮（照 derivative） ============ */
-(function(){
-  var links = document.querySelectorAll('.nav-step');
-  if (!links.length || !('IntersectionObserver' in window)) return;
-  var map = {};
-  links.forEach(function(a){ map[a.getAttribute('href').slice(1)] = a; });
-  var visible = {};
-  var io = new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if (en.isIntersecting) visible[en.target.id] = en.boundingClientRect.top;
-      else delete visible[en.target.id];
-    });
-    var ids = Object.keys(visible);
-    if (!ids.length) return;
-    ids.sort(function(a, b){ return Math.abs(visible[a]) - Math.abs(visible[b]); });
-    links.forEach(function(a){ a.classList.remove('active'); });
-    var cur = map[ids[0]];
-    if (cur) cur.classList.add('active');
-  }, { rootMargin: '-45% 0px -45% 0px' });
-  document.querySelectorAll('section.step').forEach(function(s){ io.observe(s); });
-})();
-
-function $(id){ return document.getElementById(id); }
-function clamp(v, lo, hi){ return v < lo ? lo : (v > hi ? hi : v); }
-function tickTxt(v){ return String(v).replace(/-/g, '−'); }
-
-var _roCache = {};
-function setRO(id, html){
-  if (_roCache[id] === html) return;
-  _roCache[id] = html;
-  var el = $(id);
-  if (el) el.innerHTML = html;
-}
-
-var COL = {
-  cyan: '#6ee7ff', orange: '#ffb454', red: '#ff7a93', green: '#7ee2a8',
-  ink: '#e8edf4', mut: '#9aa7b8', grid: 'rgba(57,70,94,.35)', axis: '#5b6b84', white: '#ffffff'
-};
-
-function plotGeom(cv, xr, yr){
-  var W = cv.width, H = cv.height;
-  var left = 46, right = W - 12, top = 12, bottom = H - 28;
-  var X = function(x){ return left + (x - xr[0]) / (xr[1] - xr[0]) * (right - left); };
-  var Y = function(y){ return bottom - (y - yr[0]) / (yr[1] - yr[0]) * (bottom - top); };
-  return { W: W, H: H, xr: xr, yr: yr, X: X, Y: Y,
-    invX: function(px){ return xr[0] + (px - left) / (right - left) * (xr[1] - xr[0]); },
-    invY: function(py){ return yr[0] + (bottom - py) / (bottom - top) * (yr[1] - yr[0]); } };
-}
-function drawGrid(ctx, g, opt){
-  opt = opt || {};
-  ctx.lineWidth = 1;
-  var x, y;
-  if (opt.gx) for (x = Math.ceil(g.xr[0] / opt.gx) * opt.gx; x <= g.xr[1] + 1e-9; x += opt.gx){
-    if (Math.abs(x) < 1e-9) continue;
-    ctx.strokeStyle = COL.grid;
-    ctx.beginPath(); ctx.moveTo(g.X(x), g.Y(g.yr[0])); ctx.lineTo(g.X(x), g.Y(g.yr[1])); ctx.stroke();
-  }
-  if (opt.gy) for (y = Math.ceil(g.yr[0] / opt.gy) * opt.gy; y <= g.yr[1] + 1e-9; y += opt.gy){
-    if (Math.abs(y) < 1e-9) continue;
-    ctx.strokeStyle = COL.grid;
-    ctx.beginPath(); ctx.moveTo(g.X(g.xr[0]), g.Y(y)); ctx.lineTo(g.X(g.xr[1]), g.Y(y)); ctx.stroke();
-  }
-  ctx.strokeStyle = COL.axis; ctx.lineWidth = 1.4;
-  if (g.yr[0] < 0 && g.yr[1] > 0){ ctx.beginPath(); ctx.moveTo(g.X(g.xr[0]), g.Y(0)); ctx.lineTo(g.X(g.xr[1]), g.Y(0)); ctx.stroke(); }
-  if (g.xr[0] < 0 && g.xr[1] > 0){ ctx.beginPath(); ctx.moveTo(g.X(0), g.Y(g.yr[0])); ctx.lineTo(g.X(0), g.Y(g.yr[1])); ctx.stroke(); }
-  ctx.fillStyle = COL.mut; ctx.font = '11px system-ui, sans-serif';
-  ctx.textAlign = 'center'; ctx.textBaseline = 'top';
-  if (opt.lx) for (x = Math.ceil(g.xr[0] / opt.lx) * opt.lx; x <= g.xr[1] + 1e-9; x += opt.lx){
-    if (Math.abs(x) < 1e-9) continue;
-    ctx.fillText(tickTxt(fmtPlain(Math.round(x * 100) / 100, 2)), g.X(x), g.Y(0) + 5);
-  }
-  ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
-  if (opt.ly) for (y = Math.ceil(g.yr[0] / opt.ly) * opt.ly; y <= g.yr[1] + 1e-9; y += opt.ly){
-    if (Math.abs(y) < 1e-9) continue;
-    ctx.fillText(tickTxt(fmtPlain(Math.round(y * 100) / 100, 2)), g.X(g.xr[0]) + 4, g.Y(y));
-  }
-  if (opt.xName){ ctx.textAlign = 'right'; ctx.fillStyle = COL.mut; ctx.fillText(opt.xName, g.X(g.xr[1]) - 2, g.Y(0) - 10); }
-  if (opt.yName){ ctx.textAlign = 'left'; ctx.fillStyle = COL.mut; ctx.fillText(opt.yName, g.X(0) + 6, g.Y(g.yr[1]) + 8); }
-}
-function drawCurve(ctx, g, fn, xa, xb, color, width){
-  ctx.strokeStyle = color; ctx.lineWidth = width || 2.4; ctx.beginPath();
-  var N = 220, started = false;
-  for (var i = 0; i <= N; i++){
-    var x = xa + (xb - xa) * i / N, y = fn(x);
-    if (!isFinite(y)){ started = false; continue; }
-    var px = g.X(x), py = g.Y(clamp(y, g.yr[0] - 2, g.yr[1] + 2));
-    if (!started){ ctx.moveTo(px, py); started = true; } else ctx.lineTo(px, py);
-  }
-  ctx.stroke();
-}
-function drawLine2(ctx, g, x1, y1, x2, y2, color, width, dash){
-  ctx.strokeStyle = color; ctx.lineWidth = width || 2; ctx.setLineDash(dash || []);
-  ctx.beginPath(); ctx.moveTo(g.X(x1), g.Y(y1)); ctx.lineTo(g.X(x2), g.Y(y2)); ctx.stroke();
-  ctx.setLineDash([]);
-}
-function drawDot(ctx, g, x, y, color, r, ring){
-  ctx.beginPath(); ctx.arc(g.X(x), g.Y(y), r || 6, 0, Math.PI * 2);
-  ctx.fillStyle = color; ctx.fill();
-  if (ring){ ctx.strokeStyle = COL.white; ctx.lineWidth = 1.6; ctx.stroke(); }
-}
-function cText(ctx, txt, px, py, color, size, align, bold){
-  ctx.fillStyle = color; ctx.font = (bold ? '700 ' : '') + (size || 13) + 'px system-ui, sans-serif';
-  ctx.textAlign = align || 'left'; ctx.textBaseline = 'middle';
-  ctx.fillText(txt, px, py);
-}
-function cTextTag(ctx, txt, px, py, color){
-  ctx.font = '700 12.5px system-ui, sans-serif';
-  var w = ctx.measureText(txt).width + 12;
-  ctx.fillStyle = 'rgba(13,17,23,.82)';
-  ctx.fillRect(px - 2, py - 10, w, 20);
-  ctx.fillStyle = color; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
-  ctx.fillText(txt, px + 4, py);
-}
-
-/* ================= 状态 ================= */
-var geoms = {};
-var S0 = { tp: 0, playing: false };          /* tp：0..100（÷10 = 小时） */
-var S1 = { ai: 200, xi: 10 };                /* ai：底数×100；xi：探针 x×10 */
-var S2 = { base: 2, tgt: 8 };
-var S3 = { rule: 1 };
-var Q1 = { picked: [], done: false };
-var Q1_OPTS = ['3', '−3', '8', '−1/3'], Q1_ANS = '−3';
-var Q2 = { picked: [], done: false };
-var Q2_OPTS = ['3', '4', '9', '27'], Q2_ANS = '4';
-var Q3 = { picked: null, done: false };
-
-var S2CFG = {
-  2:  { xr: [-3.6, 5.7], yr: [-1.5, 35],   presets: [0.5, 1, 2, 4, 6, 8, 16, 32], def: 8,    min: 0.1, gx: 1,   gy: 4,   lx: 1,   ly: 4 },
-  3:  { xr: [-2.6, 4.7], yr: [-4, 96],     presets: [1, 3, 9, 27, 30, 81],        def: 81,   min: 0.1, gx: 1,   gy: 12,  lx: 1,   ly: 12 },
-  10: { xr: [-0.7, 3.5], yr: [-45, 1130],  presets: [1, 10, 100, 500, 1000],      def: 1000, min: 1,   gx: 0.5, gy: 150, lx: 0.5, ly: 150 }
-};
-
-/* ================= 第 0 步：翻倍的世界 ================= */
-var s0Timer = null, s0Token = 0;
-function s0StopPlay(){
-  s0Token++;
-  if (s0Timer){ clearInterval(s0Timer); s0Timer = null; }
-  S0.playing = false;
-}
-function s0SyncPlayBtn(){
-  var b = $('s0-play');
-  b.textContent = S0.playing ? t('s0pause') : (S0.tp >= 100 ? t('s0replay') : t('s0play'));
-  b.classList.toggle('primary', !S0.playing);
-}
-function renderS0(){
-  var cv = regCanvas($('s0-canvas')); fitCanvas(cv);
-  var ctx = cv.getContext('2d'); ctx.clearRect(0, 0, cv.width, cv.height);
-  var g = plotGeom(cv, [-0.4, 10.6], [-70, 1150]);
-  geoms.s0 = g;
-  drawGrid(ctx, g, { gx: 1, gy: 200, lx: 1, ly: 200, xName: 't', yName: t('cNum') });
-  drawCurve(ctx, g, function(x){ return linAt(x); }, 0, 10.2, COL.orange, 2.2);
-  drawCurve(ctx, g, function(x){ return dblAt(x); }, 0, 10.15, COL.cyan, 2.6);
-  for (var k = 0; k <= 10; k++){
-    drawDot(ctx, g, k, dblAt(k), COL.cyan, 4.5, false);
-    drawDot(ctx, g, k, linAt(k), COL.orange, 4, false);
-  }
-  cTextTag(ctx, t('cDbl'), g.X(7.55), g.Y(470), COL.cyan);
-  cTextTag(ctx, t('cLin'), g.X(7.3), g.Y(120), COL.orange);
-  /* 探针 */
-  var tp = S0.tp / 10, dv = dblAt(tp), lv = linAt(tp);
-  drawLine2(ctx, g, tp, dv, tp, 0, COL.green, 1.2, [4, 4]);
-  drawDot(ctx, g, tp, dv, COL.green, 6.5, true);
-  drawDot(ctx, g, tp, lv, COL.green, 5.5, true);
-  cTextTag(ctx, '2^' + fmtPlain(tp, 1) + ' = ' + fmtShow(dv), g.X(tp) + 8, g.Y(dv) - 14, COL.green);
-  /* 控件与读数 */
-  $('s0-t').value = S0.tp;
-  $('s0-t-val').textContent = 't = ' + fmtPlain(tp, 1) + ' h';
-  s0SyncPlayBtn();
-  $('s0-prog').textContent = (S0.playing || S0.tp > 0) ? t('s0prog', { n: S0.tp }) : '';
-  setRO('s0-probe', t('s0probe', { t: fmtPlain(tp, 1), d: fmtShow(dv), l: fmtShow(lv) }));
-  /* 数表 t = 0..6（两列同出，值全由 PURE 实算） */
-  var html = '<tr><th>' + t('s0thT') + '</th><th>' + t('s0thDbl') + '</th><th>' + t('s0thLin') + '</th></tr>';
-  for (var r = 0; r <= 6; r++){
-    html += '<tr><td>' + r + '</td><td class="hl">' + fmtInt(Math.round(dblAt(r))) + '</td><td class="hl2">' + fmtInt(Math.round(linAt(r))) + '</td></tr>';
-  }
-  var tbl = $('s0-table');
-  if (tbl._h !== html){ tbl._h = html; tbl.innerHTML = html; }
-}
-function s0TogglePlay(){
-  if (S0.playing){ s0StopPlay(); renderS0(); return; }
-  if (S0.tp >= 100) S0.tp = 0;
-  S0.playing = true;
-  var tk = ++s0Token;
-  renderS0();
-  s0Timer = setInterval(function(){
-    if (tk !== s0Token){ clearInterval(s0Timer); return; }
-    S0.tp += 1;
-    if (S0.tp >= 100){ S0.tp = 100; s0StopPlay(); }
-    renderS0();
-  }, 55);
-}
-
-/* ================= 第 1 步：指数函数与底数 ================= */
-function renderS1(){
-  var cv = regCanvas($('s1-canvas')); fitCanvas(cv);
-  var ctx = cv.getContext('2d'); ctx.clearRect(0, 0, cv.width, cv.height);
-  var g = plotGeom(cv, [-3.3, 3.3], [-0.8, 11]);
-  geoms.s1 = g;
-  drawGrid(ctx, g, { gx: 0.5, gy: 2, lx: 1, ly: 2, xName: 'x', yName: 'y' });
-  var a = S1.ai / 100;
-  if (a === 1){
-    drawLine2(ctx, g, -3.25, 1, 3.25, 1, COL.cyan, 2.6, null);
-  } else {
-    var xTop = Math.log(10.7) / Math.log(a); /* a^x = 10.7 处的 x（a<1 时为负） */
-    var xa = a > 1 ? -3.25 : Math.max(-3.25, xTop);
-    var xb = a > 1 ? Math.min(3.25, xTop) : 3.25;
-    drawCurve(ctx, g, function(x){ return powB(a, x); }, xa, xb, COL.cyan, 2.6);
-  }
-  /* (0,1) 锚点：所有 a^x 都过 */
-  drawDot(ctx, g, 0, 1, COL.orange, 6.5, true);
-  cTextTag(ctx, t('cOrigin'), g.X(0) + 8, g.Y(1) + 16, COL.orange);
-  /* 探针：v 出图幅（>11）时点位钳在图顶——钳位点画空心 + 朝图外的箭头示意出界，
-     坐标标签翻入画布内完整显示并附「↑ 图外」；真值仍由下方读数给出 */
-  var x = S1.xi / 10, v = powB(a, x);
-  var offTop = v > 11;
-  var yShown = offTop ? 11 : v;
-  drawLine2(ctx, g, x, yShown, x, 0, COL.green, 1.2, [4, 4]);
-  if (!offTop) drawLine2(ctx, g, x, v, 0, v, COL.green, 1.2, [4, 4]);
-  var dotPx = g.X(x), dotPy = g.Y(yShown);
-  if (offTop){
-    ctx.beginPath(); ctx.arc(dotPx, dotPy, 6.5, 0, Math.PI * 2);
-    ctx.strokeStyle = COL.green; ctx.lineWidth = 2; ctx.stroke();
-    ctx.beginPath();
-    ctx.moveTo(dotPx, dotPy - 10); ctx.lineTo(dotPx, 5);
-    ctx.moveTo(dotPx - 4.5, 10); ctx.lineTo(dotPx, 3.5); ctx.lineTo(dotPx + 4.5, 10);
-    ctx.stroke();
-  } else {
-    drawDot(ctx, g, x, v, COL.green, 6.5, true);
-  }
-  var probeLab = '(' + fmtPlain(x, 1) + ', ' + fmtShow(v) + ')' + (offTop ? ' ' + t('cOff') : '');
-  ctx.font = '700 12.5px system-ui, sans-serif';
-  var labW = ctx.measureText(probeLab).width + 12;
-  var tagX = dotPx + 8;
-  if (tagX + labW > g.W - 2) tagX = dotPx - 10 - labW;
-  if (tagX < 2) tagX = 2;
-  cTextTag(ctx, probeLab, tagX, offTop ? dotPy + 20 : dotPy - 14, COL.green);
-  /* 控件与读数：底数跨 1，结论句同帧翻转 */
-  $('s1-a').value = S1.ai;
-  $('s1-a-val').textContent = 'a = ' + fmtPlain(a, 2);
-  $('s1-x').value = S1.xi;
-  $('s1-x-val').textContent = 'x = ' + fmtPlain(x, 1);
-  var aTxt = fmtPlain(a, 2);
-  setRO('s1-ro', a > 1 ? t('s1roGrow', { a: aTxt }) : (a === 1 ? t('s1roFlat') : t('s1roDecay', { a: aTxt })));
-  setRO('s1-probe', t('s1probe', { x: fmtPlain(x, 1), a: aTxt, v: fmtShow(v) }));
-}
-
-/* ================= 第 2 步：对数登场 ================= */
-function s2Sol(){
-  return logB(S2.base, S2.tgt);
-}
-function renderS2(){
-  var cfg = S2CFG[S2.base];
-  var cv = regCanvas($('s2-canvas')); fitCanvas(cv);
-  var ctx = cv.getContext('2d'); ctx.clearRect(0, 0, cv.width, cv.height);
-  var g = plotGeom(cv, cfg.xr, cfg.yr);
-  geoms.s2 = g;
-  drawGrid(ctx, g, { gx: cfg.gx, gy: cfg.gy, lx: cfg.lx, ly: cfg.ly, xName: 'x', yName: 'y' });
-  drawCurve(ctx, g, function(x){ return powB(S2.base, x); }, cfg.xr[0] + 0.05, cfg.xr[1] - 0.05, COL.cyan, 2.6);
-  /* 目标线与交点 */
-  var sol = s2Sol();
-  drawLine2(ctx, g, cfg.xr[0], S2.tgt, cfg.xr[1], S2.tgt, COL.orange, 1.8, [7, 5]);
-  drawLine2(ctx, g, sol, S2.tgt, sol, 0, COL.green, 1.2, [4, 4]);
-  drawLine2(ctx, g, sol, S2.tgt, 0, S2.tgt, COL.green, 1.2, [4, 4]);
-  drawDot(ctx, g, sol, S2.tgt, COL.green, 7, true);
-  cTextTag(ctx, t('cTarget') + ' = ' + fmtPlain(S2.tgt, 2), g.X(cfg.xr[0]) + 6, g.Y(S2.tgt) - 16, COL.orange);
-  cTextTag(ctx, 'x ' + (snapInt(sol) !== null ? '= ' + fmtInt(snapInt(sol)) : fmtShow(sol)), g.X(sol) + 8, g.Y(S2.tgt) + 16, COL.green);
-  /* 底数按钮与预设按钮 */
-  document.querySelectorAll('.s2base').forEach(function(b){
-    b.classList.toggle('active', parseFloat(b.getAttribute('data-base')) === S2.base);
-  });
-  var box = $('s2-presets');
-  if (box.dataset.base !== String(S2.base)){
-    box.dataset.base = String(S2.base);
-    box.innerHTML = '';
-    cfg.presets.forEach(function(p){
-      var btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'btn mode tgtp';
-      btn.setAttribute('data-y', String(p));
-      btn.textContent = fmtPlain(p, 2);
-      btn.addEventListener('click', function(){ S2.tgt = p; renderS2(); });
-      box.appendChild(btn);
-    });
-  }
-  document.querySelectorAll('.tgtp').forEach(function(b){
-    b.classList.toggle('active', Math.abs(parseFloat(b.getAttribute('data-y')) - S2.tgt) < 1e-12);
-  });
-  /* 读数：精确整数用等号，写不尽用 ≈ 并亮出它的准确名字 */
-  var si = snapInt(sol);
-  setRO('s2-ro', t('s2ro', {
-    tgt: fmtPlain(S2.tgt, 2), base: S2.base,
-    sol: si !== null ? '= ' + fmtInt(si) : fmtShow(sol)
-  }));
-  setRO('s2-approx', si !== null ? '' : t('s2roApprox', { base: S2.base, tgt: fmtPlain(S2.tgt, 2), sol: fmtShow(sol) }));
-  /* 问答表（四组全由 logB 实算） */
-  var html = '<tr><th>' + t('s2qaH1') + '</th><th>' + t('s2qaH2') + '</th><th>' + t('s2qaH3') + '</th></tr>';
-  QA_ROWS.forEach(function(pair){
-    var b = pair[0], y = pair[1], ans = snapInt(qaAnswer(b, y));
-    html += '<tr><td>' + b + '<sup>?</sup> = ' + y + '</td><td class="hl">' + (ans !== null ? fmtInt(ans) : fmtShow(qaAnswer(b, y))) +
-      '</td><td class="hl2">log<sub>' + b + '</sub>' + y + ' = ' + (ans !== null ? fmtInt(ans) : fmtShow(qaAnswer(b, y))) + '</td></tr>';
-  });
-  var tbl = $('s2-table');
-  if (tbl._h !== html){ tbl._h = html; tbl.innerHTML = html; }
-}
-
-/* ================= 第 3 步：三把尺子 ================= */
-var S3_HILITE = { 1: [2, 3, 5], 2: [2, 6], 3: [5] }; /* 各尺子点亮的 x（点是 (x, 2^x)） */
-function renderS3(){
-  var cv = regCanvas($('s3-canvas')); fitCanvas(cv);
-  var ctx = cv.getContext('2d'); ctx.clearRect(0, 0, cv.width, cv.height);
-  var g = plotGeom(cv, [-0.35, 6.35], [-2.5, 70]);
-  geoms.s3 = g;
-  drawGrid(ctx, g, { gx: 1, gy: 8, lx: 1, ly: 8, xName: 'x', yName: 'y' });
-  drawCurve(ctx, g, function(x){ return powB(2, x); }, -0.3, 6.15, COL.cyan, 2.6);
-  [2, 3, 5, 6].forEach(function(px){
-    var py = powB(2, px);
-    var on = S3_HILITE[S3.rule].indexOf(px) >= 0;
-    drawDot(ctx, g, px, py, on ? COL.orange : COL.mut, on ? 7 : 5, on);
-    if (on) cTextTag(ctx, '(' + px + ', ' + fmtInt(Math.round(py)) + ')', g.X(px) + 8, g.Y(py) - 14, COL.orange);
-  });
-  ['s3-r1', 's3-r2', 's3-r3'].forEach(function(id, i){
-    $(id).classList.toggle('active', S3.rule === i + 1);
-  });
-  var rv = ruleVals();
-  if (S3.rule === 1){
-    setRO('s3-ro', t('s3ro1', { l8: fmtShow(rv.l8), l4: fmtShow(rv.l4), l32: fmtShow(rv.l32) }));
-  } else if (S3.rule === 2){
-    setRO('s3-ro', t('s3ro2', { l64: fmtShow(rv.l64), l4: fmtShow(rv.l4), p: fmtShow(rv.p3) }));
-  } else {
-    setRO('s3-ro', t('s3ro3', { a: fmtShow(rv.l32), b: fmtShow(rv.l32b10) }));
-  }
-}
-
-/* ================= 第 4 步：自测 ================= */
-function renderQ1(){
-  Q1_OPTS.forEach(function(v, i){
-    var b = $('s4q1-o' + i);
-    b.classList.toggle('correct', Q1.done && v === Q1_ANS);
-    b.classList.toggle('wrong', Q1.picked.indexOf(v) >= 0);
-    b.disabled = Q1.done || Q1.picked.indexOf(v) >= 0;
-  });
-  if (Q1.done) setRO('s4q1-fb', t('q1ok'));
-  else if (Q1.picked.length) setRO('s4q1-fb', t('q1no'));
-  else setRO('s4q1-fb', '');
-}
-function renderQ2(){
-  Q2_OPTS.forEach(function(v, i){
-    var b = $('s4q2-o' + i);
-    b.classList.toggle('correct', Q2.done && v === Q2_ANS);
-    b.classList.toggle('wrong', Q2.picked.indexOf(v) >= 0);
-    b.disabled = Q2.done || Q2.picked.indexOf(v) >= 0;
-  });
-  if (Q2.done) setRO('s4q2-fb', t('q2ok'));
-  else if (Q2.picked.length) setRO('s4q2-fb', t('q2no'));
-  else setRO('s4q2-fb', '');
-}
-function renderQ3(){
-  var bt = $('s4q3-true'), bf = $('s4q3-false');
-  bt.classList.toggle('wrong', Q3.picked === 'true');
-  bt.disabled = Q3.done || Q3.picked === 'true';
-  bf.classList.toggle('correct', Q3.done);
-  bf.disabled = Q3.done;
-  if (Q3.done) setRO('s4q3-fb', t('q3ok'));
-  else if (Q3.picked === 'true') setRO('s4q3-fb', t('q3no'));
-  else setRO('s4q3-fb', '');
-}
-
-function renderAll(){ renderS0(); renderS1(); renderS2(); renderS3(); renderQ1(); renderQ2(); renderQ3(); }
-
-/* ================= 事件 ================= */
-function dragOn(cvId, geomKey, axis, cb){
-  var cv = $(cvId), drag = false;
-  function pos(e){
-    var r = cv.getBoundingClientRect();
-    var g = geoms[geomKey];
-    if (!g) return null;
-    if (axis === 'x') return g.invX((e.clientX - r.left) * cv.width / r.width);
-    return g.invY((e.clientY - r.top) * cv.height / r.height);
-  }
-  cv.addEventListener('pointerdown', function(e){
-    var v = pos(e); if (v === null) return;
-    drag = true;
-    try { cv.setPointerCapture(e.pointerId); } catch (err) { /* 合成事件无活动指针，忽略 */ }
-    cb(v);
-  });
-  cv.addEventListener('pointermove', function(e){ if (drag) { var v = pos(e); if (v !== null) cb(v); } });
-  cv.addEventListener('pointerup', function(){ drag = false; });
-  cv.addEventListener('pointercancel', function(){ drag = false; });
-}
-function init(){
-  /* 第 0 步 */
-  $('s0-play').addEventListener('click', s0TogglePlay);
-  $('s0-t').addEventListener('input', function(e){
-    s0StopPlay(); S0.tp = +e.target.value; renderS0();
-  });
-  $('s0-start').addEventListener('click', function(){
-    document.getElementById('step1').scrollIntoView({ behavior: 'smooth' });
-  });
-  /* 第 1 步 */
-  $('s1-a').addEventListener('input', function(e){ S1.ai = +e.target.value; renderS1(); });
-  $('s1-x').addEventListener('input', function(e){ S1.xi = +e.target.value; renderS1(); });
-  dragOn('s1-canvas', 's1', 'x', function(x){
-    S1.xi = clamp(Math.round(x * 10), -30, 30); renderS1();
-  });
-  /* 第 2 步 */
-  document.querySelectorAll('.s2base').forEach(function(btn){
-    btn.addEventListener('click', function(){
-      var b = parseFloat(btn.getAttribute('data-base'));
-      if (S2.base !== b){ S2.base = b; S2.tgt = S2CFG[b].def; }
-      renderS2();
-    });
-  });
-  dragOn('s2-canvas', 's2', 'y', function(y){
-    var cfg = S2CFG[S2.base];
-    var v = clamp(y, cfg.min, cfg.yr[1] * 0.97);
-    cfg.presets.forEach(function(p){
-      if (Math.abs(v - p) <= Math.max(0.03, 0.025 * p)) v = p;
-    });
-    S2.tgt = v;
-    renderS2();
-  });
-  /* 第 3 步 */
-  [['s3-r1', 1], ['s3-r2', 2], ['s3-r3', 3]].forEach(function(pair){
-    $(pair[0]).addEventListener('click', function(){ S3.rule = pair[1]; renderS3(); });
-  });
-  /* 第 4 步 */
-  Q1_OPTS.forEach(function(v, i){
-    $('s4q1-o' + i).addEventListener('click', function(){
-      if (Q1.done || Q1.picked.indexOf(v) >= 0) return;
-      if (v === Q1_ANS) Q1.done = true; else Q1.picked.push(v);
-      renderQ1();
-    });
-  });
-  Q2_OPTS.forEach(function(v, i){
-    $('s4q2-o' + i).addEventListener('click', function(){
-      if (Q2.done || Q2.picked.indexOf(v) >= 0) return;
-      if (v === Q2_ANS) Q2.done = true; else Q2.picked.push(v);
-      renderQ2();
-    });
-  });
-  $('s4q3-true').addEventListener('click', function(){
-    if (Q3.done || Q3.picked === 'true') return;
-    Q3.picked = 'true'; renderQ3();
-  });
-  $('s4q3-false').addEventListener('click', function(){
-    if (Q3.done) return;
-    Q3.done = true; renderQ3();
-  });
-  renderAll();
-  onLangRefresh(renderAll);
-  onRefit(renderAll);
-}
-document.addEventListener('DOMContentLoaded', init);
-
-/* 供自查 / 评审对账：纯函数 + 实时状态 + 画布几何 */
-window.EXPLOG = {
-  powB: powB, logB: logB, snapInt: snapInt, fmtInt: fmtInt, fmtPlain: fmtPlain,
-  fmtShow: fmtShow, isExactVal: isExactVal, dblAt: dblAt, linAt: linAt,
-  QA_ROWS: QA_ROWS, qaAnswer: qaAnswer, ruleVals: ruleVals, QUIZ: QUIZ, S2CFG: S2CFG,
-  state: { S0: S0, S1: S1, S2: S2, S3: S3, Q1: Q1, Q2: Q2, Q3: Q3 },
-  geoms: geoms
-};

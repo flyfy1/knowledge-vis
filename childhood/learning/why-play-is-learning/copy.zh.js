@@ -373,7 +373,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../../probability/stochastic/bandit-arms/\">多臂老虎机 · 探索还是利用</a>：<a href=\"../../../probability/stochastic/bandit-arms/#step1\">该课第 1 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.5": "<a href=\"../../../psychology/motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>：<a href=\"../../../psychology/motivation/what-keeps-us-going/#ch1\">该文第 1 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.1": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
   "site.rel.3": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>",
   "site.rel.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"

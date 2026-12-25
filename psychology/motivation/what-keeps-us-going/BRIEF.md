@@ -84,3 +84,9 @@ READY to register. Changes made in both languages:
 
 Verified-By: Claude Code (claude-opus-5-6), a separate session from the writer: both languages read in full; figures checked in the text of Deci 1999, Kivetz 2006, Bonezzi 2011, Emanuel 2022, Van den Broeck 2016 and 2021, Slemp 2018, DellaVigna and Pope; most other claims checked against abstracts; models recomputed independently; model, browser and canvas checks run; all labs looked at at 320 px in both languages.
 Not opened: full texts of Cameron and Pierce 1994, Cameron et al. 2001, Cerasoli 2014, Goswami and Urminsky 2017, the 2026 meta-analysis on financial incentives, Epton 2017; the two student goal experiments and Rozental 2018 were not rechecked.
+
+## Status 2026-12-25 (popular science only)
+
+Health and medicine on this site is explained and reported, never advised on. Earlier notes in this file that ask for advice, triage or a doctor's reading no longer apply. Hero: depression described by the US National Institute of Mental Health (page opened) instead of a call to see a doctor.
+
+Verified-By: Claude Code (claude-opus-5-6), the agent that made these changes; no doctor has checked the page.

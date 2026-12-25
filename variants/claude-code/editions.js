@@ -31,16 +31,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "bayes-updating",
-  "original": "bayes-updating",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "central-limit-theorem",
-  "original": "central-limit-theorem",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "z-transform",
   "original": "z-transform",
   "model": "claude-opus-5-5"
@@ -123,11 +113,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "derivative",
   "original": "derivative",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "exponents-logarithms",
-  "original": "exponents-logarithms",
   "model": "claude-opus-5-5"
  },
  {
@@ -306,11 +291,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "statistical-inference",
-  "original": "statistical-inference",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "robot-kinematics",
   "original": "robot-kinematics",
   "model": "claude-opus-5-5"
@@ -371,11 +351,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "natural-selection",
-  "original": "natural-selection",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "ph-scale",
   "original": "ph-scale",
   "model": "claude-opus-5-5"
@@ -383,11 +358,6 @@ window.CLAUDE_EDITIONS = [
  {
   "slug": "pressure",
   "original": "pressure",
-  "model": "claude-opus-5-5"
- },
- {
-  "slug": "resonance",
-  "original": "resonance",
   "model": "claude-opus-5-5"
  },
  {

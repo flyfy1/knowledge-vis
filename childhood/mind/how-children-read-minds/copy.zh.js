@@ -218,7 +218,7 @@ window.ESSAY_COPY.zh = {
   "ch5.u.big": "超过 1,000",
   "ch5.p3": "在作者假设的例子里，每一轮有 20 次看见了找对、6 次没看见也找对、1 次找错。本页照着他们的模型算，照抄式先占上风，到第 6 轮才被超过；论文没有印出是第几轮，不过图里的曲线也在第 5 轮和第 6 轮之间穿过中线。下面两个数只是本页算的：把“没看见也对”从 6 次减到 3 次，第 2 轮就超过了；加到 12 次，要等到第 13 轮。大人总像什么都知道，反而让孩子不容易发现别人会不知道。这是模型的推论，没有人在家里量过。",
   "ch5.p4": "还有一个不对称。用经历之前的设定，本页算出：“她没看见，却去了旧地方”在照抄式里只有 4.5% 的可能，“她没看见，却去了新地方”在看见式里有 20%。同样是意外，对照抄式打击更大。作者给三四岁的孩子看了两本结局不同的图画书，45 个孩子里有 10 个中途改了主意，都是在看到意外之后，从照抄式改成看见式，没有一个反过来（已演示，样本小）。",
-  "ch5.p5": "用证据一点一点改变看法，见《<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>》；简单的理论凭什么先占便宜，见《<a href=\"../../../philosophy/reasoning/how-science-decides/#ch5\">可证伪性是什么意思：科学和伪科学怎么区分</a>》第 5 章。大人为什么常常不肯改，见《<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch3\">确认偏误和达克效应：聪明人为什么也会信错</a>》第 3 章。",
+  "ch5.p5": "用证据一点一点改变看法，见《<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>》；简单的理论凭什么先占便宜，见《<a href=\"../../../philosophy/reasoning/how-science-decides/#ch5\">可证伪性是什么意思：科学和伪科学怎么区分</a>》第 5 章。大人为什么常常不肯改，见《<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch3\">确认偏误和达克效应：聪明人为什么也会信错</a>》第 3 章。",
   "ch5.limit": "模型只摆了两种想法，也没有说孩子的头脑里真的在算概率。它说明的是：慢慢改，也可以是讲道理的。",
   "ch6.title": "小孩为什么撒谎？偷看了却说没看",
   "toc.ch6": "偷看了却说没看",
@@ -371,7 +371,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>",
   "site.rel.2": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.3": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.4": "<a href=\"../../parenting/discipline-that-works/\">管教：什么真的管用</a>",
   "site.rel.5": "<a href=\"../../../language/origins/do-animals-have-language/\">动物有语言吗：从蜜蜂的舞蹈说起</a>",
   "site.rel.6": "<a href=\"../../../philosophy/mind/what-consciousness-is/\">意识是什么：几种理论，以及人工智能会不会有意识</a>"

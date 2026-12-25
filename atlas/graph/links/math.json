@@ -1,0 +1,2280 @@
+{
+ "schema": 1,
+ "package": "math",
+ "links": [
+  {
+   "edge": "complex:euler-identity-rotation",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "乘一个模为 1 的数只转不伸缩。那里让点每刻都朝垂直方向走，走半圈正好到 −1。",
+     "en": "Multiplying by a number of size 1 only turns, never stretches. There, a point always moves sideways and reaches −1 after half a turn."
+    },
+    "to": {
+     "zh": "乘以 i 为什么是转 90°？那里拖动两个箭头，看长度相乘、角度相加。",
+     "en": "Why is multiplying by i a 90° turn? Drag the two arrows there and see lengths multiply while angles add."
+    }
+   }
+  },
+  {
+   "edge": "complex:extended-number-systems",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "把整个复数平面包成一个球，顶上补一个点，1 ÷ 0 就有了去处。",
+     "en": "Wrap the whole complex plane into a sphere with one point added at the top, so that 1 ÷ 0 has somewhere to go."
+    },
+    "to": {
+     "zh": "铺满平面的复数也能相乘：长度相乘，角度相加。那里拖两个箭头试试。",
+     "en": "Complex numbers that fill the plane also multiply: lengths multiply and angles add. Drag two arrows there to try it."
+    }
+   }
+  },
+  {
+   "edge": "complex:mandelbrot-set",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "拿一个复数反复平方再加一个定数，有的冲出半径 2 的圆，有的永远留下。那里一步步看。",
+     "en": "Square a complex number again and again, then add a fixed one. Some runs break out of radius 2, others stay forever. Watch them there."
+    },
+    "to": {
+     "zh": "每一步都要把复数平方：长度平方，角度加倍。那里的两个箭头会算给你看。",
+     "en": "Each step squares the complex number: its length squares and its angle doubles. The two arrows there will show the working."
+    }
+   }
+  },
+  {
+   "edge": "unit-circle:complex",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "圆上的点也可以当成一个数。拿它去乘别的数，只转方向，不改长短。",
+     "en": "A point on the circle can also be a number. Multiply other numbers by it and only the direction turns, not the length."
+    },
+    "to": {
+     "zh": "模为 1 的数都在单位圆上。转了多少度，横纵坐标各是多少，那里拖着看。",
+     "en": "Every number of size 1 lies on the unit circle. Drag there to see how many degrees it turns, and its horizontal and vertical parts."
+    }
+   }
+  },
+  {
+   "edge": "coordinate-plane:latitude-longitude",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "地球上也用两个数定地址，格子却不一样大：到北纬 60°，经度一度的长度只剩一半。",
+     "en": "On Earth, two numbers also give an address, but the cells are unequal: at 60° N, a degree of longitude is only half as long."
+    },
+    "to": {
+     "zh": "两个数定一个地址，在平面上更简单：每一格都一样大，先横后纵。",
+     "en": "Two numbers make an address more simply on a plane: every cell is the same size, first across and then up."
+    }
+   }
+  },
+  {
+   "edge": "coordinate-plane:slope",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "会读地址以后，一条直线上的点都满足同一个式子。那里代进去就能验算。",
+     "en": "Once you can read addresses, all points on a line fit one equation. There, put a point in and check it."
+    },
+    "to": {
+     "zh": "把横坐标代进式子，得出纵坐标。哪个数在前、怎么数格子，那里从原点走给你看。",
+     "en": "Put x into the formula to get y. Which number comes first, and how do you count the cells? There, see it by walking out from the origin."
+    }
+   }
+  },
+  {
+   "edge": "negative-numbers:coordinate-plane",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "把这根带负数的数轴再竖起来一根，平面上每个点就都有了地址。",
+     "en": "Turn this number line with negatives upright to get a second one, and every point on the plane gets an address."
+    },
+    "to": {
+     "zh": "横轴和纵轴都要往 0 的另一边走。0 的另一边是些什么数，那里先讲。",
+     "en": "Both axes run on to the other side of 0. What numbers live on that side is explained first there."
+    }
+   }
+  },
+  {
+   "edge": "chicken-rabbit:equation-balance",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "也可以设兔子有 x 只，写成等式。那里看怎样在两边做同一件事，天平不倒。",
+     "en": "You can also let the rabbits be x and write an equation. Read there how the same thing is done to both sides, so the balance stays level."
+    },
+    "to": {
+     "zh": "不写等式也能解：先当全是鸡，再看多出几只脚。那里一步就算出兔子数。",
+     "en": "You can solve without an equation: first assume all are chickens, then count the extra legs. One step gives the rabbit count there."
+    }
+   }
+  },
+  {
+   "edge": "equation-balance:inequalities",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "天平要是本来就歪着呢？那里看 2 小于 5：两边同乘一个负数，大小会颠倒过来。",
+     "en": "What if the scale is tilted to begin with? There, 2 is less than 5, and multiplying both sides by a negative flips the order."
+    },
+    "to": {
+     "zh": "两边相等时，同加同减都不会倒。那里用天平看，只动一边会怎样。",
+     "en": "When both sides are equal, adding or subtracting the same amount keeps the balance. Use the scale there to see what one-sided changes do."
+    }
+   }
+  },
+  {
+   "edge": "equation-balance:simultaneous-equations",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "两个等式一起用，就是找两条直线的交点。那里看什么时候一个交点也没有。",
+     "en": "Using two equations together means finding where two lines meet. There, see when they have no meeting point at all."
+    },
+    "to": {
+     "zh": "解方程组每一步都要“两边同做一件事”。为什么这样不会出错，那里用天平看。",
+     "en": "Each step of solving a system does the same thing to both sides. Why this never goes wrong, see there with the balance."
+    }
+   }
+  },
+  {
+   "edge": "equation-balance:zero-over-zero-indeterminate",
+   "show": "contrast",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "两边同做一件事，有一样做不得：同乘 0。每个数都变成 0，原来是几就认不出了。",
+     "en": "One thing cannot be done to both sides: multiplying by 0. Every number becomes 0, and the original values can no longer be told apart."
+    },
+    "to": {
+     "zh": "两边同乘 2、同乘 3，天平都不倒。那里还能试试，只乘一边会怎样。",
+     "en": "Multiplying both sides by 2 or by 3 keeps the balance level. Try there too, to see what happens when only one side is multiplied."
+    }
+   }
+  },
+  {
+   "edge": "exp-log:musical-intervals",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "钢琴上每升一键，频率乘同一个倍数，升十二键正好翻倍。数键数就是在取对数。",
+     "en": "Each key up on a piano multiplies the frequency by the same factor, so twelve keys exactly double it. Counting keys takes a logarithm."
+    },
+    "to": {
+     "zh": "音高往上加一格，频率就乘一次。乘法怎样变成加法，那里用 8 × 4 = 32 当场对账。",
+     "en": "Each step up in pitch multiplies the frequency once. How multiplication turns into addition, check there with 8 × 4 = 32."
+    }
+   }
+  },
+  {
+   "edge": "exp-log:natural-logarithm",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "有一种对数问的是时间：按现有的量不停增长，长到几倍要多久。",
+     "en": "One kind of logarithm asks about time: with steady growth on what you have, how long does it take to reach a given multiple?"
+    },
+    "to": {
+     "zh": "ln 也是在问“几次方等于它”。那里拖动目标高度，先看 8 和 32，再看 6。",
+     "en": "ln also asks “what power gives this number.” Drag the target height there, look at 8 and 32 first, then 6."
+    }
+   }
+  },
+  {
+   "edge": "exp-log:ph-scale",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "say": {
+    "from": {
+     "zh": "pH 差 3，酸的浓度差 1000 倍。这把尺子每一格都是乘 10。",
+     "en": "pH differs by 3, so acid concentration differs by 1,000 times. Each mark on this scale is a multiplication by 10."
+    },
+    "to": {
+     "zh": "对数问的是“乘了几次”。那里换一把这样的尺子，2 和 1600 万就能放进同一张图。",
+     "en": "A logarithm asks “multiplied how many times?” There, a ruler like this fits 2 and 16 million into one picture."
+    }
+   }
+  },
+  {
+   "edge": "inequalities:kkt-active-constraints",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "预算、机器、人手都是“不超过”。最好的安排会贴住其中几条，没贴住的放宽也没用。",
+     "en": "Budgets, machines and workers are all “no more than” limits. The best plan sticks to some; loosening one that is not tight does nothing."
+    },
+    "to": {
+     "zh": "“不超过”的两边同乘一个数还成立吗？那里拖动乘数，看大小何时颠倒。",
+     "en": "Does “no more than” still hold after multiplying both sides by a number? Drag the multiplier there and watch when the order flips."
+    }
+   }
+  },
+  {
+   "edge": "negative-numbers:inequalities",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "0 的两边像照镜子。所以大小关系的两边同乘一个负数，不等号要翻过来。",
+     "en": "Zero’s two sides are like a mirror. So when both sides of an inequality are multiplied by a negative number, the sign flips."
+    },
+    "to": {
+     "zh": "乘负数以后，两个点都到了 0 的另一侧。两边为什么像照镜子，那里看得见。",
+     "en": "After multiplying by a negative, both points land on the other side of 0. Why the two sides mirror each other, you can see there."
+    }
+   }
+  },
+  {
+   "edge": "parabola:arch-cable-form",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "悬索桥的钢缆吊着均匀的桥面，弯成的就是抛物线。只挂着自己的链子却不是。",
+     "en": "A suspension bridge’s steel cable holds up an even deck and bends into a parabola. A chain hanging under its own weight does not."
+    },
+    "to": {
+     "zh": "钢缆的最低点就是抛物线的顶点。那里拖动顶点，看式子怎样跟着变。",
+     "en": "The lowest point of the cable is the parabola’s vertex. Drag the vertex there and watch the formula change with it."
+    }
+   }
+  },
+  {
+   "edge": "parabola:conic-sections",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "抛物线还有一种画法：到一个点和到一条线一样远。那里看它怎样从椭圆变过来。",
+     "en": "A parabola can also be drawn as the points equally far from a point and a line. There, see an ellipse turn into one."
+    },
+    "to": {
+     "zh": "抛物线也能写成式子，顶点直接写在里面。那里拖着它搬家，看式子怎样改。",
+     "en": "A parabola can be written as a formula with its vertex inside. Move it there and watch how the formula changes."
+    }
+   }
+  },
+  {
+   "edge": "symmetry:parabola",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "抛物线左右两半也能对折重合。折痕就写在它的式子里，那里拖着看。",
+     "en": "A parabola’s two halves can also fold onto each other. The crease is written into its formula; drag it there to see."
+    },
+    "to": {
+     "zh": "对称轴是能把两边折到重合的线。凭什么算重合，那里可以动手折。",
+     "en": "The axis of symmetry is the line that folds both sides together. Why they coincide, you can check there by folding."
+    }
+   }
+  },
+  {
+   "edge": "intervals-fences:patterns-sequences",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "拼桌子数座位也一样：每张桌子加 2 人，最后别忘了两头。",
+     "en": "Counting seats around tables works the same way: each table adds 2 people, and do not forget the two ends."
+    },
+    "to": {
+     "zh": "“两头多出来的”种树时也会碰到：两头都种，棵数比段数多 1。",
+     "en": "The “extra one at the ends” also shows up when planting trees: with trees at both ends, there is one more tree than gaps."
+    }
+   }
+  },
+  {
+   "edge": "patterns-sequences:slope",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每多一张桌子多 2 人，画成图就是一条直线，2 就是它的陡缓。",
+     "en": "Each extra table adds 2 people. Drawn as a graph, it is a straight line, and the 2 is its steepness."
+    },
+    "to": {
+     "zh": "直线的 k 就是每一步多出来的那份。那里拼桌子数座位，每多一张桌就多 2 人。",
+     "en": "The k of a line is the amount added each step. Count the seats there: each extra table adds 2 people."
+    }
+   }
+  },
+  {
+   "edge": "sequences-series:fibonacci-ratio-limit",
+   "show": "same",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "每个数等于前两个数的和，走远了也像每次乘同一个倍数，约 1.618。",
+     "en": "Each number is the sum of the two before it, yet far out it behaves as if it multiplies by a fixed amount, about 1.618."
+    },
+    "to": {
+     "zh": "每次加前两项，后来却像在乘。真正每次乘同一个数会长多快，那里看棋盘上的麦粒。",
+     "en": "Each term adds the previous two, but later it looks like multiplying. See the chessboard grains there for how fast a fixed factor grows."
+    }
+   }
+  },
+  {
+   "edge": "sequences-series:paper-fold-length-loss",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "纸条每多折一次，长度约要变成四倍，不是两倍。所以最后一次对折最费纸。",
+     "en": "Each extra fold makes the strip about four times as long, not twice. So the last fold uses the most paper."
+    },
+    "to": {
+     "zh": "每次乘同一个倍数，最后几项就大得吓人。那里在棋盘上放麦粒，看第 64 格。",
+     "en": "Each step multiplies by the same factor, so the last few terms become huge. Put grains on the chessboard there and look at square 64."
+    }
+   }
+  },
+  {
+   "edge": "area-model-multiplication:sequences-series",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用长方形求和",
+     "en": "add numbers using a rectangle"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "长方形面积等于长乘宽。那里用它把 1 到 100 一次加完。",
+     "en": "A rectangle’s area is length times width. Use it there to add 1 to 100 in one go."
+    },
+    "to": {
+     "zh": "两列数叠成长方形，格子数就是长乘宽。为什么是乘，那里把点阵变成一块地。",
+     "en": "Stack two rows of numbers into a rectangle; the cell count is length times width. Why multiply? Turn the dot array there into a field."
+    }
+   }
+  },
+  {
+   "edge": "chicken-rabbit:simultaneous-equations",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "头数一个等式，脚数一个等式，合起来就是方程组。那里看什么时候会无解。",
+     "en": "The head count is one equation and the leg count another; together they form a system. See there when it has no solution."
+    },
+    "to": {
+     "zh": "最有名的两个等式：头数和脚数。不写 x 和 y 也能解，那里先假设全是鸡。",
+     "en": "The most famous pair of equations: heads and legs. You can solve without writing x and y; assume all are chickens there first."
+    }
+   }
+  },
+  {
+   "edge": "simultaneous-equations:equation-balancing",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "给化学方程式配平，每种原子都要两边一样多。一种原子就是一个等式。",
+     "en": "To balance a chemical equation, each kind of atom must match on both sides. One kind of atom gives one equation."
+    },
+    "to": {
+     "zh": "每种原子给出一个等式，配平就是让它们同时成立。那里看两个等式怎样合用。",
+     "en": "Each kind of atom gives one equation, and balancing means making them all hold at once. See there how two equations work together."
+    }
+   }
+  },
+  {
+   "edge": "simultaneous-equations:linear-programming-vertices",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "面包和蛋糕各做多少最赚钱？答案在两条直线的交点上，那里把交点一个个比。",
+     "en": "How much bread and cake should be made for the most profit? The answer sits where two lines cross; compare the crossings one by one there."
+    },
+    "to": {
+     "zh": "五边形的角是两条边界线的交点。为什么只有交点能让两个等式都成立，那里拖着看。",
+     "en": "A corner of a pentagon is where two boundary lines cross. Why does only a crossing satisfy both equations? Drag there and see."
+    }
+   }
+  },
+  {
+   "edge": "determinant:simultaneous-equations",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一个数就能看出方程组有没有唯一的解：它是 0 时，两条直线平行或重合。",
+     "en": "One number shows whether a system has a unique solution: when it is 0, the two lines are parallel or coincide."
+    },
+    "to": {
+     "zh": "这里的 D 也是面积的倍数。它等于 0 时，那里的正方形被压成了一条线。",
+     "en": "D here is also an area multiple. When it is 0, the square there is squashed into a line."
+    }
+   }
+  },
+  {
+   "edge": "simultaneous-equations:static-equilibrium-truss",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "桥上每个节点都给出两个等式。方程和未知数一样多，就能算出每根杆是拉是压。",
+     "en": "Every joint in a bridge gives two equations. With as many equations as unknowns, you can work out whether each member pulls or pushes."
+    },
+    "to": {
+     "zh": "很多等式一起解，道理和两条直线找交点一样。先在那里看只有两个的。",
+     "en": "Solving many equations together works like finding where two lines meet. There, start with the case of just two."
+    }
+   }
+  },
+  {
+   "edge": "auctions:first-price-bid-shading",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "网页广告从第二价格换成了第一价格。换规则那天收入跳高，后来又回落，那里看得见。",
+     "en": "Web ad auctions switched from second price to first price. Revenue jumped the day the rule changed, then fell back; see it there."
+    },
+    "to": {
+     "zh": "两种付钱的办法，卖家平均各收多少？那里连拍几百轮，看两条线怎样靠拢。",
+     "en": "Two ways to pay: what does the seller collect on average? Run a few hundred rounds there and watch the two lines move together."
+    }
+   }
+  },
+  {
+   "edge": "auctions:mechanism-auction",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同样的两个人，只换付钱的规则，你赢了能赚多少就变了。那里拖动报价来比。",
+     "en": "With the same two bidders, changing only the payment rule changes how much you earn when you win. Drag the bids there to compare."
+    },
+    "to": {
+     "zh": "规则不同，卖家平均却可能收得一样多。那里一轮轮拍给你看。",
+     "en": "Under different rules, the seller can still collect the same amount on average. Watch the rounds of bidding there, one by one."
+    }
+   }
+  },
+  {
+   "edge": "auctions:strategic-voting",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "拍卖能让人说真话，投票却很难：候选人有三个以上，总有时候说假话更好。",
+     "en": "Auctions can make people tell the truth, but voting is hard: with three or more candidates, lying sometimes pays better."
+    },
+    "to": {
+     "zh": "第二价格拍卖里说真话不吃亏，因为付的是别人的报价。那里看两种规则各收多少钱。",
+     "en": "Telling the truth costs nothing in a second-price auction, because you pay someone else’s bid. See how much each rule collects there."
+    }
+   }
+  },
+  {
+   "edge": "montecarlo:auctions",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "没有现成的公式也能多试几次。那里连拍几百轮，看平均收入怎样靠近理论值。",
+     "en": "Without a ready formula, you can still try many times. Run a few hundred rounds there and watch average income approach the theory value."
+    },
+    "to": {
+     "zh": "拍得越多，平均越稳。那里用撒点的办法，量出没有公式的心形面积。",
+     "en": "The more rounds, the steadier the average. Use the scattering-dots method there to measure the area of a heart with no formula."
+    }
+   }
+  },
+  {
+   "edge": "game-theory:bank-run-diamond-dybvig",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "别人不取钱，你也不急；别人都取，你也要抢。一张表里有两个稳的结果。",
+     "en": "If others do not withdraw, you need not rush; if all do, you must grab yours too. One table has two stable outcomes."
+    },
+    "to": {
+     "zh": "大家都不取和大家都抢，两种结果都很稳。怎样的结果才算“稳”，那里从小表讲起。",
+     "en": "Both holding back and both rushing are stable. What makes an outcome “stable” is explained there, starting from a small table."
+    }
+   }
+  },
+  {
+   "edge": "game-theory:equal-coordination-game",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "靠左还是靠右？两格都平安，难的只是大家选同一格。",
+     "en": "Left or right? Both squares are safe, and the only difficulty is getting everyone to pick the same one."
+    },
+    "to": {
+     "zh": "表里的两个数各是谁的？那里先教怎样读，再问对手换了你换不换。",
+     "en": "Whose payoff is each number in the table? There, learn to read it, then ask whether you would switch if your opponent did."
+    }
+   }
+  },
+  {
+   "edge": "game-theory:median-voter",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "两个冰淇淋摊为什么会挤到海滩正中间？因为谁单独挪开都会输。",
+     "en": "Why do two ice-cream stands crowd into the middle of the beach? Because whichever one moves away alone loses."
+    },
+    "to": {
+     "zh": "“谁单独挪开都会输”要看每一格的得失。那里用两行两列的表来练。",
+     "en": "“Whoever moves away alone loses” depends on each square’s gains and losses. Practise with the two-by-two table there."
+    }
+   }
+  },
+  {
+   "edge": "mechanism-auction:position-auction-gsp",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一次卖两个广告位时，付下一名的价，照实报就不一定最好。有时退一位更划算。",
+     "en": "When selling two ad slots, bidding your true value is not always best if you pay the next bidder’s price. Sometimes stepping down helps."
+    },
+    "to": {
+     "zh": "照实报价什么时候最划算？那里先看只卖一件东西、只有两个人的情形。",
+     "en": "When is bidding your true value the best choice? There, start with one item and only two bidders."
+    }
+   }
+  },
+  {
+   "edge": "mechanism-auction:deductible-screening",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "保险公司看不出谁容易出事，就摆出两份合同让人自己选，一选就露了底。",
+     "en": "An insurer cannot tell who is likely to have an accident, so it offers two contracts and lets people choose. The choice reveals who is who."
+    },
+    "to": {
+     "zh": "让人自愿说真话的规则，最有名的是拍卖。那里比较两种付钱的办法。",
+     "en": "The best-known rule that gets people to tell the truth willingly is an auction. Compare the two ways of paying there."
+    }
+   }
+  },
+  {
+   "edge": "mechanism-auction:bargaining-private-information",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "买卖双方都藏着底线时，只要自愿参加、没人贴钱，总有些好买卖谈不成。",
+     "en": "When buyer and seller both hide their limits, some good deals fail to be made, even when joining is voluntary and no one pays a subsidy."
+    },
+    "to": {
+     "zh": "有的规则能让人照实说，比如赢家付第二高的价。那里看它为什么管用。",
+     "en": "Some rules make people state their true values, such as the winner paying the second-highest bid. See there why this works."
+    }
+   }
+  },
+  {
+   "edge": "equal-temperament:harmonic-function",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "换一个调，音都变了，和弦的角色没变。那里选一个和弦，看它站稳还是制造张力。",
+     "en": "In a new key, every note changes, yet each chord keeps its role. Pick a chord there and see whether it settles or creates tension."
+    },
+    "to": {
+     "zh": "同一组角色能搬到任何一个调上，靠的是相邻两键的倍数处处一样。",
+     "en": "The same roles can move to any key because the ratio between neighbouring keys is the same everywhere."
+    }
+   }
+  },
+  {
+   "edge": "musical-intervals:simple-ratios-shared-harmonics",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "纯五度的频率比约 3:2，为什么听着顺？那里把两个音摆成两把梳子，看哪些齿对齐。",
+     "en": "A pure fifth has a frequency ratio of about 3:2. Why does it sound smooth? Set the two notes there as two combs and see which teeth line up."
+    },
+    "to": {
+     "zh": "八度、五度各隔几个键？那里选一个音程，读出它的频率比。",
+     "en": "How many keys apart are an octave and a fifth? Pick an interval there and read off its frequency ratio."
+    }
+   }
+  },
+  {
+   "edge": "sound-waves:musical-intervals",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "频率翻一倍，听起来就高一个八度。那里往上数半音，看频率比怎样变。",
+     "en": "Double the frequency and it sounds one octave higher. Count the semitones upward there and watch how the frequency ratio changes."
+    },
+    "to": {
+     "zh": "频率是空气每秒振动多少次。那里拿 440 Hz 的音，算出它的一个波有多长。",
+     "en": "Frequency is how many times the air vibrates per second. Take the 440 Hz note there and work out how long one of its waves is."
+    }
+   }
+  },
+  {
+   "edge": "supply-demand:limit-order-book",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "股票的两条线看得见：想买的从高到低排，想卖的从低到高排，碰上就成交。",
+     "en": "The two lines of a stock are visible: buy orders are ranked from high to low, sell orders from low to high, and they trade when they meet."
+    },
+    "to": {
+     "zh": "把两边的排队画成两条线，交点就是价格。偏离它会怎样，那里看短缺和过剩。",
+     "en": "Drawing the queues on both sides as two lines, their crossing is the price. See there what shortage and surplus look like when it drifts."
+    }
+   }
+  },
+  {
+   "edge": "supply-demand:externalities",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "交点定出的量，没算别人受的损害。那里加一笔税，看产量怎样回到合适的地方。",
+     "en": "The quantity set by the crossing ignores the harm done to others. Add a tax there and watch output return to the right level."
+    },
+    "to": {
+     "zh": "税把供给线往上抬，交点就挪了。没有税时交点怎样定下价格，那里先看。",
+     "en": "A tax lifts the supply line, so the crossing moves. First look there at how the crossing sets the price without a tax."
+    }
+   }
+  },
+  {
+   "edge": "supply-demand:tariff-incidence-pass-through",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "买卖之间插进一笔关税，价格就分成两个。买方和卖方各扛多少，那里拖着看。",
+     "en": "A tariff inserted between buyers and sellers splits the price in two. Drag it there to see how the cost is shared between them."
+    },
+    "to": {
+     "zh": "没有关税时，两条线只交在一个价格上。先在那里看清这个交点。",
+     "en": "Without a tariff, the two lines meet at only one price. First see that crossing clearly there."
+    }
+   }
+  },
+  {
+   "edge": "supply-demand:labour-scarcity-real-wages",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "黑死病以后，干活的人忽然少了，工资就涨。那里把模型和当时的记录放在一起比。",
+     "en": "After the Black Death, fewer people were left to work, so wages rose. Compare the model there with the records of the time."
+    },
+    "to": {
+     "zh": "人少了工钱就高，和东西少了价钱高是一回事。那里用两条线的交点来看。",
+     "en": "Fewer workers means higher pay, the same as fewer goods meaning higher prices. Look at the crossing of two lines there."
+    }
+   }
+  },
+  {
+   "edge": "externalities:commons-governance",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "say": {
+    "from": {
+     "zh": "多放一头牛，好处归自己，草少了大家担。可有的公地管了几百年都没垮。",
+     "en": "Each extra cow benefits its owner, while the grass shrinks for everyone. Yet some commons have been managed for centuries without collapse."
+    },
+    "to": {
+     "zh": "没人管的牧场会怎样？那里拖动牧民人数，看总利润怎样一路降到 0。",
+     "en": "What happens to a pasture no one manages? Drag the number of herders there and watch total profit fall all the way to 0."
+    }
+   }
+  },
+  {
+   "edge": "externalities:congestion-pricing",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "这笔税收到了路上：新加坡 1975 年一收费，早高峰进区的小汽车少了 73%。",
+     "en": "Put this tax on the road: when Singapore began charging in 1975, cars entering the zone in the morning peak fell by 73%."
+    },
+    "to": {
+     "zh": "收多少才合适？那里算给你看：正好等于你给别人添的代价。",
+     "en": "How much should it charge? Work it out there: the charge should equal the cost you add to others."
+    }
+   }
+  },
+  {
+   "edge": "externalities:pigouvian-carbon-tax",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "把这笔税用到二氧化碳上，难的是那个数：排一吨到底害了别人多少？",
+     "en": "Applying this tax to carbon is hard because of one number: how much harm does one tonne actually do to others?"
+    },
+    "to": {
+     "zh": "税为什么要正好等于损害？那里拖动税率，看最高点落在哪里。",
+     "en": "Why must the tax equal the harm exactly? Drag the tax rate there and see where the highest point falls."
+    }
+   }
+  },
+  {
+   "edge": "area-model-multiplication:division-remainder",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "反过来，知道总数和行数，问每行几个，就是除法。排不满的几个是余数。",
+     "en": "Reversed: knowing the total and the number of rows, asking how many per row is division. Items left over that fill no row are the remainder."
+    },
+    "to": {
+     "zh": "验算除法要把乘法乘回去。乘法数的是长方形里的格子，那里拖着看。",
+     "en": "To check a division, multiply back. Multiplication counts the cells in a rectangle; drag there to see it."
+    }
+   }
+  },
+  {
+   "edge": "area-model-multiplication:perimeter-vs-area",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "里面的格子数会变，外面一圈却可以不变。那里用 24 米的绳子围 11 种长方形。",
+     "en": "The number of cells inside can change while the distance around stays the same. Use a 24-metre rope to enclose 11 kinds of rectangle there."
+    },
+    "to": {
+     "zh": "面积为什么是长乘宽？那里把一排排点撑成小方格，数给你看。",
+     "en": "Why is area length times width? There, rows of dots are stretched into small squares and counted for you."
+    }
+   }
+  },
+  {
+   "edge": "division-remainder:fractions",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "分剩下的还能切开再分。那里把一整块切成几等份，看取出的几份算多大的数。",
+     "en": "What is left over can still be cut and shared. There, one whole is cut into equal parts, to see what number a few of them make."
+    },
+    "to": {
+     "zh": "不许切开时，17 颗糖分给 3 个人总会剩下。怎样才算分完，那里拖着看。",
+     "en": "When cutting is not allowed, sharing 17 sweets among 3 people always leaves some over. Drag there to see what counts as fully shared."
+    }
+   }
+  },
+  {
+   "edge": "fractions:pythagorean-tuning-comma",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "古人把管子的长度交替乘 2/3 和 4/3，得出一串音，五声音阶就这样来。",
+     "en": "The ancients multiplied a pipe’s length alternately by 2/3 and 4/3 to get a series of notes; this is how the pentatonic scale came about."
+    },
+    "to": {
+     "zh": "乘 2/3 是切成三份取两份。分数怎样既是切法又是一个数，那里拖着看。",
+     "en": "Multiplying by 2/3 means cutting into three parts and taking two. How a fraction is both a way of cutting and a number, drag there to see."
+    }
+   }
+  },
+  {
+   "edge": "fractions:real-number-line",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "有没有数写不成分数？√2 就是。那里一位一位放大，看它的小数不停也不重复。",
+     "en": "Is there a number that cannot be written as a fraction? √2 is one. Zoom in there digit by digit: its decimals never end or repeat."
+    },
+    "to": {
+     "zh": "1/3 的小数一直重复，1/4 到头就停。分数在数轴上落在哪里，那里先看。",
+     "en": "The decimals of 1/3 repeat forever, while 1/4 stops. First see there where fractions fall on the number line."
+    }
+   }
+  },
+  {
+   "edge": "negative-numbers:negative-times-negative",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "负数乘负数为什么是正数？那里自己改规定，看老规则坏掉多少次。",
+     "en": "Why is a negative times a negative positive? Change the rules yourself there and see how many times the old rule breaks."
+    },
+    "to": {
+     "zh": "负号说的是在 0 的哪一边。那里先看 0 的另一边有什么。",
+     "en": "The minus sign says which side of 0 you are on. There, first see what lies on the other side of 0."
+    }
+   }
+  },
+  {
+   "edge": "division-remainder:euclidean-algorithm",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "拿余数再去除，一次次除下去，就能找到两个数最大的公因数。",
+     "en": "Take the remainder and divide again, repeating until nothing is left; this finds the greatest common divisor of two numbers."
+    },
+    "to": {
+     "zh": "余数总比除数小，所以一直除，早晚会除完。为什么一定更小，那里分糖看看。",
+     "en": "A remainder is always smaller than the divisor, so repeated division must finish. Why it must get smaller, share some sweets there to see."
+    }
+   }
+  },
+  {
+   "edge": "euclidean-algorithm:polyrhythm-lcm",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一只手打三下，一只手打两下，什么时候又碰上？那里把两层节奏画进六个格子。",
+     "en": "One hand beats three times, another beats twice: when do they meet again? Draw both layers of rhythm into six cells there."
+    },
+    "to": {
+     "zh": "一圈碰头几次，看两个数的最大公约数。它怎样很快求出，那里拖着算。",
+     "en": "How many times the two rhythms meet in one cycle gives the greatest common divisor. Drag there to see how it is found quickly."
+    }
+   }
+  },
+  {
+   "edge": "euclidean-algorithm:why-twelve-notes",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同样一步步取余数，还能算出一个八度为什么是十二个键。",
+     "en": "The same step-by-step remainders also explain why an octave has twelve keys."
+    },
+    "to": {
+     "zh": "一直除、留下余数再除，这套步骤本来是求最大公因数的。那里用两个整数试试。",
+     "en": "Divide, keep the remainder, and divide again: these steps were made for finding the greatest common divisor. Try them on two integers there."
+    }
+   }
+  },
+  {
+   "edge": "prime-factorization:sexagesimal-system",
+   "show": "used",
+   "at": {
+    "to": "ch2"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "看 60 好不好分",
+     "en": "see why 60 divides well"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "把 60 拆成质数：两个 2、一个 3、一个 5。所以平分一小时，很少剩零头。",
+     "en": "Break 60 into primes: two 2s, one 3 and one 5. That is why an hour divides into equal parts with few leftovers."
+    },
+    "to": {
+     "zh": "一个数有几个约数，拆成质数就能算出来。那里拖动数字，看它怎样拆开。",
+     "en": "The number of divisors of a number can be found from its prime factors. Drag the number there and watch how it splits."
+    }
+   }
+  },
+  {
+   "edge": "place-value:place-value-without-zero",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "没有 0 来占位会怎样？巴比伦人写的 1 和 60 一模一样，那里让你读读看。",
+     "en": "What happens with no zero to hold a place? Babylonians wrote 1 and 60 exactly alike. Read there and see for yourself."
+    },
+    "to": {
+     "zh": "我们也靠位置定大小，满十进一。同一个 3 放在三个位置差多少，那里用方块摆出来。",
+     "en": "We also rely on position for size, carrying at ten. The same 3 in three places differs by how much? Lay it out with blocks there."
+    }
+   }
+  },
+  {
+   "edge": "number-word-regularity:place-value",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "十一说成“十、一”，数位就藏在话里。那里用方块看十位的 1 有多大。",
+     "en": "Saying “ten-one” for eleven hides the place values in the words. Use the blocks there to see how big the 1 in the tens place is."
+    },
+    "to": {
+     "zh": "中文的“二十三”把几个十、几个一都说出来了。英语要多记很多词，那里数给你看。",
+     "en": "Chinese number words say outright how many tens and ones there are. English has many more words to learn: they are counted out there."
+    }
+   }
+  },
+  {
+   "edge": "pythagorean-theorem:real-number-line",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "两条直角边都是 1，斜边的平方就是 2。这个斜边写不成分数，那里看它的小数。",
+     "en": "With both legs 1, the hypotenuse squared is 2. That hypotenuse cannot be written as a fraction; look at its decimals there."
+    },
+    "to": {
+     "zh": "√2 是一条真的线段：直角边都是 1 的三角形的斜边。那里用方格看平方怎样相加。",
+     "en": "√2 is a real length: the hypotenuse of a triangle whose legs are both 1. Use the grid there to see how squares add up."
+    }
+   }
+  },
+  {
+   "edge": "real-number-line:golden-ratio",
+   "show": "same",
+   "at": {
+    "to": "ch2"
+   },
+   "say": {
+    "from": {
+     "zh": "黄金比也写不成分数。那里剪纸来看：每次剪掉最大的正方形，永远剪不完。",
+     "en": "The golden ratio cannot be written as a fraction either. Cut paper there: each step removes the largest square, and it never finishes."
+    },
+    "to": {
+     "zh": "写不成分数的还有 √2。那里把数轴一次次放大，看小数怎样一直写下去。",
+     "en": "√2 is another number that cannot be written as a fraction. Zoom the number line in there again and again to see the decimals go on."
+    }
+   }
+  },
+  {
+   "edge": "real-number-line:repeating-nines-equal-one",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "读懂无尽小数",
+     "en": "read endless decimals"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "0.333… 一直重复，0.999… 呢？它和 1 之间有没有空隙，那里请你说一个试试。",
+     "en": "0.333… repeats forever; what about 0.999…? Is there any gap between it and 1? Try to name one there."
+    },
+    "to": {
+     "zh": "小数有三种：到头就停、一直重复、永不重复。那里把数轴一位位放大来看。",
+     "en": "Decimals come in three kinds: they stop, they repeat, or they never repeat. Zoom the number line in digit by digit there."
+    }
+   }
+  },
+  {
+   "edge": "limit-epsilon-delta:derivative",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这一刻的快慢，是两点越靠越近时斜率走向的数。那里拖一个点，量给你看。",
+     "en": "The steepness at this instant is the number the slope approaches as two points move closer. Drag a point there and measure it for yourself."
+    },
+    "to": {
+     "zh": "测得的斜率总差一点点，凭什么说就是 2x？那里把“要多近有多近”说清楚。",
+     "en": "The measured slope is always a little off, so why call it exactly 2x? There, “as close as you like” is made precise."
+    }
+   }
+  },
+  {
+   "edge": "derivative:newton-method",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "沿着切线滑到横轴，从落点再来一次，几步就能解出方程，正确的位数大约每步翻倍。",
+     "en": "Slide down the tangent to the horizontal axis and repeat from there. A few steps solve the equation; the correct digits roughly double."
+    },
+    "to": {
+     "zh": "每一步都沿切线走，切线有多陡要靠导数。那里拖着点走，看切线怎样变陡变平。",
+     "en": "Every step follows the tangent, and the derivative says how steep it is. There, drag along and see the tangent steepen and flatten."
+    }
+   }
+  },
+  {
+   "edge": "derivative:exponential-own-derivative",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "有一条曲线，每一点的斜率正好等于它的高度。那里拿计算器一步步找出来。",
+     "en": "There is a curve whose slope at every point equals its height. Find it step by step there with a calculator."
+    },
+    "to": {
+     "zh": "每一点有多陡，可以收集成一条新曲线。那里先用 y = x² 来做。",
+     "en": "How steep it is at each point can be collected into a new curve. Start with y = x² there."
+    }
+   }
+  },
+  {
+   "edge": "velocity-vt:derivative",
+   "show": "used",
+   "at": {
+    "to": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "一个数能说三件事：是增是减，有多陡，放进运动里就是这一刻的速度。那里拖着看。",
+     "en": "One number says three things: rising or falling, how steep, and, for motion, the speed at this instant. Drag there to see it."
+    },
+    "to": {
+     "zh": "跑步时，位置图的陡缓是速度，速度图的陡缓是加速度。那里三个人跑给你看。",
+     "en": "When running, the steepness of a position graph is speed, and of a speed graph is acceleration. Three people run it for you there."
+    }
+   }
+  },
+  {
+   "edge": "newton-method:optimisation-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "在一片区域里找最好的点，也能一步步用它：上一次的答案正好是下一次的起点。",
+     "en": "Finding the best point in a region also works step by step: the last answer is exactly the starting point of the next one."
+    },
+    "to": {
+     "zh": "每挪一小步都用到牛顿法。起点离得近，正确的位数每步大约翻倍，那里有图。",
+     "en": "Each small step uses Newton’s method. A close start roughly doubles the correct digits each step; there is a picture there."
+    }
+   }
+  },
+  {
+   "edge": "ode-phase-portraits:predator-prey",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "猎物和捕食者各画一条随时间的线，就看出两个高峰错开。那里拖动捕食的压力。",
+     "en": "Draw a line of prey and a line of predators over time, and the two peaks are seen to be out of step. Drag the predation pressure there."
+    },
+    "to": {
+     "zh": "轨迹为什么绕圈？那里画出猎物不变和捕食者不变的两条线，圈就绕着交点。",
+     "en": "Why do the paths loop? Draw where prey stays constant and where predators stay constant; the loops circle that crossing."
+    }
+   }
+  },
+  {
+   "edge": "ode-phase-portraits:numerical-weather-prediction",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "天气也是一小步一小步往前算的，只是要同时算的数从两三个变成几亿个。",
+     "en": "Weather is also computed one small step at a time, but the numbers worked out together grow from two or three to hundreds of millions."
+    },
+    "to": {
+     "zh": "先看只有两个数的情形：捕食者和猎物一起变，每一处该往哪走都画成箭头。",
+     "en": "Start with the case of only two numbers: predators and prey change together, and the direction to move everywhere is drawn as arrows there."
+    }
+   }
+  },
+  {
+   "edge": "averaging-leveling:bar-charts",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "水杯换成柱子：一条横线，高出的和不足的正好补平，它就是平均数。",
+     "en": "Turn cups into bars: one horizontal line where the excess and the shortfall exactly fill each other is the average."
+    },
+    "to": {
+     "zh": "把高出的倒给不足的，就齐平了。不真的倒水也能算，那里用总量除以杯数。",
+     "en": "Pour the excess into the short ones and they level out. You can work it out without pouring; divide the total by the number of cups there."
+    }
+   }
+  },
+  {
+   "edge": "averaging-leveling:mean-vs-median-long-tail",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "看穿平均数",
+     "en": "see through the average"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "平均数只管把总量平分。一位富豪搬进小镇，平均收入大涨，别人却没变富。",
+     "en": "The average only shares the total out evenly. When a millionaire moves into a small town, the average jumps, yet no one else gets richer."
+    },
+    "to": {
+     "zh": "平均数就是把总量倒平，每杯一样多。所以一杯特别满，平均就被抬高。",
+     "en": "The average is the total poured out so that every cup is equal. So one very full cup lifts the average."
+    }
+   }
+  },
+  {
+   "edge": "bar-charts:regression-correlation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "把横线放斜",
+     "en": "tilt the level line"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一条横线能补平高出与不足。换成斜线，也能找出最贴近一群点的那条。",
+     "en": "A horizontal line can level the excess and the shortfall. A slanted line can find the one that fits a cloud of points best."
+    },
+    "to": {
+     "zh": "先看横线：高出的和不足的正好相等时，它就是平均数。那里拖着柱子上的线试。",
+     "en": "First look at the horizontal line: when the excess and the shortfall are exactly equal, it is the average. Try the line on the bars there."
+    }
+   }
+  },
+  {
+   "edge": "circle-intro:inscribed-angle",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "大圆小圆，这个倍数都不变。圆周上还有一个不变的：看同一段弧的角度。",
+     "en": "Big circle or small, the ratio stays the same. The circle has another constant: the angle over the same arc."
+    },
+    "to": {
+     "zh": "圆里不变的不只是角：周长总是直径的同一个倍数。那里看 π 从哪来。",
+     "en": "Not only angles stay fixed in a circle: the circumference is always the same multiple of the diameter. See where π comes from there."
+    }
+   }
+  },
+  {
+   "edge": "inscribed-angle:pythagorean-theorem",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "弧正好是半圆时，圆周上的角是直角。直角三角形的三边有什么规律，那里用方格看。",
+     "en": "When the arc is a semicircle, the angle on the circle is a right angle. What rule do a right triangle’s sides follow? Check on the grid."
+    },
+    "to": {
+     "zh": "怎样随手得到一个直角？在半圆上任取一点，连到直径两端就是。",
+     "en": "How do you get a right angle quickly? Pick any point on a semicircle and join it to the two ends of the diameter."
+    }
+   }
+  },
+  {
+   "edge": "polygon-angles:inscribed-angle",
+   "show": "used",
+   "at": {
+    "from": "step0",
+    "to": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "从三角形的 180° 再走一步，就能推出圆周上的角正好是圆心那个角的一半。",
+     "en": "One more step beyond the 180° of a triangle gives the result: the angle on the circle is exactly half the central angle."
+    },
+    "to": {
+     "zh": "外角为什么等于不相邻的两个内角之和？因为三个角共 180°，那里撕下来拼给你看。",
+     "en": "Why does an exterior angle equal the sum of the two non-adjacent interior angles? All three make 180°: there, they are torn off and fitted."
+    }
+   }
+  },
+  {
+   "edge": "circle-intro:unit-circle",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "半径取 1，圆上每一点的位置就由转过的角度决定。那里拖着点绕一圈。",
+     "en": "With radius 1, each point’s position on the circle is set by the angle turned. Drag the point around one full turn there."
+    },
+    "to": {
+     "zh": "换半径，周长和直径的倍数也不变，所以半径取 1 就够了。那里看这个倍数。",
+     "en": "Change the radius and the circumference is still the same multiple of the diameter, so radius 1 is enough. See that multiple there."
+    }
+   }
+  },
+  {
+   "edge": "perimeter-vs-area:similarity-scaling",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "图形整个放大时，长度和面积涨得不一样快。那里再加上体积，用方块数给你看。",
+     "en": "When a shape is scaled up whole, its lengths and areas grow at different speeds. Add volume there, counted with blocks."
+    },
+    "to": {
+     "zh": "长度和面积是两本账。同一根绳子，围出的面积能差很多，那里列成了表。",
+     "en": "Lengths and areas are two different accounts. The same string can enclose areas that differ a lot; the table there lists them."
+    }
+   }
+  },
+  {
+   "edge": "pythagorean-theorem:space-diagonal",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "箱子里最远的两个角隔多远？那里先在底面用一次，再竖起来用一次。",
+     "en": "How far apart are the two farthest corners of a box? Use the right triangle once on the base there, then stand it up and use it again."
+    },
+    "to": {
+     "zh": "两次用的都是同一条：直角边的平方相加，等于斜边的平方。那里把格子倒过去看。",
+     "en": "Both uses rely on the same rule: the squares of the legs add up to the square of the hypotenuse. Turn the grid over there to see it."
+    }
+   }
+  },
+  {
+   "edge": "solid-geometry:integral",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "每一刀的面积画成了曲线。把一条条加起来能得到什么？那里用速度加出路程。",
+     "en": "The area of each slice is drawn as a curve. What do you get by adding the slices up one by one? There, speed adds up to distance."
+    },
+    "to": {
+     "zh": "立体也能切成一片片。那里推动一个平面切立方体，看每一片多大。",
+     "en": "A solid can also be sliced into thin sheets. Move a plane through the cube there and see how big each sheet is."
+    }
+   }
+  },
+  {
+   "edge": "space-diagonal:solid-geometry",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "沿着这条斜线，一片片垂直地切正方体，三角形会变成六边形。",
+     "en": "Cut the cube in slices at right angles to this diagonal, and the triangle turns into a hexagon."
+    },
+    "to": {
+     "zh": "垂直于体对角线的那一刀最特别。这条线有多长，那里用两次直角三角形算出来。",
+     "en": "The cut perpendicular to the space diagonal is the most special one. Work out how long this line is with two right triangles there."
+    }
+   }
+  },
+  {
+   "edge": "three-views:solid-geometry",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "从外面看是三张影子，切开看是截面。立方体能切出正六边形，那里推一推。",
+     "en": "From outside, you see three shadows; cut open, you see sections. A cube can be cut into a regular hexagon; push it around there."
+    },
+    "to": {
+     "zh": "切开看的是里面，三视图看的是外面。只给两张图，积木堆还定不下来。",
+     "en": "A cut shows the inside, and the three views show the outside. With only two views, a stack of blocks cannot be pinned down."
+    }
+   }
+  },
+  {
+   "edge": "three-views:parallel-projection-scroll",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "远近画得一样大，不靠某一个位置来看。中国的长卷也用这种画法。",
+     "en": "Near and far are drawn the same size, and no single viewpoint is used. Chinese handscrolls use this drawing method too."
+    },
+    "to": {
+     "zh": "工程图也让远近一样大。三张图对齐，就能把积木堆还原，那里可以自己搭。",
+     "en": "Engineering drawings also keep near and far the same size. Line up the three views and you can rebuild the stack; build one yourself there."
+    }
+   }
+  },
+  {
+   "edge": "three-views:ct-filtered-back-projection",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "从影子还原立体",
+     "en": "rebuild a solid from shadows"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "CT 也是从影子倒推里面。两张不够，它绕着身体从很多角度各拍一次。",
+     "en": "CT also works backwards from shadows to the inside. Two shadows are not enough, so it takes a picture from many angles around the body."
+    },
+    "to": {
+     "zh": "影子太少会猜错。那里只给两张图，多放几块积木也看不出来。",
+     "en": "With too few shadows you guess wrong. There, with only two views given, a few extra blocks go unnoticed."
+    }
+   }
+  },
+  {
+   "edge": "eigen:pca-principal-components",
+   "show": "used",
+   "at": {
+    "from": "step5"
+   },
+   "say": {
+    "from": {
+     "zh": "主方向也会上当：把一个点拖得很远，或者换个单位，它就转过去了。那里可以试。",
+     "en": "Principal directions can be fooled too: drag one point far away, or change the units, and the direction turns. Try it there."
+    },
+    "to": {
+     "zh": "主方向也能用矩阵算出来。那里转动一根轴，看点沿它铺得多开，转到最开就是它。",
+     "en": "Principal directions can be found with a matrix. Turn an axis there and watch how far points spread along it; the widest is the answer."
+    }
+   }
+  },
+  {
+   "edge": "eigen:svd-geometry",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "不是每个矩阵都有这样的方向。换个问法：哪两个垂直的方向，变过去还垂直？总能找到。",
+     "en": "Not every matrix has such directions. Ask instead: which perpendicular pair stays perpendicular after the change? One always exists."
+    },
+    "to": {
+     "zh": "另一种问法是：哪些箭头变完还在原来的直线上？那里转动箭头找找看。",
+     "en": "Another way to ask: which arrows stay on their original line after the change? Turn the arrows there to find them."
+    }
+   }
+  },
+  {
+   "edge": "vectors:matrix-transform",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "一个矩阵不只挪一个箭头，它把整张网格一起搬走。那里拖四个数看。",
+     "en": "A matrix does not move just one arrow; it carries the whole grid along. Drag four numbers there to see it."
+    },
+    "to": {
+     "zh": "整张网格由两根箭头决定。一根箭头怎样写成两个数，那里先讲。",
+     "en": "The whole grid is set by two arrows. How one arrow is written as two numbers is explained first there."
+    }
+   }
+  },
+  {
+   "edge": "vectors:chromaticity-diagram-colour-space",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "颜色也是箭头：两束光照在一起，就是两个箭头相加。那里用红光和绿光调出黄色。",
+     "en": "Colours are arrows too: two lights shined together add as two arrows. Mix yellow from red and green light there."
+    },
+    "to": {
+     "zh": "两束光照在一起，就像两根箭头接起来。箭头怎样相加，那里拖着看。",
+     "en": "Two lights shining together are like two arrows joined. Drag there to see how arrows add."
+    }
+   }
+  },
+  {
+   "edge": "schelling-segregation:phyllotaxis-golden-angle",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "没有人打算分开，城市却分成两片。向日葵也没人指挥，却排出两组螺旋。",
+     "en": "No one plans to separate, yet a city splits in two. Sunflowers have no director either, yet they form two sets of spirals."
+    },
+    "to": {
+     "zh": "每粒种子只是转过同样的角度，花盘就有了螺旋。人只看身边搬家，城市也会变样。",
+     "en": "Each seed turns by the same angle, and the flower head gets its spirals. People only move next to their neighbours, and cities change too."
+    }
+   }
+  },
+  {
+   "edge": "phyllotaxis-open-questions:mri-spin-k-space",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "转角也用黄金比",
+     "en": "turn angles also use the golden ratio"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "核磁共振一条线一条线地转着采数据。身体里的信号从哪来，那里从头讲。",
+     "en": "An MRI machine collects data one line at a time, turning as it goes. There, see from the start where the signal in the body comes from."
+    },
+    "to": {
+     "zh": "有的扫描一条线一条线地转，每次转多少也用黄金比来定，和向日葵排种子一样。",
+     "en": "Some scans turn one line at a time, and the turn per step is set by the golden ratio, just as sunflower seeds are arranged."
+    }
+   }
+  },
+  {
+   "edge": "similarity-scaling:logarithmic-spiral-nautilus",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "只放大不变形，鹦鹉螺的壳就是这样长的：每转一圈约放大 3 倍。",
+     "en": "A nautilus shell grows like this when only scaled up, not reshaped: each full turn grows about 3 times."
+    },
+    "to": {
+     "zh": "形状不变时，面积和体积各放大几倍？那里用小方块堆给你看。",
+     "en": "When the shape stays the same, by how many times do areas and volumes grow? Stack small blocks there to show it."
+    }
+   }
+  },
+  {
+   "edge": "golden-ratio:penrose-tiling-aperiodic",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "两种菱形砖铺满地面，胖瘦两种的数目之比越来越近这个数，图案却永不重复。",
+     "en": "Two kinds of rhombus tiles cover the ground; the ratio of fat to thin tiles gets closer to this number, yet the pattern never repeats."
+    },
+    "to": {
+     "zh": "胖砖和瘦砖的比走向黄金比。这个数怎样从切一根棍子里算出来，那里从头讲。",
+     "en": "The ratio of fat to thin tiles approaches the golden ratio. How this number comes from cutting a stick is explained there from the start."
+    }
+   }
+  },
+  {
+   "edge": "golden-ratio:why-twelve-notes",
+   "show": "same",
+   "at": {
+    "from": "ch2"
+   },
+   "say": {
+    "from": {
+     "zh": "用同一种一层套一层的分数去逼近另一个数，会碰到 12：一个八度为什么十二个键。",
+     "en": "The same nested fractions, used to approach another number, run into 12: that is why an octave has twelve keys."
+    },
+    "to": {
+     "zh": "有的数很容易用分数逼近，有的最难。黄金比就是最难的，那里看为什么。",
+     "en": "Some numbers are easy to approximate with fractions, and some are hardest. The golden ratio is the hardest; see why there."
+    }
+   }
+  },
+  {
+   "edge": "polygon-angles:golden-ratio",
+   "show": "used",
+   "at": {
+    "to": "ch4"
+   },
+   "say": {
+    "from": {
+     "zh": "正五边形每个角 108°。由它算下去，对角线和边长的比正好是黄金比。",
+     "en": "Each angle of a regular pentagon is 108°. Working from that, the ratio of diagonal to side turns out to be exactly the golden ratio."
+    },
+    "to": {
+     "zh": "五边形的角加起来为什么是 540°？那里把它一刀刀切成三角形。",
+     "en": "Why do a pentagon’s angles add up to 540°? Cut it into triangles one slice at a time there."
+    }
+   }
+  },
+  {
+   "edge": "multiple-comparisons:golden-ratio-myths",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一座神庙能量的长度很多，挑来挑去，总有一对接近黄金比。",
+     "en": "A temple has many lengths to pick from. Choosing among them, some pair is always close to the golden ratio."
+    },
+    "to": {
+     "zh": "试得够多，总会碰上巧合。那里一次测二十样没用的东西，看有几样像是有效。",
+     "en": "Try enough comparisons and coincidences will turn up. Measure twenty useless things there to see how many look meaningful."
+    }
+   }
+  },
+  {
+   "edge": "pythagorean-theorem:golden-ratio-myths",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "算塔的斜面",
+     "en": "work out the pyramid slope"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "大金字塔高 280 肘，底边 440 肘。用它算出斜面，结果碰巧很接近黄金比。",
+     "en": "The Great Pyramid is 280 cubits high and 440 along the base. Working its slope out this way gives a value near the golden ratio, by chance."
+    },
+    "to": {
+     "zh": "280 和 220 是直角边，斜面是斜边。为什么平方相加再开方，那里用方格看。",
+     "en": "The legs are 280 and 220, and the sloping face is the hypotenuse. Why square, add, then take the root? Check on the grid there."
+    }
+   }
+  },
+  {
+   "edge": "matrix-transform:qr-perspective-sampling",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "矩阵让平行线一直平行。斜着拍的二维码近大远小，要多一步除法才能摆正。",
+     "en": "A matrix keeps parallel lines parallel. A QR code photographed at an angle looks bigger near and smaller far; one more division fixes it."
+    },
+    "to": {
+     "zh": "平行四边形的网只靠矩阵就够。那里拖四个数，看网格怎样整张变形。",
+     "en": "A grid of parallelograms is enough for a matrix. Drag four numbers there and watch the whole grid deform."
+    }
+   }
+  },
+  {
+   "edge": "matrix-transform:svd-geometry",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "不管这四个数是几，都能拆成三步：转一下，拉一下，再转一下。",
+     "en": "Whatever the four numbers are, the change splits into three steps: turn, stretch, then turn again."
+    },
+    "to": {
+     "zh": "圆变成椭圆，是整张网格一起被搬走的结果。那里拖四个数看网格。",
+     "en": "A circle becoming an ellipse is the whole grid carried along. Drag four numbers there to see the grid."
+    }
+   }
+  },
+  {
+   "edge": "determinant:eigen",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "面积变几倍，说的是整体。有的方向只伸缩不转，那里转动箭头把它找出来。",
+     "en": "The area multiple speaks of the whole. Some directions only stretch and do not turn; find them by turning an arrow there."
+    },
+    "to": {
+     "zh": "箭头只伸缩不转，那整块面积变成几倍？那里看面积怎样缩到 0 再翻面。",
+     "en": "If an arrow only stretches and never turns, what is the area multiple? See there how the area shrinks to 0 and then flips."
+    }
+   }
+  },
+  {
+   "edge": "regression-correlation:matrix-factorisation-completion",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用它猜评分",
+     "en": "guess ratings with it"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "同样让误差的平方和最小，可以猜出你会给没看过的片子打几分。",
+     "en": "Minimising the sum of squared errors the same way lets you guess what score you would give a film you have not watched."
+    },
+    "to": {
+     "zh": "补空格时，每一步都在让误差的平方和最小。那里先用一条直线来练。",
+     "en": "When filling the blanks, every step makes the sum of squared errors smallest. There, practise on a single straight line first."
+    }
+   }
+  },
+  {
+   "edge": "word-vectors:matrix-factorisation-completion",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "压成几个数",
+     "en": "squeeze into a few numbers"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "几个数能描述一个词，也能描述一个人的口味，再猜他喜欢什么片子。",
+     "en": "A few numbers can describe a word and also a person’s tastes, so you can guess which films they like."
+    },
+    "to": {
+     "zh": "给词也可以这样做：数一数谁和谁做伴，再把大表压成每个词几个数。",
+     "en": "Words can be handled this way too: count which words keep company, then squeeze the big table to a few numbers per word."
+    }
+   }
+  },
+  {
+   "edge": "low-rank-approximation:predictive-compression-entropy",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "同样是少存一点，手机换了个办法：先猜下一个点，只存猜错的部分。",
+     "en": "To store less, a phone uses another method: it guesses the next point first and stores only the part that was wrong."
+    },
+    "to": {
+     "zh": "另一个办法是把画拆成许多层，只留最重的几层。那里拖一下，看何时认得出。",
+     "en": "Another method splits a picture into many layers and keeps only the heaviest few. Drag there to see when it becomes recognisable."
+    }
+   }
+  },
+  {
+   "edge": "pca-principal-components:level-slope-curvature",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "许多期限的利率每天一起动，主要却只有三种动法。那里看它们各是什么形状。",
+     "en": "Interest rates at many maturities move together each day, yet mainly they move in only three ways. See the shape of each there."
+    },
+    "to": {
+     "zh": "这三种形状是从数据里算出来的主方向。主方向怎么找，那里拖着点看。",
+     "en": "These three shapes are principal directions computed from the data. Drag the points there to see how to find them."
+    }
+   }
+  },
+  {
+   "edge": "least-squares-pseudoinverse:satellite-geometry-dilution",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "手机定位也会这样：卫星挤在一边时，同样的误差会放大好几倍。",
+     "en": "Phone positioning works this way too: when satellites cluster on one side, the same error is magnified several times."
+    },
+    "to": {
+     "zh": "量了好几个距离，要找最合得来的位置。那里用十个点和一条直线看这个道理。",
+     "en": "Several distances are measured, and the best-fitting position is sought. Use ten points and a line there to see the idea."
+    }
+   }
+  },
+  {
+   "edge": "regression-correlation:least-squares-pseudoinverse",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "最贴近的直线还有一种看法：从一个点往平面作垂线，垂足就是答案。",
+     "en": "The closest line has another view: drop a perpendicular from a point to the plane, and the foot is the answer."
+    },
+    "to": {
+     "zh": "“误差平方和”是什么？那里拖动一条直线，看它什么时候最小。",
+     "en": "What is the “sum of squared errors”? There, move a straight line and see when it is smallest."
+    }
+   }
+  },
+  {
+   "edge": "random-matrix-noise-floor:estimation-error-portfolio",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "数据不够多，噪声会装成规律。照这样的数据配出的投资，常常不如每样买一样多。",
+     "en": "With too little data, noise can pass for a pattern. An investment built on such data often does worse than buying equal amounts of each."
+    },
+    "to": {
+     "zh": "估出来的数里混着噪声。那里看纯噪声能铺多宽，真信号要多强才露头。",
+     "en": "The estimates mix in noise. See there how wide pure noise can spread, and how strong a real signal must be to show."
+    }
+   }
+  },
+  {
+   "edge": "pagerank:low-rank-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "反复乘，最重要的方向就会冒出来。算一张特别大的表时，也靠这一招。",
+     "en": "Multiplying repeatedly brings out the most important directions. This trick is also used to work on a very large table."
+    },
+    "to": {
+     "zh": "反复乘几次，大的就和小的拉开。给网页排名也是这样算的，那里可以一次次点。",
+     "en": "After a few multiplications the big pulls away from the small. Ranking web pages is calculated this way too; click through there."
+    }
+   }
+  },
+  {
+   "edge": "division-remainder:division-by-zero",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "每次拿走 0 块，拿多少次也拿不完。那里看除以 0 为什么没有答案。",
+     "en": "Each time you take away 0 pieces, you never run out no matter how many times. See there why dividing by 0 has no answer."
+    },
+    "to": {
+     "zh": "除法可以看成一次次拿走，剩下的是余数。怎样才算分完，那里用分糖来讲。",
+     "en": "Division can be seen as taking away again and again, and what is left is the remainder. There, sweets show when the sharing is done."
+    }
+   }
+  },
+  {
+   "edge": "inverse-proportion:division-by-zero",
+   "show": "used",
+   "at": {
+    "to": "ch3"
+   },
+   "say": {
+    "from": {
+     "zh": "一支往上，一支往下，在 0 那里断开。所以不能说 1 ÷ 0 就是无穷大。",
+     "en": "One branch goes up and one goes down, broken at 0. So you cannot say that 1 ÷ 0 is infinity."
+    },
+    "to": {
+     "zh": "两边各走各的，画出来是两支曲线。那里拖动一点，长方形的面积始终不变。",
+     "en": "Each side goes its own way, drawn as two curves. Drag a point there and watch the rectangle’s area stay the same."
+    }
+   }
+  },
+  {
+   "edge": "history-of-zero:division-by-zero",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "试着拿 0 去除",
+     "en": "try dividing by zero"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "0 能当数来加减，却不能拿来除。那里用“倒着走”讲为什么。",
+     "en": "Zero can be added and subtracted like any number, but you cannot divide by it. There, walking backwards shows why."
+    },
+    "to": {
+     "zh": "0 起初只是占位的记号。7 世纪才有人写下拿它加减的规则，那里有来历。",
+     "en": "At first zero was only a placeholder mark. The rule for adding and subtracting with it was written in the 7th century; history is there."
+    }
+   }
+  },
+  {
+   "edge": "subnormals-nan-inf:division-by-zero-in-computers",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "小数除以 0 可以得“无穷大”，整数却没有这个位置。那里看各种电脑怎么办。",
+     "en": "Dividing a decimal by 0 can give “infinity”, while whole numbers have no such place. See there how different computers handle it."
+    },
+    "to": {
+     "zh": "“无穷大”和“不是一个数”在电脑里怎样存？那里把每一段 0 和 1 摊开来看。",
+     "en": "How are “infinity” and “not a number” stored in a computer? Spread out each run of 0s and 1s there to see."
+    }
+   }
+  },
+  {
+   "edge": "subnormals-nan-inf:uss-yorktown-divide-by-zero",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "看除以 0 的代价",
+     "en": "see the cost of dividing by 0"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "除以 0 时程序不必停下，有多要紧？1997 年一艘军舰的故障里就有一次除以 0。",
+     "en": "A program need not stop on dividing by 0. How serious is that? In a 1997 warship failure, one division by 0 occurred."
+    },
+    "to": {
+     "zh": "程序碰到除以 0 不一定要停。小数怎样留出“无穷大”的位置，那里讲得清楚。",
+     "en": "A program does not have to stop on dividing by 0. How decimals keep room for “infinity” is explained clearly there."
+    }
+   }
+  },
+  {
+   "edge": "limit-epsilon-delta:repeating-nines-equal-one",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "0.999… 和 1 之间有空隙吗？那里你说一个空隙，它马上比你更近。",
+     "en": "Is there any gap between 0.999… and 1? Name a gap there, and it will at once be closer than you."
+    },
+    "to": {
+     "zh": "“你说多小，我都能更近”，这个玩法有严格的写法。那里换成曲线来玩。",
+     "en": "“However small you name, I can get closer” has a strict form. Play this game with the curve there instead."
+    }
+   }
+  },
+  {
+   "edge": "zeno-dichotomy-achilles:repeating-nines-equal-one",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "追乌龟的路一段比一段短，加起来有限。0.999… 也是越来越小的数相加，正好是 1。",
+     "en": "Each step of the chase is shorter, and their sum is finite. 0.999… is also a sum of smaller and smaller numbers, exactly 1."
+    },
+    "to": {
+     "zh": "无穷多段也能加出一个有限的数。那里用追乌龟来讲，还问你愿意放弃哪句话。",
+     "en": "Infinitely many steps can still add up to a finite number. There, the tortoise chase tells it, and asks which sentence you would give up."
+    }
+   }
+  },
+  {
+   "edge": "limit-epsilon-delta:zeno-dichotomy-achilles",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "无穷多步加起来可以有限。芝诺说跑得快的永远追不上，那里看他错在哪一句。",
+     "en": "Infinitely many steps can sum to something finite. Zeno says the faster runner never catches up; see there which sentence is wrong."
+    },
+    "to": {
+     "zh": "“走向一个数”到底是什么意思？那里用“你给误差，我找范围”说准确。",
+     "en": "What does “heading toward a number” really mean? Say it exactly there: you name the error, and I find the range."
+    }
+   }
+  },
+  {
+   "edge": "limit-epsilon-delta:eulers-number",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一年付息的次数越来越多，年底的钱走向一个数。它就是 e，那里一次次切给你看。",
+     "en": "Interest is paid more and more often, and the money at year end heads toward a number. That number is e; cut it finer there to see."
+    },
+    "to": {
+     "zh": "次数再多也没有最后一步，却能说它走向 e。那里讲这种说法怎样才算数。",
+     "en": "There is never a last step, yet we can say it heads toward e. Read there how this way of speaking holds up."
+    }
+   }
+  },
+  {
+   "edge": "inverse-proportion:slope",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "这里两数相乘不变。要是每走一步都加同样多，画出来就是直线。",
+     "en": "Here the product of two numbers stays the same. If each step adds the same amount, the picture is a straight line."
+    },
+    "to": {
+     "zh": "不是所有图像都是直线。两数的乘积不变时，图像弯着贴近两条轴，却碰不到。",
+     "en": "Not every graph is a straight line. When two numbers keep the same product, the curve bends close to both axes without touching them."
+    }
+   }
+  },
+  {
+   "edge": "slope:cosmic-expansion",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "星系越远，退得越快，画成图也是过原点的直线。它有多陡，说出宇宙胀得多快。",
+     "en": "The farther a galaxy is, the faster it recedes; drawn, it is a straight line through the origin. Its steepness tells how fast space expands."
+    },
+    "to": {
+     "zh": "直线的陡缓就是每远一份快多少。那里拖动 k，看同一条线怎样变陡。",
+     "en": "The steepness of the line is how much faster per unit of distance. Drag k there to see the same line grow steeper."
+    }
+   }
+  },
+  {
+   "edge": "prisoners-dilemma:direct-reciprocity-tit-for-tat",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "对方上一步怎么做，我就怎么做。1980 年的比赛里，这个简单办法得了第一。",
+     "en": "Do what the other did last move. In the 1980 contest this simple method came first."
+    },
+    "to": {
+     "zh": "合作什么时候才划算？要看还会再见的机会有多大，那里算出界线是一半。",
+     "en": "When is cooperation worth it? It depends on how likely you are to meet again; there the boundary works out to one half."
+    }
+   }
+  },
+  {
+   "edge": "prisoners-dilemma:bank-run-diamond-dybvig",
+   "show": "contrast",
+   "at": {
+    "from": "step0"
+   },
+   "say": {
+    "from": {
+     "zh": "挤兑看着像囚徒困境，其实不同：别人都等，你也愿意等，所以还有一个好结局。",
+     "en": "A bank run looks like the prisoner’s dilemma but differs: if others wait, you are willing to wait too, so a good outcome exists."
+    },
+    "to": {
+     "zh": "囚徒困境里，对方合作，你背叛更划算；对方背叛，你还是背叛更划算。那里点一点就看见。",
+     "en": "In the prisoner’s dilemma, betraying pays better if the other cooperates, and also if the other betrays. Click there and see."
+    }
+   }
+  },
+  {
+   "edge": "prisoners-dilemma:equal-coordination-game",
+   "show": "contrast",
+   "at": {
+    "from": "step0"
+   },
+   "say": {
+    "from": {
+     "zh": "有的难题没有背叛的诱惑：靠左靠右都行，难的只是大家一起。",
+     "en": "Some problems offer no temptation to betray: left or right both work, and the only difficulty is acting together."
+    },
+    "to": {
+     "zh": "正好相反的一种：不管对方怎样，只顾自己就会选背叛。那里看两人怎样一起吃亏。",
+     "en": "The opposite case: whatever the other does, looking only at yourself leads to betrayal. See there how both end up worse off."
+    }
+   }
+  },
+  {
+   "edge": "integral:dead-reckoning-drift",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "手机放着不动，把一点点偏差累加两次，一分钟后竟说自己走了 36 米。",
+     "en": "A phone left still adds up tiny errors twice, and after a minute it claims it walked 36 metres."
+    },
+    "to": {
+     "zh": "把每一小段加起来，误差也一起加进去。那里切开时间，看路程怎样加出来。",
+     "en": "Adding each small piece also adds its error. Cut time into pieces there and see how the distance is added up."
+    }
+   }
+  },
+  {
+   "edge": "velocity-vt:integral",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "图线下的面积为什么是路程？那里把时间切成小条，一条条加给你看。",
+     "en": "Why is the area under the graph the distance? Cut time into thin strips there and add them one by one."
+    },
+    "to": {
+     "zh": "速度图怎么读？那里三个人一起跑，高度、陡缓和面积各说一件事。",
+     "en": "How do you read a speed graph? Three people run there, and height, steepness and area each tell one thing."
+    }
+   }
+  },
+  {
+   "edge": "integral:marginal-average-tax-rate",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "税率像台阶，一段收入一个高度。台阶下的面积，就是要交的税。",
+     "en": "A tax rate is like steps, one height for each band of income. The area under the steps is the tax to pay."
+    },
+    "to": {
+     "zh": "一段一段算，再加起来，和求曲线下的面积一样。那里把小条越切越细。",
+     "en": "Adding up band by band is the same as finding the area under a curve. Shrink the strips there to see it."
+    }
+   }
+  },
+  {
+   "edge": "exponential-own-derivative:taylor-series",
+   "show": "used",
+   "at": {
+    "from": "ch5"
+   },
+   "say": {
+    "from": {
+     "zh": "同样一项项加，还能算别的曲线。可有的只在一段里管用，那里看它在哪里失灵。",
+     "en": "Adding term by term can compute other curves too. But some work only in one stretch; see there where it breaks down."
+    },
+    "to": {
+     "zh": "eˣ 加到哪里都准。它的每一项怎么来的，那里逐项检查给你看。",
+     "en": "eˣ is accurate wherever you stop adding. There, the terms are checked one by one to show where each comes from."
+    }
+   }
+  },
+  {
+   "edge": "gradient-descent:convexity-local-global",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "小球走到坡度为零就停。停下的地方是不是最低，要看地形，那里撒一百个起点试。",
+     "en": "A ball stops where the slope is zero. Whether the stopping point is the lowest depends on the terrain; scatter a hundred starts there."
+    },
+    "to": {
+     "zh": "怎样一步步走下坡？那里拖动步子的大小，看它什么时候越走越远。",
+     "en": "How do you walk downhill step by step? There, drag the step size and see when it moves ever further away."
+    }
+   }
+  },
+  {
+   "edge": "contour-lines:lagrange-multiplier-shadow-price",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "钱只有这么多，怎样做出最多的咖啡？沿预算线走，刚好碰到一条等高线的地方就是。",
+     "en": "Money is limited: how do you make the most coffee? Walk along the budget line; where it just touches a contour line is the answer."
+    },
+    "to": {
+     "zh": "这里把咖啡杯数画成了山。一圈圈线怎样读出陡缓，那里用一座山丘来看。",
+     "en": "The coffee counts are drawn as a mountain here. See there how the rings give the steepness, using a single hill."
+    }
+   }
+  },
+  {
+   "edge": "price-controls-shortage:lagrange-multiplier-shadow-price",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "只剩这么多房子时，人们愿意付多少？一条限制值多少钱，那里用咖啡店算出来。",
+     "en": "With only so many houses, how much would people pay? What is a constraint worth? Work it out there with a coffee shop."
+    },
+    "to": {
+     "zh": "房租被限住时也有这样的价：账面便宜了，最后一位租客愿意付的却更高。",
+     "en": "A capped rent also has this kind of price: on paper it is cheaper, yet the last tenant would pay more."
+    }
+   }
+  },
+  {
+   "edge": "lp-duality:merit-order-marginal-pricing",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电价就是“发电要等于需求”这条限制的价钱。那里把发电机从便宜到贵排成台阶。",
+     "en": "An electricity price is the price of the rule that generation must equal demand. There, stack the generators from cheapest to dearest."
+    },
+    "to": {
+     "zh": "每条限制都值一个价，电价是其中一种。那里用面包房讲这个价怎样算。",
+     "en": "Each constraint is worth some price, and the electricity price is one of them. Use a bakery there to see how that price is worked out."
+    }
+   }
+  },
+  {
+   "edge": "gradient-descent:stochastic-gradient-noise",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每步都看全部数据太慢，只看一小批行不行？行，只是到了谷底会一直抖。",
+     "en": "Looking at all the data each step is too slow. Is a small batch enough? Yes, but in the valley it keeps jittering."
+    },
+    "to": {
+     "zh": "先看不带噪声的下山：一个点、一种步子，步子太大就越走越远。",
+     "en": "First see the walk downhill without noise: one point, one step size, and too big a step takes it further away."
+    }
+   }
+  },
+  {
+   "edge": "karnaugh-map-minimisation:integer-programming-hardness",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "每步都挑最大的圈，未必最省。装货车也一样，那里看怎样不用全试就找到最好。",
+     "en": "Circling the biggest group each step does not always save the most. Loading a truck is the same; see there how to find the best."
+    },
+    "to": {
+     "zh": "化简电路也是“选或不选”的题。那里有一道陷阱题，先圈最大的反而多花。",
+     "en": "Simplifying a circuit is also an in-or-out choice. There is a trap question; circling the biggest first costs more."
+    }
+   }
+  },
+  {
+   "edge": "compound-interest:eulers-number",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "利息结得越勤，钱越多，却有个顶。年利率 100% 时，这个顶就是 e。",
+     "en": "The more often interest is paid, the more money, but there is a ceiling. At 100% annual interest, the ceiling is e."
+    },
+    "to": {
+     "zh": "换成 8% 这样的年利率呢？那里从每年一次切换到连续计息，看多出多少。",
+     "en": "What about an annual rate like 8%? Switch there from once a year to continuous compounding and see how much more you get."
+    }
+   }
+  },
+  {
+   "edge": "counting-permutations:one-over-e-rule",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "四封信随便装，24 种装法里有 9 种全错。信再多，这个比例也几乎不变。",
+     "en": "Put four letters into envelopes at random: 9 of the 24 arrangements are all wrong. With more letters, this ratio barely changes."
+    },
+    "to": {
+     "zh": "这里要数清有多少种装法。什么时候顺序算数、什么时候不算，那里用格子来数。",
+     "en": "Here you must count the ways to fill the envelopes. When does order count, and when not? There, grids are used to count."
+    }
+   }
+  },
+  {
+   "edge": "poisson-process:one-over-e-rule",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "平均该来一次，却一次都没来，机会约 37%。抽奖抽一百次全空，也差不多是它。",
+     "en": "On average one should arrive, yet none does: a chance of about 37%. A hundred raffle tries with no win is about the same."
+    },
+    "to": {
+     "zh": "平均来一次，也常常一个不来。那里把时间切成三百个窗口，数给你看。",
+     "en": "On average one arrives, yet often none does. Cut time into 300 windows there and count them for you."
+    }
+   }
+  },
+  {
+   "edge": "exponential-decay-equation:caffeine-half-life",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "身体清掉一半咖啡因要多久？人和人能差出好几倍，那里有数字。",
+     "en": "How long does the body take to clear half the caffeine? People differ by several times; the numbers are there."
+    },
+    "to": {
+     "zh": "每过一段同样长的时间，剩下的比例都一样。只量两次就能推出以后，那里试试。",
+     "en": "Each equal span of time leaves the same fraction. Measuring twice lets you predict later; try it there."
+    }
+   }
+  },
+  {
+   "edge": "exponential-decay-equation:alcohol-zero-order",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "比较两种减少",
+     "en": "compare two kinds of decline"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "酒精不守这个规律：每小时清掉的差不多一样多，不看还剩多少。",
+     "en": "Alcohol does not follow this rule: it clears about the same amount each hour, regardless of how much is left."
+    },
+    "to": {
+     "zh": "许多药正相反：每小时清掉的是剩下的几分之几，所以越来越慢。那里算给你看。",
+     "en": "Many drugs are the opposite: each hour they clear a fraction of what remains, so they slow down. Worked out there for you."
+    }
+   }
+  },
+  {
+   "edge": "clock-angles:unit-circle",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "针尖转到哪里，高低和左右各是多少？那里把一个点放在圆上转。",
+     "en": "Where does the tip of the hand go, and how high or low, and how far left or right? Turn a point round the circle there."
+    },
+    "to": {
+     "zh": "钟面也是一个转动的圆：分针每分钟转 6°，时针只转半度。那里算两针的夹角。",
+     "en": "A clock face is a turning circle too: the minute hand turns 6° a minute, the hour hand half a degree. Work out the angle between them there."
+    }
+   }
+  },
+  {
+   "edge": "sexagesimal-system:clock-angles",
+   "show": "used",
+   "at": {
+    "from": "ch2"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "把钟面分成格",
+     "en": "split the clock face into cells"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一圈分成 60 分钟，每分钟正好 6°，没有零头。那里算两根针夹多少度。",
+     "en": "One turn splits into 60 minutes, each exactly 6°, with no remainder. Work out the angle between two hands there."
+    },
+    "to": {
+     "zh": "一圈为什么好分成 60 份？60 能被 1 到 6 整除，那里切给你看。",
+     "en": "Why does a circle split well into 60 parts? 60 divides evenly by 1 through 6; see it cut there."
+    }
+   }
+  },
+  {
+   "edge": "conic-sections:kepler-orbits",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "行星走的就是这种椭圆，太阳在一个焦点上。地球的几乎是圆，水星的扁得多。",
+     "en": "Planets move on exactly this kind of ellipse, with the Sun at one focus. Earth’s is nearly round; Mercury’s is much flatter."
+    },
+    "to": {
+     "zh": "椭圆越拉越扁，再过去就成了抛物线和双曲线。那里按一下，看它们一层层排开。",
+     "en": "Stretch an ellipse flatter and it becomes a parabola, then a hyperbola. Press there to see them lined up layer by layer."
+    }
+   }
+  },
+  {
+   "edge": "conic-sections:origami-cubic-construction",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "把一个点折到一条线上，折痕总碰着一条抛物线。两条一起用，能折出 2 的立方根。",
+     "en": "Fold a point onto a line, and the crease keeps touching a parabola. Use two together to fold the cube root of 2."
+    },
+    "to": {
+     "zh": "抛物线上的点，到一个点和到一条线一样远。折痕为什么贴着它，先看那里的定义。",
+     "en": "A point on a parabola is as far from a point as from a line. Check the definition there to see why the crease hugs it."
+    }
+   }
+  },
+  {
+   "edge": "polygon-angles:tessellation-angle-condition",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "哪些正多边形能铺满地面？每个砖角要凑满 360°，正五边形就差 36°。",
+     "en": "Which regular polygons tile the ground? Each corner must add to 360°; a regular pentagon falls 36° short."
+    },
+    "to": {
+     "zh": "正五边形每个角为什么是 108°？那里切成三角形来算。",
+     "en": "Why is each angle of a regular pentagon 108°? Cut it into triangles there to work it out."
+    }
+   }
+  },
+  {
+   "edge": "polygon-angles:spherical-triangle-excess",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "在球面上，三角形可以有三个直角，加起来 270°。平面上的规矩到那里就变了。",
+     "en": "On a sphere a triangle can have three right angles, totalling 270°. The flat-plane rules change there."
+    },
+    "to": {
+     "zh": "平面上的 180° 能推出任何多边形的角。那里一刀刀切，看公式怎样来。",
+     "en": "The 180° of the plane gives the angles of any polygon. Cut it slice by slice there to see how the formula comes out."
+    }
+   }
+  },
+  {
+   "edge": "similarity-scaling:square-cube-structural-scaling",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "桥放大一倍，重量变 8 倍，截面只变 4 倍。大到某个长度，桥连自己都扛不住。",
+     "en": "Double a bridge and its weight goes up 8 times, but its cross-section only 4 times. Past some length, the bridge cannot even carry itself."
+    },
+    "to": {
+     "zh": "为什么是 4 倍和 8 倍？那里用小方块一层层堆出来。",
+     "en": "Why 4 times and 8 times? Stack small cubes layer by layer there to build it up."
+    }
+   }
+  },
+  {
+   "edge": "similarity-scaling:picture-plane-projection",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "画家也用这一对三角形：隔着窗描东西，远一倍就画小一半。",
+     "en": "Painters use this same pair of triangles: look through a window, and something twice as far looks half as big."
+    },
+    "to": {
+     "zh": "同一对三角形还能量树高：量两个影子就够，不用爬上去。",
+     "en": "The same pair of triangles can measure a tree’s height: two shadows are enough, with no climbing up."
+    }
+   }
+  },
+  {
+   "edge": "symmetry:wallpaper-groups",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "除了折和转，花纹还能平移和滑移。全部排下来，会重复的花纹只有 17 种。",
+     "en": "Besides folding and turning, patterns can also shift and glide. Count them all, and there are only 17 kinds of repeating pattern."
+    },
+    "to": {
+     "zh": "花纹里的镜线就是对折的折痕。什么样的线才算，那里一条条试。",
+     "en": "The mirror lines in a pattern are the creases of folding. Test there, one by one, which lines count."
+    }
+   }
+  },
+  {
+   "edge": "symmetry:origami-cubic-construction",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一道折痕就是一面镜子。靠它能折出直尺和圆规画不出的长度。",
+     "en": "Each crease is a mirror. With them you can fold lengths that a ruler and compass cannot draw."
+    },
+    "to": {
+     "zh": "点折过去，旧位置和新位置隔着折痕左右对称。那里先看图形怎样对折重合。",
+     "en": "When a point is folded over, the old and new positions are mirror images across the crease. See there how shapes fold onto themselves."
+    }
+   }
+  },
+  {
+   "edge": "sine:seasons-orbit",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "阳光斜着照，光斑就拉长。纽约夏至正午每平方米的阳光，是冬至的约 2.2 倍。",
+     "en": "Slanted sunlight spreads thin. At noon on the June solstice in New York, each square metre gets about 2.2 times the December sunlight."
+    },
+    "to": {
+     "zh": "每平方米分到多少阳光，看太阳高度的 sin。sin 怎样随角度起伏，那里有图。",
+     "en": "The sunlight per square metre depends on the sine of the sun’s height. See there, in a picture, how sine rises and falls with the angle."
+    }
+   }
+  },
+  {
+   "edge": "sine:three-phase-power",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "三条同样的波，错开三分之一圈，加起来处处是 0。送电用三根线，靠的就是它。",
+     "en": "Three identical waves offset by a third of a turn add up to 0 everywhere. Power is sent over three wires for exactly this reason."
+    },
+    "to": {
+     "zh": "波错开一点，形状不变。那里看两条差四分之一圈的波是什么关系。",
+     "en": "Shifting a wave a little leaves its shape unchanged. See there how two waves a quarter turn apart are related."
+    }
+   }
+  },
+  {
+   "edge": "unit-circle:latitude-longitude",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "圆上那一点的横向位置，在地球上决定纬线圈有多大。越靠近北极，圈越小。",
+     "en": "This point’s horizontal position sets how big the latitude circle is on Earth. The closer to the North Pole, the smaller the circle."
+    },
+    "to": {
+     "zh": "越往北圈越小，按的就是圆上一点的横向位置。那里拖着点绕一圈，看它变成 0。",
+     "en": "Circles shrink to the north, following how far sideways a point on the circle is. There, drag the point round and watch it reach 0."
+    }
+   }
+  }
+ ]
+}

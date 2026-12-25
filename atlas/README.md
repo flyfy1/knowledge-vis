@@ -244,7 +244,7 @@ NODE_PATH=/path/to/node_modules ATLAS_BASE_URL=http://127.0.0.1:18775 \
   ATLAS_RATES_EVIDENCE=/tmp/atlas-rates node atlas/tests/rates-browser.cjs
 ```
 
-This Mac used existing Playwright at `/Users/songyy/Documents/integ-life/integ-games/node_modules` and installed Chrome. No dependencies were installed or changed there.
+This Mac used existing Playwright at `~/Documents/integ-life/integ-games/node_modules` and installed Chrome. No dependencies were installed or changed there.
 
 NODE_PATH/browser details above apply to the new suite as well:
 

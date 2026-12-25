@@ -15,7 +15,7 @@
   {
    "from": "ch3.p3",
    "to": "counting-permutations",
-   "anchor": "step3"
+   "anchor": "step0"
   },
   {
    "from": "ch5.p2",
@@ -86,7 +86,7 @@
    "links": [
     {
      "from": "ch11",
-     "to": "ch7"
+     "to": "ch8"
     }
    ]
   },
@@ -94,7 +94,7 @@
    "from": "natural-selection",
    "links": [
     {
-     "from": "step2",
+     "from": "step1",
      "to": "ch6"
     }
    ]
@@ -145,6 +145,10 @@
     {
      "from": "ch7",
      "to": "ch7"
+    },
+    {
+     "from": "ch11",
+     "to": "ch8"
     }
    ]
   },

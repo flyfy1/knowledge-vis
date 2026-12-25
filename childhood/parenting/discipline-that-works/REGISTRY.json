@@ -67,7 +67,7 @@
       "desc": { "zh": "75 项研究平均 d = 0.33；控制孩子早先的行为后关联约减半；孩子驱动、混杂和基因让因果难定，没有设计可靠地显示长期好处。", "en": "75 studies average d = 0.33; controlling for earlier behaviour roughly halves the link; child-driven effects, confounding and genes make the cause hard to pin down, and no design has reliably shown long-term benefits." },
       "aliases": {
         "zh": ["打屁股", "体罚", "打孩子", "该不该打孩子", "棍棒底下出孝子", "不打不成器", "孩子驱动的效应"],
-        "en": ["spanking", "corporal punishment", "physical punishment", "should I spank my child", "child-driven effects"]
+        "en": ["spanking", "corporal punishment", "physical punishment", "child-driven effects"]
       },
       "relatedPages": ["how-we-know-what-causes-what", "genetics-probability"]
     },

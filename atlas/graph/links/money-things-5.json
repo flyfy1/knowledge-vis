@@ -1,0 +1,2116 @@
+{
+ "schema": 1,
+ "package": "money-things-5",
+ "links": [
+  {
+   "edge": "compound-interest:fees-compounding",
+   "show": "first",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "每年收 1% 的费，30 年后会少多少钱？那里一年一年记账，看差距怎么攒出来。",
+     "en": "A fee of 1% a year: how much less do you have after 30 years? Year-by-year accounts there show how the gap builds up."
+    },
+    "to": {
+     "zh": "交出去的钱，本来还能生钱。利息怎样再生利息，那里一层一层拆开看。",
+     "en": "Money paid out could have kept earning. How does interest earn interest? There, it is split apart layer by layer."
+    }
+   }
+  },
+  {
+   "edge": "compound-interest:interest-rates-bonds",
+   "show": "first",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "把将来的每笔钱折回今天再加起来，就是债券的价格。那里拖动新利率，看旧债券跌多少。",
+     "en": "Every future payment discounted back to today makes up a bond’s price. There, drag the new rate and see how far old bonds fall."
+    },
+    "to": {
+     "zh": "五笔利息“折算到今天”是怎么算的？那里只用一笔 20 年后的钱，把折算讲清楚。",
+     "en": "How are five interest payments discounted to today? There, just one payment 20 years out shows the discounting clearly."
+    }
+   }
+  },
+  {
+   "edge": "stocks-bonds:interest-rates-bonds",
+   "show": "first",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "借条上的利息是写死的。市场利率一变，这张旧借条还能卖多少钱？那里让你来出价。",
+     "en": "The interest on an IOU is fixed. When the market rate moves, how much can this old IOU still sell for? There, you make the bid."
+    },
+    "to": {
+     "zh": "债券到底是什么？那里借钱给一家面包店，看每年收多少、哪年还本。",
+     "en": "What exactly is a bond? There, lend money to a bakery and see how much it pays each year and when it repays."
+    }
+   }
+  },
+  {
+   "edge": "sequences-series:compound-interest",
+   "show": "used",
+   "at": {
+    "from": "step2",
+    "to": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "麦粒每格翻倍，存钱也每年乘同一个倍数，是同一种长法。那里看利息生的利息怎样越堆越厚。",
+     "en": "Doubling grain squares and savings multiplying by the same factor are the same kind of growth. There, see how interest on interest piles up."
+    },
+    "to": {
+     "zh": "每年乘同一个倍数，就是等比数列。那里在棋盘上放麦子，看翻倍有多快。",
+     "en": "Multiplying by the same factor each year is a geometric sequence. There, grain on a chessboard shows how fast doubling runs."
+    }
+   }
+  },
+  {
+   "edge": "righting-arm-curve:leaning-instability",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都有回不来的界线",
+     "en": "A line of no return"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "高塔也有一条界线：地面扶得住，它就停在某个角度；扶不住，就越歪越快。",
+     "en": "Towers have a limit too: held by the ground, it stops at an angle; otherwise it leans faster and faster."
+    },
+    "to": {
+     "zh": "船也有一个回不来的角度。那里推歪一条船，再松手，看它回不回来。",
+     "en": "A ship also has an angle it cannot come back from. There, push a ship over and let go to see whether it returns."
+    }
+   }
+  },
+  {
+   "edge": "righting-arm-curve:bicycle-pitchover",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "重心定翻不翻",
+     "en": "Centre of gravity decides tipping"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "急刹前轮，自行车也会翻过去。界线同样看重心：离前轮多远，有多高。",
+     "en": "Brake the front wheel hard and a bicycle pitches over. The limit also depends on the centre of gravity: distance ahead, and height."
+    },
+    "to": {
+     "zh": "船会不会翻，也看重心有多高。那里把货堆高，看回不来的角度怎样变小。",
+     "en": "Whether a ship tips depends on how high its centre of gravity is. There, stack cargo higher and see the no-return angle shrink."
+    }
+   }
+  },
+  {
+   "edge": "moment-of-inertia:free-surface-effect",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "离得远算得重",
+     "en": "Far away counts for more"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "离轴远一倍，要算四倍。船舱里的水也这样：隔成两半，危险只剩四分之一。",
+     "en": "Twice the distance from the axis counts four times. Water in a hold works the same way: split in two, the danger is only a quarter."
+    },
+    "to": {
+     "zh": "为什么隔成两半，损失不是减半，而是只剩四分之一？那里用一把扫帚讲“离得远”的代价。",
+     "en": "Why does splitting cut the loss to a quarter, not a half? There, a broom shows the cost of being far away."
+    }
+   }
+  },
+  {
+   "edge": "free-surface-effect:leaning-instability",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "越歪越帮倒忙",
+     "en": "Leaning makes it worse"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "软地上的塔也这样：歪一点，地面就陷一点，塔就更歪。",
+     "en": "A tower on soft ground works the same: lean a bit and the ground sinks, leaning it further."
+    },
+    "to": {
+     "zh": "船歪一点，舱里的水就流过去，帮它歪得更多。那里用隔板把水拦住。",
+     "en": "A ship leans a little and water in the hold flows over, leaning it further. There, a bulkhead blocks the water."
+    }
+   }
+  },
+  {
+   "edge": "watertight-subdivision:common-holdings-contagion",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "有没有隔开",
+     "en": "Is it separated?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "隔板把漏水关在一格里。几家基金拿着同样的资产，就没有隔板，一家甩卖，家家亏钱。",
+     "en": "A bulkhead keeps leaking water in one compartment. Funds holding the same assets have no bulkhead: one fire-sale hurts them all."
+    },
+    "to": {
+     "zh": "各拿各的资产，坏事只伤一家。船也这样分舱，那里可以挑几格进水，看它还浮不浮。",
+     "en": "Each holding its own assets, trouble hurts only one. Ships also split into compartments; there, pick some flooded ones and see if it floats."
+    }
+   }
+  },
+  {
+   "edge": "pressure:progressive-flooding",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "水深压强大",
+     "en": "Deep water, high pressure"
+    }
+   },
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "泰坦尼克号的破口合起来只有一扇小门大，却在水下约 25 英尺，水涌得很快。",
+     "en": "All the Titanic’s breaches together were only as big as a small door, but about 25 feet down, so water rushed in fast."
+    },
+    "to": {
+     "zh": "一扇小门大的洞，为什么灌得这么快？那里把探头往深处放，看压强怎样变大。",
+     "en": "How can a hole the size of a small door flood so fast? There, the probe goes deeper, to see how pressure grows."
+    }
+   }
+  },
+  {
+   "edge": "progressive-flooding:cascading-blackout-ufls",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一个接一个倒",
+     "en": "One after another"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电网也会一个接一个倒下：一根线断开，电挤到别的线上，别的线也过载断开。",
+     "en": "Power grids also fall one after another: one line breaks, power shifts to others, which overload and break too."
+    },
+    "to": {
+     "zh": "水翻过一道隔板，下一舱也淹了。那里一步步看，为什么四个舱能浮，五个就沉。",
+     "en": "Water over one bulkhead floods the next compartment too. There, step by step: why four compartments float but five sink."
+    }
+   }
+  },
+  {
+   "edge": "tidal-resonance-bay:ship-stability-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "节奏对上就变大",
+     "en": "In step, it grows"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "船在大浪里也怕节奏对上：几乎不晃的船，会突然晃得很厉害，把集装箱甩进海里。",
+     "en": "Ships in big waves fear matching rhythm: a hardly swaying ship can suddenly sway violently, throwing containers into the sea."
+    },
+    "to": {
+     "zh": "海湾晃动的节奏接近潮汐，潮差就特别大。船怕的是海浪的节奏，道理相近。",
+     "en": "A bay that rocks nearly in step with the tides gets a huge tidal range. Ships fear the waves’ rhythm, for much the same reason."
+    }
+   }
+  },
+  {
+   "edge": "hunting-oscillation:ship-stability-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "晃动自己变大",
+     "en": "Swaying grows by itself"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "海上的大船也会自己越晃越大，2021 年有一条船因此丢了约 750 个箱子。",
+     "en": "A big ship at sea can grow its own sway; in 2021 one lost about 750 containers this way."
+    },
+    "to": {
+     "zh": "火车的车轮也会左右晃，越晃越大。那里找一找，从哪个速度开始收不住。",
+     "en": "Train wheels also sway side to side, growing bigger. There, find from which speed it can no longer be held."
+    }
+   }
+  },
+  {
+   "edge": "density:displacement-draught",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "海水比淡水重一点，所以同一条船从海里开进河里，会坐得更深。",
+     "en": "Seawater is a bit heavier than fresh water, so the same ship sits deeper when going from sea into river."
+    },
+    "to": {
+     "zh": "每立方米海水约重 1.025 吨。密度怎样换成重量？那里拿一间教室的空气来算。",
+     "en": "A cubic metre of seawater weighs about 1.025 tonnes. How does density turn into weight? There, the air in a classroom does the sum."
+    }
+   }
+  },
+  {
+   "edge": "displacement-draught:immersed-tube-joint",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "隧道的管子也能像船一样浮着运到海上，沉下去以后再一节节接起来。",
+     "en": "Tunnel tubes can float and be towed out like ships, then sunk and joined section by section."
+    },
+    "to": {
+     "zh": "这么重的管子，为什么浮得起来？那里往一条船里装货，看水怎样托住它。",
+     "en": "Why can such heavy tubes float? There, load cargo into a ship and see how water holds it up."
+    }
+   }
+  },
+  {
+   "edge": "lever-pulley:metacentric-height",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "重力往下，浮力往上，两个力错开一段，就成了把船扳正的力臂。",
+     "en": "Gravity down, buoyancy up; offset by some distance, they form a lever that rights the ship."
+    },
+    "to": {
+     "zh": "错开得越远，扳正的劲越大。那里用撬棍撬石头，算的是同一笔账。",
+     "en": "The further apart, the stronger the righting force. There, a crowbar levering a stone works out the same sum."
+    }
+   }
+  },
+  {
+   "edge": "metacentric-height:leaning-instability",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "船歪了，水会把它扶正。塔歪了，软地面却让它歪得更多。",
+     "en": "When a ship leans, water rights it. When a tower leans, soft ground makes it lean further."
+    },
+    "to": {
+     "zh": "船也会歪，水却常常能把它推回来。那里看浮力的作用点挪了多远。",
+     "en": "Ships lean too, yet water often pushes them back. There, see how far the buoyancy’s point of action shifts."
+    }
+   }
+  },
+  {
+   "edge": "bicycle-self-stability:conical-wheelset-steering",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "偏了自己拐回来",
+     "en": "Veers off, turns back by itself"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "火车没有方向盘，轮子偏了也会自己拐回来。靠的是一头粗、一头细的斜面。",
+     "en": "A train has no steering wheel, yet off-track wheels turn back thanks to tapered treads, thick at one end, thin at the other."
+    },
+    "to": {
+     "zh": "自行车往哪边倒，前轮就往哪边拐，也能自己救自己。那里推一把试试。",
+     "en": "A bicycle’s front wheel turns toward the side it leans, and it can rescue itself too. There, give it a push to try."
+    }
+   }
+  },
+  {
+   "edge": "feedback:conical-wheelset-steering",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "有没有人来救",
+     "en": "Does anyone come to rescue?"
+    }
+   },
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "没有电机来救，这辆车越倒越快。火车轮子却靠自己的斜面，就能滚回中间。",
+     "en": "No motor saves it, so this vehicle topples ever faster. Train wheels, though, roll back to the middle on their own slopes."
+    },
+    "to": {
+     "zh": "斜面朝对方向，轮子自己回中间。双轮车没有这种好处，关掉控制就倒，那里试一试。",
+     "en": "Slope them the right way and the wheels centre themselves. A two-wheeled cart has no such luck: it falls once control stops; try there."
+    }
+   }
+  },
+  {
+   "edge": "projectile-circular:flange-climb-derailment",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "转弯需要一个指向圆心的力，速度加倍，要的力变成四倍。火车过弯太快就会翻倒。",
+     "en": "A turn needs a force toward the centre; double the speed and the force needed quadruples. Trains too fast on curves tip over."
+    },
+    "to": {
+     "zh": "为什么弯道上不能开太快？那里让小球转圈，看速度加倍以后要多大的力。",
+     "en": "Why can’t you drive too fast on a bend? There, a small ball is spun round to see the force needed at double speed."
+    }
+   }
+  },
+  {
+   "edge": "sledge-wet-sand-friction:flange-climb-derailment",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "减小摩擦有用",
+     "en": "Less friction helps"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "沙里加一点水，雪橇就好拖。给火车的轮缘上油，也是减小摩擦，免得它爬上钢轨。",
+     "en": "Water in dry sand makes a sledge easier to pull. Oiling train wheel flanges also reduces friction, so they do not climb the rail."
+    },
+    "to": {
+     "zh": "轮缘太涩，就容易往钢轨上爬。古埃及人拖石头，也得想办法让沙子不那么涩。",
+     "en": "A flange that drags too much tends to climb the rail. Ancient Egyptians hauling stones also had to make the sand drag less."
+    }
+   }
+  },
+  {
+   "edge": "pressure:track-ballast",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "摊开就压得轻",
+     "en": "Spread out, pressure falls"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "同样的重量，摊得越开压得越轻。铁轨下面铺石子，就是要把火车的重量摊开。",
+     "en": "The same weight spread wider presses less. Ballast under rails spreads the train’s weight."
+    },
+    "to": {
+     "zh": "车轮下的压强有几百兆帕，到泥土时却压不出坑。那里换一面放砖，看海绵陷多深。",
+     "en": "Under wheels pressure is hundreds of MPa, yet soil shows no pit. There, swap to a brick and see how deep the sponge sinks."
+    }
+   }
+  },
+  {
+   "edge": "track-ballast:clay-consolidation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "水走了土才硬",
+     "en": "Water drains, soil firms"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "泥土泡软了，轨道就下沉，所以石子要排水。塔下的黏土也是挤走了水才变硬。",
+     "en": "Soaked soil sinks the track, so ballast drains water. Clay under towers also hardens as water is squeezed out."
+    },
+    "to": {
+     "zh": "水走了，土就更结实。铁轨下面铺石子，也是为了让水快点流走。",
+     "en": "Water drains and soil firms. Ballast under rails is there to let water drain quickly."
+    }
+   }
+  },
+  {
+   "edge": "regression-discontinuity:measuring-tariff-pass-through",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "找一样的来比",
+     "en": "Compare like with like"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "门槛两边的人几乎一样，所以能比。量关税时，就拿没加税的商品来比。",
+     "en": "People on both sides of a threshold are nearly alike, so they can be compared. To measure tariffs, compare goods without the tax."
+    },
+    "to": {
+     "zh": "不能做实验，就找几乎一样的来对照。那里比的是刚过线和刚好没过线的人。",
+     "en": "Without experiments, find near-identical controls. There, those just over the line are compared with those just short of it."
+    }
+   }
+  },
+  {
+   "edge": "track-ballast:soil-liquefaction-amplification",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "颗粒卡住或松开",
+     "en": "Grains lock or loosen"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "石子有棱有角，互相卡得住。浸满水的松沙一晃，沙粒就松开，托不住楼。",
+     "en": "Ballast has edges that lock together. Water-soaked loose sand shakes, grains loosen, and cannot hold the building."
+    },
+    "to": {
+     "zh": "沙粒一松开，楼就往下沉。铁轨下面偏要用有棱角的碎石，就是为了互相卡住。",
+     "en": "Once grains loosen, the building sinks. Under rails, angular crushed stone is used precisely so it locks together."
+    }
+   }
+  },
+  {
+   "edge": "boundary-layer-drag:rail-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "空气拖住列车",
+     "en": "Air drags the train"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "火车越快，空气越难对付：时速 400 公里的列车，要专门把阻力减下来。",
+     "en": "The faster the train, the harder against air: a 400 km/h train must have drag specially reduced."
+    },
+    "to": {
+     "zh": "再往上，主要的敌人是空气。阻力从哪里来？那里从贴着车漆不动的一薄层讲起。",
+     "en": "Beyond that, air is the main enemy. Where does drag come from? There, start from a thin layer that stays still on the paint."
+    }
+   }
+  },
+  {
+   "edge": "rail-frontier:regenerative-braking",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "快了就输给风",
+     "en": "Fast, the wind wins"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "汽车跑高速也输给风：速度加倍，风的阻力变成四倍，而且一点也收不回来。",
+     "en": "A car at high speed also loses to wind: twice the speed means four times the drag, and none of it comes back."
+    },
+    "to": {
+     "zh": "时速再往上提，火车也输给空气。那里看各种列车跑到了多快，哪些只是试验。",
+     "en": "Faster still, trains lose to air. There, see how fast each train runs and which speeds were only tests."
+    }
+   }
+  },
+  {
+   "edge": "structural-dynamics-damping:hunting-oscillation",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "桥会越晃越大，火车的车轮也会。只要跑得够快，每晃一次都比上一次大。",
+     "en": "Bridges sway more and more, and so do train wheels. Fast enough, each swing exceeds the last."
+    },
+    "to": {
+     "zh": "每次都在离开中间时再推一把，晃动就越来越大。桥也会这样，那里看怎样装阻尼器。",
+     "en": "Each time it is pushed while leaving the centre, the sway grows. Bridges do the same; there, see how dampers are fitted."
+    }
+   }
+  },
+  {
+   "edge": "euler-buckling:continuous-welded-rail",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "钢轨也又细又长。夏天它想变长却长不了，压力积在里面，就可能往旁边弯出去。",
+     "en": "Steel rails are slender and long too. In summer they want to grow but cannot, so pressure builds and they may bend sideways."
+    },
+    "to": {
+     "zh": "细长的东西受压，为什么先弯后碎？那里压一根意大利面，长一倍只剩四分之一的力。",
+     "en": "Why does a slender thing bend before it crushes under load? There, press a spaghetti: double the length leaves a quarter of the force."
+    }
+   }
+  },
+  {
+   "edge": "stress-strain:continuous-welded-rail",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "把钢轨固定住，热了也不让它变长，钢里就会积起力。这股力，钢受得住吗？",
+     "en": "Fix a rail so it cannot expand in heat, and force builds in the steel. Can steel bear that force?"
+    },
+    "to": {
+     "zh": "不让钢轨变长，它就在里面憋着一股力。钢能受多大的力，那里看它怎样被拉长。",
+     "en": "Stop a rail from lengthening and force builds inside. How much force can steel bear? There, see how it stretches."
+    }
+   }
+  },
+  {
+   "edge": "electromagnetic-induction:magnetic-levitation",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "磁铁高速经过墙上的线圈，感应出的电流能把整列火车托起来。",
+     "en": "A magnet passing a wall coil quickly induces current that can lift a whole train."
+    },
+    "to": {
+     "zh": "线圈没接电源，电流从哪里来？那里让磁铁穿过线圈，看电流怎样把它推开。",
+     "en": "The coil has no power supply, so where does the current come from? There, pass a magnet through a coil and see it push back."
+    }
+   }
+  },
+  {
+   "edge": "feedback:magnetic-levitation",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "用磁铁把车往上吸，也像立着的杆子：没人调节，不是贴上去就是掉下来。",
+     "en": "Pulling a car up with magnets is like a standing rod: without regulation, it either sticks or falls."
+    },
+    "to": {
+     "zh": "不调节，偏一点就会越偏越远。那里先看一辆没有控制的双轮车，几秒之内怎样倒。",
+     "en": "Without regulating, a small tilt grows further. There, first see how an uncontrolled two-wheel cart falls within seconds."
+    }
+   }
+  },
+  {
+   "edge": "pressure:tunnel-face-pressure",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "顶轻了进水，顶重了海床会鼓起来。那里你来调，机器该用多大的压强往外顶。",
+     "en": "Push too lightly and water gets in; too hard and the seabed bulges. There you set the pressure the machine pushes back with."
+    },
+    "to": {
+     "zh": "海越深，机器至少要顶的压强就越大。那里把探头往下放，看压强跟着深度涨。",
+     "en": "The deeper the sea, the greater the pressure the machine must push with. There, lower the probe and see pressure rise with depth."
+    }
+   }
+  },
+  {
+   "edge": "pressure:tunnel-water-inflow",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "水压会把水从石缝里推进隧道。那里把隧道挖深，看漏水是多了还是少了。",
+     "en": "Water pressure pushes water through rock cracks into the tunnel. There, dig the tunnel deeper and see whether leaks grow or shrink."
+    },
+    "to": {
+     "zh": "是谁把水推进石缝里的？那里量一量，水越深，压强怎样跟着变大。",
+     "en": "Who pushes water into rock cracks? There, measure: the deeper the water, the more the pressure grows."
+    }
+   }
+  },
+  {
+   "edge": "tunnel-water-inflow:pipe-network-leakage",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "往里渗和往外漏",
+     "en": "Leaking in and out"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "隧道是水往里渗，城市的水管是水往外漏。东京曾经漏掉超过两成。",
+     "en": "Tunnels take water in; city water mains leak it out. Tokyo once lost over 20%."
+    },
+    "to": {
+     "zh": "水管往外漏，海底隧道往里渗。日本有一条隧道，每分钟要抽走约 20 吨水。",
+     "en": "Mains leak water out, undersea tunnels take it in. One Japanese tunnel must pump out about 20 tonnes of water a minute."
+    }
+   }
+  },
+  {
+   "edge": "tunnel-frontier:structures-frontier",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "过海两条路",
+     "en": "Two ways across the sea"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "过海除了挖隧道，还能架桥。那里看桥的一跨能有多长，现在最长的是 2,023 米。",
+     "en": "Besides tunnels, bridges can cross the sea. There, see how long one span can be: the longest now is 2,023 metres."
+    },
+    "to": {
+     "zh": "最长的桥，一跨约两公里。海底隧道可以一节节接下去，正在建的一条约 18 公里。",
+     "en": "The longest bridge spans about two kilometres. An undersea tunnel can be joined section by section; one being built is about 18 km."
+    }
+   }
+  },
+  {
+   "edge": "cost-overrun-long-tail:tunnel-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "大工程常常超出计划",
+     "en": "Big projects often overrun"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "桥梁和隧道平均超支 34%。那条约 18 公里的海底隧道还在建，丹麦一侧已落后约两年。",
+     "en": "Bridges and tunnels overrun by 34% on average. The 18 km undersea tunnel is still being built, and the Danish side is about two years late."
+    },
+    "to": {
+     "zh": "工程晚了约两年，算不算少见？那里收集了 258 个交通项目，86% 都超支。",
+     "en": "Is two years late unusual? There, 258 transport projects were collected: 86% went over budget."
+    }
+   }
+  },
+  {
+   "edge": "pressure:immersed-tube-joint",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "两个半球抽掉空气就拉不开。两节隧道管也这样接：抽走中间的水，让海来压紧。",
+     "en": "Two hemispheres stick once air is pumped out. Tunnel tubes join the same way: pump out water between them; the sea presses them tight."
+    },
+    "to": {
+     "zh": "按住接头的不是吸力，是外面的海水。那里把两个半球里的空气抽掉，看要多大力才拉得开。",
+     "en": "The joint is held by the outside sea, not suction. There, empty two hemispheres of air and see how much force parts them."
+    }
+   }
+  },
+  {
+   "edge": "arch-cable-form:tunnel-boring-shield",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "隧道的内壁是一整圈拱。机器在前面挖，后面就把这样的圆环一圈圈拼好。",
+     "en": "A tunnel’s inner wall is a full ring of arches. The machine digs ahead and rings are fitted behind, ring by ring."
+    },
+    "to": {
+     "zh": "一圈内壁怎么扛得住四面的土？拱桥也只靠压来站住，那里把挂着的链子翻过来看。",
+     "en": "How does a ring carry soil from all sides? Arch bridges also stand by compression alone; there, hanging chains are flipped over."
+    }
+   }
+  },
+  {
+   "edge": "tunnel-settlement-trough:differential-settlement",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "比萨斜塔也是一边沉得多、一边沉得少，只是它脚下没有隧道，是软黏土。",
+     "en": "The Leaning Tower of Pisa also sinks more on one side, but with no tunnel under it, on soft clay."
+    },
+    "to": {
+     "zh": "在房子下面挖隧道，也会让地一边高一边低。那里移动小房子，找最斜的地方。",
+     "en": "Digging a tunnel under a house also makes the ground uneven. There, move a small house and find where it leans most."
+    }
+   }
+  },
+  {
+   "edge": "tunnel-settlement-trough:soil-extraction-righting",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "少了土就会沉",
+     "en": "Lose soil, it sinks"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "地下少了土，地面就会沉。比萨的工程师反过来用它：从高的一边掏土，把塔转回来。",
+     "en": "When ground loses soil, it sinks. Pisa’s engineers used this in reverse: dig soil from the high side to turn the tower back."
+    },
+    "to": {
+     "zh": "掏走一点土，塔就往回转。挖隧道时丢掉一点土，上面也会沉出一条浅沟。",
+     "en": "Take out a little soil and the tower turns back. Lose a little while tunnelling and a shallow trough also sinks in above."
+    }
+   }
+  },
+  {
+   "edge": "binomial-normal:tunnel-settlement-trough",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "同一条钟形曲线",
+     "en": "The same bell curve"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "隧道上方的地面会沉出一条浅沟，形状像把这条钟形曲线倒过来。",
+     "en": "Ground above a tunnel sinks into a shallow trough shaped like this bell curve upside down."
+    },
+    "to": {
+     "zh": "这条浅沟像一口倒过来的钟。那里把试验次数加多，看一根根柱子怎样排成钟形。",
+     "en": "The trough is like an upside-down bell. Add more trials there and see how the bars line up into a bell shape."
+    }
+   }
+  },
+  {
+   "edge": "pressure:clay-consolidation",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "砖压在海绵上会陷下去。湿黏土也一样，只是水要很多年才挤得出去。",
+     "en": "A brick pressed into a sponge sinks. Wet clay is the same, but water takes many years to squeeze out."
+    },
+    "to": {
+     "zh": "塔压在黏土上，每平方米受多大的力？那里用砖和海绵，看面积怎样改变压强。",
+     "en": "How much force per square metre does a tower press on clay? There, bricks and a sponge show how area changes pressure."
+    }
+   }
+  },
+  {
+   "edge": "euler-buckling:leaning-instability",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "高塔也有一条界线：地面扶得住就停下，扶不住就越来越歪。",
+     "en": "Tall towers also have a limit: if the ground holds, it stops; if not, it leans more and more."
+    },
+    "to": {
+     "zh": "细长的柱子也会这样：压力过了一条线，就突然弯出去，并不是材料碎了。",
+     "en": "Slender columns are the same: once pressure passes a line, they bend out suddenly, though the material is not crushed."
+    }
+   }
+  },
+  {
+   "edge": "soil-liquefaction-amplification:soil-structure-frontier",
+   "show": "contrast",
+   "at": {
+    "to": "ch9"
+   },
+   "say": {
+    "from": {
+     "zh": "软土不一定害人。比萨斜塔站在软土上，反而可能躲过了最用力的那种晃动。",
+     "en": "Soft soil does not always harm. The Leaning Tower of Pisa on soft soil may have dodged the strongest kind of shaking."
+    },
+    "to": {
+     "zh": "软土帮了这座塔，在别处却会放大慢的晃动。那里看湖泥和岩石差多少。",
+     "en": "Soft soil helped this tower, but elsewhere it amplifies slow shaking. There, see how lake mud and rock differ."
+    }
+   }
+  },
+  {
+   "edge": "earthquake-response-spectrum:soil-structure-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "晃得慢受力小",
+     "en": "Slow sway, less force"
+    }
+   },
+   "at": {
+    "to": "ch9"
+   },
+   "say": {
+    "from": {
+     "zh": "同一座塔，在硬地上晃一次约 0.35 秒，在软土上要 1 秒多，受的力就小了很多。",
+     "en": "The same tower sways once in about 0.35 s on hard ground, over 1 s on soft soil, taking far less force."
+    },
+    "to": {
+     "zh": "晃得慢一点，受的力为什么会差这么多？那里拖动楼的节拍，直接读出力。",
+     "en": "Why does a slower sway take such different force? There, drag the building’s rhythm and read the force directly."
+    }
+   }
+  },
+  {
+   "edge": "intensity-attenuation:earthquake-response-spectrum",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "同一个地方，不同的楼受的力也不一样。那里换一换楼的高矮，看谁晃得最狠。",
+     "en": "Same place, different buildings feel different force. There, swap building heights to see which shakes most."
+    },
+    "to": {
+     "zh": "地方不同，晃得也不同。那里拖动距离和震级，看晃动怎样一路减弱。",
+     "en": "Different places shake differently. There, drag distance and magnitude to see how shaking weakens along the way."
+    }
+   }
+  },
+  {
+   "edge": "differential-settlement:soft-storey-mechanism",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "怕的是挤到一处",
+     "en": "Fear: squeezed into one place"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "地面整片下沉未必要命，全歪向一边才麻烦。楼也怕这样：变形全挤到底下一层。",
+     "en": "Whole-ground sinking may not kill, but tilting one way does. Buildings also fear this: deformation squeezed into the ground floor."
+    },
+    "to": {
+     "zh": "变形分给每层，楼还撑得住，全挤到一层就危险。塔也一样，怕的是只沉一边。",
+     "en": "Spread over every floor, a building holds; squeezed into one, it is dangerous. A tower is the same: it fears sinking on one side only."
+    }
+   }
+  },
+  {
+   "edge": "reinforced-concrete-section:soft-storey-mechanism",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "柱子也怕弯",
+     "en": "Columns also fear bending"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "地震时，柱子也会被来回掰弯。底层只剩几根柱子的楼，弯全落在它们身上。",
+     "en": "In an earthquake, columns are bent back and forth. Buildings with only a few ground-floor columns bear all the bending."
+    },
+    "to": {
+     "zh": "底层只剩几根柱子，最怕被掰弯。混凝土怕拉，那里看钢筋怎样帮它撑住。",
+     "en": "With few ground-floor columns, bending is the worst. Concrete fears tension; there, see how steel helps it hold."
+    }
+   }
+  },
+  {
+   "edge": "safety-factor-fatigue:ductility-energy-dissipation",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "桥平时靠留余量。遇上大地震，楼却故意让几个地方先弯，好把能量耗掉。",
+     "en": "Bridges rely on spare margin in normal times. In a big quake, buildings deliberately let some parts bend first to absorb energy."
+    },
+    "to": {
+     "zh": "这里允许楼坏一点。桥平时不许这样，靠的是把强度留到荷载的两倍。",
+     "en": "Here buildings are allowed some damage. Bridges do not allow it; they keep strength up to twice the load."
+    }
+   }
+  },
+  {
+   "edge": "newton-laws:base-isolation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "重的不容易动",
+     "en": "Heavy things are hard to move"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "越重的东西越难被推动。把楼放在软垫子上，地面快速来回时，楼也来不及跟。",
+     "en": "Heavier things are harder to push. Put a building on soft cushions, and when the ground shakes fast it cannot keep up."
+    },
+    "to": {
+     "zh": "抽桌布时重杯子几乎不动，为什么？那里用同样的力去拉轻车和重车。",
+     "en": "A heavy cup barely moves when the tablecloth is pulled. Why? There, the same force pulls a light and a heavy cart."
+    }
+   }
+  },
+  {
+   "edge": "structural-dynamics-damping:damper-wind-vs-earthquake",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同样的办法，在台北 101 的楼顶挂了一个大球。它对付风很灵，对付地震却差一些。",
+     "en": "The same method: a big ball hung at the top of Taipei 101. It is strong against wind but weaker in earthquakes."
+    },
+    "to": {
+     "zh": "大球为什么能让楼少晃？那里先看桥，挂上一个小重物，让它反着晃。",
+     "en": "Why does a big ball make the building sway less? There, first see a bridge: a small weight hung to swing against it."
+    }
+   }
+  },
+  {
+   "edge": "earthquake-prediction:earthquake-engineering-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "哪天地震没人能提前说出来，所以楼要随时准备好。那里看震后马上能用的楼。",
+     "en": "No one can say beforehand which day an earthquake comes, so buildings must always be ready. There, see buildings usable right after a quake."
+    },
+    "to": {
+     "zh": "为什么不能等预报？加州有个地方猜在 1988 年前后，结果 2004 年才来。",
+     "en": "Why not wait for a forecast? A spot in California was guessed around 1988, but the quake came in 2004."
+    }
+   }
+  },
+  {
+   "edge": "density:septic-tank-sanitation",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "重的沉底，轻的浮起来。化粪池不用电，就靠这一点把污水分成三层。",
+     "en": "Heavy things sink, light ones float. A septic tank needs no power and splits sewage into three layers by this alone."
+    },
+    "to": {
+     "zh": "油为什么浮、泥为什么沉？那里把蜂蜜、水和油倒进一个杯子，看它们分层。",
+     "en": "Why does oil float and mud sink? There, honey, water and oil are poured into one cup to see them layer."
+    }
+   }
+  },
+  {
+   "edge": "settling-velocity-stokes:septic-tank-sanitation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "沉下去要时间",
+     "en": "Settling takes time"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "等东西自己沉下去，要给它时间。化粪池就让污水停上几天，泥慢慢落到底。",
+     "en": "Letting things settle by themselves takes time. Septic tanks let sewage rest for days so the mud sinks to the bottom."
+    },
+    "to": {
+     "zh": "污水为什么要在池子里停几天？颗粒越小沉得越慢，那里算一算慢多少。",
+     "en": "Why must sewage rest for days in the tank? The smaller the grain, the slower it settles; there, work out how slow."
+    }
+   }
+  },
+  {
+   "edge": "soap-micelle:what-not-to-flush",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "油怎样被带走",
+     "en": "How oil gets carried away"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "洗洁精能把油切成小滴带走。可是大量热油倒进水槽，到了管道里还是会凝住。",
+     "en": "Dish soap cuts oil into small drops that wash away. Yet lots of hot oil poured down the sink still sets in the pipes."
+    },
+    "to": {
+     "zh": "油为什么不能倒进水槽，盘子上的油却能洗掉？那里看肥皂怎样把油包成小滴。",
+     "en": "Why can’t oil be poured down the sink while dish soap washes plates? There, see how soap wraps oil in small drops."
+    }
+   }
+  },
+  {
+   "edge": "cocoa-butter-polymorphs:what-not-to-flush",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "油脂凉了会凝",
+     "en": "Cooled fat sets"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "可可脂在嘴里化开，凉了又变硬。厨房的油也这样，倒进管道就凝成一大块。",
+     "en": "Cocoa butter melts in the mouth and hardens when cool. Kitchen oil does the same: poured into pipes it sets into a lump."
+    },
+    "to": {
+     "zh": "热油是液体，凉了就凝住。巧克力里的油脂也会这样，那里拖动温度看它何时变硬。",
+     "en": "Hot oil is liquid; once cool it sets. Fats in chocolate do this too; there, drag the temperature to see when they harden."
+    }
+   }
+  },
+  {
+   "edge": "pressure:sewer-trap-gravity-flow",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "洗手池下面 5 厘米深的水，就能把下水道的臭气挡在外面。",
+     "en": "Five centimetres of water under a basin keeps sewer smells out."
+    },
+    "to": {
+     "zh": "这截水能顶住多大的气压，只看它有多深。那里把探头放深一倍，压强也加一倍。",
+     "en": "The pressure this water column can hold depends only on its depth. There, double the probe depth and pressure doubles too."
+    }
+   }
+  },
+  {
+   "edge": "reynolds-number:sewer-trap-gravity-flow",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "快慢决定怎么流",
+     "en": "Speed decides how it flows"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "下水道里的水要流得够快，才能带走管底的砂和纸。那里调坡度，看冲不冲得干净。",
+     "en": "Sewer water must flow fast enough to carry sand and paper along the pipe bottom. There, adjust the slope to see if it flushes clean."
+    },
+    "to": {
+     "zh": "下水道里的水流是乱的，和细管里的慢水不同。那里用一丝颜色，把两种流动画出来。",
+     "en": "Sewer flow is turbulent, unlike slow water in a thin pipe. There, a thread of dye draws the two kinds of flow."
+    }
+   }
+  },
+  {
+   "edge": "enzymes:activated-sludge",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "say": {
+    "from": {
+     "zh": "细菌没有嘴，先把酶放到身体外面，把脏东西切小再吸进来。污水就这样变清。",
+     "en": "Bacteria have no mouths; they push enzymes outside the body to cut dirt small before taking it in. Sewage clears this way."
+    },
+    "to": {
+     "zh": "细菌用酶把大块切小。酶怎样认出该切谁？那里换三种形状，看哪一种会被转化。",
+     "en": "Bacteria cut big pieces with enzymes. How does an enzyme recognise what to cut? There, three shapes are swapped to see which is converted."
+    }
+   }
+  },
+  {
+   "edge": "logistic-growth:activated-sludge",
+   "show": "used",
+   "at": {
+    "from": "step6"
+   },
+   "say": {
+    "from": {
+     "zh": "污水厂养着一池细菌来吃脏东西。水一直在流走，长得不够快就会被冲光。",
+     "en": "The sewage plant keeps a tank of bacteria to eat dirt. Water keeps flowing out; if they grow too slowly they get washed away."
+    },
+    "to": {
+     "zh": "细菌吃饱了长得快，挤满了就慢下来。那里看一群细菌在什么时候长得最快。",
+     "en": "Well-fed bacteria grow fast, and slow down when crowded. There, see when a population grows fastest."
+    }
+   }
+  },
+  {
+   "edge": "residual-chlorine:nutrient-removal-eutrophication",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "自来水要留一点氯护送。污水排进河里，却要先把氯去掉，免得伤到鱼虾。",
+     "en": "Tap water keeps a little chlorine on the way. Sewage going into rivers must have chlorine removed first, so fish and shrimp are not harmed."
+    },
+    "to": {
+     "zh": "这里加完氯，常常还要去掉。自来水为什么偏要留一点？那里看氯在管子里走多远。",
+     "en": "Here chlorine is added and then often removed. Why does tap water keep some? There, see how far chlorine travels in pipes."
+    }
+   }
+  },
+  {
+   "edge": "externalities:river-oxygen-sag",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "厂里省下的钱，由下游的鱼来付。那里顺着河走，看氧气在哪一段降到最低。",
+     "en": "Savings in the factory are paid by fish downstream. There, follow the river to see where oxygen falls to its lowest."
+    },
+    "to": {
+     "zh": "排污的人不用赔，下游却受损。那里有一家纸厂和一个渔场，把这笔账算清楚。",
+     "en": "The polluter pays no compensation, yet downstream suffers. There, a paper mill and a fish farm show this bill worked out."
+    }
+   }
+  },
+  {
+   "edge": "epidemic-r0:wastewater-frontier",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "不去看病的人也要上厕所。从污水里，能看出疫情在涨还是在落。",
+     "en": "People who skip the doctor still use the toilet. Sewage shows whether an epidemic is rising or falling."
+    },
+    "to": {
+     "zh": "污水里的读数升了又降，说明什么？那里看病例为什么会到顶，然后自己掉头。",
+     "en": "Sewage readings rise then fall: what does that mean? There, see why case numbers peak and then turn back by themselves."
+    }
+   }
+  },
+  {
+   "edge": "membrane-transport:wastewater-frontier",
+   "show": "used",
+   "at": {
+    "from": "step3",
+    "to": "ch8"
+   },
+   "say": {
+    "from": {
+     "zh": "水会自己流向更浓的一边。处理污水时用很密的膜，挡住溶在水里的东西，水能洗到能喝。",
+     "en": "Water flows by itself toward the more concentrated side. Dense membranes block dissolved things, so treated water is drinkable."
+    },
+    "to": {
+     "zh": "用过的水怎样洗到能喝？关键是一层只让水过的膜，那里看细胞膜怎样放水进出。",
+     "en": "How is used water cleaned until drinkable? The key is a film that lets only water through. See there how cell membranes pass water."
+    }
+   }
+  },
+  {
+   "edge": "membrane-transport:drinking-water-frontier",
+   "show": "used",
+   "at": {
+    "from": "step3",
+    "to": "ch9"
+   },
+   "say": {
+    "from": {
+     "zh": "让水通过、把别的拦住的膜，家里的净水器也用，连矿物质都会一起拦下。",
+     "en": "Membranes that pass water and stop others are used in home filters too, even blocking minerals."
+    },
+    "to": {
+     "zh": "净水器里很密的膜，和细胞膜有相像的地方。那里看红细胞在清水里为什么会涨破。",
+     "en": "Home filter membranes resemble cell membranes. There, see why red blood cells burst in clean water."
+    }
+   }
+  },
+  {
+   "edge": "simultaneous-equations:curve-builder-observational-equivalence",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "只知总数分不开",
+     "en": "Totals alone cannot separate them"
+    }
+   },
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "一张收据定不出两种水果的价钱。利率曲线也一样：很多种猜法，都能拼出同一条。",
+     "en": "One receipt cannot fix the prices of two fruits. The rate curve is the same: many guesses can build the same curve."
+    },
+    "to": {
+     "zh": "一条曲线，为什么有很多种拼法？那里只有一张收据，却要猜两种水果各多少钱。",
+     "en": "Why can one curve be built many ways? There, only one receipt exists, yet you must guess how much each fruit costs."
+    }
+   }
+  },
+  {
+   "edge": "yield-curve-bootstrapping:credit-spread-triangle",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "先有国债的曲线，才能问公司借钱要多付多少。那里从违约的机会算出这一段。",
+     "en": "First you need the Treasury curve before asking how much more a company pays. There, this stretch comes from the chance of default."
+    },
+    "to": {
+     "zh": "公司债比国债多付多少，先得有国债的利率来比。那里看它怎样一年年解出来。",
+     "en": "To see how much more a company bond pays than Treasuries, first you need the Treasury rate. There, see it solved year by year."
+    }
+   }
+  },
+  {
+   "edge": "risk-return:credit-spread-triangle",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "为担风险多要钱",
+     "en": "Extra pay for bearing risk"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "借钱给可能还不上的公司，也要多要一份补偿，常常比平均损失大好几倍。",
+     "en": "Lending to a firm that may not repay also needs extra compensation, often several times the average loss."
+    },
+    "to": {
+     "zh": "平均损失已经补上，为什么还要多要？那里有 100 位买家，看多少补偿才肯冒险。",
+     "en": "The average loss is already covered; why ask for more? There, 100 buyers show how much compensation it takes to risk it."
+    }
+   }
+  },
+  {
+   "edge": "term-premium-curve-inversion:term-premium-acm-kim-wright",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这笔补偿看不见，只能估。那里有两个常用的模型，估出来可以差两个多百分点。",
+     "en": "This compensation cannot be seen, only estimated. There, two common models are used, and their estimates can differ by over two points."
+    },
+    "to": {
+     "zh": "模型要拆开的是哪两部分？那里先讲清楚：预期的平均，加上一笔等待的补偿。",
+     "en": "What two parts does the model pull apart? It is spelled out there first: the expected average, plus a payment for waiting."
+    }
+   }
+  },
+  {
+   "edge": "bond-duration-convexity:immunisation-barbell-bullet",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "知道债券有多怕利率变，就能拿它去抵一笔将来要付的钱。那里一家保险公司正要这样做。",
+     "en": "Knowing how much a bond fears rate changes lets you use it to offset a future payment. There, an insurer is about to do this."
+    },
+    "to": {
+     "zh": "久期相同，结果却不同，差在曲线有多弯。那里比较三张国债，看弯曲从哪里来。",
+     "en": "Same duration, different results: the difference is how curved the line is. There, compare three Treasury bonds to see the curvature."
+    }
+   }
+  },
+  {
+   "edge": "eigen:level-slope-curvature",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "整条利率曲线的变动，也能拆成几个互不混淆的方向。那里头三个就几乎说完了。",
+     "en": "Whole yield-curve moves can also split into several directions that do not mix. There, the first three nearly say it all."
+    },
+    "to": {
+     "zh": "三种形状是怎么找出来的？它们就是一张表的特征向量，那里从方程把它算出来。",
+     "en": "How are the three shapes found? They are eigenvectors of a table; there, they are computed from the equations."
+    }
+   }
+  },
+  {
+   "edge": "term-premium-curve-inversion:inversion-decomposition",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "曲线倒挂，不一定是市场在等降息。那里把每个月的倒挂拆成两块，看是哪一块压下去的。",
+     "en": "An inverted curve need not mean the market expects rate cuts. Each month’s inversion is split in two there: which part pushed it down?"
+    },
+    "to": {
+     "zh": "拆成的两块各是什么？那里先搭一条曲线，看预期降息怎样让它倒过来。",
+     "en": "What are the two parts? There, first draw a curve, to see how expected cuts invert it."
+    }
+   }
+  },
+  {
+   "edge": "markov-chains:junk-bonds-default-clustering",
+   "show": "used",
+   "at": {
+    "from": "step5"
+   },
+   "say": {
+    "from": {
+     "zh": "输光了就出不来，破产也是。最差一档的公司，五年里约有 46% 还不上钱。",
+     "en": "Once you lose all, you cannot get out; the same for bankruptcy. Firms in the lowest rating tier see about 46% fail to repay in five years."
+    },
+    "to": {
+     "zh": "违约像一个进得去、出不来的地方。那里用赌徒的本金，算走到那里的机会。",
+     "en": "Default is like a place you can enter but not leave. There, a gambler’s stake is used to compute the chance of reaching it."
+    }
+   }
+  },
+  {
+   "edge": "zero-lower-bound-qe:yield-curve-2022-2026",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "央行买走长期债券，会压低长期利率。2022 年以后反过来，长期利率明显涨了。",
+     "en": "When central banks buy long bonds, long rates fall. After 2022 it reversed: long rates clearly rose."
+    },
+    "to": {
+     "zh": "长期利率上升，大部分来自多要的补偿。央行曾经怎样把它压低？那里从零利率讲起。",
+     "en": "Long rates rising mostly reflects higher compensation. How did central banks push them down before? There, start from zero rates."
+    }
+   }
+  },
+  {
+   "edge": "dennard-scaling:dynamic-power",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "电压降不动就发烫",
+     "en": "Voltage stuck, chips overheat"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "晶体管变小还不发烫，全靠电压一起降。那里看电压少一点，耗电能省多少。",
+     "en": "Transistors got smaller without heating up, thanks to voltage falling too. There, see how much power is saved by a little less voltage."
+    },
+    "to": {
+     "zh": "电压一停止下降，芯片就开始发烫。那里看 1974 年的一张表，当初为什么能不发烫。",
+     "en": "Once voltage stops falling, chips start overheating. There, a 1974 table shows why they once did not heat up."
+    }
+   }
+  },
+  {
+   "edge": "dennard-scaling:cmos-logic-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "缩小不再免费",
+     "en": "Shrinking is no longer free"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电压停在 0.7 到 1 伏很多年了。那里看人们怎样换晶体管的形状，继续往前走。",
+     "en": "Voltage has stayed between 0.7 and 1 volt for many years. There, see how people change transistor shapes to keep going."
+    },
+    "to": {
+     "zh": "电压为什么这么要紧？从前尺寸和电压一起缩小，又快又省电，那里算给你看。",
+     "en": "Why does voltage matter so much? Once size and voltage shrank together, it was fast and efficient; there, this is worked out."
+    }
+   }
+  },
+  {
+   "edge": "semiconductor-frontier:memory-wall-frontier-2026",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "芯片和内存一起拼",
+     "en": "Chips and memory pieced together"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "芯片拼得越来越大，旁边还要摆上几摞内存。那里看内存这一头追到了哪里。",
+     "en": "Chips are getting bigger, with several stacks of memory beside them. There, see how far the memory side has caught up."
+    },
+    "to": {
+     "zh": "内存要贴着计算芯片放。那里看怎样把两颗做到最大的芯片拼成一颗。",
+     "en": "Memory must sit close to the compute chip. There, see how two of the largest chips can be pieced into one."
+    }
+   }
+  },
+  {
+   "edge": "semiconductor-frontier:battery-frontier-2026",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "分清做到和声称",
+     "en": "Separate achieved from claimed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "读到新闻里的突破，先问是量产、演示还是宣称。电池的消息，那里也这样分。",
+     "en": "When reading a breakthrough in the news, first ask: is it in mass production, a demo, or a claim? Battery news is sorted the same way."
+    },
+    "to": {
+     "zh": "芯片的消息也分三类：已经量产、已经演示、公司宣称。那里可以按类筛选来看。",
+     "en": "Chip news also falls into three kinds: in mass production, demonstrated, or claimed by the company. There, you can filter by kind."
+    }
+   }
+  },
+  {
+   "edge": "energy-bands-band-gap:semiconductor-doping",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "硅的电子要先拿到一份能量，才能自由移动。掺一点点杂质，情况就全变了。",
+     "en": "Silicon electrons must first take an amount of energy before they can move freely. A tiny amount of impurity changes everything."
+    },
+    "to": {
+     "zh": "电子为什么要先跨过一道坎，才能导电？那里从一个原子加到许多个，看这道坎怎么来。",
+     "en": "Why must electrons cross a barrier before conducting? There, see how this barrier forms when one atom grows to many."
+    }
+   }
+  },
+  {
+   "edge": "electric-fields:pn-junction",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "两种硅贴在一起，交界处会留下正负电荷，它们的电场把后来的电子往回推。",
+     "en": "Two kinds of silicon stuck together leave positive and negative charges at the junction; their electric field pushes later electrons back."
+    },
+    "to": {
+     "zh": "交界处的电场是怎么来的？那里放两个电荷，看它们的作用怎样加在一起。",
+     "en": "How does the field at the junction arise? There, two charges are placed to see how their effects add up."
+    }
+   }
+  },
+  {
+   "edge": "nand-universality:process-node-density",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用一种门量密度",
+     "en": "Measure density with one gate"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一块芯片能塞多少晶体管，就拿这种门当尺子：它有 4 个晶体管。那里用它的大小算密度。",
+     "en": "How many transistors fit on a chip is measured with this very gate, which has 4. There, its size gives the density."
+    },
+    "to": {
+     "zh": "为什么拿与非门来算密度？因为只用这一种，就能拼出所有别的门，那里可以动手拼。",
+     "en": "Why use the NAND gate to count density? Because with only this one, every other gate can be built; there, you can try building them."
+    }
+   }
+  },
+  {
+   "edge": "convex-lens:optical-lithography-resolution",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "芯片的图形也是用透镜缩小印出来的，缩小四倍，投到涂了胶的硅片上。",
+     "en": "Chip patterns are also shrunk by lenses and printed, reduced fourfold onto a resist-coated silicon wafer."
+    },
+    "to": {
+     "zh": "透镜怎样把图形缩小？那里移动一支蜡烛，看像什么时候比蜡烛小。",
+     "en": "How does a lens shrink a pattern? There, move a candle to see when the image becomes smaller than it."
+    }
+   }
+  },
+  {
+   "edge": "euv-lithography:export-controls-chokepoints",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "最先进的光刻机全世界只有一家能造。限制它，就卡住了后面所有的环节。",
+     "en": "Only one company in the world makes the most advanced lithography machines. Restricting it blocks every link after."
+    },
+    "to": {
+     "zh": "为什么别人造不出来？这种光几乎什么都穿不过，只能在真空里用镜子传。",
+     "en": "Why can no one else build one? Almost nothing lets this light through, so it has to travel by mirrors in a vacuum."
+    }
+   }
+  },
+  {
+   "edge": "finfet-gaa:cmos-logic-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "包得更严再叠起来",
+     "en": "Wrap tighter, then stack"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "把开关从三面包到四面，下一步是上下叠起来。那里看这些办法做到了哪一步。",
+     "en": "Going from wrapping a switch on three sides to four, the next step is stacking top and bottom. There, see how far these have got."
+    },
+    "to": {
+     "zh": "为什么要把晶体管四面包住？那里看沟道一短，电流就关不严的原因。",
+     "en": "Why wrap the transistor on all four sides? There, see why current cannot be fully shut off once the channel is short."
+    }
+   }
+  },
+  {
+   "edge": "poisson-process:die-yield-cost",
+   "show": "used",
+   "at": {
+    "from": "step5"
+   },
+   "say": {
+    "from": {
+     "zh": "硅片上的缺陷也是随机落下的，而且会扎堆。那里算大芯片躲开它们的机会。",
+     "en": "Defects on silicon wafers also fall at random and cluster. There, the chance a large chip avoids them is computed."
+    },
+    "to": {
+     "zh": "缺陷真的是均匀乱落吗？那里拿三组数据，分辨随机、整齐和扎堆。",
+     "en": "Do defects really fall evenly at random? There, three data sets tell apart random, regular and clustered."
+    }
+   }
+  },
+  {
+   "edge": "tariff-welfare-accounting:deadweight-loss-revenue-hump",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "普通的税也有这样一块谁都没得到的损失。税加得越高，它长得越快，最后超过税收。",
+     "en": "Ordinary taxes also have a loss no one gets. The higher the tax, the faster it grows, until it exceeds the tax revenue."
+    },
+    "to": {
+     "zh": "关税也有谁都没得到的损失。那里把买的人、厂商和政府的账加在一起看。",
+     "en": "Tariffs also have a loss no one gets. There, the accounts of buyers, firms and government are added together."
+    }
+   }
+  },
+  {
+   "edge": "comparative-advantage:tariff-welfare-accounting",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "关税挡住交换",
+     "en": "Tariffs block trade"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "交换让双方都变好，加一道关税会怎样？那里把每一方的得失加成一本账。",
+     "en": "Exchange brings gains to both sides; what does adding a tariff do? There, each side’s gains and losses are added into one ledger."
+    },
+    "to": {
+     "zh": "关税为什么会让一部分好处白白消失？先看不加税时，分工怎样让两边都多出来。",
+     "en": "Why does a tariff make part of the gains vanish? First see how division of labour makes both sides better off without a tariff."
+    }
+   }
+  },
+  {
+   "edge": "measuring-tariff-pass-through:tax-frontier-2026",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "用没变的来对照",
+     "en": "Compare with an unchanged one"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "德国降税时，研究者拿没降税的奥地利来比。那里看有多少真的到了消费者手里。",
+     "en": "When Germany cut tax, researchers compared with Austria, which did not. There, see how much actually reached consumers."
+    },
+    "to": {
+     "zh": "拿没降税的邻国来比，才知道降税起了多少作用。那里用模拟的数据，自己扣一次。",
+     "en": "Only by comparing with a neighbour that did not cut tax do you know how much the cut did. There, a simulation is used to check once."
+    }
+   }
+  },
+  {
+   "edge": "tariff-evidence-frontier-2026:tax-frontier-2026",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "税变了谁来付",
+     "en": "Who pays when taxes change"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "税降下来，价格会跟着降吗？德国 2020 年试过半年，只有一部分到了消费者手里。",
+     "en": "When tax falls, does the price fall with it? Germany tried it for six months in 2020; only part reached consumers."
+    },
+    "to": {
+     "zh": "税加上去，价格会跟着涨吗？2018 年的关税，外国卖家几乎没有降价。",
+     "en": "When tax rises, does price rise too? The 2018 tariffs hardly lowered foreign sellers’ prices."
+    }
+   }
+  },
+  {
+   "edge": "tax-incidence-elasticity-shares:tariff-incidence-pass-through",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "关税也是这样分的：谁更走不开，谁就多承担，和谁去海关交钱无关。",
+     "en": "Tariffs are shared this way too: whoever is less able to do without pays more, regardless of who pays at customs."
+    },
+    "to": {
+     "zh": "换成普通的税，也一样。那里把税写在买家头上，再写到卖家头上，看有没有变。",
+     "en": "The same goes for ordinary taxes. There, put the tax on buyers, then on sellers, and see whether it changes."
+    }
+   }
+  },
+  {
+   "edge": "gdp-three-ways:saving-investment-current-account",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "把支出这一条路移一下项，就能看出一个国家为什么会有逆差。",
+     "en": "Moving one item on the spending side shows why a country runs a deficit."
+    },
+    "to": {
+     "zh": "逆差等于储蓄减投资，是从哪个式子来的？那里先用一家面包店，把三条路算平。",
+     "en": "Where does the formula deficit equals saving minus investment come from? There, a bakery first balances all three ways of counting."
+    }
+   }
+  },
+  {
+   "edge": "purchasing-power-parity:tariff-offsets-currency-retaliation-diversion",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "汇率抵掉涨价",
+     "en": "Exchange rate offsets price rise"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "汇率一动，关税也会被抵掉一些：对方的货币变便宜，涨价就没那么多。",
+     "en": "When the exchange rate moves, part of a tariff is offset: their currency gets cheaper, so prices rise less."
+    },
+    "to": {
+     "zh": "货币贬值为什么能抵掉涨价？那里用同一个汉堡，看汇率怎样改变两国的价钱。",
+     "en": "Why does currency depreciation offset a price rise? There, the same hamburger shows how exchange rates change prices in both countries."
+    }
+   }
+  },
+  {
+   "edge": "supply-demand:tax-incidence-elasticity-shares",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "买卖双方在一个价上碰头。政府在中间收一笔税，两边各付多少？",
+     "en": "Buyers and sellers meet at one price. The government takes a tax in between: how much does each side pay?"
+    },
+    "to": {
+     "zh": "收税以前，价格先落在哪里？那里拖动价格，找到想买和想卖一样多的地方。",
+     "en": "Where does the price settle before tax? There, drag the price to find where buyers and sellers want the same amount."
+    }
+   }
+  },
+  {
+   "edge": "monopoly-pricing-lerner:tax-incidence-elasticity-shares",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "买的人越走不开，独家卖家就能把价抬得越高。税也一样，走不开的人多付。",
+     "en": "The less buyers can do without, the higher a sole seller can push the price. Taxes work the same: those who cannot leave pay more."
+    },
+    "to": {
+     "zh": "谁走不开，谁就多付。只有一家卖的时候也看这一点，那里看它为什么故意少卖。",
+     "en": "Whoever cannot leave pays more. This holds for a sole seller too; there, see why it deliberately sells less."
+    }
+   }
+  },
+  {
+   "edge": "derivative:deadweight-loss-revenue-hump",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "税加过了头，收到的钱反而变少。这条驼峰的最高处，正是斜率变成零的地方。",
+     "en": "Taxed beyond the peak, the revenue actually falls. The top of this hump is exactly where the slope becomes zero."
+    },
+    "to": {
+     "zh": "驼峰的最高处，斜率正好是零。那里逐点量一条曲线的斜率，看它在哪里变成零。",
+     "en": "At the top of the hump, the slope is exactly zero. There, measure the slope point by point to see where it becomes zero."
+    }
+   }
+  },
+  {
+   "edge": "gdp-three-ways:vat-value-added-chain",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每一家只算自己新增加的那份，税也能这样收。农场、磨坊、面包店各交一点。",
+     "en": "Each firm counts only what it adds, and tax can be collected that way too. Farm, mill and bakery there each pay a little."
+    },
+    "to": {
+     "zh": "三家各按自己增加的那份交税。为什么不能把每次卖的钱全加起来？那里用面包算一遍。",
+     "en": "Three firms each pay tax on what they add. Why not total the money from every sale? It is worked out there with bread."
+    }
+   }
+  },
+  {
+   "edge": "price-signal:price-controls-shortage",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "压住价格，东西还是那么少。那里给房租定一个上限，看会缺多少套。",
+     "en": "Holding prices down, the supply stays just as scarce. There, a rent cap is set to see how many units will fall short."
+    },
+    "to": {
+     "zh": "价格压住了，人们靠什么来分？那里有一群买家和卖家，打开限价试试。",
+     "en": "If prices are held down, what do people use to ration? There, a group of buyers and sellers is set up; try the price cap."
+    }
+   }
+  },
+  {
+   "edge": "land-value-location-rent:land-tax-inelastic-base",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "地搬不走，也多不出来。对它收税，税就全落在地主身上，买卖却不变少。",
+     "en": "Land cannot move, nor can it be made more. Taxing it falls entirely on landlords, and the number of sales does not drop."
+    },
+    "to": {
+     "zh": "同样的楼，为什么在两座城市差几倍的价钱？那里把房价拆成造价和地价。",
+     "en": "Why does the same building cost several times more in one city? There, split the house price into construction cost and land price."
+    }
+   }
+  },
+  {
+   "edge": "mechanical-energy:car-energy-ledger",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "过山车可以把速度换回高度。汽车一刹车，这份能量就变成热，再也回不来。",
+     "en": "A roller coaster can turn speed back into height. When a car brakes, this energy becomes heat and cannot come back."
+    },
+    "to": {
+     "zh": "车跑起来的能量去了哪里？那里先看没有摩擦的过山车，一点能量也没丢。",
+     "en": "Where does a car’s energy go? There, first look at a frictionless roller coaster, which loses no energy at all."
+    }
+   }
+  },
+  {
+   "edge": "boundary-layer-drag:car-energy-ledger",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "风也要花力气",
+     "en": "Wind also takes effort"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "车要一直把空气顶开。跑一百公里，有多少力气花在风上？那里算一本账。",
+     "en": "A car has to keep shoving air aside. Over 100 km, how much of the effort goes into the wind? A tally there works it out."
+    },
+    "to": {
+     "zh": "风阻这一笔是怎么来的？那里看紧贴车漆的空气，几乎一动不动。",
+     "en": "Where does the drag from air come from? There, see the air clinging close to the paint, almost not moving."
+    }
+   }
+  },
+  {
+   "edge": "carnot-cycle:otto-cycle-compression-ratio",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "这是理想的上限。真的汽车发动机差得远，把混合气压得更紧，能靠近一点。",
+     "en": "This is the ideal upper limit; real car engines fall far short, but squeezing the mixture tighter gets nearer."
+    },
+    "to": {
+     "zh": "把混合气压到再紧，也到不了 100%。那里看这个上限由哪两个温度决定。",
+     "en": "Squeeze the mixture as tight as you like; still no 100%. There, see which two temperatures set this limit."
+    }
+   }
+  },
+  {
+   "edge": "first-law-thermodynamics:otto-cycle-compression-ratio",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "气体推活塞做的功，就是曲线下面的面积。那里的发动机，用一圈曲线算出它的功。",
+     "en": "The work a gas does on a piston is the area under the curve. There, an engine’s work comes out of one loop of that curve."
+    },
+    "to": {
+     "zh": "图里黄色的面积为什么就是功？那里让气体推着活塞走，看阴影一点点长出来。",
+     "en": "Why is the yellow area in the chart the work? There, let the gas push a piston and watch the shading grow bit by bit."
+    }
+   }
+  },
+  {
+   "edge": "lever-pulley:gearbox-torque-wheel-force",
+   "show": "same",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "汽车低档有劲却跑不快，高档正相反。和撬棍一样，省了力就要多走路。",
+     "en": "Cars in low gear have strength but are slow; high gear is the opposite. Like a crowbar, saving effort costs distance."
+    },
+    "to": {
+     "zh": "齿轮变不出多余的力气，只能拿快慢去换。那里撬一块石头，把同一笔账算平。",
+     "en": "Gears cannot create extra force, only trade speed for it. There, a crowbar lifting a stone balances the same account."
+    }
+   }
+  },
+  {
+   "edge": "electromagnetic-induction:motor-torque-speed-curve",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "电动机转起来，自己也在发电，这股电压会顶住电源，所以转得太快就没劲了。",
+     "en": "A motor turning also generates electricity, and this voltage pushes against the supply, so turning too fast loses strength."
+    },
+    "to": {
+     "zh": "转得越快，自己发出的电压越高。那里让线圈在磁场里转，转速加倍看电压变几倍。",
+     "en": "The faster it turns, the higher the voltage it makes. There, a coil spins in a field: doubling speed, see how voltage changes."
+    }
+   }
+  },
+  {
+   "edge": "three-phase-power:motor-torque-speed-curve",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "三路电轮流用力，电动机就转得平稳。那里看磁铁怎样被线圈一直拉着转。",
+     "en": "Three phases taking turns make the motor run smoothly. There, see how a magnet is kept turning by coils."
+    },
+    "to": {
+     "zh": "只通一个不变的电流，转子转不了一圈。那里看三路电怎样错开，总量却一直不变。",
+     "en": "A single steady current cannot turn a rotor a full turn. There, see how three currents offset, while the total stays constant."
+    }
+   }
+  },
+  {
+   "edge": "electromagnetic-induction:regenerative-braking",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "感应电流总要阻碍造成它的运动。电车松开踏板会变慢，还顺便发了电。",
+     "en": "Induced current always opposes the motion that causes it. An electric car slows when the pedal is released, and generates electricity too."
+    },
+    "to": {
+     "zh": "为什么一发电，车就被拖慢？那里让磁铁穿过线圈，看线圈怎样拉住它。",
+     "en": "Why does generating electricity slow the car? There, a magnet passes through a coil to see how the coil holds it back."
+    }
+   }
+  },
+  {
+   "edge": "cc-cv-fast-charging:car-powertrain-frontier-2026",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电池越接近充满，充得越慢。有车厂说几分钟就能充到七成，那里看这话该怎么读。",
+     "en": "The closer a battery gets to full, the slower it charges. Some car makers say seven-tenths in a few minutes; see how to read that."
+    },
+    "to": {
+     "zh": "从七成充到九成多，为什么比前面还慢？那里看电池越满，电流就越要减小。",
+     "en": "Why is charging from 70% to over 90% slower than before? There, the fuller the battery, the more the current must be reduced."
+    }
+   }
+  },
+  {
+   "edge": "density:settling-velocity-stokes",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "泥沙比水重，却不一定沉得快。一微米的黏土，放到第二天水还是浑的。",
+     "en": "Silt is heavier than water, yet need not sink fast. With one-micron clay, the water is still cloudy the next day."
+    },
+    "to": {
+     "zh": "比水重才会往下沉。那里放一个小方块，慢慢加重，看它停在哪一层液体里。",
+     "en": "Only heavier than water does something sink. There, a small block is slowly made heavier, to see which layer of liquid it stops in."
+    }
+   }
+  },
+  {
+   "edge": "droplet-creaming-coalescence:coagulation-flocculation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "变大才走得快",
+     "en": "Bigger moves faster"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "小油滴碰上会并成大滴，浮得更快。水厂也让泥粒先抱成团，好沉得快。",
+     "en": "Small oil drops that meet merge into bigger ones and rise faster. Water plants also get fine grains to clump so they sink quickly."
+    },
+    "to": {
+     "zh": "抱成团才沉得快。沙拉汁里的小油滴也会抱团，只是它们往上浮。",
+     "en": "Clumping makes sinking fast. Small oil drops in salad dressing also clump, only they float up."
+    }
+   }
+  },
+  {
+   "edge": "time-temperature-pasteurisation:disinfection-ct-value",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "给自来水消毒也这样算，只是把温度换成氯：淡一点，就多泡一会儿。",
+     "en": "Disinfecting tap water is also computed this way, with chlorine in place of temperature: weaker means soaking longer."
+    },
+    "to": {
+     "zh": "浓一点就短一点，淡一点就久一点。煮鸡肉也是这笔账，那里用温度换时间。",
+     "en": "Stronger means shorter, weaker means longer. Cooking chicken uses the same sum; there, temperature is traded for time."
+    }
+   }
+  },
+  {
+   "edge": "water-cycle:coagulation-flocculation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "河水里带着泥。要变成自来水，先得让细得沉不下去的泥抱成团。",
+     "en": "River water carries mud. To become tap water, fine mud too small to sink must first be clumped."
+    },
+    "to": {
+     "zh": "水厂的浑水从哪里来？那里跟着一滴水，看它在河里、海里和地下各待多久。",
+     "en": "Where does the cloudy water at the plant come from? There, follow one drop to see how long it spends in rivers, seas and underground."
+    }
+   }
+  },
+  {
+   "edge": "concrete-carbonation-corrosion:structures-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "锈怎样弄垮桥",
+     "en": "How rust brings down a bridge"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "钢筋生锈会把混凝土胀裂。近年倒下的几座桥，查到最后，常常也是锈。",
+     "en": "Rusting rebar swells and cracks concrete. In recent bridge collapses, investigations often also found rust."
+    },
+    "to": {
+     "zh": "2018 年倒塌的那座意大利桥，里面的钢索早已锈断。那里看混凝土里的钢为什么会锈。",
+     "en": "The Italian bridge that collapsed in 2018 had its steel cables long since rusted through. There, see why steel in concrete rusts."
+    }
+   }
+  },
+  {
+   "edge": "sine:static-equilibrium-truss",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "斜杆上的力也这样拆：横着一份，竖着一份。每个接头上，两个方向都要抵消。",
+     "en": "A force on a slanted member also splits: one part across, one part up. At each joint, both directions must cancel."
+    },
+    "to": {
+     "zh": "斜杆的力怎样拆成横竖两份？那里让一个点转圈，看它的高度和横向位置。",
+     "en": "How does a slanted member’s force split into across and up? There, a point goes round a circle, to see its height and side position."
+    }
+   }
+  },
+  {
+   "edge": "lever-pulley:bending-moment-section",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "力乘力臂，也能说清一根梁被压得多弯。那里看钢该放在哪里最管用。",
+     "en": "Force times lever arm also tells how hard a beam is being bent. See there where the steel does the most good."
+    },
+    "to": {
+     "zh": "梁弯得多厉害，用力乘力臂来量。那里挪动撬棍的支点，看这个乘积怎样保持平衡。",
+     "en": "How much a beam bends is measured by force times lever arm. There, shift the pivot of the lever and watch the product hold balance."
+    }
+   }
+  },
+  {
+   "edge": "conic-sections:arch-cable-form",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "抛物线也挂在桥上：桥面重量均匀时，悬索桥的大缆就弯成这个形状。",
+     "en": "The parabola also hangs on bridges: when deck weight is uniform, the main cable of a suspension bridge curves into this shape."
+    },
+    "to": {
+     "zh": "挂着的链子不是抛物线，吊着桥面的缆却是。那里用一个数，把几种曲线排成一队。",
+     "en": "A hanging chain is not a parabola, but a cable holding up a bridge deck is. There, one number lines up several curves."
+    }
+   }
+  },
+  {
+   "edge": "square-cube-structural-scaling:hoist-rope-length-limit",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先要撑住自己",
+     "en": "Must first hold itself up"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电梯的绳子也要先吊住自己。楼越高，力气越多花在绳子身上。",
+     "en": "A lift rope must hold itself up first. The taller the building, the more effort goes into the rope itself."
+    },
+    "to": {
+     "zh": "桥也会被自己压垮。那里把跨度一路拖大，看自己的重量占去多少。",
+     "en": "Bridges too get crushed by their own weight. There, the span is dragged larger to see how much self-weight takes."
+    }
+   }
+  },
+  {
+   "edge": "step-response:structural-dynamics-damping",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "桥被踢一脚，要多久才停下来？那里给桥挂上一个小重物，让晃动早点消失。",
+     "en": "How long before a kicked bridge stops? There, a small weight is hung on the bridge so the sway dies sooner."
+    },
+    "to": {
+     "zh": "阻尼的大小，决定晃一下以后多快停住。那里只改这一个数，看它冲过头多少。",
+     "en": "The size of damping decides how fast a swing stops. There, change only this number and see how far it overshoots."
+    }
+   }
+  }
+ ]
+}

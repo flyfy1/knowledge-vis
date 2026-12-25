@@ -42,7 +42,7 @@ window.ESSAY_COPY.zh = {
   "toc.ch2": "高楼和矮楼，哪个更怕地震",
   "ch2.law": "没有固定答案。每栋楼都有自己来回晃一次的时间，叫自振周期。地面的晃动里，哪种快慢最多，周期相近的楼就最遭殃。",
   "ch2.p1": "拿一把塑料尺，压住一头，拨另一头。露出来的部分短，它嗡嗡地快抖；露得长，它慢慢地摆。楼也一样：越高越慢。美国 FEMA 的一份科普手册说，矮楼晃一个来回只要零点几秒，很高的楼要几秒。常见的粗略说法是“每层 0.1 秒”。墨西哥城的工程师在 1985 年地震后量过当地的楼，每层约 0.12 秒。",
-  "ch2.p2": "如果推的节拍正好合上它自己的节拍，每一下都推在点子上，晃动就越来越大。这就是<a href=\"../../../variants/claude-code/resonance/\">共振</a>（<a href=\"../../../signal/systems/frequency-response/#step5\">共振曲线</a>可以自己拖着看）。",
+  "ch2.p2": "如果推的节拍正好合上它自己的节拍，每一下都推在点子上，晃动就越来越大。这就是<a href=\"../../../physics/waves/resonance/\">共振</a>（<a href=\"../../../signal/systems/frequency-response/#step5\">共振曲线</a>可以自己拖着看）。",
   "ch2.p3": "最清楚的例子是<strong>1985 年 9 月 19 日的墨西哥城</strong>。震中在约 400 千米外的太平洋岸边，面波震级 8.1。城市的一部分建在古代湖底的软泥上，软泥把约 2 秒一个来回的晃动放大了：湖区一个台站的最大加速度，是城边熔岩上台站的 3 到 5 倍。美国国家标准局 1987 年的调查报告引用了墨西哥国立自治大学的统计：严重受损的比例，矮楼不到 1%，9 到 12 层是 13.6%，而三十层以上的现代高楼没有严重损坏。",
   "dg.mexico.cap": "图 2　1985 年墨西哥城，各种高度的楼严重受损的比例。中等高度的楼最惨。数据来自墨西哥国立自治大学对 53,356 栋楼的统计，转引自美国国家标准局报告（1987），柱长按比例。报告同时说明，没有办法知道这些楼有多少按当时的规范建造。",
   "dg.mexico.aria": "五根横条，从上到下是 1 到 2 层 0.9%，3 到 5 层 1.3%，6 到 8 层 8.4%，9 到 12 层 13.6%，12 层以上 10.5%。",
@@ -339,14 +339,13 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "结构工程",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../arts/architecture/how-brunelleschis-dome-was-built/\">圣母百花大教堂的穹顶是怎么建成的？</a>：<a href=\"../../../arts/architecture/how-brunelleschis-dome-was-built/#ch10\">该文第 10 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.2": "<a href=\"../../../earth/geo/seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>：<a href=\"../../../earth/geo/seismic-waves/#step5\">该课第 5 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../../../earth/geo/seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>：<a href=\"../../../earth/geo/seismic-waves/#step5\">该课「读地震图」</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.3": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../earth/geo/what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
   "site.bl.4": "<a href=\"../../materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>：<a href=\"../../materials/why-concrete-hardens/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.5": "<a href=\"../why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.6": "<a href=\"../why-the-tower-of-pisa-leans/\">比萨斜塔为什么是斜的，却不倒？</a>：<a href=\"../why-the-tower-of-pisa-leans/#ch9\">该文第 9 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.7": "<a href=\"../../tunnels/how-tunnels-are-built-underwater/\">海底隧道是怎么建的，水为什么不灌进来</a>：<a href=\"../../tunnels/how-tunnels-are-built-underwater/#ch6\">该文第 6 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.8": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.9": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>"
+  "site.bl.8": "<a href=\"../../../physics/matter/materials-science/\">材料科学 · 应力如何变成断裂</a>：<a href=\"../../../physics/matter/materials-science/#step1\">该课第 1 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.9": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.10": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>"
 };

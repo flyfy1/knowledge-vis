@@ -333,9 +333,9 @@ window.ESSAY_COPY.en = {
   "site.bl.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>: <a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.5": "<a href=\"../../behaviour/how-habits-form/\">Habit Formation: How Habits Form, and How Long It Takes</a>: <a href=\"../../behaviour/how-habits-form/#ch6\">its chapter 6</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.6": "<a href=\"../how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../how-the-brain-divides-its-work/#ch8\">its chapter 8</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.7": "<a href=\"../../motivation/what-keeps-us-going/\">Intrinsic vs Extrinsic Motivation: Where Motivation Comes From</a>: <a href=\"../../motivation/what-keeps-us-going/#ch8\">its chapter 8</a> → <a href=\"#ch5\">this page chapter 5</a>",
-  "site.bl.8": "<a href=\"../../../society/work/why-projects-run-late/\">Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law</a>: <a href=\"../../../society/work/why-projects-run-late/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.7": "<a href=\"../memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>: <a href=\"../memory-attention/#step1\">its step 1</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.8": "<a href=\"../../motivation/what-keeps-us-going/\">Intrinsic vs Extrinsic Motivation: Where Motivation Comes From</a>: <a href=\"../../motivation/what-keeps-us-going/#ch8\">its chapter 8</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.9": "<a href=\"../../../society/work/why-projects-run-late/\">Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law</a>: <a href=\"../../../society/work/why-projects-run-late/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>",
-  "site.rel.2": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>"
+  "site.rel.1": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>"
 };

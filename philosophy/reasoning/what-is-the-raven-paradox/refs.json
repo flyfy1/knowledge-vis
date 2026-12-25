@@ -91,15 +91,6 @@
    ]
   },
   {
-   "from": "bayes-updating",
-   "links": [
-    {
-     "from": "step2",
-     "to": "ch4"
-    }
-   ]
-  },
-  {
    "from": "why-we-believe-wrong-things",
    "links": [
     {
@@ -110,6 +101,7 @@
   }
  ],
  "related": [
+  "bayes-updating",
   "numbers-lie"
  ],
  "bindings": [

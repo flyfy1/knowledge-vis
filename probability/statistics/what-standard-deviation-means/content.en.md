@@ -330,7 +330,7 @@ say.worst1: At k = 1, half sit at −1 and half at +1, like a coin toss: <em>not
 
 Take **waiting time** first. Within 2 standard deviations lie {=ch6.w2}%, almost exactly the 95% of the rule, so all seems well. But the other 5% are all on the right and none on the left. If you allow for “2.5% at each end”, you will expect only half as many very long waits as really happen.
 
-Now **heavy tails**. Beyond 3 standard deviations the bell curve allows {=ch6.b3out}%. This shape has {=ch6.t3out}%, about {=ch6.t3times} times as much. On ordinary days you cannot tell them apart; the difference is all in the rare, large events. If the tails are heavy enough the variance is infinite, and the standard deviation you calculate never settles: see [[random-walks#ch5|chapter 5 of “Random Walks and Brownian Motion”]] and [[central-limit-theorem#step4|the lesson on the central limit theorem]].
+Now **heavy tails**. Beyond 3 standard deviations the bell curve allows {=ch6.b3out}%. This shape has {=ch6.t3out}%, about {=ch6.t3times} times as much. On ordinary days you cannot tell them apart; the difference is all in the rare, large events. If the tails are heavy enough the variance is infinite, and the standard deviation you calculate never settles: see [[random-walks#ch5|chapter 5 of “Random Walks and Brownian Motion”]] and [[central-limit-theorem#step5|the lesson on the central limit theorem]].
 
 **Michelson's light** is real data. In the summer of 1879 the American physicist Albert Michelson measured the speed of light in air 100 times. The US National Institute of Standards and Technology (NIST) uses the numbers to test statistical software: the mean is 299,852.4 kilometres per second, the standard deviation {=ch6.lsd}. Within 1 standard deviation lie {=ch6.l1} of the 100, within 2 lie {=ch6.l2}, and within 3 all of them. That is close to the rule. Remember these numbers, though; chapter 8 draws a second lesson from them.
 
@@ -407,7 +407,7 @@ say.mid: With {n} people the standard deviation is still around 8, while the sta
 say.big: With {n} people the mean is known to about <em>{se} minutes</em>, yet people still differ by about {s}.
 :::
 
-Ask 100 times as many people and the standard error falls to a tenth, while the standard deviation stays where it was. Chapter 9 says why it is √n; to watch it shrink, see [[central-limit-theorem#step3|the central limit theorem]]; for how a standard error becomes a confidence interval, see [[statistical-inference#step1|the lesson on statistical inference]].
+Ask 100 times as many people and the standard error falls to a tenth, while the standard deviation stays where it was. Chapter 9 says why it is √n; to watch it shrink, see [[central-limit-theorem#step3|the central limit theorem]]; for how a standard error becomes a confidence interval, see [[statistical-inference#step4|the lesson on statistical inference]].
 
 To keep them apart, ask **whether you want to know about the next person or about the average**.
 

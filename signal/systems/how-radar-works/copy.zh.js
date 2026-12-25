@@ -338,7 +338,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">该文第 4 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.2": "<a href=\"../../../earth/geo/plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../../../earth/geo/plate-tectonics/#step3\">该课第 3 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.3": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>：<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch9\">该文第 9 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/#ch11\">该文第 11 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
-  "site.bl.4": "<a href=\"../../../physics/waves/doppler-effect/\">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href=\"../../../physics/waves/doppler-effect/#step7\">该课第 7 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.4": "<a href=\"../../../physics/waves/doppler-effect/\">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href=\"../../../physics/waves/doppler-effect/#step7\">该课「回声测速」</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.5": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch3\">该文第 3 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",

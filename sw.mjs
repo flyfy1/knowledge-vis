@@ -15,7 +15,8 @@ const ASSETS = PREFIX + 'assets-v1';
 // {release, files: {path: hash}}. "active" is a complete, checked version of the whole site and answers first, online
 // too, so a page never meets scripts of another version. "draft" is a download under way, used only when all else fails.
 const PACK = PREFIX + 'pack-v1', PACK_AT = self.location.origin + '/__pack/';
-const KEEP = [SHELL_CACHE, PAGES, ASSETS, PACK];
+const PACK_GZ = PREFIX + 'pack-gz-v1'; // its compressed text
+const KEEP = [SHELL_CACHE, PAGES, ASSETS, PACK, PACK_GZ];
 const PAGE_WAIT = 12000, FILE_WAIT = 20000; // in-flight Wi-Fi accepts a request and never answers it
 const OFFLINE_URL = '/offline/';
 // The pages manifest + graph (offline-sync.mjs, tier 2). Served from this release's shell first, never stored in
@@ -89,23 +90,83 @@ function fetchIn(ms, req, init) {
 let packP = null, packNow = null; // packNow: the same, for decisions that cannot wait
 function packs(again) {
   if (!packP || again) {
-    const read = async name => { const r = await caches.match(PACK_AT + name, {cacheName: PACK}); return r ? r.json() : null; };
+    const read = async name => { // a damaged list counts as none, and doesn't take the other one with it
+      const r = await caches.match(PACK_AT + name, {cacheName: PACK}), l = r ? await r.json().catch(() => null) : null;
+      return l && l.files && typeof l.files === 'object' ? l : null;
+    };
     packP = Promise.all([read('active'), read('draft')]).then(([active, draft]) => (packNow = {active, draft}), () => ({}));
   }
   return packP;
 }
 function packKey(url) { return isPageUrl(url) ? url.pathname.replace(/\/index\.html$/, '/') : url.pathname.replace(/^\/en\//, '/'); }
 // A page or figure under /en/ without a file of its own is a link to the root original on the server.
-const inPack = (p, key) => p ? p.files[key] || (key.startsWith('/en/') ? p.files[key.slice(3)] : undefined) : undefined;
+const inPack = (p, key) => {
+  if (!p) return undefined;
+  const at = p.alias && p.alias[key] || key;
+  // Of a source pack without English, an English page is not the Chinese one.
+  return p.files[at] || (at.startsWith('/en/') && !(p.langs && !p.langs.includes('en') && at.endsWith('/')) ? p.files[at.slice(3)] : undefined);
+};
 async function wait(url, ms) { return (await fromPack('draft', url)) ? 4000 : ms; } // something to fall back on
-async function fromPack(which, url) {
+async function fromPack(which, url, referrer) {
   for (const again of [false, true]) {
     const p = (await packs(again))[which], hash = inPack(p, packKey(url));
-    if (!hash) return null;
-    const hit = await caches.match(PACK_AT + hash, {cacheName: PACK});
+    if (!hash) return p && p.langs ? rendered(p, url, referrer).catch(() => null) : null;
+    const hit = await inflate(await entry(hash));
     if (hit) return hit; // else: the list in memory may be older than the store
   }
   return null;
+}
+// Text of the source pack is stored compressed, in a cache of its own.
+const entry = async hash => (await caches.match(PACK_AT + hash, {cacheName: PACK})) || caches.match(PACK_AT + hash, {cacheName: PACK_GZ});
+function inflate(res) {
+  if (!res || !res.headers || !res.headers.get('X-Gz')) return res;
+  return new Response(res.body.pipeThrough(new DecompressionStream('gzip')), {headers: {'Content-Type': res.headers.get('Content-Type') || ''}});
+}
+
+// ---------- The source pack (specs/offline.md): pages are made here from their Markdown, by the site's own renderer ----------
+// The renderer, its facts and the sources come from one list, so they always belong together.
+let maker = null;
+const stored = async hash => { const r = await inflate(await entry(hash)); if (!r) throw new Error('not stored'); return r; };
+function makerOf(p) {
+  const id = p.files['/offline-src/renderer.js'] + p.files['/offline-src/site.json'];
+  if (!maker || maker.id !== id) {
+    const ready = Promise.all([stored(p.files['/offline-src/renderer.js']).then(r => r.text()), stored(p.files['/offline-src/site.json']).then(r => r.json())])
+      .then(([code, site]) => ({render: new Function(code + '\nreturn KGRender;')().render, site}));
+    maker = {id, ready};
+    ready.catch(() => { maker = null; });
+  }
+  return maker.ready;
+}
+const srcOf = (p, lang, page) => p.files['/offline-src/' + lang + '/' + page.slice(1, -1) + '.json.gz'];
+const isEn = path => path.startsWith('/en/');
+async function rendered(p, url, referrer) {
+  const m = url.pathname.replace(/^\/en\//, '/').match(/^(\/.+\/)(index\.html|copy\.(?:zh|en)\.js|i18n\.js)?$/);
+  if (!m) return null;
+  const page = m[1], name = m[2] || 'index.html', has = l => srcOf(p, l, page);
+  if (!has('zh') && !has('en')) return null;
+  let lang = name === 'index.html' ? (isEn(url.pathname) ? 'en' : 'zh') : name.startsWith('copy.') ? name.slice(5, 7) : null;
+  const both = !lang && has('zh') && has('en');
+  if (!lang) lang = has('en') && (!has('zh') || isEn(url.pathname) || isEn(new URL(referrer || url.href).pathname)) ? 'en' : 'zh';
+  // The other language's table: pages name both files and go on without the one that isn't there.
+  if (!has(lang)) return name === 'index.html' ? null : new Response('', {headers: {'Content-Type': 'text/javascript; charset=utf-8'}});
+  const {render, site} = await makerOf(p), src = async l => new Response((await stored(has(l))).body.pipeThrough(new DecompressionStream('gzip'))).json(); // a .gz file as published
+  const out = render(page.slice(1), lang, both ? {...await src('zh'), ...await src('en')} : await src(lang), site, {oneLanguage: !both});
+  if (!out || out.files[name] === undefined) return null;
+  return new Response(out.files[name], {headers: {'Content-Type': (name === 'index.html' ? 'text/html' : 'text/javascript') + '; charset=utf-8'}});
+}
+// A page that is saved in the other language only. Online the network answers it, with files of its own version.
+const otherOnly = (p, path) => {
+  if (!p || !p.langs || p.langs.length > 1) return false;
+  const lang = isEn(path) ? 'en' : 'zh';
+  return !p.langs.includes(lang) && !p.files[path] && /\/$/.test(path);
+};
+function notSaved(url) {
+  const en = isEn(url.pathname), there = (en ? url.pathname.slice(3) : '/en' + url.pathname) + url.hash;
+  const t = en ? ['This page is not saved in English', 'This device holds the Chinese edition only. It opens in English again as soon as you are online.', 'Read it in Chinese', 'Save English too']
+    : ['这一页没有存中文版', '这台设备只存了英文版。联网后就能打开中文版。', '看英文版', '把中文版也存下来'];
+  return new Response('<!doctype html><html lang="' + (en ? 'en' : 'zh-CN') + '"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>' + t[0] +
+    '</title><style>body{margin:0;background:#0a0e14;color:#e6edf6;font:17px/1.65 system-ui,sans-serif}main{max-width:34em;margin:0 auto;padding:56px 20px}h1{font-size:26px;line-height:1.3}a{display:inline-block;margin:8px 16px 0 0;padding:10px 0;color:#67d7f9}</style>' +
+    '<main id="not-saved"><h1>' + t[0] + '</h1><p>' + t[1] + '</p><a href="' + there.replace(/[&"<>]/g, c => '&#' + c.charCodeAt(0) + ';') + '">' + t[2] + '</a><a href="/offline/">' + t[3] + '</a></main></html>', {headers: {'Content-Type': 'text/html; charset=utf-8'}});
 }
 function isPageUrl(url) { return /\/$|\.html$/.test(url.pathname); }
 // Pages are keyed by path only: /?category=x, ?utm_… and #chapters all share one copy.
@@ -131,12 +192,24 @@ self.addEventListener('fetch', event => {
   if (url.pathname === MANIFEST) event.respondWith(manifest(event));
   else event.respondWith(answer(event, url));
 });
+// What saves and updates the copy is refreshed from the network in the background, for the next page: from the copy itself, a
+// device whose updater has a fault could never get the repaired one. The page never waits for it (Wi-Fi that does not answer).
+async function updater(event) {
+  const key = PACK_AT + 'updater';
+  event.waitUntil(fetchIn(FILE_WAIT, '/offline-pack.mjs', {cache: 'no-cache', credentials: 'same-origin'}) // the server names no lifetime, so ask
+    .then(async res => { if (storable(res) && !isHtml(res)) await (await caches.open(PACK)).put(key, res); }).catch(() => null));
+  return caches.match(key, {cacheName: PACK});
+}
 async function answer(event, url) {
-  const asPage = event.request.mode === 'navigate' || isPageUrl(url), hit = await fromPack('active', url);
+  if (url.pathname === '/offline-pack.mjs' && (await packs()).active) { const res = await updater(event); if (res) return res; }
+  const asPage = event.request.mode === 'navigate' || isPageUrl(url), p = (await packs()).active, from = event.request.referrer;
+  // The files of a page that came from the network come from there too, so versions don't mix; the pack is the way out.
+  const foreign = !asPage && from && otherOnly(p, new URL(from).pathname);
+  const hit = foreign ? null : await fromPack('active', url, from);
   if (hit) return hit;
+  if (foreign) { const res = await asset(event, url); return res.type === 'error' ? (await fromPack('active', url, from)) || res : res; }
   if (asPage && !isPageUrl(url)) {
-    const p = (await packs()).active;
-    if (inPack(p, url.pathname + '/')) return Response.redirect(url.pathname + '/' + url.search, 301);
+    if (inPack(p, url.pathname + '/') || (p && p.langs && ['zh', 'en'].some(l => srcOf(p, l, url.pathname.replace(/^\/en\//, '/') + '/')))) return Response.redirect(url.pathname + '/' + url.search, 301);
   }
   return asPage ? page(event, url) : asset(event, url);
 }
@@ -172,6 +245,8 @@ async function page(event, url) {
     const draft = await fromPack('draft', url);
     if (draft) return draft;
     if (event.request.mode !== 'navigate') return Response.error();
+    const p = (await packs()).active, twin = isEn(url.pathname) ? url.pathname.slice(3) : '/en' + url.pathname;
+    if (otherOnly(p, packKey(url)) && (inPack(p, twin) || srcOf(p, p.langs[0], url.pathname.replace(/^\/en\//, '/')))) return notSaved(url);
     // Offline /a/b: redirect to a saved /a/b/ (as the server would), so its relative links resolve.
     if (!isPageUrl(url) && (await matchPage(url.origin + url.pathname + '/'))) return Response.redirect(url.pathname + '/' + url.search, 301);
     return (await caches.match(self.location.origin + OFFLINE_URL)) ||
@@ -217,7 +292,7 @@ async function asset(event, url) {
 //   {type: 'version'}           replies {release} on the message port.
 self.addEventListener('message', event => {
   const data = event.data || {};
-  if (data.type === 'version' && event.ports[0]) event.ports[0].postMessage({release: RELEASE, pack: 1});
+  if (data.type === 'version' && event.ports[0]) event.ports[0].postMessage({release: RELEASE, pack: 2});
   if (data.type === 'skip') event.waitUntil(self.skipWaiting());
   // Without a pack (any more), the shell is needed again.
   if (data.type === 'pack-changed') event.waitUntil(packs(true).then(() => { shellP = null; return shell(); }).then(() => event.ports[0] && event.ports[0].postMessage({ok: 1})));

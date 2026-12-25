@@ -325,8 +325,8 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../how-science-decides/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.3": "<a href=\"../when-is-a-true-belief-knowledge/\">停了的钟也有对的时候：什么才算“知道”</a>：<a href=\"../when-is-a-true-belief-knowledge/#ch11\">该文第 11 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.4": "<a href=\"../../../probability/basics/why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../../../probability/basics/why-probability-fools-us/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.5": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.6": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch2\">该文第 2 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch2\">该文第 2 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>"
+  "site.rel.1": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.2": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>"
 };

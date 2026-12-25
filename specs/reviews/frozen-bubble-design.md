@@ -1,6 +1,6 @@
 # Frozen bubble design review — 2026-10-25
 
-Project verified: `/Users/songyy/Documents/knowledge-vis`, README identifies visual.integ.life; origin is flyfy1/knowledge-vis; local Codex memory matches. Repository has no AGENTS.md or .agents/skills. Applicable user AGENTS and website-design skill read. No deployment authorized.
+Project verified: `~/Documents/knowledge-vis`, README identifies visual.integ.life; origin is flyfy1/knowledge-vis; local Codex memory matches. Repository has no AGENTS.md or .agents/skills. Applicable user AGENTS and website-design skill read. No deployment authorized.
 
 Independent reviewer: separate `design_review` agent (model identifier unavailable), read-only review of existing source and UI contract. Verdict: product fit approved before implementation brief.
 

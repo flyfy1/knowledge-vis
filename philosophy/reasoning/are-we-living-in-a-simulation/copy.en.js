@@ -382,5 +382,5 @@ window.ESSAY_COPY.en = {
   "site.bl.6": "<a href=\"../is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../is-math-invented-or-discovered/#ch11\">its chapter 11</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.7": "<a href=\"../what-is-newcombs-paradox/\">Newcomb’s Paradox Explained: One Box or Two?</a>: <a href=\"../what-is-newcombs-paradox/#ch11\">its chapter 11</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.8": "<a href=\"../when-is-a-true-belief-knowledge/\">When Is a True Belief Knowledge? The Gettier Problem Explained</a>: <a href=\"../when-is-a-true-belief-knowledge/#ch1\">its chapter 1</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.9": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step1\">its step 1</a> → <a href=\"#ch4\">this page chapter 4</a>"
+  "site.bl.9": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step5\">its step 5</a> → <a href=\"#ch4\">this page chapter 4</a>"
 };

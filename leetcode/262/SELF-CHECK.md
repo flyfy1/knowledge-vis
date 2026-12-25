@@ -41,7 +41,7 @@ prior independent reports and acceptance history remain unchanged.
   `index.html` versions the changed copy asset. The exact official URL is preserved.
   The renderer, teaching sequence, Pandas implementation and source mirror are unchanged.
 - Applied website-design skill from
-  `/home/songyy/Documents/agent-skills/website-design/SKILL.md` to the existing UI.
+  `~/Documents/agent-skills/website-design/SKILL.md` to the existing UI.
   Product-fit verdict: reuse the established lesson and locale controls. P0/highest-return
   scope is correct localized identity and regression evidence. No new feature/layout,
   token or motion change; P1/P2 and decorative work are outside this repair.
@@ -125,7 +125,7 @@ Fix mapping:
   `(0,2)` → eligible cancelled #4 `(1,3)`. Initial state, processed prefix and
   termination are explained. The actual counter interaction was already correct.
 
-Applied `/home/songyy/Documents/agent-skills/website-design/SKILL.md` to the
+Applied `~/Documents/agent-skills/website-design/SKILL.md` to the
 existing design, following the supplied independent repair direction; no new
 feature/layout or styling tokens were introduced. P0/highest-return scope is
 these two findings and their bilingual regressions. P1/P2 decoration is out of

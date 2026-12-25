@@ -10,8 +10,8 @@ Run from repository root:
 node --check interference/app.js
 node --check interference/i18n.js
 node interference/tests/phase-core.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18941 PHASE_EVIDENCE=specs/reviews/interference-phase-20261026/browser node interference/tests/phase-browser.cjs
-NODE_PATH=/Users/songyy/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18941 ATLAS_EVIDENCE=specs/reviews/interference-phase-20261026/atlas-regression node atlas/tests/browser.cjs
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18941 PHASE_EVIDENCE=specs/reviews/interference-phase-20261026/browser node interference/tests/phase-browser.cjs
+NODE_PATH=~/Documents/integ-life/integ-games/node_modules ATLAS_BASE_URL=http://127.0.0.1:18941 ATLAS_EVIDENCE=specs/reviews/interference-phase-20261026/atlas-regression node atlas/tests/browser.cjs
 ```
 
 All passed. Current graph expectations39/51/14 updated in existing tests; all their domain-specific checks retained. Affected data-quality, Bayes, capacitor, inductor, signal, MonteCarlo and spring-potential core scripts passed (regressions/). These are fast scoped preservation checks, not all-site browser certification.

@@ -317,20 +317,6 @@
       "source": "../arts/visual/which-shapes-tile-a-floor/#ch1"
     },
     {
-      "from": "perimeter-vs-area",
-      "to": "tessellation-angle-condition",
-      "type": "connection",
-      "label": {
-        "zh": "这边剪掉一块，那边补上",
-        "en": "Cut here, add it there"
-      },
-      "reason": {
-        "zh": "第 4 章：形状变了，面积没变，砖还能拼上。",
-        "en": "Chapter 4: the shape changes, the area does not, and the tiles still fit."
-      },
-      "source": "../arts/visual/which-shapes-tile-a-floor/#ch4"
-    },
-    {
       "from": "tessellation-angle-condition",
       "to": "pentagon-tilings",
       "type": "foundation",

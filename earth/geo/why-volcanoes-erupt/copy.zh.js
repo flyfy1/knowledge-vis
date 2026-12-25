@@ -28,7 +28,7 @@ window.ESSAY_COPY.zh = {
   "ch1.title": "地下的石头为什么会熔化？",
   "toc.ch1": "地下的石头为什么会熔化？",
   "ch1.law": "地幔是固体。石头熔化，多半不是因为被烧得更热，而是因为压力降低了，或者混进了水。",
-  "ch1.p1": "很多图把地球画成薄壳裹着一肚子岩浆。那是错的。地震波里有一种 S 波过不了液体，却能穿过地幔，所以地幔几乎全是固体（见<a href=\"../seismic-waves/#step3\">《地震波》</a>）。岩浆只在少数地方、少量地生出来。",
+  "ch1.p1": "很多图把地球画成薄壳裹着一肚子岩浆。那是错的。地震波里有一种 S 波过不了液体，却能穿过地幔，所以地幔几乎全是固体（见<a href=\"../seismic-waves/#step6\">《地震波》</a>）。岩浆只在少数地方、少量地生出来。",
   "ch1.p2": "那里的石头已经很热。100 公里深处，地幔有一千三四百度，放在地面上早就开始化了。它没有化，是因为上面的重量压着：压力越大，石头越难熔化。于是有两条路可以让它熔化，都不用加热。",
   "ch1.m1": "<strong>减压。</strong> 热石头慢慢往上挪，压力变小，温度却几乎不变。到了某个深度，它就开始出一点熔体。洋脊和夏威夷下面主要是这样。",
   "ch1.m2": "<strong>加水。</strong> 下沉的海洋板块把水带到地下，水渗进上面的热地幔，把熔点拉低几百度。日本、菲律宾、安第斯的火山主要是这样。",
@@ -370,7 +370,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../biology/ecology/what-killed-the-dinosaurs/\">恐龙是怎么灭绝的：小行星、火山和五次大灭绝</a>：<a href=\"../../../biology/ecology/what-killed-the-dinosaurs/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.2": "<a href=\"../how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../how-rocks-form/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.3": "<a href=\"../plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../plate-tectonics/#step5\">该课第 5 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.3": "<a href=\"../plate-tectonics/\">板块构造 · 三种边界与证据</a>：<a href=\"../plate-tectonics/#step5\">该课「问答」</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.4": "<a href=\"../what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../what-magnitude-means/#ch8\">该文第 8 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.5": "<a href=\"../../../food/cooking/why-popcorn-pops/\">爆米花为什么会爆开：一粒玉米里的高压锅</a>：<a href=\"../../../food/cooking/why-popcorn-pops/#ch4\">该文第 4 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.6": "<a href=\"../../../food/drinks/why-soda-fizzes/\">可乐为什么会冒泡？摇了为什么会喷？</a>：<a href=\"../../../food/drinks/why-soda-fizzes/#ch6\">该文第 6 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
@@ -382,6 +382,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.3": "<a href=\"../../../variants/claude-code/dissolution-saturation/\">溶解与饱和</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
   "site.rel.5": "<a href=\"../../climate/atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
+  "site.rel.6": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
   "site.rel.7": "<a href=\"../../../probability/inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>"
 };

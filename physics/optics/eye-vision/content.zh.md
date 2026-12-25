@@ -348,7 +348,7 @@ k8: "常见问题"
 
 怎样减缓孩子近视加深？ {#x8h5 .sub tag=h3 i18n=text}
 
-研究发现，户外时间多的孩子较少近视，原因还不清楚（<a class="xlink" href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/nearsightedness-myopia" rel="noopener">NEI</a>）。有专门设计的眼镜和隐形眼镜可能减缓加深，要由验光师或眼科医生判断；孩子看不清黑板、凑近屏幕，就带去检查（<a class="xlink" href="https://www.nhs.uk/conditions/short-sightedness/" rel="noopener">NHS</a>）。 {#x8p6 .explain}
+研究发现，户外时间多的孩子较少近视，原因还不清楚（<a class="xlink" href="https://www.nei.nih.gov/eye-health-information/eye-conditions-and-diseases/nearsightedness-myopia" rel="noopener">NEI</a>）。有专门设计的眼镜和隐形眼镜可能减缓加深。看不清黑板、凑近屏幕，是孩子近视常见的表现（<a class="xlink" href="https://www.nhs.uk/conditions/short-sightedness/" rel="noopener">NHS</a>）。 {#x8p6 .explain}
 
 散光是什么？ {#x8h7 .sub tag=h3 i18n=text}
 
@@ -375,7 +375,7 @@ k5: "小结"
 ::: html step5-2
 s5fin: "看得清，就是光聚在视网膜上。<strong>近视：像点落在视网膜前面，用凹透镜（负度数）。</strong>在这只简化眼里，眼轴每长 1 mm 约多 3 D。<strong>远视：像点落在后面，用凸透镜（正度数）。</strong><strong>老花：晶状体变硬，看近处时调节不够，</strong>也用凸透镜补上。"
 formula: "1/v = 1/f − 1/u　（u 物距，v 像距）\n屈光度 = 1 ÷ 焦距（m）　100 度 = 1 D\n眼睛差的度数（D）= 1000 ÷ 眼轴（mm）− 58.8　负数是近视，正数是远视\n近视的远点 = 1 ÷ 近视度数（D）　例：3.27 D → 0.31 m"
-boundary: "适用范围：简化眼（一块薄透镜加一面视网膜），只算靠近中轴的光线；简化眼的 17 mm 是透镜到视网膜的距离，真实成人眼球的眼轴约 24 mm，两者不能直接比较；没有考虑散光、像差、光的衍射和瞳孔随亮度变化；0.012 mm 的清楚界线和调节幅度经验式都是教学用的平均值。真实验光还要考虑镜片到眼睛的距离、双眼配合和用眼习惯。这里讲的是原理，不是医疗建议；视力有变化请找验光师或眼科医生。"
+boundary: "适用范围：简化眼（一块薄透镜加一面视网膜），只算靠近中轴的光线；简化眼的 17 mm 是透镜到视网膜的距离，真实成人眼球的眼轴约 24 mm，两者不能直接比较；没有考虑散光、像差、光的衍射和瞳孔随亮度变化；0.012 mm 的清楚界线和调节幅度经验式都是教学用的平均值。真实验光还要考虑镜片到眼睛的距离、双眼配合和用眼习惯。这里讲的是原理，不是医疗建议。"
 linksTitle: "接着去看"
 lk1: "→ 透镜：平行光进门，被透镜收拢到焦点"
 lk2: "→ 透镜：物体拖近，像的位置和大小怎样变"

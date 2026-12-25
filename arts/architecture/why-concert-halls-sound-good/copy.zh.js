@@ -122,7 +122,7 @@ window.ESSAY_COPY.zh = {
   "ch3.p8": "音乐厅大小的盒子，吸声 25%、墙面粗糙时，赛宾给 2.7 秒，艾林给 2.3 秒，数出来是 2.4 秒。吸声到 80%，三个数是 0.83、0.41 和 0.52：赛宾长了一大截，艾林又短了大约五分之一。",
   "ch3.p9": "接着按“只有地板吸声”，墙面先保持粗糙。地板全吸时，平均吸声是 23%。赛宾给 2.9 秒，艾林给 2.6 秒，数出来只有 2.1 秒：这回两个公式都说长了。声线离开一面平墙，下一次不可能再撞同一面墙。还剩下的声线都是从地板以外的地方来的，所以碰到地板的机会比平均数说的大。",
   "ch3.p10": "墙面光滑时正好相反，这个实验更要紧。音乐厅的吸声大多集中在坐人的地面，墙又往往是硬的。要是墙既平行又光滑，声音会在两墙之间来回跑，两个公式都算不准。老厅墙上的壁龛、雕像和方格天花板，正好把声音打散。两面平行的墙之间还会在某些频率上站住<a href=\"../../../physics/waves/standing-wave/\">驻波</a>，模型没有算。",
-  "ch3.limit": "盒子里的平均路程是 16.5 米，模型数出来的和“4 × 体积 ÷ 面积”几乎一样，这是我检查它的办法之一。更复杂的房间怎么用随机的线去估，见<a href=\"../../../variants/claude-code/monte-carlo/\">《蒙特卡罗方法》</a>；分贝用到的对数，见<a href=\"../../../variants/claude-code/exponents-logarithms/\">《指数与对数》</a>。",
+  "ch3.limit": "盒子里的平均路程是 16.5 米，模型数出来的和“4 × 体积 ÷ 面积”几乎一样，这是我检查它的办法之一。更复杂的房间怎么用随机的线去估，见<a href=\"../../../variants/claude-code/monte-carlo/\">《蒙特卡罗方法》</a>；分贝用到的对数，见<a href=\"../../../math/algebra/exponents-logarithms/\">《指数与对数》</a>。",
   "ch4.title": "混响多长才合适？教堂、音乐厅和录音棚",
   "toc.ch4": "教堂、音乐厅、录音棚各要多长",
   "ch4.law": "没有一个最好的长度。话要短，交响乐要长一些，管风琴和圣咏可以更长。",
@@ -337,12 +337,12 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "建筑",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../music/how-instruments-make-sound/\">乐器发声原理：琴弦、笛子和鼓怎么发出声音</a>：<a href=\"../../music/how-instruments-make-sound/#ch4\">该文第 4 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.2": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step4\">该课第 4 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step4\">该课「回声与雷声」</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.3": "<a href=\"../../../signal/systems/lti-systems/\">冲激与 LTI · 给系统一巴掌</a>：<a href=\"../../../signal/systems/lti-systems/#step6\">该课第 6 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.4": "<a href=\"../../../tech/home/how-noise-cancelling-works/\">降噪耳机原理：声音是怎么被抵消的</a>：<a href=\"../../../tech/home/how-noise-cancelling-works/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../../../tech/home/how-noise-cancelling-works/#ch8\">该文第 8 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../physics/waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
+  "site.rel.2": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/monte-carlo/\">蒙特卡洛 · 撒豆子算 π</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>"
 };

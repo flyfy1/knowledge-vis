@@ -2705,7 +2705,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:atlas-nodes -->
 ## 三、图谱节点索引（生成，勿手改）
 
-2662 个概念 · 4522 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
+2662 个概念 · 5965 条关系 · 11 个分区 · 由 scripts/build-atlas-data.cjs --concept-map 生成。节点排序与 data.js 一致（分区序、学段序、order、id）。
 
 ### 01 数学基础 / Mathematical tools
 
@@ -2763,6 +2763,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 音程与频率比 / Musical intervals & frequency ratios | ../math/applied/music-theory/#step0 | music-theory#step0 |
 | 元素周期律 / Periodic trends | ../chemistry/matter/periodic-trends/#step2 | periodic-trends#step2 |
 | 数列与求和 / Sequences & Series | ../math/algebra/sequences-series/#step1 | sequences-series#step1 |
+| 向量与线性变换 / Vectors & linear maps | ../math/linear-algebra/vectors/#step0 | vectors#step0, vectors#step1 |
 | eˣ 的陡度等于高度 / eˣ is its own slope | ../math/calculus/what-is-eulers-number/#ch3 | what-is-eulers-number |
 | 斐波那契数列：相邻两项的比走向黄金分割 / Fibonacci sequence: ratios of neighbours approach the golden ratio | ../math/arithmetic/is-the-golden-ratio-real/#ch3 | is-the-golden-ratio-real |
 | 自然对数 ln：长到 b 要多久 / The natural logarithm ln: the time to grow to b | ../math/calculus/what-is-eulers-number/#ch4 | what-is-eulers-number |
@@ -2790,7 +2791,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 奇异值分解：旋转、拉伸、再旋转 / The SVD: rotate, stretch, rotate | ../math/linear-algebra/how-much-is-in-a-table/#ch1 | how-much-is-in-a-table |
 | 泰勒级数 / Taylor Series | ../math/calculus/taylor-series/#step2 | taylor-series#step2 |
 | 单位圆 / Unit circle | ../math/geometry/trigonometry/#step1 | trigonometry#step1 |
-| 向量与线性变换 / Vectors & linear maps | ../math/linear-algebra/eigenvectors/#step1 | eigenvectors#step1, vectors#step1 |
 | 拉格朗日乘数：约束值多少 / Lagrange multipliers: what a constraint is worth | ../math/calculus/the-best-under-constraints/#ch2 | the-best-under-constraints |
 | 低秩近似与埃卡特–杨定理 / Low-rank approximation and Eckart–Young | ../math/linear-algebra/how-much-is-in-a-table/#ch2 | how-much-is-in-a-table |
 | KKT 条件：哪条约束在起作用 / KKT conditions: which constraints bind | ../math/calculus/the-best-under-constraints/#ch3 | the-best-under-constraints |
@@ -3217,16 +3217,17 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands | ../math/geometry/clock-angles/#step1 | clock-angles#step1 |
 | 密度 / Density | ../physics/matter/density/#step2 | density#step2 |
 | 平均数、中位数、众数之争 · 三个“平均”三个故事 / Mean, Median, Mode · Three “Averages”, Three Stories | ../probability/statistics/mean-median-mode/#step1 | mean-median-mode#step1 |
+| 概率模型 / Probability models | ../probability/basics/probability-frequency/#step1 | probability-frequency#step1 |
 | 概率与频率 · 大数定律 / Probability & frequency · the law of large numbers | ../probability/basics/probability-frequency/#step1 | probability-frequency#step1 |
 | 公理可以选，后果不能选 / Axioms are chosen, consequences are not | ../philosophy/reasoning/is-math-invented-or-discovered/#ch3 | is-math-invented-or-discovered |
 | 二项分布到正态 / Binomial to normal | ../probability/basics/binomial-normal/#step3 | binomial-normal#step3 |
 | 蓝眼睛谜题的解法 / Solving the blue eyes puzzle | ../philosophy/reasoning/what-is-common-knowledge/#ch2 | what-is-common-knowledge |
 | 标准差怎么算：六步 / How to calculate standard deviation | ../probability/statistics/what-standard-deviation-means/#ch2 | what-standard-deviation-means |
 | 蛋比鸡早几亿年 / Eggs are far older than chickens | ../philosophy/reasoning/which-came-first-chicken-or-egg/#ch2 | which-came-first-chicken-or-egg |
-| 置信区间与标准误 / Confidence intervals & standard error | ../probability/inference/statistical-inference/#step1 | statistical-inference#step1 |
+| 置信区间与标准误 / Confidence intervals & standard error | ../probability/inference/statistical-inference/#step4 | statistical-inference#step4 |
 | 你切我选 / Cut and choose | ../philosophy/ethics/how-to-split-things-fairly/#ch1 | how-to-split-things-fairly |
 | 等价的说法：“不黑的都不是乌鸦” / Equivalent statements: “nothing that isn’t black is a raven” | ../philosophy/reasoning/what-is-the-raven-paradox/#ch1 | what-is-the-raven-paradox |
-| 估计与不确定度 / Estimation & uncertainty | ../chemistry/solutions/titration-curves/#step4 | titration-curves#step4 |
+| 估计与不确定度 / Estimation & uncertainty | ../probability/inference/statistical-inference/#step1 | statistical-inference#step1 |
 | 可证伪性：说清什么会证明它错 / Falsifiability: say what would prove it wrong | ../philosophy/reasoning/how-science-decides/#ch1 | how-science-decides |
 | 意识的难问题：为什么会有感受 / The hard problem of consciousness: why is anything felt? | ../philosophy/mind/what-consciousness-is/#ch2 | what-consciousness-is |
 | 模仿游戏：图灵 1950 年的提问方式 / The imitation game: Turing's question of 1950 | ../philosophy/mind/what-the-turing-test-shows/#ch1 | what-the-turing-test-shows |
@@ -3362,8 +3363,8 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 混杂与因果图：相关从哪里来 / Confounding and causal diagrams: where correlation comes from | ../probability/inference/how-we-know-what-causes-what/#ch1 | how-we-know-what-causes-what |
 | 交叉熵与 KL 散度 / Cross-entropy & KL divergence | ../probability/stochastic/entropy/#step5 | entropy#step5 |
 | 决策树与信息增益 / Decision trees & information gain | ../computing/ml/decision-trees/#step1 | decision-trees#step1 |
-| 正态分布与中心极限定理 / Normal distributions & CLT | ../probability/statistics/central-limit-theorem/#step2 | central-limit-theorem#step2 |
-| 假设检验与 p 值 / Hypothesis testing & p-values | ../probability/inference/hypothesis-testing/#step0 | hypothesis-testing#step0, statistical-inference#step2 |
+| 正态分布与中心极限定理 / Normal distributions & CLT | ../probability/statistics/central-limit-theorem/#step1 | central-limit-theorem#step1 |
+| 假设检验与 p 值 / Hypothesis testing & p-values | ../probability/inference/hypothesis-testing/#step0 | hypothesis-testing#step0, statistical-inference#step3 |
 | 信息熵 · 惊讶的平均值 / Information entropy · the average surprise | ../probability/stochastic/entropy/#step2 | entropy#step2, how-much-a-wire-can-carry |
 | 卡尔曼滤波 / Kalman filtering | ../signal/control/kalman/#step2 | kalman#step2 |
 | 大语言模型的逐词采样 / LLM next-word sampling | ../computing/ml/llm-sampling/#step1 | llm-sampling#step1 |
@@ -3371,7 +3372,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 蒙特卡洛估计 / Monte Carlo estimation | ../probability/stochastic/monte-carlo/#step3 | monte-carlo#step3 |
 | 过拟合与偏差-方差 / Overfitting & bias-variance | ../computing/ml/overfitting/#step1 | overfitting#step1 |
 | 泊松过程 / The Poisson Process | ../probability/stochastic/poisson-process/#step2 | poisson-process#step2 |
-| 概率模型 / Probability models | ../probability/inference/bayes-updating/#step0 | bayes-updating#step0 |
 | 随机游走与 √t 定律 / Random Walks and the √t Law | ../probability/stochastic/random-walks/#ch2 | random-walks |
 | 风险池化与保险 / Risk Pooling & Insurance | ../probability/stochastic/risk-pooling/#step1 | risk-pooling#step1 |
 | 信号检测论 · 敏感度 d′ 与判据 / Signal detection theory · sensitivity d′ and criterion | ../psychology/cognition/signal-detection/#step3 | signal-detection#step3 |
@@ -3598,7 +3598,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 学走路的练习量 / How much babies practise walking | ../childhood/learning/how-babies-learn-to-walk/#ch1 | how-babies-learn-to-walk |
 | 逻辑斯蒂增长 · S 形曲线 / Logistic growth · the S-shaped curve | ../biology/ecology/logistic-growth/#step2 | logistic-growth#step2, population-ecology#step1 |
 | 强化、惩罚与匹配律：行为跟着后果走 / Reinforcement, punishment and the matching law: behaviour follows its consequences | ../childhood/parenting/discipline-that-works/#ch2 | discipline-that-works |
-| 膜运输 · 扩散、渗透与泵 / Membrane transport · diffusion, osmosis and pumps | ../biology/cells/membrane-transport/ | membrane-transport |
+| 膜运输 · 扩散、渗透与泵 / Membrane transport · diffusion, osmosis and pumps | ../biology/cells/membrane-transport/#step6 | membrane-transport#step6 |
 | 肾单位与肾小球滤过 / The nephron and glomerular filtration | ../health/body/how-kidneys-clean-blood/#ch2 | how-kidneys-clean-blood |
 | 客体永久性 / Object permanence | ../childhood/mind/why-babies-love-peekaboo/#ch2 | why-babies-love-peekaboo |
 | 癌基因与抑癌基因：油门和刹车 / Oncogenes and tumour suppressors: accelerators and brakes | ../health/body/how-cancer-starts/#ch2 | how-cancer-starts |
@@ -3865,7 +3865,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 幸福研究的前沿（2026） / The frontier of happiness research (2026) | ../psychology/emotion/what-makes-people-happy/#ch10 | what-makes-people-happy |
 | 遗传率：说什么，不说什么 / Heritability: what it does and does not say | ../biology/cells/how-genes-become-traits/#ch7 | how-genes-become-traits |
 | 婴儿认知研究的前沿（2026） / The frontier of infant cognition research (2026) | ../childhood/mind/why-babies-love-peekaboo/#ch10 | why-babies-love-peekaboo |
-| 失眠：指南怎么说，何时看医生 / Insomnia: what guidelines say and when to see a doctor | ../health/body/what-sleep-does/#ch11 | what-sleep-does |
+| 失眠是什么，指南把什么放在首位 / Insomnia: what it is and what guidelines put first | ../health/body/what-sleep-does/#ch11 | what-sleep-does |
 | MBTI：把刻度切成类型 / The MBTI: cutting scales into types | ../psychology/individual/what-tests-measure/#ch9 | what-tests-measure |
 | 媒体多任务与注意力：差别很小，因果不明 / Media multitasking and attention: a small link, cause unknown | ../psychology/cognition/what-switching-tasks-costs/#ch8 | what-switching-tasks-costs |
 | 医学证据的前沿（2026） / The frontier of medical evidence (2026) | ../health/evidence/how-to-read-a-medical-study/#ch10 | how-to-read-a-medical-study |
@@ -5429,7 +5429,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-517 个页面拥有 2659 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+519 个页面拥有 2659 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -6247,7 +6247,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 深链 |
 | --- | --- |
 | 贝叶斯更新 / Bayesian updating | `probability/inference/bayes-updating/#step1` |
-| 概率模型 / Probability models | `probability/inference/bayes-updating/#step0` |
 
 ### 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
@@ -6255,7 +6254,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 深链 |
 | --- | --- |
-| 正态分布与中心极限定理 / Normal distributions & CLT | `probability/statistics/central-limit-theorem/#step2` |
+| 正态分布与中心极限定理 / Normal distributions & CLT | `probability/statistics/central-limit-theorem/#step1` |
 
 ### Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle
 
@@ -6280,7 +6279,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 深链 |
 | --- | --- |
 | 特征向量 / Eigenvectors | `math/linear-algebra/eigenvectors/#step1` |
-| 向量与线性变换 / Vectors & linear maps | `math/linear-algebra/eigenvectors/#step1` |
 
 ### 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
 
@@ -6306,7 +6304,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 深链 |
 | --- | --- |
-| 共振 / Resonance | `signal/systems/frequency-response/#step5` |
 | 频率响应 / Frequency response | `signal/systems/frequency-response/#step0` |
 
 ### 调制与频移 · 把信号搬上高频运走 / Modulation · Shipping Signals on a Carrier
@@ -6677,7 +6674,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 深链 |
 | --- | --- |
-| 膜运输 · 扩散、渗透与泵 / Membrane transport · diffusion, osmosis and pumps | `biology/cells/membrane-transport/` |
+| 膜运输 · 扩散、渗透与泵 / Membrane transport · diffusion, osmosis and pumps | `biology/cells/membrane-transport/#step6` |
 
 ### 神经动作电位 · 一次脉冲如何跑过神经元 / Action Potentials · How One Pulse Travels
 
@@ -6883,13 +6880,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 无知之幕 · 平均原则与最大最小原则 / The veil of ignorance · average rule vs maximin | `psychology/ethics/veil-of-ignorance/#step0` |
 
-### 统计推断 · 从样本到判断 / Statistical Inference · From Sample to Judgment
+### 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
 `probability/inference/statistical-inference/` · lesson
 
 | 概念 | 深链 |
 | --- | --- |
-| 置信区间与标准误 / Confidence intervals & standard error | `probability/inference/statistical-inference/#step1` |
+| 置信区间与标准误 / Confidence intervals & standard error | `probability/inference/statistical-inference/#step4` |
+| 估计与不确定度 / Estimation & uncertainty | `probability/inference/statistical-inference/#step1` |
 
 ### 高阶机器人学 · 从角度到末端 / Advanced Robotics · From Angles to the End Effector
 
@@ -7163,6 +7161,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 压强 / Pressure | `physics/matter/pressure/#step0` |
 
+### 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
+
+`physics/waves/resonance/` · lesson
+
+| 概念 | 深链 |
+| --- | --- |
+| 共振 / Resonance | `physics/waves/resonance/#step3` |
+
 ### 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 `earth/astronomy/seasons-orbit/` · lesson
@@ -7177,7 +7183,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 深链 |
 | --- | --- |
-| 估计与不确定度 / Estimation & uncertainty | `chemistry/solutions/titration-curves/#step4` |
 | 滴定曲线与指示剂 / Titration curves and indicators | `chemistry/solutions/titration-curves/#step2` |
 
 ### 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
@@ -7362,6 +7367,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 深链 |
 | --- | --- |
+| 概率模型 / Probability models | `probability/basics/probability-frequency/#step1` |
 | 概率与频率 · 大数定律 / Probability & frequency · the law of large numbers | `probability/basics/probability-frequency/#step1` |
 
 ### 实数与数轴 · √2 落在哪一点 / Real Numbers & the Number Line · Where √2 Lands
@@ -7755,6 +7761,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 深链 |
 | --- | --- |
 | 泰勒级数 / Taylor Series | `math/calculus/taylor-series/#step2` |
+
+### 向量 · 有方向的量 / Vectors · Quantities With a Direction
+
+`math/linear-algebra/vectors/` · lesson
+
+| 概念 | 深链 |
+| --- | --- |
+| 向量与线性变换 / Vectors & linear maps | `math/linear-algebra/vectors/#step0` |
 
 ### 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
 
@@ -9955,7 +9969,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 睡眠与记忆巩固 / Sleep and memory consolidation | `health/body/what-sleep-does/#ch5` |
 | 连续少睡的代价 / The cost of chronic short sleep | `health/body/what-sleep-does/#ch7` |
 | 该睡多久，深度睡眠要多久 / How much sleep and deep sleep you need | `health/body/what-sleep-does/#ch8` |
-| 失眠：指南怎么说，何时看医生 / Insomnia: what guidelines say and when to see a doctor | `health/body/what-sleep-does/#ch11` |
+| 失眠是什么，指南把什么放在首位 / Insomnia: what it is and what guidelines put first | `health/body/what-sleep-does/#ch11` |
 | 人为什么要睡觉：已知、争议和未知（2026） / Why we sleep: known, disputed and open (2026) | `health/body/what-sleep-does/#ch10` |
 
 ### 头发为什么会变白？能不能变回去 / Why Does Hair Turn Grey, and Can It Turn Back?

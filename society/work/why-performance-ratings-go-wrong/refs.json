@@ -50,12 +50,12 @@
   {
    "from": "ch5.p4",
    "to": "central-limit-theorem",
-   "anchor": "step2"
+   "anchor": "step1"
   },
   {
    "from": "ch5.p6",
    "to": "central-limit-theorem",
-   "anchor": "step4"
+   "anchor": "step5"
   },
   {
    "from": "ch6.p4",
@@ -115,7 +115,7 @@
    "from": "central-limit-theorem",
    "links": [
     {
-     "from": "step4",
+     "from": "step5",
      "to": "ch5"
     }
    ]

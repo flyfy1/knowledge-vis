@@ -370,7 +370,7 @@ window.ESSAY_COPY.en = {
   "site.bl.1": "<a href=\"../../../biology/ecology/what-killed-the-dinosaurs/\">What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions</a>: <a href=\"../../../biology/ecology/what-killed-the-dinosaurs/#ch9\">its chapter 9</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.2": "<a href=\"../../astronomy/how-calendars-keep-time/\">Why Do We Have Leap Years? How Solar and Lunar Calendars Work</a>: <a href=\"../../astronomy/how-calendars-keep-time/#ch8\">its chapter 8</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.3": "<a href=\"../../astronomy/seasons-orbit/\">Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons</a>: <a href=\"../../astronomy/seasons-orbit/#step4\">its step 4</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.4": "<a href=\"../carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../carbon-cycle/#step7\">its step 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.4": "<a href=\"../carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../carbon-cycle/#step7\">its “Q&A”</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.5": "<a href=\"../how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>: <a href=\"../how-ocean-currents-work/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.6": "<a href=\"../why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>: <a href=\"../why-the-planet-warms/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.7": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch3\">its chapter 3</a> → <a href=\"#ch7\">this page chapter 7</a>",
@@ -379,6 +379,6 @@ window.ESSAY_COPY.en = {
   "site.rel.2": "<a href=\"../../../variants/claude-code/climate-energy/\">Climate Energy Ledger · How Sunlight Becomes Temperature</a>",
   "site.rel.3": "<a href=\"../../geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/fourier/\">The Fourier Transform · One Interaction at a Time</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
+  "site.rel.5": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
   "site.rel.6": "<a href=\"../../../variants/claude-code/climate-feedback/\">Climate Feedback · Balance the Energy Ledger</a>"
 };

@@ -69,15 +69,6 @@
    ]
   },
   {
-   "from": "bayes-updating",
-   "links": [
-    {
-     "from": "step6",
-     "to": "ch5"
-    }
-   ]
-  },
-  {
    "from": "hypothesis-testing",
    "links": [
     {
@@ -133,6 +124,7 @@
   }
  ],
  "related": [
+  "bayes-updating",
   "bayes-diagnostics",
   "numbers-lie",
   "game-theory",

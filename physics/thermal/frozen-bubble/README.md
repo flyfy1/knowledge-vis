@@ -24,7 +24,7 @@ NODE_PATH=/path/to/node_modules LESSON_BASE_URL=http://127.0.0.1:18775 \
   LESSON_SCREENSHOTS=/tmp/frozen-bubble-evidence node frozen-bubble/tests/browser.cjs
 ```
 
-On the checked Mac, the existing module was found at `/Users/songyy/Documents/integ-life/integ-games/node_modules`; it is used only by development checks, never by the page. No dependencies were installed or changed in that project.
+On the checked Mac, the existing module was found at `~/Documents/integ-life/integ-games/node_modules`; it is used only by development checks, never by the page. No dependencies were installed or changed in that project.
 
 `model.js` contains prescribed teaching curves, not a thermal/flow solver. Time is in diagram units. Undercooling recomputes a hypothetical same-time comparison, preserving seeds and time; it does not integrate a cooling history. Step 1 and 2 have independent experiments; the environment comparison shares one clock between its scenes. Reset clears and stops the affected experiment. Language and step navigation preserve state. Reload begins fresh. New seeds are disabled at the final time; seek backward or reset first, so every seed can have a growth interval.
 

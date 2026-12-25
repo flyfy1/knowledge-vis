@@ -118,10 +118,18 @@
      "to": "ch5"
     }
    ]
+  },
+  {
+   "from": "supply-demand",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch2"
+    }
+   ]
   }
  ],
  "related": [
-  "supply-demand",
   "how-prices-are-chosen",
   "what-volatility-is",
   "bayes-updating",

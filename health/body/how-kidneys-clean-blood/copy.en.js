@@ -332,7 +332,7 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../biology/body/blood-circulation/\">Blood Circulation</a>: <a href=\"../../../biology/body/blood-circulation/#step4\">its step 4</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.2": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../../../biology/body/body-in-balance/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
-  "site.bl.3": "<a href=\"../../../biology/cells/membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>: <a href=\"../../../biology/cells/membrane-transport/#step10\">its step 10</a> → <a href=\"#ch3\">this page chapter 3</a>; <a href=\"../../../biology/cells/membrane-transport/#step11\">its step 11</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.3": "<a href=\"../../../biology/cells/membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>: <a href=\"../../../biology/cells/membrane-transport/#step10\">its “Cotransport”</a> → <a href=\"#ch3\">this page chapter 3</a>; <a href=\"../../../biology/cells/membrane-transport/#step11\">its “Q&A”</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.4": "<a href=\"../what-blood-pressure-means/\">What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained</a>: <a href=\"../what-blood-pressure-means/#ch3\">its chapter 3</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../medicine/how-drugs-work/\">How Drugs Work</a>",

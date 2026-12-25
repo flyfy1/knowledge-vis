@@ -1,7 +1,7 @@
 # Offline reading (PWA)
 
-Added 2026-12-08. Yangyu: 「我希望有办法让它可以有 offline access」.
-Progressive download added 2026-12-10. Yangyu: 「我希望它可以渐进式地让用户下载，并且支持一些离线网页，在离线时就能把具体内容存进去。
+Added 2026-12-08. 站长: 「我希望有办法让它可以有 offline access」.
+Progressive download added 2026-12-10. 站长: 「我希望它可以渐进式地让用户下载，并且支持一些离线网页，在离线时就能把具体内容存进去。
 最开始存的是比较基本的资源，随着用户使用，如果是在联网状态下，它可以动态地加载那些更加进阶的资源。」
 
 ## Tiers (2026-12-10)
@@ -299,3 +299,48 @@ pack exists or is wanted, tier 1 and 2 collect nothing more.
 
 Tests: `tests/offline.cjs` (rules), `tests/publish-package.py` (hashes, completeness, copy order),
 `tests/offline-pack-browser.cjs` (interruptions, login page, new version half way, restart without network, notes).
+
+## The source pack (2026-12-25, behind a switch)
+
+The second form of "save everything": the device stores the Markdown and makes the pages itself. One language is about 46 MB
+in Chromium instead of 262. **Switch**: `?pack=2` on any page turns it on for this browser (`localStorage['kg-pack'].form`),
+`?pack=1` off. It needs `CompressionStream`; without it the pack of finished files stays.
+
+**Size** (478 essays, 2026-12-25; files, compressed, 1 MB = 10^6 bytes): 42.1 MB in Chinese, 41.9 in English. Text 11.3, labs 7.5,
+knowledge map 6.6, thumbnails 5.7, parallel editions 4.7, LeetCode 4.6, shared and search code 1.7. **One more essay adds about 50 kB
+per language**: text 22, its labs 16, thumbnail 12; so 100 essays add 5 MB. Nine in ten essays stay below 60 kB for text and
+labs together; the largest has 430 kB. `build-offline-pack.cjs` prints the total (`stored`) at every deploy. If it has to shrink:
+the parallel editions first, then smaller thumbnails; never the text.
+
+- **Published for it** (`scripts/build-offline-src.cjs`): `offline-src/renderer.js`, `offline-src/site.json`,
+  `offline-src/<lang>/<page>.json.gz` (specs/page-renderer.md). `offline-pack.<lang>.json` (schema 2, `build-offline-pack.cjs`)
+  lists them with everything a page loads: `[path, size, hash, size as stored]`. Left out: generated pages and string tables,
+  figure files (they are in the sources), Pagefind, the other language's pages and thumbnails, files no page loads.
+- **Stored** in the same cache, under hashes of the published bytes. Text is compressed on the device (`X-Gz: 1`) into a cache of its
+  own, `visual-pack-gz-v1`: a worker from before the source pack never answers with compressed bytes, and removes that cache. A
+  check unpacks before it hashes. Renderer, facts and sources stand in one list, so versions never mix.
+- **The worker** (`rendered` in `sw.mjs`) makes a page, `copy.*.js` or `i18n.js` when it is asked for, a few milliseconds
+  each, and keeps nothing. The bytes are the published ones, so notes stay on their words.
+- **The other language**: online it comes from the network, together with its files (never mixed with the pack's version);
+  offline the worker says that the page isn't saved in that language and links the stored one. `/offline/` offers to save both.
+- **Moving** from the pack of finished files: what both lists have is kept, the rest is fetched, and the old pack answers until
+  the new one is complete and checked. Then its files go. Notes and progress are in IndexedDB and are not touched. `?pack=1`
+  goes back the same way (files that both have stay, compressed or not).
+- **Chromium lists at most about 19,000 entries of a cache** (`keys()`: "Operation too large"). The full copy has 15,100, so an
+  update that changes most pages goes over it while old and new files stand side by side; `storedHashes` then looks each name
+  up. At every page the worker also fetches `offline-pack.mjs` in the background (`/__pack/updater`) and answers with it from the
+  next page on, so a fault in the updater can be repaired on every device; it therefore has to work with the `/offline/` page of any saved version.
+- **Closed or reloaded during an update**: the finished copy answers until the new one is complete; the new list and its clearing
+  away are two steps, and the draft is deleted last. At every start the page compares what is stored with the finished copy's
+  list and clears the rest (`tidy`), also what older code left. Only then it says that everything is saved.
+- **A rollback of the site** to a version before the source pack: its worker finds its list out of date and saves the finished files
+  again; until that is done, a device with the source pack has no pages offline. A device that never used the switch keeps its copy.
+
+### Search without an index
+
+The list's `alias` lets the worker answer `/pagefind/pagefind.js` with `search/offline-search.mjs`: same calls, results from
+`search/text-search.mjs` over the text of the stored content files. 26 of 30 test queries give the same first page as Pagefind.
+
+Check: `PACK_DIR=<package> PACK_PROFILE=<empty dir> node tests/offline-source-browser.cjs` (`PACK_LANG=en`, `PACK_FROM=old` for the
+move with notes in it, `PACK_MBIT=10` for a slow line, `PACK_ALL=1` opens every essay). `tests/offline-switch-browser.cjs` takes one
+reader with unsent notes through the update, the switch, the way back and a rollback.

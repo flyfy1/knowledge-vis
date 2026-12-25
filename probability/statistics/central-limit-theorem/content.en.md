@@ -3,221 +3,186 @@ lang: en
 ---
 
 ::: strings
-docTitle: Central Limit Theorem · Averages Always Become Bell-Shaped · Step by Step
+pageTitle: Central Limit Theorem · Averages Always Turn Bell-Shaped
 back: ← Knowledge Index
-pageTitle: Central Limit Theorem
-tagline: Whatever a single random variable looks like — flat, skewed, bimodal — average enough of them and the result is always bell-shaped. Roll the dice yourself, swap parent distributions, drag the sample size, and verify three things live: the center of the average never moves, its spread shrinks as σ/√n, and the shape is independent of the parent (condition: finite variance). Two symbols first: μ is the "center" (the theoretical mean) and σ is the "width" (the standard deviation — how spread out the values are); step 1 shows where both symbols come from.
-foot: knowledge.integ.life · Central Limit Theorem CLT —— a step-by-step interactive series
+navLabel: Central limit theorem step navigation
+tagline: A single die roll is flat, parcels per day are lopsided, ratings pile up at both ends. Yet average enough of any of them and the distribution of the average almost always becomes the same bell, narrowing like 1/√n. This page runs the experiment by hand, computes the exact distribution to see how far it still is from a bell, and ends with where the theorem breaks.
+nav0: 0 Raw material
+nav1: 1 Experiment
+nav2: 2 Exact shape
+nav3: 3 Priced by √n
+nav4: 4 Polls ±3%
+nav5: 5 Breakdown
+nav6: 6 Wrap-up
+src_die: Die roll
+src_skew: Parcels per day
+src_ushape: Polarised ratings
+src_rare: Defect flag
+srcD_die: Die roll: 1 to 6, each with probability 1/6 — a flat distribution.
+srcD_skew: Parcels received per day: 0 is most common, and larger counts get rarer — a long right tail.
+srcD_ushape: Ratings from 0 to 6: most people give the lowest or the highest score — high at both ends, low in the middle.
+srcD_rare: Defect flag: an item is defective (recorded as 1) with probability 10%, otherwise 0.
 :::
 
-## The Metamorphosis of Dice Averages {#step0 h2=s0t}
+## Single random numbers come in all shapes. What happens when you average them? {#step0 h2=s0t}
 
-::: strings
-nav0: 0 Hook
-:::
+STEP 0 · RAW MATERIAL {#s0k .step-kicker i18n=text}
 
-Step 0 · Hook {#s0k .step-kicker i18n=text}
-
-A dice machine. Roll **1 die**: the histogram is flat (1–6 equally likely). Switch to the **average of 2 dice**: it starts to hump; **5 dice**, **30 dice**: a bell curve rises from the ground, its center forever pinned at 3.5. A single die has nothing bell-shaped about it, yet averaging conjures the bell — the most magical theorem in all of probability. {#s0e .explain}
+This step asks: we have a random source that produces one number at a time. Average n independently produced numbers and the average is itself random — what does its distribution look like? Start with the raw material. The four buttons below are four sources; each bar is the probability of one value. Two numbers summarise a source: the **mean μ** (the probability-weighted average, what you get in the long run) and the **standard deviation σ** (the typical distance of a value from μ: take the probability-weighted average of squared differences from μ, then the square root). **Independent** means each number has no influence on the others. For what a standard deviation means and how to work it out, see <a class="xlink" href="../../../probability/statistics/what-standard-deviation-means/#ch1">Standard Deviation vs Variance, chapter 1</a>. {#s0e .explain}
 
 ::: html step0-1
-dice1: 1 die
-dice2: Average of 2
-dice5: Average of 5
-dice30: Average of 30
-s0run: Roll continuously (stops at 20k groups)
+c0aria: Probability distribution of the current source, with its mean and one standard deviation either side
+lg0Bar: Probability of each value
+lg0Mu: Mean μ
+lg0Sd: μ ± σ
+quizPrompt: Guess first: roll 100 dice and average the 100 scores. Repeat many times. Where do most averages land?
+quizA: Anywhere from 1 to 6, just as flat as one die
+quizB: Mostly between 3.2 and 3.8, crowded in the middle
+quizC: Mostly near 1 or 6
+check: Check
 :::
 
-Watch two things: ① the shape goes from flat to bell; ② the center stays 3.5 while the width keeps shrinking. Step 2 turns this into a lab; step 3 measures how fast it shrinks. {#s0hint .hint}
-
-::: html step0-2
-start: Start exploring ↓
-:::
+What to try: click the four buttons in turn and look at the bars: flat, right-skewed, high at both ends, and just two bars. The orange line is the mean; the pale band is μ ± σ. None of these is a bell. The later steps use them all, and the chosen source is shared by steps 0 to 3. {#s0hint .hint i18n=text}
 
 ::: strings
-s0ro: {k} dice per group · <span>{K}</span> group means so far · empirical mean <span>{mean}</span> (theory μ = 3.5) · empirical std <span>{std}</span> · theory σ/√k = <span>{tstd}</span> · seed {seed}
-cHist: Histogram of sample means
-cMuLine: μ = 3.5 (center never moves)
+c0title: Distribution of a single value (up: probability)
+s0readout: {desc} μ = {mu}, σ = {sigma}.
+correct: Right. For the average of 100 dice, the exact calculation puts {p}% of the outcomes between 3.2 and 3.8, in a bell that peaks in the middle. The next step runs this experiment.
+wrong: Think again: across 100 dice, high and low rolls cancel. For the average to stray far from 3.5, most of the dice would have to lean the same way at once. The next step lets you run the experiment.
 :::
 
-## Parents of Every Shape {#step1 h2=s1t}
+## Average n numbers, then do it again, and again… what shape do the averages pile into? {#step1 h2=s1t}
 
-::: strings
-nav1: 1 Parent Gallery
-:::
+STEP 1 · RUN THE EXPERIMENT {#s1k .step-kicker i18n=text}
 
-Step 1 · Parent Gallery {#s1k .step-kicker i18n=text}
-
-Put the "raw material" (parent distributions) on stage one by one: flat, skewed, bimodal, discrete, heavy-tailed. Each comes with the **source formula** of its theoretical mean μ and standard deviation σ — every theory curve later is drawn from exactly these numbers, never from empirical estimates. The weirder the raw material, the better: the theorem's power is that it barely cares about the raw material. For what a standard deviation means and how to work it out, see [[what-standard-deviation-means#ch1|Standard Deviation vs Variance, chapter 1]]. {#s1e .explain}
+This step asks: what does the distribution of the average actually look like? Repeat an experiment: each time, draw n independent numbers from the current source, take their average, and add it to the histogram below. The top chart shows the n numbers from the latest experiment (white dots) and their average (orange line). The bottom chart is the histogram of all the averages so far; the height is the share of experiments landing in each small interval. The white dashed curve is the bell predicted by the **central limit theorem**, the **normal distribution** centred at μ with standard deviation σ/√n. The experiments are simulated with random numbers. {#s1e .explain}
 
 ::: html step1-1
-pUniform: Uniform U(0, 1)
-pExp: Exponential Exp(1)
-pBimodal: Bimodal (two-Gaussian mixture)
-pDice: Die (1–6)
-pPareto: Pareto(α)
-alpha15: α = 1.5 (infinite variance)
-alpha35: α = 3.5 (finite variance)
-s1warn15: ⚠ At α = 1.5, σ = ∞: the classical central limit theorem **does not apply**. It gets its own "failure exhibit" in step 4 — presented raw, untrimmed, unprettified.
+c1aria: The n values and average of the latest experiment, and a histogram of all averages
+lg1Draw: The n values drawn this time
+lg1Mean: This average
+lg1Hist: Histogram of averages so far
+lg1Normal: Normal curve: centre μ, standard deviation σ/√n
+nSlider: Numbers per average, n
+run1: Run 1 experiment
+run100: Run 100
+run1000: Run 1000
+clear: Clear
 :::
 
-Memorize these five shapes. In step 2 you will pick one, draw 10k groups of means, and watch the bell grow out of any of them. {#s1hint .hint}
+What to try: keep n = 1 and run 1000: the histogram is just the raw material’s shape. Then drag n to 10 and run 1000 again: the bars crowd around μ and take on a bell shape that hugs the white dashed curve. Changing n or the source clears the record (the readout says so). Compare the two standard deviations in the readout: the experimental one should be close to σ/√n, differing only because you ran finitely many experiments. {#s1hint .hint i18n=text}
 
 ::: strings
-s1ro: Theory μ = <span>{mu}</span> · theory σ = <span>{sigma}</span> · formula: {formula} · histogram from 20k true draws, seed {seed}
-fUniform: μ = (a+b)/2 = 0.5, σ = (b−a)/√12 ≈ 0.2887
-fExp: μ = 1/λ = 1, σ = 1/λ = 1
-fBimodal: mixture μ = Σwᵢμᵢ = 3.5, variance = Σwᵢ(σᵢ²+μᵢ²) − μ² = 2.61, σ ≈ 1.6155
-fDice: μ = (1+2+⋯+6)/6 = 3.5, σ² = 35/12, σ ≈ 1.7078
-fPareto35: μ = α/(α−1) = 1.4, variance = α/[(α−1)²(α−2)], σ ≈ 0.6110
-fPareto15: μ = α/(α−1) = 3, variance = **infinite** (for α ≤ 2 the "second moment diverges" — square the distance of each value from the center and average it: the result grows beyond any finite number, so no finite variance exists)
-lgPdf: Theory pdf
-lgHist: True-sample histogram
+c1top: Latest experiment: n values and their average
+c1bot: Averages from all experiments (up: share)
+s1readout: {k} experiments, each averaging {n} values. The mean of these averages is {m} (μ = {mu}); their standard deviation is {s} (σ/√n = {t}).
+s1empty: No experiments yet. Press “Run 1 experiment” to see one draw, then “Run 100” to watch the histogram grow.
+s1cleared: (n or the source changed, so the earlier experiments were cleared.)
 :::
 
-## The Main Arena: Pick a Parent, Drag the Sample Size {#step2 h2=s2t}
+## Can we compute the distribution of the average without experiments — and how far is it from a bell? {#step2 h2=s2t}
 
-::: strings
-nav2: 2 Sampling Lab
-:::
+STEP 2 · THE EXACT SHAPE {#s2k .step-kicker i18n=text}
 
-Step 2 · Sampling Lab {#s2k .step-kicker i18n=text}
-
-Fix a parent distribution, drag the sample size n (average n draws per group), and draw **K = 10,000** group means in one click: histogram + theory normal curve **N(μ, σ/√n)** overlaid. Watch three things: the center pinned at μ, the width changing as σ/√n, the bell growing out of any parent. Note especially: **at n = 1 the histogram is just the parent itself** — the bell is manufactured by the act of averaging, not inherited from the raw material. {#s2e .explain}
+This step asks: for a given source and n, can the distribution of the average be computed exactly, and how far is it from normal? It can. The distribution of the sum of two independent random numbers is the **convolution** of their probability tables (multiply the probabilities of every pair of values and collect them by their sum; <a class="xlink" href="../../../variants/claude-code/convolution/#step1">→ Convolution (Claude edition), step 1: how a train of claps adds up to a convolution</a>). Convolve the same table n times to get the distribution of a sum of n numbers, then divide by n for the average. The cyan bars on top are this exact distribution; the white dashed curve is the normal one. The gap is measured by the **KS distance**: write both as “probability of being at most x” (the cumulative distribution) and take the largest vertical gap over all x. Zero means identical; smaller is closer. {#s2e .explain}
 
 ::: html step2-1
-nLab: Sample size per group n
-runLab: Draw 10,000 group means
-newSeed: New seed
-reset: Reset
+c2aria: Exact distribution of the average with the normal curve, and the KS distance against n
+lg2Exact: Exact distribution (by convolution)
+lg2Ks: KS distance, current source
+lg2Other: The other three sources
+nSlider2: Numbers per average, n
+play2: Play from n = 1 to 300
 :::
 
-Dragging n narrows or widens the bell on the spot while the center never moves. The empirical-std-to-theory ratio fluctuates statistically around 1.00 — that is the theorem's second sentence. {#s2hint .hint}
+What to try: pick “Die roll” and slowly drag n up. The cyan bars turn from a plateau into a bell while the orange line in the bottom chart falls. Then compare “Parcels per day” and “Defect flag”; the grey lines are the other sources. To get the KS distance below 0.05 takes n = 6 for the die, 6 for polarised ratings, 18 for parcels, and 284 for the defect flag. The more lopsided the raw material (less symmetric, more concentrated on one value), the larger n must be. The theorem says “for large enough n”; it does not say how large. {#s2hint .hint i18n=text}
 
 ::: strings
-dash: —
-s2ro: n = {n} · <span>{K}</span> groups drawn · empirical mean <span>{mean}</span> vs theory μ = {mu} · empirical std <span>{std}</span> vs theory σ/√n = <span>{tstd}</span> · ratio <span>{ratio}</span> (theory 1.00) · seed {seed}
-s2n1note: n = 1: the histogram is the parent itself — the shape as-is, nothing bell-shaped.
-s2infNote: σ = ∞: there is no theory normal curve to overlay (N(μ, ∞) does not exist). The histogram is accumulated from true draws — see how wild it is; that is what step 4 is about. One more word on the empirical std in the readout: it can always be computed from samples and is always a finite number, but it **does not converge** — the more you sample, the further it wanders instead of settling on any value — which is why the theory column can only say ∞.
-foldR: {c} out of window · folded into right-edge bar →
-foldL: ← {c} out of window · folded into left-edge bar
-lgMeanHist: Histogram of group means
-lgNorm: Theory normal N(μ, σ/√n)
-lgMu: μ
+c2top: Exact distribution of the average (up: probability)
+c2bot: KS distance against n (log scale; dashed = 0.05)
+s2readout: n = {n}: KS distance {ks}. This source is below 0.05 from n = {first} on.
 :::
 
-## σ/√n Is an Iron Law {#step3 h2=s3t}
+## More numbers make a better average — but how much precision does 4× the data buy? {#step3 h2=s3t}
 
-::: strings
-nav3: 3 Price of Precision
-:::
+STEP 3 · PRECISION IS PRICED BY √n {#s3k .step-kicker i18n=text}
 
-Step 3 · Price of Precision {#s3k .step-kicker i18n=text}
-
-Connect the empirical standard deviations at many n on a log-log plot and watch them land on the theory line σ·n^(−1/2) with slope **−1/2**. Want to halve the error? Multiply the sample size by 4. The Monte Carlo page's "one more digit costs 100× the points" is the same iron law wearing another face — <a class="fourier-link" href="../../stochastic/monte-carlo/#step2">revisit the Monte Carlo page</a>. Do not mix up the standard error of a mean with the standard deviation of the data; see [[what-standard-deviation-means#ch8|Standard Deviation vs Variance, chapter 8]]. {#s3e .explain}
+This step asks: how does the wobble of the average shrink with n? The standard deviation of the average (also called the **standard error**) is **σ/√n**: the variance (the square of the standard deviation) of a sum of n independent numbers is nσ²; dividing by n leaves σ²/n, and the square root is σ/√n. This needs only independence and a finite σ, not a bell shape. The top chart overlays the exact distributions for n and 4n, with the raw material (n = 1) in grey; the bottom chart puts n across (log scale) with the curve σ/√n, and the green line is the target standard deviation you set. Do not mix up the standard error of a mean with the standard deviation of the data; see <a class="xlink" href="../../../probability/statistics/what-standard-deviation-means/#ch8">Standard Deviation vs Variance, chapter 8</a>. {#s3e .explain}
 
 ::: html step3-1
-s3runAll: Run n = 1 … 100 in one go (4,000 groups each)
-cardHalfT: Halve the error
-cardHalfD: Sample size × 4
-cardTenT: 10× the precision
-cardTenD: Sample size × 100
+c3aria: Exact distributions of the average for n and 4n, and the standard deviation falling with n
+lg3One: n = 1 (raw material)
+lg3N: n
+lg3N4: 4n
+lg3Target: Target standard deviation
+nSlider3: Numbers per average, n
+target3: Target standard deviation
 :::
 
-The fitted slope fluctuates statistically around −0.5 — the Monte Carlo page's 1/√N iron law, in averaging form. Precision is bought, priced by the square. {#s3hint .hint}
+What to try: drag n and watch the orange curve (4n) stay exactly half as wide as the cyan one (n); in the bottom chart the two dots are always the same distance apart along the curve. Then drag the target: halve it and the required n quadruples. For a die roll (σ ≈ 1.71), getting the standard deviation down to 0.1 needs n ≥ 292. {#s3hint .hint i18n=text}
 
 ::: strings
-s3ro: Least-squares fitted slope <span>{slope}</span> (theory −0.50) · measured std ratio between n and 4n <span>{ratio}</span> (theory 0.50) · seed {seed}
-cNX: Sample size n (log axis)
-cStdY: Std of group means (log axis)
-lgEmp: Measured std
-lgTheory: Theory σ·n^(−1/2)
+c3top: Exact distribution of the average: n and 4n (up: density)
+c3bot: Standard deviation of the average σ/√n (n on a log scale)
+s3readout: n = {n}: standard deviation {s1}; 4n = {n4}: standard deviation {s4}, exactly half (ratio {r}). To get the standard deviation down to {e} you need n ≥ {need}.
 :::
 
-## The Honesty Exhibit: Slow to Converge, and Failing Entirely {#step4 h2=s4t}
+## Why does a poll of about a thousand people dare to quote ±3%? {#step4 h2=s4t}
 
-::: strings
-nav4: 4 Slow & Broken
-:::
+STEP 4 · THE ±3% OF A POLL {#s4k .step-kicker i18n=text}
 
-Step 4 · Slow & Broken {#s4k .step-kicker i18n=text}
-
-Left: the **exponential distribution**, n = 2 / 5 / 10 / 30 — skewness being ground away, live. The more skewed the parent, the larger the n needed; "n ≥ 30 suffices" is a rule of thumb, not a law. Right: **Pareto α = 1.5** — infinite variance, so the classical central limit theorem **does not apply**: at n = 100 the mean histogram is still wild, and one extreme draw can drag the whole group's average with it. It does not head for the normal — it converges to a different stable distribution (named, not unfolded). Whether employees’ output looks like a bell or has a long tail turns on the same question; see [[why-performance-ratings-go-wrong#ch5|Why Performance Reviews Go Wrong, chapter 5]]. {#s4e .explain}
+This step asks: how is a poll’s “52% support, margin of error ±3%” computed, and what does it mean? Record each respondent as 1 (supports) or 0 (does not); the support rate is the average of these 0s and 1s. A single 0/1 has standard deviation √(p(1 − p)), where p is the true support rate in the whole population; by the previous step, the average of n respondents has standard deviation √(p(1 − p)/n). The central limit theorem says this average is roughly normal, and a normal distribution puts about 95% of its probability within ± 1.96 standard deviations of the centre. So, with the sample rate p̂ standing in for the unknown p, the **margin of error** = 1.96 × √(p̂(1 − p̂)/n). “±3%” means: repeat the same poll many times and about 95% of the intervals p̂ ± margin will cover the true p. Below are simulated polls, one per row. {#s4e .explain}
 
 ::: html step4-1
-s4lt: Slow: exponential — skewness ground away
-n2: n = 2
-n5: n = 5
-n10: n = 10
-n30: n = 30
-s4rt: Broken: Pareto α = 1.5 — infinite variance, theorem off duty
-n100: n = 100
+c4aria: Support-rate intervals from many simulated polls, compared with the true rate
+lg4Hit: Interval covers the truth
+lg4Miss: Interval misses
+lg4True: True support p (set by the simulation; unknown in reality)
+p4: True support p (simulation setting)
+n4: Respondents per poll, n
+poll100: Run 100 polls
 :::
 
-⚠ Honest declaration: the **classical central limit theorem requires finite variance of the parent.** For Pareto α ≤ 2 the second moment diverges — average the squared distance from the center and the quantity grows to infinity — and the mean has no σ/√n shrinkage law. Every "tends to normal" claim on this page assumes finite variance — that sentence is part of the theorem, not a footnote. {#s4warn .warn-box tag=div}
-
-Left, watch "slow": a skewness-2 exponential only starts looking like a bell around n = 30. Right, watch "broken": with infinite variance the histogram does not converge — untrimmed, unprettified, as-is. {#s4hint .hint}
+What to try: keep p = 50% and n = 1000 and run 100: roughly one row in 20 turns orange. The readout gives a margin of ±3.1%; exactly ±3.0% needs about 1068 people — that is where “about a thousand” comes from. Then drag n to 100: every row gets wider. Finally drag p to 5% and n to 100: the exact coverage drops to 87.7% and more rows turn orange. When p is near 0 or 1 and n is small, the average has not yet become a bell, and the formula stops being reliable. {#s4hint .hint i18n=text}
 
 ::: strings
-s4lro: Empirical skewness <span>{sk}</span> · theory skewness 2/√n = <span>{tsk}</span> · empirical std <span>{std}</span> vs σ/√n = <span>{tstd}</span> · {K} groups, seed {seed}
-s4rro: Empirical mean <span>{mean}</span> (theory μ = 3) · largest single draw in batch <span>{max}</span> · mean without that extreme draw <span>{meanWo}</span> · empirical std <span>{std}</span> (theory σ = ∞ — this number is meaningless) · {K} groups, seed {seed}
+c4title: Each row is one poll: p̂ ± margin of error
+s4readout: {k} polls, {c} covered the truth ({cr}). By the formula this n gives a margin of about ±{m}; the exact coverage is {ex}.
+s4empty: No polls yet. With these settings the margin is about ±{m} and the exact coverage is {ex}. Press “Run 100 polls”.
+s4cleared: (p or n changed, so the earlier polls were cleared.)
 :::
 
-## Why the Bell: Ground Out by Repeated Addition {#step5 h2=s5t}
+## Is there a source whose average never settles, however many numbers you take? {#step5 h2=s5t}
 
-::: strings
-nav5: 5 Convolution Ladder
-:::
+STEP 5 · WHEN THE THEOREM FAILS {#s5k .step-kicker i18n=text}
 
-Step 5 · Convolution Ladder {#s5k .step-kicker i18n=text}
-
-Back to the <a class="fourier-link" href="../../../signal/systems/convolution/#step3">convolution page</a>: the distribution of a sum is the **convolution** of the distributions. Watch a uniform convolve with itself: n = 1 rectangle → n = 2 triangle → n = 3 a rounded hill → n = 5, 10 approaching the bell. Every level is a true numerical convolution (piecewise-constant densities on a dx = 0.002 grid, convolved level by level; the integral stays 1); the dashed line is the same-parameter normal N(nμ, nσ²) for comparison. The bell is not assumed — it is what the act of adding grinds out. {#s5e .explain}
+This step asks: what happens if we drop the theorem’s condition that σ is finite? The **Cauchy distribution** is a counterexample. It looks like a narrow bell, but its tails are so heavy that it occasionally throws out enormous numbers — so enormous that its mean and standard deviation do not exist (the integrals diverge). The two charts below plot the “average of the first n numbers” against n, called the **running average**, with n on a log scale. The top chart uses die rolls, the bottom one the Cauchy distribution; each has 4 lines, each from a different stream of random numbers. Whether real data look like a bell or have a long tail is often disputed too; for employees’ output, see <a class="xlink" href="../../../society/work/why-performance-ratings-go-wrong/#ch5">Why Performance Reviews Go Wrong, chapter 5</a>. {#s5e .explain}
 
 ::: html step5-1
-n3: n = 3
+c5aria: Running averages of die rolls and of Cauchy draws against n
+reseed5: New set of 4 random streams
 :::
 
-The deeper route goes through characteristic functions (multiply, take the log, the quadratic term dominates) — left here as a signpost; anyone who has climbed the ladder will nod when they see the formula. {#s5hint .hint}
+What to try: press “New set of 4 random streams” a few times. In the top chart the four lines squeeze toward 3.5 every time, less than 0.15 apart at n = 5000. In the bottom chart a line will suddenly jump a long way at some step, and even at n = 5000 they do not come together. This is not bad luck: the average of n independent Cauchy numbers has exactly the same Cauchy distribution as one number, so whatever n is, the average lands outside [−1, 1] half the time. With σ infinite, σ/√n means nothing. {#s5hint .hint i18n=text}
 
 ::: strings
-s5ro: n = {n}: convolved sum density peak <span>{peak}</span> · max deviation from the same-parameter normal <span>{dev}</span> · spot check at n = 2: pdf(1) = <span>{p2}</span> (analytic 1.000)
-lgConv: Convolved density of the sum
-lgNormSum: Normal N(nμ, nσ²)
+lg5Path: Stream {i}
+c5top: Running average of die rolls (dashed = μ = 3.5)
+c5bot: Running average of Cauchy draws (clipped at ±10)
+s5readout: Set {set}. At n = 5000 the four die lines sit between {d0} and {d1} (spread {dd}); the four Cauchy lines between {c0} and {c1} (spread {cd}).
 :::
 
-## Sample-Size Calculator: Where the Polls' ±3% Comes From {#step6 h2=s6t}
+## Where the bell comes from, and where it stops {#step6 h2=s6t}
 
-::: strings
-nav6: 6 Sample-Size Calculator
-:::
-
-Step 6 · Finale {#s6k .step-kicker i18n=text}
-
-Scenario: estimating a mean or a proportion, wanting error within **±E** at **95%** confidence. The formula: **n = ⌈(zσ/E)²⌉** (z = 1.96). Computing it is only half the job — we then really run K groups and read the coverage honestly (fluctuating statistically around 95%, **not** exactly 95.00%). The classic number: polls citing n ≈ 1067 come from E = 3%, σ = 0.5: (1.96×0.5/0.03)² = 1067.11 — rounds to 1067, ceilings to 1068. Different convention, off by one. {#s6e .explain}
+STEP 6 · WRAP-UP {#s6k .step-kicker i18n=text}
 
 ::: html step6-1
-prePoll: Preset: poll proportion (σ = 0.5, p = 0.5)
-preUniform: Preset: uniform parent
-preExp: Preset: exponential parent
-vBern: Verification distribution: Bernoulli proportion (p = 0.5)
-vUniform: Verification distribution: scaled uniform (std exactly σ)
-vExp: Verification distribution: scaled exponential (std exactly σ)
-sigLab: Standard deviation σ (log scale)
-eLab: Target half-width E (log scale)
-calcBtn: Compute n and verify by simulation
-app1t: Averaging measurement error
-app1d: The ruler shakes, the instrument drifts — however noisy a single reading, average 100 readings and the error shrinks as σ/√n.
-app2t: Quality-control sampling
-app2d: Sample a box of parts, judge the whole batch by the sample mean — the sampling distribution is this bell, with the pass line drawn on it.
-app3t: A/B experiment sizing
-app3d: Want to detect a 1% lift in conversion? Estimate σ, fix E, and n = (zσ/E)² tells you how much traffic you need — an underpowered experiment's conclusions are all noise.
-s6fin: **To close.** First came σ/√n, then came "margin of error" — every ± in the news is this page's formula on duty. For the other face of "error shrinks as 1/√N", visit the <a class="fourier-link" href="../../stochastic/monte-carlo/#step2">Monte Carlo page</a>; for the other face of "a sum's distribution is the convolution of distributions", visit the <a class="fourier-link" href="../../../signal/systems/convolution/#step3">convolution page</a>.
-s6linkIdx: ← Back to the index
-:::
-
-::: strings
-s6ro: n = ⌈(1.96×{sig}/{e})²⌉ = ⌈{raw}⌉ = <span>{n}</span> · really ran <span>{K}</span> groups: <span>{hits}</span> inside μ ± E · measured coverage <span>{cov}</span> (target 95%) · seed {seed}
-s6stale: Parameters changed — the verification above no longer applies. Click "Compute n and verify by simulation" to recompute and re-run with the new settings.
-lgBand: μ ± E band
-lgVerHist: Histogram of verification means
+s6fin: Average n independent, identically distributed random numbers with finite standard deviation, and the average is centred at μ with width σ/√n, its shape tending to the normal distribution as n grows — whether the raw material is flat, lopsided or high at both ends. The exact distribution is the n-fold convolution of the raw probability table; the normal curve is its large-n approximation. How close the approximation is depends on the raw material: the more lopsided, or the more concentrated on one value, the larger n has to be.
+formula: "mean of the average = μ, standard deviation = σ/√n\n(average − μ) ÷ (σ/√n) → standard normal (n → ∞)\n95% margin ≈ 1.96 × σ/√n"
+boundary: Where it holds: the draws must be independent (correlated data, such as several respondents from one household, carry a smaller effective sample); they must come from one distribution, or at least no single term may dominate; σ must be finite (Cauchy fails); how large n must be for “roughly normal” depends on the raw material, and skewed or rare events need far more. The experiments and polls on this page are simulated; the exact distributions are computed, not simulated.
+linksTitle: Where to next
+lk1: Statistical inference, step 1: the sample mean has a distribution of its own, and inference uses it →
+lk2: Binomial and normal, step 4: how large n must be before the normal approximation is good enough →
+lk3: Risk pooling, step 1: put many people together and the loss per head steadies →
+lk4: Monte Carlo, step 2: four times the samples, only half the error →
 :::

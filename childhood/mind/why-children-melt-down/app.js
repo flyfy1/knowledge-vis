@@ -82,6 +82,12 @@ function axes(c, f, xLab, yLab) {
   if (yLab) { c.textAlign = 'left'; c.fillText(yLab, f.L + 6, f.T - 10); }
   if (xLab) { c.textAlign = 'right'; c.fillText(xLab, f.R, f.B + 28); }
 }
+// break a label at spaces (or before a full-width bracket) so that every line is at most maxW wide
+function wrap(c, s, maxW) {
+  const lines = []; let cur = '';
+  for (const part of s.split(/(?<=\s)|(?=（)/)) { if (cur && c.measureText((cur + part).trimEnd()).width > maxW) { lines.push(cur.trimEnd()); cur = part; } else cur += part; }
+  return lines.concat(cur);
+}
 function xTicks(c, f, items) {
   c.fillStyle = C.mute; c.font = FONT; c.textAlign = 'center'; let lastR = -Infinity;
   for (const [x, s] of items) { const px = f.X(x), w = c.measureText(s).width, cx = Math.min(Math.max(px, f.L + w / 2), f.R - w / 2); if (cx - w / 2 < lastR + 8) continue; c.fillText(s, cx, f.B + 12); lastR = cx + w / 2; c.strokeStyle = C.line; c.beginPath(); c.moveTo(px, f.B); c.lineTo(px, f.B + 4); c.stroke(); }
@@ -154,7 +160,7 @@ const near = (v, def, tol) => Math.abs(v - def) < tol;
     draw() {
       const P = st(), S = M.stillFace(P), mu = S.d / Math.sqrt(2 * (1 - P.rho));
       const { c, w, h } = fit(cv);
-      const f = frame(w, h, [16, 14, 40, 14], -3.5, 5.5, 0, 0.45);
+      const xLab = wrap(c, t('ch4.cv.x'), w - 28), f = frame(w, h, [16, 14, 26 + 14 * xLab.length, 14], -3.5, 5.5, 0, 0.45);
       const pdf = z => Math.exp(-(z - mu) * (z - mu) / 2) / Math.sqrt(2 * Math.PI);
       c.fillStyle = 'rgba(233,185,73,.35)'; c.beginPath(); c.moveTo(f.X(0), f.B);
       for (let z = 0; z <= 5.5; z += 0.05) c.lineTo(f.X(z), f.Y(pdf(z)));
@@ -166,7 +172,7 @@ const near = (v, def, tol) => Math.abs(v - def) < tol;
       const placed = [];
       label(c, t('ch4.cv.zero'), f.X(0) - 6, f.T + 6, C.mute, placed, f, 'right');
       label(c, of100(S.moved), f.X(Math.max(mu, 0.3)) + 6, f.Y(pdf(mu)) + 4, C.gold, placed, f);
-      c.fillStyle = C.mute; c.textAlign = 'right'; c.fillText(t('ch4.cv.x'), f.R, f.B + 26);
+      c.fillStyle = C.mute; c.textAlign = 'right'; xLab.forEach((s, i) => c.fillText(s, f.R, f.B + 26 - 7 * (xLab.length - 1) + 14 * i));
     },
   });
   function update() {
@@ -234,7 +240,12 @@ const near = (v, def, tol) => Math.abs(v - def) < tol;
     draw() {
       const P = st(), Fa = M.falconer(P.mz, P.dz), pub = M.TWIN[P.p].fit;
       const { c, w, h } = fit(cv);
-      const L = 92, R = w - 16, bh = Math.min(34, h * 0.2);
+      const L = Math.max(92, 14 + Math.max(c.measureText(t('ch6.cv.mine')).width, c.measureText(t('ch6.cv.paper')).width)), R = w - 20, bh = Math.min(34, h * 0.2);
+      // legend: one row from the bars' left edge if it fits, else rows from the left border; the bars move up for a second row
+      const items = [['ch6.cv.a', C.gold], ['ch6.cv.c', C.cyan], ['ch6.cv.e', C.mute]].map(([key, col]) => { const s = '■ ' + t(key); return { s, col, tw: c.measureText(s).width }; });
+      const x0 = L + items.reduce((a, q) => a + q.tw + 16, -16) <= w - 8 ? L : 12; let lx = x0, row = 0;
+      for (const q of items) { if (lx > x0 && lx + q.tw > w - 8) { lx = x0; row++; } q.x = lx; q.row = row; lx += q.tw + 16; }
+      const top = h * 0.16 - 18 * row;
       c.textAlign = 'left';
       const lane = (y, v, lab) => {
         c.fillStyle = C.mute; c.textAlign = 'right'; c.fillText(lab, L - 8, y + bh / 2);
@@ -244,13 +255,13 @@ const near = (v, def, tol) => Math.abs(v - def) < tol;
         }
         if (v.c < 0) { c.strokeStyle = C.red; c.lineWidth = 2; c.strokeRect(L, y - 3, Math.min(1, v.a) * span, bh + 6); }
       };
-      lane(h * 0.16, Fa, t('ch6.cv.mine'));
-      lane(h * 0.16 + bh + 22, pub, t('ch6.cv.paper'));
-      c.strokeStyle = C.line; c.beginPath(); c.moveTo(L, h * 0.16 + 2 * bh + 36); c.lineTo(R, h * 0.16 + 2 * bh + 36); c.stroke();
+      lane(top, Fa, t('ch6.cv.mine'));
+      lane(top + bh + 22, pub, t('ch6.cv.paper'));
+      c.strokeStyle = C.line; c.beginPath(); c.moveTo(L, top + 2 * bh + 36); c.lineTo(R, top + 2 * bh + 36); c.stroke();
       c.fillStyle = C.mute; c.textAlign = 'center';
-      for (const v of [0, 0.25, 0.5, 0.75, 1]) c.fillText(fmt(v * 100, 0) + '%', L + v * (R - L), h * 0.16 + 2 * bh + 48);
-      let lx = L; const ly = h - 18; c.textAlign = 'left';
-      for (const [key, col] of [['ch6.cv.a', C.gold], ['ch6.cv.c', C.cyan], ['ch6.cv.e', C.mute]]) { const s = '■ ' + t(key); c.fillStyle = col; c.fillText(s, lx, ly); lx += c.measureText(s).width + 16; if (lx > w - 40) break; }
+      for (const v of [0, 0.25, 0.5, 0.75, 1]) c.fillText(fmt(v * 100, 0) + '%', L + v * (R - L), top + 2 * bh + 48);
+      c.textAlign = 'left';
+      for (const q of items) { c.fillStyle = q.col; c.fillText(q.s, q.x, h - 18 - 17 * (row - q.row)); }
     },
   });
   function update() {

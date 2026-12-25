@@ -371,10 +371,10 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>: <a href=\"../why-a-few-firms-win/#ch1\">its chapter 1</a> → <a href=\"#ch3\">this page chapter 3</a>; <a href=\"../why-a-few-firms-win/#ch9\">its chapter 9</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.4": "<a href=\"../will-anyone-want-it/\">Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea</a>: <a href=\"../will-anyone-want-it/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.5": "<a href=\"../../../investment/basics/how-a-trade-gets-done/\">How the Stock Market Works: Order Books and the Bid–Ask Spread</a>: <a href=\"../../../investment/basics/how-a-trade-gets-done/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>",
-  "site.bl.6": "<a href=\"../../../probability/stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>: <a href=\"../../../probability/stochastic/poisson-process/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.7": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../../psychology/decision/why-we-choose-badly/#ch1\">its chapter 1</a> → <a href=\"#ch4\">this page chapter 4</a>; <a href=\"../../../psychology/decision/why-we-choose-badly/#ch3\">its chapter 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.6": "<a href=\"../../../math/applied/supply-demand/\">Supply & Demand · Where the Market Clears</a>: <a href=\"../../../math/applied/supply-demand/#step2\">its step 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.7": "<a href=\"../../../probability/stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>: <a href=\"../../../probability/stochastic/poisson-process/#step2\">its step 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.8": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../../psychology/decision/why-we-choose-badly/#ch1\">its chapter 1</a> → <a href=\"#ch4\">this page chapter 4</a>; <a href=\"../../../psychology/decision/why-we-choose-badly/#ch3\">its chapter 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/supply-demand/\">Supply & Demand · Where the Market Clears</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>",
-  "site.rel.3": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>",
+  "site.rel.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>"
 };

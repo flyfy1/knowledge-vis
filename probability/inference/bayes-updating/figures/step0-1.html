@@ -1,14 +1,6 @@
-<div class="btn-row">
-      <button class="btn bet" data-bet="0" data-i18n="bet90"></button>
-      <button class="btn bet" data-bet="1" data-i18n="bet50"></button>
-      <button class="btn bet" data-bet="2" data-i18n="bet9"></button>
-      <button class="btn bet" data-bet="3" data-i18n="bet1"></button>
-    </div>
-    <div class="feedback" id="s0-feedback"></div>
-    <div class="btn-row">
-      <button class="btn primary" id="s0-reveal" data-i18n="s0reveal"></button>
-    </div>
-    <div class="stage">
-      <canvas id="s0-canvas" height="420" style="height:420px"></canvas>
-    </div>
-    <p class="readout" id="s0-readout"></p>
+<div class="quiz"><p class="quiz-prompt" data-i18n="quizPrompt"></p><div class="quiz-options"><label><input type="radio" name="quiz" value="a"><span data-i18n="quizA"></span></label><label><input type="radio" name="quiz" value="b"><span data-i18n="quizB"></span></label><label><input type="radio" name="quiz" value="c"><span data-i18n="quizC"></span></label></div><button class="btn" id="checkQuiz" type="button" data-i18n="check"></button><p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p></div>
+      <div class="stage"><canvas id="c0" role="img" data-i18n-aria="c0aria"></canvas></div>
+      <p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lgSpamF"></span></span><span class="lg"><span class="sw sw-orange-dim"></span><span data-i18n="lgSpam"></span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lgHamF"></span></span><span class="lg"><span class="sw sw-cyan-dim"></span><span data-i18n="lgHam"></span></span></p>
+      <div class="controls"><label><span data-i18n="baseRate"></span><output id="p0v"></output><input id="p0" data-step="0" type="range" min="1" max="50" step="1" value="1"></label></div>
+      <div class="btn-row"><button class="btn toggle" id="only0" type="button" data-step="0" aria-pressed="false" data-i18n="onlyFlagged"></button></div>
+      <p class="readout" id="r0" aria-live="polite"></p>

@@ -427,5 +427,5 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../physics/matter/density/\">密度是什么？公式、单位换算与常见物质密度表</a>",
   "site.rel.2": "<a href=\"../../climate/water-cycle/\">水循环：蒸发、凝结、降水、径流的过程和顺序</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>"
+  "site.rel.3": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>"
 };

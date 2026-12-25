@@ -65,7 +65,7 @@
   {
    "from": "ch5.p1",
    "to": "central-limit-theorem",
-   "anchor": "step2"
+   "anchor": "step1"
   },
   {
    "from": "ch5.p1",
@@ -150,7 +150,7 @@
   {
    "from": "ch11.p1",
    "to": "modulation",
-   "anchor": "step1"
+   "anchor": "step6"
   },
   {
    "from": "ch11.p1",

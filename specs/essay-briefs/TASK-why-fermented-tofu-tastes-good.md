@@ -1,6 +1,6 @@
 # Task: 酱豆腐为什么好吃 (first essay of the food section)
 
-Requested by Yangyu on 2026-11-12: "加一篇文章，详细讲一讲为什么酱豆腐这些东西会觉得好吃。酱豆腐还有松花蛋，
+Requested by 站长 on 2026-11-12: "加一篇文章，详细讲一讲为什么酱豆腐这些东西会觉得好吃。酱豆腐还有松花蛋，
 如果它们是同样的原理，可能是一个食物的 session。我们可以先以这篇文章作为这个 session 的开始。"
 
 - Directory: `food/flavor/why-fermented-tofu-tastes-good/` (new category `food`, new subtopic `flavor`).

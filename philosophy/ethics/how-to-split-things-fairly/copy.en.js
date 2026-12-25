@@ -414,9 +414,9 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "Philosophy & Reasoning",
   "site.crumb.sub": "Ethics",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step0\">its step 0</a> → <a href=\"#ch9\">this page chapter 9</a>",
-  "site.bl.2": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch7\">its chapter 7</a> → <a href=\"#ch4\">this page chapter 4</a>",
-  "site.bl.3": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch3\">its chapter 3</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/game-theory/\">Game Theory · Look at the Other Choice First</a>"
+  "site.bl.1": "<a href=\"../../../math/applied/game-theory/\">Game Theory · Look at the Other Choice First</a>: <a href=\"../../../math/applied/game-theory/#step3\">its step 3</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.2": "<a href=\"../../../math/applied/mechanism-design/\">Mechanism Design & Auctions · How Bids Change Outcomes</a>: → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.3": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step0\">its step 0</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch7\">its chapter 7</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.5": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch3\">its chapter 3</a> → <a href=\"#ch7\">this page chapter 7</a>"
 };

@@ -110,7 +110,7 @@ window.ESSAY_COPY.zh = {
   "ch3.say.zero": "一个都没买。真实比例仍可能高到 {hi}，这是双边 95% 区间的上端（只看单边，上限是 {top}，三分法则估 {rule}）。如果真实比例是 {r}，这种结果有 <em>{few}</em> 的机会出现。",
   "ch3.say.common": "看到的是 {rate}，真实比例却可能在 <em>{lo} 到 {hi}</em> 之间。如果真实比例是 {r}，这么少或更少的机会是 {few}，<em>不算稀奇</em>。",
   "ch3.say.rare": "看到的是 {rate}。如果真实比例是 {r}，这么少或更少的机会只有 <em>{few}</em>，所以 {r} 看来<em>太乐观了</em>。",
-  "ch3.p3": "假设菜箱真有 5% 的过路人会买，这已经不错了。30 个人看过，一个都没买的机会仍有 21%。反过来，30 个人里有 3 个买，看上去是 10%，真实比例却可能在 2% 到 27% 之间。凭这个去进货，和猜差不多。更多例子见<a href=\"../../../probability/everyday/numbers-lie/#c2\">小样本那一节</a>，区间是怎么来的见<a href=\"../../../probability/inference/statistical-inference/#step1\">置信区间</a>。",
+  "ch3.p3": "假设菜箱真有 5% 的过路人会买，这已经不错了。30 个人看过，一个都没买的机会仍有 21%。反过来，30 个人里有 3 个买，看上去是 10%，真实比例却可能在 2% 到 27% 之间。凭这个去进货，和猜差不多。更多例子见<a href=\"../../../probability/everyday/numbers-lie/#c2\">小样本那一节</a>，区间是怎么来的见<a href=\"../../../probability/inference/statistical-inference/#step4\">置信区间</a>。",
   "ch3.p4": "这里的 95% 说的是算法，不是这一次的结果：用同样的办法反复抽样，至少有 95% 的区间会把真实比例包进去。它不是说“真实比例有 95% 的可能落在这里”。想那样说，还得先知道同类的想法本来有几成能成，那是第 5 章的事。",
   "ch3.p5": "那五个人的访谈有什么用？它不能量比例，但能找出“有没有这回事”。",
   "dg.heard.cap": "图 4　随机找 5 个人聊，至少听到一次某种想法的机会。条的长度按比例画，由公式 1−(1−p)⁵ 算出。",
@@ -372,7 +372,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../../psychology/decision/why-we-choose-badly/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.8": "<a href=\"../../../society/networks/why-some-things-go-viral/\">为什么有的东西会火，大多数不会</a>：<a href=\"../../../society/networks/why-some-things-go-viral/#ch11\">该文第 11 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/statistical-inference/\">统计推断 · 从样本到判断</a>",
+  "site.rel.1": "<a href=\"../../../probability/inference/statistical-inference/\">统计推断：标准误、置信区间和 p 值怎么算（附例题）</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/binomial-normal/\">二项分布到正态 · 钉板上长出的钟形</a>",
   "site.rel.3": "<a href=\"../when-buyers-cant-see-quality/\">看不清质量的时候：柠檬市场与保险</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>"

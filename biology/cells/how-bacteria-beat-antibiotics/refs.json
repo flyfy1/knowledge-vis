@@ -25,7 +25,7 @@
   {
    "from": "ch1.p5",
    "to": "exponents-logarithms",
-   "anchor": "step2"
+   "anchor": "step0"
   },
   {
    "from": "ch1.limit",
@@ -88,9 +88,14 @@
    "anchor": null
   },
   {
+   "from": "ch11.q2",
+   "to": "body-in-balance",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch11.q4",
    "to": "how-the-immune-system-decides",
-   "anchor": "ch7"
+   "anchor": "ch8"
   }
  ],
  "backlinks": [

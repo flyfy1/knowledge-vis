@@ -15,7 +15,7 @@
   {
    "from": "hero.note",
    "to": "dna-replication",
-   "anchor": "step3"
+   "anchor": "step1"
   },
   {
    "from": "hero.note",
@@ -35,7 +35,7 @@
   {
    "from": "ch5.p2",
    "to": "dna-replication",
-   "anchor": "step3"
+   "anchor": "step1"
   },
   {
    "from": "ch6.b3",

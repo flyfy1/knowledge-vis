@@ -5,7 +5,7 @@ review pending, no independent acceptance, publication or LeetCode submission.
 Only leetcode/936/ is owned. Build verdict: reuse approved bilingual five-section
 lesson pattern under specs/reviews/leetcode-all-hard-design-review.md and its
 adjudication. Website-design skill read at
-/home/songyy/Documents/agent-skills/website-design/SKILL.md. No new design gate
+~/Documents/agent-skills/website-design/SKILL.md. No new design gate
 needed for this reused pattern. Category computing / algorithms; stage university.
 Reader: basic Python loops, strings, lists. Job: construct and justify a stamping
 sequence. Learning loop: overwrite by hand → erase backwards → count blockers →

@@ -2,7 +2,7 @@
 
 Product verdict: reuse the approved single-lesson pattern and shared controls/tokens.
 Authority: specs/reviews/leetcode-all-hard-design-review.md and dispatcher adjudication.
-Skill: /home/songyy/Documents/agent-skills/website-design/SKILL.md.
+Skill: ~/Documents/agent-skills/website-design/SKILL.md.
 Category algorithms/computing; stage university. Reader knows loops and dictionaries.
 Immediate job: reconstruct minimum-cost spelling with repeated letters. Smallest
 outcome: explain why one best cost per physical position suffices and implement it.

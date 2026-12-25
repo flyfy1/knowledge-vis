@@ -60,6 +60,6 @@ Non-mutating preflight from repository root:
 `python3 -B scripts/register_leetcode_lesson.py 431 --validate-only`
 
 Observed exit 2: `Metadata validation failed: [Errno 2] No such file or directory:
-'/home/songyy/projects/leetcode-hard-campaign-20261018/leetcode/431/lesson-entry.json'`.
+'~/projects/leetcode-hard-campaign-20261018/leetcode/431/lesson-entry.json'`.
 No lesson metadata was invented to clear the gate. No registration, campaign
 state update, commit, publication or independent acceptance was performed.

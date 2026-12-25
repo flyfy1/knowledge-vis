@@ -234,7 +234,7 @@ window.ESSAY_COPY.zh = {
   "toc.ch8": "鼓和音高",
   "ch8.law": "弦的分音排成 1、2、3、4 倍，耳朵把它们听成一个音；一张圆皮的分音排成 1、1.59、2.14、2.30，凑不成一家，所以听着是“咚”，说不出是哪个音。",
   "ch8.p1": "让人跟着钢琴哼一个音，很容易。让人跟着小军鼓哼，十个人可能哼出十个音。",
-  "ch8.p2": "弦是一条线，只能分成几段。皮是一个面，可以按圈分，也可以按直径分，还可以两种一起。每一种分法有自己的快慢。<a href=\"../../../physics/waves/sound-vibration/#step2\">声音从振动开始</a>里的鼓皮只有一种简单的动法；真的一敲，许多种同时动。",
+  "ch8.p2": "弦是一条线，只能分成几段。皮是一个面，可以按圈分，也可以按直径分，还可以两种一起。每一种分法有自己的快慢。<a href=\"../../../physics/waves/sound-vibration/#step0\">声音从振动开始</a>里的鼓皮只有一种简单的动法；真的一敲，许多种同时动。",
   "dg.modes.cap": "图 8：理想圆皮最低的六种动法。金色和青色的地方此刻方向相反，中间的线始终不动。数字是相对第一种的快慢，由页面用贝塞尔函数的零点算出。",
   "dg.modes.aria": "示意图：六个圆，按频率从低到高排列，用两种颜色标出方向相反的区域，下面写着比例",
   "dg.modes.t": "金色向上时，青色向下",
@@ -370,10 +370,10 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../why-rhythm-moves-us/\">节奏和节拍有什么区别：为什么听了想动</a>：<a href=\"../why-rhythm-moves-us/#ch10\">该文第 10 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.4": "<a href=\"../../../language/phonology/vowel-space/\">元音的共振峰：美式英语元音 F1、F2 对照表</a>：<a href=\"../../../language/phonology/vowel-space/#step1\">该课第 1 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.5": "<a href=\"../../../physics/waves/sound-vibration/\">声音从振动来 · 米粒会跳的鼓</a>：<a href=\"../../../physics/waves/sound-vibration/#step2\">该课第 2 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.6": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step3\">该课第 3 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.6": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step3\">该课「音色」</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.7": "<a href=\"../../../physics/waves/standing-wave/\">驻波：形成、波节与波腹、公式和常见例子</a>：<a href=\"../../../physics/waves/standing-wave/#step3\">该课第 3 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
+  "site.rel.1": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
   "site.rel.2": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/fourier/\">傅里叶变换 · 一步一交互</a>"
 };

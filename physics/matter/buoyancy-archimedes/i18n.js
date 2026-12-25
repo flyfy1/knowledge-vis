@@ -164,12 +164,12 @@ const STR = {
     "site.crumb.cat": "物理与电路",
     "site.crumb.sub": "物质与流体",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../chemistry/reactions/mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../../../chemistry/reactions/mass-conservation/#step7\">该课第 7 步</a>",
-    "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../earth/climate/how-weather-is-forecast/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../../engineering/ships/how-canal-locks-work/\">船闸是怎么把船\"抬\"上去的？</a>：<a href=\"../../../engineering/ships/how-canal-locks-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../../engineering/ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：→ <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../engineering/ships/why-ships-float/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../density/\">密度是什么？公式、单位换算与常见物质密度表</a>：<a href=\"../density/#step3\">该课第 3 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../density/#step8\">该课第 8 步</a> → <a href=\"#step4\">本页第 4 步</a>；<a href=\"../density/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.1": "<a href=\"../../../chemistry/reactions/mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../../../chemistry/reactions/mass-conservation/#step7\">该课「问答」</a>",
+    "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页「阿基米德原理」</a>；<a href=\"../../../earth/climate/how-weather-is-forecast/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页「阿基米德原理」</a>",
+    "site.bl.3": "<a href=\"../../../engineering/ships/how-canal-locks-work/\">船闸是怎么把船\"抬\"上去的？</a>：<a href=\"../../../engineering/ships/how-canal-locks-work/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页「阿基米德原理」</a>",
+    "site.bl.4": "<a href=\"../../../engineering/ships/why-ships-float/\">轮船为什么能浮在水面上，泰坦尼克号为什么会沉</a>：→ <a href=\"#step1\">本页「阿基米德原理」</a>；<a href=\"../../../engineering/ships/why-ships-float/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页「阿基米德原理」</a>",
+    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页「阿基米德原理」</a>",
+    "site.bl.6": "<a href=\"../density/\">密度是什么？公式、单位换算与常见物质密度表</a>：<a href=\"../density/#step3\">该课「浮与沉」</a> → <a href=\"#step3\">本页「浮沉条件」</a>；<a href=\"../density/#step8\">该课「问答」</a> → <a href=\"#step4\">本页「钢船」</a>；<a href=\"../density/#step5\">该课「小结」</a> → <a href=\"#step3\">本页「浮沉条件」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -334,12 +334,12 @@ const STR = {
     "site.crumb.cat": "Physics & Circuits",
     "site.crumb.sub": "Matter & Fluids",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../chemistry/reactions/mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../../../chemistry/reactions/mass-conservation/#step7\">its step 7</a>",
-    "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../earth/climate/how-weather-is-forecast/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../../engineering/ships/how-canal-locks-work/\">How Do Canal Locks Work?</a>: <a href=\"../../../engineering/ships/how-canal-locks-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../../engineering/ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../engineering/ships/why-ships-float/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../density/\">Density: Formula, Units, Table and How to Calculate It</a>: <a href=\"../density/#step3\">its step 3</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../density/#step8\">its step 8</a> → <a href=\"#step4\">this page step 4</a>; <a href=\"../density/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.1": "<a href=\"../../../chemistry/reactions/mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../../../chemistry/reactions/mass-conservation/#step7\">its “Q&A”</a>",
+    "site.bl.2": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page’s “Archimedes”</a>; <a href=\"../../../earth/climate/how-weather-is-forecast/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page’s “Archimedes”</a>",
+    "site.bl.3": "<a href=\"../../../engineering/ships/how-canal-locks-work/\">How Do Canal Locks Work?</a>: <a href=\"../../../engineering/ships/how-canal-locks-work/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page’s “Archimedes”</a>",
+    "site.bl.4": "<a href=\"../../../engineering/ships/why-ships-float/\">Why Do Ships Float, and Why Did the Titanic Sink?</a>: → <a href=\"#step1\">this page’s “Archimedes”</a>; <a href=\"../../../engineering/ships/why-ships-float/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page’s “Archimedes”</a>",
+    "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../../engineering/structures/why-bridges-stand/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page’s “Archimedes”</a>",
+    "site.bl.6": "<a href=\"../density/\">Density: Formula, Units, Table and How to Calculate It</a>: <a href=\"../density/#step3\">its “Float or sink”</a> → <a href=\"#step3\">this page’s “Float or sink”</a>; <a href=\"../density/#step8\">its “Q&A”</a> → <a href=\"#step4\">this page’s “Steel ships”</a>; <a href=\"../density/#step5\">its “Summary”</a> → <a href=\"#step3\">this page’s “Float or sink”</a>"
   }
 };
 let currentLang = 'en';
