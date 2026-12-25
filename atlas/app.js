@@ -231,20 +231,22 @@
     // Grouped by what a relation is for the reader (specs/links.md); the investment map has no such words yet.
     const words=D.words||null,shows={foundation:'first',application:'used',representation:'same'};
     const kind=e=>{const s=e.show||shows[e.type];return !words||!s?'related':s==='same'||s==='contrast'?s:s==='uses'?'used'+(e.from===n.id?'.to':'.from'):s+(e.to===n.id?'.to':'.from');};
+    // A fold-out the reader opened stays open when the panel is drawn again (language switch, late details).
+    const keep=(box,key)=>{const set=disclosures.get(n.id)||disclosures.set(n.id,new Set()).get(n.id);box.open=set.has(key);box.addEventListener('toggle',()=>{if(box.open)set.add(key);else set.delete(key);});return box;};
     if(words){
       for(const key of Object.keys(words)){
         const group=edges.filter(e=>kind(e)===key).sort((a,b)=>!!b.say-!!a.say);if(!group.length)continue;
         const section=make('section','relation-group');section.dataset.kind=key;section.append(make('h4','relation-type',pick(words[key])));
         let rows=make('ul','relations');section.append(rows);
         group.forEach((e,i)=>{
-          if(i===FEW&&group.length>FEW+1){const more=make('details','relation-more');more.append(make('summary','',t('moreRelations').replace('{n}',group.length-FEW)));rows=make('ul','relations');more.append(rows);section.append(more);}
+          if(i===FEW&&group.length>FEW+1){const more=keep(make('details','relation-more'),'more '+key);more.append(make('summary','',t('moreRelations').replace('{n}',group.length-FEW)));rows=make('ul','relations');more.append(rows);section.append(more);}
           const other=e.from===n.id?e.to:e.from,row=make('li','relation');row.dataset.edge=`${e.from}:${e.to}`;
           const go=button(pick(byId.get(other).title)+' →',()=>select(other,{clear:true,focus:true}),'relation-to');go.dataset.target=other;row.append(go);
           row.append(make('p','relation-why',pick(e.say?e.say[e.to===n.id?'to':'from']:e.reason)));
           const proof=sourceLink(e.source,external(e.source)?t('externalEvidence'):t('evidence'),'evidence-link');
-          if(e.say){const why=make('details','relation-reason');why.append(make('summary','',t('reasonFull')),make('p','',pick(e.reason)),proof);row.append(why);}
+          if(e.say){const why=keep(make('details','relation-reason'),'reason '+e.id);why.append(make('summary','',t('reasonFull')),make('p','',pick(e.reason)),proof);row.append(why);}
           else row.append(proof);
-          if(e.reading)row.append(readingBox(e));
+          if(e.reading)row.append(keep(readingBox(e),'reading '+e.id));
           rows.append(row);
         });
         d.append(section);
