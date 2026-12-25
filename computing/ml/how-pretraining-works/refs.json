@@ -122,6 +122,15 @@
      "to": null
     }
    ]
+  },
+  {
+   "from": "what-the-turing-test-shows",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
+    }
+   ]
   }
  ],
  "related": [

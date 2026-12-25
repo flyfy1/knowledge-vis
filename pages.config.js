@@ -488,6 +488,11 @@ window.KNOWLEDGE_ESSAYS = [
   "why-an-hour-has-sixty-minutes",
   "why-you-cannot-divide-by-zero",
   "is-pascals-wager-a-good-bet",
+  "what-the-turing-test-shows",
+  "which-came-first-chicken-or-egg",
+  "how-vinyl-records-work",
+  "why-we-cannot-remember-being-babies",
+  "how-fake-paintings-are-caught",
   "scarcity-moves"
 ];
 
@@ -2430,6 +2435,13 @@ window.KNOWLEDGE_PAGES = [
     category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/how-instruments-make-sound/", created: "2026-12-24"
   },
   {
+    slug: "how-vinyl-records-work",
+    title: { zh: "黑胶唱片原理：唱片为什么能发出声音？", en: "How Do Vinyl Records Work? One Groove, a Whole Band" },
+    desc: { zh: "一条塑料沟槽怎么存下一整支乐队，还分得出左右？从针尖、立体声沟槽、每分钟 33 转、内圈失真、RIAA 曲线讲到压片和磨损，也公平地回答黑胶是不是更好听。六个可以动手的模型，声音按了才响。", en: "How do vinyl records work? One groove holds a whole band in stereo. See the needle, the 33 rpm choice, the RIAA curve, and whether vinyl really sounds better." },
+    tags: [{ zh: "黑胶唱片", en: "Vinyl Records" }, { zh: "声学", en: "Acoustics" }, { zh: "录音技术", en: "Sound Recording" }, { zh: "立体声", en: "Stereo Sound" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/how-vinyl-records-work/", created: "2026-12-24"
+  },
+  {
     slug: "why-notes-sound-good-together",
     title: { zh: "为什么有些音放在一起好听", en: "Why Some Notes Sound Good Together" },
     desc: { zh: "一个音其实是一叠泛音；两个音的泛音撞在一起会拍、会发糙。把粗糙加起来，简单的频率比自己冒出来；再把五度一个个叠上去，就明白钢琴为什么一个八度是十二个键。八个可以听、可以拖动的模型。", en: "A note is really a stack of harmonics, and when two notes' harmonics collide they beat and turn rough. Add up the roughness and the simple frequency ratios appear on their own; stack fifths one by one and you see why a piano has twelve keys to the octave. Eight models you can hear and drag." },
@@ -2449,6 +2461,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "光圈、快门决定有多少光进来，ISO 只决定这些光显示得多亮。从一个小孔讲起：对焦、景深、运动模糊、噪点、颜色、手机的计算摄影，以及算出来的照片还算不算记录。", en: "Aperture and shutter speed set how much light gets in; ISO only sets how bright it looks. Built up from a pinhole: focus, depth of field, blur, noise, colour, phones." },
     tags: [{ zh: "摄影", en: "Photography" }, { zh: "光学", en: "Optics" }, { zh: "图像", en: "Images" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-a-camera-makes-a-picture/", created: "2026-12-24"
+  },
+  {
+    slug: "how-fake-paintings-are-caught",
+    title: { zh: "名画造假是怎么被识破的？", en: "How Are Fake Paintings Caught?" },
+    desc: { zh: "几粒颜料怎么证明一幅画比它的签名年轻？从梅赫伦（van Meegeren）的假维米尔讲起：铅 210、核试验留下的碳 14、不该出现的颜料、X 射线和裂纹，中国书画的临摹与印章，还有 AI。配六个能动手的模型。", en: "How can a few grains of paint show that a painting is younger than its signature? Van Meegeren’s fake Vermeers, lead-210, bomb carbon, pigments, X-rays and AI." },
+    tags: [{ zh: "艺术品鉴定", en: "Art authentication" }, { zh: "赝品", en: "Forgery" }, { zh: "断代", en: "Dating methods" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "visual", stage: "senior", status: "live", path: "arts/visual/how-fake-paintings-are-caught/", created: "2026-12-24"
   },
   {
     slug: "how-paper-folds",
@@ -2582,6 +2601,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一个两三岁的孩子为了一块切错的面包哭二十分钟，是脾气坏，还是这个年纪的脑子本来就这样运转？这篇从一次发脾气的常见形状讲起：怒气在开头最高、委屈一直拖到最后，大多数只有几分钟但尾巴很长；再看情绪调节怎样从靠大人慢慢变成靠自己、静止脸实验、失配与修复、天生的气质、大人的回应方式，五个可以动手的模型，最后是哪些说法站住了、前沿在哪，以及在家里这意味着什么。", en: "A two-year-old cries for twenty minutes because the bread was cut the wrong way. Is that a bad temper, or simply how a mind that age works? This essay starts from the typical shape of a tantrum: anger peaks at the start, distress lasts to the end, and most are over in minutes but the tail is long. Then how regulating emotion moves from the adult to the child, the still-face experiment, mismatch and repair, inborn temperament and how adults respond, with five hands-on models; then which popular claims held up, the research frontier, and what it means at home." },
     tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "情绪", en: "Emotion" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/why-children-melt-down/", created: "2026-12-10"
+  },
+  {
+    slug: "why-we-cannot-remember-being-babies",
+    title: { zh: "为什么人不记得三岁以前的事？", en: "Why Can't We Remember Being Babies? Childhood Amnesia Explained" },
+    desc: { zh: "为什么不记得三岁以前的事？婴儿其实会记，小孩也记得去年的事，可是三岁时的事，到八九岁大半讲不出来了。这篇讲最早的记忆是几岁、怎么量、海马体在做什么、语言和文化的影响，以及记忆是没了还是找不到了。五个可以动手的模型。", en: "Why can't we remember being a baby? Babies do form memories, and small children recall last year. When recall fades, why, and what is still unknown." },
+    tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "记忆", en: "Memory" }, { zh: "大脑", en: "Brain" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/why-we-cannot-remember-being-babies/", created: "2026-12-24"
   },
   {
     slug: "discipline-that-works",
@@ -3592,6 +3618,13 @@ window.KNOWLEDGE_PAGES = [
     category: "philosophy", subtopic: "mind", stage: "senior", status: "live", path: "philosophy/mind/what-consciousness-is/", created: "2026-12-23"
   },
   {
+    slug: "what-the-turing-test-shows",
+    title: { zh: "图灵测试是什么？AI 通过了吗？", en: "Has Any AI Passed the Turing Test, and What Would That Show?" },
+    desc: { zh: "图灵测试是什么，AI 通过了吗？看规则：2026 年两篇经同行评审的论文，结论正相反。这篇列出每次结果的时长、评判和对照，再讲 ELIZA、答案书和中文房间，附五个可以动手的实验。", en: "Has any AI passed the Turing test? Under some rules yes, under others no. Every result with its rules, then ELIZA, the Chinese room and five labs to try." },
+    tags: [{ zh: "图灵测试", en: "Turing Test" }, { zh: "中文房间", en: "Chinese Room" }, { zh: "ELIZA", en: "ELIZA" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "mind", stage: "senior", status: "live", path: "philosophy/mind/what-the-turing-test-shows/", created: "2026-12-24"
+  },
+  {
     slug: "are-we-living-in-a-simulation",
     title: { zh: "我们是不是活在模拟世界里：缸中之脑和睡美人", en: "Are We Living in a Simulation? What the Argument Really Says" },
     desc: { zh: "我们是不是活在模拟世界里？模拟世界理论目前没有证据，也没有人能否定。著名的模拟论证说的是三件事里至少有一件为真，不是“我们被模拟了”。讲清它的算式、前提、批评、检验方法，以及缸中之脑和睡美人问题。", en: "Are we living in a simulation? Nobody knows, and there is no evidence. What Bostrom’s argument claims, its critics, the tests, and the brain in a vat." },
@@ -3611,6 +3644,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "可证伪性是说，一个说法得讲清什么结果会证明它错了。从波普尔讲到库恩和拉卡托斯，用水星、1919 年日食、大陆漂移的真实历史，看科学怎样在理论之间做选择，又怎样和伪科学分开。", en: "Falsifiability means a claim must say what would prove it wrong. From Popper to Kuhn, with real cases, see how science picks theories and how it differs from pseudoscience." },
     tags: [{ zh: "科学哲学", en: "Philosophy of Science" }, { zh: "科学史", en: "History of Science" }, { zh: "证据", en: "Evidence" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/how-science-decides/", created: "2026-12-23"
+  },
+  {
+    slug: "which-came-first-chicken-or-egg",
+    title: { zh: "先有鸡还是先有蛋？科学怎么回答", en: "Which Came First, the Chicken or the Egg? The Scientific Answer" },
+    desc: { zh: "先有鸡还是先有蛋？蛋比鸡早几亿年。如果只问“鸡蛋”，答案要看这个词的意思。动手拨一拨定义、看一群鸟慢慢变成鸡，再看 2010 年的“蛋壳蛋白”新闻到底说明了什么。", en: "What came first, the chicken or the egg? Eggs are hundreds of millions of years older. For a “chicken egg” the answer turns on what the words mean. See both answers for yourself." },
+    tags: [{ zh: "鸡与蛋", en: "Chicken or Egg" }, { zh: "哲学", en: "Philosophy" }, { zh: "进化", en: "Evolution" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/which-came-first-chicken-or-egg/", created: "2026-12-24"
   },
   {
     slug: "why-achilles-catches-the-tortoise",

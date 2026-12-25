@@ -88,6 +88,11 @@
    "anchor": "ch10"
   },
   {
+   "from": "ch10.limit",
+   "to": "which-came-first-chicken-or-egg",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch11.f1",
    "to": "how-gravity-bends-time",
    "anchor": "ch11"
@@ -109,6 +114,15 @@
     {
      "from": "ch1",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "which-came-first-chicken-or-egg",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch10"
     }
    ]
   },

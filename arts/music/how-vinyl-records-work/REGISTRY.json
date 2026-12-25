@@ -1,0 +1,254 @@
+{
+  "slug": "how-vinyl-records-work",
+  "path": "arts/music/how-vinyl-records-work/",
+  "category": "arts",
+  "subtopic": "music",
+  "stage": "senior",
+  "title": {
+    "zh": "黑胶唱片原理：唱片为什么能发出声音？",
+    "en": "How Do Vinyl Records Work? One Groove, a Whole Band"
+  },
+  "desc": {
+    "zh": "一条塑料沟槽怎么存下一整支乐队，还分得出左右？从针尖、立体声沟槽、每分钟 33 转、内圈失真、RIAA 曲线讲到压片和磨损，也公平地回答黑胶是不是更好听。六个可以动手的模型，声音按了才响。",
+    "en": "How do vinyl records work? One groove holds a whole band in stereo. See the needle, the 33 rpm choice, the RIAA curve, and whether vinyl really sounds better."
+  },
+  "tags": [
+    {
+      "zh": "黑胶唱片",
+      "en": "Vinyl Records"
+    },
+    {
+      "zh": "声学",
+      "en": "Acoustics"
+    },
+    {
+      "zh": "录音技术",
+      "en": "Sound Recording"
+    },
+    {
+      "zh": "立体声",
+      "en": "Stereo Sound"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "groove-modulation",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "沟槽调制：一条沟存下所有声音",
+        "en": "Groove modulation: all the sound in one groove"
+      },
+      "desc": {
+        "zh": "许多声音在每一刻合成一个位置，沟槽左右弯曲记下这个位置，唱头把针尖的速度变成电压。",
+        "en": "At each moment all sounds add up to one position. The bending groove stores it, and the cartridge turns the needle's speed into a voltage."
+      },
+      "aliases": {
+        "zh": [
+          "唱针怎么发声",
+          "唱片沟槽",
+          "唱头原理",
+          "留声机原理"
+        ],
+        "en": [
+          "how does a record player work",
+          "how does a record needle work",
+          "phono cartridge",
+          "record groove"
+        ]
+      },
+      "relatedPages": [
+        "fourier",
+        "electromagnetic-induction"
+      ]
+    },
+    {
+      "id": "stereo-groove-45-45",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "45/45 立体声沟槽",
+        "en": "The 45/45 stereo groove"
+      },
+      "desc": {
+        "zh": "沟的两面壁彼此垂直，各管一个声道；两声道之和是左右摆，之差是上下动。",
+        "en": "The two walls stand at right angles and carry one channel each; the sum of the channels moves the needle sideways, the difference up and down."
+      },
+      "aliases": {
+        "zh": [
+          "唱片怎么分左右声道",
+          "立体声唱片原理",
+          "布卢姆林"
+        ],
+        "en": [
+          "how do records play stereo",
+          "stereo groove",
+          "Blumlein",
+          "45/45 system"
+        ]
+      },
+      "relatedPages": [
+        "how-instruments-make-sound"
+      ]
+    },
+    {
+      "id": "constant-angular-velocity",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "等角速度与内圈失真",
+        "en": "Constant angular velocity and inner-groove distortion"
+      },
+      "desc": {
+        "zh": "每圈时间相同，内圈的沟走得慢、波挤得短，针尖转不过弯，失真大约按半径平方的倒数增加。",
+        "en": "Every turn takes the same time, so inner grooves pass slowly and waves are short. The tip cannot follow, and distortion grows roughly as one over the radius squared."
+      },
+      "aliases": {
+        "zh": [
+          "内圈失真",
+          "等角速度",
+          "循迹失真"
+        ],
+        "en": [
+          "inner groove distortion",
+          "CAV",
+          "tracing distortion",
+          "why do inner grooves sound worse"
+        ]
+      },
+      "relatedPages": [
+        "projectile-circular"
+      ]
+    },
+    {
+      "id": "riaa-equalisation",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "RIAA 均衡曲线",
+        "en": "RIAA equalisation"
+      },
+      "desc": {
+        "zh": "刻片时压低低音、抬高高音，播放时反着做；三个时间常数是 3180、318 和 75 微秒。",
+        "en": "Cutting reduces bass and lifts treble, and playback reverses it. The three time constants are 3180, 318 and 75 microseconds."
+      },
+      "aliases": {
+        "zh": [
+          "RIAA 曲线",
+          "唱放",
+          "唱头放大器为什么需要"
+        ],
+        "en": [
+          "RIAA curve",
+          "RIAA equalization",
+          "phono preamp",
+          "why do turntables need a preamp"
+        ]
+      },
+      "relatedPages": [
+        "frequency-response"
+      ]
+    },
+    {
+      "id": "record-pressing",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "唱片的压制与偏心",
+        "en": "Record pressing and off-centre records"
+      },
+      "desc": {
+        "zh": "漆盘、父盘、母盘、压模轮流翻面，最后把热 PVC 压成唱片；孔一偏，音高每圈晃一次。",
+        "en": "Lacquer, father, mother and stamper take turns between groove and ridge before hot PVC is pressed. If the hole is off, the pitch sways once a turn."
+      },
+      "aliases": {
+        "zh": [
+          "黑胶唱片怎么做的",
+          "唱片压制",
+          "唱片偏心",
+          "抖晃"
+        ],
+        "en": [
+          "how are vinyl records made",
+          "record stamper",
+          "off-centre record",
+          "wow and flutter"
+        ]
+      },
+      "relatedPages": [
+        "why-notes-sound-good-together"
+      ]
+    },
+    {
+      "id": "vinyl-versus-digital",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "黑胶与数字的比较",
+        "en": "Vinyl versus digital"
+      },
+      "desc": {
+        "zh": "噪声、范围、声道分离和失真，数字都更准；盲听和期待实验说明，喜欢黑胶不只因为声音。",
+        "en": "Digital is more accurate in noise, range, channel separation and distortion. Tests of blind listening and expectation show that liking vinyl is not only about sound."
+      },
+      "aliases": {
+        "zh": [
+          "黑胶真的更好听吗",
+          "黑胶和CD哪个音质好",
+          "黑胶音质"
+        ],
+        "en": [
+          "does vinyl sound better",
+          "vinyl vs CD",
+          "vinyl vs digital",
+          "is vinyl better quality"
+        ]
+      },
+      "relatedPages": [
+        "sampling",
+        "how-everything-becomes-bits"
+      ]
+    },
+    {
+      "id": "vinyl-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "前沿：黑胶还在变什么（2026）",
+        "en": "Frontier: what is changing in vinyl (2026)"
+      },
+      "desc": {
+        "zh": "销量按张数和按钱是两回事；新材料、注塑和光学读取在改变制造与保存。",
+        "en": "Units and money tell different stories; new plastics, injection moulding and optical reading are changing how records are made and preserved."
+      },
+      "aliases": {
+        "zh": [
+          "黑胶销量",
+          "黑胶复兴",
+          "环保黑胶"
+        ],
+        "en": [
+          "vinyl sales 2025",
+          "vinyl revival",
+          "eco vinyl",
+          "vinyl carbon footprint"
+        ]
+      },
+      "relatedPages": []
+    }
+  ],
+  "edges": [
+    "superposition>groove-modulation:foundation",
+    "electromagnetic-induction>groove-modulation:foundation",
+    "groove-modulation>stereo-groove-45-45:foundation",
+    "superposition>stereo-groove-45-45:connection",
+    "groove-modulation>constant-angular-velocity:foundation",
+    "sound-waves>constant-angular-velocity:connection",
+    "freqresp>riaa-equalisation:foundation",
+    "groove-modulation>riaa-equalisation:foundation",
+    "groove-modulation>record-pressing:connection",
+    "equal-temperament>record-pressing:connection",
+    "constant-angular-velocity>vinyl-versus-digital:foundation",
+    "stereo-groove-45-45>vinyl-versus-digital:connection",
+    "sampling>vinyl-versus-digital:foundation",
+    "randomised-controlled-trial>vinyl-versus-digital:connection",
+    "record-pressing>vinyl-frontier:foundation"
+  ]
+}

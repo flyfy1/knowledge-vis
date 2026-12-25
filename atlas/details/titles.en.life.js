@@ -14,6 +14,7 @@ Parts of the brain and their functions: lobes, cerebellum, brainstem
 The phases of the cell cycle
 Same DNA, different cells
 The stages of cellular respiration
+Childhood amnesia (infantile amnesia)
 Confirmation bias: testing only what will say yes
 The marshmallow test: how delay of gratification is measured
 Divorce prediction on new couples: why the 90% falls
@@ -49,6 +50,7 @@ The inverted U: stress and performance, and how weak the evidence is
 The coercion cycle: parent and child train each other
 Half-life and the dosing plateau
 Dual-task interference: two tasks, one bottleneck
+The age of the earliest memory, and how it is dated
 Response vigour and the opportunity cost of time
 Gene switches: repressors, activators and memory
 Glycolysis and the Krebs cycle
@@ -96,6 +98,7 @@ The g factor: a fact and a debate
 Genetic drift: evolution without selection
 How long a habit takes: the asymptotic curve and where "21 days" came from
 The illusory truth effect: repetition feels like truth
+Do babies have memories? Encoding in the infant hippocampus
 Protection against infection vs severe disease
 Intellectual and visual realism: drawing what you know or what you see
 Interruptions and sequence errors: losing your place
@@ -123,6 +126,7 @@ Dual representation: being one thing and standing for another
 Effect size: how much two distributions overlap
 Executive function: inhibition, working memory, flexibility
 The Flynn effect and its reversal
+Faster forgetting in childhood: a blank without a switch
 Blood glucose as negative feedback
 The goal gradient and the slump in the middle
 Hedonic adaptation: lottery wins, injuries and what we never get used to
@@ -164,6 +168,7 @@ Hand and planning: fine motor control in drawing
 Language input: child-directed speech, conversational turns and the word gap
 Why life expectancy soared while maximum lifespan barely moved
 Meta-analysis and the forest plot: pooling trials, including the ones in the drawer
+New neurons in the hippocampus and forgetting
 Overconfidence and calibration: 90% intervals that are too narrow
 The overjustification effect and the dispute over rewards
 The peak–end rule and duration neglect: memory is not experience
@@ -201,6 +206,7 @@ The MBTI: cutting scales into types
 Media multitasking and attention: a small link, cause unknown
 The frontier of medical evidence (2026)
 Pharmacology frontier: beyond small-molecule keys (2026)
+Memory is reconstructed
 Review workload and target retention
 Immune tolerance and autoimmune disease
 The Whitehall studies: the gradient between rank and health
@@ -223,6 +229,7 @@ The frontier of research on young children's emotions (2026)
 The frontier of evolutionary biology (2026)
 The frontier of habit research (2026)
 The frontier of immunology (2026)
+The frontier of infant memory research (2026)
 The frontier of child language research (2026)
 Prebunking, discernment and AI (2026)
 Where mitochondria came from, and open questions

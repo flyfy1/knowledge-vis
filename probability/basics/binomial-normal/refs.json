@@ -127,6 +127,15 @@
    ]
   },
   {
+   "from": "what-the-turing-test-shows",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "what-entanglement-is",
    "links": [
     {

@@ -261,7 +261,7 @@ The first obstacle can be worked out. Each time food passes through another mout
 
 Plants face hurdles too. Wheat and rice are annuals, sown and harvested within the year. They mostly pollinate themselves, so a useful trait is not easily diluted by the neighbours' pollen. And their grain keeps. Acorns were once a major food in much of Eurasia and North America, yet the oak was never domesticated. Its bitterness depends on many genes, so the seedlings of a sweet tree are mostly bitter again. In almonds bitterness depends chiefly on one gene, and the almond was domesticated.
 
-One thing follows that has nothing to do with how able people were. Whether farming could arise early in a place depended partly on which wild plants and animals happened to live there. Diamond takes this much further and uses it to explain why some continents later overpowered others. That step is far more disputed, and this essay uses only the first one. {.take}
+One thing follows that has nothing to do with how able people were. Whether farming could arise early in a place depended partly on which wild plants and animals happened to live there. Diamond takes this much further and uses it to explain why some continents later overpowered others. That step is far more disputed, and this essay uses only the first one. For where and when chickens were domesticated, see [[which-came-first-chicken-or-egg#ch6|Which Came First, the Chicken or the Egg?, chapter 6]]. {.take}
 
 ## Where Did Farming Begin, and Where Does Rice Come From? {#ch6}
 

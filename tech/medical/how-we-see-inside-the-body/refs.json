@@ -85,6 +85,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-fake-paintings-are-caught",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-lightning-forms",
    "links": [
     {

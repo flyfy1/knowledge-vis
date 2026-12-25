@@ -1,0 +1,201 @@
+{
+  "slug": "how-fake-paintings-are-caught",
+  "kind": "essay",
+  "status": "live",
+  "category": "arts",
+  "subtopic": "visual",
+  "stage": "senior",
+  "path": "arts/visual/how-fake-paintings-are-caught/",
+  "tags": [
+    {
+      "zh": "艺术品鉴定",
+      "en": "Art authentication"
+    },
+    {
+      "zh": "赝品",
+      "en": "Forgery"
+    },
+    {
+      "zh": "断代",
+      "en": "Dating methods"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；年代、比例和引文对照过公开来源，一部分只读到摘要或转引，正文里标明，清单见 BRIEF.md；核试验碳曲线来自 Graven 等 2017（CC BY 4.0）；模型数字由页面代码算出并有测试钉住；图都是自绘。还没有文物保护专家或艺术史学者审过。",
+    "en": "Written by Claude Code (claude-opus-5-6). Dates, figures and quotations were checked against published sources, some of them only as abstracts or at second hand, which the text marks; the list is in BRIEF.md. The bomb-carbon curve is from Graven and others 2017 (CC BY 4.0). Model numbers come from the page’s own code and are pinned by tests. All figures are drawn for this page. No conservator or art historian has reviewed it yet."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "pct",
+      "y",
+      "x",
+      "yr",
+      "ex",
+      "pm",
+      "no",
+      "yes",
+      "mute",
+      "odd"
+    ],
+    "ch3": [
+      "inf",
+      "zero",
+      "none",
+      "c300",
+      "c150",
+      "c30"
+    ],
+    "ch3.cv": [
+      "x",
+      "y",
+      "fall",
+      "meas",
+      "ok"
+    ],
+    "ch3.say": [
+      "young",
+      "mid",
+      "old",
+      "mute",
+      "odd"
+    ],
+    "ch4.cv": [
+      "y",
+      "canvas",
+      "oil",
+      "sign"
+    ],
+    "ch4.y": [
+      "canvas",
+      "before",
+      "after",
+      "none"
+    ],
+    "ch4.c": [
+      "canvas",
+      "oil"
+    ],
+    "ch4.say": [
+      "no",
+      "nocanvas",
+      "yes",
+      "pre",
+      "off",
+      "none"
+    ],
+    "ch6": [
+      "leadwhite",
+      "prussian",
+      "zinc",
+      "cobalt",
+      "cadmium",
+      "ultra",
+      "titanium",
+      "phthalo",
+      "old"
+    ],
+    "ch6.cv": [
+      "claim"
+    ],
+    "ch6.c": [
+      "date"
+    ],
+    "ch6.say": [
+      "none",
+      "silent",
+      "no",
+      "odd",
+      "yes",
+      "patch"
+    ],
+    "ch7.cv": [
+      "orig",
+      "old",
+      "late",
+      "x",
+      "y"
+    ],
+    "ch7.say": [
+      "zero",
+      "rise",
+      "flat",
+      "all"
+    ],
+    "ch8": [
+      "in",
+      "out",
+      "ans"
+    ],
+    "ch8.t": [
+      "pigment",
+      "lead",
+      "carbon",
+      "support",
+      "inside"
+    ],
+    "ch8.h": [
+      "master",
+      "pupil",
+      "mended",
+      "copy",
+      "over",
+      "recent"
+    ],
+    "ch8.o": [
+      "old",
+      "p1820",
+      "p1920",
+      "lold",
+      "lyoung",
+      "before",
+      "bomb",
+      "s1600",
+      "s1800",
+      "s1900",
+      "one",
+      "two"
+    ],
+    "ch8.say": [
+      "none",
+      "many",
+      "twin",
+      "one",
+      "patch"
+    ],
+    "ch10.cv": [
+      "x",
+      "y",
+      "artist",
+      "others",
+      "imit"
+    ],
+    "ch10.say": [
+      "blind",
+      "better",
+      "narrow",
+      "close",
+      "far"
+    ]
+  }
+}

@@ -23,6 +23,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-we-cannot-remember-being-babies",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch3.p6",
    "to": "memory-attention",
    "anchor": "step0"
@@ -75,6 +80,19 @@
     {
      "from": "ch8",
      "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "why-we-cannot-remember-being-babies",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    },
+    {
+     "from": "ch2",
+     "to": "ch8"
     }
    ]
   },

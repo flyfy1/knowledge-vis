@@ -48,6 +48,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-fake-paintings-are-caught",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch2.p1",
    "to": "public-health",
    "anchor": "step0"
@@ -139,6 +144,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-fake-paintings-are-caught",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    }
+   ]
+  },
   {
    "from": "atomic-structure",
    "links": [

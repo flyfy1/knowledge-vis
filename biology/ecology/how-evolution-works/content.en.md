@@ -274,7 +274,7 @@ There are many ways to be kept apart. Mountains and seas are the most common. A 
 
 New species are also announced too soon. The London Underground mosquito was a textbook case, said to have split off below ground in under 200 years. In 2025 a comparison of some 350 genomes concluded that it had adapted to people above ground, around the Mediterranean or the Middle East, over more than 1,000 years.
 
-In the model a genome is passed on whole, like a brick, and clashes do not weed out visitors in return. Real genes can cross the border piece by piece. “Species” has no single sharp definition either. Whether two groups can have fertile young together is the usual test, but it is no help with bacteria or fossils, and many cases sit half-way. Someone who counted found over twenty definitions. {.take}
+In the model a genome is passed on whole, like a brick, and clashes do not weed out visitors in return. Real genes can cross the border piece by piece. “Species” has no single sharp definition either. Whether two groups can have fertile young together is the usual test, but it is no help with bacteria or fossils, and many cases sit half-way. Someone who counted found over twenty definitions. For whether there was ever a first chicken, see [[which-came-first-chicken-or-egg#ch4|Which Came First, the Chicken or the Egg?, chapter 4]]. {.take}
 
 ## Did humans evolve from monkeys? {#ch6}
 

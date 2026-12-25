@@ -8,10 +8,12 @@ Mean, Median, Mode · Three “Averages”, Three Stories
 Probability & frequency · the law of large numbers
 Binomial to normal
 How to calculate standard deviation
+Eggs are far older than chickens
 Confidence intervals & standard error
 Estimation & uncertainty
 Falsifiability: say what would prove it wrong
 The hard problem of consciousness: why is anything felt?
+The imitation game: Turing's question of 1950
 Meiosis and gamete diversity
 Mendelian inheritance as probability · the Punnett square
 The Monty Hall problem: switching wins 2/3
@@ -31,18 +33,22 @@ Act and rule consequentialism
 Why divide by n − 1: Bessel's correction
 The bland principle of indifference: from “most” to “me”
 Four conditional inferences: two valid, two invalid
+Two meanings of “chicken egg”
 Infinite expected value: the coin toss ties
 How the news reached you: does the host know?
 Neural correlates of consciousness: rivalry, masking and blindsight
+What a pass rate is compared with
 The problem of induction: why theories cannot be proved
 Small samples swing more
 Supertasks: can infinitely many things be finished?
 Auxiliary hypotheses: when a prediction fails, what is wrong?
 Bertrand’s box paradox
+The ELIZA effect: the listener supplies the meaning
 The 68–95–99.7 rule and Chebyshev's inequality
 Global workspace, ignition and its rivals
 The many-gods objection
 Means or side effect: double effect and never merely using people
+No first chicken: a population shifts
 The Sleeping Beauty problem
 The sorites paradox and vagueness: three theories
 Survivorship bias
@@ -50,14 +56,18 @@ Testing a syllogism with a Venn diagram
 Can you choose what to believe?
 The boy or girl paradox
 The brain in a vat
+Where chickens came from: red junglefowl and disputed dates
 The Ship of Theseus: the same thing after change?
 Common logical fallacies, and when they are not mistakes
 Integrated information theory and Φ
+The answer book: is looking things up intelligence?
 What people choose: surveys of moral intuitions
 Many comparisons
 Standard deviation vs standard error
 Simplicity: fitting the past is not predicting the future
 The birthday paradox: 23 people are enough
+The Chinese room: right answers without understanding
+How circular dependence gets started
 Combining two errors: squares add when they are unrelated
 The liar paradox and sentences that point at each other
 The mind–body problem: physicalism, dualism, panpsychism, illusionism
@@ -68,6 +78,7 @@ Simpson's paradox and confounding
 Straw man and steelman
 Are thought experiments any use?
 Base-rate neglect
+Chicken and egg: what is still open (December 2026)
 The demarcation problem: science vs pseudoscience
 Frontier: who writes the rules for machines (December 2026)
 The law of truly large numbers: why coincidences are common
@@ -76,6 +87,7 @@ What solving a paradox costs
 Outliers and robust spread: the MAD
 The simulation debate (2026)
 Slippery slope: the probability of a chain
+Replies to the Chinese room
 Frontier: infinite values and tiny chances (December 2026)
 Machines and arguments: the frontier (December 2026)
 The frontier: rival theories tested together (December 2026)
@@ -83,6 +95,7 @@ Paradoxes: what is still open (December 2026)
 How science works: the frontier (December 2026)
 Are people bad at probability? (2026)
 Relative versus absolute risk
+Open Questions About the Turing Test
 Mean versus median in a long tail
 Goodhart's law
 Six questions to ask of a conclusion

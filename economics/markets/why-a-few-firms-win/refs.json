@@ -43,6 +43,11 @@
    "anchor": "ch10"
   },
   {
+   "from": "ch7.limit",
+   "to": "which-came-first-chicken-or-egg",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch8.p5",
    "to": "why-some-countries-got-rich",
    "anchor": "ch7"
@@ -206,6 +211,15 @@
     {
      "from": "ch2",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "which-came-first-chicken-or-egg",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
     }
    ]
   },

@@ -195,6 +195,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-vinyl-records-work",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-genes-become-traits",
    "links": [
     {
@@ -261,6 +270,19 @@
     {
      "from": null,
      "to": "ch1"
+    },
+    {
+     "from": "ch7",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-we-cannot-remember-being-babies",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch6"
     },
     {
      "from": "ch7",
@@ -535,6 +557,15 @@
     {
      "from": null,
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "which-came-first-chicken-or-egg",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
     }
    ]
   },

@@ -57,6 +57,15 @@
    ]
   },
   {
+   "from": "how-fake-paintings-are-caught",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {

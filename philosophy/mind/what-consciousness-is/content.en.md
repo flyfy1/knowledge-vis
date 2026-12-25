@@ -568,7 +568,7 @@ They disagree because they start from different places. Judge by likeness to hum
 
 ### Machines {#h.ai .sub3}
 
-With a program that can hold a conversation, the natural thing is to ask it. That is also the least reliable. It was trained on text written by people, and people write about their feelings all the time. Both “I have feelings” and “I have no feelings” can be learned from such text, so **neither counts as evidence**. The philosopher Eric Schwitzgebel puts it this way: when something was made to imitate, you cannot infer what is inside from the surface features it imitates. That does not show that nothing is inside, either. For how a chatbot produces its text, see [[how-a-chatbot-writes|How a Chatbot Writes a Sentence]].
+With a program that can hold a conversation, the natural thing is to ask it. That is also the least reliable. It was trained on text written by people, and people write about their feelings all the time. Both “I have feelings” and “I have no feelings” can be learned from such text, so **neither counts as evidence**. The philosopher Eric Schwitzgebel puts it this way: when something was made to imitate, you cannot infer what is inside from the surface features it imitates. That does not show that nothing is inside, either. For how a chatbot produces its text, see [[how-a-chatbot-writes|How a Chatbot Writes a Sentence]]. For what it shows when a program talks like a person, see [[what-the-turing-test-shows#ch9|Has Any AI Passed the Turing Test?, chapter 9]].
 
 So one has to look inside, and what to look for depends on the theory.
 

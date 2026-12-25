@@ -93,6 +93,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-we-cannot-remember-being-babies",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch4.limit",
    "to": "why-children-draw-that-way",
    "anchor": "ch4"
@@ -166,6 +171,19 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-we-cannot-remember-being-babies",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
+    },
+    {
+     "from": "ch11",
+     "to": "ch5"
     }
    ]
   },
