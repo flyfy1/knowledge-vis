@@ -18,8 +18,7 @@ const SKIP_FILE = /\.(md|py|cjs|sh|orig|bak)$|(^|\/)(page\.json|REGISTRY\.json|l
 const SCHEMA = 2;
 const MAX_NEIGHBOURS = 12;
 const AUTO_PAGE_MAX = 3 * 1024 * 1024; // pages above this (the atlas, 11 MB) are never prefetched automatically
-// Not the 512 px icon: only installing the app asks for it, and that needs a network.
-const SHELL_FIXED = ['/', '/offline/', '/offline-pages.json', '/offline-sync.mjs', '/offline-pack.mjs', '/manifest.webmanifest', '/icons/icon-192.png', '/favicon.svg', '/favicon.ico', '/apple-touch-icon.png'];
+const SHELL_FIXED = ['/', '/offline/', '/offline-pages.json', '/offline-sync.mjs', '/offline-pack.mjs', '/manifest.webmanifest', '/icons/icon-192.png', '/icons/icon-512.png', '/favicon.svg', '/favicon.ico', '/apple-touch-icon.png'];
 const SHARED = ['/site-nav.js', '/site-nav.css', '/site-nav-data.js', '/page-provenance.css', '/lesson-shell.js', '/lesson-shell.css', '/canvas-label-guard.js', '/edition-compare.css',
   // Family bar (inject-family-bar.cjs, specs/family-bar.md): the modules static.js imports are not in any page's markup.
   '/family-bar.js', '/family-bar.css', '/vendor/integ-ui-0.8.2/static.js', '/vendor/integ-ui-0.8.2/labels.js',
@@ -290,8 +289,6 @@ function inject(root, release) {
   for (const route of ['/', '/offline/']) for (const ref of (routes.get(route) || {refs: []}).refs) {
     if (exists(ref.split('?')[0]) && !/^\/(google-analytics|integ-gtm)\.js/.test(ref)) shell.add(ref);
   }
-  // A file both of them name with its ?v= is stored once: any copy answers for the other spelling.
-  for (const f of SHARED) if ([...shell].some(u => u.startsWith(f + '?'))) shell.delete(f);
   const swFile = path.join(root, 'sw.mjs');
   let sw = fs.readFileSync(swFile, 'utf8');
   const before = sw;

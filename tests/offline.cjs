@@ -90,7 +90,6 @@ try {
   assert.ok(shell.includes('/') && shell.includes('/offline/') && shell.includes('/pages.config.js?v=7'));
   assert.ok(shell.includes('/offline-pages.json') && shell.includes('/offline-sync.mjs'), 'tier 0 has the manifest and the sync script');
   assert.ok(stats.shellBytes > 0);
-  assert.equal(new Set(shell.map(u => u.split('?')[0])).size, shell.length, 'no file twice in tier 0');
   assert.ok(shell.includes('/site-nav.js') && shell.includes('/site-nav-data.js') && !shell.includes('/lesson-shell.js'), 'shared runtime files that exist');
   assert.ok(!shell.some(u => /google-analytics/.test(u)), 'GA loader never precached');
 

@@ -102,7 +102,8 @@ async function labsRespond(page) {
     });
     numbers.tier0 = shell.n + ' files, ' + mb(shell.bytes) + ' (' + shell.name + ')';
     console.log('worker active, release', first, '| tier 0:', numbers.tier0);
-    assert.ok(shell.bytes < 2 * 1048576, 'tier 0 under 2 MB');
+    // Unpacked bytes; the page list and the menus in it grow with every essay (2.00 MB at 488 essays).
+    assert.ok(shell.bytes < 2.25 * 1048576, 'tier 0 under 2.25 MB');
     const manifest = await page.evaluate(() => fetch('/offline-pages.json').then(r => r.json()));
     assert.equal(manifest.schema, 2);
 
