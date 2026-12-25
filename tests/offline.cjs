@@ -9,6 +9,9 @@ const zlib = require('node:zlib');
 const {inject, references, BLOCK} = require('../scripts/inject-offline.cjs');
 const REPO = path.join(__dirname, '..');
 
+// --- every script of the offline copy parses (a name declared twice stops the whole file, and readers keep it for long) ---
+for (const f of ['sw.mjs', 'offline-pack.mjs', 'offline-sync.mjs']) new vm.Script(fs.readFileSync(path.join(REPO, f), 'utf8'), {filename: f});
+
 // --- manifest ---
 const manifest = JSON.parse(fs.readFileSync(path.join(REPO, 'manifest.webmanifest'), 'utf8'));
 for (const k of ['name', 'short_name', 'start_url', 'scope', 'display', 'background_color', 'theme_color', 'icons']) assert.ok(manifest[k], 'manifest.' + k);

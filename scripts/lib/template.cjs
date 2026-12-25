@@ -861,9 +861,10 @@ function buildEssay(dir, opts = {}) {
   const bindings = S.bindings(errors);
   const env = { site, page, bindings, errors, sources: S };
   const C = {};
-  for (const l of LANGS) {
+  for (const l of opts.only ? [opts.only] : LANGS) {
     try { C[l] = compileLang(dir, l, env); } catch (e) { errors.push(e.message); }
   }
+  if (opts.only) C.zh = C.en = C[opts.only];
   if (!C.zh || !C.en) return { errors, warnings, outputs: {} };
   if (CHECKS && !opts.sources && !errors.length) {
     const k = linksHold(dir, C.zh, env);
@@ -900,14 +901,14 @@ function buildEssay(dir, opts = {}) {
   else if (enStub) warnings.push('en is a stub (page.json languages.en = "stub"): the page shows Chinese when English is chosen');
   else {
     const bad = C.en.order.filter(k => CJK.test(C.en.copy[k]) || /\[en pending\]/i.test(C.en.copy[k]));
-    if (bad.length) errors.push(`en: ${bad.length} string(s) still hold Chinese text or [EN pending] (${bad.slice(0, 6).join(', ')}${bad.length > 6 ? ', …' : ''}); translate them (an unregistered draft may set page.json "languages": {"en": "stub"} while the translation is pending; a registered page may not)`);
+    if (CHECKS && bad.length) errors.push(`en: ${bad.length} string(s) still hold Chinese text or [EN pending] (${bad.slice(0, 6).join(', ')}${bad.length > 6 ? ', …' : ''}); translate them (an unregistered draft may set page.json "languages": {"en": "stub"} while the translation is pending; a registered page may not)`);
   }
 
   /* REGISTRY.json and pages.config.js repeat the title and description; they must equal the content (title = the
      # … {#hero} heading, desc = front matter desc), so a translation cannot disagree with the registry. */
   {
     const reg = S.has('REGISTRY.json') ? json(S, 'REGISTRY.json') : null;
-    for (const l of LANGS) {
+    if (CHECKS) for (const l of LANGS) {
       const C2 = C[l].copy, q = s => JSON.stringify(String(s));
       if (reg && reg.title && reg.title[l] != null && reg.title[l] !== C2['hero.title']) errors.push(`REGISTRY.json title.${l} ${q(reg.title[l])} differs from the title heading of content.${l}.md ${q(C2['hero.title'])}`);
       if (reg && reg.desc && reg.desc[l] != null && reg.desc[l] !== C2['doc.desc']) errors.push(`REGISTRY.json desc.${l} differs from the front-matter desc of content.${l}.md: ${q(reg.desc[l]).slice(0, 80)}… vs ${q(C2['doc.desc']).slice(0, 80)}…`);
@@ -995,7 +996,7 @@ function buildEssay(dir, opts = {}) {
   const cat = site.cats.find(c => c.id === page.category);
   const sub = (site.subs[page.category] || []).find(s => s.id === page.subtopic);
   const chapNo = id => C.zh.skel.chapters.findIndex(c => c.id === id) + 1;
-  if (CHROME) for (const l of LANGS) {
+  if (CHROME) for (const l of opts.only ? [opts.only] : LANGS) {
     const t = CHROME_TEXT[l], cp = C[l].copy, o = C[l].order;
     const add = (k, v) => { if (k in cp) errors.push(`${l}: chrome key ${k} is also defined in content`); cp[k] = v; o.push(k); };
     add('site.crumb.aria', t.aria); add('site.crumb.home', t.home);

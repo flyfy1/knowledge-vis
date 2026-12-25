@@ -48,7 +48,8 @@ async function launch(offline) {
   // The installed app: what the pages can see of it.
   await ctx.addInitScript(() => { const real = matchMedia.bind(window); window.matchMedia = q => /display-mode:\s*standalone/.test(q) ? {matches: !!localStorage.getItem('test-installed'), media: q, addEventListener() {}, removeEventListener() {}, addListener() {}} : real(q); });
   failed = [];
-  ctx.on('requestfailed', r => { if (r.url().startsWith(SITE) && !/google-analytics|integ-gtm|sw\.mjs/.test(r.url()) && !/ERR_ABORTED/.test((r.failure() || {}).errorText || '')) failed.push(r.url()); });
+  // The worker itself fetches a fresh updater in the background (sw.mjs); the page gets the saved one, checked below.
+  ctx.on('requestfailed', r => { if (r.url().startsWith(SITE) && !(r.serviceWorker() && r.url() === SITE + '/offline-pack.mjs') && !/google-analytics|integ-gtm|sw\.mjs/.test(r.url()) && !/ERR_ABORTED/.test((r.failure() || {}).errorText || '')) failed.push(r.url()); });
   if (offline) await ctx.setOffline(true);
   page = ctx.pages()[0] || await ctx.newPage();
 }
@@ -58,7 +59,7 @@ const at = (p, ms = 180000) => until('phase ' + p, async () => (await phase()) =
 const shot = async name => { if (SHOTS) await page.screenshot({path: SHOTS + '/' + name + '.png'}); };
 
 (async () => {
-  await new Promise((ok, no) => server.listen(18951, '127.0.0.1', ok).on('error', no));
+  await new Promise((ok, no) => server.listen(+new URL(SITE).port, '127.0.0.1', ok).on('error', no));
   const who = 'pilot' + Date.now() + '@example.test', out = {};
   try {
     /* 1. One download, interrupted in every way. */
@@ -100,6 +101,11 @@ const shot = async name => { if (SHOTS) await page.screenshot({path: SHOTS + '/'
     assert.match(await page.locator('#packTitle').innerText(), /全部存好了，可以离线使用/); assert.match(await page.locator('#packText').innerText(), /上次核对/);
     const total = new Set(listA.files.map(f => f[2])).size;
     assert.equal(await page.evaluate(async () => (await (await caches.open('visual-pack-v1')).keys()).length), total + 1, 'every file, one list, nothing else');
+    // The compact copy (?pack=2) is off unless a reader switches it on.
+    assert.deepEqual(await page.evaluate(async () => {
+      const active = await (await caches.match('/__pack/active', {cacheName: 'visual-pack-v1'})).json();
+      return {form: JSON.parse(localStorage.getItem('kg-pack')).form || 0, compressed: await caches.has('visual-pack-gz-v1'), languages: active.langs || 0, sources: Object.keys(active.files).filter(p => p.startsWith('/offline-src/')).length};
+    }), {form: 0, compressed: false, languages: 0, sources: 0}, 'without ?pack=2 the copy is the complete one');
 
     /* 2. An update fetches only what changed, and the old version answers until then. */
     publish('release-c', {[essay]: fs.readFileSync(path.join(DIR, essay, 'index.html'), 'utf8').replace('</title>', ' (C)</title>'), '/site-nav.css': '/* c */' + fs.readFileSync(path.join(DIR, 'site-nav.css'), 'utf8')});
@@ -126,6 +132,7 @@ const shot = async name => { if (SHOTS) await page.screenshot({path: SHOTS + '/'
     }
     out.pagesOffline = sample.length; out.slowestMs = slowest;
     assert.deepEqual([...new Set(failed)], [], 'no file missing offline');
+    assert.equal(await page.evaluate(() => typeof window.KGPack), 'object', 'the saved updater runs offline');
     // A lab reacts, the atlas opens a node's details, search finds and opens.
     await page.goto(SITE + '/computing/ml/what-a-frontier-model-takes/', {waitUntil: 'load'});
     const slider = page.locator('input[type=range]:visible').first(); await slider.scrollIntoViewIfNeeded(); await slider.focus();

@@ -34,7 +34,8 @@ def _is_any_dir(parts, idx):
     # health/evidence/ and history/evidence/ (and their en/ twins) are real public subtopics, not internal evidence/ notes.
     if part == 'evidence' and (
         (idx == 1 and parts[0] in ('health', 'history')) or
-        (idx == 2 and parts[0] == 'en' and parts[1] in ('health', 'history'))
+        (idx == 2 and parts[0] == 'en' and parts[1] in ('health', 'history')) or
+        (idx == 3 and parts[0] == 'offline-src' and parts[2] in ('health', 'history'))  # their sources, offline-src/<lang>/…
     ):
         return False
     return True

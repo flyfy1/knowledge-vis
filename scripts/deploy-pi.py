@@ -27,7 +27,7 @@ HOST_FILE = pathlib.Path.home() / '.config' / 'knowledge-vis' / 'deploy-host'
 # the site root). They are copied last, so a new page is never announced before its scripts and styles are there.
 ANNOUNCING = ('*.html', '/sitemap.xml', '/offline-pages.json', '/pages.config.js', '/home-data.js',
               '/site-nav-data.js', '/llms.txt', '/pagefind/pagefind-entry.json', '/analytics-release.json')
-LAST = ('/sw.mjs', '/offline-pack.json')
+LAST = ('/sw.mjs', '/offline-pack.json', '/offline-pack.zh.json', '/offline-pack.en.json')
 
 def deploy_host():
     """The ssh alias of the web server: KG_DEPLOY_HOST, else the one line in HOST_FILE. It is not written in the
@@ -129,9 +129,11 @@ def build_package(directory, revision):
         run('node', 'scripts/build-sitemap.cjs', directory, '--dates', str(dates))
         # Offline reading / PWA: manifest link + worker loader on every page, sw.mjs stamped, offline-pages.json (specs/offline.md).
         run('node', 'scripts/inject-offline.cjs', directory, revision)
+        # The sources, facts and renderer a reader's device makes the pages from (specs/offline.md).
+        run('node', 'scripts/build-offline-src.cjs', directory, '--dates', str(dates))
         # Every registered page again from its Markdown, in a sandbox without files or clock: the bytes must be the same
         # (specs/page-renderer.md). This renderer will make the pages on a reader's device.
-        run('node', 'tests/render-pages.cjs', directory, '--dates', str(dates))
+        run('node', 'tests/render-pages.cjs', directory)
         pathlib.Path(directory, 'analytics-release.json').write_text(json.dumps({'revision': revision, 'measurementId': 'G-LPRZ9XLGWX'}) + '\n')
     # Last step, so no publication step can depend on them: drop internal notes and dev tooling (BRIEF.md, REGISTRY.json,
     # *.cjs, ...; rules and reasons in scripts/publish_filter.py). The steps above already skip them in the manifests.
