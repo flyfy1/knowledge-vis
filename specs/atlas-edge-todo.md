@@ -2278,9 +2278,9 @@ anchor; a link to the page top has no anchor).
 
 - `which-way-reactions-go#ch1` → `why-concrete-hardens#ch2`: spontaneity-total-entropy → ?
 
-## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
 
-- `which-way-reactions-go#ch2` → `bayes-updating#step0`: entropy-counting-microstates → probability
+- `which-way-reactions-go#ch2` → `probability-frequency#step0`: entropy-counting-microstates → ?
 
 ## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 

@@ -151,7 +151,7 @@ const STR = {
     "site.bl.7": "<a href=\"../../software/how-search-engines-rank-pages/\">搜索引擎怎样给网页排名：好文章为什么没人来</a>：<a href=\"../../software/how-search-engines-rank-pages/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>、<a href=\"#step4\">本页第 4 步</a>",
     "site.bl.8": "<a href=\"../../systems/how-data-is-found-on-disk/\">数据库索引怎么从一亿行里找到一行</a>：<a href=\"../../systems/how-data-is-found-on-disk/#ch10\">该文第 10 章</a>",
     "site.bl.9": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.10": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.10": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     docTitle: "Word Embeddings · Words as a Map",
@@ -304,7 +304,7 @@ const STR = {
     "site.bl.7": "<a href=\"../../software/how-search-engines-rank-pages/\">How Search Engines Rank Pages, and Why a Good Page Gets No Visitors</a>: <a href=\"../../software/how-search-engines-rank-pages/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>, <a href=\"#step4\">this page step 4</a>",
     "site.bl.8": "<a href=\"../../systems/how-data-is-found-on-disk/\">How Database Indexes Work: B-Trees vs LSM Trees</a>: <a href=\"../../systems/how-data-is-found-on-disk/#ch10\">its chapter 10</a>",
     "site.bl.9": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">Why a Few Words Do Most of the Work</a>: <a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.10": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">its chapter 3</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.10": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

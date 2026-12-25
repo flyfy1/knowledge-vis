@@ -34,15 +34,6 @@
    ]
   },
   {
-   "from": "which-way-reactions-go",
-   "links": [
-    {
-     "from": "ch2",
-     "to": "step0"
-    }
-   ]
-  },
-  {
    "from": "how-children-learn-to-count",
    "links": [
     {
