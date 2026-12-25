@@ -95,6 +95,15 @@
    ]
   },
   {
+   "from": "numbers-lie",
+   "links": [
+    {
+     "from": null,
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-keeps-us-going",
    "links": [
     {
@@ -105,7 +114,6 @@
   }
  ],
  "related": [
-  "numbers-lie",
   "how-we-know-what-causes-what",
   "why-children-draw-that-way",
   "how-science-decides"

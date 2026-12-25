@@ -82,6 +82,15 @@
    ]
   },
   {
+   "from": "switches-that-compute",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "why-the-industrial-revolution-started-in-britain",
    "links": [
     {
@@ -94,8 +103,7 @@
  "related": [
   "symmetry-rotation",
   "materials-science",
-  "how-paper-folds",
-  "switches-that-compute"
+  "how-paper-folds"
  ],
  "bindings": [
   "ch4.max",
