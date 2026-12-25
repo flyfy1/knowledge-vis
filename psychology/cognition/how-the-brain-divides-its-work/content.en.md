@@ -261,7 +261,7 @@ The other side disagrees. In 2023 Tamar Makin and John Krakauer went back over a
 
 Changes early in life can be much larger. In a 1997 experiment, researchers briefly disrupted the visual cortex with magnetic pulses. People who had been blind from an early age then made mistakes reading Braille. Sighted people feeling letters were unaffected. For those blind readers, the occipital lobe really was taking part in touch. Whether that counts as a new job, or as existing wiring turned up, is still disputed. For whether blind people are born with a finer sense of touch, see [[how-braille-works#ch5|How Does Braille Work?, chapter 5]]. {#p.blind}
 
-The model starts from pure chance. A real brain does not: chemical signals lay out a rough plan before birth, and experience edits it. The model also has no palm and no other hand, and it cannot predict how anyone will recover from an injury. The brain’s maps for vision already have a rough layout before birth; see [[what-newborns-can-see#ch10|What Can Newborns See?, chapter 10]]. {.take}
+The model starts from pure chance. A real brain does not: chemical signals lay out a rough plan before birth, and experience edits it. The model also has no palm and no other hand, and it cannot predict how anyone will recover from an injury. The brain’s maps for vision already have a rough layout before birth; see [[what-newborns-can-see#ch10|What Can Newborns See?, chapter 10]]. For what happens to a kitten’s cortex when one eye is covered for a few days, see [[how-a-young-brain-grows#ch5|How Does a Young Brain Grow?, chapter 5]]. {.take}
 
 ## Left brain vs right brain: is the difference real? {#ch6}
 

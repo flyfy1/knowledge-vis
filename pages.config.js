@@ -540,6 +540,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-canal-locks-work",
   "how-roman-aqueducts-worked",
   "when-is-a-true-belief-knowledge",
+  "how-a-young-brain-grows",
   "scarcity-moves"
 ];
 
@@ -2705,6 +2706,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "出生顺序对性格的影响有多大？几项大研究几乎找不到，可在自己家里看着总是特别准。这篇讲年龄和家庭大小怎样造出这种错觉、智力测验上的小差别有多小、独生子女是不是真的不一样，以及到 2026 年还在争什么。五个可以动手的模型。", en: "Does birth order affect personality? Large studies find almost no link. Why it still looks true at home, and how small the gap in test scores really is." },
     tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "性格", en: "Personality" }, { zh: "研究方法", en: "Research Methods" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/does-birth-order-shape-personality/", created: "2026-12-24"
+  },
+  {
+    slug: "how-a-young-brain-grows",
+    title: { zh: "小孩的大脑是怎么长的？", en: "How Does a Young Brain Grow?" },
+    desc: { zh: "大脑到三岁约有最大体积的八成，但体积长得快，不等于窗口三岁就关。突触修剪、关键期、孤儿院研究、早教效果的消退和青春期的大脑，用五个可动手的模型讲清楚。", en: "A brain reaches about 80% of its full volume by age three, but no door shuts then. Synaptic pruning, critical periods, orphanage studies and the teenage brain." },
+    tags: [{ zh: "大脑", en: "Brain" }, { zh: "儿童发展", en: "Child Development" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/how-a-young-brain-grows/", created: "2026-12-25"
   },
   {
     slug: "how-attachment-works",

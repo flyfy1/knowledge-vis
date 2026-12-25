@@ -468,7 +468,7 @@ The model also makes one point in favour of training. To see a difference as sma
 
 I found no study that taught young children to wait better and then followed them into adulthood to see whether their lives went better.
 
-The model treats all tasks as sharing the same amount of ability; real tasks lie nearer or further apart. Nor can it say how an untested new method would do. {.take}
+The model treats all tasks as sharing the same amount of ability; real tasks lie nearer or further apart. Nor can it say how an untested new method would do. For how claims like the Mozart effect grow as they are passed on, see [[how-a-young-brain-grows#ch8|How Does a Young Brain Grow?, chapter 8]]. {.take}
 
 ## Which claims about self-control held up? {#ch9}
 

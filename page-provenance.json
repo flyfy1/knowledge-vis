@@ -7369,6 +7369,21 @@
       "path": "philosophy/reasoning/when-is-a-true-belief-knowledge/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-a-young-brain-grows": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-a-young-brain-grows-20261225",
+      "kind": "original",
+      "sourceRevision": "60f21067c56c02ed7bf8050af5610d7b09b79441",
+      "previousSourceRevision": "60f21067c56c02ed7bf8050af5610d7b09b79441",
+      "scope": {
+        "zh": "整篇长文从零编写：头几年，大脑长得有多快？；突触修剪是什么：为什么先多造，再删减？；大脑各区是按同一张时间表长的吗？；关键期和敏感期有什么区别？；一只眼睛的实验说明了什么？；匮乏会伤到大脑，多给就会更好吗？；早期干预的效果会消退吗？；“三岁定终身”“右脑开发”“莫扎特效应”从哪里来？；青春期的大脑还在改吗？；截至 2026 年 12 月，还有什么不清楚？；这对家里意味着什么？",
+        "en": "Whole essay written from scratch: How fast does a brain grow in the first years?; What is synaptic pruning, and why build too much first?; Does every part of the brain follow the same timetable?; What is the difference between a critical period and a sensitive period?; What did the one-eye experiments show?; Neglect harms the brain, so does more make it better?; Do the effects of early programmes fade?; Where do “set by three”, “right-brain training” and the Mozart effect come from?; Is the teenage brain still changing?; What is still unknown as of December 2026?; What does this mean at home?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/mind/how-a-young-brain-grows/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

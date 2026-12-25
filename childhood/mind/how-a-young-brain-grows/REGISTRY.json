@@ -100,9 +100,7 @@
       },
       "aliases": {
         "zh": [
-          "关键期和敏感期的区别",
-          "三岁定终身",
-          "三岁看大七岁看老"
+          "关键期和敏感期的区别"
         ],
         "en": [
           "critical period vs sensitive period",
@@ -156,12 +154,10 @@
       "aliases": {
         "zh": [
           "早教效果消退",
-          "早期干预有用吗",
           "赫克曼曲线"
         ],
         "en": [
           "preschool fadeout",
-          "do early childhood programs work",
           "heckman curve"
         ]
       },
@@ -169,6 +165,30 @@
         "can-children-wait",
         "how-to-read-a-medical-study"
       ]
+    },
+    {
+      "id": "brain-claims-retold",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "“三岁定终身”和莫扎特效应从哪里来",
+        "en": "Where the Mozart effect and “set by three” come from"
+      },
+      "desc": {
+        "zh": "流行说法多半有一个真的小内核，每传一手，对象换一次，口气大一圈。第一个莫扎特实验里并没有婴儿。",
+        "en": "Most popular claims have a small true core that changes who it is about and gets bolder as it is passed on. There were no babies in the first Mozart experiment."
+      },
+      "aliases": {
+        "zh": [
+          "莫扎特效应",
+          "三岁定终身",
+          "三岁看老",
+          "三岁看大七岁看老"
+        ],
+        "en": [
+          "mozart effect",
+          "is the mozart effect real"
+        ]
+      }
     },
     {
       "id": "adolescent-brain-debate",
