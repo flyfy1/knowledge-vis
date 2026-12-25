@@ -382,8 +382,8 @@
    "show": "used",
    "say": {
     "from": {
-     "zh": "两串数的点积，在那里变成“该看谁”的分数。转动查询，看权重怎么变。",
-     "en": "The dot product of two lists of numbers becomes a “who to attend to” score there. Turn the query and see the weights change."
+     "zh": "两串数的点积，在那里变成“该看谁”的分数。按一下走一步，看分数怎样变成份额。",
+     "en": "The dot product of two lists of numbers becomes a “who to attend to” score there. Press step by step and see scores turn into shares."
     },
     "to": {
      "zh": "每个词先得是一串数，才谈得上看谁。那里看两串数怎样比出有多像。",

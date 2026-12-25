@@ -2,7 +2,7 @@
   "counts": {
     "groups": 11,
     "nodes": 2526,
-    "edges": 4302,
+    "edges": 5745,
     "trails": 14,
     "questions": 124,
     "fragments": 468
@@ -400,16 +400,14 @@
       "concept": "bland-indifference",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
       "concept": "sleeping-beauty-problem",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -711,8 +709,7 @@
       "concept": "rational-waiting-trust",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -1178,8 +1175,7 @@
       "concept": "double-spend-confirmation",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -3150,8 +3146,7 @@
       "concept": "adverse-selection-spread",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -3746,8 +3741,7 @@
       "concept": "informal-fallacies",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -3801,6 +3795,7 @@
       "concept": "slippery-slope-probability",
       "page": "probability-frequency",
       "taughtBy": [
+        "probability",
         "probability-vs-frequency"
       ]
     },
@@ -4575,8 +4570,7 @@
       "concept": "radiocarbon-calibration",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -4596,8 +4590,7 @@
       "concept": "calibration-plateau-ambiguity",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -5129,8 +5122,7 @@
       "concept": "give-n-knower-levels",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -5871,8 +5863,7 @@
       "concept": "prosecutors-fallacy",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -7082,8 +7073,7 @@
       "concept": "combined-evidence-attribution",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -10026,14 +10016,14 @@
       "concept": "ldpc-belief-propagation",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
       "concept": "polar-codes",
       "page": "probability-frequency",
       "taughtBy": [
+        "probability",
         "probability-vs-frequency"
       ]
     },
@@ -10073,8 +10063,7 @@
       "concept": "mimo-capacity",
       "page": "eigenvectors",
       "taughtBy": [
-        "eigen",
-        "vectors"
+        "eigen"
       ]
     },
     {
@@ -10115,8 +10104,7 @@
       "concept": "svd-geometry",
       "page": "eigenvectors",
       "taughtBy": [
-        "eigen",
-        "vectors"
+        "eigen"
       ]
     },
     {
@@ -10160,8 +10148,7 @@
       "concept": "pca-principal-components",
       "page": "eigenvectors",
       "taughtBy": [
-        "eigen",
-        "vectors"
+        "eigen"
       ]
     },
     {
@@ -13355,8 +13342,7 @@
       "concept": "problem-of-induction",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -13890,7 +13876,6 @@
       "concept": "amino-acid-nitrogen-label",
       "page": "titration-curves",
       "taughtBy": [
-        "estimate",
         "titration-curves"
       ]
     },
@@ -15561,8 +15546,7 @@
       "concept": "hunting-oscillation",
       "page": "eigenvectors",
       "taughtBy": [
-        "eigen",
-        "vectors"
+        "eigen"
       ]
     },
     {
@@ -16189,6 +16173,7 @@
       "page": "statistical-inference",
       "taughtBy": [
         "confidence-interval",
+        "estimate",
         "hypothesis-testing"
       ]
     },
@@ -16558,8 +16543,7 @@
       "concept": "data-assimilation",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -16600,6 +16584,7 @@
       "concept": "ensemble-probability-forecast",
       "page": "probability-frequency",
       "taughtBy": [
+        "probability",
         "probability-vs-frequency"
       ]
     },
@@ -17200,8 +17185,7 @@
       "concept": "pascals-mugging",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -17589,6 +17573,7 @@
       "concept": "small-sample-variability",
       "page": "probability-frequency",
       "taughtBy": [
+        "probability",
         "probability-vs-frequency"
       ]
     },
@@ -17619,6 +17604,7 @@
       "page": "statistical-inference",
       "taughtBy": [
         "confidence-interval",
+        "estimate",
         "hypothesis-testing"
       ]
     },
@@ -17640,8 +17626,7 @@
       "concept": "base-rate-neglect",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -20117,8 +20102,7 @@
       "concept": "chromaticity-diagram-colour-space",
       "page": "eigenvectors",
       "taughtBy": [
-        "eigen",
-        "vectors"
+        "eigen"
       ]
     },
     {
@@ -21072,8 +21056,7 @@
       "concept": "agreement-theorem",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -22438,6 +22421,7 @@
       "concept": "entanglement-chsh",
       "page": "probability-frequency",
       "taughtBy": [
+        "probability",
         "probability-vs-frequency"
       ]
     },
@@ -22460,8 +22444,7 @@
       "concept": "grover-search",
       "page": "eigenvectors",
       "taughtBy": [
-        "eigen",
-        "vectors"
+        "eigen"
       ]
     },
     {
@@ -22821,6 +22804,7 @@
       "page": "statistical-inference",
       "taughtBy": [
         "confidence-interval",
+        "estimate",
         "hypothesis-testing"
       ]
     },
@@ -22860,6 +22844,7 @@
       "page": "statistical-inference",
       "taughtBy": [
         "confidence-interval",
+        "estimate",
         "hypothesis-testing"
       ]
     },
@@ -23228,8 +23213,7 @@
       "concept": "g-factor",
       "page": "eigenvectors",
       "taughtBy": [
-        "eigen",
-        "vectors"
+        "eigen"
       ]
     },
     {
@@ -24654,8 +24638,7 @@
       "concept": "signaling",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -24819,6 +24802,7 @@
       "page": "statistical-inference",
       "taughtBy": [
         "confidence-interval",
+        "estimate",
         "hypothesis-testing"
       ]
     },
@@ -25079,8 +25063,7 @@
       "concept": "fermi-paradox-uncertainty",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -25138,8 +25121,7 @@
       "concept": "observation-selection-effect",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -26844,8 +26826,7 @@
       "concept": "huckel-aromaticity",
       "page": "eigenvectors",
       "taughtBy": [
-        "eigen",
-        "vectors"
+        "eigen"
       ]
     },
     {
@@ -26887,8 +26868,7 @@
       "concept": "energy-bands-band-gap",
       "page": "eigenvectors",
       "taughtBy": [
-        "eigen",
-        "vectors"
+        "eigen"
       ]
     },
     {
@@ -27213,8 +27193,7 @@
       "concept": "bicycle-self-stability",
       "page": "eigenvectors",
       "taughtBy": [
-        "eigen",
-        "vectors"
+        "eigen"
       ]
     },
     {
@@ -27339,8 +27318,7 @@
       "concept": "euler-buckling",
       "page": "eigenvectors",
       "taughtBy": [
-        "eigen",
-        "vectors"
+        "eigen"
       ]
     },
     {
@@ -29986,8 +29964,7 @@
       "concept": "information-cascade-herding",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -30889,14 +30866,14 @@
       "concept": "monty-hall-problem",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
       "concept": "monty-hall-problem",
       "page": "probability-frequency",
       "taughtBy": [
+        "probability",
         "probability-vs-frequency"
       ]
     },
@@ -30904,8 +30881,7 @@
       "concept": "information-protocol",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -30919,8 +30895,7 @@
       "concept": "bertrands-box-paradox",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -30934,8 +30909,7 @@
       "concept": "boy-or-girl-paradox",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -31211,8 +31185,7 @@
       "concept": "leading-indicators-forecasting-record",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -33329,16 +33302,14 @@
       "concept": "confirmation-bias",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
       "concept": "motivated-reasoning",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -33880,8 +33851,7 @@
       "concept": "availability-representativeness",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -34051,8 +34021,7 @@
       "concept": "informational-normative-influence",
       "page": "bayes-updating",
       "taughtBy": [
-        "bayes",
-        "probability"
+        "bayes"
       ]
     },
     {
@@ -34416,6 +34385,7 @@
       "page": "statistical-inference",
       "taughtBy": [
         "confidence-interval",
+        "estimate",
         "hypothesis-testing"
       ]
     },
@@ -34500,45 +34470,45 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 5368791,
-  "questionsBytes": 173006,
-  "combinedBytes": 5541797,
-  "indexBytes": 98335,
+  "sizeBytes": 7619422,
+  "questionsBytes": 173026,
+  "combinedBytes": 7792448,
+  "indexBytes": 104088,
   "chunkBytes": {
-    "math.nodes": 81985,
-    "math.edges": 270562,
-    "math.questions": 36438,
+    "math.nodes": 81971,
+    "math.edges": 392209,
+    "math.questions": 36448,
     "waves.nodes": 159689,
-    "waves.edges": 302528,
+    "waves.edges": 544000,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
-    "circuits.edges": 109283,
+    "circuits.edges": 159645,
     "circuits.questions": 12351,
     "systems.nodes": 95361,
-    "systems.edges": 218570,
+    "systems.edges": 380153,
     "systems.questions": 21577,
-    "measurement.nodes": 120881,
-    "measurement.edges": 386388,
+    "measurement.nodes": 120902,
+    "measurement.edges": 625469,
     "measurement.questions": 30126,
     "matter.nodes": 133035,
-    "matter.edges": 170178,
+    "matter.edges": 349928,
     "matter.questions": 7898,
-    "life.nodes": 239934,
-    "life.edges": 277037,
+    "life.nodes": 239937,
+    "life.edges": 603387,
     "life.questions": 2806,
     "earth.nodes": 112655,
-    "earth.edges": 184163,
+    "earth.edges": 347549,
     "earth.questions": 6822,
     "computing.nodes": 515624,
-    "computing.edges": 564535,
+    "computing.edges": 1328134,
     "computing.questions": 2766,
     "society.nodes": 500131,
-    "society.edges": 757844,
+    "society.edges": 1332755,
     "society.questions": 3743,
     "tech.nodes": 90065,
-    "tech.edges": 173423,
+    "tech.edges": 375705,
     "trails": 16459,
-    "question-list": 28915,
+    "question-list": 28925,
     "titles.zh.math": 3598,
     "titles.zh.waves": 6739,
     "titles.zh.circuits": 1533,
@@ -34590,5 +34560,5 @@
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 125790
+  "upfrontBytes": 131543
 }

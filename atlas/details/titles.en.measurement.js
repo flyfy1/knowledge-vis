@@ -5,6 +5,7 @@ Bar Charts · Numbers Standing in a Row
 Clocks & Angles · A Race Between Two Hands
 Density
 Mean, Median, Mode · Three “Averages”, Three Stories
+Probability models
 Probability & frequency · the law of large numbers
 Axioms are chosen, consequences are not
 Binomial to normal
@@ -146,7 +147,6 @@ Markov chains
 Monte Carlo estimation
 Overfitting & bias-variance
 The Poisson Process
-Probability models
 Random Walks and the √t Law
 Risk Pooling & Insurance
 Signal detection theory · sensitivity d′ and criterion

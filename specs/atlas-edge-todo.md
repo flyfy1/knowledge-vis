@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4476 linked page pairs · 2825 covered by an atlas edge · 14 with no concept on one side · **1637 to do**.
+4476 linked page pairs · 3172 covered by an atlas edge · 14 with no concept on one side · **1290 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -40,10 +40,6 @@ anchor; a link to the page top has no anchor).
 ## 身体是怎么稳住的 / How the Body Keeps Things Steady → 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained
 
 - `body-in-balance#ch7` → `what-blood-pressure-means#ch3`: cardiac-output-budget → blood-pressure-regulation
-
-## 一部手机里的十个道理 / Ten Ideas Inside One Phone → 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple?
-
-- `inside-a-phone` → `how-paint-colours-mix#ch1`
 
 ## 钱是从哪里来的 / Where Money Comes From → 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
 
@@ -131,11 +127,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-soy-sauce-gets-its-flavor#ch6` → `why-spicy-is-not-a-taste#ch1`: soy-sauce-aroma-sources → ?
 
-## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择 / Titration Curve Explained: Equivalence Point, pKa, Indicator
-
-- `how-soy-sauce-gets-its-flavor#ch7` → `titration-curves`: amino-acid-nitrogen-label → ?
-- `how-soy-sauce-gets-its-flavor#ch10` → `titration-curves`
-
 ## 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `how-soy-sauce-gets-its-flavor#ch10` → `logistic-growth`
@@ -183,11 +174,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-compute-waits-for-memory#ch11` → `how-a-chatbot-writes`: memory-diagnostic-checklist → ?
 
-## NVMe 为什么这么快 / Why NVMe Is So Fast → 为什么计算一直在等内存 / Why Compute Waits for Memory
-
-- `why-nvme-is-fast#ch2` → `why-compute-waits-for-memory#ch4`: nvme-pcie-lanes-littles-law → memory-wall-littles-law
-- `why-nvme-is-fast` → `why-compute-waits-for-memory#ch4`: ? → memory-wall-littles-law
-
 ## NVMe 为什么这么快 / Why NVMe Is So Fast → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
 
 - `why-nvme-is-fast` → `switches-that-compute#ch7`: ? → clock-counter
@@ -200,10 +186,6 @@ anchor; a link to the page top has no anchor).
 ## 硬盘里到底是什么 / What a Drive Is Made Of → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
 
 - `what-a-drive-is-made-of#ch5` → `how-soy-sauce-gets-its-flavor#ch5`: flash-endurance-ecc-tbw → soy-sauce-browning
-
-## 硬盘里到底是什么 / What a Drive Is Made Of → PCIe 为什么能一代一代翻倍 / Why PCIe Keeps Doubling
-
-- `what-a-drive-is-made-of#ch7` → `how-pcie-works`: storage-interface-layer-map → ?
 
 ## 硬盘里到底是什么 / What a Drive Is Made Of → 为什么计算一直在等内存 / Why Compute Waits for Memory
 
@@ -232,35 +214,14 @@ anchor; a link to the page top has no anchor).
 - `storage-over-a-network` → `how-sata-works`
 - `storage-over-a-network#ch11` → `how-sata-works`: network-storage-checklist → ?
 
-## 隔着网线的硬盘 / Drives Across a Wire → 为什么计算一直在等内存 / Why Compute Waits for Memory
-
-- `storage-over-a-network#ch10` → `why-compute-waits-for-memory#ch10`: network-storage-frontier → memory-wall-frontier-2026
-
 ## 隔着网线的硬盘 / Drives Across a Wire → 移动硬盘为什么跑不满 / Why a USB Drive Never Hits Its Label
 
 - `storage-over-a-network#ch11` → `how-usb-drives-talk`: network-storage-checklist → ?
 - `storage-over-a-network#ch11` → `how-usb-drives-talk#ch6`: network-storage-checklist → usb-bridge-translation-bottleneck
 
-## PCIe 为什么能一代一代翻倍 / Why PCIe Keeps Doubling → 隔着网线的硬盘 / Drives Across a Wire
-
-- `how-pcie-works#ch4` → `storage-over-a-network#ch4`: pcie-flow-control → fibre-channel-credits
-- `how-pcie-works#ch5` → `storage-over-a-network#ch6`: pcie-ack-nak → rdma-roce-lossless
-
 ## PCIe 为什么能一代一代翻倍 / Why PCIe Keeps Doubling → 频率响应与滤波 · 按频率挑食的盒子 / Frequency Response & Filters · A Box That Eats by Frequency
 
 - `how-pcie-works#ch8` → `frequency-response`: pcie-channel-loss → ?
-
-## PCIe 为什么能一代一代翻倍 / Why PCIe Keeps Doubling → 服务器硬盘为什么用 SAS / Why Server Drives Use SAS
-
-- `how-pcie-works#ch10` → `how-sas-works#ch9`: pcie-flit → sas4-fec
-
-## PCIe 为什么能一代一代翻倍 / Why PCIe Keeps Doubling → 硬盘里到底是什么 / What a Drive Is Made Of
-
-- `how-pcie-works#ch12` → `what-a-drive-is-made-of#ch7`: pcie-summary → storage-interface-layer-map
-
-## 电脑里的零件是怎么连起来的 / How the Parts of a Computer Are Wired Together → 雷电接口是怎么工作的 / How Thunderbolt Works
-
-- `how-a-computer-is-wired#ch10` → `how-thunderbolt-works`: reading-a-system → ?
 
 ## 电脑里的零件是怎么连起来的 / How the Parts of a Computer Are Wired Together → NVMe 为什么这么快 / Why NVMe Is So Fast
 
@@ -270,29 +231,14 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-computer-is-wired#ch10` → `what-a-drive-is-made-of#ch7`: reading-a-system → storage-interface-layer-map
 
-## CPU 是怎么运行一个程序的 / How a CPU Runs a Program → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
-
-- `how-a-cpu-runs-a-program#ch4` → `from-truth-tables-to-an-alu#ch7`: single-cycle-datapath → ?
-
 ## CPU 是怎么运行一个程序的 / How a CPU Runs a Program → CPU 的三级缓存是怎么工作的 / How a CPU's Three Levels of Cache Work
 
 - `how-a-cpu-runs-a-program#ch7` → `how-cpu-caches-work`: data-hazard-forwarding → ?
 - `how-a-cpu-runs-a-program#ch12` → `how-cpu-caches-work`: reading-code-speed → ?
 
-## CPU 是怎么运行一个程序的 / How a CPU Runs a Program → CPU 是怎么算小数的，又怎么一次算一排 / How a CPU Does Math: Real Numbers, and Many at Once
-
-- `how-a-cpu-runs-a-program#ch11` → `how-a-cpu-does-math#ch9`: isa-frontier-2026 → simd-masks
-- `how-a-cpu-runs-a-program#ch12` → `how-a-cpu-does-math`: reading-code-speed → ?
-
 ## 虚拟内存是怎么工作的 / How Virtual Memory Works → 多个核心怎么共用一块内存 / How Cores Share Memory
 
 - `how-virtual-memory-works#ch13` → `how-cores-share-memory`: vm-checklist → ?
-
-## CPU 是怎么猜着往前跑的 / How a CPU Guesses Ahead → CPU 的三级缓存是怎么工作的 / How a CPU's Three Levels of Cache Work
-
-- `how-a-cpu-guesses-ahead#ch9` → `how-cpu-caches-work#ch8`: window-size → cache-prefetch
-- `how-a-cpu-guesses-ahead#ch12` → `how-cpu-caches-work#ch10`: reading-branchy-code → cache-latency-staircase
-- `how-a-cpu-guesses-ahead#ch12` → `how-cpu-caches-work`: reading-branchy-code → ?
 
 ## 多个核心怎么共用一块内存 / How Cores Share Memory → 分布式系统 · 多个副本如何像一个值 / Distributed Systems · How Replicas Behave Like One Value
 
@@ -301,19 +247,6 @@ anchor; a link to the page top has no anchor).
 ## 多个核心怎么共用一块内存 / How Cores Share Memory → 为什么计算一直在等内存 / Why Compute Waits for Memory
 
 - `how-cores-share-memory#ch12` → `why-compute-waits-for-memory#ch5`: shared-data-checklist → amdahl-gustafson-bus-cap
-
-## CPU 是怎么算小数的，又怎么一次算一排 / How a CPU Does Math: Real Numbers, and Many at Once → CPU 是怎么运行一个程序的 / How a CPU Runs a Program
-
-- `how-a-cpu-does-math` → `how-a-cpu-runs-a-program`
-- `how-a-cpu-does-math#ch14` → `how-a-cpu-runs-a-program`
-
-## CPU 是怎么算小数的，又怎么一次算一排 / How a CPU Does Math: Real Numbers, and Many at Once → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
-
-- `how-a-cpu-does-math#ch14` → `from-truth-tables-to-an-alu`
-
-## 内存是怎么和 CPU 说话的 / How Memory Talks to the CPU → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
-
-- `how-memory-talks#ch1` → `switches-that-compute#ch6`: dram-refresh → latch-metastability
 
 ## 芯片之间怎么共用内存 / How Chips Share Memory → CPU 的三级缓存是怎么工作的 / How a CPU's Three Levels of Cache Work
 
@@ -328,11 +261,6 @@ anchor; a link to the page top has no anchor).
 - `how-a-gpu-computes#ch10` → `how-pcie-works`: gpu-memory-hierarchy → ?
 - `how-a-gpu-computes#ch12` → `how-pcie-works`: gpu-code-checklist → ?
 
-## 电脑是怎么开机的 / How a Computer Boots → CPU 是怎么运行一个程序的 / How a CPU Runs a Program
-
-- `how-a-computer-boots#ch2` → `how-a-cpu-runs-a-program`: reset-vector → ?
-- `how-a-computer-boots#ch14` → `how-a-cpu-runs-a-program`: boot-troubleshooting → ?
-
 ## 电脑是怎么开机的 / How a Computer Boots → 多个核心怎么共用一块内存 / How Cores Share Memory
 
 - `how-a-computer-boots#ch11` → `how-cores-share-memory`: kernel-handoff-smp → ?
@@ -340,10 +268,6 @@ anchor; a link to the page top has no anchor).
 ## 电脑是怎么开机的 / How a Computer Boots → 雷电接口是怎么工作的 / How Thunderbolt Works
 
 - `how-a-computer-boots#ch11` → `how-thunderbolt-works#ch8`: kernel-handoff-smp → thunderbolt-dma-iommu
-
-## 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware → CPU 是怎么猜着往前跑的 / How a CPU Guesses Ahead
-
-- `how-the-os-talks-to-hardware#ch1` → `how-a-cpu-guesses-ahead#ch10`: privilege-levels → spectre
 
 ## 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware → CPU 的三级缓存是怎么工作的 / How a CPU's Three Levels of Cache Work
 
@@ -455,6 +379,10 @@ anchor; a link to the page top has no anchor).
 
 - `monte-carlo#step3` → `convolution#step3`: montecarlo → ?
 
+## 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `monte-carlo#step6` → `bayes-updating#step4`
+
 ## 拉普拉斯与 ROC · 给频率配一个寿命 / Laplace Transform & ROC · Giving Frequencies a Lifespan → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
 
 - `laplace#step4` → `inverted-pendulum#step2`: poles → feedback
@@ -498,6 +426,10 @@ anchor; a link to the page top has no anchor).
 ## 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn → Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle
 
 - `eigenvectors#step6` → `z-transform#step4`
+
+## 熵 · 惊讶的平均值 / Entropy · The Average of Surprise → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `entropy#step6` → `bayes-updating#step2`
 
 ## 熵 · 惊讶的平均值 / Entropy · The Average of Surprise → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
@@ -553,7 +485,7 @@ anchor; a link to the page top has no anchor).
 
 ## 勾股定理 · 一步一交互 / The Pythagorean Theorem · One Interaction at a Time → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
 
-- `pythagoras#step6` → `eigenvectors#step1`: ? → eigen, vectors
+- `pythagoras#step6` → `eigenvectors#step1`: ? → eigen
 
 ## 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
 
@@ -756,10 +688,6 @@ anchor; a link to the page top has no anchor).
 
 - `step-response#step3` → `why-3d-prints-fail#ch8`
 
-## 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1? → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
-
-- `genetics-probability#step3` → `why-probability-fools-us#ch5`: ? → boy-or-girl-paradox
-
 ## 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1? → 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour
 
 - `genetics-probability#step4` → `natural-selection#step4`
@@ -767,11 +695,6 @@ anchor; a link to the page top has no anchor).
 ## 物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用 / Membrane Transport and Osmosis: Passive vs Active Transport → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 
 - `membrane-transport#step0` → `kinetic-theory#step1`
-
-## 物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用 / Membrane Transport and Osmosis: Passive vs Active Transport → 酶：怎样起作用，受什么影响，酶活力单位怎么算 / Enzymes: How They Work, What Affects Them, Enzyme Units
-
-- `membrane-transport#step1` → `enzymes#step1`: ? → enzymes
-- `membrane-transport#step5` → `enzymes#step1`: ? → enzymes
 
 ## 物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用 / Membrane Transport and Osmosis: Passive vs Active Transport → 溶解与饱和 / Dissolution & Saturation
 
@@ -785,10 +708,6 @@ anchor; a link to the page top has no anchor).
 
 - `kepler-orbits#step0` → `seasons-orbit#step0`: kepler-orbits → ?
 - `kepler-orbits#step6` → `seasons-orbit#step0`
-
-## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 数学是发明的还是发现的？ / Is Math Invented or Discovered?
-
-- `kepler-orbits#step3` → `is-math-invented-or-discovered#ch10`
 
 ## 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples → 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
 
@@ -954,14 +873,6 @@ anchor; a link to the page top has no anchor).
 - `doppler-effect#step7` → `sound-waves#step2`
 - `doppler-effect#step5` → `sound-waves#step1`: ? → sound-waves
 - `doppler-effect#step5` → `sound-waves#step2`
-
-## 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
-
-- `doppler-effect#step6` → `what-dark-matter-is#ch2`: ? → galaxy-rotation-curve
-
-## 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
-
-- `doppler-effect#step7` → `how-we-see-inside-the-body#ch4`
 
 ## 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
 
@@ -1256,10 +1167,6 @@ anchor; a link to the page top has no anchor).
 
 - `circle-intro#step5` → `area-model#step1`: ? → area-model-multiplication
 
-## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero
-
-- `clock-angles#step0` → `why-an-hour-has-sixty-minutes#ch2`
-
 ## 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands → 为什么有白天和黑夜？地球自转与昼夜交替的原因 / What Causes Day and Night? The Earth’s Rotation Explained
 
 - `clock-angles#step1` → `day-night-rotation#step4`: clock-angles → ?
@@ -1288,9 +1195,17 @@ anchor; a link to the page top has no anchor).
 
 - `decision-trees#step5` → `binary-search#step1`
 
+## 决策树算法：信息增益怎么算，例题与图解 / Decision Tree Algorithm: Entropy, Information Gain, Example → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `decision-trees#step5` → `bayes-updating#step1`: ? → bayes
+
 ## 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map → 线性变换（线性映射）：矩阵、行列式与算例 / Linear Map (Linear Transformation): Matrix and Examples
 
 - `embeddings#step5` → `linear-transform#step1`
+
+## 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
+
+- `embeddings#step5` → `eigenvectors#step5`
 
 ## 浮与沉 · 排开的水托住了谁 / Float & Sink · What the Displaced Water Holds Up → 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
 
@@ -1393,14 +1308,6 @@ anchor; a link to the page top has no anchor).
 ## 多边形内角和公式：(n − 2) × 180°，推导、例题与角度表 / Interior Angles of a Polygon: Sum Formula, Table, Examples → 勾股定理 · 一步一交互 / The Pythagorean Theorem · One Interaction at a Time
 
 - `polygon-angles#step9` → `pythagoras#step2`
-
-## 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
-
-- `probability-frequency#step5` → `probability-distribution#step0`: ? → probability-distribution
-
-## 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
-
-- `probability-frequency#step5` → `central-limit-theorem#step1`: ? → gaussian
 
 ## 实数与数轴 · √2 落在哪一点 / Real Numbers & the Number Line · Where √2 Lands → 无穷大有大小吗？希尔伯特旅馆讲清楚 / Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained
 
@@ -1517,10 +1424,6 @@ anchor; a link to the page top has no anchor).
 
 - `binomial-normal#step5` → `probability-distribution#step1`
 
-## 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
-
-- `binomial-normal#step5` → `probability-frequency#step0`
-
 ## 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve → 反比例函数：什么是成反比，公式 y = k/x、图像和例题 / Inversely Proportional: Meaning, Formula and Examples
 
 - `blackbody-radiation#step2` → `inverse-proportion#step2`: ? → inverse-proportion
@@ -1550,10 +1453,6 @@ anchor; a link to the page top has no anchor).
 
 - `carbon-cycle#step5` → `energy-pyramid#step0`
 
-## 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency → 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
-
-- `carnot-cycle#step0` → `why-the-industrial-revolution-started-in-britain#ch7`: ? → steam-engine-duty-efficiency
-
 ## 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency → 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far
 
 - `carnot-cycle#step6` → `which-way-reactions-go#ch1`: ? → spontaneity-total-entropy
@@ -1582,10 +1481,6 @@ anchor; a link to the page top has no anchor).
 ## 排列与组合 · 数清楚有多少种 / Permutations & Combinations · Counting How Many Ways → 数论与组合 · 把结构算出来 / Number Theory & Counting · Compute the Structure
 
 - `counting-permutations#step5` → `number-combinatorics#step2`: ? → counting-permutations
-
-## 排列与组合 · 数清楚有多少种 / Permutations & Combinations · Counting How Many Ways → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
-
-- `counting-permutations#step5` → `probability-frequency#step0`
 
 ## 双缝实验 · 一颗一颗的粒子，也走出干涉条纹 / The Double-Slit Experiment · Single Particles Still Build Fringes → 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets
 
@@ -1634,17 +1529,9 @@ anchor; a link to the page top has no anchor).
 
 - `gravity-orbits#step5` → `cosmology-expansion#step0`
 
-## 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin → 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
-
-- `hypothesis-testing#step0` → `what-entanglement-is#ch7`: hypothesis-testing → bell-test-loopholes
-
 ## 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
 - `hypothesis-testing#step5` → `binomial-normal#step0`
-
-## 马尔可夫链：转移矩阵、稳态分布和例子 / Markov Chains Explained: Transition Matrix, Steady State, Examples → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
-
-- `markov-chains#step8` → `probability-frequency#step4`
 
 ## 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
 
@@ -1725,7 +1612,7 @@ anchor; a link to the page top has no anchor).
 
 ## 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
-- `regression-correlation#step5` → `statistical-inference#step1`
+- `regression-correlation#step5` → `statistical-inference#step1`: ? → estimate
 
 ## 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually → v-t 图像怎么看？斜率是加速度，面积是位移 / Velocity–Time Graph: Slope, Area, Distance and Examples
 
@@ -1813,10 +1700,6 @@ anchor; a link to the page top has no anchor).
 - `sound-waves#step1` → `doppler-effect#step1`: sound-waves → ?
 - `sound-waves#step6` → `doppler-effect#step1`
 
-## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
-
-- `sound-waves#step1` → `how-we-see-inside-the-body`: sound-waves → ?
-
 ## 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness → 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums
 
 - `sound-waves#step3` → `how-instruments-make-sound#ch9`: ? → attack-transient-recognition
@@ -1887,10 +1770,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-brunelleschis-dome-was-built#ch1` → `how-perspective-works#ch1`: ? → picture-plane-projection
 
-## 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built? → 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour
-
-- `how-brunelleschis-dome-was-built#ch8` → `how-the-pyramids-were-built`
-
 ## 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built? → 比萨斜塔为什么是斜的，却不倒？ / Why Does the Leaning Tower of Pisa Lean, and Why Hasn't It Fallen?
 
 - `how-brunelleschis-dome-was-built#ch9` → `why-the-tower-of-pisa-leans#ch10`: ? → soil-structure-frontier
@@ -1898,10 +1777,6 @@ anchor; a link to the page top has no anchor).
 ## 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built? → 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes?
 
 - `how-brunelleschis-dome-was-built#ch10` → `how-buildings-survive-earthquakes#ch5`: masonry-dome-frontier → soft-storey-mechanism
-
-## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 一部手机里的十个道理 / Ten Ideas Inside One Phone
-
-- `how-paint-colours-mix#ch1` → `inside-a-phone#screen`: ? → metamerism-rgb-subpixels
 
 ## 什么颜色加什么颜色等于紫色、棕色？ / What Colors Make Brown or Purple? → 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture?
 
@@ -1911,17 +1786,13 @@ anchor; a link to the page top has no anchor).
 
 - `how-paint-colours-mix#ch6` → `exponents-logarithms#step2`: tinting-strength → exp-log
 
-## 颜色到底是什么 / What Colour Is → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
-
-- `what-colour-is#ch1` → `what-travels-through-empty-space#ch7`: cone-response-trichromacy → em-spectrum-photon-energy
-
 ## 颜色到底是什么 / What Colour Is → 为什么有些音放在一起好听 / Why Some Notes Sound Good Together
 
 - `what-colour-is#ch1` → `why-notes-sound-good-together#ch1`: cone-response-trichromacy → harmonics-and-timbre
 
-## 颜色到底是什么 / What Colour Is → JPG 为什么这么小？图片为什么越传越模糊？ / How Does JPEG Compression Work, and Why Do Photos Lose Quality?
+## 颜色到底是什么 / What Colour Is → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
 
-- `what-colour-is#ch1` → `how-jpeg-shrinks-a-photo#ch5`: cone-response-trichromacy → jpeg-coarse-colour
+- `what-colour-is#ch2` → `eigenvectors#step1`: chromaticity-diagram-colour-space → eigen
 
 ## 颜色到底是什么 / What Colour Is → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -1935,29 +1806,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-animation-works#ch6` → `resonance#step1`: overlapping-action → ?
 
-## 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out → Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene
-
-- `how-animation-works#ch7` → `how-threejs-draws-a-scene#ch12`: keyframes-inbetweening → raycaster-picking, quaternion-slerp
-
 ## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture?
 
 - `how-film-editing-works#ch1` → `how-a-camera-makes-a-picture#ch4`: apparent-motion-flicker → shutter-motion-blur
-
-## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
-
-- `how-film-editing-works#ch4` → `how-perspective-works#ch6`: axis-of-action → camera-distance-perspective
-
-## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”
-
-- `how-film-editing-works#ch7` → `signal-detection#step3`: edit-change-blindness → signal-detection-theory
-
-## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 为什么有的东西会火，大多数不会 / Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts
-
-- `how-film-editing-works#ch10` → `why-some-things-go-viral#ch10`: film-editing-frontier → virality-frontier
-
-## 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works → 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention
-
-- `how-film-editing-works#ch10` → `what-switching-tasks-costs#ch8`: film-editing-frontier → media-multitasking-evidence
 
 ## 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums → 黑胶唱片原理：唱片为什么能发出声音？ / How Do Vinyl Records Work? One Groove, a Whole Band
 
@@ -2017,10 +1868,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-rhythm-moves-us#ch5` → `sound-waves#step0`: polyrhythm-lcm → ?
 
-## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 降噪耳机原理：声音是怎么被抵消的 / How Does Noise Cancelling Work? Headphones That Subtract Sound
-
-- `why-rhythm-moves-us#ch7` → `how-noise-cancelling-works#ch7`: sensorimotor-synchronisation → adaptive-filter-lms
-
 ## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 大脑是怎么分工的 / Parts of the Brain and What They Do
 
 - `why-rhythm-moves-us#ch8` → `how-the-brain-divides-its-work#ch11`
@@ -2069,17 +1916,13 @@ anchor; a link to the page top has no anchor).
 
 - `how-perspective-works#ch4` → `linear-transform#step0`: ? → matrix-transform
 
-## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene
-
-- `how-perspective-works#ch4` → `how-threejs-draws-a-scene#ch4`: ? → projection-depth-precision
-
-## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works
-
-- `how-perspective-works#ch6` → `how-film-editing-works#ch4`: camera-distance-perspective → axis-of-action
-
 ## 一张平的画，为什么看着有远近？ / How Does Perspective Work? → 天为什么是蓝的 / Why Is the Sky Blue?
 
 - `how-perspective-works#ch8` → `why-the-sky-is-blue#ch6`: ? → sky-gradient-horizon-white
+
+## 密铺：哪些图形能铺满地面，为什么只有 17 种花纹 / What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats → 周长 vs 面积 · 一根绳子两种账 / Perimeter vs Area · One Rope, Two Ledgers
+
+- `which-shapes-tile-a-floor#ch2` → `perimeter-area`
 
 ## 密铺：哪些图形能铺满地面，为什么只有 17 种花纹 / What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats → 线性变换（线性映射）：矩阵、行列式与算例 / Linear Map (Linear Transformation): Matrix and Examples
 
@@ -2101,10 +1944,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-bacteria-beat-antibiotics#ch1` → `how-cells-divide#ch2`: bacterial-cell-vs-virus → cell-cycle-phases
 
-## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 食物为什么会变质，保质期说的又是什么 / Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does
-
-- `how-bacteria-beat-antibiotics#ch1` → `why-food-goes-bad#ch2`: bacterial-cell-vs-virus → ?
-
 ## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
 
 - `how-bacteria-beat-antibiotics#ch8` → `how-vaccines-work`
@@ -2113,18 +1952,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-bacteria-beat-antibiotics#ch10` → `how-to-read-a-medical-study`: antimicrobial-resistance-frontier → ?
 
-## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
-
-- `how-bacteria-beat-antibiotics#ch11` → `how-the-immune-system-decides#ch8`: ? → allergy-ige-mast-cells
-
-## 细胞是怎么分裂的 / How Cells Divide → 桥为什么不塌 / Why Bridges Stand
-
-- `how-cells-divide#ch1` → `why-bridges-stand#ch5`: ? → square-cube-structural-scaling
-
-## 细胞是怎么分裂的 / How Cells Divide → 基因是怎么决定性状的 / How Genes Become Traits
-
-- `how-cells-divide#ch2` → `how-genes-become-traits#ch2`: cell-cycle-phases → cell-differentiation-same-genome
-
 ## 细胞是怎么分裂的 / How Cells Divide → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
 
 - `how-cells-divide#ch2` → `how-bacteria-beat-antibiotics#ch1`: cell-cycle-phases → bacterial-cell-vs-virus
@@ -2132,10 +1959,6 @@ anchor; a link to the page top has no anchor).
 ## 细胞是怎么分裂的 / How Cells Divide → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
 - `how-cells-divide#ch6` → `exponents-logarithms#step0`: mitosis-stages → ?
-
-## 细胞是怎么分裂的 / How Cells Divide → 进化是怎么发生的 / How Evolution Works
-
-- `how-cells-divide#ch9` → `how-evolution-works#ch2`: ? → sources-of-genetic-variation
 
 ## 细胞是怎么分裂的 / How Cells Divide → 人为什么会变老 / Why We Age
 
@@ -2166,21 +1989,9 @@ anchor; a link to the page top has no anchor).
 - `how-cells-make-energy#ch2` → `why-weight-is-hard-to-lose#ch1`
 - `how-cells-make-energy#ch9` → `why-weight-is-hard-to-lose#ch3`: ? → metabolic-adaptation
 
-## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 身体是怎么稳住的 / How the Body Keeps Things Steady
-
-- `how-cells-make-energy#ch9` → `body-in-balance#ch3`: ? → alcohol-zero-order
-
-## 细胞呼吸：食物是怎么变成 ATP 的 / Cellular Respiration Explained: How Cells Turn Food into ATP → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
-
-- `how-cells-make-energy#ch10` → `how-bacteria-beat-antibiotics#ch2`: mitochondria-frontier → ?
-
 ## 基因是怎么决定性状的 / How Genes Become Traits → 原子为什么会粘在一起 / Why Atoms Stick Together
 
 - `how-genes-become-traits#ch1` → `why-atoms-stick-together#ch9`: ? → protein-folding-hp
-
-## 基因是怎么决定性状的 / How Genes Become Traits → 细胞是怎么分裂的 / How Cells Divide
-
-- `how-genes-become-traits#ch2` → `how-cells-divide#ch3`: cell-differentiation-same-genome → ?
 
 ## 基因是怎么决定性状的 / How Genes Become Traits → 进化是怎么发生的 / How Evolution Works
 
@@ -2207,10 +2018,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-evolution-works#ch3` → `logistic-growth#step2`: selection-coefficient-fixation → logistic-growth
 
-## 进化是怎么发生的 / How Evolution Works → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
-
-- `how-evolution-works#ch3` → `why-farming-began#ch4`: selection-coefficient-fixation → domestication-syndrome
-
 ## 进化是怎么发生的 / How Evolution Works → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
 - `how-evolution-works#ch4` → `binomial-normal#step2`: genetic-drift → ?
@@ -2219,17 +2026,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-evolution-works#ch6` → `what-killed-the-dinosaurs#ch1`: common-ancestry-phylogeny → ?
 
-## 进化是怎么发生的 / How Evolution Works → 人为什么会变老 / Why We Age
-
-- `how-evolution-works#ch9` → `why-we-age#ch3`: ? → antagonistic-pleiotropy
-
 ## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 进化是怎么发生的 / How Evolution Works
 
 - `what-killed-the-dinosaurs#ch1` → `how-evolution-works#ch6`: ? → common-ancestry-phylogeny
-
-## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
-
-- `what-killed-the-dinosaurs#ch4` → `how-carbon-dating-works#ch9`: chicxulub-impact → ?
 
 ## 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
 
@@ -2271,22 +2070,9 @@ anchor; a link to the page top has no anchor).
 
 - `what-plastic-is#ch3` → `materials-science#step1`: ? → stress-strain
 
-## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count
-
-- `what-plastic-is#ch4` → `isomers#step1`: glass-transition-crystallinity → isomers
-
-## 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean? → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
-
-- `what-plastic-is#ch11` → `carbon-cycle#step2`: plastics-frontier → carbon-cycle
-
 ## 原子为什么会粘在一起 / Why Atoms Stick Together → 密铺：哪些图形能铺满地面，为什么只有 17 种花纹 / What Is a Tessellation? Which Shapes Tile, the 17 Patterns and the Tile That Never Repeats
 
 - `why-atoms-stick-together#ch4` → `which-shapes-tile-a-floor#ch6`: polar-to-ionic-bond, madelung-lattice-energy → crystallographic-restriction
-
-## 原子为什么会粘在一起 / Why Atoms Stick Together → 同分异构体：定义、类型、判断方法与数目（附例题） / Isomers: Definition, Types, Examples and How to Count
-
-- `why-atoms-stick-together#ch8` → `isomers`: structure-determines-properties, polymer-entropic-spring → ?
-- `why-atoms-stick-together#ch11` → `isomers`: four-questions-for-a-material → ?
 
 ## 原子为什么会粘在一起 / Why Atoms Stick Together → 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge
 
@@ -2321,11 +2107,6 @@ anchor; a link to the page top has no anchor).
 ## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
 
 - `which-way-reactions-go#ch2` → `carnot-cycle#step4`: entropy-counting-microstates → carnot-cycle
-
-## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away”
-
-- `which-way-reactions-go#ch3` → `why-fusion-is-hard#ch2`: boltzmann-factor → coulomb-barrier
-- `which-way-reactions-go#ch3` → `why-fusion-is-hard#ch3`: boltzmann-factor → gamow-peak-reactivity
 
 ## 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far → 溶解与饱和 / Dissolution & Saturation
 
@@ -2376,26 +2157,9 @@ anchor; a link to the page top has no anchor).
 
 - `why-salt-melts-ice#ch1` → `frozen-bubble#step0`: ? → frozen-bubble
 
-## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 原子为什么会粘在一起 / Why Atoms Stick Together
-
-- `why-salt-melts-ice#ch2` → `why-atoms-stick-together#ch7`: ? → intermolecular-forces, lennard-jones-md
-
-## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
-
-- `why-salt-melts-ice#ch3` → `how-ocean-currents-work#ch4`: freezing-point-depression → thermohaline-circulation
-
 ## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
 - `why-salt-melts-ice#ch7` → `why-oil-and-water-dont-mix#ch8`: ice-cream-frozen-fraction → ?
-
-## 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
-
-- `why-salt-melts-ice#ch9` → `why-concrete-hardens#ch8`: ? → concrete-carbonation-corrosion
-
-## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 孩子是怎么学会说话的 / How Children Learn to Talk
-
-- `how-children-learn-to-count` → `how-children-learn-to-talk`
-- `how-children-learn-to-count#ch4` → `how-children-learn-to-talk#ch3`: give-n-knower-levels → vocabulary-explosion-model
 
 ## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 孩子是怎么学会认字和阅读的？ / How Do Children Learn to Read?
 
@@ -2427,10 +2191,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-children-learn-to-read` → `how-children-learn-to-count`
 
-## 孩子是怎么学会认字和阅读的？ / How Do Children Learn to Read? → 管教：什么真的管用 / Discipline: What Actually Works
-
-- `how-children-learn-to-read#ch3` → `discipline-that-works#ch5`: letter-sound-decoding → effect-size-overlap
-
 ## 孩子是怎么学会认字和阅读的？ / How Do Children Learn to Read? → 大脑是怎么分工的 / Parts of the Brain and What They Do
 
 - `how-children-learn-to-read#ch9` → `how-the-brain-divides-its-work`
@@ -2439,22 +2199,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-children-learn-to-talk` → `why-children-melt-down`
 
-## 孩子是怎么学会说话的 / How Children Learn to Talk → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
-
-- `how-children-learn-to-talk#ch1` → `do-animals-have-language#ch9`: statistical-word-segmentation → recursion-in-language
-
-## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子的画为什么是那个样子？ / Why Do Children Draw That Way?
-
-- `how-children-learn-to-talk#ch4` → `why-children-draw-that-way#ch4`: vocabulary-norms-variability → dual-representation-symbols
-
-## 孩子是怎么学会说话的 / How Children Learn to Talk → 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure?
-
-- `how-children-learn-to-talk#ch4` → `what-tests-measure#ch1`: vocabulary-norms-variability → iq-score-norms
-
-## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子是怎么学会数数的？ / How Do Children Learn to Count?
-
-- `how-children-learn-to-talk#ch7` → `how-children-learn-to-count#ch6`: ? → number-word-regularity
-
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 孩子是怎么学会认字和阅读的？ / How Do Children Learn to Read?
 
 - `how-children-learn-to-talk#ch7` → `how-children-learn-to-read#ch6`: ? → learning-chinese-characters
@@ -2462,13 +2206,6 @@ anchor; a link to the page top has no anchor).
 ## 孩子是怎么学会说话的 / How Children Learn to Talk → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
 
 - `how-children-learn-to-talk#ch8` → `how-attachment-works#ch7`: ? → attachment-stability-prototype
-
-## 孩子的画为什么是那个样子？ / Why Do Children Draw That Way? → 孩子是怎么学会说话的 / How Children Learn to Talk
-
-- `why-children-draw-that-way` → `how-children-learn-to-talk`
-- `why-children-draw-that-way#ch1` → `how-children-learn-to-talk#ch4`: scribble-to-shape → vocabulary-norms-variability
-- `why-children-draw-that-way#ch4` → `how-children-learn-to-talk#ch3`: dual-representation-symbols → vocabulary-explosion-model
-- `why-children-draw-that-way#ch10` → `how-children-learn-to-talk#ch5`: ? → language-input-quantity-quality
 
 ## 孩子的画为什么是那个样子？ / Why Do Children Draw That Way? → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
 
@@ -2491,19 +2228,6 @@ anchor; a link to the page top has no anchor).
 - `can-children-wait` → `why-children-melt-down`
 - `can-children-wait#ch6` → `why-children-melt-down#ch3`: executive-function-components → emotion-regulation-development
 
-## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 管教：什么真的管用 / Discipline: What Actually Works
-
-- `can-children-wait` → `discipline-that-works`
-- `can-children-wait#ch8` → `discipline-that-works#ch5`: executive-function-training-transfer → effect-size-overlap
-- `can-children-wait#ch11` → `discipline-that-works#ch4`: ? → partial-reinforcement-extinction-burst
-
-## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
-
-- `can-children-wait` → `how-habits-form`
-- `can-children-wait#ch7` → `how-habits-form#ch1`: self-control-culture → habit-vs-goal-directed
-- `can-children-wait#ch9` → `how-habits-form#ch7`
-- `can-children-wait#ch11` → `how-habits-form#ch8`
-
 ## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
 
 - `can-children-wait#ch2` → `numbers-lie#c1`: ? → regression-to-the-mean
@@ -2512,10 +2236,6 @@ anchor; a link to the page top has no anchor).
 
 - `can-children-wait#ch4` → `expected-value#step1`: ? → expected-value
 
-## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
-
-- `can-children-wait#ch5` → `how-attachment-works#ch3`: rational-waiting-trust → strange-situation-patterns
-
 ## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
 
 - `can-children-wait#ch7` → `why-we-go-along`: self-control-culture → ?
@@ -2523,14 +2243,6 @@ anchor; a link to the page top has no anchor).
 ## 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait? → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `can-children-wait#ch11` → `what-sleep-does`
-
-## 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality? → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
-
-- `does-birth-order-shape-personality#ch4` → `numbers-lie#c5`: within-family-comparison → simpsons-paradox
-
-## 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality? → 基因是怎么决定性状的 / How Genes Become Traits
-
-- `does-birth-order-shape-personality#ch7` → `how-genes-become-traits#ch7`: ? → heritability
 
 ## 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality? → 人口为什么会变少、变老 / Why Populations Shrink and Age
 
@@ -2556,10 +2268,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-attachment-works#ch10` → `how-children-learn-to-talk`: attachment-frontier → ?
 
-## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
-
-- `how-attachment-works#ch10` → `can-children-wait#ch5`: attachment-frontier → rational-waiting-trust
-
 ## 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
 
 - `why-children-melt-down` → `can-children-wait`
@@ -2569,11 +2277,6 @@ anchor; a link to the page top has no anchor).
 ## 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `why-children-melt-down#ch4` → `what-stress-does#ch9`: co-regulation-mismatch-repair → ?
-
-## 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained → 大脑是怎么分工的 / Parts of the Brain and What They Do
-
-- `why-we-cannot-remember-being-babies#ch2` → `how-the-brain-divides-its-work#ch1`: infant-episodic-encoding → brain-regions-overview
-- `why-we-cannot-remember-being-babies#ch2` → `how-the-brain-divides-its-work#ch8`: infant-episodic-encoding → fmri-bold-signal
 
 ## 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
@@ -2589,10 +2292,6 @@ anchor; a link to the page top has no anchor).
 
 - `discipline-that-works#ch4` → `what-keeps-us-going#ch6`: partial-reinforcement-extinction-burst → overjustification-crowding-out
 
-## 管教：什么真的管用 / Discipline: What Actually Works → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
-
-- `discipline-that-works#ch5` → `can-children-wait#ch8`: effect-size-overlap → executive-function-training-transfer
-
 ## 管教：什么真的管用 / Discipline: What Actually Works → 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1?
 
 - `discipline-that-works#ch6` → `genetics-probability#step1`: physical-punishment-evidence → mendelian-inheritance
@@ -2601,58 +2300,9 @@ anchor; a link to the page top has no anchor).
 
 - `from-truth-tables-to-an-alu` → `how-everything-becomes-bits`
 
-## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
-
-- `from-truth-tables-to-an-alu#ch2` → `how-arguments-work#ch3`: sum-of-products → conditional-reasoning-forms
-
-## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → CPU 是怎么运行一个程序的 / How a CPU Runs a Program
-
-- `from-truth-tables-to-an-alu#ch5` → `how-a-cpu-runs-a-program#ch5`: carry-lookahead → clock-set-by-slowest
-- `from-truth-tables-to-an-alu#ch8` → `how-a-cpu-runs-a-program#ch4`: ? → single-cycle-datapath
-- `from-truth-tables-to-an-alu#ch10` → `how-a-cpu-runs-a-program`
-
 ## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → 乘法是面积 · 点阵铺成一块地 / Multiplication Is Area · Arrays Become a Tiled Floor
 
 - `from-truth-tables-to-an-alu#ch6` → `area-model`: shift-and-add-multiplier → ?
-
-## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → CPU 是怎么算小数的，又怎么一次算一排 / How a CPU Does Math: Real Numbers, and Many at Once
-
-- `from-truth-tables-to-an-alu#ch6` → `how-a-cpu-does-math#ch1`: shift-and-add-multiplier → ieee754-bit-layout
-- `from-truth-tables-to-an-alu#ch8` → `how-a-cpu-does-math`
-- `from-truth-tables-to-an-alu#ch10` → `how-a-cpu-does-math`
-
-## 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit → 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed
-
-- `from-truth-tables-to-an-alu#ch10` → `what-computers-cannot-compute`
-
-## 晶体管是怎么变成逻辑门的 / How a Transistor Becomes a Logic Gate → 升压与降压 · 能量去哪了？ / Buck & Boost · Follow the Energy
-
-- `how-a-transistor-becomes-a-gate` → `power-converters#step2`: ? → capacitor
-- `how-a-transistor-becomes-a-gate#ch6` → `power-converters#step2`: gate-delay-fan-out → capacitor
-
-## 晶体管是怎么变成逻辑门的 / How a Transistor Becomes a Logic Gate → 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make
-
-- `how-a-transistor-becomes-a-gate` → `why-chips-are-hard`
-- `how-a-transistor-becomes-a-gate#ch2` → `why-chips-are-hard#ch1`: nmos-pmos-switch → semiconductor-doping
-- `how-a-transistor-becomes-a-gate#ch2` → `why-chips-are-hard#ch2`: nmos-pmos-switch → pn-junction
-- `how-a-transistor-becomes-a-gate#ch2` → `why-chips-are-hard#ch3`: nmos-pmos-switch → mosfet-subthreshold-swing
-- `how-a-transistor-becomes-a-gate#ch3` → `why-chips-are-hard#ch4`: cmos-inverter → dennard-scaling
-- `how-a-transistor-becomes-a-gate#ch6` → `why-chips-are-hard#ch9`: gate-delay-fan-out → interconnect-rc-delay
-- `how-a-transistor-becomes-a-gate#ch7` → `why-chips-are-hard#ch4`: ? → dennard-scaling
-- `how-a-transistor-becomes-a-gate#ch7` → `why-chips-are-hard#ch3`: ? → mosfet-subthreshold-swing
-- `how-a-transistor-becomes-a-gate#ch8` → `why-chips-are-hard#ch8`: ? → finfet-gaa
-- `how-a-transistor-becomes-a-gate#ch8` → `why-chips-are-hard#ch9`: ? → interconnect-rc-delay
-- `how-a-transistor-becomes-a-gate#ch9` → `why-chips-are-hard#ch11`: cmos-logic-frontier-2026 → semiconductor-frontier
-- `how-a-transistor-becomes-a-gate#ch9` → `why-chips-are-hard#ch3`: cmos-logic-frontier-2026 → mosfet-subthreshold-swing
-- `how-a-transistor-becomes-a-gate#ch10` → `why-chips-are-hard`
-
-## 晶体管是怎么变成逻辑门的 / How a Transistor Becomes a Logic Gate → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
-
-- `how-a-transistor-becomes-a-gate` → `switches-that-compute`
-- `how-a-transistor-becomes-a-gate#ch1` → `switches-that-compute#ch1`: ? → relay-logic-gates
-- `how-a-transistor-becomes-a-gate#ch5` → `switches-that-compute#ch2`: cmos-pull-up-pull-down → nand-universality
-- `how-a-transistor-becomes-a-gate#ch8` → `switches-that-compute#ch11`: ? → real-processor-scale
-- `how-a-transistor-becomes-a-gate#ch10` → `switches-that-compute`
 
 ## 晶体管是怎么变成逻辑门的 / How a Transistor Becomes a Logic Gate → 电是怎么送进 CPU 的 / How Power Reaches the CPU
 
@@ -2664,20 +2314,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-transistor-becomes-a-gate#ch10` → `how-a-cpu-runs-a-program`
 
-## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
-
-- `how-everything-becomes-bits` → `entropy`
-- `how-everything-becomes-bits#ch1` → `entropy#step2`: bits-name-things → information-entropy
-
-## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
-
-- `how-everything-becomes-bits` → `switches-that-compute`
-- `how-everything-becomes-bits#ch2` → `switches-that-compute#ch3`: hexadecimal-notation → binary-numbers
-- `how-everything-becomes-bits#ch2` → `switches-that-compute#ch4`: hexadecimal-notation → ripple-carry-adder
-- `how-everything-becomes-bits#ch3` → `switches-that-compute#ch5`: ? → twos-complement-overflow
-- `how-everything-becomes-bits#ch3` → `switches-that-compute#ch10`: ? → floating-point-rounding
-- `how-everything-becomes-bits#ch8` → `switches-that-compute#ch9`: bits-need-interpretation → stored-program-machine
-
 ## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → CPU 是怎么算小数的，又怎么一次算一排 / How a CPU Does Math: Real Numbers, and Many at Once
 
 - `how-everything-becomes-bits` → `how-a-cpu-does-math`
@@ -2688,23 +2324,6 @@ anchor; a link to the page top has no anchor).
 - `how-everything-becomes-bits` → `sampling`
 - `how-everything-becomes-bits#ch7` → `sampling#step3`: ? → sampling
 
-## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 一根线到底能传多少信息 / How Much a Wire Can Carry
-
-- `how-everything-becomes-bits` → `how-much-a-wire-can-carry`
-- `how-everything-becomes-bits#ch9` → `how-much-a-wire-can-carry#ch2`: ? → source-coding-huffman-arithmetic
-- `how-everything-becomes-bits#ch9` → `how-much-a-wire-can-carry#ch3`: ? → compression-is-prediction
-- `how-everything-becomes-bits#ch9` → `how-much-a-wire-can-carry#ch8`: ? → reed-solomon
-- `how-everything-becomes-bits#ch9` → `how-much-a-wire-can-carry`
-
-## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 一部手机里的十个道理 / Ten Ideas Inside One Phone
-
-- `how-everything-becomes-bits#ch6` → `inside-a-phone#screen`: bitmap-pixels-channels → metamerism-rgb-subpixels
-- `how-everything-becomes-bits#ch9` → `inside-a-phone#ecc`: ? → hamming-code
-
-## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 像素是怎么到屏幕上的 / How Pixels Reach a Screen
-
-- `how-everything-becomes-bits#ch6` → `how-pixels-reach-a-screen`: bitmap-pixels-channels → ?
-
 ## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → 黑胶唱片原理：唱片为什么能发出声音？ / How Do Vinyl Records Work? One Groove, a Whole Band
 
 - `how-everything-becomes-bits#ch7` → `how-vinyl-records-work#ch9`: ? → vinyl-versus-digital
@@ -2712,13 +2331,6 @@ anchor; a link to the page top has no anchor).
 ## 一切是怎么变成 0 和 1 的 / How Everything Becomes Zeros and Ones → JPG 为什么这么小？图片为什么越传越模糊？ / How Does JPEG Compression Work, and Why Do Photos Lose Quality?
 
 - `how-everything-becomes-bits#ch9` → `how-jpeg-shrinks-a-photo#ch4`: ? → quantisation-table
-
-## 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
-
-- `what-computers-cannot-compute` → `switches-that-compute#ch9`: ? → stored-program-machine
-- `what-computers-cannot-compute` → `switches-that-compute#ch2`: ? → nand-universality
-- `what-computers-cannot-compute#ch3` → `switches-that-compute#ch9`: universal-turing-machine → stored-program-machine
-- `what-computers-cannot-compute#ch4` → `switches-that-compute#ch2`: ? → nand-universality
 
 ## 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed → 量子计算机到底能做什么 / What Quantum Computers Can Actually Do
 
@@ -2749,10 +2361,6 @@ anchor; a link to the page top has no anchor).
 ## 大模型的预训练：它到底在学什么，为什么学完就“知道”东西 / What Pretraining Teaches a Language Model → 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
 
 - `how-pretraining-works#ch6` → `attention-mechanism`: mlp-key-value-memory → ?
-
-## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
-
-- `noise-into-pictures#ch1` → `monte-carlo#step3`: generation-as-sampling → montecarlo
 
 ## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
@@ -2797,23 +2405,9 @@ anchor; a link to the page top has no anchor).
 
 - `noise-into-pictures#ch6` → `a-fair-price-for-a-bet#ch5`: probability-flow-and-flow-matching → geometric-brownian-motion
 
-## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
-
-- `noise-into-pictures#ch9` → `attention-mechanism#step2`: latent-diffusion-cross-attention → attention-mechanism
-- `noise-into-pictures#ch11` → `attention-mechanism#step2`: ? → attention-mechanism
-
 ## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
 
 - `noise-into-pictures#ch9` → `embeddings#step1`: latent-diffusion-cross-attention → embeddings
-
-## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 大语言模型如何逐词生成 / How an LLM Writes Word by Word
-
-- `noise-into-pictures#ch11` → `llm-sampling#step1`: ? → llm-sampling
-
-## 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model → 反向传播 · 误差沿网络回流 / Backpropagation · Error Flows Back Through the Network
-
-- `what-a-frontier-model-takes#ch2` → `backpropagation#step0`: residual-layernorm → ?
-- `what-a-frontier-model-takes#ch13` → `backpropagation#step0`: reading-ai-news → ?
 
 ## 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
 
@@ -2840,18 +2434,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-a-frontier-model-takes#ch13` → `overfitting#step0`: reading-ai-news → ?
 
-## 神经网络到底是什么 / What Is a Neural Network? → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
-
-- `what-a-neural-network-is` → `probability-frequency#step0`
-
 ## 神经网络到底是什么 / What Is a Neural Network? → 决策树算法：信息增益怎么算，例题与图解 / Decision Tree Algorithm: Entropy, Information Gain, Example
 
 - `what-a-neural-network-is#ch4` → `decision-trees#step1`: universal-approximation → decision-trees
 - `what-a-neural-network-is#ch9` → `decision-trees#step1`: ? → decision-trees
-
-## 神经网络到底是什么 / What Is a Neural Network? → 大语言模型如何逐词生成 / How an LLM Writes Word by Word
-
-- `what-a-neural-network-is#ch5` → `llm-sampling#step1`: softmax-loss → llm-sampling
 
 ## 神经网络到底是什么 / What Is a Neural Network? → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
 
@@ -2860,7 +2446,7 @@ anchor; a link to the page top has no anchor).
 
 ## 神经网络到底是什么 / What Is a Neural Network? → 向量 · 有方向的量 / Vectors · Quantities With a Direction
 
-- `what-a-neural-network-is#ch9` → `vectors#step0`
+- `what-a-neural-network-is#ch9` → `vectors#step0`: ? → vectors
 
 ## 神经网络到底是什么 / What Is a Neural Network? → 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
 
@@ -2884,25 +2470,9 @@ anchor; a link to the page top has no anchor).
 
 - `what-quantum-computers-do#ch2` → `interference`: mach-zehnder-interference → ?
 
-## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 二分查找 · 每次砍掉一半 / Binary Search · Halve the Candidates
+## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
 
-- `what-quantum-computers-do#ch6` → `binary-search`: grover-search → ?
-
-## 量子计算机到底能做什么 / What Quantum Computers Can Actually Do → RSA 公钥加密 · 乘起来容易，拆开来难 / RSA Public-Key Encryption · Easy to Multiply, Hard to Split
-
-- `what-quantum-computers-do#ch7` → `rsa-encryption`: shor-factoring → ?
-- `what-quantum-computers-do#ch12` → `rsa-encryption`: reading-quantum-news → ?
-
-## Chromium 如何把一个网页画上屏幕 / How Chromium Renders a Web Page → GPU 是怎么算的 / How a GPU Computes
-
-- `how-chromium-renders-a-web-page#ch7` → `how-a-gpu-computes#ch9`: chromium-tiling-checkerboarding → pixel-quads
-- `how-chromium-renders-a-web-page#ch11` → `how-a-gpu-computes#ch9`: chromium-jank-troubleshooting → pixel-quads
-
-## 容器是如何把一个进程关进沙盒的 / How Containers Isolate a Process → 网卡是怎么搬运数据包的 / How a Network Card Moves Packets
-
-- `how-containers-isolate-a-process#ch5` → `how-a-nic-moves-packets#ch3`: container-veth-bridge-nat → rx-path
-- `how-containers-isolate-a-process#ch5` → `how-a-nic-moves-packets#ch10`: container-veth-bridge-nat → xdp
-- `how-containers-isolate-a-process#ch11` → `how-a-nic-moves-packets`
+- `what-quantum-computers-do#ch12` → `eigenvectors`: reading-quantum-news → ?
 
 ## Git 如何存下全部历史 / How Git Stores All History → 硬盘里到底是什么 / What a Drive Is Made Of
 
@@ -2913,51 +2483,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-git-stores-history#ch11` → `how-threejs-draws-a-scene`
 
-## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware
-
-- `how-kafka-stores-a-stream` → `how-the-os-talks-to-hardware#ch10`: ? → io-stack
-- `how-kafka-stores-a-stream#ch2` → `how-the-os-talks-to-hardware#ch10`: kafka-partitioned-log-segments → io-stack
-- `how-kafka-stores-a-stream#ch4` → `how-the-os-talks-to-hardware#ch10`: kafka-page-cache-zero-copy → io-stack
-- `how-kafka-stores-a-stream#ch11` → `how-the-os-talks-to-hardware`
-
-## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 分布式系统 · 多个副本如何像一个值 / Distributed Systems · How Replicas Behave Like One Value
-
-- `how-kafka-stores-a-stream` → `distributed-systems#step0`: ? → quorum-replication
-- `how-kafka-stores-a-stream#ch5` → `distributed-systems#step0`: kafka-isr-high-watermark → quorum-replication
-- `how-kafka-stores-a-stream#ch11` → `distributed-systems`
-
-## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → PostgreSQL 如何执行一条查询 / How PostgreSQL Runs a Query
-
-- `how-kafka-stores-a-stream#ch1` → `how-postgresql-runs-a-query#ch9`: ? → pg-wal-full-page-writes
-- `how-kafka-stores-a-stream#ch4` → `how-postgresql-runs-a-query#ch9`: kafka-page-cache-zero-copy → pg-wal-full-page-writes
-- `how-kafka-stores-a-stream#ch11` → `how-postgresql-runs-a-query`
-
-## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → Redis 如何在微秒级响应 / How Redis Answers in Microseconds
-
-- `how-kafka-stores-a-stream#ch1` → `how-redis-answers-in-microseconds#ch7`: ? → redis-bgsave-cow-aof
-- `how-kafka-stores-a-stream#ch4` → `how-redis-answers-in-microseconds#ch7`: kafka-page-cache-zero-copy → redis-bgsave-cow-aof
-- `how-kafka-stores-a-stream#ch11` → `how-redis-answers-in-microseconds`
-
 ## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 没有人管账，账本怎么对得上 / How a Blockchain Agrees
 
 - `how-kafka-stores-a-stream#ch1` → `how-a-blockchain-agrees#ch1`: ? → hash-chain-tamper-evidence
-
-## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 二分查找 · 每次砍掉一半 / Binary Search · Halve the Candidates
-
-- `how-kafka-stores-a-stream#ch2` → `binary-search`: kafka-partitioned-log-segments → ?
-
-## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 哈希 · 把任意输入压成固定指纹 / Hashing · Squeezing Any Input Into a Fixed Fingerprint
-
-- `how-kafka-stores-a-stream#ch3` → `hashing`: kafka-record-batch-producer → ?
-
-## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → Nginx 如何扛住上万并发 / How Nginx Handles Ten Thousand Connections
-
-- `how-kafka-stores-a-stream#ch4` → `how-nginx-handles-ten-thousand-connections#ch9`: kafka-page-cache-zero-copy → nginx-sendfile-proxy-buffering
-- `how-kafka-stores-a-stream#ch11` → `how-nginx-handles-ten-thousand-connections`
-
-## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 芯片之间怎么共用内存 / How Chips Share Memory
-
-- `how-kafka-stores-a-stream#ch4` → `coherent-interconnects#ch1`: kafka-page-cache-zero-copy → copy-or-share
 
 ## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 网络流 · 一封消息的旅程 / Network Flow · A Message’s Journey
 
@@ -2967,67 +2495,14 @@ anchor; a link to the page top has no anchor).
 
 - `how-kafka-stores-a-stream#ch4` → `how-data-is-found-on-disk#ch5`: kafka-page-cache-zero-copy → lsm-tree-compaction
 
-## Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log → 隔着网线的硬盘 / Drives Across a Wire
-
-- `how-kafka-stores-a-stream#ch5` → `storage-over-a-network#ch9`: kafka-isr-high-watermark → replication-vs-erasure-coding
-
-## Kubernetes 怎么让集群自己保持想要的样子 / How Kubernetes Keeps a Cluster the Way You Declared It → 容器是如何把一个进程关进沙盒的 / How Containers Isolate a Process
-
-- `how-kubernetes-keeps-a-cluster-running` → `how-containers-isolate-a-process`
-- `how-kubernetes-keeps-a-cluster-running#ch6` → `how-containers-isolate-a-process#ch5`: k8s-kubelet-sync-loop → container-veth-bridge-nat
-- `how-kubernetes-keeps-a-cluster-running#ch6` → `how-containers-isolate-a-process#ch4`: k8s-kubelet-sync-loop → container-linux-namespaces
-- `how-kubernetes-keeps-a-cluster-running#ch6` → `how-containers-isolate-a-process#ch9`: k8s-kubelet-sync-loop → container-pid1-signals-zombies
-- `how-kubernetes-keeps-a-cluster-running#ch6` → `how-containers-isolate-a-process#ch6`: k8s-kubelet-sync-loop → container-cgroups-cpu-throttling
-- `how-kubernetes-keeps-a-cluster-running#ch6` → `how-containers-isolate-a-process#ch7`: k8s-kubelet-sync-loop → container-cgroups-memory-oom
-- `how-kubernetes-keeps-a-cluster-running#ch8` → `how-containers-isolate-a-process#ch5`: k8s-service-kube-proxy → container-veth-bridge-nat
-- `how-kubernetes-keeps-a-cluster-running#ch11` → `how-containers-isolate-a-process`
-
-## Kubernetes 怎么让集群自己保持想要的样子 / How Kubernetes Keeps a Cluster the Way You Declared It → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
-
-- `how-kubernetes-keeps-a-cluster-running` → `inverted-pendulum#step2`: ? → feedback
-- `how-kubernetes-keeps-a-cluster-running#ch1` → `inverted-pendulum#step2`: k8s-declarative-api-objects → feedback
-
 ## Kubernetes 怎么让集群自己保持想要的样子 / How Kubernetes Keeps a Cluster the Way You Declared It → 分布式系统 · 多个副本如何像一个值 / Distributed Systems · How Replicas Behave Like One Value
 
 - `how-kubernetes-keeps-a-cluster-running#ch2` → `distributed-systems#step0`: ? → quorum-replication
 - `how-kubernetes-keeps-a-cluster-running#ch11` → `distributed-systems`
 
-## Kubernetes 怎么让集群自己保持想要的样子 / How Kubernetes Keeps a Cluster the Way You Declared It → React 如何更新网页 / How React Updates the DOM
-
-- `how-kubernetes-keeps-a-cluster-running#ch4` → `how-react-updates-the-dom#ch4`: ? → react-key-reconciliation
-
-## Kubernetes 怎么让集群自己保持想要的样子 / How Kubernetes Keeps a Cluster the Way You Declared It → Nginx 如何扛住上万并发 / How Nginx Handles Ten Thousand Connections
-
-- `how-kubernetes-keeps-a-cluster-running#ch8` → `how-nginx-handles-ten-thousand-connections#ch6`: k8s-service-kube-proxy → nginx-smooth-weighted-round-robin
-- `how-kubernetes-keeps-a-cluster-running#ch11` → `how-nginx-handles-ten-thousand-connections`
-
 ## Kubernetes 怎么让集群自己保持想要的样子 / How Kubernetes Keeps a Cluster the Way You Declared It → 反馈控制 · 先看差多少，再决定推多少 / Feedback Control · See the Error, Then Act
 
 - `how-kubernetes-keeps-a-cluster-running#ch9` → `pid-control#step1`: ? → pid-controller
-
-## LLVM 如何把源码编译成机器码 / How LLVM Compiles Your Code → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
-
-- `how-llvm-compiles-your-code` → `switches-that-compute#ch1`: ? → relay-logic-gates
-- `how-llvm-compiles-your-code#ch11` → `switches-that-compute`
-
-## LLVM 如何把源码编译成机器码 / How LLVM Compiles Your Code → CPU 是怎么猜着往前跑的 / How a CPU Guesses Ahead
-
-- `how-llvm-compiles-your-code#ch7` → `how-a-cpu-guesses-ahead#ch6`: llvm-instruction-selection → superscalar-ilp
-- `how-llvm-compiles-your-code#ch8` → `how-a-cpu-guesses-ahead#ch7`: llvm-register-allocation-spill → ooo-renaming
-- `how-llvm-compiles-your-code#ch11` → `how-a-cpu-guesses-ahead`
-
-## Nginx 如何扛住上万并发 / How Nginx Handles Ten Thousand Connections → 虚拟内存是怎么工作的 / How Virtual Memory Works
-
-- `how-nginx-handles-ten-thousand-connections` → `how-virtual-memory-works`
-- `how-nginx-handles-ten-thousand-connections#ch1` → `how-virtual-memory-works#ch1`: nginx-c10k-architecture → why-virtual-addresses
-- `how-nginx-handles-ten-thousand-connections#ch2` → `how-virtual-memory-works#ch9`: nginx-master-worker-reload → fork-copy-on-write
-- `how-nginx-handles-ten-thousand-connections#ch11` → `how-virtual-memory-works`
-
-## PostgreSQL 如何执行一条查询 / How PostgreSQL Runs a Query → 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware
-
-- `how-postgresql-runs-a-query#ch6` → `how-the-os-talks-to-hardware`: pg-shared-buffers-clock → ?
-- `how-postgresql-runs-a-query#ch10` → `how-the-os-talks-to-hardware#ch11`: pg-aio-skipscan-pgvector-frontier → epoll-io-uring
-- `how-postgresql-runs-a-query#ch11` → `how-the-os-talks-to-hardware`: pg-diagnostic-checklist → ?
 
 ## PostgreSQL 如何执行一条查询 / How PostgreSQL Runs a Query → 分布式系统 · 多个副本如何像一个值 / Distributed Systems · How Replicas Behave Like One Value
 
@@ -3042,18 +2517,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-react-updates-the-dom` → `how-threejs-draws-a-scene#ch1`: ? → threejs-render-call
 - `how-react-updates-the-dom#ch11` → `how-threejs-draws-a-scene#ch1`: ? → threejs-render-call
-
-## Redis 如何在微秒级响应 / How Redis Answers in Microseconds → 网卡是怎么搬运数据包的 / How a Network Card Moves Packets
-
-- `how-redis-answers-in-microseconds` → `how-a-nic-moves-packets`
-- `how-redis-answers-in-microseconds#ch2` → `how-a-nic-moves-packets#ch3`: redis-resp-pipelining → rx-path
-- `how-redis-answers-in-microseconds#ch11` → `how-a-nic-moves-packets`
-
-## Redis 如何在微秒级响应 / How Redis Answers in Microseconds → 为什么计算一直在等内存 / Why Compute Waits for Memory
-
-- `how-redis-answers-in-microseconds` → `why-compute-waits-for-memory`
-- `how-redis-answers-in-microseconds#ch1` → `why-compute-waits-for-memory#ch1`: redis-event-loop → pipeline-memory-stall
-- `how-redis-answers-in-microseconds#ch11` → `why-compute-waits-for-memory`
 
 ## 搜索引擎怎样给网页排名：好文章为什么没人来 / How Search Engines Rank Pages, and Why a Good Page Gets No Visitors → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
 
@@ -3078,27 +2541,9 @@ anchor; a link to the page top has no anchor).
 - `how-sqlite-fits-a-database-in-one-file` → `how-the-os-talks-to-hardware#ch10`: ? → io-stack
 - `how-sqlite-fits-a-database-in-one-file#ch11` → `how-the-os-talks-to-hardware`
 
-## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → PostgreSQL 如何执行一条查询 / How PostgreSQL Runs a Query
-
-- `how-sqlite-fits-a-database-in-one-file` → `how-postgresql-runs-a-query`
-- `how-sqlite-fits-a-database-in-one-file#ch1` → `how-postgresql-runs-a-query#ch1`: ? → pg-query-pipeline
-- `how-sqlite-fits-a-database-in-one-file#ch4` → `how-postgresql-runs-a-query#ch7`: sqlite-btree-cells → pg-nbtree-lehman-yao
-- `how-sqlite-fits-a-database-in-one-file#ch5` → `how-postgresql-runs-a-query#ch1`: sqlite-vdbe-bytecode → pg-query-pipeline
-- `how-sqlite-fits-a-database-in-one-file#ch6` → `how-postgresql-runs-a-query#ch9`: sqlite-rollback-journal-atomic-commit → pg-wal-full-page-writes
-- `how-sqlite-fits-a-database-in-one-file#ch7` → `how-postgresql-runs-a-query#ch4`: sqlite-wal-checkpoint → pg-mvcc-snapshot
-- `how-sqlite-fits-a-database-in-one-file#ch11` → `how-postgresql-runs-a-query`
-
 ## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → 二分查找 · 每次砍掉一半 / Binary Search · Halve the Candidates
 
 - `how-sqlite-fits-a-database-in-one-file#ch2` → `binary-search`: sqlite-file-format-pages → ?
-
-## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees
-
-- `how-sqlite-fits-a-database-in-one-file#ch4` → `how-data-is-found-on-disk#ch2`: sqlite-btree-cells → b-tree-fanout
-
-## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → V8 是怎么跑起一段 JavaScript 的 / How V8 Runs JavaScript
-
-- `how-sqlite-fits-a-database-in-one-file#ch5` → `how-v8-runs-javascript#ch5`: sqlite-vdbe-bytecode → v8-ignition-bytecode
 
 ## SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File → 虚拟内存是怎么工作的 / How Virtual Memory Works
 
@@ -3112,39 +2557,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-sqlite-fits-a-database-in-one-file#ch11` → `how-redis-answers-in-microseconds#ch7`: ? → redis-bgsave-cow-aof
 
-## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 一张平的画，为什么看着有远近？ / How Does Perspective Work?
-
-- `how-threejs-draws-a-scene#ch4` → `how-perspective-works#ch2`: projection-depth-precision → vanishing-point-horizon
-
-## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out
-
-- `how-threejs-draws-a-scene#ch12` → `how-animation-works#ch7`: raycaster-picking, quaternion-slerp → keyframes-inbetweening
-
-## Three.js 是怎么把一个场景画出来的 / How Three.js Draws a Scene → 高阶机器人学 · 从角度到末端 / Advanced Robotics · From Angles to the End Effector
-
-- `how-threejs-draws-a-scene#ch14` → `robot-kinematics`
-
-## tmux 为什么断了线还在 / How tmux Keeps Your Session Alive → 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware
-
-- `how-tmux-keeps-sessions-alive` → `how-the-os-talks-to-hardware#ch2`: ? → system-call
-- `how-tmux-keeps-sessions-alive` → `how-the-os-talks-to-hardware#ch11`: ? → epoll-io-uring
-- `how-tmux-keeps-sessions-alive#ch11` → `how-the-os-talks-to-hardware`
-
 ## tmux 为什么断了线还在 / How tmux Keeps Your Session Alive → 虚拟内存是怎么工作的 / How Virtual Memory Works
 
 - `how-tmux-keeps-sessions-alive` → `how-virtual-memory-works#ch9`: ? → fork-copy-on-write
 - `how-tmux-keeps-sessions-alive#ch11` → `how-virtual-memory-works`
-
-## tmux 为什么断了线还在 / How tmux Keeps Your Session Alive → Nginx 如何扛住上万并发 / How Nginx Handles Ten Thousand Connections
-
-- `how-tmux-keeps-sessions-alive` → `how-nginx-handles-ten-thousand-connections#ch3`: ? → nginx-epoll-reuseport
-- `how-tmux-keeps-sessions-alive#ch9` → `how-nginx-handles-ten-thousand-connections#ch3`: ? → nginx-epoll-reuseport
-- `how-tmux-keeps-sessions-alive#ch11` → `how-nginx-handles-ten-thousand-connections`
-
-## tmux 为什么断了线还在 / How tmux Keeps Your Session Alive → 容器是如何把一个进程关进沙盒的 / How Containers Isolate a Process
-
-- `how-tmux-keeps-sessions-alive#ch3` → `how-containers-isolate-a-process#ch9`: ? → container-pid1-signals-zombies
-- `how-tmux-keeps-sessions-alive#ch11` → `how-containers-isolate-a-process`
 
 ## tmux 为什么断了线还在 / How tmux Keeps Your Session Alive → Redis 如何在微秒级响应 / How Redis Answers in Microseconds
 
@@ -3154,20 +2570,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-v8-runs-javascript` → `how-a-cpu-runs-a-program`
 - `how-v8-runs-javascript#ch11` → `how-a-cpu-runs-a-program`
-
-## 点一下“登录”之后发生了什么 / What Happens When You Click Sign In → 哈希 · 把任意输入压成固定指纹 / Hashing · Squeezing Any Input Into a Fixed Fingerprint
-
-- `how-web-login-works` → `hashing`
-- `how-web-login-works#ch3` → `hashing`: password-hashing-salting → ?
-- `how-web-login-works#ch11` → `hashing`
-
-## 点一下“登录”之后发生了什么 / What Happens When You Click Sign In → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
-
-- `how-web-login-works` → `a-secret-in-public#ch4`: ? → rsa-signatures-padding
-- `how-web-login-works` → `a-secret-in-public#ch6`: ? → certificates-chain-of-trust
-- `how-web-login-works#ch6` → `a-secret-in-public#ch4`: jwt-id-token → rsa-signatures-padding
-- `how-web-login-works#ch6` → `a-secret-in-public#ch6`: jwt-id-token → certificates-chain-of-trust
-- `how-web-login-works#ch11` → `a-secret-in-public`
 
 ## 点一下“登录”之后发生了什么 / What Happens When You Click Sign In → RSA 公钥加密 · 乘起来容易，拆开来难 / RSA Public-Key Encryption · Easy to Multiply, Hard to Split
 
@@ -3179,48 +2581,26 @@ anchor; a link to the page top has no anchor).
 - `how-web-login-works` → `how-chromium-renders-a-web-page`
 - `how-web-login-works#ch11` → `how-chromium-renders-a-web-page`
 
-## 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight → 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
-
-- `a-secret-in-public#ch9` → `what-entanglement-is#ch10`: lattices-lwe-ml-kem → entanglement-uses
-
 ## 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight → 量子基础 · 可能性先于结果 / Quantum Basics · Possibility Before Outcome
 
 - `a-secret-in-public#ch11` → `quantum-basics`
 
+## 没有人管账，账本怎么对得上 / How a Blockchain Agrees → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `how-a-blockchain-agrees#ch4` → `bayes-updating#step0`: double-spend-confirmation → ?
+
 ## 没有人管账，账本怎么对得上 / How a Blockchain Agrees → 量子计算机到底能做什么 / What Quantum Computers Can Actually Do
 
 - `how-a-blockchain-agrees#ch8` → `what-quantum-computers-do#ch7`: blockchain-frontier → shor-factoring
-
-## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 多个核心怎么共用一块内存 / How Cores Share Memory
-
-- `how-a-database-keeps-its-promises` → `how-cores-share-memory#ch5`: ? → lost-update-race
-- `how-a-database-keeps-its-promises#ch2` → `how-cores-share-memory#ch5`: isolation-anomalies → lost-update-race
-- `how-a-database-keeps-its-promises#ch11` → `how-cores-share-memory`
 
 ## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware
 
 - `how-a-database-keeps-its-promises` → `how-the-os-talks-to-hardware#ch10`: ? → io-stack
 - `how-a-database-keeps-its-promises#ch7` → `how-the-os-talks-to-hardware#ch10`: ? → io-stack
 
-## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → PostgreSQL 如何执行一条查询 / How PostgreSQL Runs a Query
-
-- `how-a-database-keeps-its-promises` → `how-postgresql-runs-a-query`
-- `how-a-database-keeps-its-promises#ch5` → `how-postgresql-runs-a-query#ch5`: snapshot-isolation-write-skew → pg-vacuum-xid-wraparound
-- `how-a-database-keeps-its-promises#ch5` → `how-postgresql-runs-a-query#ch4`: snapshot-isolation-write-skew → pg-mvcc-snapshot
-- `how-a-database-keeps-its-promises#ch6` → `how-postgresql-runs-a-query#ch9`: write-ahead-log-recovery → pg-wal-full-page-writes
-- `how-a-database-keeps-its-promises#ch11` → `how-postgresql-runs-a-query`
-
 ## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 图算法 · 让边带你走 / Graph Algorithms · Let Edges Lead
 
 - `how-a-database-keeps-its-promises#ch3` → `graph-algorithms`: serializability-conflict-graph → ?
-
-## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 两个线程为什么会把程序弄坏：竞态、锁与死锁 / Why Concurrent Programs Break: Race Conditions, Locks and Deadlock
-
-- `how-a-database-keeps-its-promises#ch4` → `why-concurrent-programs-break#ch4`: ? → deadlock-four-conditions
-
-## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → Git 如何存下全部历史 / How Git Stores All History
-
-- `how-a-database-keeps-its-promises#ch5` → `how-git-stores-history#ch4`: snapshot-isolation-write-skew → git-commit-dag
 
 ## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 分布式系统 · 多个副本如何像一个值 / Distributed Systems · How Replicas Behave Like One Value
 
@@ -3238,22 +2618,6 @@ anchor; a link to the page top has no anchor).
 ## 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees → 硬盘里到底是什么 / What a Drive Is Made Of
 
 - `how-a-database-keeps-its-promises#ch11` → `what-a-drive-is-made-of`
-
-## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware
-
-- `how-an-os-shares-a-cpu` → `how-the-os-talks-to-hardware#ch2`: ? → system-call
-- `how-an-os-shares-a-cpu` → `how-the-os-talks-to-hardware#ch5`: ? → interrupt-handling
-- `how-an-os-shares-a-cpu#ch1` → `how-the-os-talks-to-hardware#ch5`: process-thread-model → interrupt-handling
-- `how-an-os-shares-a-cpu#ch1` → `how-the-os-talks-to-hardware#ch1`: process-thread-model → privilege-levels
-- `how-an-os-shares-a-cpu#ch10` → `how-the-os-talks-to-hardware`
-
-## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 虚拟内存是怎么工作的 / How Virtual Memory Works
-
-- `how-an-os-shares-a-cpu` → `how-virtual-memory-works#ch1`: ? → why-virtual-addresses
-- `how-an-os-shares-a-cpu#ch1` → `how-virtual-memory-works#ch1`: process-thread-model → why-virtual-addresses
-- `how-an-os-shares-a-cpu#ch1` → `how-virtual-memory-works#ch9`: process-thread-model → fork-copy-on-write
-- `how-an-os-shares-a-cpu#ch1` → `how-virtual-memory-works#ch10`: process-thread-model → context-switch-tlb
-- `how-an-os-shares-a-cpu#ch10` → `how-virtual-memory-works`
 
 ## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → CPU 是怎么运行一个程序的 / How a CPU Runs a Program
 
@@ -3273,13 +2637,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-an-os-shares-a-cpu#ch1` → `how-cpu-caches-work#ch1`: process-thread-model → cache-levels-why
 
-## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 容器是如何把一个进程关进沙盒的 / How Containers Isolate a Process
-
-- `how-an-os-shares-a-cpu#ch5` → `how-containers-isolate-a-process#ch6`: proportional-share-scheduling → container-cgroups-cpu-throttling
-- `how-an-os-shares-a-cpu#ch8` → `how-containers-isolate-a-process#ch6`: ? → container-cgroups-cpu-throttling
-- `how-an-os-shares-a-cpu#ch10` → `how-containers-isolate-a-process#ch6`: ? → container-cgroups-cpu-throttling
-- `how-an-os-shares-a-cpu#ch10` → `how-containers-isolate-a-process`
-
 ## 一颗 CPU 怎么同时跑一百个程序 / How One CPU Runs a Hundred Programs at Once → 电脑里的零件是怎么连起来的 / How the Parts of a Computer Are Wired Together
 
 - `how-an-os-shares-a-cpu#ch7` → `how-a-computer-is-wired#ch4`: ? → numa-two-socket
@@ -3293,19 +2650,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-an-os-shares-a-cpu#ch8` → `poisson-process#step2`: ? → poisson-process
 
-## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → SQLite 怎么把一整个数据库装进一个文件 / How SQLite Fits a Whole Database in One File
-
-- `how-data-is-found-on-disk` → `how-sqlite-fits-a-database-in-one-file`
-- `how-data-is-found-on-disk#ch2` → `how-sqlite-fits-a-database-in-one-file#ch4`: b-tree-fanout → sqlite-btree-cells
-- `how-data-is-found-on-disk#ch11` → `how-sqlite-fits-a-database-in-one-file#ch4`: ? → sqlite-btree-cells
-
 ## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → Kafka 怎么把消息流存成一本日志 / How Kafka Turns a Stream into a Log
 
 - `how-data-is-found-on-disk#ch5` → `how-kafka-stores-a-stream#ch1`: lsm-tree-compaction → ?
-
-## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → 虚拟内存是怎么工作的 / How Virtual Memory Works
-
-- `how-data-is-found-on-disk#ch8` → `how-virtual-memory-works#ch8`: ? → page-replacement
 
 ## 数据库索引怎么从一亿行里找到一行 / How Database Indexes Work: B-Trees vs LSM Trees → CPU 的三级缓存是怎么工作的 / How a CPU's Three Levels of Cache Work
 
@@ -3315,25 +2662,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-data-is-found-on-disk#ch10` → `embeddings`: storage-engine-frontier → ?
 
-## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → 分布式系统 · 多个副本如何像一个值 / Distributed Systems · How Replicas Behave Like One Value
-
-- `how-machines-agree` → `distributed-systems#step0`: ? → quorum-replication
-- `how-machines-agree#ch3` → `distributed-systems#step0`: quorums-and-paxos → quorum-replication
-- `how-machines-agree#ch7` → `distributed-systems#step0`: cap-pacelc-leases → quorum-replication
-
-## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → 没有人管账，账本怎么对得上 / How a Blockchain Agrees
-
-- `how-machines-agree` → `how-a-blockchain-agrees`
-- `how-machines-agree#ch1` → `how-a-blockchain-agrees#ch7`: ? → smart-contract-state-machine
-- `how-machines-agree#ch1` → `how-a-blockchain-agrees#ch5`: ? → proof-of-stake-bft
-- `how-machines-agree#ch9` → `how-a-blockchain-agrees#ch5`: ? → proof-of-stake-bft
-- `how-machines-agree#ch9` → `how-a-blockchain-agrees#ch4`: ? → double-spend-confirmation
-
-## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → 多个核心怎么共用一块内存 / How Cores Share Memory
-
-- `how-machines-agree` → `how-cores-share-memory#ch8`: ? → sequential-consistency-store-buffer
-- `how-machines-agree#ch6` → `how-cores-share-memory#ch8`: linearizability-consistency → sequential-consistency-store-buffer
-
 ## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → 囚徒困境与演化博弈 · 合作怎样活下来 / The Prisoner’s Dilemma & Evolutionary Games · How Cooperation Survives
 
 - `how-machines-agree#ch1` → `prisoners-dilemma#step3`: ? → prisoners-dilemma
@@ -3342,24 +2670,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-machines-agree#ch3` → `binomial-normal#step3`: quorums-and-paxos → binomial-normal
 
-## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → 隔着网线的硬盘 / Drives Across a Wire
-
-- `how-machines-agree#ch9` → `storage-over-a-network#ch5`: ? → network-storage-latency
-- `how-machines-agree#ch9` → `storage-over-a-network#ch9`: ? → replication-vs-erasure-coding
-
 ## 几台随时会坏的机器怎么说出同一个答案 / How Machines That Can Fail Agree on One Answer → Redis 如何在微秒级响应 / How Redis Answers in Microseconds
 
 - `how-machines-agree#ch9` → `how-redis-answers-in-microseconds#ch9`: ? → redis-hash-slots, redis-scan-reverse-cursor
-
-## 一张加密图片是怎么被解开的 / How an Encrypted Local Image Gets Decoded → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
-
-- `how-to-crack-an-encrypted-image#ch8` → `a-secret-in-public`: libcpp-std-string-sret → ?
-
-## 两个线程为什么会把程序弄坏：竞态、锁与死锁 / Why Concurrent Programs Break: Race Conditions, Locks and Deadlock → 数据库的事务到底保证了什么 / What a Database Transaction Actually Guarantees
-
-- `why-concurrent-programs-break#ch4` → `how-a-database-keeps-its-promises#ch4`: deadlock-four-conditions → ?
-- `why-concurrent-programs-break#ch6` → `how-a-database-keeps-its-promises#ch3`: ? → serializability-conflict-graph
-- `why-concurrent-programs-break#ch10` → `how-a-database-keeps-its-promises`
 
 ## 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work → 世界主要宗教是怎么传开的，各有多少人 / Major World Religions: How They Spread, and How Many Follow Each
 
@@ -3369,25 +2682,13 @@ anchor; a link to the page top has no anchor).
 
 - `how-calendars-keep-time#ch8` → `what-causes-ice-ages#ch3`: twenty-four-solar-terms → milankovitch-orbital-cycles
 
-## 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
-
-- `how-calendars-keep-time#ch10` → `what-causes-tides#ch9`: calendar-frontier → ?
-
 ## 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die → 极光是怎么形成的，太阳风暴有多危险 / What Causes the Northern Lights? Solar Storms and Earth's Magnetic Field
 
 - `how-stars-live-and-die#ch2` → `what-causes-the-northern-lights#ch3`: hydrostatic-equilibrium-star → ?
 
-## 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
-
-- `how-stars-live-and-die#ch8` → `what-dark-matter-is#ch11`: core-collapse-supernova → dark-energy
-
 ## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 - `how-the-solar-system-formed#ch5` → `seasons-orbit#step1`
-
-## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 地震波：P 波、S 波、面波（L 波）和地核影区 / Seismic Waves: P, S and L Waves, and What They Reveal
-
-- `how-the-solar-system-formed#ch7` → `seismic-waves#step7`: giant-impact-moon → ?
 
 ## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 
@@ -3417,10 +2718,6 @@ anchor; a link to the page top has no anchor).
 
 - `what-causes-the-northern-lights#ch10` → `how-the-solar-system-formed`: aurora-frontier → ?
 
-## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
-
-- `what-causes-tides#ch4` → `how-calendars-keep-time#ch7`: spring-neap-tides → ?
-
 ## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
 
 - `what-causes-tides#ch5` → `how-ocean-currents-work#ch8`: amphidromic-rotating-tides → el-nino-bjerknes-feedback
@@ -3432,28 +2729,6 @@ anchor; a link to the page top has no anchor).
 ## 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day? → 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
 
 - `what-causes-tides#ch9` → `why-things-keep-spinning#ch10`
-
-## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
-
-- `what-dark-matter-is#ch1` → `how-science-decides#ch3`: ? → auxiliary-hypotheses-duhem
-- `what-dark-matter-is#ch12` → `how-science-decides#ch4`
-
-## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
-
-- `what-dark-matter-is#ch2` → `doppler-effect#step2`: galaxy-rotation-curve → doppler-effect
-
-## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time
-
-- `what-dark-matter-is#ch4` → `how-gravity-bends-time#ch8`: ? → light-bending-two-halves
-- `what-dark-matter-is#ch12` → `how-gravity-bends-time#ch11`: ? → general-relativity-frontier
-
-## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
-
-- `what-dark-matter-is#ch11` → `how-stars-live-and-die#ch8`: dark-energy → core-collapse-supernova
-
-## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 黑洞到底是什么 / What Is a Black Hole, Really?
-
-- `what-dark-matter-is#ch12` → `what-is-a-black-hole#ch8`: ? → sgr-a-star-s2
 
 ## 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
 
@@ -3480,10 +2755,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-hurricanes-form#ch4` → `atmospheric-circulation#step2`: eyewall-angular-momentum → atmospheric-circulation
 
-## 台风是怎么形成的，和飓风有什么区别 / How Do Hurricanes Form? Hurricane vs Typhoon vs Cyclone → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
-
-- `how-hurricanes-form#ch7` → `how-ocean-currents-work#ch1`: wind-shear-cold-wake → ekman-transport
-
 ## 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder? → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
 
 - `how-lightning-forms#ch1` → `atmospheric-circulation`: thundercloud-charging → ?
@@ -3496,10 +2767,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-lightning-forms#ch2` → `mandelbrot`
 
-## 闪电是怎么形成的？雷声又是怎么来的 / How Does Lightning Form, and What Causes Thunder? → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
-
-- `how-lightning-forms#ch10` → `how-we-see-inside-the-body#ch1`: lightning-frontier → xray-attenuation
-
 ## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 
 - `how-ocean-currents-work` → `what-causes-tides`
@@ -3509,22 +2776,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-ocean-currents-work#ch2` → `how-fluids-flow#ch10`: ? → turbulence-navier-stokes-frontier
 
-## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream?
-
-- `how-ocean-currents-work#ch4` → `why-salt-melts-ice#ch3`: thermohaline-circulation → freezing-point-depression
-
-## 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
-
-- `how-ocean-currents-work#ch5` → `how-carbon-dating-works#ch7`: ? → reservoir-effect
-
-## 天气预报是怎么算出来的 / How Weather Is Forecast → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
-
-- `how-weather-is-forecast#ch3` → `how-fluids-flow#ch10`: numerical-weather-prediction → turbulence-navier-stokes-frontier
-
-## 天气预报是怎么算出来的 / How Weather Is Forecast → 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain
-
-- `how-weather-is-forecast#ch4` → `how-radar-works#ch6`: data-assimilation → radar-rain-rate
-
 ## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
 
 - `what-causes-ice-ages#ch1` → `what-killed-the-dinosaurs#ch9`: ? → five-mass-extinctions
@@ -3533,10 +2784,6 @@ anchor; a link to the page top has no anchor).
 ## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
 
 - `what-causes-ice-ages#ch1` → `why-farming-began#ch3`
-
-## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
-
-- `what-causes-ice-ages#ch2` → `how-rocks-form#ch8`: ice-core-sediment-record → radiometric-dating-uranium-lead
 
 ## 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
 
@@ -3583,10 +2830,6 @@ anchor; a link to the page top has no anchor).
 - `what-magnitude-means#ch3` → `sound-waves#step7`: intensity-attenuation → ?
 - `what-magnitude-means#ch4` → `sound-waves#step1`: sp-location-early-warning → sound-waves
 
-## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 一部手机里的十个道理 / Ten Ideas Inside One Phone
-
-- `what-magnitude-means#ch4` → `inside-a-phone#gps`: sp-location-early-warning → gps-pseudorange-clock-bias
-
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 收益率曲线在说什么 / What the Yield Curve Says
 
 - `what-magnitude-means#ch8` → `what-the-yield-curve-says#ch11`: earthquake-prediction → junk-bonds-default-clustering
@@ -3598,10 +2841,6 @@ anchor; a link to the page top has no anchor).
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 贝叶斯诊断 · 阳性结果说明什么？ / Bayes Diagnostics · What Does a Positive Mean?
 
 - `what-magnitude-means#ch8` → `bayes-diagnostics#step3`: earthquake-prediction → positive-predictive-value
-
-## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 经济为什么会突然少生产一截 / Why the Economy Suddenly Produces Less
-
-- `what-magnitude-means#ch8` → `why-recessions-happen#ch8`: earthquake-prediction → leading-indicators-forecasting-record
 
 ## “7 级”到底是什么意思 / What “Magnitude 7” Really Means → 风险池化与保险 · 一万人各摊一点 / Risk Pooling & Insurance · Ten Thousand People Each Chip In
 
@@ -3664,12 +2903,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-recessions-happen#ch3` → `ode-phase-portraits#step2`: multiplier-accelerator-cycle → ode-phase-portraits
 
-## 经济为什么会突然少生产一截 / Why the Economy Suddenly Produces Less → 物价为什么会涨，又为什么会跌 / What Makes Prices Rise, and Fall
-
-- `why-recessions-happen#ch5` → `what-makes-prices-rise#ch2`: ? → aggregate-demand-supply-shocks
-- `why-recessions-happen#ch5` → `what-makes-prices-rise#ch4`: ? → inflation-expectations-anchoring
-- `why-recessions-happen#ch6` → `what-makes-prices-rise#ch7`: balance-sheet-recession → deflation-debt-deflation
-
 ## 经济为什么会突然少生产一截 / Why the Economy Suddenly Produces Less → 银行为什么会挤兑 / Why Banks Run
 
 - `why-recessions-happen#ch6` → `why-banks-run#ch2`: balance-sheet-recession → leverage-balance-sheet
@@ -3715,10 +2948,6 @@ anchor; a link to the page top has no anchor).
 ## 网站广告是怎么赚钱的：一次展示背后的竞价 / How Ad Auctions Work, and How Much AdSense Pays a Web Page → Chromium 如何把一个网页画上屏幕 / How Chromium Renders a Web Page
 
 - `how-online-ads-pay-a-page#ch9` → `how-chromium-renders-a-web-page#ch1`: ad-tracking-value → chromium-renderingng-pipeline
-
-## 商家是怎么定价的：分档、捆绑、浮动价和 9.9 元 / How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99 → 谈判技巧背后的道理：底线、BATNA 和先开价 / How Negotiation Works: BATNA, First Offers and Fair Splits
-
-- `how-prices-are-chosen#ch1` → `how-negotiation-works#ch2`: willingness-to-pay-distribution → zone-of-possible-agreement
 
 ## 商家是怎么定价的：分档、捆绑、浮动价和 9.9 元 / How Do Companies Set Prices? Dynamic Pricing, Versions, Bundles and $9.99 → 关税到底谁付 / Who Pays a Tariff
 
@@ -3778,10 +3007,6 @@ anchor; a link to the page top has no anchor).
 
 - `will-anyone-want-it#ch2` → `why-we-believe-wrong-things#ch1`: ? → confirmation-bias
 
-## 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea → 搜索引擎怎样给网页排名：好文章为什么没人来 / How Search Engines Rank Pages, and Why a Good Page Gets No Visitors
-
-- `will-anyone-want-it#ch4` → `how-search-engines-rank-pages#ch1`: fake-door-demand-test → search-visibility-chain
-
 ## 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea → 网站广告是怎么赚钱的：一次展示背后的竞价 / How Ad Auctions Work, and How Much AdSense Pays a Web Page
 
 - `will-anyone-want-it#ch4` → `how-online-ads-pay-a-page#ch5`: fake-door-demand-test → position-auction-gsp
@@ -3797,14 +3022,6 @@ anchor; a link to the page top has no anchor).
 ## 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea → 项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律 / Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law
 
 - `will-anyone-want-it#ch5` → `why-projects-run-late#ch9`: ? → reference-class-forecasting
-
-## 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
-
-- `will-anyone-want-it#ch6` → `why-probability-fools-us#ch8`: optional-stopping-peeking → law-of-truly-large-numbers
-
-## 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea → 为什么有的东西会火，大多数不会 / Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts
-
-- `will-anyone-want-it#ch8` → `why-some-things-go-viral#ch11`
 
 ## 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails → 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
 
@@ -3822,11 +3039,6 @@ anchor; a link to the page top has no anchor).
 ## 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money → RSA 公钥加密 · 乘起来容易，拆开来难 / RSA Public-Key Encryption · Easy to Multiply, Hard to Split
 
 - `what-makes-a-stablecoin-stable#ch3` → `rsa-encryption`: bitcoin-unit-of-account → ?
-
-## 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money → 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets?
-
-- `what-makes-a-stablecoin-stable#ch7` → `why-a-few-firms-win#ch5`: ? → network-effects-critical-mass
-- `what-makes-a-stablecoin-stable#ch7` → `why-a-few-firms-win#ch7`: ? → two-sided-platforms
 
 ## 稳定币、数字人民币和“新钱” / Stablecoins, CBDCs and New Kinds of Money → 收益率曲线在说什么 / What the Yield Curve Says
 
@@ -3866,10 +3078,6 @@ anchor; a link to the page top has no anchor).
 - `can-a-country-go-bankrupt#ch4` → `what-makes-prices-rise#ch6`: public-debt-holders-currency → ?
 - `can-a-country-go-bankrupt#ch4` → `what-makes-prices-rise#ch9`: public-debt-holders-currency → hyperinflation-seigniorage
 
-## 国家会破产吗 / Can a Country Go Bankrupt? → 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted
-
-- `can-a-country-go-bankrupt#ch5` → `what-caused-the-french-revolution#ch2`: sovereign-default-restructuring → fiscal-crisis-old-regime
-
 ## 国家会破产吗 / Can a Country Go Bankrupt? → 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness
 
 - `can-a-country-go-bankrupt#ch10` → `same-votes-different-winner#ch3`: ? → median-voter
@@ -3877,10 +3085,6 @@ anchor; a link to the page top has no anchor).
 ## 排一吨碳该付多少钱 / What a Tonne of Carbon Should Cost → 一块硅片怎么把阳光变成电 / How a Solar Cell Turns Light into Current
 
 - `what-carbon-should-cost#ch3` → `how-a-solar-cell-works#ch7`: marginal-abatement-cost → pv-frontier
-
-## 排一吨碳该付多少钱 / What a Tonne of Carbon Should Cost → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
-
-- `what-carbon-should-cost#ch7` → `how-we-know-what-causes-what#ch7`: carbon-pricing-frontier → causal-inference-frontier
 
 ## 税和限价：写在谁头上，落在谁头上 / Where Taxes and Price Caps Really Fall → 无知之幕 · 不知道自己会是谁时，你选哪种社会 / The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be
 
@@ -3898,24 +3102,9 @@ anchor; a link to the page top has no anchor).
 
 - `where-taxes-fall#ch7` → `externalities#step3`: ? → externalities
 
-## 关税到底谁付 / Who Pays a Tariff → 稀缺会搬家 / Scarcity Moves
-
-- `who-pays-a-tariff` → `scarcity-moves#c3`: ? → comparative-advantage
-- `who-pays-a-tariff#ch4` → `scarcity-moves#c3`: ? → comparative-advantage
-- `who-pays-a-tariff#ch4` → `scarcity-moves#c1`: ? → opportunity-cost
-
-## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 飞机为什么能飞 / How Do Planes Fly?
-
-- `how-rockets-reach-orbit#ch1` → `why-planes-fly#ch8`
-- `how-rockets-reach-orbit#ch2` → `why-planes-fly#ch9`: rocket-equation-delta-v → breguet-range
-
 ## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It
 
 - `how-rockets-reach-orbit#ch1` → `combustion-triangle#step0`
-
-## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples
-
-- `how-rockets-reach-orbit#ch7` → `kepler-orbits#step1`
 
 ## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
 
@@ -3924,11 +3113,6 @@ anchor; a link to the page top has no anchor).
 ## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
 
 - `how-rockets-reach-orbit#ch9` → `inverted-pendulum#step6`: booster-reuse-economics → ?
-
-## 飞机为什么能飞 / How Do Planes Fly? → 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
-
-- `why-planes-fly#ch8` → `how-rockets-reach-orbit#ch1`
-- `why-planes-fly#ch9` → `how-rockets-reach-orbit#ch2`: breguet-range → rocket-equation-delta-v
 
 ## 飞机为什么能飞 / How Do Planes Fly? → 大气环流与季风 · 风从哪里来 / Atmospheric Circulation & Monsoons · Where Winds Come From
 
@@ -3945,10 +3129,6 @@ anchor; a link to the page top has no anchor).
 ## 自行车为什么骑起来不会倒：平衡、转弯、变速和刹车 / How Do Bicycles Stay Upright, and How Do Gears Work? → 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing
 
 - `why-bicycles-stay-upright#ch4` → `projectile-circular#step3`: countersteering → ?
-
-## 自行车为什么骑起来不会倒：平衡、转弯、变速和刹车 / How Do Bicycles Stay Upright, and How Do Gears Work? → 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev
-
-- `why-bicycles-stay-upright#ch5` → `how-trains-stay-on-track#ch5`: ? → hunting-oscillation
 
 ## 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 
@@ -3975,10 +3155,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-concrete-hardens#ch5` → `how-tunnels-are-built-underwater#ch5`: concrete-curing → ?
 
-## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes?
-
-- `why-concrete-hardens#ch6` → `how-buildings-survive-earthquakes#ch4`: reinforced-concrete-section → ductility-energy-dissipation
-
 ## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail
 
 - `why-concrete-hardens#ch7` → `why-3d-prints-fail#ch4`: ? → thermal-shrinkage-warping
@@ -3986,14 +3162,6 @@ anchor; a link to the page top has no anchor).
 ## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 随机游走与布朗运动 / Random Walks and Brownian Motion
 
 - `why-concrete-hardens#ch8` → `random-walks#ch3`: concrete-carbonation-corrosion → brownian-motion-diffusion
-
-## 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack? → 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream?
-
-- `why-concrete-hardens#ch8` → `why-salt-melts-ice#ch9`: concrete-carbonation-corrosion → ?
-
-## 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev → 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric
-
-- `how-trains-stay-on-track#ch3` → `how-an-engine-moves-a-car#ch4`: ? → gearbox-torque-wheel-force
 
 ## 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
 
@@ -4019,14 +3187,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-ships-float#ch11` → `how-fluids-flow#ch9`: ? → boundary-layer-drag
 
-## 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes? → 混凝土为什么会变硬，为什么又会开裂？ / Why Does Concrete Harden, and Why Does It Crack?
-
-- `how-buildings-survive-earthquakes#ch4` → `why-concrete-hardens#ch6`: ductility-energy-dissipation → reinforced-concrete-section
-
-## 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes? → 阶跃响应 · 阻尼比决定冲多远，固有频率决定多快 / Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed
-
-- `how-buildings-survive-earthquakes#ch9` → `step-response`: damper-wind-vs-earthquake → ?
-
 ## 高楼怎么抗震？ / How Do Buildings Withstand Earthquakes? → 地震波：P 波、S 波、面波（L 波）和地核影区 / Seismic Waves: P, S and L Waves, and What They Reveal
 
 - `how-buildings-survive-earthquakes#ch11` → `seismic-waves`
@@ -4039,9 +3199,9 @@ anchor; a link to the page top has no anchor).
 
 - `why-bridges-stand#ch1` → `newton-laws#step2`: static-equilibrium-truss → newton-laws
 
-## 桥为什么不塌 / Why Bridges Stand → 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
+## 桥为什么不塌 / Why Bridges Stand → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
 
-- `why-bridges-stand#ch2` → `why-things-keep-spinning#ch2`: bending-moment-section → moment-of-inertia
+- `why-bridges-stand#ch1` → `eigenvectors#step1`: static-equilibrium-truss → eigen
 
 ## 桥为什么不塌 / Why Bridges Stand → 轮船为什么能浮在水面上，泰坦尼克号为什么会沉 / Why Do Ships Float, and Why Did the Titanic Sink?
 
@@ -4067,10 +3227,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-tunnels-are-built-underwater#ch5` → `why-concrete-hardens#ch5`: ? → concrete-curing
 
-## 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt? → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
-
-- `how-cheese-is-made#ch1` → `why-oil-and-water-dont-mix#ch8`: casein-micelle → ?
-
 ## 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt? → 果冻和果酱为什么会凝固？ / Why Does Jam Set?
 
 - `how-cheese-is-made#ch2` → `why-jam-sets#ch9`: rennet-clotting → ?
@@ -4079,17 +3235,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-cheese-is-made#ch11` → `why-browning-tastes-good#ch1`: ? → maillard-vs-caramelisation
 
-## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
-
-- `why-browning-tastes-good#ch1` → `how-soy-sauce-gets-its-flavor#ch5`: maillard-vs-caramelisation → soy-sauce-browning
-
 ## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 巧克力为什么会变白 / Why Does Chocolate Turn White?
 
 - `why-browning-tastes-good#ch1` → `why-chocolate-turns-white#ch2`: maillard-vs-caramelisation → ?
-
-## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 冰箱和空调是怎么把热「搬」走的 / How a Heat Pump Moves Heat
-
-- `why-browning-tastes-good#ch2` → `how-a-heat-pump-moves-heat#ch1`: ? → latent-heat-refrigerant
 
 ## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 热力学 · 一口气追踪能量 / Thermodynamics · Track Energy Through a Gas
 
@@ -4107,25 +3255,13 @@ anchor; a link to the page top has no anchor).
 
 - `why-browning-tastes-good#ch5` → `ph-scale#step1`: alkali-maillard-ph → ph-scale
 
-## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 酱豆腐为什么好吃 / Why Fermented Tofu Tastes Good
-
-- `why-browning-tastes-good#ch6` → `why-fermented-tofu-tastes-good#ch5`: aroma-window-overcooking → odour-activity-value
-
 ## 巧克力为什么会变白 / Why Does Chocolate Turn White? → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
 
 - `why-chocolate-turns-white#ch2` → `why-browning-tastes-good#ch1`: ? → maillard-vs-caramelisation
 
-## 巧克力为什么会变白 / Why Does Chocolate Turn White? → 原子为什么会粘在一起 / Why Atoms Stick Together
-
-- `why-chocolate-turns-white#ch3` → `why-atoms-stick-together#ch7`: cocoa-butter-polymorphs → intermolecular-forces, lennard-jones-md
-
 ## 巧克力为什么会变白 / Why Does Chocolate Turn White? → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `why-chocolate-turns-white#ch3` → `activation-energy#step0`: cocoa-butter-polymorphs → ?
-
-## 巧克力为什么会变白 / Why Does Chocolate Turn White? → 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far
-
-- `why-chocolate-turns-white#ch8` → `which-way-reactions-go#ch10`: ? → phase-separation-regular-solution
 
 ## 一块肉要煮多久 / How Long Food Takes to Cook → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 
@@ -4160,15 +3296,6 @@ anchor; a link to the page top has no anchor).
 ## 一块肉要煮多久 / How Long Food Takes to Cook → 原子为什么会粘在一起 / Why Atoms Stick Together
 
 - `why-cooking-times-vary#ch3` → `why-atoms-stick-together#ch9`: protein-set-temperatures → protein-folding-hp
-
-## 一块肉要煮多久 / How Long Food Takes to Cook → 酱豆腐为什么好吃 / Why Fermented Tofu Tastes Good
-
-- `why-cooking-times-vary#ch3` → `why-fermented-tofu-tastes-good#ch6`: protein-set-temperatures → century-egg-alkali
-
-## 一块肉要煮多久 / How Long Food Takes to Cook → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
-
-- `why-cooking-times-vary#ch4` → `activation-energy#step2`: collagen-gelatin-time → activation-energy
-- `why-cooking-times-vary#ch9` → `activation-energy#step2`: time-temperature-pasteurisation → activation-energy
 
 ## 一块肉要煮多久 / How Long Food Takes to Cook → 爆米花为什么会爆开：一粒玉米里的高压锅 / Why Does Popcorn Pop? A Pressure Cooker in Every Kernel
 
@@ -4235,25 +3362,13 @@ anchor; a link to the page top has no anchor).
 
 - `why-oil-and-water-dont-mix#ch4` → `why-cooking-times-vary#ch3`: emulsifier-film → protein-set-temperatures
 
-## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt?
-
-- `why-oil-and-water-dont-mix#ch8` → `how-cheese-is-made#ch2`: ? → rennet-clotting
-
 ## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 盐为什么能融化冰，又为什么能做冰淇淋 / Why Does Salt Melt Ice, and How Does It Make Ice Cream?
 
 - `why-oil-and-water-dont-mix#ch8` → `why-salt-melts-ice#ch7`: ? → ice-cream-frozen-fraction
 
-## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
-
-- `why-onions-make-you-cry#ch3` → `why-spicy-is-not-a-taste#ch2`: onion-lachrymatory-factor → capsaicin-trpv1
-
 ## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 
 - `why-onions-make-you-cry#ch4` → `how-fluids-flow#ch8`
-
-## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour
-
-- `why-onions-make-you-cry#ch7` → `how-coffee-and-tea-extract#ch7`: polyphenol-oxidase-browning → six-tea-types-processing
 
 ## 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown? → pH 标度 / The pH Scale
 
@@ -4276,18 +3391,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-popcorn-pops#ch5` → `sound-waves#step4`
 
-## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
-
-- `how-coffee-and-tea-extract#ch7` → `why-onions-make-you-cry#ch7`: six-tea-types-processing → polyphenol-oxidase-browning
-
-## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
-
-- `how-coffee-and-tea-extract#ch7` → `how-soy-sauce-gets-its-flavor`: six-tea-types-processing → ?
-
-## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
-
-- `how-coffee-and-tea-extract#ch8` → `why-spicy-is-not-a-taste`: tea-astringency → ?
-
 ## 咖啡和茶是怎么泡出味道的 / How Coffee and Tea Give Up Their Flavour → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `how-coffee-and-tea-extract#ch9` → `what-sleep-does`: caffeine-half-life → ?
@@ -4295,10 +3398,6 @@ anchor; a link to the page top has no anchor).
 ## 可乐为什么会冒泡？摇了为什么会喷？ / Why Does Soda Fizz, and Why Does It Explode When You Shake It? → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 
 - `why-soda-fizzes#ch1` → `kinetic-theory#step0`: ? → kinetic-theory
-
-## 可乐为什么会冒泡？摇了为什么会喷？ / Why Does Soda Fizz, and Why Does It Explode When You Shake It? → 面团是怎么变成面包和馒头的 / How Dough Becomes Bread
-
-- `why-soda-fizzes#ch4` → `how-bread-rises#ch4`: bubble-nucleation-site, critical-bubble-radius → yeast-dough-fermentation
 
 ## 可乐为什么会冒泡？摇了为什么会喷？ / Why Does Soda Fizz, and Why Does It Explode When You Shake It? → pH 标度 / The pH Scale
 
@@ -4308,10 +3407,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-soda-fizzes#ch9` → `why-spicy-is-not-a-taste#ch3`: ? → sichuan-pepper-tingle
 
-## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
-
-- `why-spicy-is-not-a-taste#ch3` → `why-onions-make-you-cry#ch3`: sichuan-pepper-tingle → onion-lachrymatory-factor
-
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 可乐为什么会冒泡？摇了为什么会喷？ / Why Does Soda Fizz, and Why Does It Explode When You Shake It?
 
 - `why-spicy-is-not-a-taste#ch3` → `why-soda-fizzes#ch9`: sichuan-pepper-tingle → ?
@@ -4320,21 +3415,9 @@ anchor; a link to the page top has no anchor).
 
 - `why-spicy-is-not-a-taste#ch6` → `how-cheese-is-made#ch1`: ? → casein-micelle
 
-## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 钱能买到多少快乐 / How Much Happiness Money Buys
-
-- `why-spicy-is-not-a-taste#ch8` → `what-makes-people-happy#ch5`: ? → hedonic-adaptation
-
-## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492
-
-- `why-spicy-is-not-a-taste#ch8` → `what-the-columbian-exchange-changed#ch2`: ? → columbian-exchange
-
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `why-spicy-is-not-a-taste#ch9` → `how-we-know-what-causes-what#ch1`: spicy-food-health-evidence → confounding-causal-diagram
-
-## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 一条健康新闻该信几分 / How to Read a Medical Study
-
-- `why-spicy-is-not-a-taste#ch9` → `how-to-read-a-medical-study#ch1`: spicy-food-health-evidence → study-designs-healthy-user
 
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
 
@@ -4343,14 +3426,6 @@ anchor; a link to the page top has no anchor).
 ## 辣为什么不是一种味道 / Why Spicy Is Not a Taste → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
 
 - `why-spicy-is-not-a-taste#ch11` → `how-soy-sauce-gets-its-flavor#ch6`: ? → soy-sauce-aroma-sources
-
-## 食物为什么会变质，保质期说的又是什么 / Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
-
-- `why-food-goes-bad#ch1` → `why-browning-tastes-good#ch1`: spoilage-vs-pathogen → maillard-vs-caramelisation
-
-## 食物为什么会变质，保质期说的又是什么 / Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
-
-- `why-food-goes-bad#ch2` → `how-bacteria-beat-antibiotics#ch1`: ? → bacterial-cell-vs-virus
 
 ## 食物为什么会变质，保质期说的又是什么 / Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does → 面团是怎么变成面包和馒头的 / How Dough Becomes Bread
 
@@ -4413,10 +3488,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-kidneys-clean-blood#ch10` → `how-the-immune-system-decides#ch4`: dialysis-clearance, kidney-frontier → ?
 
-## 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
-
-- `how-the-immune-system-decides#ch1` → `how-bacteria-beat-antibiotics#ch1`: innate-vs-adaptive-immunity → bacterial-cell-vs-virus
-
 ## 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe → 药是怎么起作用的 / How Drugs Work
 
 - `how-the-immune-system-decides#ch7` → `how-drugs-work#ch7`: ? → antibiotics-vs-viruses-trials
@@ -4441,11 +3512,6 @@ anchor; a link to the page top has no anchor).
 
 - `what-blood-pressure-means#ch4` → `why-we-age#ch1`: ? → gompertz-makeham-mortality
 
-## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess
-
-- `what-blood-pressure-means#ch6` → `what-a-smartwatch-can-measure#ch8`: white-coat-masked-hypertension → ?
-- `what-blood-pressure-means#ch10` → `what-a-smartwatch-can-measure#ch8`: cardiovascular-frontier → ?
-
 ## 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained → 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”
 
 - `what-blood-pressure-means#ch6` → `signal-detection#step3`: white-coat-masked-hypertension → signal-detection-theory
@@ -4466,15 +3532,6 @@ anchor; a link to the page top has no anchor).
 
 - `what-blood-pressure-means#ch9` → `what-exercise-changes#ch8`: ? → exercise-dose-response
 
-## 运动到底改变了身体什么 / What Exercise Changes in the Body → 身体是怎么稳住的 / How the Body Keeps Things Steady
-
-- `what-exercise-changes` → `body-in-balance#ch7`: ? → cardiac-output-budget
-- `what-exercise-changes` → `body-in-balance#ch1`: ? → steady-state-set-point
-- `what-exercise-changes#ch2` → `body-in-balance#ch7`: vo2max-oxygen-chain → cardiac-output-budget
-- `what-exercise-changes#ch3` → `body-in-balance#ch1`: fitness-fatigue-model → steady-state-set-point
-- `what-exercise-changes#ch4` → `body-in-balance#ch7`: ? → cardiac-output-budget
-- `what-exercise-changes#ch9` → `body-in-balance#ch1`: ? → steady-state-set-point
-
 ## 运动到底改变了身体什么 / What Exercise Changes in the Body → 血液循环 / Blood Circulation
 
 - `what-exercise-changes` → `blood-circulation#step1`: ? → blood-circulation
@@ -4484,10 +3541,6 @@ anchor; a link to the page top has no anchor).
 - `what-exercise-changes` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
 - `what-exercise-changes#ch8` → `how-we-know-what-causes-what#ch1`: exercise-dose-response → confounding-causal-diagram
 - `what-exercise-changes#ch8` → `how-we-know-what-causes-what#ch2`: exercise-dose-response → randomised-controlled-trial
-
-## 运动到底改变了身体什么 / What Exercise Changes in the Body → 一个反应往哪边走，能走多远 / Which Way a Reaction Goes, and How Far
-
-- `what-exercise-changes#ch1` → `which-way-reactions-go#ch8`: energy-systems-critical-power → coupled-reactions-ellingham
 
 ## 运动到底改变了身体什么 / What Exercise Changes in the Body → 物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用 / Membrane Transport and Osmosis: Passive vs Active Transport
 
@@ -4541,17 +3594,9 @@ anchor; a link to the page top has no anchor).
 
 - `why-teeth-decay#ch3` → `what-blood-pressure-means#ch9`: sugar-frequency-vs-amount → ?
 
-## 蛀牙是怎么形成的：糖、酸和一直在修补的牙 / What Causes Cavities? How Teeth Dissolve and Repair Themselves → 身体是怎么稳住的 / How the Body Keeps Things Steady
-
-- `why-teeth-decay#ch4` → `body-in-balance#ch1`: demineralisation-balance → steady-state-set-point
-
 ## 人为什么会变老 / Why We Age → 身体是怎么稳住的 / How the Body Keeps Things Steady
 
 - `why-we-age` → `body-in-balance#ch1`: ? → steady-state-set-point
-
-## 人为什么会变老 / Why We Age → 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour
-
-- `why-we-age` → `natural-selection#step2`: ? → natural-selection
 
 ## 人为什么会变老 / Why We Age → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
 
@@ -4563,10 +3608,6 @@ anchor; a link to the page top has no anchor).
 - `why-we-age` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
 - `why-we-age#ch10` → `how-we-know-what-causes-what#ch1`: ageing-frontier → confounding-causal-diagram
 
-## 人为什么会变老 / Why We Age → 进化是怎么发生的 / How Evolution Works
-
-- `why-we-age#ch3` → `how-evolution-works#ch3`: antagonistic-pleiotropy → selection-coefficient-fixation
-
 ## 人为什么会变老 / Why We Age → 细胞是怎么分裂的 / How Cells Divide
 
 - `why-we-age#ch5` → `how-cells-divide#ch10`: ? → tissue-renewal-balance
@@ -4574,13 +3615,6 @@ anchor; a link to the page top has no anchor).
 ## 人为什么会变老 / Why We Age → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
 - `why-we-age#ch11` → `what-sleep-does#ch9`
-
-## 体重为什么难减 / Why Weight Is Hard to Lose → 身体是怎么稳住的 / How the Body Keeps Things Steady
-
-- `why-weight-is-hard-to-lose` → `body-in-balance#ch1`: ? → steady-state-set-point
-- `why-weight-is-hard-to-lose` → `body-in-balance#ch4`: ? → glucose-feedback
-- `why-weight-is-hard-to-lose#ch2` → `body-in-balance#ch1`: body-weight-energy-dynamics → steady-state-set-point
-- `why-weight-is-hard-to-lose#ch5` → `body-in-balance#ch5`: ? → fever-set-point
 
 ## 体重为什么难减 / Why Weight Is Hard to Lose → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
@@ -4603,28 +3637,10 @@ anchor; a link to the page top has no anchor).
 - `how-to-read-a-medical-study` → `hypothesis-testing#step0`: ? → hypothesis-testing
 - `how-to-read-a-medical-study#ch6` → `hypothesis-testing#step0`: ? → hypothesis-testing
 
-## 一条健康新闻该信几分 / How to Read a Medical Study → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
-
-- `how-to-read-a-medical-study` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
-- `how-to-read-a-medical-study` → `how-we-know-what-causes-what#ch2`: ? → randomised-controlled-trial
-- `how-to-read-a-medical-study` → `how-we-know-what-causes-what#ch6`: ? → statistical-power-replication
-- `how-to-read-a-medical-study#ch1` → `how-we-know-what-causes-what#ch2`: study-designs-healthy-user → randomised-controlled-trial
-
-## 一条健康新闻该信几分 / How to Read a Medical Study → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
-
-- `how-to-read-a-medical-study` → `numbers-lie#c7`: ? → relative-vs-absolute-risk
-- `how-to-read-a-medical-study` → `numbers-lie#c4`: ? → multiple-comparisons
-- `how-to-read-a-medical-study#ch3` → `numbers-lie#c7`: number-needed-to-treat → relative-vs-absolute-risk
-- `how-to-read-a-medical-study#ch6` → `numbers-lie#c4`: ? → multiple-comparisons
-
 ## 一条健康新闻该信几分 / How to Read a Medical Study → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
 
 - `how-to-read-a-medical-study` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
 - `how-to-read-a-medical-study#ch7` → `why-we-choose-badly#ch7`: meta-analysis-forest-plot → behavioural-replication-record
-
-## 一条健康新闻该信几分 / How to Read a Medical Study → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
-
-- `how-to-read-a-medical-study#ch1` → `why-spicy-is-not-a-taste#ch9`: study-designs-healthy-user → spicy-food-health-evidence
 
 ## 一条健康新闻该信几分 / How to Read a Medical Study → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
 
@@ -4633,20 +3649,6 @@ anchor; a link to the page top has no anchor).
 ## 一条健康新闻该信几分 / How to Read a Medical Study → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
 - `how-to-read-a-medical-study#ch6` → `central-limit-theorem#step1`: ? → gaussian
-
-## 药是怎么起作用的 / How Drugs Work → 身体是怎么稳住的 / How the Body Keeps Things Steady
-
-- `how-drugs-work` → `body-in-balance#ch2`: ? → drug-half-life-plateau
-- `how-drugs-work` → `body-in-balance#ch6`: ? → therapeutic-window
-- `how-drugs-work#ch4` → `body-in-balance#ch6`: ? → therapeutic-window
-- `how-drugs-work#ch5` → `body-in-balance#ch2`: first-pass-bioavailability → drug-half-life-plateau
-- `how-drugs-work#ch6` → `body-in-balance#ch3`: cyp-drug-interactions → alcohol-zero-order
-- `how-drugs-work#ch7` → `body-in-balance#ch8`: antibiotics-vs-viruses-trials → antibiotic-selection-window
-
-## 药是怎么起作用的 / How Drugs Work → 酶：怎样起作用，受什么影响，酶活力单位怎么算 / Enzymes: How They Work, What Affects Them, Enzyme Units
-
-- `how-drugs-work` → `enzymes#step0`
-- `how-drugs-work#ch1` → `enzymes#step0`
 
 ## 药是怎么起作用的 / How Drugs Work → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
@@ -4687,10 +3689,6 @@ anchor; a link to the page top has no anchor).
 
 - `what-caused-the-great-depression#ch1` → `how-an-economy-is-measured`
 
-## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 央行调一个利率，为什么所有东西的价格都跟着动 / Why One Central-Bank Rate Moves the Price of Everything
-
-- `what-caused-the-great-depression#ch2` → `why-one-rate-moves-everything`: wall-street-crash-1929 → ?
-
 ## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `what-caused-the-great-depression#ch3` → `how-we-know-what-causes-what`: us-banking-panics-1930s → ?
@@ -4702,10 +3700,6 @@ anchor; a link to the page top has no anchor).
 ## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails
 
 - `what-caused-the-great-depression#ch6` → `how-a-crisis-spreads`
-
-## 1929 年大萧条的原因：银行、黄金和物价 / What Caused the Great Depression? Bank Runs, Gold and Falling Prices → 国家会破产吗 / Can a Country Go Bankrupt?
-
-- `what-caused-the-great-depression#ch9` → `can-a-country-go-bankrupt#ch8`: smoot-hawley-tariff → fiscal-multiplier
 
 ## 黑死病是怎么传播、怎么结束的，改变了欧洲什么 / The Black Death: How It Spread, How It Ended and What It Changed → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
 
@@ -4723,25 +3717,13 @@ anchor; a link to the page top has no anchor).
 
 - `what-the-columbian-exchange-changed#ch7` → `why-fewer-babies#ch5`: ? → demographic-transition
 
-## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
-
-- `what-the-columbian-exchange-changed#ch8` → `why-spicy-is-not-a-taste#ch8`: new-world-crops-population → ?
-
 ## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly
 
 - `what-the-columbian-exchange-changed#ch8` → `why-inventions-spread-slowly`: new-world-crops-population → ?
 
-## 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492 → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
-
-- `what-the-columbian-exchange-changed#ch8` → `why-dynasties-cycle#ch2`: new-world-crops-population → demographic-fiscal-model
-
 ## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
 
 - `why-farming-began#ch1` → `how-a-reactor-stays-critical#ch1`: ? → radioactive-decay-half-life
-
-## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
-
-- `why-farming-began#ch1` → `how-carbon-dating-works#ch4`: ? → radiocarbon-calibration
 
 ## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 碳循环 · 大气里的碳去了哪里 / The Carbon Cycle · Where the Atmosphere’s Carbon Goes
 
@@ -4750,10 +3732,6 @@ anchor; a link to the page top has no anchor).
 ## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 冰河时期是怎么来的：米兰科维奇循环 / What Caused the Ice Ages? Milankovitch Cycles Explained
 
 - `why-farming-began#ch3` → `what-causes-ice-ages#ch7`: ? → ice-sheet-asymmetry
-
-## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 进化是怎么发生的 / How Evolution Works
-
-- `why-farming-began#ch4` → `how-evolution-works#ch3`: domestication-syndrome → selection-coefficient-fixation
 
 ## 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming? → 能量金字塔 · 为什么顶级捕食者那么少 / The Energy Pyramid · Why Top Predators Are Rare
 
@@ -4775,32 +3753,13 @@ anchor; a link to the page top has no anchor).
 
 - `why-farming-began#ch9` → `how-many-languages-are-there#ch5`: farming-spread-wave → ?
 
-## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 为什么有的国家富 / Why Some Countries Got Rich
-
-- `why-the-industrial-revolution-started-in-britain` → `why-some-countries-got-rich#ch1`
-- `why-the-industrial-revolution-started-in-britain` → `why-some-countries-got-rich#ch8`: ? → demographics-dependency-growth, institutions-growth-evidence
-- `why-the-industrial-revolution-started-in-britain#ch1` → `why-some-countries-got-rich#ch3`: malthusian-trap → solow-steady-state-convergence
-- `why-the-industrial-revolution-started-in-britain#ch2` → `why-some-countries-got-rich#ch1`
-- `why-the-industrial-revolution-started-in-britain#ch4` → `why-some-countries-got-rich#ch8`: ? → demographics-dependency-growth, institutions-growth-evidence
-- `why-the-industrial-revolution-started-in-britain#ch5` → `why-some-countries-got-rich#ch6`: industrial-enlightenment → ideas-nonrival-increasing-returns
-- `why-the-industrial-revolution-started-in-britain#ch7` → `why-some-countries-got-rich#ch7`: steam-engine-duty-efficiency → wrights-law-cost-curve
-- `why-the-industrial-revolution-started-in-britain#ch8` → `why-some-countries-got-rich#ch10`
-
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `why-the-industrial-revolution-started-in-britain#ch1` → `logistic-growth`: malthusian-trap → ?
 
-## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
-
-- `why-the-industrial-revolution-started-in-britain#ch7` → `carnot-cycle#step4`: steam-engine-duty-efficiency → carnot-cycle
-
 ## 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain → 热力学 · 一口气追踪能量 / Thermodynamics · Track Energy Through a Gas
 
 - `why-the-industrial-revolution-started-in-britain#ch7` → `thermodynamics#step3`: steam-engine-duty-efficiency → ?
-
-## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 原子结构：质子、中子、电子和电子层排布 / Atomic Structure: Protons, Neutrons, Electrons, Shells
-
-- `how-carbon-dating-works#ch2` → `atomic-structure`
 
 ## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
@@ -4810,38 +3769,13 @@ anchor; a link to the page top has no anchor).
 
 - `how-carbon-dating-works#ch5` → `statistical-inference`: calibration-plateau-ambiguity → ?
 
-## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
-
-- `how-carbon-dating-works#ch5` → `what-standard-deviation-means#ch6`: calibration-plateau-ambiguity → empirical-rule-chebyshev
-- `how-carbon-dating-works#ch11` → `what-standard-deviation-means#ch9`: radiocarbon-frontier → independent-errors-in-quadrature
-
-## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
-
-- `how-carbon-dating-works#ch7` → `how-ocean-currents-work`: reservoir-effect → ?
-
-## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 恐龙是怎么灭绝的：小行星、火山和五次大灭绝 / What Killed the Dinosaurs? Asteroid, Volcanoes and Mass Extinctions
-
-- `how-carbon-dating-works#ch9` → `what-killed-the-dinosaurs`
-
 ## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 黑死病是怎么传播、怎么结束的，改变了欧洲什么 / The Black Death: How It Spread, How It Ended and What It Changed
 
 - `how-carbon-dating-works#ch11` → `what-the-black-death-changed`: radiocarbon-frontier → ?
 
-## 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It? → 语言为什么会变 / Why Languages Change
-
-- `how-carbon-dating-works#ch11` → `how-languages-change#ch9`: radiocarbon-frontier → glottochronology
-
 ## 科举制度：考试流程、录取率和谁考得上 / The Chinese Imperial Examination (Keju): How It Worked and Who Passed → 语言为什么会变 / Why Languages Change
 
 - `how-the-keju-selected-officials#ch3` → `how-languages-change`
-
-## 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted → 国家会破产吗 / Can a Country Go Bankrupt?
-
-- `what-caused-the-french-revolution#ch2` → `can-a-country-go-bankrupt#ch3`: fiscal-crisis-old-regime → ?
-
-## 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
-
-- `what-caused-the-french-revolution#ch10` → `how-we-know-what-causes-what#ch1`: french-revolution-frontier → confounding-causal-diagram
 
 ## 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted → 货币的起源：从贝壳、金本位到今天的钱 / The History of Money: From Barter Myth to Gold Standard to Bank Money
 
@@ -4854,10 +3788,6 @@ anchor; a link to the page top has no anchor).
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 新石器革命：人类为什么开始种地 / The Neolithic Revolution: Why Did Humans Start Farming?
 
 - `why-dynasties-cycle#ch2` → `why-farming-began#ch8`: demographic-fiscal-model → population-ratchet-farming
-
-## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 哥伦布大交换：1492 年以后，作物和疾病怎样改变了世界 / What Was the Columbian Exchange? Crops, Diseases and People After 1492
-
-- `why-dynasties-cycle#ch2` → `what-the-columbian-exchange-changed#ch8`: demographic-fiscal-model → new-world-crops-population
 
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 稀缺会搬家 / Scarcity Moves
 
@@ -4904,21 +3834,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-the-pyramids-were-built#ch7` → `poisson-process#step1`
 
-## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
-
-- `how-the-pyramids-were-built#ch8` → `seasons-orbit#step2`: pyramid-alignment-levelling → seasons-orbit
-
-## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
-
-- `how-the-pyramids-were-built#ch8` → `what-standard-deviation-means#ch9`: pyramid-alignment-levelling → independent-errors-in-quadrature
-
 ## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle
 
 - `how-the-pyramids-were-built#ch9` → `why-dynasties-cycle#ch3`: pyramid-workforce-evidence → tax-base-erosion-spiral
-
-## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 圣母百花大教堂的穹顶是怎么建成的？ / How Was Brunelleschi's Dome Built?
-
-- `how-the-pyramids-were-built#ch9` → `how-brunelleschis-dome-was-built#ch8`: pyramid-workforce-evidence → ?
 
 ## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 体重为什么难减 / Why Weight Is Hard to Lose
 
@@ -4936,10 +3854,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-an-hour-has-sixty-minutes#ch7` → `circle-angles#step7`
 
-## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 时钟与角度 · 两根针的赛跑 / Clocks & Angles · A Race Between Two Hands
-
-- `why-an-hour-has-sixty-minutes#ch7` → `clock-angles#step1`: ? → clock-angles
-
 ## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 法国大革命的原因：债务、面包和一张选票 / What Caused the French Revolution? Debt, Bread and How Votes Were Counted
 
 - `why-an-hour-has-sixty-minutes#ch8` → `what-caused-the-french-revolution#ch1`: decimal-time-1793 → ?
@@ -4955,10 +3869,6 @@ anchor; a link to the page top has no anchor).
 ## 为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历 / Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero → 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time
 
 - `why-an-hour-has-sixty-minutes#ch10` → `how-gravity-bends-time#ch3`: time-division-frontier → ?
-
-## 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly → 工业革命为什么先在英国发生 / Why the Industrial Revolution Began in Britain
-
-- `why-inventions-spread-slowly#ch3` → `why-the-industrial-revolution-started-in-britain#ch3`: adoption-depends-on-payoff → high-wage-induced-innovation
 
 ## 创新扩散曲线：好发明为什么要几十年才普及 / The Technology Adoption Curve: Why Good Inventions Spread Slowly → 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge
 
@@ -4984,15 +3894,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-trade-gets-done#ch8` → `why-markets-go-mad#ch4`: stock-settlement-cycle → short-selling-squeeze
 - `how-a-trade-gets-done#ch10` → `why-markets-go-mad#ch7`: ? → disposition-effect-overtrading
-
-## 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread → 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out
-
-- `how-a-trade-gets-done#ch10` → `how-leverage-cuts-both-ways`
-
-## 指数基金还是主动基金：什么都不挑的基金为什么长期排在前面 / Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers → 一只股票值多少钱 / What a Stock Is Worth
-
-- `index-or-active` → `what-a-stock-is-worth#ch9`: ? → active-management-arithmetic
-- `index-or-active#ch10` → `what-a-stock-is-worth#ch11`: index-or-active-frontier-2026 → stock-market-frontier-2026
 
 ## 指数基金还是主动基金：什么都不挑的基金为什么长期排在前面 / Index Funds vs. Active Management: Why Choosing Nothing Beats Most Managers → 费率与复利 · 1% 的费率怎么吃掉回报 / Fees & Compounding · How Does a 1% Fee Eat Returns
 
@@ -5035,10 +3936,6 @@ anchor; a link to the page top has no anchor).
 
 - `what-a-stock-is-worth#ch12` → `expected-value`
 
-## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out
-
-- `why-markets-go-mad#ch4` → `how-leverage-cuts-both-ways#ch4`: short-selling-squeeze → margin-call-first-passage
-
 ## 价格可以离谱多久 / How Long Can a Price Stay Wrong? → 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit
 
 - `why-markets-go-mad#ch5` → `bandit-arms#step1`: information-cascade-herding → ?
@@ -5078,20 +3975,6 @@ anchor; a link to the page top has no anchor).
 
 - `a-fair-price-for-a-bet#ch12` → `where-a-mortgage-payment-goes`
 
-## 期权策略各自在赌什么 / What Each Option Strategy Bets On → 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
-
-- `how-option-strategies-pay` → `a-fair-price-for-a-bet#ch2`: ? → option-payoffs-put-call-parity
-- `how-option-strategies-pay` → `a-fair-price-for-a-bet#ch6`: ? → black-scholes-formula-pde
-- `how-option-strategies-pay#ch8` → `a-fair-price-for-a-bet#ch7`: ? → greeks-delta-hedging
-- `how-option-strategies-pay` → `a-fair-price-for-a-bet`
-
-## 期权策略各自在赌什么 / What Each Option Strategy Bets On → 卖期权收租：The Wheel 到底赚了多少 / Renting Out a Stock: What the Wheel Really Earns
-
-- `how-option-strategies-pay` → `what-the-wheel-earns#ch1`: ? → wheel-options-strategy, cash-secured-put
-- `how-option-strategies-pay#ch2` → `what-the-wheel-earns#ch2`: ? → covered-call-equals-short-put
-- `how-option-strategies-pay#ch10` → `what-the-wheel-earns#ch8`: option-strategies-frontier-2026 → model-priced-backtest
-- `how-option-strategies-pay` → `what-the-wheel-earns`
-
 ## 期权策略各自在赌什么 / What Each Option Strategy Bets On → 期望 · 彩票、骰子、保险放在同一台秤上 / Expected Value · Lotteries, Dice and Insurance on One Scale
 
 - `how-option-strategies-pay#ch6` → `expected-value`: option-pop-vs-expected-value → ?
@@ -5101,29 +3984,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-option-strategies-pay#ch7` → `how-much-risk-is-worth-taking`: option-margin-buying-power → ?
 - `how-option-strategies-pay` → `how-much-risk-is-worth-taking`
-
-## 期权的希腊字母：一张期权的价格到底对什么敏感 / What the Option Greeks Measure → 对未来的一个赌注，怎么可能有“公道价” / How Can a Bet on the Future Have a Fair Price?
-
-- `what-the-greeks-measure` → `a-fair-price-for-a-bet#ch2`: ? → option-payoffs-put-call-parity
-- `what-the-greeks-measure` → `a-fair-price-for-a-bet#ch6`: ? → black-scholes-formula-pde
-- `what-the-greeks-measure` → `a-fair-price-for-a-bet#ch7`: ? → greeks-delta-hedging
-- `what-the-greeks-measure#ch1` → `a-fair-price-for-a-bet#ch2`: option-price-inputs-time-value → option-payoffs-put-call-parity
-- `what-the-greeks-measure#ch2` → `a-fair-price-for-a-bet#ch6`: ? → black-scholes-formula-pde
-- `what-the-greeks-measure#ch3` → `a-fair-price-for-a-bet#ch3`: ? → binomial-replication-risk-neutral
-- `what-the-greeks-measure#ch4` → `a-fair-price-for-a-bet#ch7`: option-pnl-attribution-gamma → greeks-delta-hedging
-- `what-the-greeks-measure#ch5` → `a-fair-price-for-a-bet#ch6`: gamma-theta-tradeoff → black-scholes-formula-pde
-- `what-the-greeks-measure#ch6` → `a-fair-price-for-a-bet#ch8`: iv-crush-event-volatility → implied-volatility-smile-fat-tails
-- `what-the-greeks-measure#ch7` → `a-fair-price-for-a-bet#ch4`: rho-rates-dividends → crr-binomial-tree
-- `what-the-greeks-measure#ch9` → `a-fair-price-for-a-bet#ch7`: ? → greeks-delta-hedging
-- `what-the-greeks-measure#ch9` → `a-fair-price-for-a-bet#ch8`: ? → implied-volatility-smile-fat-tails
-
-## 期权的希腊字母：一张期权的价格到底对什么敏感 / What the Option Greeks Measure → 卖期权收租：The Wheel 到底赚了多少 / Renting Out a Stock: What the Wheel Really Earns
-
-- `what-the-greeks-measure` → `what-the-wheel-earns#ch1`: ? → wheel-options-strategy, cash-secured-put
-- `what-the-greeks-measure#ch2` → `what-the-wheel-earns#ch3`: ? → delta-strike-selection
-- `what-the-greeks-measure#ch5` → `what-the-wheel-earns#ch11`: gamma-theta-tradeoff → put-write-index-evidence
-- `what-the-greeks-measure#ch7` → `what-the-wheel-earns#ch10`: rho-rates-dividends → early-exercise-before-dividend
-- `what-the-greeks-measure#ch8` → `what-the-wheel-earns#ch2`: position-greeks → covered-call-equals-short-put
 
 ## 期权的希腊字母：一张期权的价格到底对什么敏感 / What the Option Greeks Measure → 导数 · 把平均压成此刻 / The Derivative · Squeezing the Average into the Instant
 
@@ -5145,13 +4005,6 @@ anchor; a link to the page top has no anchor).
 
 - `what-the-wheel-earns#ch3` → `random-walks#ch4`: delta-strike-selection → ?
 
-## 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded → 随机游走与布朗运动 / Random Walks and Brownian Motion
-
-- `what-volatility-is` → `random-walks#ch2`: ? → random-walk-sqrt-t
-- `what-volatility-is#ch2` → `random-walks#ch2`: ? → random-walk-sqrt-t
-- `what-volatility-is#ch2` → `random-walks#ch5`: ? → fat-tails-levy-stable
-- `what-volatility-is#ch3` → `random-walks#ch5`: volatility-clustering-garch → fat-tails-levy-stable
-
 ## 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
 - `what-volatility-is` → `binomial-normal`
@@ -5168,11 +4021,6 @@ anchor; a link to the page top has no anchor).
 - `what-volatility-is` → `how-much-risk-is-worth-taking#ch7`: ? → volatility-drag-geometric-return
 - `what-volatility-is#ch8` → `how-much-risk-is-worth-taking#ch7`: ? → volatility-drag-geometric-return
 - `what-volatility-is#ch8` → `how-much-risk-is-worth-taking#ch9`: ? → kelly-criterion
-
-## 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded → 卖期权收租：The Wheel 到底赚了多少 / Renting Out a Stock: What the Wheel Really Earns
-
-- `what-volatility-is#ch5` → `what-the-wheel-earns#ch11`: variance-risk-premium → put-write-index-evidence
-- `what-volatility-is#ch7` → `what-the-wheel-earns#ch5`: ? → premium-is-not-profit
 
 ## 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded → 费率与复利 · 1% 的费率怎么吃掉回报 / Fees & Compounding · How Does a 1% Fee Eat Returns
 
@@ -5194,30 +4042,13 @@ anchor; a link to the page top has no anchor).
 
 - `how-leverage-cuts-both-ways#ch1` → `what-standard-deviation-means`: leverage-multiplies-gains-losses → ?
 
-## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded
-
-- `how-leverage-cuts-both-ways#ch1` → `what-volatility-is`: leverage-multiplies-gains-losses → ?
-- `how-leverage-cuts-both-ways#ch4` → `what-volatility-is#ch3`: margin-call-first-passage → volatility-clustering-garch
-
 ## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 每个月的房贷，钱到底还到哪儿去了 / Where Does Your Mortgage Payment Actually Go?
 
 - `how-leverage-cuts-both-ways#ch2` → `where-a-mortgage-payment-goes`
 
-## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
-
-- `how-leverage-cuts-both-ways#ch5` → `why-markets-go-mad#ch4`: forced-liquidation-cascade → short-selling-squeeze
-
-## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 股票是怎么成交的：订单簿和买卖价差 / How the Stock Market Works: Order Books and the Bid–Ask Spread
-
-- `how-leverage-cuts-both-ways#ch5` → `how-a-trade-gets-done#ch4`: forced-liquidation-cascade → square-root-price-impact
-
 ## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 复利与贴现 · 时间是钱的形状 / Compound Interest & Discounting · Time Is the Shape of Money
 
 - `how-leverage-cuts-both-ways#ch6` → `compound-interest`: daily-reset-path-dependence → ?
-
-## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 期权策略各自在赌什么 / What Each Option Strategy Bets On
-
-- `how-leverage-cuts-both-ways#ch8` → `how-option-strategies-pay#ch7`: synthetic-leverage → option-margin-buying-power
 
 ## 杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF / Leverage and Margin Calls Explained: How Traders Get Wiped Out → 三张财务报表是怎么连在一起的 / How to Read Financial Statements
 
@@ -5286,18 +4117,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-home-language-gets-lost#ch1` → `phonemes`: first-language-attrition → ?
 
-## 母语会忘吗：孩子为什么慢慢不说家里的语言了 / Can You Forget Your Native Language? How Families Lose or Keep a Home Language → 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?
-
-- `how-a-home-language-gets-lost#ch4` → `why-learning-a-language-is-hard#ch4`: ? → second-language-critical-period
-
-## 语言为什么会变 / Why Languages Change → 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read
-
-- `how-languages-change#ch1` → `how-chinese-characters-work#ch3`: ? → phono-semantic-compounds
-
-## 语言为什么会变 / Why Languages Change → 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read
-
-- `how-languages-change#ch3` → `how-lost-scripts-are-read#ch8`: comparative-method → ?
-
 ## 语言为什么会变 / Why Languages Change → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 
 - `how-languages-change#ch6` → `why-a-few-words-do-most-of-the-work#ch3`: ? → word-length-efficient-coding
@@ -5323,10 +4142,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-many-languages-are-there#ch7` → `how-lost-scripts-are-read#ch8`: oldest-language-question → ?
 
-## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 母语会忘吗：孩子为什么慢慢不说家里的语言了 / Can You Forget Your Native Language? How Families Lose or Keep a Home Language
-
-- `why-learning-a-language-is-hard` → `how-a-home-language-gets-lost`
-
 ## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 语言为什么会变 / Why Languages Change
 
 - `why-learning-a-language-is-hard#ch1` → `how-languages-change`: language-distance-hours → ?
@@ -5347,10 +4162,6 @@ anchor; a link to the page top has no anchor).
 
 - `do-animals-have-language#ch1` → `how-many-languages-are-there#ch1`: design-features-of-language → ?
 
-## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show?
-
-- `do-animals-have-language#ch1` → `what-the-turing-test-shows#ch1`: design-features-of-language → imitation-game
-
 ## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 
 - `do-animals-have-language#ch4` → `bayes-updating#step4`: referential-alarm-calls → ?
@@ -5362,14 +4173,6 @@ anchor; a link to the page top has no anchor).
 ## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
 - `do-animals-have-language#ch6` → `sound-waves#step1`: ? → sound-waves
-
-## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 孩子是怎么学会说话的 / How Children Learn to Talk
-
-- `do-animals-have-language#ch9` → `how-children-learn-to-talk#ch1`: recursion-in-language → statistical-word-segmentation
-
-## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read
-
-- `do-animals-have-language#ch10` → `how-lost-scripts-are-read`: animal-communication-frontier → ?
 
 ## 平仄怎么分：格律诗和英文诗的节奏是怎么来的 / What Is Iambic Pentameter? How Poems Keep Time in English and Chinese → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 
@@ -5387,25 +4190,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-machine-translation-works#ch5` → `attention-mechanism`
 
-## 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It? → 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle
-
-- `how-machine-translation-works#ch6` → `why-performance-ratings-go-wrong#ch3`: bleu-score → interrater-reliability-ratings
-
-## 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It? → 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model
-
-- `how-machine-translation-works#ch10` → `what-a-frontier-model-takes#ch7`: machine-translation-frontier → lora-finetuning, benchmark-noise
-
-## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
-
-- `why-a-few-words-do-most-of-the-work#ch1` → `probability-frequency#step1`: zipf-law → probability-vs-frequency
-
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 语言为什么会变 / Why Languages Change
 
 - `why-a-few-words-do-most-of-the-work#ch3` → `how-languages-change#ch9`: word-length-efficient-coding → glottochronology
-
-## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 英语单词为什么不按发音拼写 / Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift
-
-- `why-a-few-words-do-most-of-the-work#ch3` → `why-english-spelling-is-strange#ch8`: word-length-efficient-coding → deep-orthography
 
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
 
@@ -5414,10 +4201,6 @@ anchor; a link to the page top has no anchor).
 ## 盲文怎么读？盲文是全世界通用的吗？ / How Does Braille Work? Is It the Same in Every Language? → 一堆开关是怎么学会算数的 / How a Pile of Switches Learned to Do Arithmetic
 
 - `how-braille-works#ch2` → `switches-that-compute#ch3`: braille-cell → binary-numbers
-
-## 盲文怎么读？盲文是全世界通用的吗？ / How Does Braille Work? Is It the Same in Every Language? → 二维码原理：为什么脏了一块还能扫出来 / How Do QR Codes Work, and How Much Can Be Damaged?
-
-- `how-braille-works#ch2` → `how-qr-codes-work#ch5`: braille-cell → ?
 
 ## 盲文怎么读？盲文是全世界通用的吗？ / How Does Braille Work? Is It the Same in Every Language? → 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets?
 
@@ -5431,10 +4214,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-chinese-characters-work#ch1` → `phonemes#step1`: morphosyllabic-writing → phonemes
 
-## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 语言为什么会变 / Why Languages Change
-
-- `how-chinese-characters-work#ch3` → `how-languages-change#ch3`: phono-semantic-compounds → comparative-method
-
 ## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 
 - `how-chinese-characters-work#ch7` → `why-a-few-words-do-most-of-the-work#ch1`: character-frequency-coverage → zipf-law
@@ -5445,29 +4224,13 @@ anchor; a link to the page top has no anchor).
 
 - `how-chinese-characters-work#ch8` → `entropy#step2`: ? → information-entropy
 
-## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
-
-- `how-chinese-characters-work#ch8` → `how-a-chatbot-writes#ch2`: ? → next-token-bigram
-
 ## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 科举制度：考试流程、录取率和谁考得上 / The Chinese Imperial Examination (Keju): How It Worked and Who Passed
 
 - `how-lost-scripts-are-read#ch8` → `how-the-keju-selected-officials#ch1`: ? → imperial-examination-system
 
-## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 语言为什么会变 / Why Languages Change
-
-- `how-lost-scripts-are-read#ch8` → `how-languages-change#ch3`: ? → comparative-method
-
 ## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 世界上有多少种语言？为什么各家数字不一样 / How Many Languages Are There in the World? Why the Counts Differ
 
 - `how-lost-scripts-are-read#ch8` → `how-many-languages-are-there#ch7`: ? → oldest-language-question
-
-## 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
-
-- `how-lost-scripts-are-read#ch10` → `do-animals-have-language#ch10`: decipherment-frontier → animal-communication-frontier
-
-## 英语单词为什么不按发音拼写 / Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
-
-- `why-english-spelling-is-strange#ch8` → `why-a-few-words-do-most-of-the-work#ch3`: deep-orthography → word-length-efficient-coding
 
 ## 英语单词为什么不按发音拼写 / Why Is English Spelling So Weird? Silent Letters and the Great Vowel Shift → 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults?
 
@@ -5505,13 +4268,13 @@ anchor; a link to the page top has no anchor).
 
 - `why-you-cannot-divide-by-zero#ch6` → `trigonometry#step4`: extended-number-systems → ?
 
-## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 实数与数轴 · √2 落在哪一点 / Real Numbers & the Number Line · Where √2 Lands
-
-- `why-you-cannot-divide-by-zero#ch9` → `real-number-line#step2`: repeating-nines-equal-one → real-number-line
-
 ## 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1? → 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains
 
 - `why-you-cannot-divide-by-zero#ch9` → `sequences-series#step3`: repeating-nines-equal-one → ?
+
+## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
+
+- `the-best-under-constraints` → `eigenvectors#step1`: ? → eigen
 
 ## 有限制的时候，怎么找到最好的 / The Best You Can Do Under Constraints → 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity
 
@@ -5528,11 +4291,6 @@ anchor; a link to the page top has no anchor).
 ## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
 - `what-is-eulers-number#ch4` → `logistic-growth#step2`: natural-logarithm → logistic-growth
-
-## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 身体是怎么稳住的 / How the Body Keeps Things Steady
-
-- `what-is-eulers-number#ch7` → `body-in-balance#ch2`: exponential-decay-equation → drug-half-life-plateau
-- `what-is-eulers-number#ch7` → `body-in-balance#ch3`: exponential-decay-equation → alcohol-zero-order
 
 ## 自然常数 e 是怎么来的：从复利到欧拉公式 / What Is Euler's Number (e)? From Compound Interest to Euler's Identity → 单位圆：sin、cos、tan 的定义、数值表与图像 / Unit Circle Explained: Sin, Cos, Tan Chart and Graphs
 
@@ -5587,14 +4345,6 @@ anchor; a link to the page top has no anchor).
 
 - `is-pascals-wager-a-good-bet#ch4` → `are-some-infinities-bigger#ch7`: ? → sizes-of-infinity
 
-## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
-
-- `is-pascals-wager-a-good-bet#ch7` → `how-habits-form#ch3`: belief-at-will → habit-formation-time
-
-## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
-
-- `is-pascals-wager-a-good-bet#ch8` → `are-we-living-in-a-simulation#ch3`: pascals-mugging → bland-indifference
-
 ## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
 
 - `is-pascals-wager-a-good-bet#ch9` → `game-theory#step0`: ? → game-theory
@@ -5611,10 +4361,6 @@ anchor; a link to the page top has no anchor).
 
 - `what-is-the-trolley-problem#ch8` → `mechanical-energy#step5`
 
-## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI
-
-- `what-is-the-trolley-problem#ch10` → `what-consciousness-is#ch11`: ethics-of-machines-frontier → machine-consciousness-question
-
 ## 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose → 陌生人为什么能合作 / Why Strangers Cooperate
 
 - `what-is-the-trolley-problem#ch11` → `why-strangers-cooperate#ch6`: ? → public-goods-game
@@ -5627,33 +4373,13 @@ anchor; a link to the page top has no anchor).
 
 - `what-consciousness-is#ch3` → `what-colour-is#ch1`: neural-correlates-of-consciousness → cone-response-trichromacy
 
-## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 大脑是怎么分工的 / Parts of the Brain and What They Do
-
-- `what-consciousness-is#ch4` → `how-the-brain-divides-its-work#ch7`
-
 ## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 纽科姆悖论：拿一个盒子，还是两个都拿？ / Newcomb’s Paradox Explained: One Box or Two?
 
 - `what-consciousness-is#ch5` → `what-is-newcombs-paradox#ch7`
 
-## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
-
-- `what-consciousness-is#ch11` → `what-is-the-trolley-problem#ch10`: machine-consciousness-question → ethics-of-machines-frontier
-
 ## 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show? → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
 - `what-the-turing-test-shows#ch5` → `how-arguments-work#ch5`
-
-## 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show? → 大模型的预训练：它到底在学什么，为什么学完就“知道”东西 / What Pretraining Teaches a Language Model
-
-- `what-the-turing-test-shows#ch7` → `how-pretraining-works#ch3`: lookup-table-mind → prediction-is-compression
-
-## 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show? → 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It?
-
-- `what-the-turing-test-shows#ch8` → `how-machine-translation-works#ch3`: chinese-room → word-alignment-em
-
-## 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show? → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
-
-- `what-the-turing-test-shows#ch10` → `do-animals-have-language#ch1`: turing-test-frontier → design-features-of-language
 
 ## 无穷大有大小吗？希尔伯特旅馆讲清楚 / Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained → 分数 · 把整体切开来数 / Fractions · Cutting the Whole to Count
 
@@ -5667,46 +4393,18 @@ anchor; a link to the page top has no anchor).
 
 - `are-some-infinities-bigger#ch7` → `is-pascals-wager-a-good-bet#ch4`: sizes-of-infinity → ?
 
-## 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
-
-- `are-we-living-in-a-simulation#ch1` → `how-arguments-work#ch2`: simulation-trilemma → valid-vs-sound-argument
-
 ## 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says → 双缝实验 · 一颗一颗的粒子，也走出干涉条纹 / The Double-Slit Experiment · Single Particles Still Build Fringes
 
 - `are-we-living-in-a-simulation#ch6` → `double-slit`
-
-## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
-
-- `how-arguments-work#ch2` → `are-we-living-in-a-simulation#ch1`: valid-vs-sound-argument → simulation-trilemma
-
-## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 从一张真值表到一台运算器 / How an ALU Works: From a Truth Table to an Arithmetic Unit
-
-- `how-arguments-work#ch3` → `from-truth-tables-to-an-alu`: conditional-reasoning-forms → ?
-
-## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
-
-- `how-arguments-work#ch3` → `why-we-believe-wrong-things#ch2`: conditional-reasoning-forms → ?
 
 ## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer
 
 - `how-arguments-work#ch9` → `which-came-first-chicken-or-egg#ch3`: ? → definition-dependent-answer
 
-## 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself → 数学是发明的还是发现的？ / Is Math Invented or Discovered?
-
-- `how-arguments-work#ch10` → `is-math-invented-or-discovered#ch11`: argumentation-frontier → philosophy-of-math-frontier
-
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
 - `how-science-decides#ch2` → `how-arguments-work#ch5`: problem-of-induction → ?
 - `how-science-decides#ch11` → `how-arguments-work#ch6`: ? → informal-fallacies
-
-## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time
-
-- `how-science-decides#ch3` → `how-gravity-bends-time#ch9`: auxiliary-hypotheses-duhem → mercury-perihelion-43
-
-## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
-
-- `how-science-decides#ch3` → `what-dark-matter-is#ch10`: auxiliary-hypotheses-duhem → modified-gravity-mond
 
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is
 
@@ -5716,10 +4414,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-science-decides#ch4` → `gravitational-lensing#step0`
 
-## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
-
-- `how-science-decides#ch7` → `why-we-believe-wrong-things#ch1`: demarcation-problem → confirmation-bias
-
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
 
 - `how-science-decides#ch8` → `why-markets-go-mad#ch5`: ? → information-cascade-herding
@@ -5728,14 +4422,6 @@ anchor; a link to the page top has no anchor).
 
 - `is-math-invented-or-discovered#ch3` → `a-secret-in-public#mod`: axioms-choice-consequence → modular-arithmetic-finite-fields
 
-## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 0 为什么不能做除数，0.999… 等于 1 吗 / Why Can’t You Divide by Zero, and Does 0.999… Equal 1?
-
-- `is-math-invented-or-discovered#ch3` → `why-you-cannot-divide-by-zero#ch10`: axioms-choice-consequence → negative-times-negative, zero-to-the-zero
-
-## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 芝诺悖论错在哪里，忒修斯之船还是原来那艘吗 / Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained
-
-- `is-math-invented-or-discovered#ch8` → `why-achilles-catches-the-tortoise`: access-problem-mathematics → ?
-
 ## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 复数 · 平面上的旋转 / Complex Numbers · Rotation on the Plane
 
 - `is-math-invented-or-discovered#ch9` → `complex-numbers#step0`: effectiveness-of-mathematics → ?
@@ -5743,10 +4429,6 @@ anchor; a link to the page top has no anchor).
 ## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 立体几何 · 转一转，再切一刀 / Solid Geometry · Turn It, Then Cut It
 
 - `is-math-invented-or-discovered#ch10` → `solid-geometry`
-
-## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples
-
-- `is-math-invented-or-discovered#ch10` → `kepler-orbits#step3`
 
 ## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
 
@@ -5801,10 +4483,6 @@ anchor; a link to the page top has no anchor).
 
 - `which-came-first-chicken-or-egg#ch4` → `what-standard-deviation-means`: no-first-member → ?
 
-## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
-
-- `which-came-first-chicken-or-egg#ch6` → `how-carbon-dating-works#ch1`: chicken-domestication → radiocarbon-exchange-clock
-
 ## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律 / Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law
 
 - `which-came-first-chicken-or-egg#ch9` → `why-projects-run-late#ch8`: ? → brooks-law
@@ -5833,11 +4511,6 @@ anchor; a link to the page top has no anchor).
 - `what-travels-through-empty-space#ch1` → `magnetic-force`: em-field-as-real-thing → ?
 - `what-travels-through-empty-space#ch13` → `magnetic-force`
 
-## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
-
-- `what-travels-through-empty-space#ch3` → `relativity`: em-wave-equation → ?
-- `what-travels-through-empty-space#ch13` → `relativity`
-
 ## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 原子为什么会粘在一起 / Why Atoms Stick Together
 
 - `what-travels-through-empty-space#ch5` → `why-atoms-stick-together#ch1`: radiation-accelerating-charge → confinement-kinetic-energy
@@ -5850,11 +4523,6 @@ anchor; a link to the page top has no anchor).
 
 - `what-travels-through-empty-space#ch7` → `blackbody-radiation`: em-spectrum-photon-energy → ?
 - `what-travels-through-empty-space#ch13` → `blackbody-radiation`
-
-## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 一根线到底能传多少信息 / How Much a Wire Can Carry
-
-- `what-travels-through-empty-space#ch9` → `how-much-a-wire-can-carry#ch5`: friis-link-budget → shannon-hartley
-- `what-travels-through-empty-space#ch13` → `how-much-a-wire-can-carry`
 
 ## 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
 
@@ -5919,18 +4587,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-fluids-flow#ch9` → `why-ships-float`: boundary-layer-drag → ?
 
-## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 天气预报是怎么算出来的 / How Weather Is Forecast
-
-- `how-fluids-flow#ch10` → `how-weather-is-forecast#ch3`: turbulence-navier-stokes-frontier → numerical-weather-prediction
-- `how-fluids-flow#ch10` → `how-weather-is-forecast#ch5`: turbulence-navier-stokes-frontier → predictability-limit-lorenz
-
 ## 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow → 洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别 / What Causes Ocean Currents? And How El Niño and La Niña Differ
 
 - `how-fluids-flow#ch10` → `how-ocean-currents-work#ch2`: turbulence-navier-stokes-frontier → ?
-
-## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 桥为什么不塌 / Why Bridges Stand
-
-- `why-things-keep-spinning#ch2` → `why-bridges-stand#ch2`: moment-of-inertia → bending-moment-section
 
 ## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 动量与碰撞 · 速度不是全部 / Momentum & Collisions · Speed Is Not the Whole Story
 
@@ -5945,10 +4604,6 @@ anchor; a link to the page top has no anchor).
 - `why-things-keep-spinning#ch7` → `how-calendars-keep-time#ch8`: ? → twenty-four-solar-terms
 - `why-things-keep-spinning#ch10` → `how-calendars-keep-time#ch10`: ? → calendar-frontier
 
-## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
-
-- `why-things-keep-spinning#ch7` → `how-we-see-inside-the-body#ch5`: ? → mri-spin-k-space
-
 ## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit
 
 - `why-things-keep-spinning#ch8` → `how-rockets-reach-orbit#ch1`: turning-without-torque → ?
@@ -5960,10 +4615,6 @@ anchor; a link to the page top has no anchor).
 ## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 
 - `why-things-keep-spinning#ch10` → `what-causes-tides#ch9`
-
-## 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained → 恒星的一生 / The Life Cycle of a Star: How Stars Live and Die
-
-- `why-things-keep-spinning#ch11` → `how-stars-live-and-die#ch8`: rotation-frontier → core-collapse-supernova
 
 ## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape
 
@@ -5978,15 +4629,6 @@ anchor; a link to the page top has no anchor).
 - `how-gravity-bends-time#ch3` → `how-gps-finds-you#ch7`
 - `how-gravity-bends-time#ch10` → `how-gps-finds-you#ch7`
 
-## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
-
-- `how-gravity-bends-time#ch8` → `how-science-decides#ch4`: light-bending-two-halves → ?
-- `how-gravity-bends-time#ch9` → `how-science-decides#ch3`: mercury-perihelion-43 → auxiliary-hypotheses-duhem
-
-## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 暗物质是什么，和暗能量有什么区别 / What Is Dark Matter? Dark Matter vs Dark Energy
-
-- `how-gravity-bends-time#ch11` → `what-dark-matter-is#ch11`: general-relativity-frontier → dark-energy
-
 ## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 北斗和 GPS 的定位原理，为什么在高楼间会漂移 / How Does GPS Work, and Why Does It Fail Between Tall Buildings?
 
 - `is-time-travel-possible#ch2` → `how-gps-finds-you#ch7`
@@ -5999,11 +4641,6 @@ anchor; a link to the page top has no anchor).
 
 - `is-time-travel-possible#ch5` → `where-is-everybody#ch1`: chronology-protection → ?
 
-## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance?
-
-- `is-time-travel-possible#ch8` → `what-entanglement-is#ch9`: deutsch-time-loop → entanglement-interpretations
-- `is-time-travel-possible#ch9` → `what-entanglement-is#ch10`: ? → entanglement-uses
-
 ## 时间旅行可能吗：祖父悖论怎么破解 / Is Time Travel Possible? The Grandfather Paradox Explained → 量子计算机到底能做什么 / What Quantum Computers Can Actually Do
 
 - `is-time-travel-possible#ch8` → `what-quantum-computers-do#ch1`: deutsch-time-loop → qubit-born-rule
@@ -6012,18 +4649,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-entanglement-is#ch2` → `probability-frequency#step2`
 
-## 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance? → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
-
-- `what-entanglement-is#ch7` → `hypothesis-testing#step0`: bell-test-loopholes → hypothesis-testing
-
 ## 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance? → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
 
 - `what-entanglement-is#ch8` → `relativity#step5`
 - `what-entanglement-is#ch8` → `relativity#step2`
-
-## 量子纠缠是什么意思：两个粒子是不是事先商量好的 / Quantum Entanglement Explained: Did the Two Particles Agree in Advance? → 当着所有人的面约定一个秘密 / Agreeing on a Secret in Plain Sight
-
-- `what-entanglement-is#ch10` → `a-secret-in-public#ch9`: entanglement-uses → lattices-lwe-ml-kem
 
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 卡诺循环 · 热机的效率上限 / The Carnot Cycle · The Ceiling on Heat-Engine Efficiency
 
@@ -6033,10 +4662,6 @@ anchor; a link to the page top has no anchor).
 ## 核聚变为什么总是“还要三十年” / Why Fusion Is Always “Thirty Years Away” → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
 
 - `why-fusion-is-hard#ch11` → `activation-energy`: fusion-thirty-years → ?
-
-## 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us → 为什么姓王的人那么多？姓氏会消失吗 / Why Do So Many People Share a Surname?
-
-- `why-probability-fools-us#ch6` → `why-so-many-people-share-a-surname#ch7`: birthday-problem → isonymy
 
 ## 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us → 随机游走与布朗运动 / Random Walks and Brownian Motion
 
@@ -6052,7 +4677,7 @@ anchor; a link to the page top has no anchor).
 
 ## 怎么知道是 A 导致了 B / How Do We Know What Causes What? → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 
-- `how-we-know-what-causes-what` → `bayes-updating#step0`: ? → probability
+- `how-we-know-what-causes-what` → `bayes-updating#step0`
 
 ## 怎么知道是 A 导致了 B / How Do We Know What Causes What? → 绩效考核为什么常常不准：评分者、强制分布和彼得原理 / Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle
 
@@ -6061,10 +4686,6 @@ anchor; a link to the page top has no anchor).
 ## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
 
 - `what-standard-deviation-means#ch6` → `why-probability-fools-us#ch8`: empirical-rule-chebyshev → law-of-truly-large-numbers
-
-## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 碳 14 测年法的原理：能测多老，误差有多大 / How Does Carbon Dating Work, and How Accurate Is It?
-
-- `what-standard-deviation-means#ch6` → `how-carbon-dating-works#ch5`: empirical-rule-chebyshev → calibration-plateau-ambiguity
 
 ## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure?
 
@@ -6077,10 +4698,6 @@ anchor; a link to the page top has no anchor).
 ## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
 
 - `what-standard-deviation-means#ch8` → `hypothesis-testing`: sd-vs-standard-error → ?
-
-## 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You → 波动率是什么，能不能拿来交易 / What Volatility Is, and Whether It Can Be Traded
-
-- `what-standard-deviation-means#ch9` → `what-volatility-is#ch1`: independent-errors-in-quadrature → realized-volatility-estimators
 
 ## 随机游走与布朗运动 / Random Walks and Brownian Motion → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
@@ -6129,15 +4746,6 @@ anchor; a link to the page top has no anchor).
 - `how-habits-form#ch2` → `bandit-arms#step0`: striatum-dopamine-prediction-error → ?
 - `how-habits-form#ch4` → `bandit-arms#step0`: reinforcement-schedules-variable-reward → ?
 
-## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
-
-- `how-habits-form` → `why-we-choose-badly`
-- `how-habits-form#ch6` → `why-we-choose-badly`: habit-change-friction-if-then → ?
-- `how-habits-form#ch6` → `why-we-choose-badly#ch3`: habit-change-friction-if-then → default-effect-choice-architecture
-- `how-habits-form#ch7` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
-- `how-habits-form#ch7` → `why-we-choose-badly#ch8`: ? → behavioural-frontier
-- `how-habits-form#ch9` → `why-we-choose-badly#ch8`: habit-research-frontier → behavioural-frontier
-
 ## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 心理与认知 · 注意、记忆与干扰 / Psychology & Cognition · Attention, Memory & Interference
 
 - `how-habits-form#ch1` → `memory-attention#step0`: habit-vs-goal-directed → working-memory-attention
@@ -6145,20 +4753,6 @@ anchor; a link to the page top has no anchor).
 ## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `how-habits-form#ch2` → `how-we-know-what-causes-what#ch6`: striatum-dopamine-prediction-error → statistical-power-replication
-
-## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick
-
-- `how-habits-form#ch3` → `why-we-forget`: habit-formation-time → ?
-
-## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 管教：什么真的管用 / Discipline: What Actually Works
-
-- `how-habits-form#ch4` → `discipline-that-works#ch4`: reinforcement-schedules-variable-reward → partial-reinforcement-extinction-burst
-- `how-habits-form#ch8` → `discipline-that-works`
-- `how-habits-form#ch8` → `discipline-that-works#ch4`: ? → partial-reinforcement-extinction-burst
-
-## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
-
-- `how-habits-form#ch7` → `can-children-wait#ch1`: ? → delay-of-gratification-task
 
 ## 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
 
@@ -6168,21 +4762,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-habits-form#ch8` → `why-children-melt-down#ch7`: ? → emotion-coaching-evidence
 
-## 大脑是怎么分工的 / Parts of the Brain and What They Do → 近视为什么戴凹透镜？近视、远视、老花的原理与度数 / Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight
-
-- `how-the-brain-divides-its-work#ch1` → `eye-vision#step2`: brain-regions-overview → eye-vision
-
-## 大脑是怎么分工的 / Parts of the Brain and What They Do → 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained
-
-- `how-the-brain-divides-its-work#ch1` → `why-we-cannot-remember-being-babies#ch2`: brain-regions-overview → infant-episodic-encoding
-
 ## 大脑是怎么分工的 / Parts of the Brain and What They Do → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
 - `how-the-brain-divides-its-work#ch4` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
-
-## 大脑是怎么分工的 / Parts of the Brain and What They Do → 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI
-
-- `how-the-brain-divides-its-work#ch7` → `what-consciousness-is#ch4`
 
 ## 大脑是怎么分工的 / Parts of the Brain and What They Do → 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention
 
@@ -6196,10 +4778,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-the-brain-divides-its-work#ch11` → `how-children-learn-to-read#ch9`
 
-## 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention → 蒙太奇是什么：剪辑为什么看着不跳 / Types of Cuts and the Kuleshov Effect: How Film Editing Works
-
-- `what-switching-tasks-costs#ch8` → `how-film-editing-works#ch7`: media-multitasking-evidence → edit-change-blindness
-
 ## 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
 
 - `what-switching-tasks-costs#ch9` → `what-keeps-us-going#ch3`: ? → temporal-motivation-procrastination
@@ -6207,10 +4785,6 @@ anchor; a link to the page top has no anchor).
 ## 一心多用真的行吗：切换任务要付多少代价 / Is Multitasking a Myth? What Context Switching Costs Your Attention → 大脑是怎么分工的 / Parts of the Brain and What They Do
 
 - `what-switching-tasks-costs#ch10` → `how-the-brain-divides-its-work#ch8`: attention-frontier-at-work → fmri-bold-signal
-
-## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
-
-- `why-we-believe-wrong-things#ch2` → `how-arguments-work#ch3`: ? → conditional-reasoning-forms
 
 ## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
 
@@ -6220,17 +4794,9 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-believe-wrong-things#ch6` → `why-we-forget#ch8`: hindsight-bias → illusion-of-learning
 
-## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen
-
-- `why-we-believe-wrong-things#ch6` → `what-couples-arguments-predict#ch1`: hindsight-bias → ?
-
 ## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 疫苗是怎么保护人的 / How Vaccines Protect You and the People Around You
 
 - `why-we-believe-wrong-things#ch9` → `how-vaccines-work`: backfire-effect → ?
-
-## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
-
-- `why-we-believe-wrong-things#ch10` → `how-a-chatbot-writes#ch9`: misinformation-frontier → using-chatbots-wisely
 
 ## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 过拟合 / Overfitting
 
@@ -6252,11 +4818,6 @@ anchor; a link to the page top has no anchor).
 ## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → Redis 如何在微秒级响应 / How Redis Answers in Microseconds
 
 - `why-we-forget#ch2` → `how-redis-answers-in-microseconds#ch8`: mixture-of-exponentials → redis-active-expire, redis-approx-lru-morris-lfu
-
-## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 混合注意力是怎么“记住”长文的 / How Hybrid Attention Models Remember
-
-- `why-we-forget#ch2` → `how-hybrid-attention-remembers#ch3`: mixture-of-exponentials → fast-weight-capacity
-- `why-we-forget#ch2` → `how-hybrid-attention-remembers#ch5`: mixture-of-exponentials → gated-deltanet-forgetting
 
 ## 背过的东西为什么会忘，怎样才记得住 / Why We Forget What We Studied, and What Makes It Stick → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
 
@@ -6286,37 +4847,14 @@ anchor; a link to the page top has no anchor).
 
 - `what-makes-people-happy` → `exponents-logarithms#step2`: ? → exp-log
 
-## 钱能买到多少快乐 / How Much Happiness Money Buys → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
-
-- `what-makes-people-happy` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
-
-## 钱能买到多少快乐 / How Much Happiness Money Buys → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
-
-- `what-makes-people-happy` → `why-markets-go-mad`
-- `what-makes-people-happy` → `why-markets-go-mad#ch6`: ? → prospect-theory-loss-aversion
-- `what-makes-people-happy#ch5` → `why-markets-go-mad#ch6`: hedonic-adaptation → prospect-theory-loss-aversion
-- `what-makes-people-happy#ch7` → `why-markets-go-mad#ch6`: ? → prospect-theory-loss-aversion
-
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
 
 - `what-makes-people-happy` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
 - `what-makes-people-happy#ch9` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
 
-## 钱能买到多少快乐 / How Much Happiness Money Buys → 稀缺会搬家 / Scarcity Moves
-
-- `what-makes-people-happy#ch2` → `scarcity-moves#c2`: income-wellbeing-log → marginal-thinking, sunk-cost
-
-## 钱能买到多少快乐 / How Much Happiness Money Buys → 数字没有说谎，结论却错了 / Every Number Was True, and the Conclusion Was Still Wrong
-
-- `what-makes-people-happy#ch2` → `numbers-lie#c8`: income-wellbeing-log → mean-vs-median-long-tail
-
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
 
 - `what-makes-people-happy#ch2` → `regression-correlation#step1`: income-wellbeing-log → regression-correlation
-
-## 钱能买到多少快乐 / How Much Happiness Money Buys → 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From
-
-- `what-makes-people-happy#ch5` → `what-keeps-us-going#ch6`: hedonic-adaptation → overjustification-crowding-out
 
 ## 钱能买到多少快乐 / How Much Happiness Money Buys → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
@@ -6382,18 +4920,6 @@ anchor; a link to the page top has no anchor).
 
 - `what-tests-measure#ch8` → `why-we-choose-badly#ch7`: big-five-personality → behavioural-replication-record
 
-## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 基因是怎么决定性状的 / How Genes Become Traits
-
-- `what-tests-measure#ch10` → `how-genes-become-traits#ch7`: ? → heritability
-
-## 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure? → 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model
-
-- `what-tests-measure#ch11` → `what-a-frontier-model-takes#ch7`: psychological-testing-frontier → lora-finetuning, benchmark-noise
-
-## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 钱能买到多少快乐 / How Much Happiness Money Buys
-
-- `what-keeps-us-going#ch5` → `what-makes-people-happy#ch5`: ? → hedonic-adaptation
-
 ## 内在动机和外在动机：干劲是从哪来的 / Intrinsic vs Extrinsic Motivation: Where Motivation Comes From → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `what-keeps-us-going#ch5` → `what-stress-does#ch6`: ? → controllability-learned-helplessness
@@ -6416,25 +4942,9 @@ anchor; a link to the page top has no anchor).
 - `what-couples-arguments-predict#ch8` → `what-stress-does#ch5`
 - `what-couples-arguments-predict#ch9` → `what-stress-does#ch7`: ? → challenge-threat-appraisal
 
-## 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
-
-- `what-couples-arguments-predict#ch11` → `why-we-believe-wrong-things#ch6`: couples-research-frontier → hindsight-bias
-- `what-couples-arguments-predict#ch11` → `why-we-believe-wrong-things#ch1`: couples-research-frontier → confirmation-bias
-
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
 
 - `why-we-go-along` → `bayes-updating`
-
-## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 价格可以离谱多久 / How Long Can a Price Stay Wrong?
-
-- `why-we-go-along` → `why-markets-go-mad#ch5`: ? → information-cascade-herding
-- `why-we-go-along#ch2` → `why-markets-go-mad#ch5`: informational-normative-influence → information-cascade-herding
-
-## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
-
-- `why-we-go-along` → `how-small-choices-become-big-patterns#ch2`: ? → threshold-cascade
-- `why-we-go-along#ch6` → `how-small-choices-become-big-patterns#ch2`: pluralistic-ignorance → threshold-cascade
-- `why-we-go-along#ch10` → `how-small-choices-become-big-patterns#ch7`: social-influence-frontier → collective-behaviour-frontier
 
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 明知道不划算，为什么还是这么选 / Why We Choose Badly, Predictably
 
@@ -6444,18 +4954,6 @@ anchor; a link to the page top has no anchor).
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 群体智慧什么时候可靠，什么时候一起错？ / The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails
 
 - `why-we-go-along#ch2` → `when-crowds-are-wise#ch2`: informational-normative-influence → error-cancellation-in-averages
-
-## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness
-
-- `why-we-go-along#ch2` → `same-votes-different-winner#ch9`: informational-normative-influence → condorcet-jury-theorem
-
-## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 陌生人为什么能合作 / Why Strangers Cooperate
-
-- `why-we-go-along#ch6` → `why-strangers-cooperate#ch6`: pluralistic-ignorance → public-goods-game
-
-## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
-
-- `why-we-go-along#ch9` → `how-we-know-what-causes-what#ch6`: ? → statistical-power-replication
 
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 夫妻吵架能预测离婚吗：研究到底发现了什么 / Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen
 
@@ -6469,17 +4967,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-radar-works#ch4` → `frequency-response`: pulse-compression-chirp → ?
 
-## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 天气预报是怎么算出来的 / How Weather Is Forecast
-
-- `how-radar-works#ch6` → `how-weather-is-forecast#ch4`: radar-rain-rate → data-assimilation
-
 ## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
 
 - `how-radar-works#ch7` → `fourier#step5`: ? → fourier, spectrum
-
-## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body
-
-- `how-radar-works#ch7` → `how-we-see-inside-the-body#ch3`: ? → ultrasound-echo-doppler
 
 ## 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain → 板块构造 · 三种边界与证据 / Plate Tectonics · Boundaries, Causes and Evidence
 
@@ -6499,17 +4989,9 @@ anchor; a link to the page top has no anchor).
 - `how-jpeg-shrinks-a-photo#ch6` → `how-everything-becomes-bits#ch1`: zigzag-run-length → bits-name-things
 - `how-jpeg-shrinks-a-photo#ch6` → `how-everything-becomes-bits#ch9`: zigzag-run-length → ?
 
-## JPG 为什么这么小？图片为什么越传越模糊？ / How Does JPEG Compression Work, and Why Do Photos Lose Quality? → 颜色到底是什么 / What Colour Is
-
-- `how-jpeg-shrinks-a-photo#ch5` → `what-colour-is#ch1`: jpeg-coarse-colour → cone-response-trichromacy
-
 ## JPG 为什么这么小？图片为什么越传越模糊？ / How Does JPEG Compression Work, and Why Do Photos Lose Quality? → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
 
 - `how-jpeg-shrinks-a-photo#ch6` → `entropy#step2`: zigzag-run-length → information-entropy
-
-## 城市为什么越来越大，为什么会莫名堵车 / Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason? → 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer
-
-- `why-cities-grow#ch5` → `why-the-rich-get-richer#ch5`: city-size-rank-rule → yard-sale-wealth-condensation
 
 ## 城市为什么越来越大，为什么会莫名堵车 / Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason? → 供需与市场均衡 · 价格线如何相交 / Supply & Demand · Where the Market Clears
 
@@ -6561,10 +5043,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-some-countries-drive-on-the-left#ch5` → `why-inventions-spread-slowly#ch8`: equal-coordination-game → ?
 
-## 为什么有的国家靠左行驶，有的靠右？ / Why Do Some Countries Drive on the Left? → 汇率是谁定的 / What Sets an Exchange Rate
-
-- `why-some-countries-drive-on-the-left#ch11` → `what-sets-an-exchange-rate#ch11`: ? → reserve-currency-dollar
-
 ## 陌生人为什么能合作 / Why Strangers Cooperate → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
 
 - `why-strangers-cooperate#ch1` → `game-theory`
@@ -6576,10 +5054,6 @@ anchor; a link to the page top has no anchor).
 ## 陌生人为什么能合作 / Why Strangers Cooperate → 进化是怎么发生的 / How Evolution Works
 
 - `why-strangers-cooperate#ch4` → `how-evolution-works`: reciprocity-with-errors → ?
-
-## 陌生人为什么能合作 / Why Strangers Cooperate → 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
-
-- `why-strangers-cooperate#ch6` → `why-we-go-along#ch6`: public-goods-game → pluralistic-ignorance
 
 ## 陌生人为什么能合作 / Why Strangers Cooperate → 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
 
@@ -6638,17 +5112,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-courts-decide#ch7` → `why-we-go-along`
 
-## 法院怎么判案：疑罪从无，以及两大法系的区别 / Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
-
-- `how-courts-decide#ch11` → `how-arguments-work`: courts-frontier → ?
-
 ## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 马尔可夫链：转移矩阵、稳态分布和例子 / Markov Chains Explained: Transition Matrix, Steady State, Examples
 
 - `how-small-choices-become-big-patterns#ch4` → `markov-chains#step3`: preferential-attachment-hubs → markov-chains
-
-## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
-
-- `how-small-choices-become-big-patterns#ch6` → `probability-frequency#step0`: network-contagion-threshold → ?
 
 ## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 世界主要宗教是怎么传开的，各有多少人 / Major World Religions: How They Spread, and How Many Follow Each
 
@@ -6659,10 +5125,6 @@ anchor; a link to the page top has no anchor).
 - `why-some-things-go-viral#ch1` → `numbers-lie#c8`: ? → mean-vs-median-long-tail
 - `why-some-things-go-viral#ch11` → `numbers-lie#c3`: ? → survivorship-bias
 - `why-some-things-go-viral#ch11` → `numbers-lie#c1`: ? → regression-to-the-mean
-
-## 为什么有的东西会火，大多数不会 / Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts → 最小可行产品：做出来之前，怎么知道有没有人要 / Minimum Viable Products and A/B Tests: How to Tell If Anyone Wants Your Idea
-
-- `why-some-things-go-viral#ch11` → `will-anyone-want-it#ch4`: ? → fake-door-demand-test
 
 ## 人口为什么会变少、变老 / Why Populations Shrink and Age → 存的钱够花多少年 / How Long Will the Money Last?
 
@@ -6677,35 +5139,13 @@ anchor; a link to the page top has no anchor).
 
 - `why-fewer-babies#ch5` → `population-ecology`: demographic-transition → ?
 
-## 人口为什么会变少、变老 / Why Populations Shrink and Age → 房价为什么这么贵 / Why Housing Costs So Much
-
-- `why-fewer-babies#ch5` → `why-housing-costs-so-much#ch5`: demographic-transition → housing-demand-demographics
-
 ## 人口为什么会变少、变老 / Why Populations Shrink and Age → 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality?
 
 - `why-fewer-babies#ch6` → `does-birth-order-shape-personality#ch8`: ? → only-child-stereotype
 
-## 人口为什么会变少、变老 / Why Populations Shrink and Age → 国家会破产吗 / Can a Country Go Bankrupt?
-
-- `why-fewer-babies#ch8` → `can-a-country-go-bankrupt#ch6`: ? → pension-paygo-dependency
-- `why-fewer-babies#ch8` → `can-a-country-go-bankrupt#ch7`: ? → retirement-age-levers
-
-## 人口为什么会变少、变老 / Why Populations Shrink and Age → 为什么有的国家富 / Why Some Countries Got Rich
-
-- `why-fewer-babies#ch8` → `why-some-countries-got-rich#ch8`: ? → demographics-dependency-growth, institutions-growth-evidence
-- `why-fewer-babies#ch10` → `why-some-countries-got-rich#ch8`: population-frontier-2026 → demographics-dependency-growth, institutions-growth-evidence
-
-## 为什么姓王的人那么多？姓氏会消失吗 / Why Do So Many People Share a Surname? → 城市为什么越来越大，为什么会莫名堵车 / Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?
-
-- `why-so-many-people-share-a-surname#ch1` → `why-cities-grow#ch5`: surname-rank-share → city-size-rank-rule
-
 ## 为什么姓王的人那么多？姓氏会消失吗 / Why Do So Many People Share a Surname? → 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour
 
 - `why-so-many-people-share-a-surname#ch3` → `natural-selection#step4`: surname-extinction → ?
-
-## 为什么姓王的人那么多？姓氏会消失吗 / Why Do So Many People Share a Surname? → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
-
-- `why-so-many-people-share-a-surname#ch7` → `why-probability-fools-us#ch6`: isonymy → birthday-problem
 
 ## 世界主要宗教是怎么传开的，各有多少人 / Major World Religions: How They Spread, and How Many Follow Each → 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns
 
@@ -6751,10 +5191,6 @@ anchor; a link to the page top has no anchor).
 ## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
 
 - `what-a-smartwatch-can-measure#ch7` → `what-stress-does#ch10`: ? → stress-research-frontier
-
-## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 高压和低压是什么意思：血压的两个数字 / What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained
-
-- `what-a-smartwatch-can-measure#ch8` → `what-blood-pressure-means#ch6`: ? → white-coat-masked-hypertension
 
 ## 智能手表准吗：心率、血压、睡眠和卡路里是怎么测的 / How Accurate Are Smartwatches? What They Measure and What They Guess → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
 
@@ -6802,11 +5238,6 @@ anchor; a link to the page top has no anchor).
 - `how-electricity-reaches-you#ch9` → `inside-a-phone#battery`: grid-storage-round-trip → battery-internal-resistance
 - `how-electricity-reaches-you#ch11` → `inside-a-phone`
 
-## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 电池为什么就是装不下更多电 / Why Batteries Just Can't Hold More Charge
-
-- `how-electricity-reaches-you#ch9` → `why-batteries-hold-so-little#ch2`: grid-storage-round-trip → specific-capacity-energy-density
-- `how-electricity-reaches-you#ch9` → `why-batteries-hold-so-little#ch5`: grid-storage-round-trip → cc-cv-fast-charging
-
 ## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 一家出事，为什么全市场一起缺钱 / Why the Whole Market Runs Short of Cash When One Firm Fails
 
 - `how-electricity-reaches-you#ch10` → `how-a-crisis-spreads#ch7`: cascading-blackout-ufls → contagion-financial-network
@@ -6827,49 +5258,21 @@ anchor; a link to the page top has no anchor).
 
 - `how-a-heat-pump-moves-heat#ch4` → `inverted-pendulum#step2`: heat-pump-cold-climate → feedback
 
-## 降噪耳机原理：声音是怎么被抵消的 / How Does Noise Cancelling Work? Headphones That Subtract Sound → 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
-
-- `how-noise-cancelling-works#ch7` → `why-rhythm-moves-us#ch7`: adaptive-filter-lms → sensorimotor-synchronisation
-
-## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
-
-- `how-we-see-inside-the-body#ch1` → `what-travels-through-empty-space#ch7`: xray-attenuation → em-spectrum-photon-energy
-
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 光电效应 · 光是一份一份的 / The Photoelectric Effect · Light Comes in Packets
 
 - `how-we-see-inside-the-body#ch1` → `photoelectric-effect#step0`: xray-attenuation → ?
-
-## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 天为什么是蓝的 / Why Is the Sky Blue?
-
-- `how-we-see-inside-the-body#ch1` → `why-the-sky-is-blue#ch5`: xray-attenuation → sunset-red-air-mass
 
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 卷积 · 一步一交互 / Convolution · One Interaction at a Time
 
 - `how-we-see-inside-the-body#ch2` → `convolution#step2`: ct-filtered-back-projection → convolution
 
-## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
-
-- `how-we-see-inside-the-body#ch3` → `sound-waves#step1`: ultrasound-echo-doppler → sound-waves
-
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
 
 - `how-we-see-inside-the-body#ch3` → `interference#step0`: ultrasound-echo-doppler → ?
 
-## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 雷达原理：一声回波怎么说出距离、速度和雨量 / How Does Radar Work? Echoes, Range, Speed and Rain
-
-- `how-we-see-inside-the-body#ch3` → `how-radar-works#ch1`: ultrasound-echo-doppler → radar-pulse-ranging
-
-## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
-
-- `how-we-see-inside-the-body#ch4` → `doppler-effect#step2`: ? → doppler-effect
-
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 采样定理与混叠：奈奎斯特频率、算例与频谱图解 / Nyquist Sampling Theorem and Aliasing, with Examples
 
 - `how-we-see-inside-the-body#ch4` → `sampling#step3`: ? → sampling
-
-## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
-
-- `how-we-see-inside-the-body#ch5` → `why-things-keep-spinning#ch7`: mri-spin-k-space → ?
 
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
 
@@ -6919,10 +5322,6 @@ anchor; a link to the page top has no anchor).
 
 - `how-gps-finds-you#ch7` → `how-gravity-bends-time#ch3`
 
-## 一根线到底能传多少信息 / How Much a Wire Can Carry → Git 如何存下全部历史 / How Git Stores All History
-
-- `how-much-a-wire-can-carry#ch3` → `how-git-stores-history#ch8`: compression-is-prediction → git-packfile-delta
-
 ## 一根线到底能传多少信息 / How Much a Wire Can Carry → 像素是怎么到屏幕上的 / How Pixels Reach a Screen
 
 - `how-much-a-wire-can-carry#ch3` → `how-pixels-reach-a-screen#ch7`: compression-is-prediction → dsc-chroma
@@ -6936,11 +5335,6 @@ anchor; a link to the page top has no anchor).
 - `how-much-a-wire-can-carry#ch5` → `central-limit-theorem#step1`: shannon-hartley → gaussian
 - `how-much-a-wire-can-carry#ch5` → `central-limit-theorem#step3`: shannon-hartley → variance
 
-## 一根线到底能传多少信息 / How Much a Wire Can Carry → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space
-
-- `how-much-a-wire-can-carry#ch5` → `what-travels-through-empty-space#ch9`: shannon-hartley → friis-link-budget
-- `how-much-a-wire-can-carry#ch14` → `what-travels-through-empty-space`
-
 ## 一根线到底能传多少信息 / How Much a Wire Can Carry → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
 
 - `how-much-a-wire-can-carry#ch9` → `monte-carlo`: ldpc-belief-propagation → ?
@@ -6950,13 +5344,9 @@ anchor; a link to the page top has no anchor).
 
 - `how-much-a-wire-can-carry#ch11` → `complex-numbers`: qam-adaptive-modulation → ?
 
-## 一根线到底能传多少信息 / How Much a Wire Can Carry → 雷电接口是怎么工作的 / How Thunderbolt Works
-
-- `how-much-a-wire-can-carry#ch11` → `how-thunderbolt-works#ch5`: qam-adaptive-modulation → usb4-pam3-asymmetric
-
 ## 一根线到底能传多少信息 / How Much a Wire Can Carry → 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn
 
-- `how-much-a-wire-can-carry#ch12` → `eigenvectors#step1`: mimo-capacity → eigen, vectors
+- `how-much-a-wire-can-carry#ch12` → `eigenvectors#step1`: mimo-capacity → eigen
 - `how-much-a-wire-can-carry#ch14` → `eigenvectors`
 
 ## 芯片为什么越来越难做 / Why Chips Are Getting Harder to Make → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
@@ -6984,10 +5374,6 @@ anchor; a link to the page top has no anchor).
 
 - `why-chips-are-hard#ch12` → `inside-a-phone`
 
-## 发动机和电动机的工作原理：油车和电车差在哪 / How Car Engines and Electric Motors Work: Gas vs Electric → 火车为什么不会脱轨：车轮、弯道、无缝钢轨和磁悬浮 / How Do Trains Stay on the Track? Wheels, Curves, Rails and Maglev
-
-- `how-an-engine-moves-a-car#ch4` → `how-trains-stay-on-track#ch3`: gearbox-torque-wheel-force → ?
-
 ## 自来水是怎么来的，能直接喝吗 / How Water Treatment and Water Towers Work: From River to Tap → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 
 - `how-tap-water-reaches-you#ch2` → `how-fluids-flow#ch8`: coagulation-flocculation, settling-velocity-stokes → ?
@@ -7000,10 +5386,6 @@ anchor; a link to the page top has no anchor).
 ## 自来水是怎么来的，能直接喝吗 / How Water Treatment and Water Towers Work: From River to Tap → 蛀牙是怎么形成的：糖、酸和一直在修补的牙 / What Causes Cavities? How Teeth Dissolve and Repair Themselves
 
 - `how-tap-water-reaches-you#ch10` → `why-teeth-decay#ch7`: drinking-water-frontier → ?
-
-## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
-
-- `where-wastewater-goes#ch2` → `how-fluids-flow#ch6`: sewer-trap-gravity-flow → reynolds-number
 
 ## 污水处理的流程和化粪池原理：马桶冲下去的水去哪了 / How Sewage Treatment and Septic Tanks Work: Where the Water Goes After You Flush → 海底隧道是怎么建的，水为什么不灌进来 / How Are Underwater Tunnels Built, and Why Don't They Flood?
 

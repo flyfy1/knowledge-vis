@@ -5293,7 +5293,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 <!-- GENERATED:registry-concepts -->
 ## 页面 → 概念 → 锚点（生成，勿手改）
 
-497 个页面拥有 2523 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
+499 个页面拥有 2523 个图谱概念 · 由 scripts/build-registry.cjs 从 site-registry.json 生成（概念 = atlas/data.js 里 primary 课程是该页的节点；顺序同首页登记顺序）。登记或改动页面后重跑 `node scripts/build-registry.cjs`；不要再在本文件里手写逐页概念表（2026-11-16 起，上面的手写表保留为历史记录）。
 
 ### 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze
 
@@ -6111,7 +6111,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 深链 |
 | --- | --- |
 | 贝叶斯更新 / Bayesian updating | `probability/inference/bayes-updating/#step1` |
-| 概率模型 / Probability models | `probability/inference/bayes-updating/#step0` |
 
 ### 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
@@ -6144,7 +6143,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 深链 |
 | --- | --- |
 | 特征向量 / Eigenvectors | `math/linear-algebra/eigenvectors/#step1` |
-| 向量与线性变换 / Vectors & linear maps | `math/linear-algebra/eigenvectors/#step1` |
 
 ### 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
 
@@ -6170,7 +6168,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 深链 |
 | --- | --- |
-| 共振 / Resonance | `signal/systems/frequency-response/#step5` |
 | 频率响应 / Frequency response | `signal/systems/frequency-response/#step0` |
 
 ### 调制与频移 · 把信号搬上高频运走 / Modulation · Shipping Signals on a Carrier
@@ -6541,7 +6538,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 深链 |
 | --- | --- |
-| 膜运输 · 扩散、渗透与泵 / Membrane transport · diffusion, osmosis and pumps | `biology/cells/membrane-transport/` |
+| 膜运输 · 扩散、渗透与泵 / Membrane transport · diffusion, osmosis and pumps | `biology/cells/membrane-transport/#step6` |
 
 ### 神经动作电位 · 一次脉冲如何跑过神经元 / Action Potentials · How One Pulse Travels
 
@@ -6754,6 +6751,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 深链 |
 | --- | --- |
 | 置信区间与标准误 / Confidence intervals & standard error | `probability/inference/statistical-inference/#step4` |
+| 估计与不确定度 / Estimation & uncertainty | `probability/inference/statistical-inference/#step1` |
 
 ### 高阶机器人学 · 从角度到末端 / Advanced Robotics · From Angles to the End Effector
 
@@ -7027,6 +7025,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | --- | --- |
 | 压强 / Pressure | `physics/matter/pressure/#step0` |
 
+### 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
+
+`physics/waves/resonance/` · lesson
+
+| 概念 | 深链 |
+| --- | --- |
+| 共振 / Resonance | `physics/waves/resonance/#step3` |
+
 ### 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
 
 `earth/astronomy/seasons-orbit/` · lesson
@@ -7041,7 +7047,6 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 深链 |
 | --- | --- |
-| 估计与不确定度 / Estimation & uncertainty | `chemistry/solutions/titration-curves/#step4` |
 | 滴定曲线与指示剂 / Titration curves and indicators | `chemistry/solutions/titration-curves/#step2` |
 
 ### 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
@@ -7226,6 +7231,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 深链 |
 | --- | --- |
+| 概率模型 / Probability models | `probability/basics/probability-frequency/#step1` |
 | 概率与频率 · 大数定律 / Probability & frequency · the law of large numbers | `probability/basics/probability-frequency/#step1` |
 
 ### 实数与数轴 · √2 落在哪一点 / Real Numbers & the Number Line · Where √2 Lands
@@ -7619,6 +7625,14 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 概念 | 深链 |
 | --- | --- |
 | 泰勒级数 / Taylor Series | `math/calculus/taylor-series/#step2` |
+
+### 向量 · 有方向的量 / Vectors · Quantities With a Direction
+
+`math/linear-algebra/vectors/` · lesson
+
+| 概念 | 深链 |
+| --- | --- |
+| 向量与线性变换 / Vectors & linear maps | `math/linear-algebra/vectors/#step0` |
 
 ### 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
 
