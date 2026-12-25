@@ -693,7 +693,7 @@
     <div class="num">11</div>
     <h2 data-i18n="ch11.title">调制：一个符号带几个比特</h2>
     <p class="law" data-i18n-html="ch11.law">星座上的点越多，每个符号带的比特越多，点与点也越挤，需要的信噪比越高：每多 2 个比特，大约要多 6 dB。</p>
-    <p data-i18n-html="ch11.p1">把比特变成电波，最常见的是正交幅度调制（QAM）：每个符号是复平面上的一个点，由同相和正交两个幅度决定。16-QAM 有 4×4 个点，一个符号带 4 比特；1024-QAM 有 32×32 个点，带 10 比特。载波怎样把这些点“背”出去，见站内的<a href="../../../signal/sampling/modulation/#step1">调制与频移</a>；复平面见<a href="../../../variants/claude-code/complex-numbers/">复数</a>。</p>
+    <p data-i18n-html="ch11.p1">把比特变成电波，最常见的是正交幅度调制（QAM）：每个符号是复平面上的一个点，由同相和正交两个幅度决定。16-QAM 有 4×4 个点，一个符号带 4 比特；1024-QAM 有 32×32 个点，带 10 比特。载波怎样把这些点“背”出去，见站内的<a href="../../../signal/sampling/modulation/#step6">调制与频移</a>；复平面见<a href="../../../variants/claude-code/complex-numbers/">复数</a>。</p>
     <p data-i18n-html="ch11.p2">平均功率固定时，点越多，相邻的点离得越近，同样的噪声越容易把一个点推到邻居那里。每多 2 个比特，点数乘 4，点距大约减半；要保持同样的错误率，信噪比大约要加 6 dB。有线链路算的是同一笔账：PCIe 6.0 从两电平换成四电平的 PAM4，每个符号多带 1 比特，眼图的高度却只剩三分之一（<a href="../../../computing/systems/how-pcie-works/#ch9">PAM4 与眼图</a>）；USB4 第 2 版折中用三电平的 PAM3，每 7 个符号装 11 位（<a href="../../../computing/systems/how-thunderbolt-works/#ch5">PAM3 与 3+1 非对称</a>）。</p>
   </div>
   <div class="wide"><figure class="lab">
@@ -916,8 +916,8 @@
 
 <script src="corpus.js?v=6950fb8a"></script>
 <script src="models.js?v=9755d0b8"></script>
-<script src="copy.zh.js?v=bcc65ff4"></script>
-<script src="copy.en.js?v=01c01a73" onerror="void 0"></script>
+<script src="copy.zh.js?v=3cab306b"></script>
+<script src="copy.en.js?v=159c0ef5" onerror="void 0"></script>
 <script src="app.js?v=c9bb84c7"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

@@ -24,7 +24,7 @@ s0step: "STEP 0 · "
 s0k: Current follows voltage
 :::
 
-This step asks: how are the current in a circuit and its voltage related? **Voltage V** (volts, V) is the energy the source gives each unit of charge; **current I** (amperes, A) is the charge passing a point on the wire each second. The resistor stays at 10 Ω; only the voltage changes. The dots only show direction and relative size, not the real speed of electrons (see [[simple-circuits#step4|simple circuits]] for the complete loop). **What to do:** drag the voltage and press “Record this point” at several values; on the right the points line up on a straight line through the origin — current is proportional to voltage. You can pause the flow; the slider changes the source voltage, not the resistor. {#s0e .explain}
+This step asks: how are the current in a circuit and its voltage related? **Voltage V** (volts, V) is the energy the source gives each unit of charge; **current I** (amperes, A) is the charge passing a point on the wire each second. The resistor stays at 10 Ω; only the voltage changes. The dots only show direction and relative size, not the real speed of electrons (see [[simple-circuits#step0|simple circuits]] for the complete loop). **What to do:** drag the voltage and press “Record this point” at several values; on the right the points line up on a straight line through the origin — current is proportional to voltage. You can pause the flow; the slider changes the source voltage, not the resistor. {#s0e .explain}
 
 ::: html step0-2
 s0cv: Left: circuit with flow sketch; right: current–voltage graph where recorded points form a line

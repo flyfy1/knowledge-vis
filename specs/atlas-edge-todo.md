@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4139 linked page pairs · 2616 covered by an atlas edge · 14 with no concept on one side · **1509 to do**.
+4139 linked page pairs · 2613 covered by an atlas edge · 14 with no concept on one side · **1512 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -482,7 +482,7 @@ anchor; a link to the page top has no anchor).
 
 ## 特征值与特征向量 · 矩阵不转的那些方向 / Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn → Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle
 
-- `eigenvectors#step6` → `z-transform#step3`
+- `eigenvectors#step6` → `z-transform#step4`
 
 ## 熵 · 惊讶的平均值 / Entropy · The Average of Surprise → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
@@ -1944,7 +1944,7 @@ anchor; a link to the page top has no anchor).
 
 ## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 傅里叶变换 · 一步一交互 / The Fourier Transform · One Interaction at a Time
 
-- `why-rhythm-moves-us#ch1` → `fourier#step0`
+- `why-rhythm-moves-us#ch1` → `fourier#step5`: ? → fourier, spectrum
 
 ## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 声波是什么？声音的频率、波长、声速、响度和音色 / What Is a Sound Wave? Frequency, Wavelength, Speed, Loudness
 
@@ -2024,7 +2024,7 @@ anchor; a link to the page top has no anchor).
 
 ## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
-- `how-bacteria-beat-antibiotics#ch1` → `exponents-logarithms#step2`: bacterial-cell-vs-virus → exp-log
+- `how-bacteria-beat-antibiotics#ch1` → `exponents-logarithms#step0`: bacterial-cell-vs-virus → ?
 
 ## 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
 
@@ -2736,6 +2736,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-a-frontier-model-takes#ch13` → `overfitting#step0`: reading-ai-news → ?
 
+## 神经网络到底是什么 / What Is a Neural Network? → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
+
+- `what-a-neural-network-is` → `probability-frequency#step0`
+
 ## 神经网络到底是什么 / What Is a Neural Network? → 决策树算法：信息增益怎么算，例题与图解 / Decision Tree Algorithm: Entropy, Information Gain, Example
 
 - `what-a-neural-network-is#ch4` → `decision-trees#step1`: universal-approximation → decision-trees
@@ -3279,7 +3283,7 @@ anchor; a link to the page top has no anchor).
 
 ## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 地震波：P 波、S 波、面波（L 波）和地核影区 / Seismic Waves: P, S and L Waves, and What They Reveal
 
-- `how-the-solar-system-formed#ch7` → `seismic-waves#step3`: giant-impact-moon → seismic-waves
+- `how-the-solar-system-formed#ch7` → `seismic-waves#step7`: giant-impact-moon → ?
 
 ## 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets → 潮汐是怎么形成的，为什么一天涨两次 / What Causes Tides, and Why Are There Two High Tides a Day?
 
@@ -3803,11 +3807,11 @@ anchor; a link to the page top has no anchor).
 
 ## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 燃烧三要素（火三角）：可燃物、氧气、温度与灭火原理 / The Fire Triangle: Fuel, Oxygen, Heat, and How to Break It
 
-- `how-rockets-reach-orbit#ch1` → `combustion-triangle#step3`: ? → combustion-triangle
+- `how-rockets-reach-orbit#ch1` → `combustion-triangle#step0`
 
 ## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 开普勒三定律：椭圆轨道、面积、周期公式与算例 / Kepler Orbits: Kepler’s Three Laws with Worked Examples
 
-- `how-rockets-reach-orbit#ch7` → `kepler-orbits#step2`
+- `how-rockets-reach-orbit#ch7` → `kepler-orbits#step1`
 
 ## 火箭原理：在太空怎么加速，为什么要分级 / How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit → 黑体辐射：普朗克定律、维恩位移定律与辐射曲线 / Blackbody Radiation: Planck’s Law, Wien’s Law and the Curve
 
@@ -3844,7 +3848,7 @@ anchor; a link to the page top has no anchor).
 
 ## 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 
-- `why-3d-prints-fail#ch2` → `kinetic-theory#step3`: layer-weld-interdiffusion → ?
+- `why-3d-prints-fail#ch2` → `kinetic-theory#step1`: layer-weld-interdiffusion → ?
 
 ## 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
 
@@ -3977,7 +3981,7 @@ anchor; a link to the page top has no anchor).
 
 ## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → 反应速率 · 数一数成功碰撞 / Reaction Rates · Counting Successful Collisions
 
-- `why-browning-tastes-good#ch4` → `reaction-rates#step0`: ? → collision-theory
+- `why-browning-tastes-good#ch4` → `reaction-rates#step2`
 
 ## 为什么煎过烤过的更香 / Why Browned Food Tastes Better → pH 标度 / The pH Scale
 
@@ -4248,8 +4252,8 @@ anchor; a link to the page top has no anchor).
 
 ## 人为什么会变老 / Why We Age → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
 
-- `why-we-age` → `dna-replication#step3`: ? → dna-replication
-- `why-we-age#ch5` → `dna-replication#step3`: ? → dna-replication
+- `why-we-age` → `dna-replication#step1`
+- `why-we-age#ch5` → `dna-replication#step1`
 
 ## 人为什么会变老 / Why We Age → 怎么知道是 A 导致了 B / How Do We Know What Causes What?
 
@@ -5071,6 +5075,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-machine-translation-works#ch10` → `what-a-frontier-model-takes#ch7`: machine-translation-frontier → lora-finetuning, benchmark-noise
 
+## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
+
+- `why-a-few-words-do-most-of-the-work#ch1` → `probability-frequency#step1`: zipf-law → probability-vs-frequency
+
 ## 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work → 语言为什么会变 / Why Languages Change
 
 - `why-a-few-words-do-most-of-the-work#ch3` → `how-languages-change#ch9`: word-length-efficient-coding → glottochronology
@@ -5551,7 +5559,7 @@ anchor; a link to the page top has no anchor).
 
 ## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走 / Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape
 
-- `how-gravity-bends-time#ch1` → `gravity-orbits#step4`: ? → gravity-orbits
+- `how-gravity-bends-time#ch1` → `gravity-orbits#step1`
 
 ## 广义相对论：质量怎么让时间变慢、让空间弯曲 / General Relativity Explained: How Mass Bends Space and Time → 多普勒效应：公式、原理、例题与救护车警笛 / Doppler Effect: Formula, Examples and Why Sirens Drop
 
@@ -6138,6 +6146,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-small-choices-become-big-patterns#ch4` → `markov-chains#step3`: preferential-attachment-hubs → markov-chains
 
+## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability
+
+- `how-small-choices-become-big-patterns#ch6` → `probability-frequency#step0`: network-contagion-threshold → ?
+
 ## 每个人只动一小步，为什么结果这么极端 / How Small Choices Become Big Patterns → 世界主要宗教是怎么传开的，各有多少人 / Major World Religions: How They Spread, and How Many Follow Each
 
 - `how-small-choices-become-big-patterns#ch6` → `how-religions-spread#ch4`: network-contagion-threshold → ?
@@ -6234,7 +6246,7 @@ anchor; a link to the page top has no anchor).
 
 ## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 洛伦兹力：公式、左手定则、圆周运动半径与周期 / Magnetic Force on a Moving Charge: F = qvB and r = mv/qB
 
-- `how-electricity-reaches-you#ch1` → `magnetic-force#step1`: grid-inertia-swing-equation → magnetic-force
+- `how-electricity-reaches-you#ch1` → `magnetic-force#step8`: grid-inertia-swing-equation → ?
 
 ## 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch → 机械能守恒 · 过山车的能量账本 / Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger
 
@@ -6345,7 +6357,7 @@ anchor; a link to the page top has no anchor).
 
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way
 
-- `how-we-see-inside-the-body#ch5` → `resonance#step1`: mri-spin-k-space → ?
+- `how-we-see-inside-the-body#ch5` → `resonance#step3`: mri-spin-k-space → resonance
 
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 电磁感应 · 磁通量一变，电压就来 / Electromagnetic Induction · Change the Flux, Get a Voltage
 
@@ -6357,7 +6369,7 @@ anchor; a link to the page top has no anchor).
 
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 洛伦兹力：公式、左手定则、圆周运动半径与周期 / Magnetic Force on a Moving Charge: F = qvB and r = mv/qB
 
-- `how-we-see-inside-the-body#ch7` → `magnetic-force#step1`: ? → magnetic-force
+- `how-we-see-inside-the-body#ch7` → `magnetic-force#step8`
 
 ## X 光、CT、B 超和核磁是怎么看见身体里面的 / How X-rays, CT, Ultrasound and MRI See Inside the Body → 核反应堆怎么做到既不灭也不炸 / How a Reactor Stays Critical
 

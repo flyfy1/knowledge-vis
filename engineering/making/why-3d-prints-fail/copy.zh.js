@@ -41,7 +41,7 @@ window.ESSAY_COPY.zh = {
   "ch2.title": "两层塑料是怎么粘在一起的？",
   "toc.ch2": "两层怎么粘在一起",
   "ch2.law": "新的一层只有一两秒够热；就在这一两秒里，两边的分子链要钻进对方。",
-  "ch2.p1": "塑料由很长的分子链组成，像一碗煮好的面。<a href=\"../../../chemistry/matter/why-atoms-stick-together/#ch8\">链与链之间只靠较弱的力拉着</a>，所以加热后能互相滑动。温度越高，<a href=\"../../../physics/thermal/kinetic-theory/#step3\">分子平均动得越厉害</a>。低到某个温度以下，链基本动不了，塑料变硬。这个温度叫<strong>玻璃化转变温度</strong>，下文叫它「变软温度」。它其实是一小段范围，测法不同，数字也会差几度。",
+  "ch2.p1": "塑料由很长的分子链组成，像一碗煮好的面。<a href=\"../../../chemistry/matter/why-atoms-stick-together/#ch8\">链与链之间只靠较弱的力拉着</a>，所以加热后能互相滑动。温度越高，<a href=\"../../../physics/thermal/kinetic-theory/#step1\">分子平均动得越厉害</a>。低到某个温度以下，链基本动不了，塑料变硬。这个温度叫<strong>玻璃化转变温度</strong>，下文叫它「变软温度」。它其实是一小段范围，测法不同，数字也会差几度。",
   "ch2.m1": "<strong>ABS</strong>（积木常用的塑料）：一种打印丝测得 106.4 °C，用的是量热法（DSC；Seppala 和 Migler，2016）；另一项研究把光纤传感器打进零件里，读到约 92 °C（Matsika-Klossa 等，2024）。",
   "ch2.m2": "<strong>PLA</strong>（最常见的打印塑料）：一种打印丝用量热法测得 59.5 °C（von Windheim 等）；另一种 PLA 原料是 63.4 °C，也是量热法（Moetazedian 等）；上面那项光纤研究读到 62 °C，换一个打印方向却是 42 °C。",
   "ch2.p2": "不同牌号还会有出入，这些只能当参考，不能当你手里那卷料的数据。",

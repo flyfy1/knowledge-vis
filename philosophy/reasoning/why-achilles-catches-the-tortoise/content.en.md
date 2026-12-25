@@ -479,7 +479,7 @@ Hobbes himself came close to the second: it depends on the name you are using wh
 
 The body is a favourite example, and here we can be more definite. An estimate from 2021 puts the turnover at about 330 billion cells a day, some 80 grams in all. Counted by number, nearly 90% of them are blood cells. But the turnover is very uneven. A 2005 study dated cells by the carbon-14 that nuclear tests left in the air, and found that neurons in the occipital cortex are as old as the person. In 2009 the same method showed that fewer than half of the heart’s muscle cells are replaced in a lifetime. So the saying that your whole body is new every few years has no support here. (I read only the abstracts of these three papers.) The body is a more awkward case than the ship: some planks change every day, and some never do.
 
-This chapter is about things, not about what makes you still you. That question also involves memory and consciousness, and [[what-consciousness-is#ch9|chapter 9 of the consciousness essay]] is a place to begin. The “half” in the model is my choice; make it a third and the table changes. If you met your younger self, would that be you? See [[is-time-travel-possible#ch8|Is Time Travel Possible?, chapter 8]]. {.take}
+This chapter is about things, not about what makes you still you. That question also involves memory and consciousness, and [[what-consciousness-is#ch9|chapter 9 of the consciousness essay]] is a place to begin. The “half” in the model is my choice; make it a third and the table changes. What happens when a thing runs into its earlier self? See [[is-time-travel-possible#ch7|Is Time Travel Possible?, chapter 7]]. {.take}
 
 ## “This sentence is false”: can the liar paradox be solved? {#ch8}
 

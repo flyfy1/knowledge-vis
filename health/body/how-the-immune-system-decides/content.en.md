@@ -133,7 +133,7 @@ seam: seams: random letters added
 one: one unique heavy chain
 :::
 
-In round numbers that fit the counts in the IMGT gene database, humans have about 40 usable V, 23 D and 6 J segments for the heavy chain, which gives 40 × 23 × 6 = {=ch3.heavy} combinations. The light chain comes in two sets, κ and λ, with {=ch3.light} combinations between them. Pair any heavy chain with any light chain and there are {=ch3.pairs} possibilities, from only {=ch3.pieces} segments in total. This is the multiplication rule from [[counting-permutations#step3|permutations and combinations]].
+In round numbers that fit the counts in the IMGT gene database, humans have about 40 usable V, 23 D and 6 J segments for the heavy chain, which gives 40 × 23 × 6 = {=ch3.heavy} combinations. The light chain comes in two sets, κ and λ, with {=ch3.light} combinations between them. Pair any heavy chain with any light chain and there are {=ch3.pairs} possibilities, from only {=ch3.pieces} segments in total. This is the multiplication rule from [[counting-permutations#step0|permutations and combinations]].
 
 A larger gain comes from the seams. As the segments are joined, enzymes nibble off a few letters and add a few random ones. Every added letter multiplies the number of possible sequences by 4.
 

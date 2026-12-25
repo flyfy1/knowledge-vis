@@ -5,7 +5,7 @@
   {
    "from": "ch1.p2",
    "to": "fourier",
-   "anchor": "step0"
+   "anchor": "step5"
   },
   {
    "from": "ch3.limit",

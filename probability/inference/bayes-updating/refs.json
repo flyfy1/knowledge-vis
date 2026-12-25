@@ -92,15 +92,6 @@
    ]
   },
   {
-   "from": "what-a-neural-network-is",
-   "links": [
-    {
-     "from": null,
-     "to": "step0"
-    }
-   ]
-  },
-  {
    "from": "how-a-blockchain-agrees",
    "links": [
     {
@@ -204,15 +195,6 @@
     {
      "from": "ch4",
      "to": "step4"
-    }
-   ]
-  },
-  {
-   "from": "why-a-few-words-do-most-of-the-work",
-   "links": [
-    {
-     "from": "ch1",
-     "to": "step0"
     }
    ]
   },
@@ -438,15 +420,6 @@
     {
      "from": "ch5",
      "to": "step6"
-    }
-   ]
-  },
-  {
-   "from": "how-small-choices-become-big-patterns",
-   "links": [
-    {
-     "from": "ch6",
-     "to": "step0"
     }
    ]
   },

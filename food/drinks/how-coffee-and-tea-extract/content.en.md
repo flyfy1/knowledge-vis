@@ -300,7 +300,7 @@ Temperature mainly changes speed. Match the strength and the yield, and a few de
 
 **Does it have to be 93 °C (199 °F)?** The Davis group made drip coffee at 87, 90 and 93 °C (189, 194 and 199 °F), adjusting the grind and the time so that strength and yield matched, and served every cup at the same temperature. Of 31 flavours only one, nuttiness, differed, and by about 1 point on a scale of 100. So don't worry if your kettle isn't exact. But **if you lower the temperature and change nothing else, less comes out**, and that you will taste.
 
-The data in chapter 2 show how strong the effect is. From 22 to 94 °C, a medium roast's insides came out about {=ch6.kx} times as fast. Hotter molecules move faster and get out sooner. [[reaction-rates#step0|Chemical reactions]] speed up with heat as well, but here the molecules are mostly travelling, not reacting.
+The data in chapter 2 show how strong the effect is. From 22 to 94 °C, a medium roast's insides came out about {=ch6.kx} times as fast. Hotter molecules move faster and get out sooner. [[reaction-rates#step2|Chemical reactions]] speed up with heat as well, but here the molecules are mostly travelling, not reacting.
 
 ### Two ways to ask how acidic cold brew is {#h.acid .sub3}
 
@@ -366,7 +366,7 @@ toc: The six types of tea
 
 Green, black and dark tea all come from one species of plant. What separates them is which step after picking does the deciding. The degree of oxidation explains some of the types, but not yellow tea or dark tea. {.law}
 
-[[why-onions-make-you-cry#ch7|A cut apple turns brown]], and so does a crushed tea leaf. Once the cells break, an enzyme called **polyphenol oxidase** meets the leaf's **polyphenols** (mostly a family of molecules called catechins) and the oxygen in the air, and turns them into new yellow and red-brown molecules. [[enzymes#step1|Enzymes]] are proteins, and high heat puts them out of action. What tea makers call **fixing**, or “kill-green”, is a quick blast of heat that does exactly that.
+[[why-onions-make-you-cry#ch7|A cut apple turns brown]], and so does a crushed tea leaf. Once the cells break, an enzyme called **polyphenol oxidase** meets the leaf's **polyphenols** (mostly a family of molecules called catechins) and the oxygen in the air, and turns them into new yellow and red-brown molecules. [[enzymes#step2|Enzymes]] are proteins, and high heat puts them out of action. What tea makers call **fixing**, or “kill-green”, is a quick blast of heat that does exactly that.
 
 One research group made all six types from a single tea variety and tested the leaf at every step. For each type there was one step after which the leaf was already very close to the finished tea.
 

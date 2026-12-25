@@ -32,7 +32,7 @@ window.ESSAY_COPY.en = {
   "dg.pulse.beat": "Beat: the 1, 2, 3, 4 you count",
   "dg.pulse.with": "a sound falls on this beat",
   "dg.pulse.silent": "no sound here, but you still count it",
-  "ch1.p2": "A listener can supply the beat entirely. In one study people tapped along to complex rhythms whose loudness, once <a href=\"../../../signal/transforms/fourier/#step0\">split into its frequencies</a>, contained nothing at the speed of the beat, and they still felt a pulse at the speed a model had predicted (Large and colleagues, 2015; I read only the abstract).",
+  "ch1.p2": "A listener can supply the beat entirely. In one study people tapped along to complex rhythms whose loudness, once <a href=\"../../../signal/transforms/fourier/#step5\">split into its frequencies</a>, contained nothing at the speed of the beat, and they still felt a pulse at the speed a model had predicted (Large and colleagues, 2015; I read only the abstract).",
   "ch1.p3": "A clock is a simpler case. Every tick sounds the same, yet we often hear \"tick, tock\". In 2003 researchers played people a row of identical tones and now and then changed one. The brain reacted differently to changes on odd and on even positions, so the listeners had quietly been grouping the tones in twos (Brochard and colleagues, abstract).",
   "ch1.limit": "So finding the beat is something a listener does. The same sounds may allow more than one answer.",
   "ch2.title": "What tempo feels most natural?",
