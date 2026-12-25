@@ -1,6 +1,7 @@
 {
   "slug": "how-roman-aqueducts-worked",
   "kind": "essay",
+  "status": "live",
   "category": "history",
   "subtopic": "technology",
   "stage": "senior",
@@ -14,7 +15,7 @@
   "created": "2026-12-24",
   "layout": "essay",
   "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261225b",
   "dynamicKeys": {
     "u": ["m", "cm", "mm", "km", "cmkm", "day", "bar", "t", "yr", "ms", "pct"],
     "ch2": ["none"],

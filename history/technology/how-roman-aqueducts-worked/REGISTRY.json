@@ -13,59 +13,232 @@
     "en": "How did Roman aqueducts move water 50 km without a pump? By a slope too small to see, mostly underground. Arches, siphons, limescale and lead pipes explained."
   },
   "tags": [
-    { "zh": "古罗马", "en": "Ancient Rome" },
-    { "zh": "水利工程", "en": "Water Engineering" },
-    { "zh": "考古", "en": "Archaeology" },
-    { "zh": "长文", "en": "Long-form Essay" }
+    {
+      "zh": "古罗马",
+      "en": "Ancient Rome"
+    },
+    {
+      "zh": "水利工程",
+      "en": "Water Engineering"
+    },
+    {
+      "zh": "考古",
+      "en": "Archaeology"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
   ],
   "concepts": [
     {
       "id": "hydraulic-gradient",
       "anchor": "#ch2",
-      "title": { "zh": "水力坡度", "en": "Hydraulic gradient" },
-      "desc": { "zh": "每走一公里水面降多少。总落差是一笔预算，这一段花多了，那一段就得更平。", "en": "How far the water surface drops per kilometre. The whole fall is a budget: spend more here and another stretch must be flatter." },
-      "aliases": { "zh": ["水渠坡度", "水面坡降", "落差预算"], "en": ["aqueduct gradient", "roman aqueduct slope", "water surface slope"] },
-      "relatedPages": ["how-tap-water-reaches-you", "where-wastewater-goes"]
+      "title": {
+        "zh": "水力坡度",
+        "en": "Hydraulic gradient"
+      },
+      "desc": {
+        "zh": "每走一公里水面降多少。总落差是一笔预算，这一段花多了，那一段就得更平。",
+        "en": "How far the water surface drops per kilometre. The whole fall is a budget: spend more here and another stretch must be flatter."
+      },
+      "aliases": {
+        "zh": [
+          "水渠坡度",
+          "水面坡降",
+          "落差预算"
+        ],
+        "en": [
+          "aqueduct gradient",
+          "roman aqueduct slope",
+          "water surface slope"
+        ]
+      },
+      "relatedPages": [
+        "how-tap-water-reaches-you",
+        "where-wastewater-goes"
+      ]
     },
     {
       "id": "ancient-levelling",
       "anchor": "#ch3",
-      "title": { "zh": "古代的水准测量", "en": "Levelling in antiquity" },
-      "desc": { "zh": "用长桌、铅垂线和水槽找平。总往一边歪的误差会一直累加，换个方向再量才能抵消。", "en": "Finding level with a long table, plumb lines and a groove of water. An error that always leans one way keeps adding up; turning the table round cancels it." },
-      "aliases": { "zh": ["罗马水准仪", "长桌水准", "chorobates"], "en": ["chorobates", "roman surveying", "ancient surveying instruments"] },
-      "relatedPages": ["how-the-pyramids-were-built"]
+      "title": {
+        "zh": "古代的水准测量",
+        "en": "Levelling in antiquity"
+      },
+      "desc": {
+        "zh": "用长桌、铅垂线和水槽找平。总往一边歪的误差会一直累加，换个方向再量才能抵消。",
+        "en": "Finding level with a long table, plumb lines and a groove of water. An error that always leans one way keeps adding up; turning the table round cancels it."
+      },
+      "aliases": {
+        "zh": [
+          "罗马水准仪",
+          "长桌水准",
+          "chorobates"
+        ],
+        "en": [
+          "chorobates",
+          "roman surveying",
+          "ancient surveying instruments"
+        ]
+      },
+      "relatedPages": [
+        "how-the-pyramids-were-built"
+      ]
+    },
+    {
+      "id": "aqueduct-arcade",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "架在拱上的水渠",
+        "en": "Aqueduct bridges"
+      },
+      "desc": {
+        "zh": "绕不过去，或者绕路太远，才让水渠走在拱上：一是过河谷，二是经过低地时保住高度。",
+        "en": "A channel goes on arches only where a detour is impossible or too long: to cross a valley, or to keep its height over low ground."
+      },
+      "aliases": {
+        "zh": [
+          "加尔桥",
+          "罗马水道桥"
+        ],
+        "en": [
+          "pont du gard",
+          "aqueduct bridge",
+          "aqueduct arches"
+        ]
+      }
     },
     {
       "id": "inverted-siphon",
       "anchor": "#ch6",
-      "title": { "zh": "倒虹吸", "en": "Inverted siphon" },
-      "desc": { "zh": "封闭的管子先下谷底再爬上对岸，只要出口低于入口，水就能过去；谷底压力最大。", "en": "A closed pipe runs down into a valley and up the other side. Water gets across as long as the outlet is lower than the inlet; the pressure is greatest at the bottom." },
-      "aliases": { "zh": ["倒虹吸管", "罗马倒虹吸", "压力管过谷"], "en": ["inverted siphon aqueduct", "roman siphon", "sag pipe"] },
-      "relatedPages": ["how-tap-water-reaches-you"]
+      "title": {
+        "zh": "倒虹吸",
+        "en": "Inverted siphon"
+      },
+      "desc": {
+        "zh": "封闭的管子先下谷底再爬上对岸，只要出口低于入口，水就能过去；谷底压力最大。",
+        "en": "A closed pipe runs down into a valley and up the other side. Water gets across as long as the outlet is lower than the inlet; the pressure is greatest at the bottom."
+      },
+      "aliases": {
+        "zh": [
+          "倒虹吸管",
+          "罗马倒虹吸",
+          "压力管过谷"
+        ],
+        "en": [
+          "inverted siphon aqueduct",
+          "roman siphon",
+          "sag pipe"
+        ]
+      },
+      "relatedPages": [
+        "how-tap-water-reaches-you"
+      ]
     },
     {
       "id": "open-channel-flow",
       "anchor": "#ch7",
-      "title": { "zh": "明渠流", "en": "Open-channel flow" },
-      "desc": { "zh": "水面敞着、靠重力往下流。流量由截面、坡度和渠壁粗糙程度决定，常用曼宁公式估算。", "en": "Water with a free surface, running downhill by its own weight. Cross-section, slope and roughness set the flow, often estimated with Manning's formula." },
-      "aliases": { "zh": ["明渠水流", "渠道流量", "渠道流速"], "en": ["open channel hydraulics", "free surface flow", "gravity flow channel"] },
-      "relatedPages": ["where-wastewater-goes", "how-fluids-flow"]
+      "title": {
+        "zh": "明渠流",
+        "en": "Open-channel flow"
+      },
+      "desc": {
+        "zh": "水面敞着、靠重力往下流。流量由截面、坡度和渠壁粗糙程度决定，常用曼宁公式估算。",
+        "en": "Water with a free surface, running downhill by its own weight. Cross-section, slope and roughness set the flow, often estimated with Manning's formula."
+      },
+      "aliases": {
+        "zh": [
+          "奎纳里亚",
+          "明渠水流",
+          "渠道流量",
+          "渠道流速"
+        ],
+        "en": [
+          "quinaria",
+          "open channel hydraulics",
+          "free surface flow",
+          "gravity flow channel"
+        ]
+      },
+      "relatedPages": [
+        "where-wastewater-goes",
+        "how-fluids-flow"
+      ]
     },
     {
       "id": "aqueduct-carbonate",
       "anchor": "#ch8",
-      "title": { "zh": "水渠里的水垢", "en": "Limescale in aqueducts" },
-      "desc": { "zh": "硬水在渠壁上一年年结出碳酸钙，堵窄水渠，也像年轮一样记下供水和清理的历史。", "en": "Hard water leaves calcium carbonate on the walls year by year. It narrows the channel, and like tree rings it records supply and cleaning." },
-      "aliases": { "zh": ["水渠碳酸钙沉积", "水渠钙华", "水渠结垢"], "en": ["aqueduct sinter", "aqueduct travertine", "carbonate deposits in aqueducts"] },
-      "relatedPages": ["how-tap-water-reaches-you"]
+      "title": {
+        "zh": "水渠里的水垢",
+        "en": "Limescale in aqueducts"
+      },
+      "desc": {
+        "zh": "硬水在渠壁上一年年结出碳酸钙，堵窄水渠，也像年轮一样记下供水和清理的历史。",
+        "en": "Hard water leaves calcium carbonate on the walls year by year. It narrows the channel, and like tree rings it records supply and cleaning."
+      },
+      "aliases": {
+        "zh": [
+          "水渠碳酸钙沉积",
+          "水渠钙华",
+          "水渠结垢"
+        ],
+        "en": [
+          "aqueduct sinter",
+          "aqueduct travertine",
+          "carbonate deposits in aqueducts"
+        ]
+      },
+      "relatedPages": [
+        "how-tap-water-reaches-you"
+      ]
+    },
+    {
+      "id": "roman-lead-pipes",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "罗马的铅管",
+        "en": "Roman lead pipes"
+      },
+      "desc": {
+        "zh": "铅管让水里的铅变多，但多半不是罗马人接触铅的主要来源；“罗马亡于铅管”没有证据。",
+        "en": "The pipes put more lead in the water but were probably not the main source of the lead Romans took in. There is no evidence that Rome fell because of them."
+      },
+      "aliases": {
+        "zh": [
+          "罗马 铅中毒",
+          "罗马铅中毒",
+          "罗马亡于铅管"
+        ],
+        "en": [
+          "roman lead poisoning",
+          "lead pipes fall of rome"
+        ]
+      }
     },
     {
       "id": "aqueduct-frontier",
       "anchor": "#ch10",
-      "title": { "zh": "罗马水渠的未解问题（2026）", "en": "Open questions about Roman aqueducts (2026)" },
-      "desc": { "zh": "罗马一天到底得到多少水、尼姆为什么断水、铅伤了多少人，到 2026 年 12 月仍在争。", "en": "How much water Rome received, why the supply to Nîmes stopped and how many people lead harmed are still argued over in December 2026." },
-      "aliases": { "zh": ["奎纳里亚", "水渠研究前沿"], "en": ["quinaria", "roman aqueduct research", "nimes aqueduct plague of cyprian"] },
-      "relatedPages": ["how-the-pyramids-were-built"]
+      "title": {
+        "zh": "罗马水渠的未解问题（2026）",
+        "en": "Open questions about Roman aqueducts (2026)"
+      },
+      "desc": {
+        "zh": "罗马一天到底得到多少水、尼姆为什么断水、铅伤了多少人，到 2026 年 12 月仍在争。",
+        "en": "How much water Rome received, why the supply to Nîmes stopped and how many people lead harmed are still argued over in December 2026."
+      },
+      "aliases": {
+        "zh": [
+          "水渠研究前沿"
+        ],
+        "en": [
+          "roman aqueduct research",
+          "nimes aqueduct plague of cyprian"
+        ]
+      },
+      "relatedPages": [
+        "how-the-pyramids-were-built"
+      ]
     }
   ]
 }

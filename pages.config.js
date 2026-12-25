@@ -538,6 +538,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-knitting-and-weaving-work",
   "do-job-interviews-predict-performance",
   "how-canal-locks-work",
+  "how-roman-aqueducts-worked",
   "scarcity-moves"
 ];
 
@@ -3592,6 +3593,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "一个运转了两百年的国家，是被外面打垮的，还是自己先空了？从 64 个政权的寿命讲起，逐个检验人口与财政、土地逃税、精英过剩、复杂性、团结消退、气候瘟疫和外敌这几种解释，再认真看一遍对“王朝周期”本身的反驳。六个可以动手的模型，九张示意图。", en: "Was a two-hundred-year-old state broken from outside, or already hollow? The dynastic cycle tested against 64 regimes, money, elites, climate and war." },
     tags: [{ zh: "中国历史", en: "Chinese History" }, { zh: "国家兴衰", en: "Rise and Fall of States" }, { zh: "王朝周期", en: "Dynastic Cycle" }, { zh: "长文", en: "Long-form Essay" }],
     category: "history", subtopic: "states", stage: "senior", status: "live", path: "history/states/why-dynasties-cycle/", created: "2026-12-23"
+  },
+  {
+    slug: "how-roman-aqueducts-worked",
+    title: { zh: "古罗马水渠是怎么把水引进城的？", en: "How Did Roman Aqueducts Work?" },
+    desc: { zh: "没有水泵，古罗马水渠怎么让水走五十公里？靠一条几乎看不出的下坡，而且大部分埋在地下。从加尔桥、倒虹吸、水垢讲到铅管，五个可以动手的模型。", en: "How did Roman aqueducts move water 50 km without a pump? By a slope too small to see, mostly underground. Arches, siphons, limescale and lead pipes explained." },
+    tags: [{ zh: "古罗马", en: "Ancient Rome" }, { zh: "水利工程", en: "Water Engineering" }, { zh: "考古", en: "Archaeology" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "history", subtopic: "technology", stage: "senior", status: "live", path: "history/technology/how-roman-aqueducts-worked/", created: "2026-12-24"
   },
   {
     slug: "how-sailors-found-longitude",

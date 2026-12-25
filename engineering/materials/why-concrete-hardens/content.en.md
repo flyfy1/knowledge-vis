@@ -458,7 +458,7 @@ A fair summary is this. Lumps of lime can make **newly made** mortar close crack
 
 Nor is it a ready-made answer for the climate. A study of 2025 (Martinez and colleagues) estimates that, made with today's average technology, a cubic metre of concrete to a Roman recipe would cause about 29 to 110% more greenhouse gas than a modern one, depending on the share of lime. Only the recipe with the least lime, burned with renewable electricity, comes out lower, by about 12%. The authors add that Roman buildings had no steel and that perhaps only the most durable ones survive, so direct comparisons need care.
 
-**Limits of this chapter.** Nobody queues to see the Roman buildings that fell down. What still stands had good materials, a good shape, a kind climate, and people who went on using and repairing it. Comparing that with average modern concrete was never fair. For why the brick dome in Florence has two shells, see [[how-brunelleschis-dome-was-built#ch6|How Was Brunelleschi’s Dome Built?, chapter 6]]. {.take}
+**Limits of this chapter.** Nobody queues to see the Roman buildings that fell down. What still stands had good materials, a good shape, a kind climate, and people who went on using and repairing it. Comparing that with average modern concrete was never fair. For why the brick dome in Florence has two shells, see [[how-brunelleschis-dome-was-built#ch6|How Was Brunelleschi’s Dome Built?, chapter 6]]. Roman water channels were lined with waterproof plaster too; for why most of them run underground, see [[how-roman-aqueducts-worked#ch4|How Did Roman Aqueducts Work?, chapter 4]]. {.take}
 
 ## How can cement give off less carbon? (as of December 2026) {#ch10}
 

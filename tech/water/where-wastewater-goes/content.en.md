@@ -143,7 +143,7 @@ No. Two litres a second in a 0.2 m pipe run at {=ch2.lowv} m/s. In a 0.5 m pipe 
 
 Where the land is flat, the sewer gets deeper and deeper, until a pumping station lifts the water so that it can flow downhill again.
 
-The model assumes steady flow in a clean, straight pipe. Real pipes have grease, roots and cracks. Manning’s equation is for turbulent flow; slow, smooth flow in narrow tubes follows another rule, see [[how-fluids-flow#ch6|how fluids flow]]. The standard is written for a full pipe, and a nearly empty one runs slower, so small sewers still need flushing from time to time. {.take}
+The model assumes steady flow in a clean, straight pipe. Real pipes have grease, roots and cracks. Manning’s equation is for turbulent flow; slow, smooth flow in narrow tubes follows another rule, see [[how-fluids-flow#ch6|how fluids flow]]. The standard is written for a full pipe, and a nearly empty one runs slower, so small sewers still need flushing from time to time. For why the same equation gives far too much water for a Roman aqueduct, see [[how-roman-aqueducts-worked#ch7|How Did Roman Aqueducts Work?, chapter 7]]. {.take}
 
 ## Why do sewers overflow when it rains? {#ch3}
 

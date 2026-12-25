@@ -433,7 +433,7 @@ Random errors partly cancel: four times as many measurements halve the error, as
 
 How far each mark is off and how long each levelling step was are settings to play with, not excavated figures. Getting level is not hard in itself: still water in a trench will do, or a right-angled frame with a plumb line. The hard part is passing it along step after step, because the small errors add up.
 
-Measuring this well four and a half thousand years ago took no mysterious instrument. It took a long sight line and people willing to do it again. {.take}
+Measuring this well four and a half thousand years ago took no mysterious instrument. It took a long sight line and people willing to do it again. For how the Romans levelled a water channel that fell only a few centimetres in a kilometre, see [[how-roman-aqueducts-worked#ch3|How Did Roman Aqueducts Work?, chapter 3]]. {.take}
 
 ## Did slaves build the pyramids? {#ch9}
 

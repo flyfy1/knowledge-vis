@@ -7339,6 +7339,21 @@
       "path": "engineering/ships/how-canal-locks-work/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-roman-aqueducts-worked": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-roman-aqueducts-worked-20261225",
+      "kind": "original",
+      "sourceRevision": "4dac493b2ff22f3538d3ddd21e4fab7481e9de9d",
+      "previousSourceRevision": "4dac493b2ff22f3538d3ddd21e4fab7481e9de9d",
+      "scope": {
+        "zh": "整篇长文从零编写：没有水泵，水怎么走几十公里？；坡度要多小，才刚刚好？；没有激光，怎么量这么小的坡？；为什么大部分水渠在地下？；什么时候才需要拱桥？；水能往上走吗？；一天能送多少水？；水垢怎样慢慢堵住水渠？；铅管让罗马人中毒了吗？；截至 2026 年 12 月，还有什么在争？；今天哪里还能看到，还在用吗？",
+        "en": "Whole essay written from scratch: How can water travel dozens of kilometres without a pump?; How steep is just steep enough?; How do you measure so small a slope without a laser?; Why is most of an aqueduct underground?; When do you need arches?; Can water flow uphill?; How much water came in a day?; How does limescale slowly choke a channel?; Did lead pipes poison the Romans?; What is still argued about? (as of December 2026); Where can you see one today, and are any still working?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "history/technology/how-roman-aqueducts-worked/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {
