@@ -1,0 +1,79 @@
+{
+  "slug": "why-so-many-people-share-a-surname",
+  "path": "society/population/why-so-many-people-share-a-surname/",
+  "category": "society",
+  "subtopic": "population",
+  "stage": "senior",
+  "title": { "zh": "为什么姓王的人那么多？姓氏会消失吗", "en": "Why Do So Many People Share a Surname?" },
+  "desc": {
+    "zh": "为什么姓王的人那么多？不需要这些家族做对什么：新的姓几乎不再添，每一代又有小姓碰巧断掉，还有许多人改用了现成的大姓。姓氏是怎么来的、为什么会消失、同姓是不是一家，一篇讲清。",
+    "en": "What is the most common last name? Why do so many Chinese people share a few surnames, where do last names come from, and why do they die out by luck alone?"
+  },
+  "tags": [
+    { "zh": "姓氏", "en": "Surnames" },
+    { "zh": "人口学", "en": "Demography" },
+    { "zh": "随机过程", "en": "Random Processes" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "surname-rank-share",
+      "anchor": "#ch1",
+      "title": { "zh": "最多的姓：前几名占了多少人", "en": "The most common surnames and the share they cover" },
+      "desc": { "zh": "最大的五个姓在中国大陆占 30.8%（2020 年），在台湾占 36%（2023 年），在美国只占 2.9%（2020 年）。差别在尾巴有多长。", "en": "The five largest surnames cover 30.8% of people in mainland China (2020), 36% in Taiwan (2023) and 2.9% in the US (2020). The difference is the length of the tail." },
+      "aliases": { "zh": ["最多的姓", "中国最多的姓", "百家姓排名", "姓氏排名", "哪个姓的人最多"], "en": ["most common last name", "most common surname", "most common last name in the US", "most common Chinese surname"] },
+      "relatedPages": ["why-a-few-words-do-most-of-the-work", "why-cities-grow"]
+    },
+    {
+      "id": "hereditary-surname",
+      "anchor": "#ch2",
+      "title": { "zh": "姓氏是怎么来的", "en": "Where surnames come from" },
+      "desc": { "zh": "绰号跟着家庭传下去，就成了姓。英格兰在十三四世纪逐渐形成，日本 1875 年、韩国 1909 年由法令要求人人有姓；冰岛和缅甸用的是另外的办法。", "en": "A byname that passes to the children becomes a surname. England’s settled slowly in the 13th and 14th centuries; Japan (1875) and Korea (1909) required one by law; Iceland and Myanmar use other systems." },
+      "aliases": { "zh": ["姓氏的来历", "姓氏起源", "姓和氏的区别", "世袭姓氏"], "en": ["origin of surnames", "when did surnames start", "hereditary surname", "patronymic", "countries without surnames"] },
+      "relatedPages": ["how-chinese-characters-work"]
+    },
+    {
+      "id": "surname-extinction",
+      "anchor": "#ch3",
+      "title": { "zh": "姓氏为什么会消失", "en": "Why surnames die out" },
+      "desc": { "zh": "没有新姓、人口不增长时，光凭运气姓就只减不增。哪一个留下来每次不同，留下来的总是很少。", "en": "With no new names and no growth, luck alone makes the number of surnames fall. Which ones remain differs each time; only a few ever do." },
+      "aliases": { "zh": ["姓氏消失", "姓氏消失的原因", "姓氏会消失吗", "高尔顿 姓氏"], "en": ["surname extinction", "last name dying out", "why do last names disappear", "extinct surnames"] },
+      "relatedPages": ["why-some-things-go-viral", "how-evolution-works", "natural-selection"]
+    },
+    {
+      "id": "isonymy",
+      "anchor": "#ch7",
+      "title": { "zh": "同姓率：两个陌生人同姓的机会", "en": "Isonymy: the chance that two strangers share a surname" },
+      "desc": { "zh": "把每个姓的份额平方再相加。台湾约每 26 对有一对，美国约每 1,900 对有一对。同姓不等于有亲戚关系。", "en": "Square each name’s share and add. About 1 pair in 26 in Taiwan and 1 in 1,900 in the US. Sharing a surname isn’t being related." },
+      "aliases": { "zh": ["同姓率", "同姓五百年前是一家", "同姓是不是亲戚"], "en": ["isonymy", "same last name are we related", "chance two people have the same last name"] },
+      "relatedPages": ["why-probability-fools-us"]
+    },
+    {
+      "id": "surname-inheritance-rule",
+      "anchor": "#ch8",
+      "title": { "zh": "孩子随谁姓：四条规则的后果", "en": "Whose surname the child gets: what four rules lead to" },
+      "desc": { "zh": "只随一方，姓断得快；抛硬币，慢一半；双姓通常只传下一个；按字母先后，几代就只剩一个。", "en": "One parent’s name only: names end quickly. A coin: half as fast. Double names usually hand on one. Alphabetical order: one name is left within a few generations." },
+      "aliases": { "zh": ["随父姓", "随母姓", "孩子随母姓", "双姓", "父母姓"], "en": ["mother's surname", "double-barrelled surname", "double surname", "child takes mother's last name", "surname inheritance"] },
+      "relatedPages": ["why-fewer-babies"]
+    },
+    {
+      "id": "surname-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "姓氏研究的前沿（2026 年 12 月）", "en": "Open questions about surnames (December 2026)" },
+      "desc": { "zh": "韩国的姓何时定型有分歧，“2531 年都姓佐藤”靠假设，中国大陆没有可自由使用的完整分姓数据。", "en": "When Korea’s surnames took shape is disputed, “all Satō by 2531” rests on assumptions, and mainland China has no freely reusable full table." },
+      "aliases": { "zh": ["佐藤 2531", "日本人都姓佐藤", "全国姓名报告"], "en": ["everyone in Japan Sato 2531", "2020 census surnames"] },
+      "relatedPages": ["why-fewer-babies"]
+    }
+  ],
+  "proposedEdges": [
+    "branching-process-extinction>surname-extinction:foundation",
+    "genetic-drift>surname-extinction:connection",
+    "zipf-law>surname-rank-share:connection",
+    "hereditary-surname>surname-extinction:foundation",
+    "surname-rank-share>isonymy:foundation",
+    "surname-extinction>surname-inheritance-rule:application",
+    "population-momentum>surname-extinction:connection",
+    "preferential-attachment-hubs>surname-rank-share:connection",
+    "surname-inheritance-rule>surname-frontier:application"
+  ]
+}
