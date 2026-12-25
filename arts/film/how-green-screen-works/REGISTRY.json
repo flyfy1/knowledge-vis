@@ -1,0 +1,213 @@
+{
+  "slug": "how-green-screen-works",
+  "path": "arts/film/how-green-screen-works/",
+  "category": "arts",
+  "subtopic": "film",
+  "stage": "senior",
+  "title": {
+    "zh": "绿幕抠图的原理：为什么是绿色，头发丝怎么办",
+    "en": "How Does Green Screen Work, and Why Is It Green?"
+  },
+  "desc": {
+    "zh": "绿幕怎样把人和背景分开？为什么用绿色，什么时候改用蓝色？头发丝、玻璃杯和脸上的绿光为什么难处理？六个模型在小画面上真的抠一遍，再讲没有电脑时电影怎么换背景，以及 LED 大屏和 AI 抠像走到了哪一步。",
+    "en": "How does a green screen separate a person from the wall? Try six working models of keying, hair, spill and LED walls, and see why green, and when blue."
+  },
+  "tags": [
+    {
+      "zh": "电影",
+      "en": "Film"
+    },
+    {
+      "zh": "绿幕",
+      "en": "Green Screen"
+    },
+    {
+      "zh": "合成",
+      "en": "Compositing"
+    },
+    {
+      "zh": "图像处理",
+      "en": "Image Processing"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "alpha-compositing",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "Alpha 与图像合成",
+        "en": "Alpha and compositing"
+      },
+      "desc": {
+        "zh": "一个像素可以由前景和背景各占一份；知道比例就能换背景，只看混好的颜色却倒推不出比例。",
+        "en": "One pixel can be part foreground and part background. The share lets you swap the background, but the blended colour alone does not reveal the share."
+      },
+      "aliases": {
+        "zh": [
+          "alpha通道",
+          "透明度通道",
+          "图像合成",
+          "抠图原理"
+        ],
+        "en": [
+          "alpha channel",
+          "alpha compositing",
+          "matting equation"
+        ]
+      },
+      "relatedPages": [
+        "how-pixels-reach-a-screen",
+        "what-colour-is"
+      ]
+    },
+    {
+      "id": "chroma-key-matte",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "绿幕与色差抠像",
+        "en": "Chroma key and colour difference"
+      },
+      "desc": {
+        "zh": "墙的颜色事先已知，用绿减去另一个颜色，剩下多少就估出墙占几成。",
+        "en": "The wall’s colour is known in advance; subtract another colour from green, and what is left estimates the wall’s share."
+      },
+      "aliases": {
+        "zh": [
+          "绿幕",
+          "蓝幕",
+          "抠像",
+          "色度键",
+          "为什么绿幕是绿色"
+        ],
+        "en": [
+          "green screen",
+          "blue screen",
+          "chroma key",
+          "why is green screen green",
+          "color difference key"
+        ]
+      },
+      "relatedPages": [
+        "how-a-camera-makes-a-picture"
+      ]
+    },
+    {
+      "id": "green-spill",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "溢色",
+        "en": "Green spill"
+      },
+      "desc": {
+        "zh": "大面积的彩色墙把光反到人身上，边缘沾色；离墙越远越轻，也可以用规则削掉。",
+        "en": "A large coloured wall reflects light onto people and tints their edges. Distance reduces it, and a rule can cut it off."
+      },
+      "aliases": {
+        "zh": [
+          "溢色",
+          "绿边",
+          "去绿边"
+        ],
+        "en": [
+          "green spill",
+          "spill suppression",
+          "despill"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "travelling-matte",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "活动遮罩",
+        "en": "Travelling matte"
+      },
+      "desc": {
+        "zh": "用胶片做出跟着人一格一格移动的黑影，分两次曝光换背景；从 1918 年的专利到色差法和钠黄光。",
+        "en": "A film silhouette that follows the actor frame by frame, so a background can be added in a second exposure; from a 1918 patent to colour difference and sodium light."
+      },
+      "aliases": {
+        "zh": [
+          "活动遮罩",
+          "遮片",
+          "钠黄光",
+          "没有电脑怎么做特效"
+        ],
+        "en": [
+          "travelling matte",
+          "traveling matte",
+          "sodium vapor process",
+          "film compositing history"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "triangulation-matting",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "两面墙抠像",
+        "en": "Triangulation matting"
+      },
+      "desc": {
+        "zh": "同一个静止的东西在两种背景前各拍一次，每个像素占几成就有唯一答案。",
+        "en": "Film the same still object before two different backings and each pixel’s share has exactly one answer."
+      },
+      "aliases": {
+        "zh": [
+          "三角抠像",
+          "双背景抠图"
+        ],
+        "en": [
+          "triangulation matting",
+          "two background matting",
+          "smith blinn blue screen matting"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "keying-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "抠像的前沿",
+        "en": "Open questions about keying"
+      },
+      "desc": {
+        "zh": "神经网络抠像、洋红绿幕和 LED 墙；半透明处拿什么当标准答案仍没有定论。",
+        "en": "Neural keyers, Magenta Green Screen and LED walls; what counts as the right answer in half-transparent parts is still open."
+      },
+      "aliases": {
+        "zh": [
+          "AI抠像",
+          "视频抠图",
+          "LED虚拟拍摄"
+        ],
+        "en": [
+          "AI green screen",
+          "video matting",
+          "virtual production LED wall"
+        ]
+      },
+      "relatedPages": [
+        "what-a-neural-network-is"
+      ]
+    }
+  ],
+  "edges": [
+    "alpha-compositing>chroma-key-matte:foundation",
+    "chroma-key-matte>green-spill:connection",
+    "alpha-compositing>triangulation-matting:foundation",
+    "travelling-matte>chroma-key-matte:connection",
+    "montage-kuleshov>travelling-matte:connection",
+    "stop-motion-and-other-kinds>travelling-matte:connection",
+    "chroma-key-matte>keying-frontier:application",
+    "triangulation-matting>keying-frontier:application",
+    "computational-photography>keying-frontier:connection"
+  ]
+}

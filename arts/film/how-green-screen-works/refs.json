@@ -1,0 +1,94 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-green-screen-works",
+ "refs": [
+  {
+   "from": "ch2.p5",
+   "to": "what-colour-is",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-pixels-reach-a-screen",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch3.m2",
+   "to": "how-a-camera-makes-a-picture",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "how-a-camera-makes-a-picture",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "how-jpeg-shrinks-a-photo",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "how-pixels-reach-a-screen",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-film-editing-works",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-animation-works",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-a-camera-makes-a-picture",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "what-a-neural-network-is",
+   "anchor": "ch6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-pixels-reach-a-screen",
+  "what-colour-is",
+  "how-a-camera-makes-a-picture",
+  "what-a-neural-network-is"
+ ],
+ "bindings": [
+  "ch2.light",
+  "ch2.min",
+  "ch2.grey",
+  "ch2.bad",
+  "ch3.redLight",
+  "ch3.redDark",
+  "ch3.leakLight",
+  "ch3.leakDark",
+  "ch3.skinRed",
+  "ch3.blond",
+  "ch3.softOne",
+  "ch3.softBoth",
+  "ch3.luma",
+  "ch3.lumaBlue",
+  "ch4.even",
+  "ch4.uneven",
+  "ch4.leftOver",
+  "ch5.half",
+  "ch5.two",
+  "ch5.three",
+  "ch6.gFull",
+  "ch6.gQ",
+  "ch6.bFull",
+  "ch6.bQ",
+  "ch8.one",
+  "ch8.two",
+  "ch8.shift",
+  "ch8.leak",
+  "ch8.cancel"
+ ]
+}

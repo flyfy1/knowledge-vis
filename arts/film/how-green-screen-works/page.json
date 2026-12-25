@@ -1,0 +1,102 @@
+{
+  "slug": "how-green-screen-works",
+  "kind": "essay",
+  "category": "arts",
+  "subtopic": "film",
+  "stage": "senior",
+  "path": "arts/film/how-green-screen-works/",
+  "tags": [
+    {
+      "zh": "电影",
+      "en": "Film"
+    },
+    {
+      "zh": "绿幕",
+      "en": "Green Screen"
+    },
+    {
+      "zh": "合成",
+      "en": "Compositing"
+    },
+    {
+      "zh": "图像处理",
+      "en": "Image Processing"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写；外部数字和年代逐条对照来源核对（几篇论文只读到摘要，几处为转引，文中注明），模型数字由页面代码算出并有测试钉住；所有画面都由页面自己画出或算出，没有使用任何影片画面或人物照片。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6); outside figures and dates were checked against their sources (some papers only in abstract and a few facts second-hand, as noted in the text), model numbers come from the page's own code and are pinned by tests, and every picture is drawn or computed by the page: no film stills and no photographs of people."
+  },
+  "dynamicKeys": {
+    "ch2.say": [
+      "exact",
+      "other",
+      "never",
+      "storedOff",
+      "storedNear",
+      "storedOther"
+    ],
+    "ch3.say": [
+      "red",
+      "blue",
+      "blond",
+      "one",
+      "both"
+    ],
+    "ch4.say": [
+      "wall",
+      "holes",
+      "eaten",
+      "good",
+      "fair"
+    ],
+    "ch4.cv": [
+      "out",
+      "matte",
+      "truth",
+      "photo"
+    ],
+    "ch5.say": [
+      "strong",
+      "some",
+      "little",
+      "leaf",
+      "leafBlue"
+    ],
+    "ch6.say": [
+      "full",
+      "half",
+      "quarter",
+      "wide"
+    ],
+    "ch8.say": [
+      "none",
+      "moved",
+      "darker",
+      "brighter",
+      "cancel",
+      "exact"
+    ]
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ]
+}
