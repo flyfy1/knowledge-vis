@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4493 linked page pairs · 2839 covered by an atlas edge · 14 with no concept on one side · **1640 to do**.
+4476 linked page pairs · 2825 covered by an atlas edge · 14 with no concept on one side · **1637 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -501,7 +501,7 @@ anchor; a link to the page top has no anchor).
 
 ## 熵 · 惊讶的平均值 / Entropy · The Average of Surprise → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `entropy#step6` → `central-limit-theorem#step0`
+- `entropy#step6` → `central-limit-theorem#step1`: ? → gaussian
 
 ## 冲激与 LTI · 给系统一巴掌 / Impulse & LTI · Slap the System → Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle
 
@@ -623,8 +623,11 @@ anchor; a link to the page top has no anchor).
 
 ## 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question → 一次函数 · 斜率是陡缓，截距是起点 / Linear Functions · Slope Is Steepness, Intercept Is the Start
 
-- `exponents-logarithms#step0` → `linear-functions#step0`
 - `exponents-logarithms#step5` → `linear-functions#step0`
+
+## 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question → 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains
+
+- `exponents-logarithms#step5` → `sequences-series#step2`
 
 ## 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples → 对称与旋转 · 对折与转圈 / Symmetry & Rotation · Folding and Turning
 
@@ -1083,21 +1086,14 @@ anchor; a link to the page top has no anchor).
 
 - `molecules-atoms#step7` → `how-a-reactor-stays-critical#ch2`: ? → fission-chain-reaction-k
 
-## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
-
-- `natural-selection#step3` → `how-bacteria-beat-antibiotics#ch6`
-
-## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 为什么姓王的人那么多？姓氏会消失吗 / Why Do So Many People Share a Surname?
-
-- `natural-selection#step4` → `why-so-many-people-share-a-surname#ch3`: ? → surname-extinction
-
-## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
-
-- `natural-selection#step5` → `how-rocks-form#ch9`: ? → geological-time-scale
-
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
 
+- `natural-selection#step0` → `dna-replication#step4`
 - `natural-selection#step5` → `dna-replication#step4`
+
+## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 减数分裂：过程图解、各时期特点、与有丝分裂的区别 / Meiosis: Stages, Diagram and How It Differs from Mitosis
+
+- `natural-selection#step5` → `meiosis#step2`: ? → meiosis
 
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1?
 
@@ -1105,7 +1101,7 @@ anchor; a link to the page top has no anchor).
 
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 种群生态学 · 增长如何被反馈改变 / Population Ecology · Growth Reshaped by Feedback
 
-- `natural-selection#step5` → `population-ecology#step1`: ? → logistic-growth
+- `natural-selection#step5` → `population-ecology#step2`: ? → predator-prey
 
 ## 找规律：怎样找出规律、算出第 n 个（图解和例题） / Number Patterns: How to Find the Rule and the nth Term → 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains
 
@@ -1150,17 +1146,10 @@ anchor; a link to the page top has no anchor).
 
 - `pressure#step5` → `particles-states#step1`: ? → particles-states
 
-## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail
+## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
 
-- `resonance#step1` → `why-3d-prints-fail#ch8`
-
-## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out
-
-- `resonance#step1` → `how-animation-works#ch6`: ? → overlapping-action
-
-## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
-
-- `resonance#step5` → `interference#step3`
+- `resonance#step0` → `newton-laws#step0`
+- `resonance#step5` → `newton-laws#step0`
 
 ## 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons → 气候能量账本 · 太阳光如何变成温度 / Climate Energy Ledger · How Sunlight Becomes Temperature
 
@@ -1241,7 +1230,7 @@ anchor; a link to the page top has no anchor).
 
 ## 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `bandit-arms#step5` → `central-limit-theorem#step2`: ? → gaussian
+- `bandit-arms#step5` → `central-limit-theorem#step1`: ? → gaussian
 
 ## 条形图 · 让数字站成一排比高矮 / Bar Charts · Numbers Standing in a Row → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
@@ -1249,7 +1238,7 @@ anchor; a link to the page top has no anchor).
 
 ## 条形图 · 让数字站成一排比高矮 / Bar Charts · Numbers Standing in a Row → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `bar-charts#step5` → `central-limit-theorem#step0`
+- `bar-charts#step5` → `central-limit-theorem#step1`: ? → gaussian
 
 ## 条形图 · 让数字站成一排比高矮 / Bar Charts · Numbers Standing in a Row → 坐标系 · 点的地址 / The Coordinate Plane · Addresses for Points
 
@@ -1411,7 +1400,7 @@ anchor; a link to the page top has no anchor).
 
 ## 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `probability-frequency#step5` → `central-limit-theorem#step0`
+- `probability-frequency#step5` → `central-limit-theorem#step1`: ? → gaussian
 
 ## 实数与数轴 · √2 落在哪一点 / Real Numbers & the Number Line · Where √2 Lands → 无穷大有大小吗？希尔伯特旅馆讲清楚 / Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained
 
@@ -2771,7 +2760,7 @@ anchor; a link to the page top has no anchor).
 
 ## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `noise-into-pictures#ch2` → `central-limit-theorem#step2`: forward-diffusion-process → gaussian
+- `noise-into-pictures#ch2` → `central-limit-theorem#step1`: forward-diffusion-process → gaussian
 
 ## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
 
@@ -4643,7 +4632,7 @@ anchor; a link to the page top has no anchor).
 
 ## 一条健康新闻该信几分 / How to Read a Medical Study → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `how-to-read-a-medical-study#ch6` → `central-limit-theorem#step2`: ? → gaussian
+- `how-to-read-a-medical-study#ch6` → `central-limit-theorem#step1`: ? → gaussian
 
 ## 药是怎么起作用的 / How Drugs Work → 身体是怎么稳住的 / How the Body Keeps Things Steady
 
@@ -6944,7 +6933,7 @@ anchor; a link to the page top has no anchor).
 
 ## 一根线到底能传多少信息 / How Much a Wire Can Carry → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `how-much-a-wire-can-carry#ch5` → `central-limit-theorem#step2`: shannon-hartley → gaussian
+- `how-much-a-wire-can-carry#ch5` → `central-limit-theorem#step1`: shannon-hartley → gaussian
 - `how-much-a-wire-can-carry#ch5` → `central-limit-theorem#step3`: shannon-hartley → variance
 
 ## 一根线到底能传多少信息 / How Much a Wire Can Carry → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space

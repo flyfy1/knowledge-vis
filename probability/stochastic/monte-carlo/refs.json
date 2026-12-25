@@ -163,15 +163,6 @@
    ]
   },
   {
-   "from": "bayes-updating",
-   "links": [
-    {
-     "from": "step6",
-     "to": "step1"
-    }
-   ]
-  },
-  {
    "from": "statistical-inference",
    "links": [
     {
@@ -183,10 +174,6 @@
   {
    "from": "central-limit-theorem",
    "links": [
-    {
-     "from": "step3",
-     "to": "step2"
-    },
     {
      "from": "step6",
      "to": "step2"

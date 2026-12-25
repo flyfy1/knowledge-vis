@@ -337,13 +337,13 @@ window.ESSAY_COPY.en = {
   "site.bl.1": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../../../biology/body/body-in-balance/#ch5\">its chapter 5</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.2": "<a href=\"../../../biology/body/how-vaccines-work/\">How Vaccines Protect You and the People Around You</a>: <a href=\"../../../biology/body/how-vaccines-work/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>; <a href=\"../../../biology/body/how-vaccines-work/#ch2\">its chapter 2</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.3": "<a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/\">How Antibiotic Resistance Works</a>: <a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/#ch11\">its chapter 11</a> → <a href=\"#ch8\">this page chapter 8</a>",
-  "site.bl.4": "<a href=\"../../../biology/ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../../biology/ecology/natural-selection/#step2\">its step 2</a> → <a href=\"#ch6\">this page chapter 6</a>",
-  "site.bl.5": "<a href=\"../how-digestion-works/\">How Does Digestion Work? The Stages, and How Long Each One Takes</a>: <a href=\"../how-digestion-works/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../how-digestion-works/#ch8\">its chapter 8</a> → <a href=\"#ch9\">this page chapter 9</a>",
-  "site.bl.6": "<a href=\"../how-kidneys-clean-blood/\">How Do Kidneys Work? The Nephron, Step by Step</a>: <a href=\"../how-kidneys-clean-blood/#ch10\">its chapter 10</a> → <a href=\"#ch4\">this page chapter 4</a>",
-  "site.bl.7": "<a href=\"../what-sleep-does/\">Stages of Sleep: What Deep Sleep and REM Do</a>: <a href=\"../what-sleep-does/#ch9\">its chapter 9</a>",
-  "site.bl.8": "<a href=\"../../medicine/how-drugs-work/\">How Drugs Work</a>: <a href=\"../../medicine/how-drugs-work/#ch7\">its chapter 7</a> → <a href=\"#ch7\">this page chapter 7</a>; <a href=\"../../medicine/how-drugs-work/#ch11\">its chapter 11</a> → <a href=\"#ch8\">this page chapter 8</a>",
-  "site.bl.9": "<a href=\"../../../probability/basics/counting-permutations/\">Permutations & Combinations · Counting How Many Ways</a>: <a href=\"../../../probability/basics/counting-permutations/#step2\">its step 2</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.4": "<a href=\"../how-digestion-works/\">How Does Digestion Work? The Stages, and How Long Each One Takes</a>: <a href=\"../how-digestion-works/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../how-digestion-works/#ch8\">its chapter 8</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.5": "<a href=\"../how-kidneys-clean-blood/\">How Do Kidneys Work? The Nephron, Step by Step</a>: <a href=\"../how-kidneys-clean-blood/#ch10\">its chapter 10</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.6": "<a href=\"../what-sleep-does/\">Stages of Sleep: What Deep Sleep and REM Do</a>: <a href=\"../what-sleep-does/#ch9\">its chapter 9</a>",
+  "site.bl.7": "<a href=\"../../medicine/how-drugs-work/\">How Drugs Work</a>: <a href=\"../../medicine/how-drugs-work/#ch7\">its chapter 7</a> → <a href=\"#ch7\">this page chapter 7</a>; <a href=\"../../medicine/how-drugs-work/#ch11\">its chapter 11</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.8": "<a href=\"../../../probability/basics/counting-permutations/\">Permutations & Combinations · Counting How Many Ways</a>: <a href=\"../../../probability/basics/counting-permutations/#step2\">its step 2</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../probability/inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>",
-  "site.rel.2": "<a href=\"../why-we-age/\">Why We Age</a>"
+  "site.rel.1": "<a href=\"../../../biology/ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>",
+  "site.rel.2": "<a href=\"../../../probability/inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>",
+  "site.rel.3": "<a href=\"../why-we-age/\">Why We Age</a>"
 };

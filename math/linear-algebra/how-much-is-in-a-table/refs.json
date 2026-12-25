@@ -25,7 +25,7 @@
   {
    "from": "hero.note",
    "to": "central-limit-theorem",
-   "anchor": "step2"
+   "anchor": "step1"
   },
   {
    "from": "ch1.p1",
@@ -115,7 +115,7 @@
   {
    "from": "ch6.p2",
    "to": "central-limit-theorem",
-   "anchor": "step2"
+   "anchor": "step1"
   },
   {
    "from": "ch6.p6",

@@ -328,7 +328,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">存的钱够花多少年</a>",
   "site.rel.2": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>",
+  "site.rel.3": "<a href=\"../../../biology/ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>",
   "site.rel.4": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>",
   "site.rel.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>",
   "site.rel.6": "<a href=\"../../../biology/body/how-vaccines-work/\">疫苗是怎么保护人的</a>",

@@ -429,7 +429,7 @@ window.ESSAY_COPY.en = {
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/electromagnetic-induction/\">Electromagnetic Induction · Change the Flux, Get a Voltage</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
+  "site.rel.3": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/pid-control/\">Feedback Control · See the Error, Then Act</a>",
   "site.rel.5": "<a href=\"../../../engineering/control/step-response/\">Step Response · Damping Sets the Overshoot, Natural Frequency Sets the Speed</a>",
   "site.rel.6": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",

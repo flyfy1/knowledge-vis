@@ -280,7 +280,7 @@ window.ESSAY_COPY.en = {
   "site.bl.14": "<a href=\"../../../society/cities/why-cities-grow/\">Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?</a>: <a href=\"../../../society/cities/why-cities-grow/#ch5\">its chapter 5</a> → <a href=\"#ch1\">this page chapter 1</a>, <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.15": "<a href=\"../../../society/population/why-so-many-people-share-a-surname/\">Why Do So Many People Share a Surname?</a>: <a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch1\">its chapter 1</a> → <a href=\"#ch1\">this page chapter 1</a>; <a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch11\">its chapter 11</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
+  "site.rel.1": "<a href=\"../../../math/algebra/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>",
   "site.rel.3": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
   "site.rel.4": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>",

@@ -379,6 +379,6 @@ window.ESSAY_COPY.en = {
   "site.rel.2": "<a href=\"../../../variants/claude-code/climate-energy/\">Climate Energy Ledger · How Sunlight Becomes Temperature</a>",
   "site.rel.3": "<a href=\"../../geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/fourier/\">The Fourier Transform · One Interaction at a Time</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
+  "site.rel.5": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
   "site.rel.6": "<a href=\"../../../variants/claude-code/climate-feedback/\">Climate Feedback · Balance the Energy Ledger</a>"
 };

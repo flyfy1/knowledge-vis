@@ -376,9 +376,9 @@ window.ESSAY_COPY.en = {
   "site.bl.4": "<a href=\"../../../physics/matter/buoyancy-archimedes/\">Buoyancy and Archimedes’ Principle: Formula and Examples</a>: <a href=\"../../../physics/matter/buoyancy-archimedes/#step4\">its “Steel ships”</a> → <a href=\"#ch1\">this page chapter 1</a>, <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.5": "<a href=\"../../../physics/matter/float-sink/\">Float & Sink · What the Displaced Water Holds Up</a>: <a href=\"../../../physics/matter/float-sink/#step1\">its step 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.6": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch9\">its chapter 9</a>",
-  "site.bl.7": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step1\">its step 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
-  "site.bl.8": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../../../signal/control/inverted-pendulum/#step1\">its step 1</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.7": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../../../signal/control/inverted-pendulum/#step1\">its step 1</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../physics/matter/density/\">Density: Formula, Units, Table and How to Calculate It</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/lever-pulley/\">Levers & Pulleys · Move the Fulcrum, Feel the Trade</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/lever-pulley/\">Levers & Pulleys · Move the Fulcrum, Feel the Trade</a>",
+  "site.rel.3": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>"
 };

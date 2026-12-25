@@ -1,94 +1,271 @@
-/* shared runtime: canvas fit, nav, loop, quiz. Page model + drawing follow. */
-const $=function(id){return document.getElementById(id)};
-const C={bg:'#0a0e14',panel:'#161b22',line:'#2b3547',text:'#e8edf4',muted:'#9aa7b8',acc:'#6ee7ff',acc2:'#ffb454',acc3:'#ff7a93',good:'#7ee2a8',vio:'#b49cff'};
-const DRAW={},TICK={},VIS={};
-const REDUCE=typeof matchMedia!=='undefined'&&matchMedia('(prefers-reduced-motion: reduce)').matches;
-function fit(cv){const w=Math.max(160,Math.floor(cv.clientWidth)),h=+cv.dataset.h||300,d=Math.min(window.devicePixelRatio||1,3);cv.style.height=h+'px';const bw=Math.round(w*d),bh=Math.round(h*d);if(cv.width!==bw)cv.width=bw;if(cv.height!==bh)cv.height=bh;const x=cv.getContext('2d');x.setTransform(d,0,0,d,0,0);return{x:x,w:w,h:h}}
-function redraw(i){const cv=$('s'+i+'-canvas');if(!cv||!DRAW[i])return;const f=fit(cv);f.x.clearRect(0,0,f.w,f.h);DRAW[i](f.x,f.w,f.h)}
-function redrawAll(){for(const i in DRAW)redraw(i)}
-function txt(x,s,px,py,col,size,al){x.fillStyle=col||C.text;x.font=(size||13)+'px system-ui,sans-serif';x.textAlign=al||'left';x.fillText(s,px,py)}
-function line(x,x1,y1,x2,y2,col,lw){x.strokeStyle=col;x.lineWidth=lw||1;x.beginPath();x.moveTo(x1,y1);x.lineTo(x2,y2);x.stroke()}
-function dot(x,px,py,r,col){x.fillStyle=col;x.beginPath();x.arc(px,py,r,0,6.2832);x.fill()}
-function arrow(x,x1,y1,x2,y2,col,lw){line(x,x1,y1,x2,y2,col,lw||2);const a=Math.atan2(y2-y1,x2-x1),s=7;x.fillStyle=col;x.beginPath();x.moveTo(x2,y2);x.lineTo(x2-s*Math.cos(a-0.45),y2-s*Math.sin(a-0.45));x.lineTo(x2-s*Math.cos(a+0.45),y2-s*Math.sin(a+0.45));x.closePath();x.fill()}
-function ro(id,html){const e=$(id);if(e)e.innerHTML=html}
-function fx(v,n){return (+v).toFixed(n===undefined?2:n)}
-const FMT={};
-function slider(id,fmt,cb){const e=$(id);FMT[id]=function(){$(id+'-v').textContent=fmt(+e.value)};FMT[id]();e.addEventListener('input',function(){FMT[id]();cb(+e.value)})}
-function btn(id,cb){$(id).addEventListener('click',cb)}
-let _raf=0,_last=0;
-function loop(ts){_raf=0;const dt=Math.min(0.05,(ts-_last)/1000||0);_last=ts;let any=false;for(const i in TICK){if(VIS[i]&&TICK[i](dt))any=true}if(any&&!document.hidden)_raf=requestAnimationFrame(loop)}
-function kick(){if(!_raf&&!document.hidden){_last=performance.now();_raf=requestAnimationFrame(loop)}}
-let QUIZ={ans:-1,pick:-1,step:0};
-function renderQuiz(){const e=$('q-ro');if(!e)return;if(QUIZ.pick<0){e.textContent='';return}const ok=QUIZ.pick===QUIZ.ans;e.className='readout'+(ok?' ok':'');e.textContent=(ok?t('qRight')+' '+t('qwhy'):t('qWrong',{n:QUIZ.step}))}
-function bootCommon(page){
-  applyLang(getLang());
-  document.querySelectorAll('#langToggle button').forEach(function(b){b.addEventListener('click',function(){applyLang(b.dataset.lang);FMT_ALL();renderQuiz();page.render()})});
-  const secs=[].slice.call(document.querySelectorAll('.step')),links=[].slice.call(document.querySelectorAll('.step-nav a'));
-  function onScroll(){let cur=0;for(let i=0;i<secs.length;i++){if(secs[i].getBoundingClientRect().top<innerHeight*0.4)cur=i}links.forEach(function(a,i){a.classList.toggle('active',i===cur);if(i===cur)a.setAttribute('aria-current','step');else a.removeAttribute('aria-current')})}
-  addEventListener('scroll',onScroll,{passive:true});onScroll();
-  if(typeof IntersectionObserver!=='undefined'){const io=new IntersectionObserver(function(es){es.forEach(function(e){VIS[e.target.dataset.step]=e.isIntersecting;if(e.isIntersecting)kick()})},{threshold:0.05});secs.forEach(function(s){io.observe(s)})}else secs.forEach(function(s){VIS[s.dataset.step]=true});
-  document.addEventListener('visibilitychange',function(){if(!document.hidden)kick()});
-  let rt=0;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(redrawAll,60)});
-  document.querySelectorAll('[data-q-opt]').forEach(function(b){b.addEventListener('click',function(){QUIZ.pick=+b.dataset.qOpt;renderQuiz()})});
-  page.init();page.render();
+'use strict';
+// Resonance lesson (Claude Code edition). Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Every curve, dot and readout comes from window.RESONANCE_MODEL (model.js): "measured" values from its
+// RK4 simulation, "formula" values from its closed forms. Canvas text is limited to panel titles and
+// axis ticks in reserved rows; legends and numbers live in the DOM.
+(function () {
+
+const $ = id => document.getElementById(id);
+const M = window.RESONANCE_MODEL;
+const t = (...a) => window.LESSON_I18N.t(...a);
+const C = { cyan: '#67d7f9', orange: '#ffb454', green: '#7ee2a8', pink: '#ff7a93', violet: '#b79cff', muted: '#9aaabd', grid: '#22303f', axis: '#4a5f78', text: '#e8edf4', bg: '#0d1621', metal: '#8ea3b8', ghost: '#55657a', block: '#3d5a78' };
+const B_COL = { 0.2: C.violet, 0.4: C.cyan, 0.8: C.green, 1.6: C.orange };
+const reduceMotion = () => window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const num = id => Number($(id).value);
+const fmt = (v, d = 2) => { if (Math.abs(v) < 0.5 * Math.pow(10, -d)) v = 0; const s = v.toFixed(d); return d > 0 ? s.replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, '') : s; };
+const fix = (v, d) => (Math.abs(v) < 0.5 * Math.pow(10, -d) ? 0 : v).toFixed(d);
+
+function fitCanvas(canvas, height) {
+  const dpr = Math.min(3, window.devicePixelRatio || 1);
+  const width = Math.max(240, canvas.clientWidth || 600);
+  canvas.style.height = height + 'px';
+  if (canvas.width !== Math.round(width * dpr) || canvas.height !== Math.round(height * dpr)) { canvas.width = Math.round(width * dpr); canvas.height = Math.round(height * dpr); }
+  const ctx = canvas.getContext('2d');
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.clearRect(0, 0, width, height);
+  ctx.fillStyle = C.bg; ctx.fillRect(0, 0, width, height);
+  return { ctx, W: width, H: height };
 }
-function FMT_ALL(){for(const k in FMT)FMT[k]()}
+function label(ctx, text, x, y, { align = 'left', maxW = 9999, size = 12, weight = 400, color = C.text, W = 9999 } = {}) {
+  ctx.save(); ctx.fillStyle = color; let s = size;
+  do { ctx.font = `${weight} ${s}px system-ui,sans-serif`; if (ctx.measureText(text).width <= maxW) break; s -= 0.5; } while (s > 8);
+  const w = ctx.measureText(text).width;
+  let x0 = align === 'center' ? x - w / 2 : align === 'right' ? x - w : x;
+  x0 = Math.max(4, Math.min(W - 4 - w, x0));
+  ctx.textAlign = 'left'; ctx.fillText(text, x0, y); ctx.restore();
+}
+const title = (ctx, text, y, W) => label(ctx, text, 10, y, { maxW: W - 20, size: 12, weight: 600, W });
+function arrow(ctx, x0, y0, x1, y1, color, lw = 2.5, head = 8) {
+  const a = Math.atan2(y1 - y0, x1 - x0), len = Math.hypot(x1 - x0, y1 - y0); if (len < 1) return;
+  const hd = Math.min(head, len * 0.6);
+  ctx.save(); ctx.strokeStyle = color; ctx.fillStyle = color; ctx.lineWidth = lw; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(x0, y0); ctx.lineTo(x1 - hd * 0.7 * Math.cos(a), y1 - hd * 0.7 * Math.sin(a)); ctx.stroke();
+  ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x1 - hd * Math.cos(a - 0.45), y1 - hd * Math.sin(a - 0.45)); ctx.lineTo(x1 - hd * Math.cos(a + 0.45), y1 - hd * Math.sin(a + 0.45)); ctx.closePath(); ctx.fill();
+  ctx.restore();
+}
+function frame(ctx, o) {
+  const x = v => o.l + (v - o.xMin) / (o.xMax - o.xMin) * (o.r - o.l);
+  const y = v => o.b - (v - o.yMin) / (o.yMax - o.yMin) * (o.b - o.t);
+  ctx.save(); ctx.lineWidth = 1; ctx.font = '11px system-ui,sans-serif'; ctx.fillStyle = C.muted;
+  for (const v of o.yTicks) { ctx.strokeStyle = v === 0 ? C.axis : C.grid; ctx.beginPath(); ctx.moveTo(o.l, y(v)); ctx.lineTo(o.r, y(v)); ctx.stroke(); ctx.textAlign = 'right'; ctx.fillText(o.yFmt ? o.yFmt(v) : fmt(v), o.l - 5, y(v) + 4); }
+  for (const v of o.xTicks) { ctx.strokeStyle = C.axis; ctx.beginPath(); ctx.moveTo(x(v), o.b); ctx.lineTo(x(v), o.b + 4); ctx.stroke(); ctx.textAlign = 'center'; ctx.fillText(o.xFmt ? o.xFmt(v) : fmt(v), x(v), o.b + 16); }
+  ctx.strokeStyle = C.axis; ctx.beginPath(); ctx.moveTo(o.l, o.t); ctx.lineTo(o.l, o.b); ctx.stroke();
+  ctx.restore();
+  return { x, y };
+}
+function xTicks(max, W) { const step = W < 420 ? (max > 20 ? 10 : 2) : (max > 20 ? 10 : 1); const out = []; for (let v = 0; v <= max + 1e-9; v += step) out.push(v); return out; }
+// Trace one simulation (x in m → cm) up to a time limit.
+function trace(ctx, f, sim, tMax, color, lw = 2, alpha = 1) {
+  ctx.save(); ctx.strokeStyle = color; ctx.lineWidth = lw; ctx.globalAlpha = alpha; ctx.beginPath();
+  for (let i = 0; i < sim.t.length && sim.t[i] <= tMax + 1e-9; i++) { const X = f.x(sim.t[i]), Y = f.y(sim.x[i] * 100); if (i) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); }
+  ctx.stroke(); ctx.restore();
+}
+function valueAt(sim, tq) { const dt = sim.t[1] - sim.t[0], i = Math.min(sim.t.length - 1, Math.max(0, Math.round(tq / dt))); return sim.x[i]; }
 
-/* Resonance: x'' + 2 z w0 x' + w0^2 x = F cos(W t), F = 1, w0 = 2 in steps 1-4. */
-const MODEL={
-  W0:2,
-  omega0(k,m){return Math.sqrt(k/m)},
-  free(x0,z,w0,t){if(z<1){const wd=w0*Math.sqrt(1-z*z);return Math.exp(-z*w0*t)*(x0*Math.cos(wd*t)+(z*w0*x0/wd)*Math.sin(wd*t))}if(Math.abs(z-1)<1e-9)return x0*(1+w0*t)*Math.exp(-w0*t);const q=Math.sqrt(z*z-1),s1=-w0*(z-q),s2=-w0*(z+q);return x0*(s2*Math.exp(s1*t)-s1*Math.exp(s2*t))/(s2-s1)},
-  logdec(z){return Math.exp(-2*Math.PI*z/Math.sqrt(1-z*z))},
-  amp(F,w0,z,W){return F/Math.sqrt(Math.pow(w0*w0-W*W,2)+Math.pow(2*z*w0*W,2))},
-  phase(w0,z,W){return Math.atan2(2*z*w0*W,w0*w0-W*W)},
-  peakR(z){return z<Math.SQRT1_2?Math.sqrt(1-2*z*z):0},
-  peakAmp(F,w0,z){return z<Math.SQRT1_2?F/(2*z*w0*w0*Math.sqrt(1-z*z)):F/(w0*w0)},
-  deriv(s,w0,z,F,W){return[s.v,F*Math.cos(W*s.t)-2*z*w0*s.v-w0*w0*s.x]},
-  step(s,w0,z,F,W,dt){const f=(x,v,t)=>[v,F*Math.cos(W*t)-2*z*w0*v-w0*w0*x],a=f(s.x,s.v,s.t),b=f(s.x+dt/2*a[0],s.v+dt/2*a[1],s.t+dt/2),c=f(s.x+dt/2*b[0],s.v+dt/2*b[1],s.t+dt/2),d=f(s.x+dt*c[0],s.v+dt*c[1],s.t+dt);s.x+=dt/6*(a[0]+2*b[0]+2*c[0]+d[0]);s.v+=dt/6*(a[1]+2*b[1]+2*c[1]+d[1]);s.t+=dt},
-  upPeriod(H){const z=[];for(let i=1;i<H.length;i++){if(H[i-1].x<0&&H[i].x>=0){const f=-H[i-1].x/(H[i].x-H[i-1].x);z.push(H[i-1].t+f*(H[i].t-H[i-1].t))}}return z.length>=2?z[1]-z[0]:NaN},
-  peaks(z,w0,T,n){const p=[];let prev=0,pp=0,cur=0;const dt=T/n;let a=MODEL.free(1,z,w0,0),b=MODEL.free(1,z,w0,dt);for(let i=2;i<n;i++){const c=MODEL.free(1,z,w0,i*dt);if(b>a&&b>c&&b>0)p.push(b);a=b;b=c}return p}
-};
-const S={k:4,m:1,t0:0,H0:[],run0:false,z1:0.15,r2:0.5,z2:0.1,sim2:null,H2:[],run2:false,r3:0.8,z3:0.15,r4:0.5,z4:0.15};
-function springMass(x,rect,xpos,scale){const mid=rect.y+rect.h/2,wall=rect.x+6,restX=rect.x+rect.w*0.62,mx=restX+xpos*scale;line(x,wall,rect.y+8,wall,rect.y+rect.h-8,C.muted,4);
-  x.strokeStyle=C.muted;x.lineWidth=2;x.beginPath();x.moveTo(wall,mid);const n=10,L=mx-18-wall;for(let i=1;i<=n;i++){x.lineTo(wall+L*(i-0.5)/n,mid+(i%2?-12:12))}x.lineTo(mx-18,mid);x.stroke();x.fillStyle=C.acc2;x.fillRect(mx-18,mid-18,36,36);line(x,restX,mid+26,restX,mid+36,C.line,1)}
-function split2(w,h){const narrow=w<520;return narrow?{sm:{x:0,y:0,w:w,h:90},tr:{x:12,y:100,w:w-24,h:h-110}}:{sm:{x:0,y:0,w:Math.floor(w*0.3),h:h},tr:{x:Math.floor(w*0.3)+10,y:10,w:Math.floor(w*0.7)-20,h:h-20}}}
-function frame(x,r,lab,ymid){x.strokeStyle=C.line;x.lineWidth=1;x.strokeRect(r.x,r.y,r.w,r.h);if(ymid)line(x,r.x,r.y+r.h/2,r.x+r.w,r.y+r.h/2,C.line,1);txt(x,lab,r.x+4,r.y+13,C.muted,12)}
-function trace(x,r,H,col,ymax,t1,span,key){x.strokeStyle=col;x.lineWidth=2;x.beginPath();let on=false;for(const p of H){const px=r.x+r.w*(1-(t1-p.t)/span);if(px<r.x)continue;const py=r.y+r.h/2-(p[key||'x']/ymax)*r.h/2;if(on)x.lineTo(px,py);else{x.moveTo(px,py);on=true}}x.stroke()}
-function w0s0(){return MODEL.omega0(S.k,S.m)}
-DRAW[0]=function(x,w,h){const L=split2(w,h),w0=w0s0(),xp=Math.cos(w0*S.t0);springMass(x,L.sm,xp,Math.min(L.sm.w*0.2,50));frame(x,L.tr,'x(t)',true);const span=10,t1=Math.max(S.t0,span);trace(x,L.tr,S.H0,C.acc2,1.2,t1,span);if(!S.H0.length)txt(x,t('hint'),L.tr.x+L.tr.w/2,L.tr.y+L.tr.h/2-8,C.muted,13,'center')};
-function r0(){const w0=w0s0(),tm=MODEL.upPeriod(S.H0);ro('s0-ro',t('r0',{w0:fx(w0,3),tp:fx(2*Math.PI/w0,3),tm:isNaN(tm)?t('none'):fx(tm,3),t:fx(S.t0)}))}
-function reset0(){S.run0=false;S.t0=0;S.H0=[{t:0,x:1}]}
-function adv0(dt){S.t0+=dt;S.H0.push({t:S.t0,x:Math.cos(w0s0()*S.t0)});while(S.H0.length>1&&S.H0[0].t<S.t0-12)S.H0.shift()}
-TICK[0]=function(dt){if(!S.run0)return false;adv0(dt*2);redraw(0);r0();return true};
-DRAW[1]=function(x,w,h){const r={x:30,y:12,w:w-44,h:h-36},z=S.z1,T=12;frame(x,r,'x(t)',true);txt(x,'t →',r.x+r.w-4,r.y+r.h+14,C.muted,12,'right');
-  const yy=v=>r.y+r.h/2-v*r.h/2*0.9;x.strokeStyle='rgba(255,255,255,.12)';x.lineWidth=1;x.beginPath();for(let i=0;i<=200;i++){const t=T*i/200,v=MODEL.free(1,0,2,t);i?x.lineTo(r.x+r.w*i/200,yy(v)):x.moveTo(r.x,yy(v))}x.stroke();
-  if(z>0&&z<1){x.setLineDash([5,4]);[1,-1].forEach(sg=>{x.strokeStyle=C.good;x.beginPath();for(let i=0;i<=100;i++){const t=T*i/100,v=sg*Math.exp(-z*2*t);i?x.lineTo(r.x+r.w*i/100,yy(v)):x.moveTo(r.x,yy(v))}x.stroke()});x.setLineDash([])}
-  x.strokeStyle=C.acc2;x.lineWidth=2.5;x.beginPath();for(let i=0;i<=400;i++){const t=T*i/400,v=MODEL.free(1,z,2,t);i?x.lineTo(r.x+r.w*i/400,yy(v)):x.moveTo(r.x,yy(v))}x.stroke()};
-function r1(){const z=S.z1;let kind=z===0?t('kNone'):(z<1-1e-9?t('kUnder'):(Math.abs(z-1)<1e-9?t('kCrit'):t('kOver')));let rm='—',rf='—';if(z>0&&z<1){const p=MODEL.peaks(z,2,30,6000);if(p.length>=2)rm=fx(p[1]/p[0],4);rf=fx(MODEL.logdec(z),4)}else if(z===0){rm=rf='1.0000'}ro('s1-ro',t('r1',{z:fx(z,2),kind:kind,rm:rm,rf:rf}))}
-function reset2(){S.run2=false;S.sim2={x:0,v:0,t:0};S.H2=[{t:0,x:0,f:Math.cos(0)}]}
-function W2(){return S.r2*MODEL.W0}
-function adv2(dt){const n=Math.max(1,Math.ceil(dt/0.01)),h=dt/n;for(let i=0;i<n;i++){MODEL.step(S.sim2,2,S.z2,1,W2(),h);S.H2.push({t:S.sim2.t,x:S.sim2.x,f:Math.cos(W2()*S.sim2.t)})}while(S.H2.length>1&&S.H2[0].t<S.sim2.t-30)S.H2.shift()}
-DRAW[2]=function(x,w,h){const L=split2(w,h),s=S.sim2,Aa=MODEL.amp(1,2,S.z2,W2()),ym=Math.max(0.6,MODEL.peakAmp(1,2,0.05)*0.5);springMass(x,L.sm,s.x,Math.min(L.sm.w*0.2,60)/Math.max(0.5,ym)*0.5);frame(x,L.tr,'x(t)',true);const span=24,t1=Math.max(s.t,span);
-  x.setLineDash([4,4]);trace(x,L.tr,S.H2.map(p=>({t:p.t,x:p.f*0.3*ym})),C.acc,ym,t1,span);x.setLineDash([]);trace(x,L.tr,S.H2,C.acc2,ym,t1,span);
-  [Aa,-Aa].forEach(v=>line(x,L.tr.x,L.tr.y+L.tr.h/2-v/ym*L.tr.h/2,L.tr.x+L.tr.w,L.tr.y+L.tr.h/2-v/ym*L.tr.h/2,'rgba(126,226,168,.4)',1));if(S.H2.length<3)txt(x,t('hint'),L.tr.x+L.tr.w/2,L.tr.y+L.tr.h/2-30,C.muted,13,'center')};
-function r2(){const W=W2(),Tp=2*Math.PI/W;let Am=NaN;if(S.sim2.t>2*Tp+2){Am=0;for(const p of S.H2)if(p.t>S.sim2.t-2*Tp)Am=Math.max(Am,Math.abs(p.x))}ro('s2-ro',t('r2',{W:fx(W,2),r:fx(S.r2,2),z:fx(S.z2,2),A:fx(MODEL.amp(1,2,S.z2,W),3),Am:isNaN(Am)?t('none'):fx(Am,3),t:fx(S.sim2.t,1)}))}
-TICK[2]=function(dt){if(!S.run2)return false;adv2(dt*3);redraw(2);r2();return true};
-DRAW[3]=function(x,w,h){const r={x:36,y:12,w:w-52,h:h-40},rmax=2,ym=MODEL.peakAmp(1,2,0.05)*1.1;frame(x,r,'A',false);txt(x,'Ω/ω₀',r.x+r.w-4,r.y+r.h+16,C.muted,12,'right');const X=v=>r.x+r.w*v/rmax,Y=v=>r.y+r.h*(1-Math.min(1,v/ym));
-  const cv=(z,col,lw)=>{x.strokeStyle=col;x.lineWidth=lw;x.beginPath();for(let i=0;i<=300;i++){const rr=rmax*i/300;const a=MODEL.amp(1,2,z,rr*2);i?x.lineTo(X(rr),Y(a)):x.moveTo(X(rr),Y(a))}x.stroke()};
-  [0.05,0.15,0.5].forEach(z=>cv(z,'rgba(160,170,185,.45)',1.2));cv(S.z3,C.acc2,3);const a=MODEL.amp(1,2,S.z3,S.r3*2);dot(x,X(S.r3),Y(a),6,C.acc);line(x,X(S.r3),Y(a),X(S.r3),r.y+r.h,C.acc,1);line(x,X(1),r.y+r.h,X(1),r.y+r.h+5,C.muted,1);txt(x,'1',X(1),r.y+r.h+16,C.muted,12,'center')};
-function r3(){const z=S.z3;ro('s3-ro',t('r3',{r:fx(S.r3,2),A:fx(MODEL.amp(1,2,z,S.r3*2),3),pk:fx(MODEL.peakR(z),3),ph:fx(MODEL.peakAmp(1,2,z),3),Q:fx(1/(2*z),1),bw:fx(2*z,2)}))}
-DRAW[4]=function(x,w,h){const r={x:12,y:12,w:w-24,h:h-30},W=S.r4*2,ph=MODEL.phase(2,S.z4,W),A=MODEL.amp(1,2,S.z4,W),T=2*Math.PI/W,span=3*T;frame(x,r,'',true);const ym=Math.max(A,1)*1.1,Y=v=>r.y+r.h/2-v/ym*r.h/2;
-  [[C.acc,t=>Math.cos(W*t),1],[C.acc2,t=>A*Math.cos(W*t-ph),1]].forEach(([c,f])=>{x.strokeStyle=c;x.lineWidth=2.5;x.beginPath();for(let i=0;i<=300;i++){const tt=span*i/300,px=r.x+r.w*i/300;i?x.lineTo(px,Y(f(tt))):x.moveTo(px,Y(f(tt)))}x.stroke()});
-  line(x,r.x+r.w*(0)/1,r.y,r.x,r.y+r.h,C.line,1)};
-function r4(){const ph=MODEL.phase(2,S.z4,S.r4*2);ro('s4-ro',t('r4',{r:fx(S.r4,2),z:fx(S.z4,2),phi:fx(ph*180/Math.PI,1),frac:fx(ph/(2*Math.PI),3)}))}
-function init(){
-  slider('s0-k',v=>fx(v,0),v=>{S.k=v;reset0();redraw(0);r0()});slider('s0-m',v=>fx(v,1),v=>{S.m=v;reset0();redraw(0);r0()});btn('s0-play',()=>{if(S.run0){S.run0=false;return}S.run0=true;if(REDUCE){adv0(0.5);S.run0=false;redraw(0);r0()}else kick()});btn('s0-reset',()=>{reset0();redraw(0);r0()});
-  slider('s1-z',v=>fx(v,2),v=>{S.z1=v;redraw(1);r1()});
-  slider('s2-r',v=>fx(v,2),v=>{S.r2=v;reset2();redraw(2);r2()});slider('s2-z',v=>fx(v,2),v=>{S.z2=v;reset2();redraw(2);r2()});btn('s2-play',()=>{if(S.run2){S.run2=false;return}S.run2=true;if(REDUCE){adv2(1);S.run2=false;redraw(2);r2()}else kick()});btn('s2-reset',()=>{reset2();redraw(2);r2()});
-  slider('s3-r',v=>fx(v,2),v=>{S.r3=v;redraw(3);r3()});slider('s3-z',v=>fx(v,2),v=>{S.z3=v;redraw(3);r3()});
-  slider('s4-r',v=>fx(v,2),v=>{S.r4=v;redraw(4);r4()});slider('s4-z',v=>fx(v,2),v=>{S.z4=v;redraw(4);r4()});reset0();reset2()}
-function render(){redrawAll();r0();r1();r2();r3();r4()}
+// Top view of the spring and block. x in metres, range ±xr metres mapped onto the strip.
+function springView(ctx, W, top, x, xr, push) {
+  const wall = 16, rest = W * 0.5, half = Math.min(W * 0.5 - 70, 220), px = rest + x / xr * half, bw = 34, bh = 28, cy = top + 30;
+  ctx.fillStyle = C.metal; ctx.fillRect(wall - 6, cy - 22, 6, 44);
+  // rest mark
+  ctx.save(); ctx.strokeStyle = C.axis; ctx.setLineDash([3, 3]); ctx.beginPath(); ctx.moveTo(rest, cy - 24); ctx.lineTo(rest, cy + 24); ctx.stroke(); ctx.restore();
+  // spring zigzag from the wall to the block's left face
+  const x0 = wall, x1 = px - bw / 2, coils = 12;
+  ctx.strokeStyle = C.metal; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.moveTo(x0, cy);
+  for (let i = 1; i <= coils * 2; i++) ctx.lineTo(x0 + (x1 - x0) * i / (coils * 2 + 1), cy + (i % 2 ? -9 : 9));
+  ctx.lineTo(x1, cy); ctx.stroke();
+  ctx.fillStyle = C.block; ctx.fillRect(px - bw / 2, cy - bh / 2, bw, bh); ctx.strokeStyle = C.cyan; ctx.lineWidth = 1.5; ctx.strokeRect(px - bw / 2, cy - bh / 2, bw, bh);
+  if (push !== undefined) { const L = 34 * push; if (Math.abs(L) > 1.5) arrow(ctx, px + (L > 0 ? bw / 2 + 4 : -bw / 2 - 4) - (L > 0 ? 0 : 0), cy, px + (L > 0 ? bw / 2 + 4 + L : -bw / 2 - 4 + L), cy, C.orange, 3, 8); }
+}
 
-QUIZ.ans=2;QUIZ.step=3;
-if(typeof document!=='undefined'&&document.getElementById('langToggle'))bootCommon({init:init,render:render});
+/* ---------- animation runner (reduced motion → final frame; hidden page → finish) ---------- */
+const anims = {};
+function animate(name, ms, frameFn, done) {
+  stopAnim(name);
+  if (reduceMotion()) { frameFn(1); if (done) done(); return; }
+  const start = performance.now();
+  const tick = now => { const p = Math.min(1, (now - start) / ms); frameFn(p); if (p < 1) anims[name] = { id: requestAnimationFrame(tick), frameFn, done }; else { delete anims[name]; if (done) done(); } };
+  anims[name] = { id: requestAnimationFrame(tick), frameFn, done };
+}
+function stopAnim(name) { if (anims[name]) { cancelAnimationFrame(anims[name].id); delete anims[name]; } }
+function finishAll() { Object.keys(anims).forEach(k => { const a = anims[k]; cancelAnimationFrame(a.id); delete anims[k]; a.frameFn(1); if (a.done) a.done(); }); }
+
+/* ---------- step 0: natural period ---------- */
+const s0 = { cur: null, ghosts: [], head: 1, played: null };
+function compute0() { const m = num('m0'), k = num('k0'); s0.cur = { m, k, ...M.free(m, k) }; }
+function draw0() {
+  const { m, k, sim, Tm, Tf } = s0.cur, T = 8, tNow = s0.head * T;
+  $('m0v').textContent = fmt(m) + ' kg'; $('k0v').textContent = k + ' N/m';
+  const { ctx, W, H } = fitCanvas($('c0'), 330);
+  title(ctx, t('cSpring'), 18, W);
+  springView(ctx, W, 28, valueAt(sim, tNow), 0.12);
+  title(ctx, t('c0b'), 112, W);
+  const f = frame(ctx, { l: 36, r: W - 12, t: 124, b: H - 26, xMin: 0, xMax: T, yMin: -12, yMax: 12, xTicks: xTicks(T, W), yTicks: [-10, 0, 10] });
+  s0.ghosts.forEach((g, i) => trace(ctx, f, g.sim, T, C.ghost, 1.5, 0.9 - 0.3 * i));
+  trace(ctx, f, sim, tNow, C.cyan, 2.2);
+  // upward zero crossings up to the playhead
+  ctx.fillStyle = C.text;
+  for (let i = 1; i < sim.x.length && sim.t[i] <= tNow; i++) if (sim.x[i - 1] < 0 && sim.x[i] >= 0) { const tc = sim.t[i - 1] + (-sim.x[i - 1]) / (sim.x[i] - sim.x[i - 1]) * (sim.t[i] - sim.t[i - 1]); ctx.beginPath(); ctx.arc(f.x(tc), f.y(0), 3.5, 0, 7); ctx.fill(); }
+  $('r0').textContent = t('s0readout', { m: fmt(m), k, Tm: fix(Tm, 3), Tf: fix(Tf, 3), f: fix(1 / Tm, 3) });
+}
+function play0() {
+  if (s0.played && (s0.played.m !== s0.cur.m || s0.played.k !== s0.cur.k)) { s0.ghosts.unshift(s0.played); s0.ghosts = s0.ghosts.slice(0, 2); }
+  s0.played = s0.cur;
+  animate('s0', 8000, p => { s0.head = p; draw0(); });
+}
+
+/* ---------- step 1: damping ---------- */
+const s1 = { head: 1 };
+function draw1() {
+  const b = M.B_LIST[num('b1')], d = M.damped(b), T = 10, tNow = s1.head * T, crit = Math.abs(b - M.bCritical(M.SYS.m, M.SYS.k)) < 1e-9;
+  $('b1v').textContent = fmt(b, 1) + (crit ? t('bCritTag') : '');
+  const { ctx, W, H } = fitCanvas($('c1'), 330);
+  title(ctx, t('cSpring'), 18, W);
+  springView(ctx, W, 28, valueAt(d.sim, tNow), 0.12);
+  title(ctx, t('c1b'), 112, W);
+  const f = frame(ctx, { l: 36, r: W - 12, t: 124, b: H - 26, xMin: 0, xMax: T, yMin: -12, yMax: 12, xTicks: xTicks(T, W), yTicks: [-10, 0, 10] });
+  ctx.save(); ctx.strokeStyle = C.muted; ctx.setLineDash([5, 4]); ctx.lineWidth = 1.2;
+  [1, -1].forEach(sg => { ctx.beginPath(); for (let i = 0; i <= 200; i++) { const tt = T * i / 200, Y = f.y(sg * d.envelope(tt) * 100); if (i) ctx.lineTo(f.x(tt), Y); else ctx.moveTo(f.x(tt), Y); } ctx.stroke(); });
+  ctx.restore();
+  trace(ctx, f, d.sim, tNow, C.cyan, 2.2);
+  ctx.fillStyle = C.text; M.peaks(d.sim).forEach(p => { if (p.t <= tNow && p.x * 100 > 0.3) { ctx.beginPath(); ctx.arc(f.x(p.t), f.y(p.x * 100), 3.5, 0, 7); ctx.fill(); } });
+  const bc = fmt(M.bCritical(M.SYS.m, M.SYS.k), 1);
+  if (b === 0) $('r1').textContent = t('s1readFree', { rm: fmt(d.ratioM * 100, 1) });
+  else if (d.under) $('r1').textContent = t('s1readUnder', { b: fmt(b, 1), rm: fmt(d.ratioM * 100, 1), rf: fmt(d.ratioF * 100, 1), th: fmt(d.tHalf, 2) });
+  else $('r1').textContent = t('s1readOver', { b: fmt(b, 1), bc, n: d.crossings });
+}
+
+/* ---------- step 2: driven from rest ---------- */
+const T2 = 50, s2 = { run: null, head: 0, ghost: null };
+function draw2() {
+  const r = num('ratio2'), A = M.steady(M.SYS.m, M.SYS.k, M.B_DRIVE, r * M.omega0(M.SYS.m, M.SYS.k)).A;
+  $('ratio2v').textContent = fix(r, 2);
+  const { ctx, W, H } = fitCanvas($('c2'), 360);
+  title(ctx, t('cSpring'), 18, W);
+  const run = s2.run, tNow = run ? s2.head * T2 : 0, xNow = run ? valueAt(run.sim, tNow) : 0;
+  springView(ctx, W, 28, xNow, 0.45, run ? Math.cos(run.Omega * tNow) : 1);
+  title(ctx, t('c2b'), 112, W);
+  const f = frame(ctx, { l: 36, r: W - 12, t: 124, b: H - 26, xMin: 0, xMax: T2, yMin: -45, yMax: 45, xTicks: xTicks(T2, W), yTicks: [-40, -20, 0, 20, 40] });
+  ctx.save(); ctx.strokeStyle = C.muted; ctx.setLineDash([5, 4]); [1, -1].forEach(sg => { ctx.beginPath(); ctx.moveTo(f.x(0), f.y(sg * A * 100)); ctx.lineTo(f.x(T2), f.y(sg * A * 100)); ctx.stroke(); }); ctx.restore();
+  if (s2.ghost) trace(ctx, f, s2.ghost.sim, T2, C.ghost, 1.3, 0.9);
+  if (run) trace(ctx, f, run.sim, tNow, C.cyan, 1.8);
+  const xs = fmt(M.staticX() * 100, 1);
+  if (!run) $('r2').textContent = t('s2idle', { r: fix(r, 2) });
+  else if (s2.head < 1) $('r2').textContent = t('s2run', { r: fix(r, 2), t: Math.floor(tNow) });
+  else $('r2').textContent = t('s2done', { r: fix(r, 2), Am: fmt(run.Am * 100, 1), Af: fmt(run.A * 100, 1), xs, ratio: fmt(run.A / M.staticX(), 1), old: s2.ghost ? t('s2old', { r: fix(s2.ghost.r, 2), A: fmt(s2.ghost.A * 100, 1) }) : '' });
+}
+function retire2() { stopAnim('s2'); if (s2.run && s2.head >= 1) s2.ghost = s2.run; s2.run = null; s2.head = 0; }
+function play2() {
+  retire2();
+  s2.run = M.driven(num('ratio2'), M.B_DRIVE, T2); s2.head = 0;
+  animate('s2', T2 * 1000 / 5, p => { s2.head = p; draw2(); });
+}
+
+/* ---------- step 3: resonance curve ---------- */
+const s3 = { b: 0.4, dots: new Map(), sweep: null };
+const key3 = (b, r) => b + ':' + r.toFixed(2);
+function measure3(b, r) { const k = key3(b, r); if (!s3.dots.has(k)) s3.dots.set(k, { b, r, Am: M.driven(r, b).Am }); return s3.dots.get(k); }
+function buildB() {
+  M.B_CURVES.forEach(b => {
+    const btn = document.createElement('button'); btn.className = 'btn toggle'; btn.type = 'button'; btn.dataset.step = '3'; btn.id = 'b3_' + String(b).replace('.', '_'); btn.textContent = fmt(b, 1);
+    btn.addEventListener('click', () => { stopSweep(); s3.b = b; measure3(b, num('ratio3')); draw3(); });
+    $('bButtons').appendChild(btn);
+  });
+}
+function stopSweep() { stopAnim('s3'); s3.sweep = null; }
+function draw3() {
+  const r = num('ratio3'), b = s3.b, cur = measure3(b, r), w0 = M.omega0(M.SYS.m, M.SYS.k);
+  $('ratio3v').textContent = fix(r, 2);
+  M.B_CURVES.forEach(bb => $('b3_' + String(bb).replace('.', '_')).setAttribute('aria-pressed', bb === b ? 'true' : 'false'));
+  $('lg3').innerHTML = M.B_CURVES.map(bb => `<span class="lg"><span class="sw" style="background:${B_COL[bb]}"></span><span>b = ${fmt(bb, 1)}</span></span>`).join('') + `<span class="lg"><span>${t('s3lgCurve')}</span></span><span class="lg"><span class="sw sw-dot"></span><span>${t('s3lgDot')}</span></span>`;
+  const { ctx, W, H } = fitCanvas($('c3'), 340);
+  title(ctx, t('c3'), 18, W);
+  const f = frame(ctx, { l: 36, r: W - 12, t: 34, b: H - 26, xMin: 0.2, xMax: 2, yMin: 0, yMax: 80, xTicks: W < 420 ? [0.5, 1, 1.5, 2] : [0.2, 0.5, 0.8, 1, 1.2, 1.5, 2], yTicks: [0, 20, 40, 60, 80], xFmt: v => fmt(v, 1) });
+  M.B_CURVES.forEach(bb => {
+    ctx.strokeStyle = B_COL[bb]; ctx.lineWidth = bb === b ? 2.6 : 1.1; ctx.globalAlpha = bb === b ? 1 : 0.45; ctx.beginPath();
+    for (let i = 0; i <= 400; i++) { const rr = 0.2 + 1.8 * i / 400, A = M.steady(M.SYS.m, M.SYS.k, bb, rr * w0).A * 100, Y = f.y(Math.min(A, 82)); if (i) ctx.lineTo(f.x(rr), Y); else ctx.moveTo(f.x(rr), Y); }
+    ctx.stroke(); ctx.globalAlpha = 1;
+  });
+  ctx.save(); ctx.strokeStyle = C.muted; ctx.setLineDash([3, 4]); ctx.beginPath(); ctx.moveTo(f.x(r), f.y(0)); ctx.lineTo(f.x(r), f.y(80)); ctx.stroke(); ctx.restore();
+  s3.dots.forEach(d => { ctx.fillStyle = C.text; ctx.strokeStyle = B_COL[d.b]; ctx.lineWidth = 1.6; ctx.beginPath(); ctx.arc(f.x(d.r), f.y(d.Am * 100), d === cur ? 5 : 3.2, 0, 7); ctx.fill(); ctx.stroke(); });
+  const pk = M.peak(b), wd = M.width(b), Q = M.Q(b);
+  const prog = s3.sweep ? t('s3progress', { c: s3.sweep.c, N: s3.sweep.N }) : '';
+  $('r3').textContent = t('s3readout', { prog, b: fmt(b, 1), r: fix(r, 2), Am: fmt(cur.Am * 100, 1), Af: fmt(M.steady(M.SYS.m, M.SYS.k, b, r * w0).A * 100, 1), pr: fix(pk.r, 3), pA: fmt(pk.A * 100, 1), ratio: fmt(pk.A / M.staticX(), 1), Q: fmt(Q, 1), dr: fix(wd.dr, 3), iq: fix(1 / Q, 3) });
+}
+function sweep3() {
+  stopSweep();
+  const rs = []; for (let r = 0.2; r <= 2.0001; r += 0.04) rs.push(Math.round(r * 100) / 100);
+  s3.sweep = { c: 0, N: rs.length };
+  const b = s3.b;
+  animate('s3', rs.length * 130, p => {
+    const c = Math.min(rs.length, Math.floor(p * rs.length) + (p >= 1 ? 0 : 1));
+    for (let i = 0; i < c; i++) measure3(b, rs[i]);
+    if (s3.sweep) s3.sweep.c = c;
+    $('ratio3').value = String(rs[c - 1]);
+    draw3();
+  }, () => { s3.sweep = null; draw3(); });
+}
+
+/* ---------- step 4: work per cycle ---------- */
+function niceMax(v) { const e = Math.pow(10, Math.floor(Math.log10(v))), m = v / e; return (m <= 1 ? 1 : m <= 2 ? 2 : m <= 2.5 ? 2.5 : m <= 5 ? 5 : 10) * e; }
+function draw4() {
+  const r = num('ratio4'), cw = M.cycleWork(r);
+  $('ratio4v').textContent = fix(r, 2);
+  const { ctx, W, H } = fitCanvas($('c4'), 360);
+  title(ctx, t('c4a'), 18, W);
+  const ticksX = [0, 0.25, 0.5, 0.75, 1], xf = v => (v === 0 ? '0' : v === 1 ? 'T' : fmt(v, 2) + 'T');
+  const top = frame(ctx, { l: 40, r: W - 12, t: 30, b: 160, xMin: 0, xMax: 1, yMin: -1.15, yMax: 1.15, xTicks: ticksX, yTicks: [-1, 0, 1], xFmt: xf });
+  const n = 300, pts = [];
+  for (let i = 0; i <= n; i++) { const tt = cw.Tp * i / n, F = Math.cos(cw.Omega * tt), v = -cw.A * cw.Omega * Math.sin(cw.Omega * tt - cw.phi); pts.push({ u: i / n, F, v, P: M.F0 * F * v }); }
+  [['F', C.orange, 1], ['v', C.cyan, 1 / cw.vmax]].forEach(([k, col, sc]) => { ctx.strokeStyle = col; ctx.lineWidth = 2.2; ctx.beginPath(); pts.forEach((p, i) => { const X = top.x(p.u), Y = top.y(p[k] * sc); if (i) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); }); ctx.stroke(); });
+  title(ctx, t('c4b'), 196, W);
+  const Pm = niceMax(Math.max(...pts.map(p => Math.abs(p.P))) * 1.05);
+  const bot = frame(ctx, { l: 40, r: W - 12, t: 208, b: H - 26, xMin: 0, xMax: 1, yMin: -Pm, yMax: Pm, xTicks: ticksX, yTicks: [-Pm, 0, Pm], xFmt: xf, yFmt: v => (v === 0 ? '0' : (v > 0 ? '' : '−') + String(+Math.abs(v).toPrecision(2))) });
+  for (let i = 0; i < n; i++) {
+    const p = pts[i], q = pts[i + 1], X0 = bot.x(p.u), X1 = bot.x(q.u), mid = (p.P + q.P) / 2;
+    ctx.fillStyle = mid >= 0 ? 'rgba(126,226,168,.55)' : 'rgba(255,122,147,.6)';
+    ctx.beginPath(); ctx.moveTo(X0, bot.y(0)); ctx.lineTo(X0, bot.y(p.P)); ctx.lineTo(X1, bot.y(q.P)); ctx.lineTo(X1, bot.y(0)); ctx.closePath(); ctx.fill();
+  }
+  ctx.strokeStyle = C.text; ctx.lineWidth = 1.2; ctx.beginPath(); pts.forEach((p, i) => { const X = bot.x(p.u), Y = bot.y(p.P); if (i) ctx.lineTo(X, Y); else ctx.moveTo(X, Y); }); ctx.stroke();
+  const J = v => String(+v.toPrecision(3));
+  $('r4').textContent = t('s4readout', { r: fix(r, 2), Wp: J(cw.Wp), Wn: J(Math.abs(cw.Wn)), W: J(cw.W), Wd: J(cw.Wd), A: fmt(cw.A * 100, 1), phi: fmt(cw.phi * 180 / Math.PI, 1) });
+}
+
+function refresh() {
+  draw0(); draw1(); draw2(); draw3(); draw4();
+  $('s1e_dyn').innerHTML = t('s1e', { bc: fmt(M.bCritical(M.SYS.m, M.SYS.k), 1) });
+  $('s2e_dyn').innerHTML = t('s2e', { xs: fmt(M.staticX() * 100, 1) });
+  const fb = $('fbQuiz'); if (fb.dataset.state) fb.textContent = quizText(fb.dataset.state === 'correct');
+}
+const quizText = ok => t(ok ? 'correct' : 'wrong', { ratio: fmt(M.peak(0.2).A / M.peak(0.4).A, 3) });
+
+function setup() {
+  buildB(); compute0();
+  ['m0', 'k0'].forEach(id => $(id).addEventListener('input', () => { stopAnim('s0'); s0.head = 1; compute0(); draw0(); }));
+  $('play0').addEventListener('click', play0);
+  $('b1').addEventListener('input', () => { stopAnim('s1'); s1.head = 1; draw1(); });
+  $('play1').addEventListener('click', () => animate('s1', 10000, p => { s1.head = p; draw1(); }));
+  $('ratio2').addEventListener('input', () => { retire2(); draw2(); });
+  $('play2').addEventListener('click', play2);
+  $('reset2').addEventListener('click', () => { stopAnim('s2'); s2.run = null; s2.head = 0; s2.ghost = null; draw2(); });
+  $('ratio3').addEventListener('input', () => { stopSweep(); draw3(); });
+  $('sweep3').addEventListener('click', sweep3);
+  $('clear3').addEventListener('click', () => { stopSweep(); s3.dots.clear(); draw3(); });
+  $('ratio4').addEventListener('input', draw4);
+  $('checkQuiz').addEventListener('click', () => {
+    const choice = document.querySelector('input[name="quiz"]:checked'), ok = !!choice && choice.value === 'b', fb = $('fbQuiz');
+    fb.dataset.state = ok ? 'correct' : 'wrong'; fb.textContent = quizText(ok); fb.style.color = ok ? C.green : C.orange;
+  });
+
+  const links = [...document.querySelectorAll('.nav-step')], steps = [...document.querySelectorAll('.step')];
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach((l, i) => l.classList.toggle('active', i === steps.indexOf(e.target))); }), { rootMargin: '-25% 0px -60% 0px' });
+    steps.forEach(s => io.observe(s));
+  }
+  let rz = null;
+  window.addEventListener('resize', () => { cancelAnimationFrame(rz); rz = requestAnimationFrame(refresh); });
+  document.addEventListener('visibilitychange', () => { if (document.hidden) finishAll(); });
+  window.refreshLesson = refresh;
+  refresh();
+}
+
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', setup); else setup();
+})();

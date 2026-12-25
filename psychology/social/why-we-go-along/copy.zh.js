@@ -16,7 +16,7 @@ window.ESSAY_COPY.zh = {
   "hero.kicker": "心理与认知 · 社会心理 · 一篇可以动手的长文",
   "hero.sub": "一屋子人都说错的那个答案，<br>为什么那么难开口说“不对”？",
   "hero.lead": "会上老板说完方案，大家轮流点头，轮到你时你也点了头，散会后在走廊里才听到三个人小声说“这方案不行”；街上有人倒下，围了一圈人，每个人都在等别人先打电话；一家店门口排着长队，你也就跟着排了。<strong>跟着别人走，有时是偷懒，有时是聪明，有时是害怕。这三种情况看起来一模一样，后果却完全不同。怎么分清，又怎样在需要的时候不跟？</strong>第 1 章从阿希的线段实验讲起，你可以亲自坐进那个房间。第 2 章分开从众的两种理由。第 3 章讲米尔格拉姆的电击实验，以及几十年后档案里翻出来的东西。第 4 章讲斯坦福监狱实验为什么不能当证据用。第 5 章讲旁观者：人越多，越没人帮吗？第 6 章讲人人私下反对、却都以为别人赞成。第 7 章讲讨论为什么让一群人更极端。第 8 章讲少数派怎样改变多数。第 9 章把这些实验按重做后的结果排一排。第 10 章是线上从众的前沿，第 11 章讲怎样让一个房间里的人敢说不同意见。",
-  "hero.note": "这篇文章是 AI 写的，按“先写出来”的要求从已有知识写成，书里和论文里的数字未逐条重新查证，另有一个 AI 评审代理会核对。每个模型都是缩小的玩具：数字由页面上的代码算出，有几个模型用公开发表的实验数字定了参数，每章最后一段写明模型省掉了什么。读之前最好知道一点概率（<a href=\"../../../variants/claude-code/bayes-updating/\">《贝叶斯更新》</a>）。信息瀑布和羊群行为在<a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">《价格可以离谱多久》第 5 章</a>讲过，阈值和雪崩在<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">《每个人只动一小步，为什么结果这么极端》第 2 章</a>讲过，行为科学的重复记录在<a href=\"../../decision/why-we-choose-badly/#ch7\">《明知道不划算，为什么还是这么选》第 7 章</a>讲过，这里只链接、不重讲。",
+  "hero.note": "这篇文章是 AI 写的，按“先写出来”的要求从已有知识写成，书里和论文里的数字未逐条重新查证，另有一个 AI 评审代理会核对。每个模型都是缩小的玩具：数字由页面上的代码算出，有几个模型用公开发表的实验数字定了参数，每章最后一段写明模型省掉了什么。读之前最好知道一点概率（<a href=\"../../../probability/inference/bayes-updating/\">《贝叶斯更新》</a>）。信息瀑布和羊群行为在<a href=\"../../../investment/basics/why-markets-go-mad/#ch5\">《价格可以离谱多久》第 5 章</a>讲过，阈值和雪崩在<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">《每个人只动一小步，为什么结果这么极端》第 2 章</a>讲过，行为科学的重复记录在<a href=\"../../decision/why-we-choose-badly/#ch7\">《明知道不划算，为什么还是这么选》第 7 章</a>讲过，这里只链接、不重讲。",
   "ch1.title": "阿希的线段：三分之一的回答跟了错的",
   "toc.ch1": "阿希的线段",
   "ch1.law": "一个答案明显的问题，当身边所有人都异口同声给出错误答案时，有相当一部分人会跟着说错；但“跟着说错”在人与人之间分得极不均匀：有人从不跟，有人几乎每次都跟。",
@@ -366,7 +366,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>",
   "site.rel.2": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.3": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.4": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>",
   "site.rel.5": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>"
 };

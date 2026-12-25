@@ -285,7 +285,7 @@ window.ESSAY_COPY.zh = {
   "toc.ch9": "杀菌是温度乘时间",
   "ch9.law": "细菌受热按对数死亡：在一定温度下，每过一段固定的时间（D 值）就死掉九成；温度每升一个固定的度数（z 值），这段时间缩短到十分之一。所以“多少度才安全”没有一个单一的答案，答案是一条温度和时间的曲线。",
   "ch9.p1": "常听到的说法是：鸡肉中心要到 74 °C 才安全。美国食品药品监督管理局的《食品法典》（Food Code）对禽肉写的是 74 °C（165 °F）“瞬时”。可是低温慢煮的鸡胸，水浴只有 60 °C 上下，也被认为是安全的。两种说法不矛盾，因为杀菌的量不只看温度，也看时间。",
-  "ch9.p2": "一群细菌受热时，不是到某个温度一下子全死，而是每一秒都死掉一个固定的比例，像放射性衰变。在 60 °C，假设每 4 分钟死掉九成，剩一成；再 4 分钟，一成的一成；20 分钟后剩十万分之一，叫“减少了 5 个对数”。这个“死掉九成要的时间”叫 <strong>D 值</strong>。温度一高，D 值缩得飞快：每升一个 <strong>z 值</strong>，D 值缩成十分之一。这又是阿伦尼乌斯的指数（<a href=\"../../../chemistry/reactions/activation-energy/#step2\">《活化能》</a>），只是食品工业习惯用 10 为底来记（指数和对数，见<a href=\"../../../variants/claude-code/exponents-logarithms/\">《指数与对数》</a>）。",
+  "ch9.p2": "一群细菌受热时，不是到某个温度一下子全死，而是每一秒都死掉一个固定的比例，像放射性衰变。在 60 °C，假设每 4 分钟死掉九成，剩一成；再 4 分钟，一成的一成；20 分钟后剩十万分之一，叫“减少了 5 个对数”。这个“死掉九成要的时间”叫 <strong>D 值</strong>。温度一高，D 值缩得飞快：每升一个 <strong>z 值</strong>，D 值缩成十分之一。这又是阿伦尼乌斯的指数（<a href=\"../../../chemistry/reactions/activation-energy/#step2\">《活化能》</a>），只是食品工业习惯用 10 为底来记（指数和对数，见<a href=\"../../../math/algebra/exponents-logarithms/\">《指数与对数》</a>）。",
   "ch9.p3": "美国农业部食品安全检验局（USDA-FSIS）给禽肉发布过一张时间—温度表：要让沙门氏菌减少 7 个对数（剩一千万分之一），每个温度要保持多久。我记得表里 60 °C 约需二十几分钟，温度每升五六度时间缩成十分之一，具体数字随脂肪含量不同，以官方表格为准。本页取 60 °C 时 7 个对数要 26 分钟，即 D₆₀ ≈ 3.7 分钟，z = 5.6 °C。按这两个数：55 °C 要 3.4 小时，60 °C 26 分钟，63 °C 7.6 分钟，65 °C 3.3 分钟，74 °C 只要约 5 秒，这就是“74 °C 瞬时”的来历。",
   "ch9.p4": "但这些都是“中心已经到了这个温度以后”的时间。一块厚的鸡胸放进 60 °C 的水浴，中心要先花不少时间升上来。所以要用第 1 章的平板模型算出中心温度随时间的曲线，再沿着这条曲线把每一秒杀掉的对数加起来。",
   "ch9.model.title": "低温慢煮的鸡胸：多久才够",
@@ -369,6 +369,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.8": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>",
   "site.rel.9": "<a href=\"../../../chemistry/reactions/activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>",
   "site.rel.10": "<a href=\"../../../variants/claude-code/reaction-rates/\">反应速率 · 数一数成功碰撞</a>",
-  "site.rel.11": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
+  "site.rel.11": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
   "site.rel.12": "<a href=\"../../../physics/electromagnetism/what-travels-through-empty-space/\">信号穿过真空的时候，到底是什么在传</a>"
 };

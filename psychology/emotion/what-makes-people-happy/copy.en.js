@@ -345,7 +345,7 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../motivation/what-keeps-us-going/\">Intrinsic vs Extrinsic Motivation: Where Motivation Comes From</a>: <a href=\"../../motivation/what-keeps-us-going/#ch5\">its chapter 5</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
+  "site.rel.2": "<a href=\"../../../math/algebra/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
   "site.rel.3": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>",
   "site.rel.5": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>",

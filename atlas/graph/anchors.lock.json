@@ -815,20 +815,20 @@
   },
   "biology/ecology/natural-selection/": {
    "zh": {
-    "step0": "053ad650",
-    "step1": "c2c0a2b8",
-    "step2": "dd32911a",
-    "step3": "7bebc0d1",
-    "step4": "69e2bf95",
-    "step5": "28e7c717"
+    "step0": "4af33145",
+    "step1": "3313aa12",
+    "step2": "e5cabc98",
+    "step3": "c48fe031",
+    "step4": "b5169ef6",
+    "step5": "883e3078"
    },
    "en": {
-    "step0": "bb165c0e",
-    "step1": "1537eded",
-    "step2": "569aea5f",
-    "step3": "c51eaf54",
-    "step4": "aec80e4c",
-    "step5": "33f6ced7"
+    "step0": "bdebdd4a",
+    "step1": "be3e420f",
+    "step2": "fd8bdbdf",
+    "step3": "0355eb6c",
+    "step4": "bd10b334",
+    "step5": "e548cd94"
    }
   },
   "biology/ecology/population-ecology/": {
@@ -9673,20 +9673,20 @@
   },
   "physics/waves/resonance/": {
    "zh": {
-    "step0": "adf00954",
-    "step1": "afb0c874",
-    "step2": "bbcbf981",
-    "step3": "f9e520b2",
-    "step4": "4e097e25",
-    "step5": "28e7c717"
+    "step0": "e25e7399",
+    "step1": "72c26b56",
+    "step2": "2d9be43c",
+    "step3": "b1cfba48",
+    "step4": "281c9bba",
+    "step5": "24e79b8a"
    },
    "en": {
-    "step0": "1d8c3ff3",
-    "step1": "e789f26c",
-    "step2": "fb0ba650",
-    "step3": "8d9884bd",
-    "step4": "ae8ef2e8",
-    "step5": "33f6ced7"
+    "step0": "c5a16bdc",
+    "step1": "baa63834",
+    "step2": "38bb602c",
+    "step3": "42677f4a",
+    "step4": "e2dda272",
+    "step5": "5c8c1cd5"
    }
   },
   "physics/waves/sound-vibration/": {

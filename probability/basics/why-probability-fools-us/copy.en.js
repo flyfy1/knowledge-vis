@@ -371,13 +371,13 @@ window.ESSAY_COPY.en = {
   "site.bl.4": "<a href=\"../genetics-probability/\">Punnett Squares and Probability: Why 3:1 and 9:3:3:1?</a>: <a href=\"../genetics-probability/#step3\">its “Working back”</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.5": "<a href=\"../probability-frequency/\">Probability & Frequency · The More Spins, the Closer to the Probability</a>: <a href=\"../probability-frequency/#step4\">its step 4</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.6": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#ch8\">this page chapter 8</a>",
-  "site.bl.7": "<a href=\"../../inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../inference/bayes-updating/#step2\">its step 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
-  "site.bl.8": "<a href=\"../../statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>: <a href=\"../../statistics/what-standard-deviation-means/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>",
-  "site.bl.9": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things</a>: <a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
-  "site.bl.10": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../../psychology/decision/why-we-choose-badly/#ch6\">its chapter 6</a> → <a href=\"#ch10\">this page chapter 10</a>",
-  "site.bl.11": "<a href=\"../../../society/law/how-courts-decide/\">Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law</a>: <a href=\"../../../society/law/how-courts-decide/#ch5\">its chapter 5</a> → <a href=\"#ch8\">this page chapter 8</a>",
-  "site.bl.12": "<a href=\"../../../society/population/why-so-many-people-share-a-surname/\">Why Do So Many People Share a Surname?</a>: <a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.7": "<a href=\"../../statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>: <a href=\"../../statistics/what-standard-deviation-means/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.8": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things</a>: <a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.9": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../../psychology/decision/why-we-choose-badly/#ch6\">its chapter 6</a> → <a href=\"#ch10\">this page chapter 10</a>",
+  "site.bl.10": "<a href=\"../../../society/law/how-courts-decide/\">Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law</a>: <a href=\"../../../society/law/how-courts-decide/#ch5\">its chapter 5</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.11": "<a href=\"../../../society/population/why-so-many-people-share-a-surname/\">Why Do So Many People Share a Surname?</a>: <a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>",
-  "site.rel.2": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>"
+  "site.rel.1": "<a href=\"../../inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
+  "site.rel.2": "<a href=\"../../inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>",
+  "site.rel.3": "<a href=\"../../stochastic/random-walks/\">Random Walks and Brownian Motion</a>"
 };

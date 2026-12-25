@@ -331,7 +331,7 @@ window.ESSAY_COPY.en = {
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/averaging-leveling/\">Averages · Level by Pouring</a>",
   "site.rel.2": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/central-limit-theorem/\">Central Limit Theorem · Averages Always Turn Bell-Shaped</a>",
+  "site.rel.3": "<a href=\"../../../probability/statistics/central-limit-theorem/\">Central Limit Theorem · Averages Always Turn Bell-Shaped</a>",
   "site.rel.4": "<a href=\"../../../probability/inference/statistical-inference/\">Statistical Inference: Standard Error, Confidence Intervals and p-Values</a>",
   "site.rel.5": "<a href=\"../../networks/why-some-things-go-viral/\">Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts</a>",
   "site.rel.6": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>",

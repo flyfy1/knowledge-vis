@@ -109,8 +109,9 @@ const STR = {
     "site.bl.9": "<a href=\"../why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../why-probability-fools-us/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../why-probability-fools-us/#ch9\">该文第 9 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.10": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.11": "<a href=\"../../inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>：<a href=\"../../inference/bayes-diagnostics/#step1\">该课第 1 步</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../inference/bayes-diagnostics/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.12": "<a href=\"../../stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href=\"../../stochastic/markov-chains/#step8\">该课「小结」</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.13": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>"
+    "site.bl.12": "<a href=\"../../inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../inference/bayes-updating/#step6\">该课第 6 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.13": "<a href=\"../../stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href=\"../../stochastic/markov-chains/#step8\">该课「小结」</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.14": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">该文第 6 章</a> → <a href=\"#step0\">本页第 0 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -220,8 +221,9 @@ const STR = {
     "site.bl.9": "<a href=\"../why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../why-probability-fools-us/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../why-probability-fools-us/#ch9\">its chapter 9</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.10": "<a href=\"../../everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#step2\">this page step 2</a>",
     "site.bl.11": "<a href=\"../../inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>: <a href=\"../../inference/bayes-diagnostics/#step1\">its step 1</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../inference/bayes-diagnostics/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.12": "<a href=\"../../stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>: <a href=\"../../stochastic/markov-chains/#step8\">its “Summary”</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.13": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>"
+    "site.bl.12": "<a href=\"../../inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../inference/bayes-updating/#step6\">its step 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.13": "<a href=\"../../stochastic/markov-chains/\">Markov Chains Explained: Transition Matrix, Steady State, Examples</a>: <a href=\"../../stochastic/markov-chains/#step8\">its “Summary”</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.14": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">its chapter 6</a> → <a href=\"#step0\">this page step 0</a>"
   }
 };
 let currentLang = 'en';

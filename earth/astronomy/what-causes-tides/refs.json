@@ -178,15 +178,6 @@
    ]
   },
   {
-   "from": "resonance",
-   "links": [
-    {
-     "from": "step3",
-     "to": "ch7"
-    }
-   ]
-  },
-  {
    "from": "fourier",
    "links": [
     {
@@ -199,6 +190,7 @@
  "related": [
   "newton-laws",
   "how-weather-is-forecast",
+  "resonance",
   "interference",
   "how-electricity-reaches-you"
  ],

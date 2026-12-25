@@ -1,68 +1,33 @@
 'use strict';
-/* ============================================================
-   中心极限定理讲解页 — 双语字典与语言机制（遵守 UI-I18N-SPEC）
-   - localStorage 键 knowledge-lang（try/catch 包裹，失败退化为内存变量）
-   - 默认：navigator.language 以 zh 开头 → zh，否则 en
-   - 静态文本：data-i18n（纯文本）/ data-i18n-html（含 <strong> 等标记）
-   - 动态文本与 Canvas 文字：一律经 t(key, params) 取值；
-     动态状态只存数据，文本由状态现算，切语言按 i18n 键重渲染、不丢状态。
-   ============================================================ */
-const STR = /*@i18n-table@*/;
+// Central limit theorem lesson strings (Claude Code edition). Author: Claude Code (claude-opus-5-5), 2026-11-09.
+// Keys are identical in zh and en (tests/core.cjs checks keys and placeholders).
 
-/* ---------- 语言状态 ---------- */
-let _lang = null;
-function storedLang() {
-  try {
-    const v = window.localStorage.getItem('knowledge-lang');
-    if (v === 'zh' || v === 'en') return v; // 只认 zh/en 枚举，非法值（如 fr）回退默认推断
-  } catch (e) { /* 忽略 */ }
-  return null;
-}
-function saveLang(v) {
-  try { window.localStorage.setItem('knowledge-lang', v); } catch (e) { /* 忽略 */ }
-}
-function getLang() {
-  if (_lang) return _lang;
-  const s = storedLang();
-  if (s) { _lang = s; return s; }
-  const nav = (navigator.language || 'en').toLowerCase();
-  _lang = nav.indexOf('zh') === 0 ? 'zh' : 'en';
-  return _lang;
-}
-function t(key, params) {
-  let s = (STR[getLang()] && STR[getLang()][key]) || STR.zh[key] || key;
-  if (params) for (const k in params) s = s.split('{' + k + '}').join(String(params[k]));
-  return s;
-}
-/* 语言变更时需要重绘/刷新的回调（各步骤在 app.js 里注册） */
-const langRefreshers = [];
-function onLangRefresh(fn) { langRefreshers.push(fn); }
+const STRINGS = /*@i18n-table@*/;
 
-function applyLang(lang) {
-  _lang = lang;
-  saveLang(lang);
+let lang = 'zh';
+if (typeof window !== 'undefined') try { lang = window.localStorage.getItem('knowledge-lang') || ((navigator.language || '').startsWith('zh') ? 'zh' : 'en'); } catch (_) { try { lang = (navigator.language || '').startsWith('zh') ? 'zh' : 'en'; } catch (__) { lang = 'zh'; } }
+if (lang !== 'en') lang = 'zh';
+function t(key, params = {}) {
+  let text = (STRINGS[lang] && STRINGS[lang][key]) || STRINGS.en[key] || key;
+  Object.keys(params).forEach(name => { text = text.split(`{${name}}`).join(String(params[name])); });
+  return text;
+}
+function setLang(next) {
+  lang = next === 'en' ? 'en' : 'zh';
+  try { localStorage.setItem('knowledge-lang', lang); } catch (_) { /* storage denied: keep the in-memory value */ }
   document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
-  document.title = t('docTitle');
-  document.querySelectorAll('[data-i18n]').forEach(el => {
-    el.textContent = t(el.getAttribute('data-i18n'));
-  });
-  document.querySelectorAll('[data-i18n-html]').forEach(el => {
-    el.innerHTML = t(el.getAttribute('data-i18n-html'));
-  });
-  document.querySelectorAll('#langToggle button').forEach(b => {
-    b.classList.toggle('active', b.dataset.lang === lang);
-  });
-  langRefreshers.forEach(fn => { try { fn(lang); } catch (e) { console.error(e); } });
+  document.title = t('pageTitle');
+  document.querySelectorAll('[data-i18n]').forEach(node => { node.textContent = t(node.dataset.i18n); });
+  document.querySelectorAll('[data-i18n-html]').forEach(node => { node.innerHTML = t(node.dataset.i18nHtml); });
+  document.querySelectorAll('[data-i18n-aria]').forEach(node => { node.setAttribute('aria-label', t(node.dataset.i18nAria)); });
+  document.querySelectorAll('[data-lang]').forEach(button => { const on = button.dataset.lang === lang; button.classList.toggle('active', on); button.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+  if (typeof window.refreshCLT === 'function') window.refreshCLT();
 }
-function initLangToggle() {
-  const box = document.getElementById('langToggle');
-  if (!box) return;
-  box.querySelectorAll('button').forEach(b => {
-    b.addEventListener('click', () => {
-      if (b.dataset.lang !== getLang()) applyLang(b.dataset.lang);
-    });
+if (typeof module !== 'undefined' && module.exports) module.exports = { STRINGS };
+if (typeof window !== 'undefined') window.CLT_I18N = { t, setLang, getLang: () => lang };
+if (typeof document !== 'undefined') {
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('[data-lang]').forEach(button => button.addEventListener('click', () => setLang(button.dataset.lang)));
+    setLang(lang);
   });
-  applyLang(getLang());
 }
-/* 先定语言，再渲染：DOMContentLoaded 的第一批监听里先应用语言 */
-document.addEventListener('DOMContentLoaded', initLangToggle);

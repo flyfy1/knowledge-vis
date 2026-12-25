@@ -113,15 +113,6 @@
    ]
   },
   {
-   "from": "resonance",
-   "links": [
-    {
-     "from": "step2",
-     "to": "ch7"
-    }
-   ]
-  },
-  {
    "from": "how-the-brain-divides-its-work",
    "links": [
     {
@@ -141,7 +132,8 @@
   }
  ],
  "related": [
-  "how-habits-form"
+  "how-habits-form",
+  "resonance"
  ],
  "bindings": [
   "ch2.b120",

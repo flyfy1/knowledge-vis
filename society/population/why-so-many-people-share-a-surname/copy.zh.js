@@ -301,12 +301,12 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "人口与家庭",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../biology/ecology/how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../../../biology/ecology/how-evolution-works/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.2": "<a href=\"../../../biology/ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../../biology/ecology/natural-selection/#step4\">该课第 4 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.3": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.4": "<a href=\"../../../probability/basics/why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../../../probability/basics/why-probability-fools-us/#ch6\">该文第 6 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.5": "<a href=\"../../networks/why-some-things-go-viral/\">为什么有的东西会火，大多数不会</a>：<a href=\"../../networks/why-some-things-go-viral/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.6": "<a href=\"../why-fewer-babies/\">人口为什么会变少、变老</a>：<a href=\"../why-fewer-babies/#ch4\">该文第 4 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.2": "<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/\">为什么一百个词就占了一半的话</a>：<a href=\"../../../language/statistics/why-a-few-words-do-most-of-the-work/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.3": "<a href=\"../../../probability/basics/why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../../../probability/basics/why-probability-fools-us/#ch6\">该文第 6 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.4": "<a href=\"../../networks/why-some-things-go-viral/\">为什么有的东西会火，大多数不会</a>：<a href=\"../../networks/why-some-things-go-viral/#ch3\">该文第 3 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.5": "<a href=\"../why-fewer-babies/\">人口为什么会变少、变老</a>：<a href=\"../why-fewer-babies/#ch4\">该文第 4 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../cities/why-cities-grow/\">城市为什么越来越大，为什么会莫名堵车</a>",
-  "site.rel.2": "<a href=\"../../../language/writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>"
+  "site.rel.2": "<a href=\"../../../language/writing/how-chinese-characters-work/\">汉字是怎么造出来、又怎么被认出来的</a>",
+  "site.rel.3": "<a href=\"../../../biology/ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>"
 };

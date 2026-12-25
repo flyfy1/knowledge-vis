@@ -247,7 +247,7 @@ window.ESSAY_COPY.en = {
   "toc.ch9": "The range equation",
   "ch9.law": "Range is three things multiplied together: how well the engine turns fuel into work, the lift-to-drag ratio, and (through a logarithm) the share of take-off weight that is fuel. Burning fuel makes the plane lighter, so the further it goes, the less it burns.",
   "ch9.p1": "Go hiking with a pack full of water, drinking as you walk, and the pack is lighter in the afternoon. Planes work like that too. Fuel can be three- or four-tenths of a long-haul airliner’s weight at take-off, and most of it is gone at landing.",
-  "ch9.p2": "The energy needed for each metre is the drag, which is weight divided by the lift-to-drag ratio. Since the weight keeps falling, adding up the whole trip gives a logarithm (<a href=\"../../../variants/claude-code/exponents-logarithms/\">what a logarithm is</a>; the rocket equation has the same one, see <a href=\"../how-rockets-reach-orbit/#ch2\">How Do Rockets Work in Space?, chapter 2</a>). This is the <strong>Breguet range equation</strong>:",
+  "ch9.p2": "The energy needed for each metre is the drag, which is weight divided by the lift-to-drag ratio. Since the weight keeps falling, adding up the whole trip gives a logarithm (<a href=\"../../../math/algebra/exponents-logarithms/\">what a logarithm is</a>; the rocket equation has the same one, see <a href=\"../how-rockets-reach-orbit/#ch2\">How Do Rockets Work in Space?, chapter 2</a>). This is the <strong>Breguet range equation</strong>:",
   "ch9.p3": "<strong>Range = energy per kilogram of fuel × overall efficiency × lift-to-drag ratio ÷ g × ln(take-off weight ÷ landing weight)</strong>",
   "ch9.model.title": "Fly the whole trip: kerosene and batteries",
   "ch9.model.how": "The lift-to-drag ratio, efficiencies and battery figure are assumed typical values. Start with kerosene and drag the fuel share. Then switch to batteries and see how far the same weight takes you. The curves show the plane’s weight against distance; the grey dashed line supposes the weight never fell. Notice that the battery line is flat, and very short.",
@@ -323,5 +323,5 @@ window.ESSAY_COPY.en = {
   "site.bl.8": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>: <a href=\"../../../physics/thermal/carnot-cycle/#step7\">its “Q&A”</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/momentum-collision/\">Momentum & Collisions · Speed Is Not the Whole Story</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>"
+  "site.rel.2": "<a href=\"../../../math/algebra/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>"
 };

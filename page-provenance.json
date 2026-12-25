@@ -315,21 +315,16 @@
       "originalAuthorship": "one sentence that links to why-projects-run-late added by a Claude Code registrar session on 2026-12-23 (commit 731d53cee); one sentence that links to where-is-everybody added by a Claude Code registrar session on 2026-12-24 (commit ac99c76bb)"
     },
     "bayes-updating": {
-      "developer": "Codex",
-      "edition": "codex-bayes-evidence-identity-20261026",
-      "kind": "revised",
-      "sourceRevision": "70d9f2e1d9949f8e22c7c2bfbe329268ebf1d15b",
-      "originalSourceRevision": "71322c0aef7b7bd1ff95c6449e1c2e0f345bbd09",
-      "scope": {
-        "zh": "保留第1步读卡器与图谱入口；修正第3步条件独立的上限说法，以同一账本比较新测量与复制记录。",
-        "en": "retains Step1 reader and graph entry; corrects Step3 independence-bound claim and compares new measurements with copies in one ledger."
-      },
-      "retainedContributions": "Original course, probability functions and unrelated chapters retained; original tool identity not reclassified",
-      "previousRevision": "ce20ae377c52ab8e81629283f31ec3ea84a3e94f",
       "path": "probability/inference/bayes-updating/index.html",
-      "previousSourceRevision": "1048a0e49a6b697c45abb2322be5d13dbfa05a08",
-      "provenanceEvidence": "specs/reviews/site-navigation-sweep-20261115.md",
-      "originalAuthorship": "one sentence that links to how-courts-decide added by a Claude Code registrar session on 2026-12-24 (commit ae4c4ff0f); one sentence that links to how-arguments-work added by a Claude Code registrar session on 2026-12-23 (commit dd0d1ac5f); one sentence that links to why-probability-fools-us added by a Claude Code registrar session on 2026-12-23 (commit c10ed77cc); one sentence that links to how-science-decides added by a Claude Code registrar session on 2026-12-23 (commit dd9491aed)"
+      "developer": "Claude Code",
+      "edition": "claude-code-bayes-updating-20261109",
+      "kind": "original",
+      "sourceRevision": "0359180c51682fd7f0eb2c90319aad1ad27ce501",
+      "scope": {
+        "zh": "整课由 Claude Code 从零编写，2026-12-25 起取代本地址上的原版",
+        "en": "Whole lesson written from scratch by Claude Code; since 2026-12-25 it replaces the earlier lesson at this address"
+      },
+      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25"
     },
     "interference": {
       "developer": "Codex",
@@ -1102,18 +1097,6 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/complex-numbers/index.html"
     },
-    "cc-exponents-logarithms": {
-      "developer": "Claude Code",
-      "edition": "claude-code-exponents-logarithms-20261109",
-      "kind": "original",
-      "sourceRevision": "c498ba083dc71a84a0561246d41423eecbf9d828",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《指数与对数 · 翻倍与逆问》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Exponentials & Logarithms · Doubling and the Reverse Question"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/exponents-logarithms/index.html"
-    },
     "cc-pinhole-camera": {
       "developer": "Claude Code",
       "edition": "claude-code-pinhole-camera-20261109",
@@ -1185,18 +1168,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/pressure/index.html"
-    },
-    "cc-resonance": {
-      "developer": "Claude Code",
-      "edition": "claude-code-resonance-20261109",
-      "kind": "original",
-      "sourceRevision": "47a71f3a512974b97a3a1b82cbe894903c36112a",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《共振 · 踩中节拍，小推也能荡高》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Resonance · Push in Time and a Small Force Goes a Long Way"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/resonance/index.html"
     },
     "cc-float-sink": {
       "developer": "Claude Code",
@@ -1427,30 +1398,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/monte-carlo/index.html"
-    },
-    "cc-bayes-updating": {
-      "developer": "Claude Code",
-      "edition": "claude-code-bayes-updating-20261109",
-      "kind": "original",
-      "sourceRevision": "0359180c51682fd7f0eb2c90319aad1ad27ce501",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《贝叶斯 · 先查底子，再看证据》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Bayes · Check the Base Rate Before the Evidence"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/bayes-updating/index.html"
-    },
-    "cc-central-limit-theorem": {
-      "developer": "Claude Code",
-      "edition": "claude-code-central-limit-theorem-20261109",
-      "kind": "original",
-      "sourceRevision": "0359180c51682fd7f0eb2c90319aad1ad27ce501",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《中心极限定理 · 平均值总会变成钟形》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Central Limit Theorem · Averages Always Turn Bell-Shaped"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/central-limit-theorem/index.html"
     },
     "cc-entropy": {
       "developer": "Claude Code",
@@ -2003,18 +1950,6 @@
       },
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
       "path": "variants/claude-code/blood-circulation/index.html"
-    },
-    "cc-natural-selection": {
-      "developer": "Claude Code",
-      "edition": "claude-code-natural-selection-20261109",
-      "kind": "original",
-      "sourceRevision": "5be143ece157f0560b0f4a2ef5c98e4ce3bfc8ab",
-      "scope": {
-        "zh": "整课由 claude-opus-5-5 从零编写，是原版《自然选择 · 胡椒蛾的颜色为什么翻转》的平行版本",
-        "en": "Whole lesson written from scratch by claude-opus-5-5 as a parallel edition of the original lesson Natural Selection · Why the Peppered Moth Flipped Colour"
-      },
-      "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5) as a parallel edition; self-checked by the lead session (claude-opus-5-5); see specs/claude-code-editions.md",
-      "path": "variants/claude-code/natural-selection/index.html"
     },
     "cc-robot-kinematics": {
       "developer": "Claude Code",
@@ -7105,6 +7040,54 @@
       "path": "probability/inference/statistical-inference/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "exponents-logarithms": {
+      "path": "math/algebra/exponents-logarithms/index.html",
+      "developer": "Claude Code",
+      "edition": "claude-code-exponents-logarithms-20261109",
+      "kind": "original",
+      "sourceRevision": "c498ba083dc71a84a0561246d41423eecbf9d828",
+      "scope": {
+        "zh": "整课由 Claude Code 从零编写，2026-12-25 起取代本地址上的原版",
+        "en": "Whole lesson written from scratch by Claude Code; since 2026-12-25 it replaces the earlier lesson at this address"
+      },
+      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25"
+    },
+    "central-limit-theorem": {
+      "path": "probability/statistics/central-limit-theorem/index.html",
+      "developer": "Claude Code",
+      "edition": "claude-code-central-limit-theorem-20261109",
+      "kind": "original",
+      "sourceRevision": "0359180c51682fd7f0eb2c90319aad1ad27ce501",
+      "scope": {
+        "zh": "整课由 Claude Code 从零编写，2026-12-25 起取代本地址上的原版",
+        "en": "Whole lesson written from scratch by Claude Code; since 2026-12-25 it replaces the earlier lesson at this address"
+      },
+      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25"
+    },
+    "resonance": {
+      "path": "physics/waves/resonance/index.html",
+      "developer": "Claude Code",
+      "edition": "claude-code-resonance-20261109",
+      "kind": "original",
+      "sourceRevision": "47a71f3a512974b97a3a1b82cbe894903c36112a",
+      "scope": {
+        "zh": "整课由 Claude Code 从零编写，2026-12-25 起取代本地址上的原版",
+        "en": "Whole lesson written from scratch by Claude Code; since 2026-12-25 it replaces the earlier lesson at this address"
+      },
+      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25"
+    },
+    "natural-selection": {
+      "path": "biology/ecology/natural-selection/index.html",
+      "developer": "Claude Code",
+      "edition": "claude-code-natural-selection-20261109",
+      "kind": "original",
+      "sourceRevision": "5be143ece157f0560b0f4a2ef5c98e4ce3bfc8ab",
+      "scope": {
+        "zh": "整课由 Claude Code 从零编写，2026-12-25 起取代本地址上的原版",
+        "en": "Whole lesson written from scratch by Claude Code; since 2026-12-25 it replaces the earlier lesson at this address"
+      },
+      "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25"
     }
   },
   "exceptions": {

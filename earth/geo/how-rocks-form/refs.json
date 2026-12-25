@@ -109,15 +109,6 @@
    ]
   },
   {
-   "from": "natural-selection",
-   "links": [
-    {
-     "from": "step5",
-     "to": "ch9"
-    }
-   ]
-  },
-  {
    "from": "what-killed-the-dinosaurs",
    "links": [
     {
@@ -263,7 +254,8 @@
  "related": [
   "density",
   "water-cycle",
-  "exponents-logarithms"
+  "exponents-logarithms",
+  "natural-selection"
  ],
  "bindings": [
   "ch2.d130",

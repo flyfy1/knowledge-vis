@@ -11,6 +11,11 @@ const SAME = 'same';
 module.exports = {
   SAME,
   RETIRED: {
+    'natural-selection': SAME,
+    'resonance': SAME,
+    'central-limit-theorem': SAME,
+    'exponents-logarithms': SAME,
+    'bayes-updating': SAME,
     'activation-energy': { 0: 0, 1: 1, 2: 6, 3: 2, 4: 3, 5: 4, 6: 5 },
     'atmospheric-circulation': { 0: 1, 1: 1, 2: 2, 3: 6, 4: 3, 5: 4 },
     'atomic-structure': { 0: 0, 1: 1, 2: 2, 3: 3, 4: 4, 5: 6 },

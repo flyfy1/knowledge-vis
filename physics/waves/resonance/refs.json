@@ -1,48 +1,7 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "resonance",
- "refs": [
-  {
-   "from": "s1e",
-   "to": "why-3d-prints-fail",
-   "anchor": "ch8"
-  },
-  {
-   "from": "s1e",
-   "to": "why-ships-float",
-   "anchor": "ch5"
-  },
-  {
-   "from": "s1e",
-   "to": "how-animation-works",
-   "anchor": "ch6"
-  },
-  {
-   "from": "s2e",
-   "to": "how-the-solar-system-formed",
-   "anchor": "ch6"
-  },
-  {
-   "from": "s2e",
-   "to": "why-rhythm-moves-us",
-   "anchor": "ch7"
-  },
-  {
-   "from": "s3e",
-   "to": "frequency-response",
-   "anchor": "step5"
-  },
-  {
-   "from": "s3e",
-   "to": "what-causes-tides",
-   "anchor": "ch7"
-  },
-  {
-   "from": "s3e",
-   "to": "how-buildings-survive-earthquakes",
-   "anchor": "ch2"
-  }
- ],
+ "refs": [],
  "backlinks": [
   {
    "from": "how-animation-works",

@@ -149,15 +149,6 @@
    ]
   },
   {
-   "from": "natural-selection",
-   "links": [
-    {
-     "from": "step3",
-     "to": "ch6"
-    }
-   ]
-  },
-  {
    "from": "why-food-goes-bad",
    "links": [
     {
@@ -200,6 +191,7 @@
  ],
  "related": [
   "cell-structure",
+  "natural-selection",
   "poisson-process",
   "enzymes",
   "public-health",

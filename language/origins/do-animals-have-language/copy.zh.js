@@ -354,7 +354,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../../probability/stochastic/entropy/\">熵 · 惊讶的平均值</a>：<a href=\"../../../probability/stochastic/entropy/#step2\">该课第 2 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.8": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step5\">该课第 5 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>",
+  "site.rel.1": "<a href=\"../../../biology/ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>",
   "site.rel.2": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">什么是“计算”，有什么是永远算不出来的</a>",
   "site.rel.3": "<a href=\"../../../computing/ml/how-a-chatbot-writes/\">聊天 AI 是怎么“写”出一句话的</a>"
 };

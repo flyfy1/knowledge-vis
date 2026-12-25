@@ -362,6 +362,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.1": "<a href=\"../../../variants/claude-code/division-remainder/\">除法与余数 · 分不完的那一点</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/limits-epsilon/\">极限与 ε–δ · 你说多近，我就能多近</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/real-number-line/\">实数与数轴 · √2 落在哪一点</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
+  "site.rel.4": "<a href=\"../../algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/complex-numbers/\">复数 · 平面上的旋转</a>"
 };

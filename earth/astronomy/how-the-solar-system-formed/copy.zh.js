@@ -369,7 +369,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.9": "<a href=\"../../geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>：<a href=\"../../geo/how-rocks-form/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.10": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch1\">该文第 1 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.11": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">核反应堆怎么做到既不灭也不炸</a>：<a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">该文第 1 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.12": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step2\">该课第 2 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/gravity-orbits/\">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>",
   "site.rel.2": "<a href=\"../../climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>",
@@ -377,7 +376,8 @@ window.ESSAY_COPY.zh = {
   "site.rel.4": "<a href=\"../../../variants/claude-code/particles-states/\">粒子与物态 · 热闹程度即温度</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/momentum-collision/\">动量与碰撞 · 速度不是全部</a>",
   "site.rel.6": "<a href=\"../../../variants/claude-code/chaos-threebody/\">混沌与三体 · 初始差一丝，结果天壤</a>",
-  "site.rel.7": "<a href=\"../moon-phases/\">月相变化图解：八种月相的名称、顺序、时间和成因</a>",
-  "site.rel.8": "<a href=\"../../geo/seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>",
-  "site.rel.9": "<a href=\"../../geo/plate-tectonics/\">板块构造 · 三种边界与证据</a>"
+  "site.rel.7": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
+  "site.rel.8": "<a href=\"../moon-phases/\">月相变化图解：八种月相的名称、顺序、时间和成因</a>",
+  "site.rel.9": "<a href=\"../../geo/seismic-waves/\">地震波：P 波、S 波、面波（L 波）和地核影区</a>",
+  "site.rel.10": "<a href=\"../../geo/plate-tectonics/\">板块构造 · 三种边界与证据</a>"
 };

@@ -345,5 +345,5 @@ window.ESSAY_COPY.en = {
   "site.rel.2": "<a href=\"../../../computing/foundations/what-computers-cannot-compute/\">What Computing Is, and What Can Never Be Computed</a>",
   "site.rel.3": "<a href=\"../../../society/religion/how-religions-spread/\">Major World Religions: How They Spread, and How Many Follow Each</a>",
   "site.rel.4": "<a href=\"../../../psychology/behaviour/how-habits-form/\">Habit Formation: How Habits Form, and How Long It Takes</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>"
+  "site.rel.5": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>"
 };

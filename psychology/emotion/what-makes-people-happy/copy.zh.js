@@ -345,7 +345,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>：<a href=\"../../motivation/what-keeps-us-going/#ch5\">该文第 5 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
+  "site.rel.2": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
   "site.rel.3": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>",
   "site.rel.5": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>",

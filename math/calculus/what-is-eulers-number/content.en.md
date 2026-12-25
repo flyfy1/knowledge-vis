@@ -511,7 +511,7 @@ At x = 2 that is e<sup>−2</sup>, the same as before. The textbook formula has 
 
 In 1733 Abraham de Moivre became the first to find this. He did not use the letter e, and wrote instead of the number whose hyperbolic logarithm is −2ll/n, where l is the distance from the middle and n the number of tosses. Put in l = 10 and n = 100, and it is −2.
 
-This chapter covers only coins. For why sums of many small influences tend to this shape, see the [[central-limit-theorem#step5|central limit theorem]] and [[binomial-normal#step3|from binomial to normal]]. Not all data are bell-shaped: incomes, city sizes and video views have long tails. And the further you go from the middle, the larger the relative error of this approximation. {.take}
+This chapter covers only coins. For why sums of many small influences tend to this shape, see the [[central-limit-theorem#step2|central limit theorem]] and [[binomial-normal#step3|from binomial to normal]]. Not all data are bell-shaped: incomes, city sizes and video views have long tails. And the further you go from the middle, the larger the relative error of this approximation. {.take}
 
 ## Is e irrational or transcendental? And what about e + π? {#ch10}
 

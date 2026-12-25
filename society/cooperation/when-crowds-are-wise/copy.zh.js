@@ -331,7 +331,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/averaging-leveling/\">平均数 · 移多补少</a>",
   "site.rel.2": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>",
+  "site.rel.3": "<a href=\"../../../probability/statistics/central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>",
   "site.rel.4": "<a href=\"../../../probability/inference/statistical-inference/\">统计推断：标准误、置信区间和 p 值怎么算（附例题）</a>",
   "site.rel.5": "<a href=\"../../networks/why-some-things-go-viral/\">为什么有的东西会火，大多数不会</a>",
   "site.rel.6": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>",

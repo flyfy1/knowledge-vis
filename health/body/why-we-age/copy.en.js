@@ -328,7 +328,7 @@ window.ESSAY_COPY.en = {
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>",
   "site.rel.2": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>",
+  "site.rel.3": "<a href=\"../../../biology/ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>",
   "site.rel.4": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>",
   "site.rel.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">Why Bridges Stand</a>",
   "site.rel.6": "<a href=\"../../../biology/body/how-vaccines-work/\">How Vaccines Protect You and the People Around You</a>",

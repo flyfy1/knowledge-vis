@@ -381,11 +381,11 @@ window.ESSAY_COPY.zh = {
   "site.bl.10": "<a href=\"../is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../is-math-invented-or-discovered/#ch10\">该文第 10 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.11": "<a href=\"../why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../why-achilles-catches-the-tortoise/#ch1\">该文第 1 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.12": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../../physics/modern/how-gravity-bends-time/#ch9\">该文第 9 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.13": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.14": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch6\">该文第 6 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
-  "site.bl.15": "<a href=\"../../../probability/inference/hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>：<a href=\"../../../probability/inference/hypothesis-testing/#step0\">该课第 0 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.16": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../../probability/statistics/what-standard-deviation-means/#ch8\">该文第 8 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.13": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch6\">该文第 6 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.14": "<a href=\"../../../probability/inference/hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>：<a href=\"../../../probability/inference/hypothesis-testing/#step0\">该课第 0 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.15": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../../probability/statistics/what-standard-deviation-means/#ch8\">该文第 8 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../earth/astronomy/kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>",
-  "site.rel.2": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>"
+  "site.rel.1": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>",
+  "site.rel.3": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>"
 };

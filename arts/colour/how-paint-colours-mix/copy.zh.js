@@ -349,6 +349,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../visual/how-fake-paintings-are-caught/\">名画造假是怎么被识破的？</a>：<a href=\"../../visual/how-fake-paintings-are-caught/#ch6\">该文第 6 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
+  "site.rel.1": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
   "site.rel.2": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>"
 };

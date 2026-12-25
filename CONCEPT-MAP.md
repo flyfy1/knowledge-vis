@@ -3316,7 +3316,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 | 混杂与因果图：相关从哪里来 / Confounding and causal diagrams: where correlation comes from | ../probability/inference/how-we-know-what-causes-what/#ch1 | how-we-know-what-causes-what |
 | 交叉熵与 KL 散度 / Cross-entropy & KL divergence | ../probability/stochastic/entropy/#step5 | entropy#step5 |
 | 决策树与信息增益 / Decision trees & information gain | ../computing/ml/decision-trees/#step1 | decision-trees#step1 |
-| 正态分布与中心极限定理 / Normal distributions & CLT | ../probability/statistics/central-limit-theorem/#step2 | central-limit-theorem#step2 |
+| 正态分布与中心极限定理 / Normal distributions & CLT | ../probability/statistics/central-limit-theorem/#step1 | central-limit-theorem#step1 |
 | 假设检验与 p 值 / Hypothesis testing & p-values | ../probability/inference/hypothesis-testing/#step0 | hypothesis-testing#step0, statistical-inference#step3 |
 | 信息熵 · 惊讶的平均值 / Information entropy · the average surprise | ../probability/stochastic/entropy/#step2 | entropy#step2, how-much-a-wire-can-carry |
 | 卡尔曼滤波 / Kalman filtering | ../signal/control/kalman/#step2 | kalman#step2 |
@@ -6119,7 +6119,7 @@ Khan 原文零引用，Wikidata 仅结构化数据；统一许可表见 `investm
 
 | 概念 | 深链 |
 | --- | --- |
-| 正态分布与中心极限定理 / Normal distributions & CLT | `probability/statistics/central-limit-theorem/#step2` |
+| 正态分布与中心极限定理 / Normal distributions & CLT | `probability/statistics/central-limit-theorem/#step1` |
 
 ### Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle
 

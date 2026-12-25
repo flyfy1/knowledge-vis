@@ -931,18 +931,16 @@ window.KNOWLEDGE_PAGES = [
   {
     slug: "bayes-updating",
     title: { zh: "贝叶斯 · 先查底子，再看证据", en: "Bayes · Check the Base Rate Before the Evidence" },
-    desc: { zh: "检测说你阳性，你真中招的概率只有 9%——检测没骗你，是底子太薄。先验、似然比、证据连乘：信念更新其实是一本流水账。", en: "The test says positive, yet your chance of actually having it is 9% — the test didn't lie; the base rate is thin. Priors, likelihood ratios and chained evidence: belief updating as a running ledger." },
+    desc: { zh: "垃圾邮件过滤器报警了，这封邮件是垃圾的概率有多大？答案取决于两样东西：报警之前垃圾邮件本来有多常见，以及报警这件事对垃圾和正常邮件各有多常见。", en: "The spam filter fires. How likely is it that this email really is spam? It depends on two things: how common spam was before the alarm, and how common the alarm is for spam versus normal mail." },
     tags: [{ zh: "贝叶斯更新", en: "Bayesian Updating" }, { zh: "先验与后验", en: "Prior & Posterior" }, { zh: "基础率", en: "Base Rate" }],
-    category: "probability", subtopic: "inference", stage: "university", status: "live", path: "probability/inference/bayes-updating/", created: "2026-10-16",
-    editions: { "claude-code": "variants/claude-code/bayes-updating/" }
+    category: "probability", subtopic: "inference", stage: "university", status: "live", path: "probability/inference/bayes-updating/", created: "2026-10-16"
   },
   {
     slug: "central-limit-theorem",
     title: { zh: "中心极限定理 · 平均值总会变成钟形", en: "Central Limit Theorem · Averages Always Turn Bell-Shaped" },
     desc: { zh: "单颗骰子毫无钟形可言，平均起来钟形却拔地而起。不管原料长什么样，均值的分布总是正态——只要方差有限：精度按 σ/√n 定价，民调的 ±3% 也从这里来。", en: "A single die has nothing bell-shaped about it, yet average enough dice and the bell rises. Whatever the raw material looks like, means turn normal — as long as the variance is finite. Precision is priced at σ/√n, and polling's ±3% is born here too." },
     tags: [{ zh: "中心极限定理", en: "Central Limit Theorem" }, { zh: "抽样分布", en: "Sampling Distribution" }, { zh: "正态逼近", en: "Normal Approximation" }],
-    category: "probability", subtopic: "statistics", stage: "university", status: "live", path: "probability/statistics/central-limit-theorem/", created: "2026-10-16",
-    editions: { "claude-code": "variants/claude-code/central-limit-theorem/" }
+    category: "probability", subtopic: "statistics", stage: "university", status: "live", path: "probability/statistics/central-limit-theorem/", created: "2026-10-16"
   },
   {
     slug: "z-transform",
@@ -1127,8 +1125,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "指数与对数 · 翻倍与逆问", en: "Exponentials & Logarithms · Doubling and the Reverse Question" },
     desc: { zh: "每小时翻一倍，24 小时就是一千六百多万——指数增长为什么这么猛？反过来问「2 的几次方等于 6」，那个答案就是对数：它不是没算完的小数，而是一个准确的名字。在对数尺上，乘法会变成加法——这就是对数尺的本事。", en: "Doubling every hour gives over sixteen million in a day — why is exponential growth so fierce? Ask the question backwards — 2 to what power makes 6? — and the answer is a logarithm: not an unfinished decimal, but an exact name for the exponent. And on a log scale, multiplication turns into addition." },
     tags: [{ zh: "指数增长", en: "Exponential Growth" }, { zh: "对数", en: "Logarithms" }, { zh: "对数尺", en: "Log Scale" }],
-    category: "math", subtopic: "algebra", stage: "senior", status: "live", path: "math/algebra/exponents-logarithms/", created: "2026-10-20",
-    editions: { "claude-code": "variants/claude-code/exponents-logarithms/" }
+    category: "math", subtopic: "algebra", stage: "senior", status: "live", path: "math/algebra/exponents-logarithms/", created: "2026-10-20"
   },
   {
     slug: "circle-angles",
@@ -1756,8 +1753,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "自然选择 · 胡椒蛾的颜色为什么翻转", en: "Natural Selection · Why the Peppered Moth Flipped Colour" },
     desc: { zh: "同一种蛾有浅色和深色两种；鸟看得见的先被吃掉，剩下的繁殖——树皮颜色一变，几代之后种群的颜色比例就跟着翻转。", en: "One species of moth comes in light and dark forms; birds eat what they can see, the survivors breed, and when the bark colour changes the colour ratio flips within a few generations." },
     tags: [{ zh: "生物", en: "Biology" }],
-    category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/natural-selection/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/natural-selection/" }
+    category: "biology", subtopic: "ecology", stage: "senior", status: "live", path: "biology/ecology/natural-selection/", created: "2026-10-30"
   },
   {
     slug: "patterns-sequences",
@@ -1801,8 +1797,7 @@ window.KNOWLEDGE_PAGES = [
     title: { zh: "共振 · 踩中节拍，小推也能荡高", en: "Resonance · Push in Time and a Small Force Goes a Long Way" },
     desc: { zh: "从弹簧的固有节拍出发，看阻尼怎样让振动衰减，再看周期性的推力在什么频率下把振幅推到最高。", en: "Start from a spring’s natural beat, see how damping makes oscillations die away, then find the driving frequency at which periodic pushes build the largest swing." },
     tags: [{ zh: "物理与电路", en: "Physics & Circuits" }],
-    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/resonance/", created: "2026-10-30",
-    editions: { "claude-code": "variants/claude-code/resonance/" }
+    category: "physics", subtopic: "waves", stage: "senior", status: "live", path: "physics/waves/resonance/", created: "2026-10-30"
   },
   {
     slug: "seasons-orbit",
