@@ -330,7 +330,7 @@ How parents talk about their own childhood also goes with their child's security
 
 **Is it genetic?** In infancy, apparently not mainly. Among 157 pairs of twins, genes played almost no visible part in who was secure, and about half of the variation came from the surroundings the two children shared ([[concept:mendelian-inheritance]] explains how genes are passed on). How readily a child was born to fuss has only a weak link with security (0.14 standard deviations, 109 samples). By 15, measured with an interview instead, the picture had changed: in 551 pairs of twins, genes mattered noticeably. None of this contradicts [[discipline-that-works#ch9|chapter 9 of Discipline]], where adoptive siblings turn out hardly alike in personality. That is about personality once grown; this is about a one-year-old's relationship with one adult.
 
-The model squeezes sensitivity into one score, and studies record it for minutes or a few hours. Rough measurement pulls 0.25 down somewhat, so the true link may be larger, but not by enough to turn it into “decides”. {.take}
+The model squeezes sensitivity into one score, and studies record it for minutes or a few hours. Rough measurement pulls 0.25 down somewhat, so the true link may be larger, but not by enough to turn it into “decides”. How adults play with babies differs widely from place to place; see [[why-babies-love-peekaboo#ch9|Why Do Babies Like Peekaboo?, chapter 9]]. {.take}
 
 ## Does attachment predict a child's future? {#ch6}
 

@@ -522,6 +522,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-kidneys-clean-blood",
   "how-digestion-works",
   "what-newborns-can-see",
+  "why-babies-love-peekaboo",
   "scarcity-moves"
 ];
 
@@ -2666,6 +2667,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "新生儿看得见，但只看得见粗大、对比强的东西：细节糊，颜色淡。他认得脸吗？黑白卡片有用吗？用实测数据做成滤镜，附六个可动手的模型。", en: "Newborns can see, but only what is big and bold: detail is blurred, colour is weak. Do they know a face? Real measurements turned into filters you can try." },
     tags: [{ zh: "婴儿", en: "Babies" }, { zh: "视觉", en: "Vision" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/what-newborns-can-see/", created: "2026-12-25"
+  },
+  {
+    slug: "why-babies-love-peekaboo",
+    title: { zh: "宝宝为什么爱玩躲猫猫？客体永久性是怎么回事", en: "Why Do Babies Like Peekaboo? Object Permanence Explained" },
+    desc: { zh: "宝宝为什么爱玩躲猫猫？把脸藏起来，他会以为你不见了吗？这篇讲客体永久性、皮亚杰的布、“还去老地方找”的错误、看得久说明什么，以及研究者为什么争了几十年。五个可以动手的模型，不是给宝宝做的测验。", en: "Why do babies like peekaboo so much? They seem to expect you back. What object permanence means, how it is tested, and why researchers still disagree." },
+    tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "婴儿", en: "Babies" }, { zh: "实验方法", en: "Experimental Method" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/why-babies-love-peekaboo/", created: "2026-12-25"
   },
   {
     slug: "why-children-melt-down",

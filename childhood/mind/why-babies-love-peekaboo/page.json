@@ -1,6 +1,13 @@
 {
   "slug": "why-babies-love-peekaboo",
   "kind": "essay",
+  "status": "live",
+  "tags": [
+    { "zh": "儿童发展", "en": "Child Development" },
+    { "zh": "婴儿", "en": "Babies" },
+    { "zh": "实验方法", "en": "Experimental Method" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "created": "2026-12-25",
   "category": "childhood",
   "subtopic": "mind",
@@ -13,7 +20,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261225a",
+  "version": "20261225b",
   "dynamicKeys": {
     "ch3.say": [
       "old",

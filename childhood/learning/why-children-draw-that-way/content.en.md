@@ -284,7 +284,7 @@ Between the hand and the inner picture there is also **planning**. In Chapter 2'
 
 And pencil grip? In a study of 120 fourth-graders writing by hand, the mature grips showed no difference in speed or legibility. That is about writing, not drawing, and it does not say what to do for a child whose hand hurts or tires.
 
-Tapping a tablet is not drawing a circle, and children of 5 to 6 cannot stand in for two-year-olds. Nobody can give a reliable percentage for how much is hand, how much is planning and how much is the inner picture. {.take}
+Tapping a tablet is not drawing a circle, and children of 5 to 6 cannot stand in for two-year-olds. Nobody can give a reliable percentage for how much is hand, how much is planning and how much is the inner picture. Babies’ hands and eyes can give different answers too; see [[why-babies-love-peekaboo#ch7|Why Do Babies Like Peekaboo?, chapter 7]]. {.take}
 
 ## How do culture and teaching change children's drawings? {#ch6}
 

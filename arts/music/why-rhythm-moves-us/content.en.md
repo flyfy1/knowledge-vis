@@ -388,9 +388,9 @@ toc: Why we want to move
 
 Too tidy and there is nothing to guess; too messy and guessing is hopeless. In between, the beat can be guessed and a few sounds still surprise you. That is where people most want to move. {.law}
 
-Play peekaboo with a small child. Pop out on the same side every time and they are bored in two minutes. Pop out with no pattern at all and they are lost. The fun is in knowing you are coming but not from which side.
+Peekaboo pulls both ways. In a 1966 experiment, babies stopped sooner when the face always popped out on the same side, and kept going longest when they couldn't guess the side. In a small 1989 experiment, they smiled less when the face now and then came back in a different place ([[why-babies-love-peekaboo#ch1|chapter 1 of the essay on peekaboo]]).
 
-In 2014 Witek and colleagues asked 66 volunteers to listen online to 50 synthesised funk drum patterns, all at 120 bpm, that differed in how syncopated they were. People rated each one twice: how much it made them want to move, and how much pleasure it gave. The result was a hill. **Medium syncopation scored highest**, and both too little and too much scored lower. The hill was steeper for people who enjoy dancing.
+What about music? In 2014 Witek and colleagues asked 66 volunteers to listen online to 50 synthesised funk drum patterns, all at 120 bpm, that differed in how syncopated they were. People rated each one twice: how much it made them want to move, and how much pleasure it gave. The result was a hill. **Medium syncopation scored highest**, and both too little and too much scored lower. The hill was steeper for people who enjoy dancing.
 
 ::: diagram dg-ucurve keys=dg.ucurve
 cap: Figure 7: The inverted U. This is a sketch of the finding, not measured data; where the top sits and how steep the sides are differ between experiments.

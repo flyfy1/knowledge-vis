@@ -7114,6 +7114,21 @@
       "path": "childhood/mind/what-newborns-can-see/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-babies-love-peekaboo": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-babies-love-peekaboo-20261225",
+      "kind": "original",
+      "sourceRevision": "37fd32d290e72334442c1e5bfbb9ca88e54d2795",
+      "previousSourceRevision": "37fd32d290e72334442c1e5bfbb9ca88e54d2795",
+      "scope": {
+        "zh": "整篇长文从零编写：躲猫猫好笑在哪里？；藏起来就等于没了吗？；为什么会到老地方去找？；看得久，说明什么？；三个多月就懂了吗？；也许只是没看够？；手跟不上眼睛？；意外为什么让人想学？；全世界都玩躲猫猫吗？；截至 2026 年 12 月，还在争什么？；玩的时候可以看什么？",
+        "en": "Whole essay written from scratch: Why is peekaboo so funny?; Does hidden mean gone?; Why do babies look in the old place?; What does a longer look mean?; Do babies know at three or four months?; Or were they not done looking?; Do hands lag behind eyes?; Why does surprise make babies want to learn?; Does the whole world play peekaboo?; What is still disputed in December 2026?; What can you notice while you play?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/mind/why-babies-love-peekaboo/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {
