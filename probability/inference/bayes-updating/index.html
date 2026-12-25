@@ -11,7 +11,7 @@
   <title>贝叶斯 · 先查底子，再看证据</title>
   <link rel="stylesheet" href="style.css?v=f9911b4c">
   <script src="model.js?v=2a6662be"></script>
-  <script src="i18n.js?v=61f90afa"></script>
+  <script src="i18n.js?v=948b1612"></script>
   <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31">
   <link rel="stylesheet" href="../../../site-nav.css?v=sn-20261224b">
 </head>
@@ -58,7 +58,7 @@
     </div></section>
 
     <section class="step" id="step2" data-step="2"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s2k">第 2 步 · 换成赔率</p><h2 data-i18n="s2t">同一条证据，为什么有时把概率推高很多、有时几乎推不动？</h2><p class="explain" data-i18n-html="s2e">这一步要回答：能不能把「先验」和「证据强度」拆开，让证据的作用变成一个固定的量？办法是把概率换成<strong>赔率</strong>：赔率 = P ÷ (1 − P)，即「是」对「不是」的比；1% 的赔率是 1 : 99。证据强度用<strong>似然比</strong> LR = P(证据 | 是) ÷ P(证据 | 不是) 表示；第 0 步的过滤器 LR = 0.9 ÷ 0.1 = 9。贝叶斯公式在赔率下变成一次乘法：<strong>后验赔率 = 先验赔率 × LR</strong>（把第 1 步的 πa ÷ (1 − π)b 拆开就是这个式子）。再取对数，乘法变成加法：在「对数赔率」轴上，同一条证据永远把你向右推同样的距离 log₁₀ LR。上图的轴就是对数赔率，刻度换算成了概率；下图横轴是先验、纵轴是后验，画出当前 LR 下两者的关系。</p>
+      <p class="step-kicker" data-i18n="s2k">第 2 步 · 换成赔率</p><h2 data-i18n="s2t">同一条证据，为什么有时把概率推高很多、有时几乎推不动？</h2><p class="explain" data-i18n-html="s2e">这一步要回答：能不能把「先验」和「证据强度」拆开，让证据的作用变成一个固定的量？办法是把概率换成<strong>赔率</strong>：赔率 = P ÷ (1 − P)，即「是」对「不是」的比；1% 的赔率是 1 : 99。证据强度用<strong>似然比</strong> LR = P(证据 | 是) ÷ P(证据 | 不是) 表示；第 0 步的过滤器 LR = 0.9 ÷ 0.1 = 9。贝叶斯公式在赔率下变成一次乘法：<strong>后验赔率 = 先验赔率 × LR</strong>（把第 1 步的 πa ÷ (1 − π)b 拆开就是这个式子）。再取对数，乘法变成加法：在「对数赔率」轴上，同一条证据永远把你向右推同样的距离 log₁₀ LR。上图的轴就是对数赔率，刻度换算成了概率；下图横轴是先验、纵轴是后验，画出当前 LR 下两者的关系。三门问题里主持人知不知道车在哪，改变的就是这个似然比，见<a class="xlink" href="../../../probability/basics/why-probability-fools-us/#ch2">《三门问题和生日悖论》第 2 章</a>。日常争论里，一条理由有多重也这样算，见<a class="xlink" href="../../../philosophy/reasoning/how-arguments-work/#ch5">《逻辑谬误有哪些》第 5 章</a>。两个科学理论也可以这样比：1919 年日食的数据更支持谁，见<a class="xlink" href="../../../philosophy/reasoning/how-science-decides/#ch4">《可证伪性是什么意思》第 4 章</a>。</p>
       <div class="stage"><canvas id="c2" role="img" data-i18n-aria="c2aria" aria-label="对数赔率轴上的先验与后验，以及后验随先验变化的曲线"></canvas></div>
       <p class="legend"><span class="lg"><span class="sw sw-white"></span><span data-i18n="lg2Prior">先验</span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lg2Arrow">证据推动的距离 log₁₀ LR</span></span><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lg2Post">后验</span></span><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="lg2Diag">对角线：LR = 1，证据不改变判断</span></span></p>
       <div class="controls">
@@ -89,7 +89,7 @@
     </div></section>
 
     <section class="step" id="step5" data-step="5"><div class="step-inner">
-      <p class="step-kicker" data-i18n="s5k">第 5 步 · 先验的影响</p><h2 data-i18n="s5t">两个人先验不同，看了同一批数据，最后会不会意见一致？</h2><p class="explain" data-i18n-html="s5e">这一步要回答：先验是主观选的，它对结论的影响会不会一直存在？下面两个人看同一串访客（第 4 步那 400 位）。橙色的人事先认为大多数访客会点，先验集中在 0.7 附近；青色的人可以选两种：一种认为很少有人点，先验集中在 0.1 附近；另一种更极端，认定 θ 不可能超过 0.2，把 0.2 以上的先验权重设成 0。每个人都按第 4 步的方法更新。虚线是各自的先验，实线是看过 n 位访客后的<strong>后验</strong>。</p>
+      <p class="step-kicker" data-i18n="s5k">第 5 步 · 先验的影响</p><h2 data-i18n="s5t">两个人先验不同，看了同一批数据，最后会不会意见一致？</h2><p class="explain" data-i18n-html="s5e">这一步要回答：先验是主观选的，它对结论的影响会不会一直存在？下面两个人看同一串访客（第 4 步那 400 位）。橙色的人事先认为大多数访客会点，先验集中在 0.7 附近；青色的人可以选两种：一种认为很少有人点，先验集中在 0.1 附近；另一种更极端，认定 θ 不可能超过 0.2，把 0.2 以上的先验权重设成 0。每个人都按第 4 步的方法更新。虚线是各自的先验，实线是看过 n 位访客后的<strong>后验</strong>。两个人只说结论、不说证据，会不会也走到一起，见<a class="xlink" href="../../../philosophy/reasoning/what-is-common-knowledge/#ch7">《公共知识是什么》第 7 章</a>。连一枚公平的硬币也能引起争论：睡美人醒来时，该信几分它是正面，见<a class="xlink" href="../../../philosophy/reasoning/are-we-living-in-a-simulation/#ch4">《我们是不是活在模拟世界里》第 4 章</a>。</p>
       <div class="stage"><canvas id="c5" role="img" data-i18n-aria="c5aria" aria-label="两种先验在同一批数据下的后验分布与后验均值轨迹"></canvas></div>
       <p class="legend"><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lg5A">先验偏高（集中在 0.7 附近）</span></span><span class="lg"><span class="sw sw-cyan"></span><span id="lg5B"></span></span><span class="lg"><span class="sw sw-dash"></span><span data-i18n="lg5Prior">虚线：各自的先验</span></span><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="lgTrue">模拟用的真值 θ = 0.3</span></span></p>
       <div class="controls"><label><span data-i18n="n5">已看的访客数 n</span><output id="n5v"></output><input id="n5" data-step="5" type="range" min="0" max="400" step="1" value="0"></label></div>
@@ -107,6 +107,10 @@
         <a class="xlink" href="../../../probability/inference/hypothesis-testing/#step2" data-i18n="lk2">假设检验第 2 步：p ≤ 0.05 的误判风险，回答的是另一个方向的条件概率 →</a>
         <a class="xlink" href="../../../probability/inference/statistical-inference/#step4" data-i18n="lk3">统计推断第 4 步：频率学派的置信区间，与本页可信区间对照 →</a>
         <a class="xlink" href="../../../probability/basics/probability-frequency/#step1" data-i18n="lk4">频率与概率第 1 步：转得越多，频率越稳定 →</a>
+        <a class="xlink" href="../../../probability/statistics/central-limit-theorem/#step0" data-i18n="lk5">中心极限定理第 0 步：很多个数取平均，平均值怎样变成钟形 →</a>
+        <a class="xlink" href="../../../signal/control/kalman/#step2" data-i18n="lk6">卡尔曼滤波第 2 步：这一轮的后验当下一轮的先验，一轮轮更新估计 →</a>
+        <a class="xlink" href="../../../probability/stochastic/monte-carlo/#step1" data-i18n="lk7">蒙特卡洛第 1 步：撒得够多，频率就露出概率的脸 →</a>
+        <a class="xlink" href="../../../atlas/?node=bayes&amp;view=list" data-i18n="lk8">知识地图：贝叶斯更新和哪些知识点相连 →</a>
       </div>
     </div></section>
   </main>
