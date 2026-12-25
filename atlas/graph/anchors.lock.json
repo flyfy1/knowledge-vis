@@ -717,6 +717,36 @@
     "step5": "d71fe952"
    }
   },
+  "biology/cells/membrane-transport/": {
+   "zh": {
+    "step6": "24c58ca6",
+    "step0": "f9a9e500",
+    "step7": "79d7163a",
+    "step1": "a5886dc8",
+    "step2": "283ed6ac",
+    "step3": "f4db454e",
+    "step8": "346dbf61",
+    "step9": "b2d932f9",
+    "step4": "851f8c5c",
+    "step10": "56f11fdb",
+    "step11": "783b620b",
+    "step5": "c38db434"
+   },
+   "en": {
+    "step6": "b7d9d427",
+    "step0": "73a9534c",
+    "step7": "f935a6f8",
+    "step1": "b514c6a9",
+    "step2": "40fb8872",
+    "step3": "7cf59ec9",
+    "step8": "ae7b4c22",
+    "step9": "cb123cd3",
+    "step4": "ea18c4dd",
+    "step10": "7adee49f",
+    "step11": "6c2705b6",
+    "step5": "cc34d175"
+   }
+  },
   "biology/ecology/energy-pyramid/": {
    "zh": {
     "step0": "d5715ce4",
