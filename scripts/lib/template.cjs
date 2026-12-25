@@ -254,6 +254,14 @@ function unrenderInline(html, ctx) {
   throw new TemplateError(`cannot express value of ${ctx.key} in Markdown`);
 }
 
+// The same without [[refs]]: links stay as written (parallel editions).
+function unrenderPlain(html, ctx) {
+  const lit = escapeInline(html);
+  const s = lit.replace(/<strong>([^<*\\]+)<\/strong>/g, '**$1**').replace(/<em>([^<*\\\s][^<*\\]*)<\/em>/g, '*$1*');
+  for (const x of [s, lit]) { try { if (renderInline(x, { ...ctx, refs: null, used: null }) === html) return x; } catch (e) { /* next */ } }
+  throw new TemplateError(`cannot express value of ${ctx.key} in Markdown`);
+}
+
 /* ───────── content file parser ─────────
  * Returns { front, blocks }. Block types: heading (level 1–3), para, list, break (a --- line: new prose column),
  * and ::: directives (strings, lab, diagram, html, footer) with { name, opts, entries | body }.
@@ -1121,6 +1129,12 @@ function buildEssay(dir, opts = {}) {
 }
 
 // Migrated pages = live pages in the registry whose directory has a page.json.
+// Parallel editions built from Markdown (page.json "standalone"): not registered, so --all finds them here.
+function standaloneDirs(root = REPO_ROOT) {
+  const base = path.join(path.resolve(root), 'variants', 'claude-code');
+  if (!fs.existsSync(base)) return [];
+  return [...fs.readdirSync(base).sort().map(s => path.join(base, s)), path.join(path.resolve(root), 'reader-privacy')].filter(isTemplateDir);
+}
 function migratedPages(root = REPO_ROOT) {
   const site = createSite(root);
   return site.pages.filter(p => site.isMigrated(p));
@@ -1128,8 +1142,8 @@ function migratedPages(root = REPO_ROOT) {
 
 module.exports = { mentions, markUrgent, dirSources, json,
   REPO_ROOT, LANGS, loadCopy, loadPagesConfig, createSite, pick, titleOf, resolveHref, relHref, resolveRef,
-  renderInline, codeSpans, unrenderInline, escapeInline, parseContent, parseAttrs, needsParaEscape, autoKey, i18nKeysIn,
-  fillLayout, buildEssay, migratedPages, TemplateError, esc, prefill, unprefill, scanLinks, scanBacklinks, isTemplateDir,
+  renderInline, codeSpans, unrenderInline, unrenderPlain, escapeInline, parseContent, parseAttrs, needsParaEscape, autoKey, i18nKeysIn,
+  fillLayout, buildEssay, migratedPages, standaloneDirs, TemplateError, esc, prefill, unprefill, scanLinks, scanBacklinks, isTemplateDir,
   compileLang, loadBindings,
   svgLabels, labelRoom, emWidth, plainText,
   CHROME_TEXT, srcLabel, hereLabel, shortName, provenanceLabel, siteNavIncludes, keyOwnFiles, cacheKeyFor, OWN_FILE, readJson, splitTrail, CJK, reEsc, RUNTIME, HAS_RUNTIME,
