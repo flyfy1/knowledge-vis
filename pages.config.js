@@ -539,6 +539,7 @@ window.KNOWLEDGE_ESSAYS = [
   "do-job-interviews-predict-performance",
   "how-canal-locks-work",
   "how-roman-aqueducts-worked",
+  "when-is-a-true-belief-knowledge",
   "scarcity-moves"
 ];
 
@@ -3943,6 +3944,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "乌鸦悖论是什么？“乌鸦都是黑的”和“不黑的都不是乌鸦”说的是一回事，那绿苹果也算证据吗？本文一步步画给你看，讲清亨佩尔、古德、奎因各自的回答，以及为什么东西是怎么找来的最要紧。", en: "The raven paradox in plain words: why a green apple seems to support “all ravens are black”, what Hempel, Good and Quine answered, and what is still disputed." },
     tags: [{ zh: "乌鸦悖论", en: "Raven Paradox" }, { zh: "证据与归纳", en: "Evidence & Induction" }, { zh: "科学哲学", en: "Philosophy of Science" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/what-is-the-raven-paradox/", created: "2026-12-25"
+  },
+  {
+    slug: "when-is-a-true-belief-knowledge",
+    title: { zh: "停了的钟也有对的时候：什么才算“知道”", en: "When Is a True Belief Knowledge? The Gettier Problem Explained" },
+    desc: { zh: "葛梯尔问题是什么？你相信一件事，理由充分，它也是真的，这就算“知道”吗？本文用停了的钟、口袋里的十枚硬币和假谷仓讲清楚，每个例子都演得出来，再看六十年来的补法各自卡在哪里，不同地方的人又怎么看。", en: "The Gettier problem explained simply: a stopped clock, ten coins and fake barns, why each fix meets a new counterexample, and what people around the world say." },
+    tags: [{ zh: "葛梯尔问题", en: "Gettier Problem" }, { zh: "知识论", en: "Theory of Knowledge" }, { zh: "思想实验", en: "Thought Experiments" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/when-is-a-true-belief-knowledge/", created: "2026-12-25"
   },
   {
     slug: "which-came-first-chicken-or-egg",

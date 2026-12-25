@@ -1,6 +1,7 @@
 {
   "slug": "when-is-a-true-belief-knowledge",
   "kind": "essay",
+  "status": "live",
   "created": "2026-12-25",
   "category": "philosophy",
   "subtopic": "reasoning",
@@ -31,7 +32,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261225a",
+  "version": "20261225b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；葛梯尔的论文、罗素的两处例子和各项问卷研究读的是原文，多数哲学家的观点是通过《斯坦福哲学百科全书》了解的，清单见 BRIEF.md，只读到摘要或转述的都有标明；模型由页面代码计算，并另行核对。本页不判断哪种补法对。没有经过真人专家审阅。",
     "en": "Written by Claude Code (claude-opus-5-6). Gettier’s paper, Russell’s examples and the main survey studies were read in the original; most philosophers’ views are given as the Stanford Encyclopedia of Philosophy reports them. BRIEF.md lists the sources and says where only an abstract or a second-hand account was read. The models are computed by the page’s own code and checked separately. The page does not say which repair is right. No human expert has reviewed it."

@@ -7354,6 +7354,21 @@
       "path": "history/technology/how-roman-aqueducts-worked/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "when-is-a-true-belief-knowledge": {
+      "developer": "Claude Code",
+      "edition": "claude-code-when-is-a-true-belief-knowledge-20261225",
+      "kind": "original",
+      "sourceRevision": "7f50962aa6c75e6df78e57d559b2f373b79a994c",
+      "previousSourceRevision": "7f50962aa6c75e6df78e57d559b2f373b79a994c",
+      "scope": {
+        "zh": "整篇长文从零编写：“知道”需要哪三个条件？；停了的钟碰巧对了，看它的人算知道时间吗？；1963 年，葛梯尔举了哪两个例子？；加一条“不许用假前提”，够不够？；假谷仓：什么都没推，什么都没看错，也会出事？；“换个世界也不会错”：敏感性和安全性是什么？；办法可靠，或者凭真本事，算不算知道？；换个地方的人，看法一样吗？；为什么像是怎么补也补不完？；截至 2026 年 12 月，还在争什么？；判断一条消息时，这有什么用？",
+        "en": "Whole essay written from scratch: What three things does knowing seem to need?; If a stopped clock is right by luck, do you know the time?; What are Gettier’s two examples?; Is it enough to ban false steps?; What are fake barns, and why do they matter?; What are sensitivity and safety?; Is a reliable method enough, or real skill?; Do people everywhere see it the same way?; Why does every fix seem to fail?; What is still disputed, as of December 2026?; How does this help when you hear a claim?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/reasoning/when-is-a-true-belief-knowledge/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

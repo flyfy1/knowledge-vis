@@ -105,7 +105,7 @@ s2lrPos: 预置：阳性 LR+ = 10
 s2lrNeg: 预置：阴性 LR− ≈ 0.11
 :::
 
-log 赔率还有个名字叫**证据权重**（weight of evidence）：LR = 10 值 +1，LR = 100 值 +2，LR = 0.1 值 −1。证据在这里第一次可以「称重」、可以相加——第 3 步就靠它连乘。一只黑乌鸦和一个绿苹果，对“乌鸦都是黑的”各有多重，见[[what-is-the-raven-paradox#ch4|《乌鸦悖论是什么》第 4 章]]。 {#s2hint .hint}
+log 赔率还有个名字叫**证据权重**（weight of evidence）：LR = 10 值 +1，LR = 100 值 +2，LR = 0.1 值 −1。证据在这里第一次可以「称重」、可以相加——第 3 步就靠它连乘。一只黑乌鸦和一个绿苹果，对“乌鸦都是黑的”各有多重，见[[what-is-the-raven-paradox#ch4|《乌鸦悖论是什么》第 4 章]]。听到一条消息时怎么用这一步，见[[when-is-a-true-belief-knowledge#ch11|《什么才算“知道”》第 11 章]]。 {#s2hint .hint}
 
 ::: strings
 s2ro: 先验 {p0} → 赔率 <span>{o0}</span>（log₁₀ 赔率 {l0}）· × LR {lr} → 后验赔率 <span>{o1}</span>（log₁₀ 赔率 {l1}）→ 后验概率 <span>{p1}</span>

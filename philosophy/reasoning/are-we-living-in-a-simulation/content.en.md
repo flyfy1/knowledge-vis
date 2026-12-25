@@ -449,7 +449,7 @@ d2: How many such minds are there?
 
 The first three only need the case to be possible. The simulation argument needs more: it tries to give a reason to think the case might be common. That’s why Bostrom insists that his is not a skeptical argument. It trusts what we know about computers and physics, and starts from there.
 
-There is something awkward in that. If we are in a simulation, everything we know about computers comes from inside it. Why should it tell us about the outside? Bostrom’s answer splits the cases. If we aren’t in a simulation, our knowledge is sound and the argument goes through. If we are, (3) is already true. {.take}
+There is something awkward in that. If we are in a simulation, everything we know about computers comes from inside it. Why should it tell us about the outside? Bostrom’s answer splits the cases. If we aren’t in a simulation, our knowledge is sound and the argument goes through. If we are, (3) is already true. If you can’t rule out being fooled, do you still know that you have hands? See [[when-is-a-true-belief-knowledge#ch6|When Is a True Belief Knowledge?, chapter 6]]. {.take}
 
 ## Does “I am a brain in a vat” refute itself? {#ch8}
 

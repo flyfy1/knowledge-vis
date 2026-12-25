@@ -534,7 +534,7 @@ Two traditions think that the question is too narrow from the start.
 
 **Care ethics** begins with relationships. In 1982 the psychologist Carol Gilligan described how two children answered a question: a man’s wife is dying and he can’t afford the drug, so should he steal it? Jake, a boy, treated it as a sum in which life outweighs property. Amy, a girl, kept asking. Could he talk to the druggist again? Could he borrow the money? If he goes to prison, who will look after his wife? Gilligan’s point was that Amy had understood perfectly well. She saw a web of relationships where Jake saw a choice of two. Gilligan later stressed that this is a human voice and not only a female one. No agreed answer from care ethics to the trolley problem was found for this page, so none is made up here. Critics say that care ethics gives too little guidance when claims conflict.
 
-The safest use of a thought experiment is to **raise a question**, not to announce an answer. “What is the difference between these two?” is a good question. “So what kind of person are you?” asks too much of it. {.take}
+The safest use of a thought experiment is to **raise a question**, not to announce an answer. “What is the difference between these two?” is a good question. “So what kind of person are you?” asks too much of it. For whether people in many countries judge one and the same story alike, see [[when-is-a-true-belief-knowledge#ch8|When Is a True Belief Knowledge?, chapter 8]]. {.take}
 
 ## Who writes the rules for machines? The frontier in December 2026 {#ch10}
 
