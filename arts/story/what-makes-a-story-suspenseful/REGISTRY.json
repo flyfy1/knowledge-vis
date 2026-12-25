@@ -35,7 +35,7 @@
       "id": "suspense-as-belief-variance",
       "anchor": "#ch2",
       "title": {
-        "zh": "悬念：判断将要摆动多少",
+        "zh": "判断将要摆动多少",
         "en": "Suspense as the variance of beliefs to come"
       },
       "desc": {
@@ -44,12 +44,10 @@
       },
       "aliases": {
         "zh": [
-          "悬念",
           "悬念是什么意思",
           "悬念的定义"
         ],
         "en": [
-          "suspense",
           "suspense definition",
           "what is suspense"
         ]
@@ -156,6 +154,7 @@
           "剧透会毁掉故事吗"
         ],
         "en": [
+          "spoilers",
           "do spoilers ruin stories",
           "do spoilers ruin the experience",
           "spoiler paradox"
@@ -178,12 +177,10 @@
       },
       "aliases": {
         "zh": [
-          "悬念研究前沿",
-          "悬念的悖论"
+          "悬念研究前沿"
         ],
         "en": [
-          "suspense research 2026",
-          "paradox of suspense"
+          "suspense research 2026"
         ]
       },
       "relatedPages": [

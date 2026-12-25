@@ -67,7 +67,7 @@ flipBtn: Flip four coins (wait for "all heads")
 newSeed: New seed
 :::
 
-Three anchors are enough: p = 1/2 → 1 bit, p = 1/8 → 3 bits, p = 1 → 0. This is where the unit "bit" comes from: the surprise of one fair coin flip is exactly one unit. {#s1hint .hint}
+Three anchors are enough: p = 1/2 → 1 bit, p = 1/8 → 3 bits, p = 1 → 0. This is where the unit "bit" comes from: the surprise of one fair coin flip is exactly one unit. Research on stories also measures surprise in another way, by how far your estimate has moved; see [[what-makes-a-story-suspenseful#ch2|What Makes a Story Suspenseful?, chapter 2]]. {#s1hint .hint}
 
 ::: strings
 dash: —

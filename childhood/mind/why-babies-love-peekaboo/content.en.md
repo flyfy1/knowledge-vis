@@ -96,7 +96,7 @@ If the face always returns on beat 3, the surprise is down to {=ch1.reg} bits af
 
 For peekaboo the evidence does not all point one way. In 1966 W. R. Charlesworth had 80 babies of five to nineteen months watch a cloth face pop out from behind a screen. When it always came out on the same side, they stopped playing sooner. When there was no telling which side, they kept going longest. Yet how long they kept going had nothing to do with how pleased they looked (abstract, with details from Fernald and O'Neill). This experiment measured **how long babies will play**, the 1989 one **how much they smile**, and the two need not agree. So “the best fun lies in between” is still a **hypothesis**. In one of these experiments babies played longer the harder it was to guess; in the other they smiled more when nothing had changed. Neither found a peak in the middle.
 
-Surprise is not laughter. The model can compute the first and not the second. A baby's smile also depends on who is there, how lively the game is and how sleepy the baby is, and the model has none of that. {.take}
+Surprise is not laughter. The model can compute the first and not the second. A baby's smile also depends on who is there, how lively the game is and how sleepy the baby is, and the model has none of that. For how seeing what you expected differs from being in suspense, see [[what-makes-a-story-suspenseful#ch3|What Makes a Story Suspenseful?, chapter 3]]. {.take}
 
 ## Does hidden mean gone? {#ch2}
 

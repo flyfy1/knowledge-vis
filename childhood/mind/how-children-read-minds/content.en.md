@@ -99,7 +99,7 @@ There is only one rule: a belief changes when its owner sees the move. That is m
 
 Put Mimi at the window and move the ball again. She knows where it is, but Bo thinks she doesn't. “He thinks that she thinks” is called a **second-order belief**. For how high such layers can be stacked, see [[what-is-common-knowledge#ch8|Chapter 8 of “What Is Common Knowledge?”]].
 
-When a story has only two places, a guess is right half the time. One right answer doesn't show that a child understands, and one wrong answer doesn't show that they don't. {.take}
+When a story has only two places, a guess is right half the time. One right answer doesn't show that a child understands, and one wrong answer doesn't show that they don't. When the listener knows something that a character doesn't, that can also create suspense; see [[what-makes-a-story-suspenseful#ch7|What Makes a Story Suspenseful?, chapter 7]]. {.take}
 
 ## At what age do children pass the false-belief test? {#ch2}
 

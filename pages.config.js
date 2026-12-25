@@ -218,7 +218,8 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "colour", name: { zh: "色彩", en: "Colour" } },
     { id: "visual", name: { zh: "绘画与图像", en: "Pictures & Drawing" } },
     { id: "craft", name: { zh: "工艺", en: "Craft" } },
-    { id: "architecture", name: { zh: "建筑", en: "Architecture" } }
+    { id: "architecture", name: { zh: "建筑", en: "Architecture" } },
+    { id: "story", name: { zh: "故事", en: "Story" } }
   ]
 };
 
@@ -529,6 +530,7 @@ window.KNOWLEDGE_ESSAYS = [
   "is-sign-language-universal",
   "how-cancer-starts",
   "how-green-screen-works",
+  "what-makes-a-story-suspenseful",
   "scarcity-moves"
 ];
 
@@ -2512,6 +2514,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "节拍是你心里均匀的脉搏，节奏是声音实际落下的位置，两者错开一点，人就想动。从一下一下的拍子讲到拍号、切分、复节奏和摇摆，再看跟拍误差、想动的实验、会打拍子的动物和各地的数拍法。八个可以听、也可以静音看的模型。", en: "The beat is the even pulse you feel; the rhythm is where sounds fall. Hear time signatures, syncopation, polyrhythm and swing, and why music moves us." },
     tags: [{ zh: "节奏", en: "Rhythm" }, { zh: "节拍与拍号", en: "Metre and Time Signatures" }, { zh: "切分音", en: "Syncopation" }, { zh: "音乐心理学", en: "Music Psychology" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "music", stage: "senior", status: "live", path: "arts/music/why-rhythm-moves-us/", created: "2026-12-24"
+  },
+  {
+    slug: "what-makes-a-story-suspenseful",
+    title: { zh: "悬念是怎么造出来的？剧透会毁掉故事吗", en: "What Makes a Story Suspenseful, and Do Spoilers Ruin It?" },
+    desc: { zh: "悬念是什么意思？它不等于“不知道”，而是心里的判断马上就要动了。这篇讲悬念和惊讶的区别、桌子底下的炸弹、“且听下回分解”，以及剧透实验到底发现了什么。五个可以动手的模型。", en: "What makes a story suspenseful? Not ignorance, but a belief about to move. Try five models, and see what experiments found when readers were given spoilers." },
+    tags: [{ zh: "故事", en: "Storytelling" }, { zh: "写作", en: "Writing" }, { zh: "概率", en: "Probability" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "story", stage: "senior", status: "live", path: "arts/story/what-makes-a-story-suspenseful/", created: "2026-12-25"
   },
   {
     slug: "how-a-camera-makes-a-picture",

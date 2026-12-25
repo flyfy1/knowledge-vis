@@ -7219,6 +7219,21 @@
       "path": "arts/film/how-green-screen-works/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-makes-a-story-suspenseful": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-makes-a-story-suspenseful-20261225",
+      "kind": "original",
+      "sourceRevision": "c2cfe064e3218f72a4c0d6fde23348ddf03c4bb7",
+      "previousSourceRevision": "c2cfe064e3218f72a4c0d6fde23348ddf03c4bb7",
+      "scope": {
+        "zh": "整篇长文从零编写：悬念和惊讶有什么区别？；“还不知道”能写成一个数吗？；知道结局了，为什么还会紧张？；胜负五五开时最有悬念吗？；反转该放在哪儿？；剧透会毁掉故事吗？；定时炸弹：该告诉观众，还是瞒着？；为什么每回都断在最要紧的地方？；比赛为什么好看？；截至 2026 年 12 月，还有什么不清楚？；自己写一段，怎么检查有没有悬念？",
+        "en": "Whole essay written from scratch: What is the difference between suspense and surprise?; Can “I don't know yet” be a number?; Why does it still grip you when you know the ending?; Is there most suspense when the odds are even?; Where should a plot twist go?; Do spoilers ruin a story?; The bomb under the table: tell the audience, or keep it secret?; Why does every episode stop at the worst moment?; Why is sport exciting to watch?; What is still unknown in December 2026?; How do you check a scene of your own for suspense?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/story/what-makes-a-story-suspenseful/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

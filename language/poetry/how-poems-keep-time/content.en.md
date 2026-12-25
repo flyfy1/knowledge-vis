@@ -394,7 +394,7 @@ Go back to the model in Chapter 6 and choose "Yellow Crane Tower". In &#x9EC4;&#
 
 After the rules had settled, some poets still wrote bent lines on purpose, because they liked the roughness.
 
-To say that a break "expresses" something is one reading, and hard to prove. The poet may simply have needed that word. {.take}
+To say that a break "expresses" something is one reading, and hard to prove. The poet may simply have needed that word. Stories work on expectation too, but through what you don't know yet; see [[what-makes-a-story-suspenseful#ch2|What Makes a Story Suspenseful?, chapter 2]]. {.take}
 
 ## How often does ordinary speech fall into metre by accident? {#ch8}
 
