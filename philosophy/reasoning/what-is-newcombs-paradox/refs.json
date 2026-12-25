@@ -1,0 +1,85 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "what-is-newcombs-paradox",
+ "refs": [
+  {
+   "from": "ch3.p2",
+   "to": "is-pascals-wager-a-good-bet",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "expected-value",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "prisoners-dilemma",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch6.limit",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "what-consciousness-is",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.w3",
+   "to": "is-time-travel-possible",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch7.p6",
+   "to": "what-computers-cannot-compute",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "game-theory",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "what-is-the-trolley-problem",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "are-we-living-in-a-simulation",
+   "anchor": "ch4"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "prisoners-dilemma",
+  "expected-value",
+  "game-theory",
+  "how-we-know-what-causes-what",
+  "what-computers-cannot-compute"
+ ],
+ "bindings": [
+  "ch4.one50",
+  "ch4.both50",
+  "ch4.one60",
+  "ch4.both60",
+  "ch4.one99",
+  "ch4.both99",
+  "ch4.even",
+  "ch6.gap50",
+  "ch6.gap100"
+ ]
+}
