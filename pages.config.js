@@ -511,6 +511,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-food-goes-bad",
   "what-blood-pressure-means",
   "why-teeth-decay",
+  "why-we-change-the-clocks",
   "scarcity-moves"
 ];
 
@@ -3964,6 +3965,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "占便宜明明更划算，为什么多数人多数时候不这么做？从囚徒困境、以牙还牙讲到名声、公共品实验、惩罚和公地悲剧，配六个可以动手的模型，也说清哪些实验没能重复出来。", en: "Why do strangers cooperate when cheating pays? Tit for tat, reputation, public goods games, punishment and the tragedy of the commons, with six models to try." },
     tags: [{ zh: "社会", en: "Society" }, { zh: "合作", en: "Cooperation" }, { zh: "博弈论", en: "Game Theory" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "cooperation", stage: "senior", status: "live", path: "society/cooperation/why-strangers-cooperate/", created: "2026-12-23"
+  },
+  {
+    slug: "why-we-change-the-clocks",
+    title: { zh: "为什么要实行夏令时？中国为什么取消了？", en: "Daylight Saving Time: Why Do We Change the Clocks?" },
+    desc: { zh: "夏令时是什么意思，是不是富兰克林或农民想出来的，到底省不省电，中国 1986 年实行、1992 年停掉的原因，还有截至 2026 年 12 月各国改到哪一步，一篇讲清。", en: "Why we have daylight saving time, whether Franklin or farmers started it, if it saves electricity, why China stopped, and where each country stands in 2026." },
+    tags: [{ zh: "夏令时", en: "Daylight Saving Time" }, { zh: "时间", en: "Time" }, { zh: "公共政策", en: "Public Policy" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "cooperation", stage: "senior", status: "live", path: "society/cooperation/why-we-change-the-clocks/", created: "2026-12-24"
   },
   {
     slug: "why-the-rich-get-richer",

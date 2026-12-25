@@ -20,14 +20,14 @@
       "id": "daylight-saving-time", "anchor": "#ch1",
       "title": { "zh": "夏令时改了什么", "en": "What daylight saving time changes" },
       "desc": { "zh": "白天的长度不变；把钟拨快一小时，等于让所有人早起一小时，把早晨的光挪到傍晚。", "en": "The day stays as long as it was. Setting the clock forward gets everyone up an hour earlier and moves light from morning to evening." },
-      "aliases": { "zh": ["夏令时", "夏时制", "夏令时是什么意思", "冬令时"], "en": ["daylight saving time", "daylight savings time", "summer time", "why do we have daylight savings time", "why do we change the clocks", "spring forward fall back"] },
+      "aliases": { "zh": ["夏令时", "夏时制", "夏令时是什么意思", "冬令时"], "en": ["daylight saving time", "daylight savings time", "summer time", "spring forward fall back"] },
       "relatedPages": ["seasons-orbit", "latitude-longitude", "day-night-rotation"]
     },
     {
       "id": "dst-origins", "anchor": "#ch2",
       "title": { "zh": "夏令时是谁想出来的", "en": "Who came up with daylight saving time" },
       "desc": { "zh": "富兰克林写的是玩笑，没有提拨钟；赫德森和威利特提了方案；1916 年德国为了省燃料先实行。美国农民当年反对它。", "en": "Franklin wrote a joke with no clocks in it; Hudson and Willett made the proposals; Germany acted first, in 1916, to save fuel. American farmers were against it." },
-      "aliases": { "zh": ["夏令时的由来", "富兰克林 夏令时", "夏令时是谁发明的"], "en": ["who invented daylight saving time", "Benjamin Franklin daylight saving", "daylight saving time farmers", "William Willett", "George Hudson"] },
+      "aliases": { "zh": ["夏令时的由来", "富兰克林 夏令时", "夏令时是谁发明的"], "en": ["who invented daylight saving time", "Benjamin Franklin daylight saving", "William Willett", "George Hudson"] },
       "relatedPages": ["how-calendars-keep-time"]
     },
     {
@@ -41,21 +41,21 @@
       "id": "social-clock-vs-sun", "anchor": "#ch6",
       "title": { "zh": "跟着钟，还是跟着太阳", "en": "Living by the clock or by the sun" },
       "desc": { "zh": "起得晚的人多得傍晚的光，起得早的人拿早晨去换；春天拨钟后的车祸和心脏病发作，大研究里的影响比小研究小得多。", "en": "Late risers gain evening light and early risers swap morning for evening; effects on crashes and heart attacks are much smaller in large studies than in small ones." },
-      "aliases": { "zh": ["社会时间和太阳时间", "夏令时对健康的影响", "夏令时 心脏病"], "en": ["social clock", "daylight saving time heart attacks", "daylight saving time accidents", "is daylight saving time bad for you"] },
+      "aliases": { "zh": ["社会时间和太阳时间", "夏令时对健康的影响", "夏令时 心脏病"], "en": ["social clock", "daylight saving time heart attacks", "daylight saving time accidents"] },
       "relatedPages": ["what-sleep-does", "how-to-read-a-medical-study"]
     },
     {
       "id": "china-summer-time", "anchor": "#ch7",
       "title": { "zh": "中国的夏时制，1986 到 1991", "en": "China’s summer time, 1986 to 1991" },
       "desc": { "zh": "全国统一用北京时间，南方和西部省不到电，又添不便，1992 年国务院办公厅通知暂停。", "en": "With one clock for the whole country, the south and west saved nothing and it caused trouble, so the State Council’s office suspended it in 1992." },
-      "aliases": { "zh": ["中国夏令时", "中国夏令时为什么取消了", "中国哪年实行夏令时", "北京夏令时"], "en": ["China daylight saving time", "why doesn’t China use daylight saving time", "Beijing summer time"] },
+      "aliases": { "zh": ["中国为什么取消夏令时", "中国夏令时", "中国夏令时为什么取消了", "中国哪年实行夏令时", "北京夏令时"], "en": ["China daylight saving time", "why doesn’t China use daylight saving time", "Beijing summer time"] },
       "relatedPages": ["latitude-longitude"]
     },
     {
       "id": "dst-frontier", "anchor": "#ch10",
       "title": { "zh": "各国改到哪一步了（2026 年 12 月）", "en": "Where each country stands (December 2026)" },
       "desc": { "zh": "53 个联合国会员国 2027 年仍会拨钟；加拿大几个省停在夏令时，欧盟的提案和美国的法案都还没有结果。", "en": "53 UN members will still change clocks in 2027; several Canadian provinces stopped on summer time, and the EU proposal and the US bill are both undecided." },
-      "aliases": { "zh": ["哪些国家实行夏令时", "永久夏令时", "欧盟取消夏令时"], "en": ["which countries use daylight saving time", "permanent daylight saving time", "permanent standard time", "Sunshine Protection Act", "will daylight saving time end"] },
+      "aliases": { "zh": ["哪些国家实行夏令时", "欧盟取消夏令时"], "en": ["which countries use daylight saving time", "Sunshine Protection Act", "will daylight saving time end"] },
       "relatedPages": ["why-a-few-firms-win"]
     }
   ],

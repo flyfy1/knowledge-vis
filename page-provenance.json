@@ -6948,6 +6948,21 @@
       "path": "earth/astronomy/cosmology-expansion/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)"
+    },
+    "why-we-change-the-clocks": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-we-change-the-clocks-20261224",
+      "kind": "original",
+      "sourceRevision": "286222ab27fc0e99ff0c4d1c755b69d9e7663e10",
+      "previousSourceRevision": "286222ab27fc0e99ff0c4d1c755b69d9e7663e10",
+      "scope": {
+        "zh": "整篇长文从零编写：夏令时到底改了什么？；是谁想出来的，真的是富兰克林吗？；为什么从战争开始？；夏令时真的省电吗？；为什么赤道附近的国家不用夏令时？；为什么有的人喜欢夏令时，有的人讨厌？；中国为什么试过夏令时，又取消了？；全年夏令时，还是全年标准时间：各会怎样？；大家都想停，为什么停不下来？；截至 2026 年 12 月，各国改到哪一步了？；换时间那天，日程怎么才不出错？",
+        "en": "Whole essay written from scratch: What does daylight saving time actually change?; Who came up with it? Was it really Benjamin Franklin?; Why did it begin with a war?; Does daylight saving time save electricity?; Why don’t countries near the equator use it?; Why do some people like it and others hate it?; Why did China try it and then stop?; Permanent daylight saving time or permanent standard time: what would change?; If so many people want to stop, why hasn’t it stopped?; Where does each country stand? (December 2026); How do you get dates and meetings right when the clocks change?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/cooperation/why-we-change-the-clocks/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

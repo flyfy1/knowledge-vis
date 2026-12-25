@@ -237,7 +237,7 @@ dl7b: "9 h 44 min"
 dl7c: "14 h 16 min"
 :::
 
-These are geometric values. The air bends sunlight a little and the Sun is not a point, so published day lengths are several minutes longer, and more than that near the poles. {#dlp .explain}
+These are geometric values. The air bends sunlight a little and the Sun is not a point, so published day lengths are several minutes longer, and more than that near the poles. Some countries move the extra light of summer mornings to the evening by changing the clock; see [[why-we-change-the-clocks#ch1|Why Do We Change the Clocks?, chapter 1]]. {#dlp .explain}
 
 ::: strings
 m3: "Apr"
