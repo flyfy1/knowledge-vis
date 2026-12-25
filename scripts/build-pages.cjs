@@ -119,7 +119,7 @@ function printBudgets(rel, dir, res) {
   for (const e of res.errors) console.error(`ERROR ${rel}: ${e}`);
 }
 // a page's own code that ends the process (process.exit in a model) must not look like a passed check
-if (isMainThread) process.on('exit', code => { if (!finished && !code) { console.error('ERROR the build ended before its last page'); process.exitCode = 1; } });
+if (isMainThread) process.on('exit', code => { if (!finished) { console.error(`ERROR the build ended before its last page (exit ${code}): the code of a page may have called process.exit`); if (!code) process.exitCode = 1; } });
 if (!isMainThread) parentPort.on('message', dir => { if (dir == null) parentPort.close(); else parentPort.postMessage(onePage(dir)); });
 else if (CHECK && !PRINT && THREADS > 1 && dirs.length > 8) inThreads(THREADS).then(finish, e => { finished = true; console.error('ERROR ' + (e.stack || e.message)); process.exit(1); });
 else finish(dirs.reduce((n, dir) => { const r = onePage(dir); print(r); return n + r.failed; }, 0));
