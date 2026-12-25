@@ -1,0 +1,112 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-people-are-taller-than-before",
+ "refs": [
+  {
+   "from": "ch1.p6",
+   "to": "why-we-age",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "how-genes-become-traits",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch2.v1",
+   "to": "how-evolution-works",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p10",
+   "to": "regression-correlation",
+   "anchor": "step5"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "binomial-normal",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "how-an-economy-is-measured",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "why-some-countries-got-rich",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "how-genes-become-traits",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "why-fewer-babies",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "why-farming-began",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "why-the-industrial-revolution-started-in-britain",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.p8",
+   "to": "numbers-lie",
+   "anchor": "c3"
+  },
+  {
+   "from": "ch10.o4",
+   "to": "why-the-industrial-revolution-started-in-britain",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.o4",
+   "to": "what-the-black-death-changed",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "how-to-read-a-medical-study",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-genes-become-traits",
+  "why-we-age",
+  "how-an-economy-is-measured",
+  "how-we-know-what-causes-what",
+  "why-farming-began",
+  "numbers-lie",
+  "why-the-industrial-revolution-started-in-britain"
+ ],
+ "bindings": [
+  "ch2.even",
+  "ch3.m100",
+  "ch3.m10k",
+  "ch3.hi0",
+  "ch3.hi",
+  "ch5.lead",
+  "ch5.none",
+  "ch5.real",
+  "ch6.now",
+  "ch6.han",
+  "ch7.a",
+  "ch7.b",
+  "ch7.d",
+  "ch7.one"
+ ]
+}

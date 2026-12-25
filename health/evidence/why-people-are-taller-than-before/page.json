@@ -1,0 +1,32 @@
+{
+  "slug": "why-people-are-taller-than-before",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "category": "health",
+  "subtopic": "evidence",
+  "stage": "senior",
+  "path": "health/evidence/why-people-are-taller-than-before/",
+  "tags": [
+    { "zh": "身高", "en": "Height" },
+    { "zh": "遗传率", "en": "Heritability" },
+    { "zh": "生活水平", "en": "Living Standards" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261225a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；数字逐条查过来源（部分为摘要或转引，见 BRIEF.md），模型的设定和检验也写在那里。没有医生审阅过。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; figures were checked against sources (some in abstract or second-hand, see BRIEF.md), which also records the models' settings and tests. No doctor has reviewed it."
+  },
+  "dynamicKeys": {
+    "u": ["cm", "pct", "n", "gen", "band", "pm"],
+    "ch1.set": ["fin", "gbr", "kor", "chn", "jpn", "irn", "ind", "uga", "w", "m"],
+    "ch1.say": ["start", "fast", "slow", "flat", "dip", "down"],
+    "ch2.say": ["env", "genes", "mix", "against", "over"],
+    "ch3.say": ["same", "up"],
+    "ch5.say": ["mild", "large", "huge"],
+    "ch7.say": ["one", "some", "many"],
+    "ch8.say": ["all", "over", "under", "luck"]
+  }
+}

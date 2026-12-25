@@ -1,0 +1,93 @@
+{
+  "slug": "why-people-are-taller-than-before",
+  "path": "health/evidence/why-people-are-taller-than-before/",
+  "category": "health",
+  "subtopic": "evidence",
+  "stage": "senior",
+  "title": {
+    "zh": "现在的人为什么比以前高？",
+    "en": "Why Are People Taller Than in the Past?"
+  },
+  "desc": {
+    "zh": "一百年里，很多国家的人平均高了十厘米上下，基因却来不及变这么多。身高是遗传的，这话为什么也没错？是吃得好还是病得少？荷兰人为什么高，古人的“八尺”是多高，为什么有的地方又变矮了？配六个可以动手的模型。",
+    "en": "Why are people taller now than 100 years ago if height is genetic? Food, childhood illness, why the Dutch are so tall, and why some places got shorter again."
+  },
+  "tags": [
+    { "zh": "身高", "en": "Height" },
+    { "zh": "遗传率", "en": "Heritability" },
+    { "zh": "生活水平", "en": "Living Standards" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "secular-height-trend",
+      "anchor": "#ch1",
+      "title": { "zh": "身高的长期增长", "en": "The secular trend in height" },
+      "desc": {
+        "zh": "1896 到 1996 年出生的人里，多数国家的平均身高涨了几厘米到十几厘米；涨多少、何时停各国不同，有的后来又降了。",
+        "en": "Between people born in 1896 and in 1996 average height rose by a few to some fifteen centimetres in most countries; when it stopped differs, and in some it fell again."
+      },
+      "aliases": {
+        "zh": ["现在的人为什么比以前高", "平均身高变化", "人类为什么越来越高", "身高的长期趋势", "荷兰人为什么那么高"],
+        "en": ["why are people taller now", "why are people getting taller", "secular trend in height", "average height 100 years ago", "why are Dutch people so tall"]
+      },
+      "relatedPages": ["how-genes-become-traits", "why-we-age"]
+    },
+    {
+      "id": "height-as-living-standard",
+      "anchor": "#ch3",
+      "title": { "zh": "平均身高是生活水平的一把尺子", "en": "Average height as a gauge of living standards" },
+      "desc": {
+        "zh": "一个人的身高说明不了什么；很多人的平均把个人的高低抵消掉，留下大家共同经历的童年：吃得够不够，病得多不多。",
+        "en": "One person's height says little; an average over many cancels the private ups and downs and leaves the childhood they shared: how well fed, how often ill."
+      },
+      "aliases": {
+        "zh": ["身高与生活水平", "人体测量史", "生物生活水准"],
+        "en": ["anthropometric history", "biological standard of living", "height and living standards"]
+      },
+      "relatedPages": ["how-an-economy-is-measured", "how-we-know-what-causes-what"]
+    },
+    {
+      "id": "stature-from-bones",
+      "anchor": "#ch7",
+      "title": { "zh": "用大腿骨推算身高", "en": "Estimating height from a thigh bone" },
+      "desc": {
+        "zh": "骨长代入回归公式得出身高，单个人误差约 3.5 厘米；多挖骨头能消掉随机误差，消不掉选错公式的偏差。",
+        "en": "A regression formula turns bone length into height, give or take about 3.5 cm for one person; more bones cancel random error, not the bias of a wrong formula."
+      },
+      "aliases": {
+        "zh": ["古人身高一般多少", "古人身高怎么推算", "股骨推算身高", "八尺是多高"],
+        "en": ["how tall were people in ancient times", "stature estimation from femur", "height from bones"]
+      },
+      "relatedPages": ["why-farming-began"]
+    },
+    {
+      "id": "truncated-height-sample",
+      "anchor": "#ch8",
+      "title": { "zh": "征兵册里少了谁", "en": "Who is missing from army height records" },
+      "desc": {
+        "zh": "最低标准挡掉矮的人，平均被抬高；志愿兵里高个子可能不来，平均被压低。人没变，册子上的平均也会变。",
+        "en": "A minimum height removes short men and raises the average; if tall men stay away, volunteer records fall. The average can change while the population does not."
+      },
+      "aliases": {
+        "zh": ["截断样本", "工业革命时期身高下降", "征兵身高选择偏差"],
+        "en": ["truncated sample", "industrialization puzzle", "antebellum puzzle", "selection bias in military heights"]
+      },
+      "relatedPages": ["numbers-lie", "why-the-industrial-revolution-started-in-britain"]
+    },
+    {
+      "id": "height-history-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "身高史还在争什么：前沿", "en": "Open questions in the history of height" },
+      "desc": {
+        "zh": "食物和疾病各占多少，工业化时的下降有多大，最近的停顿是不是上限，到 2026 年 12 月都没有定论。",
+        "en": "How much was food and how much illness, how large the fall during industrialisation was, and whether the recent standstill is a ceiling: all open in December 2026."
+      },
+      "aliases": {
+        "zh": ["人类身高有极限吗", "人会一直长高吗"],
+        "en": ["will humans keep getting taller", "is there a limit to human height"]
+      },
+      "relatedPages": []
+    }
+  ]
+}
