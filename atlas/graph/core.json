@@ -356,7 +356,7 @@
     "en": "A vector is an ordered collection of numbers. A matrix maps vectors while preserving addition and scalar multiplication."
    },
    "formula": "v ↦ Av",
-   "source": "../math/linear-algebra/eigenvectors/#step1"
+   "source": "../math/linear-algebra/vectors/#step0"
   },
   {
    "id": "eigen",
@@ -590,7 +590,7 @@
     "en": "Use probabilities to describe possible outcomes and uncertainty: 100 coin flips land heads about 50 times, yet a single flip stays unpredictable — probability speaks of long-run frequency, not a guarantee for one trial. Model probabilities must still be checked against observed evidence, never confused with it."
    },
    "formula": "0 ≤ P(A) ≤ 1",
-   "source": "../probability/inference/bayes-updating/#step0"
+   "source": "../probability/basics/probability-frequency/#step1"
   },
   {
    "id": "bayes",
@@ -835,7 +835,7 @@
     "en": "Working backwards from readings to the true value: end-point readings, scales and repeats all carry error, so an estimate is always \"value ± uncertainty\". Uncertainty is not a mistake — it honestly marks how far this ruler can be trusted; averaging repeats shrinks it like 1/√n."
    },
    "formula": "x̂ = x ± Δx",
-   "source": "../chemistry/solutions/titration-curves/#step4"
+   "source": "../probability/inference/statistical-inference/#step1"
   },
   {
    "id": "velocity-vt",

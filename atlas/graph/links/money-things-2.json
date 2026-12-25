@@ -1,0 +1,2331 @@
+{
+ "schema": 1,
+ "package": "money-things-2",
+ "links": [
+  {
+   "edge": "three-statement-articulation:gdp-three-ways",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两边都要对上",
+     "en": "Both must balance"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一家店的三张表必须对得上。一个国家的账也能从生产、支出、收入三面算，那里算出同一个数。",
+     "en": "A shop’s three statements must match. A country’s totals can be tallied three ways; there, all give one number."
+    },
+    "to": {
+     "zh": "一笔交易怎样同时改动两处，账还对得上？那里用一家咖啡烘焙店的十笔交易接起三张表。",
+     "en": "How can one deal change two places and still balance? There, ten coffee-roastery deals link the three statements."
+    }
+   }
+  },
+  {
+   "edge": "spending-is-income:gdp-three-ways",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "花出去的钱就是别人收进来的钱。那里用农场、面粉厂和面包店算三遍，得到同一个总数。",
+     "en": "Money spent is someone else’s income. There, a farm, a flour mill and a bakery are counted, and the total is the same."
+    },
+    "to": {
+     "zh": "支出和收入为什么总是相等？那里有个封闭的小镇，看得见钱从一个人手里转到另一个人手里。",
+     "en": "Why do spending and income always match? There, watch money pass from hand to hand in a closed little town."
+    }
+   }
+  },
+  {
+   "edge": "user-cost-price-to-rent:cpi-oer-hedonic-core",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "自己住的房子也有一笔“房租”。算物价时怎么处理它？那里看统计局用什么办法去估。",
+     "en": "Living in your own home also comes with a ‘rent’. How is it counted in prices? There, see how statisticians estimate it."
+    },
+    "to": {
+     "zh": "没付出去的房租，为什么也要算？那里把占住的钱、税和维修一项项加起来。",
+     "en": "Why count rent never paid? There, the money tied up, tax and upkeep are added up one by one."
+    }
+   }
+  },
+  {
+   "edge": "availability-representativeness:cpi-oer-hedonic-core",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "体感不等于平均",
+     "en": "Feeling is not the average"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "觉得东西涨得比公布的快，不一定是记忆出错。那里换一个人的花钱比例，就差出近 3 个百分点。",
+     "en": "Feeling prices rise faster than published is not always a memory error. There, one spending mix shows a gap of nearly 3 points."
+    },
+    "to": {
+     "zh": "体感还可能有另一个来源：容易想起的事，人会觉得更常见。那里从坠机和慢性病讲起。",
+     "en": "Feelings can also come from what is easy to recall, which seems common. There, the examples are air crashes and chronic illness."
+    }
+   }
+  },
+  {
+   "edge": "nominal-vs-effective-rate:growth-traps-saar-revisions",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一期折成一年",
+     "en": "One period turned into a year"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "月利率滚满一年，比乘 12 多一点。那里一季跌 4%，连乘四次，折成一年约跌 15%。",
+     "en": "A monthly rate compounded over a year is a bit more than 12 times it. There, a quarter falling 4% compounds to about 15% a year."
+    },
+    "to": {
+     "zh": "把一季折成一年，要连乘四次，不是乘 4。那里用房贷的月利率算清这点差别。",
+     "en": "Turning a quarter into a year means compounding four times, not multiplying by 4. There, a mortgage’s monthly rate shows the gap."
+    }
+   }
+  },
+  {
+   "edge": "growth-from-ideas:solow-growth-accounting-tfp",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "增长来自思想，可思想量得出来吗？那里从产出里扣掉机器和工时，剩下的余数就算它的。",
+     "en": "Growth comes from ideas, but can they be measured? There, the leftover after machines and hours is credited to ideas."
+    },
+    "to": {
+     "zh": "那个余数背后是什么？那里说，苹果吃了就没了，配方却能让一亿人同时用。",
+     "en": "What lies behind that leftover? There, an apple is gone once eaten, but a recipe can serve 100 million people at once."
+    }
+   }
+  },
+  {
+   "edge": "solow-steady-state-convergence:solow-growth-accounting-tfp",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "光靠存钱买机器，增长会停下。那里把美国的增长拆开，看机器、工时和余数各占多少。",
+     "en": "Growth stops if we only save to buy machines. There, America’s growth is split into machines, hours and the leftover."
+    },
+    "to": {
+     "zh": "只靠多买机器，为什么撑不久？那里储蓄和折旧两条线相交，人均产出就停在那一点。",
+     "en": "Why can buying machines only last so long? There, savings and depreciation lines cross, and output per person stops there."
+    }
+   }
+  },
+  {
+   "edge": "income-wellbeing-log:beyond-gdp-boundaries",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "钱多和日子好",
+     "en": "More money, better days?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里的收入只算到手的钱。做家务、灾后重建该怎么记？那里看 GDP 漏掉的三块。",
+     "en": "Income here counts only take-home pay. How should housework or post-disaster rebuilding be recorded? There, see the three things GDP misses."
+    },
+    "to": {
+     "zh": "GDP 不量日子过得好不好。那里直接问人：收入每翻一倍，对生活的打分上升同样多。",
+     "en": "GDP does not measure how well people live. There, people are asked: each doubled income lifts their score by the same amount."
+    }
+   }
+  },
+  {
+   "edge": "social-cost-of-carbon-discounting:beyond-gdp-boundaries",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "给污染标价",
+     "en": "Give pollution a price"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一吨碳的代价算出来，就能从产出里扣掉。那里打开“扣除污染成本”，看数字变成多少。",
+     "en": "Once a tonne of carbon’s cost is worked out, it can be subtracted from output. There, switch on ‘subtract pollution cost’."
+    },
+    "to": {
+     "zh": "一吨碳该算 50 美元还是 190 美元？那里换一个折现率，答案就相差十倍以上。",
+     "en": "Should a tonne of carbon cost $50 or $190? There, change the discount rate: the answers differ by more than tenfold."
+    }
+   }
+  },
+  {
+   "edge": "hypothetical-bias:frontier-gdpb-2025sna-nowcasting",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "问出来的价钱",
+     "en": "The price you say"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "免费地图值多少钱，只能靠问。那里换一种问法：给你多少钱，你才肯一个月不用？",
+     "en": "A free map’s value can only be found by asking. There, ask instead: how much must you be paid to go a month without it?"
+    },
+    "to": {
+     "zh": "问出来的价钱可靠吗？那里汇总了 77 项研究：嘴上说的平均比真付的高 21%。",
+     "en": "Can stated prices be trusted? There, 77 studies are pooled: what people say is on average 21% above what they actually pay."
+    }
+   }
+  },
+  {
+   "edge": "data-assimilation:frontier-gdpb-2025sna-nowcasting",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先弄清现在",
+     "en": "Find out what is true now"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "预报天气要先弄清此刻。经济也是：那里企业问卷只收回三成左右，只好另想办法估算现在。",
+     "en": "To forecast weather, you need the present first. The economy is the same: there, firm surveys return only about 30%."
+    },
+    "to": {
+     "zh": "数据又少又不直接，怎么估出现在？那里把上次的预报和新观测按误差加权，合成今天的天气。",
+     "en": "How do you estimate the present from scant, indirect data? There, forecasts and new observations are weighted by error."
+    }
+   }
+  },
+  {
+   "edge": "frontier-gdpb-2025sna-nowcasting:recession-calls-2020s",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "知道现在已经不容易，预测更难。那里有模型说一年内衰退的概率是 100%，衰退却没来。",
+     "en": "Knowing the present is hard; forecasting is harder. There, one model gave a 100% chance of recession within a year; none came."
+    },
+    "to": {
+     "zh": "问卷越来越难收回来。那里看各国央行怎样改用网上价格等数据，估出此刻的经济。",
+     "en": "Surveys are harder to collect. There, see how central banks switched to online prices to estimate the economy now."
+    }
+   }
+  },
+  {
+   "edge": "purchasing-power-parity:ppp-balassa-samuelson-gini",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "汉堡运不过去，理发也运不过去。那里看工资低的国家为什么服务便宜，产出换算后翻了几倍。",
+     "en": "A hamburger cannot be shipped, nor can a haircut. There, see why services are cheap in poor countries after conversion."
+    },
+    "to": {
+     "zh": "两国的价钱会慢慢变得一样吗？那里让一个汉堡在两国卖二十年，看差价怎样缩小。",
+     "en": "Will prices in two countries converge? There, a hamburger is sold in both for twenty years, and the gap narrows."
+    }
+   }
+  },
+  {
+   "edge": "robust-spread-mad:heart-rate-variability-rmssd",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一个错数毁结果",
+     "en": "One wrong number wrecks it"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一个离谱的数就能把结果拉大。那里只漏记一拍，心率几乎没变，心跳的变化却可能翻倍。",
+     "en": "One outlandish number can stretch a result. There, a missed beat barely moves heart rate, yet heartbeat variation can double."
+    },
+    "to": {
+     "zh": "有没有不怕离谱数的算法？那里十个数里输错一个，标准差大了好多倍，中位数却稳稳不动。",
+     "en": "Is there an algorithm that ignores outliers? There, one of ten numbers is mistyped: the median holds, the standard deviation soars."
+    }
+   }
+  },
+  {
+   "edge": "calculate-standard-deviation:heart-rate-variability-rmssd",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "平方平均再开方",
+     "en": "Square, average, root"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "先平方，再平均，再开方，手表也这样算。那里比的是相邻两次心跳，不是每次离平均多远。",
+     "en": "Square first, then average, then take the root; watches do it this way too. There, adjacent heartbeats are compared."
+    },
+    "to": {
+     "zh": "平方、平均、开方，每一步在做什么？那里用五天看手机的小时数，一步步算出来。",
+     "en": "What does each step of square, average and root do? There, five days of phone-use hours are worked through step by step."
+    }
+   }
+  },
+  {
+   "edge": "additive-subtractive-mixing:pulse-oximetry-two-colours",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "看哪些光被吸走",
+     "en": "Which light gets absorbed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "颜料吸走一部分光，剩下的就是颜色。血也这样：那里照两种光，比谁被吸走得多，推出含氧多少。",
+     "en": "Pigment absorbs some light; the rest is colour. Blood works likewise. There, two lights reveal how much oxygen is present."
+    },
+    "to": {
+     "zh": "血为什么有鲜红，有暗红？那里颜料从白光里拿走一部分，剩下的就是你看到的颜色。",
+     "en": "Why is blood bright or dark red? There, pigment takes part of the white light, and what remains is the colour you see."
+    }
+   }
+  },
+  {
+   "edge": "pulse-oximetry-two-colours:fmri-bold-signal",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "含氧的血不一样",
+     "en": "Oxygenated blood differs"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "带氧和缺氧的血，不只颜色不同，对磁场的影响也不同。那里靠这一点看出大脑哪里在忙。",
+     "en": "Oxygen-rich and oxygen-poor blood differ in colour and magnetic response. There, that shows which brain parts are busy."
+    },
+    "to": {
+     "zh": "血里有多少氧，也能用光来看。那里用红光和红外光各照一次，比谁被吸走得多。",
+     "en": "Oxygen in blood can also be seen with light. There, red and infrared are each shone once, and the more absorbed is compared."
+    }
+   }
+  },
+  {
+   "edge": "vo2max-oxygen-chain:energy-expenditure-estimate-error",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每跳一下送多少血，人人不同，手表却只看得到心率。那里心率同是 135，消耗却可能差很多。",
+     "en": "Blood pumped per beat varies between people; a watch sees only heart rate. There, the same 135 can mean very different energy use."
+    },
+    "to": {
+     "zh": "心率一样，用掉的氧为什么不一样？那里把它拆成三项相乘，心率只是其中一项。",
+     "en": "Why is oxygen used differently at the same heart rate? There, it is three factors multiplied, and heart rate is only one."
+    }
+   }
+  },
+  {
+   "edge": "body-weight-energy-dynamics:energy-expenditure-estimate-error",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "消耗难量也会变",
+     "en": "Hard-to-measure burn also changes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "体重这笔账要知道消耗多少。那里看手表怎么估：七款设备里，没有一款的误差低于 20%。",
+     "en": "The weight sum needs energy burned. See there how watches estimate it: of seven devices, none had an error below 20%."
+    },
+    "to": {
+     "zh": "就算量得准，消耗也不会一直不变。那里身体变轻，用掉的能量跟着变少，差额慢慢消失。",
+     "en": "Even measured well, burn does not stay constant. There, as the body gets lighter, energy use falls, and the gap slowly closes."
+    }
+   }
+  },
+  {
+   "edge": "surrogate-endpoint:wearable-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "数字好人未必好",
+     "en": "A better number is not healthier"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数字变好，人未必更好。那里的手表也一样：找到更多房颤，和少发生中风，是两件事。",
+     "en": "A better number does not mean a better-off person. Watches there, too: finding more atrial fibrillation is not preventing strokes."
+    },
+    "to": {
+     "zh": "测得到的数，能代替真正在乎的结果吗？那里有药压下了早搏，死亡却是对照组的两倍多。",
+     "en": "Can a measurable number replace the outcome that matters? There, a drug cut extra beats, yet deaths were over double the control group’s."
+    }
+   }
+  },
+  {
+   "edge": "lead-time-overdiagnosis:wearable-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "查得多未必救得多",
+     "en": "Screening more does not save more"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "查出来的多了，不等于死的人少了。那里手表能找到更多房颤，有没有好处，还没有试验回答。",
+     "en": "Finding more does not mean fewer die. There, watches may find more atrial fibrillation, but no trial yet shows it helps."
+    },
+    "to": {
+     "zh": "多查出来，为什么不一定有用？那里甲状腺癌的诊断涨了约十五倍，死亡几乎没变。",
+     "en": "Why is more detection not always useful? There, thyroid cancer diagnoses rose about fifteen times, yet deaths barely moved."
+    }
+   }
+  },
+  {
+   "edge": "accelerometer-proof-mass:motion-artefact-cadence-lock",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "量出手臂在摆",
+     "en": "Measure the arm swinging"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "弹簧上的小硅块，能量出手臂怎样摆。那里手表靠它，把步子从心跳的信号里扣掉。",
+     "en": "A small silicon mass on a spring can measure how the arm swings. There, the watch uses it to subtract steps from the heartbeat signal."
+    },
+    "to": {
+     "zh": "手表怎么知道手臂在动？那里拆开传感器：一小块硅挂在细弹簧上，看它偏了多少。",
+     "en": "How does the watch know the arm moves? There, a small piece of silicon hangs on a thin spring; see how far it shifts."
+    }
+   }
+  },
+  {
+   "edge": "systolic-diastolic-waveform:photoplethysmography",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "同一下脉搏",
+     "en": "Same pulse"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "手腕上摸到的那一下，也能用光看见。那里血多一点，反射回来的绿光就暗一点。",
+     "en": "The beat you feel at the wrist can also be seen with light. There, when more blood flows in, the reflected green light is dimmer."
+    },
+    "to": {
+     "zh": "那一股血涌过来时，血管里的压力怎样变？那里画出一次心跳的最高点和最低点。",
+     "en": "What does the pressure in the vessels do when a surge of blood arrives? There, the highest and lowest points of one heartbeat are drawn."
+    }
+   }
+  },
+  {
+   "edge": "parallel-ata-timing-skew:cancellation-delay-limit",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "节奏越快越怕晚",
+     "en": "Delay bites faster rhythms"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "差的时间一样，节奏越快越受不了。那里反相声晚一万分之一秒，低音消得掉，高音消不掉。",
+     "en": "The faster the rhythm, the worse the same delay. There, anti-noise 0.0001 seconds late still cancels bass but not treble."
+    },
+    "to": {
+     "zh": "同样晚一点，节奏越快越糟，电线里也这样。那里 16 根线快慢不一，硬盘只好改用一对线。",
+     "en": "The same lateness hurts faster signals, in wires too. There, 16 wires ran unevenly, so hard drives switched to a single pair."
+    }
+   }
+  },
+  {
+   "edge": "interference:cancellation-delay-limit",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "晚多少才算错开",
+     "en": "How late counts as off-beat"
+    }
+   },
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "差半个波长就抵消，差一个就加强。那里把路程换成时间，看反相声晚一点，哪些音还消得掉。",
+     "en": "Half a wavelength cancels, a full one reinforces. There, distance becomes time: see which sounds still cancel when a little late."
+    },
+    "to": {
+     "zh": "晚了一点，为什么就消不干净？那里只改两列波的步调差，看合起来怎样从最大变成零。",
+     "en": "Why does a small lateness stop cancellation completely? There, only the phase gap changes; see the sum go from maximum to zero."
+    }
+   }
+  },
+  {
+   "edge": "multipath-urban-canyon:transparency-mode",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两份信号先后到",
+     "en": "Two copies arrive at different times"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "直达的和反射的先后赶到，叠在一起就乱。那里耳机补进来的声音晚一点，说话像套了个桶。",
+     "en": "Direct and reflected copies arrive at different times and muddle. There, headphone sound is a bit late, so speech sounds like a bucket."
+    },
+    "to": {
+     "zh": "同一个信号先后到两次，麻烦不止一种。那里高楼反射卫星信号，手机把你标到马路对面。",
+     "en": "The same signal arriving twice brings more trouble. There, tall buildings reflect satellite signals; the phone puts you across the street."
+    }
+   }
+  },
+  {
+   "edge": "interference:transparency-mode",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "有些音被挖掉",
+     "en": "Some sounds are carved out"
+    }
+   },
+   "at": {
+    "from": "step4"
+   },
+   "say": {
+    "from": {
+     "zh": "波长变了，抵消的地方也变。那里耳机补进来的声音晚 1 毫秒，人声中间就被挖掉一块。",
+     "en": "Change the wavelength and the cancelling spots move too. There, headphone sound arrives 1 millisecond late, carving out part of voices."
+    },
+    "to": {
+     "zh": "晚得一样多，为什么只挖掉某些音？那里路程差不变，波长减半，抵消就变成加强。",
+     "en": "Why are only some sounds removed at equal lateness? There, the path gap stays, but halving the wavelength turns cancelling into adding."
+    }
+   }
+  },
+  {
+   "edge": "building-heat-loss:passive-isolation-voices",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都从缝里漏",
+     "en": "Both leak through seams"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "墙再厚，门缝也漏热。声音也会钻缝：那里耳罩漏一道缝，低音和人声都回来了。",
+     "en": "However thick the wall, a door gap leaks heat; sound leaks through seams too. There, earmuffs leave a gap, and bass and voices return."
+    },
+    "to": {
+     "zh": "挡声音怕漏缝，挡热也怕。那里把墙、窗和漏风加成一个数，看房子一年要多少热。",
+     "en": "Blocking sound needs sealed seams, as blocking heat does. There, wall, window and draught leakage combine into one number of yearly heat."
+    }
+   }
+  },
+  {
+   "edge": "base-isolation:passive-isolation-voices",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "挡快不挡慢",
+     "en": "Blocks fast shaking, not slow"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "软垫挡得住快的晃动，挡不住慢的。耳罩也这样：那里高音被挡在外面，低音推着耳罩一起动。",
+     "en": "Soft cushioning blocks fast shaking, not slow. Earmuffs work this way too. There, high notes are blocked, while bass pushes the muffs along."
+    },
+    "to": {
+     "zh": "为什么软的东西只挡得住快的？那里把楼放在软支座上，地面晃得快，楼就来不及跟。",
+     "en": "Why can soft things block only quick shaking? There, a building sits on soft bearings, and the ground shakes too fast for it to follow."
+    }
+   }
+  },
+  {
+   "edge": "flash-to-bang:noise-cancelling-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "比声音先到",
+     "en": "Radio beats sound"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "光先到，雷声后到。那里用无线电抢在声音前面，把噪声提前告诉耳机，多出几毫秒来准备。",
+     "en": "Light arrives first, then thunder. There, radio gets ahead of sound, telling earphones of the noise several milliseconds early."
+    },
+    "to": {
+     "zh": "声音走得有多慢？那里从闪电数到雷声，秒数除以 3 就是千米数。",
+     "en": "How fast does sound travel? There, count from lightning to thunder: seconds divided by 3 gives kilometres."
+    }
+   }
+  },
+  {
+   "edge": "sp-location-early-warning:noise-cancelling-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "抢在慢波前面",
+     "en": "Beat the slow wave"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电信号跑赢地震波，才有预警。那里无线电跑赢声音，耳机才来得及备好反相声。",
+     "en": "Only when electric signals outrun earthquake waves is there warning. There, radio beats sound so earphones can prepare the anti-phase."
+    },
+    "to": {
+     "zh": "抢先一步，还能用来报警。那里地震的两种波一快一慢，警报就抢在慢而重的那种前面。",
+     "en": "Getting ahead can also raise alarms. There, the two earthquake waves travel at different speeds; the alarm beats the slower, heavier one."
+    }
+   }
+  },
+  {
+   "edge": "three-phase-power:active-noise-cancellation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "加起来正好是零",
+     "en": "Sum to exactly zero"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "三路电每一刻加起来都是零。那里喇叭放出反过来的起伏，和噪声相加，耳边也接近零。",
+     "en": "Three-phase power sums to zero at every moment. There, speakers play the opposite swings; added to noise, the ear hears near zero."
+    },
+    "to": {
+     "zh": "加起来等于零的还有电。那里三路电各错开三分之一圈，每一刻的和都是零，省下了回流线。",
+     "en": "Electricity also sums to zero. There, three currents are a third of a cycle apart, so the sum is zero and the return wire is saved."
+    }
+   }
+  },
+  {
+   "edge": "freqresp:feedback-waterbed",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每个频率出来都会晚一点。那里正好晚了半圈的那个频率，决定耳机会不会尖叫。",
+     "en": "Every frequency comes out a little late. There, the frequency exactly half a cycle late decides whether the headphones shriek."
+    },
+    "to": {
+     "zh": "怎么知道哪个频率晚了多少？那里拿正弦波一个个去试，记下高矮和迟到的角度。",
+     "en": "How do you find how late each frequency is? There, sine waves are tried one by one, and their height and lateness angle are recorded."
+    }
+   }
+  },
+  {
+   "edge": "feedback-waterbed:automatic-stabilisers-countercyclical-policy",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "纠正来晚就添乱",
+     "en": "A late correction adds trouble"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "纠正来晚了，帮忙变成添乱。那里政府的刺激晚到八个季度，经济晃得比完全不管还厉害。",
+     "en": "A late correction turns help into trouble. There, stimulus arrives eight quarters late, and the economy swings more than if left alone."
+    },
+    "to": {
+     "zh": "晚到的纠正为什么会添乱？那里耳机听见剩下的声音再反着推，晚了半圈就变成尖叫。",
+     "en": "Why does a late correction add trouble? There, headphones hear the leftover and push back; half a cycle late, it becomes a shriek."
+    }
+   }
+  },
+  {
+   "edge": "eigen:bicycle-self-stability",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "每次都乘同一个数，就会越来越大或越来越小。那里自行车的晃动也是，要看车速是多少。",
+     "en": "The same multiplication each time makes things grow or shrink. There, a bicycle’s wobble works this way too, depending on speed."
+    },
+    "to": {
+     "zh": "晃动为什么会一次比一次小？那里把同一个变换反复做，每个方向每次只乘自己的那个数。",
+     "en": "Why does wobble shrink each time? There, the same change is repeated, and each direction is multiplied only by its own factor."
+    }
+   }
+  },
+  {
+   "edge": "hunting-oscillation:bicycle-self-stability",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "快了更稳还是更晃",
+     "en": "Faster: steadier or wobblier?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "火车跑得太快，晃动越来越大。自行车却是太慢了站不稳，那里可以推一把没人骑的车试试。",
+     "en": "A train going too fast wobbles more and more, while a bicycle is unstable when too slow. There, push an unridden bike and try it."
+    },
+    "to": {
+     "zh": "快一点不一定更稳。那里火车的车轴慢时自己回正，过了某个速度，每晃一次都更厉害。",
+     "en": "Going faster is not necessarily steadier. There, a train’s axles straighten when slow, but past a speed each wobble is worse."
+    }
+   }
+  },
+  {
+   "edge": "conical-wheelset-steering:steering-trail",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "偏了自己拐回来",
+     "en": "Pushed off, it turns back"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "轮子一偏，就自己拐回来。自行车靠的是斜前叉：那里车一歪，地面会帮着把前轮推过去。",
+     "en": "A drifting wheel turns back by itself. A bicycle relies on its sloping fork: there, the ground helps push the front wheel over."
+    },
+    "to": {
+     "zh": "不用人扶，也会自己拐。那里火车的轮子内侧粗、外侧细，偏到一边就会拐回中间。",
+     "en": "Without a rider, it still turns. There, a train wheel is thicker on the inside, so when it drifts it turns back to the middle."
+    }
+   }
+  },
+  {
+   "edge": "metacentric-height:steering-trail",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "歪了有力来扶",
+     "en": "Leaning, it is pushed back"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "船一歪，浮力就往歪的那边挪，把船推回来。那里车一歪，地面的力也来帮忙，推的是前轮。",
+     "en": "A boat leans, and buoyancy shifts toward the lean, pushing it back. There, a leaning bike gets help from the ground’s force."
+    },
+    "to": {
+     "zh": "还有什么东西歪了能自己回来？那里看船的重心和浮力错开多远，错得越远，扶正的劲越大。",
+     "en": "What else rights itself when tilted? There, see how far a boat’s centre of gravity sits from its buoyancy centre."
+    }
+   }
+  },
+  {
+   "edge": "leaning-instability:bicycle-pitchover",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "重心够不够低",
+     "en": "Is the centre low enough"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "塔会不会倒，要看地有多软。刹车会不会翻，只看重心在哪：那里一个除法就算出界线。",
+     "en": "Whether a tower topples depends on how soft the ground is; whether braking flips a bike, on its centre of mass. One division there."
+    },
+    "to": {
+     "zh": "站不站得住，不只看重心。那里比萨斜塔下的地太软，塔歪一点，地就陷一点，塔更歪。",
+     "en": "Standing firm depends on more than the centre. There, Pisa’s soft ground sinks as the tower leans, so it leans more."
+    }
+   }
+  },
+  {
+   "edge": "regenerative-braking:bicycle-pitchover",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "刹车的两笔账",
+     "en": "Two accounts of braking"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "刹车时能量去了哪里，是一笔账。能刹多猛是另一笔：那里减得太猛，后轮就离了地。",
+     "en": "Where braking energy goes is one account. How hard you can brake is another. There, braking too hard lifts the rear wheel off the ground."
+    },
+    "to": {
+     "zh": "刹车除了怕翻，还白白丢掉能量。那里电车让电机倒过来发电，能收回一大半。",
+     "en": "Besides the risk of tipping, braking wastes energy. There, electric cars run the motor in reverse to generate power and recover much of it."
+    }
+   }
+  },
+  {
+   "edge": "gearbox-torque-wheel-force:bicycle-gear-development",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "腿和发动机一样，只在一段转速里好用。那里数一数前后齿轮的齿，就知道踏一圈走多远。",
+     "en": "Like an engine, legs work well only within some speed range. There, count the front and rear gear teeth to know distance per turn."
+    },
+    "to": {
+     "zh": "汽车也要换挡，道理一样。那里把发动机接上八档变速箱，看每一档管哪一段速度。",
+     "en": "Cars change gear for the same reason. There, an engine is hooked to an eight-speed gearbox, and you see which speed range each gear covers."
+    }
+   }
+  },
+  {
+   "edge": "car-energy-ledger:cycling-power-balance",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "力气花在哪里",
+     "en": "Where the effort goes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "汽车的能量花在滚动、风阻和刹车上。那里换成人来蹬：平路骑快一点，大头也是推开空气。",
+     "en": "A car’s energy goes to rolling, air and braking. There, switch to a cyclist: on the flat, going faster is mostly pushing air aside."
+    },
+    "to": {
+     "zh": "换成汽车，这笔账怎么算？那里汽油车烧掉的能量，大半还没到车轮就成了热。",
+     "en": "How is this energy account done for a car? There, a petrol car burns energy, most of which becomes heat before it reaches the wheels."
+    }
+   }
+  },
+  {
+   "edge": "magnetic-levitation:bicycle-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不停纠正才不倒",
+     "en": "Kept upright by constant correction"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "列车能悬着，靠的是不停纠正。那里有辆自行车也装了小电机，发现车要倒，就帮着拐一下。",
+     "en": "A train floats because it is constantly corrected. There, a bicycle has a small motor too, and when it senses a fall, it steers to help."
+    },
+    "to": {
+     "zh": "立不住的东西，靠不停纠正也能立住。那里磁铁吸着列车，近了减电流，远了加电流。",
+     "en": "Something that cannot stand can stay up by constant correction. There, a magnet holds up a train: closer, the current is cut."
+    }
+   }
+  },
+  {
+   "edge": "hoist-rope-length-limit:staging-mass-ratio",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先得带动自己",
+     "en": "It must first carry itself"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "绳子越长，力气越多花在自己身上。火箭也背着自己的空储箱，那里看它怎样边飞边扔。",
+     "en": "The longer the rope, the more force goes to carrying itself. Rockets carry their own empty tanks; there, see them dropped in flight."
+    },
+    "to": {
+     "zh": "先要扛住自己的，还有电梯的绳子。那里钢丝绳长到大约 500 米，光自己的重量就难以承受。",
+     "en": "Something must bear its own weight first, as with a lift rope. There, a steel rope of about 500 metres cannot bear its own weight."
+    }
+   }
+  },
+  {
+   "edge": "marginal-thinking:staging-mass-ratio",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "再多一级值不值",
+     "en": "Is one more stage worth it?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "再多一点值不值？那里火箭分成两级，好处很大；一级一级再往上加，多带的东西越来越少。",
+     "en": "Is a bit more worth it? There, splitting a rocket into two stages helps a lot; each further stage adds less and less payload."
+    },
+    "to": {
+     "zh": "为什么不多分几级？那里教你只比“再多一份”的好处和代价，比如该不该再学一小时。",
+     "en": "Why not more stages? There you learn to weigh just the gain and cost of “one more”, such as whether to study one more hour."
+    }
+   }
+  },
+  {
+   "edge": "gravity-orbits:gravity-turn-ascent-losses",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "横着飞得够快，才绕得成圈。那里火箭竖直起飞，看它怎样让重量慢慢把路线拉弯。",
+     "en": "Flying fast enough sideways is needed to circle. There, a rocket lifts off vertically, and you see how weight slowly bends its path."
+    },
+    "to": {
+     "zh": "为什么非要转成横飞？那里从高塔上平射炮弹，太慢就落地，够快就绕着地球转。",
+     "en": "Why must it turn to fly sideways? There, a shell fired flat from a high tower lands if slow and circles the Earth if fast enough."
+    }
+   }
+  },
+  {
+   "edge": "kepler-orbits:gravity-turn-ascent-losses",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "最低点够不够高",
+     "en": "Is the lowest point high enough"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "轨道是椭圆，有最近的一点。那里火箭速度够了，最近点却落在大气里，还是绕不完一圈。",
+     "en": "An orbit is an ellipse with a nearest point. There, the rocket is fast enough, but its nearest point dips into air."
+    },
+    "to": {
+     "zh": "速度够了，为什么还会掉回来？那里的轨道是椭圆，拖一拖，看最近点怎样贴过来。",
+     "en": "Why fall back even with enough speed? There, the orbit is an ellipse; drag it and see how the nearest point comes down."
+    }
+   }
+  },
+  {
+   "edge": "natural-logarithm:rocket-equation-delta-v",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "质量减半速度加一份",
+     "en": "Halve the mass, add the same speed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "翻一倍要的时间，和从多少开始无关。那里火箭的质量每减一半，速度也总是加同样多。",
+     "en": "The time to double does not depend on where it starts. There, each time a rocket’s mass halves, its speed gains the same amount."
+    },
+    "to": {
+     "zh": "式子里的 ln 是什么？那里把它画成一块面积，从 1 到 2 和从 2 到 4 一样大。",
+     "en": "What is the ln in the formula? See it there drawn as an area: from 1 to 2 it is as big as from 2 to 4."
+    }
+   }
+  },
+  {
+   "edge": "rocket-equation-delta-v:breguet-range",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "越烧越轻",
+     "en": "Lighter as it burns"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "越烧越轻，飞机也占这个便宜。那里客机的最后一公里比第一公里省油，电动飞机却没有这种好事。",
+     "en": "Planes gain this too: they lighten as they burn fuel. There, an airliner’s last kilometre uses less fuel than its first."
+    },
+    "to": {
+     "zh": "火箭也是越烧越轻。那里每次扔掉同样比例的质量，速度就加上同样的一份。",
+     "en": "Rockets also get lighter as they burn. There, throwing away the same fraction of mass each time adds the same amount of speed."
+    }
+   }
+  },
+  {
+   "edge": "bernoulli-principle:specific-impulse-nozzle",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "变宽反而更快",
+     "en": "Wider makes faster"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "水从粗管流进细管，才会变快。那里的气体超过声速以后正好相反，通道变宽，它跑得更快。",
+     "en": "Water speeds up going from wide pipe to narrow. There, a gas past sound speed does the opposite: widening makes it faster."
+    },
+    "to": {
+     "zh": "平常的水管相反，变细了水才快。那里看一小块水怎样被后面更高的压强推着加速。",
+     "en": "Ordinary pipes are the reverse: narrowing speeds water up. There, see a small piece of water pushed by higher pressure behind."
+    }
+   }
+  },
+  {
+   "edge": "mechanical-energy:reentry-heating",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "速度快一倍，动能变成四倍。那里飞船从轨道上回来，这么大的动能都要变成热。",
+     "en": "Doubling speed makes kinetic energy four times larger. There, a spacecraft returns from orbit, and all that energy must become heat."
+    },
+    "to": {
+     "zh": "速度快一倍，麻烦不止一倍。那里把车速换成从几层楼掉下来，一看就明白。",
+     "en": "Doubling speed makes the trouble more than double. There, it is clear when you imagine falling from several storeys."
+    }
+   }
+  },
+  {
+   "edge": "wrights-law-cost-curve:booster-reuse-economics",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "造得越多，单价越低。那里的火箭走另一条路：不靠多造，把第一级收回来反复飞。",
+     "en": "Making more lowers the unit price. Rockets take another route: instead of making more, they recover the first stage and fly it again."
+    },
+    "to": {
+     "zh": "省钱还有一条路，就是多造。那里飞机工厂的累计产量每翻一倍，工时就少约 20%。",
+     "en": "There is another way to save money: making more. There, each doubling of cumulative aircraft-factory output cuts hours by about 20%."
+    }
+   }
+  },
+  {
+   "edge": "fusion-thirty-years:spaceflight-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "计划里的日期",
+     "en": "Dates in plans"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "计划里的日期都带着条件。那里登月和在轨加注也写着年份，看看哪些已做到，哪些还没试过。",
+     "en": "Plan dates always come with conditions. There, moon landings and orbital refuelling are dated; see which are done and which untried."
+    },
+    "to": {
+     "zh": "计划的日期为什么老往后推？那里翻出当年的核聚变规划：给多少经费，就写哪一年。",
+     "en": "Why do plan dates keep slipping? There, the old fusion plan is dug up: the year written depends on how much funding is given."
+    }
+   }
+  },
+  {
+   "edge": "vortex-shedding:circulation-kutta-condition",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "甩出去的旋涡",
+     "en": "Vortices shed outward"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "圆柱后面，旋涡一个接一个甩出来。机翼起步时也甩出一个，那里看它给机翼留下了什么。",
+     "en": "Behind a cylinder, vortices are shed one after another. A wing also sheds one when starting; there, see what it leaves on the wing."
+    },
+    "to": {
+     "zh": "机翼起步时甩出一个旋涡，圆柱会甩出一长串。那里水流快过一个界线，就开始左右摇摆。",
+     "en": "When a wing starts it sheds one vortex; a cylinder sheds a long string. There, past a threshold, the flow starts swinging side to side."
+    }
+   }
+  },
+  {
+   "edge": "bernoulli-principle:circulation-kutta-condition",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "上面为什么更快",
+     "en": "Why the top is faster"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "快的地方压强低。可机翼上面的空气为什么更快？那里看尖尖的后缘怎样定下这件事。",
+     "en": "Low pressure where it is fast. But why is the air over a wing faster? There, the sharp trailing edge settles this."
+    },
+    "to": {
+     "zh": "是快造成压强低，还是反过来？那里跟着一小块水流进细管，看是谁在推它。",
+     "en": "Does speed cause low pressure, or the reverse? There, follow a small piece of water entering a narrow pipe, and see who is pushing it."
+    }
+   }
+  },
+  {
+   "edge": "cycling-power-balance:lift-to-drag-glide-ratio",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "慢下来省不省力",
+     "en": "Does slowing save effort?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "骑得越慢，空气越不碍事。飞机却不行：那里慢过某个速度，阻力反而变大。",
+     "en": "The slower you ride, the less air resists. Planes differ: there, slower than a certain speed makes drag grow instead."
+    },
+    "to": {
+     "zh": "不用托住自己，慢下来就省力。那里骑车的时速从 15 加到 30，推开空气要 8 倍功率。",
+     "en": "Without having to hold yourself up, slowing saves effort. There, going from 15 to 30 km/h takes 8 times the power to push the air aside."
+    }
+   }
+  },
+  {
+   "edge": "minimum-efficient-scale-natural-monopoly:lift-to-drag-glide-ratio",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一降一升有个底",
+     "en": "A floor at the bottom"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一样在降，一样在升，中间就有个最低点。飞机的阻力也是，那里找出最省力的速度。",
+     "en": "One rises and one falls, and in between there is a lowest point. Plane drag works this way too. There, the speed of least effort is found."
+    },
+    "to": {
+     "zh": "一个往下、一个往上，加起来有个最低处。那里面包店找的，是每个面包成本最低的产量。",
+     "en": "One falls and one rises, and together they have a lowest point. There, a bakery finds the output where each loaf costs least."
+    }
+   }
+  },
+  {
+   "edge": "cycling-power-balance:flight-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "跟在后面省力",
+     "en": "Ride behind to save effort"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "紧跟在别人后面骑，会轻松不少。那里两架客机一前一后飞越大西洋，后面那架也省了油。",
+     "en": "Riding closely behind someone is easier. There, two airliners fly the Atlantic one behind the other; the rear one saves fuel too."
+    },
+    "to": {
+     "zh": "跟在后面省力，骑车的人早就知道。那里算一算平路上的力气，有多少花在推开空气。",
+     "en": "Riding behind saves effort, as cyclists long knew. There, work out the effort on flat road: how much goes into pushing air aside."
+    }
+   }
+  },
+  {
+   "edge": "battery-frontier-2026:flight-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "电池定了飞多久",
+     "en": "Battery sets the flight time"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一千克电池存多少电，决定电动飞机飞多久。那里已经取证的双座教练机，只能飞几十分钟。",
+     "en": "Energy per kilogram of battery decides how long an electric plane flies. There, a two-seat trainer flies only tens of minutes."
+    },
+    "to": {
+     "zh": "电池再好一点行不行？那里把各家公布的数摆在一根轴上，分清哪些测过，哪些只是说说。",
+     "en": "Can batteries get better? There, each company’s published figures are lined up, separating measured ones from merely claimed."
+    }
+   }
+  },
+  {
+   "edge": "similarity-scaling:stall-angle-of-attack",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "尺寸放大，体积比面积涨得快。那里飞机放大一倍，每平方米机翼要托的重量也翻倍。",
+     "en": "When size grows, volume grows faster than area. There, doubling an aircraft means each square metre of wing must carry twice the weight."
+    },
+    "to": {
+     "zh": "飞机越大，为什么要飞得越快？那里用小方块堆立方体：棱长到 5，体积已经是 125。",
+     "en": "Why must a bigger plane fly faster? There, cubes are built from small blocks: at edge length 5, the volume is already 125."
+    }
+   }
+  },
+  {
+   "edge": "square-cube-structural-scaling:induced-drag-wingspan",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "桥越长，越被自己的重量拖累。那里的机翼也想做长，可是越长，翼根就越吃力。",
+     "en": "A longer bridge is dragged down by its own weight. There, a longer wing makes the root work harder."
+    },
+    "to": {
+     "zh": "机翼为什么不能一直加长？那里把桥的尺寸放大一倍，重量变 8 倍，截面只变 4 倍。",
+     "en": "Why can’t wings keep lengthening? There, double a bridge’s size: its weight grows eightfold, its cross-section only fourfold."
+    }
+   }
+  },
+  {
+   "edge": "newton-laws:lift-momentum-pressure",
+   "show": "used",
+   "at": {
+    "from": "step5"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "你推别人，自己也被推。那里机翼把空气往下推，空气就把 70 吨的飞机往上托。",
+     "en": "Push someone and you are pushed back. There, the wing pushes air down, and the air lifts a 70-tonne plane up."
+    },
+    "to": {
+     "zh": "推空气，为什么能抬起自己？那里两辆小车被弹簧弹开，一轻一重，受的力始终一样大。",
+     "en": "How can pushing air lift the plane? There, a spring pushes two carts apart, one light, one heavy; the force on each stays equal."
+    }
+   }
+  },
+  {
+   "edge": "xray-attenuation:traction-sheave-capstan",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一段一段地乘",
+     "en": "Multiply step by step"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每走一厘米，就挡掉同样的比例。那里绳子绕着轮子，每转过一小段，抓力也乘上一次。",
+     "en": "Each centimetre blocks the same fraction. There, a rope wraps round a wheel, and each small turn multiplies the grip once."
+    },
+    "to": {
+     "zh": "一段一段相乘，还会出现在哪里？那里 X 光每穿过一厘米，剩下的就少掉同样的比例。",
+     "en": "Where else does multiplying step by step appear? There, each centimetre X-rays pass through leaves the same fraction."
+    }
+   }
+  },
+  {
+   "edge": "sledge-wet-sand-friction:traction-sheave-capstan",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "怕摩擦和靠摩擦",
+     "en": "Fear friction or rely on it"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "拖石头时，摩擦是对手。电梯却靠它吊住自己，那里看槽底切掉一条，绳子怎样抓得更牢。",
+     "en": "Dragging stones, friction is the enemy. A lift relies on it to hold itself. There, see how cutting a groove grips the rope harder."
+    },
+    "to": {
+     "zh": "这里要摩擦大，拖石头却要它小。那里往沙里加一点水，拉力最多能降四成。",
+     "en": "Here friction must be high; dragging stones needs it low. There, a little water in the sand cuts the pull by up to 40%."
+    }
+   }
+  },
+  {
+   "edge": "magnetic-levitation:elevator-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不碰也能推着走",
+     "en": "Pushed without touching"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "列车不碰轨道也能走。那里电梯也去掉了绳子，几部轿厢可以在一个井道里跑，还能横着走。",
+     "en": "Trains move without touching the track. There, lifts drop the rope too: several cars can run in one shaft and even go sideways."
+    },
+    "to": {
+     "zh": "不用碰到，也能托住一辆车。那里看磁铁怎样把列车吸起来，又不让它贴上去。",
+     "en": "Holding a car up without contact. There, see how magnets lift a train without letting it touch."
+    }
+   }
+  },
+  {
+   "edge": "motor-torque-speed-curve:elevator-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "没有绳子谁来提",
+     "en": "Who lifts it without rope?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "磁铁推线圈，就有了力。那里让这股力推着轿厢直着走，连绳子和配重都不要了。",
+     "en": "A magnet pushing on a coil makes a force. There, it drives the car along in a straight line, with no rope or counterweight at all."
+    },
+    "to": {
+     "zh": "没有绳子，谁来提起轿厢？那里看电流和磁铁怎样生出力，又为什么一起步就最有劲。",
+     "en": "With no rope, what lifts the car? There, see how current and magnets make force, and why it is strongest at start."
+    }
+   }
+  },
+  {
+   "edge": "lever-pulley:elevator-counterweight",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "定滑轮只改变方向，并不省力。那里在绳子的另一头挂上配重，电动机才真的轻松了。",
+     "en": "A fixed pulley only changes direction; it saves no effort. There, a counterweight on the other end truly eases the motor."
+    },
+    "to": {
+     "zh": "省力的不是那个轮子。那里用定滑轮提 200 牛的重物，手上还是要用 200 牛。",
+     "en": "The wheel is not what saves effort. There, a fixed pulley lifts a 200-newton load, and your hand still needs 200 newtons."
+    }
+   }
+  },
+  {
+   "edge": "safety-factor-fatigue:overspeed-governor-safety-gear",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "余量再大，失效的机会也不是零。那里再加一道：绳子全断了，还有楔块夹住导轨。",
+     "en": "However big the margin, failure is never zero. There, one more layer: if every rope snaps, wedges clamp the rails."
+    },
+    "to": {
+     "zh": "绳子要多结实才算够？那里把强度和重量画成两团有大有小的数，看留多少余量才安心。",
+     "en": "How strong is strong enough for a rope? There, strength and load are drawn as two clouds, to see what margin feels safe."
+    }
+   }
+  },
+  {
+   "edge": "bass-diffusion-model:accelerator-principle",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "总数涨新增却少",
+     "en": "Total rises, new adds fall"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "用的人还在变多，新增的却已经少了。那里销售还在涨，只是涨得慢一点，机器订单就掉下去。",
+     "en": "Users are still growing, but new ones are already fewer. There, sales still rise, only more slowly, and machine orders drop."
+    },
+    "to": {
+     "zh": "总数在涨，新增却会减少。那里一种新种子传开，每年新用上的人到某一年最多，之后变少。",
+     "en": "The total rises while new additions fall. There, a new seed spreads: new adopters peak in one year, then decline."
+    }
+   }
+  },
+  {
+   "edge": "velocity-vt:accelerator-principle",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "多高和变多快",
+     "en": "Level versus speed of change"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "位置还在往前，速度可以已经慢了。那里销售还在涨，涨得慢一点，机器订单就会减少。",
+     "en": "Position still moves forward while speed has already slowed. There, sales still rise, but slower, so machine orders shrink."
+    },
+    "to": {
+     "zh": "“有多少”和“变多快”是两回事。那里把同一场跑步画成两张图，一张看位置，一张看速度。",
+     "en": "How much and how fast it changes are different. There, one run is drawn twice: one chart for position, one for speed."
+    }
+   }
+  },
+  {
+   "edge": "phantom-traffic-jams:inventory-bullwhip-cycle",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一级级放大",
+     "en": "Small swings grow stage by stage"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一脚轻刹，越往后刹得越重。那里顾客只少买一成，传到工厂，产量最多少了三成多。",
+     "en": "A light brake tap grows harder further back. There, customers buy 10% less, and factory output falls over 30%."
+    },
+    "to": {
+     "zh": "小变动一级级放大，路上也有。那里 22 辆车绕着圈开，没有红灯，约三分钟后就有车停死。",
+     "en": "Small changes grow stage by stage, on roads too. There, 22 cars circle with no red light; after about three minutes, some stall."
+    }
+   }
+  },
+  {
+   "edge": "feedback-waterbed:inventory-bullwhip-cycle",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "东西在路上就急",
+     "en": "Hurry when goods are still on the road"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "水管长，过几秒才变热，你早已拧过了头。那里货在路上要走两周，工厂也会减过头又补过头。",
+     "en": "A long pipe warms only after seconds; by then you have turned too far. There, goods take two weeks; factories overcut, then overbuy."
+    },
+    "to": {
+     "zh": "货还在路上就急着调，会调过头。那里从淋浴讲起：手越急，水温晃得越厉害。",
+     "en": "Adjusting while goods are still on the way overshoots. There, a shower shows it: the faster the hand, the more the temperature swings."
+    }
+   }
+  },
+  {
+   "edge": "spending-is-income:paradox-of-thrift",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "大家一起省，最后谁也没多存。那里再加一步：生意差了，企业也少买机器，存下的反而更少。",
+     "en": "If everyone saves together, no one saves more. There, one more step: weak business means firms buy fewer machines, so saving falls."
+    },
+    "to": {
+     "zh": "先看最简单的小镇。那里投资不变，把想存的比例调高，看总收入怎样降下来。",
+     "en": "Start with the simplest little town. There, investment stays put; raise the share people want to save, and see total income fall."
+    }
+   }
+  },
+  {
+   "edge": "step-response:multiplier-accelerator-cycle",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "冲过头、回落、再冲，经济也会这样。那里政府多花一笔钱，产出来回摆好几圈才停。",
+     "en": "Overshoot, fall back, overshoot again: the economy does this too. There, extra government spending makes output swing several times."
+    },
+    "to": {
+     "zh": "冲过头多少，由什么决定？那里拖动阻尼，看曲线的尖峰怎样变高、变矮。",
+     "en": "What decides how far it overshoots? There, drag the damping and see the peaks grow taller or shorter."
+    }
+   }
+  },
+  {
+   "edge": "balance-sheet-recession:deflation-debt-deflation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "还债遇上跌价",
+     "en": "Repaying debt as prices fall"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "大家一起还债已经够糟。那里物价也往下掉，欠的数字没变，债却越来越重。",
+     "en": "Everyone repaying debt together is already bad. There, prices fall too: the debt figure stays, but the burden grows."
+    },
+    "to": {
+     "zh": "物价不跌，一起还债也会伤到经济。那里还得快慢只改变坑的形状，不改变坑的大小。",
+     "en": "Even without falling prices, joint repayment hurts. There, the pace changes only the hole’s shape, not its size."
+    }
+   }
+  },
+  {
+   "edge": "wearable-alert-predictive-value:leading-indicators-forecasting-record",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "亮灯有几成是真",
+     "en": "How many alerts are real"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "提醒可不可信，要看本来有多少人有病。那里衰退也少见，信号亮了，真会来的机会要同样算。",
+     "en": "Whether an alert is trusted depends on how many are really ill. There, recessions are rare too, so signals must be judged the same way."
+    },
+    "to": {
+     "zh": "换成手表的提醒，是同一笔账。那里同一种提醒，戴的人年纪不同，可信度就差很多。",
+     "en": "A watch’s alert is the same sum. There, one and the same alert is far less or more credible depending on the wearer’s age."
+    }
+   }
+  },
+  {
+   "edge": "earthquake-prediction:leading-indicators-forecasting-record",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "有节奏却不准点",
+     "en": "Rhythm, but not on time"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "大地震的日子猜不中，衰退也没有准点的周期。那里数一数，各种信号命中几次、虚惊几次。",
+     "en": "Big quake dates cannot be guessed, and recessions keep no punctual cycle. There, count each signal’s hits and false alarms."
+    },
+    "to": {
+     "zh": "有节奏，不等于能算准日子。那里六次地震平均 22 年一次，下一次却等了 38 年。",
+     "en": "Having a rhythm does not mean the date can be calculated. There, six quakes averaged one every 22 years, yet the next waited 38."
+    }
+   }
+  },
+  {
+   "edge": "energy-bands-band-gap:tandem-perovskite",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "宽窄两层各吃一段",
+     "en": "Wide and narrow layers each take a band"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "带隙决定一种材料能吃哪些光。那里把宽的叠在窄的上面，各吃一段，就能越过单层的极限。",
+     "en": "The band gap decides which light a material absorbs. There, a wide layer on a narrow one each takes a band, beating one layer’s limit."
+    },
+    "to": {
+     "zh": "材料的带隙是从哪来的？那里把原子一个个排起来，看分开的能级怎样挤成一条带。",
+     "en": "Where does a material’s band gap come from? There, atoms are lined up one by one, and you see how separate levels squeeze into a band."
+    }
+   }
+  },
+  {
+   "edge": "energy-bands-band-gap:photovoltaic-effect",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "电子跨不过带隙，材料就不导电。那里来了一个够劲的光子，把电子踢过去，光就变成了电。",
+     "en": "Electrons unable to cross the band gap mean no conduction. There, a strong photon kicks an electron over, and light becomes electricity."
+    },
+    "to": {
+     "zh": "电子为什么不能待在带隙里？那里从两个原子加到很多个，看能待的地方怎样连成一片片。",
+     "en": "Why can’t electrons sit inside the gap? There, go from two atoms to many, and see how allowed places join into bands."
+    }
+   }
+  },
+  {
+   "edge": "blackbody-radiation:photovoltaic-effect",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "太阳发的光，大致就是这样一条曲线。那里看硅片用得上哪一段，哪一段只会变成热。",
+     "en": "The sun’s light roughly follows a curve like this. There, see which part silicon can use, and which part only turns into heat."
+    },
+    "to": {
+     "zh": "阳光里为什么有各种能量的光子？那里从温度出发，看这条曲线为什么两头低、中间高。",
+     "en": "Why does sunlight hold photons of many energies? There, start from temperature and see why the curve is low at both ends."
+    }
+   }
+  },
+  {
+   "edge": "pn-junction:solar-cell-iv-curve",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "交界处这道电压墙，晒到太阳就能干活。那里光造出的电子被它推向一边，导线里有了电流。",
+     "en": "The voltage wall at the junction works in sunlight. There, light-made electrons are pushed aside, and a current flows in the wire."
+    },
+    "to": {
+     "zh": "结里的电场是谁建的？那里两边的电子和空穴互相扩散，自己长出一道电压墙。",
+     "en": "Who builds the electric field in the junction? There, electrons and holes spread into each other and grow their own voltage wall."
+    }
+   }
+  },
+  {
+   "edge": "carnot-cycle:shockley-queisser-limit",
+   "show": "same",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "热不能全变成功，总要留一份给冷的一头。那里太阳是热的一头，单层电池却只到三成左右。",
+     "en": "Heat cannot all become work; some goes to the cold end. There, the sun is the hot end, yet a single-layer cell reaches about 30%."
+    },
+    "to": {
+     "zh": "把热变成功，为什么总要剩下一份？那里拖动冷热两头的温度，看功和废热怎样分。",
+     "en": "Why must some heat be left over? There, drag the hot and cold temperatures and see how work and waste heat split."
+    }
+   }
+  },
+  {
+   "edge": "seasons-orbit:capacity-factor-insolation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "正午的太阳夏天高、冬天低。那里据此选太阳能板的倾角，算一年能发多少度电。",
+     "en": "The noon sun is high in summer and low in winter. There, it guides the tilt of a solar panel and the kilowatt-hours a year."
+    },
+    "to": {
+     "zh": "板子为什么要斜着放？那里看同一束阳光，太阳低的时候怎样铺成更长的一片。",
+     "en": "Why tilt the panel? There, see how the same sunbeam spreads over a longer patch when the sun is low."
+    }
+   }
+  },
+  {
+   "edge": "capacity-factor-insolation:duck-curve-net-load",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "板子只在白天发电。那里电网中午多得用不完，下午四点到七点，却要补上约 16 吉瓦。",
+     "en": "Panels generate only by day. There, the grid has surplus at noon, yet from 4 to 7 pm needs about 16 GW more."
+    },
+    "to": {
+     "zh": "太阳能为什么都挤在中午？那里一小时一小时算太阳的位置，看一块板一年能发多少电。",
+     "en": "Why does solar crowd into midday? There, the sun’s position is worked out hour by hour, to see a panel’s yearly output."
+    }
+   }
+  },
+  {
+   "edge": "wrights-law-cost-curve:pv-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "光伏板便宜了一千多倍。那里接着问：板子便宜以后，效率高一点，为什么反而更值钱？",
+     "en": "Solar panels became over a thousand times cheaper. There, the question: why is higher efficiency now worth more?"
+    },
+    "to": {
+     "zh": "光伏板是怎么便宜下来的？那里用五十年的价格画成一条直线，每多造一倍，约降四分之一。",
+     "en": "How did panels get cheap? There, fifty years of prices form a line: each doubling of output cuts the price by about a quarter."
+    }
+   }
+  },
+  {
+   "edge": "die-yield-cost:module-system-losses",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "一个缺陷就能废掉一颗芯片。那里的电池怕的是影子，一片树叶就能让整串的出力大降。",
+     "en": "A single defect can ruin a chip. There, solar cells fear shade: one leaf can cut the output of a whole string sharply."
+    },
+    "to": {
+     "zh": "同样从硅片做出来，芯片怕的是缺陷。那里算一算，芯片越大，躲开缺陷的机会越小。",
+     "en": "Made from the same wafers, chips fear defects. There, the bigger the chip, the lower the chance of avoiding them."
+    }
+   }
+  },
+  {
+   "edge": "well-to-wheel-emissions:building-heat-loss",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "换成电划不划算",
+     "en": "Is switching to electricity worth it?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "用电是不是更好，要看电怎么来。那里换成取暖：热泵划不划算，要看电价是气价的几倍。",
+     "en": "Whether electric is better depends on how the power is made. For heating there: a heat pump pays off by the power-to-gas price ratio."
+    },
+    "to": {
+     "zh": "只看家里这一头还不够。那里把发电和输电也算进来，比一比电车和油车各烧掉多少燃料。",
+     "en": "The home end alone is not enough. There, count generation and transmission too, and compare fuel burned by EVs and petrol cars."
+    }
+   }
+  },
+  {
+   "edge": "intermolecular-forces:latent-heat-refrigerant",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "分子之间互相拉着，拉开要花力气。那里水变成汽，要的热是升温一度的几百倍。",
+     "en": "Molecules pull on each other; parting them takes work. There, turning water to steam takes hundreds of times one degree’s heating."
+    },
+    "to": {
+     "zh": "蒸发为什么这么费热？那里比一比分子之间的几种拉力，看水分子抓得有多紧。",
+     "en": "Why does evaporation take so much heat? There, compare the kinds of molecular pull, and see how tightly water molecules hold on."
+    }
+   }
+  },
+  {
+   "edge": "pressure:latent-heat-refrigerant",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "头顶的空气一直压着我们。那里改变压力，同一种液体能在冷处沸腾、在热处凝结，把热搬走。",
+     "en": "Air overhead always presses on us. There, change pressure, and one liquid can boil when cold and condense when hot, moving heat."
+    },
+    "to": {
+     "zh": "压在液面上的空气有多重？那里抽掉两个半球里的空气，看要用多大力才拉得开。",
+     "en": "How heavy is the air pressing on a surface? There, the air is pumped out of two hemispheres to see how hard they are to pull apart."
+    }
+   }
+  },
+  {
+   "edge": "spontaneity-total-entropy:cop-carnot-limit",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "系统和周围的熵，加起来不能变少。那里用同一本账算热泵：一份电最多能换来几份热。",
+     "en": "The entropy of system plus surroundings cannot fall. The same ledger there asks: how much heat can one unit of electricity buy?"
+    },
+    "to": {
+     "zh": "上限是从哪来的？那里用冰融化教你记熵的账，自己一笔，周围一笔，加起来只能变多。",
+     "en": "Where does the ceiling come from? There, melting ice shows the ledger: one entry for the ice, one for surroundings; the total only grows."
+    }
+   }
+  },
+  {
+   "edge": "handover-hysteresis:heat-pump-cold-climate",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "强出一截才换，免得来回跳。那里恒温器也留空档：19.5 度才开，20.5 度才关。",
+     "en": "It switches only past a margin, so it does not flip back and forth. There, a thermostat is on at 19.5 degrees and off at 20.5."
+    },
+    "to": {
+     "zh": "留一点余量，才不会来回跳。那里手机在两座基站中间，一点余量也不留，一路换了 35 次。",
+     "en": "A margin keeps things from flipping back and forth. There, a phone between two base stations has no margin and switches 35 times."
+    }
+   }
+  },
+  {
+   "edge": "atmospheric-windows:refrigerant-gwp",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "正好堵住那扇窗",
+     "en": "Blocks exactly that window"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "空气只开着几扇窗。那里的制冷剂正好挡在红外的一扇窗上，漏一公斤，顶得上两吨多二氧化碳。",
+     "en": "Air has few open windows. There, the refrigerant sits right on one infrared window; a kilogram leaked equals over 2 tonnes of CO2."
+    },
+    "to": {
+     "zh": "空气为什么对有些波透明？那里拖动频率，看氧气和水汽各挡住哪一段。",
+     "en": "Why is air transparent to some waves? There, drag the frequency and see which band oxygen and water vapour each block."
+    }
+   }
+  },
+  {
+   "edge": "co2-saturation-log-forcing:refrigerant-gwp",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "二氧化碳中间那段早就吸满了。那里的制冷剂还远没吸满，每多漏一点，作用就多一份。",
+     "en": "The middle band of CO2 is already saturated. There, the refrigerant is far from saturated, so every extra leak adds effect."
+    },
+    "to": {
+     "zh": "吸满了以后会怎样？那里二氧化碳每多一倍，吸收带两侧的坡就再变黑一截。",
+     "en": "What happens once saturated? There, each doubling of CO2 darkens the slopes beside the absorption band a bit more."
+    }
+   }
+  },
+  {
+   "edge": "ocean-lag:heat-pump-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "厚重的热得慢",
+     "en": "Heavy things warm slowly"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一大锅水热得慢，也凉得慢。那里的房子也一样：保温好，关掉热泵还能暖上好几个小时。",
+     "en": "A big pot of water heats and cools slowly. There, a well-insulated house is the same: with the heat pump off, it stays warm for hours."
+    },
+    "to": {
+     "zh": "比房子更慢的是海洋。那里地球像一大锅水，温度总追在后面，慢上几年到几百年。",
+     "en": "Slower than a house is the ocean. There, Earth is like a big pot of water, and its temperature lags behind by years to centuries."
+    }
+   }
+  },
+  {
+   "edge": "wage-marginal-product:wage-price-spiral-disinflation",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "工资追不追得上",
+     "en": "Can wages keep up?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "多雇一个人多做出多少，工资就停在哪里。那里能源变贵，人人要求加薪，买得起的还是没变多。",
+     "en": "Wages settle at what one more worker adds. There, energy gets dearer and everyone demands a raise, yet no more can be bought."
+    },
+    "to": {
+     "zh": "工资到底由什么定？那里一家小厂一个个地加人，看最后一个人多做出多少东西。",
+     "en": "What really sets wages? There, a small firm hires one person at a time, and you see what the last worker adds."
+    }
+   }
+  },
+  {
+   "edge": "statute-of-labourers:wage-price-spiral-disinflation",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "压工资和追工资",
+     "en": "Capping wages and chasing them"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "国王下令压工资，没有压住。那里反过来，工人追着物价要加薪，追得再快也补不回损失。",
+     "en": "A king ordered wages capped, and it failed. There, workers chase prices with raises, but never fully recover their losses."
+    },
+    "to": {
+     "zh": "想让工资停下，下道命令行吗？那里 1351 年的法律把工钱写死，还是有很多人绕过去。",
+     "en": "Would a decree stop wages? There, the 1351 law fixed pay, yet many people got around it."
+    }
+   }
+  },
+  {
+   "edge": "instrumental-variables:phillips-curve-slope-evidence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "两样东西互相影响，就很难拆开。那里失业和通胀也是这样，四个年代给出四种不同的曲线。",
+     "en": "Two things affecting each other are hard to split. There, unemployment and inflation drew four different curves over four decades."
+    },
+    "to": {
+     "zh": "失业和通胀，到底谁在推谁？那里教一个拆开的办法：借出生的季度，算多读一年书值多少。",
+     "en": "Which pushes which, unemployment or inflation? There, birth quarter is used to work out what an extra year of schooling is worth."
+    }
+   }
+  },
+  {
+   "edge": "labour-u3-u6-beveridge-okun:phillips-curve-slope-evidence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "失业率算出来以后，能拿来做什么？那里把它和物价涨幅画在一起，看那条老关系怎样散掉。",
+     "en": "What is the unemployment rate for? There, it is plotted against price rises, to see how the old link scatters."
+    },
+    "to": {
+     "zh": "失业率低，不一定人人有活干。那里十个人放弃找工作，失业率反而变好看了。",
+     "en": "A low unemployment rate does not mean everyone has work. There, ten people stop looking for jobs, and the rate looks better."
+    }
+   }
+  },
+  {
+   "edge": "self-enforcing-convention:inflation-expectations-anchoring",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都信就成真",
+     "en": "Believed, so it comes true"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人人照做，因为人人都照做。那里大家都信物价涨得慢，谈工资时就按慢的来，结果真的慢了。",
+     "en": "Everyone follows because everyone does. There, people believe prices will rise slowly, bargain accordingly, and prices do slow."
+    },
+    "to": {
+     "zh": "大家都这么想，事情就成了这样。那里没人下令，一群人却慢慢都走到了同一边。",
+     "en": "When everyone thinks so, things turn out that way. There, no one gives orders, yet the crowd slowly ends up on the same side."
+    }
+   }
+  },
+  {
+   "edge": "us-banking-panics-1930s:deflation-debt-deflation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "钱变少物价就跌",
+     "en": "Less money, falling prices"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "银行成批倒闭，全国的钱变少了。那里物价一跌，欠的数字没变，担子却更重。",
+     "en": "Banks failed in batches and the nation’s money shrank. There, prices fall, the debt figure stays, but the burden grows."
+    },
+    "to": {
+     "zh": "那几年的物价为什么一路跌？那里人们把存款换成钞票，银行一家家关门，钱就变少了。",
+     "en": "Why did prices keep falling in those years? There, people swapped deposits for cash, banks closed one by one, and money shrank."
+    }
+   }
+  },
+  {
+   "edge": "chinese-paper-money:hyperinflation-seigniorage",
+   "show": "same",
+   "at": {
+    "from": "ch7"
+   },
+   "say": {
+    "from": {
+     "zh": "打仗缺钱就多印，宋朝和元朝都试过。那里到了二十世纪，最快的一次，约 15 小时物价翻一番。",
+     "en": "Short of money for war, rulers print it; Song and Yuan both did. There, in the 20th century, prices once doubled in about 15 hours."
+    },
+    "to": {
+     "zh": "靠印钱打仗，不是新鲜事。那里看宋元明的纸钞怎样贬值，元朝旧钞五贯只换新钞一贯。",
+     "en": "Funding war by printing is old. See there how Song, Yuan and Ming paper lost value: five strings of old Yuan notes for one new."
+    }
+   }
+  },
+  {
+   "edge": "tax-base-erosion-spiral:hyperinflation-seigniorage",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "越收越收不到",
+     "en": "Taxes collected less and less"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "交税的人越少，剩下的越重，跑得越快。那里印钱也像收税：钱贬得越快，人们越不肯留着它。",
+     "en": "The fewer pay tax, the more each bears and the faster they flee. Printing there taxes too: the faster money sinks, the less it is held."
+    },
+    "to": {
+     "zh": "越想多收，越收不到，王朝也碰到过。那里在册的人越来越少，每人交得越多，又逼走更多人。",
+     "en": "Squeeze harder and you collect less; dynasties faced this too. There, registered people dwindle, and heavier shares drive more away."
+    }
+   }
+  },
+  {
+   "edge": "tariff-evidence-frontier-2026:inflation-decomposition-2021-2026",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "关税谁来付，是一笔账。物价涨了多少，是另一笔：那里把两轮涨价一份份拆开。",
+     "en": "Who pays the tariff is one sum. How much prices rise is another. There, the two rounds of price rises are split into parts."
+    },
+    "to": {
+     "zh": "关税推高的那一份，谁付了？那里比较两轮关税的研究，看买进货物的一方承担了多少。",
+     "en": "Who paid the share pushed up by tariffs? There, studies of two rounds of tariffs compare how much the importing buyers bore."
+    }
+   }
+  },
+  {
+   "edge": "water-tower-pressure-head:grid-inertia-swing-equation",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "水能存电不能存",
+     "en": "Water can be stored, power cannot"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "水能存在高处，慢慢放。电线里却存不了电，那里多用的一点，先从转着的大钢件里借。",
+     "en": "Water can be stored high and let out slowly. Wires cannot store power; there, extra use is borrowed from big spinning steel first."
+    },
+    "to": {
+     "zh": "自来水为什么不怕早高峰？那里半夜把水慢慢装进水塔，早上一起放出来。",
+     "en": "Why doesn’t tap water fear the morning peak? There, water is slowly pumped into towers at night and released together in the morning."
+    }
+   }
+  },
+  {
+   "edge": "pid-controller:governor-droop-agc",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "只看差多少不够",
+     "en": "Looking at the gap is not enough"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "只看“差多少”来推，会停在差一点的地方。那里的发电机也这样，频率不再掉，却回不到 50。",
+     "en": "Pushing only by the gap stops short of the target. There, generators do the same: frequency stops falling but never returns to 50."
+    },
+    "to": {
+     "zh": "频率为什么总差一点回不去？那里让无人机只按“差多少”来推，它就停在目标下面。",
+     "en": "Why does frequency stay slightly off? There, a drone pushed only by the gap stops just below its target."
+    }
+   }
+  },
+  {
+   "edge": "scarcity-pricing-inelastic-demand:load-following-dispatch",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "跟不上时电多贵",
+     "en": "How dear power is when supply lags"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "缺一点点电，价格就要涨很多。那里你来当调度员，看发电慢了一步，频率怎样往下掉。",
+     "en": "A small shortage of power sends prices up sharply. There, you are the dispatcher: see how frequency falls when generation lags one step."
+    },
+    "to": {
+     "zh": "发电跟不上的那几小时，电值多少钱？那里用电几乎不看价格，缺一点点，价格就猛涨。",
+     "en": "What is power worth in the hours when supply cannot keep up? There, demand barely reacts to price, so a small shortage makes prices spike."
+    }
+   }
+  },
+  {
+   "edge": "ohms-law:high-voltage-line-loss",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "同一个电阻，电流加倍，电压也加倍。那里送电要让电流变小，看电压升高后路上能少丢多少。",
+     "en": "Same resistor: double the current, double the voltage. There, keep the current low; see how much less is lost at higher voltage."
+    },
+    "to": {
+     "zh": "电流流过电阻，要靠多大的电压推？那里一节一节加电池，看电流表怎样跟着往上走。",
+     "en": "How much voltage pushes current through a resistor? There, add batteries one by one and watch the ammeter climb."
+    }
+   }
+  },
+  {
+   "edge": "unit-circle:three-phase-power",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "三支箭头一起转",
+     "en": "Three arrows turn together"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "点绕着圆走，高度就一起一落。那里三支箭头互隔 120° 一起转，高度加起来永远是零。",
+     "en": "A point moving around a circle rises and falls. There, three arrows 120° apart turn together, and their heights always sum to zero."
+    },
+    "to": {
+     "zh": "转圈的箭头怎么变成起伏的电压？那里拖着一个点绕圆走，看它的高度怎样变。",
+     "en": "How does a turning arrow become a rising and falling voltage? There, drag a point around the circle and watch its height change."
+    }
+   }
+  },
+  {
+   "edge": "regenerative-braking:grid-storage-round-trip",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "存了再用要打折",
+     "en": "Storing and using loses some"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "刹车的能量存进电池，再拿出来用。那里电网也这样，中午存、傍晚放，每存五度约丢一度。",
+     "en": "Braking energy is stored, then reused. There, the grid stores at noon and releases at dusk, losing about 1 in every 5 units."
+    },
+    "to": {
+     "zh": "先存起来再用，汽车也在做。那里电车减速时给电池充电，城里能收回的比公路上多得多。",
+     "en": "Cars store before using too. There, EVs charge batteries when slowing, and recover far more in town than on motorways."
+    }
+   }
+  },
+  {
+   "edge": "body-weight-energy-dynamics:solow-steady-state-convergence",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "缺口自己变小",
+     "en": "The gap shrinks by itself"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "吃进的和用掉的一样多，体重就停住。那里机器也是：每年新添的和坏掉的一样多，增长就停了。",
+     "en": "When intake equals use, weight stops. There, machines work the same: when new additions equal breakdowns each year, growth stops."
+    },
+    "to": {
+     "zh": "越靠近平衡，走得越慢，体重也这样。那里每天的差额越变越小，曲线慢慢变平。",
+     "en": "The closer to balance, the slower it moves, as with weight. There, the daily gap keeps shrinking, and the curve slowly flattens."
+    }
+   }
+  },
+  {
+   "edge": "ode-phase-portraits:solow-steady-state-convergence",
+   "show": "contrast",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "这里的状态绕着平衡点转，永远不停。那里也有一个平衡点，却会把两边的国家都拉过去。",
+     "en": "Here the state circles an equilibrium forever. There, an equilibrium pulls countries from both sides toward it."
+    },
+    "to": {
+     "zh": "平衡点不一定拉得住人。那里兔子和狐狸的数量绕着它一圈圈转，既不靠近，也不走远。",
+     "en": "An equilibrium does not always hold people. There, rabbit and fox numbers circle around it, neither closing in nor drifting far."
+    }
+   }
+  },
+  {
+   "edge": "growth-from-ideas:ideas-nonrival-increasing-returns",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "想法可以一亿人同时用。那里接着问：好找的想法先被找走了，以后要多少研究者才够？",
+     "en": "An idea can serve 100 million people at once. There, the easy ideas go first; how many researchers are then needed?"
+    },
+    "to": {
+     "zh": "想法和苹果差在哪里？那里先讲这一点，再让你看每年多长一点，七十年后差多少倍。",
+     "en": "How do ideas differ from apples? There, this comes first; then see how a little yearly growth adds up over seventy years."
+    }
+   }
+  },
+  {
+   "edge": "total-fertility-replacement:demographics-dependency-growth",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "孩子少了人手也少",
+     "en": "Fewer children, fewer hands"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "孩子少了，往后干活的人也少。那里看中国的劳动年龄人口见顶以后，增长少了哪一块。",
+     "en": "Fewer children means fewer workers later. There, China’s working-age population peaks, and growth loses one part."
+    },
+    "to": {
+     "zh": "一代人要生多少孩子，才够换下上一代？那里把每个年龄的生育率加起来，算出约 2.1。",
+     "en": "How many children must a generation have to replace the last? There, add the fertility rate at every age to get about 2.1."
+    }
+   }
+  },
+  {
+   "edge": "institutions-trust:institutions-growth-evidence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "规则清楚，陌生人才敢做买卖。那里用殖民地的历史去检验：好制度是不是真的带来富裕。",
+     "en": "Clear rules let strangers trade. There, colonial history is used to test whether good institutions really bring prosperity."
+    },
+    "to": {
+     "zh": "制度到底有什么用？那里从网店讲起：有平台担保、有法院，你才敢把钱转给陌生人。",
+     "en": "What do institutions do? There, start with online shops: with platform guarantees and courts, you dare pay a stranger."
+    }
+   }
+  },
+  {
+   "edge": "labour-scarcity-real-wages:wage-marginal-product",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "人少了，每人分到的地就多。那里换成工厂：机器不变，人越多，最后一个人多做的越少。",
+     "en": "With fewer people, each gets more land. There, in a factory with fixed machines, the more people, the less the last one adds."
+    },
+    "to": {
+     "zh": "人忽然少了，工资会怎样？那里黑死病过后，地还在，留下的人更难替代，工钱就涨了。",
+     "en": "What if people suddenly grow scarce? There, after the Black Death, land stayed, survivors were harder to replace, and pay rose."
+    }
+   }
+  },
+  {
+   "edge": "monopoly-pricing-lerner:monopsony-minimum-wage",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "独家的卖主会少卖、抬价。那里像照镜子：独家的雇主会少雇人、压工资。",
+     "en": "A sole seller sells less and pushes prices up. There, it is like a mirror: a sole employer hires fewer and cuts wages."
+    },
+    "to": {
+     "zh": "镜子的另一面，是只有一个卖家。那里整条街只剩一家煎饼摊，看老板会把价钱定多高。",
+     "en": "The other side of the mirror is one seller. There, a street with one pancake stall shows how high its owner sets prices."
+    }
+   }
+  },
+  {
+   "edge": "signaling:skill-premium-education-race",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "文凭也许什么都没教，只是证明能干。那里换个看法：读书真的长本事，看工资差距怎样升降。",
+     "en": "A diploma may teach nothing, only prove ability. There, the other view: does schooling build skill? See how wage gaps rise and fall."
+    },
+    "to": {
+     "zh": "读书是长本事，还是证明自己？那里假设读书什么也没教，雇主照样会为文凭付高薪。",
+     "en": "Does school build skill or prove it? There, assume school taught nothing: employers still pay high wages for diplomas."
+    }
+   }
+  },
+  {
+   "edge": "ai-tasks-wages:task-displacement-reinstatement",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "被拿走的是任务，不是整份工作。那里把任务排成一队，机器往前推，看工资是涨是跌。",
+     "en": "What is taken is tasks, not whole jobs. There, tasks are lined up, machines push forward, and you see whether wages rise or fall."
+    },
+    "to": {
+     "zh": "先看一份工作怎样拆成许多任务。那里的银行柜员，有了取款机以后，人数起先并没有少。",
+     "en": "First see how a job splits into many tasks. There, after cash machines arrived, the number of bank tellers did not fall at first."
+    }
+   }
+  },
+  {
+   "edge": "high-wage-induced-innovation:task-displacement-reinstatement",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "人贵了才用机器",
+     "en": "Machines pay when labour is dear"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人工贵，机器才划算。那里同一个道理往下推：企业只把机器更便宜的活交出去，工资会怎样？",
+     "en": "Machines pay only when labour is dear. There, extend the same logic: firms give machines only the cheaper tasks. What happens to wages?"
+    },
+    "to": {
+     "zh": "企业什么时候才肯用机器？那里同一台机器，在人工贵、煤便宜的英国赚钱，在别处亏钱。",
+     "en": "When do firms adopt machines? There, the same machine profited in Britain, where labour was dear and coal cheap, and lost money elsewhere."
+    }
+   }
+  },
+  {
+   "edge": "relative-prices-after-ai:baumol-cost-disease",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "要动手的服务会变得更贵。那里说明原因：一首四重奏，两百年来都要四个人，工资却涨了。",
+     "en": "Hands-on services get dearer. There, the reason: a string quartet has needed four players for two centuries, yet pay has risen."
+    },
+    "to": {
+     "zh": "AI 让一些事变便宜，另一些会怎样？那里列出可能变贵的：护理、装修、肯签字负责的人。",
+     "en": "AI makes some things cheaper. What about the rest? There, likely dearer: care, renovation, and people who will sign and take responsibility."
+    }
+   }
+  },
+  {
+   "edge": "causal-inference-frontier:ai-labour-evidence-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "找不到一样的对照，就拼一个出来。那里要问的更难：岗位变少，是不是 AI 造成的？",
+     "en": "No matching control? Then build one. There, a harder question: are fewer jobs caused by AI?"
+    },
+    "to": {
+     "zh": "怎么知道岗位变少是因为 AI？那里看研究者怎样用几个地区拼出一个“没有变化”的对照。",
+     "en": "How do we know fewer jobs come from AI? There, see how researchers build a ‘no change’ control from several regions."
+    }
+   }
+  },
+  {
+   "edge": "quantity-theory-inflation:price-indexes-chain-fisher",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "物价涨多少，要看怎么量。那里换一套算法，同一段经济的增长从 0.6% 变成 6.3%。",
+     "en": "How much prices rise depends on how you measure. There, a different formula turns the same economy’s growth from 0.6% into 6.3%."
+    },
+    "to": {
+     "zh": "物价为什么会涨？那里开动一台物价机器，把钱的增长从 2% 提到 8%，看物价怎样跟上。",
+     "en": "Why do prices rise? There, run a price machine with money growth raised from 2% to 8%, and see how prices follow."
+    }
+   }
+  },
+  {
+   "edge": "business-cycle-sahm-potential:leading-indicators-forecasting-record",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "衰退一次不漏，也有虚惊。那里把这份成绩单换算一下：信号亮了以后，真会衰退的机会有几成。",
+     "en": "It missed no recession, yet raised false alarms. There, that record is turned around: once the light is on, how likely is a recession?"
+    },
+    "to": {
+     "zh": "信号亮灯，靠的是哪条规则？那里拖动失业率的门槛，看 1960 年以来它在哪几次亮了灯。",
+     "en": "Which rule decides when the signal lights? There, drag the unemployment threshold and see in which episodes since 1960 it lit up."
+    }
+   }
+  },
+  {
+   "edge": "business-cycle-sahm-potential:recession-calls-2020s",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "连续两季负增长，也没被判成衰退。那里接着看 2022 年以后的几次预测，哪些落了空。",
+     "en": "Two negative quarters were still not called a recession. There, forecasts since 2022 are checked for those that fell through."
+    },
+    "to": {
+     "zh": "是不是衰退，谁说了算？那里有个委员会看好几种数据，常常晚 6 到 21 个月才宣布。",
+     "en": "Who decides whether it is a recession? There, a committee looks at several kinds of data and often announces six to 21 months late."
+    }
+   }
+  },
+  {
+   "edge": "projectile-circular:countersteering",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "转弯要有向里的力",
+     "en": "Turning needs an inward force"
+    }
+   },
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "转圈要有一个指向圆心的力。那里自行车靠身体向里倾斜来转弯，所以右转前轮子先往左偏。",
+     "en": "A circle needs a force toward its centre. There, a bicycle leans inward to turn; before a right turn, the front wheel swings left."
+    },
+    "to": {
+     "zh": "转弯为什么非要有向里的力？那里一个小球绕着圈跑，快慢不变，速度的方向却一直在变。",
+     "en": "Why must a turn have an inward force? There, a small ball runs round a circle at constant speed, yet its direction of motion keeps changing."
+    }
+   }
+  }
+ ]
+}

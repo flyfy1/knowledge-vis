@@ -1,0 +1,2065 @@
+{
+ "schema": 1,
+ "package": "people-1",
+ "links": [
+  {
+   "edge": "speakers-rank-share:left-driving-countries",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "几个大的占去一半",
+     "en": "A few large ones hold half"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "靠左行驶也这样：36% 的人口里，差不多一半都在印度一个国家。",
+     "en": "Driving on the left works this way too: within the 36% of people, nearly half are in one country, India."
+    },
+    "to": {
+     "zh": "语言也这样：少数几种大语言，就占了世界一半的人口。",
+     "en": "Language works this way too: a few big languages hold half the world’s people."
+    }
+   }
+  },
+  {
+   "edge": "self-enforcing-convention:spread-of-linguistic-forms",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "没人下令也会一致",
+     "en": "Everyone agrees without an order"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "说话也没人下令：大家照着身边的人学，新说法就沿一条 S 形曲线普及。",
+     "en": "No one gives orders about speech either: people copy those around them, and a new form spreads along an S-shaped curve."
+    },
+    "to": {
+     "zh": "走路靠哪边也没人下令：一半一半站不住，全靠左或全靠右都站得住。",
+     "en": "Which side to walk on is also set without orders: half and half cannot hold, but all-left or all-right both do."
+    }
+   }
+  },
+  {
+   "edge": "money-as-iou:self-enforcing-convention",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "人人照做才算数",
+     "en": "It counts only if everyone accepts"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "钱能用，是因为人人都收。那里走廊上的人也这样，没人下令就全靠了一边。",
+     "en": "Money works because everyone accepts it. There, people in the corridor do the same: with no order, everyone settled on one side."
+    },
+    "to": {
+     "zh": "钱也立在这样一个圈上：人人都收这张欠条，你才敢收。",
+     "en": "Money also stands on such a loop: you only dare accept this IOU if everyone else accepts it too."
+    }
+   }
+  },
+  {
+   "edge": "lock-in-switching-costs:coordinated-switch",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "真的换过一次",
+     "en": "Really switched once"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "瑞典真的换过：拖了二十年，账单从 2,700 万涨到 5.95 亿克朗。",
+     "en": "Sweden really did switch: after twenty years of delay, the bill rose from 27 million to 595 million kronor."
+    },
+    "to": {
+     "zh": "两边一样好，为什么还是难换？那里看一边先领先，后来的人就都跟过去。",
+     "en": "Both sides are equally good, so why is it still hard to switch? There, once one side pulls ahead, later people all follow it."
+    }
+   }
+  },
+  {
+   "edge": "symmetry:steering-wheel-side",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "把整条路照镜子",
+     "en": "Mirror the whole road"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "把车和路一起照镜子，左右全换，司机超车时看得多远一点也不变。",
+     "en": "Mirror the car and road together: left and right swap, but how far a driver sees ahead when overtaking does not change."
+    },
+    "to": {
+     "zh": "左右翻过去能完全叠上，就叫对称。那里可以转动折线，亲手试哪条行。",
+     "en": "Flip it left to right and it lines up exactly: that is symmetry. Turn a bent line there and test by hand which way of flipping works."
+    }
+   }
+  },
+  {
+   "edge": "lock-in-switching-costs:driving-side-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "越拖越换不起",
+     "en": "Harder to switch the longer you wait"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "换边的账越拖越贵：英国 1967 年估 3.5 亿英镑，1984 年已经超过 15 亿。",
+     "en": "The bill for changing sides grows the longer one waits: Britain estimated 350 million pounds in 1967, and by 1984 it was over 1.5 billion."
+    },
+    "to": {
+     "zh": "为什么一旦选定就很难回头？那里的模型里，一边领先 10 个人就锁定了。",
+     "en": "Why is it hard to turn back once chosen? There, in the model, once one side leads by 10 people, it is locked in."
+    }
+   }
+  },
+  {
+   "edge": "bank-run-diamond-dybvig:equal-coordination-game",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "挤兑的两个结局一好一坏。那里的两个结局一样好，难的只是选同一个。",
+     "en": "The two outcomes of a bank run are one good, one bad. There, both outcomes are equally good; the only difficulty is picking the same one."
+    },
+    "to": {
+     "zh": "也有两个结局不一样好的：人人都等，银行没事；人人都抢着取，银行就倒。",
+     "en": "Some have two outcomes that are not equally good: if all wait, the bank is fine; if all rush to withdraw, it collapses."
+    }
+   }
+  },
+  {
+   "edge": "deflation-debt-deflation:great-depression-causes",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "那里把这个圈和银行、黄金、工资几种解释摆在一起，看各自说得通哪一段。",
+     "en": "There, this cycle is set beside banks, gold and wages, to see which part of the Depression each explains."
+    },
+    "to": {
+     "zh": "债务这一派靠费雪的圈：卖东西还债，物价下跌，剩下的债反而更重。",
+     "en": "The debt camp relies on Fisher’s cycle: selling to repay debts pushes prices down, and the remaining debt grows heavier."
+    }
+   }
+  },
+  {
+   "edge": "paradox-of-thrift:great-depression-causes",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "1930 年代有过一次真实的大家都少花钱。那里看它能解释大萧条的哪一段。",
+     "en": "In the 1930s there was a real case of everyone spending less. There, see which part of the Depression it can explain."
+    },
+    "to": {
+     "zh": "人人少花，收入就一起降。那里存钱比例从 20% 提到 25%，收入从 100 降到 80。",
+     "en": "When everyone spends less, incomes fall together. There, the savings share rises from 20% to 25%, and income drops from 100 to 80."
+    }
+   }
+  },
+  {
+   "edge": "price-specie-flow:interwar-gold-standard",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这里的两只水箱会自己找平。那里的美国和法国把黄金囤起来，水就不回流了。",
+     "en": "Here, the two water tanks level themselves. There, the US and France hoarded gold, so the water stopped flowing back."
+    },
+    "to": {
+     "zh": "黄金本该自己流回来：流走了物价就跌，东西便宜，又把黄金换回来。",
+     "en": "Gold should flow back on its own: when it leaves, prices fall, goods get cheaper, and gold comes back."
+    }
+   }
+  },
+  {
+   "edge": "trilemma-exchange-rate-regimes:interwar-gold-standard",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "那里是一个真实的代价：钱绑在黄金上，丢黄金的国家再难也得收紧。",
+     "en": "There, one real cost is shown: money tied to gold means a country losing gold must tighten, however hard it is."
+    },
+    "to": {
+     "zh": "汇率固定、资金又能自由进出，利率就由不得自己。那里让你三样选两样。",
+     "en": "Fixed rates plus free capital flows mean your interest rate is not your own. There, you must pick two of three."
+    }
+   }
+  },
+  {
+   "edge": "deflation-debt-deflation:china-silver-standard-1930s",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "物价跌了债更重",
+     "en": "Prices fall, the debt weighs more"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "中国也碰上过物价下跌：当时用银，银价上升，东西就跌价，1935 年改用法币。",
+     "en": "China also faced falling prices: it used silver then, silver rose, goods got cheaper, and in 1935 it moved to fiat currency."
+    },
+    "to": {
+     "zh": "物价跌了，欠的数字却不变，还起来更重。那里可以看一份债怎样越还越多。",
+     "en": "Prices fall, yet the debt figure stays the same, so it is harder to repay. There, one can see how a debt grows as it is repaid."
+    }
+   }
+  },
+  {
+   "edge": "price-specie-flow:china-silver-standard-1930s",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "银价带着物价走",
+     "en": "Silver price drives prices"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "中国那时用的是银：1929 到 1931 年世界银价大跌，中国的物价反而上涨。",
+     "en": "China used silver then: from 1929 to 1931 the world silver price fell sharply, yet China’s prices rose."
+    },
+    "to": {
+     "zh": "用金银当钱，物价就跟着金银走。那里用两只水箱看黄金怎样带动物价。",
+     "en": "With gold or silver as money, prices follow the metal. There, two water tanks show how gold moves prices."
+    }
+   }
+  },
+  {
+   "edge": "fiscal-multiplier:great-depression-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "政府花钱算多少功劳",
+     "en": "How much credit goes to government spending"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "美国走出大萧条，靠的是政府花钱，还是钱变多了？那里看两边各有多少证据。",
+     "en": "Did the US climb out of the Depression through government spending, or through more money? There, the evidence for each is weighed."
+    },
+    "to": {
+     "zh": "政府多花的一块钱，会变成别人的收入再花出去。那里一轮一轮地算。",
+     "en": "Each dollar the government spends becomes someone’s income, which is spent again. There, the rounds are counted one by one."
+    }
+   }
+  },
+  {
+   "edge": "zero-lower-bound-qe:great-depression-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "钱变多能救经济吗",
+     "en": "Can more money save the economy?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "更早的一次在大萧条里：美国离开黄金，钱变多，被看作复苏的主力。",
+     "en": "An earlier case in the Depression: the US left gold, money grew, and it was seen as the main force of recovery."
+    },
+    "to": {
+     "zh": "利率已经降到零，央行还能怎么让钱变多？那里看买债券压低了多少利率。",
+     "en": "Interest rates are already at zero, so how can a central bank still add money? There, it is seen how much buying bonds lowered rates."
+    }
+   }
+  },
+  {
+   "edge": "bank-run-diamond-dybvig:us-banking-panics-1930s",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "这样的事真的成片发生过：美国镇上的银行把存款贷了出去，储户却同时来取。",
+     "en": "Such events really happened in clusters: US town banks lent out deposits, yet savers came to withdraw at the same time."
+    },
+    "to": {
+     "zh": "健康的银行为什么也会倒？那里拖动有多少人相信别人会去取，看它倒不倒。",
+     "en": "Why can healthy banks also fail? There, drag how many people believe others will withdraw, and see whether it falls."
+    }
+   }
+  },
+  {
+   "edge": "tariff-offsets-currency-retaliation-diversion:smoot-hawley-tariff",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "1930 年真的报复过：美国加税以后，对报复国家的出口降了 28% 到 33%。",
+     "en": "In 1930 retaliation really happened: after the US raised tariffs, exports to retaliating countries fell 28% to 33%."
+    },
+    "to": {
+     "zh": "除了别国报复，还有两样会抵消关税：对方的钱贬值，买家改从别处进货。",
+     "en": "Besides other countries’ retaliation, two things offset tariffs: the other side’s currency falls, and buyers switch to other suppliers."
+    }
+   }
+  },
+  {
+   "edge": "spoiler-effect:direct-reciprocity-tit-for-tat",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "赢不了却定输赢",
+     "en": "Cannot win, yet decides the result"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "程序比赛里也有这样的角色：自己排不到前面，少了它，冠军就换人。",
+     "en": "Competition programs have such roles too: one that cannot make the top places, and without it, the champion changes."
+    },
+    "to": {
+     "zh": "选举里也有：第三个候选人自己赢不了，却决定前两名谁赢。",
+     "en": "Elections have this too: a third candidate who cannot win decides which of the top two wins."
+    }
+   }
+  },
+  {
+   "edge": "language-competition-model:duverger-tendency",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "越小越留不住人",
+     "en": "The smaller, the harder to hold on"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "选票也会这样收拢：小党越不像能赢，越留不住人，常常只剩下两家。",
+     "en": "Ballots also narrow this way: the less a small party looks able to win, the harder it holds voters, often leaving only two."
+    },
+    "to": {
+     "zh": "语言也会这样收拢：说的人越多越吸引人，按那里的模型，最后只剩一种。",
+     "en": "Language also narrows: the more people speak it, the more it attracts, and in that model only one remains in the end."
+    }
+   }
+  },
+  {
+   "edge": "counting-permutations:condorcet-paradox",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "把排法全数一遍",
+     "en": "List every order"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "三个人各排三样吃的，共 216 种情形。那里数出其中 12 种会转圈，没有第一。",
+     "en": "Three people each rank three foods: 216 cases in all. There, 12 of them cycle around with no first place."
+    },
+    "to": {
+     "zh": "三样东西能排出 6 种先后。那里的方块把这些先后一条条摆了出来。",
+     "en": "Three things can be put in 6 orders. There, the squares lay these orders out one by one."
+    }
+   }
+  },
+  {
+   "edge": "arrow-impossibility:cap-pacelc-leases",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "几样好处不能全要",
+     "en": "Cannot have every benefit"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电脑也碰到这样一堵墙：网络断成两半时，保住一致，就得拒绝一些请求。",
+     "en": "Computers also meet such a wall: when the network splits in two, keeping consistency means refusing some requests."
+    },
+    "to": {
+     "zh": "投票也有这样一堵墙：几条要求条条合理，却没有一种排序规则能全守住。",
+     "en": "Voting has the same wall: several reasonable demands, yet no ranking rule can meet them all."
+    }
+   }
+  },
+  {
+   "edge": "arrow-impossibility:trilemma-exchange-rate-regimes",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "好处不能样样都要",
+     "en": "Cannot have every benefit too"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "国家管钱也不能样样都要：汇率固定、资金自由、利率自己定，最多选两样。",
+     "en": "A country can’t have it all either: a fixed rate, free capital flows, its own interest rates. At most two of the three."
+    },
+    "to": {
+     "zh": "选举规则也得放弃一样。那里看每种规则各在哪一条上让步。",
+     "en": "Voting rules must give something up too. See there where each rule gives way."
+    }
+   }
+  },
+  {
+   "edge": "schelling-segregation:gerrymandering",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同类的人住成一片以后，选区的线画在哪里，能让席位从 1 席变到 6 席。",
+     "en": "Once like people cluster together, where the district lines are drawn can make seats go from 1 to 6."
+    },
+    "to": {
+     "zh": "选民为什么本来就成片？那里每人只要三成邻居像自己，城市就分成两大片。",
+     "en": "Why do voters already cluster? There, if each person wants only 30% of neighbours like themselves, the city splits into two big blocks."
+    }
+   }
+  },
+  {
+   "edge": "gerrymandering:urban-scaling-laws",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "边界一改数就变",
+     "en": "Redraw the boundary, the count changes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "城市的规律也看边界：圈进多少郊区，算出来的数就不一样。",
+     "en": "City laws also depend on boundaries: how many suburbs are included changes the figures you get."
+    },
+    "to": {
+     "zh": "选区也这样：选民一个没换，只重画边界，席位就从 1 席变成 6 席。",
+     "en": "Districts work this way too: not one voter changes, only the boundary is redrawn, and seats go from 1 to 6."
+    }
+   }
+  },
+  {
+   "edge": "mean-median-mode:median-voter",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "中间的人和平均数",
+     "en": "The middle person and the average"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "平均数会被一个极端的人拉走。投票只看排在正中间的那个人，拉不动。",
+     "en": "An average is pulled by one extreme person. Voting looks only at the person in the exact middle, which cannot be pulled."
+    },
+    "to": {
+     "zh": "平均数就容易被拉走：那里一个 60 分钟的人，把支点从 12 附近拉到 18.8。",
+     "en": "An average is easily pulled: there, one classmate’s 60-minute trip to school drags the balance point from near 12 to 18.8."
+    }
+   }
+  },
+  {
+   "edge": "condorcet-jury-theorem:combined-evidence-attribution",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "几个判断合起来",
+     "en": "Several judgments together"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "鉴定一幅画，也把几项判断合起来。可它们都分不开大师和学生时，再多也没用。",
+     "en": "Appraising a painting also combines several judgments. But if they cannot tell a master from a student, more of them is no use."
+    },
+    "to": {
+     "zh": "几个判断合起来会更准吗？每人对六成、各想各的，101 个人投票就很少错。",
+     "en": "Do several judgments together make it more accurate? If each person is 60% right and judges alone, 101 voters rarely go wrong."
+    }
+   }
+  },
+  {
+   "edge": "speciation-reproductive-isolation:language-density-geography",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "隔开了就分家",
+     "en": "Split apart when separated"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "语言隔开了也会分家。瓦努阿图这个岛国，就有 138 种语言。",
+     "en": "Languages also split when separated. Vanuatu, an island nation, has 138 languages."
+    },
+    "to": {
+     "zh": "物种也是隔开才分家。那里看两群之间偶尔串门，就足以缝在一起。",
+     "en": "Species split the same way. There, occasional visits between two groups are seen to be enough to stitch them together."
+    }
+   }
+  },
+  {
+   "edge": "low-resource-translation:language-count-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "教材少的语言",
+     "en": "Languages with few materials"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "给小语种做听写，已经做到一千六百多种。那里还问：录下的声音归谁？",
+     "en": "Dictation for small languages has reached over 1,600. There, the question is asked: who owns the recorded voices?"
+    },
+    "to": {
+     "zh": "教材少的语言，机器为什么学不好？那里编了一门 40 个词的语言来试。",
+     "en": "Why do machines learn languages with little teaching material poorly? There, a 40-word language is made to test it."
+    }
+   }
+  },
+  {
+   "edge": "language-maintenance-frontier:language-count-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "没人说了还能醒来",
+     "en": "Can wake up even after no one speaks"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "没人说的语言也有醒过来的。那里看一群人花了三十年，走到哪一步。",
+     "en": "Languages no one speaks can also wake up. There, we see how far a group got in thirty years."
+    },
+    "to": {
+     "zh": "家里的语言怎样留住？那里有抽签比出来的结果：用它上课，英语没有落后。",
+     "en": "How is a home language kept? There, a lottery result is shown: teaching in it did not fall behind English."
+    }
+   }
+  },
+  {
+   "edge": "dialect-continuum:mutual-intelligibility-threshold",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "话一村一村慢慢变，线该画在哪？那里让你自己画，总有几对分错。",
+     "en": "Speech changes village by village: where should the line go? There, you draw it yourself, and some pairs will surely be misplaced."
+    },
+    "to": {
+     "zh": "为什么怎么画都不准？有些话相邻的村子听得懂，走到两头就听不懂了。",
+     "en": "Why is it never accurate however it is drawn? Some neighbouring villages understand each other, but the two ends do not."
+    }
+   }
+  },
+  {
+   "edge": "comparative-method:oldest-language-question",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "几乎每种口语都接着更早的话。那里看为什么选不出一种最古老的。",
+     "en": "Almost every spoken language carries on from an earlier one. See there why no language can be picked as the oldest."
+    },
+    "to": {
+     "zh": "没有文字的年代怎么往前追？那里把几种后代放在一起，倒推它们的祖先。",
+     "en": "How do we trace back to a time with no writing? There, several descendants are put side by side, and their ancestor worked back."
+    }
+   }
+  },
+  {
+   "edge": "intergenerational-language-shift:language-extinction-rate",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "一家一家不再往下传，合起来就是那里的数：每年约 3.5 到 9 种语言消失。",
+     "en": "Family by family, speech stops being passed down, and added up that is the figure there: about 3.5 to 9 languages lost a year."
+    },
+    "to": {
+     "zh": "一种语言怎么会没人说？那里看一代传一代时，家里丢掉了多少。",
+     "en": "How does a language lose all its speakers? See there what each home drops as it passes from one generation to the next."
+    }
+   }
+  },
+  {
+   "edge": "language-competition-model:language-extinction-rate",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "公式猜错了威尔士。全世界的语言消失得多快，那里靠的是一种一种地数。",
+     "en": "A formula guessed Wales wrong. How fast languages disappear worldwide is found there by counting them one by one."
+    },
+    "to": {
+     "zh": "为什么不能靠公式推？那里的模型猜威尔士 2021 年剩约 6%，实际是 17.8%。",
+     "en": "Why not work it out by formula? There, the model guessed Wales would have about 6% left in 2021; the real figure was 17.8%."
+    }
+   }
+  },
+  {
+   "edge": "three-rock-types:kaolinite-dehydroxylation",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "岩石里的长石风化以后，会变成做瓷的白土。那里看它进了窑怎样变不回泥。",
+     "en": "Weathered feldspar in rock becomes white porcelain clay. See there why, after the kiln, it can never turn back into mud."
+    },
+    "to": {
+     "zh": "做瓷的白土是长石风化来的。长石约占地壳的一半，那里先教你看石头的颗粒。",
+     "en": "Porcelain clay is weathered feldspar, and feldspar is about half the crust. Start there with reading the grains in a stone."
+    }
+   }
+  },
+  {
+   "edge": "cement-hydration:kaolinite-dehydroxylation",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "留住水和赶走水",
+     "en": "Keep water or drive it out"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "水泥把水用掉才变硬。瓷土相反：烧到 400 至 700 °C，把身体里的水交出去。",
+     "en": "Cement hardens by using up water. Porcelain clay is the opposite: heat it to 400 to 700 °C and it gives up the water in its body."
+    },
+    "to": {
+     "zh": "水泥走的是反方向：它不赶走水，而是和水反应，长出新的固体。",
+     "en": "Cement goes the other way: it does not drive water out, but reacts with it to grow a new solid."
+    }
+   }
+  },
+  {
+   "edge": "thermal-shrinkage-warping:firing-shrinkage",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都会缩，原因不同",
+     "en": "Both shrink, for different reasons"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "瓷坯缩得多得多，原因也不同：不是因为冷，是里面的小孔合上了。",
+     "en": "Porcelain bodies shrink far more, for a different reason: not from cold, but because the tiny pores inside close up."
+    },
+    "to": {
+     "zh": "塑料打印件也会缩，那是因为冷。下层拉着上层不让缩，边角就翘起来。",
+     "en": "Plastic printed parts also shrink, because of cold. The lower layer holds the upper one back, so the corners curl up."
+    }
+   }
+  },
+  {
+   "edge": "square-cube-structural-scaling:firing-shrinkage",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "长度和体积不同步",
+     "en": "Length and volume do not keep pace"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "缩小时也这样：瓷坯每个方向缩一成多，体积就少掉将近三分之一。",
+     "en": "The same holds on shrinking: a porcelain body shrinking a tenth in each direction loses nearly a third of its volume."
+    },
+    "to": {
+     "zh": "长度变一点，体积变得多得多。那里把桥放大一倍，重量变成 8 倍。",
+     "en": "Length changes a little, volume changes far more. There, a bridge doubled in size becomes 8 times the weight."
+    }
+   }
+  },
+  {
+   "edge": "anachronistic-pigment:ceramics-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用成分认来历",
+     "en": "Judge origin by composition"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "瓷器也想靠成分认来历。那里看用蓝料里的斑点认进口的钴，为什么靠不住。",
+     "en": "Porcelain is also traced by composition. See there why spotting imported cobalt by specks in the blue is not reliable."
+    },
+    "to": {
+     "zh": "成分怎样当证据？那里自己验一张画：查出哪种颜料，就不会早于哪一年。",
+     "en": "How can composition serve as evidence? There, a painting is tested: finding a pigment means it cannot be earlier than a set year."
+    }
+   }
+  },
+  {
+   "edge": "glass-transition-crystallinity:vitrification",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "窑里的长石也不会一下子化开，它慢慢变软，把颗粒拉到一起。",
+     "en": "The feldspar in the kiln does not melt all at once either: it softens slowly and pulls the grains together."
+    },
+    "to": {
+     "zh": "为什么是慢慢变软？那里拖动温度，看乱着的长链怎样一点点松动。",
+     "en": "Why does it soften slowly? There, temperature is dragged to see how the tangled long chains loosen bit by bit."
+    }
+   }
+  },
+  {
+   "edge": "water-cement-ratio:vitrification",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "瓷也怕留下孔。办法不一样：让长石熔成黏稠的玻璃，把孔一点点填满。",
+     "en": "Pores left in porcelain are also a problem. The method differs: let feldspar melt into thick glass that fills the pores bit by bit."
+    },
+    "to": {
+     "zh": "留下孔有多要紧？那里的混凝土，空间只填满八成，强度就只剩一半左右。",
+     "en": "How much do leftover pores matter? There, in concrete, if 80% of the space is filled, its strength falls to about half."
+    }
+   }
+  },
+  {
+   "edge": "mie-scattering-white-clouds:porcelain-translucency",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "瓷里的小孔也像云里的水滴，把光弹来弹去。孔越少，瓷越透。",
+     "en": "The tiny pores in porcelain are like water droplets in clouds, bouncing light around. Fewer pores, more translucent porcelain."
+    },
+    "to": {
+     "zh": "小东西怎样把光弹开？那里把水滴从很小拖到很大，看散开的光怎样变白。",
+     "en": "How do tiny things bounce light? There, droplets are dragged from very small to large, to see how the scattered light turns white."
+    }
+   }
+  },
+  {
+   "edge": "xray-attenuation:porcelain-translucency",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "每厚一层少一成分",
+     "en": "Each thickness removes a share"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "光穿过瓷片也守这条规律：每加厚一点，剩下的光就再少同样的比例。",
+     "en": "Light through porcelain also follows this rule: each extra thickness takes away the same fraction of the light left."
+    },
+    "to": {
+     "zh": "X 光穿过身体也这样：每走一厘米，就被挡掉固定的一份。",
+     "en": "X-rays through the body work this way too: each centimetre blocks a fixed share."
+    }
+   }
+  },
+  {
+   "edge": "stress-strain:glaze-fit-crazing",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "碗上的釉也会被拉断：冷下来它想多缩一点，坯不让，就裂出细纹。",
+     "en": "Glaze on bowls can also crack when pulled: as it cools it wants to shrink more, the body won’t let it, so fine cracks appear."
+    },
+    "to": {
+     "zh": "釉为什么一拉就裂？那里的陶瓷没有先变长这一段，到头就断成两截。",
+     "en": "Why does glaze crack as soon as it is pulled? There, ceramics skip the stretch stage and break in two at the end."
+    }
+   }
+  },
+  {
+   "edge": "coupled-reactions-ellingham:kiln-atmosphere-glaze-colour",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "窑里也在抢氧：氧多还是氧少，同样一点铁，就烧出两种颜色。",
+     "en": "Kilns also compete for oxygen: with more or less oxygen, the same bit of iron fires two different colours."
+    },
+    "to": {
+     "zh": "缺氧的火怎么能把氧从金属那里拿走？那里教你把两个反应的账加起来。",
+     "en": "How can a fire short of oxygen take oxygen from metal? There, the accounts of two reactions are added together."
+    }
+   }
+  },
+  {
+   "edge": "kubelka-munk-mixing:kiln-atmosphere-glaze-colour",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "釉的颜色也来自被吃掉的光：一点铁或铜，在两种窑里显出不同的颜色。",
+     "en": "Glaze colour also comes from light being eaten: a little iron or copper shows different colours in two kilns."
+    },
+    "to": {
+     "zh": "一点点东西怎样改变颜色？那里把每种颜料吃掉多少光、弹回多少光分开算。",
+     "en": "How does a tiny amount change colour? There, how much light each pigment absorbs and how much it bounces back are counted separately."
+    }
+   }
+  },
+  {
+   "edge": "additive-subtractive-mixing:paint-layer-opacity",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "薄颜料像滤光片",
+     "en": "Thin pigment acts like a filter"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "薄薄一层颜料也像滤光片，光进去再出来，过了两次。那里看多厚才盖得住。",
+     "en": "A thin paint layer acts like a filter too: light passes through twice. See there how thick it must be to cover what is below."
+    },
+    "to": {
+     "zh": "透明的几层叠起来，每层都再拿走一部分光。那里把三种墨叠到快要变黑。",
+     "en": "Stacking several transparent layers takes part of the light at each layer. There, three inks are stacked until they almost turn black."
+    }
+   }
+  },
+  {
+   "edge": "device-gamut-colour-management:paint-mixing-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "让屏幕学颜料混色",
+     "en": "Teach the screen how pigments mix"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "屏幕能不能像真颜料那样混色？那里看软件怎样一步步学会。",
+     "en": "Can a screen mix colours the way real paint does? See there how software learns it step by step."
+    },
+    "to": {
+     "zh": "屏幕只有红绿蓝三种光，能显示的颜色围成一个三角形，外面的就没有。",
+     "en": "A screen has only red, green and blue light, and its colours form a triangle; colours outside it are missing."
+    }
+   }
+  },
+  {
+   "edge": "additive-subtractive-mixing:kubelka-munk-mixing",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "颜料不只吃掉光，还把光弹回来。那里给每种颜料两个数，混色就能算。",
+     "en": "Pigments not only absorb light but also bounce it back. There, two numbers are given to each pigment, so mixing can be calculated."
+    },
+    "to": {
+     "zh": "先看只吃光、不弹光的情形：墨和滤光片叠在一起，每层都再拿走一部分。",
+     "en": "First look at the case where light is only absorbed, not bounced: ink and a filter stacked, each layer taking part of the light again."
+    }
+   }
+  },
+  {
+   "edge": "chromaticity-diagram-colour-space:mixing-purple-paint",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "彩虹里没有的颜色",
+     "en": "Colours not in the rainbow"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "品红不在彩虹里，紫色颜料也不好调。那里看红要选偏蓝的，才不会发灰。",
+     "en": "Magenta is not in the rainbow, and purple paint is hard to mix. See there why to pick a bluish red, so it does not turn grey."
+    },
+    "to": {
+     "zh": "红和蓝之间那段颜色在哪？那里的马蹄形图上，品红不在弯边，在底下的直线上。",
+     "en": "Where is the colour between red and blue? There, on the horseshoe chart, magenta is not on the curved edge, but on the straight line below."
+    }
+   }
+  },
+  {
+   "edge": "metamerism-rgb-subpixels:mixing-purple-paint",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "看着一样，光不同",
+     "en": "Same look, different light"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "颜料也有这样的双胞胎：两种混法在一种灯下一样，换了灯就分得出来。",
+     "en": "Pigments have such twins too: two mixes look the same under one light, but differ under another."
+    },
+    "to": {
+     "zh": "看着一样，光可以完全不同：手机屏幕上的黄，里面几乎没有黄光。",
+     "en": "Things can look the same yet be made of quite different light: the yellow on a phone screen has almost no yellow light in it."
+    }
+   }
+  },
+  {
+   "edge": "colour-constancy:brown-as-dark-orange",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "棕色也是比出来的：同一块颜色，周围暗时是橙，周围亮时就成了棕。",
+     "en": "Brown is also judged by comparison: the same colour is orange when the surroundings are dark, and brown when they are bright."
+    },
+    "to": {
+     "zh": "眼睛总在猜照过来的光。那里同一条裙子，有人看成白金，有人看成蓝黑。",
+     "en": "The eye is always guessing the lighting. There, one and the same dress looks white and gold to some, blue and black to others."
+    }
+   }
+  },
+  {
+   "edge": "tinting-strength:kiln-atmosphere-glaze-colour",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一点点就够染色",
+     "en": "A little is enough to tint"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "瓷釉也只要一点点：少量的铁、铜或钴，就定了整只碗的颜色。",
+     "en": "Porcelain glaze needs only a little too: a small amount of iron, copper or cobalt sets the colour of a whole bowl."
+    },
+    "to": {
+     "zh": "同样一点点，染色的本事差得远：有的颜料能比别的强二十倍以上。",
+     "en": "The same small amount tints very differently: some pigments are more than twenty times stronger than others."
+    }
+   }
+  },
+  {
+   "edge": "device-gamut-colour-management:paint-primaries-gamut",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "颜料也有够不着的颜色：没有哪三种能调出全部，换一种蓝，绿和紫就变了。",
+     "en": "Pigments also have colours out of reach: no three can mix them all; change one blue and green and purple shift."
+    },
+    "to": {
+     "zh": "屏幕也有边界：三角形外的颜色，要某种光是负的才调得出来。",
+     "en": "Screens also have limits: colours outside the triangle can only be mixed if some light is negative."
+    }
+   }
+  },
+  {
+   "edge": "reciprocity-with-errors:coercion-cycle",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "你一下我一下",
+     "en": "You hit me, I hit you"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "家里也会这样转圈：孩子闹，大人让，两边都学到自己这一招管用。",
+     "en": "This cycle also happens at home: the child cries, the adult gives in, and each learns that their move works."
+    },
+    "to": {
+     "zh": "两个程序也会困住：误会一次就互相报复，偶尔原谅才停得下来。",
+     "en": "Two programs can also get stuck: one misunderstanding leads to mutual retaliation, and only occasional forgiveness can stop it."
+    }
+   }
+  },
+  {
+   "edge": "cooperation-frontier:carbon-leakage-border-adjustment",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "全球的事没人能管",
+     "en": "No one manages global matters"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "全球合作难在哪？那里只有一国给碳定价，一部分生产就搬去了不定价的地方。",
+     "en": "Why is global cooperation hard? There, only one country prices carbon, and some production moves to places with no price."
+    },
+    "to": {
+     "zh": "村子管得住的办法，搬到全球就难用。那里看合作研究还缺哪些答案。",
+     "en": "What works in a village is hard to use worldwide. There, the open answers to cooperation research are looked at."
+    }
+   }
+  },
+  {
+   "edge": "market-failure:cooperation-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "让机器管一片湖",
+     "en": "Let a machine manage a lake"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "把渔场交给大语言模型共管会怎样？多数很快把鱼捞光，商量过的会少捞一些。",
+     "en": "What if large language models co-manage a fishery? Most quickly catch all the fish, while those that discuss catch less."
+    },
+    "to": {
+     "zh": "公共的湖为什么容易捞光？那里加船试试，过了 12 条，总收获反而往下掉。",
+     "en": "Why is a shared lake easily fished out? There, adding boats: after 12 boats, total catch falls."
+    }
+   }
+  },
+  {
+   "edge": "signaling:indirect-reciprocity",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "好名声也能让人放心：那里的老卖家，同样的东西多卖约 8.1%。",
+     "en": "Good reputation can also reassure people: there, the old seller sells the same goods about 8.1% more."
+    },
+    "to": {
+     "zh": "让人放心还有一招，是花钱：车真的好，三年保修几乎不花钱，坏车就赔不起。",
+     "en": "Another way to reassure is to spend money: if the car is truly good, a three-year warranty costs little, while a bad car cannot afford it."
+    }
+   }
+  },
+  {
+   "edge": "market-failure:public-goods-game",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "谁都能用的东西，没人愿意出钱。那里真的试过：钱一轮比一轮出得少。",
+     "en": "Things everyone can use, nobody wants to pay for. There, it was truly tested: each round, less was paid."
+    },
+    "to": {
+     "zh": "灯塔谁都能用，所以总是太少。那里把它和污染、垄断放在一起看。",
+     "en": "Lighthouses are for everyone, so there are always too few. There, it is seen alongside pollution and monopoly."
+    }
+   }
+  },
+  {
+   "edge": "institutions-trust:commons-governance",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "规矩也可以自己定：那里长久的公地有边界，有人查看，处罚由轻到重。",
+     "en": "Rules can be set by oneself: there, long-lasting commons have boundaries, someone checks, and penalties grow from light to heavy."
+    },
+    "to": {
+     "zh": "规矩为什么值钱？有人担保、有处说理，你才敢把钱转给没见过的人。",
+     "en": "Why are rules valuable? When someone vouches and there is a place to reason, you dare to transfer money to someone you have never met."
+    }
+   }
+  },
+  {
+   "edge": "independent-origins-agriculture:first-coins",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不约而同想出来",
+     "en": "Thought of independently"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "铸币也不只发明过一次：吕底亚、中国和印度，各有自己的早期硬币。",
+     "en": "Coinage was also invented more than once: Lydia, China and India each had their own early coins."
+    },
+    "to": {
+     "zh": "种地也不只发明过一次：至少十一个地区，各自驯化了身边的动植物。",
+     "en": "Farming too was invented more than once: at least eleven regions each domesticated the plants and animals around them."
+    }
+   }
+  },
+  {
+   "edge": "institutions-growth-evidence:agriculture-origins-frontier",
+   "show": "used",
+   "at": {
+    "to": "ch10"
+   },
+   "say": {
+    "from": {
+     "zh": "种地也许要和归谁的规矩一起出现，可规矩挖不出来。那里看这说法怎么查。",
+     "en": "Farming may have arisen along with rules on who owns what, but rules can’t be dug up. See there how the idea is tested."
+    },
+    "to": {
+     "zh": "归谁的规矩有多要紧？那里用殖民地的历史来查，反对的人怎么说也写了。",
+     "en": "How much do ownership rules matter? There, colonial history is used to check, and the opponents’ arguments are written out too."
+    }
+   }
+  },
+  {
+   "edge": "radiocarbon-calibration:agriculture-origins-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "年代要靠它来量",
+     "en": "Dating depends on this"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "听到最早的农业有多少年，先问年代测的是谷粒还是旁边的东西，校正过没有。",
+     "en": "Told how old farming is? First ask: was the date from the grain or something beside it, and was it calibrated?"
+    },
+    "to": {
+     "zh": "年代为什么要校正？那里看，不校正的话，一万年前的东西会错一千多年。",
+     "en": "Why must dates be calibrated? There, without calibration, a thing 10,000 years old is wrong by over a thousand years."
+    }
+   }
+  },
+  {
+   "edge": "opportunity-cost:foraging-return-rates",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "采集的人也这样算：停下来挖一种东西，就少了时间去找更好的。",
+     "en": "Foragers also count this way: stopping to dig one food means less time to look for a better one."
+    },
+    "to": {
+     "zh": "为一种食物停下来，放弃的是什么？那里一天十六个小时，让你自己分。",
+     "en": "What do you give up by stopping for one food? There, with sixteen hours in a day, you divide them yourself."
+    }
+   }
+  },
+  {
+   "edge": "domestication-syndrome:columbian-exchange",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这样选出来的作物，1492 年以后从美洲上了船，去了别的大陆。",
+     "en": "Crops picked this way went aboard ships from the Americas after 1492, to other continents."
+    },
+    "to": {
+     "zh": "船上的作物，是美洲人一代代选出来的。那里看留种怎样慢慢改变一种草。",
+     "en": "Crops on the ships were selected over generations by people of the Americas. There, how saving seed slowly changes a grass is seen."
+    }
+   }
+  },
+  {
+   "edge": "selection-coefficient-fixation:domestication-syndrome",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "真的要两千年",
+     "en": "Really takes two thousand years"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "真的要多久？那里不落粒的植株，花了两千年以上才占多数。",
+     "en": "How long does it really take? There, non-shedding plants took over two thousand years to become the majority."
+    },
+    "to": {
+     "zh": "一点点优势要多少代才传得开？那里还有第一关：别在只有一份时碰巧丢掉。",
+     "en": "How many generations must a small advantage take to spread? First hurdle: it must not be lost by chance while there is one copy."
+    }
+   }
+  },
+  {
+   "edge": "population-ratchet-farming:agglomeration-economies",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "粮食能养活不种地的人，才有城市。那里看人挤在一起能多做出多少。",
+     "en": "Cities exist only once food can feed people who do not farm. See there how much more people produce when crowded together."
+    },
+    "to": {
+     "zh": "城里人不种地，吃什么？那里看种地怎样养活更多人，又让人回不了头。",
+     "en": "City people don’t farm, so what do they eat? See there how farming feeds more people, and why there is then no way back."
+    }
+   }
+  },
+  {
+   "edge": "population-ratchet-farming:new-world-crops-population",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "后来又有过一次：土豆、玉米和番薯养活了更多人，人也更离不开它们。",
+     "en": "Later it happened again: potatoes, maize and sweet potatoes fed more people, and people came to depend on them more."
+    },
+    "to": {
+     "zh": "粮食多了，人就多了，再也退不回去。那里看更早的一次，从采集到种地。",
+     "en": "More food means more people, with no going back. See there the earlier case, the shift from gathering to farming."
+    }
+   }
+  },
+  {
+   "edge": "arch-cable-form:self-supporting-masonry",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "拱要合到顶才站得住。穹顶不用等到顶：每合拢一圈，那一圈就互相顶住。",
+     "en": "An arch must close at the top to stand. A dome needs no wait for the top: each ring closed pushes against the next."
+    },
+    "to": {
+     "zh": "石头怎样只受压、不受弯？那里把挂着的链子翻过来，就是一座拱。",
+     "en": "How can stone take only pressure, not bending? There, turn a hanging chain upside down, and it becomes an arch."
+    }
+   }
+  },
+  {
+   "edge": "static-equilibrium-truss:self-supporting-masonry",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "没砌完的穹顶也要处处抵消：一圈合拢，每块砖都被两边的邻居顶住。",
+     "en": "A dome not yet finished must balance everywhere: once a ring closes, every brick is held by its neighbours on both sides."
+    },
+    "to": {
+     "zh": "站着不动，就是每个连接点上的力都抵消了。那里用一座小桥一根根算。",
+     "en": "Standing still means the forces cancel at every joint. There, a small bridge is worked out piece by piece."
+    }
+   }
+  },
+  {
+   "edge": "arch-cable-form:herringbone-bond",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "砖缝里的小平拱",
+     "en": "Flat arch between the bricks"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "拱越平，推力越大。那里用竖砖把一圈切成短段，每段都像躺着的平拱。",
+     "en": "The flatter an arch, the stronger its push. There, upright bricks cut a ring into short sections, each like a flat arch lying down."
+    },
+    "to": {
+     "zh": "一段平拱往两边推得多狠？那里让你改变拱的高低，看推力怎样变。",
+     "en": "How hard does a flat arch push outwards? There, you change the arch’s height and see how the push changes."
+    }
+   }
+  },
+  {
+   "edge": "roman-concrete-lime-clasts:double-shell-dome",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "佛罗伦萨的穹顶换了办法：分成里外两层，里层承重，外层挡雨。",
+     "en": "Florence’s dome took another approach: two layers, inner and outer, with the inner bearing the load and the outer keeping out rain."
+    },
+    "to": {
+     "zh": "罗马的万神殿用混凝土做穹顶。那里看它为什么能站两千年。",
+     "en": "Rome’s Pantheon has a concrete dome. See there why it has stood for two thousand years."
+    }
+   }
+  },
+  {
+   "edge": "stress-strain:dome-hoop-force",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "穹顶靠近底边的每一圈砖，也在被拉长。那里看砖怕拉，要怎样箍住。",
+     "en": "Rings of brick near a dome’s base are stretched too. Brick takes pulling badly; see there how the rings are hooped."
+    },
+    "to": {
+     "zh": "被拉着会怎样？那里可以亲手拉：钢先变长，陶瓷到头就断。",
+     "en": "What happens when things are pulled? There, you can pull by hand: steel stretches first, ceramic breaks at the end."
+    }
+   }
+  },
+  {
+   "edge": "dome-hoop-force:reinforced-concrete-section",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "怕拉就请帮手",
+     "en": "Call a helper for pulling"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "后来的混凝土也怕拉，办法也相似：在受拉的那一边放钢筋。",
+     "en": "Later concrete also dislikes pulling, and the fix is similar: put steel bars on the side that is pulled."
+    },
+    "to": {
+     "zh": "更早的穹顶也怕拉，办法也相似：靠近底边，用木头连成一圈箍住。",
+     "en": "Earlier domes also dislike pulling, and the fix is similar: near the base, wooden hoops bind them in a ring."
+    }
+   }
+  },
+  {
+   "edge": "lever-pulley:masonry-dome-frontier",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "to": "ch8"
+   },
+   "say": {
+    "from": {
+     "zh": "砖怎么吊上穹顶？那里的吊机有三种卷筒，细的慢，却能吊更重的。",
+     "en": "How were bricks hoisted onto the dome? There, the hoists have three drum sizes: the thin one is slow but lifts heavier loads."
+    },
+    "to": {
+     "zh": "换细卷筒为什么省力？那里挪动撬棍的支点，看省下的力要拿什么还。",
+     "en": "Why does a thinner drum save effort? There, the lever’s pivot is moved, to see what the saved force has to pay with."
+    }
+   }
+  },
+  {
+   "edge": "pyramid-ramp-designs:masonry-dome-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "没人留下做法",
+     "en": "No one left the method"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "佛罗伦萨的穹顶也没有留下做法：当时怎样控制形状，今天仍没有定论。",
+     "en": "Florence’s dome left no method either: how the shape was controlled then is still unsettled today."
+    },
+    "to": {
+     "zh": "金字塔的坡道也没留下图样。那里把四种说法摆开，各算要多少土石。",
+     "en": "The pyramid ramps also left no drawings. There, four views are laid out, and each one’s earth and stone is calculated."
+    }
+   }
+  },
+  {
+   "edge": "language-input-quantity-quality:heritage-language-school-age",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "上学以后，听到的话变了。那里算一年里学校占多少，跟着回家的又有什么。",
+     "en": "Starting school changes what a child hears. See there how much of the year school takes, and what follows the child home."
+    },
+    "to": {
+     "zh": "听到的话都一样有用吗？那里看，真正对着孩子说、等孩子回应的话最要紧。",
+     "en": "Are all words heard equally useful? There, speech that is aimed at the child and waits for a reply matters most."
+    }
+   }
+  },
+  {
+   "edge": "perceptual-narrowing-speech:first-language-attrition",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "耳朵收窄以后，还找得回来吗？那里有人以为全忘了，重新学声音却更快。",
+     "en": "Once the ear narrows, can it be recovered? There, some think all is forgotten, yet relearning sounds is quicker."
+    },
+    "to": {
+     "zh": "小时候的耳朵有多灵？那里的婴儿六个月时听得出外语的差别，到一岁就难了。",
+     "en": "How sharp is a baby’s ear? There, babies can hear foreign sound differences at six months, and by one year it is hard."
+    }
+   }
+  },
+  {
+   "edge": "forgetting-curve:first-language-attrition",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "忘了也留下痕迹",
+     "en": "Forgotten, but traces remain"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一门语言也会留下痕迹：小时候听过的人觉得全忘了，重新学声音却更快。",
+     "en": "A language also leaves traces: someone who heard it as a child feels it is all forgotten, yet relearns the sounds faster."
+    },
+    "to": {
+     "zh": "重新学更快，说明还留着一些。那里有人拿自己试：一天后重背，省下 33.7%。",
+     "en": "Relearning faster shows some remains. There, one person tested themselves: a re-study after one day saved 33.7%."
+    }
+   }
+  },
+  {
+   "edge": "bilingual-first-language-acquisition:receptive-bilingualism",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "听得少的那门语言，常常停在听得懂、说不出。那里看这个圈怎样转起来。",
+     "en": "The language heard less often stops at understanding without speaking. See there how that loop gets going."
+    },
+    "to": {
+     "zh": "双语孩子的词少吗？那里只数一种语言是少一些，两种加起来却差不多。",
+     "en": "Do bilingual children have fewer words? There, counting only one language shows fewer, but the two together are about the same."
+    }
+   }
+  },
+  {
+   "edge": "testing-effect:receptive-bilingualism",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "自己找出来才记牢",
+     "en": "Remember better when you retrieve it"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "说话也这样：听懂只要认出来，开口得自己找词。说得多的孩子词长得更快。",
+     "en": "Speech is alike: understanding only needs recognition, speaking means finding words. Children who talk more gain words faster."
+    },
+    "to": {
+     "zh": "自己想出来，比再读一遍记得牢：一周后，考过的人记得 56%，再读的 42%。",
+     "en": "Working it out yourself beats rereading: after a week, those who were tested remembered 56%, against 42% for those who reread."
+    }
+   }
+  },
+  {
+   "edge": "dialect-continuum:intergenerational-language-shift",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "算语言还是方言先放下，更要紧的是传不传。那里看第三代还有多少人说。",
+     "en": "Language or dialect matters less than being passed on. See there how many in the third generation still speak it."
+    },
+    "to": {
+     "zh": "家里说的算语言还是方言？那里看话一村一村慢慢变，线常常不是语言学画的。",
+     "en": "Is home speech a language or a dialect? There, speech changes village by village, and linguists often do not draw the lines."
+    }
+   }
+  },
+  {
+   "edge": "land-value-location-rent:agglomeration-economies",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "人为什么肯付高价挤在一起？那里看住得密，能让每个人多做出多少。",
+     "en": "Why pay dearly to crowd together? See there how much more each person produces when people live densely."
+    },
+    "to": {
+     "zh": "挤在一起的好处，有一部分付给了地：越靠近市中心，地越贵。",
+     "en": "Part of the benefit of crowding goes to the land: the closer to the centre, the dearer the land."
+    }
+   }
+  },
+  {
+   "edge": "preferential-attachment-hubs:city-size-rank-rule",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "城市不必偏爱大的：增长和大小无关，再加一个底，也排得出几座巨城。",
+     "en": "Cities need not favour the big: growth can be unrelated to size, and even with an added base, a few giant cities still appear."
+    },
+    "to": {
+     "zh": "还有一条路也通向几个特别大的：新来的更愿意连已经有很多连线的。",
+     "en": "Another path also leads to a few very big ones: newcomers prefer to link to those that already have many links."
+    }
+   }
+  },
+  {
+   "edge": "yard-sale-wealth-condensation:city-size-rank-rule",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "运气也排得出大小",
+     "en": "Luck can also rank sizes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "城市也能靠运气排出大小：大的小的涨跌机会一样，照样有几座特别大。",
+     "en": "Cities can be sized by luck too: big and small have the same chance to rise or fall, and still a few become especially large."
+    },
+    "to": {
+     "zh": "没有人更聪明，只是抛公平的硬币，钱也会集中到少数人手里。",
+     "en": "No one is cleverer; if you toss a fair coin, money still gathers into a few hands."
+    }
+   }
+  },
+  {
+   "edge": "work-handoff-queues:phantom-traffic-jams",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "路上也这样：车太密时，一脚轻刹会一辆辆放大，变成停住的车团。",
+     "en": "On roads it is the same: when cars are too dense, a light brake is magnified car by car into a stopped jam."
+    },
+    "to": {
+     "zh": "越满越经不起一点波动：那里的团队从八成忙到九成五，等待翻好几倍。",
+     "en": "The fuller it is, the less it takes to wobble: there, a team going from 80% to 95% busy has its waiting time multiplied several times."
+    }
+   }
+  },
+  {
+   "edge": "land-value-location-rent:cities-after-remote-work-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "不用天天通勤以后，中心还贵吗？那里看市中心变淡，郊区变厚。",
+     "en": "Without commuting every day, is the centre still dear? There, the centre thins out and the suburbs thicken."
+    },
+    "to": {
+     "zh": "为什么越靠中心越贵？贵的正好是省下的通勤。在家上班，这笔账就变了。",
+     "en": "Why is the centre dearer the closer you get? The dear part is exactly the commute saved. Working from home changes the sum."
+    }
+   }
+  },
+  {
+   "edge": "first-coins:hyperinflation-seigniorage",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "造钱的人赚一份",
+     "en": "The mint earns a cut"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "造钱能赚钱，赚过了头呢？那里的政府只能靠印钱，物价按天往上涨。",
+     "en": "Making money can earn money, but how far? There, the government can only print money, and prices rise by the day."
+    },
+    "to": {
+     "zh": "造钱的人赚一份，从最早的硬币就开始了：它一直比里面的金属值钱。",
+     "en": "The maker of money takes a share, starting with the earliest coins: it was always worth more than the metal in it."
+    }
+   }
+  },
+  {
+   "edge": "bank-run:chinese-paper-money",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "北宋的纸币也靠这一点：发出 1,256,340 缗，库里只备 360,000 缗。",
+     "en": "Northern Song paper money relied on this too: 1,256,340 strings of a thousand cash issued, only 360,000 strings held."
+    },
+    "to": {
+     "zh": "票子不会一起回来换钱。要是一起回来呢？那里放一个谣言，看银行倒不倒。",
+     "en": "The notes do not all come back to be exchanged at once. What if they did? There, a rumour is set off to see whether the bank falls."
+    }
+   }
+  },
+  {
+   "edge": "chinese-paper-money:stablecoin-peg-reserves",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "票子靠准备金撑着",
+     "en": "Notes held up by reserves"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "今天又有人发这种票子：一枚币说好换 1 美元，换钱的门一关，价格就漂走。",
+     "en": "Today some issue this kind of note: one coin promised to exchange for 1 dollar, and once the exchange door shuts, its price drifts away."
+    },
+    "to": {
+     "zh": "更早的例子在北宋：商人的收据 1023 年成了官方纸币，也要看库里备着多少。",
+     "en": "An earlier case is Northern Song: merchants’ receipts became official paper money in 1023, depending on how much was kept in store."
+    }
+   }
+  },
+  {
+   "edge": "loans-create-deposits:money-history-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里看这样造出来的钱占多少：公众手里的，绝大部分是存款，不是钞票。",
+     "en": "See there how much money is made this way: the vast majority of what the public holds is deposits, not banknotes."
+    },
+    "to": {
+     "zh": "存款从哪里来？银行放一笔贷款，就在你的账户里写上一个新数字。",
+     "en": "Where do deposits come from? When a bank makes a loan, it writes a new number into your account."
+    }
+   }
+  },
+  {
+   "edge": "money-hierarchy-settlement:money-history-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "钱早就不能换黄金了，靠什么撑着？那里从几千年的变化讲到还在争的事。",
+     "en": "Money stopped being exchangeable for gold long ago; what holds it up? There, the story runs from millennia of change to open disputes."
+    },
+    "to": {
+     "zh": "你手机里的钱是谁欠你的？那里把支付宝、银行和央行一层层画出来。",
+     "en": "Whose debt is the money on your phone? There, Alipay, banks and the central bank are drawn layer by layer."
+    }
+   }
+  },
+  {
+   "edge": "selection-coefficient-fixation:plague-history-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "几代人够不够选",
+     "en": "Are a few generations enough to select?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一场瘟疫，能不能让一个基因变多？那里看一个有名的说法为什么被质疑。",
+     "en": "Can one plague make a gene more common? See there why a well-known claim is being questioned."
+    },
+    "to": {
+     "zh": "几代人够不够选出一个基因？那里看一点点优势，要多少代才能传遍。",
+     "en": "Are a few generations enough to select a gene? See there how many a small advantage needs to spread to everyone."
+    }
+   }
+  },
+  {
+   "edge": "medieval-mortality-estimates:contact-population-estimates",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "美洲 1492 年的人口更难数：假定减少八成还是九成五，起点就差四倍。",
+     "en": "The population of the Americas in 1492 is harder to count: assuming an 80% or 95% drop, the starting point differs fourfold."
+    },
+    "to": {
+     "zh": "黑死病的死亡也靠倒推：几个拿不准的数乘起来，从 2400 万到 5000 万。",
+     "en": "Plague deaths are also worked back: several uncertain figures multiplied give 24 million to 50 million."
+    }
+   }
+  },
+  {
+   "edge": "price-controls-shortage:statute-of-labourers",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "工资也被压过：英格兰把它定在瘟疫以前的数，差得越多，绕开法律的人越多。",
+     "en": "Wages were also pressed down: England fixed them at pre-plague levels; the further off, the more people went round the law."
+    },
+    "to": {
+     "zh": "把价格压低会怎样？那里房租限在 85，想租的人多了，肯租的房少了。",
+     "en": "What happens when prices are pushed down? There, rent was capped at 85: more would-be renters, fewer willing landlords."
+    }
+   }
+  },
+  {
+   "edge": "institutions-growth-evidence:second-serfdom-divergence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同样缺人手，有的地方农民得了自由，有的反被绑在地上。那里看差在哪。",
+     "en": "Both short of hands, some places freed their farmers, others tied them to the land. See there what made the difference."
+    },
+    "to": {
+     "zh": "规矩能让两地越走越远。那里看殖民时定下的规矩，几百年后还留着多少。",
+     "en": "Rules can drive two places ever further apart. See there how much of the colonial-era rules remains centuries later."
+    }
+   }
+  },
+  {
+   "edge": "ice-core-sediment-record:columbian-exchange-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "冰里记着美洲吗",
+     "en": "Does ice remember the Americas?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "冰芯也牵着美洲的历史：那里看 1516 到 1670 年，二氧化碳怎样慢慢降低。",
+     "en": "Ice cores are also tied to American history: there, carbon dioxide slowly falls from 1516 to 1670."
+    },
+    "to": {
+     "zh": "几百年前的事，冰怎么记得住？雪一层层压下去，先后都排好了。",
+     "en": "How can ice remember events from centuries ago? Snow piles up layer by layer, and the order is kept."
+    }
+   }
+  },
+  {
+   "edge": "carbon-cycle:columbian-exchange-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "田荒了长回树林",
+     "en": "Fields go back to forest"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人少了，田长回树林，会吸走二氧化碳。那里看这够不够让气候变冷。",
+     "en": "With fewer people, fields turn back to forest, which takes up carbon dioxide. See there if that was enough to cool the climate."
+    },
+    "to": {
+     "zh": "树林能吸走多少二氧化碳？那里把植物和海洋吸走的都算进去。",
+     "en": "How much carbon dioxide can forests take in? There, what plants and the ocean absorb are all counted in."
+    }
+   }
+  },
+  {
+   "edge": "herd-immunity-threshold:first-exposure-epidemics",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "一个有免疫的人都没有时会怎样？那里全村的人可能同时病倒。",
+     "en": "What if no one has immunity? There, the whole village could fall ill at the same time."
+    },
+    "to": {
+     "zh": "多少人有免疫，病才传不开？那里一个传三个的病，要过 67%。",
+     "en": "How many need immunity before a disease stops spreading? There, for a disease where one person infects three, the share must exceed 67%."
+    }
+   }
+  },
+  {
+   "edge": "demographic-fiscal-model:new-world-crops-population",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "人口为什么涨",
+     "en": "Why did population rise?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "清代人口涨了几倍，玉米和番薯有多少功劳？那里看两边的研究怎么说。",
+     "en": "Qing population rose several times over: how much credit goes to maize and sweet potatoes? There, the two sides’ research is set out."
+    },
+    "to": {
+     "zh": "人涨到土地养不起，国库会怎样？那里让一个王朝自己走一遍。",
+     "en": "What happens to the treasury when people outgrow the land? Run a dynasty through it yourself there."
+    }
+   }
+  },
+  {
+   "edge": "food-web:monoculture-blight-risk",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "人只种一种粮，等于只靠一条链。那里一场病，就能让收成几乎全丢。",
+     "en": "Growing only one grain is like relying on one chain. There, a single disease can wipe out almost the entire harvest."
+    },
+    "to": {
+     "zh": "来源断了，后面会怎样？那里每往上一级，能量只剩约十分之一。",
+     "en": "What happens when the source is cut off? There, each step up the chain keeps only about a tenth of the energy."
+    }
+   }
+  },
+  {
+   "edge": "em-spectrum-photon-energy:colour-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "大小定颜色",
+     "en": "Size sets the colour"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "颜色和一份光的能量是连着的。那里的小晶粒，换个大小，就换个颜色。",
+     "en": "Colour is tied to a light’s energy per portion. There, tiny crystals change colour when their size changes."
+    },
+    "to": {
+     "zh": "为什么改了能量，颜色就变？那里看频率越高，每一份光的能量越大。",
+     "en": "Why does changing the energy change the colour? There, higher frequency means more energy in each portion of light."
+    }
+   }
+  },
+  {
+   "edge": "metamerism-rgb-subpixels:colour-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "只惊动一种视锥",
+     "en": "Stir only one cone type"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "要是只惊动一种视锥呢？那里有五个人试过，说看到了从没见过的蓝绿色。",
+     "en": "What if only one cone type is stirred? There, five people tried it and said they saw a blue-green they had never seen before."
+    },
+    "to": {
+     "zh": "平常一束光会同时惊动几种视锥。那里自己调红绿蓝，看三个数怎样对上。",
+     "en": "Usually a beam of light stirs several cone types at once. There, red, green and blue are mixed by hand to see how three numbers match."
+    }
+   }
+  },
+  {
+   "edge": "integral:cone-response-trichromacy",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "眼睛也这样加：每个波长的光乘上灵敏度，全部加起来，只报一个数。",
+     "en": "The eye adds this way too: the light at each wavelength is multiplied by sensitivity, all added together, reporting just one number."
+    },
+    "to": {
+     "zh": "怎样把一整条曲线加成一个数？那里切成一条条，算出刹车走了多远。",
+     "en": "How do you add a whole curve into one number? There, it is cut into strips, and how far the brakes went is worked out."
+    }
+   }
+  },
+  {
+   "edge": "mendelian-inheritance:cone-response-trichromacy",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "分不清红绿也跟着基因走。那里看为什么女性里比男性里少得多。",
+     "en": "Red-green colour blindness follows genes too. See there why it is much rarer in women than in men."
+    },
+    "to": {
+     "zh": "父母的基因怎样配到孩子身上？那里画一张四格的表，就能数出几成。",
+     "en": "How do parents’ genes combine in a child? There, a four-square table is drawn, and you can count out the share."
+    }
+   }
+  },
+  {
+   "edge": "spectrum:cone-response-trichromacy",
+   "show": "same",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "光也能拆成这样一张谱。可眼睛不一根根读，它只留下三个数。",
+     "en": "Light can also be split into such a spectrum. But the eye does not read it one line at a time; it keeps only three numbers."
+    },
+    "to": {
+     "zh": "声音也能拆成一张谱。那里一根柱子代表一个频率，比三个数细得多。",
+     "en": "Sound can also be split into a spectrum. There, each bar stands for one frequency, far finer than three numbers."
+    }
+   }
+  },
+  {
+   "edge": "mie-scattering-white-clouds:chromaticity-diagram-colour-space",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "云的白算哪种颜色？那里看，白不是一种波长，是三个数的一个比例。",
+     "en": "What colour is the white of clouds? There, white is not one wavelength; it is a ratio of three numbers."
+    },
+    "to": {
+     "zh": "云为什么正好是白的？水滴够大，蓝光和红光就被弹开得一样多。",
+     "en": "Why are clouds exactly white? Water droplets are large enough that blue and red light are bounced equally."
+    }
+   }
+  },
+  {
+   "edge": "skylight-spectrum-peaks-in-uv:colour-constancy",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "阴影里照着的就是这种天空光。那里看眼睛怎样在蓝光里，照样认出白纸。",
+     "en": "This sky light is what fills the shadows. See there how the eye still knows white paper as white in bluish light."
+    },
+    "to": {
+     "zh": "阴影为什么偏蓝？照着它的是天空光，那里看短波怎样被加重。",
+     "en": "Why do shadows look bluish? They are lit by sky light; see there how the short wavelengths get boosted."
+    }
+   }
+  },
+  {
+   "edge": "interference:pigment-structural-colour",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "肥皂膜的彩色就是这样来的：前后两面各弹回一束光，有的加强，有的抵消。",
+     "en": "This is how soap-film colour arises: light bounces back from the front and back faces; some reinforce, some cancel."
+    },
+    "to": {
+     "zh": "两列波碰到一起，何时抵消？那里让两条路差半个波长，那一点就一直不动。",
+     "en": "When two waves meet, when do they cancel? There, two paths differ by half a wavelength, and that point stays still."
+    }
+   }
+  },
+  {
+   "edge": "huckel-aromaticity:pigment-structural-colour",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电子能跑的链越长，吸收的光越靠近看得见的那段。胡萝卜素因此是橙色。",
+     "en": "The longer the chain electrons can run along, the closer the absorbed light is to the visible part. This is why carotene is orange."
+    },
+    "to": {
+     "zh": "电子跑得开，能量为什么就低？那里从两个碳、四个碳一步步算。",
+     "en": "Why is energy lower when electrons can roam? Work it out there step by step, from two carbons, then four."
+    }
+   }
+  },
+  {
+   "edge": "vowel-formants:regular-sound-change",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "图上的点会搬家：几百年里，一组元音会一起往同一个方向挪。",
+     "en": "The dots on the chart move house: over hundreds of years, a group of vowels shifts together in one direction."
+    },
+    "to": {
+     "zh": "元音的变化怎样看得见？那里量两个数，每个元音就成了图上一个点。",
+     "en": "How can vowel change be seen? There, two numbers are measured, and each vowel becomes a point on the chart."
+    }
+   }
+  },
+  {
+   "edge": "llm-sampling:language-change-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "模型的用词传给人",
+     "en": "Model’s words pass to people"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "模型爱挑的词，人会不会也跟着用？那里有人数了约 74 万小时的播客。",
+     "en": "Do people also use the words models like to pick? There, about 740,000 hours of podcasts were counted."
+    },
+    "to": {
+     "zh": "模型挑下一个词，靠的是一组分数。那里调一个旋钮，看它怎样更保守。",
+     "en": "A model picks the next word by a set of scores. There, one dial is turned to see how it becomes more cautious."
+    }
+   }
+  },
+  {
+   "edge": "decipherment-frontier:language-change-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "机器能读出过去吗",
+     "en": "Can machines read the past?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "机器也在倒推古音：拿 39 种方言的读音去猜。那里看它还替不了学者的地方。",
+     "en": "Machines also rebuild old sounds, guessing from 39 dialects’ pronunciations. See there why they still can’t replace scholars."
+    },
+    "to": {
+     "zh": "机器能读懂失传的文字吗？到 2026 年 12 月，还没有一种是它独自读懂的。",
+     "en": "Can machines read lost scripts? As of December 2026, none has been read by a machine alone."
+    }
+   }
+  },
+  {
+   "edge": "counting-languages:counting-religious-affiliation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先定规矩再数数",
+     "en": "Set the rules, then count"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数信徒也这样：日本各教团上报的人数加起来，比全国人口还多。",
+     "en": "Counting believers works this way too: the figures reported by Japan’s religious groups add up to more than the national population."
+    },
+    "to": {
+     "zh": "数语言也先要定规矩：两本目录总数很接近，却各有几百种是另一本没有的。",
+     "en": "Counting languages also needs rules first: the totals of two catalogues are close, yet each has hundreds the other lacks."
+    }
+   }
+  },
+  {
+   "edge": "counting-languages:definition-dependent-answer",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "答案跟着定义走",
+     "en": "The answer follows the definition"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "先有鸡还是先有蛋，也看你怎么算：鸡蛋是鸡下的，还是孵出鸡的？",
+     "en": "Which came first, the chicken or the egg, also depends on how you count: is an egg what a chicken lays, or what hatches a chicken?"
+    },
+    "to": {
+     "zh": "世界上有多少种语言，也看什么算一种。那里两本目录各有各的规矩。",
+     "en": "How many languages exist also depends on what counts as one. There, each of the two catalogues has its own rules."
+    }
+   }
+  },
+  {
+   "edge": "radiocarbon-calibration:glottochronology",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "钟走得不匀怎么办",
+     "en": "What if the clock runs unevenly?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "词也被当成钟用过：以为核心词按固定速度换掉，后来发现快慢不一。",
+     "en": "Words were once used as clocks: people thought core words were replaced at a fixed rate, then found the pace varies."
+    },
+    "to": {
+     "zh": "碳 14 这只钟也走得不匀。不过它有树轮可以一年年对，词没有。",
+     "en": "Carbon-14, too, runs unevenly as a clock. But it can be checked year by year against tree rings, which words cannot."
+    }
+   }
+  },
+  {
+   "edge": "atlantic-slave-trade:great-divergence-britain-china",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "棉花和糖替谁省了地",
+     "en": "Cotton and sugar saved whose land?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这些人种的棉花和糖运去了英国。那里看它替英国省下了多少土地。",
+     "en": "The cotton and sugar these people grew was shipped to Britain. See there how much land that saved Britain."
+    },
+    "to": {
+     "zh": "棉花和糖是谁种的？约 1250 万非洲人被装上船，约 1070 万人活着上岸。",
+     "en": "Who grew the cotton and sugar? About 12.5 million Africans were loaded onto ships, and about 10.7 million survived the landing."
+    }
+   }
+  },
+  {
+   "edge": "market-failure:induced-traffic-demand",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "各自合算，合起来更糟",
+     "en": "Each reasonable, together worse"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "路上也会这样：多开一条近路，人人都挑最快的走，结果大家可能都更慢。",
+     "en": "On roads too: add a shortcut and everyone takes the fastest route, and in the end all may get slower."
+    },
+    "to": {
+     "zh": "没有人做错，合起来却变坏：那里的湖上，再多加几条船，总收获反而下降。",
+     "en": "No one does wrong, yet together it turns bad. There, on the lake, adding more boats lowers the total catch."
+    }
+   }
+  }
+ ]
+}

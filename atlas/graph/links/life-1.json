@@ -1,0 +1,1975 @@
+{
+ "schema": 1,
+ "package": "life-1",
+ "links": [
+  {
+   "edge": "resting-potential:action-potential",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "尖峰就从这里算出的静息电位起跳。那里慢慢加大刺激，看它在某一点突然冲上去。",
+     "en": "The spike starts from the resting potential worked out here. There, a slowly raised stimulus shows it suddenly shooting up at one point."
+    },
+    "to": {
+     "zh": "没有刺激时，电压为什么停在负几十毫伏？那里从钾离子往外漏算起。",
+     "en": "Why does the voltage stay at minus several tens of millivolts with no stimulus? There, the explanation starts with potassium leaking out."
+    }
+   }
+  },
+  {
+   "edge": "action-potential:sleep-stages-cycle",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "许多神经细胞步调一致时，头皮上的波又大又慢，那就是深度睡眠的样子。",
+     "en": "When many nerve cells keep step together, the waves on the scalp are large and slow; that is what deep sleep looks like."
+    },
+    "to": {
+     "zh": "脑电图叠加的是一个个细胞的电信号。那里看一个细胞怎样过了阈值就发出尖峰。",
+     "en": "A brain-wave recording (EEG) adds up cells’ electrical signals. There, one cell fires a spike once it crosses its threshold."
+    }
+   }
+  },
+  {
+   "edge": "membrane-transport:resting-potential",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "只让钾离子过膜，膜两侧就有了电压：浓度比每差 10 倍，电压差 61.5 毫伏。",
+     "en": "Let only potassium ions cross the membrane, and a voltage appears across it: each tenfold concentration difference adds 61.5 mV."
+    },
+    "to": {
+     "zh": "浓度差是钠钾泵花能量造出来的。那里看分子怎样过膜，泵怎样逆着差搬。",
+     "en": "The sodium-potassium pump builds the concentration gap using energy. There, you see the pump move molecules against the gradient."
+    }
+   }
+  },
+  {
+   "edge": "exp-log:resting-potential",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用对数算膜电压",
+     "en": "Using logarithms to work out membrane voltage"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "膜两侧浓度比每乘 10，电压只加 61.5 毫伏。神经细胞也把乘变成加。",
+     "en": "Each tenfold change in the concentration ratio across the membrane adds only 61.5 mV. Nerve cells also turn multiplication into addition."
+    },
+    "to": {
+     "zh": "为什么浓度乘 10，电压只加一格？那里讲对数怎样把乘变成加。",
+     "en": "Why does a tenfold concentration change add just one step of voltage? There, logarithms are shown turning multiplication into addition."
+    }
+   }
+  },
+  {
+   "edge": "logic-level-restoration:action-potential",
+   "show": "same",
+   "ed": "claude",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "过线才算数",
+     "en": "Only clear crossings count"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "神经也认一条线：刺激差一点，只起一个小鼓包；过了线，就是一整个尖峰。",
+     "en": "Nerves also have a line: a slightly weaker stimulus gives only a small bump; once the line is crossed, it becomes a full spike."
+    },
+    "to": {
+     "zh": "电路里的门也这样干脆：有点偏的电压进去，出来的更接近干净的 0 或 1。",
+     "en": "Gates in circuits are just as decisive: a slightly off voltage goes in, and what comes out is closer to a clean 0 or 1."
+    }
+   }
+  },
+  {
+   "edge": "blood-circulation:cardiac-output-budget",
+   "show": "first",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "安静时每分钟约 5 升。那里把运动强度推上去，看心率怎样追到每分钟 131 次。",
+     "en": "At rest, about 5 litres a minute. There, exercise is pushed up to see how the heart rate catches up to 131 beats a minute."
+    },
+    "to": {
+     "zh": "心率乘每搏量就是每分钟泵的血。那里一拍一拍累加，约一分钟泵满 5 升。",
+     "en": "Heart rate times stroke volume is the blood pumped per minute. There, it adds up beat by beat to about 5 litres in a minute."
+    }
+   }
+  },
+  {
+   "edge": "blood-circulation:systolic-diastolic-waveform",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "心室射血，动脉压力冲上去；心脏放松，压力慢慢落。两个数量的是顶和底。",
+     "en": "The ventricle ejects and arterial pressure surges; the heart relaxes and pressure slowly falls. The two numbers are the peak and trough."
+    },
+    "to": {
+     "zh": "压力为什么一冲一落？那里看四扇门怎样开关，一次射出 70 毫升血。",
+     "en": "Why does pressure rise and fall in waves? There, you see how four valves open and close, ejecting 70 mL of blood each beat."
+    }
+   }
+  },
+  {
+   "edge": "membrane-transport:blood-circulation",
+   "show": "used",
+   "at": {
+    "to": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "毛细血管里血流得最慢，走 1 毫米约要 3 秒，正好留出时间交换氧。",
+     "en": "Blood moves slowest in the capillaries: about 3 seconds per millimetre, leaving time for oxygen to be exchanged."
+    },
+    "to": {
+     "zh": "氧怎样穿过血管壁？不花力气，靠乱跑从多的一侧散到少的一侧。",
+     "en": "How does oxygen cross the vessel wall? Without any effort: random motion carries it from the side with more to the side with less."
+    }
+   }
+  },
+  {
+   "edge": "pressure:blood-circulation",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "心脏的门不用人开：哪边压力大，就往哪边推。血因此只往前走。",
+     "en": "The heart’s valves need no one to open them: wherever pressure is higher, it pushes toward that side. So blood only flows forward."
+    },
+    "to": {
+     "zh": "压力和压强怎么算？那里让一块砖换着面放，看每一小格分到多少力。",
+     "en": "How is pressure worked out? There, a brick is placed on each of its faces in turn, to see how much force each small square carries."
+    }
+   }
+  },
+  {
+   "edge": "epidemic-r0:herd-immunity-threshold",
+   "show": "first",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "免疫的人到了六成，病例就掉头。那里放 1200 个人，自己推过这条线。",
+     "en": "When 60% of people are immune, case numbers turn around. There, 1,200 people are simulated, and you push past this line yourself."
+    },
+    "to": {
+     "zh": "不打疫苗，疫情自己也会到顶。那里看易感的人少到四成时，曲线怎样掉头。",
+     "en": "Without vaccines, an epidemic also peaks on its own. There, you see how the curve turns when only 40% of people are still susceptible."
+    }
+   }
+  },
+  {
+   "edge": "epidemic-r0:vaccination-coverage-needed",
+   "show": "first",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "身边的人打了针，没打针的婴儿风险降多少？那里推动接种率给你看。",
+     "en": "When people around you are vaccinated, how much does an unvaccinated baby’s risk drop? There, raising the vaccination rate shows you."
+    },
+    "to": {
+     "zh": "为什么够多的人免疫就行？那里看一个病人传不到一个人的那天，曲线开始掉头。",
+     "en": "Why is enough immunity enough? There, you see the curve turn on the day one patient infects fewer than one person."
+    }
+   }
+  },
+  {
+   "edge": "epidemic-r0:horizontal-gene-transfer-plasmid",
+   "show": "same",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "耐药基因也会传染：细菌把质粒抄给邻居，抄得够快，没有药也能传开。",
+     "en": "Resistance genes also spread like infections: bacteria copy plasmids to neighbours, and if fast enough, they spread even without drugs."
+    },
+    "to": {
+     "zh": "一个传给几个，决定蔓延还是消失。那里用病人算：只传给 0.8 个就会停。",
+     "en": "How many each one passes it to decides if it spreads or dies out. Counting patients there: pass on only 0.8 and it stops."
+    }
+   }
+  },
+  {
+   "edge": "cell-structure:dna-replication",
+   "show": "used",
+   "at": {
+    "from": "step3",
+    "to": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "细胞核里的说明书怎样抄成两份？那里用 1958 年的离心实验排除两种猜想。",
+     "en": "How is the instruction book in the nucleus copied into two? There, a 1958 centrifuge experiment rules out two competing ideas."
+    },
+    "to": {
+     "zh": "DNA 存在细胞核里。凭什么说核管长相？那里把两种伞藻互相嫁接。",
+     "en": "DNA is stored in the nucleus. What tells us the nucleus sets the shape? There, two kinds of Acetabularia algae are grafted onto each other."
+    }
+   }
+  },
+  {
+   "edge": "dna-replication:cell-cycle-phases",
+   "show": "first",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "先分再抄行不行？那里用两个人分一份菜谱，说明为什么必须先抄完。",
+     "en": "Can you split first and copy later? There, two people split one recipe, showing why the copying has to finish first."
+    },
+    "to": {
+     "zh": "一整套 DNA 怎样抄？两条旧链拆开当底稿，每份新的都是一旧一新。",
+     "en": "How is the whole set of DNA copied? The two old strands are pulled apart as templates, so each new copy has one old and one new strand."
+    }
+   }
+  },
+  {
+   "edge": "dna-replication:gene-regulation-switch",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "决定抄不抄",
+     "en": "Deciding whether to copy"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一个基因抄不抄，由旁边的开关决定。那里的蛋白质能挡住或招来抄写。",
+     "en": "Whether a gene is copied is decided by a nearby switch. There, proteins can block or recruit the copying."
+    },
+    "to": {
+     "zh": "“抄写”怎样抄？那里看一台酶沿着一条链走，一个字母一个字母抄成 RNA。",
+     "en": "How is “copying” done? There, one enzyme moves along a strand, copying it letter by letter into RNA."
+    }
+   }
+  },
+  {
+   "edge": "dna-replication:sources-of-genetic-variation",
+   "show": "used",
+   "at": {
+    "from": "step5"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "抄错带来变异",
+     "en": "Copying mistakes bring variation"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "抄错一个字母，后代就多一处不同。那里数过：每个孩子平均带约 70 处新的。",
+     "en": "A wrong letter in copying means one difference in the offspring. There, it was counted: each child carries about 70 new ones on average."
+    },
+    "to": {
+     "zh": "换掉一个字母，蛋白质会怎样？那里自己动手改，可能没变，也可能截断。",
+     "en": "What happens to the protein when one letter is changed? There, you change it yourself: it may stay the same, or be cut short."
+    }
+   }
+  },
+  {
+   "edge": "exp-log:gompertz-makeham-mortality",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "按倍数增长",
+     "en": "Growing by multiples"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人的死亡风险也按倍数走：三十岁以后，大约每 8 年翻一倍。",
+     "en": "Human mortality risk also grows by multiples: after age 30, it roughly doubles every 8 years."
+    },
+    "to": {
+     "zh": "每过一段时间乘同一个数，就是指数函数。那里拖动倍数，看曲线怎样变陡。",
+     "en": "Multiplying by the same number each period is an exponential function. There, you drag the multiplier and watch the curve get steeper."
+    }
+   }
+  },
+  {
+   "edge": "natural-selection:hamilton-selection-shadow",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "选不到晚年",
+     "en": "Selection cannot reach old age"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "活下来的机会不同，才选得动。太晚发作的坏基因，那时孩子都生完了。",
+     "en": "Selection only works if survival chances differ. A bad gene that acts too late appears after the children are already born."
+    },
+    "to": {
+     "zh": "选择要三个条件，少一个就不动。那里逐个关掉，看飞蛾的颜色还变不变。",
+     "en": "Selection needs three conditions; drop one and it stops. There, you switch them off one by one to see if the moths’ colours still change."
+    }
+   }
+  },
+  {
+   "edge": "exponential-decay-equation:hamilton-selection-shadow",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "按比例变少",
+     "en": "Shrinking by a proportion"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "野外每年总有一部分动物遇险，剩下的也这样变少。衰老就藏在这里。",
+     "en": "In the wild, some animals get into trouble every year, and the survivors shrink the same way. Ageing hides right here."
+    },
+    "to": {
+     "zh": "每年固定打碎 5% 的试管，剩多少？一杯茶变凉，用的是同一个式子。",
+     "en": "If 5% of the test tubes break each year, how many are left? Cooling tea uses the same formula."
+    }
+   }
+  },
+  {
+   "edge": "selection-coefficient-fixation:antagonistic-pleiotropy",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "算早赚晚赔",
+     "en": "Early gains, late costs"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "年轻时多生一点，老了多担风险，这样的基因算总账仍净赚，照样传开。",
+     "en": "Having more children when young but bearing more risk later: a gene like this still nets a gain in the overall tally, so it spreads anyway."
+    },
+    "to": {
+     "zh": "净赚一点就一定传开吗？那里算：优势 1%，熬过开头的机会约 2%。",
+     "en": "Does a small net gain always spread? There, a 1% advantage gives about a 2% chance of getting through the early stage."
+    }
+   }
+  },
+  {
+   "edge": "watertight-subdivision:reliability-theory-ageing",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "靠备份撑住",
+     "en": "Relying on backups"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "船靠隔舱，破一格不沉。身体靠备用件，一个模块的备件用完就停。",
+     "en": "A ship has compartments, so one broken cell does not sink it. A body relies on spare parts: once a module’s spares are used up, it stops."
+    },
+    "to": {
+     "zh": "船也靠多留一手：破一格还能浮。隔板矮了，水就一格接一格漫过去。",
+     "en": "A ship keeps a margin too: it floats with one compartment breached. Low bulkheads let water spill from one compartment to the next."
+    }
+   }
+  },
+  {
+   "edge": "safety-factor-fatigue:reliability-theory-ageing",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "零件老不老",
+     "en": "Do parts age?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "钢反复受力会变弱。身体的零件就算不变老，整台机器也越来越容易坏。",
+     "en": "Steel weakens under repeated loads. Even if the body’s parts do not age, the whole machine becomes more and more likely to break."
+    },
+    "to": {
+     "zh": "桥也怕慢慢坏：钢来回受力几百万次，会从小裂纹开始，最后突然断开。",
+     "en": "Bridges also wear out slowly: after millions of back-and-forth loads, steel starts from tiny cracks and finally snaps suddenly."
+    }
+   }
+  },
+  {
+   "edge": "life-expectancy-vs-lifespan:demographic-transition",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "死亡率先降",
+     "en": "Death rates fall first"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "孩子活下来以后，人口会怎样？先猛涨，几十年后大家才生得少。",
+     "en": "When children survive, what happens to the population? It surges first, and only decades later do people have fewer children."
+    },
+    "to": {
+     "zh": "预期寿命翻倍，多数不是老人活得更久，而是孩子不再夭折。",
+     "en": "A doubling of life expectancy is mostly not about old people living longer, but about children no longer dying young."
+    }
+   }
+  },
+  {
+   "edge": "mean-median-mode:life-expectancy-vs-lifespan",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "平均数被拉低",
+     "en": "The average is pulled down"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "平均寿命三十多岁，不等于三十多岁就老。早夭的孩子把平均数拉低了。",
+     "en": "An average life expectancy in the thirties does not mean people age at thirty. Children who died early pull the average down."
+    },
+    "to": {
+     "zh": "少数人离得很远，平均数就被拉过去。那里用一块跷跷板给你看。",
+     "en": "A few people far away pull the average toward them. There, a seesaw shows this."
+    }
+   }
+  },
+  {
+   "edge": "steady-state-set-point:body-weight-energy-dynamics",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "像漏水的桶",
+     "en": "Like a leaking bucket"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "体重也是漏水的桶，只是特别慢：变化要用月和年来算。",
+     "en": "Body weight is also a leaking bucket, just a very slow one: changes have to be counted in months and years."
+    },
+    "to": {
+     "zh": "为什么会停下来？那里拖动一只漏水的桶，看水位自己停在进出相等处。",
+     "en": "Why does it stop? There, a leaking bucket is dragged around to see the water level settle where inflow equals outflow."
+    }
+   }
+  },
+  {
+   "edge": "energy-expenditure-estimate-error:metabolic-adaptation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "消耗会变少",
+     "en": "Expenditure drops"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "手表不知道你刚减过重。身体变轻以后，每天的消耗会少一大截。",
+     "en": "A watch does not know you have just lost weight. Once the body gets lighter, the daily expenditure drops by a big chunk."
+    },
+    "to": {
+     "zh": "消耗怎么量？实验室量氧气，手表从心率猜，七款没有一款误差低于两成。",
+     "en": "How is expenditure measured? A lab measures oxygen, while watches guess from heart rate, and none of the seven had an error below 20%."
+    }
+   }
+  },
+  {
+   "edge": "fever-set-point:appetite-feedback-leptin",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "守住一个数",
+     "en": "Holding onto one number"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "体温守一个设定点，体重更像守下限：瘦了猛推回来，胖了推得很轻。",
+     "en": "Body temperature holds one set point, but weight is more like holding a lower limit: a loss is pushed back hard, a gain only lightly."
+    },
+    "to": {
+     "zh": "发烧时身体也在用力守一个数。那里看目标被拨高，人为什么反而觉得冷。",
+     "en": "The body also works hard to hold a number during fever. There, the target is raised, and you see why people feel cold instead."
+    }
+   }
+  },
+  {
+   "edge": "drug-half-life-plateau:glp1-weight-loss-drugs",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "决定多久一针",
+     "en": "Deciding how often to inject"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "半衰期约一周的药，一周打一针就行。药停了，体重也会慢慢回来。",
+     "en": "A drug with a half-life of about a week only needs one shot a week. Once the drug stops, weight slowly comes back too."
+    },
+    "to": {
+     "zh": "药在身体里怎样积起来、怎样走掉？那里拖动半衰期，看平台多高。",
+     "en": "How do drugs build up and clear in the body? There, you drag the half-life and see how high the plateau gets."
+    }
+   }
+  },
+  {
+   "edge": "strength-neural-hypertrophy:weight-loss-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "想保住肌肉",
+     "en": "Wanting to keep muscle"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "用药减重时，肌肉也会跟着少。练力量能补上多少，还在等长期试验。",
+     "en": "When losing weight with drugs, muscle also shrinks. How much strength training can make up for is still awaiting long-term trials."
+    },
+    "to": {
+     "zh": "力量训练改变了什么？头几周多是神经学会用力，肌肉变粗要几个月。",
+     "en": "What does strength training change? In the first few weeks it is mostly the nerves learning to push hard; muscle thickening takes months."
+    }
+   }
+  },
+  {
+   "edge": "glp1-weight-loss-drugs:exercise-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "肌肉也会减少",
+     "en": "Muscle also gets lost"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "减掉的不全是脂肪。那里列出研究报告的比例：约四分之一到四成不是。",
+     "en": "Not all the weight lost is fat. There, the share in study reports is listed: about a quarter to 40% is not fat."
+    },
+    "to": {
+     "zh": "这些药怎样让体重掉下来？它们改的是食欲，停药后又会回升。",
+     "en": "How do these drugs make weight drop? They change appetite, and weight rises again after stopping."
+    }
+   }
+  },
+  {
+   "edge": "natural-selection:sleep-function-frontier",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "为何留下睡眠",
+     "en": "Why keep sleep?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "睡着时看不见危险，也不能觅食，睡眠却到处都有。为什么？还没有定论。",
+     "en": "Asleep, you cannot see danger or forage, yet sleep is found everywhere. Why? There is no firm answer yet."
+    },
+    "to": {
+     "zh": "代价大的特征本该被淘汰。那里看一点存活差别，十几到几十代就翻转。",
+     "en": "A trait with a big cost should be eliminated. There, a small survival difference reverses this within a dozen to a few dozen generations."
+    }
+   }
+  },
+  {
+   "edge": "steady-state-set-point:rem-vs-deep-sleep",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "体温平时也靠进出相抵稳住。可在快速眼动睡眠里，身体不太会调节它。",
+     "en": "Body temperature is kept steady by balancing inflow and outflow. But in rapid eye movement (REM) sleep, the body barely regulates it."
+    },
+    "to": {
+     "zh": "体温平时怎样稳住？从一只漏水的桶看起，没有人盯着，水位也会停下。",
+     "en": "How is body temperature kept steady normally? Start with a leaking bucket: no one is watching it, yet the water level still settles."
+    }
+   }
+  },
+  {
+   "edge": "clonal-selection:primary-immune-response",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "认得新病毒的细胞一开始很少，要一代代翻倍。那里看它们怎样追赶病毒。",
+     "en": "Cells that recognise a new virus start few and must double generation by generation. There, you see how they catch up with the virus."
+    },
+    "to": {
+     "zh": "认得新病毒的细胞从哪来？不是病毒教的，是它从现成的细胞里挑出来的。",
+     "en": "Where do the cells that recognise a new virus come from? Not taught by the virus; the body selects them from existing cells."
+    }
+   }
+  },
+  {
+   "edge": "affinity-maturation:secondary-response-memory-cells",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "第二次的抗体为什么又快又多？那里比打一针和打两针，看起点差多少。",
+     "en": "Why do the second antibodies come faster and in larger amounts? There, one shot versus two shows how much the starting point differs."
+    },
+    "to": {
+     "zh": "第二次的抗体不只更多，还抓得更紧。那里看乱改加挑选，怎样越改越准。",
+     "en": "The second antibodies are not just more; they also grip tighter. There, random changes plus selection show how they get more accurate."
+    }
+   }
+  },
+  {
+   "edge": "natural-selection:clonal-selection",
+   "show": "same",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先有差异再挑选",
+     "en": "Variation first, then selection"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "免疫系统也这样挑：先有许多不同的细胞，病毒选中合得上的那几个。",
+     "en": "The immune system selects this way too: many different cells come first, and the virus picks out the few that fit."
+    },
+    "to": {
+     "zh": "先有差异，再由环境挑选，飞蛾变黑也是这样。关掉一个条件就不灵了。",
+     "en": "Variation first, then selection by the environment: the moths turning black works the same way. Turn off one condition and it stops working."
+    }
+   }
+  },
+  {
+   "edge": "natural-selection:affinity-maturation",
+   "show": "same",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "同样的突变加挑选，在人身体里几个星期就跑完一遍，抗体越改越准。",
+     "en": "The same mutation plus selection runs through the body in a few weeks, with antibodies getting more accurate."
+    },
+    "to": {
+     "zh": "野外的突变加挑选要多久？那里算黑蛾从 1% 到 99% 需要几代。",
+     "en": "How long does mutation plus selection take in the wild? There, the generations for black moths to go from 1% to 99% are counted."
+    }
+   }
+  },
+  {
+   "edge": "innate-vs-adaptive-immunity:fever-set-point",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "报警的信号传到大脑，体温的目标就被拨高。那里看身体怎样追过去。",
+     "en": "When the alarm signal reaches the brain, the body’s temperature target is raised. There, you see how the body catches up with it."
+    },
+    "to": {
+     "zh": "是谁把设定点拨高的？先天免疫的细胞先认出细菌，再发出信号。",
+     "en": "Who raises the set point? Innate immune cells first recognise bacteria, then send signals."
+    }
+   }
+  },
+  {
+   "edge": "bacterial-cell-vs-virus:innate-vs-adaptive-immunity",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "认出细菌外壳",
+     "en": "Recognising the bacterial shell"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "细菌外壳上有人的细胞不造的分子。免疫系统摸到它，就拉响警报。",
+     "en": "Bacterial shells carry molecules that human cells do not make. When the immune system touches them, it raises an alarm."
+    },
+    "to": {
+     "zh": "细菌和病毒差在哪？一个是完整的小活物，一个只是装着遗传信息的包裹。",
+     "en": "How do bacteria and viruses differ? One is a complete tiny living thing; the other is only a package carrying genetic information."
+    }
+   }
+  },
+  {
+   "edge": "glucose-feedback:self-tolerance-autoimmunity",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "打掉造胰岛素的",
+     "en": "Attacks insulin-making cells"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "造胰岛素的细胞要是被自己的免疫系统打掉，就是 1 型糖尿病。",
+     "en": "If the immune system destroys the cells that make insulin, that is type 1 diabetes."
+    },
+    "to": {
+     "zh": "胰岛素不够会怎样？那里把反应调到一成，看血糖升得更高、落得更慢。",
+     "en": "What happens with too little insulin? There, the response is cut to 10%, and blood sugar rises higher and falls more slowly."
+    }
+   }
+  },
+  {
+   "edge": "complex-trait-stepwise-evolution:immunology-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一步步引过去",
+     "en": "Leading step by step"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每一步都有用，才走得到终点。研究者也想用一连串疫苗，领着抗体一步步走。",
+     "en": "Each step must be useful for the path to reach its end. Researchers also want to use a series of vaccines to lead antibodies step by step."
+    },
+    "to": {
+     "zh": "每小步都更好，就不必一步到位。那里看一片感光皮肤怎样变成眼睛。",
+     "en": "If every small step is better, there is no need to get there in one go. There, a patch of light-sensitive skin becomes an eye."
+    }
+   }
+  },
+  {
+   "edge": "dissolution-saturation:critical-ph-enamel",
+   "show": "first",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "牙也在水里一边溶一边长。水里的钙和磷不够，牙就溶得更多。",
+     "en": "Teeth also dissolve and grow in water at the same time. When there is not enough calcium and phosphorus in the water, teeth dissolve more."
+    },
+    "to": {
+     "zh": "饱和不是停下，是溶掉和长回一样快。那里放进带记号的晶体给你看。",
+     "en": "Saturation is not stopping: dissolving and growing back happen at the same speed. There, you place labelled crystals in to show it."
+    }
+   }
+  },
+  {
+   "edge": "ph-scale:critical-ph-enamel",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "pH 每降 1，牙的矿物就好溶约 10 倍。书上的 5.5 其实会移动。",
+     "en": "For each drop of 1 in pH, tooth mineral dissolves about 10 times more easily. The 5.5 in the book actually moves."
+    },
+    "to": {
+     "zh": "pH 差 1，氢离子差 10 倍。那里把两种溶液并排，看长条一格格缩短。",
+     "en": "A pH difference of 1 means ten times the hydrogen ions. There, two solutions sit side by side, and each bar shrinks square by square."
+    }
+   }
+  },
+  {
+   "edge": "ph-scale:dental-erosion-vs-caries",
+   "show": "used",
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "饮料有多酸",
+     "en": "How acidic drinks are"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "测过的 379 种饮料里，39% 的 pH 低于 3。牙碰到它们会怎样？",
+     "en": "Among 379 drinks tested, 39% had a pH below 3. What happens when teeth meet them?"
+    },
+    "to": {
+     "zh": "pH 3 和 pH 5 差几倍？那里拖动两种溶液，答案是 100 倍，不是 2 倍。",
+     "en": "How far apart are pH 3 and pH 5? Drag the two solutions there: the answer is 100 times, not 2."
+    }
+   }
+  },
+  {
+   "edge": "enzymes:plaque-acid-curve",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "牙上的细菌靠酶拆糖，几分钟就把周围变酸，再用半小时到一小时回来。",
+     "en": "Bacteria on teeth break down sugar with enzymes, making the area acidic within minutes; recovery takes half an hour to an hour."
+    },
+    "to": {
+     "zh": "细菌为什么这么快？它们的酶一个接一个地拆糖，直到全都忙不过来。",
+     "en": "Why are bacteria so fast? Their enzymes break down sugar one after another, until they are all busy."
+    }
+   }
+  },
+  {
+   "edge": "steady-state-set-point:demineralisation-balance",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "有进有出",
+     "en": "In and out"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "牙每天溶掉一点、补回一点，势均力敌时，看起来什么也没变。",
+     "en": "Teeth dissolve a little each day and are rebuilt a little; when the two are evenly balanced, nothing seems to change."
+    },
+    "to": {
+     "zh": "看起来不动，其实一直有进有出。那里拖动进水量，看水位停在哪。",
+     "en": "It looks still, but in and out is always happening. There, you drag the inflow to see where the water level settles."
+    }
+   }
+  },
+  {
+   "edge": "therapeutic-window:fluoride-remineralisation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "多少才合适",
+     "en": "How much is right"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "氟也不是一次越多越好：护牙靠的是口水里常有一点点。",
+     "en": "More fluoride is not always better at a time: protecting teeth relies on a little being in the saliva all the time."
+    },
+    "to": {
+     "zh": "量不变，分几次给也有差别。那里把一天的药分成一次或三次，看浓度起伏。",
+     "en": "The total is the same, but splitting it matters. There, a day’s dose given once or three times shows the concentration swings."
+    }
+   }
+  },
+  {
+   "edge": "enzymes:resistance-mechanisms",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "say": {
+    "from": {
+     "zh": "有的细菌造出一种酶，专把青霉素拆坏。化学家改了药，酶就剪不动。",
+     "en": "Some bacteria make an enzyme that breaks penicillin. When chemists altered the drug, the enzyme could no longer cut it."
+    },
+    "to": {
+     "zh": "药改一改，酶为什么就剪不动？那里换三种形状，看哪种嵌得进去。",
+     "en": "Why can’t the enzyme cut the modified drug? There, three shapes are tried to see which one fits in."
+    }
+   }
+  },
+  {
+   "edge": "antibiotic-selection-window:course-length-evidence",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "模型说得清怎样挑出耐药菌。该用几天，要看那里一种病一种病的试验。",
+     "en": "The model shows clearly how resistant bacteria get selected. How many days to use depends on the trials for each disease there."
+    },
+    "to": {
+     "zh": "药的浓度怎样替耐药菌腾地方？那里拖动剂量和天数，看哪种细菌留下。",
+     "en": "How does the drug concentration make room for resistant bacteria? There, dose and days are dragged to see which bacteria are left."
+    }
+   }
+  },
+  {
+   "edge": "cell-structure:bacterial-cell-vs-virus",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "细菌只有一个细胞，也能自己吃、自己长。病毒却要借别人的细胞才能复制。",
+     "en": "A bacterium is a single cell and can feed and grow on its own. A virus must borrow another cell to replicate."
+    },
+    "to": {
+     "zh": "植物细胞里有哪些工位？那里点一点七样东西，看各管什么。",
+     "en": "What work stations are in a plant cell? There, you click seven items to see what each one does."
+    }
+   }
+  },
+  {
+   "edge": "sources-of-genetic-variation:luria-delbruck-fluctuation",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "“先有差异，后遇杀手”还有更早的证据，藏在一管管细菌数目的起伏里。",
+     "en": "Earlier evidence for “variation first, killer later” hides in the fluctuations of bacterial counts across tubes."
+    },
+    "to": {
+     "zh": "九年后有人用一块绒布盖印，更直观地看到：抵抗力在遇到杀手前就有了。",
+     "en": "Nine years later, someone used a velvet cloth to stamp it, showing more directly that resistance existed before the killer arrived."
+    }
+   }
+  },
+  {
+   "edge": "bacterial-cell-vs-virus:growth-rate-temperature",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "冷了长得慢",
+     "en": "Slower when cold"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "细菌最快约 20 分钟分一次。放进冰箱呢？那里比鸡肉在 4 度和 8 度下的差别。",
+     "en": "Bacteria divide about every 20 minutes at their fastest. What about in the fridge? There, chicken at 4°C and 8°C is compared."
+    },
+    "to": {
+     "zh": "让食物变坏的细菌是什么？一个完整的小活物，最快约 20 分钟分裂一次。",
+     "en": "What bacteria make food go bad? A complete tiny living thing that divides about every 20 minutes at its fastest."
+    }
+   }
+  },
+  {
+   "edge": "commons-governance:antibiotic-pipeline-economics",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "抗生素也像公地：用药的人得好处，药变钝的代价由大家分摊。",
+     "en": "Antibiotics are also like a commons: people who use them get the benefit, while the cost of drugs losing their power is shared by everyone."
+    },
+    "to": {
+     "zh": "大家共用的东西怎样不被用垮？瑞士一个村 1517 年就限了每家的牛。",
+     "en": "How do you stop shared resources being used up? In a Swiss village, the number of cows per household was capped in 1517."
+    }
+   }
+  },
+  {
+   "edge": "externalities:antibiotic-pipeline-economics",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "药越用越不灵，这笔代价没算进药价。英国试着按年付钱，不看用量。",
+     "en": "The more the drugs are used, the less they work, and that cost is not in the price. Britain tried paying per year, not by use."
+    },
+    "to": {
+     "zh": "把代价算进价格会怎样？那里拖动税额，看产量停在哪里最好。",
+     "en": "What happens when the cost is built into the price? There, you drag the tax amount to see where output should stop."
+    }
+   }
+  },
+  {
+   "edge": "square-cube-structural-scaling:cell-cycle-phases",
+   "show": "same",
+   "at": {
+    "to": "ch1"
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "大了表面不够",
+     "en": "Big means less surface"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "细胞也受这条规律管：半径加倍，每份体积分到的表面只剩一半。",
+     "en": "Cells also follow this rule: double the radius, and the surface available per unit of volume is only half."
+    },
+    "to": {
+     "zh": "桥放大一倍，重量变成 8 倍，截面只变 4 倍。所以桥长也有尽头。",
+     "en": "Double a bridge’s size and its weight becomes 8 times, while its cross-section becomes only 4 times. So bridges have a length limit too."
+    }
+   }
+  },
+  {
+   "edge": "cell-structure:cell-cycle-phases",
+   "show": "first",
+   "at": {
+    "from": "step2",
+    "to": "ch1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "养分都从表面进来。细胞越大，表面越不够用，分成两个就又够了。",
+     "en": "Nutrients all come in through the surface. The bigger the cell, the less the surface can cope, until splitting restores enough."
+    },
+    "to": {
+     "zh": "表面为什么要紧？进出都要过膜。那里撕开一个口，看什么会漏出去。",
+     "en": "Why does the surface matter so much? Everything crosses the membrane. There, a hole is torn open to see what leaks out."
+    }
+   }
+  },
+  {
+   "edge": "brownian-motion-diffusion:spindle-search-capture",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "细胞找染色体也靠乱碰，可光靠乱碰太慢。那里看添几个帮手能快多少。",
+     "en": "Cells find chromosomes by bumping around too, but bumping alone is too slow. There, you see how many helpers speed it up."
+    },
+    "to": {
+     "zh": "水里的小颗粒也是没有方向地乱撞。那里看它们怎样越散越开。",
+     "en": "Small particles in water also bump around with no direction. There, you see how they spread farther and farther apart."
+    }
+   }
+  },
+  {
+   "edge": "enzymes:cyclin-cdk-switch",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "say": {
+    "from": {
+     "zh": "有一种酶一直都在，却要等另一种蛋白质攒够才开工，细胞就开始分裂。",
+     "en": "One enzyme is always there, but waits for another protein to build up before it starts working, and the cell begins to divide."
+    },
+    "to": {
+     "zh": "分裂的开关是一种酶。酶怎样挑出该动手的分子？那里看形状合不合。",
+     "en": "The switch for division is an enzyme. How does the enzyme pick out the molecules it should act on? There, the shapes are checked for fit."
+    }
+   }
+  },
+  {
+   "edge": "genetic-drift:tissue-renewal-balance",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "靠运气留下",
+     "en": "Survive by luck"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "皮肤里的细胞家族也这样：没有谁更好，靠运气越剩越少，总数却不变。",
+     "en": "Skin cell families work the same way: none is better, and by luck they shrink in number while the total stays the same."
+    },
+    "to": {
+     "zh": "没有谁更好，也会有一种占满。那里每瓶 16 只果蝇，养 19 代就见分晓。",
+     "en": "No one is better, yet one type can take over. There, 16 flies per bottle are kept for 19 generations to show the outcome."
+    }
+   }
+  },
+  {
+   "edge": "gamblers-ruin-first-passage:tissue-renewal-balance",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "走到零就没了",
+     "en": "Reaching zero means gone"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "皮肤细胞的家族也会输光：每次分裂像掷骰子，走到零就没了。",
+     "en": "Skin cell families can also lose everything: each division is like a dice roll, and once it reaches zero, it is gone."
+    },
+    "to": {
+     "zh": "走到零就回不来，赌徒也是。那里看 50 元本金能撑多少局。",
+     "en": "Once you reach zero you cannot come back, and so it is with gamblers. There, you see how many rounds 50 yuan of capital can last."
+    }
+   }
+  },
+  {
+   "edge": "hertzsprung-russell-diagram:mitosis-stages",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "数个数算时长",
+     "en": "Count to measure time"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数细胞也能当钟用：一个时期越长，照片里撞见它的机会越大。",
+     "en": "Counting cells can also serve as a clock: the longer a stage lasts, the more likely you are to catch it in a photo."
+    },
+    "to": {
+     "zh": "天文学家也这样算：同时看许多恒星，哪个阶段待得久，哪里就挤。",
+     "en": "Astronomers also work this way: looking at many stars at once, wherever a stage lasts longest, the stars crowd there."
+    }
+   }
+  },
+  {
+   "edge": "herd-immunity-threshold:infection-vs-severe-disease",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "防感染才挡传播",
+     "en": "Blocking infection stops spread"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "要挡住流行，得防住感染。疫苗防感染和防重症，是两个不同的数。",
+     "en": "To stop an epidemic, you must block infection. Preventing infection and preventing severe disease are two different numbers."
+    },
+    "to": {
+     "zh": "只让人病得轻，挡不住流行。那里看每个病例传给不到一人时，疫情怎样熄灭。",
+     "en": "Making people only mildly ill does not stop an epidemic. There, an epidemic dies out once each case passes on to fewer than one."
+    }
+   }
+  },
+  {
+   "edge": "waning-immunity-boosters:drug-half-life-plateau",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "药也这样减半、这样补：按时吃一剂，约五个半衰期就停在平台上。",
+     "en": "Drugs also halve and must be topped up: take one dose on schedule, and after about five half-lives you are on a plateau."
+    },
+    "to": {
+     "zh": "疫苗的保护也会减半。那里每 12 个月加强一次，每年仍有约 3.4 个月空档。",
+     "en": "Vaccine protection also halves. There, a booster every 12 months still leaves about 3.4 months of gap each year."
+    }
+   }
+  },
+  {
+   "edge": "herd-immunity-threshold:vaccination-coverage-needed",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "疫苗不是百分之百有效，要打的人就得更多。那里算麻疹为什么要打两剂。",
+     "en": "Vaccines are not 100% effective, so more people must be vaccinated. There, the measles case for two doses is worked out."
+    },
+    "to": {
+     "zh": "为什么过了一条线，疫情就自己灭？那里放进三个病例，看 1200 个点变色。",
+     "en": "Why does an epidemic die out on its own once it crosses a line? There, three cases are put in and you watch 1,200 dots change colour."
+    }
+   }
+  },
+  {
+   "edge": "network-contagion-threshold:vaccination-coverage-needed",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "人人接触一样多时该打多少针？那里用 R₀ 和疫苗效力算出来。",
+     "en": "How many shots when everyone has equal contacts? There, it is worked out from R₀ (average infections per case) and vaccine efficacy."
+    },
+    "to": {
+     "zh": "真实的人，朋友有多有少。那里看打给谁，能用更少的针挡住流行。",
+     "en": "Real people have different numbers of friends. There, you see that choosing whom to vaccinate can stop an epidemic with fewer shots."
+    }
+   }
+  },
+  {
+   "edge": "friendship-paradox:herd-immunity-threshold",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "疫苗不够时，打给随机一人的朋友更划算。那里看要多少人免疫才够。",
+     "en": "When vaccines are short, shots given to a friend of a random person work better. There, you see how many people must be immune."
+    },
+    "to": {
+     "zh": "同样多的针，打给谁更管用？那里解释为什么你的朋友常比你朋友多。",
+     "en": "With the same number of shots, who you vaccinate matters. There, the reason your friends usually have more friends than you do is explained."
+    }
+   }
+  },
+  {
+   "edge": "herd-immunity-threshold:fission-chain-reaction-k",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "链式反应也看这个数过不过 1，可铀一年烧不掉多少，不会自己停下。",
+     "en": "Chain reactions also check whether this number is above 1, but uranium cannot burn up much in a year and does not stop on its own."
+    },
+    "to": {
+     "zh": "疫情有自动的刹车：康复的人免疫了，能被传染的人越来越少。",
+     "en": "An epidemic has an automatic brake: recovered people are immune, so fewer and fewer people can be infected."
+    }
+   }
+  },
+  {
+   "edge": "enzymes:alcohol-zero-order",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "拆酒精的酶很快就全占满，每小时只能处理固定的量，喝快了就一直涨。",
+     "en": "Alcohol-breaking enzymes fill up fast and handle a fixed amount each hour; drink faster and the level keeps rising."
+    },
+    "to": {
+     "zh": "酶为什么会忙不过来？那里看十个酶被一个个占满，速度怎样到顶。",
+     "en": "Why do enzymes get overwhelmed? There, you watch ten enzymes get filled one by one, and speed hits its ceiling."
+    }
+   }
+  },
+  {
+   "edge": "pid-controller:glucose-feedback",
+   "show": "same",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "身体也有这道题：胰岛素来得又晚又猛，血糖先冲到 9.0，再跌到 2.8。",
+     "en": "The body has this problem too: insulin comes late and in a surge, so blood sugar first shoots up to 9.0 and then drops to 2.8."
+    },
+    "to": {
+     "zh": "推得太猛就冲过头，无人机也一样。那里加大力度，看它上下来回晃。",
+     "en": "Push too hard and you overshoot, as with a drone too. There, you raise the effort and watch it wobble up and down."
+    }
+   }
+  },
+  {
+   "edge": "natural-selection:antibiotic-selection-window",
+   "show": "same",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "抗生素也在挑：浓度不上不下时，怕药的死了，不怕药的占满地方。",
+     "en": "Antibiotics also select: at a middling concentration, drug-sensitive bacteria die and resistant ones take the space."
+    },
+    "to": {
+     "zh": "谁留下由环境定。那里把树皮一点点变黑，看黑蛾多少代占满。",
+     "en": "The environment decides who survives. There, bark is gradually darkened, and you watch how many generations dark moths take to fill it."
+    }
+   }
+  },
+  {
+   "edge": "cardiac-output-budget:vo2max-oxygen-chain",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "心脏先卡住",
+     "en": "The heart is the first bottleneck"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "心脏能泵多少，常常定下一个人最多用多少氧。那里再加上血和肌肉两环。",
+     "en": "How much the heart can pump often sets how much oxygen a person can use at most. There, blood and muscle links are added."
+    },
+    "to": {
+     "zh": "心率和每搏量怎样一起往上加？那里把强度推满，看年龄怎样压低上限。",
+     "en": "How do heart rate and stroke volume rise together? There, intensity is pushed to the maximum, and you see how age lowers the ceiling."
+    }
+   }
+  },
+  {
+   "edge": "steady-state-set-point:fitness-fatigue-model",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "两只漏水桶",
+     "en": "Two leaking buckets"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "训练也往桶里倒水，而且是两只桶：体能漏得慢，疲劳漏得快。",
+     "en": "Training also pours water into buckets, and there are two of them: fitness leaks slowly, fatigue leaks fast."
+    },
+    "to": {
+     "zh": "两只桶各漏各的。先看一只桶怎样自己停在进出相等的水位。",
+     "en": "Each bucket leaks in its own way. First, see how one bucket settles at a water level where inflow equals outflow on its own."
+    }
+   }
+  },
+  {
+   "edge": "action-potential:strength-neural-hypertrophy",
+   "show": "used",
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "发得更密",
+     "en": "Fire more often"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "练力量的头几周，长进多半来自神经：调动更多肌纤维，发得更密。",
+     "en": "In the first weeks of strength training, gains mostly come from the nerves: recruiting more muscle fibres and firing more often."
+    },
+    "to": {
+     "zh": "神经用力，不是把尖峰加高。那里把刺激一直加大，过了阈值，高度几乎不变。",
+     "en": "Nerves get stronger by firing more often, not by taller spikes. There, past threshold, raising the stimulus barely changes the height."
+    }
+   }
+  },
+  {
+   "edge": "coupled-reactions-ellingham:energy-systems-critical-power",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "给肌肉付账",
+     "en": "Paying the muscle’s bill"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "肌肉每拉一下就拆一个 ATP，现成的只够一两秒。那里看三条补货的路。",
+     "en": "Each muscle pull splits one ATP (adenosine triphosphate), with only a second or two in stock. Compare three restocking routes there."
+    },
+    "to": {
+     "zh": "拆开 ATP 为什么能推动别的事？那里把上坡和下坡的反应绑在一起算。",
+     "en": "Why can breaking down ATP drive other things? There, an uphill reaction and a downhill reaction are calculated together."
+    }
+   }
+  },
+  {
+   "edge": "coupled-reactions-ellingham:cellular-respiration-overview",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "ATP 从哪来？那里把拆糖分成五步，看能量怎样一点点装进去。",
+     "en": "Where does ATP come from? There, sugar breakdown is split into five steps, showing how the energy is loaded in bit by bit."
+    },
+    "to": {
+     "zh": "装好的 ATP 怎样花出去？那里用它推动一个自己不会走的反应。",
+     "en": "How is charged ATP spent? There, it powers a reaction that would not go on its own."
+    }
+   }
+  },
+  {
+   "edge": "photosynthesis:cellular-respiration-overview",
+   "show": "contrast",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "做好的糖怎样用？植物自己也要呼吸，把这道式子反过来，白天黑夜都在做。",
+     "en": "How is the sugar made used up? Plants also breathe, reversing the equation, and they do it day and night."
+    },
+    "to": {
+     "zh": "糖和氧从哪来？叶子把 6 个二氧化碳和 6 个水，拼成一个葡萄糖。",
+     "en": "Where do the sugar and oxygen come from? A leaf joins 6 carbon dioxide and 6 water molecules into one glucose."
+    }
+   }
+  },
+  {
+   "edge": "membrane-transport:electron-transport-proton-gradient",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "钠钾泵花 ATP 造出浓度差。线粒体正好反过来，用差别去造 ATP。",
+     "en": "The sodium-potassium pump spends ATP to build a concentration gap. Mitochondria do the reverse: they use the gap to make ATP."
+    },
+    "to": {
+     "zh": "质子为什么想回来？那里看分子怎样从多的一侧散到少的一侧。",
+     "en": "Why do protons want to come back? There, you see how molecules spread from the side with more to the side with less."
+    }
+   }
+  },
+  {
+   "edge": "resting-potential:electron-transport-proton-gradient",
+   "show": "same",
+   "ed": "claude",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "膜像充电电池",
+     "en": "Membrane like a charged battery"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "线粒体的膜也像充了电的电池，忙着装 ATP 时约有 170 毫伏。",
+     "en": "The mitochondrial membrane is also like a charged battery: while busy making ATP, its voltage is about 170 mV."
+    },
+    "to": {
+     "zh": "神经细胞的膜也存着电。那里拖动两侧的浓度，看电压怎样变。",
+     "en": "Nerve cell membranes also store electricity. There, you drag the concentrations on each side and see how the voltage changes."
+    }
+   }
+  },
+  {
+   "edge": "protein-folding-hp:atp-synthase-rotary-motor",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "有一种折好的蛋白质真的会转。1997 年，有人在显微镜下看着它转了一百多圈。",
+     "en": "One folded protein really does turn. In 1997, someone watched it spin more than a hundred times under a microscope."
+    },
+    "to": {
+     "zh": "这台机器是折起来的链。那里看一条链怎样靠很弱的力折出形状。",
+     "en": "This machine is a folded chain. There, you see how a chain folds into a shape under very weak forces."
+    }
+   }
+  },
+  {
+   "edge": "atp-yield-per-glucose:fever-set-point",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "产热守体温",
+     "en": "Heat keeps body temperature"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "拆糖的能量有不少变成热。身体怎样用产热和散热守住体温？",
+     "en": "Much of the energy from breaking down sugar turns into heat. How does the body keep temperature steady with heat production and heat loss?"
+    },
+    "to": {
+     "zh": "不发抖也能产热：棕色脂肪让质子直接漏回去，不装 ATP，只出热。",
+     "en": "Heat without shivering: brown fat lets protons leak straight back, making no ATP, only heat."
+    }
+   }
+  },
+  {
+   "edge": "ohms-law:arterial-stiffness-windkessel",
+   "show": "same",
+   "ed": "claude",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "压力等于流乘阻",
+     "en": "Pressure equals flow times resistance"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "血管也有这条规律：平均血压等于血流乘阻力。那里再加上动脉的弹性。",
+     "en": "Blood vessels follow this rule too: average blood pressure equals flow times resistance. There, arterial elasticity is added on top."
+    },
+    "to": {
+     "zh": "平均血压等于血流乘阻力，和电路一个样。那里加电池，看电流怎样涨。",
+     "en": "Average blood pressure equals flow times resistance, just like a circuit. There, a battery is added, and you see how the current rises."
+    }
+   }
+  },
+  {
+   "edge": "pressure:systolic-diastolic-waveform",
+   "show": "first",
+   "ed": "claude",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "血压也是压强",
+     "en": "Blood pressure is also pressure"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "血压也是压强。1733 年发表的实验里，一匹马的血在玻璃管里升到约 2.5 米。",
+     "en": "Blood pressure is also a pressure. In an experiment published in 1733, a horse’s blood rose to about 2.5 metres in a glass tube."
+    },
+    "to": {
+     "zh": "压强是力分到每一小块面上。那里让一块砖换着面放，看海绵陷多深。",
+     "en": "Pressure is force spread over each small piece of surface. There, a brick is placed on different faces, and you see how deep a sponge sinks."
+    }
+   }
+  },
+  {
+   "edge": "collision-theory:enzymes",
+   "show": "first",
+   "at": {
+    "to": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "酶碰到底物也靠乱撞，还要形状对得上。那里换三种形状，数产物多少。",
+     "en": "Enzymes also bump into substrates by chance, and the shapes must match. There, three shapes are tried and the products counted."
+    },
+    "to": {
+     "zh": "分子撞上就会反应吗？那里数每秒撞几次，大多只闪一下就弹开。",
+     "en": "Do molecules react when they collide? There, you count collisions per second; most just flash and bounce away."
+    }
+   }
+  },
+  {
+   "edge": "ph-scale:enzymes",
+   "show": "used",
+   "at": {
+    "to": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "胃蛋白酶在 pH 约 2 时最快，到了小肠就几乎不工作。每种酶都有自己的 pH。",
+     "en": "Pepsin is fastest at a pH of about 2, and by the small intestine it hardly works. Every enzyme has its own pH."
+    },
+    "to": {
+     "zh": "pH 只差几格，氢离子就差几个 10 倍。那里把两种溶液并排给你看。",
+     "en": "A pH difference of only a few steps means hydrogen ions differ by several tenfold. There, two solutions are shown side by side."
+    }
+   }
+  },
+  {
+   "edge": "protein-folding-hp:enzymes",
+   "show": "used",
+   "at": {
+    "to": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "酶太热就散开，多半回不来。那里一路加热，看活性突然掉下去。",
+     "en": "Enzymes fall apart when too hot, and usually cannot recover. There, the heat is raised all the way, to see activity suddenly drop."
+    },
+    "to": {
+     "zh": "酶的形状为什么怕热？维持它的力很弱，几十度的温差就能打散。",
+     "en": "Why are enzyme shapes afraid of heat? The forces holding them are weak, so a difference of a few dozen degrees can break them apart."
+    }
+   }
+  },
+  {
+   "edge": "overconfidence-calibration:chronic-sleep-restriction",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "自己觉得不困",
+     "en": "Feeling not sleepy"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "少睡的人也会看错自己：两周里走神越来越多，困倦的评分却只多了一点点。",
+     "en": "Short sleepers misjudge themselves: over two weeks lapses of attention keep rising, but sleepiness ratings rise only a little."
+    },
+    "to": {
+     "zh": "人常常不知道自己差多少。那里给十道题，看你说有九成把握时，到底中了几题。",
+     "en": "People often do not know how far off they are. There, ten questions are given, and you see how many were right at 90% confidence."
+    }
+   }
+  },
+  {
+   "edge": "illusion-of-learning:chronic-sleep-restriction",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "感觉会骗人",
+     "en": "Feelings can mislead"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "感觉靠不住，睡觉也一样。每晚只躺六小时，两周后走神像一夜没睡，人却不太觉得。",
+     "en": "Feelings are unreliable, and so is sleep. Six hours in bed a night, and after two weeks lapses look like a sleepless night, unnoticed."
+    },
+    "to": {
+     "zh": "觉得会了，也不等于记住。那里最有信心的一组，一周后考得最差。",
+     "en": "Feeling you have learned is not the same as remembering. There, the most confident group scored worst a week later."
+    }
+   }
+  },
+  {
+   "edge": "study-designs-healthy-user:sleep-duration-need",
+   "show": "used",
+   "at": {
+    "to": "ch9"
+   },
+   "say": {
+    "from": {
+     "zh": "睡得久的人死亡率也高一些。可能是生病的人躺得更久，光看这条曲线分不清。",
+     "en": "People who sleep long also have a somewhat higher death rate. Perhaps sick people lie in bed longer; this curve alone cannot tell."
+    },
+    "to": {
+     "zh": "只观察，分不清谁先谁后。那里比较五种研究，看抛硬币分组多了什么本事。",
+     "en": "Observation alone cannot tell which came first. There, five kinds of studies are compared, to see what coin-toss grouping adds."
+    }
+   }
+  },
+  {
+   "edge": "iq-score-norms:sleep-duration-need",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "范围不是及格线",
+     "en": "A range is not a pass mark"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "睡眠也有这样的范围：深度睡眠占 13% 到 23% 是常见，不是每晚都要考过的线。",
+     "en": "Sleep also has ranges like this: deep sleep making up 13% to 23% is common, not a line everyone must pass each night."
+    },
+    "to": {
+     "zh": "常见范围从哪来？那里先量一大群人，再把一个人的名次换成分数。",
+     "en": "Where do common ranges come from? There, a large group is measured first, then one person’s rank is converted into a score."
+    }
+   }
+  },
+  {
+   "edge": "partial-reinforcement-extinction-burst:habit-context-discontinuity",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "停了还会回来",
+     "en": "Stopping reward, behaviour returns"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "停掉回报，旧的学习没有擦掉。那里的老鼠换个箱子就不做了，放回去又做。",
+     "en": "Stopping the reward does not wipe out old learning. There, rats stopped the task in a new box, then started again when put back."
+    },
+    "to": {
+     "zh": "不给回报，行为也不会马上停。以前偶尔给过的，反而坚持得更久。",
+     "en": "Behaviour does not stop at once when rewards stop. Those rewarded only now and then keep going even longer."
+    }
+   }
+  },
+  {
+   "edge": "default-effect-choice-architecture:habit-change-friction-if-then",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一点麻烦就够",
+     "en": "A little hassle is enough"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一点麻烦就能改变选择。那里把沙拉台的勺子换成夹子，人们就拿得少了。",
+     "en": "A little hassle can change choices. There, the salad bar spoon is swapped for tongs, and people take less."
+    },
+    "to": {
+     "zh": "不用动手的选项最占便宜。那里改成自动加入储蓄，参加的从 37% 变成 86%。",
+     "en": "Options that need no action win. There, automatic enrolment in savings raised participation from 37% to 86%."
+    }
+   }
+  },
+  {
+   "edge": "hagen-poiseuille-law:atherosclerosis-plaque-rupture",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "血管窄了会怎样",
+     "en": "What narrowing a vessel does"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "血管被斑块占窄了，安静时血流却还够用，因为后面的小血管悄悄张开了。",
+     "en": "When plaque narrows a vessel, resting blood flow is still enough, because smaller vessels further along quietly open up."
+    },
+    "to": {
+     "zh": "管子窄一点，为什么差很多？那里算给你看：半径减半，流量只剩十六分之一。",
+     "en": "Why is a slightly narrower tube so different? There, the calculation: halve the radius, and flow drops to one sixteenth."
+    }
+   }
+  },
+  {
+   "edge": "innate-vs-adaptive-immunity:atherosclerosis-plaque-rupture",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "免疫细胞堆成斑块",
+     "en": "Immune cells pile up into plaque"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "免疫细胞也会吞胆固醇颗粒，在血管壁里撑成一团一团，慢慢堆成斑块。",
+     "en": "Immune cells also swallow cholesterol particles, which swell into clumps in the vessel wall and slowly pile up as plaque."
+    },
+    "to": {
+     "zh": "来血管壁里吞东西的，是身体的守卫。那里看它们平时怎样认出细菌。",
+     "en": "What comes into the vessel wall to swallow things is the body’s guard. There, you see how they normally recognise bacteria."
+    }
+   }
+  },
+  {
+   "edge": "surrogate-endpoint:tooth-repair-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "牙能长回来吗？看那里的新闻先问一句：量的是真正的蛀牙，还是一个替代的读数？",
+     "en": "Can teeth grow back? Before trusting such news, ask first: is it measuring real tooth decay, or a stand-in reading?"
+    },
+    "to": {
+     "zh": "读数变好，人未必更好。那里有药把心电图上的早搏压下去了，死的人却多了一倍多。",
+     "en": "A better reading does not mean a better person. There, a drug cut premature beats on a heart trace (ECG), yet over twice as many died."
+    }
+   }
+  },
+  {
+   "edge": "surrogate-endpoint:ageing-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "拿时钟当终点",
+     "en": "Using a clock as the endpoint"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有人用 DNA 上的记号估年龄，想一两年就看出药有没有用。这个读数靠得住吗？",
+     "en": "Some people estimate age from marks on DNA, hoping to see in a year or two whether a drug works. Is this reading reliable?"
+    },
+    "to": {
+     "zh": "读数变年轻，不等于活得更久。那里有种药让好胆固醇升了约 72%，死的人却更多。",
+     "en": "A younger reading does not mean a longer life. There, a drug raised HDL (“good” cholesterol) by about 72%, yet more people died."
+    }
+   }
+  },
+  {
+   "edge": "surrogate-endpoint:cardiovascular-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "降了压，然后呢",
+     "en": "Lower the pressure, then what?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "新药让血压又多降了约 9 毫米汞柱。中风会不会因此变少，多数还没有试验回答。",
+     "en": "The new drug lowers blood pressure by a further 9 mm of mercury (mmHg). Whether strokes fall is still mostly untested."
+    },
+    "to": {
+     "zh": "血压只是读数，中风才是要防的事。那里讲指标什么时候能代替结局。",
+     "en": "Blood pressure is only a reading; stroke is what we want to prevent. When can a measure stand in for the outcome? See there."
+    }
+   }
+  },
+  {
+   "edge": "number-needed-to-treat:blood-pressure-thresholds-trials",
+   "show": "used",
+   "at": {
+    "to": "ch8"
+   },
+   "say": {
+    "from": {
+     "zh": "把血压目标定得更低，要治多少人才少一人出事？那里的试验说约 61 人，治三年多。",
+     "en": "A lower blood pressure target: how many must be treated to prevent one event? The trials there say about 61, treated over three years."
+    },
+    "to": {
+     "zh": "61 这个数怎么来的？那里把两组的风险相减，再倒过来，一步就算出来。",
+     "en": "How is the 61 worked out? There, the risks of the two groups are subtracted, then inverted, which works it out in one step."
+    }
+   }
+  },
+  {
+   "edge": "small-sample-variability:white-coat-masked-hypertension",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "血压也会碰巧偏高。多量几次取平均，起伏会变小，可每次都偏高的错改不掉。",
+     "en": "Blood pressure can also read high by chance. Averaging several readings smooths swings, but a consistently high error stays."
+    },
+    "to": {
+     "zh": "量得越少，碰巧越厉害。那里有 400 所学校，最好和最差的两头都挤满小学校。",
+     "en": "The fewer the readings, the more chance plays a role. There, 400 schools show both the best and worst ends crowded with small schools."
+    }
+   }
+  },
+  {
+   "edge": "relative-vs-absolute-risk:fluoride-remineralisation",
+   "show": "used",
+   "at": {
+    "to": "ch6"
+   },
+   "say": {
+    "from": {
+     "zh": "含氟牙膏让孩子新增的蛀牙面少 24%。实际少几个，要看本来会蛀几个。",
+     "en": "Fluoride toothpaste reduces new decayed surfaces in children by 24%. How many fewer depends on how many would have decayed anyway."
+    },
+    "to": {
+     "zh": "“少 24%”听着很清楚，其实还缺一个数。那里用一万人的点阵把它补上。",
+     "en": "“24% fewer” sounds clear, but another number is missing. There, a 10,000-person dot grid fills it in."
+    }
+   }
+  },
+  {
+   "edge": "survival-curve-gompertz:gompertz-makeham-mortality",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "同一条死亡曲线",
+     "en": "The same death curve"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "死亡风险按固定倍数涨，是谁发现的？那里从 1825 年几座城市的死亡登记表讲起。",
+     "en": "Who discovered that the risk of death rises by a fixed multiple? There, the story starts with death registers from several cities in 1825."
+    },
+    "to": {
+     "zh": "这条规律还能用来算钱：65 岁的人，要把养老钱准备到多少岁？",
+     "en": "This rule can also be used to work out money: for someone aged 65, up to what age must pension savings be prepared?"
+    }
+   }
+  },
+  {
+   "edge": "stick-slip-elastic-rebound:cyclin-cdk-switch",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "慢慢攒突然放",
+     "en": "Slow build, sudden release"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "细胞分裂也是慢慢攒、突然放：一种蛋白质攒够了就开工，用完马上毁掉。",
+     "en": "Cell division also builds slowly, then releases suddenly: a protein starts work once enough has built up, and is destroyed when used."
+    },
+    "to": {
+     "zh": "断层也是这样：那里约 67 年攒力，几秒钟滑完，然后从头再攒。",
+     "en": "Faults work this way too: there, force builds for about 67 years, then slides in a few seconds, and the build-up starts again."
+    }
+   }
+  },
+  {
+   "edge": "brain-regions-overview:striatum-dopamine-prediction-error",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "纹状体在深处，和习惯有关。那里看大鼠练熟以后，控制权怎样从内侧移到外侧。",
+     "en": "The striatum is deep in the brain and tied to habits. There, you see control move from medial to lateral once a rat has mastered a task."
+    },
+    "to": {
+     "zh": "纹状体在大脑的哪里？那里从后脑勺说起，把各块管什么讲一遍。",
+     "en": "Where is the striatum? There, the regions are described one by one, starting from the back of the head, with what each part handles."
+    }
+   }
+  },
+  {
+   "edge": "spacing-effect:sleep-memory-consolidation",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "睡觉也帮记忆，可平均好处不大。那里看睡着时再放一遍学习时的声音，会怎样。",
+     "en": "Sleep also helps memory, but the average benefit is small. There, you see what happens when a lesson’s sounds are replayed in sleep."
+    },
+    "to": {
+     "zh": "想记得久，分开几天复习更靠得住。那里同样练四次，挤在一起和每天一次差很多。",
+     "en": "To remember long, reviews spread over days are more reliable. There, four practices crammed together versus once a day differ a lot."
+    }
+   }
+  },
+  {
+   "edge": "yeast-dough-fermentation:fermentation-carrier-recycling",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "酵母为什么要放气？它得把电子卸给糖的碎块，好腾出空车继续拆糖。",
+     "en": "Why does yeast release gas? It must unload electrons onto sugar fragments, to free up empty carriers to keep breaking down sugar."
+    },
+    "to": {
+     "zh": "这股气有人用得上：面团里的酵母放出二氧化碳，面就鼓起来了。",
+     "en": "People make use of this gas: the yeast in dough releases carbon dioxide, and the dough puffs up."
+    }
+   }
+  },
+  {
+   "edge": "fermentation-carrier-recycling:energy-systems-critical-power",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "跑四百米，后半程主要靠这条不用氧的路。那里比三条路各能撑多久。",
+     "en": "In the 400-metre run, the second half relies mainly on a route that uses no oxygen. There, three routes are compared by duration."
+    },
+    "to": {
+     "zh": "没有氧，拆糖怎样才不会停？那里看满车怎样卸空，还有乳酸去了哪里。",
+     "en": "Without oxygen, how does sugar breakdown keep going? There, you see how full carriers are unloaded, and where the lactic acid goes."
+    }
+   }
+  },
+  {
+   "edge": "bacterial-cell-vs-virus:mitochondria-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "线粒体曾是细菌",
+     "en": "Mitochondria were once bacteria"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "你的细胞里也住着细菌的后代：线粒体有自己的环状 DNA，还会自己分裂。",
+     "en": "Your cells also house descendants of bacteria: mitochondria have their own circular DNA and can divide on their own."
+    },
+    "to": {
+     "zh": "线粒体的祖先是细菌。细菌是怎样的活物？那里把它和病毒摆在一起比。",
+     "en": "The ancestor of mitochondria was a bacterium. What kind of living thing is a bacterium? There, it is compared side by side with a virus."
+    }
+   }
+  },
+  {
+   "edge": "forgetting-curve:habit-formation-time",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都是先快后慢",
+     "en": "Both fast at first, then slow"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "养成习惯也是先快后慢：那里的人中位数 66 天，才接近不用想就做。",
+     "en": "Forming a habit also goes fast at first, then slow: the median there is 66 days before it comes close to doing without thinking."
+    },
+    "to": {
+     "zh": "忘记也先快后慢。那里第一小时掉得最多，后面一个月才又掉十几个百分点。",
+     "en": "Forgetting also goes fast, then slow. There, most is lost in the first hour, and a dozen or so more points go in the next month."
+    }
+   }
+  }
+ ]
+}

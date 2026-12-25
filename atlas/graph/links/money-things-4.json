@@ -1,0 +1,2050 @@
+{
+ "schema": 1,
+ "package": "money-things-4",
+ "links": [
+  {
+   "edge": "loans-create-deposits:reserves-floor-system",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这里说，管住放贷的是资本，不是准备金。那里接着看准备金的用处：框住利率。",
+     "en": "Here it says capital, not reserves, limits lending. There, next comes what reserves do: they box in the interest rate."
+    },
+    "to": {
+     "zh": "银行放贷不用先攒准备金，存款是当场记出来的。先看那里的 10 万元怎么记账。",
+     "en": "Banks lend without first saving reserves; deposits are booked on the spot. There, first see how 100,000 yuan is booked."
+    }
+   }
+  },
+  {
+   "edge": "loans-create-deposits:maturity-liquidity-transformation",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "新存款随时能取，贷款却要很久才收回。那里看这个时间差怎样让银行站不稳。",
+     "en": "New deposits can be withdrawn any time, but loans take years to recover. There, see how this gap makes banks unstable."
+    },
+    "to": {
+     "zh": "这里的存款随时可取，贷款长达 30 年。那里先看：这笔存款是放贷时记出来的。",
+     "en": "Deposits here can be withdrawn at any time, while loans run 30 years. There, first see: this deposit was booked when the loan was made."
+    }
+   }
+  },
+  {
+   "edge": "bank-run:bank-run-diamond-dybvig",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这里看到 100 个储户怎样被传言带走。那里把它写成博弈，看为什么有两个结局。",
+     "en": "Here we see 100 depositors carried off by rumour. There, it is written as a game to see why there are two outcomes."
+    },
+    "to": {
+     "zh": "先看那里的 100 个储户：银行只留三成现金，排在前 65 名的人才拿得到钱。",
+     "en": "First, the 100 depositors there: the bank keeps only 30% cash, so only the first 65 can get their money."
+    }
+   }
+  },
+  {
+   "edge": "bank-run:currency-crisis-speculative-attack",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "储户怕晚一步取不到钱。那里怕晚一步的，是拿着本币的人，被抢空的是外汇储备。",
+     "en": "Depositors fear arriving a step late. There, it is holders of local currency who fear it; foreign reserves are what gets emptied."
+    },
+    "to": {
+     "zh": "这里大家抢着换外汇，怕储备见底。那里储户抢着取存款，怕的是现金见底。",
+     "en": "Here everyone races to swap into foreign currency, fearing reserves run out. There, depositors race to withdraw, fearing cash runs out."
+    }
+   }
+  },
+  {
+   "edge": "bond-duration-convexity:bank-run",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "利率一升，债券就按久期跌价。那里看硅谷银行：储户一天取走 420 亿美元。",
+     "en": "When rates rise, bonds fall by their duration. There, look at Silicon Valley Bank: depositors took 42 billion dollars in one day."
+    },
+    "to": {
+     "zh": "没亏钱的银行也会倒，真亏了更快。那里算得出：利率每升 1 个点，债券大约跌多少。",
+     "en": "Banks that lose no money can still fail, and real losses go faster. There, compute how much a bond falls for each 1-point rate rise."
+    }
+   }
+  },
+  {
+   "edge": "coin-debasement:quantity-theory-inflation",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "这里同样的银子铸成更多的钱。那里没有银子，钱多得太快也一样：每张钱买得更少。",
+     "en": "Here the same silver is minted into more coins. There, with no silver, too fast money growth does the same: each bill buys less."
+    },
+    "to": {
+     "zh": "这里的钱从每年多 2% 变成多 8%。那里罗马往银币里掺铜，做的是同一件事。",
+     "en": "Here money growth goes from 2% a year to 8%. There, Rome mixed copper into silver coins: the same thing."
+    }
+   }
+  },
+  {
+   "edge": "quantity-theory-inflation:exchange-rate-overshooting",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "钱多了汇率先跳",
+     "en": "Money up, exchange rate jumps first"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "钱多了，物价要过几年才跟上。那里看汇率等不及，当天就跳过了头。",
+     "en": "When money rises, prices take years to catch up. There, the exchange rate cannot wait and jumps past its level on the same day."
+    },
+    "to": {
+     "zh": "这里物价涨得慢，汇率才跳过头。那里看它有多慢：第 2 年先多出来的还是产量。",
+     "en": "Here, the rate overshoots because prices rise slowly. See there how slowly: in year two, what has grown first is still output."
+    }
+   }
+  },
+  {
+   "edge": "inflation-winners-losers:inflation-opportunity-cost-loan",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "通胀让欠债的人占便宜。那里拿 30 年的房贷算：最后一期月供，值今天的多少钱。",
+     "en": "Inflation favours borrowers. There, with a 30-year mortgage: what is the very last instalment worth in today’s money?"
+    },
+    "to": {
+     "zh": "还的钱变轻了，谁替你亏了？那里看借出 100 元的人，收回的钱只值 97 元。",
+     "en": "The repayments become lighter; who pays the loss for you? There, a lender of 100 yuan gets back money worth only 97."
+    }
+   }
+  },
+  {
+   "edge": "inflation-winners-losers:public-debt-holders-currency",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "借出去的钱会被通胀吃掉一截。那里欠债的是国家，而它的央行能买下自己的债。",
+     "en": "Inflation eats part of money lent out. There the debtor is the state, and its central bank can buy its own bonds."
+    },
+    "to": {
+     "zh": "央行买下国债，代价是通胀。那里看这个代价由谁付：存钱的人亏，欠债的人赚。",
+     "en": "The price of a central bank buying government bonds is inflation. See there who pays it: savers lose and debtors gain."
+    }
+   }
+  },
+  {
+   "edge": "compound-interest:interest-price-of-time",
+   "show": "first",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "20 年后的 1 万元，今天值得少。那里问为什么：愿意等的人，要收多少钱才肯等？",
+     "en": "10,000 yuan paid 20 years from now is worth less today. There the question is why: how much must you be paid to be willing to wait?"
+    },
+    "to": {
+     "zh": "十年后的 100 元，今天约值 67.6 元。那里可以自己拖动年数和利率，看它怎么变小。",
+     "en": "100 yuan ten years from now is worth about 67.6 yuan today. There, drag the years and the rate to see it shrink."
+    }
+   }
+  },
+  {
+   "edge": "interest-price-of-time:present-value-discounting",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "明年的 104 元等于今天的 100 元。那里把这把尺子用到 30 年后，看钱还值多少。",
+     "en": "Next year’s 104 yuan equals 100 yuan today. There, this yardstick is applied 30 years out, to see what money is still worth."
+    },
+    "to": {
+     "zh": "将来的钱为什么要打折？那里把 4.04% 的利息拆开：一半是等待，一半是通胀。",
+     "en": "Why discount future money? There, the 4.04% interest is split: half is waiting, half is inflation."
+    }
+   }
+  },
+  {
+   "edge": "interest-price-of-time:social-cost-of-carbon-discounting",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "等得越久，将来的钱越不值钱。那里用同一个道理，算很多年后的气候损失值多少。",
+     "en": "The longer the wait, the less future money is worth. There, the same logic is used to work out the climate loss many years out."
+    },
+    "to": {
+     "zh": "1.4% 和 4.4% 的折现率，差在哪？那里先看清楚，人为什么要为等待收钱。",
+     "en": "What is the difference between 1.4% and 4.4% discount rates? There, first see clearly why people must be paid to wait."
+    }
+   }
+  },
+  {
+   "edge": "loan-amortisation:amortisation-schedule",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "第一个月的月供，近七成是利息。那里把每个月排成表，看哪个月起本金超过利息。",
+     "en": "The first month’s instalment is nearly 70% interest. There, each month is laid out in a table to see when principal exceeds interest."
+    },
+    "to": {
+     "zh": "同样借 100 万、利率 4%、分 30 年。那里先看一笔月供怎样分成利息和本金。",
+     "en": "Same loan: 1,000,000 yuan at 4% over 30 years. There, first see how one instalment splits into interest and principal."
+    }
+   }
+  },
+  {
+   "edge": "loan-amortisation:equal-principal-vs-equal-payment",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "换一种还法比",
+     "en": "Compare another repayment method"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里每月还的一样多。那里换一种还法：每月还一样多的本金，先重后轻。",
+     "en": "Here each month’s payment is equal. There, another way: equal principal each month, heavier at first, then lighter."
+    },
+    "to": {
+     "zh": "等额本息的总利息为什么更多？那里看头五年的月供，三分之二都付了利息。",
+     "en": "Why do equal instalments cost more interest in total? There, two-thirds of the first five years’ payments are interest."
+    }
+   }
+  },
+  {
+   "edge": "loan-amortisation:mortgage-prepayment",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "多还一点省多少",
+     "en": "How much prepaying saves"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每月多还 1000 元，21.6 年就还清。那里比较提前还一笔 10 万元的两种做法。",
+     "en": "Paying an extra 1000 a month clears the loan in 21.6 years. There, two ways of prepaying a 100,000 loan are compared."
+    },
+    "to": {
+     "zh": "提前还钱为什么能省利息？那里先看：每月多还 1000 元，一共省下 22.5 万元。",
+     "en": "Why does prepaying save interest? There, first: paying 1000 extra monthly saves 225,000 in total."
+    }
+   }
+  },
+  {
+   "edge": "monetary-transmission:floating-rate-reset",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "央行加息，有浮动房贷的人先少花钱。那里算一笔：利率升 1 个点，月供多出多少。",
+     "en": "When the central bank hikes, people with floating mortgages cut spending first. A sum there: how much does 1 point add a month?"
+    },
+    "to": {
+     "zh": "月供涨到 5321 元，是一家的事。那里看千万家一起少花钱，整个经济多久才慢下来。",
+     "en": "A payment rising to 5,321 yuan is one family’s matter. There, see how long millions of families cutting spending takes to slow the economy."
+    }
+   }
+  },
+  {
+   "edge": "monetary-transmission:new-keynesian-model",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "这里加息两年左右，通胀才降到底。那里的模型没有这段时滞，加息马上就起作用。",
+     "en": "Here, after a rate hike, inflation bottoms only about two years on. There, this model has no such lag: the hike works at once."
+    },
+    "to": {
+     "zh": "这个模型里加息马上见效。那里把时滞放回去：通胀到第 25 个月左右才降到底。",
+     "en": "In this model the hike works at once. There, the lag is put back: inflation bottoms only around month 25."
+    }
+   }
+  },
+  {
+   "edge": "taylor-rule-neutral-rate:monetary-transmission",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "规则说通胀多 1 个点，利率加 1.5 个点。那里看加完以后，要等多久才有反应。",
+     "en": "The rule: for each extra point of inflation, raise the rate 1.5 points. See there how long it takes to bite after that."
+    },
+    "to": {
+     "zh": "央行按什么决定加多少？那里有一条 1993 年的规则，把通胀和利率连在一起。",
+     "en": "How does a central bank decide how much to raise? There is a rule from 1993 there that ties the interest rate to inflation."
+    }
+   }
+  },
+  {
+   "edge": "purchasing-power-parity:exchange-rate-overshooting",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "长期看，汇率跟着物价走。那里看短期：钱多了 5%，汇率先跳过头，再慢慢回来。",
+     "en": "In the long run exchange rates follow prices. There, in the short run: money up 5%, the rate overshoots first, then slowly returns."
+    },
+    "to": {
+     "zh": "汇率最后回到哪里？那里用一个汉堡的两国价钱，算出它长期该在的位置。",
+     "en": "Where does the exchange rate finally settle? There, a Big Mac’s price in two countries gives its long-run level."
+    }
+   }
+  },
+  {
+   "edge": "purchasing-power-parity:balance-of-payments",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "物价是推动汇率最慢的一只钟。那里还有两只快的：利率，和买卖外汇的钱。",
+     "en": "Prices are the slowest clock moving exchange rates. There are two faster ones: interest rates, and money bought and sold in FX."
+    },
+    "to": {
+     "zh": "物价这只钟按几十年走。那里用汉堡算给你看：20 元对 4 元，汇率就该是 5。",
+     "en": "The price clock runs over decades. There, the Big Mac shows: 20 against 4 gives an exchange rate of 5."
+    }
+   }
+  },
+  {
+   "edge": "origin-of-money-ledgers:money-as-iou",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "四千年前的泥板就在记谁欠谁。那里从 48 个人换东西开始，看欠条怎样变成钱。",
+     "en": "Clay tablets 4,000 years old already record who owed whom. Start there with 48 people swapping goods, and watch IOUs become money."
+    },
+    "to": {
+     "zh": "钱是一张欠条，历史上有证据吗？那里的泥板记着债，比最早的硬币早一千多年。",
+     "en": "Is money an IOU, and is there evidence in history? There, tablets recording debt are over a thousand years older than the earliest coins."
+    }
+   }
+  },
+  {
+   "edge": "gps-pseudorange-clock-bias:satellite-geometry-dilution",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "卫星挤在一起，误差从约 5.6 米变成约 28 米。那里用两座山头说明为什么会放大。",
+     "en": "Satellites crowded together raise error from about 5.6 m to 28 m. There, two hills show why the error is magnified."
+    },
+    "to": {
+     "zh": "那里先看三个圆怎样交出一个点，还能把卫星挤到天空一角，看误差变大。",
+     "en": "There, see first how three circles meet at a point, then crowd satellites into one corner of the sky and watch error grow."
+    }
+   }
+  },
+  {
+   "edge": "sp-location-early-warning:satellite-geometry-dilution",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "几个距离交一点",
+     "en": "Several distances meet at a point"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "三个台站的圆交出震中。那里问：要是圆心都挤在一边，交点还准不准？",
+     "en": "Three stations’ circles locate the epicentre. There, ask: if all the centres sit on one side, is the meeting point still accurate?"
+    },
+    "to": {
+     "zh": "这里的圆心是卫星，那里的圆心是地震台。两边都靠几个距离，画出一个交点。",
+     "en": "Here the centres are satellites; there, the centres are seismic stations. Both use several distances to draw one meeting point."
+    }
+   }
+  },
+  {
+   "edge": "gps-pseudorange-clock-bias:multipath-urban-canyon",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "光 1 微秒走 300 米，时间就是距离。那里看信号先撞楼再到手机，距离怎样被算长。",
+     "en": "Light covers 300 m per microsecond, so time is distance. There, a signal bounces off a building first and the distance is overstated."
+    },
+    "to": {
+     "zh": "反射的信号只晚到一点点，为什么就会错？那里先看：光 1 纳秒就走 30 厘米。",
+     "en": "Why are reflected signals wrong when only slightly late? There, first: light covers 30 cm in a nanosecond."
+    }
+   }
+  },
+  {
+   "edge": "multipath-urban-canyon:mimo-capacity",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "反射是害还是利",
+     "en": "Reflections help or harm"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里楼墙的反射把你推到街对面。那里天线多了，反射反而让人同时多传几路。",
+     "en": "Here, reflections off walls put you across the street. There, with more antennas, reflections help send several streams at once."
+    },
+    "to": {
+     "zh": "这里靠反射多开几条路。那里反射是麻烦：晚到的信号把人定位到街的另一边。",
+     "en": "Here, reflections open more paths. There, reflection is trouble: a late signal places a person on the far side of the street."
+    }
+   }
+  },
+  {
+   "edge": "ultrasound-echo-doppler:multipath-urban-canyon",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "回声有用和添乱",
+     "en": "Echoes help or get in the way"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里靠晚到的回声算出深度。那里的手机也收到回声，却当成直达的信号，于是算错。",
+     "en": "Here echoes arriving late give the depth. There, a phone also receives echoes but takes them as the direct signal, so it miscalculates."
+    },
+    "to": {
+     "zh": "这里的回声把距离算长了。那里专门听回声：晚到多少，就说明交界面有多深。",
+     "en": "Here an echo’s delay lengthens the distance. There, listening to echoes is the point: how late it arrives shows how deep the boundary is."
+    }
+   }
+  },
+  {
+   "edge": "insar-ground-motion:carrier-phase-rtk",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "数波来量距离",
+     "en": "Count waves to measure distance"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里看节拍转了几圈，量出几厘米。那里手机也数波，难在不知道一共有多少个整圈。",
+     "en": "Here counting wave cycles measures to the centimetre. There, phones also count waves; the difficulty is not knowing the whole cycles."
+    },
+    "to": {
+     "zh": "这里数波能准到厘米。那里的雷达卫星也看波转了几圈，量出地震后地面动了多少。",
+     "en": "Here counting waves is accurate to the centimetre. There, radar satellites count wave turns to measure ground movement after a quake."
+    }
+   }
+  },
+  {
+   "edge": "doppler-effect:spread-spectrum-correlation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "声源朝你来，频率就变高。那里卫星也在动，手机得先猜中频率差，才对得上码。",
+     "en": "When the sound source comes toward you, the pitch rises. There, satellites move too, so the phone must guess the frequency offset first."
+    },
+    "to": {
+     "zh": "找卫星时为什么还要猜频率？那里看得出：沿连线方向一有速度，频率就变。",
+     "en": "Why must the frequency be guessed when searching for a satellite? There, any speed along the line of sight changes the frequency."
+    }
+   }
+  },
+  {
+   "edge": "friis-link-budget:spread-spectrum-correlation",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "信号走远后剩多少，这里能算。那里看它弱到比噪声还小时，手机怎样把它捞出来。",
+     "en": "How much signal is left after distance can be calculated here. There, see how a phone pulls it out when it is weaker than noise."
+    },
+    "to": {
+     "zh": "卫星信号为什么比噪声还弱？那里算收到的功率：离得越远，剩下的越少。",
+     "en": "Why is a satellite signal weaker than noise? There, received power is calculated: the farther, the less is left."
+    }
+   }
+  },
+  {
+   "edge": "spread-spectrum-correlation:pulse-compression-chirp",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "手机拿 1023 位的码去对齐相加。那里雷达拿一段滑音去对齐，长脉冲缩成一个尖。",
+     "en": "A phone lines up a 1023-bit code and adds. A radar there lines up a sweep, squeezing a long pulse into one sharp peak."
+    },
+    "to": {
+     "zh": "这里对齐的是一段滑音。那里对齐的是 1023 位的码，比噪声还弱的信号也找得到。",
+     "en": "Here it aligns a sweep. There, it aligns a 1023-bit code, so signals weaker than noise can still be found."
+    }
+   }
+  },
+  {
+   "edge": "dead-reckoning-drift:indoor-positioning-fusion",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "手机没动，算出来的位置也会越跑越远。那里看隧道里没有卫星，靠什么把它拉回来。",
+     "en": "Even a phone that has not moved gives a position drifting further away. There, see what pulls it back in a tunnel with no satellites."
+    },
+    "to": {
+     "zh": "只靠传感器为什么越走越偏？那里放着一部没动过的手机，看误差怎样自己长大。",
+     "en": "Why do sensors alone drift off course? There, an unmoved phone is set down, to see how the error grows by itself."
+    }
+   }
+  },
+  {
+   "edge": "annuity-payment-formula:equity-duration-house-affordability",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "月供由借款、利率和年数定死。那里反过来问：月供不变，利率升了，还能借多少？",
+     "en": "Monthly payments are fixed by loan, rate and years. There, reversed: payment unchanged, rate up, how much can be borrowed?"
+    },
+    "to": {
+     "zh": "利率从 2.65% 升到 7.79%，能借的少了 44%。那里看月供这个数是怎么算出来的。",
+     "en": "The rate rising from 2.65% to 7.79% cuts borrowing by 44%. There, see how the payment figure is calculated."
+    }
+   }
+  },
+  {
+   "edge": "annuity-payment-formula:withdrawal-rate-depletion",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "每月还 4774 元，30 年正好还清。那里倒过来：手里有一笔钱，每年取一点，够花几年？",
+     "en": "Paying 4,774 a month clears it in 30 years. There, reversed: with a sum saved and a yearly withdrawal, how many years will it last?"
+    },
+    "to": {
+     "zh": "这里是存款越取越少。那里是欠款越还越少：每月只还 4000 元，30 年后还欠一大截。",
+     "en": "Here savings shrink as you withdraw. There, debt shrinks as you repay: paying only 4,000 monthly leaves a big sum owed after 30 years."
+    }
+   }
+  },
+  {
+   "edge": "mortgage-prepayment:emergency-fund-self-insurance",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "钱拿去还贷，就不在手边了。那里算另一头：丢了工作，手里的钱能不能撑到找到工作。",
+     "en": "Money used to repay a loan is no longer at hand. There, the other side is computed: if you lose your job, can cash last until you find work?"
+    },
+    "to": {
+     "zh": "钱留在手边也有代价。那里算同样一笔 10 万元，拿去提前还贷能少付多少利息。",
+     "en": "Cash kept on hand has a cost too. See there how much interest the same 100,000 yuan saves if used to prepay the loan."
+    }
+   }
+  },
+  {
+   "edge": "fees-compounding:apr-irr-flat-fee",
+   "show": "same",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "每年 1% 看着小，30 年却拿走约四分之一。那里也有个看着小的数：每期 0.6%。",
+     "en": "1% a year looks small, yet over 30 years it takes about a quarter. Another small-looking number there: 0.6% per period."
+    },
+    "to": {
+     "zh": "每期 0.6%，真实年利率却约 13%。那里的 1% 也看着小，30 年拿走约四分之一。",
+     "en": "0.6% per period, yet the real annual rate is about 13%. There, the 1% also looks small; over 30 years it takes about a quarter."
+    }
+   }
+  },
+  {
+   "edge": "binary-search:apr-irr-flat-fee",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一半一半试出来",
+     "en": "Halve the range to find it"
+    }
+   },
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "范围每次减半，很快就夹到答案。那里用这个办法，找出一笔分期的真实年利率。",
+     "en": "The range halves each time, quickly closing in on the answer. There, this method finds the real annual rate of an instalment loan."
+    },
+    "to": {
+     "zh": "真实年利率要一次次试出来。那里看每试一次排除一半，为什么很快就能找到。",
+     "en": "The true annual rate has to be found by trying again and again. There, each try rules out half, which is why it is found quickly."
+    }
+   }
+  },
+  {
+   "edge": "compound-interest:nominal-vs-effective-rate",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "一年结息越勤，涨得越多。那里用在房贷上：年利率 4% 按月算，一年其实是 4.07%。",
+     "en": "The more often interest is compounded in a year, the more it grows. There, on a mortgage: 4% a year compounded monthly is 4.07% a year."
+    },
+    "to": {
+     "zh": "按月 4.07%，按天 4.08%，再勤也难涨了。那里能把结息次数一路拖到连续。",
+     "en": "Monthly 4.07%, daily 4.08%: more frequent compounding barely adds. There, compounding can be pushed on to continuous."
+    }
+   }
+  },
+  {
+   "edge": "yield-curve-bootstrapping:forward-price-cost-of-carry",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "远期不是预测",
+     "en": "Forward is not a forecast"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "远期利率由今天的利率算出，不是谁的预测。那里看远期的股价，也是这样算出来的。",
+     "en": "Forward rates are computed from today’s rates, not anyone’s forecast. There, forward share prices are worked out the same way."
+    },
+    "to": {
+     "zh": "远期价格不靠猜。那里的利率也一样：从今天的长短利率，就能推出以后某一年的。",
+     "en": "Forward prices are not guessed. There, rates work alike: from today’s short and long rates you can derive a rate for a future year."
+    }
+   }
+  },
+  {
+   "edge": "risk-return:term-premium-curve-inversion",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "东西越晃，越要多许诺回报才有人买。那里的长期债券也晃，多给的这份叫期限溢价。",
+     "en": "The more a thing swings, the more return must be promised to buy it. There, long bonds swing too; the extra is the term premium."
+    },
+    "to": {
+     "zh": "借得久为什么要多给利息？那里让 100 位买家挑：东西越晃，多给的就得越多。",
+     "en": "Why does lending for longer pay more interest? There, 100 buyers choose: the more it swings, the more must be paid extra."
+    }
+   }
+  },
+  {
+   "edge": "business-cycle-sahm-potential:taylor-rule-neutral-rate",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "潜在产出看不见，事后还会改。那里看央行偏要靠它定利率，当时和后来算的差多少。",
+     "en": "Potential output is unseen and revised later. There, the central bank sets rates by it; compare the estimates then and later."
+    },
+    "to": {
+     "zh": "规则里那个看不见的产出从哪来？那里看同一年的估计，几年后怎样被整条改写。",
+     "en": "Where does the unseen output in the rule come from? There, the same year’s estimate is seen rewritten years later."
+    }
+   }
+  },
+  {
+   "edge": "pid-controller:taylor-rule-neutral-rate",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "看偏差出手",
+     "en": "Act on the gap"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "差得越多，推得越猛。那里央行也这样：通胀高出 1 个点，利率就加 1.5 个点。",
+     "en": "The larger the gap, the harder the push. There, the central bank does the same: 1-point inflation above target means a 1.5-point rate rise."
+    },
+    "to": {
+     "zh": "这条规则看偏差出手。那里的无人机也是：推轻了到不了位，推猛了上下来回晃。",
+     "en": "This rule acts on the gap. There, the drone is like this too: push too light and it does not arrive; too hard and it swings up and down."
+    }
+   }
+  },
+  {
+   "edge": "compound-interest:debt-dynamics-r-minus-g",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "利滚利能让存款变大，也能让债变大。那里看经济也在长大时，国债会不会越滚越重。",
+     "en": "Compounding makes savings grow, and debt too. There, when the economy also grows, see whether government debt keeps getting heavier."
+    },
+    "to": {
+     "zh": "利率 6% 时，30 年后国债滚到 279%。那里先看利息怎样一格格滚进本金。",
+     "en": "At a 6% rate, government debt grows to 279% after 30 years. There, see first how interest rolls into principal, step by step."
+    }
+   }
+  },
+  {
+   "edge": "debt-dynamics-r-minus-g:deficit-primary-balance",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "国债轻重，看利率和增长谁快。那里先把账分开：赤字是水龙头，国债是缸里的水。",
+     "en": "How heavy public debt is turns on rates versus growth. First split it there: the deficit is the tap, the debt the water in the vat."
+    },
+    "to": {
+     "zh": "缸里的水算不算多，还要看缸长不长大。那里比利率和经济增长，算 30 年后的国债。",
+     "en": "Whether the water is a lot also depends on whether the vat grows. There, compare rates with growth; compute debt after 30 years."
+    }
+   }
+  },
+  {
+   "edge": "debt-dynamics-r-minus-g:public-debt-2026-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "利率低于增长，旧债会自己变轻。那里看日本：利率比增长低了将近 4 个点。",
+     "en": "When rates are below growth, old debt becomes lighter by itself. There, Japan’s rate is nearly 4 points below growth."
+    },
+    "to": {
+     "zh": "日本的利率比增长低近 4 个点，有什么用？那里拖动这两个数，看国债怎么走。",
+     "en": "What use is Japan’s rate being nearly 4 points below growth? There, drag these two numbers and see how government debt moves."
+    }
+   }
+  },
+  {
+   "edge": "bond-duration-convexity:interest-rate-risk-banking-book",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "利率升 1 个点，久期 6 年的债券约跌 6%。那里看一家拿着这种债券的银行会怎样。",
+     "en": "A 1-point rise cuts a 6-year-duration bond by about 6%. There, see what happens to a bank holding such bonds."
+    },
+    "to": {
+     "zh": "付 1.5% 的旧债券会跌多少？那里给出一个能估算的数，叫久期。",
+     "en": "How far does an old bond paying 1.5% fall? There is a number there for estimating it, called duration."
+    }
+   }
+  },
+  {
+   "edge": "new-keynesian-model:phillips-curve-slope-evidence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "模型里经济越热，通胀越高。那里拿美国 1960 年以来的数据，看这条线有多陡。",
+     "en": "In the model, the hotter the economy, the higher inflation. There, US data since 1960 shows how steep this line is."
+    },
+    "to": {
+     "zh": "四个年代画出四种斜率，为什么要紧？那里看央行压通胀时，要用多少产出去换。",
+     "en": "Why does it matter that four decades show four slopes? There, see how much output the central bank must give up to push inflation down."
+    }
+   }
+  },
+  {
+   "edge": "interest-parity-carry-trade:exchange-rate-overshooting",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "两国利息不同，汇率就得动来补上。那里看它补过了头，先跳一大步，再慢慢退回来。",
+     "en": "When two countries’ rates differ, the exchange rate must move to offset it. There it overshoots: a big jump, then slowly back."
+    },
+    "to": {
+     "zh": "汇率为什么先跳过头？那里先讲一条平衡：利息高的钱，大家预期它以后会贬值。",
+     "en": "Why does the exchange rate overshoot first? There, a balance is set out first: high-rate money is expected to depreciate later."
+    }
+   }
+  },
+  {
+   "edge": "interest-parity-carry-trade:trilemma-exchange-rate-regimes",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "哪边利息高，钱就往哪边跑。那里看一个国家想把汇率钉住，就得放弃什么。",
+     "en": "Money flows to whichever side has higher rates. There, see what a country gives up if it wants to peg its exchange rate."
+    },
+    "to": {
+     "zh": "汇率和利率为什么不能都自己定？那里看有人借低利息的钱，去赚高利息。",
+     "en": "Why can exchange rate and interest rate not both be set freely? There, some borrow at low rates to earn high rates."
+    }
+   }
+  },
+  {
+   "edge": "zero-lower-bound-qe:public-debt-holders-currency",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "央行拿新的准备金，买走长期国债。那里接着问：国债能这样买，国家还会不会还不起？",
+     "en": "With new reserves, the central bank buys long government bonds. Next question there: if it can, might a state still fail to repay?"
+    },
+    "to": {
+     "zh": "央行能买自己国家的债，它拿什么买？那里看这笔交换：新的准备金换走长期国债。",
+     "en": "The central bank can buy its own country’s bonds: with what? There, see the swap: new reserves for long-term government bonds."
+    }
+   }
+  },
+  {
+   "edge": "information-cascade-herding:rmb-fixing-managed-float",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "拦住一窝蜂",
+     "en": "Stop the herd"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "只跟着前面的人走，会一起走错。那里看人民币定价时，专门加了一项来抵消跟风。",
+     "en": "Just follow those ahead and all can go wrong together. There, the renminbi fixing added a factor specifically to counter herding."
+    },
+    "to": {
+     "zh": "2017 年加的那一项，是为了抵消跟风。那里看跟风怎么开始：前两个人选错就够了。",
+     "en": "The item added in 2017 was to offset herding. There, see how herding starts: two people choosing wrongly is enough."
+    }
+   }
+  },
+  {
+   "edge": "network-effects-critical-mass:reserve-currency-dollar",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用的人多才好用",
+     "en": "Useful because many use it"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "用的人越多，越值得用。那里的网络是一种货币：别人都收美元，所以我也用美元。",
+     "en": "The more people use it, the more it is worth using. There, the network is a currency: others accept dollars, so I use dollars too."
+    },
+    "to": {
+     "zh": "用美元的人多，为什么就难掉下来？那里看临界规模：过了它会自己长，不到就塌。",
+     "en": "Why is it hard for dollar use to fall? There, see the critical mass: past it, it grows by itself; below it, it collapses."
+    }
+   }
+  },
+  {
+   "edge": "equal-coordination-game:reserve-currency-dollar",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "没人肯先换",
+     "en": "Nobody switches first"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "别人都靠左，你一个人靠右只会出事。那里换成货币：别人都用美元，你先换就吃亏。",
+     "en": "If others keep left and you alone go right, trouble follows. There, in currency: others use dollars, so switching first loses."
+    },
+    "to": {
+     "zh": "换一种货币，为什么没人肯先动？那里的司机也一样：靠哪边都行，就怕和别人不同。",
+     "en": "Why does nobody move first to switch currency? There, drivers too: either side will do, but being different from others is feared."
+    }
+   }
+  },
+  {
+   "edge": "cbdc-design:dollar-rmb-dedollarisation-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "把数字货币连起来",
+     "en": "Link digital currencies"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里的数字货币各国自己用。那里看印度央行的提议：把几个国家的数字货币连起来。",
+     "en": "Here digital currencies are used only at home. There, the Indian central bank proposes linking several countries’ digital currencies."
+    },
+    "to": {
+     "zh": "央行数字货币是什么，和手机支付差在哪？那里用一张表列出每种钱是谁欠你的。",
+     "en": "What is a central bank digital currency, and how does it differ from phone payments? There, a table lists who owes you each kind of money."
+    }
+   }
+  },
+  {
+   "edge": "central-banks-2026:dollar-rmb-dedollarisation-2026",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "央行的两件事",
+     "en": "Two jobs of central banks"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里看各家央行定的利率。那里看央行存什么：中国连着 24 个月在买黄金。",
+     "en": "Here, see the rates each central bank sets. There, see what central banks hold: China has bought gold for 24 months running."
+    },
+    "to": {
+     "zh": "这里看央行存了什么。那里看它们定的利率：中国 11 月起用 1.25% 做隔夜操作。",
+     "en": "Here, see what central banks hold. There, see the rates they set: China has used 1.25% for overnight operations since November."
+    }
+   }
+  },
+  {
+   "edge": "price-specie-flow:trilemma-exchange-rate-regimes",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "金本位把汇率钉死，黄金自己流来流去。那里看代价：钉住汇率，利率就由不得自己。",
+     "en": "The gold standard fixes the exchange rate; gold flows by itself. There, the cost: interest rates are no longer your own."
+    },
+    "to": {
+     "zh": "港元钉在 7.75 到 7.85 之间。那里看更早的钉法：各国的钱都换成一定重量的黄金。",
+     "en": "The Hong Kong dollar is pegged between 7.75 and 7.85. There, an earlier pegging: each country’s money exchanged for a set weight of gold."
+    }
+   }
+  },
+  {
+   "edge": "saving-investment-current-account:balance-of-payments",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "储蓄不够投资，差的钱从外国来。那里看这些钱进出时，怎样在外汇市场上买卖。",
+     "en": "When saving falls short of investment, the gap comes from abroad. See there how that money is bought and sold in the FX market."
+    },
+    "to": {
+     "zh": "钱为什么会在国家之间进出？那里看整本账：花得比挣得多，差额总要从外国来。",
+     "en": "Why does money move between countries? There, the whole ledger: spend more than earn, and the gap must come from abroad."
+    }
+   }
+  },
+  {
+   "edge": "public-debt-holders-currency:foreign-currency-debt-balance-sheet",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "欠本国的钱，和欠外国的钱不一样。那里算一笔：本币跌三成，100 万美元的债重了多少。",
+     "en": "Debt owed to locals differs from debt owed to foreigners. There, domestic currency falls 30%: see how much heavier a $1 million debt gets."
+    },
+    "to": {
+     "zh": "欠美元的人，本币一跌债就变重。那里用食堂饭票打比方：自己发的票，总是还得出。",
+     "en": "Owe dollars, and a falling currency makes the debt heavier. A canteen voucher there: IOUs you issue yourself can always be met."
+    }
+   }
+  },
+  {
+   "edge": "margin-call-price:option-margin-buying-power",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "押的钱够不够",
+     "en": "Is the deposit enough?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "借 8000 元买股票，跌到哪就被叫停？那里卖期权也要押钱，大跌时要押的还会变多。",
+     "en": "Buy shares with 8,000 borrowed: how far can they fall before you are called? Selling options needs margin too, rising in a crash."
+    },
+    "to": {
+     "zh": "押的钱不够，就会被强行平仓。那里用 16000 元的股票，算出这条线在哪。",
+     "en": "If the deposit is not enough, the position is forced closed. There, with 16,000 yuan of stock, work out where the line is."
+    }
+   }
+  },
+  {
+   "edge": "margin-call-price:short-selling-squeeze",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "涨到哪被迫买回",
+     "en": "Forced buyback level"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "做空的那条线在上面，涨到就得买回。那里看很多人一起买回，价格怎样越推越高。",
+     "en": "The short position’s line is above; at that price you must buy back. There, many buying back together pushes the price higher and higher."
+    },
+    "to": {
+     "zh": "空头在哪个价被迫买回，是算得出来的。那里把买入和做空的两条线，都算了一遍。",
+     "en": "The price at which shorts are forced to buy back can be computed. There, both the buy and the short lines are worked out."
+    }
+   }
+  },
+  {
+   "edge": "moral-hazard:leverage-disputes-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "有人兜底就大胆",
+     "en": "Someone covers losses"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "损失有人赔，人就会少小心。那里看美联储主席也承认：出手救市，以后有人更敢冒险。",
+     "en": "When losses are covered by someone, people take less care. There, the Fed chair also admitted: rescues make others take more risks later."
+    },
+    "to": {
+     "zh": "有人出面减轻损失，为什么会引来更多冒险？那里用保险看：全赔时，人就不小心了。",
+     "en": "Why does someone absorbing losses bring more risk-taking? There, insurance shows it: with full cover, people stop being careful."
+    }
+   }
+  },
+  {
+   "edge": "leverage-disputes-2026:non-bank-intermediation-leverage",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "看不见的杠杆",
+     "en": "Invisible leverage"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "Archegos 这类机构，大多不在监管范围内。那里看银行以外的杠杆，如今有多大。",
+     "en": "Archegos-type firms are mostly outside regulation. There, see how big leverage outside banks is today."
+    },
+    "to": {
+     "zh": "银行外面的杠杆，谁在看着？那里举了一个名字：Archegos，这类机构大多没人监管。",
+     "en": "Who watches leverage outside banks? There, one name is given: Archegos, a firm type mostly without regulators."
+    }
+   }
+  },
+  {
+   "edge": "leverage-balance-sheet:leverage-multiplies-gains-losses",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "银行借到 30 倍，跌一点点就没了。那里从买房看：自己出 20 万，跌两成就亏光。",
+     "en": "A bank at 30 times leverage is wiped out by a small fall. There, buying a home: 200,000 of your own, a 20% drop wipes it out."
+    },
+    "to": {
+     "zh": "5 倍杠杆，跌两成就归零。那里看银行：借到 30 倍时，要跌多少就归零？",
+     "en": "5x leverage goes to zero after a 20% fall. There, for banks: at 30 times, how big a fall brings it to zero?"
+    }
+   }
+  },
+  {
+   "edge": "volatility-clustering-garch:margin-call-first-passage",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "坏日子连着来",
+     "en": "Bad days come in a row"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "大的涨跌后面，常跟着大的涨跌。那里借钱的人最怕这个：价格碰一次线就出局。",
+     "en": "Big moves are followed by big moves. There, borrowers fear this most: one touch of the line and they are out."
+    },
+    "to": {
+     "zh": "这里假设每天一样晃，碰线已经不少见。那里看真实的市场：大涨大跌会连着来。",
+     "en": "Here, each day is assumed to wobble the same, so touching the line is common. There, real markets: big rises and falls come in a row."
+    }
+   }
+  },
+  {
+   "edge": "fission-chain-reaction-k:forced-liquidation-cascade",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一轮引出下一轮",
+     "en": "One round triggers the next"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一个中子平均引出几个，决定它灭还是涨。那里换成卖单：一次强平，会逼出多少次？",
+     "en": "How many neutrons one sets off decides whether it dies or grows. There, with sell orders: how many forced sales does one trigger?"
+    },
+    "to": {
+     "zh": "下一轮不比这一轮小，就停不下来。那里的中子也看这个数：小于 1 熄灭，大于 1 增长。",
+     "en": "If the next round is not smaller than this one, it never stops. There, neutrons also watch this number: under 1 they die, over 1 they grow."
+    }
+   }
+  },
+  {
+   "edge": "square-root-price-impact:forced-liquidation-cascade",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "卖单怎样砸价",
+     "en": "How sell orders push prices down"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "单子越大，价格推得越远。那里的卖单是被迫的：价格一跌，又逼出下一批卖单。",
+     "en": "The bigger the order, the further the price is pushed. There, forced sell orders: each price fall forces the next batch."
+    },
+    "to": {
+     "zh": "强平的单子为什么会砸低价格？那里有条粗略的规律：股数翻四倍，推动约翻一倍。",
+     "en": "Why do forced liquidations push prices low? There, a rough rule: quadrupling shares roughly doubles the price move."
+    }
+   }
+  },
+  {
+   "edge": "volatility-drag-geometric-return:daily-reset-path-dependence",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "涨一半再跌一半，只剩 75 元。那里指数从 100 到 99，2 倍基金却到了 96。",
+     "en": "Up by half, then down by half, leaves 75 of 100. There, an index goes from 100 to 99, yet the 2x fund ends at 96."
+    },
+    "to": {
+     "zh": "指数只亏 1 元，2 倍基金亏 4 元。那里先看最简单的一笔：涨 50% 再跌 50%。",
+     "en": "The index loses 1, the 2x fund loses 4. There, first the simplest trade: up 50%, then down 50%."
+    }
+   }
+  },
+  {
+   "edge": "margin-leverage-central-clearing:synthetic-leverage",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "期货每天按市价结清盈亏。那里看它等于多大的杠杆：押一成的钱，就是 10 倍。",
+     "en": "Futures settle profit and loss at market daily. There, what leverage is this: 10% margin means 10 times."
+    },
+    "to": {
+     "zh": "期货没有借钱，亏了谁来管？那里看两样制度：每天结账，和一个集中的清算所。",
+     "en": "Futures involve no loan, so who covers losses? There, two systems: daily settlement and a central clearing house."
+    }
+   }
+  },
+  {
+   "edge": "diversification:mean-variance-efficient-frontier",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "雨伞店和冰淇淋店各买一半，波动最小。那里换成四样东西，画出整条最好的边界。",
+     "en": "Half umbrella shop, half ice-cream shop gives least wobble. There, with four things, the whole best boundary is drawn."
+    },
+    "to": {
+     "zh": "混在一起，为什么比最稳的那样还稳？那里先看雨伞店和冰淇淋店怎样互相抵消。",
+     "en": "Why is the mix steadier than the steadiest one? There, first see how umbrella and ice-cream shops offset each other."
+    }
+   }
+  },
+  {
+   "edge": "risk-return:sharpe-ratio-capital-market-line",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "多冒的风险，要有多出的回报来换。那里把两者相除，看每冒一份险换来多少。",
+     "en": "Extra risk must be paid for with extra return. There, divide the two to see how much return each unit of risk buys."
+    },
+    "to": {
+     "zh": "回报为什么要和波动一起看？那里让 100 位买家挑，看要多许诺多少才有人换。",
+     "en": "Why look at return together with volatility? There, 100 buyers choose: how much must be promised before anyone swaps."
+    }
+   }
+  },
+  {
+   "edge": "montecarlo:estimation-error-portfolio",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "同一个实验做 500 次，才看得出会差多少。那里把挑组合也重做 200 次，看答案怎么晃。",
+     "en": "Repeat an experiment 500 times to see how far off it can be. There, portfolio picks are redone 200 times to see the wobble."
+    },
+    "to": {
+     "zh": "这里重做 200 次，看答案晃多大。那里用撒点估圆周率，看点数翻 4 倍误差减多少。",
+     "en": "Here, 200 reruns show how much the answer wobbles. There, estimate pi with random points: how much does 4 times the points help?"
+    }
+   }
+  },
+  {
+   "edge": "rebalancing-diversification-return:daily-reset-path-dependence",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "卖涨还是追涨",
+     "en": "Sell into gains or chase them"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里涨多了就卖一点，跌多了就补。那里的杠杆基金相反：涨了追着买，跌了跟着卖。",
+     "en": "Here, after a rise you sell some; after a fall you top up. There, leveraged funds do the reverse: they chase rises and sell into falls."
+    },
+    "to": {
+     "zh": "这只基金涨了追买，跌了跟卖。那里反过来，把涨多的卖掉一点，始终保持各一半。",
+     "en": "This fund buys rises and sells falls. There, the reverse: trim what rose, always keeping each at half."
+    }
+   }
+  },
+  {
+   "edge": "diversification:rebalancing-diversification-return",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "不同涨才有得调",
+     "en": "Need different moves to rebalance"
+    }
+   },
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "两样东西互不相干，合起来就更稳。那里一直保持各一半，增长率从 5% 变成 6%。",
+     "en": "Two unrelated things combined are steadier. There, keeping each at half, growth rises from 5% to 6%."
+    },
+    "to": {
+     "zh": "增长率多出的 1 个点从哪来？那里拖动两样东西一起涨跌的程度，看波动怎样变小。",
+     "en": "Where does the extra 1 point of growth come from? There, drag how much the two things move together to see volatility shrink."
+    }
+   }
+  },
+  {
+   "edge": "convexity-local-global:kelly-criterion",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "碗只有一个底，不会找错地方。那里像倒过来的碗：押多少最好，也只有一个顶。",
+     "en": "A bowl has only one bottom, so you cannot end up in the wrong one. There, an upside-down bowl: the best bet size has one peak."
+    },
+    "to": {
+     "zh": "押 20% 最好，会不会还有别的高点？那里用碗和山地，讲什么时候最好的只有一个。",
+     "en": "Betting 20% is best; could there be other peaks? There, bowls and hills show when the best is the only one."
+    }
+   }
+  },
+  {
+   "edge": "active-management-arithmetic:portfolio-frontier-2026",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "平均跑不赢市场",
+     "en": "Average cannot beat the market"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "主动选股的人合起来，扣费后一定落后。那里看后来的事：指数基金已经占到 52%。",
+     "en": "Active stock pickers together must trail after fees. There, look at what came later: index funds now hold 52%."
+    },
+    "to": {
+     "zh": "钱为什么流向指数基金？那里用一个班的平均分说明：扣掉报名费，平均一定变低。",
+     "en": "Why does money flow to index funds? There, a class average shows it: after the sign-up fee is deducted, the average must fall."
+    }
+   }
+  },
+  {
+   "edge": "hamming-code:binary-symmetric-channel-capacity",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "先看怎样改错",
+     "en": "See how errors get fixed first"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "十位错一位时，约一成半的块仍改不对。那里算出：这样的线路最多还能传多少。",
+     "en": "With one error in a ten-bit block, about 15% of blocks still cannot be fixed. There, the most this line can carry is worked out."
+    },
+    "to": {
+     "zh": "一成的位会翻错，只剩 0.531 能用。那里先看一个真的办法：多发 3 位，改正一个错。",
+     "en": "One bit in ten flips, leaving 0.531 usable. There, first see a real method: send 3 extra bits to fix one error."
+    }
+   }
+  },
+  {
+   "edge": "language-redundancy-entropy-rate:compression-is-prediction",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "读过的人猜下一个字母，只要约 1 比特。那里让机器来猜，猜得越准，文件越小。",
+     "en": "Someone who has read a lot guesses the next letter with about 1 bit. There, let machines guess: the more accurate, the smaller the file."
+    },
+    "to": {
+     "zh": "压缩靠猜下一个字母。那里看人能猜多准：英文字母大约四分之三都猜得出来。",
+     "en": "Compression relies on guessing the next letter. There, see how well people guess: about three-quarters of English letters are guessable."
+    }
+   }
+  },
+  {
+   "edge": "compression-is-prediction:git-packfile-delta",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "拿旧文当参照",
+     "en": "Use an old text as reference"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "先读过相似的文章，就能压得更小。那里 Git 拿最新的文件当参照，旧版只记不同。",
+     "en": "Reading similar articles first lets you compress smaller. There, Git uses the newest file as reference and stores only old differences."
+    },
+    "to": {
+     "zh": "有参照为什么能省地方？那里把一万个字母压两遍：先读过别的文章，就小了一截。",
+     "en": "Why does a reference save space? There, 10,000 letters are compressed twice: after reading other articles, the file is a bit smaller."
+    }
+   }
+  },
+  {
+   "edge": "path-loss-shannon-capacity:shannon-hartley",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "远处缺信号，加宽频带也没多大用。那里把两种办法并排算：功率加倍，和带宽加倍。",
+     "en": "Far from the base, signal is short and widening the band helps little. There, both options side by side: doubling power, doubling bandwidth."
+    },
+    "to": {
+     "zh": "带宽加倍多传很多，功率加倍只多一点。那里离基站 16 千米时，加带宽却不灵了。",
+     "en": "Doubling bandwidth adds a lot, doubling power only a little. There, 16 km from the base station, extra bandwidth stops paying off."
+    }
+   }
+  },
+  {
+   "edge": "noisy-channel-coding-theorem:quantum-error-correction",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "能不能抄三份",
+     "en": "Can you copy three times?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里把一位重发三遍，错从 10% 降到 2.8%。那里的量子比特不能抄，得另想办法。",
+     "en": "Here, a bit repeated three times drops the error from 10% to 2.8%. There, qubits cannot be copied; another way is needed."
+    },
+    "to": {
+     "zh": "量子比特不能抄成三份。那里看能抄的时候：一位发三遍，一成的错降到 2.8%。",
+     "en": "Qubits cannot be copied into three. There, when copying is possible: one bit sent three times cuts a 10% error to 2.8%."
+    }
+   }
+  },
+  {
+   "edge": "ldpc-belief-propagation:flash-endurance-ecc-tbw",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "给硬盘续命",
+     "en": "Make the disk last longer"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "各个位互相交换把握，慢慢改对。那里看闪存越擦写错越多，靠这类码多撑几次。",
+     "en": "Bits swap confidence and slowly correct themselves. There, flash memory makes more errors with each erase; such codes keep it going longer."
+    },
+    "to": {
+     "zh": "闪存读错了，靠纠错码改回来。那里看其中一种怎么改：各个位一轮轮互相商量。",
+     "en": "Flash read errors are corrected by error codes. There, one kind: the bits talk to each other round by round."
+    }
+   }
+  },
+  {
+   "edge": "recursion-divide:polar-codes",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "两个一组层层合",
+     "en": "Pair up and combine layer by layer"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "一件事劈成两半，再各自劈下去。那里把两条线路配成一好一坏，也是这样一层层做。",
+     "en": "A thing splits in half, and each half splits again. There, two lines are matched as one good, one bad, also layer by layer."
+    },
+    "to": {
+     "zh": "两个一组配好，再两个一组往上配。那里排 8 个数也是这样，能一步一步看它走。",
+     "en": "Matched in pairs, then paired upward again. There, arranging 8 numbers works the same way: you can watch it step by step."
+    }
+   }
+  },
+  {
+   "edge": "svd-geometry:mimo-capacity",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "拆成互不打扰的路",
+     "en": "Split into paths that do not interfere"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "任何一张表，都能拆成几个方向的拉伸。那里用它把多根天线，拆成几条平行的路。",
+     "en": "Any table splits into stretches in several directions. There, it splits several antennas into parallel paths."
+    },
+    "to": {
+     "zh": "几根天线的信号混在一起，怎么拆开？那里看一张表怎样变成旋转、拉伸、再旋转。",
+     "en": "Signals from several antennas mix; how to split them? There, see how a table becomes rotate, stretch, rotate."
+    }
+   }
+  },
+  {
+   "edge": "optical-fibre-loss-1550:capacity-frontier",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "先让光走得远",
+     "en": "Let light travel far first"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "用对波长，光走 17 千米才少一半。那里看这样的玻璃丝里放 38 芯，一秒能送多少。",
+     "en": "With the right wavelength, light goes 17 km before half is lost. There, see how much 38 cores in one fibre send per second."
+    },
+    "to": {
+     "zh": "光在玻璃里为什么能走这么远？那里看 1550 纳米的光，每走 17 千米才少一半。",
+     "en": "Why can light travel so far in glass? There, 1550 nm light loses half only after every 17 km."
+    }
+   }
+  },
+  {
+   "edge": "friis-link-budget:qam-adaptive-modulation",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "一个点带四比特",
+     "en": "A point carries four bits"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "点排得越密，一次带的比特越多，也越怕噪声。那里看手机怎样按信号好坏换着用。",
+     "en": "Denser points carry more bits each time, but fear noise more. There, see how a phone switches use by signal quality."
+    },
+    "to": {
+     "zh": "一个点为什么能带好几个比特？那里看同时改幅度和相位，16 个点就带 4 比特。",
+     "en": "Why can one point carry several bits? There, changing amplitude and phase together, 16 points carry 4 bits."
+    }
+   }
+  },
+  {
+   "edge": "daily-reset-path-dependence:sequence-of-returns-risk",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先后要不要紧",
+     "en": "Does order matter?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里把几天换个次序，结果不变。那里每年要取钱出来，坏年份排在前面，就早早花光。",
+     "en": "Here, reordering a few days leaves the result unchanged. There, withdrawing each year, bad years first run savings out early."
+    },
+    "to": {
+     "zh": "边取钱边投资，先后很要紧。那里没有人取钱，次序怎么换，最后乘出来都一样。",
+     "en": "Investing while withdrawing, order matters a lot. There, with no withdrawals, any reordering still multiplies to the same result."
+    }
+   }
+  },
+  {
+   "edge": "reliability-theory-ageing:survival-curve-gompertz",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "曲线从哪里来",
+     "en": "Where the curve comes from"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "备用零件一个个用完，死亡率就越升越快。那里拿这条曲线算：多少人能活到 90 岁。",
+     "en": "Spare parts run out one by one, so the death rate rises faster and faster. There, this curve is used to compute how many reach 90."
+    },
+    "to": {
+     "zh": "死亡率为什么每年按差不多的比例涨？那里用不会变老的零件，也搭出了这条曲线。",
+     "en": "Why does the death rate rise by roughly the same ratio each year? There, parts that never age also build this curve."
+    }
+   }
+  },
+  {
+   "edge": "survival-curve-gompertz:pension-paygo-dependency",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "活多久就领多久",
+     "en": "Collect as long as you live"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有一半人会活过中间那个岁数。那里看全国一起养老：领的人多了，交的人就得多交。",
+     "en": "About half live past that middle age. There, the whole country pays pensions together: more recipients means higher contributions."
+    },
+    "to": {
+     "zh": "老人平均领多少年？那里的曲线说：美国 65 岁的女性，约 35.7% 能活到 90 岁。",
+     "en": "How many years do the old collect on average? There, the curve says about 35.7% of US women aged 65 reach age 90."
+    }
+   }
+  },
+  {
+   "edge": "mental-accounting:emergency-fund-self-insurance",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "一边存低息的钱，一边欠卡债，看着不划算。那里算这笔存款当保险时，能顶多久。",
+     "en": "Saving low-interest money while owing card debt looks unwise. There, how long this deposit lasts as insurance is worked out."
+    },
+    "to": {
+     "zh": "单独留一笔应急钱，算不算糊涂账？那里看人为什么把钱分开记，又会多付多少利息。",
+     "en": "Keeping a separate emergency fund: foolish? There, why people keep money in separate jars, and how much extra interest it costs."
+    }
+   }
+  },
+  {
+   "edge": "lemons-market:retirement-income-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "谁来买年金",
+     "en": "Who buys annuities"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "坏车会把好车挤走。那里有年金的实测：普通人交 1 美元，值回 80 到 85 美分。",
+     "en": "Bad cars drive out good ones. There, real annuity data: an ordinary person pays 1 dollar and gets back 80 to 85 cents."
+    },
+    "to": {
+     "zh": "买年金的人值回 90 多美分，普通人只有 80 多，为什么？那里从二手车讲起。",
+     "en": "Annuity buyers get back over 90 cents; ordinary people just over 80. Why? There, start from used cars."
+    }
+   }
+  },
+  {
+   "edge": "population-momentum:retirement-age-levers",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "多生也要等二十年",
+     "en": "Extra births take twenty years"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "已经出生的人，定下后面几十年。那里看养老金等不及：多生的孩子，二十年后才交钱。",
+     "en": "Those already born set the next decades. There, pensions cannot wait: extra children pay in only after twenty years."
+    },
+    "to": {
+     "zh": "多生孩子为什么救不了眼前？那里看人口的惯性：生得少以后，中国人口又涨了约三十年。",
+     "en": "Why can more births not help now? There, see population inertia: after births fall, China’s population still rose for about thirty years."
+    }
+   }
+  },
+  {
+   "edge": "demographic-fiscal-model:deficit-primary-balance",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "人多了，余粮少了，国库就见底。那里把国家的账画成浴缸：赤字进水，债就是水位。",
+     "en": "When people are many and surplus little, the treasury runs dry. There, the state’s books are a bathtub: deficit fills it, debt is the level."
+    },
+    "to": {
+     "zh": "水位一直涨会怎样？那里看王朝：税收跟不上开支，国库空了，灾荒来时就接不住。",
+     "en": "What if the level keeps rising? See a dynasty there: taxes lag spending, the treasury empties, and famine finds no cushion."
+    }
+   }
+  },
+  {
+   "edge": "fiscal-crisis-old-regime:sovereign-default-restructuring",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "利息吃掉收入",
+     "en": "Interest eats income"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "1788 年前后，法国国王一半多的收入要拿去付债。那里看今天的国家还不起时怎么谈。",
+     "en": "Around 1788 over half the French king’s income went on debt. See there how a state that cannot pay negotiates today."
+    },
+    "to": {
+     "zh": "希腊还不起，和债主谈了折扣。那里看更早的一位：法国国王，利息和还本吃掉一半多收入。",
+     "en": "Greece could not repay and negotiated a discount. There, an earlier case: the French king, whose interest ate over half his income."
+    }
+   }
+  },
+  {
+   "edge": "interest-rates-bonds:sovereign-default-restructuring",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "市场要的利率越高，旧债券越不值钱。那里看希腊的新债：一万块只拿回两千三左右。",
+     "en": "The higher the rate the market wants, the less old bonds are worth. There, Greece’s new bonds: about 2,300 back on 10,000."
+    },
+    "to": {
+     "zh": "只付 3% 的新债，为什么不值钱？那里先看：市场要 8% 时，付 5% 的债券跌多少。",
+     "en": "Why are new 3% bonds worth little? There, first: when the market wants 8%, how much does a 5% bond fall?"
+    }
+   }
+  },
+  {
+   "edge": "spending-is-income:fiscal-multiplier",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "你花的钱是别人的收入，别人又去花。那里算政府花 100 元，一圈圈传下去变成多少。",
+     "en": "What you spend is someone’s income, and they spend again. A sum there: what does 100 yuan of government spending add up to?"
+    },
+    "to": {
+     "zh": "100 元怎么变成 185 元？那里看小镇上的钱，怎样从一个人手里转到下一个人手里。",
+     "en": "How does 100 yuan become 185? There, see money passed from one person to the next in a small town."
+    }
+   }
+  },
+  {
+   "edge": "paradox-of-thrift:fiscal-multiplier",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "少花和多花",
+     "en": "Spending less and more"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人人多存一点，收入从 100 降到 80。那里反过来：政府多花 100 元，看收入涨多少。",
+     "en": "If everyone saves a bit more, income falls from 100 to 80. There, the reverse: how much income rises when the government spends 100 more."
+    },
+    "to": {
+     "zh": "多花的钱会一轮轮放大。那里看少花也一样：大家多存一点，收入就从 100 降到 80。",
+     "en": "Extra spending is amplified round by round. There, less spending works the same way: if everyone saves more, income falls from 100 to 80."
+    }
+   }
+  },
+  {
+   "edge": "stocks-bonds:leverage-balance-sheet",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "利润先付给债主，亏了先亏股东。那里银行的股东只出薄薄一层，借到 30 倍会怎样？",
+     "en": "Lenders get paid first; shareholders lose first. A bank’s owners there put in only a thin layer: what if it borrows 30 times?"
+    },
+    "to": {
+     "zh": "亏钱时谁先亏？那里用一家面包店讲清楚：债主先拿，剩下的才归股东。",
+     "en": "Who loses first? There, a bakery makes it clear: creditors are paid first, and shareholders get what remains."
+    }
+   }
+  },
+  {
+   "edge": "signaling:interest-rate-risk-banking-book",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "花钱证明自己，别人才信。那里硅谷银行宣布筹钱，本想让人放心，却成了坏信号。",
+     "en": "Costly proof makes a signal believable. There, Silicon Valley Bank announced fundraising to reassure, but it became a bad signal."
+    },
+    "to": {
+     "zh": "宣布筹钱，为什么吓跑了储户？那里看信号：别人看不清你，就从你的动作里猜。",
+     "en": "Why did announcing fundraising scare depositors? There, see signals: when others cannot see you, they guess from your actions."
+    }
+   }
+  },
+  {
+   "edge": "moral-hazard:capital-requirements-lender-of-last-resort",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "全赔的保险会让人不小心。那里存款保险也有这个毛病，所以只赔到一个上限。",
+     "en": "Full-cover insurance makes people careless. There, deposit insurance has this flaw too, so payouts stop at a cap."
+    },
+    "to": {
+     "zh": "存款保险为什么要设上限？那里看车全保了以后，停车时为什么会少看一眼。",
+     "en": "Why cap deposit insurance? See there why, with a car fully insured, you look a bit less carefully when parking."
+    }
+   }
+  },
+  {
+   "edge": "us-banking-panics-1930s:capital-requirements-lender-of-last-resort",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "存款保险的来历",
+     "en": "Where deposit insurance came from"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "1933 年停业 4000 家，下一年只有 57 家。那里看存款保险怎样管用，代价是什么。",
+     "en": "Four thousand banks closed in 1933, only 57 the next year. There, see how deposit insurance worked, and its cost."
+    },
+    "to": {
+     "zh": "存款保险真的有用吗？那里数停业的银行：1933 年 4000 家，1934 年 57 家。",
+     "en": "Did deposit insurance really work? There, count the closures: 4,000 banks in 1933, 57 in 1934."
+    }
+   }
+  },
+  {
+   "edge": "stablecoin-run-depeg:bank-runs-frontier-2026",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "挤兑换了地方",
+     "en": "The run moves elsewhere"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "硅谷银行一倒，USDC 跌到约 0.87 美元。那里看挤兑的风险后来搬到了哪里。",
+     "en": "When Silicon Valley Bank fell, USDC dropped to about 0.87 dollars. There, see where the run risk moved afterwards."
+    },
+    "to": {
+     "zh": "挤兑不只发生在银行。那里一种数字美元的储备被困住一笔，价格就跌到约 0.87 美元。",
+     "en": "Runs are not only for banks. There, one digital dollar’s reserve gets trapped, and its price falls to about 0.87."
+    }
+   }
+  },
+  {
+   "edge": "tax-incidence-elasticity-shares:pigouvian-carbon-tax",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "谁更离不开这笔买卖，谁多付税。那里把税加在排碳上，看买的人和卖的人各担多少。",
+     "en": "Whoever is less able to do without the trade pays more tax. There, the tax is put on emissions to see how buyers and sellers share it."
+    },
+    "to": {
+     "zh": "碳税最后谁来付？那里用一笔 10 元的税算给你看：写在谁头上都一样。",
+     "en": "Who finally pays the carbon tax? There, a 10-yuan tax is worked through: whoever it is written on, the result is the same."
+    }
+   }
+  },
+  {
+   "edge": "deadweight-loss-revenue-hump:pigouvian-carbon-tax",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "平常的税会带来白白的损失。那里的碳税相反：只收一半，损失就只剩四分之一。",
+     "en": "Ordinary taxes cause pure loss. There, the carbon tax is the reverse: collect half and the loss is only a quarter."
+    },
+    "to": {
+     "zh": "这里的税在消掉损失。那里看别的税：税加到两倍，损失就变成四倍。",
+     "en": "Here the tax removes the loss. There, look at other taxes: doubling the tax makes the loss four times as large."
+    }
+   }
+  },
+  {
+   "edge": "well-to-wheel-emissions:pigouvian-carbon-tax",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电车干不干净，要看电怎么来。那里给排碳定价，电厂里那一段也逃不掉。",
+     "en": "Electric cars’ cleanliness depends on how the electricity is made. There, carbon is priced, and the power plant’s share cannot escape."
+    },
+    "to": {
+     "zh": "给排碳加价，油车和电车谁多付？那里把发电和炼油都算进去，看每公里排多少。",
+     "en": "Who pays more when carbon is priced, petrol or electric cars? There, power generation and refining are both counted, per kilometre."
+    }
+   }
+  },
+  {
+   "edge": "auctions:cap-and-trade-prices-vs-quantities",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "有一种拍卖，报真话最划算。那里拍的是排放许可：报价要能说出减排真正花多少钱。",
+     "en": "One auction format makes truthful bidding best. There, what is auctioned is emission permits: bids must show what cutting really costs."
+    },
+    "to": {
+     "zh": "排放许可怎么卖，大家才肯报真价？那里有一种规则：报价最高的赢，却只付第二高的价。",
+     "en": "How should permits be sold so people truly bid? There, the rule: the highest bid wins but pays only the second-highest price."
+    }
+   }
+  },
+  {
+   "edge": "merit-order-marginal-pricing:marginal-abatement-cost",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "电厂从便宜到贵排队，用到够为止。那里减排也这样排队：先做花钱最少的那一吨。",
+     "en": "Power plants queue from cheap to dear, used until enough. There, abatement queues the same way: the cheapest tonne first."
+    },
+    "to": {
+     "zh": "这排台阶从便宜到贵。那里的电厂也排成台阶，最后用上的那台，决定了电价。",
+     "en": "The steps run from cheap to dear. There, power plants form steps too; the last one used sets the electricity price."
+    }
+   }
+  },
+  {
+   "edge": "wrights-law-cost-curve:marginal-abatement-cost",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "光伏越造越便宜。那里减排的办法按贵贱排队，看光伏降价以后，怎样往前挪。",
+     "en": "Solar keeps getting cheaper. There, abatement options are ranked by cost; see how solar moves forward as prices fall."
+    },
+    "to": {
+     "zh": "台阶的次序会变：今天贵的，明天可能便宜。那里看光伏五十年里怎样一路降价。",
+     "en": "The order of steps changes: today’s expensive may be cheap tomorrow. There, see how solar fell in price over fifty years."
+    }
+   }
+  },
+  {
+   "edge": "carbon-cycle:social-cost-of-carbon-discounting",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "排出去的碳，有一部分一直留在空气里。那里算多排一吨，往后一共造成多少损失。",
+     "en": "Some carbon emitted stays in the air for long. There, compute the total damage from one extra tonne emitted over time."
+    },
+    "to": {
+     "zh": "一吨碳的损失为什么要算那么久？那里看碳排出后，多少被植物和海吸走，多少留下。",
+     "en": "Why count the damage of one tonne of carbon over so long? There, see how some is absorbed by plants and seas, and some stays."
+    }
+   }
+  },
+  {
+   "edge": "certainty-equivalent-insurance:climate-tail-risk-pricing",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "肯多付一点，换掉最坏的结果。那里用在气候上：最坏的情形很少见，该为它付多少？",
+     "en": "Paying a bit more trades away the worst outcome. There, applied to climate: the worst case is rare, so how much should be paid for it?"
+    },
+    "to": {
+     "zh": "为什么不能只算平均损失？那里看一份平均亏钱的保险，为什么还是有人愿意买。",
+     "en": "Why not count only average losses? There, see why people still buy insurance that loses money on average."
+    }
+   }
+  },
+  {
+   "edge": "sensitivity-uncertainty:climate-tail-risk-pricing",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "升温的可能拖着一条长尾巴。那里接着问：尾巴上少见的大灾，该怎么算进碳价？",
+     "en": "The chance of warming has a long tail. There, next: how should rare big disasters on the tail enter the carbon price?"
+    },
+    "to": {
+     "zh": "放大系数从 0.6 到 0.8，升温从 3 度到 6 度。那里抽两千个地球，看这条尾巴。",
+     "en": "The sensitivity factor from 0.6 to 0.8 moves warming from 3 to 6 degrees. There, 2,000 Earths are drawn to see this tail."
+    }
+   }
+  },
+  {
+   "edge": "tariff-incidence-pass-through:carbon-leakage-border-adjustment",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "关税由买卖两边分着付。那里的碳边境费也像一种关税，按东西里含多少碳来收。",
+     "en": "Tariffs are paid by buyers and sellers together. There, the carbon border fee acts like a tariff, charged by how much carbon a good holds."
+    },
+    "to": {
+     "zh": "边境上收的碳费，最后谁出？那里看一道关税，怎样在买方和外国卖家之间分开。",
+     "en": "Who finally pays the border carbon fee? There, see how a tariff splits between buyer and foreign seller."
+    }
+   }
+  },
+  {
+   "edge": "game-theory:carbon-leakage-border-adjustment",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "结果由两边的选择一起定。那里的玩家是国家：每家都觉得，让别人去减最划算。",
+     "en": "The outcome is set by both sides’ choices together. There, players are countries: each thinks it best that others cut first."
+    },
+    "to": {
+     "zh": "各国为什么都等别人先减？那里学会画一张表，把两边每种选择的得失写清楚。",
+     "en": "Why does every country wait for others to cut first? There, learn to draw a table listing each side’s gains and losses."
+    }
+   }
+  },
+  {
+   "edge": "meta-analysis-forest-plot:carbon-pricing-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "把研究合起来看",
+     "en": "Pool the studies"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "没发表的研究会让效果看着偏大。那里也扣掉了这个偏差，碳定价减排剩 4% 到 15%。",
+     "en": "Unpublished studies make effects look too big. There, this bias is also removed, and carbon pricing cuts emissions by 4% to 15%."
+    },
+    "to": {
+     "zh": "80 个评估怎么合成一个数？那里看森林图：越精确的研究，说话越有分量。",
+     "en": "How to combine 80 evaluations into one number? There, the forest plot: the more precise the study, the more weight it carries."
+    }
+   }
+  },
+  {
+   "edge": "causal-inference-frontier:carbon-pricing-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "拼一个对照",
+     "en": "Build a control"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "几个地区加权，能拼出一个对照。那里拿它看瑞典：碳税让排放少了约 11%。",
+     "en": "Weighting several regions builds a control. There, with it, Sweden: the carbon tax cut emissions by about 11%."
+    },
+    "to": {
+     "zh": "瑞典没有碳税会怎样？那里看怎样把没实施的地区按比例拼起来，当作对照。",
+     "en": "What would Sweden be without a carbon tax? There, see how unimplemented regions are blended in proportion into a control."
+    }
+   }
+  },
+  {
+   "edge": "ionospheric-delay-correction:geomagnetic-storm-grid",
+   "show": "uses",
+   "say": {
+    "from": {
+     "zh": "高空这一层跟着太阳变。那里看太阳闹得最凶时，电网、卫星和导航会遇到什么。",
+     "en": "The high layer follows the sun. There, see what grids, satellites and navigation face when the sun is most violent."
+    },
+    "to": {
+     "zh": "太阳风暴会扰动穿过高空的信号。那里看手机怎样用两个频率，把这层的耽搁算掉。",
+     "en": "Solar storms disturb signals passing through the high layer. There, see how a phone uses two frequencies to cancel this delay."
+    }
+   }
+  },
+  {
+   "edge": "equity-duration-house-affordability:dcf-valuation",
+   "show": "uses",
+   "say": {
+    "from": {
+     "zh": "利率升 1 个点，成长股约跌两成，为什么？那里只看一个分母：回报减去增长。",
+     "en": "A 1-point rise in rates drops growth stocks about 20%. Why? There, only one denominator matters: return minus growth."
+    },
+    "to": {
+     "zh": "增长率多估两个点，股价就翻一倍。那里把利率从 3% 升到 4%，看股票会跌多少。",
+     "en": "Overestimating growth by 2 points doubles the price. There, lift the rate from 3% to 4% and see how much the stock falls."
+    }
+   }
+  },
+  {
+   "edge": "pension-paygo-dependency:longevity-risk-annuity",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "这里全国人凑钱，养还活着的老人。那里一群人自己凑：先走的人留下的钱，归活得久的人。",
+     "en": "Here the whole country pools money for living elders. There, a group pools its own: money from early deaths goes to the longest-lived."
+    },
+    "to": {
+     "zh": "这里是一群人自己凑钱防长寿。那里全国一起凑，难处是交钱的人越来越少。",
+     "en": "Here a group pools its own money against longevity. There, the whole country pools, and the difficulty is fewer people paying in."
+    }
+   }
+  },
+  {
+   "edge": "compound-interest:equal-principal-vs-equal-payment",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "图上那条虚线",
+     "en": "The dashed line on the chart"
+    }
+   },
+   "at": {
+    "from": "step5"
+   },
+   "say": {
+    "from": {
+     "zh": "图里的虚线，是每次还一样多的本金。那里算两种还法的总利息：60.2 万对 71.9 万。",
+     "en": "The dashed line on the chart is equal principal repaid each time. There, total interest for the two methods: 602,000 vs 719,000."
+    },
+    "to": {
+     "zh": "本金还得慢，利息就多。那里画出两种还法欠款怎样下降，还能把利率拖低看差别。",
+     "en": "Principal repaid slower means more interest. There, draw how debt falls under both methods, and drag the rate to compare."
+    }
+   }
+  },
+  {
+   "edge": "compound-interest:lifetime-budget-saving-rate",
+   "show": "first",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "这里把 20 年后的钱折成今天的钱。那里工作 40 年、退休 30 年，也要这样折。",
+     "en": "Here money 20 years off is discounted to today. There, 40 years of work and 30 of retirement must be discounted the same way."
+    },
+    "to": {
+     "zh": "退休后要花的钱，今天该存多少？那里先看，晚拿到的钱怎样折成今天的钱。",
+     "en": "How much should be saved today for spending after retirement? There, first see how later-received money discounts to today."
+    }
+   }
+  },
+  {
+   "edge": "secure-boot-chain:satellite-navigation-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先验签名再相信",
+     "en": "Verify signatures before trusting"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电脑开机时，先验签名再往下走。那里手机也要验：导航信号是不是卫星自己发的。",
+     "en": "A computer checks signatures before booting further. There, the phone must also check that navigation signals come from the satellite."
+    },
+    "to": {
+     "zh": "这里给导航信号签名，防人冒充。那里电脑开机也靠签名：上一级验过，才交给下一级。",
+     "en": "Here, navigation signals are signed to stop impersonation. There, a computer also boots on signatures: each level checks before passing on."
+    }
+   }
+  },
+  {
+   "edge": "life-expectancy-vs-lifespan:retirement-age-levers",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "活得久就晚退休",
+     "en": "Live longer, retire later"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人活得更久了，领养老金的年头也变长。那里看怎么跟上：男职工慢慢推到 63 岁退休。",
+     "en": "People live longer, so pensions run longer. See there one way to keep up: men’s retirement age is being raised slowly to 63."
+    },
+    "to": {
+     "zh": "寿命变长，领钱的人就多。那里看寿命是怎么涨的：大半功劳是孩子和年轻人死得少了。",
+     "en": "Longer lives mean more people drawing pensions. See there how lifespan rose: mostly because fewer children and young people die."
+    }
+   }
+  }
+ ]
+}

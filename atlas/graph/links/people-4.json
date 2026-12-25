@@ -1,0 +1,2108 @@
+{
+ "schema": 1,
+ "package": "people-4",
+ "links": [
+  {
+   "edge": "earth-rotation-day-night:pyramid-alignment-levelling",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "地球一转，星星也像在绕圈。那里看古埃及人怎样借它们找到正北。",
+     "en": "The Earth turns once, and the stars seem to go round too. There, see how the ancient Egyptians used them to find true north."
+    },
+    "to": {
+     "zh": "影子和星星为什么会走？那里从北极上空看，地球怎样转完一圈。",
+     "en": "Why do shadows and stars move? Seen from above the North Pole, there is the Earth turning through one full circle."
+    }
+   }
+  },
+  {
+   "edge": "seasons-orbit:pyramid-alignment-levelling",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "秋分影子指东西",
+     "en": "Equinox shadows point east and west"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "影子能指方向：那里在秋分立一根棍子，影尖连起来几乎是东西线。",
+     "en": "Shadows can show direction. There, a stick stood up on the autumn equinox; the shadow tips join into a nearly east-west line."
+    },
+    "to": {
+     "zh": "为什么挑秋分这天？那里拖动日期，看正午的太阳怎样升高降低。",
+     "en": "Why pick the equinox day? There, drag the date and watch how high and low the noon sun climbs."
+    }
+   }
+  },
+  {
+   "edge": "independent-errors-in-quadrature:pyramid-alignment-levelling",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "小误差怎样合起来",
+     "en": "How small errors add up"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "找正北也怕误差：那里两个标记各歪一点，拉得越远，偏得越少。",
+     "en": "Finding true north is prone to error too. There, two marks are each a little off; the farther apart they sit, the less the result drifts."
+    },
+    "to": {
+     "zh": "几次小误差合起来有多大？那里 3 和 4 合成 5，不是 7。",
+     "en": "How big do several small errors get when added together? There, 3 and 4 combine to 5, not 7."
+    }
+   }
+  },
+  {
+   "edge": "mechanical-energy:pyramid-labour-arithmetic",
+   "show": "first",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "举高一样东西要花多少能量？那里把整座塔的石头算一遍，再看要多少人。",
+     "en": "How much energy does lifting take? There, every stone in the pyramid is totted up, then how many people the job needs."
+    },
+    "to": {
+     "zh": "抬石头的功怎么算？那里只用三个数相乘：质量、9.8 和高度。",
+     "en": "How is the work of lifting a stone calculated? There, just three numbers are multiplied: mass, 9.8 and height."
+    }
+   }
+  },
+  {
+   "edge": "newton-laws:sledge-wet-sand-friction",
+   "show": "first",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "地面换成沙子呢？那里往沙里加一点水，拖起来最多省四成力，加多了又费力。",
+     "en": "What if the ground is sand? There, a little water in the sand saves at most 40% of the pulling effort; too much makes it harder."
+    },
+    "to": {
+     "zh": "摩擦力怎么算？那里推一只 5 千克的箱子，推力不到 24.5 牛，它就不动。",
+     "en": "How is friction calculated? There, a 5 kg box is pushed; a push under 24.5 newtons does not move it."
+    }
+   }
+  },
+  {
+   "edge": "lever-pulley:pyramid-ramp-designs",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "坡道也是用路换力。那里的直坡道最好拖，难处是要伸出很长。",
+     "en": "A ramp also trades distance for force. There, a straight ramp is easiest to drag, but it must stretch out very far."
+    },
+    "to": {
+     "zh": "坡缓了省力，路却变长。那里用四段绳吊 600 牛，只拉 150 牛，绳却要拉四倍长。",
+     "en": "Gentler slopes save effort but lengthen the path. There, four strands lift 600 newtons with a 150-newton pull over four times the distance."
+    }
+   }
+  },
+  {
+   "edge": "similarity-scaling:pyramid-ramp-designs",
+   "show": "used",
+   "at": {
+    "from": "step3",
+    "to": "ch7"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "塔也是这样：那里修到一半高，大部分石头已经放好，越往上用得越少。",
+     "en": "The pyramid works this way too. By half its full height, most stones are already in place; the higher it goes, the fewer it needs."
+    },
+    "to": {
+     "zh": "边长减半，石头为什么只剩八分之一？那里用小方块一层层堆给你看。",
+     "en": "If the side is halved, why are only one-eighth of the stones left? There, small blocks are stacked layer by layer to show you."
+    }
+   }
+  },
+  {
+   "edge": "work-handoff-queues:pyramid-ramp-designs",
+   "show": "same",
+   "at": {
+    "to": "ch7"
+   },
+   "say": {
+    "from": {
+     "zh": "四千多年前的坡道也会排队：那里石头一块接一块上塔，路一忙就要等。",
+     "en": "Even the ramps of four thousand years ago had queues. There, stones go up the pyramid one after another, and when busy they wait."
+    },
+    "to": {
+     "zh": "石头挤在坡道上要等，活也一样。那里八成忙时，一天的活平均要五天才拿到。",
+     "en": "Stones queue on the ramp, and so does work. There, at 80% busy, a day’s work takes 5 days on average to be picked up."
+    }
+   }
+  },
+  {
+   "edge": "mixed-logographic-phonetic-script:pyramid-river-logistics",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "读懂以后看到了什么？那里一本四千多年前的日记，记着每天运石头的船。",
+     "en": "What did people see once they could read it? There, a diary over four thousand years old records the boats carrying stones daily."
+    },
+    "to": {
+     "zh": "这种字失传过，后来怎么读懂？那里画一只鸭子，写的是“儿子”。",
+     "en": "This script was lost once; how was it read again? There, a drawing of a duck is written to mean “son”."
+    }
+   }
+  },
+  {
+   "edge": "xray-attenuation:pyramid-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "金字塔也拍过这样的“X 光”：那里用天上掉下的粒子，看到一个 30 米长的空腔。",
+     "en": "The pyramid also had an “X-ray” like this. There, particles falling from the sky revealed a cavity 30 metres long."
+    },
+    "to": {
+     "zh": "石头越厚，穿过来的越少。那里用骨头的片子讲同一个道理。",
+     "en": "The thicker the stone, the fewer rays get through. There, an X-ray of a bone shows the same idea."
+    }
+   }
+  },
+  {
+   "edge": "ct-filtered-back-projection:pyramid-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "从影子找空洞",
+     "en": "Finding a cavity from shadows"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "探测巨石也靠影子：那里在塔里数粒子，找到了空腔，却说不出里面有什么。",
+     "en": "Probing huge stones also relies on shadows. There, particles were counted inside the pyramid and a cavity was found, but not named."
+    },
+    "to": {
+     "zh": "只看影子，怎样算出里面？那里从很多角度各拍一次，再合成断面。",
+     "en": "How can what is inside be worked out from shadows alone? There, pictures are taken from many angles and merged into one slice."
+    }
+   }
+  },
+  {
+   "edge": "regular-sound-change:silent-letters",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "声音整批变了，字母却留着：那里 knight 的 k 和 gh，从前都读。",
+     "en": "The sounds changed as a whole batch while the letters stayed. There, the k and gh in “knight” were both once pronounced."
+    },
+    "to": {
+     "zh": "为什么一批词会一起变？那里的音像一排人，各往前挪了一个座位。",
+     "en": "Why do whole groups of words change together? There, the sounds act like a row of people, each shifting forward one seat."
+    }
+   }
+  },
+  {
+   "edge": "regular-sound-change:great-vowel-shift",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "元音也会整排搬家：那里七个长元音一起往上挪，一对词都没撞成同音。",
+     "en": "The vowels also moved as a group. There, seven long vowels all rose together, and no pair of words merged into the same sound."
+    },
+    "to": {
+     "zh": "辅音也这样整排挪过。那里看 pater 怎样对上 father。",
+     "en": "Consonants have shifted as a row too. There, see how “pater” lines up with “father”."
+    }
+   }
+  },
+  {
+   "edge": "vowel-formants:great-vowel-shift",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "让这些点整排往上挪会怎样？那里只挪一个就撞车，一起挪就没事。",
+     "en": "What happens if these points all shift together? There, moving just one causes a collision; moving them all together causes none."
+    },
+    "to": {
+     "zh": "“舌头高低”怎么量出来？那里把 heed 和 had 放到同一张图上。",
+     "en": "How is “tongue height” measured? There, “heed” and “had” are placed on the same chart."
+    }
+   }
+  },
+  {
+   "edge": "phono-semantic-compounds:etymological-respelling",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "提示音还是提示祖先",
+     "en": "Sound hint or ancestor hint?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "英文也往词里添过提示：那里 debt 的 b 照着拉丁文加上，从来没人读。",
+     "en": "English also adds hints to words. There, the b in “debt” was added to match its Latin source, and nobody has ever pronounced it."
+    },
+    "to": {
+     "zh": "汉字的声旁原是照着读音选的。那里看 13 个声旁，今天还有多少对得上。",
+     "en": "Chinese phonetic components were once chosen to match the sound. There, 13 of them are checked to see how many still fit."
+    }
+   }
+  },
+  {
+   "edge": "phonemes:deep-orthography",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "一个音该写成哪个字母？那里用七条规则去读 200 个常用词。",
+     "en": "Which letter should a sound be written with? There, seven rules are used to read 200 common words."
+    },
+    "to": {
+     "zh": "数规则之前，先数音。那里点一点，看哪些音换了，词就变了。",
+     "en": "Before counting rules, count the sounds. There, click a point to see which sounds change, and the word changes with them."
+    }
+   }
+  },
+  {
+   "edge": "word-length-efficient-coding:deep-orthography",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "常用词最特别",
+     "en": "Common words are the oddest"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "最常用的词还有个怪处：拼写最不守规矩，那里 one、do、said 都是。",
+     "en": "The most common words have a strange quirk: their spelling breaks the rules most. There, “one”, “do” and “said” all do so."
+    },
+    "to": {
+     "zh": "常用词除了难拼，还特别短。那里数了《爱丽丝》里最常用的 20 个词。",
+     "en": "Common words are not only hard to spell but also short. There, the 20 most common words in Alice in Wonderland are counted."
+    }
+   }
+  },
+  {
+   "edge": "morphosyllabic-writing:deep-orthography",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "英文的字母也没有老老实实记音：那里七条规则，偏偏管不住最常用的词。",
+     "en": "English letters have not stuck to recording sounds either. There, seven rules simply cannot control the most common words."
+    },
+    "to": {
+     "zh": "另一种不照音写的办法：那里一个字记一个音节，也记一小块意思。",
+     "en": "Another way of writing does not follow sound: there, each character records one syllable and a small piece of meaning."
+    }
+   }
+  },
+  {
+   "edge": "lock-in-switching-costs:spelling-reform-tradeoff",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "拼写也锁住了：那里总统下令改 300 个词，当年就撤回了。",
+     "en": "Spelling is locked in too. There, a president ordered 300 words changed, and the order was withdrawn the same year."
+    },
+    "to": {
+     "zh": "先改的人为什么吃亏？那里让用户一个个选边，看领先十个人怎样锁住全局。",
+     "en": "Why do early changers lose out? There, users pick sides one by one, and you can see how the first ten people lock in the whole."
+    }
+   }
+  },
+  {
+   "edge": "chinese-input-unicode:english-spelling-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "软件替人选字",
+     "en": "Software picks the characters"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "软件还会左右拼写：那里的模型不加要求时，多半写出美式拼法。",
+     "en": "Software can steer spelling too. There, when a model is given no instruction, it mostly writes American spellings."
+    },
+    "to": {
+     "zh": "软件怎样替你选字？那里看拼音输入法算出最可能的一串。",
+     "en": "How does software choose characters for you? There, the pinyin input method works out the most likely string."
+    }
+   }
+  },
+  {
+   "edge": "network-effects-critical-mass:bass-diffusion-model",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "这里用户不到临界规模就会塌回零。那里的杂交玉米，没有邻居带动也有人先种。",
+     "en": "Here, users fall back to zero if they have not reached the critical size. There, hybrid corn spread even without neighbours to lead it."
+    },
+    "to": {
+     "zh": "这里总有人自己先用。那里的网络，从 25% 的用户开始会长大，从 15% 开始会塌掉。",
+     "en": "Here, someone always adopts it on their own first. There, a network grows once it reaches 25% of users, and collapses from 15%."
+    }
+   }
+  },
+  {
+   "edge": "threshold-cascade:bass-diffusion-model",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "每人都等别人先动，雪崩可能停在第一步。那里还有外面的消息推一把。",
+     "en": "Each person waits for others to move first, so an avalanche may stop at its first step. There, outside news gives it one more push."
+    },
+    "to": {
+     "zh": "“让邻居先试试”，要看到几个才跟？那里只换掉一个人，一百人的跟风就停在第一步。",
+     "en": "“Let the neighbours try first”: how many must you see before following? There, changing one person stops a 100-person bandwagon at step one."
+    }
+   }
+  },
+  {
+   "edge": "structural-virality:bass-diffusion-model",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "广播还是接力",
+     "en": "Broadcast or relay"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "广播和接力，那里写成两个数：被外面消息打动的，和被用过的人带动的。",
+     "en": "Broadcast and relay are written here as two numbers: those moved by outside messages, and those pushed by people who have used it."
+    },
+    "to": {
+     "zh": "推销员通知所有人，还是邻居传邻居？那里用“平均隔几步”把两种分开。",
+     "en": "Does a salesman tell everyone, or do neighbours pass it along? There, “average steps apart” separates the two."
+    }
+   }
+  },
+  {
+   "edge": "minimum-efficient-scale-natural-monopoly:woodblock-versus-movable-type",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "本钱要摊得开",
+     "en": "Costs must spread out"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "印书也有这笔账：中文活字先要备二十几万个字，印得少就摊不开。",
+     "en": "Printing had the same sum. Chinese movable type first needed over 200,000 characters, and few copies could not spread the cost."
+    },
+    "to": {
+     "zh": "先花大钱，再靠多做来摊薄，芯片也是这样。那里拖动固定成本，看市场容得下几家。",
+     "en": "Spend heavily first, then spread the cost by making more, as with chips. There, drag the fixed cost and see how many firms fit."
+    }
+   }
+  },
+  {
+   "edge": "sign-inventory-script-type:woodblock-versus-movable-type",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "字数决定印法",
+     "en": "Character count sets the method"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "符号种数还决定怎么印书：拼音文字一套一百来种，中文活字要备二十几万个。",
+     "en": "The number of symbols also decides how books are printed. An alphabet needs about 100 symbols; Chinese movable type needs over 200,000."
+    },
+    "to": {
+     "zh": "中文为什么要几千个不同的字？那里数三种文字的符号，看曲线停在多高。",
+     "en": "Why does Chinese need thousands of different characters? There, count the symbols of three scripts and see where the curve levels off."
+    }
+   }
+  },
+  {
+   "edge": "factory-electrification-j-curve:ai-productivity-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "新技术先等重排",
+     "en": "New tech waits for rearrangement"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "换成 AI 会怎样？那里一步步算：能接手多少任务，每项省多少钱。",
+     "en": "What if AI replaced the work? There, each step is worked out: how many tasks it can take over, and how much each one saves."
+    },
+    "to": {
+     "zh": "只把新技术插进旧流程，好处很小。那里的工厂拆掉长轴、重排机器，产量才多出两三成。",
+     "en": "Adding new tech to old routines helps little. There, a factory clears out long shafts and reorders machines; output rises 20 to 30%."
+    }
+   }
+  },
+  {
+   "edge": "lock-in-switching-costs:factory-electrification-j-curve",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "旧安排拖住新的",
+     "en": "Old setups hold back new ones"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "旧厂房还能用，就没人急着拆。那里的工厂装上电动机，长轴和皮带却照旧。",
+     "en": "Old factory buildings still work, so no one rushes to tear them down. There, motors were fitted, but the long shafts and belts stayed."
+    },
+    "to": {
+     "zh": "换机器容易，换掉整套安排难。那里让用户一个个选边，看领先十个人怎样变成锁定。",
+     "en": "Swapping machines is easy; swapping the whole setup is hard. There, watch the first ten users pick sides and turn it into a lock-in."
+    }
+   }
+  },
+  {
+   "edge": "logistic-growth:s-curve-ceiling-problem",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这里知道顶在哪里。那里只给前半段数据，顶差得很远的曲线都贴得上。",
+     "en": "Here, the ceiling is known. There, only the first half of the data is given, and curves with very different ceilings all fit it."
+    },
+    "to": {
+     "zh": "顶只决定最后停在哪，早期几乎看不出。那里拖动 K，看开头那段几乎不动。",
+     "en": "The ceiling only decides where the curve finally stops; early on it is barely visible. There, drag K and watch the start barely move."
+    }
+   }
+  },
+  {
+   "edge": "sensitivity-uncertainty:s-curve-ceiling-problem",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "终点很难猜准",
+     "en": "The end point is hard to guess"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "数据对得上，终点还是说不准。那里站在 1942 年猜杂交玉米的顶，越有把握越错。",
+     "en": "The data fit, yet the end point is hard to pin down. There, guessing hybrid corn’s ceiling in 1942, the surer you are, the more wrong."
+    },
+    "to": {
+     "zh": "另一个难定的数：地球会暖多少。那里抽两千个可能的地球，看高的一头拖多长。",
+     "en": "Another hard-to-fix figure: how much will Earth warm? There, 2,000 possible Earths are drawn, and you see how far the high end reaches."
+    }
+   }
+  },
+  {
+   "edge": "lead-time-overdiagnosis:adoption-speed-right-censoring",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "换起点就变样",
+     "en": "Change the start, change the result"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "换起点，数就变。那里个人电脑到 25%，从 1981 年算三年，从 1977 年算七年。",
+     "en": "Change the start and the number changes. There, PCs reach 25% of homes: counted from 1981 it takes three years, from 1977 seven."
+    },
+    "to": {
+     "zh": "起点提前，时间就变长。那里早两年查出癌，“生存”从三年变五年，人却在同一天去世。",
+     "en": "An earlier start makes survival look longer. There, cancer caught two years sooner goes from 3 to 5 years; death is the same day."
+    }
+   }
+  },
+  {
+   "edge": "wrights-law-cost-curve:adoption-depends-on-payoff",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "成本一路降，谁会开始用？那里同一种玉米种子，高产农场合算，普通农场亏本。",
+     "en": "The cost keeps falling; who starts to use it? There, the same corn seed pays for high-yield farms and loses money for ordinary ones."
+    },
+    "to": {
+     "zh": "今天不划算，降了价就不一样。那里的光伏，累计产量每翻一倍，价格降约四分之一。",
+     "en": "Not worth it today, but a price drop changes that. There, solar power’s price falls by about a quarter each time cumulative output doubles."
+    }
+   }
+  },
+  {
+   "edge": "ai-productivity-frontier:adoption-without-results",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里看眼下的数据：用 AI 的企业不少，整体生产率却还看不出多大变化。",
+     "en": "There, look at today’s data: many firms use AI, yet overall productivity has barely changed."
+    },
+    "to": {
+     "zh": "AI 十年能让生产率提高约 0.66%，怎么算的？那里把任务一步步缩小，再乘省下的钱。",
+     "en": "How is AI’s gain of about 0.66% in a decade worked out? There, tasks are cut down step by step, then the savings are multiplied."
+    }
+   }
+  },
+  {
+   "edge": "photoelectric-effect:iso-gain-noise",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "相机也在数被光打出的电子。那里把 ISO 从 100 调到 1600，电子并没有变多。",
+     "en": "Cameras also count electrons knocked out by light. There, ISO is raised from 100 to 1600, yet the number of electrons does not increase."
+    },
+    "to": {
+     "zh": "ISO 变不出光子。那里拖动光强和波长，看一个光子怎样只打出一个电子。",
+     "en": "ISO cannot make more photons. There, drag the light intensity and wavelength and see how one photon knocks out just one electron."
+    }
+   }
+  },
+  {
+   "edge": "shot-noise-frame-stacking:iso-gain-noise",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "先懂噪点从哪来",
+     "en": "First, where noise comes from"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "光子太少照片就花。那里看调高 ISO 帮了什么：放大了读数，没有多收一颗光子。",
+     "en": "Too few photons and a photo turns grainy. There, see what raising ISO does: it amplifies the reading, but collects no more photons."
+    },
+    "to": {
+     "zh": "噪点为什么躲不掉？那里数光子：平均 N 个，就会上下差约 √N 个。",
+     "en": "Why is noise impossible to avoid? There, count photons: with an average of N, the count varies up and down by about √N."
+    }
+   }
+  },
+  {
+   "edge": "shot-noise-frame-stacking:computational-photography",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "叠加还有第二个用处：那里故意每张少收光，合起来，屋里窗外都看得清。",
+     "en": "Stacking has a second use. There, each shot deliberately collects less light; merged, the room and the view outside are both clear."
+    },
+    "to": {
+     "zh": "连拍为什么能去噪点？那里一帧一帧叠，叠完 16 帧，噪声降到四分之一。",
+     "en": "Why can bursts reduce noise? There, frames are stacked one by one; after 16 frames, the noise drops to a quarter."
+    }
+   }
+  },
+  {
+   "edge": "colour-constancy:bayer-demosaicing",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "相机也要猜灯光的颜色。那里给红、绿、蓝各乘一个数，把白纸拉回白色。",
+     "en": "Cameras also have to guess the colour of the light. There, red, green and blue are each multiplied, pulling a white sheet back to white."
+    },
+    "to": {
+     "zh": "人眼也会猜灯光。猜得不同，那里的同一条裙子就有了两种颜色。",
+     "en": "Our eyes guess the light too. Guess differently, and the same dress over there turns into two colours."
+    }
+   }
+  },
+  {
+   "edge": "jpeg-coarse-colour:bayer-demosaicing",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "颜色可以量得粗",
+     "en": "Colour can be recorded coarsely"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "相机更早就这样省了：那里每四个像素，两个量绿，红和蓝各只有一个。",
+     "en": "Cameras have long saved space this way. There, for every four pixels, two measure green, and red and blue get one each."
+    },
+    "to": {
+     "zh": "眼睛看明暗比看颜色细，存照片也用得上：那里每四个点才存一份颜色。",
+     "en": "Eyes see brightness in finer detail than colour, which matters for saving photos too. There, a colour is stored once for every four dots."
+    }
+   }
+  },
+  {
+   "edge": "diffraction-limit-rayleigh:aperture-depth-of-field",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "口子越小散得越开，镜头也躲不掉：那里光圈收到 f/22，光斑已约 22 微米。",
+     "en": "The smaller the opening, the more light spreads, and lenses cannot escape it. There, at f/22 the light spot is about 22 micrometres."
+    },
+    "to": {
+     "zh": "光圈收得太小，照片为什么反而软？那里算光穿过小口会散开多少。",
+     "en": "Why does a photo look soft when the aperture is stopped down too far? There, the spread of light through a small opening is calculated."
+    }
+   }
+  },
+  {
+   "edge": "pinhole-ratio:aperture-depth-of-field",
+   "show": "first",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "孔开大，像亮了却糊了。那里用镜片把光收回来，代价是只有一个距离真正清楚。",
+     "en": "Open the hole wider and the image gets brighter but blurry. There, a lens gathers the light back, at the cost of one sharp distance."
+    },
+    "to": {
+     "zh": "光斑从哪里来？那里先不用镜片，只把小孔开大，看像怎样糊掉。",
+     "en": "Where does the light spot come from? There, leave out the lens and just widen the small hole to see how the image blurs."
+    }
+   }
+  },
+  {
+   "edge": "camera-distance-perspective:aperture-depth-of-field",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "焦距不改前后的比例，却会改背景的糊。那里拖动焦距，看远处灯火的光斑。",
+     "en": "Focal length leaves front-to-back proportions alone but changes blur. There, drag the focal length and watch distant light spots."
+    },
+    "to": {
+     "zh": "背景变糊和背景变大是两件事。那里站着不动换镜头，前后的大小比例一点不变。",
+     "en": "Blurring a background and enlarging it are different. There, stand still and swap lenses: the front-to-back size ratio stays put."
+    }
+   }
+  },
+  {
+   "edge": "opportunity-cost:exposure-stops",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "要一样就放一样",
+     "en": "Give up one to get another"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "拍照也躲不开取舍：那里三种配法一样亮，却各丢掉了清楚、定格或干净。",
+     "en": "Photography has trade-offs too: three settings there are equally bright, but each gives up sharpness, frozen motion or a clean image."
+    },
+    "to": {
+     "zh": "光就这么多，要清楚就得放弃别的。那里拖动一天的时间，看多学一小时少挣多少。",
+     "en": "Light is limited, so one gain means a loss. There, drag the hours of the day and see how much less you earn per extra study hour."
+    }
+   }
+  },
+  {
+   "edge": "timing-and-spacing:shutter-motion-blur",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "拆开动作还是叠起来",
+     "en": "Split the motion or stack it"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "动画把动作拆成一张张，照片却叠成一张。那里算走路的人会拖出多长的影子。",
+     "en": "Animation breaks motion into frames, while a photo stacks it into one. There, calculate how long a trail a walking person would leave."
+    },
+    "to": {
+     "zh": "照片把动作叠成拖影，动画把它拆开。那里只有五张画，看怎样排才像在往下掉。",
+     "en": "A photo stacks motion into a smear; animation splits it apart. There, five drawings show how an arrangement can look like falling."
+    }
+   }
+  },
+  {
+   "edge": "seals-and-colophons:photography-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "记下经过谁的手",
+     "en": "Record who handled it"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "印章记下谁经手过一张画。照片也有签了名的来历记录，那里讲它证明不了什么。",
+     "en": "A seal records who has handled a painting. Photos also have signed provenance records, and there it is explained what they cannot prove."
+    },
+    "to": {
+     "zh": "来历记录也会造假。那里有人割掉前人的署名，换上自己的。",
+     "en": "Provenance records can be faked too. There, someone cut off an earlier signature and put their own in its place."
+    }
+   }
+  },
+  {
+   "edge": "colour-constancy:size-constancy-anamorphosis",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "大脑先扣掉环境",
+     "en": "The brain first discounts its surroundings"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "远近也会被大脑自动扣掉：那里两根一样长的横条，上面那根看着更长。",
+     "en": "The brain also discounts distance automatically: there, two bars are equally long, yet the upper one looks longer."
+    },
+    "to": {
+     "zh": "大脑还会扣掉灯光的颜色。那里同一条裙子，有人看成两种颜色。",
+     "en": "The brain also discounts the colour of the light. There, the same dress is seen as two different colours by different people."
+    }
+   }
+  },
+  {
+   "edge": "three-views:one-two-three-point-perspective",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "画不画远近",
+     "en": "Draw depth or not"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "这里的图不管远近。那里同一个盒子转一转，往里去的棱就收拢到一点、两点或三点。",
+     "en": "The picture here ignores distance. There, the same box is turned, and the edges going back converge to one, two or three points."
+    },
+    "to": {
+     "zh": "不收拢也能画盒子。那里只给两张图，猜原来是哪堆积木。",
+     "en": "You can draw a box without convergence. There, only two drawings are given, and you guess which stack of blocks it was."
+    }
+   }
+  },
+  {
+   "edge": "ct-filtered-back-projection:picture-to-3d-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "多个投影拼回立体",
+     "en": "Many projections rebuild a solid"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "照片也能这样合起来：那里用许多张不同角度的照片，重建出一个场景。",
+     "en": "Pictures can be combined this way too. There, many photos taken from different angles rebuild a scene."
+    },
+    "to": {
+     "zh": "从许多方向的投影倒推里面，医院早就在做。那里用一圈影子算出身体的断面。",
+     "en": "Hospitals have long rebuilt insides from projections in many directions. There, a ring of shadows calculates a slice of the body."
+    }
+   }
+  },
+  {
+   "edge": "three-views:picture-to-3d-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一张图定不下立体",
+     "en": "One picture cannot fix a solid"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "两张图定不下一堆积木，一张照片更定不下。那里电脑靠见过很多房子来猜远近。",
+     "en": "Two drawings cannot fix a pile of blocks, and one photo fixes it even less. There, a computer guesses depth from having seen many houses."
+    },
+    "to": {
+     "zh": "一样的图能对应多少种立体？那里把 262144 种摆法全试一遍。",
+     "en": "How many solids can match the same drawing? There, all 262144 arrangements are tried."
+    }
+   }
+  },
+  {
+   "edge": "convex-lens:camera-distance-perspective",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里把镜头当小孔来算，几米外差别很小；贴近了拍，就要回到这里的像距。",
+     "en": "There, the lens is treated as a pinhole, which barely matters at a few metres; close-ups need the image distance worked out here."
+    },
+    "to": {
+     "zh": "真镜头对近处对焦，像会往后挪。那里移动蜡烛，看像怎样越来越远、越来越大。",
+     "en": "A real lens focuses on near objects, and the image moves back. There, move a candle and watch the image grow larger and farther away."
+    }
+   }
+  },
+  {
+   "edge": "confirmation-bias:van-meegeren-vermeers",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "只等想要的证据",
+     "en": "Waiting only for wanted evidence"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "专家也会这样：那里有人正等着一幅早期维米尔，假画就照着这份期待来了。",
+     "en": "Experts do this too. There, someone was waiting for an early Vermeer, and the fake came along to match that expectation."
+    },
+    "to": {
+     "zh": "等到想要的证据，就少问一句。那里猜三个数的规则，29 个大学生只有 6 个一次说对。",
+     "en": "Get the evidence you want, and you ask one fewer question. There, 29 students guessed a three-number rule; only 6 got it first time."
+    }
+   }
+  },
+  {
+   "edge": "radiocarbon-exchange-clock:lead-210-dating",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "断了补给就计时",
+     "en": "Once supply stops, start the clock"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "铅也有一只断了补给的钟：那里炼铅甩掉了镭，铅 210 从此只减不补。",
+     "en": "Lead also has a clock whose supply has been cut off. There, smelting removed the radium, so lead-210 only decreases from then on."
+    },
+    "to": {
+     "zh": "同样是关掉水龙头看水位。那里的钟，从树死的那天开始走。",
+     "en": "Like watching the water level after turning off the tap. There, the clock starts running from the day the tree died."
+    }
+   }
+  },
+  {
+   "edge": "bomb-carbon-pulse:terminus-post-quem",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "颜料也有日期戳：那里每种合成颜料都有生日，画不会比最年轻的那种更老。",
+     "en": "Paints also carry date stamps. There, every synthetic pigment has a birth date, and a painting cannot be older than its youngest pigment."
+    },
+    "to": {
+     "zh": "连画布也能盖日期：那里 1960 年代以后的亚麻，碳 14 会高得藏不住。",
+     "en": "Even canvas can be dated. There, linen from after the 1960s carries so much carbon-14 that it cannot be hidden."
+    }
+   }
+  },
+  {
+   "edge": "xray-attenuation:terminus-post-quem",
+   "show": "used",
+   "at": {
+    "to": "ch2"
+   },
+   "say": {
+    "from": {
+     "zh": "X 光也照画：那里《以马忤斯》的片子上，露出了底下另一幅旧画。",
+     "en": "X-rays also photograph paintings. There, the X-ray of “The Supper at Emmaus” shows an older painting underneath."
+    },
+    "to": {
+     "zh": "为什么 X 光能照出底下的画？那里用手的片子讲：挡得多的地方就白。",
+     "en": "Why can X-rays reveal a painting underneath? There, the X-ray of a hand explains it: where more is blocked, the image shows white."
+    }
+   }
+  },
+  {
+   "edge": "pigment-structural-colour:anachronistic-pigment",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "颜料怎么揭穿假画？那里查出 1938 年才合成的钛白，画却号称画于 1914 年。",
+     "en": "How do pigments expose a fake painting? There, titanium white, only synthesised in 1938, was found in a painting claimed to date from 1914."
+    },
+    "to": {
+     "zh": "颜料为什么有颜色？那里看白光被吃掉一段以后，剩下什么颜色。",
+     "en": "Why do pigments have colour? There, see what colour is left after white light has had one band absorbed."
+    }
+   }
+  },
+  {
+   "edge": "lemons-market:combined-evidence-attribution",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "画的真假也难看清。那里列出六种来历，让每项检测划掉几种。",
+     "en": "It is hard to see whether a painting is genuine. There, six kinds of provenance are listed, and each test rules out a few of them."
+    },
+    "to": {
+     "zh": "买家看不出好坏，市场会怎样？那里的好车一辆辆退出，最后只剩差车。",
+     "en": "Buyers cannot tell good from bad; what happens to the market? There, the good cars leave one by one until only the poor ones remain."
+    }
+   }
+  },
+  {
+   "edge": "standard-of-proof:combined-evidence-attribution",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "信到几成才算",
+     "en": "How sure is sure enough?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "鉴定一幅画也要决定信到几成：那里材料都对得上，两家博物馆仍然不同意。",
+     "en": "Judging a painting also means deciding how sure you must be. There, the materials all match, yet two museums still disagree."
+    },
+    "to": {
+     "zh": "法庭也要选一条线。那里拖动门槛，看冤枉和放走的人数怎样此消彼长。",
+     "en": "Courts also have to choose a line. There, drag the threshold and watch how wrongful convictions and wrongful acquittals trade off."
+    }
+   }
+  },
+  {
+   "edge": "overfitting:attribution-frontier",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "鉴画的 AI 也会栽在没见过的题上：那里换成刻意的仿品，就和抛硬币差不多。",
+     "en": "An AI for detecting fakes also falls over on questions it has never seen. If deliberate fakes are used, it is close to a coin toss."
+    },
+    "to": {
+     "zh": "见过的都会，没见过的就错。那里让曲线记住 12 个点，再拿 400 个新点来考。",
+     "en": "It gets right what it has seen, and wrong what it has not. There, a curve is made to memorise 12 points, then tested on 400 new points."
+    }
+   }
+  },
+  {
+   "edge": "divorce-prediction-crossvalidation:attribution-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "换一批就不准",
+     "en": "Wrong on new batches"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "鉴画也一样：那里总成绩约九成，拆开一看，认仿品差得多。",
+     "en": "Picture authentication is the same. Overall, the score is about 90%, but when split apart, spotting fakes is much worse."
+    },
+    "to": {
+     "zh": "漂亮的成绩可能是背出来的。那里全用随机数，也能配出看似很准的离婚公式。",
+     "en": "A beautiful score may be memorised. There, random numbers alone can also produce a divorce formula that looks very accurate."
+    }
+   }
+  },
+  {
+   "edge": "source-coding-huffman-arithmetic:braille-decades",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "好记还是省地方",
+     "en": "Easy to remember or saves space"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "不是每套编码都看谁常用：那里的盲文字母按次序加点，记住十个图形就够。",
+     "en": "Not every code is assigned by who uses it most. There, braille letters are numbered in order by adding dots, so ten shapes are enough."
+    },
+    "to": {
+     "zh": "这里照次序排，为了好记。那里把短的编码留给最常见的字母，为了省地方。",
+     "en": "Here the order is kept for ease of memory. There, the shortest codes go to the most common letters, to save space."
+    }
+   }
+  },
+  {
+   "edge": "regression-correlation:braille-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一起出现不是因果",
+     "en": "Co-occurrence is not cause"
+    }
+   },
+   "at": {
+    "from": "step5"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "读盲文的人就业率更高，是盲文带来的吗？那里的五项研究都答不了。",
+     "en": "Do braille readers have higher employment, and is braille the reason? There, five studies cannot answer that."
+    },
+    "to": {
+     "zh": "两件事一起出现，可能另有原因。那里脚长的小学生读书好，其实是年龄大。",
+     "en": "Two things appearing together may have another cause. There, primary school children with longer feet read better, but it is their age."
+    }
+   }
+  },
+  {
+   "edge": "qr-error-correction-levels:braille-cell",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "错一点能不能改",
+     "en": "Can an error be corrected?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "二维码留了备用的格子。那里的盲文没有：少压一个点，c 就变成了 a。",
+     "en": "QR codes keep spare cells. There, braille has none: one dot too few and c turns into a."
+    },
+    "to": {
+     "zh": "盲文错一点就成了别的字。那里的二维码弄脏一块，还能自己改回来。",
+     "en": "A wrong braille character becomes another letter. There, a dirty patch on a QR code can still be corrected by the code itself."
+    }
+   }
+  },
+  {
+   "edge": "sign-inventory-script-type:braille-cell",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "数符号也有失灵的时候：那里不管写哪种语言，用的都是同样 63 种。",
+     "en": "Counting signs sometimes fails too. There, whatever the language, the same 63 patterns are used."
+    },
+    "to": {
+     "zh": "盲文数不出是哪种文字，别的可以。那里数三段文字，看曲线停在多高。",
+     "en": "Braille cannot tell which script it is, but other ways can. There, count the symbols of three texts and see where the curve levels off."
+    }
+   }
+  },
+  {
+   "edge": "cortical-maps-plasticity:tactile-dot-spacing",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "常用的手指会变灵吗？那里比了 28 位盲人和 55 位明眼人的手指和嘴唇。",
+     "en": "Do often-used fingers become more sensitive? There, the fingers and lips of 28 blind people and 55 sighted people were compared."
+    },
+    "to": {
+     "zh": "常用的手指，在大脑里占的地方会变吗？那里让食指多碰几倍，看它的地盘变大。",
+     "en": "Does a finger used a lot take more space in the brain? There, the index finger touches several times more, and its territory grows."
+    }
+   }
+  },
+  {
+   "edge": "source-coding-huffman-arithmetic:braille-contractions",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "人也会商量出短编码：那里 people 只写一方，friend 只写两方。",
+     "en": "People also agree on short codes among themselves: there, “people” takes just one braille cell and “friend” just two."
+    },
+    "to": {
+     "zh": "常用的写短，最多能省到哪里？那里有一个算得出的底。",
+     "en": "How far can common words be shortened? There, a floor that can be calculated is given."
+    }
+   }
+  },
+  {
+   "edge": "word-length-efficient-coding:braille-contractions",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "语言自己把常用词磨短，盲文靠人来商量：那里一个 p 就是 people。",
+     "en": "Languages wear common words down on their own, while braille is agreed by people. There, a single p stands for “people”."
+    },
+    "to": {
+     "zh": "常用词本来就短。那里把词长随机分给各个词，同一本书要长一半。",
+     "en": "Common words are short to begin with. There, word lengths are randomly assigned to each word, and the same book comes out 50% longer."
+    }
+   }
+  },
+  {
+   "edge": "morphosyllabic-writing:chinese-braille",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "不写字、只写音会怎样？那里的“旗上大书”，有人读成了“骑上大树”。",
+     "en": "What if only sounds are written, not characters? There, “big writing on a flag” was read as “riding a big tree”, as the sounds match."
+    },
+    "to": {
+     "zh": "汉字有几千个，盲文为什么只能写音？那里讲一个字到底记下了什么。",
+     "en": "Chinese has thousands of characters; why can braille only write sounds? There, see what a single character really records."
+    }
+   }
+  },
+  {
+   "edge": "chinese-braille:chinese-input-unicode",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "只有读音怎么认字",
+     "en": "How sound-only text picks characters"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "只给读音，同音字怎么分？那里的输入法看前一个字，把“中过人”改成“中国人”。",
+     "en": "With only sounds, how do you tell homophones apart? There, the previous character turns “zhong guo ren” into “Chinese person”."
+    },
+    "to": {
+     "zh": "盲文也只写音，靠人来猜字。那里规定好哪些声调要写、哪些可以省。",
+     "en": "Braille also writes only sounds and leaves the reader to guess characters. The rules there say which tones to write and which to drop."
+    }
+   }
+  },
+  {
+   "edge": "six-categories-of-characters:mixed-logographic-phonetic-script",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "借图来写音",
+     "en": "Borrow pictures to write sounds"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "埃及人也借图写音：那里画一只针尾鸭，写的是“儿子”。",
+     "en": "The Egyptians also borrowed pictures to write sounds. There, a drawing of a pintail duck is written for “son”."
+    },
+    "to": {
+     "zh": "中文也这样借字：那里“来”本来画的是麦子，“自”本来画的是鼻子。",
+     "en": "Chinese borrowed characters this way too. There, “lái” was first a picture of wheat, and “zì” was first a picture of a nose."
+    }
+   }
+  },
+  {
+   "edge": "decipherment-frontier:chinese-characters-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "机器只给候选",
+     "en": "Machines only offer candidates"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "甲骨文还有多少没认出来？那里四千多个字形，确认释读的只有一千多个。",
+     "en": "How many oracle-bone signs are still unread? There, over 4,000 forms exist, of which just over 1,000 have confirmed readings."
+    },
+    "to": {
+     "zh": "机器认古字认得怎样？那里拿学者认识的甲骨字考它，第一个答案约四成对。",
+     "en": "How well do machines read old characters? Tested there on oracle-bone signs scholars know, the first answer is right about 40% of the time."
+    }
+   }
+  },
+  {
+   "edge": "phonemes:sign-inventory-script-type",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "一种语言只有几十个音位，所以字母二三十个就够。那里用这一点认文字。",
+     "en": "A language has only dozens of phonemes, so 20 to 30 letters are enough. There, this fact is used to read scripts."
+    },
+    "to": {
+     "zh": "为什么二三十个符号就够？那里换掉开头一个音，看哪些差别真能分开词。",
+     "en": "Why are 20 to 30 symbols enough? There, swap one opening sound and see which differences really tell words apart."
+    }
+   }
+  },
+  {
+   "edge": "sign-inventory-script-type:morphosyllabic-writing",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "数符号认类型",
+     "en": "Count symbols to identify the type"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "符号多到几千种，会是什么文字？那里看汉字一个字记下哪些东西。",
+     "en": "With thousands of symbols, what kind of script could it be? There, see what a single Chinese character records."
+    },
+    "to": {
+     "zh": "没见过的文字怎么归类？那里不认一个字，只数符号有多少种。",
+     "en": "How do you sort a script no one has seen? There, no single sign is read; only the number of signs is counted."
+    }
+   }
+  },
+  {
+   "edge": "phono-semantic-compounds:mixed-logographic-phonetic-script",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "形旁不出声，埃及文字也有：那里一个坐着的人，只提示这个词和人有关。",
+     "en": "Silent semantic hints also exist in Egyptian writing. There, a seated person only hints that the word is about a person."
+    },
+    "to": {
+     "zh": "看到“氵”就知道和水有关。那里看另一半：声旁今天还能帮你读对多少。",
+     "en": "Seeing the water radical tells you it relates to water. There, the other half: how much can its sound still help you read today?"
+    }
+   }
+  },
+  {
+   "edge": "comparative-method:phono-semantic-compounds",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "倒推古代读音",
+     "en": "Work back the old sounds"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "“江”和“工”从前开头相同。那里看几千年的音变怎样磨掉声旁的提示。",
+     "en": "“Jiāng” and “gōng” once began with the same sound. There, see how thousands of years of sound change wore away the hint of the sound part."
+    },
+    "to": {
+     "zh": "没有录音，怎么知道古音？那里用三种方言，把一个字的老读音倒推出来。",
+     "en": "With no recordings, how do we know old sounds? There, three dialects are used to work back the old reading of one character."
+    }
+   }
+  },
+  {
+   "edge": "next-token-bigram:chinese-input-unicode",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "看前字猜后字",
+     "en": "Guess the next from the last"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "输入法就用得上这张表：那里看了前一个字，“只到”才改成“知道”。",
+     "en": "Input methods use this table too: there, only after seeing the previous character is “only arrive” corrected to “know”."
+    },
+    "to": {
+     "zh": "看前一个字猜下一个，怎么猜？那里点一个词，看它后面跟过什么。",
+     "en": "How do you guess the next character from the one before? There, click a word and see what has followed it."
+    }
+   }
+  },
+  {
+   "edge": "costly-punishment:batna-reservation-price",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "不公平宁可不要，也像一条底线。那里把路费和时间算进去，算出几时该走。",
+     "en": "Refusing an unfair deal even at a cost works like a bottom line. There, travel costs and time are counted, to work out when to walk away."
+    },
+    "to": {
+     "zh": "有人亏钱也要罚占便宜的人。那里的实验中，84.3% 的人至少罚过一次。",
+     "en": "Some people pay to punish those who take advantage. There, in the experiment, 84.3% of people punished at least once."
+    }
+   }
+  },
+  {
+   "edge": "opportunity-cost:batna-reservation-price",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "放弃什么定底线",
+     "en": "What you give up sets the floor"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "放弃的另一件事能变成底线：那里从手里 8,000 的工作，算出 8,500 的底线。",
+     "en": "What you give up elsewhere can become your floor. There, from a job paying 8,000 now, a floor of 8,500 is worked out."
+    },
+    "to": {
+     "zh": "底线从哪来？从你为此放弃的东西来。那里多学一小时，就少挣一小时的钱。",
+     "en": "Where does the floor come from? From what you give up for it. There, one more hour of study means one hour of earnings lost."
+    }
+   }
+  },
+  {
+   "edge": "causal-inference-frontier:negotiation-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "重做一次还对吗",
+     "en": "Does it still hold if redone?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "谈判研究也缺真实场合的证据：那里先开价的汇总里，只有 7 项研究记录了谈崩。",
+     "en": "Negotiation research also lacks real-world evidence. There, in one review of first offers, only 7 studies recorded talks breaking down."
+    },
+    "to": {
+     "zh": "学生做的模拟能信多少？那里把 164 篇论文重做一遍，按显著性和方向只有 49% 重现。",
+     "en": "How much can simulations done by students be trusted? There, 164 papers were redone; only 49% reproduced by significance and direction."
+    }
+   }
+  },
+  {
+   "edge": "comparative-advantage:zone-of-possible-agreement",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "一碗面双方都赚到了，赚的那块怎么分？那里 1,500 元的空当要两个人来谈。",
+     "en": "Both sides profit from a bowl of noodles; how is the gain split? There, a 1,500-yuan gap has to be negotiated between two people."
+    },
+    "to": {
+     "zh": "谈成为什么会多出一块好处？那里从一碗十五元的面讲起。",
+     "en": "Why does a deal create an extra gain? There, the story starts with a bowl of noodles priced at 15 yuan."
+    }
+   }
+  },
+  {
+   "edge": "supply-demand:zone-of-possible-agreement",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一群人还是两个人",
+     "en": "One group or two people"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "这里买卖的人很多，价钱只剩一个。那里只有两方，中间空着 1,500 元可以谈。",
+     "en": "Here, many buyers and sellers leave only one price. There, with just two sides, a 1,500-yuan gap in between is open to bargaining."
+    },
+    "to": {
+     "zh": "换成很多买家和卖家，空当就缩成一个价。那里拖动价格线找到它。",
+     "en": "With many buyers and sellers, the gap shrinks to a single price. There, drag the price line to find it."
+    }
+   }
+  },
+  {
+   "edge": "game-theory:nash-bargaining-solution",
+   "show": "contrast",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "这里各出各的招。那里问另一件事：两个人合作得了 100，怎样分才算合理。",
+     "en": "Here, each side plays its own moves. There, the question is different: if two people together gain 100, how should it be split fairly?"
+    },
+    "to": {
+     "zh": "名字都有纳什，问的却不同。那里先把两个人的得失写进一张表。",
+     "en": "Both carry Nash’s name, yet ask different questions. There, first write each person’s gains and losses into one table."
+    }
+   }
+  },
+  {
+   "edge": "anchoring-adjustment:first-offer-effect",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "锚搬上谈判桌：那里先说的数占六成，可开得太高，成交的机会就掉下去。",
+     "en": "The anchor moves to the table. There, the number said first carries 60% of the weight, but opening too high lowers the chance of a deal."
+    },
+    "to": {
+     "zh": "先听到的数为什么会拖住人？那里一个动过手脚的轮盘，把答案拖走 20 个百分点。",
+     "en": "Why does the first number heard hold people back? There, a rigged wheel pulls the answers away by 20 percentage points."
+    }
+   }
+  },
+  {
+   "edge": "lagrange-multiplier-shadow-price:integrative-logrolling",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "两个人的取舍也有这条边：那里逐项折中是 50 比 50，换一换变成 72 比 68。",
+     "en": "Two people’s trade-offs have this edge too. There, splitting each item down the middle gives 50 and 50; swapping gives 72 and 68."
+    },
+    "to": {
+     "zh": "到了边上，多一点这个就少一点那个。那里看预算线和产量线怎样刚好碰上。",
+     "en": "At the edge, more of one means less of the other. There, see how the budget line and the output line just touch."
+    }
+   }
+  },
+  {
+   "edge": "auctions:bargaining-private-information",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "两个人讲价也会压价：那里两边都藏底线，有得谈的买卖也会谈崩。",
+     "en": "Two people haggling can also squeeze each other. There, both sides hide their floors, and deals that could be struck fall apart."
+    },
+    "to": {
+     "zh": "拍卖里也有人压价。那里比一比：压价和说真话，卖家各收多少。",
+     "en": "Auctions also see bids pushed down. There, compare how much the seller collects from bidding low and from telling the truth."
+    }
+   }
+  },
+  {
+   "edge": "lemons-market:bargaining-private-information",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "那里藏的不是货的毛病，是自己的底线：一个说最多 50，一个说最少 75，都没说真话。",
+     "en": "There, what is hidden is not a flaw in the goods but one’s own floor: one says at most 50, the other at least 75; neither tells the truth."
+    },
+    "to": {
+     "zh": "藏着的要是货的毛病呢？那里好车的车主一个个退出市场。",
+     "en": "What if the hidden thing is a flaw in the goods? There, owners of good cars leave the market one by one."
+    }
+   }
+  },
+  {
+   "edge": "prisoners-dilemma:bargaining-private-information",
+   "show": "contrast",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "有点像，但藏多少要看对方藏多少。那里两个人各压一点价，好买卖就没了。",
+     "en": "Somewhat similar, but how much to hide depends on the other side. There, each pushes the price down a little, and the good deal is gone."
+    },
+    "to": {
+     "zh": "各自打算最好，合起来更差。那里看下一轮还会见面时，合作怎样变得划算。",
+     "en": "Each acting for the best makes things worse together. There, see how cooperation becomes worthwhile when the two expect to meet again."
+    }
+   }
+  },
+  {
+   "edge": "overjustification-crowding-out:peter-principle",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "升职也是奖励。那里卖得最好的人升上去，下属的销售额反而低 6.1%。",
+     "en": "Promotion is also a reward. There, the best seller is promoted, yet the sales of their subordinates fall 6.1%."
+    },
+    "to": {
+     "zh": "拿升职当奖励管用吗？那里看奖励发的时候和停了以后，人各会怎样。",
+     "en": "Does using promotion as a reward work? There, see how people behave while rewards are given and after they stop."
+    }
+   }
+  },
+  {
+   "edge": "regression-to-the-mean:peter-principle",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "第一名带着运气",
+     "en": "The top scorer had some luck"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "提拔第一名，也会挑到运气。那里还多一层：卖得好和带人好是两回事。",
+     "en": "Promoting the top performer also picks up some luck. There, another layer: selling well and leading people well are two different things."
+    },
+    "to": {
+     "zh": "业绩最好的人里有一部分是运气。那里 500 个学生考两次，看第一批怎样退回来。",
+     "en": "Part of the best performance is luck. There, 500 students sit a test twice, and you see how the first group falls back."
+    }
+   }
+  },
+  {
+   "edge": "attribution-frontier:performance-appraisal-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "教什么就学什么",
+     "en": "Learns what it is taught"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "给人打分的 AI 也看老师：那里它照主管的旧评分学，连偏见也会学走。",
+     "en": "An AI that scores people also learns from its teachers. There, it learns from managers’ old ratings, and even their biases come along."
+    },
+    "to": {
+     "zh": "给它看什么，它就学什么。那里换一批反例，鉴画的 AI 认仿品就强多了。",
+     "en": "Show it what you like and it learns that. There, with a new batch of counterexamples, the picture-authenticating AI spots fakes much better."
+    }
+   }
+  },
+  {
+   "edge": "confirmation-bias:halo-effect",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "先有总印象，再给每一项打分：那里讲话清楚的同事，计划能力也得了高分。",
+     "en": "First comes an overall impression, then each item is scored. There, a colleague who speaks clearly also gets high marks for planning."
+    },
+    "to": {
+     "zh": "先有结论，就只问会得到“对”的题。那里用三个数的游戏，让你亲手碰到它。",
+     "en": "With a conclusion in mind, you only ask questions that will say “yes”. There, a three-number game lets you run into it yourself."
+    }
+   }
+  },
+  {
+   "edge": "regression-correlation:interrater-reliability-ratings",
+   "show": "first",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "r 等于 0.52 是什么感觉？那里用两位主管给同一人打的分来说明。",
+     "en": "What does r = 0.52 feel like? There, scores that two managers gave the same person are used to explain it."
+    },
+    "to": {
+     "zh": "0.52 这个数怎么来？那里把一团点弄散，看代表整齐程度的 r 怎样变小。",
+     "en": "How does the number 0.52 come about? There, scatter a cloud of points and see how r, the measure of how neatly the points line up, shrinks."
+    }
+   }
+  },
+  {
+   "edge": "goodharts-law:forced-distribution-ranking",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里的主管按名额交人：十人小组里，约三分之一本来没有最差一成的人。",
+     "en": "There, managers fill quotas: in a team of ten, about one-third would have no one who truly belongs in the bottom 10%."
+    },
+    "to": {
+     "zh": "排在末尾就受罚，人会去学什么？那里的客服学会了没解决就关单。",
+     "en": "Those at the bottom are punished; what do people learn to do? There, customer service agents learned to close tickets without solving them."
+    }
+   }
+  },
+  {
+   "edge": "fat-tails-levy-stable:performance-bell-or-long-tail",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "尾巴太肥不变钟形",
+     "en": "Too fat a tail is not bell-shaped"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "本事一样，运气也能造出长尾：那里前 5% 的人拿走一大块产出。",
+     "en": "With equal skill, luck can still create a long tail. There, the top 5% take a large share of the output."
+    },
+    "to": {
+     "zh": "次数多了会变钟形，尾巴太肥就不灵。那里用股市每天的涨跌来查。",
+     "en": "With enough trials it becomes bell-shaped, but a fat tail breaks that rule. There, daily stock market moves are used to check it."
+    }
+   }
+  },
+  {
+   "edge": "forecast-cone-meaning:reference-class-forecasting",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "用旧误差画范围",
+     "en": "Use old errors to draw a range"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "工期也能这样画范围：那里拿旧项目“实际除以计划”，取一个罩得住八成的倍数。",
+     "en": "Schedules can get a range this way too. There, old projects’ “actual divided by planned” gives a multiplier that covers 80%."
+    },
+    "to": {
+     "zh": "台风也这样报：那里按过去五年的误差画圆，让三分之二落在里面。",
+     "en": "Typhoon forecasts are reported this way too. There, a circle drawn from five years of errors holds two-thirds of outcomes."
+    }
+   }
+  },
+  {
+   "edge": "overconfidence-calibration:project-forecasting-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "八成要真有八成",
+     "en": "80% must truly be 80%"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电脑估工期也要这样考：那里问它说有八成把握时，是不是真的做到八成。",
+     "en": "A computer’s schedule estimates must be tested this way too. There, when it says it is 80% sure, is it really right 80% of the time?"
+    },
+    "to": {
+     "zh": "说八成就该中八成。那里十道题，写下你有九成把握的范围，再来对答案。",
+     "en": "Say 80% and be right 80% of the time. There, for ten questions, write down a range you are 90% sure of, then check the answers."
+    }
+   }
+  },
+  {
+   "edge": "overconfidence-calibration:planning-fallacy",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "把握和事实差多远？那里学生平均有 74% 的把握，按时做完的作业只有 37%。",
+     "en": "How far apart are confidence and fact? There, students were on average 74% confident, yet only 37% finished their homework on time."
+    },
+    "to": {
+     "zh": "不只估得早，还太有把握。那里十道题，测测你的九成把握有几成。",
+     "en": "Not only estimating early, but also too sure. There, ten questions test how much your 90% confidence is really worth."
+    }
+   }
+  },
+  {
+   "edge": "poisson-process:work-handoff-queues",
+   "show": "first",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "活也是随机来的，挤在一起就要排队。那里手只忙八成，一天的活也要等五天。",
+     "en": "Work also arrives at random, and bunches up into queues. There, workers are only 80% busy, yet a day’s work still waits five days."
+    },
+    "to": {
+     "zh": "来活的间隔为什么有长有短？那里量每两次之间的空当，最短的反而最常见。",
+     "en": "Why are gaps between arrivals long and short? There, each gap between two arrivals is measured; the shortest gaps are the most common."
+    }
+   }
+  },
+  {
+   "edge": "fat-tails-levy-stable:cost-overrun-long-tail",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "工程超支也有这种尾巴：那里一笔 1,500 美元的小活，最后花了 42.5 万。",
+     "en": "Overruns in engineering also have this kind of tail. There, a small 1,500-dollar job ended up costing 425,000."
+    },
+    "to": {
+     "zh": "少数几个就能拉动平均，这种尾巴有多怪？那里用股市的大涨大跌来看。",
+     "en": "A few cases can pull the average, so how strange is this tail? There, stock market big rises and falls are used to look at it."
+    }
+   }
+  },
+  {
+   "edge": "work-in-progress-juggling:brooks-law",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "越忙越要少开头",
+     "en": "The busier, the fewer starts"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "加几个人会快吗？那里新人要老手教，剩 100 人天的活，加人反而更晚。",
+     "en": "Will adding people speed things up? There, newcomers need veterans to teach them; with 100 person-days left, adding people makes it later."
+    },
+    "to": {
+     "zh": "不加人，先少同时做几件。那里三件事轮着做，件件都晚。",
+     "en": "Without adding people, first do fewer things at once. There, three jobs taken in turn are all late."
+    }
+   }
+  },
+  {
+   "edge": "fibonacci-ratio-limit:aperiodic-monotile",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "黄金比藏在砖里",
+     "en": "The golden ratio hides in tiles"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "黄金比也藏在地砖里：那里的“帽子”铺满平面，镜像砖的比例就由它算出。",
+     "en": "The golden ratio also hides in floor tiles: the “hat” there covers the plane, and the share of mirrored tiles is worked out from it."
+    },
+    "to": {
+     "zh": "φ 为什么总冒出来？那里从 29 和 4 开始一直加，相邻两数的比也走向它。",
+     "en": "Why does φ keep appearing? There, start with 29 and 4 and keep adding; the ratio of neighbouring numbers also heads toward it."
+    }
+   }
+  },
+  {
+   "edge": "pentagon-tilings:philosophy-of-math-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "机器查过算知道吗",
+     "en": "Did machine checking count as knowing?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "五边形的名单靠电脑查到了底。那里问：机器查过、没人看懂，算不算知道？",
+     "en": "The list of pentagons was checked to the end by computer. There, the question: if no one understood the machine’s check, is it known?"
+    },
+    "to": {
+     "zh": "地砖也有一份电脑证明：那里查完 371 组条件，能铺满的凸五边形只有 15 个家族。",
+     "en": "Tiling also has a computer proof. There, after checking 371 sets of conditions, only 15 families of convex pentagons tile the plane."
+    }
+   }
+  },
+  {
+   "edge": "falsifiability:quasicrystals-girih",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "一次观察改定义",
+     "en": "One observation changes the definition"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "“晶体一定重复”也被一次观察难住过：那里有人在电子显微镜下数出十个亮点。",
+     "en": "“Crystals must repeat” was once stumped by one observation. There, someone counted ten bright spots under an electron microscope."
+    },
+    "to": {
+     "zh": "一次观察能推翻多大的说法？那里看说得越具体的话，越容易被查出错。",
+     "en": "How big a claim can one observation overturn? There, the more specific the claim, the easier it is to show it wrong."
+    }
+   }
+  },
+  {
+   "edge": "tessellation-angle-condition:rigid-map-fold",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "铺满的格子还能折起来：那里捏住对角一拉，整张地图全开。",
+     "en": "Tiled grids can also be folded. There, pinch the corners on a diagonal and pull, and the whole map opens."
+    },
+    "to": {
+     "zh": "格子为什么不留缝？那里绕着一个点把角加起来，正好一整圈。",
+     "en": "Why do the tiles leave no gaps? There, the angles around one point are added up, and they make exactly one full turn."
+    }
+   }
+  },
+  {
+   "edge": "polygon-angles:flat-fold-vertex-conditions",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里把压平的纸剪断来看，断面也是多边形，于是算出山折谷折总差两条。",
+     "en": "There, flattened paper is cut to look at the cross-section; it is also a polygon, so mountain and valley folds differ by exactly two."
+    },
+    "to": {
+     "zh": "(n − 2) × 180° 从哪来？那里一刀刀把多边形切成三角形。",
+     "en": "Where does (n − 2) × 180° come from? There, the polygon is cut into triangles, one cut at a time."
+    }
+   }
+  },
+  {
+   "edge": "halting-problem:origami-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "折纸也碰上这堵墙：那里在无限大的纸上折，能模拟任何计算。",
+     "en": "Folding paper runs into this wall too. There, folding on an infinitely large sheet can simulate any computation."
+    },
+    "to": {
+     "zh": "为什么有的题没有程序能答？那里造一个专门唱反调的程序来证明。",
+     "en": "Why do some questions have no program that can answer them? There, a program built to defy any such program is used to prove it."
+    }
+   }
+  },
+  {
+   "edge": "tokens-bpe:language-statistics-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "切块对各种语言公平吗？那里同样的内容，切出的块数最多差 15 倍。",
+     "en": "Is splitting into pieces fair across languages? There, for the same content, the number of pieces can differ by up to 15 times."
+    },
+    "to": {
+     "zh": "词元是怎么切出来的？那里一次次把最常挨着的两块并成一块。",
+     "en": "How are tokens cut out? There, the two pieces that most often sit together are merged into one, again and again."
+    }
+   }
+  },
+  {
+   "edge": "zipf-law:tokens-bpe",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "罕见词多得记不完，怎么办？那里把词拆成常用的小块。",
+     "en": "Rare words are too many to memorise; what to do? There, words are split into common little pieces."
+    },
+    "to": {
+     "zh": "为什么有的块天天见，有的难得一见？那里把一本书的词按次数排名。",
+     "en": "Why do some pieces appear every day and others rarely? There, the words of a book are ranked by how often they occur."
+    }
+   }
+  },
+  {
+   "edge": "source-coding-huffman-arithmetic:word-length-efficient-coding",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "语言也爱给常用的短：那里最常用的词都很短，可离最省的写法还很远。",
+     "en": "Languages also like to keep common things short. There, the most common words are very short, yet still far from the most efficient coding."
+    },
+    "to": {
+     "zh": "短的留给常用的，最省能省到哪？那里用 0 和 1 一步步合并出最短编码。",
+     "en": "Short codes for common words: how much can be saved at best? There, 0s and 1s are merged step by step into the shortest code."
+    }
+   }
+  },
+  {
+   "edge": "language-redundancy-entropy-rate:unicity-distance-decipherment",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "猜得出的部分，正是破译的线索：那里算出，约 30 个字母就只剩一种读法。",
+     "en": "The guessable part is exactly what lets a code be broken. The sum there: about 30 letters leave only one reading."
+    },
+    "to": {
+     "zh": "为什么英文每个字母只值约 1 比特？那里删掉四分之一的字母，看能补回多少。",
+     "en": "Why is each English letter worth only about 1 bit? There, a quarter of the letters are removed, to see how much can be restored."
+    }
+   }
+  },
+  {
+   "edge": "noisy-channel-coding-theorem:language-redundancy-entropy-rate",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "天生的和设计的",
+     "en": "Natural and designed redundancy"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "语言天生就有多余：那里删掉元音，英文句子还读得懂。",
+     "en": "Language is naturally redundant. There, with the vowels removed, English sentences can still be read."
+    },
+    "to": {
+     "zh": "多余的部分能抗噪声。那里看工程师有意加上去的，能把错误压到多小。",
+     "en": "Redundancy can resist noise. There, see how far errors can be pushed down by redundancy that engineers add on purpose."
+    }
+   }
+  },
+  {
+   "edge": "preferential-attachment-hubs:zipf-explanations",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "写文章也会富者愈富：那里用得越多的旧词，越容易再被用到。",
+     "en": "Writing also favours the rich-get-richer. There, the older words used most are more likely to be used again."
+    },
+    "to": {
+     "zh": "用过的更常被用，网络里也有：那里新来的爱连朋友多的，长出了枢纽。",
+     "en": "Things used more get used more, and networks have it too. There, newcomers prefer to link to those with many friends, and hubs grow."
+    }
+   }
+  },
+  {
+   "edge": "euclidean-algorithm:sexagesimal-system",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "60 的因数多",
+     "en": "60 has many divisors"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "60 拆开有很多因数，好分。可那里的古人没有留下为什么选它的说明。",
+     "en": "60 has many divisors, so it is easy to split. Yet there, the ancients left no note of why they chose it."
+    },
+    "to": {
+     "zh": "60 为什么好分？那里把一个数拆成质数，数出它有几个因数。",
+     "en": "Why is 60 easy to divide? There, a number is broken into primes, and its divisors are counted."
+    }
+   }
+  },
+  {
+   "edge": "latitude-longitude:sexagesimal-system",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一度为什么分成 60 分？那里的泥板上，五千多年前就 10 和 6 轮着进位。",
+     "en": "Why is a degree split into 60 minutes? There, clay tablets more than 5,000 years old already alternate carries between 10 and 6."
+    },
+    "to": {
+     "zh": "60 还留在地图上：那里纬度 1 分约 1.85 千米，正是 1 海里的来历。",
+     "en": "60 still survives on maps. There, one minute of latitude is about 1.85 km, the origin of the 1 nautical mile."
+    }
+   }
+  },
+  {
+   "edge": "seasons-orbit:seasonal-hours",
+   "show": "first",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "夏天白天长，古人就让一小时也变长。那里看伦敦的夏天和冬天差多少。",
+     "en": "Summer days are long, so people let an hour grow longer too. There, see how much London’s summer and winter differ."
+    },
+    "to": {
+     "zh": "白天为什么有长有短？那里播放一年，看北京的白天怎样变，赤道却总是 12 小时。",
+     "en": "Why are days long and short? There, play through a year and see how Beijing’s days change, while the equator is always 12 hours."
+    }
+   }
+  },
+  {
+   "edge": "twenty-four-solar-terms:chinese-shichen-ke",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "一圈分 24 份正好。一天却没这么顺：那里 100 刻分给 12 时辰，总剩 4 刻。",
+     "en": "A circle divides neatly into 24 parts. A day is not so neat: there, 100 ke are shared among 12 shichen, leaving 4 ke over."
+    },
+    "to": {
+     "zh": "太阳走的一圈，分起来正好。那里每 15 度立一个刻度，就是一个节气。",
+     "en": "The sun’s circle divides neatly. There, a mark every 15 degrees makes one solar term."
+    }
+   }
+  },
+  {
+   "edge": "lock-in-switching-costs:decimal-time-1793",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "旧习惯换不掉",
+     "en": "Old habits are hard to change"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "钟也换不掉：那里法国强制一天 10 小时，只撑了半年多。",
+     "en": "Clocks are hard to change too. There, France forced a 10-hour day, but it lasted only a little over half a year."
+    },
+    "to": {
+     "zh": "大家都用着旧的，更好的也难换。那里看两个标准赛跑，怎样一边倒。",
+     "en": "When everyone uses the old one, a better one is hard to adopt. There, watch two standards race and how it tips to one side."
+    }
+   }
+  },
+  {
+   "edge": "radiocarbon-exchange-clock:history-of-zero",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "测的是树皮，不是字：那里一份写着 0 的手稿，年代就这样改过一次。",
+     "en": "It measures the bark, not the writing. There, a manuscript containing a 0 had its date revised this way once."
+    },
+    "to": {
+     "zh": "碳 14 为什么只能说树皮多老？那里把它比作关掉龙头的水槽。",
+     "en": "Why can carbon-14 only say how old the bark is? There, it is likened to a sink after the tap has been turned off."
+    }
+   }
+  },
+  {
+   "edge": "gps-pseudorange-clock-bias:time-division-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "定位要靠准钟",
+     "en": "Positioning needs accurate clocks"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "钟差一微秒，位置就差三百米。那里看“一秒”本身是由什么定的。",
+     "en": "A clock error of one microsecond means a position error of 300 metres. There, see what the second itself is defined by."
+    },
+    "to": {
+     "zh": "秒要这么准做什么？那里手机的钟快一点，三个圆就交不到一处。",
+     "en": "Why be this precise about seconds? There, if a phone’s clock runs a little fast, the three circles fail to meet at one point."
+    }
+   }
+  },
+  {
+   "edge": "calendar-frontier:time-division-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "2027 年起钟不再插闰秒等地球。那里看这一秒本身是由什么定的。",
+     "en": "From 2027, clocks no longer insert leap seconds to wait for Earth. There, see what this second itself is defined by."
+    },
+    "to": {
+     "zh": "钟不等地球了，日历呢？那里有三次新月离半夜不到两分钟，日期可能差一天。",
+     "en": "Clocks stop waiting for Earth; what about calendars? There, three new moons fall within two minutes of midnight, so a date may be off a day."
+    }
+   }
+  },
+  {
+   "edge": "comparative-method:decipherment-grid-method",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "靠规律倒推读音",
+     "en": "Work back sounds from patterns"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "不知道读音也能找规律：那里只看词尾怎样变，就把符号排进了格子。",
+     "en": "Patterns can be found without knowing the sounds. There, only how word endings change is looked at, and the signs go into a grid."
+    },
+    "to": {
+     "zh": "规律能带出没人听过的音。那里用三种方言，倒推出一个字的老读音。",
+     "en": "Patterns can reveal sounds no one has heard. There, three dialects are used to work back an old reading of one character."
+    }
+   }
+  },
+  {
+   "edge": "hypothesis-testing:undeciphered-scripts",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "印度河的符号是文字吗？那里的检验量出了规律，却分不清是不是语言。",
+     "en": "Are the Indus signs writing? There, the test measured the patterns, but could not tell whether they are a language."
+    },
+    "to": {
+     "zh": "“不像碰巧”怎么量？那里抛 20 次硬币，看 15 次正面算不算反常。",
+     "en": "How is “not like chance” measured? There, a coin is tossed 20 times, and you see whether 15 heads counts as unusual."
+    }
+   }
+  },
+  {
+   "edge": "decipherment-frontier:animal-communication-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "会猜不等于懂",
+     "en": "Guessing is not understanding"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "动物的叫声呢？那里 AI 会猜下一声，却说不出意思。",
+     "en": "What about animal calls? There, AI can guess the next call, but cannot say what it means."
+    },
+    "to": {
+     "zh": "人的古文字，机器也没独自读懂过。那里看它在有答案的考试里对了多少。",
+     "en": "Machines have never on their own read human ancient scripts either. There, see how many it got right on a test with known answers."
+    }
+   }
+  }
+ ]
+}

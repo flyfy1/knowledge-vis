@@ -1,0 +1,2333 @@
+{
+ "schema": 1,
+ "package": "people-2",
+ "links": [
+  {
+   "edge": "expected-value:pascals-wager",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "帕斯卡把“信不信上帝”写成四格表，接着也这样算：结果乘机会，再加起来。",
+     "en": "Pascal wrote “believe in God or not” as a four-cell table, then computed the same way: outcome times chance, added up."
+    },
+    "to": {
+     "zh": "下注只要有一点代价，就得把机会也算进去。结果乘机会再相加，那里用一杆秤演示。",
+     "en": "Any cost of betting means the chance must be counted. Outcome times chance, summed. There, a balance scale demonstrates it."
+    }
+   }
+  },
+  {
+   "edge": "game-theory:pascals-wager",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "用表格做选择",
+     "en": "Choose with a table"
+    }
+   },
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "对手也可以是“世界”：上帝存在，或者不存在。那里也在找一行，遇上哪种都不吃亏。",
+     "en": "The opponent can be “the world”: God exists or does not. There, too, look for a row that is safe whichever happens."
+    },
+    "to": {
+     "zh": "两个人较量也写成这样的格子。有一行不管对手怎么出都更好，就不必猜对手。",
+     "en": "Two-person contests are also grids like this. A row better whatever the rival plays means no need to guess."
+    }
+   }
+  },
+  {
+   "edge": "infinite-expected-value:supertask",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "把无穷当真来算",
+     "en": "Treat infinity as real"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "无穷多步没有最后一步，还能算做完吗？那里也在问，平常的道理到了无穷还管不管用。",
+     "en": "Infinitely many steps have no last one: can they be finished? There, the question is whether ordinary rules still hold at infinity."
+    },
+    "to": {
+     "zh": "无穷大砍掉一半，还是无穷大。所以在那里，抛硬币决定信不信，也拿满分。",
+     "en": "Halve infinity, and it is still infinity. So there, a coin toss decides whether to believe, and still scores full marks."
+    }
+   }
+  },
+  {
+   "edge": "many-gods-objection:bland-indifference",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "没线索时怎样分",
+     "en": "How to split with no clues"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "几种说法没有线索可挑，该平均分给它们信心吗？那里争的正是这一步。",
+     "en": "Several claims offer no clue to choose between, so should confidence be shared equally? There, this very step is in dispute."
+    },
+    "to": {
+     "zh": "几种宗教都许诺无穷的奖赏，那张表给每种都打满分。只看表，也不知道该押哪个。",
+     "en": "Several religions promise infinite rewards, and the table gives each full marks. The table alone cannot say which to back."
+    }
+   }
+  },
+  {
+   "edge": "counting-religious-affiliation:many-gods-objection",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "列出可押的宗教",
+     "en": "List the faiths one could back"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "如果好几种宗教都说信了有无穷的好处，该押哪个？那里的表格给不出答案。",
+     "en": "If several religions all promise infinite benefit, which to back? There, the table cannot answer."
+    },
+    "to": {
+     "zh": "世上有哪些宗教，各有多少人？那里会看到，换个问法，人数能差好几倍。",
+     "en": "Which religions exist, and how many follow each? There, asked another way, the head counts can differ several-fold."
+    }
+   }
+  },
+  {
+   "edge": "climate-tail-risk-pricing:wager-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "掂量极小的机会",
+     "en": "Weighing tiny chances"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "机会极小、后果极大的事要不要当真？那里有人证明，怎么打分都要吞下一个怪结论。",
+     "en": "Should tiny chances of huge harm be taken seriously? There, someone proves that any way of scoring swallows an odd conclusion."
+    },
+    "to": {
+     "zh": "这不只是哲学题。升温特别高的机会很小，损失却极大，那里看它怎样左右整笔账。",
+     "en": "This is not only a puzzle. Very high warming is unlikely, but its loss is huge. There, see how it shapes the whole bill."
+    }
+   }
+  },
+  {
+   "edge": "paradox-resolution-cost:wager-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "比较解法的代价",
+     "en": "Compare the price of each fix"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也没有免费的解法：鲁莽、胆怯、前后不一贯，三样里至少要接受一样。",
+     "en": "There, no fix is free: one must accept at least one of recklessness, timidity, or inconsistency."
+    },
+    "to": {
+     "zh": "每种解法都要放弃一句原来觉得对的话。怎么比较哪种更贵？那里列了四个问题。",
+     "en": "Each fix gives up a claim once held to be right. How to compare which costs more? There, four questions are listed."
+    }
+   }
+  },
+  {
+   "edge": "motivated-reasoning:belief-at-will",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "心里偏向一边，打分就会偏。可是有人出一千块，请你真心相信天空是绿的，你做不到。",
+     "en": "A leaning mind scores unevenly. But if someone offered you a thousand to truly believe the sky is green, you could not."
+    },
+    "to": {
+     "zh": "不能说信就信，却会不知不觉偏心：同样的研究，合自己立场的，人会打更高的分。",
+     "en": "You cannot believe at will, but bias creeps in unnoticed: the same study scores higher when it suits your side."
+    }
+   }
+  },
+  {
+   "edge": "habit-formation-time:belief-at-will",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "靠重复改变自己",
+     "en": "Change yourself through repetition"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "帕斯卡劝人先照着信的样子去做，做久了自然会信。他靠的也是重复。",
+     "en": "Pascal urged people to act as if they believed, so belief would follow. He also relied on repetition."
+    },
+    "to": {
+     "zh": "反复做一件事，多久才会变成自动的？那里有人量过，中位数是 66 天。",
+     "en": "How long until repeating an action becomes automatic? There, someone measured it: the median is 66 days."
+    }
+   }
+  },
+  {
+   "edge": "bayes:pascals-mugging",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "许诺越大，越不像真的：好处加十倍，你该少信几分？那里的劫匪钻了这个空子。",
+     "en": "The bigger the promise, the less real it seems. If the reward grows tenfold, how far should belief drop? There, a mugger exploits this."
+    },
+    "to": {
+     "zh": "很少见的事，有人报警也未必是真的。那里数一千封邮件，报警的大多是误报。",
+     "en": "Rare events may be false even when someone raises the alarm. There, among a thousand emails, most alarms are false alarms."
+    }
+   }
+  },
+  {
+   "edge": "ethical-frameworks:means-side-effect-distinction",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "不愿搬的人，能为了大家强行搬走吗？那里也有这条线：不能只把人当工具。",
+     "en": "Can people who refuse to move be forced out for the group? There is a line here too: never treat people merely as tools."
+    },
+    "to": {
+     "zh": "把“不许违背本人意愿”当成不能越过的线，防洪方案会怎样变？那里可以开关它。",
+     "en": "If “no overriding a person’s will” becomes an uncrossable line, how does a flood plan change? There, you can switch it on and off."
+    }
+   }
+  },
+  {
+   "edge": "bystander-diffusion-responsibility:means-side-effect-distinction",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "该不该和会不会",
+     "en": "Should and would"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "没伸手帮忙，和亲手害人，一样坏吗？那里有人认为，“不伤害”比“去帮助”更严格。",
+     "en": "Is failing to help as bad as actively harming? There, some hold that “do no harm” is stricter than “go and help.”"
+    },
+    "to": {
+     "zh": "该帮却没帮，未必是心狠。那里的实验发现，觉得还有别人在，每个人都更不动。",
+     "en": "Failing to help is not necessarily cruelty. There, experiments found that when others seem present, each person holds back more."
+    }
+   }
+  },
+  {
+   "edge": "moral-intuition-surveys:consonance-culture",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "分开天生和学来",
+     "en": "Separating innate from learned"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "音乐里也有这样的调查：不爱粗糙的声音，各地相近；爱不爱和谐的和弦，各地不同。",
+     "en": "Music has surveys like this too: a dislike of rough sounds is similar across places; liking harmonious chords differs by place."
+    },
+    "to": {
+     "zh": "道德题也拿到各地去问过。亲手用力推人更难接受，45 个国家里都看到了。",
+     "en": "Moral questions were asked in many places too. Pushing someone by hand is harder to accept, seen in all 45 countries."
+    }
+   }
+  },
+  {
+   "edge": "hypothetical-bias:thought-experiment-method",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "检验嘴上的回答",
+     "en": "Check spoken answers"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "道德题也有这个毛病。那里先让人做纸面难题，再把他们请到两个笼子前真的选。",
+     "en": "Moral questions share this flaw. There, people first answer paper puzzles, then are brought before two cages to choose for real."
+    },
+    "to": {
+     "zh": "说会买的人，付钱时常常不买。“说的”和“真付的”差多少，那里有研究量过。",
+     "en": "Many who say they would buy do not pay. There, a study measured the gap between what people said and what they really paid."
+    }
+   }
+  },
+  {
+   "edge": "thought-experiment-method:chinese-room",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "用故事试直觉",
+     "en": "Test intuition with a story"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也编了一个故事：不懂中文的人照规则书递纸条，门外的人却以为他懂。",
+     "en": "A story was made up there too: a man who knows no Chinese passes notes by rulebook, while outsiders think he understands."
+    },
+    "to": {
+     "zh": "编个故事来试直觉，靠得住吗？那里列出几条批评，还有人把故事搬进了实验室。",
+     "en": "Is testing intuition with a story reliable? There, criticisms are listed, and the story has even been moved into a lab."
+    }
+   }
+  },
+  {
+   "edge": "ethical-frameworks:act-rule-consequentialism",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "只看总数最小，就该选它吗？那里的小镇算给你看：一次划算，变成规则就未必。",
+     "en": "If the total is smallest, should one pick it? There, a small town shows it: a choice that pays once may not pay as a rule."
+    },
+    "to": {
+     "zh": "把每户的负担加起来比大小，防洪也能这样选。那里拖动被淹的机会，赢家会换。",
+     "en": "Sum each household’s burden and compare: flood plans can be chosen so too. There, drag the flood chance and watch the winner change."
+    }
+   }
+  },
+  {
+   "edge": "veil-of-ignorance:act-rule-consequentialism",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "也可以不蒙眼睛，直接把每个人的好处加起来比。那里看这样做会撞上什么难题。",
+     "en": "Or skip the blindfold, and simply add up each person’s gains and compare. There, see what problems this runs into."
+    },
+    "to": {
+     "zh": "要是选规则时不知道自己会是谁，你看重总数，还是怕落在最底下？那里抽签试试。",
+     "en": "Choosing rules without knowing who you will be: do you weigh the total, or fear the bottom? There, draw lots to try."
+    }
+   }
+  },
+  {
+   "edge": "valid-vs-sound-argument:trolley-problem-variants",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "那里每条规则都撞上一个难办的故事。结论不能接受，就得回头去改规则。",
+     "en": "There, every rule runs into a hard case. If a conclusion cannot be accepted, one must go back and change the rule."
+    },
+    "to": {
+     "zh": "推理没错，结论却不能接受，就得收回某条前提。那里讲为什么躲不掉。",
+     "en": "The reasoning is sound, but if the conclusion cannot be accepted, one premise must go. There, see why there is no escape."
+    }
+   }
+  },
+  {
+   "edge": "ethics-of-machines-frontier:machine-consciousness-question",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "守规矩不等于有感受",
+     "en": "Obeying rules is not feeling"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "机器照规则避让，不等于它有感受。有没有感受该看什么，那里讲各种标准为何打架。",
+     "en": "A machine that yields by rule does not thereby feel. What to look for is there, along with why the standards clash."
+    },
+    "to": {
+     "zh": "不管机器有没有感受，它开车上路都得有规则。这规则由谁来定，那里讲到了 2026 年。",
+     "en": "Whether or not machines feel, a self-driving car needs traffic rules. Who sets them is covered there, as of 2026."
+    }
+   }
+  },
+  {
+   "edge": "momentum-collision:piano-hammer-action",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "解释琴槌的敲击",
+     "en": "Explain the hammer strike"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "琴槌敲弦也是这样：碰得越短，撞得越尖，琴声就越亮。最高音区碰弦不到千分之一秒。",
+     "en": "A piano hammer works the same way: shorter contact, sharper hit, brighter sound. At the top, contact lasts under 1/1000 second."
+    },
+    "to": {
+     "zh": "同样要停下来，时间越短，受的力越大。那里用一枚蛋落在硬地和软垫上来算。",
+     "en": "Stopping takes time, and the shorter it is, the larger the force. There, an egg landing on hard ground and on a cushion shows it."
+    }
+   }
+  },
+  {
+   "edge": "piano-hammer-action:timbre-moves-consonance",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "泛音不全是整数倍",
+     "en": "Overtones not exact multiples"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "钢琴的分音比整数倍略高一点。要是把泛音再拉开些，好听的音程也会跟着搬家。",
+     "en": "A piano’s overtones run a bit above whole multiples. Stretch them further, and the pleasant intervals move too."
+    },
+    "to": {
+     "zh": "弦的泛音真是整数倍吗？钢琴的钢丝有点硬，第四个是 4.012 倍，那里讲为什么。",
+     "en": "Are string overtones exactly whole multiples? A piano wire is a bit stiff: the fourth sits at 4.012 times, and there the reason is given."
+    }
+   }
+  },
+  {
+   "edge": "standing-wave:flute-air-jet",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "算出管里的音高",
+     "en": "Work out the pitch in a pipe"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "管子里的空气也会这样来回振动。笛子开一个孔，空气柱变短，音就高了。",
+     "en": "In a pipe, air also vibrates back and forth. A flute hole shortens the air column, and the note goes up."
+    },
+    "to": {
+     "zh": "管里的空气有些地方几乎不动，有些地方动得最大。那里拖动位置，把它们找出来。",
+     "en": "In a pipe, some spots barely move, and others move most. There, drag the positions and find them."
+    }
+   }
+  },
+  {
+   "edge": "flute-air-jet:vortex-shedding",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "气流自己打拍子",
+     "en": "The air jet keeps its own beat"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "水流过柱子，也会自己有节奏：左边甩一个漩涡，右边甩一个，没有人打拍子。",
+     "en": "Water flowing past a pole also has its own rhythm: a vortex peels off the left, then the right, with no one keeping time."
+    },
+    "to": {
+     "zh": "笛子吹口的气流也轮流偏向两边，一会儿偏里，一会儿偏外，一秒几百次。",
+     "en": "The flute’s air jet also swings one way then the other, hundreds of times a second."
+    }
+   }
+  },
+  {
+   "edge": "wavelets:attack-transient-recognition",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "抓住声音的开头",
+     "en": "Catch the start of a sound"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "乐器开头的几十毫秒，要紧的是“什么时候来的”。那里看这一小段藏着多少线索。",
+     "en": "The first few tens of milliseconds of a note matter most for when it begins. There, see how much this short stretch reveals."
+    },
+    "to": {
+     "zh": "长长的频谱说不出声音什么时候来。换成短窗口就行，那里看窗口怎样伸缩。",
+     "en": "A long spectrum cannot say when a sound begins. Use a short window instead, and there, see how the window stretches."
+    }
+   }
+  },
+  {
+   "edge": "diffusion-models-forward-process:instrument-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用来生成琴声",
+     "en": "Used to generate violin sounds"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "从雪花一步步走回去，不光能画图。那里有人用它造小提琴声，还能指定技法。",
+     "en": "Walking back from snow, step by step, does more than draw pictures. There, it makes violin sounds and can specify playing technique."
+    },
+    "to": {
+     "zh": "把噪声一步步变回像样的东西，这条路怎么走？那里从墨水散开讲起。",
+     "en": "Turning noise back into something sensible, step by step: how does that road go? There, it starts from ink spreading out."
+    }
+   }
+  },
+  {
+   "edge": "learning-from-examples:instrument-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "教机器学琴声",
+     "en": "Teaching machines instrument sounds"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "例子也能教机器学琴声。那里比三条路：录下来、算物理、让机器学，各成了一半。",
+     "en": "Examples can teach a machine instrument sounds too. Three routes are compared there: record, model the physics, learn. Each got halfway."
+    },
+    "to": {
+     "zh": "不写规则，只给例子，机器怎样学？学没学会又怎么看？那里用认数字来讲。",
+     "en": "Give only examples, with no rules: how does a machine learn, and how is success judged? There, digit recognition explains it."
+    }
+   }
+  },
+  {
+   "edge": "standing-wave:plucked-string-model",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "拨弦的地方要是正好在不动的点上，那个分音就不响。那里比较拨中间和拨边上。",
+     "en": "If a string is plucked exactly at a still point, that overtone is silent. There, plucking the middle is compared with the edge."
+    },
+    "to": {
+     "zh": "弦上有些点从来不动，相邻两个隔多远？那里把两列波加起来找给你看。",
+     "en": "Some points on a string never move. How far apart are two neighbours? There, two waves are added together to show it."
+    }
+   }
+  },
+  {
+   "edge": "harmonics-and-timbre:drum-membrane-modes",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "鼓皮的分音是 1、1.59、2.14 倍，排不成整数，所以鼓只有“咚”，哼不出音高。",
+     "en": "A drumhead’s overtones are 1, 1.59 and 2.14 times, not whole numbers, so a drum gives a thump and no pitch you can hum."
+    },
+    "to": {
+     "zh": "弦的分音整整齐齐，是 2 倍、3 倍、4 倍，耳朵就听成一个音。那里拆开一根弦看。",
+     "en": "A string’s overtones line up neatly, at 2, 3 and 4 times, so the ear hears one note. There, see a string taken apart."
+    }
+   }
+  },
+  {
+   "edge": "sound-vibration:drum-membrane-modes",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "看鼓皮的各种动法",
+     "en": "Ways a drumhead moves"
+    }
+   },
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "真的鼓皮不止一种动法：可以按圈分，也可以按直径分，一敲全都动起来。",
+     "en": "A real drumhead moves in more than one way: split by rings, or by diameters, and every part moves when struck."
+    },
+    "to": {
+     "zh": "鼓皮最简单的动法，是一上一下。那里撒几粒米，敲一下就能看见。",
+     "en": "The simplest way for a drumhead to move is up and down. There, scatter some rice, and one strike makes it visible."
+    }
+   }
+  },
+  {
+   "edge": "edit-change-blindness:twelve-animation-principles",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "人一次注意不了多少东西。动画师早有一条规矩：一次只让人看一件事。",
+     "en": "People can attend to only so much at once. Animators had a rule long ago: show people only one thing at a time."
+    },
+    "to": {
+     "zh": "“一次只让人看一件事”有道理吗？那里的人专门去数剪辑，平均还是漏掉 15.8%。",
+     "en": "Is it sensible to show only one thing at a time? There, people were set to count edits, and still on average 15.8% were missed."
+    }
+   }
+  },
+  {
+   "edge": "axis-of-action:twelve-animation-principles",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "好用的行规",
+     "en": "Rules that work in practice"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "动画师也有十二条这样的规矩：好用，但不是眼睛的定律。那里一条条列出来。",
+     "en": "Animators have twelve such rules: useful, but not laws of the eye. There, they are listed one by one."
+    },
+    "to": {
+     "zh": "电影也有一条“不能越”的线。可是学生听过讲解再去找，也只认出 42% 的越线。",
+     "en": "Film has a line that must not be crossed. Yet even after a lecture, students spotted only 42% of crossings."
+    }
+   }
+  },
+  {
+   "edge": "apparent-motion-flicker:stop-motion-and-other-kinds",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "让静止的东西动",
+     "en": "Make still things move"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "橡皮泥也能这样活过来：摆一下，拍一张，再挪一点。那里一秒常常只摆 12 个姿势。",
+     "en": "Clay can come alive too: move it, shoot a frame, shift again. There, often only 12 poses are made per second."
+    },
+    "to": {
+     "zh": "挪一点拍一张，放出来为什么会动？那里先后亮起两条线，人看见的是一条线在走。",
+     "en": "Why does a shifted frame look like motion? There, two lights come on in turn, and viewers see one line travel."
+    }
+   }
+  },
+  {
+   "edge": "task-displacement-reinstatement:animation-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "看机器接手哪些活",
+     "en": "See which jobs machines take"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "补中间画的活，机器能接多少？那里有个小试验：83 分钟，全手工要 289 分钟。",
+     "en": "How much of the in-between drawing work can machines take? There, a small test: 83 minutes, against 289 minutes by hand alone."
+    },
+    "to": {
+     "zh": "机器抢走一部分活，人的工资会涨还是跌？那里拖动几股力量，看哪边大。",
+     "en": "Does a share of work taken by machines raise or cut human wages? There, drag several forces and see which side is bigger."
+    }
+   }
+  },
+  {
+   "edge": "learning-from-examples:animation-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "让机器补中间画",
+     "en": "Teach machines to fill in"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "从真实录像学来的模型，默认一切合乎物理。动画偏要夸张，那里看它在哪里出错。",
+     "en": "A model learned from real footage assumes physics holds. Animation exaggerates on purpose: there, see where it goes wrong."
+    },
+    "to": {
+     "zh": "机器心里的“对”，是从例子里调出来的。怎么调，又怎么考它，那里从头讲。",
+     "en": "A machine’s sense of “right” is tuned from examples. How it is tuned and how it is tested are set out there from the start."
+    }
+   }
+  },
+  {
+   "edge": "projectile-circular:timing-and-spacing",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "把下落画成动画，相等的时间里要走 1 份、3 份、5 份、7 份。那里让你亲手摆。",
+     "en": "Draw a fall as animation: in equal intervals the ball covers 1, 3, 5, then 7 parts. There, you place them yourself."
+    },
+    "to": {
+     "zh": "越往下，间隔越大，真球也这样吗？那里每隔 0.2 秒给下落的球留一个影子。",
+     "en": "The lower it goes, the wider the gaps. Do real balls do this too? There, a shadow is left every 0.2 seconds for a falling ball."
+    }
+   }
+  },
+  {
+   "edge": "swing-microtiming:timing-and-spacing",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "改间隔就变味道",
+     "en": "Change the gaps, change the feel"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "画画也有这一手：张数不变，只改每张挪多远，看着就是另一个动作。",
+     "en": "Drawing does this too: keep the frame count, change how far each frame moves, and it looks like another action."
+    },
+    "to": {
+     "zh": "音乐里也有这一手：还是两个音，前一个长些，后一个短些，就有了摇摆。",
+     "en": "Music does this too: still two notes, but a longer first and a shorter second gives a swing."
+    }
+   }
+  },
+  {
+   "edge": "overlapping-action:phantom-traffic-jams",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "后一个慢半拍",
+     "en": "The one behind lags a beat"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "公路上也是后一个慢半拍，可是会坏事：一脚轻刹，越往后刹得越重，最后堵死。",
+     "en": "On a road, the one behind lags too, which harms: a light tap of the brake grows harder down the line, until jammed."
+    },
+    "to": {
+     "zh": "后一个总比前一个晚一点，不一定坏事。动画里的尾巴这样画，看着才柔软。",
+     "en": "The one behind always comes a little later, not necessarily harmful. Tails drawn this way in animation look soft."
+    }
+   }
+  },
+  {
+   "edge": "parallel-projection-scroll:continuity-editing",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两种换地方的办法",
+     "en": "Two ways to change place"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电影换地方，是一刀切过去。那里看观众怎样自己把两个画面接起来。",
+     "en": "Film changes place by a straight cut. There, see how viewers join two shots together on their own."
+    },
+    "to": {
+     "zh": "不切也能换地方：《清明上河图》长 528 厘米，展开一段，看完卷起，再展下一段。",
+     "en": "No cut needed: the 528 cm scroll Along the River During the Qingming Festival is unrolled in sections, one after another."
+    }
+   }
+  },
+  {
+   "edge": "consonance-culture:continuity-editing",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "多接触才习惯",
+     "en": "Used to it through practice"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "看懂电影也要学。那里有些成年人几乎没看过电影，熟悉的家务看得懂，别的就难。",
+     "en": "Understanding film must be learned too. There, some adults who rarely watch film follow familiar chores, but not the rest."
+    },
+    "to": {
+     "zh": "好不好听，也和从小听什么有关。那里问了几乎没听过西方音乐的人。",
+     "en": "Whether music sounds good also depends on what you heard growing up. There, people who hardly heard Western music were asked."
+    }
+   }
+  },
+  {
+   "edge": "montage-kuleshov:eliza-effect",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "意思由人补上",
+     "en": "Meaning filled in by the viewer"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "空空的脸会被看出心情，空空的话也会被听出体贴。那里的程序只会照规则改句子。",
+     "en": "Blank faces are read as moods, and blank words heard as kindness. There, programs only rewrite sentences by rules."
+    },
+    "to": {
+     "zh": "意思是听的人自己补的。看电影也这样：同一张没表情的脸，接上坟墓就像在伤心。",
+     "en": "Meaning is filled in by the listener. Films work this way too: the same expressionless face, joined to a grave, looks sad."
+    }
+   }
+  },
+  {
+   "edge": "colour-constancy:montage-kuleshov",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "周围改变看法",
+     "en": "Surroundings change the view"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "同一张脸，接上不同的画面，看出的心情也不同。那里看这个说法重做后还剩多少。",
+     "en": "The same face joined to different scenes gets different moods read. There, see how much of this claim survives redoing."
+    },
+    "to": {
+     "zh": "同一组像素，也会被看成不同的颜色，因为大脑在猜灯光。那里有一条出名的裙子。",
+     "en": "The same pixels can be seen as different colours, because the brain guesses the lighting. There, a famous dress is the example."
+    }
+   }
+  },
+  {
+   "edge": "mean-vs-median-long-tail:average-shot-length",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "问清是哪种平均",
+     "en": "Ask which average it is"
+    }
+   },
+   "at": {
+    "from": "c10"
+   },
+   "say": {
+    "from": {
+     "zh": "“早期有声片平均一个镜头 10.5 秒”，也该问是哪种平均。那里一半的镜头比这短得多。",
+     "en": "“Early sound films averaged 10.5 seconds a shot”: which average was that? There, half the shots are much shorter."
+    },
+    "to": {
+     "zh": "听到一个“平均”，先问是哪一种。那里有六个问题，拿到任何数字都能问一遍。",
+     "en": "When you hear an “average”, first ask which one. There, six questions are listed to ask of any number."
+    }
+   }
+  },
+  {
+   "edge": "average-shot-length:tantrum-duration-distribution",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "拖着一条长尾巴",
+     "en": "A long tail stretches out"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "孩子发脾气的长短也是这个形状：大多几分钟就完，那批记录里最长的有 39.5 分钟。",
+     "en": "Tantrums have this shape too: most end within minutes, and the longest in the records is 39.5 minutes."
+    },
+    "to": {
+     "zh": "电影镜头的长短也拖着一条长尾巴：大多数很短，少数很长的把平均拉高了。",
+     "en": "Film shot lengths also have a long tail: most are short, and a few long ones pull the average up."
+    }
+   }
+  },
+  {
+   "edge": "signal-detection-theory:edit-change-blindness",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "数一数漏掉多少",
+     "en": "Count how many are missed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "看见剪辑就按键：有人看得准，有人只是爱按。那里放一段短片，让你自己数。",
+     "en": "Press a key at each cut: some people see accurately, some just like pressing. There, a short clip lets you count it yourself."
+    },
+    "to": {
+     "zh": "按得多，不等于看得准。怎样把“分得清”和“爱说有”拆成两个数，那里拖着看。",
+     "en": "Pressing more does not mean seeing better. There, drag to split “can tell apart” from “eager to say yes” into two numbers."
+    }
+   }
+  },
+  {
+   "edge": "media-multitasking-evidence:film-editing-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "查短视频的担心",
+     "en": "Checking the worry about short videos"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "短视频两三秒换一个镜头，会不会伤注意力？那里说清了量到什么，还不知道什么。",
+     "en": "Do videos cut every two or three seconds harm attention? There, what has been measured is set out, and what is still unknown."
+    },
+    "to": {
+     "zh": "常开很多窗口的人更容易分心吗？早先的小研究说是，后来合起来看，差别很弱。",
+     "en": "Do people who keep many windows open get distracted more? Early small studies said yes; pooled later, the effect is weak."
+    }
+   }
+  },
+  {
+   "edge": "film-editing-frontier:virality-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "短视频推给谁看",
+     "en": "Who short videos are pushed to"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "短视频切得再快，也得先推到你眼前。推给谁看，几家平台说过一些，那里按日期列出。",
+     "en": "However fast short videos cut, they must first reach you. Platforms have said some things about whom, listed there by date."
+    },
+    "to": {
+     "zh": "推来的短视频切得多快？有人数过 853 条，平均 2.59 秒换一个镜头。",
+     "en": "How fast are the pushed short videos cut? Someone counted 853 clips: on average a shot changes every 2.59 seconds."
+    }
+   }
+  },
+  {
+   "edge": "stereo-groove-45-45:jpeg-coarse-colour",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "换个办法拆开",
+     "en": "Split it another way"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "照片也先换个拆法：一层明暗，两层颜色。颜色那两层存得粗些，眼睛不太看得出来。",
+     "en": "A photo is split another way: one layer for light and dark, two for colour, stored coarser, which the eye barely notices."
+    },
+    "to": {
+     "zh": "唱片也先换个拆法：左右声道相加，管针尖左右摆；相减，管上下摆。",
+     "en": "Records split another way too: the sum of left and right moves the stylus tip sideways; the difference moves it up and down."
+    }
+   }
+  },
+  {
+   "edge": "constant-angular-velocity:diffraction-limit-rayleigh",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "探头太粗看不清",
+     "en": "A probe too thick to see clearly"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "望远镜也嫌自己的口子小：口子越大，看得越细。那里让你分开两个挨着的亮点。",
+     "en": "A telescope also has a limit: the larger its opening, the finer the view. There, you separate two neighbouring bright dots."
+    },
+    "to": {
+     "zh": "唱片的针也会太粗：圆头半径 18 微米，越往里波越短，针就跟不上了。",
+     "en": "The stylus is too thick too: its round tip has an 18 micrometre radius, and inward waves get shorter than it can trace."
+    }
+   }
+  },
+  {
+   "edge": "sound-waves:constant-angular-velocity",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "声音在空气里的快慢是定的。唱片的沟却越靠里越慢，同一个音就被挤得更短。",
+     "en": "The speed of sound in air is fixed, but a record groove slows inward, so the same note is squeezed shorter."
+    },
+    "to": {
+     "zh": "波长等于速度除以频率，空气里也这么算。那里 440 赫兹的音长 0.78 米。",
+     "en": "Wavelength equals speed divided by frequency, as in air. There, a 440 Hz note is 0.78 metres long."
+    }
+   }
+  },
+  {
+   "edge": "resin-identification-code:vinyl-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "查唱片用什么塑料",
+     "en": "Which plastic records are made of"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "3 号塑料不光做管子，也做唱片。那里算出一张唱片出厂前的排放，一半来自它。",
+     "en": "Plastic 3 makes pipes, and records too. There, half of a record’s emissions before it leaves the factory come from it."
+    },
+    "to": {
+     "zh": "唱片用的 PVC 是几号塑料，新换的 PET 又是几号？那里还讲，编号不等于能回收。",
+     "en": "Records are PVC. What number is that, and what is the new PET? See there too why a number does not mean recyclable."
+    }
+   }
+  },
+  {
+   "edge": "vinyl-frontier:virality-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "换个量法就变样",
+     "en": "Different measures, different look"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "推荐的视频也有两本账：员工加热的，按播放量占 1% 到 2%，按条数只占 0.002%。",
+     "en": "Recommended videos have two ledgers too: staff-boosted ones take 1% to 2% by views, but only 0.002% by count."
+    },
+    "to": {
+     "zh": "唱片也有两本账：美国一年卖黑胶 4,680 万张、CD 2,950 万张，按钱算差得更多。",
+     "en": "Records have two ledgers too: the US sold 46.8 million vinyl and 29.5 million CDs in a year; by money the gap is wider."
+    }
+   }
+  },
+  {
+   "edge": "record-pressing:woodblock-versus-movable-type",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先做模子再翻印",
+     "en": "Make the mould first, then copy"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "古人印书也先做一块板，再一张张印。那里算一笔账：为什么不换成活字。",
+     "en": "Old books were printed by first carving a block, then printing sheet by sheet. There, the sum shows why not movable type."
+    },
+    "to": {
+     "zh": "唱片也先做一副模子，再一张张压。一副能压一千到三千张，那里看模子怎样长出来。",
+     "en": "Records too: first a set of moulds, then pressing one by one. A set presses 1,000 to 3,000; there, see how a mould grows."
+    }
+   }
+  },
+  {
+   "edge": "sampling:vinyl-versus-digital",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "CD 每秒取样 44,100 次，真的输给唱片吗？那里把噪声、失真、高音一项项比。",
+     "en": "A CD samples 44,100 times a second: does it really lose to vinyl? There, noise, distortion and treble are compared one by one."
+    },
+    "to": {
+     "zh": "CD 为什么最高只到约 22,000 赫兹？那里拖动频率，看过了界的音变成什么。",
+     "en": "Why does a CD top out at about 22,000 hertz? There, drag the frequency and see what a tone beyond the limit becomes."
+    }
+   }
+  },
+  {
+   "edge": "syncopation-groove:arousal-performance-inverted-u",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不多不少最好",
+     "en": "Just the right amount is best"
+    }
+   },
+   "at": {
+    "from": "ch8"
+   },
+   "say": {
+    "from": {
+     "zh": "不多不少最好，压力也常被画成这样一座小山。可是那里说，证据没有看上去那么牢。",
+     "en": "Not too much, not too little is best, and stress is often drawn as a hill. There, the evidence looks less solid than it seems."
+    },
+    "to": {
+     "zh": "音乐里也有一座小山：鼓点错开得不多不少，人最想跟着动。那里可以调着听。",
+     "en": "Music has a small hill too: beats offset by just the right amount make people most want to move. There, adjust and listen."
+    }
+   }
+  },
+  {
+   "edge": "syncopation-groove:metrical-substitution",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "故意踩空一下",
+     "en": "Deliberately step into the gap"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "诗人也会故意踩空：约翰·多恩一开口就是重音，那个字正好是“砸”。",
+     "en": "Poets also step into gaps on purpose: John Donne opens with a stress, and the word happens to be “batter”."
+    },
+    "to": {
+     "zh": "音乐也先让你等着重拍，再抢先一步。那里把鼓点挪开几格，算出有多意外。",
+     "en": "Music also makes you wait for the beat, then grabs it early. There, shift drum beats a few slots and see how surprising it is."
+    }
+   }
+  },
+  {
+   "edge": "genome-wide-association:rhythm-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "查谁能跟上拍子",
+     "en": "Who can keep the beat"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有人用它查“能不能跟着拍子拍手”：六十多万人，69 个位置，每个的作用都很小。",
+     "en": "Some use it to test whether people can clap along to a beat: over 600,000 people, 69 locations, each with a tiny effect."
+    },
+    "to": {
+     "zh": "几十万人的基因怎么比？试的地方太多，碰巧也会过关，那里讲门槛为什么定得极高。",
+     "en": "How to compare genes across hundreds of thousands? With so many spots tested, some pass by luck. See there why the bar is so high."
+    }
+   }
+  },
+  {
+   "edge": "resonance:rhythm-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "解释脑中的拍子",
+     "en": "Explain the beat in the brain"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "脑子里的拍子，会不会像秋千一样，是被声音带着荡起来的？那里摆出两派的说法。",
+     "en": "Does the beat in the brain sway like a swing, set moving by sound? There, the two camps’ views are set out."
+    },
+    "to": {
+     "zh": "同样使力，合上它的快慢就动得特别大，这叫共振。那里用一条曲线画给你看。",
+     "en": "Same push, but when its rate matches the system’s, it swings far more: that is resonance. There, a curve draws it for you."
+    }
+   }
+  },
+  {
+   "edge": "sensorimotor-synchronisation:adaptive-filter-lms",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "猜下一刻再改错",
+     "en": "Guess the next moment, then correct"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "机器也靠猜抢时间：听过几个起伏，就算出下一刻；猜错了，就改一点点。",
+     "en": "Machines also guess to beat time: after a few peaks they work out the next moment, and if wrong, adjust a little."
+    },
+    "to": {
+     "zh": "人跟拍子也是先猜再改。跟着响声敲手指，平均会比声音早几十毫秒。",
+     "en": "People also guess, then correct, when tapping to a beat. Tapping to a sound, they come tens of milliseconds early on average."
+    }
+   }
+  },
+  {
+   "edge": "consonance-culture:metre-across-cultures",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "拍子也看在哪里长大。保加利亚的孩子踩着“短、短、长”，一点也不觉得瘸。",
+     "en": "Beats too depend on where one grows up. Bulgarian children step to “short, short, long”, and it does not sound lame to them at all."
+    },
+    "to": {
+     "zh": "哪些和弦好听，各地的人答得也不一样。那里讲哪些是学来的，哪些还在争。",
+     "en": "Which chords sound pleasant gets different answers across places. There, what is learned is split from what is still disputed."
+    }
+   }
+  },
+  {
+   "edge": "rhythm-beat-metre:tonal-prosody-pingze",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "诗里也有轻重格",
+     "en": "Poetry has stressed and light beats"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "诗也有这样的格子，只是数的东西不同：英文诗数轻重，中文近体诗排平仄。",
+     "en": "Poetry has grids too, counting different things: English verse counts stresses, Chinese regulated verse arranges tones."
+    },
+    "to": {
+     "zh": "音乐也分轻重：隔几下来一次重的，就是几拍。那里讲 3/4 和 6/8 差在哪。",
+     "en": "Music has weight too: a strong beat every few counts sets the beats per bar. There, what sets 3/4 apart from 6/8 is explained."
+    }
+   }
+  },
+  {
+   "edge": "labour-scarcity-real-wages:high-wage-induced-innovation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "工资贵催出机器",
+     "en": "Dear wages bring machines"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "工资贵了，老板就想用机器省人。那里算一笔账：同一台机器，换个地方就亏本。",
+     "en": "When wages are high, owners want machines to save labour. Work one sum there: the same machine loses money somewhere else."
+    },
+    "to": {
+     "zh": "人手忽然变贵，英格兰早有过一次。黑死病后，人少了，地还在，工资就涨了。",
+     "en": "Labour once turned dear in England. After the Black Death, fewer people worked the same land, and wages rose."
+    }
+   }
+  },
+  {
+   "edge": "high-wage-induced-innovation:adoption-depends-on-payoff",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先算划不划算",
+     "en": "Check whether it pays first"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "农民算的是同一笔账：好种子每英亩要 3 美元，多收的玉米却卖不回这个价。",
+     "en": "Farmers face the same sum: good seed costs $3 an acre, and the extra corn does not sell for that much."
+    },
+    "to": {
+     "zh": "机器也要先算账：英国工资高、煤便宜，省人工的机器才赚钱。那里可以自己调价钱。",
+     "en": "Machines must also pay first: high English wages and cheap coal make labour-saving machines pay. There, set the prices yourself."
+    }
+   }
+  },
+  {
+   "edge": "difference-in-differences:industrial-revolution-explanations",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "从历史里找对照",
+     "en": "Find a control in history"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "历史不能重来，也能找到试验：战争断了美国棉花，英国的发明就转向适合印度棉的机器。",
+     "en": "History cannot be rerun, yet experiments turn up. War cut US cotton, so British inventors turned to machines for Indian cotton."
+    },
+    "to": {
+     "zh": "没法做实验，怎么分清原因？那里拿两个州的快餐店比，只有一边涨了最低工资。",
+     "en": "With no experiment, how do you separate causes? Compare fast-food shops in two states there; only one raised its minimum wage."
+    }
+   }
+  },
+  {
+   "edge": "industrial-revolution-explanations:great-depression-causes",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "几个原因一起看",
+     "en": "Several causes together"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "大事很少只有一个原因。那里也摆出几种说法，看各自解释了哪一块。",
+     "en": "Big events rarely have one cause. There, several accounts are set out, to see which part of the picture each explains."
+    },
+    "to": {
+     "zh": "工业革命也找不到单独一个原因。那里把每种说法在哪里站住、在哪里卡住，列成一张账。",
+     "en": "Nor does the Industrial Revolution have one cause. There, each view is set in a ledger of where it holds and where it fails."
+    }
+   }
+  },
+  {
+   "edge": "malthusian-trap:growth-from-ideas",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "后来怎样走出来",
+     "en": "How the trap was escaped"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "后来怎么走出来的？那里说，靠的是思想：一亿人同时用，也用不坏。",
+     "en": "How was it escaped later? There, the answer given is ideas: a hundred million people can use one without wearing it out."
+    },
+    "to": {
+     "zh": "从前不是这样：技术好一点，收入只涨一阵子，几十年后又回到原处。那里看为什么。",
+     "en": "It was not always so: better technology lifted incomes only briefly, and within decades they fell back. There, see why."
+    }
+   }
+  },
+  {
+   "edge": "industrial-enlightenment:ideas-nonrival-increasing-returns",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "让想法传开",
+     "en": "Get ideas spread"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "知识传开，为什么力气这么大？锄头你在用，我就不能用；图纸却能大家一起用。",
+     "en": "Why are ideas so powerful? A hoe in use cannot be used by another; drawings can be used by all at once."
+    },
+    "to": {
+     "zh": "想法要有人传才用得上。那里看工匠和科学家怎样坐到一张饭桌上，改出更好的蒸汽机。",
+     "en": "An idea must be passed on to be used. There, see how craftsmen and scientists sat at one table and improved the steam engine."
+    }
+   }
+  },
+  {
+   "edge": "carnot-cycle:steam-engine-duty-efficiency",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "量蒸汽机差多远",
+     "en": "Measure how far machines are off"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "真的机器离上限有多远？最早的蒸汽机，煤里的热只有不到 1% 变成了功。",
+     "en": "How far is a real machine from the ceiling? The earliest steam engines turned under 1% of the coal’s heat into work."
+    },
+    "to": {
+     "zh": "再怎么改，也有个顶。那里说，只看热的一头和冷的一头差多少，谁也越不过去。",
+     "en": "However much one improves, there is a ceiling. There, the hot side and cold side alone set the limit, and no one can exceed it."
+    }
+   }
+  },
+  {
+   "edge": "steam-engine-duty-efficiency:wrights-law-cost-curve",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "靠许多小改进",
+     "en": "Many small improvements"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "今天的光伏板也这样一点点改：累计产量每翻一倍，价格平均降约四分之一。",
+     "en": "Today’s solar panels also improve bit by bit: each doubling of cumulative output cuts the price by about a quarter on average."
+    },
+    "to": {
+     "zh": "蒸汽机也不是一下子变好的：一百多年的小改进，让每份煤做的功多了十倍以上。",
+     "en": "Steam engines did not improve at once: over a century of small gains, each load of coal did over ten times more work."
+    }
+   }
+  },
+  {
+   "edge": "bayes:radiocarbon-calibration",
+   "show": "used",
+   "at": {
+    "from": "step6",
+    "to": "ch5"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "这条规则也用来定古物的年份：给每一年打个合理程度，再圈出最合理的那些年。",
+     "en": "This rule also dates ancient objects: give each year a plausibility, then circle the most plausible years."
+    },
+    "to": {
+     "zh": "每个年份有多合理，怎么算？有了证据，就给每种可能各乘一个数，那里一步步讲。",
+     "en": "How is each year’s plausibility worked out? Given the evidence, multiply each possibility by a number. It goes step by step there."
+    }
+   }
+  },
+  {
+   "edge": "carbon-contamination-limit:lead-210-dating",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "换一只快些的钟",
+     "en": "Switch to a faster clock"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "查年轻的东西，要换一只快钟：白颜料里的铅 210，大约每 22 年就少一半。",
+     "en": "For young things a fast clock is needed: lead-210 in white paint halves about every 22 years."
+    },
+    "to": {
+     "zh": "慢钟能查老东西，却怕弄脏。几万年的样品混进 1% 的新碳，就会错上万年。",
+     "en": "Slow clocks date old things but fear contamination: 1% new carbon in a very old sample misdates it by over 10,000 years."
+    }
+   }
+  },
+  {
+   "edge": "terminus-post-quem:carbon-contamination-limit",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "混进来的新东西",
+     "en": "New things that get mixed in"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "老东西里有新东西，也可能只是没洗干净。那里看 1% 的新碳，能让年份差多少。",
+     "en": "Old things may hold new stuff, perhaps just not cleaned well. There, see how much 1% new carbon can shift the date."
+    },
+    "to": {
+     "zh": "混进来的新东西也能帮忙：老画里查出新颜料，就知道它没有那么老。",
+     "en": "Mixed-in new material can help too: if new pigment is found in an old painting, it is known not to be that old."
+    }
+   }
+  },
+  {
+   "edge": "stratigraphy-relative-age:radiocarbon-exchange-clock",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "地层只说谁先谁后，不说几岁。那里有一只钟，从活物死去那天走起，能报年龄。",
+     "en": "Strata only say what came first, not how old. There is a clock that starts when a living thing dies and can report age."
+    },
+    "to": {
+     "zh": "钟说的是样品有多老，不是它哪年埋进来。谁先谁后要看地层，那里有几条常识。",
+     "en": "The clock gives a sample’s age, not when it was buried. Order comes from strata; a few common-sense rules are there."
+    }
+   }
+  },
+  {
+   "edge": "thermohaline-circulation:reservoir-effect",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "解释海水里的旧碳",
+     "en": "Explain the old carbon in seawater"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "沉进深海的水，很久碰不到空气。所以吃海鱼的人，骨头测出来会老几百年。",
+     "en": "Water that sinks to the deep sea rarely meets air. So people who eat sea fish can have bones dated hundreds of years old."
+    },
+    "to": {
+     "zh": "海水里的碳为什么旧？又冷又咸的水会沉进深海，那里看它在哪里往下沉。",
+     "en": "Why is carbon in seawater old? Cold, salty water sinks to the deep sea; there, see where it sinks."
+    }
+   }
+  },
+  {
+   "edge": "bomb-carbon-pulse:tissue-renewal-balance",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "量细胞换得多快",
+     "en": "Measure how fast cells turn over"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "身体每天约换掉 3,300 亿个细胞，为什么没有越长越大？那里看总数怎样稳住。",
+     "en": "The body renews about 330 billion cells a day, yet why does it not keep growing? There, see how the total stays steady."
+    },
+    "to": {
+     "zh": "怎么知道心肌细胞换得很慢？核试验给空气盖了日期戳，那里拿它来数。",
+     "en": "How do we know heart muscle cells renew slowly? Nuclear tests stamped the air with a date, and there it is used to count."
+    }
+   }
+  },
+  {
+   "edge": "independent-errors-in-quadrature:radiocarbon-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "比较两个年代",
+     "en": "Compare two dates"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两个古物的年代差得算不算多？先把两边的误差这样合起来，±30 和 ±40 就是 ±50。",
+     "en": "Is the gap between two artefacts’ dates large? First combine each side’s error like this: ±30 and ±40 make ±50."
+    },
+    "to": {
+     "zh": "两份误差合起来，为什么不是直接相加？那里用等车的例子讲：3 和 4 合成 5。",
+     "en": "Why are two errors not simply added? There, a waiting-for-a-bus example shows: 3 and 4 combine to 5."
+    }
+   }
+  },
+  {
+   "edge": "informal-fallacies:burden-of-proof",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "说不清时算谁输",
+     "en": "Whoever loses when unsettled"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "“没人证明它有害，所以无害”，这话站得住吗？法庭先定好：最后说不清，算谁输。",
+     "en": "“No one has shown it harmful, so it is harmless”: does that hold? Courts first decide who loses when it stays unclear."
+    },
+    "to": {
+     "zh": "平常争论里，“没人证明有害，所以无害”是常见的坏论证。那里也讲它何时说得过去。",
+     "en": "In everyday debate, “no one proved harm, so it is safe” is a common bad argument. There, when it can hold is explained."
+    }
+   }
+  },
+  {
+   "edge": "default-effect-choice-architecture:burden-of-proof",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先定好默认答案",
+     "en": "Set the default answer first"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "法庭也要先定好默认答案：到最后还说不清，算该证明的那一方输。",
+     "en": "Courts too must set the default answer: if still unclear at the end, the side that must prove loses."
+    },
+    "to": {
+     "zh": "“什么都不做算哪边”很要紧：改成自动加入养老储蓄，参加的人从 37% 变成 86%。",
+     "en": "What the default is matters: switch to automatic enrolment in pension saving, and joiners rise from 37% to 86%."
+    }
+   }
+  },
+  {
+   "edge": "learning-from-examples:common-law-civil-law",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "靠规则还是靠例子",
+     "en": "Rules or examples"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "法官也有这两种依据：写好的条文，和从前判过的案子。各国偏重不同，那里讲差在哪。",
+     "en": "Judges too have two bases: written statutes, and past cases. Countries lean differently; there, the difference is explained."
+    },
+    "to": {
+     "zh": "机器也有这两条路：人把规则写给它，或者给它判好的例子，让它自己调出规则。",
+     "en": "Machines too have two roads: write rules for them, or give judged examples and let them work out the rules."
+    }
+   }
+  },
+  {
+   "edge": "self-enforcing-convention:common-law-civil-law",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "照上一次的样子做",
+     "en": "Follow last time’s way"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "法庭也会照着上一次：在英格兰，上级法院从前的判决，后来的法官通常要跟着判。",
+     "en": "Courts also follow the last time: in England, a higher court’s past rulings are usually followed by later judges."
+    },
+    "to": {
+     "zh": "没有人写条文，规矩也能长出来：走廊里迎面相遇，照上次的走法，慢慢就走到一边。",
+     "en": "No one wrote the rule, yet custom grows: meeting in a corridor, people follow last time’s way until they keep to one side."
+    }
+   }
+  },
+  {
+   "edge": "signal-detection-theory:standard-of-proof",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "法庭也要选这条线放在哪：抬高它，冤枉的人少了，放走的有罪者就多了。",
+     "en": "Courts too must choose where this line goes: raise it, and fewer innocents are convicted, but more guilty go free."
+    },
+    "to": {
+     "zh": "少冤枉一个，就会多放走几个吗？那里左右拖动一条线，看两种错怎样此消彼长。",
+     "en": "Convicting one fewer innocent lets more guilty go free? There, drag the line and see the two errors trade off."
+    }
+   }
+  },
+  {
+   "edge": "zone-of-possible-agreement:settlement-and-pleas",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "打官司要花钱，省下的花费就是双方的空当。所以许多案子没等开庭就谈成了。",
+     "en": "Litigation costs money, and what is saved is the gap between the parties. So many cases settle before any trial."
+    },
+    "to": {
+     "zh": "两条底线之间有空当，才谈得成。那里用一份工资来算，中间有 1,500 的空当。",
+     "en": "A deal needs room between the two bottom lines. There, a salary example shows a gap of 1,500 in between."
+    }
+   }
+  },
+  {
+   "edge": "judicial-consistency:interrater-reliability-ratings",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "换个人判会怎样",
+     "en": "Would another judge decide differently?"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两个主管给同一个人打分，也常常对不上。那里从常被引用的 0.52 讲起。",
+     "en": "Two supervisors rating the same person often disagree too. There, the often-cited figure 0.52 is the starting point."
+    },
+    "to": {
+     "zh": "同一件案子，换个法官会不会不同？那里有一张出名的图，还有几条很硬的反驳。",
+     "en": "Would a different judge decide the same case differently? There, a famous chart is shown, with several sharp rebuttals."
+    }
+   }
+  },
+  {
+   "edge": "survivorship-bias:courts-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "只看见被查过的",
+     "en": "Only seeing those who were checked"
+    }
+   },
+   "at": {
+    "from": "c10"
+   },
+   "say": {
+    "from": {
+     "zh": "查出来的冤案，只是被查过的那些。没人查的有多少，那里说没有人知道。",
+     "en": "The wrongful convictions found are only among cases someone checked. How many sit unchecked? No one knows, as explained there."
+    },
+    "to": {
+     "zh": "“这些人是怎么被挑出来的？”那里把它排在第一问，看任何数字都用得上。",
+     "en": "“How were these people picked out?” is the first question there, useful for reading any number."
+    }
+   }
+  },
+  {
+   "edge": "musical-intervals:dissonance-curve",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "找出好听的音程",
+     "en": "Find the pleasant intervals"
+    }
+   },
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "隔 7 个半音是 1.4983 倍，差一点就是一倍半。那里看，粗糙的低谷正落在一倍半。",
+     "en": "Seven semitones is 1.4983 times, just short of 1.5. There, the rough valley falls right at 1.5."
+    },
+    "to": {
+     "zh": "两个音隔多远，那里一个键一个键地数，还能看到每种距离是几倍。",
+     "en": "How far apart are two notes? There, count them key by key, and see how many times each distance is."
+    }
+   }
+  },
+  {
+   "edge": "dissonance-curve:schelling-segregation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "小规则长出大格局",
+     "en": "Small rules grow big patterns"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "没人告诉模型哪个比例好听，低谷自己冒出来。人搬家也会这样：没人想分开，却分成两片。",
+     "en": "No one tells the model which ratio sounds good, yet dips appear. So with house moves: no one wants to split, yet two blocks form."
+    },
+    "to": {
+     "zh": "规则很小，图案却自己长出来。那里只加起泛音之间的粗糙，好听的音程就露面了。",
+     "en": "The rule is small, yet the pattern grows by itself. There, adding only roughness between overtones brings the pleasant intervals out."
+    }
+   }
+  },
+  {
+   "edge": "beats-and-roughness:spring-neap-tides",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两个拍子差一点",
+     "en": "Two beats slightly apart"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "潮水也有这种起伏：月亮的潮每 12 小时 25 分一次，太阳的潮每 12 小时整一次。",
+     "en": "Tides rise and fall this way too: the moon’s tide every 12 hours 25 minutes, the sun’s every 12 hours exactly."
+    },
+    "to": {
+     "zh": "两个节拍差一点点，声音也会一强一弱。给吉他对音的人，就靠听这个。",
+     "en": "Two beats a little apart make the sound swell and fade too. Guitar tuners rely on listening for this."
+    }
+   }
+  },
+  {
+   "edge": "lunisolar-calendar:why-twelve-notes",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "为零头找好整数",
+     "en": "Find good whole numbers for the remainders"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "音乐也有对不齐的零头：五度一个个叠上去，回不到起点。那里看十二为什么是好将就。",
+     "en": "Music has remainders that do not line up: stacked fifths never return to the start. There, see why twelve is a good fit."
+    },
+    "to": {
+     "zh": "日历也在找好用的整数：月亮一轮约 29.53 天，十二轮比一年少 11 天左右。",
+     "en": "Calendars seek good whole numbers too: a lunar month is about 29.53 days, and twelve fall about 11 days short of a year."
+    }
+   }
+  },
+  {
+   "edge": "exp-log:equal-temperament",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "钢琴的键就排在这样的尺上：每往右一个键，频率都乘约 1.05946，十二次正好翻倍。",
+     "en": "Piano keys sit on such a scale: each key to the right multiplies frequency by about 1.05946; twelve make a doubling."
+    },
+    "to": {
+     "zh": "每一步都乘同一个数，就能画成一样长的格子。那里的尺子把乘法变成加法。",
+     "en": "Multiplying by the same number each step makes equal-width boxes. There, the ruler turns multiplication into addition."
+    }
+   }
+  },
+  {
+   "edge": "questions-to-ask-of-a-number:inequality-measurement-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "查两组打架的数",
+     "en": "Check two numbers that clash"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "同样的税表，两组学者读出相反的结果。分歧藏在哪？那里一项一项对账。",
+     "en": "Two groups of scholars read one set of tax records and got opposite results. Where do they part? Check item by item there."
+    },
+    "to": {
+     "zh": "两个数打架，先别急着选边。那里有六个问题，头一个就是：这些人怎么挑出来的？",
+     "en": "When two numbers clash, don’t rush to pick a side. There are six questions there; the first: how were these people picked?"
+    }
+   }
+  },
+  {
+   "edge": "beyond-gdp-boundaries:inequality-measurement-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先划好边界再算",
+     "en": "Draw the boundary, then count"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "量收入也要先划边界：国防和学校花的钱，算谁得了好处？那里换个分法，结果就变。",
+     "en": "Measuring income needs boundaries first: who gains from defence or school spending? There, a new split changes the result."
+    },
+    "to": {
+     "zh": "边界一挪，数字就变。那里把做饭、带孩子也算进去，美国的产出就多出两成多。",
+     "en": "Move the boundary and the number changes. There, cooking and childcare are counted in, and US output rises by over 20%."
+    }
+   }
+  },
+  {
+   "edge": "gamblers-ruin-first-passage:yard-sale-wealth-condensation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "放到一群人里赌",
+     "en": "Bet among a group"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每局都公平，也有人会先撑不住。放到一群人里互相下注，那里看钱跑到谁手里。",
+     "en": "Every round is fair, yet some still run out first. Put a group betting on each other: there, see where the money goes."
+    },
+    "to": {
+     "zh": "每一局都公平，本金少的为什么更危险？那里带着 50 元进赌场，看他能玩多久。",
+     "en": "Each round is fair, yet why is less capital more dangerous? There, a player with 50 yuan enters a casino; see how long they last."
+    }
+   }
+  },
+  {
+   "edge": "compound-interest:r-minus-g-wealth-tail",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一笔钱每年赚 5%，工资每年涨 2%，差距会一直拉大吗？那里把花钱和运气也算进来。",
+     "en": "Money earns 5% a year while wages rise 2%: will the gap keep growing? There, spending and luck are counted in too."
+    },
+    "to": {
+     "zh": "钱为什么会越滚越快？那里看利息滚进本金，一年多结几次能多出多少。",
+     "en": "Why does money snowball? See there how interest joins the principal, and how much more you get by compounding several times a year."
+    }
+   }
+  },
+  {
+   "edge": "keju-social-mobility:intergenerational-income-mobility",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "今天也能这样查。美国一千万人的税表里，父母的位置传给孩子多少？那里按五层来数。",
+     "en": "It can be checked today too: in 10 million Americans’ tax records, how much of parents’ rank passes on? See it in five tiers there."
+    },
+    "to": {
+     "zh": "古代靠考试能翻身吗？那里翻明清进士的名册，往上数三代，看谁是新人。",
+     "en": "Could exams lift people in ancient times? There, Ming and Qing jinshi rolls are checked three generations back, to see who is new."
+    }
+   }
+  },
+  {
+   "edge": "habit-vs-goal-directed:explicit-implicit-grammar",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "知道和做到是两套",
+     "en": "Knowing and doing are two systems"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "学外语也有两套：规则背得出，一开口还是说漏。那里看讲语法到底有没有用。",
+     "en": "A foreign language has two systems: rules you can recite, and speech that still slips. There, see whether grammar teaching helps."
+    },
+    "to": {
+     "zh": "明知道该怎么做，动作却自己出来了，不光说外语这样。那里讲习惯怎样被触发。",
+     "en": "You know what to do, yet the action comes out on its own, not just in a foreign language. See there what triggers habits."
+    }
+   }
+  },
+  {
+   "edge": "statistical-word-segmentation:explicit-implicit-grammar",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "婴儿和大人的学法",
+     "en": "How babies and adults learn"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "大人也能这样光靠听吗？那里合起 49 项研究来看，把规则讲明，效果更大。",
+     "en": "Can adults learn this way from listening alone? There, 49 studies pooled show that stating the rules works better."
+    },
+    "to": {
+     "zh": "婴儿没人讲规则，听两分钟连着的音节，就能找出“词”。那里看他们靠什么线索。",
+     "en": "Babies get no rules; listening two minutes to joined syllables, they find “words”. There, see what cues they rely on."
+    }
+   }
+  },
+  {
+   "edge": "mutual-intelligibility-threshold:language-distance-hours",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "量两种话的远近",
+     "en": "Measure how far apart two speeches are"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两种话离得远，学起来就久。说英语的人学法语约 30 周，学汉语约 88 周。",
+     "en": "The farther apart two languages are, the longer learning takes: English speakers need about 30 weeks for French, 88 for Chinese."
+    },
+    "to": {
+     "zh": "两种话隔多远，也可以量听懂多少：丹麦人听瑞典话，答对 43%。那里还有别的尺子。",
+     "en": "How far apart two speeches are can be measured by understanding: Danes hearing Swedish score 43%. Other rulers are there too."
+    }
+   }
+  },
+  {
+   "edge": "perceptual-narrowing-speech:foreign-accent-perception",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "长大以后还听得出来吗？那里让日本成年人听英语的 r 和 l，只比瞎猜好一点。",
+     "en": "Can it still be heard once grown up? There, Japanese adults hearing English r and l do only a little better than guessing."
+    },
+    "to": {
+     "zh": "耳朵什么时候学会忽略这些差别？那里从半岁的婴儿讲起，到一岁左右就变了。",
+     "en": "When do ears learn to ignore these differences? There, the story starts at six months, and by about one year it has changed."
+    }
+   }
+  },
+  {
+   "edge": "bilingual-first-language-acquisition:second-language-critical-period",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "长大以后才学第二种，会差在哪？那里争的是，学得慢下来，到底从几岁开始。",
+     "en": "What is lost when a second language is learned after growing up? There, the dispute is at what age learning starts to slow."
+    },
+    "to": {
+     "zh": "从出生就听两种语言，又会怎样？那里说，两种的词加起来，和只学一种的差不多。",
+     "en": "What about hearing two languages from birth? There, the words across both languages add up to about the same as one language alone."
+    }
+   }
+  },
+  {
+   "edge": "zipf-law:vocabulary-coverage-comprehension",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "学外语可以占这个便宜：那份字幕里，最常用的 100 个词就占了三分之二。",
+     "en": "Learners of a foreign language can use this shortcut: in that subtitle file, the 100 most common words cover two-thirds."
+    },
+    "to": {
+     "zh": "为什么头一百个词这么管用？第二名的次数约是第一名的一半，那里数了两本书。",
+     "en": "Why are the first hundred words so useful? The second is about half the first; there, two books were counted."
+    }
+   }
+  },
+  {
+   "edge": "receptive-bilingualism:comprehensible-input-output",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "听懂比说出容易",
+     "en": "Understand more than you can say"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "学外语的大人也卡在这里：词印在纸上看得懂，要自己从脑子里拿，就说不出。",
+     "en": "Adults learning a language get stuck here too: words on paper are understood, but pulling them from memory fails."
+    },
+    "to": {
+     "zh": "在家听两种话的孩子也这样：外婆的温州话听得懂，回答却用普通话。",
+     "en": "Children hearing two languages at home do this too: they understand grandma’s Wenzhou, yet answer in Mandarin."
+    }
+   }
+  },
+  {
+   "edge": "mathematical-platonism:mind-body-positions",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "每种立场都有代价",
+     "en": "Every position has a cost"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "意识也有这样的僵局：四种立场都有最强的理由，也都有最难的反驳。",
+     "en": "Consciousness has such a deadlock too: four positions each have the strongest reasons, and each the hardest objection."
+    },
+    "to": {
+     "zh": "“3 是什么”也没有便宜的答案。那里摆出五种回答，每种都有一个难咽的后果。",
+     "en": "“What is 3?” has no cheap answer. There, five answers are laid out, each with a consequence hard to swallow."
+    }
+   }
+  },
+  {
+   "edge": "entanglement-interpretations:mind-body-positions",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "同样数据不同说法",
+     "en": "Same data, different readings"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "意识研究也这样：同一份实验数据，四种立场的人都能接受，争的是它说明什么。",
+     "en": "Consciousness research is like this: the same data is accepted by all four positions, and the dispute is what it shows."
+    },
+    "to": {
+     "zh": "物理里也有这种事：实验结果大家都认，该放弃哪条假设，却各说各的。",
+     "en": "Physics has this too: everyone accepts the experimental result, yet they talk past one another about which assumption to drop."
+    }
+   }
+  },
+  {
+   "edge": "hard-problem-of-consciousness:systems-reply",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "答得头头是道，里面真的有谁懂吗？那里为了一间屋子，正反两边来回了好几轮。",
+     "en": "The answers sound convincing, but is anyone inside who understands? There, both sides argued for several rounds over one room."
+    },
+    "to": {
+     "zh": "会做事和有感受，好像是两回事。那里问：信号都传到了，可是为什么会疼？",
+     "en": "Doing things and feeling seem different. There, the question: all the signals arrive, but why does it hurt?"
+    }
+   }
+  },
+  {
+   "edge": "signal-detection-theory:neural-correlates-of-consciousness",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "画面没变，看见的却在变。那里盯着猴子的脑细胞，看哪些跟着“看见”走。",
+     "en": "The picture stays the same, yet what is seen changes. There, monkey brain cells are watched, to see which follow what is seen."
+    },
+    "to": {
+     "zh": "说“看见了”，也可能只是比较爱说有。那里把分得清和爱说有，拆成两个数。",
+     "en": "Saying “I saw it” may just mean being keen to say yes. There, telling apart and eagerness to say yes are split into two numbers."
+    }
+   }
+  },
+  {
+   "edge": "threshold-cascade:global-workspace-ignition",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "脑细胞也会这样互相带动：过了一道坎就一起亮，过不去就灭，少有停在中间的。",
+     "en": "Brain cells pull each other too: past a threshold they light up together; short of it they go dark, rarely stopping between."
+    },
+    "to": {
+     "zh": "人群也有这道坎：一百个人里只换掉一个，本来人人都动，变成只有一个人动。",
+     "en": "Crowds have this threshold too: swap just one in a hundred, and where everyone moved, now only one person moves."
+    }
+   }
+  },
+  {
+   "edge": "demarcation-problem:integrated-information",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "2023 年，一百多位研究者联名，说一个意识理论该叫“伪科学”。那里看它算的是什么。",
+     "en": "In 2023, over 100 researchers signed that a consciousness theory should be called “pseudoscience”. There, see what it computes."
+    },
+    "to": {
+     "zh": "“伪科学”这个帽子该怎么扣？那里说没有一条标准能一刀切开，得看一组特征。",
+     "en": "How should the label “pseudoscience” be applied? There, no single line cuts it cleanly; one must look at a set of traits."
+    }
+   }
+  },
+  {
+   "edge": "auxiliary-hypotheses-duhem:consciousness-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "预测落空怪谁",
+     "en": "Who gets blamed for a failed prediction"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两派都有预测落空。是理论错了，还是电极太少、没测到？那里两边各有说法。",
+     "en": "Both camps have failed predictions: the theory is wrong, or too few electrodes missed it? There, each side has its account."
+    },
+    "to": {
+     "zh": "预测落空，只说明这一整套里有一处错了，没说是哪处。那里有两颗行星的故事。",
+     "en": "A failed prediction shows that something in the whole package is wrong, not which part. There, a story of two planets."
+    }
+   }
+  },
+  {
+   "edge": "machine-consciousness-question:turing-test-frontier",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "不问有没有感受，只问像不像人，就能做实验。那里列出已经有的数据和还在争的事。",
+     "en": "Skip whether it feels, ask only whether it seems human, and experiments can run. There, data and open disputes are listed."
+    },
+    "to": {
+     "zh": "骗过了人，不等于有感受。那里讲研究者怎样判断章鱼，为什么问机器自己最不可靠。",
+     "en": "Fooling people is not feeling. There, how researchers judge an octopus is told, and why asking a machine itself is least reliable."
+    }
+   }
+  },
+  {
+   "edge": "prediction-is-compression:lookup-table-mind",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "找规律还是背答案",
+     "en": "Find patterns or memorise answers"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "不找规律，把所有答案都抄下来行不行？那里算了这本书要多厚，根本装不下。",
+     "en": "Why not copy out every answer without finding patterns? There, the thickness of such a book is worked out: it cannot fit at all."
+    },
+    "to": {
+     "zh": "装不下整本答案，就得找规律。那里讲为什么“猜得准”就等于“压得小”。",
+     "en": "If the whole answer book cannot fit, you must find patterns. There, the reason “predicting well” equals “compressing small” is set out."
+    }
+   }
+  },
+  {
+   "edge": "chinese-room:word-alignment-em",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不懂词义也能配对",
+     "en": "Pair words without knowing meaning"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "翻译机器也不懂词义，只见过成对的句子。那里看它怎样猜出哪个词对哪个词。",
+     "en": "Translation machines do not know meanings either; they have only seen paired sentences. There, see how they guess word matches."
+    },
+    "to": {
+     "zh": "只会摆弄符号，也能答对，这算不算懂？那里请你坐进屋里，照着规则书递纸条。",
+     "en": "Can handling symbols alone pass as understanding? There, you sit in the room and pass notes by the rulebook."
+    }
+   }
+  },
+  {
+   "edge": "design-features-of-language:turing-test-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "拿人的本领当尺子",
+     "en": "Use human ability as a ruler"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "考机器也拿人当尺子。可是“像不像人”和“聪不聪明”是一回事吗？那里还在争。",
+     "en": "Tests of machines also use humans as the ruler. But is “looks human” the same as “clever”? There, the dispute is open."
+    },
+    "to": {
+     "zh": "考动物也会拿人当尺子。有人把人类语言拆成 13 个特点，再一样样去对照。",
+     "en": "Tests of animals use humans as the ruler too. Someone split human language into 13 features and checked them one by one."
+    }
+   }
+  },
+  {
+   "edge": "small-world-network:distributed-brain-networks",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "近处和远处都连",
+     "en": "Connected near and far"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "大脑也不是一处管一事。端一杯水，前后不到两秒，好几处已经来回商量过。",
+     "en": "The brain does not run one task per place. Hold a cup of water: within two seconds, several areas have talked back and forth."
+    },
+    "to": {
+     "zh": "许多点怎样连，消息才传得快？那里只给成团的网加上几条远路，步数就大减。",
+     "en": "How should points connect for messages to travel fast? There, a few long paths added to clustered networks sharply cut the steps."
+    }
+   }
+  },
+  {
+   "edge": "preferential-attachment-hubs:pagerank",
+   "show": "used",
+   "at": {
+    "to": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "链接多的页面，乱点的人也更常走到。那里放一个人随便点，数他停在哪一页。",
+     "en": "Pages with many links are also more often reached by random clickers. There, a random surfer is set loose, counting which page they stop on."
+    },
+    "to": {
+     "zh": "网上为什么总有几个页面连着一大片？那里看新来的怎样总爱连老大哥。",
+     "en": "Why do a few pages on the web link to a huge crowd? There, see how newcomers keep linking to the established big names."
+    }
+   }
+  },
+  {
+   "edge": "epidemic-r0:network-contagion-threshold",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "病人只能传给自己的朋友。要是有人朋友特别多，那里的病就更容易传开。",
+     "en": "A sick person can only pass it to friends. If someone has very many friends, there the disease spreads more easily."
+    },
+    "to": {
+     "zh": "先假定谁都可能传给谁：一个传 2.5 个，十代以后有多少？那里拖着看。",
+     "en": "Assume anyone can pass it to anyone: one case infects 2.5 others, how many after ten generations? There, drag and watch."
+    }
+   }
+  },
+  {
+   "edge": "collective-behaviour-frontier:cultural-market-luck",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "让世界重来八次",
+     "en": "Rerun the world eight times"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "同一个音乐实验，那里看得更细：最好的歌很少垫底，中间的几乎什么结果都可能。",
+     "en": "The same music experiment in finer detail: the best songs seldom finish last, and middling ones can end almost anywhere."
+    },
+    "to": {
+     "zh": "除了听歌，还能在几千万人的网上做实验。那里讲朋友的影响常常比故事里小。",
+     "en": "Experiments can also run on tens of millions of online users. There, friends’ influence is often smaller than stories suggest."
+    }
+   }
+  },
+  {
+   "edge": "survivorship-bias:second-language-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "只看学完的人",
+     "en": "Only seeing those who finish"
+    }
+   },
+   "at": {
+    "from": "c10"
+   },
+   "say": {
+    "from": {
+     "zh": "只看学完的人，会把外语软件看得太好：没进步的可能先走了。那里数了走掉多少人。",
+     "en": "Looking only at finishers makes apps look too good: non-progressers may have left first. There, the drop-outs were counted."
+    },
+    "to": {
+     "zh": "只数坚持到最后的人，好坏就看不准。那里第一问就是：这些人是怎么被挑出来的？",
+     "en": "Counting only those who stay blurs good and bad. There, the first question: how were these people picked out?"
+    }
+   }
+  },
+  {
+   "edge": "ppp-balassa-samuelson-gini:gini-by-country-comparability",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "把物价也算进去",
+     "en": "Count prices in too"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一国之内，城里和乡下物价也不同。那里世界银行把它算进去，城乡差距就小一些。",
+     "en": "Within one country, prices differ between city and countryside. There, the World Bank counts them in, so the rural-urban gap narrows."
+    },
+    "to": {
+     "zh": "同样的钱，在不同地方买到的东西不一样。那里换一把尺子，印度的产出翻了四倍多。",
+     "en": "The same money buys different things in different places. There, a different ruler is used, and India’s output more than quadruples."
+    }
+   }
+  },
+  {
+   "edge": "empirical-rule-chebyshev:calibration-plateau-ambiguity",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "95% 不一定连成段",
+     "en": "95% may not form one stretch"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "95% 的范围还可能断成三段。那里有个冰人，测得很准，年代却落在三段里。",
+     "en": "A 95% range can break into three pieces. There, an ice man is dated very precisely, yet his date falls into the three pieces."
+    },
+    "to": {
+     "zh": "钟形曲线的 95%，是中间连着的一整段。形状一变，这句话就不灵，那里换形状来试。",
+     "en": "A bell curve’s 95% is one connected stretch in the middle. Change the shape and the claim fails; there, other shapes are tried."
+    }
+   }
+  }
+ ]
+}

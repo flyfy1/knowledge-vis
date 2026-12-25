@@ -231,8 +231,10 @@
     // Grouped by what a relation is for the reader (specs/links.md); the investment map has no such words yet.
     const words=D.words||null,shows={foundation:'first',application:'used',representation:'same'};
     const kind=e=>{const s=e.show||shows[e.type];return !words||!s?'related':s==='same'||s==='contrast'?s:s==='uses'?'used'+(e.from===n.id?'.to':'.from'):s+(e.to===n.id?'.to':'.from');};
-    // A fold-out the reader opened stays open when the panel is drawn again (language switch, late details).
-    const keep=(box,key)=>{const set=disclosures.get(n.id)||disclosures.set(n.id,new Set()).get(n.id);box.open=set.has(key);box.addEventListener('toggle',()=>{if(box.open)set.add(key);else set.delete(key);});return box;};
+    // A fold-out the reader opened stays open when the panel is drawn again (late details) and when the language menu
+    // loads the other language's page: the tab remembers them for the concept last touched.
+    const opened=()=>{try{const s=JSON.parse(sessionStorage.getItem('atlas-open'));return s&&s.node===n.id&&Array.isArray(s.keys)?s.keys:[];}catch(_){return [];}};
+    const keep=(box,key)=>{const set=disclosures.get(n.id)||disclosures.set(n.id,new Set(opened())).get(n.id);box.open=set.has(key);box.addEventListener('toggle',()=>{if(set.has(key)===box.open)return;if(box.open)set.add(key);else set.delete(key);try{sessionStorage.setItem('atlas-open',JSON.stringify({node:n.id,keys:[...set]}));}catch(_){}});return box;};
     if(words){
       for(const key of Object.keys(words)){
         const group=edges.filter(e=>kind(e)===key).sort((a,b)=>!!b.say-!!a.say);if(!group.length)continue;

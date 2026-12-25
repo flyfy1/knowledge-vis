@@ -232,7 +232,10 @@ for (const file of fragFiles) {
       (target.lessons = target.lessons || []).push({
         slug: frag.slug, step: a ? a.step : null, category, stage, primary: false,
       });
-      if (decision.switchSource && frag.source) target.source = frag.source;
+      if (decision.switchSource && frag.source) { // the concept now opens on this page: it is also the page that owns it
+        target.source = frag.source;
+        for (const l of target.lessons) l.primary = l.slug === frag.slug;
+      }
       report.decisionsApplied.push({ slug: frag.slug, conceptId, attachTo: decision.to, switchSource: !!decision.switchSource });
     }
   } else {
@@ -300,6 +303,8 @@ let written = null;
 if (!graphArg) {
   written = require('./lib/links.cjs').loadLinks(root);
   for (const l of written.links) {
+    // "ed": "claude": written from a lesson's Claude edition, which takes over the lesson's address later (specs/links.md)
+    if (l.ed && l.edge.split(':').some(x => { const m = /^(?:\.\.\/)+(.+\/)/.exec((nodesById.get(rewrite(x)) || {}).source || ''), p = m && pageByPath.get(m[1]); return p && p.editions && p.editions['claude-code']; })) { written.held = (written.held || 0) + 1; continue; }
     const [from, to] = l.edge.split(':').map(rewrite), id = `${from}:${to}`, prev = edgesById.get(id);
     const missing = [from, to].filter(x => !nodesById.has(x));
     if (missing.length) { written.errors.push(`${l.package}: ${l.edge}: no concept ${missing.join(', ')}`); continue; }
@@ -313,11 +318,12 @@ if (!graphArg) {
     const e = prev || { id, from, to, type: l.new.type, label: l.new.label, reason: l.say.to, source: nodesById.get(to).source, owner: 'links' };
     edgesById.set(id, { ...e, show: l.show, say: l.say, ...(l.at ? { at: l.at } : {}) });
   }
-  for (const { edge, package: file } of written.uses) {
+  for (const { edge, show, package: file } of written.uses) {
     const id = edge.split(':').map(rewrite).join(':'), e = edgesById.get(id);
-    if (!e) written.errors.push(`${file}: ${edge}: the atlas has no such relation`); else if (!e.show) edgesById.set(id, { ...e, show: 'uses' });
+    if (!e) written.errors.push(`${file}: ${edge}: the atlas has no such relation`); else if (!e.show) edgesById.set(id, { ...e, show });
   }
   if (written.errors.length) { console.error('ERROR: atlas/graph/links:\n  ' + written.errors.join('\n  ')); process.exit(1); }
+  if (written.held) console.log(`HELD until the lesson changes edition: ${written.held} relations`);
   if (written.pending.length) {
     console.log(`WAITING for English, left out: ${written.pending.length} relations (${written.pending.slice(0, 5).join('; ')}${written.pending.length > 5 ? '; …' : ''})`);
     if (args.has('--check')) process.exit(1);

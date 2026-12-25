@@ -36,9 +36,13 @@ ok(L.wordKey({ from: 'a', to: 'b', type: 'connection' }, 'a') === 'related', 'an
 // The built atlas.
 const box = { window: {} }; vm.runInNewContext(fs.readFileSync(path.join(root, 'atlas/data.js'), 'utf8'), box);
 const A = box.window.ATLAS, byId = new Map(A.edges.map(e => [e.id, e]));
-for (const l of real.links) { const e = byId.get(l.edge); assert.ok(e && e.show === l.show && e.say.to.zh === l.say.to.zh, l.edge); } checks++;
+for (const l of real.links) if (!l.ed) { const e = byId.get(l.edge); assert.ok(e && e.show === l.show && e.say.to.zh === l.say.to.zh, l.edge); } checks++;
 const page = s => /^\.\.\//.test(s || '');
 ok(A.edges.filter(e => page(e.source) && (/^第 ?\d/.test(e.reason.zh) || /^Chapter \d/.test(e.reason.en))).length === 0, 'no reason starts with a chapter of an unnamed page');
+
+// A concept or a relation lands on the step where it is explained, never at the top of a page that has steps.
+const top = [...new Set([...A.nodes, ...A.edges].map(x => x.source).filter(s => /^\.\.\/[^#]+$/.test(s || '')))].filter(s => /id="(?:step|ch)\d+"/.test(fs.readFileSync(path.join(root, 'atlas', s, 'index.html'), 'utf8')));
+assert.deepEqual(top, [], 'these link to the top of a page with steps; give them the step'); checks++;
 
 // Search order in the atlas: the concept itself before those that use it.
 const list = A.nodes.map(n => ({ id: n.id, record: CS.prepare({ titles: [n.title.zh, n.title.en], aliases: [...(n.aliases?.zh || []), ...(n.aliases?.en || [])], texts: [n.description.zh, n.description.en] }) }));

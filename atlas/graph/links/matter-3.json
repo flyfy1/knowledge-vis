@@ -1,0 +1,2116 @@
+{
+ "schema": 1,
+ "package": "matter-3",
+ "links": [
+  {
+   "edge": "slope:contour-lines",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "这里的斜率是每往右一步升多少。看地图时，它就是那里的坡度。",
+     "en": "Here the slope is how much it rises for each step to the right. On a map, it is the steepness of that place."
+    },
+    "to": {
+     "zh": "线挤在一起就是坡陡：横着走一小段，就升了一个等高距。那里先讲这种“升多少”怎么算。",
+     "en": "Close lines mean a steep slope: cross a short way and you climb one contour interval. There, the rise is worked out first."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "contour-lines:volcano-types-shape",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "盾状火山坡缓，线就疏；渣锥陡到三四十度，线就密。那里讲坡为什么差这么多。",
+     "en": "Shield volcanoes are gentle, with sparse lines; cinder cones reach 30 to 40 degrees, with dense lines. There, the reason is explained."
+    },
+    "to": {
+     "zh": "盾状火山坡缓，渣锥坡陡。画到地图上，一个线疏，一个线密，读法在那里。",
+     "en": "Shield volcanoes have gentle slopes, cinder cones steep ones: sparse lines against dense on a map. Learn to read that there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "看线认火山",
+     "en": "Read volcanoes from their lines"
+    }
+   }
+  },
+  {
+   "edge": "seismic-waves:magma-generation-ascent",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "S 波过不了液体，却能穿过地幔，可见地幔是固体。那么岩浆从哪来？那里接着讲。",
+     "en": "S waves cannot pass through liquid but cross the mantle, so the mantle is solid. Then where does magma come from? Explained next there."
+    },
+    "to": {
+     "zh": "地下不是一大锅岩浆。证据是 S 波：它穿不过液体，却穿得过地幔，那里画出了路线。",
+     "en": "The Earth is not one big pot of magma. S waves show it: they cannot cross liquid but can cross the mantle; the routes are drawn there."
+    }
+   }
+  },
+  {
+   "edge": "seismic-waves:plate-tectonics",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "地震还能描出下沉的板块：那里的震源一路深到约 700 千米，排成一条斜线。",
+     "en": "Earthquakes can also trace sinking plates: the focus there reaches down about 700 kilometres and lies along a slanted line."
+    },
+    "to": {
+     "zh": "这里用震源的深度描出下沉的板块。地震波怎样照出更深的地核，那里可以动手看。",
+     "en": "Here, focus depth traces the sinking plate. How seismic waves reveal the deeper core can be tried by hand there."
+    }
+   },
+   "at": {
+    "to": "step3"
+   }
+  },
+  {
+   "edge": "seismic-waves:sp-location-early-warning",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "三个圆交出震中。那里把同样的时间差用来报警：快波到了，赶在慢波前面通知人。",
+     "en": "Three circles locate the epicentre. There, the same time gap is used for warnings: the fast wave arrives first, so people are told early."
+    },
+    "to": {
+     "zh": "S 波每晚到 1 秒，震中约远 8 千米。想亲手画三个圆找震中，去那里试。",
+     "en": "Each second the S wave lags means the epicentre is about 8 km further. To draw the three circles and find it yourself, try it there."
+    }
+   },
+   "at": {
+    "from": "step1"
+   }
+  },
+  {
+   "edge": "snell:seismic-waves",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "光进水会拐弯，地震波钻进地球深处也会拐弯，那里用的是同一条规律。",
+     "en": "Light bends when it enters water, and seismic waves bend as they travel deep into the Earth; there, the same rule is used."
+    },
+    "to": {
+     "zh": "波速一变，路线就弯。光也这样：60° 射进水里，折成约 40.6°，那里能自己调。",
+     "en": "When wave speed changes, the path bends. Light entering water at 60° bends to about 40.6°; you can adjust that there."
+    }
+   },
+   "at": {
+    "to": "step2"
+   }
+  },
+  {
+   "edge": "seismic-waves:ultrasound-echo-doppler",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "切不开地球，就看波怎么穿过去。医生看身体里面也用波，那里把回声的时间换成深度。",
+     "en": "The Earth cannot be cut open, so we watch how waves travel through it. Doctors use waves too; there, echo time becomes depth."
+    },
+    "to": {
+     "zh": "这里靠回声的时间算深度。地球里面也能用波来看，那里靠地震波找到了液态的外核。",
+     "en": "Here, depth comes from echo time. The Earth’s interior can be seen with waves too; there, seismic waves found the liquid outer core."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "用波看里面",
+     "en": "Looking inside with waves"
+    }
+   }
+  },
+  {
+   "edge": "isomers:activation-energy",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "双键两边转不过去，因为要翻的能量山太高。这座山是什么，那里画出来了。",
+     "en": "The double bond cannot turn because the energy hill to flip over is too high. See that hill drawn out there."
+    },
+    "to": {
+     "zh": "山太高，就几乎没有分子翻得过。那里有两种只差半圈转动的分子，室温下互不相变。",
+     "en": "If the hill is too high, almost no molecule crosses it. There, two molecules differing by a half-turn stay apart at room temperature."
+    }
+   },
+   "at": {
+    "from": "step4",
+    "to": "step0"
+   }
+  },
+  {
+   "edge": "isomers:glass-transition-crystallinity",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "直链和带支链的不是同一种东西。塑料也这样：那里不分支的做瓶子，多分支的做薄袋。",
+     "en": "Straight and branched chains differ. Plastics too: there, unbranched ones make bottles, heavily branched ones make thin bags."
+    },
+    "to": {
+     "zh": "同样是聚乙烯，支链多一点就排不整齐，变软。分支是怎么来的，那里从四个碳讲起。",
+     "en": "Polyethylene with a few more branches packs less neatly and is softer. How branches form is explained there, from four carbon atoms."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "支链多就变软",
+     "en": "More branches, softer plastic"
+    }
+   }
+  },
+  {
+   "edge": "isomers:structure-determines-properties",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "四个碳有两种接法，得到两种东西。只有碳也行：那里的金刚石和石墨，差别也在接法。",
+     "en": "Four carbon atoms can link two ways, making two substances. Carbon alone does it too: see diamond and graphite there."
+    },
+    "to": {
+     "zh": "金刚石和石墨都是纯碳，只是连法不同。小分子也有这种事，那里从四个碳数起。",
+     "en": "Diamond and graphite are both pure carbon; only the linkage differs. Small molecules do this too; there, the count starts from four carbons."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "同料不同连法",
+     "en": "Same material, different linkage"
+    }
+   }
+  },
+  {
+   "edge": "molecules-atoms:conservation-of-mass",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "分子拆了又装，原子一个没少。那里接着问：总质量会不会变？",
+     "en": "Molecules are broken and rebuilt, yet not one atom is lost. There, the next question is asked: does the total mass change?"
+    },
+    "to": {
+     "zh": "质量为什么不变？因为反应只是把原子重新搭配。那里可以看水分子怎样拆开再组合。",
+     "en": "Why does mass stay the same? Because a reaction only rearranges atoms. There, you can see how a water molecule is split and recombined."
+    }
+   }
+  },
+  {
+   "edge": "molecules-atoms:equation-balancing",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "水分解以后，每种原子还是那么多。那里教你把这个“还是那么多”写成方程式。",
+     "en": "After water splits, the same number of each kind of atom remains. There, this “still the same number” is written as an equation."
+    },
+    "to": {
+     "zh": "为什么两边的原子要一样多？因为反应只是把分子拆开重装，那里能看到。",
+     "en": "Why must atom counts match on both sides? A reaction only breaks molecules apart and rebuilds them; you can see this there."
+    }
+   }
+  },
+  {
+   "edge": "molecules-atoms:polymerisation-chain-growth",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一个水分子只有三个原子。那里把许多小分子一个个接起来，成了很长的链，那就是塑料。",
+     "en": "One water molecule has only three atoms. There, many small molecules are linked one by one into a very long chain; that is plastic."
+    },
+    "to": {
+     "zh": "塑料里没有新原子，只是小分子接得特别长。分子怎样拆开再重组，先看那里。",
+     "en": "Plastic has no new atoms, just small molecules linked into very long chains. See there first how molecules break apart and recombine."
+    }
+   }
+  },
+  {
+   "edge": "molecules-atoms:thermodynamic-minimum-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "水能拆成氢气和氧气。这一拆最少要用多少电？那里算出了底线。",
+     "en": "Water can be split into hydrogen and oxygen. What is the least electricity needed for this splitting? There, the lower bound is calculated."
+    },
+    "to": {
+     "zh": "拆水有个最少的用电量，再省也省不过它。拆的时候原子怎样换伙伴，看那里。",
+     "en": "Splitting water has a minimum electricity need, and you cannot save below it. How atoms swap partners while splitting, see there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "拆水最少用多少电",
+     "en": "Least electricity to split water"
+    }
+   }
+  },
+  {
+   "edge": "density:particles-states",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "空气每立方厘米只有约 0.0012 克。为什么这么轻？那里看气体的粒子隔得多开。",
+     "en": "Air is only about 0.0012 grams per cubic centimetre. Why so light? There, you see how gas particles sit far apart."
+    },
+    "to": {
+     "zh": "气体的粒子隔得很开，所以同样大一块轻得多。轻多少，那里有数。",
+     "en": "Gas particles sit far apart, so an equal-sized block is much lighter. How much lighter is given there in numbers."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "particles-states:collision-theory",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "温度高，粒子跑得快。那里让它们相撞：撞得更勤也更狠，反应就快了。",
+     "en": "When temperature is high, particles move fast. There, they are made to collide: the more often and harder they hit, the faster the reaction."
+    },
+    "to": {
+     "zh": "加热为什么让反应变快？先要知道温度高就是粒子动得快，那里可以自己调。",
+     "en": "Why does heating speed a reaction? First know that high temperature means fast-moving particles; you can adjust this yourself there."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "particles-states:lennard-jones-md",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "三种队形，只靠粒子间一推一拉就能自己出现。那里放几十个粒子给你试。",
+     "en": "Three arrangements appear by themselves from pushing and pulling. There, dozens of particles are placed for you to try."
+    },
+    "to": {
+     "zh": "这里没人规定几度熔化，粒子们自己就化了。固、液、气各是什么队形，先看那里。",
+     "en": "No one sets a melting point here; the particles melt by themselves. First see there how solid, liquid and gas are each arranged."
+    }
+   },
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "particles-states:salt-ice-freezing-mixture",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "冰化成水要吸热，每克 334 焦。那里的冰从自己身上拿这份热，于是越化越冷。",
+     "en": "Ice needs 334 joules per gram to melt. There, the ice takes this heat from itself, so it gets colder as it melts."
+    },
+    "to": {
+     "zh": "冰化开要热，热只能从自己身上出。化冰吃了热为什么不升温，那里看那段平线。",
+     "en": "Melting ice needs heat, and that heat can only come from itself. Why melting ice does not warm up, look at the flat line there."
+    }
+   },
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "particles-states:frozen-bubble",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "粒子排整齐，水就成了冰。那里看它在肥皂泡上发生：一粒小冰晶越长越大。",
+     "en": "When particles line up neatly, water becomes ice. There, you see it happen on a soap bubble: a tiny ice crystal grows bigger and bigger."
+    },
+    "to": {
+     "zh": "冰晶向外长，是水的粒子一个个排进队。排队和散开差在哪，那里用小圆点演示。",
+     "en": "An ice crystal grows as water particles line up one by one. Lining up versus scattering is shown there with small dots."
+    }
+   },
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "electron-shells:periodic-trends",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "同一行层数一样，核里的质子却一个个增加。原子大小怎么跟着变，那里有整张图。",
+     "en": "Within one row the shell count is the same, but the protons keep increasing. How atom size changes, there is a full chart."
+    },
+    "to": {
+     "zh": "为什么换一行，原子又突然变大？因为多开了一层电子。一层层怎么填，先看那里。",
+     "en": "Why does the atom jump in size on a new row? One more electron shell is added. Start there to see how the shells fill."
+    }
+   }
+  },
+  {
+   "edge": "periodic-trends:molecular-shapes",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "抢电子的力气有大有小。两种原子连起来，电子就偏一边，那里看整个分子会不会也偏。",
+     "en": "Atoms differ in how hard they pull electrons. When two kinds link, electrons lean toward one; there, see if the whole molecule leans."
+    },
+    "to": {
+     "zh": "每根键往哪头偏，看谁抢电子的力气大。这个力气在周期表上怎么变，看那里。",
+     "en": "Which way each bond leans depends on which atom pulls electrons harder. How this strength changes across the periodic table, see there."
+    }
+   }
+  },
+  {
+   "edge": "periodic-trends:polar-to-ionic-bond",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "氟抢电子的力气最大。那里看两个原子拔河：差得不多是偏着分，差得多就整个抢走。",
+     "en": "Fluorine pulls electrons hardest. There, in a tug of war, a small gap means a partial share, a large gap means full capture."
+    },
+    "to": {
+     "zh": "两个原子抢电子，像两个人扯一床被子。谁的力气大，那里的图一看就知道。",
+     "en": "Two atoms fighting over electrons are like two people pulling one blanket. Who pulls harder, the chart there shows at a glance."
+    }
+   }
+  },
+  {
+   "edge": "activation-energy:dynamic-equilibrium",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "催化剂让去和回一起变快。那里可以看到：早早到了终点，终点却没有变。",
+     "en": "A catalyst speeds both forward and backward reactions. There, you can see that the end is reached early, but the end itself does not change."
+    },
+    "to": {
+     "zh": "催化剂只让平衡早点到。它把哪座山削低了，两个方向为什么一起变快，看那里。",
+     "en": "A catalyst only makes equilibrium arrive sooner. Which hill it lowers, and why both directions speed up together, see there."
+    }
+   },
+   "at": {
+    "from": "step3",
+    "to": "step4"
+   }
+  },
+  {
+   "edge": "dynamic-equilibrium:dissolution-saturation",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "两个方向都没停，数目却不变。盐水也是：那里的盐不再变少，却仍一边溶一边长。",
+     "en": "Both directions never stop, yet the amounts stay the same. There, salt stops shrinking but keeps dissolving and regrowing."
+    },
+    "to": {
+     "zh": "盐看起来不溶了，其实还在进进出出。反应也会这样停在半路，那里可以动手看。",
+     "en": "Salt seems not to dissolve any more, but it is still going in and out. Reactions can also stop halfway this way; you can try it there."
+    }
+   },
+   "at": {
+    "to": "step1"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "dynamic-equilibrium:reaction-quotient-equilibrium-constant",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "往哪边移，看现在的比值离定数差多少。这个定数从哪来，那里用能量把它算出来。",
+     "en": "Which way it shifts depends on how far the current ratio is from a set value. There, that value is worked out from energy."
+    },
+    "to": {
+     "zh": "这里用能量算出那个定数。它在反应里怎么管事，那里可以加料试试。",
+     "en": "Here that set value is calculated from energy. To see how it governs a reaction, try adding ingredients there."
+    }
+   },
+   "at": {
+    "from": "step2"
+   }
+  },
+  {
+   "edge": "dynamic-equilibrium:haber-bosch",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "温度一改，平衡就移。那里的氨厂为此左右为难：冷了出得多却慢，热了快却出得少。",
+     "en": "Change temperature and equilibrium shifts. There, an ammonia plant is torn: cool gives more but slowly, hot is fast but yields less."
+    },
+    "to": {
+     "zh": "热一点快，冷一点产得多，工厂只好取中间。温度为什么能推动平衡，那里先讲。",
+     "en": "Hotter is faster, cooler gives more product, so the factory takes a middle ground. How temperature pushes equilibrium, see there first."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "调平衡来造氨",
+     "en": "Tuning equilibrium to make ammonia"
+    }
+   },
+   "at": {
+    "from": "step3"
+   }
+  },
+  {
+   "edge": "combustion-triangle:activation-energy",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "燃料碰到空气不会自己着，先要够热。这第一把热用来翻一座山，那里画出来了。",
+     "en": "Fuel mixed with air does not catch fire by itself; it must first be hot enough. This first push of heat climbs a hill, drawn out there."
+    },
+    "to": {
+     "zh": "反应要先爬上山，才能下山放热。着火点就是它在生活里的样子，那里从灭火讲。",
+     "en": "A reaction must first climb a hill before going downhill and releasing heat. The ignition point shows this in daily life; see there."
+    }
+   },
+   "at": {
+    "to": "step0"
+   }
+  },
+  {
+   "edge": "combustion-triangle:thermal-runaway",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "盖上盖子断了空气，火就灭。有的电池着火却闷不灭，那里讲它自己会放出氧。",
+     "en": "Cover a fire to cut off air and it goes out. Some batteries burn and cannot be smothered; there, their own oxygen release is explained."
+    },
+    "to": {
+     "zh": "电池里燃料、热、氧都是自己带的。平常的火缺一样就灭，那里可以逐样拿走。",
+     "en": "A battery carries its own fuel, heat and oxygen. An ordinary fire goes out when one is missing; there, each can be removed in turn."
+    }
+   }
+  },
+  {
+   "edge": "electrochemistry:cell-voltage-half-reactions",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "锌和铜接起来有 1.10 伏。那里把它拆成两半，看每一半各出多少。",
+     "en": "Zinc and copper joined together give 1.10 volts. There, it is split into two halves to see how much each half contributes."
+    },
+    "to": {
+     "zh": "锌铜电池有 1.10 伏，是两半之差。这个数用着用着为什么会掉，去那里看。",
+     "en": "The zinc-copper cell gives 1.10 volts, the difference between its two halves. Why does the number drop with use? Find out there."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "electrochemistry:open-circuit-voltage-curve",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "反应物用掉了，电压就慢慢掉。那里的电池却有一段几乎不掉，讲的是为什么。",
+     "en": "As reactants are used up, the voltage slowly falls. Yet some batteries stay almost flat for a stretch; there, the reason is explained."
+    },
+    "to": {
+     "zh": "有的电压一路滑下去，有的中间一大段是平的。滑下去的道理，那里先用锌和铜讲。",
+     "en": "Some voltages slide steadily down; others stay flat for a long stretch. Why they slide is first explained there with zinc and copper."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用着用着电压变",
+     "en": "Voltage changes with use"
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "collision-theory:activation-energy",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "大多数碰撞都白撞，劲不够。够劲的到底占几成，那里能算出来。",
+     "en": "Most collisions are wasted because they lack the force. There, you can work out what share of collisions have enough force."
+    },
+    "to": {
+     "zh": "这里算够劲的占几成。一群粒子撞来撞去、多数弹开是什么样，先看那里。",
+     "en": "Here we work out the share of hard-enough collisions. First see there how a crowd of particles collides and mostly bounces apart."
+    }
+   },
+   "at": {
+    "to": "step1"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "buffer-solution:titration-curves",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "两种成分各占一半时，最扛得住。那里一滴滴加碱，曲线正是在这一段最平。",
+     "en": "The mixture resists change best at equal halves. There, alkali is added drop by drop, and the curve is flattest in this stretch."
+    },
+    "to": {
+     "zh": "曲线中间有一段很平，加了碱也不怎么动。是谁把碱接住了？那里讲。",
+     "en": "The middle of the curve is very flat: adding alkali hardly moves it. Who catches the alkali? There, it is explained."
+    }
+   }
+  },
+  {
+   "edge": "weak-acid-equilibrium:buffer-solution",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "弱酸只拆开一点，剩下的是存货。再配上它的另一半，就能扛酸碱，那里讲怎么配。",
+     "en": "A weak acid only partly breaks apart, and the rest is stock on hand. Pair it with its other half to resist acid and alkali; see there."
+    },
+    "to": {
+     "zh": "能扛住外来的碱，靠没拆开的弱酸做存货。弱酸为什么大半不拆，先看那里。",
+     "en": "Resisting added alkali relies on undissociated weak acid as stock. Why a weak acid mostly stays unbroken, look there first."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "electron-shells:h2-plus-lcao",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "氢只有一个电子，住在最里层。两个氢核靠近时，这个电子算谁的？那里接着讲。",
+     "en": "Hydrogen has one electron, in the innermost shell. When two hydrogen nuclei come close, whose electron is it? Explained there next."
+    },
+    "to": {
+     "zh": "这里的一个电子同时属于两个核。它原来住在哪一层，那里从头讲。",
+     "en": "Here one electron belongs to two nuclei at once. Which shell did it start in? The story is told from the beginning there."
+    }
+   }
+  },
+  {
+   "edge": "electron-shells:bond-order-mo-filling",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "氦的外层已经满了，所以不找伴。那里换一种数电子的办法，算出两个氦连不上。",
+     "en": "Helium’s outer shell is already full, so it seeks no partner. There, another way of counting electrons shows two helium atoms cannot bond."
+    },
+    "to": {
+     "zh": "两个氦数下来，键是零。更简单的说法是外层满了，那里看哪些原子天生满员。",
+     "en": "Counting two helium atoms’ electrons gives zero bonds. The simpler saying is a full outer shell; see there which atoms are born full."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "满层就不结合",
+     "en": "Full shell, no bonding"
+    }
+   }
+  },
+  {
+   "edge": "electron-shells:semiconductor-doping",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "硅的外层有 4 个电子，正好和邻居配对。那里故意换进多一个或少一个的，让它导电。",
+     "en": "Silicon’s outer shell has 4 electrons, matching its neighbours. There, one extra or one fewer is deliberately added to make it conduct."
+    },
+    "to": {
+     "zh": "掺进一个外层多一个电子的原子，硅就会导电。外层有几个，那里能一个个数。",
+     "en": "Add an atom with one more outer electron and silicon conducts electricity. How many electrons each outer shell holds, you can count there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "外层多一个少一个",
+     "en": "One extra or one fewer electron"
+    }
+   }
+  },
+  {
+   "edge": "atomic-structure:binding-energy-fusion-yield",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "核里的质子和中子有多抱团，各种元素不一样。铁和镍附近抱得最紧，那里讲这有什么用。",
+     "en": "How tightly a nucleus holds its protons and neutrons differs by element. Iron and nickel hold tightest; there, its use is explained."
+    },
+    "to": {
+     "zh": "把小核并成大核会放能。核里有什么、质子数怎样定元素，先看那里。",
+     "en": "Fusing small nuclei into large ones releases energy. Start there with what a nucleus holds and how proton count sets the element."
+    }
+   }
+  },
+  {
+   "edge": "atomic-structure:radiocarbon-exchange-clock",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "碳都有 6 个质子，中子却能多两个，那就是碳-14。那里拿它当钟，量死去多久。",
+     "en": "Every carbon has 6 protons, but can carry two more neutrons: carbon-14. There, it is used as a clock for time since death."
+    },
+    "to": {
+     "zh": "碳-14 也是碳，只是中子多，会慢慢变少。同一种元素怎么会有轻有重，那里讲。",
+     "en": "Carbon-14 is still carbon, just with more neutrons, and it slowly decreases. How one element can be both light and heavy is explained there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "碳里的一种钟",
+     "en": "A clock inside carbon"
+    }
+   }
+  },
+  {
+   "edge": "equation-balancing:titration-curves",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "系数说的是谁和谁几比几。那里酸和碱正好一比一，量出碱，就知道酸有多少。",
+     "en": "Coefficients say which substances react in what ratio. There, acid and alkali react one to one; measure the alkali to know the acid."
+    },
+    "to": {
+     "zh": "碱用了多少，就能倒算酸有多少，因为它们一比一。这个“一比一”从配平来，看那里。",
+     "en": "Since they react one to one, the alkali used tells you the acid. Where this one-to-one comes from in balancing, see there."
+    }
+   },
+   "at": {
+    "to": "step4"
+   }
+  },
+  {
+   "edge": "chemical-potential:freezing-point-depression",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "水总往更划算的一边走。水里溶了盐，留在水里更划算，那里讲冰点因此往下掉。",
+     "en": "Water moves to the more favourable side. Dissolved salt makes staying liquid favourable, so the freezing point falls; see there."
+    },
+    "to": {
+     "zh": "加了盐，水就不那么想变成冰。“想不想”可以算成一个数，那里讲怎么算。",
+     "en": "Adding salt makes water less willing to turn to ice. “Willingness” can be turned into a number; how to calculate it is explained there."
+    }
+   }
+  },
+  {
+   "edge": "freezing-point-depression:magma-generation-ascent",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "掺了盐，冰在更低的温度就化。石头掺了水也一样，那里的岩浆有不少就是这样来的。",
+     "en": "With salt mixed in, ice melts at a lower temperature. Rock with water mixed in does the same; many magmas there come about this way."
+    },
+    "to": {
+     "zh": "水混进热石头，石头就提前熔化。冰和盐也是这样，那里讲为什么掺了东西更容易化。",
+     "en": "Water mixed into hot rock makes it melt sooner. Ice and salt work the same way; there, why mixing makes melting easier is explained."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "掺了东西更易化",
+     "en": "Mixed in, melts more easily"
+    }
+   }
+  },
+  {
+   "edge": "dissolution-saturation:eutectic-brine",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "盐溶到顶就不再溶了。那里接着问：盐水的冰点能不能一直降？也有个底。",
+     "en": "Once salt reaches its limit, it stops dissolving. Next question there: can the freezing point keep dropping? No, it has a floor too."
+    },
+    "to": {
+     "zh": "冰点不能一直降，低到一定时盐自己也要析出来。盐溶到顶是什么样，那里能动手加。",
+     "en": "The freezing point cannot keep falling: at a low enough temperature, salt comes out too. What saturation looks like, see there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "盐溶到顶为止",
+     "en": "Salt dissolves only to a limit"
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "kinetics-vs-thermodynamics:deicing-salt-limits",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "该变的不一定变得快。路盐按理能管到 −21 °C，路上约 −9 °C 就不好用，看那里。",
+     "en": "What should change does not always change quickly. Road salt should work to −21 °C, but on roads it fails near −9 °C; look there."
+    },
+    "to": {
+     "zh": "按理还能化冰，实际太慢，等于没用。钻石本该变石墨却一直不变，也是这样，看那里。",
+     "en": "In principle it still melts ice, but so slowly it is useless. Diamond should turn into graphite yet never does; it is the same there."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "能行但是太慢",
+     "en": "Possible but too slow"
+    }
+   }
+  },
+  {
+   "edge": "deicing-salt-limits:concrete-carbonation-corrosion",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "路盐的替换品大多也含氯。氯渗进桥里会怎样？那里讲混凝土里的钢筋怎么早早生锈。",
+     "en": "Most road-salt substitutes contain chlorine too. What if it seeps into a bridge? See there why the steel in concrete rusts early."
+    },
+    "to": {
+     "zh": "钢筋早早生锈，头一个原因是路盐里的氯。盐撒到几度还管用，看那里。",
+     "en": "The top cause of steel bars rusting early is chlorine from road salt. Does salt still work a few degrees below zero? Look there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "路盐锈坏钢筋",
+     "en": "Road salt rusts rebar"
+    }
+   }
+  },
+  {
+   "edge": "lennard-jones-md:deicing-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "给粒子定好推拉的规则，就能在电脑里看冰化。那里用同样的办法，看盐怎样化冰。",
+     "en": "Once particle push-and-pull rules are set, you can watch ice melt on a computer. There, the same method shows how salt melts ice."
+    },
+    "to": {
+     "zh": "冰面那层水膜太薄，就在电脑里放一群分子来看。这种办法，那里能亲手试。",
+     "en": "The film of water on ice is too thin, so a group of molecules is put into a computer to look at it. This method can be tried by hand there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "电脑里看冰融化",
+     "en": "Watching ice melt on a computer"
+    }
+   }
+  },
+  {
+   "edge": "gibbs-free-energy:cell-voltage-half-reactions",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这里的数小于零，反应就会自己走。把这份能量交给电子，就成了电压，那里换算。",
+     "en": "A negative number here means the reaction runs by itself. Giving this energy to electrons makes a voltage; the conversion is there."
+    },
+    "to": {
+     "zh": "电压有多高，看反应肯放出多少能量。哪一部分能拿来干活，那里讲。",
+     "en": "How high the voltage is depends on how much energy the reaction is willing to release. Which part can do work is explained there."
+    }
+   },
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "能量换成电压",
+     "en": "Turning energy into voltage"
+    }
+   }
+  },
+  {
+   "edge": "specific-capacity-energy-density:breguet-range",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同样一千克，电池存的能量不多。飞机最怕重，那里看它因此能飞多远。",
+     "en": "A kilogram of battery stores little energy, and aircraft fear weight most. See there how far that lets them fly."
+    },
+    "to": {
+     "zh": "电池不会越飞越轻，所以那条线很短。电池的重量都花在哪儿，那里拆开算。",
+     "en": "A battery does not get lighter in flight, so the line is short. Where its weight goes is taken apart and calculated there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "电池重飞不远",
+     "en": "Heavy batteries fly short"
+    }
+   }
+  },
+  {
+   "edge": "specific-capacity-energy-density:car-energy-ledger",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电池里真正存电的材料只占一半多一点。装进汽车会多重？那里称了一笔账。",
+     "en": "Only a little over half of a battery’s material stores electricity. How much heavier is the car? A full account is there."
+    },
+    "to": {
+     "zh": "电动那款重了 283 千克。同样一千克的电池能存多少、为什么不能更多，看那里。",
+     "en": "The electric version is 283 kilograms heavier. How much energy a kilogram of battery can hold, and why it cannot hold more, see there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "装电多车就重",
+     "en": "More charge, heavier car"
+    }
+   }
+  },
+  {
+   "edge": "phase-separation-regular-solution:open-circuit-voltage-curve",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "两种东西合不来，就各占一边。电池里的锂也会这样，那里讲电压为什么因此变平。",
+     "en": "Substances that do not mix stay apart. Lithium in batteries does this too; there, why the voltage flattens is explained."
+    },
+    "to": {
+     "zh": "电压有一段是平的，因为颗粒里分成了两块。为什么宁可分开也不混匀，那里讲。",
+     "en": "The voltage stays flat because the particle splits into two parts. Why it prefers separating to mixing evenly is explained there."
+    }
+   },
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "分成两块就平",
+     "en": "Two parts make it flat"
+    }
+   }
+  },
+  {
+   "edge": "cooking-time-thickness:solid-state-diffusion-particle",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "厚一倍，热要走四倍的时间。锂钻进颗粒也这样，那里把颗粒缩小一半，看快多少。",
+     "en": "Twice as thick, four times as long. Lithium entering particles works the same way; halving the particle shows the speed-up there."
+    },
+    "to": {
+     "zh": "颗粒小一半，从 17 分钟变成约 4.3 分钟。做饭也守这条规矩，那里比厚薄。",
+     "en": "Halve the particle and the time drops from 17 minutes to about 4.3 minutes. Cooking follows this rule too; see there."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "厚一倍慢四倍",
+     "en": "Twice as thick, four times slower"
+    }
+   }
+  },
+  {
+   "edge": "battery-internal-resistance:cc-cv-fast-charging",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "天冷时电还在，手机却关了，是电池里面的阻力作怪。充电时它也挡路，那里讲。",
+     "en": "A phone may switch off in cold weather with charge left, because the battery’s internal resistance is at work. See there."
+    },
+    "to": {
+     "zh": "充得越猛，电池里的阻力越碍事，只好先快后慢。手机冬天突然关机也怪它，看那里。",
+     "en": "The harder you charge, the more internal resistance gets in the way, so charging goes fast, then slow. Winter shutdowns are its doing too."
+    }
+   }
+  },
+  {
+   "edge": "activation-energy:thermal-runaway",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "温度高一点，够劲的就多出许多。那里的电池每升 10 度，放热可能翻倍，会停不住。",
+     "en": "A little more heat gives far more particles enough force. In batteries there, heat release may double every 10 degrees and run away."
+    },
+    "to": {
+     "zh": "热让反应更快，反应又放出更多热。为什么才升 10 度就快这么多，那里能调着看。",
+     "en": "Heat speeds the reaction, which gives off more heat. Why does 10 degrees speed it so much? Adjust it there and see."
+    }
+   },
+   "at": {
+    "from": "step1"
+   }
+  },
+  {
+   "edge": "activation-energy:battery-ageing-sei",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "温度高 10 度，反应快近一倍。电池放着也在慢慢坏，那里讲天热为什么坏得更快。",
+     "en": "Ten degrees hotter, and the reaction nearly doubles in speed. Batteries decay even unused; there, why heat speeds that is explained."
+    },
+    "to": {
+     "zh": "电池放着不用也会变旧，天热更快。热为什么催快各种反应，那里能算。",
+     "en": "Batteries age even unused, and faster in hot weather. Why heat speeds up all kinds of reactions, you can calculate there."
+    }
+   }
+  },
+  {
+   "edge": "concrete-carbonation-corrosion:battery-ageing-sei",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "空气往混凝土里走，越深越慢。那里的电池里也长出一层膜，也是越厚越慢。",
+     "en": "Air moves into concrete more slowly the deeper it goes. Inside the battery a film also forms, and it too slows as it thickens."
+    },
+    "to": {
+     "zh": "假如第 1 年掉 3%，到第 4 年才掉到 6%。混凝土里也有东西这样越走越慢，看那里。",
+     "en": "If the first year loses 3%, by year four it has only fallen to 6%. Something in concrete also slows as it goes deeper; see there."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "越厚走得越慢",
+     "en": "The thicker, the slower"
+    }
+   }
+  },
+  {
+   "edge": "wrights-law-cost-curve:battery-learning-curve",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "造得越多越便宜，早年在飞机厂里就看出来了。那里电池也一样，还算出了便宜几成。",
+     "en": "The more you make, the cheaper it gets, as seen early in aircraft factories. For batteries too, and how much cheaper is calculated there."
+    },
+    "to": {
+     "zh": "产量翻一倍，约便宜两成，这不是电池独有的。飞机和太阳能板也这样，看那里。",
+     "en": "Doubling output makes it about 20% cheaper, and this is not unique to batteries. Aircraft and solar panels work this way too; see there."
+    }
+   },
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "造得多就便宜",
+     "en": "Cheaper as you make more"
+    }
+   }
+  },
+  {
+   "edge": "battery-frontier-2026:car-powertrain-frontier-2026",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "实验室里的电池越做越轻。车要的还有便宜和充得快，那里讲车现在卡在哪。",
+     "en": "Batteries in the lab keep getting lighter. Cars also need cheaper batteries and faster charging; there, what holds cars back is discussed."
+    },
+    "to": {
+     "zh": "车的难处如今在电池和充电。新电池走到哪一步，实验室和工厂差多远，看那里。",
+     "en": "Batteries and charging are now the hard part for cars. How far a new battery has got, and how far the lab is from the factory, see there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "车在等新电池",
+     "en": "Cars are waiting for new batteries"
+    }
+   }
+  },
+  {
+   "edge": "battery-frontier-2026:grid-storage-round-trip",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电池一年比一年便宜。那里把它放在电网边上，中午多出来的电存着，晚上再用。",
+     "en": "Batteries get cheaper year by year. There, one is placed at the edge of the grid to store the surplus at midday and use it in the evening."
+    },
+    "to": {
+     "zh": "存进电池的电，约能取回八成。这样的电池现在什么价、还在怎么变，看那里。",
+     "en": "About 80% of the electricity stored in a battery can be drawn back out. The price of such batteries now and how it changes, see there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "便宜电池存中午电",
+     "en": "Cheap batteries store midday power"
+    }
+   }
+  },
+  {
+   "edge": "density:magma-generation-ascent",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "比周围轻的就往上浮。地下的岩浆也是这样上来的，那里讲它怎么从石头里化出来。",
+     "en": "Lighter things than their surroundings float up. Magma underground rises this way too; there, how it melts out of the rock is explained."
+    },
+    "to": {
+     "zh": "岩浆比周围的石头轻，所以自己往上走。谁轻谁就浮，那里可以先试一试。",
+     "en": "Magma is lighter than the rock around it, so it rises by itself. Whatever is lighter floats; you can try that there first."
+    }
+   },
+   "at": {
+    "from": "step3"
+   }
+  },
+  {
+   "edge": "plate-tectonics:magma-generation-ascent",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "板块拉开，或者一块沉到另一块下面，火山就多。那里讲石头在这两处为什么会熔化。",
+     "en": "When plates pull apart, or one sinks beneath another, volcanoes become more common. There, why rock melts at these two places is explained."
+    },
+    "to": {
+     "zh": "岩浆只在少数地方生成，多半在板块的边上。板块怎么动，先看那里的三种边界。",
+     "en": "Magma forms in only a few places, mostly at plate edges. How plates move, look first at the three kinds of boundary there."
+    }
+   }
+  },
+  {
+   "edge": "dissolution-saturation:volatile-exsolution",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "能溶多少有个顶。水溶在岩浆里也有，那里压力一小，装不下的就变成气泡。",
+     "en": "There is a ceiling on dissolving. Water in magma is the same; there, as pressure drops, what cannot be held becomes bubbles."
+    },
+    "to": {
+     "zh": "岩浆上升，压力变小，里面的水就装不下了。“装到顶”是什么样，那里用盐水看。",
+     "en": "As magma rises, pressure drops, and its water can no longer be held. What “full to the ceiling” looks like, see there with salt water."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "density:eruption-column-pyroclastic-flow",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "比周围重的就往下沉。火山喷出的灰和气要是比空气重，会贴着地面冲，那里讲有多快。",
+     "en": "Things heavier than air sink. If volcanic ash and gas are heavier than air, they rush along the ground; there, how fast is explained."
+    },
+    "to": {
+     "zh": "灰柱比空气重，就塌下来贴着山坡跑。谁会浮、谁会沉，那里能试。",
+     "en": "An ash column heavier than air collapses and runs down the slope. Which floats and which sinks, you can test there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "比空气重就贴地",
+     "en": "Heavy gas hugs the ground"
+    }
+   },
+   "at": {
+    "from": "step3"
+   }
+  },
+  {
+   "edge": "eruption-column-pyroclastic-flow:storm-surge-setup",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "熔岩最显眼，害死的人却很少。飓风也有这种错觉：级别说的是风，那里讲水更要命。",
+     "en": "Lava is the most visible, yet kills few. Hurricane categories describe wind; there, water is said to be deadlier."
+    },
+    "to": {
+     "zh": "飓风的级别只说风，最要命的却是水。火山也这样，那里看熔岩害死的人有多少。",
+     "en": "A hurricane category only describes wind, while water is the deadliest part. Volcanoes are the same; there, lava deaths are shown."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "显眼的不最要命",
+     "en": "The most visible is not deadliest"
+    }
+   }
+  },
+  {
+   "edge": "exp-log:volcanic-explosivity-index",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "每升一级就乘一个倍数，对数尺就是这样。那里用它给火山分级。",
+     "en": "Each step up multiplies by a fixed factor, as on a logarithmic scale. There, it is used to grade volcanoes."
+    },
+    "to": {
+     "zh": "差两级，喷出来的东西差约 100 倍。这种“加一级就是乘十倍”的尺子，那里讲。",
+     "en": "Two steps apart means the ejected material differs by about 100 times. This ruler, where one step means ten times, is explained there."
+    }
+   },
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "gutenberg-richter:volcanic-explosivity-index",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "小地震每年上千次，大的只有十几次。火山也是小的多、大的少，那里一级级比。",
+     "en": "Small earthquakes happen thousands of times a year, big ones only a dozen. Volcanoes are similar; there, they are compared step by step."
+    },
+    "to": {
+     "zh": "大喷发很少，小喷发常有。地震也这样，那里数过每年各有多少次。",
+     "en": "Big eruptions are rare and small ones common. Earthquakes are like this too; there, the yearly counts of each are tallied."
+    }
+   }
+  },
+  {
+   "edge": "earthquake-prediction:eruption-forecast-frontier",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "大地震来之前，没有可靠的信号。火山常常先有动静，那里看警报准不准。",
+     "en": "Before a large earthquake there is no reliable signal. Volcanoes often show activity first; there, how accurate the warnings are is checked."
+    },
+    "to": {
+     "zh": "火山喷之前多半有动静，地震却不肯先说。那里有一次等了很多年才来的地震。",
+     "en": "Volcanoes usually stir before erupting; earthquakes give no notice. There, an earthquake that came after a long wait is described."
+    }
+   }
+  },
+  {
+   "edge": "spoilage-vs-pathogen:maillard-vs-caramelisation",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "切开的苹果变褐，不用加热，是酶做的。烤面包变黄是另一回事，那里讲。",
+     "en": "A cut apple turns brown without heating; enzymes do that. Toasted bread turning golden is another thing; there, it is explained."
+    },
+    "to": {
+     "zh": "锅里的褐色要高温才有。苹果切开放着也变褐，那是酶做的，那里讲。",
+     "en": "Browning in the pan needs high heat. An apple left after cutting also browns, and that is enzymes; there, it is explained."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两种不同的变褐",
+     "en": "Two different browning"
+    }
+   }
+  },
+  {
+   "edge": "activation-energy:growth-rate-temperature",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "单个反应怎样随温度变快，看这条曲线。细菌长得多快要另画一条线，那里讲怎么画直。",
+     "en": "This curve shows how one reaction speeds up with heat. Bacterial growth needs its own line; see there how to make it straight."
+    },
+    "to": {
+     "zh": "细菌不是单独一个反应，温度怎么管它，要另画一条线。单个反应的那条，在那里。",
+     "en": "Bacteria are not a single reaction, so temperature’s control over them needs its own line. The one for a single reaction is there."
+    }
+   }
+  },
+  {
+   "edge": "vapour-compression-cycle:growth-rate-temperature",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "费这么多劲，是为了把热搬走。冷下来能让细菌慢多少，那里用天数来算。",
+     "en": "All this effort is to move heat away. How much slower cooling makes bacteria is worked out there, in days."
+    },
+    "to": {
+     "zh": "冷没有杀死细菌，只让它长得慢。冰箱怎样把热从里面搬到外面，看那里。",
+     "en": "Cold does not kill bacteria; it only slows them. How a fridge moves heat from inside to outside, see there."
+    }
+   }
+  },
+  {
+   "edge": "ph-scale:hurdle-preservation",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "数字小就是酸。腌菜靠这个存得久，那里讲酸怎样钻进细菌里面。",
+     "en": "A small number means acid. Pickles keep for a long time because of this; there, how acid gets into bacteria is explained."
+    },
+    "to": {
+     "zh": "酸是挡住细菌的一道栏。有多酸怎样用一个数来说，先看那里。",
+     "en": "Acid is a barrier that holds bacteria back. How acidity is expressed as one number, look there first."
+    }
+   },
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "salt-water-activity:hurdle-preservation",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "盐把水拉住，细菌用不上。那里把盐、糖、酸、干燥排成几道栏，看细菌过不过得去。",
+     "en": "Salt holds on to water, so bacteria cannot use it. There, salt, sugar, acid and drying are set out as barriers bacteria must cross."
+    },
+    "to": {
+     "zh": "盐和糖都把水拉住，细菌用不上。盐放多了谁还能活，那里用腐乳讲。",
+     "en": "Salt and sugar both hold water, so bacteria cannot use it. How much salt before nothing can live? Fermented tofu explains it there."
+    }
+   }
+  },
+  {
+   "edge": "cooling-rate-crystal-size:freezing-quality-loss",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "冷得慢，晶体就大。冷冻的肉也一样，那里讲大冰晶怎样让它化开时流出汁水。",
+     "en": "Slow cooling makes big crystals. Frozen meat is the same; there, how big ice crystals make juice run out on thawing is explained."
+    },
+    "to": {
+     "zh": "冻得慢，冰晶少而大，肉就伤得重。岩浆慢慢冷也长出大晶体，那里放在一起比。",
+     "en": "Slow freezing gives fewer, larger ice crystals, which damage meat more. Slowly cooled magma grows large crystals too: compare there."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "冷得慢晶体大",
+     "en": "Slow cooling makes big crystals"
+    }
+   }
+  },
+  {
+   "edge": "ice-cream-frozen-fraction:freezing-quality-loss",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "冰粒大了，冰淇淋就沙。肉里的冰粒大了会怎样？那里讲化开时流走的汁水。",
+     "en": "When ice grains grow big, ice cream turns gritty. What about big ice grains in meat? There, the juice lost on thawing is explained."
+    },
+    "to": {
+     "zh": "冰晶大了，口感就坏。冰淇淋一边冻一边搅，就是不让冰粒长大，那里讲。",
+     "en": "Once ice crystals grow big, texture suffers. Ice cream is stirred while freezing to stop the crystals growing; that is explained there."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都怕冰粒长大",
+     "en": "Both fear growing ice grains"
+    }
+   },
+   "at": {
+    "from": "ch8"
+   }
+  },
+  {
+   "edge": "resin-identification-code:date-label-safety-quality",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "三角里的数字只说是哪种塑料，不是说能回收。食品上的日期也常被看错，那里讲。",
+     "en": "The number in the triangle says only what plastic it is, not that it can be recycled. Food dates are often misread too; see there."
+    },
+    "to": {
+     "zh": "“最佳食用”说的是味道，不是安全。塑料瓶底的三角也常被误会，那里讲。",
+     "en": "“Best before” describes taste, not safety. The triangle on plastic bottles is also often misunderstood; there, it is explained."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "常被看错的记号",
+     "en": "Often misread marks"
+    }
+   }
+  },
+  {
+   "edge": "time-temperature-pasteurisation:time-temperature-history",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "温度高，时间就可以短。食物放着变坏也这样算，那里把一小时的热换算成冰箱里几小时。",
+     "en": "A higher temperature lets the time be shorter. Food spoiling is counted this way too; there, an hour of heat becomes hours in the fridge."
+    },
+    "to": {
+     "zh": "22 °C 放 1 小时，约等于冰箱里 8 小时。杀菌也把温度和时间放在一起算，看那里。",
+     "en": "One hour at 22 °C is about 8 hours in the fridge. Pasteurisation also counts temperature and time together; see there."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "时间温度一起算",
+     "en": "Time and temperature added together"
+    }
+   }
+  },
+  {
+   "edge": "integral:time-temperature-history",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "把每一小段加起来，就是总数。食物放着也这样记账，那里把每小时的变坏加在一起。",
+     "en": "Adding up each small piece gives the total. Food keeps this kind of accounting too; there, each hour’s spoilage is added together."
+    },
+    "to": {
+     "zh": "一小时一小时加起来，才是总账。这种加法，那里用刹车滑出多远来讲。",
+     "en": "Add it up hour by hour and you have the whole account. That kind of adding is explained there with how far a braking car slides."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一段段加起来",
+     "en": "Adding up piece by piece"
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "activation-energy:food-keeping-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "温度高，反应就快。那里的标签利用这一点：放得越热越久，颜色变得越多。",
+     "en": "A higher temperature makes reactions faster. There, the label uses this: the hotter and longer it is kept, the more its colour changes."
+    },
+    "to": {
+     "zh": "标签会变色，因为里面的反应也是越热越快。快多少，那里能调温度看。",
+     "en": "The label changes colour because a reaction inside speeds up with heat. How much faster? Change the temperature there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "变色跟着温度走",
+     "en": "Colour changes with temperature"
+    }
+   },
+   "at": {
+    "from": "step1"
+   }
+  },
+  {
+   "edge": "surrogate-endpoint:food-keeping-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "药让心跳变整齐，人却没有活得更久。那里的变色标签也一样，它记的是温度，不是细菌。",
+     "en": "The drug made heartbeats regular, yet people did not live longer. The colour label there is the same: it records temperature, not bacteria."
+    },
+    "to": {
+     "zh": "标签变色只说明热过多久，没有数过细菌。拿好量的代替真要的，会出什么错，看那里。",
+     "en": "A colour change shows only how long it was hot, not bacteria. Swapping what matters for what is easy to measure goes wrong; see there."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "好量的不是要的",
+     "en": "Easy to measure is not what matters"
+    }
+   }
+  },
+  {
+   "edge": "polymerisation-chain-growth:polymer-entropic-spring",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "小分子接成的链有长有短。那里拿一条长链来看：它为什么爱蜷着，拉直了又缩回去。",
+     "en": "Chains of small molecules differ in length. There, a long chain is studied: why it curls, and how it snaps back when straightened."
+    },
+    "to": {
+     "zh": "这里的一条链由许多小节连成。小分子怎样接上去，为什么有长有短，看那里。",
+     "en": "A chain here is many small units linked together. How small molecules join, and why lengths vary, look there."
+    }
+   }
+  },
+  {
+   "edge": "em-spectrum-photon-energy:plastic-persistence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "紫外线一份的能量比可见光大。塑料晒久了会变脆，那里讲它打断了什么。",
+     "en": "Ultraviolet carries more energy per photon than visible light. Plastic left in the sun turns brittle; there, what it breaks is explained."
+    },
+    "to": {
+     "zh": "太阳下会变脆，埋在土里却不会，差在紫外线。一份光有多少能量，那里能比。",
+     "en": "Plastic turns brittle in the sun, not buried in soil; the difference is ultraviolet light. Compare the energy of one photon there."
+    }
+   }
+  },
+  {
+   "edge": "four-questions-for-a-material:plastic-persistence",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "看一样材料，先问它由什么连成。拿塑料来问：它为什么那么久不烂？那里有答案。",
+     "en": "To study a material, first ask what it is built from. So why does plastic last so long without rotting? The answer is there."
+    },
+    "to": {
+     "zh": "塑料为什么不烂，要看它的原子怎么连。这样一步步问材料的办法，那里有四个问题。",
+     "en": "Why plastic does not rot depends on how its atoms are linked. Four questions there show how to probe a material step by step."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "四问用在塑料上",
+     "en": "Four questions on plastic"
+    }
+   }
+  },
+  {
+   "edge": "study-designs-healthy-user:microplastics-measurement-health",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "两群人本来就不同，比出来的差别会骗人。那里把这个提醒用在微塑料上。",
+     "en": "Two groups of people who were different to begin with can fool you through the comparison. There, this warning is applied to microplastics."
+    },
+    "to": {
+     "zh": "病人身上量到更多，也许是别的原因。这类研究怎么会看错，那里有例子。",
+     "en": "More found in patients may have another cause. How such studies can go wrong is shown with examples there."
+    }
+   }
+  },
+  {
+   "edge": "carbon-contamination-limit:microplastics-measurement-health",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "混进 1% 的新碳，古老的样品就量错了。量微塑料也怕混进东西，那里讲怎么防。",
+     "en": "If 1% new carbon mixes in, an old sample is mismeasured. Measuring microplastics also fears contamination; prevention is explained there."
+    },
+    "to": {
+     "zh": "实验室里到处是塑料，一沾上，数就偏高。量古物的年代也怕沾上新东西，看那里。",
+     "en": "Plastic is everywhere in a lab; once it touches a sample, counts run high. Dating old objects also fears new material; see there."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "沾上一点就量错",
+     "en": "A speck is enough to mismeasure"
+    }
+   }
+  },
+  {
+   "edge": "sequences-series:recycling-yield-downcycling",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每次只剩一部分，再乘一次，很快就没了。塑料回收也这样，那里看转几圈还剩多少。",
+     "en": "Each round only part is left, and soon little remains. Plastic recycling works this way; there, what is left after rounds is shown."
+    },
+    "to": {
+     "zh": "每一圈都漏掉一些，几圈后就没剩多少。一直乘同一个比例，加起来有多少，看那里。",
+     "en": "A little is lost each round, and soon not much remains. What does multiplying by one ratio again and again add up to? See there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "每圈只剩一部分",
+     "en": "Only part left each round"
+    }
+   },
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "generation-loss:recycling-yield-downcycling",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "照片反复保存，越存越糊。塑料回收也是转一圈差一点，那里讲它最后变成什么。",
+     "en": "A photo saved again and again gets blurrier. Plastic recycling loses a little each round; there, what it finally becomes is explained."
+    },
+    "to": {
+     "zh": "塑料每回收一次就差一点。照片反复保存也这样，那里有存了 30 次的样子。",
+     "en": "Plastic gets a bit worse with each recycling. Photos saved again and again do the same; there, one saved 30 times is shown."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "转一次差一次",
+     "en": "Each round loses a bit"
+    }
+   }
+  },
+  {
+   "edge": "carbon-cycle:plastics-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "落叶烂掉，碳就回到空气里。能降解的塑料也要走到这一步，那里看多久才算数。",
+     "en": "Fallen leaves rot, and their carbon returns to the air. Biodegradable plastic must reach this step too; there, how long it takes is seen."
+    },
+    "to": {
+     "zh": "合格的要在 6 个月里把九成碳变成二氧化碳。这些碳接着去哪，那里画了一整圈。",
+     "en": "A qualifying plastic must turn 90% of its carbon into carbon dioxide within 6 months. Where that carbon goes next is drawn there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "塑料的碳回空气",
+     "en": "Plastic carbon returns to air"
+    }
+   }
+  },
+  {
+   "edge": "quantum-amplitude:confinement-kinetic-energy",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这里先算振幅，再谈可能性。那里把电子的波关进小盒子，看它为什么越挤越不安分。",
+     "en": "Here the amplitude comes first, then possibilities. There, an electron wave is trapped in a small box to see why it gets restless."
+    },
+    "to": {
+     "zh": "盒子宽一倍，能量只剩四分之一。波的高低怎么变成“可能在哪”，先看那里。",
+     "en": "A box twice as wide means a quarter of the energy. First see there how a wave’s height turns into “where it may be”."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "standing-wave:confinement-kinetic-energy",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "两头固定的绳，只站得住某几种波。关在盒子里的电子也是，那里讲它因此停不下来。",
+     "en": "A rope fixed at both ends can hold only certain waves. Electrons in a box are the same; there, it is explained why they cannot stop."
+    },
+    "to": {
+     "zh": "电子的波两头必须是零，像两头按住的琴弦。弦上哪些点不动，那里可以拖着看。",
+     "en": "An electron’s wave must be zero at both ends, like a string held at both ends. Which points stay still, you can drag and see there."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两头固定的波",
+     "en": "A wave fixed at both ends"
+    }
+   }
+  },
+  {
+   "edge": "interference:h2-plus-lcao",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "两列波能加强，也能抵消。两个氢核之间的电子波也这样，那里看相加怎样把它们粘住。",
+     "en": "Two waves can reinforce or cancel. Electron waves between two hydrogen nuclei do the same; there, adding them is seen to bind."
+    },
+    "to": {
+     "zh": "两团波相减，正中间就变成零，粘不住。水面上的两列波也有这种静点，看那里。",
+     "en": "When two wave packets subtract, the middle becomes zero and nothing binds. Water-surface waves have these still points too; see there."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "波相加才粘得住",
+     "en": "Only waves added together hold"
+    }
+   }
+  },
+  {
+   "edge": "electric-fields:madelung-lattice-energy",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "电荷之间，离得近就强，离得远就弱。盐粒里许多离子一起推拉，那里把它们全加起来。",
+     "en": "Close charges attract strongly, distant ones weakly. Many ions in a salt grain push and pull together; there, all are added up."
+    },
+    "to": {
+     "zh": "一圈吸引，一圈排斥，一直加下去。一个电荷在远处有多大本事，先看那里。",
+     "en": "One ring attracts, the next repels, and on outward. Start there with how strong a charge’s pull is at a distance."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "polar-to-ionic-bond:three-rock-types",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一边抢走电子，两边就吸在一起，排成晶体。石头里的矿物也靠这些键，那里看怎么拼。",
+     "en": "One side grabs electrons and the two cling together in a crystal. Rock minerals rely on these bonds too; how they fit is shown there."
+    },
+    "to": {
+     "zh": "石头是矿物颗粒拼成的。矿物里的原子靠什么抓住彼此，那里讲。",
+     "en": "Rock is made of mineral grains put together. What holds the atoms within minerals to one another is explained there."
+    }
+   }
+  },
+  {
+   "edge": "boltzmann-factor:energy-bands-band-gap",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "能量高一格，能上去的就少一截。那里看多少电子能跳过一道缝，这决定它导不导电。",
+     "en": "One step higher in energy means fewer can climb up. There, how many electrons can jump a gap is seen, which decides whether it conducts."
+    },
+    "to": {
+     "zh": "缝宽一点，跳得过去的电子就少很多。为什么少得这么快，那里有规律。",
+     "en": "A slightly wider gap means far fewer electrons can jump it. Why does the number drop so fast? See the rule there."
+    }
+   },
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "热能推上去几个",
+     "en": "How many electrons jump the gap"
+    }
+   }
+  },
+  {
+   "edge": "molecular-shapes:vsepr-hybridisation",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "电子对互相躲，分子就有了形状。那里让几个点在球面上自己滑开，看它们停在哪。",
+     "en": "Electron pairs avoid each other, and so molecules take shape. There, a few points are let slide apart on a sphere, to see where they stop."
+    },
+    "to": {
+     "zh": "甲烷的角是 109.5°，像绑在一起的几个气球。想一个个分子练一遍，去那里。",
+     "en": "The angle in methane is 109.5°, like several balloons tied together. To practise on molecules one by one, go there."
+    }
+   }
+  },
+  {
+   "edge": "molecular-shapes:intermolecular-forces",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "水分子是弯的，一头偏正，一头偏负。它们因此互相拉住，那里讲拉力有几种。",
+     "en": "A water molecule is bent, one end slightly positive and one negative. That is why they pull each other; the kinds of pull are there."
+    },
+    "to": {
+     "zh": "分子能不能互相拉住，要看它歪不歪。水是弯的，二氧化碳是直的，那里讲为什么。",
+     "en": "Whether molecules pull each other depends on whether they are bent. Water is bent and carbon dioxide is straight; why, is explained there."
+    }
+   }
+  },
+  {
+   "edge": "entropy-counting-microstates:polymer-entropic-spring",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "摆法多的样子最常见。长链蜷着的摆法多，拉直的极少，那里讲橡皮筋就这样缩回去。",
+     "en": "The most common arrangement has the most ways. A curled chain has many, a straight one few. There, a rubber band’s snap-back is explained."
+    },
+    "to": {
+     "zh": "橡皮筋缩回去，是因为蜷着的摆法多得多。摆法怎么数，那里用小球讲。",
+     "en": "A rubber band snaps back because curled arrangements are far more numerous. See there how to count arrangements, using balls."
+    }
+   }
+  },
+  {
+   "edge": "dna-replication:protein-folding-hp",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "基因抄出来，是为了造蛋白质。造好的长链还要自己折起来，那里看它怎么折。",
+     "en": "Genes are copied to make proteins. A made long chain must still fold itself; there, how it folds is seen."
+    },
+    "to": {
+     "zh": "链上的顺序决定怎么折。这个顺序从哪抄来，先看那里。",
+     "en": "The order along the chain decides how it folds. See there first where that order is copied from."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "big-o-notation:electronic-structure-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "数目大了，涨得快的一定吃亏。算分子就是这样，那里有的办法原子多一倍就慢 128 倍。",
+     "en": "When numbers grow large, the fastest-growing cost loses. There, a molecule method slows 128 times when atoms double."
+    },
+    "to": {
+     "zh": "原子多一倍，算得准的办法要慢 128 倍。这种“涨多快”怎么比，那里能拖着看。",
+     "en": "Double the atoms, and the accurate method becomes 128 times slower. How fast this kind of growth is compared, you can drag there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "原子多了算不动",
+     "en": "More atoms, too slow to compute"
+    }
+   }
+  },
+  {
+   "edge": "first-law-thermodynamics:spontaneity-total-entropy",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "能量账平了，也说不出事情往哪边走。冰为什么会自己化，那里讲。",
+     "en": "Even when the energy books balance, you cannot tell which way things go. Why does ice melt on its own? Explained there."
+    },
+    "to": {
+     "zh": "吸热的事也会自己发生，光看能量说不清。能量账本身怎么记，先看那里。",
+     "en": "Heat-absorbing changes can happen by themselves too, so energy alone cannot say. See there first how the energy books are kept."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "activation-energy:boltzmann-factor",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "能翻过山的只占一小部分。这个比例不只用在反应上，那里讲它从哪来。",
+     "en": "Only a small part can climb over the hill. This ratio is not used only for reactions; there, where it comes from is explained."
+    },
+    "to": {
+     "zh": "能量越高，能上去的越少。化学里早就用它算反应快慢，那里能调山高看。",
+     "en": "The higher the energy, the fewer can climb. Chemistry has long used this for reaction speed; you can adjust the hill’s height there."
+    }
+   },
+   "at": {
+    "from": "step1"
+   }
+  },
+  {
+   "edge": "boltzmann-factor:coulomb-barrier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "坡越高，靠热爬上去的就越少。太阳中心也遇到这道坡，那里讲它靠什么还能烧。",
+     "en": "The higher the slope, the fewer climb it on heat alone. The Sun’s centre meets this barrier; there, what keeps it burning is explained."
+    },
+    "to": {
+     "zh": "太阳中心那么热，也几乎没有谁翻得过这道墙。为什么这么少，那里讲。",
+     "en": "Even though the centre of the Sun is so hot, almost nobody gets over this wall. Why so few, explained there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "光靠热翻不过去",
+     "en": "Heat alone cannot get over"
+    }
+   }
+  },
+  {
+   "edge": "activation-energy:kinetics-vs-thermodynamics",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "山太高，该走的也走不动。那里的钻石就是这样，本该变成石墨，却一直没变。",
+     "en": "If the hill is too high, even a change that should happen cannot. Diamond there: it should turn into graphite, yet it never does."
+    },
+    "to": {
+     "zh": "往哪走和走多快是两件事。挡在中间的那座山长什么样，先看那里。",
+     "en": "Which way and how fast are two different things. See there first what the hill standing in between looks like."
+    }
+   },
+   "at": {
+    "from": "step0"
+   }
+  },
+  {
+   "edge": "photosynthesis:coupled-reactions-ellingham",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "叶子造糖，没有光就不行，要有人推一把。身体里也常要推一把，那里讲细胞拿什么去推。",
+     "en": "A leaf making sugar needs light, or it will not happen. The body often needs a push too; there, what cells push with is explained."
+    },
+    "to": {
+     "zh": "上坡的反应，要搭一个下坡的才走得动。叶子造糖靠的是光，那里从原料讲起。",
+     "en": "An uphill reaction can only proceed when paired with a downhill one. Leaves make sugar from light; there, it starts from the raw materials."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "上坡要人推一把",
+     "en": "Uphill needs a push"
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "haber-bosch:nutrient-removal-eutrophication",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "造出的氨约七成做了肥料。氮流进河湖会怎样？那里讲藻类也拿它当肥料。",
+     "en": "About 70% of the ammonia made goes into fertiliser. What happens when nitrogen flows into rivers and lakes? There, algae use it too."
+    },
+    "to": {
+     "zh": "氮留在水里，就成了藻类的肥料。空气里的氮怎样变成肥料，看那里。",
+     "en": "Nitrogen left in water becomes fertiliser for algae. See there how nitrogen from the air is turned into fertiliser."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "肥料也喂了藻类",
+     "en": "Fertiliser also feeds algae"
+    }
+   }
+  },
+  {
+   "edge": "plate-tectonics:rock-cycle-paths",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "板块有的沉下去，有的被顶成山。石头也跟着上上下下，那里看它会变成什么。",
+     "en": "Some plates sink, and some are pushed up into mountains. Rock also goes up and down with them; there, what it becomes is seen."
+    },
+    "to": {
+     "zh": "石头能沉到深处，又被抬成高山，是谁在推？去看那里的板块。",
+     "en": "Rock can sink to depth and then be lifted into high mountains; who pushes it? Look at the plates there."
+    }
+   }
+  },
+  {
+   "edge": "water-cycle:rock-cycle-paths",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "雨落到山上，再流回海里。它一路带走的碎石去了哪，那里讲它们怎样又变成石头。",
+     "en": "Rain falls on mountains and flows back to the sea. Where do the rock bits it carries go? See there how they turn into rock again."
+    },
+    "to": {
+     "zh": "山上的石头会碎，会被水冲走。这些水从哪来、又回哪去，看那里。",
+     "en": "Rock on mountains breaks up and gets washed away by water. Where this water comes from and where it goes, see there."
+    }
+   }
+  },
+  {
+   "edge": "stratigraphy-relative-age:terminus-post-quem",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "后来的盖住先来的。查假画也看谁先谁后，那里用最年轻的颜料，定出最早在哪年画。",
+     "en": "Later layers cover earlier ones. Checking forged paintings also asks which came first; there, the youngest paint sets the earliest date."
+    },
+    "to": {
+     "zh": "画不会比画里最年轻的颜料还早。地层也这样排先后，那里用一摞报纸讲。",
+     "en": "A painting cannot be older than the youngest paint in it. Layers of rock are ordered the same way; there, a stack of newspapers explains it."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "看谁先谁后",
+     "en": "Which came first"
+    }
+   }
+  },
+  {
+   "edge": "carbon-contamination-limit:radiometric-dating-uranium-lead",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "量五万年已经很难了。石头老得多，那里换了一种走得慢得多的钟。",
+     "en": "Measuring fifty thousand years is already hard. Rock is much older, so there a clock running much slower is used."
+    },
+    "to": {
+     "zh": "这里的钟能量几十亿年。量几万年的东西要换一种，那里讲它为什么怕沾上新碳。",
+     "en": "This clock measures billions of years. Tens of thousands of years need another method; there, why new carbon spoils it is explained."
+    }
+   }
+  },
+  {
+   "edge": "geological-time-scale:five-mass-extinctions",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "年代表上有的界线，正是大批生物消失的时候。那里数了五次，看哪次最厉害。",
+     "en": "Some boundaries on the time chart mark when many species disappeared. There, five such events are counted to see which was worst."
+    },
+    "to": {
+     "zh": "这几次灭绝隔着上亿年。地球的年表怎么排、界线怎么定，看那里。",
+     "en": "These five extinctions are over a hundred million years apart. How the Earth’s timeline is ordered and its boundaries set, see there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "灭绝划出界线",
+     "en": "Extinctions mark the boundaries"
+    }
+   }
+  },
+  {
+   "edge": "milankovitch-orbital-cycles:geochronology-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "轨道的摇晃能往前算几百万年。那里拿这个节拍，给石头里的钟对时。",
+     "en": "The wobble of orbits can be calculated several million years forward. There, this beat is used to set the clock inside rocks."
+    },
+    "to": {
+     "zh": "石头的钟准不准，可以和地球轨道的节拍对一对。这些节拍有多长，看那里。",
+     "en": "Whether the clock in a rock is accurate can be checked against the beat of Earth’s orbit. How long these beats are, see there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用轨道给钟对时",
+     "en": "Setting clocks with orbits"
+    }
+   }
+  },
+  {
+   "edge": "plate-tectonics:stick-slip-elastic-rebound",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "板块一直在慢慢走，断层却常常卡住。那里讲攒下的劲怎样几秒就放掉。",
+     "en": "Plates keep moving slowly, yet faults often get stuck. There, it is explained how the force built up is released in a few seconds."
+    },
+    "to": {
+     "zh": "攒了几十年，几秒就放完。是谁一直在推？去看那里的板块。",
+     "en": "Built up over decades, released in a few seconds. Who keeps pushing? Go and look at the plates there."
+    }
+   }
+  },
+  {
+   "edge": "stress-strain:stick-slip-elastic-rebound",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "没拉过头，一松手就弹回去。地下的石头也这样，那里讲它弹回来就是地震。",
+     "en": "Pulled but not past its limit, it springs back when released. Underground rock does this too; there, the snap-back is an earthquake."
+    },
+    "to": {
+     "zh": "石头被推弯，断开时又弹回去。怎样才算弹得回，那里拉一根金属给你看。",
+     "en": "Rock is bent by pushing and snaps back when it breaks. How to tell whether it springs back, pull a metal wire there."
+    }
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "exp-log:moment-magnitude",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "加一级等于乘一个倍数。震级也是，那里大 1 级，能量就多到约 32 倍。",
+     "en": "Each step up multiplies by a factor. Magnitude works the same way; there, one step bigger means about 32 times the energy."
+    },
+    "to": {
+     "zh": "大 2 级，能量差 1000 倍。加一点怎么会变成乘这么多，那里从头讲。",
+     "en": "Two steps bigger means 1,000 times the energy. How a small addition becomes such a large multiple is explained there from the beginning."
+    }
+   },
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude"
+  },
+  {
+   "edge": "gps-pseudorange-clock-bias:sp-location-early-warning",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "几颗卫星的圆交在一点，就是你在的地方。找震中也这样，那里用三个地震台。",
+     "en": "Circles from satellites meet at one point, which is where you are. An epicentre is found the same way; there, three stations are used."
+    },
+    "to": {
+     "zh": "三个台各画一个圆，交点就是震中。手机找自己也画圆，那里还要多算一样：钟差。",
+     "en": "Draw a circle from each of three stations; they meet at the epicentre. A phone also draws circles, plus one more term there: clock bias."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "几个圆交出一点",
+     "en": "Circles meet at a point"
+    }
+   }
+  },
+  {
+   "edge": "burridge-knopoff-ofc:cascading-blackout-ufls",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "一块滑动，就把劲推给邻居。电网也这样：那里一条线断了，电挤到别的线上。",
+     "en": "When one block slides it passes force to its neighbour. Power grids work the same way; there, a broken line crowds power onto others."
+    },
+    "to": {
+     "zh": "一条线断了，电挤给邻居，再断一条。断层上的石块也这样一个推一个，看那里。",
+     "en": "One line breaks, power squeezes onto its neighbour, and another breaks. Stone blocks on a fault push each other this way; see there."
+    }
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "把担子推给邻居",
+     "en": "Pass the load to a neighbour"
+    }
+   }
+  },
+  {
+   "edge": "sine:latitude-longitude",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "余弦到 60° 时只剩一半。那里的地球也这样：60° 那一圈，只有赤道的一半长。",
+     "en": "Cosine falls to half at 60°. The Earth there is the same: the circle at 60° is only half as long as the equator."
+    },
+    "to": {
+     "zh": "越往北，绕一圈越短，到 60° 只剩一半。这个“一半”从哪来，看那里。",
+     "en": "Going north, a circle around the Earth gets shorter, and at 60° it is only half. Where this “half” comes from, see there."
+    }
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "纬线圈有多长",
+     "en": "How long is a circle of latitude"
+    }
+   }
+  },
+  {
+   "edge": "earth-rotation-day-night:latitude-longitude",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "地球绕着地轴转，两头是南北极，中间是赤道。那里用它们给每个地方编号。",
+     "en": "The Earth turns about its axis, with the poles at its ends and the equator in between. There, these are used to number each place."
+    },
+    "to": {
+     "zh": "两极和赤道不是随便画的，是地球自转定下的。转一圈会看到什么，看那里。",
+     "en": "The Earth’s spin, not chance, sets the poles and equator. To see what one turn brings, look there."
+    }
+   }
+  },
+  {
+   "edge": "paradigm-shift:plate-tectonics",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "旧办法解不开的题多了，又有更好的，才会整套换掉。那里的海底条纹就帮大陆会动翻了案。",
+     "en": "When old ways fail and a better one appears, a whole set is replaced. There, seafloor stripes overturned the idea that continents stay put."
+    },
+    "to": {
+     "zh": "海底的磁条纹左右对称，是板块在动的好证据。一整套想法怎样被换掉，看那里。",
+     "en": "Seafloor magnetic stripes are mirror-symmetrical, strong evidence that plates move. How whole sets of ideas get replaced: see there."
+    }
+   },
+   "at": {
+    "to": "step3"
+   }
+  },
+  {
+   "edge": "ph-scale:weak-acid-equilibrium",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "同样浓的酸，读数能差好几级。为什么？那里看分子拆开了多少。",
+     "en": "Acids of the same concentration can read several steps apart. Why? See there how many of the molecules have split."
+    },
+    "to": {
+     "zh": "同样浓，有的酸读数约 1，有的约 5。这个读数是怎么定的，先看那里。",
+     "en": "At the same concentration, one acid reads about 1 and another about 5. See there first how the reading is defined."
+    }
+   },
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude"
+  }
+ ]
+}

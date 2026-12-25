@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "package": "direction",
- "about": "Relations stored as application whose first concept uses the second one, not the other way round. Without a sentence yet.",
+ "about": "Relations whose stored type or direction does not say what the reader needs. uses: the first concept uses the second. used: the second uses the first. Without a sentence yet.",
  "uses": [
   "auctions:game-theory",
   "binomial-normal:variance",
@@ -16,6 +16,15 @@
   "sound-vibration:oscillation",
   "water-cycle:feedback",
   "net-force:vectors",
-  "oscillation:net-force"
+  "oscillation:net-force",
+  "binary-search:exp-log",
+  "convolution:derivative",
+  "mechanism-auction:game-theory",
+  "ode-phase-portraits:derivative",
+  "prisoners-dilemma:game-theory",
+  "cnn-feature-maps:derivative"
+ ],
+ "used": [
+  "solid-geometry:pyramid-labour-arithmetic"
  ]
 }

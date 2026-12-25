@@ -1,0 +1,2518 @@
+{
+ "schema": 1,
+ "package": "computing-1",
+ "links": [
+  {
+   "edge": "newton-method:binary-search",
+   "show": "contrast",
+   "at": {
+    "from": "step5"
+   },
+   "say": {
+    "from": {
+     "zh": "对半砍要走几十步的开方题，这里几步就到。那里看对半砍为什么每步都稳。",
+     "en": "Finding a square root by halving takes dozens of steps. Here it takes only a few. There, see why halving is reliable at every step."
+    },
+    "to": {
+     "zh": "求 √a 也能每次砍一半，但要走几十步。那里的办法几步就到。",
+     "en": "You can find a square root by halving too, but it takes dozens of steps. The method there takes just a few."
+    }
+   }
+  },
+  {
+   "edge": "recursion-divide:binary-search",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "每层只留一个更小的问题，就是二分查找。那里拖动目标，看半张表一次次变灰。",
+     "en": "Each level keeps just one smaller problem, which is binary search. There, drag the target and watch half the table turn grey."
+    },
+    "to": {
+     "zh": "把每次砍半画成树，只有一条链。那里和汉诺塔的树比一比，看差多少。",
+     "en": "Drawing each halving as a tree gives just one chain. There, compare it with the Tower of Hanoi tree and see how different it is."
+    }
+   }
+  },
+  {
+   "edge": "binary-search:bits-name-things",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "对半猜就是编号",
+     "en": "turns halving guesses into numbers"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每问一次砍掉一半，回答连起来就是二进制。那里 7 次猜中 1 到 100 里的数。",
+     "en": "Each question cuts the choices in half. Strung together, the answers make binary. There, 7 guesses find a number from 1 to 100."
+    },
+    "to": {
+     "zh": "把对半猜数写成步骤，就是二分查找。那里看每一步怎样丢掉半张表。",
+     "en": "Write halving guesses as steps and you get binary search. There, see how each step throws away half the table."
+    }
+   }
+  },
+  {
+   "edge": "binary-search:grover-search",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "有序和无序地找",
+     "en": "compares sorted and unsorted search"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "排好序才能砍半。没有顺序时，那里的量子办法在 1024 项里转 25 轮就找到。",
+     "en": "Halving works only when the list is sorted. Without order, the quantum method there finds it in 25 rounds out of 1024 items."
+    },
+    "to": {
+     "zh": "电话簿按姓名排好，对半找就很快。那里看每次比较怎样丢掉一半。",
+     "en": "A phone book sorted by name makes halving fast. There, see how each comparison throws away half the list."
+    }
+   }
+  },
+  {
+   "edge": "graph-algorithms:contagion-financial-network",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "银行是点，欠款是边。那里让一家还不上钱，看缺口顺着边传给谁。",
+     "en": "Banks are nodes and debts are edges. There, let one bank fail to pay and see where the gap spreads along the edges."
+    },
+    "to": {
+     "zh": "把谁欠谁画成点和边，就是一张图。那里先学怎样顺着边走遍它。",
+     "en": "Drawing who owes whom as nodes and edges gives a graph. There, first learn how to walk through the whole graph along its edges."
+    }
+   }
+  },
+  {
+   "edge": "graph-algorithms:critical-path-method",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "任务是点，谁等谁是边。那里最长的一条路要 19 天，它决定最早哪天完工。",
+     "en": "Tasks are nodes, and who waits for whom is an edge. There, the longest chain takes 19 days and sets the earliest finish day."
+    },
+    "to": {
+     "zh": "这张任务网就是一张图。那里用队列和栈，看顺着边走有哪两种走法。",
+     "en": "This task network is a graph. There, a queue and a stack show the two ways to walk along its edges."
+    }
+   }
+  },
+  {
+   "edge": "graph-algorithms:pagerank",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "网页是点，链接是有方向的边。那里让一个人随机顺着边走，看他常停在哪页。",
+     "en": "Web pages are nodes and links are directed edges. There, a random walker follows the edges and shows which pages they stop on most."
+    },
+    "to": {
+     "zh": "冲浪者每步都沿一条边走。那里换成有规矩的走法：一层层走，或一条路走到底。",
+     "en": "A surfer follows one edge at each step. There, switch to tidy rules: walk layer by layer, or follow one path to its end."
+    }
+   }
+  },
+  {
+   "edge": "graph-algorithms:shortest-path",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "队列只数走了几条边。边有长短时，那里每次先确认离起点最近的点。",
+     "en": "A queue only counts how many edges were walked. When edges have lengths, the method there always settles the nearest node first."
+    },
+    "to": {
+     "zh": "每次先处理谁，决定了怎么漫开。那里先看没有长短时，队列怎样一层层走。",
+     "en": "Who gets handled first decides how it spreads. There, see how a queue spreads out layer by layer when edges have no lengths."
+    }
+   }
+  },
+  {
+   "edge": "shortest-path:small-world-network",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "任意两人隔几步，就是最短路。那里改接极少几条关系，平均距离就大幅缩短。",
+     "en": "The number of steps between any two people is a shortest path. There, rewire a few ties and the average distance drops a lot."
+    },
+    "to": {
+     "zh": "“隔几步”量的就是最短路。那里看它怎样像水一样从起点漫开。",
+     "en": "“How many steps apart” measures a shortest path. There, see how it spreads out from the start like water."
+    }
+   }
+  },
+  {
+   "edge": "birthday-problem:hashing",
+   "show": "used",
+   "at": {
+    "to": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "把 365 天换成指纹的种数，算法一样。那里做一千次实验，看多久撞上一次。",
+     "en": "Swap the 365 days for the number of possible hashes and the sum is the same. There, run 1,000 trials and see how soon a clash comes."
+    },
+    "to": {
+     "zh": "为什么 23 人就过半？那里一个个请人进屋，算“谁也没撞上”的机会。",
+     "en": "Why do 23 people already pass one half? There, invite people in one by one and work out the chance that nobody collides."
+    }
+   }
+  },
+  {
+   "edge": "hashing:bitcoin-unit-of-account",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "账本每一段都带着上一段的指纹，旧账一改就对不上。那里接着问：它算不算钱？",
+     "en": "Each block of the ledger carries the fingerprint of the one before, so a changed entry shows. The next question there: is it money?"
+    },
+    "to": {
+     "zh": "改动旧账为什么会被发现？那里只换一个字符，指纹就面目全非。",
+     "en": "How does a change to an old record get caught? There, change just one character and the hash becomes completely unrecognisable."
+    }
+   }
+  },
+  {
+   "edge": "hashing:heaps-law-vocabulary-growth",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "数一本书有几个不同的词，靠的就是指纹。那里新词越来越少，却永远不停。",
+     "en": "Counting the different words in a book relies on hashes. There, new words get rarer and rarer, but they never stop."
+    },
+    "to": {
+     "zh": "每读一个词就查见没见过，靠的是指纹。那里把任意长的文字压成 32 位。",
+     "en": "To check whether each word was seen before, use hashes. There, squeeze text of any length into 32 bits."
+    }
+   }
+  },
+  {
+   "edge": "hashing:pretraining-data-pipeline",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用指纹去掉重复",
+     "en": "removes duplicates using hashes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两篇文章一不一样，比指纹就知道。那里用它从几十亿网页里去掉重复。",
+     "en": "To tell if two articles match, compare their hashes. There, this removes duplicates from billions of web pages."
+    },
+    "to": {
+     "zh": "完全相同的文档怎样一比就找出来？那里只差一个字，指纹就全变。",
+     "en": "How does one comparison find identical documents? There, change a single character and the whole hash changes."
+    }
+   }
+  },
+  {
+   "edge": "recursion-divide:sorting-algorithms",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "把一堆数对半切开，各自排好再合并。那里一步步数它比较了多少次。",
+     "en": "Cut a pile of numbers in half, sort each half, then merge. There, step through and count how many comparisons it makes."
+    },
+    "to": {
+     "zh": "切一半、再切一半，每层要做多少事？那里把每层的工作量画成横条。",
+     "en": "Cut in half, then cut in half again. How much work is done at each level? There, horizontal bars show the work at each level."
+    }
+   }
+  },
+  {
+   "edge": "sequences-series:recursion-divide",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "1 + 2 + 4 一直加下去，就是汉诺塔要搬的步数。那里看方块一层层翻倍。",
+     "en": "1 + 2 + 4 and so on is the number of moves in the Tower of Hanoi. There, watch the blocks double layer by layer."
+    },
+    "to": {
+     "zh": "汉诺塔每层方块翻倍，总数是一串翻倍的数相加。那里有一步算出总和的公式。",
+     "en": "In the Tower of Hanoi each layer doubles the blocks, so the total is a sum of doubling numbers. There, one formula gives the total."
+    }
+   }
+  },
+  {
+   "edge": "big-o-notation:grover-search",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "经典平均要查一半，那里约 √N 轮就够。看增长慢一级，差多少。",
+     "en": "Classical search checks half the items on average. There, about the square root of N rounds is enough. See how much slower the growth is."
+    },
+    "to": {
+     "zh": "从 N 到 √N 差多少？那里看几种增长的形状，n 越大差得越远。",
+     "en": "How big is the gap from N to the square root of N? There, see the shapes of several growth curves. The bigger n, the wider the gap."
+    }
+   }
+  },
+  {
+   "edge": "big-o-notation:quantum-speedup-limits",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "多大才打平",
+     "en": "finds the break-even size"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "形状好、每步贵，要多大才划算？那里量子搜索要算约 17 小时才打平。",
+     "en": "Good shape but costly per step: how big must it be to pay off? There, quantum search needs about 17 hours to break even."
+    },
+    "to": {
+     "zh": "两条线在哪里相交，和这里是同一道题。那里拿整数算出谁便宜。",
+     "en": "Finding where two lines cross is the same question as here. There, whole numbers are used to work out which one is cheaper."
+    }
+   }
+  },
+  {
+   "edge": "matrix-transform:graphics-pipeline",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "转一个点、放大一个点，屏幕画面先做的就是这件事。那里拖角度看点怎么动。",
+     "en": "Rotating or scaling a point is the first thing a screen image does. There, drag the angles and watch how the point moves."
+    },
+    "to": {
+     "zh": "旋转和缩放为什么只要四个数？那里拖动它们，整张网格跟着动。",
+     "en": "Why do rotation and scaling need only four numbers? There, drag them and the whole grid moves with them."
+    }
+   }
+  },
+  {
+   "edge": "slope:graphics-pipeline",
+   "show": "used",
+   "at": {
+    "to": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "斜线在屏幕上只能用方格拼。那里拖动终点，看斜率怎样决定点亮哪些格子。",
+     "en": "A slanted line on a screen has to be built from squares. Drag its end point there and watch the slope decide which ones light up."
+    },
+    "to": {
+     "zh": "往右一格该不该往上一格，要看斜率。那里拖动 k，看直线怎样变陡。",
+     "en": "Should a line step one square right or one square up? The slope decides. There, drag k and watch the line get steeper."
+    }
+   }
+  },
+  {
+   "edge": "determinant:robot-kinematics",
+   "show": "used",
+   "at": {
+    "to": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "两段手臂快伸直时，这个面积倍率接近 0，有个方向就几乎动不了。",
+     "en": "When the two arm segments are nearly straight, this area factor is close to 0, so the arm can barely move in one direction."
+    },
+    "to": {
+     "zh": "行列式接近 0 是什么样子？那里正方形被压成一条线段，少了一个方向。",
+     "en": "What does a determinant near 0 look like? There, a square is squashed into a line segment, and one direction is lost."
+    }
+   }
+  },
+  {
+   "edge": "sine:robot-kinematics",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "手伸到哪里，横向用余弦算，高度用正弦算。那里转两个关节，看手怎么动。",
+     "en": "Where the hand reaches: sideways uses cosine, height uses sine. There, turn two joints and see how the hand moves."
+    },
+    "to": {
+     "zh": "横向为什么用余弦，高度为什么用正弦？那里把点绕圆走的两条曲线画在一起。",
+     "en": "Why cosine for sideways and sine for height? There, plot the two curves that trace a point going round a circle."
+    }
+   }
+  },
+  {
+   "edge": "attention-mechanism:llm-sampling",
+   "show": "same",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "把分数变成加起来等于 1 的权重，写下一个词时也这样做。那里的旋钮叫温度。",
+     "en": "Turn scores into weights that add up to 1, which is also how the next word is written. The dial there is called temperature."
+    },
+    "to": {
+     "zh": "同一个把分数变成份额的算法，在那里决定一个词看谁多一点。",
+     "en": "The same method that turns scores into shares decides, there, how much one word pays attention to others."
+    }
+   }
+  },
+  {
+   "edge": "attention-mechanism:latent-diffusion-cross-attention",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "文字指挥画面",
+     "en": "shows text steering an image"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "画图时，每个位置也会回头看提示词里的每个词。那里看文字怎样指挥一张图。",
+     "en": "When drawing, each spot also looks back at every word in the prompt. There, see how words steer a picture."
+    },
+    "to": {
+     "zh": "“按权重取一份平均”怎么算？那里把权重和箭头一段段接给你看。",
+     "en": "How is a weighted average computed? There, the weighted arrows are joined up piece by piece to show you."
+    }
+   }
+  },
+  {
+   "edge": "embeddings:attention-mechanism",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "两串数的点积，在那里变成“该看谁”的分数。转动查询，看权重怎么变。",
+     "en": "The dot product of two lists of numbers becomes a “who to attend to” score there. Turn the query and see the weights change."
+    },
+    "to": {
+     "zh": "每个词先得是一串数，才谈得上看谁。那里看两串数怎样比出有多像。",
+     "en": "Each word must first be a list of numbers before it can attend to anything. There, see how two lists are compared for how alike they are."
+    }
+   }
+  },
+  {
+   "edge": "backpropagation:gradient-descent",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每个权重的斜率算出来，是为了走一步。那里调步子大小，看球何时飞出去。",
+     "en": "Each weight’s slope is worked out so we can take a step. There, adjust the step size and watch when the ball flies off."
+    },
+    "to": {
+     "zh": "坡度从哪里来？网络里权重很多，那里从后往前乘一遍，全部算出。",
+     "en": "Where do the slopes come from? A network has many weights, and there you multiply backward from the end once and get them all."
+    }
+   }
+  },
+  {
+   "edge": "backpropagation:training-cross-entropy",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "真的训练时，这本账每一步都要算。那里按一下就训练一个小网络。",
+     "en": "In real training, this bookkeeping is done at every step. There, one click trains a small network."
+    },
+    "to": {
+     "zh": "每个参数该往哪边挪，怎么算？那里从损失出发往回乘，一步添一行账。",
+     "en": "How is the direction each parameter should move worked out? There, multiply backward from the loss and add one line of bookkeeping per step."
+    }
+   }
+  },
+  {
+   "edge": "derivative:backpropagation",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "把权重推一点点，损失变多少？那里把许多这样的斜率连乘起来。",
+     "en": "If you nudge a weight a little, how much does the loss change? There, many such slopes are multiplied together in a chain."
+    },
+    "to": {
+     "zh": "账本里每一项都是一个斜率。那里拖动一个点，看曲线上每处的斜率怎么量。",
+     "en": "Each entry in the ledger is a slope. There, drag a point and see how the slope is measured at each spot on the curve."
+    }
+   }
+  },
+  {
+   "edge": "hidden-layers-nonlinearity:backpropagation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "多了中间一层，错了该怪谁？那里从错误往回算，分清每个权重的责任。",
+     "en": "With one more middle layer, who is to blame when it’s wrong? There, work backward from the error and find each weight’s share of the blame."
+    },
+    "to": {
+     "zh": "中间那层有什么用？那里四个点被挪开，一条直线就分得清了。",
+     "en": "What is the middle layer for? There, four points are moved apart, and then a straight line can separate them."
+    }
+   }
+  },
+  {
+   "edge": "backpropagation:residual-layernorm",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "连乘太多会失控",
+     "en": "shows too many multiplications blow up"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "往回乘的层数多了，数会变成零或天文数字。那里看怎样把它保住。",
+     "en": "With too many layers to multiply back through, numbers turn to zero or astronomical sizes. There, see how to keep them steady."
+    },
+    "to": {
+     "zh": "梯度为什么也要连乘？那里把每一处的斜率从后往前乘给你看。",
+     "en": "Why must gradients also be multiplied in a chain? There, the slopes are multiplied together from back to front, step by step."
+    }
+   }
+  },
+  {
+   "edge": "convolution:cnn-feature-maps",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "滑动、相乘、再相加，换成 3×3 的小窗口，就能在图上找边缘。",
+     "en": "Slide, multiply, and add. With a small 3 by 3 window, you can find edges in a picture."
+    },
+    "to": {
+     "zh": "这里的窗口不翻转，那里要先翻转再滑。一排数字，逐项相乘给你看。",
+     "en": "Here the window is not flipped. There it is flipped first, then slid, and a row of numbers is multiplied item by item."
+    }
+   }
+  },
+  {
+   "edge": "learned-features-representation:cnn-feature-maps",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "隐藏层自己学会找笔画的边。那里换成小窗口，看一种边怎样在图上亮起来。",
+     "en": "Hidden layers learn on their own to find the edges of strokes. There, switch to small windows and watch one kind of edge light up."
+    },
+    "to": {
+     "zh": "找边缘的窗口不必由人来写。那里 24 个单元自己学出了各自要找的笔画。",
+     "en": "Nobody has to write the window that finds edges. There, 24 units learn on their own the stroke each one looks for."
+    }
+   }
+  },
+  {
+   "edge": "information-entropy:decision-trees",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "问哪个问题最好？那里每切一刀都算熵，挑降得最多的那一刀。",
+     "en": "Which question is best to ask? There, entropy is computed for every cut, and the one that drops the most is chosen."
+    },
+    "to": {
+     "zh": "“有多乱”怎么量成比特？那里拖动四根柱子，一样高时熵最大。",
+     "en": "How is “how mixed up” measured in bits? There, drag four bars. Entropy is highest when they are all the same height."
+    }
+   }
+  },
+  {
+   "edge": "overfitting:decision-trees",
+   "show": "same",
+   "at": {
+    "to": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "决策树也会背题。那里深度到 3 最好，再深，新数据的正确率从 92% 掉到 84%。",
+     "en": "Decision trees also memorize the test. There, the best depth is 3. Deeper, and accuracy on new data falls from 92% to 84%."
+    },
+    "to": {
+     "zh": "曲线也会背题。那里次数越高，训练点贴得越紧，没见过的点反而错得越多。",
+     "en": "Curves learn by rote too. There, the higher the degree, the tighter the curve hugs the training points and the worse it does on new ones."
+    }
+   }
+  },
+  {
+   "edge": "karnaugh-map-minimisation:decision-trees",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "只看眼前的一步",
+     "en": "shows the trap of choosing one step at a time"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "先圈最大的，结果不一定最省。决策树也一步步挑眼前最好的，那里看它怎么选。",
+     "en": "Circling the biggest groups first is not always cheapest. Decision trees pick the best choice at each step too. There, see how it chooses."
+    },
+    "to": {
+     "zh": "每步都挑最好的，合起来未必最好。那里圈格子，有一题专门让你上当。",
+     "en": "Making the best choice at each step does not always add up to the best overall. There, circle the cells, and one puzzle is set to trick you."
+    }
+   }
+  },
+  {
+   "edge": "kv-cache:kv-cache-vs-fixed-state",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "换掉变长的缓存",
+     "en": "swaps out the growing cache"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "缓存越长越占地方。那里 32 层只留 8 层记全账，其余改记固定大小的笔记。",
+     "en": "The longer the cache, the more space it takes. There, only 8 of the 32 layers keep the full record. The rest keep fixed-size notes."
+    },
+    "to": {
+     "zh": "为什么要把前文的键和值都存下来？那里数一数，不存时要重算多少。",
+     "en": "Why store the keys and values of earlier text? There, count how much would have to be recomputed without storing them."
+    }
+   }
+  },
+  {
+   "edge": "attention-head:linear-attention-associativity",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这里先给每个前文打分再取值。那里换个相乘的顺序，就不用留着所有前文。",
+     "en": "Here, every earlier token is scored, then its value is taken. There, swap the order of multiplying and there is no need to keep them all."
+    },
+    "to": {
+     "zh": "查询、键、值各是什么？那里用“它”找“苹果”这句话，一个个数算给你看。",
+     "en": "What are the query, key and value? There, a sentence where “it” looks for “apple” is worked through number by number."
+    }
+   }
+  },
+  {
+   "edge": "low-rank-approximation:fast-weight-capacity",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "一张表里能装多少互不相干的东西？那里往小矩阵里写，写过 d 条就糊了。",
+     "en": "How many unrelated things can one table hold? There, write into a small matrix. Once d entries are written, it turns to mush."
+    },
+    "to": {
+     "zh": "一个矩阵里装了几层东西？那里把一幅画拆成许多层，看留几层还认得出。",
+     "en": "How many layers can be stored in one matrix? There, split a picture into many layers and see how many you can still recognize."
+    }
+   }
+  },
+  {
+   "edge": "fast-weight-capacity:mlp-key-value-memory",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "记忆写满会串",
+     "en": "shows a full memory starts to mix up"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "写太多会互相干扰。大模型记事实也这样，那里看存得越挤越容易串。",
+     "en": "Writing too much makes items interfere. Large models remember facts this way too. There, the tighter they are packed, the more they mix up."
+    },
+    "to": {
+     "zh": "同样是往矩阵里写钥匙和答案，那里只记一篇文章里的事，超过 d 条就串。",
+     "en": "Writing keys and answers into a matrix is the same idea. There, only one article is remembered, and past d items it starts to mix up."
+    }
+   }
+  },
+  {
+   "edge": "gradient-descent:delta-rule-memory-update",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "每次只改差的那部分，就是走一步下坡。那里用它改写记忆，步子大了同样失控。",
+     "en": "Changing only the part that is off is one step downhill. There, use it to rewrite memory. Too big a step goes out of control too."
+    },
+    "to": {
+     "zh": "只把差值写回去，和小球下坡是一个道理。那里拖动步长，看它何时飞出谷底。",
+     "en": "Writing back only the difference is like a ball rolling downhill. There, drag the step size and see when it flies out of the valley."
+    }
+   }
+  },
+  {
+   "edge": "adaptive-filter-lms:delta-rule-memory-update",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "只改差的部分",
+     "en": "changes only the error part"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "耳机一次次把剩下的噪声改小。那里同一条规则，用来改写模型的记忆。",
+     "en": "Headphones shrink the leftover noise again and again. There, the same rule rewrites the model’s memory."
+    },
+    "to": {
+     "zh": "先猜，看差多少，只改差的部分。降噪耳机里，这样的修改每秒 16,000 次。",
+     "en": "Guess, check how far off you are, and change only the part that is off. In noise-cancelling headphones this happens 16,000 times a second."
+    }
+   }
+  },
+  {
+   "edge": "gated-deltanet-forgetting:adding-knowledge-to-llm",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "有意忘和被挤掉",
+     "en": "compares deliberate forgetting with being crowded out"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里忘掉旧话题是好事。训练时却相反，学新事实会挤掉旧事实，那里看怎么防。",
+     "en": "Here, forgetting an old topic is good. In training it is the reverse: new facts push out old ones. There, see how to guard against it."
+    },
+    "to": {
+     "zh": "忘记有时是故意的。那里读到换了话题，就用一道门把旧内容淡掉。",
+     "en": "Sometimes forgetting is on purpose. There, when the topic changes, a gate fades the old content out."
+    }
+   }
+  },
+  {
+   "edge": "chunkwise-ssd-parallelism:carry-lookahead",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "切块就不用等",
+     "en": "shows cutting into chunks avoids waiting"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "要一步步等的事，切成块就能同时算。那里加法的进位也这样，两段两段地合并。",
+     "en": "Things that must wait step by step can be computed together once cut into chunks. There, addition carries work the same way."
+    },
+    "to": {
+     "zh": "不必等上一步的办法，训练模型也在用。那里把 65,536 步切成每块 64 步。",
+     "en": "Methods that do not wait for the last step are also used to train models. There, 65,536 steps are cut into blocks of 64 steps each."
+    }
+   }
+  },
+  {
+   "edge": "hybrid-ratio-exact-recall:using-chatbots-wisely",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "长文里找得准吗",
+     "en": "checks accuracy on long text"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "能看到，不等于找得准。那里讲用聊天 AI 时，怎么留意它此刻看得到哪些前文。",
+     "en": "Being able to see something is not the same as finding it. Learn there how to keep track of what a chatbot can see right now."
+    },
+    "to": {
+     "zh": "前文很长时，它怎么翻出一串数字？那里比较只记笔记和保留原文。",
+     "en": "When the earlier text is long, how does it dig out a string of numbers? There, compare keeping only notes with keeping the original text."
+    }
+   }
+  },
+  {
+   "edge": "llm-inference-memory-bound:hybrid-decode-roofline",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "既要读权重，又要读缓存。那里把缓存砍掉 75%，看长文下快多少。",
+     "en": "It must read both the weights and the cache. There, cut the cache by 75% and see how much faster long texts become."
+    },
+    "to": {
+     "zh": "为什么写字时芯片大多在等？那里 H100 跑 8B 模型，算力只用了 0.36%。",
+     "en": "Why are chips mostly waiting while writing words? There, an H100 runs an 8B model and uses only 0.36% of its compute."
+    }
+   }
+  },
+  {
+   "edge": "roofline-model:hybrid-decode-roofline",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "斜坡上的程序，少搬一个字节就快一点。那里少搬缓存，看两条速度曲线分开。",
+     "en": "On the slope, a program gets a little faster for every byte it moves less. There, move less cache and watch the two speed lines split."
+    },
+    "to": {
+     "zh": "速度为什么是带宽除以字节数？那里一张图，看程序卡在搬运还是计算。",
+     "en": "Why is speed bandwidth divided by bytes? There, one chart shows whether a program is stuck on moving data or on computing."
+    }
+   }
+  },
+  {
+   "edge": "hybrid-attention-frontier-2026:frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "长上下文怎样省",
+     "en": "shows ways to save on long context"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "省内存之外，还要看价格和考分。那里列出各家公布的数和外人的估计。",
+     "en": "Saving memory is not everything. Price and benchmark scores matter too. There, published numbers and outside estimates are listed."
+    },
+    "to": {
+     "zh": "上下文到了百万 token，内存怎么撑？那里按 3:1、7:1 等排法各算一本账。",
+     "en": "How does memory cope when the context reaches a million tokens? There, a separate tally is done for each mix, such as 3:1 or 7:1."
+    }
+   }
+  },
+  {
+   "edge": "llm-sampling:temperature-top-p",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同样的旋钮用来写整句。那里看句子怎样从稳定重复，变得花样多、容易跑题。",
+     "en": "The same dial is used to write whole sentences. There, see how a sentence goes from steady repetition to varied and sometimes off topic."
+    },
+    "to": {
+     "zh": "截断之后概率怎么分？那里把砍掉的词涂灰，留下的重新凑成 1。",
+     "en": "How are the probabilities shared after the cut? There, the cut words are shaded grey and the rest are scaled to add up to 1."
+    }
+   }
+  },
+  {
+   "edge": "softmax-loss:llm-sampling",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "分数变成份额",
+     "en": "turns scores into shares"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "“九成是猫”是从分数算出的份额。那里把猫狗换成词，再按份额抽一个。",
+     "en": "“90% sure it’s a cat” is a share worked out from scores. There, swap cat and dog for words and draw one by its share."
+    },
+    "to": {
+     "zh": "分数怎么变成加起来 100% 的份额？那里拖动四个分数，看它们此消彼长。",
+     "en": "How do scores become shares that add up to 100%? There, drag four scores and watch them rise and fall against each other."
+    }
+   }
+  },
+  {
+   "edge": "attention-head:transformer-block",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "真模型有许多头，还要加上另一半。那里把 27,930 个参数的模型拆给你看。",
+     "en": "Real models have many heads, plus another half. There, a 27,930-parameter model is split apart to show you."
+    },
+    "to": {
+     "zh": "这里的注意力一眨眼就算完了。那里只用一个头，把每个分数都写出来。",
+     "en": "Attention here is done in a blink. There, just one head is used, and every score is written out."
+    }
+   }
+  },
+  {
+   "edge": "attention-head:induction-head",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这里的查询和键是手工设的。那里训练出的头，自己学会了找上次出现的字母。",
+     "en": "Here the query and key are set by hand. There, a head trained itself to find the letter that appeared last time."
+    },
+    "to": {
+     "zh": "一个头怎样决定看哪里？那里点一个字，看它给前面每个字打几分。",
+     "en": "How does a head decide where to look? There, click one letter and see the score it gives each letter before it."
+    }
+   }
+  },
+  {
+   "edge": "ngram-sparsity:induction-head",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "查表还是回头找",
+     "en": "compares table lookup with looking back"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "没见过的前文，计数表查不到。那里的模型不查表，回头找到上次出现处再照抄。",
+     "en": "Text it has not seen is not in the count table. The model there does not look things up. It looks back to the last match and copies it."
+    },
+    "to": {
+     "zh": "数次数的模型遇到新前文就没办法。那里看得越远，越像复读机。",
+     "en": "A counting model is stuck when the preceding text is new. There, the further back it looks, the more it parrots what it read."
+    }
+   }
+  },
+  {
+   "edge": "generation-loop-scale:parameters-flops",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "1750 亿个参数是怎么数出来的？那里从一层的形状数起，和论文对得上。",
+     "en": "How were the 175 billion parameters counted? There, start from one layer’s shape and count up, which matches the paper."
+    },
+    "to": {
+     "zh": "这么多参数，每次只为写一个 token。那里点一下写一个，看循环怎么转。",
+     "en": "So many parameters, yet each time only one token is written. There, click to write one token and watch the loop run."
+    }
+   }
+  },
+  {
+   "edge": "training-cross-entropy:training-loss-curve",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "损失不一定平滑地降。那里第 250 到 350 步，猜对率从 45% 跳到 96%。",
+     "en": "Loss does not always fall smoothly. There, between the 250th and 350th updates, the guess accuracy jumps from 45% to 96%."
+    },
+    "to": {
+     "zh": "损失量的是什么？那里给正确答案 1% 的机会就记 4.6，给 100% 记 0。",
+     "en": "What does loss measure? There, giving the right answer a 1% chance scores 4.6, and a 100% chance scores 0."
+    }
+   }
+  },
+  {
+   "edge": "neural-network-scale-frontier:scaling-laws-chinchilla",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "规模变大有用，可一笔算力该怎么分？那里拖动模型大小，找损失最低的一点。",
+     "en": "Bigger scale helps, but how should a fixed amount of compute be split? There, drag the model size and find the lowest loss."
+    },
+    "to": {
+     "zh": "越大越好吗？那里说零件没变，变的是规模，为什么有效还没有答案。",
+     "en": "Is bigger always better? There, the parts never changed, only the scale, and why that works is still unanswered."
+    }
+   }
+  },
+  {
+   "edge": "scaling-laws-chinchilla:pretraining-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "最优分法约 20 个 token 配一个参数，小模型却常读上千倍。那里问数据会不会用完。",
+     "en": "The best split is about 20 tokens per parameter, yet small models often read over 1000 times more. There, ask if the data will run out."
+    },
+    "to": {
+     "zh": "模型多大、读多少才合算？那里固定一笔算力，拖动大小看损失。",
+     "en": "How big should a model be, and how much should it read, to be worth it? There, fix a total compute budget and drag the size to see the loss."
+    }
+   }
+  },
+  {
+   "edge": "training-cost:ai-stack-antitrust",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "按这笔账，一次训练约 7800 万美元。那里看这么高的门槛，让几家公司留在场上。",
+     "en": "By this count, one training run costs about 78 million dollars. There, see how a bar this high keeps a few companies in the race."
+    },
+    "to": {
+     "zh": "造一个大模型要花多少？那里把运算、卡时、单价一项项乘出来。",
+     "en": "How much does it cost to build a large model? There, multiply compute, GPU hours and price, one item at a time."
+    }
+   }
+  },
+  {
+   "edge": "distributed-training-parallelism:training-cost",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "几万张卡的账单",
+     "en": "shows the bill for tens of thousands of GPUs"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "几万张卡要跑多久、花多少？那里 16,384 张卡跑 66 天，账单算给你看。",
+     "en": "How long and how much for tens of thousands of GPUs? There, 16,384 GPUs run for 66 days, and the bill is worked out for you."
+    },
+    "to": {
+     "zh": "这么多卡怎样一起干活？那里讲 80 GB 的卡为什么装不下 700 亿参数。",
+     "en": "How do so many GPUs work together? There, it explains why an 80 GB card cannot hold a 70 billion parameter model."
+    }
+   }
+  },
+  {
+   "edge": "lora-finetuning:adding-knowledge-to-llm",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "微调很省，可它教得会新事实吗？那里比一比三种办法，看旧知识丢多少。",
+     "en": "Fine-tuning is cheap, but can it teach new facts? There, compare three methods and see how much old knowledge is lost."
+    },
+    "to": {
+     "zh": "微调为什么不必动整个模型？那里只训练两块小矩阵，参数少约一万倍。",
+     "en": "Why does fine-tuning not need to change the whole model? There, only two small matrices are trained, about 10,000 times fewer parameters."
+    }
+   }
+  },
+  {
+   "edge": "low-rank-approximation:lora-finetuning",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "很薄的两块就能凑出一大张表。那里把它加在 GPT-3 旁边，只训练这一小部分。",
+     "en": "Two thin pieces can make up a big table. There, it is added beside GPT-3, and only this small part is trained."
+    },
+    "to": {
+     "zh": "两块细长的矩阵乘起来，能装多少东西？那里拖动层数，看一幅画慢慢清楚。",
+     "en": "How much can two thin, long matrices hold when multiplied together? There, drag the layers and watch a picture slowly come clear."
+    }
+   }
+  },
+  {
+   "edge": "confidence-interval:benchmark-noise",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "考试分数也有误差范围。那里 500 道题误差约 3.5 分，差 2 分也可能排反。",
+     "en": "Test scores have a margin of error. There, with 500 questions it is about 3.5 points, so a 2 point gap can still be ranked the wrong way."
+    },
+    "to": {
+     "zh": "“±3.5”是什么意思？那里一次画 50 个区间，数有几个没圈住真值。",
+     "en": "What does “plus or minus 3.5” mean? There, draw 50 intervals at once and count how many fail to catch the true value."
+    }
+   }
+  },
+  {
+   "edge": "goodharts-law:benchmark-noise",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "模型的考分也会变味。那里让一个模型背过考题，看分数虚高多少。",
+     "en": "Model test scores can lose their meaning too. There, let a model memorise the test and see how much the score is inflated."
+    },
+    "to": {
+     "zh": "分数一被拿来比，就不再那么可信。那里客服学会刷单，数字涨了，质量掉了。",
+     "en": "Once a score is used to compare, it can’t be fully trusted. There, a support team learns to fake orders: the number rises, quality falls."
+    }
+   }
+  },
+  {
+   "edge": "generation-loop-scale:kv-cache",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "每写一个都把前文重算一遍，太浪费。那里把算过的存起来，省了约 11.7 倍。",
+     "en": "Recomputing all earlier text each time is wasteful. There, the computed parts are stored, saving about 11.7 times the work."
+    },
+    "to": {
+     "zh": "模型为什么一次只写一个？那里点一下写一个，看前文怎样越接越长。",
+     "en": "Why does a model write only one token at a time? There, click to write one and watch the earlier text grow longer."
+    }
+   }
+  },
+  {
+   "edge": "generation-loop-scale:mixture-of-experts",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "每次只用一部分",
+     "en": "uses only part of the model each time"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "6710 亿个参数，每次只用 370 亿，怎么挑？那里看路由把 token 分给专家。",
+     "en": "671 billion parameters, but only 37 billion used each time: how are they chosen? There, see how a router sends tokens to experts."
+    },
+    "to": {
+     "zh": "哪些大模型用了这个办法？那里列了几家的总参数和每次真正用到的数。",
+     "en": "Which large models use this method? There, a list shows several companies’ total parameters and the number used each time."
+    }
+   }
+  },
+  {
+   "edge": "llm-inference-memory-bound:speculative-decoding",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一次搬运多写几个",
+     "en": "writes several tokens for each move"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "读一遍权重只写一个 token，太亏。那里让小模型先猜几个，大模型一次查完。",
+     "en": "Reading all the weights to write one token is wasteful. There, a small model guesses a few tokens, and the big model checks them in one go."
+    },
+    "to": {
+     "zh": "为什么一次检查几个就能快？那里看，每写一个字都要把整套权重搬一遍。",
+     "en": "Why is checking a few at once faster? There, see that each token written means moving the whole set of weights once more."
+    }
+   }
+  },
+  {
+   "edge": "interpretability-ablation:mlp-key-value-memory",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "拆掉一个头，看什么坏了。那里换个问法：把数值一处处恢复，找事实存在哪。",
+     "en": "Remove one head and see what breaks. There, ask a different question: restore the values piece by piece to find where a fact is stored."
+    },
+    "to": {
+     "zh": "想知道零件管什么，可以直接拿掉它。那里把四个注意力头一个个拆下来试。",
+     "en": "Want to know what a part does? Just take it out. There, remove the four attention heads one by one and test them."
+    }
+   }
+  },
+  {
+   "edge": "logic-level-restoration:residual-layernorm",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "传很多级不走样",
+     "en": "keeps signals true across many stages"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "传下去不走样，靠每一级把信号拉回标准。那里 48 层的网络也这样做。",
+     "en": "Passing a signal on without drifting relies on each stage pulling it back to standard. There, a 48-layer network does this too."
+    },
+    "to": {
+     "zh": "传话几十次为什么不走样？那里每一级都把电压推回 0 或 1。",
+     "en": "Why does a message not get garbled after dozens of relays? There, each stage pushes the voltage back to 0 or 1."
+    }
+   }
+  },
+  {
+   "edge": "llm-inference-memory-bound:inference-roofline",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同一本账换成钱。32 人一批，每百万 token 约 1.76 美元，独自用要 35.8。",
+     "en": "The same bookkeeping in money. With 32 people in a batch, it’s about 1.76 dollars per million tokens, and 35.8 dollars alone."
+    },
+    "to": {
+     "zh": "芯片为什么大多在等内存？那里从硬件讲起，还有 8B 模型的实算。",
+     "en": "Why are chips mostly waiting on memory? There, it starts from the hardware and includes a real calculation for an 8B model."
+    }
+   }
+  },
+  {
+   "edge": "roofline-model:inference-roofline",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "把这条斜坡用在聊天上。那里拖动批量，看它何时爬上平顶。",
+     "en": "Apply this slope to chat. There, drag the batch size and see when it climbs onto the flat top."
+    },
+    "to": {
+     "zh": "“取较慢的那个”画成图是什么样？那里换一块芯片，拐点就挪了位置。",
+     "en": "What does “take the slower one” look like as a chart? There, change to another chip and the bend point moves."
+    }
+   }
+  },
+  {
+   "edge": "reading-ai-news:reading-quantum-news",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "读新闻先问什么",
+     "en": "shows what to ask first when reading news"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "读量子新闻也有五个问题。那里先问：说的是物理比特，还是纠过错的？",
+     "en": "Reading quantum news has five questions too. There, first ask: are they talking about physical qubits, or error-corrected ones?"
+    },
+    "to": {
+     "zh": "读 AI 新闻同样要先问是哪个数。那里第一问是总参数还是激活参数。",
+     "en": "Reading AI news also means asking which number it is. There, the first question is total parameters or active parameters."
+    }
+   }
+  },
+  {
+   "edge": "low-precision-formats:quantization",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "位数还能再少吗？那里的小模型用 4 位几乎没变，用 2 位就垮了。",
+     "en": "Can the number of bits go even lower? There, a small model at 4 bits barely changes, but at 2 bits it falls apart."
+    },
+    "to": {
+     "zh": "砍掉的是哪些位？那里把 16 位、8 位排在一起，看多大多小和多准各占几位。",
+     "en": "Which bits are cut off? There, 16-bit and 8-bit formats are lined up, showing how many bits go to size and how many to precision."
+    }
+   }
+  },
+  {
+   "edge": "block-scaled-formats:quantization",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "压到 4 位，模型会不会变笨？那里让小模型试一遍，2 位时正确率掉到 15.5%。",
+     "en": "Compress to 4 bits and does the model get dumber? There, a small model is tried, and at 2 bits its accuracy falls to 15.5%."
+    },
+    "to": {
+     "zh": "一个特别大的数，会把其余的数挤成 0。那里每 32 个数共用一个比例来救它。",
+     "en": "One very large number can squeeze the others to 0. There, every 32 numbers share one scale to fix that."
+    }
+   }
+  },
+  {
+   "edge": "bits-name-things:exponential-amplitudes-holevo",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "占一种还是全要记",
+     "en": "asks whether one state or all are stored"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "三个普通比特，此刻只是 8 种里的一种。那里三个量子比特，8 种都要记一个数。",
+     "en": "Three ordinary bits are, right now, just one of 8 possible states. There, three qubits must record a number for all 8."
+    },
+    "to": {
+     "zh": "普通的 n 位也有 2ⁿ 种样子，却只处在一种里。那里用猜数讲为什么翻倍。",
+     "en": "Ordinary n bits also have 2 to the power of n patterns, yet they sit in just one. There, a guessing game shows why it doubles."
+    }
+   }
+  },
+  {
+   "edge": "sum-of-products:deutsch-jozsa",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "逐行查还是问一次",
+     "en": "checks row by row or asks once"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "八行的表要一行行看。那里的量子办法只问一次，就分清是全都一样还是一半一半。",
+     "en": "An 8-row table must be checked row by row. There, the quantum method asks just once to tell whether all are the same or half and half."
+    },
+    "to": {
+     "zh": "八个输入写成一张表，普通办法要一行行问。那里看一张表怎样变成电路。",
+     "en": "Write eight inputs as a table, and the ordinary method asks row by row. There, see how a table turns into a circuit."
+    }
+   }
+  },
+  {
+   "edge": "quantum-entangled-state:decoherence-noise",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "默契会散到周围的空气里。那里给每一步加点噪声，看搜索成功率从 99.7% 往下掉。",
+     "en": "The shared link leaks into the surrounding air. There, add a little noise to each step and watch the search success rate drop from 99.7%."
+    },
+    "to": {
+     "zh": "环境怎么会“偷看”？那里讲，空气和杂光也会和粒子纠缠，默契就散了。",
+     "en": "How can the surroundings “peek”? There, you learn that air and stray light become entangled with the particles too, and the link is lost."
+    }
+   }
+  },
+  {
+   "edge": "hamming-code:quantum-error-correction",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "量子比特不能直接看，也不能复制。那里用同样的奇偶检查，照样找出错在哪里。",
+     "en": "Qubits cannot be looked at directly and cannot be copied. There, the same parity checks still find where the error is."
+    },
+    "to": {
+     "zh": "只看几组的奇偶，怎么知道错在哪？那里三个圆，哪几个变红就指出哪一位。",
+     "en": "How can parity checks on a few groups show where the error is? There, three circles: whichever turn red point to one bit."
+    }
+   }
+  },
+  {
+   "edge": "logic-level-restoration:quantum-error-correction",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "怎样擦掉噪声",
+     "en": "shows how noise gets wiped away"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每一级都能擦掉噪声，因为只认 0 和 1。量子比特没有这条路，那里另想办法。",
+     "en": "Each stage can wipe away noise, because it only recognizes 0 and 1. Qubits have no such route, so there another method is found."
+    },
+    "to": {
+     "zh": "普通电路每过一级就把电压拉回 0 或 1。那里传一千级也不出错。",
+     "en": "An ordinary circuit pulls the voltage back to 0 or 1 at each stage. There, even after a thousand stages, nothing goes wrong."
+    }
+   }
+  },
+  {
+   "edge": "rsa-encryption:quantum-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "离破解还差多远",
+     "en": "measures how far off a break is"
+    }
+   },
+   "at": {
+    "from": "step0"
+   },
+   "say": {
+    "from": {
+     "zh": "拆开乘积要试很久，量子计算机会改变这点吗？那里列出还差多少比特。",
+     "en": "Splitting a product back apart takes ages by trial. Could quantum computers change that? There, see how many qubits are still missing."
+    },
+    "to": {
+     "zh": "为什么大家盯着破解 RSA？那里拖动位数，看拆一个乘积要试多少次。",
+     "en": "Why does everyone watch the breaking of RSA? There, drag the bit length and see how many tries it takes to factor a product."
+    }
+   }
+  },
+  {
+   "edge": "complex:qubit-born-rule",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "量子比特的状态就是两个这样的数。那里拖动角度，看概率怎样跟着变。",
+     "en": "A qubit’s state is just two numbers like these. There, drag an angle and watch the probabilities change with it."
+    },
+    "to": {
+     "zh": "复数相乘为什么像转圈？那里拖动两个点，看角度相加。",
+     "en": "Why does multiplying complex numbers look like turning in a circle? There, drag two points and see the angles add up."
+    }
+   }
+  },
+  {
+   "edge": "quantum-amplitude:qubit-born-rule",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这里只有一个角度 θ。那里再加一个 φ，状态就成了球面上的一点。",
+     "en": "Here there is just one angle, θ. There, add a second one, φ, and the state becomes a point on a sphere."
+    },
+    "to": {
+     "zh": "还没弄清振幅和概率？那里只转一个角度，看振幅的平方成为概率。",
+     "en": "Still unclear on amplitude and probability? There, turn just one angle and see the square of the amplitude become the probability."
+    }
+   }
+  },
+  {
+   "edge": "double-slit:mach-zehnder-interference",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "两条缝换成两条路。那里拖动相位，能让一个探测器一次都不响。",
+     "en": "Two slits become two paths. There, drag the phase and one detector can be made to never click."
+    },
+    "to": {
+     "zh": "一颗颗粒子也能排出条纹。那里从几十颗发到几千颗，看条纹慢慢出来。",
+     "en": "Particles sent one at a time can still build stripes. There, go from tens to thousands of particles and watch the stripes slowly appear."
+    }
+   }
+  },
+  {
+   "edge": "entanglement-chsh:bell-test-loopholes",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "胜率会不会是假的",
+     "en": "checks whether the win rate is fake"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "超过 75% 就一定是纠缠吗？那里的盒子会装哑巴，不纠缠也能“赢”85%。",
+     "en": "Does beating 75% always mean entanglement? There, boxes that sometimes stay silent can “win” 85% with no entanglement at all."
+    },
+    "to": {
+     "zh": "没有人捣鬼时，85.4% 从哪里来？那里拖动四个角度，玩一千局看看。",
+     "en": "Where does the 85.4% come from when nobody is cheating? There, drag four angles and play a thousand rounds."
+    }
+   }
+  },
+  {
+   "edge": "entanglement-chsh:entanglement-interpretations",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "赢了说明什么",
+     "en": "shows what winning actually proves"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "赢过 75%，到底说明了什么？那里拆开几条假设，看哪一条可能要放手。",
+     "en": "What does winning above 75% actually prove? There, break down several assumptions and see which one may have to go."
+    },
+    "to": {
+     "zh": "“最多 75%”这条线怎么来的？那里把 16 种策略一个个试过。",
+     "en": "Where does the 75% limit come from? There, all 16 strategies are tested one by one."
+    }
+   }
+  },
+  {
+   "edge": "fourier:shor-factoring",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "拆出波里的频率，也能找出一串余数的周期。那里用它分解 15 和 21。",
+     "en": "Pull out the frequencies in a wave, and you can also find the period of a string of remainders. There, it is used to factor 15 and 21."
+    },
+    "to": {
+     "zh": "怎样让重复的节奏变成尖峰？那里换几种波形，看频谱里哪几根最高。",
+     "en": "How do you turn a repeating rhythm into sharp peaks? There, try several wave shapes and see which lines are tallest in the spectrum."
+    }
+   }
+  },
+  {
+   "edge": "character-encoding-mojibake:chinese-input-unicode",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "编号之后怎样打字",
+     "en": "shows how characters get typed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每个汉字编了号，还得能打出来。那里选一句话，看拼音输入法怎样猜字。",
+     "en": "Each Chinese character has a number, but you still have to type it. There, pick a sentence and see how pinyin input guesses the characters."
+    },
+    "to": {
+     "zh": "同一个文件换台电脑就成乱码，为什么？那里用错一张表，“你好”就变成怪字。",
+     "en": "Why does the same file turn into garbled text on another computer? There, using the wrong table turns “hello” into odd symbols."
+    }
+   }
+  },
+  {
+   "edge": "unicode-utf8:tokens-bpe",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "从字节拼成词块",
+     "en": "builds chunks from bytes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一个常用汉字占三个字节。那里的 AI 把常挨着的片段一次次并成块。",
+     "en": "A common Chinese character takes three bytes. There, the AI keeps merging fragments that often sit together into chunks."
+    },
+    "to": {
+     "zh": "从字节开始切，什么文字都切得开。那里看一个字怎样变成字节。",
+     "en": "Starting from bytes, any script can be cut up. There, see how one character becomes bytes."
+    }
+   }
+  },
+  {
+   "edge": "bits-name-things:braille-cell",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "六个点，每个凸或平，一共几种？那里按六个按钮，把 64 种走一遍。",
+     "en": "Six dots, each raised or flat: how many patterns in total? There, press six buttons and go through all 64."
+    },
+    "to": {
+     "zh": "每多一个点，种数就翻一倍。那里用猜数游戏讲清为什么是翻倍。",
+     "en": "Each extra dot doubles the number of patterns. There, a guessing game explains why it doubles."
+    }
+   }
+  },
+  {
+   "edge": "bits-name-things:information-entropy",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "从位数到平均惊讶",
+     "en": "moves from bit count to average surprise"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "如果有些答案更常见，平均就不必问满。那里拖动柱子，看平均要几个比特。",
+     "en": "If some answers are more common, you need fewer questions on average. There, drag the bars and see how many bits the average takes."
+    },
+    "to": {
+     "zh": "四种一样可能时是 2 比特，正好两次二选一。那里从猜数讲起。",
+     "en": "When four answers are equally likely, it takes 2 bits, exactly two yes or no questions. There, start with a guessing game."
+    }
+   }
+  },
+  {
+   "edge": "binary-numbers:hexadecimal-notation",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "四位并成一个字",
+     "en": "groups four bits into one symbol"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一长串 0 和 1 太难读。那里四个一组换成一个字，网页颜色就是这样写的。",
+     "en": "A long string of 0s and 1s is hard to read. There, groups of four become one symbol, which is how web colors are written."
+    },
+    "to": {
+     "zh": "满二进一不熟悉？那里有八个开关，按一下加 1，看哪几个跟着翻。",
+     "en": "Not used to carrying at two? There, eight switches: press one to add 1 and see which ones flip along with it."
+    }
+   }
+  },
+  {
+   "edge": "bitmap-pixels-channels:qr-data-encoding-modes",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "照片的格子给人看，二维码的格子给机器读。那里看一句话怎样填进黑白格。",
+     "en": "A photo’s grid is for people to see, a QR code’s grid is read by machines. There, see how a sentence is filled into a black and white grid."
+    },
+    "to": {
+     "zh": "照片也是一格一格，只是每格存三个数。那里把位数调少，天空就裂成色带。",
+     "en": "A photo is a grid too, but each cell stores three numbers. There, cut the bits and the sky breaks into bands of color."
+    }
+   }
+  },
+  {
+   "edge": "metamerism-rgb-subpixels:bitmap-pixels-channels",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "三个数记下一种色",
+     "en": "stores one color as three numbers"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "眼睛只量三个数，所以照片每格也只存三个。那里调少每个数的位数，看天空裂开。",
+     "en": "Eyes measure just three numbers, so each photo cell stores only three too. There, lower the bits per number and watch the sky split."
+    },
+    "to": {
+     "zh": "每格为什么只存红绿蓝三个数？那里用红光和绿光凑出黄色，里面几乎没有黄光。",
+     "en": "Why does each cell store only red, green and blue? There, red and green light mix to make yellow, with almost no yellow light in it."
+    }
+   }
+  },
+  {
+   "edge": "bits-need-interpretation:stored-program-machine",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "是数还是命令",
+     "en": "asks whether bytes are numbers or commands"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "同一个字节是数还是命令，也看谁来读。那里十六格内存，程序和数据混着放。",
+     "en": "Whether a byte is a number or a command also depends on who reads it. There, 16 memory cells hold programs and data mixed together."
+    },
+    "to": {
+     "zh": "LOAD 13 当成数来读就是 29。那里同样四个字节，有五种读法。",
+     "en": "Read LOAD 13 as a number and you get 29. There, the same four bytes can be read in five ways."
+    }
+   }
+  },
+  {
+   "edge": "encoding-frontier-2026:computational-photography",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "更宽的明暗从哪来",
+     "en": "shows where the wider brightness range comes from"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "新屏幕能显示从很暗到很亮，可一次曝光拍不全。那里看手机连拍 2 到 8 张来补。",
+     "en": "New screens can show very dark to very bright, but one exposure cannot capture it all. There, phones shoot 2 to 8 frames to fill it in."
+    },
+    "to": {
+     "zh": "拍到的明暗变宽了，存的时候也要够用。那里讲每个颜色用 10 位或 12 位来记。",
+     "en": "The captured range of light and dark got wider, so storage must keep up. There, each color is recorded with 10 or 12 bits."
+    }
+   }
+  },
+  {
+   "edge": "diagonal-argument:liar-self-reference",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "取反造出的矛盾",
+     "en": "builds a contradiction by flipping"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每次都取反面，就造出一个抓不住的东西。那里一句话说自己是假的，也绕不出来。",
+     "en": "Flip each one to the opposite, and you build something you cannot pin down. There, a sentence that calls itself false cannot get out either."
+    },
+    "to": {
+     "zh": "处处取反，还能用来证明事情。那里造出一行，和表里每一行都不同。",
+     "en": "Flipping everything can also prove things. There, it builds one row that differs from every row in the table."
+    }
+   }
+  },
+  {
+   "edge": "rice-theorem-undecidability:smart-contract-state-machine",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "判断不了就限量",
+     "en": "caps the run when it can’t be judged"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "会不会死循环没法事先判断。那里干脆让每一步都付费，钱用完就停。",
+     "en": "Whether a program loops forever cannot be judged in advance. There, every step simply costs money, and it stops when the money runs out."
+    },
+    "to": {
+     "zh": "程序会不会停，为什么不能事先查清？那里讲完美的检查工具为什么造不出来。",
+     "en": "Why can’t we know ahead of time if a program stops? There, see why a perfect checking tool cannot be built."
+    }
+   }
+  },
+  {
+   "edge": "rice-theorem-undecidability:argumentation-frontier",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "能查的和查不了的",
+     "en": "separates what can and cannot be checked"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "没有万能的查错工具。但证明写成形式语言后，机器可以逐条查，那里讲怎么查。",
+     "en": "There is no all-purpose bug finder. But once proofs are written in a formal language, a machine can check each step. There, see how."
+    },
+    "to": {
+     "zh": "机器能查证明，却看不穿所有程序。那里说明为什么没有完美的杀毒软件。",
+     "en": "A machine can check proofs, but it cannot see through every program. There, see why no perfect antivirus is possible."
+    }
+   }
+  },
+  {
+   "edge": "turing-machine:imitation-game",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "同一个人，1950 年又换了一种问法：不问机器会不会想，只数提问者猜错几次。",
+     "en": "The same person asked it differently in 1950: not whether a machine can think, but only how often the questioner guesses wrong."
+    },
+    "to": {
+     "zh": "他 1936 年也这样做过：把“机械地算”变成一条纸带和一张规则表。",
+     "en": "Turing did this already in 1936: turning “calculating by mechanical steps” into a paper tape and a table of rules."
+    }
+   }
+  },
+  {
+   "edge": "universal-turing-machine:simulation-trilemma",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一台机器能模拟任何机器，能模拟人的头脑吗？那里的论证说，三句话至少一句为真。",
+     "en": "One machine can simulate any machine. Can it simulate the human mind? There, the argument says at least one of three sentences is true."
+    },
+    "to": {
+     "zh": "“把头脑算出来”靠一个想法：一台机器可以照做别的机器的每一步。",
+     "en": "“Computing a mind” rests on one idea: one machine can copy every step of another machine."
+    }
+   }
+  },
+  {
+   "edge": "universal-turing-machine:stored-program-machine",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "把规则也存进去",
+     "en": "stores the rules as well"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "把规则写上纸带，就是今天的程序。那里十六格内存，一条条执行给你看。",
+     "en": "Rules written on the tape are what we now call a program. A memory of 16 cells runs one there, instruction by instruction."
+    },
+    "to": {
+     "zh": "程序也放在内存里，这个想法 1936 年就有了。那里用一条纸带讲它。",
+     "en": "Programs also live in memory, and the idea dates to 1936. There, a tape is used to explain it."
+    }
+   }
+  },
+  {
+   "edge": "halting-problem:independent-statement",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "没有程序能全答对，也没有一套规则能全证出。那里用几个点的小世界讲。",
+     "en": "No program can answer every case, and no set of rules can prove everything. There, a small world of a few points shows it."
+    },
+    "to": {
+     "zh": "规则总有够不到的事，程序也一样。那里造一个专唱反调的程序来证明。",
+     "en": "Rules always miss some things, and so do programs. There, build a program that always does the opposite, to prove it."
+    }
+   }
+  },
+  {
+   "edge": "halting-problem:tiling-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "给几种砖，问铺不铺得满地面。那里说，没有一个程序能都答对。",
+     "en": "Given some kinds of tiles, can they cover the floor fully? There, it says no single program can answer every case correctly."
+    },
+    "to": {
+     "zh": "程序可能一直试下去，能不能提前知道它停不停？那里证明不能。",
+     "en": "A program might keep trying forever. Can you know in advance whether it stops? There, it proves you cannot."
+    }
+   }
+  },
+  {
+   "edge": "liar-self-reference:halting-problem",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "“这句话是假的”换成程序，就成了证明：它专做和预测相反的事。",
+     "en": "Turn “this sentence is false” into a program, and it becomes a proof: it only does the opposite of what is predicted."
+    },
+    "to": {
+     "zh": "一个程序读到自己，就反着来。那里一句话说自己是假的，绕的是同一个圈。",
+     "en": "A program that reads itself does the opposite. There, a sentence that says it is false goes round in the same loop."
+    }
+   }
+  },
+  {
+   "edge": "computability-frontier-2026:tiling-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "多小就答不出",
+     "en": "finds the size where answers fail"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "机器多小就说不清停不停？铺地砖也在比少，那里 2025 年的预印本说两种就够。",
+     "en": "How small can a machine get before it can’t tell if it halts? Tiling also aims for fewer kinds. There, a 2025 preprint says two is enough."
+    },
+    "to": {
+     "zh": "砖越少越难判断，机器也一样。那里 5 个状态的查清了，6 个状态的还没有。",
+     "en": "Fewer kinds of tile make the question harder to settle, and so it is with machines. There, 5 states are settled, but 6 are not yet."
+    }
+   }
+  },
+  {
+   "edge": "heaps-law-vocabulary-growth:tokens-bpe",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "生词永远不会用完，词表就永远不够大。那里把罕见的词拆成常见的小块。",
+     "en": "New words never run out, so the word list can never be big enough. There, rare words are split into common small pieces."
+    },
+    "to": {
+     "zh": "为什么不直接一个词一个编号？那里看读完一本书，新词还在冒出来。",
+     "en": "Why not give every word its own number? There, see that after reading a book, new words keep appearing."
+    }
+   }
+  },
+  {
+   "edge": "tokens-bpe:pretraining-data-pipeline",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "教材最后切成块",
+     "en": "cuts the training text into tokens"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "切块之前，文字从哪里来？那里看网页怎样一步步筛成教材。",
+     "en": "Where does the text come from before it is cut into chunks? There, see how the web is filtered step by step into training text."
+    },
+    "to": {
+     "zh": "筛好的文字最后切成 token。那里看切块的清单怎样一次次合并出来。",
+     "en": "The filtered text is finally cut into tokens. There, see the list of chunks built up by one merge after another."
+    }
+   }
+  },
+  {
+   "edge": "heaps-law-vocabulary-growth:ngram-sparsity",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "总有没见过的词，没见过的搭配就更多。那里数一数，模型有多少步查不到。",
+     "en": "Unseen words will always turn up, and unseen word combinations are even more common. There, count how many steps the model cannot look up."
+    },
+    "to": {
+     "zh": "语料加大，能不能把话都见全？那里读完整本书，生词还没停。",
+     "en": "Does more text let you see every phrase? There, read a whole book, and new words still keep appearing."
+    }
+   }
+  },
+  {
+   "edge": "markov-chains:next-token-bigram",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "把站点换成词，这张表就会写话。那里一步只看前一个词，抽下一个。",
+     "en": "Swap stations for words and this table can write sentences. There, each step looks only at the previous word, then draws the next."
+    },
+    "to": {
+     "zh": "只看前一步，就定下一步的机会。那里的车在三个站间来往，最后停在固定的比例。",
+     "en": "Only the present step sets the chances of the next. The vehicles there move between three stations and settle into fixed shares."
+    }
+   }
+  },
+  {
+   "edge": "next-token-bigram:compression-is-prediction",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "猜得准，还能把文件压小。那里多看前面几个字母，每个字母就少花比特。",
+     "en": "Guess well, and the file can be compressed smaller. There, looking at a few more letters before each one costs fewer bits."
+    },
+    "to": {
+     "zh": "最简单的猜法是一张计数表。那里按表抽签，写出半通不通的句子。",
+     "en": "The simplest way to guess is a count table. There, words are drawn from it by lot, giving sentences that half make sense."
+    }
+   }
+  },
+  {
+   "edge": "next-token-bigram:eliza-effect",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "不数词、只套规则，也能聊。那里十二条规则，有时像真听懂了你。",
+     "en": "It can chat without counting words, just by using rules. There, twelve rules sometimes make it feel as if it truly understands you."
+    },
+    "to": {
+     "zh": "今天的聊天 AI 不套规则，而是猜下一个词。那里看最简单的猜法，一张计数表。",
+     "en": "Today’s chatbots do not use rules but guess the next word. There, see the simplest way to guess: a count table."
+    }
+   }
+  },
+  {
+   "edge": "next-token-bigram:noisy-channel-translation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "这张表也能挑翻译：哪种词序最顺。那里它越读越肯定“男人咬狗”。",
+     "en": "This table can also pick translations: the word order that reads most smoothly. There, it grows surer that “man bites dog” is right."
+    },
+    "to": {
+     "zh": "“读着顺不顺”怎么打分？那里就是一张数出来的表，看谁常跟着谁。",
+     "en": "How is a sentence’s smoothness scored? There, it is just a table counted from data, showing which words often follow which."
+    }
+   }
+  },
+  {
+   "edge": "embeddings:word-vectors",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这些数不是人填的，怎么来？那里数每个词和谁做伴，小猫自己靠近了小狗。",
+     "en": "People did not type these numbers in. Where do they come from? There, count which words keep company, and kitten moves close to puppy."
+    },
+    "to": {
+     "zh": "两串数有多像，怎么量？那里把一个词放大几倍，方向没变，像的程度也不变。",
+     "en": "How do you measure how alike two lists are? There, make one word several times bigger. Its direction stays, so its likeness stays too."
+    }
+   }
+  },
+  {
+   "edge": "cross-entropy:training-cross-entropy",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "训练聊天 AI，降的就是这个数。那里从瞎猜开始，看它一路降到计数表的水平。",
+     "en": "Training a chatbot is about pushing this number down. There, start from random guessing and watch it fall to the level of the count table."
+    },
+    "to": {
+     "zh": "“猜错多贵”为什么这样算？那里拿两张概率表对照，看错了要多付多少。",
+     "en": "Why is a wrong guess’s cost worked out this way? There, compare two probability tables and see how much more you pay when wrong."
+    }
+   }
+  },
+  {
+   "edge": "using-chatbots-wisely:long-tail-knowledge-cutoff",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "为什么冷门的事它照样答得流利？那里看出现次数越少，它越记不住。",
+     "en": "Why does it still answer obscure things fluently? There, see that the fewer times something appears, the less it is remembered."
+    },
+    "to": {
+     "zh": "知道它会编，用的时候怎么办？那里有三个可以随手用的问题。",
+     "en": "You know it can make things up, so what do you do when using it? There, you get three questions that are easy to ask."
+    }
+   }
+  },
+  {
+   "edge": "using-chatbots-wisely:machine-consciousness-question",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "它说“我有感觉”，也是一个词一个词抽出来的。那里看还能用什么标准判断。",
+     "en": "When it says “I have feelings”, that too is drawn one word at a time. There, see what other standards can be used to judge."
+    },
+    "to": {
+     "zh": "问它自己为什么不算数？那里讲它每一步只是抽一个像样的词。",
+     "en": "Why does asking the AI itself not count? There, you see that at each step it only draws one plausible word."
+    }
+   }
+  },
+  {
+   "edge": "information-entropy:prediction-is-compression",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "平均惊讶也是压缩的底线。那里用猜词的模型来压，有九成把握就只花 0.15 比特。",
+     "en": "Average surprise is also the lower limit of compression. A word-guessing model compresses text there: 90% sure costs only 0.15 bits."
+    },
+    "to": {
+     "zh": "“猜得准就压得小”，底在哪里？那里拖动柱子，看平均惊讶能降到多少。",
+     "en": "The better the guess, the smaller the file. But where does it stop? Drag the bars there and see how low average surprise can go."
+    }
+   }
+  },
+  {
+   "edge": "source-coding-huffman-arithmetic:prediction-is-compression",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "用预测来压缩",
+     "en": "compresses using prediction"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "概率给得越准，压得越小。那里把大模型当压缩器，连图片也压得动。",
+     "en": "The more accurate the probabilities, the smaller the result. There, a large model is used as a compressor, and it can even squeeze images."
+    },
+    "to": {
+     "zh": "给常见的字短一点的编码，具体怎么编？那里输入你自己的话，看每个字几位。",
+     "en": "How exactly is a common character given a shorter code? There, type in your own words and see how many bits each character takes."
+    }
+   }
+  },
+  {
+   "edge": "transformer-block:mlp-key-value-memory",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "后一半用来记事",
+     "en": "uses the second half to store facts"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "流里加进去的到底是什么？那里看后一半怎样像一本钥匙和答案的册子。",
+     "en": "What exactly gets added to the residual stream? There, see how the second half works like a book of keys and answers."
+    },
+    "to": {
+     "zh": "前馈层接在哪里？那里让一个字母走完整台小模型。",
+     "en": "Where does the feed-forward layer sit? There, a letter is taken through a complete small model."
+    }
+   }
+  },
+  {
+   "edge": "zipf-law:long-tail-knowledge-cutoff",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "冷门的长尾巴",
+     "en": "covers the long tail of rare facts"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "少数事被反复提到，多数很少出现。那里看模型偏偏记不住这些少见的事。",
+     "en": "A few things are mentioned again and again, and most appear rarely. There, see how the model forgets these rare facts."
+    },
+    "to": {
+     "zh": "为什么冷门的东西这么多？那里给词排队，看次数怎样一路掉下去。",
+     "en": "Why are there so many obscure things? There, line up the words by rank and see how the counts fall away."
+    }
+   }
+  },
+  {
+   "edge": "random-walk-sqrt-t:logic-level-restoration",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "误差累加还是擦掉",
+     "en": "compares error build-up with wiping it out"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "误差一步步累加，会越走越远。那里每一级都把它推回去，传一千级也不乱。",
+     "en": "Errors add up step by step and drift further away. There, each stage pushes them back, so even after a thousand stages nothing is garbled."
+    },
+    "to": {
+     "zh": "如果只传不纠正，误差会怎样？那里走 n 步，散开约 √n 那么宽。",
+     "en": "What happens to errors if you pass things on without correcting them? There, after n steps they spread about the square root of n wide."
+    }
+   }
+  },
+  {
+   "edge": "mosfet-subthreshold-swing:nmos-pmos-switch",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "从器件到开关",
+     "en": "turns a device into a switch"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "知道它为什么会通断，就能当开关用。那里看它拉低干脆，拉高却差一截。",
+     "en": "Once you know why it turns on and off, you can use it as a switch. There, see that it pulls low cleanly but pulls high a bit short."
+    },
+    "to": {
+     "zh": "栅极加电压，为什么就通了？那里看电流随栅压怎样十倍十倍地变。",
+     "en": "Why does applying voltage to the gate turn it on? There, see how the current changes by tenfold steps as the gate voltage rises."
+    }
+   }
+  },
+  {
+   "edge": "semiconductor-doping:nmos-pmos-switch",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "两种杂质两种管",
+     "en": "two dopants make two transistor types"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "掺磷还是掺硼，做出两种开关。那里一种管拉低，一种管拉高。",
+     "en": "Phosphorus or boron doping makes two kinds of switch. There, one kind pulls low, and the other pulls high."
+    },
+    "to": {
+     "zh": "n 型和 p 型差在哪里？那里掺一点点杂质，导电能力差约 60 万倍。",
+     "en": "What is the difference between n-type and p-type? There, a tiny amount of impurity boosts conductivity about 600,000 times."
+    }
+   }
+  },
+  {
+   "edge": "cmos-inverter:dennard-scaling",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "省电的门也会热",
+     "en": "explains why low-power gates heat up"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "静止时几乎不耗电，为什么芯片还是发烫？那里一代代缩小给你看。",
+     "en": "Almost no power when idle, so why does a chip still get hot? There, see it shrink generation by generation."
+    },
+    "to": {
+     "zh": "不翻转时为什么几乎不耗电？那里一上一下两只管子，总有一只断开。",
+     "en": "Why almost no power when it is not switching? There, one transistor is on top and one below, and one is always off."
+    }
+   }
+  },
+  {
+   "edge": "cmos-pull-up-pull-down:nand-universality",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "四只管子一个门",
+     "en": "builds one gate from four transistors"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "四只管子就是一个与非门。那里只用这一种门，拼出其他各种门。",
+     "en": "Four transistors make a NAND gate. There, only this one kind of gate is used to build all the other gates."
+    },
+    "to": {
+     "zh": "一个与非门里面是什么？那里两只管子串在下面，两只并在上面。",
+     "en": "What is inside a NAND gate? There, two transistors are in series below and two in parallel above."
+    }
+   }
+  },
+  {
+   "edge": "boolean-identities-de-morgan:cmos-pull-up-pull-down",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "上下两网的道理",
+     "en": "explains why the two networks match"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这条规律决定芯片里的门怎么接：下面串联，上面就并联。那里自己配一配。",
+     "en": "This rule decides how gates on the chip are wired: series below means parallel above. There, try it yourself."
+    },
+    "to": {
+     "zh": "上下两张网为什么正好一通一断？那里把四种情况全试一遍来证明。",
+     "en": "Why do the top and bottom networks switch on and off in exactly opposite ways? There, test all four cases to prove it."
+    }
+   }
+  },
+  {
+   "edge": "capacitor:gate-delay-fan-out",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "充电要花时间",
+     "en": "shows that charging takes time"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "芯片里的导线也像小电容，要充到够高才算数。那里看它怎样拖慢一个门。",
+     "en": "Wires on a chip are also like tiny capacitors. They must charge up high enough before they count. There, see how that slows a gate down."
+    },
+    "to": {
+     "zh": "充电为什么要时间？那里按一次加一点电荷，看电压一格格往上爬。",
+     "en": "Why does charging take time? There, add a little charge at a time and watch the voltage climb one step at a time."
+    }
+   }
+  },
+  {
+   "edge": "gate-delay-fan-out:interconnect-rc-delay",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "门等和线等",
+     "en": "compares gate delay with wire delay"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "门缩小会变快，导线却变慢。那里 100 微米的细铜线，要等约 620 皮秒。",
+     "en": "Shrinking gates makes them faster, but wires get slower. There, crossing 100 micrometres of thin copper takes about 620 picoseconds."
+    },
+    "to": {
+     "zh": "导线之外，门自己也要等。那里看接的下一级越多，充电越久。",
+     "en": "Apart from wires, gates take time too. There, see how the more next-stage gates are connected, the longer charging takes."
+    }
+   }
+  },
+  {
+   "edge": "carry-lookahead:clock-set-by-slowest",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "最长的路定快慢",
+     "en": "shows the slowest path sets the speed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "加法等得越久，每一拍就得越长。那里看最慢的一条指令怎样拖住所有指令。",
+     "en": "The longer addition waits, the longer each clock tick must be. There, see how the slowest instruction holds back all the others."
+    },
+    "to": {
+     "zh": "最长的那条路怎样缩短？那里把加法里排队的进位改成一棵树。",
+     "en": "How can the longest path be made shorter? There, the carries waiting in line in addition are turned into a tree."
+    }
+   }
+  },
+  {
+   "edge": "cmos-logic-frontier-2026:semiconductor-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "整个行业到哪了",
+     "en": "shows where the whole industry stands"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "门之外，电源线也搬到了芯片背面。那里按已量产、已演示、公司声称分开列。",
+     "en": "Beyond gates, power lines have moved to the back of the chip. There, things are sorted into mass-produced, demonstrated and company-claimed."
+    },
+    "to": {
+     "zh": "晶体管的形状还能怎么变？那里看两种管子怎样上下叠起来。",
+     "en": "How else can a transistor’s shape change? There, see how the two kinds of transistor can be stacked one on the other."
+    }
+   }
+  },
+  {
+   "edge": "decoder-and-lookup:universal-turing-machine",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "改数据就改功能",
+     "en": "shows changing data changes the function"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "改格子里的数，电路就变了。那里把规则也写成数据，一台机器什么都能做。",
+     "en": "Change the numbers in the cells and the circuit changes. There, the rules are also written as data, so one machine can do anything."
+    },
+    "to": {
+     "zh": "不换零件，只换数据，芯片里也有。那里改几个格子，异或门就成了与门。",
+     "en": "No need to change parts, just change the data, and that works on a chip too. There, change a few cells and an XOR gate becomes an AND gate."
+    }
+   }
+  },
+  {
+   "edge": "logic-synthesis-frontier-2026:argumentation-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "机器提出验过才用",
+     "en": "keeps only machine changes that pass checks"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "机器提出改法，验证过才采用。那里数学证明也这样，让机器一步步查。",
+     "en": "A machine proposes a design change, used only once verified. There, math proofs work the same way, checked by a machine step by step."
+    },
+    "to": {
+     "zh": "机器也会改芯片里的电路。那里的 AI 去掉几个不必要的位，验证过才采用。",
+     "en": "A machine also changes circuits on a chip. There, the AI removes a few unneeded bits and keeps the change only after it passes checks."
+    }
+   }
+  },
+  {
+   "edge": "relay-logic-gates:boolean-identities-de-morgan",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "串联、并联、反着装，写成式子就能推。那里把所有情况试一遍来证明。",
+     "en": "Series, parallel and reversed wiring can be written as formulas and worked out. The proof there simply tries every case."
+    },
+    "to": {
+     "zh": "“与”和“或”长什么样？那里两个开关一盏灯，自己按着试。",
+     "en": "What do “and” and “or” look like? Two switches and a lamp are waiting there: press them and see."
+    }
+   }
+  },
+  {
+   "edge": "sum-of-products:universal-approximation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "什么都能搭出来",
+     "en": "shows anything can be built"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "任何一张表都能搭成电路。那里换成曲线，把许多小帐篷加起来，也能贴得很近。",
+     "en": "Any table can be built as a circuit. There, with curves instead, many small tents added together can fit very closely."
+    },
+    "to": {
+     "zh": "小帐篷能搭出任何曲线，小门也能搭出任何表。那里填一张八行的表，电路就出来。",
+     "en": "Small tents can build any curve, and small gates can build any table. There, fill in an eight-row table and the circuit comes out."
+    }
+   }
+  },
+  {
+   "edge": "ripple-carry-adder:carry-lookahead",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "进位要一列列等。那里先问每一段会不会放行，就不用排队了。",
+     "en": "Carries must wait column by column. There, ask first whether each section will pass the carry, and the waiting in line disappears."
+    },
+    "to": {
+     "zh": "老实的加法器怎么等？那里拖动两个数，看进位一列列往左传。",
+     "en": "How does a plain adder wait? There, drag two numbers and watch the carry move leftward column by column."
+    }
+   }
+  },
+  {
+   "edge": "ripple-carry-adder:shift-and-add-multiplier",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "乘法就是错开几格，再加几次。那里 13 × 11 只加了三次。",
+     "en": "Multiplication is shifting a few places and adding several times. There, 13 times 11 needs only three additions."
+    },
+    "to": {
+     "zh": "每次相加用的是什么电路？那里把 65,536 种加法全试了一遍。",
+     "en": "What circuit does each addition use? There, all 65,536 kinds of addition are tested."
+    }
+   }
+  },
+  {
+   "edge": "probability-distribution:generation-as-sampling",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "柱子换成所有可能的图，画一张新图就是抽一次。那里试试有多难抽中。",
+     "en": "Replace the bars with all possible images, and drawing a new picture is one draw. There, see how hard one is to draw."
+    },
+    "to": {
+     "zh": "“分布”是什么？那里拖动柱子，看随机也有形状。",
+     "en": "What is a “distribution”? There, drag the bars and see that randomness has a shape too."
+    }
+   }
+  },
+  {
+   "edge": "montecarlo:generation-as-sampling",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "撒点法到了高维",
+     "en": "shows random sampling breaks down in high dimensions"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "撒点再留下合格的，也能用来造图。可到了 784 维，几乎一个都留不下。",
+     "en": "Scatter points, keep the good ones, and you can make a picture this way too. But at 784 dimensions, almost none are kept."
+    },
+    "to": {
+     "zh": "乱撒点、数留下几个，本来是量面积的好办法。那里拿心形试一试。",
+     "en": "Scattering points at random and counting how many land inside is a good way to measure area. There, try it on a heart shape."
+    }
+   }
+  },
+  {
+   "edge": "generation-as-sampling:photography-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "手机也会照别的图补细节。那里把相机的计算分成三层，看哪一层添了没拍到的东西。",
+     "en": "Phones also add detail from other pictures. There, the camera’s computing has three layers. See which adds what was never captured."
+    },
+    "to": {
+     "zh": "没拍到的细节从哪来？那里说，造一张新图就是从所有可能的图里抽一张。",
+     "en": "Where do missing details come from? There, a new picture is drawn by picking one from all possible pictures."
+    }
+   }
+  },
+  {
+   "edge": "brownian-motion-diffusion:forward-diffusion-process",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "小颗粒被水分子撞得越散越开。那里让图片也这样抖，1000 步后认不出原样。",
+     "en": "Water molecules knock tiny particles further apart. There, pictures are shaken the same way, and after 1000 steps they look unrecognizable."
+    },
+    "to": {
+     "zh": "加噪声像什么？那里显微镜下的小颗粒被水分子撞来撞去，散得越来越开。",
+     "en": "What does adding noise look like? There, tiny particles under a microscope get knocked around by water and spread out more and more."
+    }
+   }
+  },
+  {
+   "edge": "gradient-descent:score-and-langevin",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "把下坡反过来，往数据多的地方爬，再加点抖动。那里看一群点怎样散到该去的地方。",
+     "en": "Reverse the downhill, climb toward where the data is dense, and add some jitter. There, watch a cloud of points spread to where they belong."
+    },
+    "to": {
+     "zh": "去掉抖动、反过方向，就是小球下坡。那里拖动步长，看它停在谷底还是飞出去。",
+     "en": "Remove the jitter and reverse the direction, and it’s a ball rolling downhill. There, drag the step size and see if it stops or flies out."
+    }
+   }
+  },
+  {
+   "edge": "bayes:denoising-objective-tweedie",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "看到结果，反推原因，去噪也是这样。那里看着一个糊掉的点，猜它原来在哪里。",
+     "en": "Working back from a result to its cause works this way, and so does denoising. There, look at a blurred dot and guess where it started."
+    },
+    "to": {
+     "zh": "从看到的反推原来的，要先问什么本来就多。那里用一张亮灯的卡片算给你看。",
+     "en": "To work back from what you see, first ask what was already likely. There, a lit card shows the calculation for you."
+    }
+   }
+  },
+  {
+   "edge": "ode-phase-portraits:probability-flow-and-flow-matching",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "每一处都有一支箭头，跟着走就行。那里的箭头把一团噪声送成一张图。",
+     "en": "At every spot there is an arrow to follow. There, the arrows carry a blob of noise into a picture."
+    },
+    "to": {
+     "zh": "“每一处都有一个速度”是什么样？那里拖动一个点，看箭头朝哪边、哪里不动。",
+     "en": "What does “every spot has a speed” look like? There, drag a point and see which way the arrows point and where they stop."
+    }
+   }
+  },
+  {
+   "edge": "overfitting:diffusion-memorisation",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "把训练点背得最准的去噪器，只会把原图抄出来。那里看真网络为什么没这样。",
+     "en": "A denoiser that memorizes training points most exactly only copies the original picture. There, see why real networks do not do this."
+    },
+    "to": {
+     "zh": "背下例子却不会新题，叫过拟合。那里把曲线越拧越弯，看新点错多少。",
+     "en": "Memorizing examples but failing new questions is overfitting. There, bend a curve tighter and tighter and see how many new points are wrong."
+    }
+   }
+  },
+  {
+   "edge": "classifier-free-guidance:temperature-top-p",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "稳妥还是多样",
+     "en": "trades steady output for varied output"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "更像还是更多样，写字时也要选。那里把温度调低，句子就稳而重复。",
+     "en": "Closer to the picture, or more varied? Writing has this choice too. There, lower the temperature and sentences turn steady but repetitive."
+    },
+    "to": {
+     "zh": "画图也有这样的旋钮。拧大了更像那只猫，图却彼此越来越像。",
+     "en": "Pictures have dials like this too. Turn one up and the picture looks more like that cat, but the pictures grow more alike."
+    }
+   }
+  },
+  {
+   "edge": "ddpm-vs-ddim:llm-sampling",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "要不要掷骰子",
+     "en": "decides whether to roll the dice"
+    }
+   },
+   "at": {
+    "to": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "不加新噪声，同一个起点总走到同一张图。写字也能这样，那里把温度拧向 0 试试。",
+     "en": "Add no new noise, and the same start always ends at the same picture. Writing works this way too. There, turn the temperature toward 0."
+    },
+    "to": {
+     "zh": "画图时也能选掷不掷骰子。那里两种走法用同一个网络，看谁走的步数少。",
+     "en": "In drawing, too, you can choose whether to roll the dice. There, both ways use the same network: see which takes fewer steps."
+    }
+   }
+  },
+  {
+   "edge": "learning-from-examples:overfitting",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "十个例子全背对，换新题就错。那里拖动一根旋钮，看“背题”从哪里开始。",
+     "en": "Get all ten examples right by memory and you fail new questions. There, drag a knob to see where memorizing begins."
+    },
+    "to": {
+     "zh": "神经网络也会背题。那里只给它看 10 个例子，再拿新图考它。",
+     "en": "Neural networks memorize questions too. There, show it only 10 examples, then test it on new pictures."
+    }
+   }
+  },
+  {
+   "edge": "overfitting:simplicity-model-choice",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "弯得越多，越贴合旧数据。那里用六颗行星配曲线，再看海王星错多少。",
+     "en": "The more it bends, the better it fits old data. There, use six planets to fit a curve, and check how far off Neptune is."
+    },
+    "to": {
+     "zh": "机器也会这样上当。那里两条误差线，一条一直降，一条先降后升。",
+     "en": "Machines get tricked this way too. There, two error lines: one keeps falling, the other falls and then rises."
+    }
+   }
+  },
+  {
+   "edge": "action-potential:artificial-neuron-perceptron",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "真的神经元靠离子进出放电。那里的“神经元”只做乘和加，用来挑西瓜。",
+     "en": "Real neurons fire as ions move in and out. The “neuron” there only multiplies and adds, and it picks watermelons."
+    },
+    "to": {
+     "zh": "名字像，做法差很远。那里看真神经元放电时，离子怎样进进出出。",
+     "en": "The names are alike, but the methods differ a lot. There, see how ions move in and out when a real neuron fires."
+    }
+   }
+  },
+  {
+   "edge": "coordinate-plane:artificial-neuron-perceptron",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "每个瓜两项分数，就是一个点。那里画一条线，把熟瓜和生瓜分开。",
+     "en": "Each melon has two scores, which make one point. There, draw a line to separate ripe melons from unripe ones."
+    },
+    "to": {
+     "zh": "两个分数怎么变成图上的点？那里先横走，再竖走，一步步找到它。",
+     "en": "How do two scores become a point on the chart? There, first go across, then up, to find it step by step."
+    }
+   }
+  },
+  {
+   "edge": "cross-entropy:softmax-loss",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "正确答案只分到 1%，罚得很重。那里拖动猫狗兔车的分数，看罚多少。",
+     "en": "Give the right answer only 1% and the penalty is heavy. There, drag the scores of cat, dog, rabbit and car, and see how much is penalized."
+    },
+    "to": {
+     "zh": "为什么用对数来罚？那里换成记账：用错账本，每个符号要多付多少。",
+     "en": "Why is the penalty computed with a logarithm? There, it is like bookkeeping: using the wrong ledger, how much more each symbol costs you."
+    }
+   }
+  }
+ ]
+}

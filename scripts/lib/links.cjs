@@ -10,7 +10,7 @@
  *
  * first: `to` can't be followed without `from`. used: `from` is used in `to`. uses: `from` uses `to`, for a relation the atlas
  * stores the other way round. same / contrast: no direction for the reader.
- * A file may also hold "uses": ["<from>:<to>", …]: only the direction, no sentence yet (direction.json).
+ * A file may also hold "uses" or "used": ["<from>:<to>", …]: only the direction, no sentence yet (direction.json).
  */
 const fs = require('node:fs'), path = require('node:path');
 
@@ -46,7 +46,7 @@ function loadLinks(root) {
   for (const f of fs.readdirSync(dir).filter(f => f.endsWith('.json')).sort()) {
     let data;
     try { data = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); } catch (e) { errors.push(`${f}: ${e.message}`); continue; }
-    for (const id of data.uses || []) uses.push({ edge: id, package: f });
+    for (const show of ['uses', 'used']) for (const id of data[show] || []) uses.push({ edge: id, show, package: f });
     for (const l of data.links || []) {
       const bad = m => errors.push(`${f}: ${l.edge}: ${m}`);
       if (!/^[^:\s]+:[^:\s]+$/.test(l.edge || '')) { bad('edge must be "<from>:<to>"'); continue; }

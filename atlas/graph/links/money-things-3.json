@@ -1,0 +1,1889 @@
+{
+ "schema": 1,
+ "package": "money-things-3",
+ "links": [
+  {
+   "edge": "hurdle-preservation:concrete-curing",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "怕湿还是怕干",
+     "en": "Afraid of wet or of dry"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "混凝土正相反，它怕干：里面的湿度降到八成左右，就基本不再变硬了。",
+     "en": "Concrete is the opposite: it fears dryness. When the moisture inside drops to about 80%, it stops hardening."
+    },
+    "to": {
+     "zh": "鱼干靠的正是干：水没了，细菌就长不动。那里看盐和糖怎样把水留下却拉住不放。",
+     "en": "Dried fish relies on dryness: with water gone, bacteria cannot grow. There, see how salt and sugar hold water in and never let go."
+    }
+   }
+  },
+  {
+   "edge": "contour-lines:slicing-toolpath",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都是横着切层",
+     "en": "Both slice in layers"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "3D 打印也把物体横着切开。20 毫米高的零件，每层 0.2 毫米，要切 100 层。",
+     "en": "3D printing also slices an object horizontally. A part 20 mm high, with 0.2 mm layers, needs 100 slices."
+    },
+    "to": {
+     "zh": "等高线也是每隔固定高度横切一刀。那里拖动探测点，看线越密，坡为什么越陡。",
+     "en": "Contour lines are also cut horizontally at fixed heights. There, drag the probe and see why slopes are steeper where lines crowd."
+    }
+   }
+  },
+  {
+   "edge": "integral:slicing-toolpath",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "切得越细越像",
+     "en": "The finer the cut, the closer"
+    }
+   },
+   "ed": "claude",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "3D 打印机也把圆顶切成薄层。层越薄，台阶越小，要打的层数也越多。",
+     "en": "3D printers also slice a dome into thin layers. Thinner layers mean smaller steps, but more layers to print."
+    },
+    "to": {
+     "zh": "切得越细，离真的越近。那里把弯曲的区域切成 1 到 64 条，看面积怎样越算越准。",
+     "en": "The finer the cut, the closer to the real shape. There, a curved region is cut into 1 to 64 strips, and the area gets more accurate."
+    }
+   }
+  },
+  {
+   "edge": "polymerisation-chain-growth:resin-and-powder-printing",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "液体连成固体",
+     "en": "Liquid joins into solid"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "光固化打印用紫外光照液体树脂，照到哪里，哪里就连成固体。",
+     "en": "Resin printing shines ultraviolet light on liquid resin; wherever the light hits, the resin joins into a solid."
+    },
+    "to": {
+     "zh": "小分子怎么连成长链？那里看四百条链一节节长出来，长短差得很远。",
+     "en": "How do small molecules join into long chains? There, see 400 chains grow one link at a time, with very uneven lengths."
+    }
+   }
+  },
+  {
+   "edge": "glass-transition-crystallinity:resin-and-powder-printing",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "结晶时缩一截",
+     "en": "Shrinks as it crystallises"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "尼龙粉末打印时，冷却结晶让体积一下变小，边会卷起，所以粉床一直烤着。",
+     "en": "When printing nylon powder, cooling and crystallising shrink the volume suddenly; edges curl up, so the powder bed is kept hot."
+    },
+    "to": {
+     "zh": "尼龙冷却时会结晶。那里看长链怎样有的排整齐、有的乱着，硬软因此不同。",
+     "en": "Nylon forms crystals as it cools. There, see how chains sometimes line up neatly and sometimes lie tangled, making it stiff or soft."
+    }
+   }
+  },
+  {
+   "edge": "firing-shrinkage:resin-and-powder-printing",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "变硬都会缩",
+     "en": "Hardening shrinks everything"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "3D 打印也怕缩：树脂和粉末变硬时都会变小，各处又不是同时缩。",
+     "en": "3D printing also fears shrinking: resin and powder get smaller as they harden, and not everywhere at the same time."
+    },
+    "to": {
+     "zh": "瓷坯烧完也会小一圈。那里拖动收缩率，看坯要做多大才得到想要的盘子。",
+     "en": "Fired clay also shrinks a little. There, drag the shrink rate and see how big the clay must be made to get the plate you want."
+    }
+   }
+  },
+  {
+   "edge": "optical-lithography-resolution:resin-and-powder-printing",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "用光印出形状",
+     "en": "Print shapes with light"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有一种 3D 打印也用光印形状：紫外光照一池树脂，照到的地方就变硬。",
+     "en": "Another 3D printing method uses light: ultraviolet shines into a vat of resin, and where it lands, the resin hardens."
+    },
+    "to": {
+     "zh": "芯片也靠光印：光刻胶被照到就改变性质。那里讲最细能印多细。",
+     "en": "Chips are also printed with light: the photoresist changes its properties where it is exposed. There, see how fine a line can be printed."
+    }
+   }
+  },
+  {
+   "edge": "learned-features-representation:additive-manufacturing-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "看照片认毛病",
+     "en": "Spot faults from photos"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有人用 120 万张照片训练模型，让打印机边打边认出挤多了还是挤少了。",
+     "en": "Someone trained a model on 1.2 million photos so the printer can tell, while printing, whether it extruded too much or too little."
+    },
+    "to": {
+     "zh": "机器怎么从照片里学会看？那里写一个数字，看 24 个单元各自在找什么。",
+     "en": "How does a machine learn to see from pictures? There, draw a digit and see what each of 24 units is looking for."
+    }
+   }
+  },
+  {
+   "edge": "ct-filtered-back-projection:additive-manufacturing-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "投影叠出形状",
+     "en": "Projections build a shape"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "反过来也行：把旋转的光影投进一罐树脂，30 到 120 秒整件一起成形。",
+     "en": "The reverse also works: light and shadow are projected into a vat of resin, and the whole part forms at once in 30 to 120 seconds."
+    },
+    "to": {
+     "zh": "CT 也从各个角度投影，再叠出形状。那里看角度太少时，图上怎样长出条纹。",
+     "en": "CT also projects from many angles and then stacks the shape. There, see how stripes appear in the image when there are too few angles."
+    }
+   }
+  },
+  {
+   "edge": "glass-transition-crystallinity:layer-weld-interdiffusion",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "3D 打印的两层要粘住，接缝得比变软温度更热。实测只有不到两秒。",
+     "en": "For two printed layers to stick, the joint must be hotter than the softening point. As measured, it stays so under two seconds."
+    },
+    "to": {
+     "zh": "变软温度是什么？那里给塑料加热，聚苯乙烯从 100 升到 120 度，软了一百多倍。",
+     "en": "What is the softening temperature? There, plastic is heated: polystyrene goes from 100 to 120 degrees and softens more than a hundred times."
+    }
+   }
+  },
+  {
+   "edge": "polymer-entropic-spring:layer-weld-interdiffusion",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "长链之间能滑",
+     "en": "Long chains can slide"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "长链之间容易滑，3D 打印就靠它：热着的一两秒里，链头钻进对面那层。",
+     "en": "Long chains slide past one another, and 3D printing relies on it: while hot for a second or two, chain ends push into the next layer."
+    },
+    "to": {
+     "zh": "链本身结实，链之间只有弱力。那里拿钻石、金属和塑料比，看谁的连接最弱。",
+     "en": "The chains themselves are strong, but the forces between them are weak. There, diamond, metal and plastic are compared for weakest joins."
+    }
+   }
+  },
+  {
+   "edge": "stress-strain:printed-part-anisotropy",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "同样是 PLA 塑料，躺着打能受 55.5 兆帕，站着打只有 35.5 兆帕。",
+     "en": "The same PLA plastic: printed lying flat it bears 55.5 MPa, printed upright only 35.5 MPa."
+    },
+    "to": {
+     "zh": "强度是怎么量的？那里慢慢拉长一根棒，看拉力为什么过了最高点就往下掉。",
+     "en": "How is strength measured? There, a rod is slowly pulled apart, and you see why the pull falls after passing its highest point."
+    }
+   }
+  },
+  {
+   "edge": "bending-moment-section:thermal-shrinkage-warping",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "3D 打印件翘边也是弯：顶层冷了想缩，下层不让，边角就离开平台。",
+     "en": "Warping is also a bending problem: the top layer wants to shrink as it cools, the layer below will not let it, and corners lift off the bed."
+    },
+    "to": {
+     "zh": "东西弯的时候哪边拉长、哪边压短？那里看钢梁中间那层长度不变的地方。",
+     "en": "Which side stretches when something bends, and which is squeezed? There, look at the middle layer of a steel beam, whose length stays fixed."
+    }
+   }
+  },
+  {
+   "edge": "continuous-welded-rail:thermal-shrinkage-warping",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不让它伸缩",
+     "en": "Not allowed to expand or shrink"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "3D 打印的塑料冷了想缩，也被平台拉着。粘不住时，边角就翘起来。",
+     "en": "Printed plastic wants to shrink as it cools, and the bed pulls it back. When it does not stick, the corners lift."
+    },
+    "to": {
+     "zh": "铁轨也被固定住，热了想伸却伸不了，力就憋在钢里。那里算这股力有多大。",
+     "en": "Rails are held in place too: when hot they want to expand but cannot, so the force stays locked in the steel. There, work out its size."
+    }
+   }
+  },
+  {
+   "edge": "velocity-vt:melt-flow-limit",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "打印机画短线时，速度图只是个小三角：还没到最高速就要刹车。",
+     "en": "When the printer draws a short line, the speed graph is only a small triangle: it has to brake before reaching top speed."
+    },
+    "to": {
+     "zh": "短线为什么跑不到最高速？那里学看速度图：线下面的面积就是走过的路。",
+     "en": "Why can a short line never reach top speed? There, learn to read the speed graph: the area under the line is the distance travelled."
+    }
+   }
+  },
+  {
+   "edge": "collision-theory:cement-hydration",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "冬天混凝土硬得慢，夏天硬得快：水泥和水也是越热反应越快。",
+     "en": "Concrete hardens slower in winter and faster in summer: cement and water also react faster when hot."
+    },
+    "to": {
+     "zh": "为什么越热越快？那里看 60 个分子乱撞，大多数只是弹开，少数才反应。",
+     "en": "Why does heat speed things up? There, watch 60 molecules bump around: most just bounce off, and only a few react."
+    }
+   }
+  },
+  {
+   "edge": "bending-moment-section:reinforced-concrete-section",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "梁的下边被拉长，混凝土偏偏怕拉。那里在下边放钢筋，看梁裂而不断。",
+     "en": "The bottom of a beam is stretched, and concrete is weak in tension. There, steel bars at the bottom let the beam crack but not break."
+    },
+    "to": {
+     "zh": "为什么是下边被拉？那里压一根梁，看受力从中间的零加大到上下表面。",
+     "en": "Why is the bottom the part pulled? There, press a beam and see the force grow from zero in the middle to the top and bottom surfaces."
+    }
+   }
+  },
+  {
+   "edge": "stress-strain:reinforced-concrete-section",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "钢筋混凝土故意让钢筋先屈服：它先被拉长，人看得见梁在下弯。",
+     "en": "Reinforced concrete deliberately lets the steel yield first: it stretches, and people can see the beam bending downward."
+    },
+    "to": {
+     "zh": "为什么钢能弯能拉，混凝土却一下就断？那里比几种材料断之前吃进多少能量。",
+     "en": "Why can steel bend and stretch while concrete breaks at once? There, compare how much energy each material takes in before it breaks."
+    }
+   }
+  },
+  {
+   "edge": "reinforced-concrete-section:ductility-energy-dissipation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "弯而不断",
+     "en": "Bends without breaking"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "抗震的楼把这一点用到了头：选好几处让它弯而不断，耗掉地震的能量。",
+     "en": "Earthquake-resistant buildings use this fully: chosen spots are allowed to bend without breaking, absorbing the quake’s energy."
+    },
+    "to": {
+     "zh": "混凝土像粉笔，靠钢筋才能弯而不断。那里给一根梁加钢筋，看断之前的预兆。",
+     "en": "Concrete is like chalk; only steel bars let it bend without breaking. There, add bars to a beam and see the warning signs before it breaks."
+    }
+   }
+  },
+  {
+   "edge": "cooking-time-thickness:concrete-carbonation-corrosion",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "越走越慢",
+     "en": "Slower and slower as it goes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "二氧化碳走进混凝土也是这样：时间变成四倍，深度只变成两倍。",
+     "en": "Carbon dioxide moving into concrete works the same way: the time becomes four times longer, while the depth only doubles."
+    },
+    "to": {
+     "zh": "煮肉也一样：厚度加倍，时间变四倍。那里讲为什么恰好是四倍。",
+     "en": "Cooking meat works the same way: double the thickness, and the time goes four times. There, see why it is exactly four times."
+    }
+   }
+  },
+  {
+   "edge": "electrochemistry:concrete-carbonation-corrosion",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "钢筋生锈就是一个小电池：一处丢电子，一处接电子，湿混凝土在中间导电。",
+     "en": "A rusting steel bar is a small battery: one spot loses electrons, another gains them, and wet concrete conducts between them."
+    },
+    "to": {
+     "zh": "真正的电池长什么样？那里把锌和铜放进两杯溶液，看浓度怎样改变电压。",
+     "en": "What does a real battery look like? There, zinc and copper go into two cups of solution, and concentration changes the voltage."
+    }
+   }
+  },
+  {
+   "edge": "ph-scale:concrete-carbonation-corrosion",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "酸碱差千倍",
+     "en": "Acidity gaps are thousandfold"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "混凝土里的 pH 从 12 掉到 8.5 左右，钢筋外面那层保护膜就保不住了。",
+     "en": "In concrete, pH falls from 12 to about 8.5, and the protective film around the steel can no longer hold."
+    },
+    "to": {
+     "zh": "pH 从 12 掉到 8.5，听着不多。那里看每差 1 就是十倍，差 2 就是一百倍。",
+     "en": "A drop from pH 12 to 8.5 sounds small. There, see that each single step is ten times, and two steps are a hundred times."
+    }
+   }
+  },
+  {
+   "edge": "arch-cable-form:roman-concrete-lime-clasts",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "让它一直受压",
+     "en": "Keep it in compression"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "古罗马的混凝土站了两千年，一个原因是穹顶和拱让它基本只受压。",
+     "en": "Roman concrete stood for two thousand years, partly because domes and arches keep it almost entirely in compression."
+    },
+    "to": {
+     "zh": "拱为什么只受压？那里把一条挂着的链子上下翻过来，就得到一个拱。",
+     "en": "Why are arches only in compression? There, hang a chain and flip it over, and you get an arch."
+    }
+   }
+  },
+  {
+   "edge": "marginal-abatement-cost:concrete-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "水泥也在算这笔账：2025 年全世界做了约 38 亿吨，少排碳的办法贵贱不一。",
+     "en": "Cement also does this sum: in 2025 about 3.8 billion tonnes were made worldwide, and ways to cut carbon vary widely in cost."
+    },
+    "to": {
+     "zh": "减一吨碳，哪种办法最便宜？那里把八种办法按花钱多少排成一级级台阶。",
+     "en": "Which way to cut one tonne of carbon is cheapest? There, eight ways are ranked into steps by how much they cost."
+    }
+   }
+  },
+  {
+   "edge": "sunset-red-air-mass:xray-attenuation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "越走剩得越少",
+     "en": "The further it goes, the less is left"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "X 光穿过身体也是这样：每走一厘米，就按固定的比例少掉一部分。",
+     "en": "X-rays passing through the body work the same way: for every centimetre travelled, a fixed fraction is lost."
+    },
+    "to": {
+     "zh": "落日发红是同一个规律：光斜穿大气，走的路长几十倍，蓝光几乎全丢在路上。",
+     "en": "Sunsets turn red by the same rule: light slants through air, travels dozens of times farther, and nearly all the blue is lost along the way."
+    }
+   }
+  },
+  {
+   "edge": "convolution:ct-filtered-back-projection",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "先滤一遍再抹",
+     "en": "Filter first, then smear back"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "CT 把影子抹回去之前，每条先做一遍这种运算，四周的光晕才会消掉。",
+     "en": "Before CT smears the shadows back, each line first goes through this kind of operation, so the glow around edges disappears."
+    },
+    "to": {
+     "zh": "这里的“滤波”怎么算？那里把一串数翻过来，边滑边乘边加，一步步看。",
+     "en": "How is the filtering here calculated? There, a row of numbers is flipped, then slid along, multiplied and added, step by step."
+    }
+   }
+  },
+  {
+   "edge": "sound-waves:ultrasound-echo-doppler",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "先懂声波",
+     "en": "First, sound waves"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "B 超也是声音，只是每秒振动几百万次，人耳听不见，却能照出肝和胎儿。",
+     "en": "Ultrasound is also sound, vibrating several million times a second, beyond human hearing, yet it can image the liver and a foetus."
+    },
+    "to": {
+     "zh": "声音是一挤一松往前传的。那里比较它在三种材料里跑多快、波有多长。",
+     "en": "Sound travels by squeezing and loosening the air in turn. There, compare how fast it runs and how long its waves are in three materials."
+    }
+   }
+  },
+  {
+   "edge": "doppler-effect:ultrasound-echo-doppler",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "听出血流快慢",
+     "en": "Hear blood flow speed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "医生用同一个道理看血流：血朝探头来，回声变高；离开，回声变低。",
+     "en": "Doctors use the same idea for blood flow: blood coming toward the probe raises the echo; moving away lowers it."
+    },
+    "to": {
+     "zh": "声源斜着走时怎么算？那里绕它走半圈，正侧面时音调一点不变。",
+     "en": "How is sound from a source moving at an angle calculated? There, walk half a circle around it; at the exact side, pitch does not change."
+    }
+   }
+  },
+  {
+   "edge": "em-spectrum-photon-energy:radiation-dose-sievert",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一份够大才伤",
+     "en": "Only a big enough quantum hurts"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "X 光一份的能量够打出电子，B 超和核磁不够。那里比较各种检查的剂量。",
+     "en": "One X-ray quantum has enough energy to knock out an electron; ultrasound and MRI do not. There, compare the dose of each scan."
+    },
+    "to": {
+     "zh": "为什么 X 光能打出电子，无线电不能？那里拖动频率，看那道门槛在哪里。",
+     "en": "Why can X-rays knock out electrons but radio waves cannot? There, drag the frequency and see where that threshold lies."
+    }
+   }
+  },
+  {
+   "edge": "shot-noise-frame-stacking:medical-imaging-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "一颗颗数光子",
+     "en": "Count photons one by one"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "新一代 CT 也一颗颗数光子，还按能量分档。第一台 2021 年获准使用。",
+     "en": "The new generation of CT also counts photons one by one and sorts them by energy. The first machine was approved for use in 2021."
+    },
+    "to": {
+     "zh": "光真是一颗颗来的？那里看相机的一个小格，每拍一次数到的光子都不一样。",
+     "en": "Does light really arrive one photon at a time? There, look at one camera cell: each exposure counts a different number of photons."
+    }
+   }
+  },
+  {
+   "edge": "learned-features-representation:medical-imaging-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "让机器学看片",
+     "en": "Machines learn to read scans"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "医院也用上了：2018 年公开了一批核磁数据，让机器学着用更少的测量还原图像。",
+     "en": "Hospitals now use this too: in 2018 an MRI dataset was released, so machines could learn to rebuild images from fewer measurements."
+    },
+    "to": {
+     "zh": "机器自己学出了什么？那里看它的小单元，有的找横线，有的找弯。",
+     "en": "What did the machine learn on its own? There, see its small units: some look for lines, others for curves."
+    }
+   }
+  },
+  {
+   "edge": "lead-time-overdiagnosis:medical-imaging-frontier",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "看见不等于有用",
+     "en": "Seeing more is not always useful"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "机器帮着读片，厂商说能更快找到病灶。真实世界里准了多少，研究还没说到一块。",
+     "en": "Machines help read scans, and makers say lesions are found faster. How much accuracy gains in real use, studies do not yet agree."
+    },
+    "to": {
+     "zh": "找得早，就活得久吗？那里看韩国的例子：查出的多了约十五倍，去世的几乎没变。",
+     "en": "Does finding it early mean living longer? There, see South Korea: cases found rose about fifteen times, yet deaths barely changed."
+    }
+   }
+  },
+  {
+   "edge": "monopoly-pricing-lerner:product-versioning-menu",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "只标一个价，总有人嫌贵走开。那里摆出三个版本，让人自己挑肯付的那档。",
+     "en": "With just one price, someone always finds it too dear and walks away. Three versions there let people pick what they will pay for."
+    },
+    "to": {
+     "zh": "只标一个价，最好标多高？那里拖动买家有多在乎价格，看价格离成本多远。",
+     "en": "With one price, how high should it be set? There, drag how much buyers care about price and see how far the price sits above cost."
+    }
+   }
+  },
+  {
+   "edge": "deductible-screening:product-versioning-menu",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "软件分基础版和专业版，也是让人自己挑。便宜的那版有时故意做差一点。",
+     "en": "Software comes in basic and pro editions, again letting people choose. The cheaper one is sometimes deliberately made a bit worse."
+    },
+    "to": {
+     "zh": "保险也摆菜单：全保贵，自己先扛一笔的便宜。风险高低，由人自己选出来。",
+     "en": "Insurance also offers a menu: full cover costs more, a cheaper one has you pay the first chunk yourself. People sort risk by choosing."
+    }
+   }
+  },
+  {
+   "edge": "tying-self-preferencing:bundling-taste-correlation",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "没有对手，打包也能多赚：两个买家口味不同，加起来的出价却差不多。",
+     "en": "Even with no rivals, bundling can earn more: two buyers have different tastes, yet their added-up offers come out about the same."
+    },
+    "to": {
+     "zh": "打包还可能是为了挤走对手。那里看更好的产品怎样因为捆绑而退出。",
+     "en": "Bundling may also be used to squeeze out rivals. There, see how a better product exits because of the bundle."
+    }
+   }
+  },
+  {
+   "edge": "diversification:bundling-taste-correlation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "高低互相抵消",
+     "en": "Highs and lows cancel"
+    }
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "卖东西也用这一招：一人爱大片，一人爱小片，打包后两人的出价就接近了。",
+     "en": "Shops use this too: one person loves blockbusters, another loves small films; bundled, the two buyers’ offers come close together."
+    },
+    "to": {
+     "zh": "雨伞店和冰淇淋店各买一半，晴雨互相抵消。那里看波动怎样降到三分之一。",
+     "en": "An umbrella shop and an ice cream shop each take half: rain and sun cancel out. There, see how volatility falls to one third."
+    }
+   }
+  },
+  {
+   "edge": "zone-of-possible-agreement:willingness-to-pay-distribution",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "心里的最高价",
+     "en": "The top price each person has in mind"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "商店不能一个个谈，只能猜大家的最高价，再标一个数。那里看漏掉了谁。",
+     "en": "A shop cannot negotiate with everyone one by one; it can only guess everyone’s top price and set one figure. There, see who gets missed."
+    },
+    "to": {
+     "zh": "价钱能商量时，两条底线之间都能成交。那里从 8500 到 10000，看怎么分。",
+     "en": "When price can be negotiated, a deal is possible anywhere between two floors. There, from 8500 to 10000, see how the gain is split."
+    }
+   }
+  },
+  {
+   "edge": "willingness-to-pay-distribution:hypothetical-bias",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "怎么知道别人肯付多少？直接问往往偏高，77 项研究平均高出 21%。",
+     "en": "How do you know what others will pay? Asking directly tends to give high numbers: across 77 studies the average overstatement was 21%."
+    },
+    "to": {
+     "zh": "为什么想知道每个人的最高价？那里十个人买蜂蜜，标价决定谁会走开。",
+     "en": "Why know each person’s top price? There, ten people buy honey, and the price tag decides who walks away."
+    }
+   }
+  },
+  {
+   "edge": "information-pricing-frontier:pricing-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "网站真会给你看更贵的价吗？那里看公开研究量到了什么，还有什么不知道。",
+     "en": "Do websites really show you higher prices? There, see what public research has measured, and what it still does not know."
+    },
+    "to": {
+     "zh": "保险也在争：哪些信息能拿来定价？那里有基因检测和信用分的规定。",
+     "en": "Insurers also argue over which information may set prices. There, rules cover genetic testing and credit scores."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:revenue-management-seats",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step0"
+   },
+   "say": {
+    "from": {
+     "zh": "最后一个座位，现在卖 300，还是等一个肯出 500 的人？这也要算平均。",
+     "en": "The last seat: sell it now for 300, or wait for someone willing to pay 500? This too needs an average."
+    },
+    "to": {
+     "zh": "好几种结果怎么算成一个平均数？那里用一杆秤：机会越大，砝码越重。",
+     "en": "How do several outcomes become one average? There, a scale is used: the greater the chance, the heavier the weight."
+    }
+   }
+  },
+  {
+   "edge": "meta-analysis-forest-plot:just-below-pricing",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "合起来再看",
+     "en": "Combine and look again"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "标价 9.99 有用吗？69 项研究放在一起，平均效果很小，还忽大忽小。",
+     "en": "Does a price of 9.99 help? Put 69 studies together: the average effect is small, and it swings up and down."
+    },
+    "to": {
+     "zh": "几十项研究怎么合成一个数？那里看越精确的研究分量越重，没发表的又去了哪。",
+     "en": "How can dozens of studies be combined into one number? There, more precise studies count for more, and see where the unpublished ones went."
+    }
+   }
+  },
+  {
+   "edge": "anchoring-adjustment:just-below-pricing",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先看到的拖住你",
+     "en": "The first look pulls you"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "标价 4.99 也靠第一眼：先看到“4”，5 元就像贵了不止一分钱。",
+     "en": "A price of 4.99 also relies on the first glance: you see the “4” first, and 5 yuan feels more than a cent higher."
+    },
+    "to": {
+     "zh": "先看到的数会拖住后面的判断。那里转盘停在 10 或 65，答案差了二十个百分点。",
+     "en": "A number seen first drags on later judgements. There, the wheel stops at 10 or 65, and the answers differ by twenty percentage points."
+    }
+   }
+  },
+  {
+   "edge": "default-effect-choice-architecture:subscription-inertia",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "自动续费靠的就是不动。换信用卡那几个月要重新填卡号，取消的人就多得多。",
+     "en": "Auto-renewal relies on inertia. In the months when cards are replaced, the number must be re-entered, and far more people cancel."
+    },
+    "to": {
+     "zh": "不动为什么这么有力？那里只改了默认选项，参加的人就从 37% 变成 86%。",
+     "en": "Why is inaction so powerful? There, only the default option is changed, and participation rises from 37% to 86%."
+    }
+   }
+  },
+  {
+   "edge": "present-bias-hyperbolic-discounting:subscription-inertia",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "办健身月卡时想着常去，结果平均每月只去 4.3 次，合每次 17 美元以上。",
+     "en": "People buy gym memberships meaning to go often, yet average only 4.3 visits a month, over 17 dollars per visit."
+    },
+    "to": {
+     "zh": "为什么总高看以后的自己？那里比较今天的 100 元和一周后的 110 元。",
+     "en": "Why do we overrate our future selves? There, compare 100 yuan today with 110 yuan a week from now."
+    }
+   }
+  },
+  {
+   "edge": "income-to-the-scarce:land-value-location-rent",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "好位置就是稀缺的东西。同样的楼，造价差不多，房价能差好几倍，差在地上。",
+     "en": "Good location is scarce. The same building costs about the same to build, but its price can differ several-fold because of the land."
+    },
+    "to": {
+     "zh": "为什么地主什么都不做也有收入？那里从歌手和检票员讲起：谁难替代，谁多拿。",
+     "en": "Why do landowners earn while doing nothing? There, starting from singers and ticket inspectors: whoever is hard to replace earns more."
+    }
+   }
+  },
+  {
+   "edge": "tax-incidence-elasticity-shares:housing-supply-elasticity",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "房子也是这样：盖不快的城市，想来的人一多，涨的就是价，不是房子数。",
+     "en": "The same goes for housing: in cities that cannot build fast, when more people arrive, what rises is the price, not the number of homes."
+    },
+    "to": {
+     "zh": "谁动不了，谁就多承担。那里给每件东西加 10 元税，看买家和卖家各付多少。",
+     "en": "Whoever cannot move bears more of it. There, add 10 yuan of tax to each good and see how much buyers and sellers each pay."
+    }
+   }
+  },
+  {
+   "edge": "valuation-multiples-pe:user-cost-price-to-rent",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "房子也有自己的市盈率：房价除以一年的房租。50 倍时，藏着多大的涨价预期？",
+     "en": "Houses also have a P/E ratio: the price divided by one year’s rent. At 50 times, how big an expected price rise is hidden?"
+    },
+    "to": {
+     "zh": "股票也这样反着读：40 倍市盈率不说明贵，只说明大家相信它会长很快。",
+     "en": "Read stocks in reverse too: a P/E of 40 does not mean expensive, only that people believe it will grow very fast."
+    }
+   }
+  },
+  {
+   "edge": "annuity-payment-formula:mortgage-credit-house-prices",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "月供有上限，能出的房价就有上限。那里看月供和首付，哪条线先卡住买家。",
+     "en": "Monthly payments have a ceiling, so the affordable price does too. There, see whether the monthly payment or the down payment blocks first."
+    },
+    "to": {
+     "zh": "每月还多少是怎么定的？那里借 100 万，一个个猜，看哪个数正好 30 年还清。",
+     "en": "How is the amount repaid each month set? There, borrow 1 million and try each number to see which one pays it off in exactly 30 years."
+    }
+   }
+  },
+  {
+   "edge": "equity-duration-house-affordability:mortgage-credit-house-prices",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "降息不一定让人出价更高：首付不够时，利率从 4% 降到 2% 也没用。",
+     "en": "Lower rates do not necessarily mean buyers bid more: when the down payment is short, cutting the rate from 4% to 2% is no help."
+    },
+    "to": {
+     "zh": "同样的月供，利率高了能借多少？从 2.65% 到 7.79%，少了约 44%。",
+     "en": "With the same monthly payment, how much can you borrow at a higher rate? From 2.65% to 7.79%, it falls by about 44%."
+    }
+   }
+  },
+  {
+   "edge": "credit-rationing:mortgage-credit-house-prices",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "银行挑人不只靠利率。买房要首付，月供也有上限，那里看哪条线先卡住。",
+     "en": "Banks pick borrowers by more than the rate: a down payment, and a ceiling on monthly payments. There, see which blocks first."
+    },
+    "to": {
+     "zh": "银行为什么不涨利率，而是干脆不借？那里看利率一高，稳当的人先走。",
+     "en": "Why do banks refuse loans rather than raise rates? There, see how, once rates rise, the sound borrowers leave first."
+    }
+   }
+  },
+  {
+   "edge": "accelerator-principle:housing-demand-demographics",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "看的是变化",
+     "en": "Watch the change, not the level"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "盖房也看变化：城里人不再变多，哪怕一个没少，每年要盖的房也会少很多。",
+     "en": "Building also depends on change: if the city’s population stops growing, even with no one leaving, far fewer homes are built each year."
+    },
+    "to": {
+     "zh": "买烤箱也这样：面包卖得一样多，就只换坏的。那里看增长变慢，订单怎样减少。",
+     "en": "Buying an oven works the same way: if bread sales stay the same, you only replace what breaks. There, see how orders fall as growth slows."
+    }
+   }
+  },
+  {
+   "edge": "leverage-balance-sheet:housing-wealth-collateral",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "贷款买房就是加杠杆。那里看房价跌 20%，一个家庭自己的那份钱少了多少。",
+     "en": "Taking a loan to buy a home is leverage. There, see how much of a family’s own money is lost when house prices fall 20%."
+    },
+    "to": {
+     "zh": "银行的本钱更薄。那里用 100 块资产算，30 倍杠杆时亏 2 块，股东剩多少。",
+     "en": "Banks’ own capital is thinner. There, with 100 units of assets, a 2-unit loss at 30 times leverage leaves how much for shareholders?"
+    }
+   }
+  },
+  {
+   "edge": "price-controls-shortage:housing-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "真的少了多少房",
+     "en": "How many homes actually disappeared"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "真有城市试过：旧金山扩大租金管制后，受管的房东少出租了 15%。",
+     "en": "Some cities have tried it: after San Francisco widened rent control, landlords of controlled units rented out 15% less."
+    },
+    "to": {
+     "zh": "房东为什么会少出租？那里把租金从 100 压到 85，看想租的和能租的差多少。",
+     "en": "Why would landlords rent out less? There, rent is cut from 100 to 85, showing the gap between who wants to rent and who can."
+    }
+   }
+  },
+  {
+   "edge": "housing-wealth-collateral:credit-cycle-minsky",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "平静越久，人越敢借。那里看一次加息，怎样让许多借款人连利息也付不起。",
+     "en": "The calmer things stay, the more people dare to borrow. There, see how one rate rise leaves many borrowers unable even to pay interest."
+    },
+    "to": {
+     "zh": "房子也这样：房价涨，能借的更多，房价再涨。那里看高点买房的人后来剩多少。",
+     "en": "Housing is the same: prices rise, more can be borrowed, and prices rise again. There, see how much those who bought at the peak had left."
+    }
+   }
+  },
+  {
+   "edge": "housing-wealth-collateral:securitisation-shadow-banking",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "房贷打包卖掉",
+     "en": "Mortgages packaged and sold"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "房贷还会被打包，切成几层卖掉。那里看违约扎堆时，最安全的一层怎样变险。",
+     "en": "Mortgages are also repackaged and sold in slices. There, see how the safest slice turns risky when defaults cluster."
+    },
+    "to": {
+     "zh": "房贷为什么会成批出事？那里看贷款提到房价九成，回落后首付全没了。",
+     "en": "Why do mortgages fail in batches? There, a loan is topped up to 90% of the price; when prices fall back, the down payment is all gone."
+    }
+   }
+  },
+  {
+   "edge": "sunk-cost:free-entry-contestability",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "开公司也有收不回的钱：建厂、研发、打品牌。它越大，市场上的公司越少。",
+     "en": "Founding a company also means money that is gone for good: factories, R&D and branding. The bigger it is, the fewer firms enter."
+    },
+    "to": {
+     "zh": "电影票买了，片子难看，还看完吗？那里讲收不回的钱为什么不该算进决定。",
+     "en": "You bought a cinema ticket, and the film is dull; do you watch to the end? There, why spent money should not count is explained."
+    }
+   }
+  },
+  {
+   "edge": "commons-governance:free-entry-contestability",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "只算自己那份",
+     "en": "Count only one’s own share"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "开公司也会挤：每家只算自己赚多少，结果进来 9 家，其实 4 家最好。",
+     "en": "Companies also crowd in: each counts only its own profit, so 9 firms enter when 4 would be best."
+    },
+    "to": {
+     "zh": "牧场上也一样：多放一头牛，好处归自己，草少了大家担。那里看村子怎么管住。",
+     "en": "On a pasture too: one more cow benefits its owner, and the shortage of grass is shared. There, see how the village keeps it in check."
+    }
+   }
+  },
+  {
+   "edge": "game-theory:cournot-bertrand-hhi",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "两家加油站门对门，谁便宜一分车就去谁家。这也是猜对手出什么招。",
+     "en": "Two petrol stations face each other: whoever is a cent cheaper gets the cars. This is also guessing what the rival will do."
+    },
+    "to": {
+     "zh": "结果由两家一起决定，怎么写清楚？那里把每种出招和得分排成一张表。",
+     "en": "The result is decided by both firms together; how is that written down clearly? There, each move and its payoff are laid out in a table."
+    }
+   }
+  },
+  {
+   "edge": "battery-learning-curve:data-feedback-loops",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "越做越熟练",
+     "en": "Gets better as it goes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "公司也靠越做越好领先。可对手也在学，那里看 72% 的份额怎样慢慢退下来。",
+     "en": "Companies also lead by getting better with practice. But rivals learn too; there, see how a 72% market share slowly slips away."
+    },
+    "to": {
+     "zh": "电池也是越做越便宜：产量每翻一倍，价格降约两成。那里拿真实价格画成线。",
+     "en": "Batteries also get cheaper as they are made: each doubling of output cuts the price by about 20%. There, real prices are drawn as a line."
+    }
+   }
+  },
+  {
+   "edge": "earnings-quality:measuring-market-power",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "费用换个地方",
+     "en": "Costs recorded in another place"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "费用记在哪里，还会骗过研究者：真实加价没变，算出来却从 1.2 涨到 1.57。",
+     "en": "Where costs are recorded can also fool researchers: the true markup did not change, yet the calculated figure rose from 1.2 to 1.57."
+    },
+    "to": {
+     "zh": "公司也会把费用换个地方记。那里把 20 元工资算成设备，利润马上变好看。",
+     "en": "Firms can also book costs in another place. There, 20 yuan of wages is counted as equipment, and profit suddenly looks better."
+    }
+   }
+  },
+  {
+   "edge": "interoperability-multihoming:money-hierarchy-settlement",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "彼此都能通用",
+     "en": "Usable across the board"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "钱也讲互通：不管哪家银行的存款，付款时都按面值收，没人问是哪家的。",
+     "en": "Money also works across systems: deposits from any bank are taken at face value when paying, and nobody asks whose they are."
+    },
+    "to": {
+     "zh": "邮箱不同也能互相发信。那里看互通多一点，一家独大怎样消失。",
+     "en": "Email on different providers can still reach each other. There, see how interoperability grows and one dominant firm disappears."
+    }
+   }
+  },
+  {
+   "edge": "monopoly-pricing-lerner:ad-reserve-price",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "网站给广告位定底价，也是这道算术。只有两家竞价时，最好的底价多收 25%。",
+     "en": "Websites set floor prices for ad slots with the same arithmetic. With only two bidders, the best floor brings in 25% more."
+    },
+    "to": {
+     "zh": "价高多赚，卖出却变少。那里整条街只有一家煎饼摊，算的是同一笔账。",
+     "en": "Higher prices earn more, but fewer are sold. There, one street has only one pancake stall, and it runs the same sum."
+    }
+   }
+  },
+  {
+   "edge": "call-auction-single-price:real-time-bidding",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "攒一批或马上卖",
+     "en": "Batch them or sell at once"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "网页广告不攒单子：来一个读者就办一场，一家交易所只有 250 毫秒。",
+     "en": "Web ads are not batched: each reader triggers its own auction, and an exchange has only 250 milliseconds."
+    },
+    "to": {
+     "zh": "股票开盘正相反：先收一整夜的订单，到点一次撮合，所有人同一个价。",
+     "en": "Stock openings are the opposite: all orders are collected overnight, matched once at the set time, and everyone gets the same price."
+    }
+   }
+  },
+  {
+   "edge": "order-routing-payment-for-order-flow:real-time-bidding",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "中间人替你选",
+     "en": "The middleman chooses for you"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "你打开网页时，广告位也被送去几家市场问价，网站常常看不清谁收了多少。",
+     "en": "When you open a web page, ad slots are also sent to several markets for bids, and the site often cannot see who took how much."
+    },
+    "to": {
+     "zh": "股票订单也由中间人决定送去哪里。那里看批发商为什么愿意花钱买散户的单。",
+     "en": "Stock orders are also sent somewhere by middlemen. There, see why wholesalers are willing to pay for retail investors’ orders."
+    }
+   }
+  },
+  {
+   "edge": "two-sided-platforms:publisher-revenue-chain",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "读者免费看，广告主付钱。那里查 100 元广告费，一路上各家拿走多少。",
+     "en": "Readers read for free, and advertisers pay. There, follow 100 yuan of ad spending and see how much each party takes along the way."
+    },
+    "to": {
+     "zh": "读者为什么不用付钱？那里看平台怎样在一边亏本，从另一边赚回来。",
+     "en": "Why don’t readers pay? There, see how a platform can lose money on one side and earn it back from the other."
+    }
+   }
+  },
+  {
+   "edge": "tying-self-preferencing:publisher-revenue-chain",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "捆绑进了法院",
+     "en": "Bundling reached the courts"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "2025 年，法院认定谷歌把广告服务器和广告交易所违法捆在一起。",
+     "en": "In 2025, a court ruled that Google illegally bundled its ad server together with its ad exchange."
+    },
+    "to": {
+     "zh": "把两样产品捆在一起，为什么会犯法？那里看捆绑什么时候能挤走对手。",
+     "en": "Why is bundling two products illegal? There, see when bundling can squeeze out rivals."
+    }
+   }
+  },
+  {
+   "edge": "leverage-balance-sheet:collateral-haircut-repo",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "借多少由谁说了算？押 100 块债券只借给你 98，最多就能撑到 50 倍。",
+     "en": "Who decides how much you can borrow? Pledge 100 in bonds and you are lent only 98; leverage can then reach up to 50 times."
+    },
+    "to": {
+     "zh": "借得越多，本钱越薄。那里看 30 倍杠杆的银行，资产跌一点就要大卖。",
+     "en": "The more borrowed, the thinner the capital. There, a bank at 30 times leverage must sell in a rush if its assets fall even a little."
+    }
+   }
+  },
+  {
+   "edge": "margin-call-price:collateral-haircut-repo",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "押着东西借钱",
+     "en": "Borrowing against collateral"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "大机构也押着东西借钱，常常只借一晚。那里从当铺讲起：值 1 万的表只借 7 千。",
+     "en": "Big institutions also borrow against collateral, often just overnight. It starts there with a pawnshop: a 10,000 watch gets only 7,000."
+    },
+    "to": {
+     "zh": "借钱买股票也有这条线。那里买 1.6 万、借 8 千，看跌到哪里就被催着补钱。",
+     "en": "Borrowing to buy shares has a line too. There, 16,000 of shares bought with 8,000 borrowed: how far must the price fall for a top-up call?"
+    }
+   }
+  },
+  {
+   "edge": "bank-run:fire-sales-liquidity-spiral",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "还有一种挤兑没人排队：出钱的人只把折扣率从 2% 提到 4%，对方就得大卖。",
+     "en": "Some runs have no queue: the lenders just raise the haircut from 2% to 4%, and the borrower there has to sell in bulk."
+    },
+    "to": {
+     "zh": "排队取钱的挤兑是什么样？那里有一百个储户，取的人超过 47.5% 就糟了。",
+     "en": "What does a queuing run look like? There, take 100 depositors; once more than 47.5% of them withdraw, trouble begins."
+    }
+   }
+  },
+  {
+   "edge": "forced-liquidation-cascade:fire-sales-liquidity-spiral",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "大机构也会这样连着卖。那里一家 100 份债券、2 块本钱，看它要卖掉多少。",
+     "en": "Big institutions also sell in chains. There, one firm holds 100 bonds against 2 of its own capital; see how much it must sell."
+    },
+    "to": {
+     "zh": "许多小账户也会连成一串：第一批被迫卖出，价格一低，又碰到第二批的线。",
+     "en": "Many small accounts also link into a chain: the first batch is forced to sell, the price falls, and it hits the line of the second batch."
+    }
+   }
+  },
+  {
+   "edge": "square-root-price-impact:fire-sales-liquidity-spiral",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "卖得急，价格就被自己压低。那里看交易商越卖越亏，只好再卖一轮。",
+     "en": "Selling in a hurry pushes the price down by itself. There, see how a dealer sells more and loses more, and has to sell another round."
+    },
+    "to": {
+     "zh": "卖得多，价格会被推动多少？那里看股数翻四倍，推动大约只翻一倍。",
+     "en": "How far does selling move the price? There, quadruple the number of shares and the move only about doubles."
+    }
+   }
+  },
+  {
+   "edge": "rebalancing-diversification-return:procyclical-leverage",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "涨了买还是卖",
+     "en": "Buy on a rise, or sell on one"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有的机构正好相反：涨了反而买，跌了反而卖，把价格推得更晃。",
+     "en": "Some institutions do the opposite: they buy when prices rise and sell when they fall, pushing prices to swing more."
+    },
+    "to": {
+     "zh": "另一种人涨了就卖一点，跌了就买一点。那里看两样东西各一半，会多出什么。",
+     "en": "Another type sells a bit when prices rise and buys a bit when they fall. There, see what you get from splitting two things half and half."
+    }
+   }
+  },
+  {
+   "edge": "diversification:common-holdings-contagion",
+   "show": "contrast",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "人人都这样分散，手里的东西就一样了。那里一家急卖，另外四家跟着亏。",
+     "en": "Everyone diversifies this way, so everyone holds the same things. There, when one firm sells in a rush, the other four lose too."
+    },
+    "to": {
+     "zh": "分散对一个人确实有用。那里两家店各买一半，波动只剩约三分之一。",
+     "en": "Diversifying really helps one person. There, two shops each take half, and the volatility falls to about one third."
+    }
+   }
+  },
+  {
+   "edge": "monoculture-blight-risk:common-holdings-contagion",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都一样就一起倒",
+     "en": "Same holdings, fall together"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "基金也会“只种一个品种”：大家拿着同样的资产，一家出事，家家受伤。",
+     "en": "Funds can also “plant only one variety”: all hold the same assets, so when one fails, every fund is hurt."
+    },
+    "to": {
+     "zh": "土豆也这样。爱尔兰大多种同一个品种，1846 年的收成几乎全毁。",
+     "en": "Potatoes work this way too. Most of Ireland grew one variety, and the 1846 harvest was almost completely destroyed."
+    }
+   }
+  },
+  {
+   "edge": "network-contagion-threshold:contagion-financial-network",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "欠钱也会顺着网传。那里 10 家银行互相欠债，连得密，有时更稳，有时全倒。",
+     "en": "Debts also spread along networks. There, ten banks owe each other, densely linked; sometimes that is steadier, sometimes all of them fall."
+    },
+    "to": {
+     "zh": "病和谣言也顺着网传。那里看网里有几个朋友特别多的人，为什么更容易爆发。",
+     "en": "Diseases and rumours also spread along networks. There, see why outbreaks are more likely when a few people have very many friends."
+    }
+   }
+  },
+  {
+   "edge": "credit-spread-triangle:securitisation-shadow-banking",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "几千笔贷款装进一个池子，平均损失也这样算。难猜的是它们会不会一起还不上。",
+     "en": "Thousands of loans put into one pool: the average loss is worked out the same way. Hard to guess is whether they will fail together."
+    },
+    "to": {
+     "zh": "一笔借款平均会亏多少？那里每年 2% 的人还不上，亏六成，合起来约 1.2%。",
+     "en": "How much does a loan lose on average? There, 2% of borrowers fail each year, each losing 60%, adding up to about 1.2%."
+    }
+   }
+  },
+  {
+   "edge": "lemons-market:securitisation-shadow-banking",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "贷款打包以后，没人知道损失在谁手里，买方只肯按最坏的情况出价。",
+     "en": "After loans are packaged, no one knows who holds the losses, so buyers will only bid at the worst case."
+    },
+    "to": {
+     "zh": "看不清好坏，交易为什么会停？那里 200 辆二手车，好车一批批退出。",
+     "en": "Why does trade stop when quality cannot be seen? There, 200 used cars, and good cars leave batch by batch."
+    }
+   }
+  },
+  {
+   "edge": "zero-lower-bound-qe:dash-for-cash-2020",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "2020 年 3 月，美联储就用了这一招，到 7 月底买了 1.77 万亿美元国债。",
+     "en": "In March 2020 the Federal Reserve used this move; by the end of July it had bought 1.77 trillion dollars of Treasuries."
+    },
+    "to": {
+     "zh": "利率到了零，央行还能做什么？那里看它买走长期债券时，换出去的是什么。",
+     "en": "What can a central bank do once rates reach zero? There, see what it hands over in exchange when it buys long-term bonds."
+    }
+   }
+  },
+  {
+   "edge": "capital-requirements-lender-of-last-resort:non-bank-intermediation-leverage",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "这些防线管的是银行。如今 51% 的金融资产在银行以外，出事时谁来接？",
+     "en": "These defences cover banks. Now 51% of financial assets sit outside banks; when trouble comes, who catches them?"
+    },
+    "to": {
+     "zh": "银行有三道防线：存款保险、央行救急、自备的垫子。那里看每道挡得住什么。",
+     "en": "Banks have three lines of defence: deposit insurance, central bank rescue, and their own cushion. There, see what each one can hold back."
+    }
+   }
+  },
+  {
+   "edge": "common-holdings-contagion:stablecoin-run-depeg",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "稳定币被挤着赎回时也要急卖国债。那里看打折以后，留下的人还剩多少。",
+     "en": "Under redemption pressure, stablecoins must sell Treasuries in a hurry. There, see how many holders remain once the price is at a discount."
+    },
+    "to": {
+     "zh": "急卖会伤到不相干的人。那里五家基金拿着同样的资产，一家跌，家家都亏。",
+     "en": "Fire sales hurt people who have nothing to do with it. There, five funds hold the same assets, and when one falls, all of them lose."
+    }
+   }
+  },
+  {
+   "edge": "cascade-predictability-limit:demand-testing-frontier",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "有些事先猜不到",
+     "en": "Some outcomes cannot be guessed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "新东西有没有人要，也有一截猜不到，要做出来、用上一阵才知道。",
+     "en": "Whether anyone wants something new also has a stretch you cannot guess; you only learn it by making it and using it for a while."
+    },
+    "to": {
+     "zh": "什么会火也很难先猜。那里用了 8.52 亿条推文，最好也只能说中不到一半的差别。",
+     "en": "What goes viral is hard to predict too. Using 852 million tweets there, the best forecast explained under half of the differences."
+    }
+   }
+  },
+  {
+   "edge": "search-visibility-chain:fake-door-demand-test",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "人从哪里来",
+     "en": "Where do people come from"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有人来看，不等于有人想要。那里先画一扇假门，数一数有多少人去推。",
+     "en": "Someone visiting does not mean someone wants it. There, first draw a fake door, and count how many people push it."
+    },
+    "to": {
+     "zh": "没人点，也可能是没人看见。那里看一篇文章要过几关，才等来一个读者。",
+     "en": "No clicks may just mean no one saw it. See there the several gates an article has to pass before one reader arrives."
+    }
+   }
+  },
+  {
+   "edge": "hypothesis-testing:optional-stopping-peeking",
+   "show": "used",
+   "ed": "claude",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "线画好了，中途偷看也会坏事：看到赢了就停，看十次，误报就接近 20%。",
+     "en": "The line is drawn, yet peeking midway spoils things: stop when you see a win, and with ten looks false alarms approach 20%."
+    },
+    "to": {
+     "zh": "5% 的误报是怎么定的？那里像开庭一样，看证据之前先画好定罪的线。",
+     "en": "How was the 5% false-alarm rate set? There, as in a court, the line is drawn before the evidence is seen."
+    }
+   }
+  },
+  {
+   "edge": "law-of-truly-large-numbers:optional-stopping-peeking",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "机会多就会碰上",
+     "en": "Enough chances bring coincidences"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "做测试也会碰上巧合：每多看一眼结果，就多一次被运气骗的机会。",
+     "en": "Testing also runs into coincidences: each extra look at the result is one more chance to be fooled by luck."
+    },
+    "to": {
+     "zh": "机会够多，怪事总会来。那里算百万分之一的巧合，在一百万人的城里有多常见。",
+     "en": "Given enough chances, strange things happen. There, work out how common a one-in-a-million coincidence is in a city of a million people."
+    }
+   }
+  },
+  {
+   "edge": "return-skewness-bessembinder:experiment-portfolio-fat-tails",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "少数几个撑全场",
+     "en": "A few winners carry everything"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "试想法也这样：必应的 1450 次实验里，最好的 2% 贡献了约 75% 的好处。",
+     "en": "Trying ideas works the same way: among Bing’s 1450 experiments, the best 2% brought about 75% of the gains."
+    },
+    "to": {
+     "zh": "股票也是少数几只撑起全场。那里看大多数为什么落在平均数的左边。",
+     "en": "Stocks work the same way: a few shares hold up the whole market. There, see why most lie to the left of the average."
+    }
+   }
+  },
+  {
+   "edge": "call-auction-single-price:merit-order-marginal-pricing",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "大家同一个价",
+     "en": "Everyone pays the same price"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电也这样卖：机组从便宜到贵排队，最后用上的那台定价，大家都按它收钱。",
+     "en": "Electricity is sold this way too: plants are queued from cheapest to dearest, and the last one needed sets the price everyone pays."
+    },
+    "to": {
+     "zh": "股票开盘也是一个价给所有人：挑能让最多股数成交的那个。",
+     "en": "The stock market opening also gives everyone one price: the one that lets the most shares trade."
+    }
+   }
+  },
+  {
+   "edge": "monopoly-pricing-lerner:scarcity-pricing-inelastic-demand",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "用电的人几乎不躲涨价。大电厂停一两台机组，就能把价格推得很高。",
+     "en": "Electricity users hardly avoid price rises. When a big power plant shuts one or two units, prices can be pushed very high."
+    },
+    "to": {
+     "zh": "买家躲不开时，价能加多高？那里成本是 10，看价格怎样从 12.5 升到 20。",
+     "en": "How high can prices go when buyers cannot avoid it? There, the cost is 10, and see how the price climbs from 12.5 to 20."
+    }
+   }
+  },
+  {
+   "edge": "price-signal:scarcity-pricing-inelastic-demand",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电最紧张的几个小时，价格直往上蹿，喊每台机组多发、每个人少用。",
+     "en": "In the tightest hours of electricity, prices shoot up, shouting for each unit to produce more and each person to use less."
+    },
+    "to": {
+     "zh": "价格怎么会“喊话”？那里一场霜冻毁了咖啡园，没听说的人也会少喝。",
+     "en": "How can a price send a message? There, a frost destroys a coffee farm, and even people who have not heard of it drink less."
+    }
+   }
+  },
+  {
+   "edge": "duck-curve-net-load:negative-prices-renewables",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "中午电太多，价格会跌到零以下。那里看谁宁愿倒贴钱，也不肯停下来。",
+     "en": "At midday there is too much power, and prices fall below zero. There, see who would rather pay to give it away than shut down."
+    },
+    "to": {
+     "zh": "中午的电为什么会多出来？那里是加州一天的真实用电，曲线像只鸭子。",
+     "en": "Why is there surplus power at midday? There, one day of real Californian electricity use is shown, and the curve looks like a duck."
+    }
+   }
+  },
+  {
+   "edge": "price-controls-shortage:missing-money-capacity-payment",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电价也有上限。压得太低，一年只开几十个小时的备用电站就没人肯建。",
+     "en": "Electricity prices have a cap too. Pressed too low, no one will build back-up plants that run only a few dozen hours a year."
+    },
+    "to": {
+     "zh": "压住价格，短缺会从哪里冒出来？那里算房租：为了抢到房，真正的代价反而更高。",
+     "en": "Where does a shortage come from when prices are held down? There, rent is calculated: to grab a flat, the real cost turns out even higher."
+    }
+   }
+  },
+  {
+   "edge": "grid-storage-round-trip:storage-arbitrage",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "存电能赚钱吗？那里中午便宜时充，傍晚贵时放，可电池一多，差价就没了。",
+     "en": "Does storing power make money? There, charge at midday when cheap and discharge in the evening when dear; more batteries erase the gap."
+    },
+    "to": {
+     "zh": "存进去的电拿得回几成？那里充进 25，只放出 20，路上丢了 5。",
+     "en": "How much of stored power can be taken back? There, 25 goes in, only 20 comes out, and 5 is lost on the way."
+    }
+   }
+  },
+  {
+   "edge": "battery-ageing-sei:storage-arbitrage",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电池会变老，每充放一次都要算进成本，差价太小就不值得动。",
+     "en": "Batteries also age, and every charge and discharge must count in the cost. If the gap is too small, it is not worth moving them."
+    },
+    "to": {
+     "zh": "电池为什么放着也会变老？那里看一层薄膜怎样越长越厚，吃掉里面的锂。",
+     "en": "Why do batteries age even when left idle? There, see how a thin film grows thicker and thicker, eating the lithium inside."
+    }
+   }
+  },
+  {
+   "edge": "forward-price-cost-of-carry:storage-arbitrage",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "电很难买了放着，所以中午和傍晚能差很多。那里看电池怎样把两头拉近。",
+     "en": "Power is hard to buy and hold, so midday and evening prices can differ a lot. There, see how batteries pull the two ends together."
+    },
+    "to": {
+     "zh": "能放着的东西就不同：一年后的价等于今天的价加利息。那里看不照这个价会怎样。",
+     "en": "Storable things differ: a price a year from now equals today’s price plus interest. There, see what happens if the price ignores this."
+    }
+   }
+  },
+  {
+   "edge": "present-value-discounting:lcoe-capture-price",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "光伏的钱几乎都在第一天花掉，电要卖 25 年。以后的钱得先折成今天的才能比。",
+     "en": "Almost all of solar’s money is spent on day one, while the power is sold for 25 years. Later money must be discounted to today’s value."
+    },
+    "to": {
+     "zh": "25 年里的钱怎么放在一起比？那里看 30 年后的 100 元，今天值几十元。",
+     "en": "How can money spread over 25 years be compared? There, 100 yuan 30 years from now is worth only a few dozen yuan today."
+    }
+   }
+  },
+  {
+   "edge": "capacity-factor-insolation:lcoe-capture-price",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "知道一年能发多少度，才算得出每度电的成本。那里还问：发电时电价高不高？",
+     "en": "Knowing how much it produces a year is needed to work out the cost per kWh. There, also ask: is the price high when it generates?"
+    },
+    "to": {
+     "zh": "一千瓦的板子，一年为什么只发一千三百度左右？那里把早晚、阴天和冬天都算进去。",
+     "en": "Why does a 1 kW panel make only about 1,300 kWh a year? There, mornings, evenings, cloudy days and winter are all counted in."
+    }
+   }
+  },
+  {
+   "edge": "lcoe-capture-price:fission-frontier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "核电的每度成本，大半是造价和利息。那里把工期从 6 年拖到 12 年，看贵多少。",
+     "en": "Most of nuclear’s cost per kWh is construction and interest. There, see how much dearer it gets when a build stretches from 6 to 12 years."
+    },
+    "to": {
+     "zh": "每度电的成本怎么算，低就一定赚钱吗？那里看光伏越多，卖出的价越低。",
+     "en": "Is a low cost per kWh always profitable? There, see how the more solar there is, the lower the price it sells for."
+    }
+   }
+  },
+  {
+   "edge": "risk-return:certainty-equivalent-insurance",
+   "show": "same",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "保险反过来用：人愿意多花一点钱，把风险换成一个确定的数。",
+     "en": "Insurance runs this the other way round: people will pay a little extra to swap a risk for one certain figure."
+    },
+    "to": {
+     "zh": "投资里也要给怕风险的人补偿。那里 100 个买家，看要多给多少才肯换。",
+     "en": "Investing must also compensate people who fear risk. There, of 100 buyers, see how much more must be paid for each to agree to the swap."
+    }
+   }
+  },
+  {
+   "edge": "veil-of-ignorance:insurance-death-spiral",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "还不知道自己健不健康时，怕风险的人会选大家同一个价。知道以后，就有人退出。",
+     "en": "When people do not yet know whether they are healthy, those who fear risk choose one common price. Once they know, some leave."
+    },
+    "to": {
+     "zh": "要是还不知道自己会是谁，你选哪种规则？那里抽一次签，看落到哪个位置。",
+     "en": "If you did not know who you would be, which rule would you choose? There, draw a lot once and see which position you land in."
+    }
+   }
+  },
+  {
+   "edge": "greshams-law:lemons-market",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "二手车也会好的先走：买家看不清，只肯出平均价，好车就不卖了。",
+     "en": "Good used cars leave first too: buyers cannot tell them apart, so they only offer the average price, and good cars stay off the market."
+    },
+    "to": {
+     "zh": "钱也会好的先走：好钱坏钱硬按同一个价收，大家先把坏的花出去。",
+     "en": "Good money also leaves first: good and bad money are taken at one price, so people spend the bad money first."
+    }
+   }
+  },
+  {
+   "edge": "incentives:moral-hazard",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "保险也要防这一手：出事全由别人赔，人就少小心一点。自己担一部分，会好些。",
+     "en": "Insurance also has to guard against this: if others always pay for an accident, people take less care. Bearing part yourself helps."
+    },
+    "to": {
+     "zh": "规则奖励什么，就得到更多的什么。那里悬赏捉蛇，结果有人养起了蛇。",
+     "en": "Rules reward whatever they reward, and you get more of it. There, a bounty for catching snakes leads some people to breed them."
+    }
+   }
+  },
+  {
+   "edge": "loans-create-deposits:money-hierarchy-settlement",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "银行写出来的数字，为什么能当钱用？那里看钱像一叠欠条，一层压一层。",
+     "en": "How can numbers a bank writes be used as money? There, money is seen as a stack of IOUs, one layer pressed on another."
+    },
+    "to": {
+     "zh": "你卡里的钱是怎么来的？那里银行放一笔 10 万的贷款，账上就多出 10 万存款。",
+     "en": "How does the money in your account arise? There, a bank makes a loan of 100,000, and deposits rise by 100,000."
+    }
+   }
+  },
+  {
+   "edge": "reserves-floor-system:payment-rails-settlement-finality",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "银行间转账，最后就用这笔钱结清。那里跟着 1000 元，看它何时才算真到。",
+     "en": "Interbank transfers are finally settled with this money. There, follow 1000 yuan to see when it counts as truly arrived."
+    },
+    "to": {
+     "zh": "银行放在央行的钱，利息怎么定？那里看它为什么要多留一点，又不愿留太多。",
+     "en": "How is interest on banks’ money at the central bank set? There, see why they keep a little extra, yet not too much."
+    }
+   }
+  },
+  {
+   "edge": "geometric-brownian-motion:bitcoin-unit-of-account",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "价签多久改一次",
+     "en": "How often the price tag changes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "用比特币标价，价签要老是改。那里用这种乱走的价格，算一年要改多少次。",
+     "en": "Pricing in bitcoin means tags must keep changing. There, this random walk is used to count how many changes a year brings."
+    },
+    "to": {
+     "zh": "价格乱走，多久会走远？那里从醉汉讲起：走一万步，大约只离开一百步。",
+     "en": "How far does a random walk drift? There, take a drunk man: after 10,000 steps he is only about 100 steps from where he started."
+    }
+   }
+  },
+  {
+   "edge": "currency-crisis-speculative-attack:stablecoin-peg-reserves",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "稳定币也在守一个固定价：随时能换回 1 美元，价格就跌不下去。",
+     "en": "A stablecoin also holds a fixed price: if it can always be redeemed for 1 dollar, its price cannot fall."
+    },
+    "to": {
+     "zh": "国家也这样守汇率。那里看储备还没用完，人们为什么就抢着来换。",
+     "en": "Countries also defend exchange rates this way. There, see why people rush to exchange while reserves have not yet run out."
+    }
+   }
+  },
+  {
+   "edge": "bank-run-diamond-dybvig:stablecoin-run-depeg",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "稳定币也会被挤：2023 年 3 月，一枚本该值 1 美元的币跌到约 0.87。",
+     "en": "Stablecoins can also be run on: in March 2023 a coin meant to be worth 1 dollar fell to about 0.87."
+    },
+    "to": {
+     "zh": "别人跑，我就更该跑。那里把这件事写成一场游戏，看同一家银行的两种结局。",
+     "en": "If others are running, I should run even more. There, this is written up as a game, showing the two outcomes of the same bank."
+    }
+   }
+  },
+  {
+   "edge": "moral-hazard:stablecoin-regulation-2025",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "要是大家相信政府会兜底，稳定币公司就敢少留缓冲。那里比较三地的规则。",
+     "en": "If people believe the government will bail things out, stablecoin firms dare hold fewer buffers. There, compare three places’ rules."
+    },
+    "to": {
+     "zh": "兜底为什么让人多冒险？那里看保险全赔时，人怎样一点也不小心。",
+     "en": "Why does a bailout make people take more risk? There, see how people become careless when insurance pays everything."
+    }
+   }
+  },
+  {
+   "edge": "interest-rate-risk-banking-book:stablecoin-regulation-2025",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "只许拿短的债",
+     "en": "Only short bonds allowed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "稳定币的新规则防着这件事：储备只能拿 93 天以内的国债，急卖也亏不多。",
+     "en": "New stablecoin rules guard against this: reserves may hold only Treasuries under 93 days, so fire sales lose little."
+    },
+    "to": {
+     "zh": "为什么只许拿短期国债？那里看硅谷银行买了长期债券，利率一涨就亏。",
+     "en": "Why are only short Treasuries allowed? There, see how Silicon Valley Bank bought long-term bonds, and lost when rates rose."
+    }
+   }
+  },
+  {
+   "edge": "central-banks-2026:cbdc-design",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "数字欧元还在等批准。那里算一算：每人最多拿 3000 欧元，银行会少多少存款。",
+     "en": "The digital euro still awaits approval. There, work it out: each person can hold at most 3000 euros; see how much deposits banks lose."
+    },
+    "to": {
+     "zh": "数字欧元走到哪一步了？那里有 2026 年各大央行的最新动作，每条都带日期。",
+     "en": "Where is the digital euro now? There, see the latest moves of major central banks in 2026, each dated."
+    }
+   }
+  },
+  {
+   "edge": "reserve-currency-dollar:stablecoin-frontier-2026",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "连新式的钱也跟着美元：盯住一种货币的稳定币，99% 以上盯的是美元。",
+     "en": "Even new money follows the dollar: among stablecoins pegged to a single currency, over 99% peg to the dollar."
+    },
+    "to": {
+     "zh": "为什么偏偏是美元？那里讲大家用它，是因为别人都在用。",
+     "en": "Why exactly the dollar? There, the answer: people use it because others already do."
+    }
+   }
+  }
+ ]
+}

@@ -80,3 +80,5 @@ node scripts/build-atlas-data.cjs --extra-lessons <dir> --out <dir>   # 预览�
 
 `links/<package>.json` adds to a relation the sentences a reader sees at each end, or a relation no fragment has. Format, rules and
 what the pages show: `../../specs/links.md`. Checked by the build and `tests/links.cjs`.
+
+`"switchSource": true` on an attach decision makes the attached page the home of the concept: the concept opens there, and links, rows and the registry count it to that page. The former page stays in its list of lessons.

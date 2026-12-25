@@ -1,0 +1,2350 @@
+{
+ "schema": 1,
+ "package": "physics",
+ "links": [
+  {
+   "edge": "ohms-law:series-parallel",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "再接一个灯泡，总电流变大还是变小？那里串联、并联各试一遍，用的就是这里的规律。",
+     "en": "Add one more bulb. Does the total current go up or down? Try series and parallel there, using the rule from this page."
+    },
+    "to": {
+     "zh": "总电流怎么算？那里只改电压，把点连成一条过原点的直线：电压加倍，电流也加倍。",
+     "en": "How is total current found? There, change only the voltage: the points make a line through zero, so twice the voltage, twice the current."
+    }
+   }
+  },
+  {
+   "edge": "ohms-law:battery-internal-resistance",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "冬天手机显示还有电却关机：电流一大，电池自己的电阻先吃掉一截电压。",
+     "en": "In winter a phone shows charge left, then shuts off. A big current lets the battery’s own resistance eat part of the voltage first."
+    },
+    "to": {
+     "zh": "内阻怎么会吃掉电压？那里固定一个电阻，看电流和电压怎样总是成比例。",
+     "en": "How does internal resistance eat up voltage? There, fix one resistor and see how current and voltage always stay in proportion."
+    }
+   }
+  },
+  {
+   "edge": "simple-circuits:series-parallel",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "一圈只有一条路。那里再添几只灯泡：串成一串越来越暗，各走各的路却亮度不变。",
+     "en": "A loop has only one path. There, add more bulbs. In series they get dimmer and dimmer, but on separate paths they stay just as bright."
+    },
+    "to": {
+     "zh": "并联多出来的是一条路。那里有一条危险的近路：电流绕过灯泡，变得非常大。",
+     "en": "Parallel adds an extra path. There, see a dangerous shortcut: the current skips the bulbs and becomes very large."
+    }
+   }
+  },
+  {
+   "edge": "series-parallel:module-system-losses",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "60 块太阳能电池串成一串，遮住一块，整串的电流都被它卡住。那里看怎样绕过它。",
+     "en": "60 solar cells are wired in series. Shade one, and the current of the whole string gets stuck behind it. There, see how to bypass it."
+    },
+    "to": {
+     "zh": "串在一起，一处变难，处处变小。那里一只只接上灯泡，看整条路的电流怎样往下掉。",
+     "en": "In series, trouble at one spot cuts the current everywhere. There, add bulbs one by one and watch the current fall along the whole path."
+    }
+   }
+  },
+  {
+   "edge": "series-parallel:tandem-perovskite",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "两层太阳能电池叠着串起来，也要流过同一个电流。那里调上层的材料，看怎样才合拍。",
+     "en": "Two solar cell layers stacked in series must carry the same current. There, tune the top layer’s material and see what it takes to match."
+    },
+    "to": {
+     "zh": "为什么较小的电流说了算？那里先把灯泡串成一串，看电流怎样被整条路一起限制。",
+     "en": "Why does the smaller current decide it? There, first put bulbs in series and see how the whole path limits the current together."
+    }
+   }
+  },
+  {
+   "edge": "contour-lines:electric-fields",
+   "show": "same",
+   "at": {
+    "to": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "电的“高低”也能画成等高线。那里沿着线走不费力，电场总是垂直于线，指向低处。",
+     "en": "Electric “height” has contour lines too. There, walking along a line is easy. The field crosses lines at right angles, pointing downhill."
+    },
+    "to": {
+     "zh": "这些线的读法和地图一样：挤得越密，变化越陡。那里用一座山丘量给你看。",
+     "en": "Read these lines the way you read a map: the closer together they are, the steeper the change. There, a hill shows you how to measure it."
+    }
+   }
+  },
+  {
+   "edge": "electric-fields:capacitor",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "正负电荷之间的场能存能量。那里一次次送进电流，看电压一级级升高，停下后还留着。",
+     "en": "The field between charges can store energy. There, push in current again and again and watch the voltage climb. Stop, and the energy stays."
+    },
+    "to": {
+     "zh": "电容的能量存在电场里。那里把电场画成线：从正电荷出发，在负电荷终止，越密越强。",
+     "en": "A capacitor stores energy in its field. There, draw field lines from a positive charge to a negative one. Denser means stronger."
+    }
+   }
+  },
+  {
+   "edge": "electric-fields:coulomb-barrier",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "两个原子核都带正电，靠近就互相推。那里算出这堵墙有多高，要多热才翻得过去。",
+     "en": "Two nuclei are both positive, so they push apart up close. There, work out how high this wall is and how hot it must be to climb it."
+    },
+    "to": {
+     "zh": "挡住原子核的是电荷之间的推力。那里把两个电荷都设成正，看场线怎样互相避开。",
+     "en": "What blocks the nuclei is the push between charges. There, make both charges positive and see how the field lines push away from each other."
+    }
+   }
+  },
+  {
+   "edge": "electric-fields:em-field-as-real-thing",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "这些线只是画法吗？那里说，电荷先改变周围的空间，别的电荷感受到的是自己那里的场。",
+     "en": "Are these lines just a drawing? There, a charge first changes the space around it. Another charge feels the field right where it sits."
+    },
+    "to": {
+     "zh": "场长什么样？那里改两个电荷的大小和正负，数一数几条线相连，几条跑向远处。",
+     "en": "What does the field look like? There, change the size and sign of two charges. Count the lines that link them and those that run off."
+    }
+   }
+  },
+  {
+   "edge": "magnets:electromagnetic-induction",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "让磁铁来回穿过线圈，线圈里就有了电压。那里能看到：变得越快，电压越大。",
+     "en": "Move a magnet back and forth through a coil, and the coil gets a voltage. There, see it: faster movement means a bigger voltage."
+    },
+    "to": {
+     "zh": "穿过线圈的磁场看不见。那里用铁屑把它显出来，看线从 N 极出来、进入 S 极。",
+     "en": "The magnetic field through a coil cannot be seen. There, iron filings reveal it. Watch the lines leave the N pole and enter the S pole."
+    }
+   }
+  },
+  {
+   "edge": "magnets:magnetic-force",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "磁场不只让铁屑排队，还能让飞过的带电粒子拐弯。那里拖动磁场，看圆变大变小。",
+     "en": "A magnetic field can also bend a passing charged particle, not just line up iron filings. There, drag the field and watch the circle change."
+    },
+    "to": {
+     "zh": "让粒子拐弯的磁场看不见。那里用铁屑把它画出来，磁铁两端的线最密。",
+     "en": "The field that bends particles cannot be seen. There, iron filings draw it. The lines are densest at the two ends of the magnet."
+    }
+   }
+  },
+  {
+   "edge": "magnets:magnetic-levitation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "磁铁越近吸得越狠，所以很难停在半空。那里随时调节电流，把列车稳稳吊住。",
+     "en": "The closer magnets get, the harder they pull, so they are hard to hold in mid-air. There, adjust the current to keep the train steady."
+    },
+    "to": {
+     "zh": "磁铁之间的力看不见。那里用铁屑画出来：异极的线连在一起，同极的线互相顶开。",
+     "en": "The force between magnets cannot be seen. There, iron filings draw it. Opposite poles’ lines join, and like poles’ lines push apart."
+    }
+   }
+  },
+  {
+   "edge": "float-sink:buoyancy-archimedes",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "换成铁、铜、铝，浮力还只看排开的水吗？那里把溢出的水接住称一称，两个数总相等。",
+     "en": "Try iron, copper or aluminium. Is buoyancy still just the water pushed aside? There, weigh the spilled water: the two always match."
+    },
+    "to": {
+     "zh": "先看一块木头：按得越深，排开的水越多，托力越大，浮力等于自身重量时它就停住。",
+     "en": "Take a wood block. The deeper it goes, the more water it pushes aside and the bigger the upward push. It stops when that equals its weight."
+    }
+   }
+  },
+  {
+   "edge": "pressure:buoyancy-archimedes",
+   "show": "first",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "水越深压强越大，东西的底面就比顶面被推得更狠。那里称一称，多出来的力有多大。",
+     "en": "The deeper the water, the more pressure, so the bottom of an object is pushed harder than the top. There, weigh it and see the extra force."
+    },
+    "to": {
+     "zh": "水为什么会往上推？那里看水箱侧面的小孔：越靠下，水压得越狠，喷得越用力。",
+     "en": "Why does water push up? There, look at small holes in a tank’s side. The lower the hole, the harder the water presses and squirts."
+    }
+   }
+  },
+  {
+   "edge": "buoyancy-archimedes:displacement-draught",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一条船浮着，排开的水就和整条船一样重。那里往船里装货，看它一点点坐深。",
+     "en": "A boat floats because the water it pushes aside weighs as much as the boat. There, load cargo and watch it sit a little deeper."
+    },
+    "to": {
+     "zh": "为什么多装一吨货，就多排开一吨水？那里把溢出的水接住，称给你看。",
+     "en": "Why does one extra tonne of cargo push aside one extra tonne of water? There, the spilled water is caught and weighed to show you."
+    }
+   }
+  },
+  {
+   "edge": "density:float-sink",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "木块 40 立方厘米、密度 0.6，乘起来就是 24 克。那里把它按进水里，看它停在哪里。",
+     "en": "The block is 40 cubic centimetres with a density of 0.6. Multiply them to get 24 grams. There, push it into water and see where it stops."
+    },
+    "to": {
+     "zh": "木块有多重，是密度乘体积得来的。那里用同一个乘法，算出一间教室的空气约 173 千克。",
+     "en": "Weight is density times volume. There, use the same multiplication to find that a classroom’s air weighs about 173 kilograms."
+    }
+   }
+  },
+  {
+   "edge": "density:thermohaline-circulation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "水冷一点、咸一点，每立方米只重几公斤。那里看这点差别怎样让海水沉下几千米。",
+     "en": "Colder, saltier water is only a few kilograms heavier per cubic metre. There, see how that gap sinks seawater thousands of metres."
+    },
+    "to": {
+     "zh": "冷而咸的水“更重”，说的是同样大的一块更重。那里用密度乘体积，算空气有多重。",
+     "en": "Cold, salty water is “heavier” only because the same-sized block weighs more. There, use density times volume to find how heavy air is."
+    }
+   }
+  },
+  {
+   "edge": "stress-strain:euler-buckling",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "细长的杆不用压坏也会垮。那里拖长一根钢柱，看它弯出去：长一倍，只扛得住四分之一。",
+     "en": "Slim rods buckle before they are crushed. There, lengthen a steel column and watch it bend. Twice as long, it holds a quarter of the load."
+    },
+    "to": {
+     "zh": "这里还没压坏就先弯了。那里看材料自己怎样坏：过了屈服点，就再也弹不回去。",
+     "en": "Here it bends before it is crushed. There, see how the material itself fails. Past the yield point, it never springs back."
+    }
+   }
+  },
+  {
+   "edge": "stress-strain:safety-factor-fatigue",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "力不大，来回很多次，钢也会裂开。那里还算一座桥该留多少余量。",
+     "en": "The force is small, but if it repeats many times, steel can crack. There, work out how much margin a bridge should keep."
+    },
+    "to": {
+     "zh": "“强度”是怎么量出来的？那里把材料越拉越长，看它屈服、变细，最后断开。",
+     "en": "How is “strength” measured? There, stretch the material longer and longer. Watch it yield, get thinner, and finally snap."
+    }
+   }
+  },
+  {
+   "edge": "stress-strain:crease-plastic-memory",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "纸也会屈服：弯得急，外层拉过了头，就留下折痕。那里拖动弯度，看它弹回多少。",
+     "en": "Paper yields too. A sharp bend stretches the outer layer too far, leaving a crease. There, drag the bend and see how much it springs back."
+    },
+    "to": {
+     "zh": "折痕是拉过了头留下的。那里把材料慢慢拉长，找到弹不回去的那一点。",
+     "en": "A crease is left when material is stretched too far. There, stretch it slowly and find the point where it can no longer spring back."
+    }
+   }
+  },
+  {
+   "edge": "pressure:water-tower-pressure-head",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "水面有多高，水压就有多大。那里算一算：水面高 30 米，水能送到几楼。",
+     "en": "The higher the water surface, the greater the pressure. There, work it out: with the surface 30 metres up, how many floors can water reach?"
+    },
+    "to": {
+     "zh": "水压只看深度。那里在水箱侧面开四个孔，越靠下的水喷得越远。",
+     "en": "Water pressure depends only on depth. There, make four holes in the side of a tank. The lower the hole, the farther the water squirts."
+    }
+   }
+  },
+  {
+   "edge": "chaos-threebody:predictability-limit-lorenz",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "天气也这样：误差大约两天翻一倍。那里把起点测准十倍，看预报能多撑几天。",
+     "en": "Weather is like this too: errors double every two days. There, make the start ten times more precise and see the gain in forecast days."
+    },
+    "to": {
+     "zh": "为什么起点再准，也换不来多少天？那里两条轨迹只差一丝，后来就完全不像。",
+     "en": "Why does a more precise start buy so few days? There, two paths begin with only a tiny difference, and later they look nothing alike."
+    }
+   }
+  },
+  {
+   "edge": "chaos-threebody:turbulence-navier-stokes-frontier",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "搅一杯咖啡也很难算准。那里讲，流体的方程早就写出来了，难在推出湍流会怎样。",
+     "en": "Even stirring a cup of coffee is hard to predict. There, the fluid equations were written long ago. The hard part is what turbulence does."
+    },
+    "to": {
+     "zh": "方程写得出，为什么还难预测？那里两条轨迹起点只差一丝，差距却成倍放大。",
+     "en": "The equations exist, so why is it hard to predict? There, two paths start with a tiny gap, and the gap grows many times over."
+    }
+   }
+  },
+  {
+   "edge": "lever-pulley:torque-angular-acceleration",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "两边不平衡会怎样？那里用同样的力推门，离门轴远四倍，转动的劲就大四倍。",
+     "en": "What if the sides are unbalanced? There, push a door with the same force. Four times farther from the hinge gives four times the turn."
+    },
+    "to": {
+     "zh": "先看平衡的情形。那里撬一块 800 牛的大石，支点越靠近石头，手上越轻。",
+     "en": "First, the balanced case. There, pry up an 800 newton rock. The closer the pivot is to the rock, the lighter it feels in your hands."
+    }
+   }
+  },
+  {
+   "edge": "lever-pulley:bicycle-gear-development",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "变速也是省力不省功：脚走得远，力就小。那里选一档，算脚上要用多少力。",
+     "en": "Gears save effort, not work: the foot travels farther, so each push is smaller. There, pick a gear and find how much force the foot needs."
+    },
+    "to": {
+     "zh": "换轻一档为什么省力？和撬石头是同一笔账。那里挪一挪支点，看手上的力怎样变小。",
+     "en": "Why does an easier gear save effort? It is the same sum as prying up a rock. There, move the pivot and watch the force in your hand shrink."
+    }
+   }
+  },
+  {
+   "edge": "inverse-proportion:lever-pulley",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "力乘力臂不变，正是这条曲线。那里撬一块石头：手的力臂加倍，要用的力就减半。",
+     "en": "Force times lever arm stays the same, and this curve shows it. There, pry up a rock: double your lever arm, and you need half the force."
+    },
+    "to": {
+     "zh": "力和力臂的乘积不变，画出来是一条弯线。那里拖动它：越来越贴近轴，却碰不到。",
+     "en": "Force times lever arm stays the same, so it draws a curve. There, drag it. The curve closes in on the axis but never touches it."
+    }
+   }
+  },
+  {
+   "edge": "mechanical-energy:first-law-thermodynamics",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "把热也记进账本，能量还对得上吗？那里推一个活塞，热、做功和内能三笔账随时闭合。",
+     "en": "Add heat to the books: does energy still add up? There, push a piston. Heat, work and internal energy always balance out."
+    },
+    "to": {
+     "zh": "不算热的时候，账本更简单：小车爬不过出发的高度，快慢全由高度差决定。",
+     "en": "Leave out heat, and the books are simpler. A cart cannot climb above its start. Its speed depends only on the height difference."
+    }
+   }
+  },
+  {
+   "edge": "mechanical-energy:momentum-collision",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "两物相撞粘在一起，动能会变少，动量却不变。那里切换两种碰撞，比一比前后的总数。",
+     "en": "Two objects collide and stick: kinetic energy drops, but momentum stays the same. There, switch collision types and compare the totals."
+    },
+    "to": {
+     "zh": "动能不会凭空出现。那里的小车在光滑轨道上跑，动能和高度此消彼长，总数不动。",
+     "en": "Kinetic energy never appears from nowhere. There, a cart rolls on a smooth track. Kinetic energy and height trade off, but the total holds."
+    }
+   }
+  },
+  {
+   "edge": "mechanical-energy:rolling-without-slipping",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "换成滚动的圈和盘，能量要分一份给转动。那里让它们赛跑，先到的总是盘。",
+     "en": "With rolling rings and discs, some energy goes into spinning. There, race them. The disc always gets there first."
+    },
+    "to": {
+     "zh": "落下同样的高度，能花的能量一样多。那里先看不用转的小车，速度全由高度差决定。",
+     "en": "Drop both from one height and they have equal energy to spend. There, see a cart that does not spin: its speed depends only on height."
+    }
+   }
+  },
+  {
+   "edge": "momentum-collision:rocket-equation-delta-v",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "在太空没有东西可推，就把气体往后喷。那里算：喷得快、变得轻，才加得快。",
+     "en": "In space there is nothing to push on, so throw gas backwards. There, work out: fast gas and a lighter rocket speed things up."
+    },
+    "to": {
+     "zh": "往后喷气，为什么能往前走？那里看两个物体相碰，前后的动量总数怎样不变。",
+     "en": "Why does blowing gas backwards move you forwards? There, watch two objects collide. Total momentum stays the same before and after."
+    }
+   }
+  },
+  {
+   "edge": "momentum-collision:neutron-moderation-cross-section",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "中子撞氢核，一次就可能交出全部能量；撞铀核几乎原速弹回。那里数它要撞多少次。",
+     "en": "One hit on hydrogen can take all a neutron’s energy. Uranium nearly bounces it back at full speed. There, count how many hits it takes."
+    },
+    "to": {
+     "zh": "为什么越轻的核越能让中子慢下来？那里改变两个物体的质量，看碰撞后各有多快。",
+     "en": "Why do lighter nuclei slow neutrons better? There, change the two masses and see how fast each one moves after the collision."
+    }
+   }
+  },
+  {
+   "edge": "newton-laws:projectile-circular",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "只剩重力在拉，东西会怎么走？那里把炮弹越射越快，快到每秒 7.9 千米就绕着地球转。",
+     "en": "With only gravity pulling, how does a thing move? There, fire a cannonball faster. At 7.9 kilometres a second, it circles the Earth."
+    },
+    "to": {
+     "zh": "炮弹飞出去，只有重力在改变它的速度。那里推箱子，看合力怎样决定加速度。",
+     "en": "Once a cannonball is fired, only gravity changes its speed. There, push a box and see how the net force sets the acceleration."
+    }
+   }
+  },
+  {
+   "edge": "parabola:projectile-circular",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "扔出去的球画的就是这种弧线。那里把速度一路加上去，弧线最后竟绕地球一圈。",
+     "en": "A thrown ball traces exactly this kind of arc. There, keep raising the speed, and the arc finally wraps all the way round the Earth."
+    },
+    "to": {
+     "zh": "炮弹的路线是抛物线。那里把曲线搬来搬去，看顶点和左右对称写在式子的哪里。",
+     "en": "A cannonball’s path is a parabola. There, move the curve around and see where the vertex and the left-right symmetry show up in the formula."
+    }
+   }
+  },
+  {
+   "edge": "projectile-circular:free-fall-longest-own-time",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "抛物线两种说法",
+     "en": "gives two accounts of a parabola"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "抛物线还有一种说法：它让自己的钟走得最多。那里给你 2 秒，试试怎样抛最划算。",
+     "en": "A parabola can also be described as the path where its own clock runs the most. There, you get 2 seconds: find the best throw."
+    },
+    "to": {
+     "zh": "下落也能永远落不到地。那里把炮弹越射越快，到每秒 7.9 千米就绕着地球转。",
+     "en": "Falling can also go on forever without hitting the ground. There, fire faster and faster. At 7.9 kilometres a second, it circles the Earth."
+    }
+   }
+  },
+  {
+   "edge": "velocity-vt:newton-laws",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "速度变得多快，由什么决定？那里推一个 3 千克的箱子，合力越大，加速度越大。",
+     "en": "What decides how quickly speed changes? There, push a 3 kilogram box. The bigger the net force, the bigger the acceleration."
+    },
+    "to": {
+     "zh": "加速度怎么从图上看出来？那里三个人赛跑，线越陡，速度变得越快。",
+     "en": "How can you see acceleration on a graph? There, three people race. The steeper the line, the faster the speed changes."
+    }
+   }
+  },
+  {
+   "edge": "photoelectric-effect:em-spectrum-photon-energy",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "从无线电到 X 光，每份能量差多少？那里拖过整条频谱，看哪些光能打断化学键。",
+     "en": "From radio to X-rays, how different is each packet’s energy? There, drag along the spectrum and see which light breaks chemical bonds."
+    },
+    "to": {
+     "zh": "光是一份一份的，怎么看出来？那里每份能量不够时，把光调到最亮也打不出电子。",
+     "en": "How can you tell light comes in packets? There, if each packet has too little energy, even the brightest light knocks out no electrons."
+    }
+   }
+  },
+  {
+   "edge": "photoelectric-effect:photovoltaic-effect",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "太阳能电池也是一份光推动一个电子，只是电子留在材料里。那里看多余的能量去哪了。",
+     "en": "In a solar cell too, one packet of light frees one electron, but it stays in the material. See there where the extra energy goes."
+    },
+    "to": {
+     "zh": "光为什么论份算？那里照一片钠：每份能量不够，再亮也打不出一个电子。",
+     "en": "Why count light in packets? There, shine light on sodium. If each packet is too weak, no electron comes out, however bright the light."
+    }
+   }
+  },
+  {
+   "edge": "blackbody-radiation:photoelectric-effect",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "同样的一份能量，那里整份交给一个电子：份量不够，再亮也打不出来。",
+     "en": "The same packet of energy goes whole to one electron there. If the packet is too small, no electron comes out, however bright the light."
+    },
+    "to": {
+     "zh": "“一份一份”的想法从哪来？那里看普朗克怎样用它，让短波一端的辐射掉下来。",
+     "en": "Where did the idea of “packets” come from? There, see how Planck used it to make the short-wave end of the spectrum drop off."
+    }
+   }
+  },
+  {
+   "edge": "blackbody-radiation:skylight-spectrum-peaks-in-uv",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "太阳光在 500 纳米左右最强。那里再乘上空气的散射，最强处就跑到紫外去了。",
+     "en": "Sunlight is strongest near 500 nanometres. There, multiply in the scattering by air, and the strongest point shifts into the ultraviolet."
+    },
+    "to": {
+     "zh": "阳光这条曲线从哪来？那里看短波一端为什么会掉下来，而不是越来越强。",
+     "en": "Where does this sunlight curve come from? There, see why the short-wave end falls away instead of growing stronger and stronger."
+    }
+   }
+  },
+  {
+   "edge": "quantum-amplitude:double-slit",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "每颗粒子只留一个点，几千颗后却排成条纹。那里一颗颗发射，看概率怎样显形。",
+     "en": "Each particle leaves one dot, but thousands form stripes. There, fire them one at a time and watch the probabilities take shape."
+    },
+    "to": {
+     "zh": "单个落点说不准，机会却算得出。那里转动一个角度，看两种结果的机会怎样变。",
+     "en": "One particle’s landing spot cannot be predicted, but the odds can be worked out. There, turn an angle and watch the odds change."
+    }
+   }
+  },
+  {
+   "edge": "quantum-amplitude:quantum-entangled-state",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "两个粒子也能合用一个状态。那里每一边都像抛硬币，转到同一个角度却总是相同。",
+     "en": "Two particles can share one state. There, each side looks like a coin toss, yet at the same angle the results always match."
+    },
+    "to": {
+     "zh": "两种可能同时留着，是什么意思？那里先看单独一个，转动角度，机会跟着变。",
+     "en": "What does it mean for two possibilities to stay open at once? There, first look at one particle alone. Turn its angle and its odds change."
+    }
+   }
+  },
+  {
+   "edge": "quantum-tunneling:gamow-peak-reactivity",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "太阳里的原子核也这样穿墙。那里把“粒子少”和“容易穿”相乘，得到一个窄峰。",
+     "en": "Nuclei in the Sun also tunnel through walls like this. There, multiply “few particles” by “easy to pass through”: a narrow peak appears."
+    },
+    "to": {
+     "zh": "墙厚一点，穿过去的机会就掉一大截。那里拖动墙宽，看机会怎样成倍变小。",
+     "en": "A slightly thicker wall cuts the chance of getting through a lot. There, drag the wall’s width and see the chance shrink many times over."
+    }
+   }
+  },
+  {
+   "edge": "quantum-tunneling:radioactive-decay-half-life",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "原子核里的一小团粒子也会这样穿墙出来。那里看一大群原子核怎样按时减半。",
+     "en": "A small clump of particles inside a nucleus can also tunnel out through the wall. There, watch many nuclei halve at a steady rate."
+    },
+    "to": {
+     "zh": "能量不够，却能穿墙而出？那里拖动墙的厚度，看机会怎样成倍变小。",
+     "en": "Not enough energy, yet it gets out through the wall? There, drag the wall’s thickness and see how the chance shrinks many times over."
+    }
+   }
+  },
+  {
+   "edge": "convex-lens:eye-vision",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "眼睛里也有一块凸透镜，光屏就是视网膜。眼球只长 1 毫米，远处就糊了。",
+     "en": "The eye has a convex lens too, and the screen is the retina. Make the eyeball just 1 millimetre longer, and distant things blur."
+    },
+    "to": {
+     "zh": "像为什么会前后移动？那里把蜡烛由远移近，看像越跑越远、越来越大。",
+     "en": "Why does the image shift back and forth? There, slide the candle from far to near. Watch the image move farther away and get bigger."
+    }
+   }
+  },
+  {
+   "edge": "pinhole-ratio:eye-vision",
+   "show": "contrast",
+   "at": {
+    "from": "step3"
+   },
+   "say": {
+    "from": {
+     "zh": "孔大了，一个光点摊成一片，就糊了。近视也是这样糊的，毛病却在眼球太长。",
+     "en": "A bigger hole spreads each dot of light into a patch, so things blur. Short-sightedness blurs too, but the cause is a too-long eyeball."
+    },
+    "to": {
+     "zh": "没有透镜也会糊。那里把小孔开大，看一个光点怎样摊成一片，像就分不清了。",
+     "en": "Even without a lens, things blur. There, make the hole larger and watch one dot of light spread until the image is no longer clear."
+    }
+   }
+  },
+  {
+   "edge": "eye-vision:cone-response-trichromacy",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "光聚到视网膜上以后呢？那里三种细胞各报一个数，合起来才是你看到的颜色。",
+     "en": "After light focuses on the retina? There, three kinds of cell each report one number, and together they make the colour you see."
+    },
+    "to": {
+     "zh": "光先要准确落在视网膜上。那里把眼球拉长 1 毫米，看远处的点怎样变成一片。",
+     "en": "Light must first land exactly on the retina. There, lengthen the eyeball by 1 millimetre and watch how a distant point turns into a patch."
+    }
+   }
+  },
+  {
+   "edge": "convex-lens:aperture-depth-of-field",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "蜡烛的像只在一个位置清楚。那里看没对准的点摊成多大的圆，背景就是这样变糊的。",
+     "en": "A candle’s image is sharp at only one spot. There, see how big a circle an out-of-focus point spreads into. That is why backgrounds blur."
+    },
+    "to": {
+     "zh": "为什么只有一个距离真正清楚？那里移动蜡烛，看清楚的像跟着跑到哪里。",
+     "en": "Why is only one distance truly sharp? There, move the candle and watch where the sharp image moves to."
+    }
+   }
+  },
+  {
+   "edge": "pinhole-ratio:picture-plane-projection",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "把光屏换成眼前的一块玻璃，就能画出远近。那里算的是同一对三角形。",
+     "en": "Replace the screen with a pane of glass in front of you, and you can draw depth. There, the sums use the same pair of triangles."
+    },
+    "to": {
+     "zh": "小孔后面的像也这样算，只是倒过来。那里拖动两段距离，看像怎样变大变小。",
+     "en": "The image behind a pinhole is worked out the same way, only upside down. There, drag the two distances and watch the image grow or shrink."
+    }
+   }
+  },
+  {
+   "edge": "snell:convex-lens",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "光进出玻璃各拐一次弯，就能被收拢。那里看凸透镜怎样把蜡烛的光聚成像。",
+     "en": "Light bends going into glass and again coming out, so it can be gathered. There, see how a convex lens focuses candlelight into an image."
+    },
+    "to": {
+     "zh": "光为什么会在玻璃表面拐弯？那里把光斜射进玻璃：60° 进去，变成 35.3°。",
+     "en": "Why does light bend at a glass surface? There, shine light into glass at an angle: a 60° angle in air becomes 35.3° in glass."
+    }
+   }
+  },
+  {
+   "edge": "snell:refractive-index-fresnel",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "折射率从哪来？那里说它就是光在材料里慢了多少倍，还算出玻璃会弹回约 4% 的光。",
+     "en": "Where does the refractive index come from? There, it is how many times slower light moves in a material. Glass reflects about 4% of light."
+    },
+    "to": {
+     "zh": "斜着射进来会拐多少？那里拖动光源，比一比水和玻璃各拐多少度。",
+     "en": "How far does light bend when it comes in at a slant? There, drag the source and compare the degrees water and glass each bend it by."
+    }
+   }
+  },
+  {
+   "edge": "snell:optical-fibre-loss-1550",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "把光关在玻璃里",
+     "en": "keeps light inside glass"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "角度太斜，光就全部弹回来。那里用它把光关在玻璃丝里，走 17 千米才少一半。",
+     "en": "At a very shallow angle, all the light bounces back. There, this keeps light in a glass fibre, which loses half only after 17 kilometres."
+    },
+    "to": {
+     "zh": "光为什么漏不出去？那里把光从水里往空气射，角度够斜就一点也透不出来。",
+     "en": "Why can’t the light leak out? There, shine light from water into air. At a shallow enough angle to the surface, none of it gets through."
+    }
+   }
+  },
+  {
+   "edge": "kinetic-theory:first-law-thermodynamics",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "气体推着活塞走，能量从哪来？那里把热、做功和内能记成三笔账。",
+     "en": "Where does the energy come from when a gas pushes a piston? There, heat, work and internal energy are kept as three accounts."
+    },
+    "to": {
+     "zh": "气体为什么推得动活塞？那里数粒子撞墙：粒子多一倍，压强也高到约两倍。",
+     "en": "Why can a gas push a piston? There, count particles hitting a wall. Double the number of particles, and the pressure roughly doubles too."
+    }
+   }
+  },
+  {
+   "edge": "kinetic-theory:coulomb-barrier",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "粒子有快有慢。那里问：要多热，才有足够多特别快的粒子翻过原子核之间的墙？",
+     "en": "Some particles are fast, some slow. There, ask how hot it must be for enough very fast particles to climb the wall between nuclei."
+    },
+    "to": {
+     "zh": "温度说的是粒子的平均动能。那里看一盒粒子怎样撞墙，把平均动能变成压强。",
+     "en": "Temperature tracks the average kinetic energy of particles. There, watch particles hit a box’s walls and turn that energy into pressure."
+    }
+   }
+  },
+  {
+   "edge": "boltzmann-factor:kinetic-theory",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "能量高的分子总是少数。那里看一盒粒子怎样撞墙，把它们的平均能量变成压强。",
+     "en": "High-energy molecules are always in the minority. There, watch a box of particles hit the walls and turn their average energy into pressure."
+    },
+    "to": {
+     "zh": "盒里的粒子有快有慢，各占多少？那里直接数：能量每多一份，机会就乘上同一个比例。",
+     "en": "How many particles are fast, and how many slow? There, count directly. Each extra unit of energy multiplies the chance by the same ratio."
+    }
+   }
+  },
+  {
+   "edge": "first-law-thermodynamics:carnot-cycle",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "把膨胀和压缩接成一圈，能有多少热变成功？那里给出一个谁也超不过的上限。",
+     "en": "Join expansion and compression into one loop. How much heat can become work? There, you meet a limit that no engine can beat."
+    },
+    "to": {
+     "zh": "一圈里的每一段都要对账。那里单看一次膨胀：温度不变时，吸的热全变成功。",
+     "en": "Every stage of the loop must balance. There, look at one expansion alone. At constant temperature, all the heat taken in becomes work."
+    }
+   }
+  },
+  {
+   "edge": "carnot-cycle:cop-carnot-limit",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "把热机倒过来转，就能搬热。那里看一份电最多能搬来几份热。",
+     "en": "Run a heat engine backwards, and it moves heat. There, see how much heat one unit of electricity can move at most."
+    },
+    "to": {
+     "zh": "搬热的上限是从哪来的？那里看正着转的热机：冷热差得越大，能变成功的就越多。",
+     "en": "Where does the limit on moving heat come from? There, look at a heat engine running forwards. A bigger hot-cold gap turns more heat to work."
+    }
+   }
+  },
+  {
+   "edge": "doppler-effect:cosmic-expansion",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "星系也在远去，却没有谁站在中心。那里换一个星系当起点，看越远的是不是还退得越快。",
+     "en": "Galaxies are moving away, yet no one stands at the centre. There, pick a different galaxy as the start. Do farther ones still recede faster?"
+    },
+    "to": {
+     "zh": "声源离开你，音调会变低。那里看只有沿连线的速度才算数，正侧面时音调不变。",
+     "en": "A receding sound source drops in pitch. There, see that only speed along the line between you counts. Directly to the side, pitch stays put."
+    }
+   }
+  },
+  {
+   "edge": "doppler-effect:data-assimilation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "天气雷达用它量雨滴朝雷达跑多快。那里看这些零散的数怎样拼成“此刻的天气”。",
+     "en": "Weather radar uses it to measure how fast raindrops move toward it. There, see how scattered numbers form “the weather right now.”"
+    },
+    "to": {
+     "zh": "雷达为什么只量得到朝它跑的那一份速度？那里拖动夹角，正侧面时频率一点不变。",
+     "en": "Why can radar only measure the speed toward it? There, drag the angle. Directly to the side, the frequency does not change at all."
+    }
+   }
+  },
+  {
+   "edge": "standing-wave:open-closed-pipe",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "管子一头堵住，波要多跑一倍的路，音就低约一个八度。那里比单簧管和长笛。",
+     "en": "Close one end of a pipe, and the wave must travel twice as far, so the note drops about an octave. There, compare a clarinet with a flute."
+    },
+    "to": {
+     "zh": "管里的波来回叠加，会停在原地起伏。那里先看绳子：哪些点不动，哪些点摆得最大。",
+     "en": "Pipe waves bounce and overlap, so the pattern stays put, rising and falling. There, look at a rope: which points stay still or swing most?"
+    }
+   }
+  },
+  {
+   "edge": "standing-wave:harmonics-and-timbre",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "一根弦能整根振，也能分两半、三段振。那里把它们一个个加起来，听音色怎样变。",
+     "en": "A string can vibrate as a whole, or in two halves, or in three parts. There, add them one by one and listen to how the timbre changes."
+    },
+    "to": {
+     "zh": "为什么只能分成整数段？那里看绳上不动的点：相邻两个总隔着半个波长。",
+     "en": "Why only whole-number parts? There, look at the still points on the rope. Each pair of neighbours is always half a wavelength apart."
+    }
+   }
+  },
+  {
+   "edge": "interference:diffraction-limit-rayleigh",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "一个口子里的波也会互相抵消，所以像总有一点糊。那里算出眼睛和望远镜能看多细。",
+     "en": "Waves from one opening also cancel, so images always look a bit blurred. There, work out how fine a detail the eye and telescopes can see."
+    },
+    "to": {
+     "zh": "光为什么会互相抵消？那里拖动一个点，路程差半个波长，两列波就完全抵消。",
+     "en": "How can light cancel itself out? There, drag a point. When the path difference is half a wavelength, the two waves cancel completely."
+    }
+   }
+  },
+  {
+   "edge": "interference:double-slit",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每次只发一颗粒子，也有加强和抵消。那里发几千颗，看条纹慢慢显出来。",
+     "en": "Even when particles go one at a time, there is still reinforcement and cancellation. There, fire thousands and watch the stripes appear."
+    },
+    "to": {
+     "zh": "条纹为什么有明有暗？那里拖动一个点，看两列波的路程差怎样决定强弱。",
+     "en": "Why are stripes bright in some places and dark in others? There, drag a point and see how the path difference sets each strength."
+    }
+   }
+  },
+  {
+   "edge": "interference:active-noise-cancellation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "耳机也用这一招：放出反着来的声音，让耳边的起伏几乎变成零。",
+     "en": "Headphones use the same trick: they play a sound that runs exactly against the first, so the ups and downs at your ear almost vanish."
+    },
+    "to": {
+     "zh": "两个声音怎么会变安静？那里看水面：两列波一个涨一个落，那一点就不动。",
+     "en": "How can two sounds become quiet? There, look at a water surface. When one wave rises as the other falls, that spot stays still."
+    }
+   }
+  },
+  {
+   "edge": "interference:frozen-bubble",
+   "show": "used",
+   "at": {
+    "to": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "泡泡的彩色也是这样来的：膜的前后两面都反光，有的颜色加强，有的抵消。",
+     "en": "Bubble colours come from the same thing: both faces of the film reflect light, so some colours get stronger and others cancel out."
+    },
+    "to": {
+     "zh": "颜色为什么随膜的厚度变？那里拖动一个点，看多走半个波长怎样让两列波抵消。",
+     "en": "Why does the colour change with the thickness of the film? There, drag a point and see how an extra half wavelength makes two waves cancel."
+    }
+   }
+  },
+  {
+   "edge": "transformer-ac-dc:boost",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "另一种升压办法",
+     "en": "shows another way to boost voltage"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这里直流电升不了压。那里有办法：开关一通一断，线圈先存能，再把电流推向更高的电压。",
+     "en": "Direct current cannot be stepped up here. There, a switching coil stores energy first, then pushes the current to a higher voltage."
+    },
+    "to": {
+     "zh": "交流电升压更省事：两组线圈绕在一块铁芯上，匝数多几倍，电压就高几倍。",
+     "en": "Stepping up AC is simpler. Two coils wrap around one iron core. With several times more turns, the voltage is several times higher."
+    }
+   }
+  },
+  {
+   "edge": "boost:module-system-losses",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "遮住一块电池，功率就有两个山峰。那里的跟踪器用这类电路调电压，还会停错山头。",
+     "en": "Shade one cell, and the power curve gets two peaks. There, trackers use such circuits to adjust voltage, and can stop on the wrong one."
+    },
+    "to": {
+     "zh": "电压怎么能越调越高？那里线圈先存能，再和电源一起推：升的是电压，不是能量。",
+     "en": "How can voltage be raised higher and higher? There, the coil stores energy, then pushes with the supply. What rises is voltage, not energy."
+    }
+   }
+  },
+  {
+   "edge": "buck:module-system-losses",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "太阳能板也用它：改变开关接通的时间，板子的电压跟着变，好找到功率最大处。",
+     "en": "Solar panels use it too: change how long the switch stays on, and the panel’s voltage follows, so the system can find maximum power."
+    },
+    "to": {
+     "zh": "跟踪器怎样把电压往下调？那里看开关断开以后，线圈怎样让电流继续走。",
+     "en": "How does the tracker step the voltage down? There, see how the coil keeps the current flowing after the switch opens."
+    }
+   }
+  },
+  {
+   "edge": "pn-junction:switch-diode",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "理想的二极管只让电流走一个方向。那里把它反过来接，看电流从 5 毫安变成 0。",
+     "en": "An ideal diode lets current flow one way only. There, connect it the other way round and watch the current drop from 5 milliamps to 0."
+    },
+    "to": {
+     "zh": "二极管凭什么只让一边通？那里看两种硅贴在一起，交界处自己长出一道电压墙。",
+     "en": "How can a diode pass current one way only? There, see two kinds of silicon joined, so a voltage barrier forms at the junction on its own."
+    }
+   }
+  },
+  {
+   "edge": "capacitor:capacitive-touch-interpolation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "手指靠近屏幕，电容会小一点点。那里看手机怎样用几个格子的数，算出手指在哪。",
+     "en": "A finger near the screen makes the capacitance a little smaller. There, see how a phone uses readings from a few cells to find the finger."
+    },
+    "to": {
+     "zh": "屏幕里量的就是电容。那里给它一次次送进电荷，看电压怎样一级级升高。",
+     "en": "The screen measures capacitance. There, push in charge again and again and watch the voltage climb step by step."
+    }
+   }
+  },
+  {
+   "edge": "capacitor:arterial-stiffness-windkessel",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "大动脉也会先存一份，再慢慢放。所以心脏歇着的时候，血还在往前流。",
+     "en": "The main arteries also store a share first, then release it slowly. So even while the heart rests, blood keeps flowing forward."
+    },
+    "to": {
+     "zh": "电路里也有这样的蓄水池。那里停止送电，看电压为什么不会马上掉下去。",
+     "en": "Circuits have a reservoir like this too. There, stop supplying power and see why the voltage does not drop straight away."
+    }
+   }
+  },
+  {
+   "edge": "capacitor:maxwell-equations-integral",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电容充电时，极板之间没有电荷穿过。那里用它说明，变化的电场也能绕出磁场。",
+     "en": "When a capacitor charges, no charge crosses between the plates. There, this shows a changing electric field can also make a magnetic field."
+    },
+    "to": {
+     "zh": "极板间的电压怎样变？那里给电容一次次送电，看它一级级升高。",
+     "en": "How does the voltage between the plates change? There, feed the capacitor power again and again and watch it climb step by step."
+    }
+   }
+  },
+  {
+   "edge": "electromagnetic-induction:inductor",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "线圈自己的电流一变，也会感应出电压。那里撤掉电压，看电流为什么不立刻停。",
+     "en": "When a coil’s own current changes, it also induces a voltage. There, remove the voltage and see why the current does not stop at once."
+    },
+    "to": {
+     "zh": "电感凭什么拖住电流？那里磁铁来回穿过线圈，磁场变得越快，电压越大。",
+     "en": "What lets an inductor hold back current? There, move a magnet through a coil. The faster the field changes, the bigger the voltage."
+    }
+   }
+  },
+  {
+   "edge": "electromagnetic-induction:transformer-ac-dc",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "磁场一变，旁边的线圈就有电压。那里在铁芯上绕两组线圈，看电压怎样随匝数变。",
+     "en": "When a magnetic field changes, a nearby coil gets a voltage. There, wind two coils on an iron core and see how voltage follows the turns."
+    },
+    "to": {
+     "zh": "直流电为什么过不去？那里磁铁来回穿过线圈：磁场不变的一瞬，电压正好是零。",
+     "en": "Why can’t direct current get through? There, move a magnet through a coil. When the field is steady for an instant, the voltage is zero."
+    }
+   }
+  },
+  {
+   "edge": "inductor:moment-of-inertia",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都不肯突然变",
+     "en": "resists sudden changes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "电流不肯突然变，像重轮子不肯突然转或停。那里看重量离轴远一倍，为什么难转四倍。",
+     "en": "Current resists sudden change, as a heavy wheel does. See there why weight twice as far from the axle is four times harder to turn."
+    },
+    "to": {
+     "zh": "电路里也有这样的“惯性”。那里给电感加几下电压，再撤掉，电流照样流。",
+     "en": "Circuits have this kind of “inertia” too. There, give the inductor a few jolts of voltage, then cut it off. The current still flows."
+    }
+   }
+  },
+  {
+   "edge": "power:high-voltage-line-loss",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同样多的电，电压加倍，电流减半，线上烧掉的只剩四分之一。那里拖动电压看线损。",
+     "en": "Same power at double the voltage: half the current, and line losses fall to a quarter. There, drag the voltage and watch the loss."
+    },
+    "to": {
+     "zh": "电压高了，电流为什么会变小？那里固定 12 瓦，把电压从 6 伏拉到 24 伏看看。",
+     "en": "Why does the current shrink as voltage rises? There, fix the power at 12 watts, drag the voltage from 6 volts to 24 volts, and see."
+    }
+   }
+  },
+  {
+   "edge": "power:solar-cell-iv-curve",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电压最高时没电流，电流最大时没电压，两头都不出力。那里找中间最好的一点。",
+     "en": "Maximum voltage gives no current, and maximum current gives no voltage, so both ends deliver nothing. There, find the best point in between."
+    },
+    "to": {
+     "zh": "功率是电压乘电流。那里固定 12 瓦，看一个变大时，另一个怎样变小。",
+     "en": "Power is voltage times current. There, fix the power at 12 watts and watch how one falls as the other rises."
+    }
+   }
+  },
+  {
+   "edge": "magnetic-force:motor-torque-speed-curve",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电动机就靠这个力转。那里看它为什么一起步劲就最大，转快了反而变小。",
+     "en": "A motor turns because of this force. There, see why its turning force is greatest at the start and falls as it speeds up."
+    },
+    "to": {
+     "zh": "推着转子的力从哪来？那里先看一个带电粒子飞过磁场，被推得拐弯打圈。",
+     "en": "What pushes the rotor? There, first watch a charged particle fly through a magnetic field and get pushed round in a circle."
+    }
+   }
+  },
+  {
+   "edge": "magnetic-force:magnetic-confinement-drift",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "转圈就能关住粒子吗？那里把磁场弯成环，粒子却慢慢漂出去，得把磁力线拧起来。",
+     "en": "Can circling trap particles? There, bend the field into a ring, yet the particles slowly drift out. The field lines must be twisted too."
+    },
+    "to": {
+     "zh": "粒子为什么绕着磁力线转？那里把磁场调强一倍，圆就缩成一半。",
+     "en": "Why do particles circle around the field lines? There, double the strength of the field and watch the circle shrink to half its size."
+    }
+   }
+  },
+  {
+   "edge": "magnetic-confinement-drift:magnetosphere-mirror",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "地球的磁场也关着粒子：越靠近磁极磁场越密，粒子走着走着就被弹回去。",
+     "en": "Earth’s magnetic field also traps particles. The closer to the poles, the stronger the field, so particles are bounced back as they travel."
+    },
+    "to": {
+     "zh": "人也想用磁场关住粒子。那里把磁场弯成一个环，粒子却慢慢漂到了墙上。",
+     "en": "People also want to trap particles with a magnetic field. There, bend the field into a ring, yet the particles slowly drift onto the wall."
+    }
+   }
+  },
+  {
+   "edge": "radiation-accelerating-charge:rayleigh-inverse-fourth-power",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "阳光推着空气里的电子来回晃，每个电子都像小天线。蓝光晃得更急，发得更强。",
+     "en": "Sunlight sets air’s electrons swaying. Each acts like a tiny antenna. Blue light makes them sway faster and radiate more strongly."
+    },
+    "to": {
+     "zh": "晃动的电子为什么会发光？那里把电荷猛地挪一下，场线上的折痕就以光速跑出去。",
+     "en": "Why does a swinging electron give off light? There, jerk a charge sideways, and a kink in the field lines speeds outward at light speed."
+    }
+   }
+  },
+  {
+   "edge": "rayleigh-inverse-fourth-power:optical-fibre-loss-1550",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "玻璃里的蓝天",
+     "en": "links glass loss to the blue sky"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "玻璃丝里也有同样的散射：波长越长，漏得越少。所以长途光纤用 1550 纳米的光。",
+     "en": "Glass fibres scatter light in the same way: longer wavelengths leak less. That is why long-distance fibre uses light at 1550 nanometres."
+    },
+    "to": {
+     "zh": "让光纤变暗的散射，也让天空变蓝。那里蓝光的散射约是红光的 6 倍。",
+     "en": "The scattering that dims optical fibres also makes the sky blue. There, blue light is scattered about six times more than red light."
+    }
+   }
+  },
+  {
+   "edge": "skylight-is-scattered-sunlight:atmospheric-windows",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "可见光这扇窗",
+     "en": "shows which light air lets through"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "空气只拐走一部分可见光。那里看别的波：有的能穿过，有的被空气完全挡住。",
+     "en": "Air only scatters part of the visible light. There, look at other waves: some pass through, and some are fully blocked by air."
+    },
+    "to": {
+     "zh": "可见光这扇窗也不全透明。那里数一数：蓝光约 20% 半路被拐走，红光只有约 5%。",
+     "en": "Even the visible-light window is not fully clear. There, count: about 20% of blue light is scattered on the way, but only about 5% of red."
+    }
+   }
+  },
+  {
+   "edge": "atmospheric-windows:greenhouse-one-layer",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "阳光进得来，地面的红外却大多出不去。那里加一层只挡红外的空气，看地面热多少。",
+     "en": "Sunlight gets in, but most ground infrared cannot get out. There, add a layer that blocks only infrared and see how warm the ground gets."
+    },
+    "to": {
+     "zh": "空气挡住红外，却放可见光进来。那里把整条频谱摆开，看空气只开了哪两扇大窗。",
+     "en": "Air blocks infrared but lets visible light in. There, lay out the whole spectrum and see which two big windows the air leaves open."
+    }
+   }
+  },
+  {
+   "edge": "why-the-sky-is-not-violet:chromaticity-diagram-colour-space",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "这张色度图从哪来？那里把所有颜色画在一起，单一波长的光排成马蹄形的弧线。",
+     "en": "Where does this chromaticity diagram come from? There, all colours are drawn together. Pure single-wavelength light forms a horseshoe curve."
+    },
+    "to": {
+     "zh": "天空在这张图的哪里？那里算出来：朝着 476 纳米的蓝，又掺了很多白。",
+     "en": "Where is the sky on this diagram? There, work it out. The sky sits toward the 476 nanometre blue, with a lot of white mixed in."
+    }
+   }
+  },
+  {
+   "edge": "sunset-red-air-mass:capacity-factor-insolation",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "决定阳光剩多少",
+     "en": "sets how much sunlight is left"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "太阳越低，阳光穿过的空气越厚。那里把早晚都算上，看一块太阳能板一年能发多少电。",
+     "en": "The lower the sun, the thicker the air its light passes through. There, include morning and evening and see a solar panel’s yearly output."
+    },
+    "to": {
+     "zh": "早晚的阳光为什么弱？那里数一数：太阳贴着地平线时，光走的路是头顶的 38 倍。",
+     "en": "Why is sunlight weak at dawn and dusk? There, count: on the horizon, light travels 38 times the distance it does overhead."
+    }
+   }
+  },
+  {
+   "edge": "poynting-inverse-square-pressure:mars-sky-dust",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "火星阳光更弱",
+     "en": "shows how weak sunlight is on Mars"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "火星收到的阳光比地球弱得多，天也不同：白天黄褐，日落时太阳附近发蓝。",
+     "en": "Mars gets much weaker sunlight than Earth, and its sky looks different: yellowish-brown by day, and bluish near the sun at sunset."
+    },
+    "to": {
+     "zh": "火星收到的阳光只有地球的 43%。那里拖动离太阳的距离，看阳光怎样变弱。",
+     "en": "Mars gets only 43% of Earth’s sunlight. There, drag its distance from the sun and see how the sunlight weakens."
+    }
+   }
+  },
+  {
+   "edge": "mie-scattering-white-clouds:casein-micelle",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "牛奶也是白的，因为里面漂着小球。那里看这些小球靠什么互相推开。",
+     "en": "Milk is white too, because tiny balls float in it. There, see what makes these balls push each other apart."
+    },
+    "to": {
+     "zh": "小球为什么让牛奶变白？那里把水滴从很小拖到很大，看散出的光从蓝变白。",
+     "en": "Why do tiny balls make milk white? There, drag a droplet from very small to very large and watch scattered light turn from blue to white."
+    }
+   }
+  },
+  {
+   "edge": "poynting-inverse-square-pressure:quantum-entangled-state",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "光的强弱按夹角变，换成单个光子就是通过的机会。那里用一对光子，结果出人意料。",
+     "en": "For a single photon, light’s strength becomes the chance of getting through. There, a pair of photons gives a surprising result."
+    },
+    "to": {
+     "zh": "光子通过偏振片的机会从哪来？那里转动偏振片，两片垂直时一点光都不过。",
+     "en": "Where does a photon’s chance of passing a polariser come from? There, turn the polariser. Two sheets at right angles let no light through."
+    }
+   }
+  },
+  {
+   "edge": "confounding-causal-diagram:hidden-variables-instruction-sets",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "是否有共同原因",
+     "en": "asks whether there is a common cause"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两边总一致，是不是早就约好了？那里把“共同原因”这种解释，用在一对光子上。",
+     "en": "The two sides always agree. Were they agreed in advance? There, apply the idea of a “common cause” to a pair of photons."
+    },
+    "to": {
+     "zh": "“纸条”就是一种共同原因。那里画出两样东西一起变的四种来源，冰淇淋和溺水就是一种。",
+     "en": "The “notes” are one kind of common cause. There, see four ways two things change together, like ice cream sales and drowning."
+    }
+   }
+  },
+  {
+   "edge": "hypothesis-testing:bell-test-loopholes",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "算运气的可能",
+     "en": "works out how likely luck is"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "真有人这样查过量子世界：245 轮赢了 196 轮。那里看还有哪些办法能作弊。",
+     "en": "Someone really did check the quantum world this way, and won 196 of 245 rounds. There, see what other ways there might be to cheat the test."
+    },
+    "to": {
+     "zh": "赢那么多局，会不会只是运气？那里用抛硬币教你算：碰巧这么好的可能有多小。",
+     "en": "Could winning that many rounds be just luck? There, coin tosses show how small the chance is of such a lucky run."
+    }
+   }
+  },
+  {
+   "edge": "auxiliary-hypotheses-duhem:entanglement-interpretations",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不知错在哪一条",
+     "en": "leaves open which assumption failed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "那里也是几条假设一起错：实验超过了 75%，却没说该放手的是哪一条。",
+     "en": "There too, several assumptions fail as a set. The experiment beat 75%, yet it did not say which one to give up."
+    },
+    "to": {
+     "zh": "结果不对，只知道整套里有错。那里用海王星和水星讲：同一招，一次成了，一次败了。",
+     "en": "A wrong result only shows something in the set is off. There, Neptune and Mercury show one trick that worked once and failed once."
+    }
+   }
+  },
+  {
+   "edge": "entanglement-interpretations:deutsch-time-loop",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "平行世界解悖论",
+     "en": "uses parallel worlds to solve the paradox"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "有一种解释说，每种结果都在某个世界里发生。那里拿它解祖父悖论，看代价是什么。",
+     "en": "One interpretation says every outcome happens in some world. There, use it to solve the grandfather paradox and see what it costs."
+    },
+    "to": {
+     "zh": "很多世界只是一种解释。那里把推理拆成三块，实验说至少有一块要放手。",
+     "en": "Many worlds is just one interpretation. There, split the reasoning into three parts. The experiment says at least one part has to go."
+    }
+   }
+  },
+  {
+   "edge": "entanglement-chsh:entanglement-uses",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "赢得比 75% 多，旁人就很难偷到答案。那里用它发密钥，也讲怎样搬走一个状态。",
+     "en": "Winning over 75% makes it hard for outsiders to steal the answer. There, use it to share a secret key, and see how to move a state."
+    },
+    "to": {
+     "zh": "怎么知道没人偷听？抽几局玩这个游戏。那里能亲手玩：约好的最多赢 75%。",
+     "en": "How do you know no one is eavesdropping? Play a few rounds. There, play it yourself: strategies agreed in advance win at most 75%."
+    }
+   }
+  },
+  {
+   "edge": "entanglement-uses:lattices-lwe-ml-kem",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两种防偷听办法",
+     "en": "contrasts two ways to stop eavesdropping"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "防量子计算机，还可以换一套数学题。那里往方程里掺一点噪声，就很难解了。",
+     "en": "To beat quantum computers, switch to other maths problems. There, add a little noise and the equations become very hard to solve."
+    },
+    "to": {
+     "zh": "这把锁靠数学题难。另一种靠物理：有人偷听，一对光子的结果就会对不上。",
+     "en": "This lock relies on hard maths. The other relies on physics: if someone eavesdrops, the results of a pair of photons stop matching."
+    }
+   }
+  },
+  {
+   "edge": "entanglement-frontier:quantum-frontier-2026",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "量子技术走到哪",
+     "en": "shows how far quantum tech has come"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "量子计算机走到哪了？那里数一数：离破解密码，量子比特还差一百到一千倍。",
+     "en": "How far has the quantum computer got? There, count: to break codes, it still falls short by 100 to 1,000 times in qubits."
+    },
+    "to": {
+     "zh": "机器之外，还要把纠缠送到远处。那里讲它在城市的光纤里走了多远。",
+     "en": "Beyond the machine, entanglement must also be sent far away. There, see how far it has travelled through city optical fibres."
+    }
+   }
+  },
+  {
+   "edge": "lawson-triple-product:hydrostatic-equilibrium-star",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "产热跟上漏热",
+     "en": "keeps heat made in step with heat lost"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "恒星也要让产热跟上漏热，它还会自己调。那里把它突然加热一成，看它怎样恢复。",
+     "en": "A star must also keep heat made in step with heat lost, and it adjusts itself. There, heat it suddenly by 10% and see how it recovers."
+    },
+    "to": {
+     "zh": "地上没有这么大的重量来压住火。那里算一团热气要多密、多热、撑多久，才烧得下去。",
+     "en": "On Earth nothing is heavy enough to hold such a fire in. There, work out how dense, how hot and how long hot gas must last to keep burning."
+    }
+   }
+  },
+  {
+   "edge": "tokamak-scaling-hts:mri-spin-k-space",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "都靠强磁场",
+     "en": "both rely on strong magnetic fields"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "医院的核磁机也靠强磁场，有 1.5 或 3 特斯拉。那里看它怎样让氢核一起转。",
+     "en": "MRI scanners also rely on strong magnetic fields, 1.5 or 3 tesla. See there how they make hydrogen nuclei turn in step."
+    },
+    "to": {
+     "zh": "磁场更强还能干什么？聚变里，磁场翻倍，同样大的机器功率密度变成 16 倍。",
+     "en": "What else can a stronger field do? In fusion, double the field, and a machine of the same size gets 16 times the power density."
+    }
+   }
+  },
+  {
+   "edge": "inertial-confinement:core-collapse-supernova",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "向内猛压再炸开",
+     "en": "squeezes inward, then blows apart"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "恒星塌缩也是往里压再弹回来，只是大得多。那里一个铁核不到一秒就塌完。",
+     "en": "A collapsing star also squeezes inward and then bounces back, only on a much bigger scale. There, an iron core collapses in under a second."
+    },
+    "to": {
+     "zh": "人也会从四面往里压：用激光把一颗小燃料球压紧上千倍，抢在飞散前烧。",
+     "en": "People also squeeze from all sides: lasers squeeze a tiny fuel ball more than a thousand times, and burn it before it flies apart."
+    }
+   }
+  },
+  {
+   "edge": "fusion-engineering-tritium-neutrons:neutron-moderation-cross-section",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "快中子的两种用法",
+     "en": "shows two uses of fast neutrons"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "裂变堆要让中子慢下来，铀才抓得住。那里数一数，中子撞氢、撞碳各要多少次。",
+     "en": "A fission reactor must slow neutrons so uranium can catch them. There, count how many collisions it takes with hydrogen, and with carbon."
+    },
+    "to": {
+     "zh": "聚变的中子更快，磁场也管不住。那里看它怎样撞坏钢材，又怎样用来造燃料。",
+     "en": "Fusion neutrons are faster, and magnets cannot hold them. There, see how they damage steel, and how they are used to make fuel."
+    }
+   }
+  },
+  {
+   "edge": "radioactive-decay-half-life:fusion-engineering-tritium-neutrons",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "燃料会自己变少",
+     "en": "shows fuel shrinks on its own"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "聚变的燃料氚会自己衰变，自然界几乎没有。那里算一座电站怎样边烧边造。",
+     "en": "Fusion fuel tritium decays on its own, and almost none exists in nature. There, work out how a plant can burn and breed fuel at once."
+    },
+    "to": {
+     "zh": "存着的氚会自己变少。那里看一大群原子核，怎样每过一段固定时间就少一半。",
+     "en": "Stored tritium shrinks on its own. There, look at a large group of nuclei and see how half of them are gone after each fixed period."
+    }
+   }
+  },
+  {
+   "edge": "fusion-frontier-2026:fission-frontier",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "两种核能的前沿",
+     "en": "compares two kinds of nuclear power"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "裂变早已能发电，难的是造价和工期。那里拖动工期，看一度电会贵多少。",
+     "en": "Fission has long made electricity. The hard part is cost and build time. There, drag the build time and see how much more each kWh costs."
+    },
+    "to": {
+     "zh": "另一种核能还没走到算电价这一步。那里看历年的纪录离点火还差多远。",
+     "en": "The other kind of nuclear power is not yet at the stage of pricing electricity. There, see how far past records fall short of ignition."
+    }
+   }
+  },
+  {
+   "edge": "binding-energy-fusion-yield:stellar-nucleosynthesis",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "恒星就顺着这条曲线往上造元素。那里看你身上的氧、钙、铁各从哪来。",
+     "en": "Stars build heavier elements along this curve. There, see where the oxygen, calcium and iron in your body each came from."
+    },
+    "to": {
+     "zh": "轻的核合起来为什么放能？那里的曲线画出每种原子核抱得多紧，铁和镍附近最高。",
+     "en": "Why do light nuclei release energy when they join? There, the curve shows how tightly each nucleus is bound. It peaks near iron and nickel."
+    }
+   }
+  },
+  {
+   "edge": "relativity:binding-energy-fusion-yield",
+   "show": "first",
+   "at": {
+    "from": "step5"
+   },
+   "say": {
+    "from": {
+     "zh": "质量本身就是一份能量。那里看原子核合并后轻了一点点，少掉的去了哪里。",
+     "en": "Mass itself is a form of energy. There, see how a nucleus gets slightly lighter after fusing. Where did the lost mass go?"
+    },
+    "to": {
+     "zh": "少掉的质量怎么会变成能量？那里讲：一个不动的电子，本身也带着一份能量。",
+     "en": "How can lost mass turn into energy? There, the idea is that even an electron at rest carries energy."
+    }
+   }
+  },
+  {
+   "edge": "binding-energy-fusion-yield:fission-chain-reaction-k",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "重核裂开也放能：两块碎片轻了约千分之一。那里看一次裂变怎样引出下一次。",
+     "en": "A heavy nucleus also releases energy when split: its fragments are about a thousandth lighter. There, see how one fission sets off the next."
+    },
+    "to": {
+     "zh": "裂开为什么放能？那里的曲线在铁镍附近最高，重核分裂、轻核合并都往上走。",
+     "en": "Why does splitting release energy? There, the curve peaks near iron and nickel. Splitting heavy and joining light both climb toward it."
+    }
+   }
+  },
+  {
+   "edge": "planning-fallacy:fusion-thirty-years",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "日期为何总推迟",
+     "en": "explains why dates keep slipping"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "聚变总说还要三十年，是估错了吗？那里把当年的五套计划和真正拨的钱放在一起。",
+     "en": "Fusion is always said to be thirty years away. Did people just misjudge? There, put five old plans next to the money actually granted."
+    },
+    "to": {
+     "zh": "日期往后推，写论文也这样：学生自己认为最准的估计是 33.9 天，实际用了 55.5 天。",
+     "en": "Deadlines slip, and writing a paper is no different. Students’ own best estimate was 33.9 days, but the work actually took 55.5 days."
+    }
+   }
+  },
+  {
+   "edge": "equivalence-principle:gravitational-time-dilation",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "引力不只弯光，还让低处的钟变慢。那里把钟挪近黑洞，看它慢多少。",
+     "en": "Gravity bends light, and it slows clocks that sit lower down. There, move a clock close to a black hole and see how much slower it runs."
+    },
+    "to": {
+     "zh": "引力为什么能管到光和钟？从一间火箭推着的房间想起，光在里面也会弯。",
+     "en": "Why does gravity affect light and clocks? Think of a room being pushed by a rocket. Inside it, light bends too."
+    }
+   }
+  },
+  {
+   "edge": "equivalence-principle:accelerometer-proof-mass",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "手机里的小房间",
+     "en": "shows the room inside a phone"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "手机里就有一间这样的房间：一小块硅挂在弹簧上，一松手，读数就变成零。",
+     "en": "Your phone has a room like this: a tiny piece of silicon hangs on a spring. Let go, and the reading drops to zero."
+    },
+    "to": {
+     "zh": "手机不动时，读数和被火箭推着一样。那里讲为什么关在屋里分不出这两种情形。",
+     "en": "A still phone reads the same as one pushed by a rocket. There, see why you cannot tell these two cases apart from inside a room."
+    }
+   }
+  },
+  {
+   "edge": "relativity:free-fall-longest-own-time",
+   "show": "first",
+   "at": {
+    "from": "step0"
+   },
+   "say": {
+    "from": {
+     "zh": "走得快，钟就慢。那里再加上“高处钟快”，两样一折中，抛出的球就走成抛物线。",
+     "en": "Moving fast makes a clock slow. There, add “high places make clocks run faster”, and both shape a thrown ball’s path into a parabola."
+    },
+    "to": {
+     "zh": "球飞得快，它的钟为什么会慢？那里用两面镜子和一束光，把慢多少算给你看。",
+     "en": "A ball flies fast, so why does its clock run slow? There, two mirrors and a beam of light show you how much slower it runs."
+    }
+   }
+  },
+  {
+   "edge": "einstein-field-equation:schwarzschild-radius",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "把太阳压到半径约 3 千米会怎样？那里拖动“压缩”，看逃走的速度追上光速。",
+     "en": "What if the Sun is squeezed to a radius of about 3 kilometres? There, drag “squeeze” and watch the escape speed reach light speed."
+    },
+    "to": {
+     "zh": "这个半径真正的来历是爱因斯坦方程。那里用一小团下落的灰尘，把它说成一句话。",
+     "en": "This radius really comes from Einstein’s equation. There, a small falling cloud of dust puts that equation into one sentence."
+    }
+   }
+  },
+  {
+   "edge": "einstein-field-equation:closed-timelike-curve",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "哥德尔给这个方程找到一个解：整个宇宙都在转，绕一圈能回到出发以前。",
+     "en": "Gödel found a solution to this equation: a whole universe spinning, where a loop takes you back to before you set out."
+    },
+    "to": {
+     "zh": "物质怎样让时空弯曲？那里用一小团下落的灰尘，把这条规则说成一句话。",
+     "en": "How does matter bend spacetime? There, a small falling cloud of dust states the rule in one sentence."
+    }
+   }
+  },
+  {
+   "edge": "tidal-force-differential:spacetime-curvature",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "拉力的差，到爱因斯坦那里就成了时空的弯曲。那里让四块石头在下落的房间里散开。",
+     "en": "For Einstein, the difference in pull is the curving of spacetime. There, let four stones spread apart in a falling room."
+    },
+    "to": {
+     "zh": "石头散开的样子，也正是潮汐。那里减掉地心受的那份拉力，看地球为什么两头鼓。",
+     "en": "Stones spreading apart look just like the tides. There, subtract the pull felt at Earth’s centre and see why Earth bulges at both ends."
+    }
+   }
+  },
+  {
+   "edge": "spherical-triangle-excess:spacetime-curvature",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "两块下落的石头也会越靠越近，像两个人都朝正北走。那里看这说明了什么。",
+     "en": "Two falling stones also move closer together, like two people both walking due north. There, see what this shows."
+    },
+    "to": {
+     "zh": "弯不弯，不出门也能量出来。那里在球面上画三角形，三个角加起来能到 270°。",
+     "en": "You can measure whether space bends without going outside. There, draw a triangle on a sphere, and its three angles add up to 270°."
+    }
+   }
+  },
+  {
+   "edge": "light-bending-two-halves:gravitational-lensing",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "星系比太阳重得多，能把后面的光弯成一圈。那里拖动质量，看环变多大。",
+     "en": "A galaxy is far heavier than the Sun, and it can bend light from behind into a ring. There, drag the mass and see how big the ring grows."
+    },
+    "to": {
+     "zh": "为什么按牛顿只算出一半？那里把两份拆开：一份来自时间，一份来自空间。",
+     "en": "Why does Newton’s maths give only half? There, split the two parts: one comes from time, the other from space."
+    }
+   }
+  },
+  {
+   "edge": "kepler-orbits:mercury-perihelion-43",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "椭圆本该停在原处，水星的却慢慢转。每世纪多出的 43 角秒，那里讲是怎么来的。",
+     "en": "An ellipse should stay put, but Mercury’s orbit slowly turns. There, see where the extra 43 arcseconds per century come from."
+    },
+    "to": {
+     "zh": "先看不会转的椭圆是什么样。那里点水星那一档，看最近点和最远点差多少。",
+     "en": "First, see what an ellipse that does not turn looks like. There, choose Mercury and see how far apart its closest and farthest points are."
+    }
+   }
+  },
+  {
+   "edge": "auxiliary-hypotheses-duhem:mercury-perihelion-43",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "水星的最后答案",
+     "en": "gives the final answer for Mercury"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "给水星找行星没找到，最后是怎么算对的？那里把 43 角秒的来历讲完。",
+     "en": "The hunt for a planet to explain Mercury failed, so how was the sum finally got right? There, get the full story of the 43 arcseconds."
+    },
+    "to": {
+     "zh": "为了这 43 角秒，人们找过一颗不存在的行星。那里让你亲手试三种解释。",
+     "en": "For these 43 arcseconds, people once searched for a planet that does not exist. There, you can test three explanations yourself."
+    }
+   }
+  },
+  {
+   "edge": "general-relativity-frontier:chronology-protection",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "等量子引力回答",
+     "en": "waits for quantum gravity to answer"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "引力和量子至今合不到一起。大自然会不会禁止时间机器，也要等合起来才知道。",
+     "en": "Gravity and quantum physics still do not fit together, so whether nature bans time machines must wait too."
+    },
+    "to": {
+     "zh": "霍金的猜想还没有证明，要等引力和量子合成一套理论。那里讲两者卡在哪里。",
+     "en": "Hawking’s conjecture is not yet proven and must wait for one theory joining gravity and quantum physics. There, see where the two get stuck."
+    }
+   }
+  },
+  {
+   "edge": "em-wave-equation:relativity",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "光速对谁都一样",
+     "en": "shows light speed is the same for all"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "光速从两个常数里算了出来。如果谁量都一样，会怎样？那里看两个人怎样记同一件事。",
+     "en": "Light speed comes from two constants. If everyone measures it the same, what follows? There, see how two people record the same event."
+    },
+    "to": {
+     "zh": "光速从哪来？那里只用电和磁的两个常数一算，正好是光速，原来光就是这种波。",
+     "en": "Where does light speed come from? There, a sum using just the constants of electricity and magnetism gives it: light is this kind of wave."
+    }
+   }
+  },
+  {
+   "edge": "angular-momentum-conservation:kepler-orbits",
+   "show": "used",
+   "at": {
+    "to": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "行星也这样：离太阳近，就跑得快。那里把一圈分成 12 段，看每段扫过的面积。",
+     "en": "Planets work the same way: close to the Sun, they move faster. There, split one orbit into 12 slices and see the area each slice sweeps out."
+    },
+    "to": {
+     "zh": "为什么靠近就变快？那里让人站在转台上把重物收近，看转速怎样涨上去。",
+     "en": "Why does getting closer make things faster? There, a person on a turntable pulls weights in, and you watch the spin speed climb."
+    }
+   }
+  },
+  {
+   "edge": "angular-momentum-conservation:eyewall-angular-momentum",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "空气也会收手",
+     "en": "shows air speeding up as it pulls in"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "台风也在“收手”：空气从几百千米外收到几十千米，那点旋转就成了狂风。",
+     "en": "Typhoons also “pull in”: air drawn from hundreds of kilometres away shrinks to tens, and that small spin becomes a violent wind."
+    },
+    "to": {
+     "zh": "空气收拢就变快，和滑冰收手一样。那里自己把重物拉近，看哪根柱子始终不变。",
+     "en": "Air that pulls in speeds up, like a skater pulling in their arms. There, pull the weights in yourself and see which bar holds steady."
+    }
+   }
+  },
+  {
+   "edge": "gyroscope-precession:bicycle-self-stability",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "自行车不倒，靠的是陀螺吗？那里推它一把，看前轮怎样自己往倒的那边拐。",
+     "en": "Does a bicycle stay upright because of a gyroscope? There, give it a push and watch the front wheel turn toward the side it is falling."
+    },
+    "to": {
+     "zh": "轮子转着，被一推会往旁边偏，不往下倒。那里分四步，看清这是为什么。",
+     "en": "A spinning wheel that is pushed swings sideways instead of falling over. There, go through four steps to see why."
+    }
+   }
+  },
+  {
+   "edge": "gyroscope-precession:mri-spin-k-space",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "氢核也在绕圈",
+     "en": "shows hydrogen nuclei also circle"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "氢核也像歪着的陀螺那样绕圈，磁场越强转得越快。核磁就是听它们转。",
+     "en": "Hydrogen nuclei circle like a tilted spinning top, and the stronger the field, the faster they turn. MRI is simply listening to them turn."
+    },
+    "to": {
+     "zh": "陀螺为什么绕圈而不倒？那里托住车轮的一头，一步步看推的力怎样变成往旁边偏。",
+     "en": "Why does a gyroscope circle instead of falling? There, hold up one end of the wheel and see how the push becomes a sideways swing."
+    }
+   }
+  },
+  {
+   "edge": "moment-of-inertia:grid-inertia-swing-equation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "电网没有仓库，突然缺电时先向沉重的转子借。那里看转子越难停，频率掉得越慢。",
+     "en": "The grid has no power store, so a sudden shortage borrows from heavy rotors first. There, the harder they are to stop, the slower the drop."
+    },
+    "to": {
+     "zh": "转子为什么能撑几秒？那里看：重量离轴远一倍，就难转也难停四倍。",
+     "en": "Why can a rotor keep going for seconds? There, see that twice the distance from the axle makes it four times harder to spin or stop."
+    }
+   }
+  },
+  {
+   "edge": "moment-of-inertia:bending-moment-section",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "名字像的两个量",
+     "en": "contrasts two quantities with similar names"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "桥梁里也有个“惯性矩”，同样按距离的平方算。那里看钢该堆在哪里才扛弯。",
+     "en": "Bridges also have a “second moment of area”, worked out from distance squared. There, see where steel should be placed to resist bending."
+    },
+    "to": {
+     "zh": "名字很像的是转动惯量，管的是难不难转。那里也是离得远一倍，就算四倍。",
+     "en": "A similar name is moment of inertia, which sets how hard something is to spin. There, again, twice the distance counts four times."
+    }
+   }
+  },
+  {
+   "edge": "core-collapse-supernova:rotation-frontier",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "留下会转的星",
+     "en": "explains the spinning stars left behind"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "炸剩的小星转得又快又稳，偶尔却会猛跳一下。那里猜它里面藏了什么。",
+     "en": "The small stars left after the blast spin fast and steady, but now and then they jump suddenly. There, guess what is hidden inside them."
+    },
+    "to": {
+     "zh": "这种星星是怎么来的？那里看一个地球大小的铁核，不到一秒塌成几十公里。",
+     "en": "How do these stars form? There, see an iron core the size of Earth collapse to tens of kilometres in under a second."
+    }
+   }
+  },
+  {
+   "edge": "decay-heat:core-collapse-supernova",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "靠衰变继续发热",
+     "en": "shows decay keeps heat going"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "恒星炸完以后也靠衰变发亮，一连好几个月。那里从它变暗的快慢，认出是什么在加热。",
+     "en": "After a supernova, the star also glows from decay for several months in a row. There, tell from how fast it dims what is doing the heating."
+    },
+    "to": {
+     "zh": "停下的反应堆也会这样自己发热。那里看停堆一天以后，热还剩多少。",
+     "en": "A shut-down reactor also keeps heating itself this way. There, see how much heat is left one day after shutdown."
+    }
+   }
+  },
+  {
+   "edge": "spent-fuel-waste:radiometric-dating-uranium-lead",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "慢衰变能当钟用",
+     "en": "shows slow decay can work as a clock"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "废料的慢是麻烦，岩石里的慢却能当钟。那里用铀和铅，算一块石头几岁。",
+     "en": "Slow decay is a headache in waste, but in rock the same slowness can work as a clock. There, use uranium and lead to find a stone’s age."
+    },
+    "to": {
+     "zh": "铀走得慢，是一只好钟。废料里的原子有快有慢，那里看哪一种在什么时候最“吵”。",
+     "en": "Uranium decays slowly, so it makes a good clock. Waste atoms decay at different speeds. There, see which kind is the “loudest”, and when."
+    }
+   }
+  },
+  {
+   "edge": "radioactive-decay-half-life:drug-half-life-plateau",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "药在身体里也有半衰期，原因却不同：是肝和肾在清除。那里看一剂接一剂会积到多高。",
+     "en": "Drugs also have a half-life in the body, but the liver and kidneys clear them. There, see how high the level climbs with dose after dose."
+    },
+    "to": {
+     "zh": "原子核没有谁来清除，也按半衰期减少。那里看一个个原子随机地变，总数却很准。",
+     "en": "Nothing clears nuclei away, yet they shrink on a half-life schedule. There, watch single atoms change at random, but the total is steady."
+    }
+   }
+  },
+  {
+   "edge": "radioactive-decay-half-life:radiocarbon-exchange-clock",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "活着时碳 14 一边衰变一边补，死后只减不增。那里用它量一块木头死了多久。",
+     "en": "While alive, carbon-14 is replaced as it decays, but after death it only falls. There, use it to measure how long ago wood stopped living."
+    },
+    "to": {
+     "zh": "这只表走得稳，因为一大群原子总是按时减半。那里看它们怎样一批批变少。",
+     "en": "This clock runs steadily because a large group of atoms always halves on schedule. There, watch how they fall away batch by batch."
+    }
+   }
+  },
+  {
+   "edge": "epidemic-r0:fission-chain-reaction-k",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "中子也会“传染”：一个引出几个，决定链是灭是涨。反应堆要让这个数正好是 1。",
+     "en": "Neutrons can also “spread”: each sets off several more, deciding whether the chain dies or grows. A reactor needs this number at exactly 1."
+    },
+    "to": {
+     "zh": "这个 k 和一个病人传给几个人，是同一种数。那里加强干预，看生病的高峰怎样变低。",
+     "en": "This k is the same kind of number as how many people one patient infects. There, step up interventions and see the outbreak peak fall."
+    }
+   }
+  },
+  {
+   "edge": "feedback:delayed-neutrons-reactor-control",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "反应堆也靠调节站住，可中子一代只有万分之一秒。那里看是什么给人留出了时间。",
+     "en": "A reactor stays steady through control, but one neutron generation lasts only a ten-thousandth of a second. There, see what gives time."
+    },
+    "to": {
+     "zh": "调节要跟得上变化。那里让一辆双轮车往哪边倒就往哪边开，看它能不能站住。",
+     "en": "Control must keep up with change. There, drive a two-wheeled vehicle toward whichever side it tips, and see if it stays upright."
+    }
+   }
+  },
+  {
+   "edge": "negative-temperature-coefficient:thermal-runaway",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "电池正好相反：越热，反应越快，热就越多。那里烘箱只差一度，结局完全不同。",
+     "en": "A battery is the opposite: hotter means faster reactions and more heat. In the oven there, a single degree decides how it ends."
+    },
+    "to": {
+     "zh": "反应堆走的是另一条路：一热，反应就变弱。那里把这个刹车反过来，看会怎样。",
+     "en": "A reactor takes the other route: when it heats up, the reaction weakens. There, reverse this brake and see what happens."
+    }
+   }
+  },
+  {
+   "edge": "modulation:friis-link-budget",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "信号搬上高频以后，能传多远？那里看功率、天线和距离怎样决定收到多少。",
+     "en": "Once a signal is carried on a high frequency, how far can it reach? There, see how power, antennas and distance decide how much you receive."
+    },
+    "to": {
+     "zh": "曲子怎样搭上无线电波？那里做一次乘法，看频谱整个搬到高处。",
+     "en": "How does a tune hitch a ride on a radio wave? There, do one multiplication and watch the whole spectrum shift to a higher frequency."
+    }
+   }
+  },
+  {
+   "edge": "friis-link-budget:seti-search-volume",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "同样的账，也能算外星人听不听得见我们：手机网络的信号，出了 4 光年就听不见了。",
+     "en": "The same sums can show whether aliens could hear us. A phone network signal would be lost beyond 4 light-years."
+    },
+    "to": {
+     "zh": "信号为什么越远越难收？那里算一算：发射功率、两端的天线和距离各管多少。",
+     "en": "Why does a signal get harder to receive farther away? There, work it out: transmit power, antennas at each end and distance each matter."
+    }
+   }
+  },
+  {
+   "edge": "diffraction-limit-rayleigh:optical-lithography-resolution",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "看清两个点有限度，印芯片的细线也有。那里看光怎样印出比自己还细的线。",
+     "en": "Seeing two points clearly has a limit, and so does printing fine chip lines. There, see how light prints lines finer than its wavelength."
+    },
+    "to": {
+     "zh": "线条太密，为什么会糊成一片？那里用两个光点演示：靠得太近，两个圆斑就叠在一起。",
+     "en": "Why do lines too close together blur into one patch? There, two light spots show it: when they sit too close, their discs overlap."
+    }
+   }
+  },
+  {
+   "edge": "em-frontier-2026:capacity-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "光纤还能多装",
+     "en": "shows how fibre can carry more"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一根光纤还能再多装多少？那里说，编码已贴近上限，要靠更多的频谱和纤芯。",
+     "en": "How much more can one optical fibre carry? There, coding is already near its limit, so more capacity needs more spectrum and cores."
+    },
+    "to": {
+     "zh": "更多的频谱从哪来？那里看光纤的频带越用越宽，还有让光走在空气里的光纤。",
+     "en": "Where can more spectrum come from? There, see how fibre bands keep widening, and also fibres that let light travel through air."
+    }
+   }
+  },
+  {
+   "edge": "hagen-poiseuille-law:blood-pressure-regulation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "身体就用这一招管血压：小血管收窄一点点，血就难走很多。那里看三层调节。",
+     "en": "The body uses this to control blood pressure: narrow a small vessel a little, and blood flows far less. There, see three levels of control."
+    },
+    "to": {
+     "zh": "血管只窄一点，为什么差这么多？那里看两根管子：细一半，流量只剩十六分之一。",
+     "en": "Why does such a small narrowing make such a big difference? There, compare two tubes. Half the diameter, and flow drops to one sixteenth."
+    }
+   }
+  },
+  {
+   "edge": "viscosity-shear-stress:effusive-explosive-switch",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "岩浆有稀有稠：稀的让气泡跑掉，稠的把气憋住。那里看这怎样决定流还是炸。",
+     "en": "Magma can be runny or thick: runny magma lets bubbles escape, thick magma traps gas. There, see how this decides flow or explosion."
+    },
+    "to": {
+     "zh": "“稠”到底是多稠？那里比一比：让相邻两层错开，蜂蜜要的力是水的一万多倍。",
+     "en": "How thick is “thick”? There, compare: sliding two layers past each other takes over 10,000 times more force for honey than for water."
+    }
+   }
+  },
+  {
+   "edge": "bernoulli-principle:lift-momentum-pressure",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "机翼上下的压强只差一点，就能托起 70 吨的飞机。那里用两本账算同一个力。",
+     "en": "A small pressure difference between the top and bottom of a wing can lift a 70-tonne aircraft. There, count the same force in two ways."
+    },
+    "to": {
+     "zh": "压强和快慢怎么连在一起？那里先看水管：水从粗处流进细处要变快，得有压强差推它。",
+     "en": "How are pressure and speed linked? There, look at a water pipe. Water speeds up going from wide to narrow, pushed by a pressure difference."
+    }
+   }
+  },
+  {
+   "edge": "vortex-shedding:structural-dynamics-damping",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "有节奏的推力",
+     "en": "shows how a rhythmic push shakes a bridge"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "漩涡甩得很有节奏。如果推力正好踩中桥的节拍呢？那里看桥会晃得多大。",
+     "en": "Vortices shed with a steady rhythm. What if that push matches the beat of the bridge? There, see how much the bridge will sway."
+    },
+    "to": {
+     "zh": "桥怕有节奏的推，风和水也会打拍子。那里看水流过一根圆柱，漩涡左右轮流甩出。",
+     "en": "Bridges fear rhythmic pushes, and wind and water can deliver them. There, water flowing past a cylinder sheds vortices left, then right."
+    }
+   }
+  },
+  {
+   "edge": "boundary-layer-drag:cycling-power-balance",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "平路上骑快一点，力气大头花在推开空气。那里换个趴低的姿势，看能快多少。",
+     "en": "On the flat, riding faster mostly uses effort to push the air aside. There, try a lower crouch and see how much faster you can go."
+    },
+    "to": {
+     "zh": "空气的阻力从哪来？那里看贴着表面的一薄层气流，在哪里脱开，留下乱流。",
+     "en": "Where does air resistance come from? There, watch the thin layer of air along a surface, and see where it separates, leaving turbulence."
+    }
+   }
+  },
+  {
+   "edge": "boundary-layer-drag:stall-angle-of-attack",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "机翼仰得太高，这一薄层空气就贴不住了，升力反而掉下去。那里慢慢试到失速。",
+     "en": "Tilt a wing up too far, and this thin air layer can no longer stick, so lift drops. There, slowly raise the angle until it stalls."
+    },
+    "to": {
+     "zh": "空气为什么会贴不住？那里看它怎样被表面拖慢，没了劲，走到一半就停下。",
+     "en": "Why does air fail to stick? There, see how the surface slows it, so it runs out of energy and stops partway."
+    }
+   }
+  },
+  {
+   "edge": "frozen-bubble:latent-heat-refrigerant",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "结冰和蒸发都要换一大笔热。那里看空调怎样靠一吸一放，把热从冷处搬到热处。",
+     "en": "Freezing and evaporating both move lots of heat. There, see how an air conditioner absorbs and releases it to move heat from cold to hot."
+    },
+    "to": {
+     "zh": "泡泡结冰时，也在换这种热。那里放一粒小冰，看枝条怎样在薄薄的膜上长出来。",
+     "en": "When a bubble freezes, it also exchanges this kind of heat. There, drop in a tiny piece of ice and watch branches grow on the thin film."
+    }
+   }
+  },
+  {
+   "edge": "sound-vibration:instrument-body-radiation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "弦太细，推不动多少空气。那里看吉他靠哪块木板，把弦的振动送成声音。",
+     "en": "A string is too thin to push much air. There, see which wooden panel of a guitar carries the string’s vibration into sound."
+    },
+    "to": {
+     "zh": "声音的高低由什么定？那里拖动每秒振动的次数，听它越来越高。",
+     "en": "What sets how high a sound is? There, drag the number of vibrations per second and listen to it rise higher and higher."
+    }
+   }
+  },
+  {
+   "edge": "sound-waves:flash-to-bang",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "光几乎立刻就到，声音后到。那里从闪光数到雷声，秒数除以 3 就是几千米。",
+     "en": "Light arrives almost at once, sound later. There, count from flash to thunder. Divide the seconds by 3 to get kilometres."
+    },
+    "to": {
+     "zh": "声音每秒走约 343 米，那是在空气里。那里和水、钢比一比，看谁跑得更快。",
+     "en": "Sound travels about 343 metres a second in air. There, compare it with water and steel and see which is faster."
+    }
+   }
+  },
+  {
+   "edge": "sound-waves:seismic-waves",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "地球里面也有这样一疏一密的波。那里看它被地核拐弯，地面留下一片收不到的地方。",
+     "en": "Dense-and-sparse waves also travel through the Earth. There, see how the core bends them, leaving a patch where they are not detected."
+    },
+    "to": {
+     "zh": "这种波和声音是一类，一疏一密往前走。那里比三种材料，看同一个声音各有多长的波长。",
+     "en": "This wave belongs with sound, moving as dense and sparse zones. There, compare three materials and see the wavelength of one sound in each."
+    }
+   }
+  },
+  {
+   "edge": "liar-self-reference:grandfather-paradox",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "祖父悖论也这样打自己的脸。那里发现，故事只要改一处，矛盾就没有了。",
+     "en": "The grandfather paradox also contradicts itself. There, find that changing one place in the story makes the contradiction vanish."
+    },
+    "to": {
+     "zh": "绕圈打自己脸的，还有一句话：“这句话是假的”。那里数一数，有几种说法能通。",
+     "en": "Another self-contradicting loop is the sentence “This sentence is false.” There, count how many explanations hold together."
+    }
+   }
+  },
+  {
+   "edge": "limit-epsilon-delta:self-consistent-history",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "“连续”有什么用？那里靠它保证：总有一段历史和自己对得上。",
+     "en": "What is “continuity” good for? There, it guarantees that some history always fits with itself."
+    },
+    "to": {
+     "zh": "“连续”的准确意思在那里：你说要多近，我就能找到一个范围，保证那么近。",
+     "en": "The exact meaning of “continuous” is there: name how close you want, and I’ll find a range that keeps it that close."
+    }
+   }
+  },
+  {
+   "edge": "identity-over-time:deutsch-time-loop",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "换到另一个世界，那个祖父还是你的祖父吗？那里用这一招解开了悖论。",
+     "en": "In another world, is that grandfather still your grandfather? There, this idea unravels the paradox."
+    },
+    "to": {
+     "zh": "另一个世界的祖父，算不算同一个人？那里先拿一艘换光木板的船来想。",
+     "en": "Is the grandfather in another world the same person? There, first think about a ship whose wooden planks have all been replaced."
+    }
+   }
+  },
+  {
+   "edge": "bootstrap-paradox:circular-dependence",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "鸡和蛋也互相依赖，却有开头。那里看两样东西怎样从一点点起，互相推着长大。",
+     "en": "Chicken and egg depend on each other, yet they have a beginning. There, see how two things start small and grow by pushing each other."
+    },
+    "to": {
+     "zh": "真正没有开头的圈在那里：一本书从未来传回来，却从来没有人写过它。",
+     "en": "A true loop with no beginning is there: a book comes back from the future, yet no one ever wrote it."
+    }
+   }
+  }
+ ]
+}

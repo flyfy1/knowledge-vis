@@ -1,0 +1,2123 @@
+{
+ "schema": 1,
+ "package": "money-things-1",
+ "links": [
+  {
+   "edge": "diversification:capm-beta",
+   "show": "first",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "一份风险大家共有，买多少样都去不掉。那里接着问：市场是不是只为这一份付钱？",
+     "en": "A risk everyone shares cannot be removed by buying more kinds. There, ask next: does the market pay only for this one?"
+    },
+    "to": {
+     "zh": "哪份风险摊得掉，哪份摊不掉？那里把两份拆开，一样一样加进来看。",
+     "en": "Which risk can be spread away, and which cannot? There, split the two and add them in one at a time."
+    }
+   }
+  },
+  {
+   "edge": "risk-return:diversification",
+   "show": "first",
+   "at": {
+    "to": "step0",
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "风险说的是结果散开多宽。那里有两家小店，看天气怎样让回报一年年大起大落。",
+     "en": "Risk means how widely results spread. There, two small shops show how weather makes returns swing from year to year."
+    },
+    "to": {
+     "zh": "一家店的回报每年都在摇。那里拿骰子说清楚：风险是散开得宽，不是平均变低。",
+     "en": "One shop’s returns swing every year. There, dice explain it: risk is wider spread, not a lower average."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:risk-return",
+   "show": "first",
+   "at": {
+    "to": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "平均要玩很多局才看得见。放钱一年只掷一次骰子，那里看这一次能差多远。",
+     "en": "An average needs many rounds to show. Money held for a year is one roll of the dice; there, see how far one outcome can differ."
+    },
+    "to": {
+     "zh": "平均 3% 不是每年都拿 3%。那里看累计平均怎样慢慢靠拢。",
+     "en": "A 3% average does not mean 3% every year. There, watch the running average slowly close in."
+    }
+   }
+  },
+  {
+   "edge": "risk-return:equity-risk-premium",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "买家要的补偿放到股市里，就是股票比国债多要的回报。那里从价格把它倒算出来。",
+     "en": "Compensation buyers want, in stocks, is the extra return over bonds. There, it is worked backwards from the price."
+    },
+    "to": {
+     "zh": "不确定的东西为什么要多给？那里把摆幅拖大，看愿意买的人怎样变少。",
+     "en": "Why must uncertain things pay more? There, widen the swing and see how fewer buyers are willing."
+    }
+   }
+  },
+  {
+   "edge": "stocks-bonds:risk-return",
+   "show": "first",
+   "at": {
+    "from": "step2",
+    "to": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "付完利息，剩下的赚和亏都归股东。那里讲什么叫风险：平均不变，结果散得更开。",
+     "en": "Once interest is paid, gains and losses go to shareholders. There, risk means the average stays put, but results spread wider."
+    },
+    "to": {
+     "zh": "股票为什么比债券晃得厉害？那里看面包店的好年和坏年，谁先拿钱。",
+     "en": "Why do stocks swing more than bonds? There, look at good and bad years at a bakery, and who gets paid first."
+    }
+   }
+  },
+  {
+   "edge": "derivative:pid-controller",
+   "show": "used",
+   "at": {
+    "from": "step4",
+    "to": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "快到目标还在猛冲，就要提前减力。那里的无人机靠高度的变化率做到这一点。",
+     "en": "When close to the target but still rushing, reduce force early. There, the drone uses the rate of change of height to do this."
+    },
+    "to": {
+     "zh": "误差每秒变多少，就是一个导数。那里看它的正负和大小各说明什么。",
+     "en": "How fast the error changes per second is a derivative. There, see what its sign and size each mean."
+    }
+   }
+  },
+  {
+   "edge": "integral:pid-controller",
+   "show": "used",
+   "at": {
+    "to": "step3",
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "曲线在轴下方，面积就算负。那里的无人机冲过目标，也靠负面积把多积的推力还回去。",
+     "en": "A curve below the axis counts as negative area. The drone there overshoots, and negative area is how it pays back the extra thrust."
+    },
+    "to": {
+     "zh": "误差有正有负，面积也一样。那里有条跑到轴下方的曲线，看正负怎样刚好抵消。",
+     "en": "Errors can be positive or negative, and so can areas. There, a curve running below the axis shows how the signs cancel."
+    }
+   }
+  },
+  {
+   "edge": "pid-controller:step-response",
+   "show": "uses",
+   "at": {
+    "from": "step2",
+    "to": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "加阻尼能压住冲过头。那里只拖一个旋钮，看第一个尖峰怎样消失。",
+     "en": "Adding damping holds back overshoot. There, only one knob is turned, and you see how the first peak disappears."
+    },
+    "to": {
+     "zh": "真要压住冲过头，得付什么代价？那里给无人机调参数，测量的抖动也被放大。",
+     "en": "What does it cost to really suppress overshoot? There, the drone’s parameters are tuned, and measured jitter is amplified too."
+    }
+   }
+  },
+  {
+   "edge": "pid-controller:hunting-oscillation",
+   "show": "same",
+   "at": {
+    "from": "step5"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "拉回却冲过头",
+     "en": "Pulled back, but overshoots"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "推得太猛，就会冲过头。火车的车轴超过某个速度，也会一次比一次晃得大。",
+     "en": "Pushing too hard overshoots. Once a train’s axle passes a certain speed, each wobble also grows larger."
+    },
+    "to": {
+     "zh": "想回到中间，却冲过了头。那里的无人机也这样，看加大推力怎样让它上下晃。",
+     "en": "Wanting to return to the middle, it overshoots. There, the drone does the same: see how more thrust makes it bob up and down."
+    }
+   }
+  },
+  {
+   "edge": "ode-phase-portraits:step-response",
+   "show": "contrast",
+   "at": {
+    "from": "step4",
+    "to": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "有个量始终不变，路线就绕一圈回到原处。那里加上阻尼，晃动会一次比一次小。",
+     "en": "A quantity that never changes makes the path loop back to its start. There, add damping, and each wobble gets smaller."
+    },
+    "to": {
+     "zh": "阻尼越小，晃得越久。那里的兔子和狐狸干脆不停：绕一圈又回到原处。",
+     "en": "Less damping means longer wobbling. There, rabbits and foxes never stop: they loop back to where they started."
+    }
+   }
+  },
+  {
+   "edge": "step-response:negative-temperature-coefficient",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "say": {
+    "from": {
+     "zh": "阻尼够大就不会冲过头。那里的反应堆受到扰动后，也这样平稳地停到新的功率。",
+     "en": "Enough damping prevents overshoot. There, the reactor, once disturbed, also settles smoothly at its new power."
+    },
+    "to": {
+     "zh": "平稳靠拢，还是冲过头再晃？那里拖动阻尼比，看曲线怎样变。",
+     "en": "Settle smoothly, or overshoot and wobble? There, drag the damping ratio and see how the curve changes."
+    }
+   }
+  },
+  {
+   "edge": "step-response:earthquake-response-spectrum",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "每种周期试一遍",
+     "en": "Test every period"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "突然推一下，看最高冲到哪。那里对快慢不同的楼都晃一遍，也只记最大值。",
+     "en": "Give one sudden push and see how high it goes. There, quick and slow buildings are all shaken, again keeping only the maximum."
+    },
+    "to": {
+     "zh": "晃起来最多冲多远？那里只推一下，看阻尼怎样决定最高点。",
+     "en": "How far does it swing at most? There, a single push shows how damping sets the highest point."
+    }
+   }
+  },
+  {
+   "edge": "gravitational-time-dilation:gps-pseudorange-clock-bias",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "引力弱的地方钟走得快。那里看手机定位时，钟差一点，距离会错多少。",
+     "en": "Clocks run faster where gravity is weaker. There, see how a small clock error in phone positioning changes the distance."
+    },
+    "to": {
+     "zh": "引力弱，卫星钟每天快约 45.7 微秒。那里把同一个道理推到黑洞边上。",
+     "en": "Weaker gravity makes satellite clocks gain about 45.7 microseconds a day. There, the same idea is taken to a black hole’s edge."
+    }
+   }
+  },
+  {
+   "edge": "newton-laws:accelerometer-proof-mass",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "合力才决定加速度。手机里的小硅块只量弹簧的托力，所以掉下去时读数是零。",
+     "en": "Only net force sets acceleration. The phone’s tiny silicon mass senses only the spring’s support, so in free fall it reads zero."
+    },
+    "to": {
+     "zh": "静止的手机为什么也有读数？那里用一只木箱，看几个力怎样合成一个。",
+     "en": "Why does a still phone also have a reading? There, a wooden crate shows how several forces combine into one."
+    }
+   }
+  },
+  {
+   "edge": "sd-vs-standard-error:shot-noise-frame-stacking",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "多拍几帧更准",
+     "en": "More frames, more accurate"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "量得越多，平均越准。夜景模式连拍 16 帧再平均，噪声只剩四分之一。",
+     "en": "The more measurements, the more accurate the average. A night mode averages 16 burst frames, cutting noise to a quarter."
+    },
+    "to": {
+     "zh": "帧数乘 16，噪声只除以 4。那里讲人数变多时，平均数为什么也这样变准。",
+     "en": "Multiply frames by 16, noise falls by only 4. There, why averages sharpen as numbers grow is explained."
+    }
+   }
+  },
+  {
+   "edge": "compression-is-prediction:predictive-compression-entropy",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "猜得越准，文件越小。那里换成照片：天空好猜，草地难猜，噪声猜不中。",
+     "en": "The better you guess, the smaller the file. There, with photos: skies are easy to guess, grass is hard, noise cannot be guessed."
+    },
+    "to": {
+     "zh": "猜像素和猜字母是同一件事。那里让模型先读过英文再猜，文件又小了一截。",
+     "en": "Guessing pixels and guessing letters is one task. There, a model that first reads English makes the file smaller again."
+    }
+   }
+  },
+  {
+   "edge": "language-redundancy-entropy-rate:predictive-compression-entropy",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "删掉一些字母还读得懂，因为能猜。照片也一样，那里只存猜不中的部分。",
+     "en": "Letters can be dropped and text still reads, since it is guessable. Photos work alike: there, only the surprise is stored."
+    },
+    "to": {
+     "zh": "文字里也有大量猜得中的部分。那里删掉字母，看补字器能补回多少。",
+     "en": "Text has much that can be guessed. There, letters are dropped, and you see how much a filler can restore."
+    }
+   }
+  },
+  {
+   "edge": "predictive-compression-entropy:block-cosine-transform",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "换种办法省",
+     "en": "Save in another way"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "先猜左边那个点，什么都不丢。JPG 换了一招，把方块拆成 64 种花纹。",
+     "en": "Guess the left point first, losing nothing. JPG took another route, splitting blocks into 64 patterns."
+    },
+    "to": {
+     "zh": "不拆花纹也能省：先猜下一个点，只存猜错多少。那里比较天空和草地。",
+     "en": "You can save without patterns: guess the next point and store only the miss. There, compare sky and grass."
+    }
+   }
+  },
+  {
+   "edge": "path-loss-shannon-capacity:friis-link-budget",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "离得越远，信号越弱。那里再把天线和波长算进去，看收到的功率还剩多少。",
+     "en": "The farther away, the weaker the signal. There, add antenna and wavelength to see how much power is left at the receiver."
+    },
+    "to": {
+     "zh": "功率怎样换成每秒传多少？那里拖动距离，看速率的上限怎样往下掉。",
+     "en": "How does power turn into the rate per second? There, drag the distance and watch the upper limit of speed fall."
+    }
+   }
+  },
+  {
+   "edge": "signal-detection-theory:handover-hysteresis",
+   "show": "same",
+   "at": {
+    "from": "step2"
+   },
+   "say": {
+    "from": {
+     "zh": "门槛低了虚报多，高了漏得多。手机换基站也要选一道门槛，那里看选错会怎样。",
+     "en": "Low threshold, many false alarms; high, many misses. Phones pick a threshold to switch masts. There, see what a wrong pick does."
+    },
+    "to": {
+     "zh": "余量小了乱跳，大了迟钝。那里讲分得清和门槛为什么是两回事。",
+     "en": "A small margin jumps around; a large one is slow. There, tell apart how discerning and threshold are different things."
+    }
+   }
+  },
+  {
+   "edge": "electrochemistry:battery-internal-resistance",
+   "show": "first",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "放电时电压先平稳后陡降，还要扣掉内阻。那里看手机为什么冷天突然关机。",
+     "en": "On discharge, voltage holds steady then plunges, and internal resistance takes a further cut. See there why phones die in the cold."
+    },
+    "to": {
+     "zh": "开路电压为什么越用越低？那里把锌和铜放进两个杯子，一直放到没电。",
+     "en": "Why does open-circuit voltage fall as it is used? There, zinc and copper are put into two cups, and run until flat."
+    }
+   }
+  },
+  {
+   "edge": "open-circuit-voltage-curve:battery-internal-resistance",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "电压再扣内阻",
+     "en": "Subtract internal resistance too"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "装进手机，这条电压还要扣掉内阻那份。那里看冷天怎样提前跌破关机线。",
+     "en": "In a phone, this voltage still loses its internal-resistance share. There, cold weather drops it below the shutdown line early."
+    },
+    "to": {
+     "zh": "电压随电量怎样走，要看锂离子怎么相处。那里看曲线为什么会有平台。",
+     "en": "How voltage moves with charge depends on how lithium ions behave. There, see why the curve has a plateau."
+    }
+   }
+  },
+  {
+   "edge": "signal-detection-theory:measurement-signal-noise-method",
+   "show": "same",
+   "at": {
+    "from": "step1"
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "把信号拉出噪声",
+     "en": "Pull the signal out of noise"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "同一张片子，有时判对有时判错。手机的读数也会抖，那里列了十次测量怎样对付噪声。",
+     "en": "The same scan is sometimes judged right, sometimes wrong. Phone readings wobble too; there, ten measurements tackle the noise."
+    },
+    "to": {
+     "zh": "有噪声，同样的判断会时对时错。那里把有信号和没信号画成两座山，看线划在哪。",
+     "en": "With noise, the same call can be right or wrong. There, signal and empty are two hills; see where to draw the line."
+    }
+   }
+  },
+  {
+   "edge": "questions-to-ask-of-a-number:measurement-signal-noise-method",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先问再相信",
+     "en": "Ask before trusting"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "看数字有六个问题，看设备有三个。那里问：量什么，噪声是什么，怎么分开？",
+     "en": "Six questions for a number, three for a device. There: what is measured, what is the noise, and how is it separated?"
+    },
+    "to": {
+     "zh": "看设备问三件事，看新闻里的数字有六件事可问。那里先问这些人是怎么挑出来的。",
+     "en": "Three questions for a device, six for a news number. There, ask first how these people were picked."
+    }
+   }
+  },
+  {
+   "edge": "stocks-bonds:three-statement-articulation",
+   "show": "first",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "借来的钱和股东的钱，账本上分开写。那里开一家烘焙店，一笔笔记给你看。",
+     "en": "Borrowed money and shareholder money are written separately in the ledger. There, a bakery is opened and every entry is shown."
+    },
+    "to": {
+     "zh": "借款和股东投入都不算收入。那里看债主和股东有什么不同，倒闭时谁先拿钱。",
+     "en": "Loans and owner money are not income. There, see how creditors differ from shareholders, and who is paid first on failure."
+    }
+   }
+  },
+  {
+   "edge": "three-statement-articulation:dcf-valuation",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "赚了利润，手里不一定有现金。那里估一家公司值多少，折算的是给股东的现金。",
+     "en": "Profit made does not mean cash in hand. There, valuing a firm discounts the cash paid to shareholders."
+    },
+    "to": {
+     "zh": "利润和现金为什么不是一回事？那里用十笔交易，看它们怎样分开走。",
+     "en": "Why are profit and cash not the same? There, ten transactions show how the two go separate ways."
+    }
+   }
+  },
+  {
+   "edge": "three-statement-articulation:loans-create-deposits",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "一笔记两处",
+     "en": "One entry, two places"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "一笔交易总要改两个数。银行放贷也这样记，存款就这样多了出来。",
+     "en": "Every transaction changes two numbers. Bank lending is booked this way too, and deposits grow in this way."
+    },
+    "to": {
+     "zh": "放一笔贷款为什么记两笔？那里用烘焙店的十笔交易，讲一记两处的办法。",
+     "en": "Why does a loan take two entries? There, ten bakery transactions show the one-entry-two-places method."
+    }
+   }
+  },
+  {
+   "edge": "origin-of-money-ledgers:three-statement-articulation",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "先有账本记账",
+     "en": "Ledgers came first"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "泥板上早就在记谁欠谁。那里看今天的公司，怎样把每笔账记在两处。",
+     "en": "Clay tablets already recorded who owed whom. There, look at today’s firms and how each deal is recorded in two places."
+    },
+    "to": {
+     "zh": "应收账款就是别人的欠条。那里看比硬币还早的账本，用白银和大麦记账。",
+     "en": "A receivable is someone else’s IOU. There, see ledgers older than coins, recording with silver and barley."
+    }
+   }
+  },
+  {
+   "edge": "accrual-accounting:valuation-multiples-pe",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "利润当分母",
+     "en": "Profit as the denominator"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "利润能在年份之间挪。市盈率拿利润做分母，那里看这个数藏着什么假设。",
+     "en": "Profit can be shifted between years. The P/E uses profit as the denominator; there, see what assumptions this number hides."
+    },
+    "to": {
+     "zh": "分母里的利润是算出来的。那里换一种记账办法，同一家公司的利润就变了。",
+     "en": "The profit in the denominator is calculated. There, change the accounting method, and the same firm’s profit changes."
+    }
+   }
+  },
+  {
+   "edge": "accrual-accounting:premium-is-not-profit",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "收钱不等于赚钱",
+     "en": "Cash received is not profit"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "收了年费，服务还欠着，就是负债。卖期权先收的钱也一样，那里把它记进账。",
+     "en": "A yearly fee collected but service still owed is a liability. Option premiums work the same way; there, they are booked."
+    },
+    "to": {
+     "zh": "健身房收了一年的钱，也不算一个月的收入。那里看收钱和赚钱怎样分开记。",
+     "en": "A gym takes a year’s fees, but that is not one month’s income. There, see how cash in and earnings are recorded apart."
+    }
+   }
+  },
+  {
+   "edge": "cash-conversion-cycle:inventory-bullwhip-cycle",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "库存牵动现金",
+     "en": "Stock ties up cash"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "货在仓库多待一天，钱就多压一天。那里看零售少卖一成，工厂为什么少产三成。",
+     "en": "Each extra day goods sit in the warehouse ties up money a day longer. There, see why a retail cut of 10% makes factories cut 30%."
+    },
+    "to": {
+     "zh": "多出来的库存压着钱。那里把天数换成钱，看赚钱的公司为什么也会缺钱。",
+     "en": "Surplus stock ties up money. There, convert days into money, and see why profitable firms can still run short of cash."
+    }
+   }
+  },
+  {
+   "edge": "leverage-balance-sheet:dupont-roe",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "亏钱时杠杆放大亏损，赚钱时呢？那里三家公司回报差不多，来路却完全不同。",
+     "en": "When losing, leverage magnifies losses. And winning? There, three firms earn similar returns from very different sources."
+    },
+    "to": {
+     "zh": "第三块来自借钱。那里看 30 倍杠杆的银行，资产跌一点，股东就亏一大截。",
+     "en": "The third part comes from borrowing. There, at 30 times leverage a small asset fall costs shareholders a lot."
+    }
+   }
+  },
+  {
+   "edge": "ideas-nonrival-increasing-returns:financial-reporting-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "想法怎样记账",
+     "en": "How to book ideas"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "想法能让大家同时用，却很难写进账本。那里讲看不见的资产记不记。",
+     "en": "Ideas can be used by many at once, yet are hard to put in a ledger. There, whether unseen assets get recorded is discussed."
+    },
+    "to": {
+     "zh": "看不见的资产特别在哪？那里比较锄头和公式：公式一亿人同时用也不会少。",
+     "en": "What makes intangibles special? There, compare a hoe with a formula: a formula used by 100 million people is not used up."
+    }
+   }
+  },
+  {
+   "edge": "share-buybacks-eps:valuation-multiples-pe",
+   "show": "uses",
+   "say": {
+    "from": {
+     "zh": "买回股票划不划算，要看价格。那里把市盈率翻译成一句可以检验的话。",
+     "en": "Whether buying back shares pays depends on the price. There, the P/E is turned into one checkable sentence."
+    },
+    "to": {
+     "zh": "市盈率倒过来就是盈利收益率。那里用它看，回购为什么几乎总让每股收益上升。",
+     "en": "Invert the P/E and you get the earnings yield. There, use it to see why buybacks almost always raise earnings per share."
+    }
+   }
+  },
+  {
+   "edge": "similarity-scaling:qr-finder-timing-patterns",
+   "show": "used",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "靠比例认方框",
+     "en": "Find squares by ratio"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "每条边放大同样倍数，比例就不变。机器靠不变的比例找二维码，斜着也认得。",
+     "en": "Scale every side by the same factor and the ratios stay. Machines find QR codes by unchanged ratios, even at an angle."
+    },
+    "to": {
+     "zh": "斜着穿，每段都变长，比例却不变。那里看怎样才算放大了同样的倍数。",
+     "en": "Seen at a slant, each segment gets longer but the ratio stays. There, see what counts as scaling by the same factor."
+    }
+   }
+  },
+  {
+   "edge": "xor-involution:qr-masking",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "翻两次就还原",
+     "en": "Flip twice to restore"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "异或两次等于没变。二维码也把格子翻两次，那里看为什么要翻。",
+     "en": "XOR twice is no change. QR codes flip squares twice too; there, see why they flip."
+    },
+    "to": {
+     "zh": "翻两次等于没翻。那里用同一个性质，从图片的结尾反推出密钥。",
+     "en": "Flipping twice is not flipping. There, the same property recovers the key from the end of the image."
+    }
+   }
+  },
+  {
+   "edge": "8b10b-encoding:qr-masking",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "别连着太长",
+     "en": "Not too long in a row"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "线上不能有太长的一串 0。二维码也怕一大片同色，那里试八种花纹来打散。",
+     "en": "A line cannot carry a long run of zeros. QR codes fear big same-colour areas; there, eight patterns scatter them."
+    },
+    "to": {
+     "zh": "一片同色会数错格子。电线上一长串 0 也会丢节拍，那里用 10 位写 8 位来防。",
+     "en": "A same-colour patch can miscount squares. On a wire, long zeros lose timing; there, 8 bits are sent as 10 to guard."
+    }
+   }
+  },
+  {
+   "edge": "reed-solomon:qr-error-correction-levels",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "丢掉几个数，剩下的能算回来。那里看这让二维码脏了多少还读得出。",
+     "en": "Lose a few numbers and the rest can rebuild them. See there how this lets a QR code be read even when dirty."
+    },
+    "to": {
+     "zh": "备用的数怎样把丢的算回来？那里用曲线上的点来讲，点够多就能还原。",
+     "en": "How do spare numbers recover lost ones? There, points on a curve show it: enough points restore the whole."
+    }
+   }
+  },
+  {
+   "edge": "rsa-signatures-padding:two-dimensional-code-frontier",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "签名查真假",
+     "en": "Signatures check authenticity"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "签名让人人都能查真假。普通二维码没写是谁做的，那里看哪种码加了签名。",
+     "en": "Signatures let anyone check authenticity. A plain QR code does not say who made it; there, see which codes are signed."
+    },
+    "to": {
+     "zh": "数字签名为什么能查出真假？那里看怎样做到一个人能签，谁都能核对。",
+     "en": "How can digital signatures check authenticity? There, see how one person can sign and anyone can check."
+    }
+   }
+  },
+  {
+   "edge": "braille-cell:qr-data-encoding-modes",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "格子也能写字",
+     "en": "Squares can spell too"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "六个点有 64 种图形，能写字母。那里看二维码怎样把一句话变成黑白格。",
+     "en": "Six dots give 64 shapes that can spell letters. There, see how a QR code turns a sentence into black-and-white squares."
+    },
+    "to": {
+     "zh": "黑白格能写字，凸起的点也能。那里用六个点写字母，同一个图形还有几种读法。",
+     "en": "Black squares can spell, and so can raised dots. There, six dots spell letters, and one shape has several readings."
+    }
+   }
+  },
+  {
+   "edge": "information-entropy:qr-data-encoding-modes",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "可能越少，要问的问题越少。二维码只写数字时，每三个数字只用 10 位。",
+     "en": "The fewer the possibilities, the fewer questions to ask. For a QR code of digits alone, every three digits take 10 bits."
+    },
+    "to": {
+     "zh": "内容越单纯，写得越省。那里玩猜牌，看可能的种数怎样决定要几位。",
+     "en": "The simpler the content, the more compact it is. There, a card game shows how the number of possibilities sets the bits."
+    }
+   }
+  },
+  {
+   "edge": "unicode-utf8:qr-data-encoding-modes",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "汉字占三字节",
+     "en": "A Chinese character takes three bytes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "常用汉字是三个字节，写进二维码就是 24 位。那里看它怎样占掉更多格子。",
+     "en": "Common Chinese characters take three bytes, or 24 bits in a QR code. There, see how they take up more squares."
+    },
+    "to": {
+     "zh": "一个汉字为什么通常要 24 位？那里看每个字怎样先有编号，再写成字节。",
+     "en": "Why does one Chinese character usually take 24 bits? There, see how each character first gets a number, then is written as bytes."
+    }
+   }
+  },
+  {
+   "edge": "picture-plane-projection:qr-perspective-sampling",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "斜着看，远处的就小。二维码斜着拍也这样，那里看四个点怎样把它摆正。",
+     "en": "Seen obliquely, far things look small. A QR code photographed at an angle is the same; there, see how four points straighten it."
+    },
+    "to": {
+     "zh": "近大远小从哪来？那里隔着一扇窗，闭上一只眼描一遍就懂。",
+     "en": "Where does near-large, far-small come from? There, look through one window and trace with one eye closed."
+    }
+   }
+  },
+  {
+   "edge": "cap-weighted-index-construction:rebalancing-diversification-return",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "动还是不动",
+     "en": "Move or not"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "按市值分配，涨跌后一股也不用动。那里看定期拉回固定比例，好处从哪来。",
+     "en": "Weight by market value and not one share needs trading. See there where the gain from resetting to fixed weights comes from."
+    },
+    "to": {
+     "zh": "拉回固定比例要不停买卖。那里看另一种编法：权重跟着市值自己变。",
+     "en": "Fixed weights need constant trading. There, see another way: weights follow market value by themselves."
+    }
+   }
+  },
+  {
+   "edge": "cap-weighted-index-construction:active-management-arithmetic",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "买下整个市场",
+     "en": "Buy the whole market"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "这样就等于买下整个市场。那里用全班的平均分，算出其他人扣费后会怎样。",
+     "en": "That is the same as buying the whole market. There, the class average is used to work out what others get after fees."
+    },
+    "to": {
+     "zh": "“买下整个市场”怎么买？那里用三家公司，看权重怎样自己跟着变。",
+     "en": "How do you buy the whole market? There, three firms show how the weights move by themselves."
+    }
+   }
+  },
+  {
+   "edge": "performance-bell-or-long-tail:return-skewness-bessembinder",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "少数包办多数",
+     "en": "A few doing most"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "少数人真的包办了产出吗？股票的长尾更清楚，那里看漏掉赢家会怎样。",
+     "en": "Do a few people really produce most of the output? In stocks the long tail is clearer; there, see what missing winners does."
+    },
+    "to": {
+     "zh": "“少数包办”有时是量出来的。那里人人一样能干，光靠运气也有差距。",
+     "en": "A few doing most is sometimes just measured. There, everyone is equally able, yet luck alone still creates gaps."
+    }
+   }
+  },
+  {
+   "edge": "forward-price-cost-of-carry:etf-creation-redemption-arbitrage",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "差价会被抹平",
+     "en": "Price gaps get flattened"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "同样的东西两个价，就有人去赚差价。那里看这股力量怎样让基金贴住指数。",
+     "en": "The same thing at two prices invites arbitrage. There, see how this force keeps a fund tracking its index."
+    },
+    "to": {
+     "zh": "什么叫不冒风险的差价？那里借钱买股票再约好卖价，一步步算给你看。",
+     "en": "What is a risk-free price difference? There, borrow to buy shares, agree on a sale price, and work each step out."
+    }
+   }
+  },
+  {
+   "edge": "law-of-truly-large-numbers:luck-vs-skill-persistence",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "人多就有奇迹",
+     "en": "Many people, some miracles"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人够多，稀奇事总会落到某个人头上。连赢五年的基金经理，也可能这样来。",
+     "en": "With enough people, something rare lands on someone. A fund manager who wins five years in a row can come from this too."
+    },
+    "to": {
+     "zh": "一千个人里总有几个连赢五年。那里算百万分之一的巧合，为什么天天发生。",
+     "en": "Among a thousand people, a few win five years running. There, work out why one-in-a-million coincidences happen every day."
+    }
+   }
+  },
+  {
+   "edge": "adverse-selection-spread:grossman-stiglitz-passive-equilibrium",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "更懂的人赚的，要由别人来付。那里问：没人肯花钱研究，价格还准不准？",
+     "en": "What the better-informed gain, others pay for. There the question: if no one pays for research, are prices still accurate?"
+    },
+    "to": {
+     "zh": "价格怎样吸进私人知道的事？那里看做市商每成交一笔，就改一次报价。",
+     "en": "How does price absorb private knowledge? There, see a market maker change its quote after every trade."
+    }
+   }
+  },
+  {
+   "edge": "public-goods-game:grossman-stiglitz-passive-equilibrium",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "搭别人的便车",
+     "en": "Free-riding"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "人人搭便车，罐子越来越空。市场却会自己拉回来，那里看是什么在拉。",
+     "en": "Everyone free-rides and the pot keeps emptying. Markets, though, pull themselves back; see there what does the pulling."
+    },
+    "to": {
+     "zh": "买指数是搭别人研究的便车。那里四个人往罐子里投币，看便车怎样越搭越多。",
+     "en": "Buying an index is free-riding on others’ research. There, four people drop coins into a pot; see how free-riding grows."
+    }
+   }
+  },
+  {
+   "edge": "stock-market-frontier-2026:index-or-active-frontier-2026",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "押在十家公司",
+     "en": "Bet on ten firms"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "前十家公司约占四成。那里从指数基金这边看，“分散”的钱其实押在哪。",
+     "en": "The top ten firms are about 40%. There, from the index fund side, see where the money that looks diversified is really bet."
+    },
+    "to": {
+     "zh": "这十家公司为什么这么贵？那里把价格倒推成一句可以检验的增长假设。",
+     "en": "Why are these ten firms so dear? There, price is worked back into one checkable growth assumption."
+    }
+   }
+  },
+  {
+   "edge": "option-payoffs-put-call-parity:vertical-spread-collar",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "折线拼起来",
+     "en": "Stitch payoff lines together"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "折线可以相加。那里买一张再卖一张，用远处的收益换来便宜。",
+     "en": "Payoff lines can be added. There, buy one option and sell another, trading far-off gains for a lower price."
+    },
+    "to": {
+     "zh": "两张期权怎样拼成一条新线？那里先看一张期权的折线从哪来。",
+     "en": "How do two options join into one new line? There, first see where one option’s payoff line comes from."
+    }
+   }
+  },
+  {
+   "edge": "certainty-equivalent-insurance:vertical-spread-collar",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "给持股买保险",
+     "en": "Insure your holdings"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "花钱买确定，持股的人也会这样做。那里看他拿什么去抵保费。",
+     "en": "Shareholders also pay money to buy certainty. See there what they give up to cover the premium."
+    },
+    "to": {
+     "zh": "怕大跌，就买一张看跌当保险。那里算一个怕风险的人最多肯付多少。",
+     "en": "Fearing a crash, buy a put as insurance. There, work out the most a risk-averse person would pay."
+    }
+   }
+  },
+  {
+   "edge": "option-payoffs-put-call-parity:iron-condor-butterfly-straddle",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "两边一起买",
+     "en": "Buy both sides"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "看涨和看跌都买，就不用猜方向。那里看股价要走多远才开始赚。",
+     "en": "Buying both calls and puts means no need to guess the direction. There, see how far the price must move before profit."
+    },
+    "to": {
+     "zh": "左右两条折线各是谁？那里用订房的定金，讲清一张期权买到了什么。",
+     "en": "Who is each of the two payoff lines? There, a room deposit explains what an option bought actually gets."
+    }
+   }
+  },
+  {
+   "edge": "iv-crush-event-volatility:iron-condor-butterfly-straddle",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "赌财报那一跳",
+     "en": "Betting on the earnings jump"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "财报前两边都买，难在哪里？那里看这种买法要股价走多远才回本。",
+     "en": "Both sides bought before earnings: where is the difficulty? There, see how far the stock must move to break even."
+    },
+    "to": {
+     "zh": "财报一公布，期权可能一下变便宜。那里把那一天的跳动拆出来算。",
+     "en": "Once earnings are out, options may suddenly get cheaper. There, that day’s jump is split out and worked."
+    }
+   }
+  },
+  {
+   "edge": "option-price-inputs-time-value:calendar-diagonal-spread",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "近月掉得更快",
+     "en": "Near months decay faster"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "时间变成 4 倍，价格只接近 2 倍。那里卖近月买远月，赌的就是这个差别。",
+     "en": "Four times the time gives only about twice the price. There, selling the near month and buying the far one bets on that gap."
+    },
+    "to": {
+     "zh": "近月为什么掉得更快？那里把 30 天拉长到 120 天，看价格怎样变。",
+     "en": "Why do near months decay faster? There, stretch 30 days to 120 and see how the price changes."
+    }
+   }
+  },
+  {
+   "edge": "vix-futures-term-structure-roll:calendar-diagonal-spread",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "远近两头会倒",
+     "en": "Near and far can invert"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "平静时远期比近期高，恐慌时倒过来。那里的赌注就怕远月突然变便宜。",
+     "en": "In calm times far months cost more than near ones; panic flips this. The bet there fears the far month suddenly getting cheap."
+    },
+    "to": {
+     "zh": "远月的波动率会怎么变？那里看平静和恐慌时，远近两头怎样倒过来。",
+     "en": "How will far-month volatility change? There, see how near and far flip places in calm and panic."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:option-pop-vs-expected-value",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "胜率乘上赔率",
+     "en": "Win rate times odds"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "赢的次数多，不等于平均赚钱。那里看胜率很高的策略，平均为什么是零。",
+     "en": "Winning often does not mean making money on average. There, see why a high-win-rate strategy averages zero."
+    },
+    "to": {
+     "zh": "胜率要和赢多少输多少一起看。那里把每种结果放上秤，找平衡点。",
+     "en": "Win rate must be read with how much is won and lost. There, put each outcome on a scale and find the balance point."
+    }
+   }
+  },
+  {
+   "edge": "model-priced-backtest:option-strategies-frontier-2026",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "假设变答案变",
+     "en": "Change the assumption, change the answer"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "假设差两成，结果就差很多。那里分清哪些结论站住了，哪些还只是说法。",
+     "en": "A 20% gap in assumption changes results a lot. There, separate which conclusions hold and which are merely claims."
+    },
+    "to": {
+     "zh": "卖期权长期赚多少？那里重放八年，看定价的假设一变，答案怎样变。",
+     "en": "How much does selling options earn long term? There, eight years are replayed to see how the answer shifts with pricing."
+    }
+   }
+  },
+  {
+   "edge": "batna-reservation-price:limit-order-book",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "写出自己底线",
+     "en": "Write down your own floor"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "再差一点就不谈，这是底线。限价单把底线写出来挂着，那里看谁排在前面。",
+     "en": "Any worse and you walk away: that is your floor. A limit order posts the floor for all to see; there, see who ranks first."
+    },
+    "to": {
+     "zh": "“最差能接受的价”从哪来？那里看手里的退路怎样变成一条底线。",
+     "en": "Where does the worst acceptable price come from? There, see how the fallback in hand becomes a floor."
+    }
+   }
+  },
+  {
+   "edge": "real-time-bidding:limit-order-book",
+   "show": "contrast",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "排队还是现拍",
+     "en": "Queue or bid now"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "广告位来一位客人就重卖一次。股票的单子却挂着排队，那里看先轮到谁。",
+     "en": "Each time a visitor arrives, an ad slot is sold again. Stock orders wait in a queue; there, see who goes first."
+    },
+    "to": {
+     "zh": "这里的单子排队等对手。网页广告不等，客人一来就问价、比价、卖掉。",
+     "en": "Here, orders queue for a match. Web ads do not wait: the moment a visitor arrives, bids are sought, compared and the slot sold."
+    }
+   }
+  },
+  {
+   "edge": "publisher-revenue-chain:order-routing-payment-for-order-flow",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "中间人拿多少",
+     "en": "Who takes how much"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "中间几层收了多少，很难查清。买股票也有中间人，那里看谁为散户的订单付钱。",
+     "en": "How much the middle layers take is hard to trace. Buying stock has middlemen too; there, see who pays for retail orders."
+    },
+    "to": {
+     "zh": "中间人拿了钱，客户吃亏了吗？那里有人把广告费一层层拆开查账。",
+     "en": "Did middlemen take money and hurt customers? There, someone traces ad fees layer by layer to check the books."
+    }
+   }
+  },
+  {
+   "edge": "incentives:order-routing-payment-for-order-flow",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "拿了钱帮谁",
+     "en": "Taking payment for whom"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "规则奖励什么，就会多出什么。那里看券商收了付款，还会不会替客户找好价。",
+     "en": "Whatever a rule rewards, you get more of. There, see whether a broker taking payment still finds clients good prices."
+    },
+    "to": {
+     "zh": "拿了付款，利益就可能冲突。那里讲怎样先看清每个人受什么激励。",
+     "en": "Taking payment can make interests conflict. There, it explains how to first see what incentive each person faces."
+    }
+   }
+  },
+  {
+   "edge": "auctions:call-auction-single-price",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "一件东西，许多人抢。开盘时许多买家对许多卖家，那里看哪个价成交最多。",
+     "en": "One item, many people competing. At the open, many buyers meet many sellers; there, see which price trades the most."
+    },
+    "to": {
+     "zh": "这里人人付同一个价。那里只卖一件，看两种付法为什么平均收得一样多。",
+     "en": "Here everyone pays the same price. There, only one item is sold, to see why both ways average the same take."
+    }
+   }
+  },
+  {
+   "edge": "margin-leverage-central-clearing:stock-settlement-cycle",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "期货每天结清盈亏。股票要等一两天，那里看这段时间为什么也要收押金。",
+     "en": "Futures settle profit and loss daily. Stocks wait a day or two; there, see why deposits are also collected in that gap."
+    },
+    "to": {
+     "zh": "中间那家机构靠什么撑住？那里看每天结算，怎样让人最多只欠一天。",
+     "en": "What keeps that middle institution standing? There, daily settlement means nobody owes more than one day."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:binomial-replication-risk-neutral",
+   "show": "contrast",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "算公平价要先知道概率。那里不问涨的机会多大，也能定出价格。",
+     "en": "A fair price needs probabilities first. There, a price is set without asking how likely a rise is."
+    },
+    "to": {
+     "zh": "八成还是三成，都不影响这里的价。平常的公平价全靠概率，那里用入场费来算。",
+     "en": "Whether it is 80% or 30%, the price here is unchanged. Ordinary fair prices rely on probabilities; there, an entry fee is used."
+    }
+   }
+  },
+  {
+   "edge": "simultaneous-equations:binomial-replication-risk-neutral",
+   "show": "used",
+   "at": {
+    "from": "step3"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "两式相减求解",
+     "en": "Solve by subtracting equations"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两个方程相减，消掉一个未知数。那里用这一招，算出买多少股、借多少钱。",
+     "en": "Subtract two equations to eliminate one unknown. There, this trick works out how many shares to buy and how much to borrow."
+    },
+    "to": {
+     "zh": "涨和跌各写一个方程，就能解出两个数。那里用两张水果收据练这一招。",
+     "en": "Write one equation for up and one for down, and you can solve for two numbers. Practise the trick there on two fruit receipts."
+    }
+   }
+  },
+  {
+   "edge": "crr-binomial-tree:early-exercise-before-dividend",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "每一步都问要不要现在行权。那里有个真实的理由：赶在除息前拿到股息。",
+     "en": "Each step asks whether to exercise now. There is a real reason: capture the dividend before the ex-dividend date."
+    },
+    "to": {
+     "zh": "提前行权划不划算怎么判断？那里从到期日一步步往回想，像下棋想残局。",
+     "en": "How to judge whether early exercise pays? There, reason backward from expiry step by step, like planning a chess endgame."
+    }
+   }
+  },
+  {
+   "edge": "random-walk-sqrt-t:crr-binomial-tree",
+   "show": "used",
+   "at": {
+    "from": "ch4"
+   },
+   "say": {
+    "from": {
+     "zh": "股价每一步涨跌一个小百分比。那里只留涨和跌两种步子，再从终点往回算期权的价。",
+     "en": "Stock price moves a small percentage each step. There, only up and down steps are kept; then option value is worked back from the end."
+    },
+    "to": {
+     "zh": "树上的涨跌就是一次随机游走。那里把股价看成稳定的漂移，再加上随机的步子。",
+     "en": "Up and down moves on the tree are a random walk. There, the stock is seen as a steady drift plus random steps."
+    }
+   }
+  },
+  {
+   "edge": "derivative:greeks-delta-hedging",
+   "show": "first",
+   "at": {
+    "from": "step1"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "导数是此刻的变化率。那里给期权价格也求一个，看股价动一元它动多少。",
+     "en": "A derivative is the rate of change at this instant. There, the option price gets one too: how much it moves per dollar the stock moves."
+    },
+    "to": {
+     "zh": "Delta 就是一条曲线的斜率。那里把一段压成一刻，看斜率怎样量出来。",
+     "en": "Delta is the slope of a curve. There, a stretch is squeezed into one instant to see how the slope is measured."
+    }
+   }
+  },
+  {
+   "edge": "greeks-delta-hedging:delta-strike-selection",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "股价动一点，期权动多少？那里拿这个数挑合约，总挑最接近 0.30 的那张。",
+     "en": "How much does an option move with the stock? There, contracts are picked by this number, usually the one nearest 0.30."
+    },
+    "to": {
+     "zh": "Delta 还有什么用？那里看卖方按它持有股票，把涨跌的风险抵掉。",
+     "en": "What else is delta for? See there how sellers hold stock to match it, cancelling the risk of rises and falls."
+    }
+   }
+  },
+  {
+   "edge": "risk-pooling:hedging-basis-risk-notional",
+   "show": "contrast",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "户数越多，每户的账越稳。农场只怕一个麦价，那里看它怎样把风险转给别人。",
+     "en": "More households, steadier each account. A farm fears only one crop price; there, see how it passes risk to others."
+    },
+    "to": {
+     "zh": "把风险交出去是一种办法。另一种是许多户平摊，那里看户数怎样让账变稳。",
+     "en": "Handing off risk is one way. Another is spreading across many households; there, see how more households steady the books."
+    }
+   }
+  },
+  {
+   "edge": "regression-correlation:hedging-basis-risk-notional",
+   "show": "used",
+   "at": {
+    "from": "step0"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "算对冲去掉多少",
+     "en": "Work out how much a hedge removes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两个量一起变得多整齐，有一个数来说。那里看它决定对冲能去掉多少风险。",
+     "en": "How tidily two quantities move together is one number. There, it decides how much risk a hedge can remove."
+    },
+    "to": {
+     "zh": "“一起变”怎样变成一个数？那里用气温和销量，从头算一遍。",
+     "en": "How does moving together become one number? There, temperature and sales are used to calculate it from scratch."
+    }
+   }
+  },
+  {
+   "edge": "forward-price-cost-of-carry:interest-parity-carry-trade",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "算出远期汇率",
+     "en": "Work out the forward rate"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "远期价不是预测，是算出来的。外汇也一样，那里看利差怎样写进远期汇率。",
+     "en": "Forward price is calculated, not forecast. In FX too; there, see how interest differentials enter the forward rate."
+    },
+    "to": {
+     "zh": "两条路终点一样，花费就得一样。那里用一股股票把这条理由从头讲一遍。",
+     "en": "Two routes ending at the same point must cost the same. There, one share is used to explain this reasoning from scratch."
+    }
+   }
+  },
+  {
+   "edge": "present-value-discounting:forward-price-cost-of-carry",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "把明年的钱折回今天。反过来往后推，就是那里的远期价，不用猜涨跌。",
+     "en": "Discount next year’s money back to today. Work it forward instead, and you get the forward price there, with no guessing up or down."
+    },
+    "to": {
+     "zh": "今天的钱推到明年，倒过来就是折现。那里看一串未来的钱今天值多少。",
+     "en": "Pushing today’s money to next year, reversed, is discounting. There, see what a stream of future money is worth today."
+    }
+   }
+  },
+  {
+   "edge": "option-payoffs-put-call-parity:cash-secured-put",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "卖方的收益正好反过来。那里真的卖一张，看最多赚多少、亏到哪里。",
+     "en": "The seller’s payoff is exactly the reverse. There you actually sell one, to see the most it can make and how far it can lose."
+    },
+    "to": {
+     "zh": "买方花钱买到了什么？那里用订房的定金讲起，再画出这条折线。",
+     "en": "What does the buyer get for the money? There, start from a room deposit and draw this payoff line."
+    }
+   }
+  },
+  {
+   "edge": "implied-volatility-smile-fat-tails:put-write-index-evidence",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "防大跌的期权卖得贵。那里看按月卖期权的指数，长期结果怎样。",
+     "en": "Options protecting against a crash are priced high. There, see long-run results of an index that sells monthly options."
+    },
+    "to": {
+     "zh": "卖方为什么有补偿？那里看大跌比钟形曲线说的常见得多，保险自然更贵。",
+     "en": "Why do sellers get compensated? There, crashes are seen to be far more common than the bell curve says, so insurance costs more."
+    }
+   }
+  },
+  {
+   "edge": "montecarlo:heston-stochastic-volatility",
+   "show": "used",
+   "at": {
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "没有公式，就随机试很多次取平均。那里用两万条股价路径算期权的价。",
+     "en": "With no formula, try many random runs and average. There, 20,000 price paths are used to price the option."
+    },
+    "to": {
+     "zh": "两万条路径求平均，凭什么可信？那里用随机点估面积，看误差怎样变小。",
+     "en": "Why trust an average over 20,000 paths? There, random points estimate an area, and you see how the error shrinks."
+    }
+   }
+  },
+  {
+   "edge": "calculate-standard-deviation:realized-volatility-estimators",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "算涨跌的散开",
+     "en": "Work out the spread of moves"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "把每天的涨跌幅放进这几步，就得到波动率。那里再问：一个月的数据够不够准？",
+     "en": "Run each day’s percentage move through these steps and you get volatility. There it asks: is a month of data accurate enough?"
+    },
+    "to": {
+     "zh": "波动率就是涨跌幅的标准差。那里用五天看手机的时间，一步步算一遍。",
+     "en": "Volatility is the standard deviation of moves. There, five days of phone-use times are worked through step by step."
+    }
+   }
+  },
+  {
+   "edge": "random-walk-sqrt-t:realized-volatility-estimators",
+   "show": "used",
+   "at": {
+    "from": "ch4"
+   },
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "日换成年",
+     "en": "Day becomes year"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "换个期限，波动率要乘时间的平方根。那里把一天的波动换成一年，用的就是这一招。",
+     "en": "Changing the horizon, volatility is multiplied by the square root of time. There, a day’s volatility becomes a year’s."
+    },
+    "to": {
+     "zh": "为什么乘 252 的平方根，不乘 252？那里讲噪声按时间的平方根长，漂移按时间长。",
+     "en": "Why multiply by the square root of 252, not 252? There, noise grows with the square root of time; drift grows with time itself."
+    }
+   }
+  },
+  {
+   "edge": "omori-aftershocks:volatility-clustering-garch",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "大动之后还会动",
+     "en": "Big moves are followed by big moves"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "大震之后余震不断，再慢慢变少。股市的大涨大跌也扎堆，那里看它怎样消退。",
+     "en": "Big quakes are followed by aftershocks, which slowly fade. Stock crashes and rallies also cluster; there, see how they fade."
+    },
+    "to": {
+     "zh": "大波动后面跟着大波动，地震也这样。那里看余震随时间怎样变少。",
+     "en": "Big moves are followed by big moves, as with earthquakes. There, see how aftershocks fade over time."
+    }
+   }
+  },
+  {
+   "edge": "variance-risk-premium:put-write-index-evidence",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "解释卖方得失",
+     "en": "Explain the seller’s gains and losses"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "许多个月小赚，偶尔一次大亏。那里看按这个思路编成的指数，真实结果怎样。",
+     "en": "Small monthly gains, occasional big losses. There, see the real result of an index built on this idea."
+    },
+    "to": {
+     "zh": "卖方的钱从哪来？那里把 20 年的小赚和大亏放在一张图上。",
+     "en": "Where does the seller’s money come from? There, 20 years of small gains and big losses are on one chart."
+    }
+   }
+  },
+  {
+   "edge": "regular-investing-lump-sum:returns-with-deposits",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "每月都存钱，收益率怎么算？那里先扣掉当天存入的钱，再一天天连乘。",
+     "en": "How is return calculated when saving monthly? There, the day’s deposit is first subtracted, then returns compound day by day."
+    },
+    "to": {
+     "zh": "分批投和一次投，差在哪？那里让两种做法走同样的随机价格来比。",
+     "en": "What is the difference between investing in batches and all at once? There, both run on the same random prices to compare."
+    }
+   }
+  },
+  {
+   "edge": "fees-compounding:honest-option-backtest",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "小费用年年累积。那里把每笔期权的价差和手续费扣进去，重算八年的结果。",
+     "en": "Small fees accumulate every year. There, the spread and commission of each option trade are deducted, and eight years are recalculated."
+    },
+    "to": {
+     "zh": "每笔只差一点，合起来呢？那里一年年记账，看 1% 的费 30 年拿走多少。",
+     "en": "Each trade differs only a little; what about in total? There, accounts are kept year by year to see how much 1% in fees takes over 30 years."
+    }
+   }
+  },
+  {
+   "edge": "hindsight-bias:honest-option-backtest",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "不用事后消息",
+     "en": "No hindsight"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "知道结果后，总觉得早就知道。那里规定只用当时的信息，第二天才成交。",
+     "en": "Once you know the outcome, you feel you always knew. There, only information from the time is used, with fills the next day."
+    },
+    "to": {
+     "zh": "为什么要防着用后来的消息？那里看人的记忆怎样朝结果滑过去。",
+     "en": "Why guard against later news? There, see how memory slides toward the outcome."
+    }
+   }
+  },
+  {
+   "edge": "sharpe-ratio-capital-market-line:exposure-matched-benchmark",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "比较两种做法，要看各冒了多少险。那里先对齐仓位再比，结论就变了。",
+     "en": "To compare two approaches, look at how much risk each takes. There, aligning positions first changes the conclusion."
+    },
+    "to": {
+     "zh": "冒的险不同，怎样用一把尺子比？那里看每多一分波动，多拿几分回报。",
+     "en": "When the risks differ, what single ruler compares them? See there how much extra return each extra bit of volatility earns."
+    }
+   }
+  },
+  {
+   "edge": "prospect-theory-loss-aversion:cash-secured-put",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "人怕亏，也爱稳稳的小赚。那里卖一张期权，看这种收益到底长什么样。",
+     "en": "People fear losses and love steady small gains. There, one option is sold to see what this return really looks like."
+    },
+    "to": {
+     "zh": "经常小赚，为什么让人安心？那里看人心里怎样给赚和亏打分。",
+     "en": "Often small gains: why does it feel reassuring? There, see how people score gains and losses in their minds."
+    }
+   }
+  },
+  {
+   "edge": "covered-call-equals-short-put:position-greeks",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "两种持仓同风险",
+     "en": "Two positions, same risk"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "两条收益线重合，风险也就一样。那里把两种持仓各读成几个数，对着看。",
+     "en": "Matching payoff lines means matching risk. There, each of the two positions is read as a few numbers, compared side by side."
+    },
+    "to": {
+     "zh": "两种持仓的风险为什么一样？那里看它们的到期收益怎样完全重合。",
+     "en": "Why do the two positions carry the same risk? There, see how their expiry payoffs match exactly."
+    }
+   }
+  },
+  {
+   "edge": "early-exercise-before-dividend:rho-rates-dividends",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "股息拉低看涨",
+     "en": "Dividends push calls down"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "股息能让人提前行权。那里看股息和利率，怎样从相反方向推动期权的价。",
+     "en": "Dividends can prompt early exercise. There, dividends and rates are seen pushing option prices in opposite directions."
+    },
+    "to": {
+     "zh": "什么时候会为股息提前行权？那里比还剩 14 天和 3 天，答案正好相反。",
+     "en": "When does a dividend prompt early exercise? There, 14 days left and 3 days left are compared; the answers are opposite."
+    }
+   }
+  },
+  {
+   "edge": "taylor-series:option-pnl-attribution-gamma",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "直线加上弯曲",
+     "en": "Straight line plus bend"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "用几项去近似一条曲线。那里把期权的盈亏也拆成几项，看各占多少。",
+     "en": "A few terms approximate a curve. There, option profit and loss are also split into terms, to see each share."
+    },
+    "to": {
+     "zh": "只用几项，为什么就够近？那里看近似在哪里好用，走远了怎样失灵。",
+     "en": "Why are a few terms close enough? There, see where the approximation works well and where it fails as you go far."
+    }
+   }
+  },
+  {
+   "edge": "black-scholes-formula-pde:gamma-theta-tradeoff",
+   "show": "first",
+   "new": {
+    "type": "foundation",
+    "label": {
+     "zh": "取出方程两项",
+     "en": "Pull out two terms"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "方程里每一项都有意思。那里挑出两项：每天的损耗，换来大动时的收益。",
+     "en": "Every term in the equation is interesting. There, two terms are picked: the daily decay, traded for gains on big moves."
+    },
+    "to": {
+     "zh": "时间损耗和弯曲为什么绑在一起？那里看对冲之后，剩下的只能按利率增长。",
+     "en": "Why are time decay and curvature tied together? There, after hedging, what remains grows only at the interest rate."
+    }
+   }
+  },
+  {
+   "edge": "procyclical-leverage:option-greeks-frontier-2026",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "对冲也追涨杀跌",
+     "en": "Hedging chases too"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "涨了要买，跌了要卖，波动就被放大。那里问：期权的对冲会不会也这样？",
+     "en": "Buying on rises and selling on falls amplifies volatility. There the question: does option hedging do the same?"
+    },
+    "to": {
+     "zh": "追涨杀跌会放大波动吗？那里看守着固定杠杆的机构怎样做到这一点。",
+     "en": "Does chasing trends amplify volatility? There, see how institutions holding fixed leverage do it."
+    }
+   }
+  },
+  {
+   "edge": "present-value-discounting:dcf-valuation",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "一串未来的钱折回今天，就能给股票估值。那里看增长率差两点，价格差一倍。",
+     "en": "Discounting a stream of future money back to today values a stock. There, a 2-point growth gap doubles the price."
+    },
+    "to": {
+     "zh": "什么叫折现？那里看 30 年后的 100 元，利率不同，今天差多少。",
+     "en": "What is discounting? There, see how 100 yuan in 30 years is worth differently today at different interest rates."
+    }
+   }
+  },
+  {
+   "edge": "sequences-series:dcf-valuation",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "无穷项加成价格",
+     "en": "Infinite terms add to a price"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "越来越小的数，加无穷多个也有尽头。那里用它把永远的分红加成一个价格。",
+     "en": "Ever smaller numbers, even infinitely many, have a finite sum. There, an endless dividend is added up into a price."
+    },
+    "to": {
+     "zh": "无穷多年的钱怎么加得完？那里看每次乘同一个小于 1 的数，和停在哪里。",
+     "en": "How can infinitely many years of money be added up? There, each step multiplies by the same number below 1; see where it stops."
+    }
+   }
+  },
+  {
+   "edge": "dcf-valuation:social-cost-of-carbon-discounting",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "折现率定答案",
+     "en": "The discount rate sets the answer"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "折现率动一点，价格就大变。换成几百年的气候损失，那里的答案能差十倍以上。",
+     "en": "A small change in discount rate changes the price a lot. Over centuries of climate loss, the answer there differs by over tenfold."
+    },
+    "to": {
+     "zh": "折现率为什么这么要紧？那里看一只股票，价格只由两个数的差决定。",
+     "en": "Why does the discount rate matter so much? There, a stock’s price is set by just the difference of two numbers."
+    }
+   }
+  },
+  {
+   "edge": "inflation-opportunity-cost-loan:cape-shiller-pe",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "名义和扣掉通胀的数要分开。那里先把十年利润扣掉通胀，再去比价格。",
+     "en": "Nominal and inflation-adjusted numbers must be separated. There, ten years of profit are first deflated, then prices compared."
+    },
+    "to": {
+     "zh": "扣掉通胀是什么意思？那里把 30 年的月供都换成今天的钱。",
+     "en": "What does subtracting inflation mean? There, 30 years of monthly payments are all converted into today’s money."
+    }
+   }
+  },
+  {
+   "edge": "pca-principal-components:factor-models-alpha",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "数据铺得最开的方向，在股票里大致是整个市场。那里看除了它还有什么。",
+     "en": "The direction in which data spreads most is roughly the whole market, in stocks. There, see what else there is besides it."
+    },
+    "to": {
+     "zh": "许多股票一起动，主方向怎么找？那里看一张大表，找出铺得最开的方向。",
+     "en": "When many stocks move together, how is the main direction found? There, a large table is examined for the direction of greatest spread."
+    }
+   }
+  },
+  {
+   "edge": "fees-compounding:active-management-arithmetic",
+   "show": "used",
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "费用年年从余额里扣。那里把所有基金合起来算，扣费后平均一定低于市场。",
+     "en": "Fees come out of the balance every year. There, all funds are combined: after fees, the average must be below the market."
+    },
+    "to": {
+     "zh": "每年 1% 看着不多。那里一年一年记账，看 30 年后差出多少。",
+     "en": "1% a year looks small. There, year after year is booked to see how far apart they are after 30 years."
+    }
+   }
+  },
+  {
+   "edge": "training-cost:stock-market-frontier-2026",
+   "show": "used",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "钱花在芯片上",
+     "en": "Where the money goes"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "训练一次就要几千万美元。那里看大公司的投入加起来有多大。",
+     "en": "Training once costs tens of millions of dollars. There, big companies’ total spending is added up."
+    },
+    "to": {
+     "zh": "这么多钱花在哪？那里给一次训练开账单：芯片、天数和电。",
+     "en": "Where does all this money go? There, one training run’s bill is opened: chips, days and electricity."
+    }
+   }
+  },
+  {
+   "edge": "efficient-markets-random-walk:bubbles-limits-to-arbitrage",
+   "show": "contrast",
+   "say": {
+    "from": {
+     "zh": "消息都在价格里，价格就对吗？那里没有人犯傻，股票还是卖贵了。",
+     "en": "If all news is in the price, is the price right? There, no one is foolish, yet the stock still sells too dear."
+    },
+    "to": {
+     "zh": "另一种看法是价格已经够准。那里有它的理由，也有席勒的反例。",
+     "en": "Another view: prices are already accurate enough. There are its reasons, and Shiller’s counterexamples."
+    }
+   }
+  },
+  {
+   "edge": "user-cost-price-to-rent:bubbles-limits-to-arbitrage",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "指望涨价，再贵的房子也像划算。那里看为了转手而买，价格会高出多少。",
+     "en": "Hoping prices rise, even expensive homes look good. There, see how much higher the price goes for buying to resell."
+    },
+    "to": {
+     "zh": "指望下一个人出更高价，买房也会这样。那里看涨价的预期怎样抬高房价。",
+     "en": "Hoping the next buyer pays more makes homes look good too. There, see how expected price rises lift house prices."
+    }
+   }
+  },
+  {
+   "edge": "fire-sales-liquidity-spiral:limits-to-arbitrage",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "亏了被迫卖，越卖越跌。那里看明明看对了的人，也会这样先出局。",
+     "en": "Forced to sell at a loss, prices fall further. There, see how even people who were right get knocked out first."
+    },
+    "to": {
+     "zh": "被迫平仓会把价格推得更远。那里看折扣率一升，交易商要卖掉多少。",
+     "en": "Forced liquidation pushes prices even further. There, see how much dealers must sell as the discount rate rises."
+    }
+   }
+  },
+  {
+   "edge": "procyclical-leverage:short-selling-squeeze",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "价格逼人交易，交易又推动价格。那里换成做空的人，被迫买回，越买越涨。",
+     "en": "Prices force trades, and trades push prices. There, for short sellers forced to buy back, the price rises further."
+    },
+    "to": {
+     "zh": "同一种回路也能往下转。那里看守着固定杠杆的机构，怎样越跌越卖。",
+     "en": "The same loop can turn down too. There, see how institutions with fixed leverage keep selling as prices fall."
+    }
+   }
+  },
+  {
+   "edge": "anchoring-adjustment:prospect-theory-loss-aversion",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "先看到的数会拖住估计。那里看买入价成了参照点，怎样改变赚和亏的滋味。",
+     "en": "The first number seen drags the estimate. There, the purchase price becomes a reference point, changing how gains and losses feel."
+    },
+    "to": {
+     "zh": "一个数怎样变成参照？那里转一个轮盘，看无关的数也能拖走答案。",
+     "en": "How does a number become a reference? There, a roulette wheel is spun to show an unrelated number can drag the answer."
+    }
+   }
+  },
+  {
+   "edge": "expected-value:prospect-theory-loss-aversion",
+   "show": "contrast",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "平均吃亏，人也买保险。那里量出人怎样看得失：亏的痛约是赚的两倍。",
+     "en": "Losing on average, people also buy insurance. There, gains and losses are weighed: the pain of a loss is about twice a gain."
+    },
+    "to": {
+     "zh": "只看平均会怎么选？那里拿一份火灾保险，把平均这把尺子讲清楚。",
+     "en": "What does choosing by average alone lead to? There, a fire insurance policy explains the average as a yardstick."
+    }
+   }
+  },
+  {
+   "edge": "active-management-arithmetic:disposition-effect-overtrading",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "买卖多，成本就高。那里看六万多个家庭账户，交易最多的赚得最少。",
+     "en": "More trades, higher costs. There, 60,000 household accounts are examined: those trading most earned least."
+    },
+    "to": {
+     "zh": "扣掉成本，平均的人为什么跑不赢市场？那里用全班的平均分来讲。",
+     "en": "After costs, why does the average investor fail to beat the market? There, the class average is used to explain it."
+    }
+   }
+  },
+  {
+   "edge": "overconfidence-calibration:disposition-effect-overtrading",
+   "show": "first",
+   "say": {
+    "from": {
+     "zh": "以为自己很有把握，其实没有。那里看这种自信在股票账户里的代价。",
+     "en": "You feel very sure when you have no right to. See there what that confidence costs in stock accounts."
+    },
+    "to": {
+     "zh": "为什么会交易太多？那里出十道题，测你的“九成把握”准不准。",
+     "en": "Why trade too much? There, ten questions test whether your 90% confidence is accurate."
+    }
+   }
+  },
+  {
+   "edge": "credit-cycle-minsky:reflexivity-price-feedback",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "日子越平静，借的人越大胆。那里看股价也能反过来，改变公司的价值。",
+     "en": "The calmer the days, the bolder the borrowers. There, see how stock prices can feed back and change the company’s value."
+    },
+    "to": {
+     "zh": "价格还能通过借钱改变现实。那里看平静越久，借钱的人怎样越来越冒险。",
+     "en": "Prices can also change reality through borrowing. There, see how borrowers grow riskier the longer things stay calm."
+    }
+   }
+  },
+  {
+   "edge": "supply-demand:stocks-bonds",
+   "show": "used",
+   "at": {
+    "to": "step4",
+    "from": "step2"
+   },
+   "ed": "claude",
+   "say": {
+    "from": {
+     "zh": "收入涨了，整条需求线右移，价格就升。那里换成股票：一条消息让买家都多出钱。",
+     "en": "Incomes rise, the whole demand line shifts right and the price goes up. With stocks there, one piece of news makes all buyers bid more."
+    },
+    "to": {
+     "zh": "消息一来，买家的出价一起抬高。那里换成咖啡，看需求线整条右移后价格停在哪。",
+     "en": "News comes and buyers’ bids rise together. There, with coffee: see where price settles after the whole demand line shifts right."
+    }
+   }
+  },
+  {
+   "edge": "auctions:market-structure-disputes-2026",
+   "show": "contrast",
+   "at": {
+    "from": "step3"
+   },
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "比价还是比快",
+     "en": "Compete on price or speed"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "降价拍卖里，等久了会被人抢先。股市也在比谁快，那里有人主张改成隔一会儿拍一次。",
+     "en": "In a falling-price auction, waiting too long lets others snap it up. Stock markets race too; there, some argue for periodic auctions."
+    },
+    "to": {
+     "zh": "有人想让股市比价格，不比速度。那里的降价拍卖正好要比胆量：等越久越便宜，却怕被抢。",
+     "en": "Some want markets to compete on price, not speed. There, a falling-price auction rewards nerve: waiting is cheaper, but you may be beaten."
+    }
+   }
+  },
+  {
+   "edge": "overfitting:volatility-trading-frontier-2026",
+   "show": "used",
+   "at": {
+    "from": "step4"
+   },
+   "ed": "claude",
+   "new": {
+    "type": "application",
+    "label": {
+     "zh": "换数据再考一次",
+     "en": "Try on new data"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "太灵活的曲线，换一批数据就变样。那里用机器预测波动，换到新数据上优势也常常不大。",
+     "en": "A curve too flexible changes shape with new data. There, machines predict volatility, and their edge often shrinks on new data."
+    },
+    "to": {
+     "zh": "为什么要拿没见过的数据来考？那里换一批点重新画，太弯的曲线每次都不一样。",
+     "en": "Why test on data never seen? There, points are redrawn with a new batch; a too-curved line changes every time."
+    }
+   }
+  },
+  {
+   "edge": "factor-models-alpha:volatility-trading-frontier-2026",
+   "show": "same",
+   "new": {
+    "type": "connection",
+    "label": {
+     "zh": "用的人多就变薄",
+     "en": "Thinning crowd"
+    }
+   },
+   "say": {
+    "from": {
+     "zh": "规律一公开，回报就变小。卖波动率的人越来越多，那里看两派怎么争论它会不会变薄。",
+     "en": "Once a pattern is public, its returns shrink. More and more sell volatility; see there how two camps argue whether the edge thins."
+    },
+    "to": {
+     "zh": "赚钱的办法人人都用，还剩多少？那里看选股的规律，发表以后回报变小了。",
+     "en": "Methods everyone uses: how much is left? There, a stock-picking pattern’s returns fell after it was published."
+    }
+   }
+  },
+  {
+   "edge": "derivatives-frontier-2026:behavioural-finance-frontier-2026",
+   "show": "used",
+   "say": {
+    "from": {
+     "zh": "当天到期的期权为什么有人爱买？那里从人心里找原因：小概率的大收益容易被看重。",
+     "en": "Why do people like same-day options? There, look for reasons in the mind: big gains from small chances are overweighted."
+    },
+    "to": {
+     "zh": "便宜的短期期权，正合人的偏爱。那里看当天到期的期权占了多少成交。",
+     "en": "Cheap short-term options suit people’s tastes. There, see what share of trading same-day expiry options make up."
+    }
+   }
+  },
+  {
+   "edge": "stock-market-frontier-2026:behavioural-finance-frontier-2026",
+   "show": "same",
+   "say": {
+    "from": {
+     "zh": "价格是不是太贵，这里还在争。那里换个问法：就算看对了，能不能撑到下跌那天？",
+     "en": "Is the price too expensive? There is still debate. There, rephrase it: even if right, can you hold on until the fall?"
+    },
+    "to": {
+     "zh": "人工智能公司贵不贵？那里把价格拆成假设：现金要长多快，要长多久。",
+     "en": "Are AI companies too expensive? There, price is split into assumptions: how fast cash must grow, and for how long."
+    }
+   }
+  }
+ ]
+}

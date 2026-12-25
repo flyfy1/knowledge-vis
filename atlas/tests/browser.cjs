@@ -52,10 +52,11 @@ let checks=0;function ok(v,m){assert.ok(v,m);checks++;}
   for(const e of data.edges){ok(data.nodes.some(n=>n.id===e.from)&&data.nodes.some(n=>n.id===e.to),'edge endpoints');ok(e.reason.en&&e.reason.zh&&e.source,'edge evidence');}
   for(const r of data.trails)for(let i=1;i<r.nodes.length;i++)ok(data.edges.some(e=>[e.from,e.to].includes(r.nodes[i-1])&&[e.from,e.to].includes(r.nodes[i])),'route adjacent concepts are connected');
   // Validate actual internal section destinations independently of UI selection.
-  for(const href of new Set([...data.nodes,...data.edges].map(x=>x.source).filter(x=>x.startsWith('../')))){
+  const top=[];for(const href of new Set([...data.nodes,...data.edges].map(x=>x.source).filter(x=>x.startsWith('../')))){
    const u=new URL(href,base+'/atlas/'),response=await p.request.get(u.href.split('#')[0]);ok(response.ok(),'source HTTP '+href);
-   if(u.hash)ok((await response.text()).includes('id="'+u.hash.slice(1)+'"'),'source anchor '+href);else ok(!/id="(step|ch)\d+"/.test(await response.text()),'anchorless source only for a page without step/chapter anchors '+href);
+   if(u.hash)ok((await response.text()).includes('id="'+u.hash.slice(1)+'"'),'source anchor '+href);else if(/id="(step|ch)\d+"/.test(await response.text()))top.push(href);
   }
+  ok(!top.length,'concepts and relations land on a step, not at the top of a page that has steps: '+top.join(', '));
   // Main user loop, actual navigation to evidence, and Back restoration.
   await p.locator('#search').fill('Fourier');await p.locator('[data-result=fourier]').click();
   assert.equal(await p.locator('#detailTitle').innerText(),'Fourier analysis');
@@ -102,6 +103,7 @@ let checks=0;function ok(v,m){assert.ok(v,m);checks++;}
    const summary=p.locator('[data-edge="sine:fourier"] .relation-reason>summary');await summary.focus();
    await p.keyboard.press('Enter');const opened=await summary.locator('..').getAttribute('open');
    await p.locator(`[data-lang=${lang==='en'?'zh':'en'}]`).click();assert.equal(await p.locator('[data-edge="sine:fourier"] .relation-reason').getAttribute('open'),opened);assert.equal(opened,'','a fold-out opens with the keyboard and stays open');
+   {const q=await p.context().newPage();const at=`${base}/atlas/?node=sine&lang=`,box=q.locator('[data-edge="sine:fourier"] .relation-reason');await q.goto(at+'zh');await box.locator('summary').click();await q.goto(at+'en');await box.waitFor();ok(await box.evaluate(e=>e.open),'an opened fold-out is still open on the page of the other language');await q.close();}
    await p.locator(`[data-lang=${lang}]`).click();
    await p.evaluate(()=>scrollTo(0,0));
    if([390,1512].includes(width))await p.screenshot({path:path.join(output,`${lang}-${width}.png`),fullPage:true});

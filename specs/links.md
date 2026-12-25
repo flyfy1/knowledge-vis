@@ -36,6 +36,8 @@ At most 60 Chinese characters or 170 English ones; plain text; no bare chapter n
 A relation without a written sentence takes its word from its type (foundation: first, application: used, representation: same) and shows its reason. A connection says only 也有关系 / Also related.
 
 - Atlas (`atlas/app.js`): the relations of a concept in groups in the order of `WORDS`, written ones first, the sentence visible without a click; more than six in a group fold after five.
+- What the reader opened ("Why this connection?", "more") stays open for the concept last touched, also when the language menu loads the
+  other language's page: the tab keeps it in `sessionStorage` (`atlas-open`), nothing goes into the address.
 - Galaxy (`atlas/galaxy/app.mjs`): the same words and order. The atlas reason stays under "Why this connection?".
 - A reason that begins with a chapter number gets the title of its page in front at build time (`placedReason`), because the same reason is read from both concepts.
 
