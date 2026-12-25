@@ -1,0 +1,18 @@
+<figure class="lab" id="lab7">
+  <h3 data-i18n="ch7.model.title"></h3>
+  <p class="how" data-i18n="ch7.model.how"></p>
+  <div class="ctl">
+    <div class="seg" role="group" data-i18n-aria="ch7.ctl.where"><span class="lbl" data-i18n="ch7.ctl.where"></span><label><input type="radio" name="c7w" value="first"><span data-i18n="ch7.opt.first"></span></label><label><input type="radio" name="c7w" value="last"><span data-i18n="ch7.opt.last"></span></label><label><input type="radio" name="c7w" value="both" checked><span data-i18n="ch7.opt.both"></span></label></div>
+    <label class="rng"><span data-i18n="ch7.ctl.quit"></span><input type="range" id="c7Q" min="25" max="70" step="5" value="50"><output id="c7Qo" for="c7Q"></output></label>
+    <label class="rng"><span data-i18n="ch7.ctl.early"></span><input type="range" id="c7E" min="1" max="40" step="1" value="34"><output id="c7Eo" for="c7E"></output></label>
+    <label class="rng"><span data-i18n="ch7.ctl.late"></span><input type="range" id="c7L" min="1" max="40" step="1" value="7"><output id="c7Lo" for="c7L"></output></label>
+  </div>
+  <canvas class="cv tall" id="c7Cv" role="img" data-i18n-aria="ch7.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch7.read.now"></span><b id="c7N" class="c"></b></div>
+    <div><span data-i18n="ch7.read.ever"></span><b id="c7V" class="g"></b></div>
+    <div><span data-i18n="ch7.read.never"></span><b id="c7Z" class="m"></b></div>
+    <div><span data-i18n="ch7.read.cut"></span><b id="c7D" class="n"></b></div>
+  </div>
+  <p class="say" id="c7Say" aria-live="polite"></p>
+</figure>

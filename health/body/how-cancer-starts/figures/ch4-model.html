@@ -1,0 +1,19 @@
+<figure class="lab" id="lab4">
+  <h3 data-i18n="ch4.model.title"></h3>
+  <p class="how" data-i18n="ch4.model.how"></p>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch4.ctl.s"></span><input type="range" id="c4S" min="0" max="0.2" step="0.01" value="0.06"><output id="c4So" for="c4S"></output></label>
+    <label class="rng"><span data-i18n="ch4.ctl.mu"></span><input type="range" id="c4Mu" min="0.4" max="6" step="0.2" value="2.2"><output id="c4Muo" for="c4Mu"></output></label>
+    <label class="rng"><span data-i18n="ch4.ctl.year"></span><input type="range" id="c4Y" min="10" max="70" step="5" value="70"><output id="c4Yo" for="c4Y"></output></label>
+  </div>
+  <div class="btns"><button type="button" class="btn" id="c4Seed" data-i18n="ch4.btn.seed"></button></div>
+  <canvas class="cv strip" id="c4Strip" role="img" data-i18n-aria="ch4.cv.aria"></canvas>
+  <canvas class="cv" id="c4Cv" role="img" data-i18n-aria="ch4.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch4.read.cov"></span><b id="c4C" class="g"></b></div>
+    <div><span data-i18n="ch4.read.clones"></span><b id="c4N" class="c"></b></div>
+    <div><span data-i18n="ch4.read.big"></span><b id="c4B" class="v"></b></div>
+    <div><span data-i18n="ch4.read.fix"></span><b id="c4F" class="r"></b></div>
+  </div>
+  <p class="say" id="c4Say" aria-live="polite"></p>
+</figure>

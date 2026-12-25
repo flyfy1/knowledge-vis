@@ -1,0 +1,121 @@
+{
+  "slug": "how-cancer-starts",
+  "path": "health/body/how-cancer-starts/",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "title": {
+    "zh": "癌症是怎么开始的",
+    "en": "How Cancer Starts"
+  },
+  "desc": {
+    "zh": "癌症是怎么开始的？为什么老了才容易得？运气、遗传和环境各占多少，筛查的好处和坏处有多大，治疗为什么会复发——用五个可以动手的模型讲清楚，数字都注明来源和年份。",
+    "en": "How cancer starts, why it becomes commoner with age, how much is chance and how much is preventable, what screening gains and costs in absolute numbers, and why treatment relapses — with five hands-on models and dated sources."
+  },
+  "tags": [
+    { "zh": "健康", "en": "Health" },
+    { "zh": "身体", "en": "The Body" },
+    { "zh": "癌症", "en": "Cancer" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "oncogene-tumour-suppressor",
+      "anchor": "#ch2",
+      "title": { "zh": "癌基因与抑癌基因：油门和刹车", "en": "Oncogenes and tumour suppressors: accelerators and brakes" },
+      "desc": {
+        "zh": "原癌基因一处突变就可能一直开着，像卡住的油门；抑癌基因有两份，要两次打击才松开刹车，这就是遗传性肿瘤发病早的原因。",
+        "en": "One mutation can leave a proto-oncogene permanently on, like a jammed accelerator; a tumour suppressor has two copies and needs two hits, which is why inherited cases appear early."
+      },
+      "aliases": {
+        "zh": ["癌基因是什么", "抑癌基因", "二次打击假说", "TP53"],
+        "en": ["what is an oncogene", "tumour suppressor gene", "two-hit hypothesis", "Knudson two hits"]
+      },
+      "relatedPages": ["how-genes-become-traits", "why-we-age", "dna-replication"]
+    },
+    {
+      "id": "multistage-carcinogenesis",
+      "anchor": "#ch3",
+      "title": { "zh": "多阶段致癌与年龄曲线", "en": "Multistage carcinogenesis and the age curve" },
+      "desc": {
+        "zh": "要依次攒够几处改变，发病率就随年龄的若干次方上升；斜率告诉你需要几步，但不唯一，Armitage 和 Doll 自己就列了三条限制。",
+        "en": "Because several changes must accumulate in order, incidence rises as a power of age; the slope suggests a step count but does not pin it, as Armitage and Doll said themselves."
+      },
+      "aliases": {
+        "zh": ["为什么年纪大了容易得癌", "癌症发病率和年龄", "多阶段模型", "阿米蒂奇-多尔模型"],
+        "en": ["why does cancer risk increase with age", "cancer incidence by age", "multistage model of cancer", "Armitage-Doll model"]
+      },
+      "relatedPages": ["why-we-age", "poisson-process", "exponents-logarithms"]
+    },
+    {
+      "id": "clonal-evolution-tumour",
+      "anchor": "#ch4",
+      "title": { "zh": "正常组织里的克隆与肿瘤的家谱", "en": "Clones in normal tissue and a tumour's family tree" },
+      "desc": {
+        "zh": "中年人的正常皮肤和食管里已有大片带驱动突变的克隆；肿瘤内部也分树干和枝条，一块活检只取到一根枝条。",
+        "en": "Normal middle-aged skin and oesophagus already carry large mutant clones, and a tumour has a trunk and branches, so one biopsy samples one branch."
+      },
+      "aliases": {
+        "zh": ["克隆演化", "肿瘤异质性", "正常组织里的突变", "驱动突变和搭车突变"],
+        "en": ["clonal evolution", "tumour heterogeneity", "mutations in normal tissue", "driver and passenger mutations"]
+      },
+      "relatedPages": ["natural-selection", "how-evolution-works", "how-bacteria-beat-antibiotics"]
+    },
+    {
+      "id": "tumour-doubling-time",
+      "anchor": "#ch5",
+      "title": { "zh": "肿瘤的翻番时间与潜伏期", "en": "Tumour doubling time and how long it stays hidden" },
+      "desc": {
+        "zh": "从一个细胞到一厘米约三十次翻番，大部分时间查不出来；翻番的快慢在不同肿瘤之间相差几十倍。",
+        "en": "About thirty doublings separate one cell from a centimetre, most of them undetectable, and doubling times differ between tumours by a factor of tens."
+      },
+      "aliases": {
+        "zh": ["肿瘤长多快", "肿瘤倍增时间", "癌症潜伏期有多长", "一厘米肿瘤有多少细胞"],
+        "en": ["how fast do tumours grow", "tumour doubling time", "how long does cancer take to develop", "cells in a 1 cm tumour"]
+      },
+      "relatedPages": ["logistic-growth", "exponents-logarithms", "how-we-see-inside-the-body"]
+    },
+    {
+      "id": "cancer-cause-attribution",
+      "anchor": "#ch6",
+      "title": { "zh": "运气、遗传、环境：份额怎么算", "en": "Chance, inheritance and environment: how the shares are counted" },
+      "desc": {
+        "zh": "“突变里多数是抄错”和“病例里多数可预防”可以同时成立；遗传度、病例份额和携带者风险是三个不同的数字。",
+        "en": "Most mutations being copying errors and most cases being preventable are compatible; heritability, the share of cases and a carrier's risk are three different numbers."
+      },
+      "aliases": {
+        "zh": ["癌症是运气吗", "癌症能预防吗", "可预防比例", "癌症遗传度", "得癌是不是我的错"],
+        "en": ["is cancer just bad luck", "what share of cancer is preventable", "cancer heritability", "Tomasetti Vogelstein bad luck"]
+      },
+      "relatedPages": ["how-genes-become-traits", "how-we-know-what-causes-what", "numbers-lie"]
+    },
+    {
+      "id": "combination-therapy-resistance",
+      "anchor": "#ch10",
+      "title": { "zh": "为什么要联合用药：耐药早就在那里", "en": "Why drugs are combined: resistance is there from the start" },
+      "desc": {
+        "zh": "十亿细胞的病灶里，不怕某种药的细胞在第一粒药之前就已存在；两药同时上，把需要的巧合从一次变成两次。",
+        "en": "In a lesion of a billion cells, cells that ignore a drug exist before the first dose; giving two drugs at once turns one needed coincidence into two."
+      },
+      "aliases": {
+        "zh": ["癌症为什么会复发", "耐药是怎么来的", "联合化疗为什么有效", "靶向药为什么会失效"],
+        "en": ["why does cancer come back", "how does drug resistance arise in cancer", "why combination chemotherapy works", "targeted therapy resistance"]
+      },
+      "relatedPages": ["how-bacteria-beat-antibiotics", "how-drugs-work", "natural-selection"]
+    },
+    {
+      "id": "cancer-frontier",
+      "anchor": "#ch11",
+      "title": { "zh": "癌症研究的前沿（2026）", "en": "The cancer frontier (2026)" },
+      "desc": {
+        "zh": "选择的道理、烟草的因果和 HPV 疫苗已成定论；检查点药物、CAR-T、新抗原疗法和多癌种血液筛查，证据各处在不同阶段。",
+        "en": "Selection, tobacco and HPV vaccination are settled; checkpoint drugs, CAR T cells, neoantigen therapies and multi-cancer blood tests each stand at a different stage of evidence."
+      },
+      "aliases": {
+        "zh": ["癌症疫苗", "多癌种早筛血液检测"],
+        "en": ["cancer vaccine", "multi-cancer early detection blood test"]
+      },
+      "relatedPages": ["how-the-immune-system-decides", "how-to-read-a-medical-study", "how-vaccines-work"]
+    }
+  ]
+}

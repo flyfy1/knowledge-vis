@@ -1,0 +1,33 @@
+{
+  "slug": "how-cancer-starts",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "path": "health/body/how-cancer-starts/",
+  "tags": [
+    { "zh": "健康", "en": "Health" },
+    { "zh": "身体", "en": "The Body" },
+    { "zh": "癌症", "en": "Cancer" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224a",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写，中英文两版由同一个模型写成；每条事实都开过来源、记了年份，只读到摘要的在文中写明（清单见 BRIEF.md），模型数字由测试对着已发表的数字钉住；另有一个 AI 独立复核过事实与模型，没有医生审阅过。本文只解释道理，不提供诊断、预测或治疗建议。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6), which wrote both the Chinese and the English edition; every claim was checked against a source and dated, claims read only in abstract say so in the text (the list is in BRIEF.md), and the model numbers are pinned by tests against published figures; a second AI checked the facts and the models independently, and no doctor has reviewed it. It explains; it does not diagnose, predict or advise treatment."
+  },
+  "dynamicKeys": {
+    "u": ["pct", "year", "yr", "mm", "per"],
+    "ch3.say": ["flat", "near", "steep"],
+    "ch3.cv": ["high", "low"],
+    "ch4.say": ["none", "few", "many"],
+    "ch7.say": ["first", "last", "both"],
+    "ch9.say": ["wide", "narrow"],
+    "ch10.say": ["big", "none", "small"],
+    "ch10.cv": ["mono", "seq", "dual"]
+  },
+  "urgent": ["ch11.em", "ch11.em1", "ch11.em2", "ch11.em3"]
+}

@@ -1,0 +1,100 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-cancer-starts",
+ "refs": [
+  {
+   "from": "ch1.p2",
+   "to": "dna-replication",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "why-we-age",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "natural-selection",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "how-evolution-works",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "exponents-logarithms",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "logistic-growth",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-genes-become-traits",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch7.p2",
+   "to": "numbers-lie",
+   "anchor": "c7"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "how-to-read-a-medical-study",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "how-the-immune-system-decides",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch10.p3",
+   "to": "how-bacteria-beat-antibiotics",
+   "anchor": "ch3"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "how-genes-become-traits",
+  "why-we-age",
+  "dna-replication",
+  "poisson-process",
+  "exponents-logarithms",
+  "natural-selection",
+  "how-evolution-works",
+  "how-bacteria-beat-antibiotics",
+  "logistic-growth",
+  "how-we-see-inside-the-body",
+  "how-we-know-what-causes-what",
+  "numbers-lie",
+  "how-drugs-work",
+  "how-the-immune-system-decides",
+  "how-to-read-a-medical-study",
+  "how-vaccines-work"
+ ],
+ "bindings": [
+  "ch3.slope",
+  "ch3.slope2",
+  "ch3.gap50",
+  "ch3.gap85",
+  "ch4.cov",
+  "ch4.clones",
+  "ch4.fix",
+  "ch5.dbl",
+  "ch7.q30",
+  "ch7.q40",
+  "ch7.q50",
+  "ch7.q60",
+  "ch7.never",
+  "ch9.mf",
+  "ch9.mi",
+  "ch9.bias",
+  "ch9.slow",
+  "ch10.fail"
+ ]
+}
