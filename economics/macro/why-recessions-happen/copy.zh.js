@@ -252,7 +252,7 @@ window.ESSAY_COPY.zh = {
   "ch8.title": "周期能预测吗",
   "toc.ch8": "领先指标与预测记录",
   "ch8.law": "一个衰退信号好不好，不能只看它抓住了几次衰退，还要看它虚惊了几次；衰退本来就少见，所以就算信号很准，“亮灯就衰退”的概率也可能远低于你以为的。",
-  "ch8.p1": "医生用一个 95% 准确的检查去查一种罕见病，查出阳性的人多数其实没病，这是<a href=\"../../../probability/everyday/numbers-lie/#c6\">忽视基础比率</a>。衰退信号是同一件事：衰退在任意一年开始的概率不高，信号亮灯时真正来衰退的概率，要用<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯公式</a>算。",
+  "ch8.p1": "医生用一个 95% 准确的检查去查一种罕见病，查出阳性的人多数其实没病，这是<a href=\"../../../probability/everyday/numbers-lie/#c6\">忽视基础比率</a>。衰退信号是同一件事：衰退在任意一年开始的概率不高，信号亮灯时真正来衰退的概率，要用<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯公式</a>算。",
   "dg.conf.cap": "图 8　一个衰退信号的四种结果（示意）。信号亮灯以后真的衰退的概率 = 命中 ÷（命中 + 虚惊）。",
   "dg.conf.aria": "二乘二表格：信号与实际衰退的四种组合，命中、虚惊、漏报、安静",
   "dg.conf.c1": "真的衰退了",
@@ -341,7 +341,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.5": "<a href=\"../../money/where-money-comes-from/\">钱是从哪里来的</a>",
   "site.rel.6": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
   "site.rel.7": "<a href=\"../../../variants/claude-code/tcp-congestion/\">网络流 · 一封消息的旅程</a>",
-  "site.rel.8": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.8": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.9": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
   "site.rel.10": "<a href=\"../how-an-economy-is-measured/\">经济是怎样被计量的</a>"
 };

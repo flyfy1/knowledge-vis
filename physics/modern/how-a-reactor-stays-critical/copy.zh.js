@@ -354,7 +354,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.13": "<a href=\"../../../society/networks/why-some-things-go-viral/\">为什么有的东西会火，大多数不会</a>：<a href=\"../../../society/networks/why-some-things-go-viral/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.14": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">X 光、CT、B 超和核磁是怎么看见身体里面的</a>：<a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch8\">该文第 8 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
+  "site.rel.1": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/quantum-tunneling/\">量子隧穿 · 穿墙的是概率，不是子弹</a>",
   "site.rel.3": "<a href=\"../../../biology/body/body-in-balance/\">身体是怎么稳住的</a>",
   "site.rel.4": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>",

@@ -23,6 +23,7 @@ const os = require('os');
 const path = require('path');
 const { Worker, isMainThread, parentPort } = require('worker_threads');
 const T = require('./lib/template.cjs');
+const ED = require('./lib/editions.cjs');
 
 const args = process.argv.slice(2);
 const flag = f => args.includes(f);
@@ -38,7 +39,7 @@ if (threadsArg != null && !(Number.isInteger(threadsArg) && threadsArg >= 1 && t
 const THREADS = threadsArg || Math.max(1, Math.min(4, Math.floor(os.availableParallelism() - os.loadavg()[0])));
 
 let dirs = args.filter((a, i) => !a.startsWith('--') && !['--root', '--threads'].includes(args[i - 1])).map(d => path.resolve(d));
-if (isMainThread && flag('--all')) dirs = dirs.concat(T.migratedPages(root).map(p => path.join(root, p.path)));
+if (isMainThread && flag('--all')) dirs = dirs.concat(T.migratedPages(root).map(p => path.join(root, p.path)), T.standaloneDirs(root));
 if (isMainThread && !dirs.length && !flag('--all')) {
   console.error('usage: node scripts/build-pages.cjs <page-dir>... | --all [--check] [--no-chrome] [--no-prefill] [--root <dir>]\n' +
     '       node scripts/build-pages.cjs --print-bindings|--print-budgets <page-dir>...');
@@ -59,6 +60,8 @@ function onePage(dir) {
   if (!fs.existsSync(path.join(dir, 'page.json'))) return fail(`ERROR ${rel}: no page.json (not a migrated page)`);
   // Phase 2: a page.json without "layout" only registers a hand-written page (specs/site-template.md §3b)
   if (!T.isTemplateDir(dir) && (() => { try { JSON.parse(fs.readFileSync(path.join(dir, 'page.json'), 'utf8')); return true; } catch (e) { return false; } })()) return fail(`ERROR ${rel}: page.json has no "layout": it is the registry row of a hand-written page, not a template page (nothing to build)`);
+  // a retired edition forwards to its original: building its leftover sources would write the lesson back over that
+  if (ED.redirectTarget(path.join(dir, 'index.html'))) return fail(`ERROR ${rel}: index.html forwards to another page: delete its page.json, content, layout, figures and i18n.shell.js`);
   let res;
   try { res = T.buildEssay(dir, opts); } catch (e) { return fail(`ERROR ${rel}: ${e.stack || e.message}`); }
   if (PRINT) { (PRINT === 'bindings' ? printBindings(rel, res) : printBudgets(rel, dir, res)); return { lines, failed: res.errors.length ? 1 : 0 }; }

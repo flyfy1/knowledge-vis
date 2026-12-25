@@ -67,15 +67,6 @@
    ]
   },
   {
-   "from": "bayes-updating",
-   "links": [
-    {
-     "from": "step5",
-     "to": "ch7"
-    }
-   ]
-  },
-  {
    "from": "why-we-go-along",
    "links": [
     {
@@ -87,7 +78,8 @@
  ],
  "related": [
   "how-arguments-work",
-  "game-theory"
+  "game-theory",
+  "bayes-updating"
  ],
  "bindings": [
   "ch2.all",

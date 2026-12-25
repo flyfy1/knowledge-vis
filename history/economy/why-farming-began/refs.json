@@ -119,15 +119,6 @@
    ]
   },
   {
-   "from": "natural-selection",
-   "links": [
-    {
-     "from": "step0",
-     "to": "ch4"
-    }
-   ]
-  },
-  {
    "from": "what-causes-ice-ages",
    "links": [
     {
@@ -246,6 +237,7 @@
  ],
  "related": [
   "scarcity-moves",
+  "natural-selection",
   "food-web",
   "public-health",
   "logistic-growth",

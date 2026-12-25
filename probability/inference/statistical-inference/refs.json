@@ -82,6 +82,15 @@
    ]
   },
   {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "how-we-know-what-causes-what",
    "links": [
     {
@@ -100,6 +109,15 @@
     {
      "from": "step5",
      "to": "step7"
+    }
+   ]
+  },
+  {
+   "from": "central-limit-theorem",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step1"
     }
    ]
   },

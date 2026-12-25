@@ -437,7 +437,7 @@
     <p data-i18n-html="ch9.p6">结论是普遍的：<strong>每秒要送的信息越多，占的频带就越宽</strong>。这解释了为什么通信一直往高频走。带宽通常只占载波频率的百分之几，硬件才好做；1 兆赫的中波上放不下 100 兆赫宽的信号，28 吉赫的毫米波上可以。频谱是有限的，可用的又只是大气的那几扇窗（第 8 章），所以它要拍卖，要按国家和业务一段段划分。</p>
     <p data-i18n-html="ch9.p7">信号发出去之后还剩多少？把第 5、6 章合起来。发射功率 P<sub>t</sub> 如果均匀铺在半径为 d 的球面上，每平方米是 P<sub>t</sub>/4πd²；发射天线把它集中到一个方向，乘以增益 G<sub>t</sub>；接收天线能收下的面积是 G<sub>r</sub>λ²/4π。三项乘起来：</p>
     <div class="eqs"><div class="eq"><p class="f" data-i18n-html="ch9.eq.friis">P<sub>r</sub> = P<sub>t</sub> · G<sub>t</sub> · G<sub>r</sub> · (λ / 4πd)²</p><p class="w" data-i18n="ch9.eq.friis.w">接收功率 = 发射功率 × 发射天线增益 × 接收天线增益 × 一个只和“距离是多少个波长”有关的因子。这是弗里斯传输公式。</p></div></div>
-    <p data-i18n-html="ch9.p8">工程上把每一项取对数，用分贝相加（<a href="../../../variants/claude-code/exponents-logarithms/">指数与对数 · 翻倍与逆问</a>）：10 分贝是 10 倍，3 分贝是 2 倍。最后一项叫<strong>自由空间路径损耗</strong>，距离每翻一倍多损失 6 分贝。这样逐项加减的一张表，叫<strong>链路预算</strong>。</p>
+    <p data-i18n-html="ch9.p8">工程上把每一项取对数，用分贝相加（<a href="../../../math/algebra/exponents-logarithms/">指数与对数 · 翻倍与逆问</a>）：10 分贝是 10 倍，3 分贝是 2 倍。最后一项叫<strong>自由空间路径损耗</strong>，距离每翻一倍多损失 6 分贝。这样逐项加减的一张表，叫<strong>链路预算</strong>。</p>
   </div>
   <div class="wide"><figure class="lab" id="lab9b">
     <h3 data-i18n="ch9.link.model.title">四条链路的预算</h3>
@@ -602,7 +602,7 @@
       <li data-i18n-html="site.rel.14"><a href="../../modern/photoelectric-effect/">光电效应 · 光是一份一份的</a></li>
       <li data-i18n-html="site.rel.15"><a href="../../../earth/climate/why-the-planet-warms/">一点点二氧化碳 · 地球为什么会变暖</a></li>
       <li data-i18n-html="site.rel.16"><a href="../../../tech/devices/inside-a-phone/">一部手机里的十个道理</a></li>
-      <li data-i18n-html="site.rel.17"><a href="../../../variants/claude-code/exponents-logarithms/">指数与对数 · 翻倍与逆问</a></li>
+      <li data-i18n-html="site.rel.17"><a href="../../../math/algebra/exponents-logarithms/">指数与对数 · 翻倍与逆问</a></li>
       <li data-i18n-html="site.rel.18"><a href="../../../variants/claude-code/modulation/">调制与频移 · 把信号搬上高频运走</a></li>
       <li data-i18n-html="site.rel.19"><a href="../../../computing/systems/how-pcie-works/">PCIe 为什么能一代一代翻倍</a></li>
       <li data-i18n-html="site.rel.20"><a href="../../../variants/claude-code/double-slit/">双缝实验 · 一颗一颗的粒子，也走出干涉条纹</a></li>
@@ -617,8 +617,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>常数：CODATA 2022（μ₀、ε₀）；国际天文学联合会 2015 年 B3 号决议（标称太阳光度和太阳常数）。电磁学：D. J. Griffiths，Introduction to Electrodynamics，第 4 版（位移电流、波动方程、坡印廷矢量、拉莫尔公式）；E. Hecht，Optics，第 5 版（菲涅耳公式、马吕斯定律、艾里斑）。时域有限差分：K. S. Yee，IEEE Trans. Antennas Propag. 14(3)，1966；A. Taflove、S. Hagness，Computational Electrodynamics，第 3 版；G. Mur，IEEE Trans. EMC 23(4)，1981。天线：C. A. Balanis，Antenna Theory，第 4 版，第 4、6 章；H. T. Friis，Proc. IRE 34(5)，1946。水的介电弛豫：U. Kaatze，J. Chem. Eng. Data 34，371（1989）。大气吸收：国际电信联盟 ITU-R P.676-13（2022 年 8 月）和 P.835-6。光纤损耗：G. Keiser，Optical Fiber Communications，第 3 章。</p><p>射频与健康：ICNIRP，Guidelines for limiting exposure to electromagnetic fields (100 kHz to 300 GHz)，Health Physics 118(5)，2020；美国联邦法规 47 CFR 1.1310；IARC Monographs 第 102 卷（2013，2011 年评估）；K. Karipidis 等，Environment International 191，108983（2024）；世界卫生组织射频电磁场网页（2026 年 11 月查阅）。</p><p>前沿（2026 年 11 月 18 日查阅，2026 年 12 月 2 日复核）：NASA 旅行者 1 号“一光日”页面（2026-11-18）；NICT 新闻稿（2025-05-29、2026-06-01）；住友电工新闻稿（2017-03-21）与 OFC 2024 报告（0.1397 dB/km）；Miya 等，Electronics Letters 15(4)，1979；阿斯麦新闻稿（2026-07-15）；TrendForce（2025-12-16，转述彭博社）；IEEE 802.11bn 任务组时间表；M. Petrovich 等，Nature Photonics 19，1203（2025）；NTT DOCOMO 等联合新闻稿（2024-04-11）；NASA，DSOC 总结（2025-09-18）；IEEE 802.11be-2024（2025-07-22 发布）；爱立信博客（2026-06-12）；WRC-23 第 256 号决议；ASML 产品页与行业报道；SLAC LCLS 说明会材料（2025-07）；EarthSky（2026-11-17，旅行者 1 号）。</p><p><strong>模型。</strong>第 2 章：圆形平板电容器的解析解，位移电流由电通量的数值导数得到。第 3、4 章：一维 Yee 网格 FDTD，一阶 Mur 吸收边界或理想导体边界。第 5 章：细直偏振子的正弦电流方向图，对球面数值积分。第 6 章：平方反比、坡印廷矢量、马吕斯定律。第 7 章：单弛豫德拜模型。第 8 章：ITU-R P.676-13 附件 1 的逐线求和，天顶方向沿 P.835 参考大气积分。第 9 章：离散傅里叶变换；弗里斯公式加热噪声。第 10 章：瑞利散射加红外吸收。第 11 章：艾里函数；均匀直线阵的阵因子。这篇文章由 Claude（Anthropic 的 AI）写成，还没有经过独立评审。</p></div></footer>
 
 <script src="models.js?v=41d2dd1a"></script>
-<script src="copy.zh.js?v=cb1c58b4"></script>
-<script src="copy.en.js?v=5c2b44d5" onerror="void 0"></script>
+<script src="copy.zh.js?v=7080874a"></script>
+<script src="copy.en.js?v=60afc67c" onerror="void 0"></script>
 <script src="app.js?v=8b42cca3"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

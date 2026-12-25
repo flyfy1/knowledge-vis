@@ -1,27 +1,8 @@
-<div class="dual">
-      <div class="half">
-        <h3 class="sub-t2" data-i18n="s4lt"></h3>
-        <div class="stage">
-          <canvas id="s4l-canvas" height="300" style="height:300px"></canvas>
-        </div>
-        <div class="btn-row">
-          <button class="btn n4l" data-n="2" data-i18n="n2"></button>
-          <button class="btn n4l active" data-n="5" data-i18n="n5"></button>
-          <button class="btn n4l" data-n="10" data-i18n="n10"></button>
-          <button class="btn n4l" data-n="30" data-i18n="n30"></button>
-        </div>
-        <p class="readout" id="s4l-readout"></p>
+<div class="stage"><canvas id="c4" role="img" data-i18n-aria="c4aria"></canvas></div>
+      <p class="legend"><span class="lg"><span class="sw sw-cyan"></span><span data-i18n="lg4Hit"></span></span><span class="lg"><span class="sw sw-orange"></span><span data-i18n="lg4Miss"></span></span><span class="lg"><span class="sw sw-ghost"></span><span data-i18n="lg4True"></span></span></p>
+      <div class="controls">
+        <label><span data-i18n="p4"></span><output id="p4v"></output><input id="p4" data-step="4" type="range" min="2" max="98" step="1" value="50"></label>
+        <label><span data-i18n="n4"></span><output id="n4v"></output><input id="n4" data-step="4" type="range" min="100" max="3000" step="100" value="1000"></label>
       </div>
-      <div class="half">
-        <h3 class="sub-t2" data-i18n="s4rt"></h3>
-        <div class="stage">
-          <canvas id="s4r-canvas" height="300" style="height:300px"></canvas>
-        </div>
-        <div class="btn-row">
-          <button class="btn n4r" data-n="10" data-i18n="n10"></button>
-          <button class="btn n4r" data-n="30" data-i18n="n30"></button>
-          <button class="btn n4r active" data-n="100" data-i18n="n100"></button>
-        </div>
-        <p class="readout" id="s4r-readout"></p>
-      </div>
-    </div>
+      <div class="btn-row"><button class="btn primary" id="poll100" type="button" data-step="4" data-i18n="poll100"></button><button class="btn" id="clear4" type="button" data-step="4" data-i18n="clear"></button></div>
+      <p class="readout" id="r4" aria-live="polite"></p>

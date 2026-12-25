@@ -389,7 +389,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.10": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>：<a href=\"../../../probability/statistics/what-standard-deviation-means/#ch6\">该文第 6 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.2": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.3": "<a href=\"../../../earth/climate/why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>",
   "site.rel.4": "<a href=\"../../../language/change/how-languages-change/\">语言为什么会变</a>"
 };

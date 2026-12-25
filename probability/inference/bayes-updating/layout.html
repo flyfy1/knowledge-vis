@@ -1,41 +1,39 @@
-<!DOCTYPE html>
+<!doctype html>
 {{generated}}<html lang="zh-CN"{{htmlAttrs}}>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>贝叶斯 · 先查底子，再看证据</title>
-<link rel="stylesheet" href="style.css?v=w2a">
-<script src="i18n.js{{v}}"></script>
-<link rel="stylesheet" href="../../../page-provenance.css">
-<link rel="stylesheet" href="../../../lesson-shell.css?v=20261116">
-  <link rel="stylesheet" href="../../../edition-compare.css">
-{{siteNavCss}}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="垃圾邮件过滤器报警了，这封邮件是垃圾的概率有多大？答案取决于两样东西：报警之前垃圾邮件本来有多常见，以及报警这件事对垃圾和正常邮件各有多常见。">
+  <meta name="category" content="probability">
+  <meta name="stage" content="university">
+  <meta name="author" content="Claude Code (claude-opus-5-5)">
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="style.css?v=f9911b4c">
+  <script src="model.js?v=2a6662be"></script>
+  <script src="i18n.js{{v}}"></script>
+  <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31">
+  {{siteNavCss}}
 </head>
 <body>
-
-<header class="site-head">
-  <div class="head-main">
-    <p class="backline"><a href="/" data-i18n="back"></a></p>
-    {{crumbs}}<h1 data-i18n="pageTitle"></h1>
-    <p class="tagline" data-i18n="tagline"></p>
-
-    {{provenance}}
-  </div>
-  <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
-    <button type="button" data-lang="zh">中</button>
-    <button type="button" data-lang="en">EN</button>
-  </div>
-</header>
-<p class="edition-compare"><a href="../../../variants/claude-code/bayes-updating/"><span class="ec-zh" lang="zh-CN">对照 Claude Code 版 →</span><span class="ec-en" lang="en">Compare with the Claude Code edition →</span></a></p>
-
-<nav class="step-nav" id="stepNav" aria-label="步骤导航">{{stepNav}}</nav>
-
-<main>{{steps}}</main>{{linkedFrom}}
-
-<footer class="site-foot" data-i18n="foot"></footer>
-
-<script src="app.js?v=w2a"></script>
-<script src="../../../lesson-shell.js?v=20261116"></script>
-{{siteNavJs}}
+  <header class="site-head">
+    <div class="head-main">
+      <p class="backline"><a href="../../../" data-i18n="back"></a></p>
+      {{crumbs}}<h1 data-i18n="pageTitle"></h1>
+      <p class="tagline" data-i18n="tagline"></p>
+      <!-- page-provenance -->{{provenance}}
+    </div>
+    <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
+      <button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button>
+    </div>
+  </header>
+  <nav class="step-nav" id="stepNav" data-i18n-aria="navLabel">
+    <a class="nav-step" href="#step0" data-i18n="nav0"></a><a class="nav-step" href="#step1" data-i18n="nav1"></a>
+    <a class="nav-step" href="#step2" data-i18n="nav2"></a><a class="nav-step" href="#step3" data-i18n="nav3"></a>
+    <a class="nav-step" href="#step4" data-i18n="nav4"></a><a class="nav-step" href="#step5" data-i18n="nav5"></a>
+    <a class="nav-step" href="#step6" data-i18n="nav6"></a>
+  </nav>
+  <main>{{steps}}</main>{{linkedFrom}}
+  <script src="app.js?v=c44c5060"></script>
+  {{siteNavJs}}
 </body>
 </html>

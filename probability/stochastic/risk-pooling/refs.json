@@ -94,6 +94,15 @@
    ]
   },
   {
+   "from": "central-limit-theorem",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "poisson-process",
    "links": [
     {

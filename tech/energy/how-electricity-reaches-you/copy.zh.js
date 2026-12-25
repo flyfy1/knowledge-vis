@@ -429,7 +429,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/electromagnetic-induction/\">电磁感应 · 磁通量一变，电压就来</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
+  "site.rel.3": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/pid-control/\">反馈控制 · 先看差多少，再决定推多少</a>",
   "site.rel.5": "<a href=\"../../../engineering/control/step-response/\">阶跃响应 · 阻尼比决定冲多远，固有频率决定多快</a>",
   "site.rel.6": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",

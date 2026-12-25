@@ -1,33 +1,7 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "bayes-updating",
- "refs": [
-  {
-   "from": "s1e",
-   "to": "how-arguments-work",
-   "anchor": "ch5"
-  },
-  {
-   "from": "s1e",
-   "to": "are-we-living-in-a-simulation",
-   "anchor": "ch4"
-  },
-  {
-   "from": "s2e",
-   "to": "why-probability-fools-us",
-   "anchor": "ch2"
-  },
-  {
-   "from": "s2e",
-   "to": "how-science-decides",
-   "anchor": "ch4"
-  },
-  {
-   "from": "s5e",
-   "to": "what-is-common-knowledge",
-   "anchor": "ch7"
-  }
- ],
+ "refs": [],
  "backlinks": [
   {
    "from": "how-fake-paintings-are-caught",

@@ -176,7 +176,7 @@ const STR = {
     x8h1: "卡尔曼滤波用在哪里？",
     x8p2: "飞机、航天器和船舶的导航，机器人运动规划，多传感器融合，目标跟踪，还有信号处理和计量经济。它也用进了阿波罗飞船的导航计算机（<a class=\"xlink\" href=\"https://en.wikipedia.org/wiki/Kalman_filter\" rel=\"noopener\">维基百科</a>）。手机里的例子见<a href=\"../../../tech/devices/inside-a-phone/\">手机内部</a>，天气预报怎样合并观测和预报见<a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">天气预报</a>。",
     x8h3: "卡尔曼滤波和贝叶斯更新是什么关系？",
-    x8p4: "更新这一步就是贝叶斯更新：预测是先验，测量说明各个位置产生这个读数的可能性有多大（似然），合成的估计是后验。误差都是正态分布时，后验也是正态分布，只要记住均值和方差。见<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯更新</a>。",
+    x8p4: "更新这一步就是贝叶斯更新：预测是先验，测量说明各个位置产生这个读数的可能性有多大（似然），合成的估计是后验。误差都是正态分布时，后验也是正态分布，只要记住均值和方差。见<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯更新</a>。",
     x8h5: "运动不是线性的怎么办？",
     x8p6: "常用扩展卡尔曼滤波（EKF）：在当前估计附近把模型近似成直线，再套用同样的公式。也可以用无迹卡尔曼滤波（UKF），让几个采样点通过真实模型。<strong>粒子滤波</strong>同时跟踪许多个候选状态，与读数越吻合的，权重越大。三种都是近似，不再保证最优。",
     x8h7: "估计出来以后做什么？",
@@ -200,10 +200,9 @@ const STR = {
     "site.bl.1": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>：<a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页「预测与更新」</a>、<a href=\"#step5\">本页「估计速度」</a>",
     "site.bl.2": "<a href=\"../../../math/linear-algebra/eigenvectors/\">特征值与特征向量 · 矩阵不转的那些方向</a>：<a href=\"../../../math/linear-algebra/eigenvectors/#step5\">该课第 5 步</a> → <a href=\"#step5\">本页「估计速度」</a>；<a href=\"../../../math/linear-algebra/eigenvectors/#step6\">该课第 6 步</a> → <a href=\"#step5\">本页「估计速度」</a>",
     "site.bl.3": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">该文第 3 章</a> → <a href=\"#step5\">本页「估计速度」</a>；<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页「预测与更新」</a>",
-    "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页「预测与更新」</a>",
-    "site.bl.5": "<a href=\"../inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../inverted-pendulum/#step6\">该课第 7 步</a> → <a href=\"#step6\">本页「小结与公式」</a>",
-    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页「预测与更新」</a>",
-    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">该文第 8 章</a>"
+    "site.bl.4": "<a href=\"../inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../inverted-pendulum/#step6\">该课第 7 步</a> → <a href=\"#step6\">本页「小结与公式」</a>",
+    "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">一部手机里的十个道理</a>：→ <a href=\"#step2\">本页「预测与更新」</a>",
+    "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">该文第 8 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -380,7 +379,7 @@ const STR = {
     x8h1: "What is a Kalman filter used for?",
     x8p2: "Navigation of aircraft, spacecraft and ships, robot motion planning, sensor fusion, target tracking, and also signal processing and econometrics. It was built into the Apollo navigation computer (<a class=\"xlink\" href=\"https://en.wikipedia.org/wiki/Kalman_filter\" rel=\"noopener\">Wikipedia</a>). See <a href=\"../../../tech/devices/inside-a-phone/\">inside a phone</a> for one in your pocket, and <a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">weather forecasting</a> for how observations and forecasts are combined.",
     x8h3: "How is it related to Bayesian updating?",
-    x8p4: "The update is Bayesian updating: the prediction is the prior, the measurement says how probable each position makes that reading (the likelihood), and the blend is the posterior. With normally distributed errors the posterior is normal too, so a mean and a variance are all you need to store. See <a href=\"../../../variants/claude-code/bayes-updating/\">Bayesian updating</a>.",
+    x8p4: "The update is Bayesian updating: the prediction is the prior, the measurement says how probable each position makes that reading (the likelihood), and the blend is the posterior. With normally distributed errors the posterior is normal too, so a mean and a variance are all you need to store. See <a href=\"../../../probability/inference/bayes-updating/\">Bayesian updating</a>.",
     x8h5: "What if the motion is not linear?",
     x8p6: "A common choice is the extended Kalman filter (EKF), which replaces the model with a straight-line approximation around the current estimate and then uses the same equations. The unscented version (UKF) sends a few sample points through the real model instead. A <strong>particle filter</strong> follows many candidate states at once and gives more weight to those that fit the readings. All three are approximations, so none is guaranteed to be optimal.",
     x8h7: "What happens after the estimate?",
@@ -404,10 +403,9 @@ const STR = {
     "site.bl.1": "<a href=\"../../../earth/climate/how-weather-is-forecast/\">How Weather Is Forecast</a>: <a href=\"../../../earth/climate/how-weather-is-forecast/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page’s “Predict”</a>, <a href=\"#step5\">this page’s “Velocity”</a>",
     "site.bl.2": "<a href=\"../../../math/linear-algebra/eigenvectors/\">Eigenvalues & Eigenvectors · The Directions a Matrix Cannot Turn</a>: <a href=\"../../../math/linear-algebra/eigenvectors/#step5\">its step 5</a> → <a href=\"#step5\">this page’s “Velocity”</a>; <a href=\"../../../math/linear-algebra/eigenvectors/#step6\">its step 6</a> → <a href=\"#step5\">this page’s “Velocity”</a>",
     "site.bl.3": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">How Much Is Really in a Big Table?</a>: <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch3\">its chapter 3</a> → <a href=\"#step5\">this page’s “Velocity”</a>; <a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page’s “Predict”</a>",
-    "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step6\">its step 6</a> → <a href=\"#step2\">this page’s “Predict”</a>",
-    "site.bl.5": "<a href=\"../inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../inverted-pendulum/#step6\">its step 7</a> → <a href=\"#step6\">this page’s “Equations”</a>",
-    "site.bl.6": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page’s “Predict”</a>",
-    "site.bl.7": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">its chapter 8</a>"
+    "site.bl.4": "<a href=\"../inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>: <a href=\"../inverted-pendulum/#step6\">its step 7</a> → <a href=\"#step6\">this page’s “Equations”</a>",
+    "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#step2\">this page’s “Predict”</a>",
+    "site.bl.6": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch8\">its chapter 8</a>"
   }
 };
 let currentLang = 'en';

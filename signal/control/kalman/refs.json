@@ -89,15 +89,6 @@
    ]
   },
   {
-   "from": "bayes-updating",
-   "links": [
-    {
-     "from": "step6",
-     "to": "step2"
-    }
-   ]
-  },
-  {
    "from": "inverted-pendulum",
    "links": [
     {

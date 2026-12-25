@@ -372,7 +372,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../../physics/waves/sound-waves/\">声波是什么？声音的频率、波长、声速、响度和音色</a>：<a href=\"../../../physics/waves/sound-waves/#step3\">该课「音色」</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.6": "<a href=\"../../../physics/waves/standing-wave/\">驻波：形成、波节与波腹、公式和常见例子</a>：<a href=\"../../../physics/waves/standing-wave/#step3\">该课第 3 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
+  "site.rel.1": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
   "site.rel.2": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/fourier/\">傅里叶变换 · 一步一交互</a>"
 };

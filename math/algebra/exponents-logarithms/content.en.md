@@ -3,199 +3,197 @@ lang: en
 ---
 
 ::: strings
-docTitle: Exponentials & Logarithms · Multiply It Out, Ask It Back — One Interaction at a Time
+pageTitle: Exponentials & Logarithms · Doubling and the Reverse Question
 back: ← Knowledge Index
-pageTitle: Exponentials & Logarithms · Multiply Out, Ask Back
-tagline: Some growth is not “add a bit each time” but “multiply by the same factor each time” — unremarkable at first, explosive later. That is the exponential. And the logarithm, for all its intimidating notation, is just the exponential question turned around: if 2 raised to some power gives 8, the logarithm is that power. Every number on this page is computed on the spot with Math.pow / Math.log: values that come out exact are stated exactly, values that do not are always marked ≈ — never dressed up as exact.
-foot: knowledge.integ.life · Exponentials & Logarithms —— one interaction at a time
+navLabel: Exponentials and logarithms steps
+tagline: Two dishes of cells: one gains 3 cells an hour, the other doubles every hour. How far apart are they after a day? And backwards: if a colony has grown sixfold, how long did that take? The first answer is an exponential, the second a logarithm. Over six steps you will see that a logarithm simply counts how many times you multiplied — which is why it turns multiplication into addition.
+nav0: 0 Add or multiply
+nav1: 1 Exponential function
+nav2: 2 The reverse question
+nav3: 3 The log ruler
+nav4: 4 Log scale
+nav5: 5 Check · Wrap-up
 :::
 
-## The Doubling World: It Is Multiply, Not Add {#step0 h2=s0t}
+## Adding 3 an hour vs. doubling every hour: who wins, and by how much? {#step0 h2=s0t}
 
-::: strings
-nav0: 0 Doubling World
-:::
+Step 0 · Two kinds of growth {#s0k .step-kicker i18n=text}
 
-Step 0 · The Doubling World {#s0k .step-kicker i18n=text}
-
-This step answers one question: **what does growth look like when each step multiplies by the same factor instead of adding the same amount?** A bacterium doubles every hour (×2): 1 becomes 2, 2 becomes 4… The cyan curve is the bacterium; the orange line lives differently: starting at 1, it adds +2 every hour (1, 3, 5, 7…). Same axes, same scale — play the animation or drag the probe and compare the two columns of numbers all the way to hour 10. And here is the opening question, stated plainly: **starting from a single bacterium that doubles every hour, how many are there after 24 hours?** By the end of this step you will be able to finish that count. A sheet folded 42 times would be thicker than the distance to the Moon, yet a real sheet stops after a few folds; see [[how-paper-folds#ch3|How Many Times Can You Fold a Piece of Paper?, chapter 3]]. {#s0e .explain}
+This step asks: both dishes start with a single cell. Dish A **gains 3 cells** every hour; in dish B every cell splits in two each hour, so the count is **multiplied by 2**. After t hours A holds 1 + 3t cells and B holds 2<sup>t</sup> (2 multiplied by itself t times). Which dish has more, and by how much? In the bar chart the horizontal axis is the hour t and the vertical axis is the number of cells; the vertical scale stretches with your t so the tallest bar always fits. Growth like B’s — **the same factor** applied over each equal stretch of time — is called **exponential growth**; growth like A’s, adding the same amount each time, is linear. {#s0e .explain}
 
 ::: html step0-1
-s0play: Play ▶
-s0tLab: Time probe t (hours)
+s0lgA: Dish A: +3 per hour
+s0lgB: Dish B: ×2 per hour
+hourSlider: Look at hour t
+play0: Play from 0 to 24 hours
 :::
 
-Read the table aloud and the pattern says itself: <b>each hour, the doubling column multiplies by 2; the line column adds 2</b>. Early on the two stay close; later the doubling column runs away — because multiplication keeps amplifying a number that has already grown, while addition always adds the same small amount. Growth of the form “add the same time, multiply by the same factor” is called **exponential growth** (the “exponent” is the little t in the top-right corner: it counts how many multiplications have happened). {#s0conc .readout}
-
-And the opening question, finished: after 24 hours there are 2<sup>24</sup> = 16,777,216 bacteria — from a single cell to over sixteen million in a day. The bacterium is not especially fertile; doubling itself is just that fierce. {#s0hint .hint}
-
-::: html step0-2
-s0lkLin: Contrast: the straight-line world of “add the same, grow the same” — why the slope of a linear function never changes →
-start: Start exploring ↓
-:::
+What to watch: drag t to 3 and then 4 and find the hour in the table where B overtakes A; then drag to 24. A’s bars flatten into a line along the floor — A did not shrink, the vertical axis was stretched to fit B. Every row of the table adds 3 for A and multiplies by 2 for B: that is the whole difference. {#s0hint .hint i18n=text}
 
 ::: strings
-s0pause: Pause ⏸
-s0replay: Play again ↻
-s0prog: Animation progress: sub-step {n} / 100
-s0probe: At t = {t} h: doubling column 2<sup>{t}</sup> = <b>{d}</b>; straight-line column 1 + 2×{t} = <b>{l}</b>.
-s0thT: time t (hours)
-s0thDbl: doubling: 2^t
-s0thLin: line: 1 + 2t
-cNum: count
-cDbl: doubling 2^t
-cLin: line 1 + 2t
+c0title: Number of cells (vertical scale stretches with t)
+c0A: A: +3
+c0B: B: ×2
+c0over: B pulls ahead
+thHour: Hour t
+thA: Dish A
+thdA: A vs. last hour
+thB: Dish B
+thrB: B vs. last hour
+s0readout: Hour {t}: A = 1 + 3×{t} = {A}, B = {Bx} = {B}. {lead}
+leadA: A is still ahead, by {d} cells.
+leadTie: The dishes are level.
+leadB: B leads, with {ratio} times as many cells as A. B has been ahead ever since hour {over}.
+playing: (playing {t}/24)
 :::
 
-## The Base Decides: the y = aˣ Family {#step1 h2=s1t}
+## What does the curve look like when the factor isn’t 2 and time isn’t a whole number? {#step1 h2=s1t}
 
-::: strings
-nav1: 1 The Base Decides
-:::
+Step 1 · The exponential function {#s1k .step-kicker i18n=text}
 
-Step 1 · The Exponential Function and Its Base {#s1k .step-kicker i18n=text}
-
-This step answers: **what does the curve look like when the factor is not 2, and time is not a whole number?** Generalise doubling: the base (the factor a that gets multiplied over and over) can change, and the exponent x can be a fraction like 0.5. Drag the base slider from 0.3 to 3 and watch the moment it crosses 1; then drag the probe along the curve and read a<sup>x</sup> at any point — every value is computed live by Math.pow. {#s1e .explain}
+This step asks: draw “multiply by a for every unit of x” as a continuous curve, <strong>y = a<sup>x</sup></strong>. That is the **exponential function**; a is the **base** (the factor applied per unit) and x the **exponent** (how many units have passed). Fractional x still makes sense: the factor for half a unit, applied twice, has to give a, so a<sup>0.5</sup> = √a. Negative x means going backwards: each unit back divides by a, so a<sup>−1</sup> = 1/a. And x = 0 means “no multiplications yet”, so a<sup>0</sup> = 1 for every base. We keep a > 0: with a negative base, values like a<sup>0.5</sup> do not exist among the real numbers. The horizontal axis is x and the vertical axis is y = a<sup>x</sup>; the orange step goes from x to x + 1 and shows the height being multiplied by a. {#s1e .explain}
 
 ::: html step1-1
-s1aLab: Base a (the factor multiplied over and over)
-s1xLab: Probe point x (or drag the point on the curve)
+s1lgCurve: Current curve y = aˣ
+s1lgGhost: Bases you tried earlier
+s1lgStep: From x to x + 1: multiplied by a
+baseSlider: Base a
+xSlider: Exponent x (probe)
+clearGhosts: Clear earlier curves
 :::
 
-Whatever a is, every a<sup>x</sup> passes through **(0, 1)** (a<sup>0</sup> = 1 — the orange point never moves), and every value is **positive**: the curve hugs the x-axis but never touches it. Conclusion: a function of the form <b>y = a<sup>x</sup> (a &gt; 0, a ≠ 1)</b> is an **exponential function**; the single number a decides whether it grows or decays, and how steeply. {#s1conc .readout}
-
-Suggested order: park a at 2 and read the probe (non-integer powers like 2<sup>0.5</sup> ≈ 1.414 have definite values too); then drag a slowly across 1 — the conclusion flips from “rises” to “flat” to “falls”, and the picture and the sentence must flip together. {#s1hint .hint}
+What to watch: set x to 0.5 and press a = 2 to read 2^0.5 ≈ 1.414 and what one more factor of 2 gives. Then drag only the base a: every curve, including the grey earlier ones, passes through the same point (0, 1) and stays above the horizontal axis. As a crosses 1, rising turns into falling. {#s1hint .hint i18n=text}
 
 ::: strings
-s1roGrow: a = <span>{a}</span> &gt; 1: the curve <b>rises</b> — each +1 in x multiplies y by {a}; the larger a is, the steeper the climb. This is Step 0’s doubling in general form.
-s1roFlat: a = <span>1</span>: y = 1<sup>x</sup> = <b>1</b>, always 1 — neither rising nor falling, just a flat line. That is why the definition of an exponential function excludes a = 1: it is neither growth nor decay.
-s1roDecay: 0 &lt; a = <span>{a}</span> &lt; 1: the curve <b>falls</b> — each +1 in x multiplies y by a factor below 1, so it shrinks and shrinks. This is decay: the amount of a drug left in the body, or the mass of a radioactive sample, each multiplies by one fixed factor below 1 per fixed time interval (halving is just the special case where that factor works out to 0.5 — not expanded here).
-s1probe: Probe at x = {x}: {a}<sup>{x}</sup> = <b>{v}</b> (computed by Math.pow).
-cOrigin: (0, 1)
-cOff: ↑ off-chart
+c1title: y = aˣ (x across, y up)
+s1readout: a = {a}, x = {x}: {p0} ≈ {y}; one more unit to the right, {p1} ≈ {y1}, exactly {ratio} times as much. {trend}
+trendUp: a > 1: each unit of x multiplies y by more than 1, so the curve keeps rising, faster and faster.
+trendDown: 0 < a < 1: each unit of x multiplies y by less than 1, so the curve falls towards 0 without ever reaching it. That is decay — a drug cleared from the body at a fixed percentage per hour, for instance.
+trendFlat: a = 1: multiplying by 1 changes nothing, so y stays at 1 — a flat line. That is why an exponential function needs a ≠ 1.
 :::
 
-## Ask It Backwards: the Logarithm Is the Exponential Question, Inverted {#step2 h2=s2t}
+## 2 to what power makes 6 — and how do you find that power? {#step2 h2=s2t}
 
-::: strings
-nav2: 2 Logarithms Arrive
-:::
+Step 2 · The reverse question {#s2k .step-kicker i18n=text}
 
-Step 2 · Logarithms Arrive {#s2k .step-kicker i18n=text}
-
-This step answers: <strong>given 2<sup>x</sup> = 32, how do you “ask out” the x?</strong> The dashed orange line is a target height y\*: drag it (or use the preset buttons) and the x-coordinate of its intersection with the curve is the answer. Park the target on 8 and 32 first, then on 6 — and watch what changes in the readout. The base can be switched too (2 / 3 / 10): same question, different base. {#s2e .explain}
+This step asks: so far we chose the exponent and got a result. Now turn it round: given the result, find the exponent. 2 to what power is 8? Three, because 2 × 2 × 2 = 8. That “what power” has a name, the **logarithm**: <strong>log<sub>2</sub> 8 = 3</strong>, read “log base 2 of 8”. In general the x with a<sup>x</sup> = y is written <strong>log<sub>a</sub> y</strong>: a is still the base (the factor you keep multiplying by) and y is the **argument** (the value you want to reach), so the logarithm counts how many factors of a it takes to get to y. It needs a > 0, a ≠ 1 and y > 0: multiplying positive numbers never gives zero or a negative, so log<sub>2</sub>(−4) has no real answer. The horizontal axis is x and the vertical axis y; the orange line is the target y, and where it meets the curve, dropping straight down to the axis gives the logarithm. {#s2e .explain}
 
 ::: html step2-1
-s2baseLab: Base:
-s2tgtLab: Target height y\* (presets, or drag the orange line on the graph):
+s2lgCurve: Curve y = aˣ
+s2lgTarget: Target height y and its x
+s2lgBand: Interval the answer is trapped in so far; short ticks on the axis are the x values tried (green = too small, red = too big)
+baseGroup: Choose the base
+baseLabel: Base a:
+targetSlider: Target y (the argument)
+presetLabel: Handy targets:
+bisect: Close in on the exponent
 :::
 
-The Q&A, tabulated: questions on the left, logarithm notation on the right {#s2qaT .stage-title i18n=text}
-
-::: html step2-2
-:::
-
-Notation revealed: the answer to “a raised to what power gives b” is written <b>log<sub>a</sub>b</b>, read “the logarithm of b to base a” — it asks exactly “to what power must a be raised to give b”. Here a is the **base** (the same factor as in Step 1) and b is called the **argument** — the resulting number being asked about. The conditions, stated plainly: **a &gt; 0, a ≠ 1, b &gt; 0** — the argument must be positive, because every power of a is positive (the curve stays above the x-axis), so 0 and negative numbers simply have no logarithm to ask for. {#s2conc .readout}
-
-Try target 0.5 with base 2: the intersection jumps to the left of the y-axis and x = −1 — when the argument is below 1, the logarithm is negative. Quiz question 1 comes straight from here. {#s2hint .hint}
+What to watch: press the presets 8 and 32 and read two whole-number answers; switch to base 3 and drag the target near 81 (or check log₃81 = 4 in the readout). Then press preset 6 and “Close in on the exponent”: the orange interval halves each time, every x tried leaves a tick on the axis, and the ticks home in on 2.585. Finally press 1/8 and watch the logarithm turn negative. {#s2hint .hint i18n=text}
 
 ::: strings
-s2ro: Target height {tgt}: walk along the curve to that height and the intersection has x-coordinate <b>x {sol}</b> — the solution of {base}<sup>x</sup> = {tgt}. As a question: “{base} raised to what power gives {tgt}?” — this x is the answer.
-s2roApprox: Notice this stop: x cannot be written out fully, so {sol} is only an approximation. But it has an <b>exact name</b>: log<sub>{base}</sub>{tgt}. That is the whole reason logarithms exist — an answer that cannot be written out still deserves exact notation.
-s2qaH1: Question: base to what power gives the number?
-s2qaH2: Answer (the power)
-s2qaH3: Logarithm notation
-cTarget: target y\*
+c2title: From a target height y back to the exponent x
+s2readoutExact: {L} {y} = {x}: {a} multiplied by itself {x} times is exactly {y} — an exact whole-number answer.
+s2readoutExactNeg: {L} {y} = {x}: a negative exponent means dividing back, {y} = 1 ÷ {pabs}, exactly.
+s2readout: {L} {y} ≈ {x} (to 3 decimals). It is not a whole number: {Plo} = {plo} < {y} < {phi} = {Phi}, so the answer lies between {lo} and {hi}. Its exact name is simply {L} {y}.
+guess0: Whole-number bracket: {Plo} = {plo} < {y} < {phi} = {Phi}, so the answer is in [{lo}, {hi}].
+guessBig: Try {mid}: {Pmid} ≈ {p}, more than {y}, so the answer is in [{lo}, {mid}].
+guessSmall: Try {mid}: {Pmid} ≈ {p}, less than {y}, so the answer is in [{mid}, {hi}].
+guessEnd: After {k} halvings the interval is {w} wide, centred on {mid}; the true value {L} {y} ≈ {x}.
+guessExact: {y} is a whole-number power of {a}; there is nothing to close in on.
+bisectProgress: Halved {k}/{N} times.
 :::
 
-## Three Rulers: Logarithms Translate Multiplication into Addition {#step3 h2=s3t}
+## Why does a logarithm turn multiplication into addition? {#step3 h2=s3t}
 
-::: strings
-nav3: 3 Three Rulers
-:::
+Step 3 · The log ruler {#s3k .step-kicker i18n=text}
 
-Step 3 · The Laws of Logarithms {#s3k .step-kicker i18n=text}
-
-This step answers: **why can logarithms “make big numbers small”?** Below is a measuring bench: the graph shows y = 2<sup>x</sup> with four points marked. Click through the three rulers; every law is computed live with Math.log and checked in three columns — the laws are measured, not memorised (proofs are not expanded on this page, and that is said out loud). For why the logarithm to base e is called “natural”, see [[what-is-eulers-number#ch4|What Is Euler's Number (e)?, chapter 4]]. {#s3e .explain}
+This step asks: log<sub>2</sub> m counts how many factors of 2 take you from 1 to m (that count is the logarithm). Multiply up to m, then keep going up to m × n, and the total count is the two counts added: <strong>log<sub>2</sub>(m × n) = log<sub>2</sub> m + log<sub>2</sub> n</strong>. Place every number v at a distance log<sub>2</sub> v from the start and you get a **log ruler**: 1, 2, 4, 8, … sit evenly spaced, each gap meaning “one more factor of 2”. On this ruler, multiplying two numbers means laying their two lengths end to end. Likewise, multiplying m by itself k times lays the same length down k times: <strong>log<sub>2</sub>(m<sup>k</sup>) = k × log<sub>2</sub> m</strong>. Before calculators, people multiplied by sliding two such rulers against each other — the slide rule. {#s3e .explain}
 
 ::: html step3-1
-s3r1: Ruler 1 · Product → sum
-s3r2: Ruler 2 · Power → product
-s3r3: Ruler 3 · Change the ruler
+s3lgM: A length log₂ m
+s3lgN: Followed by a length log₂ n
+s3lgK: The length log₂ m laid down k times
+kSlider: Lower ruler: m multiplied k times
 :::
 
-The three laws together say one thing: **logarithms translate the multiplication world back into the addition world** — products become sums, powers become products. The bigger the multiplication you were facing, the more that translation is worth. {#s3conc .readout}
-
-Historically this translation saved real labour: before calculators, astronomers and navigators used logarithm tables to turn painful big multiplications into table lookups and additions — the “slide rule” era lasted three centuries. One more notation to meet: base-10 logarithms are called **common logarithms**, written lg — Step 2’s log₁₀1000 = 3 is the same as lg 1000 = 3. {#s3hint .hint}
+What to watch: first set n = 1 — the cyan length shrinks to nothing (multiplying by 1 does nothing, log₂1 = 0). Set n = 2 and the cyan length is exactly one gap. Pick powers of 2 for both m and n (say 8 and 4) and both lengths are whole gaps. Finally drag k and watch the green chain grow one copy at a time. {#s3hint .hint i18n=text}
 
 ::: strings
-s3ro1: Product → sum: log₂8 = <b>{l8}</b>, log₂4 = <b>{l4}</b>; multiply the arguments, 8 × 4 = 32, and log₂32 = <b>{l32}</b>. Check: {l8} + {l4} = <b>{l32}</b> ✓ — <b>arguments multiply, logarithms add</b>: log<sub>a</sub>(M×N) = log<sub>a</sub>M + log<sub>a</sub>N.
-s3ro2: Power → product: 4³ = <b>64</b>, and log₂64 = <b>{l64}</b>; on the other side, 3 × log₂4 = 3 × {l4} = <b>{p}</b>. Check: both sides are <b>{l64}</b> ✓ — <b>an argument raised to a power, the logarithm multiplied by that power</b>: log<sub>a</sub>(M<sup>k</sup>) = k × log<sub>a</sub>M.
-s3ro3: Change the ruler: the same number 32, measured with base 2, gives log₂32 = <b>{a}</b>; measured with base 10, log₁₀32 = <b>{b}</b>. The number did not change — the ruler did, so the reading did. The two rulers can be converted into each other (this page shows this one example; the conversion formula is not expanded).
+c3top: Top: m × n is two lengths added on the log ruler
+c3bot: Bottom: mᵏ is one length laid down k times
+s3readout: log₂ {m} + log₂ {n} ≈ {lm} + {ln} = {sum}, landing on {psum} = {mn}, which is {m} × {n}. Below: {k} × log₂ {m} ≈ {kl}, landing on {pk} = {mk}{off}.
+offRuler: " (past the ruler’s end at 1024, so the arrow is cut off)"
 :::
 
-## Self-Test: Can You Ask It Backwards? {#step4 h2=s4t}
+## How can one chart show both 2 and 16 million clearly? {#step4 h2=s4t}
 
-::: strings
-nav4: 4 Self-Test
-:::
+Step 4 · Log scale {#s4k .step-kicker i18n=text}
 
-Step 4 · Self-Test {#s4k .step-kicker i18n=text}
-
-All three questions test one skill: turning the exponential question around. Wrong answers can be retried, and your verdicts are not wiped by fiddling elsewhere on the page. {#s4e .explain}
-
-Question 1 · An argument below 1 {#q1t .quiz-t tag=h3 i18n=text}
-
-What is log₂(1/8)? Recall <a href="#step2">the graph in Step 2</a>: 2 raised to what power gives 1/8 — and on which side of the y-axis does an argument below 1 live? {#q1d .explain}
+This step asks: back in step 0, once dish B got large, dish A was flattened into a line. The fix is a **log scale**: equal distances on the vertical axis stand for equal **factors** rather than equal differences — it is the log ruler of the last step, stood on its end. On a log scale, exponential growth y = r<sup>t</sup> becomes a straight line, because every hour multiplies by r and so climbs the same log r. The slider sets the hourly growth factor r; the chart marks each moment the count doubles, and the time between doublings is the **doubling time** T, with r<sup>T</sup> = 2, i.e. T = log<sub>r</sub> 2. The axis can be labelled in powers of 2 or powers of 10: the line itself does not move, only the ruler you read it with changes (**change of base**). {#s4e .explain}
 
 ::: html step4-1
+s4lgExp: Exponential growth y = rᵗ
+s4lgLin: Dish A from step 0, 1 + 3t
+s4lgDbl: Each doubling
+rSlider: Hourly growth factor r
+axisGroup: Vertical scale
+axisLabel: Vertical axis:
+axLin: Ordinary scale
+axLog: Log scale
+tickGroup: Which base labels the ticks
+tickLabel: Label ticks in:
+tk2: powers of 2
+tk10: powers of 10
 :::
 
-Question 2 · How many multiplications {#q2t .quiz-t tag=h3 i18n=text}
-
-A quantity triples every hour (×3 per hour). Starting from 1×, after how many hours is it 81×? Set it up first: 3<sup>t</sup> = 81, i.e. t = log₃81. {#q2d .explain}
-
-::: html step4-2
-:::
-
-Question 3 · True or false {#q3t .quiz-t tag=h3 i18n=text}
-
-Judge this claim: “The difference between log₂8 and log₂32 is 24.” {#q3d .explain}
-
-::: html step4-3
-q3true: True
-q3false: False
-:::
-
-Common thread: translate every logarithm back into a “to what power” question before computing. If the translation stalls, go back to the graph in Step 2 and drag — the answer lives in the x-coordinate of the intersection. {#s4hint .hint}
+What to watch: on the ordinary scale, drag r down from 2 and dish A’s orange line rises off the floor. Switch to the log scale: the cyan curve becomes a straight line and the white dots sit evenly spaced, one doubling every T hours. Toggle between powers of 2 and powers of 10 — the line stays put, only the tick numbers change. Finally set r near 1.07 and compare T with the rule of 72. {#s4hint .hint i18n=text}
 
 ::: strings
-q1ok: ✓ Correct: 2<sup>−3</sup> = 1/2³ = <b>1/8</b>, so log₂(1/8) = <b>−3</b>. An argument below 1 makes the logarithm negative — the same thing you saw dragging the target to 0.5 in Step 2.
-q1no: ✗ Not yet. Hint: positive powers of 2 are all above 1, so they cannot reach 1/8. Try a negative power: what is 2<sup>−3</sup> = 1/2³?
-q2ok: ✓ Correct: 3⁴ = 81, so t = log₃81 = <b>4</b> hours. Exponentials ask “what does it multiply out to”, logarithms ask “how many times did it multiply” — the same fact, asked forwards and backwards.
-q2no: ✗ Count the powers of 3 again: 3¹ = 3, 3² = 9, 3³ = 27, 3⁴ = … — which one is 81?
-q3ok: ✓ Correct judgment — the claim is <b>false</b>: log₂8 = 3 and log₂32 = 5, so their difference is 5 − 3 = <b>2</b>. 24 is the difference of the arguments (32 − 8), not of the logarithms. A logarithm difference of 2 encodes a ratio: 32 = 8 × 4, and 4 = 2² — the 2 says exactly “two more multiplications by 2”.
-q3no: ✗ The claim is actually false. 24 is 32 − 8 — the arguments subtracted. Logarithms must be computed first, then subtracted: log₂8 = 3 and log₂32 = 5. What is the difference of 3 and 5?
+c4titleLin: Ordinary scale: equal distance = equal difference
+c4titleLog: Log scale: equal distance = equal factor
+c4x: hour t
+s4readout: r = {r}: doubling time T (where {r}ᵀ = 2) ≈ {T} hours (the rule of 72 estimates {r72} hours{note}). After 24 hours y = {r}²⁴ ≈ {y24}; log₂ y ≈ {l2}, log₁₀ y ≈ {l10}, and their ratio {ratio} = log₂ 10 does not depend on r.
+r72good: , very close while r is near 1
+r72bad: , and it drifts further off the further r is from 1 — it is only meant for small growth rates
 :::
 
-## Multiply It Out: Exponential. Ask It Back: Logarithm. {#step5 h2=s5t}
+## Three questions, answered by counting multiplications {#step5 h2=s5t}
 
-::: strings
-nav5: 5 Finale
-:::
+Step 5 · Check and wrap-up {#s5k .step-kicker i18n=text}
 
-Step 5 · Finale {#s5k .step-kicker i18n=text}
-
-Exponentials and logarithms are not two topics — they are the two directions of one question. Three closing cards: {#s5e .explain}
+This step asks: can you use what you found? Each question can be checked on one of the earlier charts; press “Check answers” and each answer comes back with the reason it is right or wrong. {#s5e .explain}
 
 ::: html step5-1
-c1h: Multiply it out: the exponential
-c1: The exponential y = a<sup>x</sup> answers “what does it multiply out to”: given the base (the per-step factor) and the exponent (how many multiplications), it computes the result. It captures growth of the form “add the same time, multiply by the same factor” — slow at the start, fierce later on.
-c2h: Ask it back: the logarithm
-c2: The logarithm log<sub>a</sub>b answers “how many times did it multiply”: given the base and the result (the argument), it asks the exponent back. It is not a new operation — just the exponential question written in reverse, and the notation that gives un-writable answers (like log₂6) an exact name.
-c3h: Logarithms turn products into sums
-c3: In the logarithm world: arguments multiplied → logarithms added; arguments raised to a power → logarithms multiplied by that power. That is why logarithms shrink big numbers and turn multiplication into addition — and why they served as a computing tool for three centuries.
-s5fin: This multiply-and-ask pair is everywhere: **compound interest** is money growing by a factor (exponential); **decibels** and the **Richter scale** squeeze quantities spanning huge ranges onto small scales (logarithms). Spot “multiply by the same factor each step” and you have spotted an exponential; ask “how many multiplications to get this big” and you are asking for a logarithm. A logarithm also decides how much fuel a rocket needs; see [[how-rockets-reach-orbit#ch2|How Do Rockets Work in Space?, chapter 2]].
-s5eLine: One special base is planted here for later: e ≈ 2.71828…. The function y = e<sup>x</sup> has an astonishing property — at every point, its derivative is exactly equal to its own value at that point. That thread is picked up when derivatives arrive.
-s5lkLin: Look back and contrast: the slope of a linear function — the “add the same, grow the same” world is the exact counterpart of this page’s multiplication →
+q1: ① What is log₂(1/8)? (Hint: how many times do you divide 1 by 2 to reach 1/8?)
+q1a: 3
+q1b: −3
+q1c: 1/3
+q2: ② A culture multiplies by 3 every hour. How many hours until it is 81 times its starting size?
+q2a: 27 hours
+q2b: 4 hours
+q2c: 78 hours
+q3: ③ 2¹⁰ = 1024 ≈ 1000. Roughly how big is 2²⁰?
+q3a: about 2,000
+q3b: about 20,000
+q3c: about a million
+check: Check answers
+s5fin: The thread, step by step. **Step 0**: adding the same amount is linear growth, multiplying by the same factor is exponential growth, and the second always leaves the first far behind in the end. **Step 1**: every y = a<sup>x</sup> passes through (0, 1), rising when a > 1 and falling when 0 < a < 1. **Step 2**: asking “how many factors of a reach y?” gives log<sub>a</sub> y — a definite number even when it is not whole. **Step 3**: a logarithm counts multiplications, so products become sums and powers become products. **Step 4**: a log scale straightens exponential growth, and logarithms in different bases differ only by a fixed factor.
+formula: "aˣ = y  ⟺  x = logₐ y\nlogₐ(m·n) = logₐ m + logₐ n\nlogₐ(mᵏ) = k · logₐ m"
+boundary: Scope: base a > 0 with a ≠ 1, argument y > 0. The cells on this page are an idealised model: a real dish runs short of space and food, and growth stops being a fixed factor per hour. The rule of 72 is only an approximation for r near 1; the readouts show the exact value alongside it.
+linksTitle: Where to go next
+lk1: → Linear functions, step 0: adding the same height for every step is dish A’s straight line
+lk2: → Sequences & series, step 2: geometric sequences are dish B’s hourly counts
+lk3: → Compound interest, step 2: the rule of 72, a quick estimate of doubling time
+lk4: → Entropy, step 1: pricing surprise with a logarithm, −log₂ p
+:::
+
+::: strings
+q1ok: Right: 1 ÷ 2 ÷ 2 ÷ 2 = 1/8 — three divisions back, so log₂(1/8) = {v}. A negative logarithm means the argument lies between 0 and 1.
+q1no: Not quite: {pick} is wrong. 3 is log₂8; reaching 1/8 takes three divisions by 2 back from 1, and going backwards counts as negative, so the answer is {v}.
+q2ok: Right: 3 × 3 × 3 × 3 = 81, so log₃81 = {v} and it takes {v} hours.
+q2no: Not quite: {pick} treats the growth as adding or dividing. 81 = 3⁴ — four factors of 3 — so log₃81 = {v}.
+q3ok: Right: 2²⁰ = 2¹⁰ × 2¹⁰ ≈ 1000 × 1000 = a million (exactly {v}). Adding exponents means multiplying the numbers — the log ruler of step 3.
+q3no: Not quite: {pick} doubles the result instead of doubling the exponent. 2²⁰ = 2¹⁰ × 2¹⁰ ≈ 1000 × 1000, about a million (exactly {v}).
+q0: No answer picked yet.
 :::

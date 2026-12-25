@@ -362,6 +362,6 @@ window.ESSAY_COPY.en = {
   "site.rel.1": "<a href=\"../../../variants/claude-code/division-remainder/\">Division & Remainders · What Is Left Over</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/limits-epsilon/\">Limits and ε–δ · Name How Close, and I Can Get That Close</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/real-number-line/\">Real Numbers & the Number Line · Where √2 Lands</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
+  "site.rel.4": "<a href=\"../../algebra/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/complex-numbers/\">Complex Numbers · Rotation on the Plane</a>"
 };

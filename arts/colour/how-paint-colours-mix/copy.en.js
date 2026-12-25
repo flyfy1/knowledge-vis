@@ -349,6 +349,6 @@ window.ESSAY_COPY.en = {
   "site.bl.4": "<a href=\"../../visual/how-fake-paintings-are-caught/\">How Are Fake Paintings Caught?</a>: <a href=\"../../visual/how-fake-paintings-are-caught/#ch6\">its chapter 6</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.5": "<a href=\"../../../tech/devices/inside-a-phone/\">Ten Ideas Inside One Phone</a>: → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
+  "site.rel.1": "<a href=\"../../../math/algebra/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
   "site.rel.2": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>"
 };

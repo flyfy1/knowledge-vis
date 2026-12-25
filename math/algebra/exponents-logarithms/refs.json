@@ -1,23 +1,7 @@
 {
  "_generated": "by scripts/build-pages.cjs; do not edit",
  "page": "exponents-logarithms",
- "refs": [
-  {
-   "from": "s0e",
-   "to": "how-paper-folds",
-   "anchor": "ch3"
-  },
-  {
-   "from": "s3e",
-   "to": "what-is-eulers-number",
-   "anchor": "ch4"
-  },
-  {
-   "from": "s5fin",
-   "to": "how-rockets-reach-orbit",
-   "anchor": "ch2"
-  }
- ],
+ "refs": [],
  "backlinks": [
   {
    "from": "how-paint-colours-mix",

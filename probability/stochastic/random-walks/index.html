@@ -315,7 +315,7 @@
   <p class="say" id="c2Say" aria-live="polite"></p>
 </figure></div>
   <div class="wrap">
-    <p data-i18n-html="ch2.p3">三种步子的宽度都是 √n，这是方差相加的直接结果。形状也会趋向同一个钟形，这是<strong>中心极限定理</strong>：很多独立小量的和趋向正态分布，不管每一小量本身长什么样。这里不重新讲它：钉板上的钟形见<a href="../../../variants/claude-code/binomial-normal/">二项分布到正态 · 钉板上长出的钟形</a>，为什么和会变成正态、方差是什么，见<a href="../../statistics/central-limit-theorem/#step2">正态分布与中心极限定理</a>和<a href="../../statistics/what-standard-deviation-means/#ch4">方差</a>。偏的步子一步的偏度是 1.15，100 步之后降到 0.12，按 1/√n 消失。</p>
+    <p data-i18n-html="ch2.p3">三种步子的宽度都是 √n，这是方差相加的直接结果。形状也会趋向同一个钟形，这是<strong>中心极限定理</strong>：很多独立小量的和趋向正态分布，不管每一小量本身长什么样。这里不重新讲它：钉板上的钟形见<a href="../../../variants/claude-code/binomial-normal/">二项分布到正态 · 钉板上长出的钟形</a>，为什么和会变成正态、方差是什么，见<a href="../../statistics/central-limit-theorem/#step1">正态分布与中心极限定理</a>和<a href="../../statistics/what-standard-deviation-means/#ch4">方差</a>。偏的步子一步的偏度是 1.15，100 步之后降到 0.12，按 1/√n 消失。</p>
     <p data-i18n-html="ch2.skew"><strong>偏度</strong>量的是分布歪向哪一边：每个值离平均值几个标准差，取三次方，再平均；左右对称时正负抵消，等于 0。模型里偏的步子有 1/4 的机会走 +1.732，3/4 的机会走 −0.577：</p>
     <p class="eq" data-i18n-html="ch2.skewcalc"><span class="st">平均：0.25×1.732 − 0.75×0.577 = 0</span> <span class="st">方差：0.25×3 + 0.75×0.333 = 1</span> <span class="st">偏度：0.25×5.196 − 0.75×0.192 = 1.155</span> <span class="st">100 步之后：1.155 / √100 = 0.12</span></p>
     <p class="take" data-i18n-html="ch2.limit">同一条规律反过来用，就是“平均数的误差按 1/√n 缩小”：n 个独立误差的和宽 √n，除以 n 得到平均数，宽度就是 1/√n。<a href="../../../variants/claude-code/monte-carlo/">蒙特卡洛 · 撒豆子算 π</a>里样本翻四倍误差只减半，<a href="../../../variants/claude-code/risk-pooling/">风险池化与保险 · 一万人各摊一点</a>里一万人分摊风险，都是这条规律。生物里也有一种两头有墙的随机游走，叫遗传漂变，见<a href="../../../biology/ecology/how-evolution-works/#ch4">《进化是怎么发生的》第 4 章</a>。</p>
@@ -737,7 +737,7 @@
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.rel.1"><a href="../../../variants/claude-code/binomial-normal/">二项分布到正态 · 钉板上长出的钟形</a></li>
-      <li data-i18n-html="site.rel.2"><a href="../../../variants/claude-code/central-limit-theorem/">中心极限定理 · 平均值总会变成钟形</a></li>
+      <li data-i18n-html="site.rel.2"><a href="../../statistics/central-limit-theorem/">中心极限定理 · 平均值总会变成钟形</a></li>
       <li data-i18n-html="site.rel.3"><a href="../../../variants/claude-code/risk-return/">风险与回报 · 为什么风险大承诺回报高</a></li>
       <li data-i18n-html="site.rel.4"><a href="../../../variants/claude-code/kinetic-theory/">气体压强的微观图景 · 撞墙的账本</a></li>
       <li data-i18n-html="site.rel.5"><a href="../../everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
@@ -754,8 +754,8 @@
 
 <script src="data.js?v=9b0692af"></script>
 <script src="models.js?v=6ec086ad"></script>
-<script src="copy.zh.js?v=11156a68"></script>
-<script src="copy.en.js?v=2795d9dc" onerror="void 0"></script>
+<script src="copy.zh.js?v=3a4c68e4"></script>
+<script src="copy.en.js?v=c100f6cd" onerror="void 0"></script>
 <script src="app.js?v=113800a9"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

@@ -373,6 +373,6 @@ window.ESSAY_COPY.en = {
   "site.bl.8": "<a href=\"../../../probability/stochastic/monte-carlo/\">Monte Carlo · Counting π with Scattered Beans</a>: <a href=\"../../../probability/stochastic/monte-carlo/#step3\">its step 3</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../how-stars-live-and-die/\">The Life Cycle of a Star: How Stars Live and Die</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
+  "site.rel.2": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
   "site.rel.3": "<a href=\"../../../probability/stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>"
 };

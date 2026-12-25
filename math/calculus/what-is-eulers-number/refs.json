@@ -100,7 +100,7 @@
   {
    "from": "ch9.limit",
    "to": "central-limit-theorem",
-   "anchor": "step5"
+   "anchor": "step2"
   },
   {
    "from": "ch9.limit",
@@ -143,15 +143,6 @@
     {
      "from": "step3",
      "to": "ch8"
-    }
-   ]
-  },
-  {
-   "from": "exponents-logarithms",
-   "links": [
-    {
-     "from": "step3",
-     "to": "ch4"
     }
    ]
   },
@@ -204,6 +195,7 @@
  "related": [
   "limits-epsilon",
   "derivative",
+  "exponents-logarithms",
   "integral",
   "counting-permutations",
   "expected-value",

@@ -382,6 +382,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.3": "<a href=\"../../../variants/claude-code/dissolution-saturation/\">溶解与饱和</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
   "site.rel.5": "<a href=\"../../climate/atmospheric-circulation/\">大气环流与季风 · 风从哪里来</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
+  "site.rel.6": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
   "site.rel.7": "<a href=\"../../../probability/inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>"
 };

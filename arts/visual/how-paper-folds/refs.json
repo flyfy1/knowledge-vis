@@ -54,15 +54,6 @@
    ]
   },
   {
-   "from": "exponents-logarithms",
-   "links": [
-    {
-     "from": "step0",
-     "to": "ch3"
-    }
-   ]
-  },
-  {
    "from": "conic-sections",
    "links": [
     {
@@ -100,6 +91,7 @@
   }
  ],
  "related": [
+  "exponents-logarithms",
   "sequences-series",
   "what-computers-cannot-compute"
  ],

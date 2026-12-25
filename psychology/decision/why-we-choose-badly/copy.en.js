@@ -384,6 +384,6 @@ window.ESSAY_COPY.en = {
   "site.rel.9": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>",
   "site.rel.10": "<a href=\"../../cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>",
   "site.rel.11": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
-  "site.rel.12": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
+  "site.rel.12": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
   "site.rel.13": "<a href=\"../../../variants/claude-code/hypothesis-testing/\">Hypothesis Testing & p-Values · A Courtroom for a Coin</a>"
 };

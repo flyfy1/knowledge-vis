@@ -369,11 +369,11 @@ window.ESSAY_COPY.en = {
   "site.bl.8": "<a href=\"../../climate/how-ocean-currents-work/\">What Causes Ocean Currents? And How El Niño and La Niña Differ</a>: <a href=\"../../climate/how-ocean-currents-work/#ch8\">its chapter 8</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.9": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">Torque, Moment of Inertia and Angular Momentum Explained</a>: <a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch10\">its chapter 10</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.10": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../../physics/modern/how-gravity-bends-time/#ch6\">its chapter 6</a> → <a href=\"#ch1\">this page chapter 1</a>",
-  "site.bl.11": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step3\">its step 3</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.12": "<a href=\"../../../signal/transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../../signal/transforms/fourier/#step2\">its step 2</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.11": "<a href=\"../../../signal/transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../../signal/transforms/fourier/#step2\">its step 2</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>",
   "site.rel.2": "<a href=\"../../climate/how-weather-is-forecast/\">How Weather Is Forecast</a>",
-  "site.rel.3": "<a href=\"../../../physics/waves/interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>",
-  "site.rel.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>"
+  "site.rel.3": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
+  "site.rel.4": "<a href=\"../../../physics/waves/interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>",
+  "site.rel.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>"
 };

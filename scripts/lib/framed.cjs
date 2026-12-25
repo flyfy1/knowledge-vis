@@ -222,7 +222,13 @@ function buildFramed(dir, opts = {}) {
   if (errors.length) return fail();
 
   let outputs;
-  try { outputs = { 'index.html': html, ...tableOutputs(S, meta, copy, opts.only) }; } catch (e) { errors.push(e.message); return fail(); }
+  // page.json keyOrder: the order of the hand-written tables (see lesson.cjs inOrder)
+  const ordered = {};
+  for (const l of LANGS) {
+    const wanted = (meta.keyOrder || {})[l];
+    ordered[l] = wanted ? Object.fromEntries(require('./lesson.cjs').inOrder(Object.keys(copy[l]), wanted).map(k => [k, copy[l][k]])) : copy[l];
+  }
+  try { outputs = { 'index.html': html, ...tableOutputs(S, meta, ordered, opts.only) }; } catch (e) { errors.push(e.message); return fail(); }
   // the page's own scripts and stylesheets get a key taken from their content (template.cjs 「cache keys」)
   outputs['index.html'] = html = T.keyOwnFiles(S, site, html, outputs);
   return {
@@ -488,7 +494,7 @@ function convertFramed(dir, { root = T.REPO_ROOT } = {}) {
   }
   if (tables.shell) write('i18n.shell.js', tables.shell);
   const undefinedKeys = [...T.i18nKeysIn(html)].filter(k => !(k in flat.zh) && !(k in flat.en));
-  const next = { ...meta, layout: 'framed', ...(tables.spec ? { table: tables.spec } : {}), ...(undefinedKeys.length ? { missingKeys: undefinedKeys } : {}) };
+  const next = { ...meta, layout: 'framed', ...(tables.spec ? { table: tables.spec } : {}), ...(undefinedKeys.length ? { missingKeys: undefinedKeys } : {}), keyOrder: { zh: Object.keys(flat.zh), en: Object.keys(flat.en) } };
   fs.writeFileSync(pjFile, JSON.stringify(next, null, 2) + '\n');
 
   /* the equivalence proof: the build gives back the page byte for byte (plus the GENERATED line) and the same tables */

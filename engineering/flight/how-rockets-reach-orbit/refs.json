@@ -131,15 +131,6 @@
    ]
   },
   {
-   "from": "exponents-logarithms",
-   "links": [
-    {
-     "from": "step5",
-     "to": "ch2"
-    }
-   ]
-  },
-  {
    "from": "momentum-collision",
    "links": [
     {
@@ -186,6 +177,7 @@
   }
  ],
  "related": [
+  "exponents-logarithms",
   "thermodynamics",
   "kinetic-theory",
   "mechanical-energy",

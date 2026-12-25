@@ -227,7 +227,7 @@ window.ESSAY_COPY.en = {
   "toc.ch7": "Agreeing to disagree",
   "ch7.law": "If they started from the same place, trust each other’s reasoning, and their opinions are common knowledge, then the opinions must be equal. Saying what you think is already a way of sharing evidence.",
   "ch7.p1": "Two people differ about whether it will rain tomorrow. One says 30%, the other 50%. They nod: “Let’s agree to disagree.” In 1976 Aumann proved that, under certain conditions, this can’t happen.",
-  "ch7.p2": "There are three conditions. First, they have the <strong>same starting point</strong>: before either received any information, they gave every possibility the same chances. Second, both update by <a href=\"../../../variants/claude-code/bayes-updating/\">Bayes’ rule</a>. Third, their conclusions are common knowledge and not just known to each other. Then the two numbers must be equal, even if they rest on entirely different information.",
+  "ch7.p2": "There are three conditions. First, they have the <strong>same starting point</strong>: before either received any information, they gave every possibility the same chances. Second, both update by <a href=\"../../../probability/inference/bayes-updating/\">Bayes’ rule</a>. Third, their conclusions are common knowledge and not just known to each other. Then the two numbers must be equal, even if they rest on entirely different information.",
   "ch7.p3": "Aumann’s paper is four pages long. He called the result “mathematically trivial” once you have the right framework, though intuitively “not quite obvious”.",
   "ch7.p4": "The theorem describes the end point. What happens on the way? Here are twelve lottery tickets, one of which has been drawn. Ann is told only its row, and Bo only its column. They take turns to say how likely they think it is that the ticket wins, and say nothing else.",
   "ch7.model.title": "Say the number, not the reason",
@@ -367,9 +367,9 @@ window.ESSAY_COPY.en = {
   "site.bl.1": "<a href=\"../../../computing/systems/how-machines-agree/\">How Machines That Can Fail Agree on One Answer</a>: <a href=\"../../../computing/systems/how-machines-agree/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.2": "<a href=\"../../../history/states/what-caused-the-french-revolution/\">What Caused the French Revolution? Debt, Bread and How Votes Were Counted</a>: <a href=\"../../../history/states/what-caused-the-french-revolution/#ch8\">its chapter 8</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.3": "<a href=\"../what-is-newcombs-paradox/\">Newcomb’s Paradox Explained: One Box or Two?</a>: <a href=\"../what-is-newcombs-paradox/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
-  "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step5\">its step 5</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.5": "<a href=\"../../../psychology/social/why-we-go-along/\">Why We Go Along with Others</a>: <a href=\"../../../psychology/social/why-we-go-along/#ch6\">its chapter 6</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.4": "<a href=\"../../../psychology/social/why-we-go-along/\">Why We Go Along with Others</a>: <a href=\"../../../psychology/social/why-we-go-along/#ch6\">its chapter 6</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">Game Theory · Look at the Other Choice First</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">Game Theory · Look at the Other Choice First</a>",
+  "site.rel.3": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>"
 };

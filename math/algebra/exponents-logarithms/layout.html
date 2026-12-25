@@ -1,37 +1,38 @@
-<!DOCTYPE html>
+<!doctype html>
 {{generated}}<html lang="zh-CN"{{htmlAttrs}}>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{{title}}</title>
-<link rel="stylesheet" href="style.css?v=exp1">
-<script src="../../../canvas-label-guard.js"></script>
-<script src="i18n.js{{v}}"></script>
-  <link rel="stylesheet" href="../../../edition-compare.css">
-{{siteNavCss}}
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="每小时翻一倍，24 小时就是一千六百多万——指数增长为什么这么猛？反过来问「2 的几次方等于 6」，那个答案就是对数：它不是没算完的小数，而是一个准确的名字。在对数尺上，乘法会变成加法——这就是对数尺的本事。">
+  <meta name="category" content="math">
+  <meta name="stage" content="senior">
+  <meta name="author" content="Claude Code (claude-opus-5-5)">
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="style.css?v=3b151b2d">
+  <link rel="stylesheet" href="../../../page-provenance.css?v=a0991b31">
+  <script src="model.js?v=2b054f26"></script>
+  <script src="i18n.js{{v}}"></script>
+  {{siteNavCss}}
 </head>
 <body>
-
-<header class="site-head">
-  <div class="head-main">
-    <p class="backline"><a href="/" data-i18n="back"></a></p>
-    {{crumbs}}<h1 data-i18n="pageTitle"></h1>
-    <p class="tagline" data-i18n="tagline"></p>
-  </div>
-  <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
-    <button type="button" data-lang="zh">中</button>
-    <button type="button" data-lang="en">EN</button>
-  </div>
-</header>
-<p class="edition-compare"><a href="../../../variants/claude-code/exponents-logarithms/"><span class="ec-zh" lang="zh-CN">对照 Claude Code 版 →</span><span class="ec-en" lang="en">Compare with the Claude Code edition →</span></a></p>
-
-<nav class="step-nav" id="stepNav" aria-label="步骤导航">{{stepNav}}</nav>
-
-<main>{{steps}}</main>{{linkedFrom}}
-
-<footer class="site-foot" data-i18n="foot">knowledge.integ.life · 指数与对数 Exponentials & Logarithms —— 一步一交互系列</footer>
-
-<script src="app.js?v=exp1"></script>
-{{siteNavJs}}
+  <header class="site-head">
+    <div class="head-main">
+      <p class="backline"><a href="../../../" data-i18n="back"></a></p>
+      {{crumbs}}<h1 data-i18n="pageTitle"></h1>
+      <p class="tagline" data-i18n="tagline"></p>
+      <!-- page-provenance -->{{provenance}}
+    </div>
+    <div class="lang-toggle" id="langToggle" role="group" aria-label="Language">
+      <button type="button" data-lang="zh">中</button><button type="button" data-lang="en">EN</button>
+    </div>
+  </header>
+  <nav class="step-nav" id="stepNav" data-i18n-aria="navLabel">
+    <a class="nav-step" href="#step0" data-i18n="nav0"></a><a class="nav-step" href="#step1" data-i18n="nav1"></a>
+    <a class="nav-step" href="#step2" data-i18n="nav2"></a><a class="nav-step" href="#step3" data-i18n="nav3"></a>
+    <a class="nav-step" href="#step4" data-i18n="nav4"></a><a class="nav-step" href="#step5" data-i18n="nav5"></a>
+  </nav>
+  <main>{{steps}}</main>{{linkedFrom}}
+  <script src="app.js?v=cb0dec56"></script>
+  {{siteNavJs}}
 </body>
 </html>

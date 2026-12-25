@@ -170,6 +170,15 @@
    ]
   },
   {
+   "from": "exponents-logarithms",
+   "links": [
+    {
+     "from": "step5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-jpeg-shrinks-a-photo",
    "links": [
     {

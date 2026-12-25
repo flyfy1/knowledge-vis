@@ -417,7 +417,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.13": "<a href=\"../../../society/networks/why-some-things-go-viral/\">为什么有的东西会火，大多数不会</a>：<a href=\"../../../society/networks/why-some-things-go-viral/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.14": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">绩效考核为什么常常不准：评分者、强制分布和彼得原理</a>：<a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.1": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.2": "<a href=\"../../../biology/body/how-vaccines-work/\">疫苗是怎么保护人的</a>",
   "site.rel.3": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>",
   "site.rel.4": "<a href=\"../../../computing/ml/how-a-chatbot-writes/\">聊天 AI 是怎么“写”出一句话的</a>"

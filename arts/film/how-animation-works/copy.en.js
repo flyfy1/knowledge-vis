@@ -360,5 +360,6 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../../computing/software/how-threejs-draws-a-scene/\">How Three.js Draws a Scene</a>: <a href=\"../../../computing/software/how-threejs-draws-a-scene/#ch12\">its chapter 12</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.3": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>: <a href=\"../../../computing/systems/how-pixels-reach-a-screen/#ch9\">its chapter 9</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.4": "<a href=\"../../../physics/mechanics/projectile-circular/\">Projectiles & Circular Motion · Always Falling, Never Landing</a>: <a href=\"../../../physics/mechanics/projectile-circular/#step0\">its step 0</a> → <a href=\"#ch3\">this page chapter 3</a>",
-  "site.bl.5": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step1\">its step 1</a> → <a href=\"#ch6\">this page chapter 6</a>"
+  "site.rel.title": "Related pages",
+  "site.rel.1": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>"
 };

@@ -369,7 +369,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>：<a href=\"../../../signal/control/inverted-pendulum/#step5\">该课第 5 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.6": "<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/\">发动机和电动机的工作原理：油车和电车差在哪</a>：<a href=\"../../../tech/vehicles/how-an-engine-moves-a-car/#ch4\">该文第 4 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
+  "site.rel.1": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/eigenvectors/\">特征值与特征向量 · 矩阵不转的那些方向</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/magnets/\">磁铁 · 铁屑显出看不见的线</a>",

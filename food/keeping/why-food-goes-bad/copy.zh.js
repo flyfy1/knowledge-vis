@@ -386,6 +386,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.3": "<a href=\"../../../variants/claude-code/ph-scale/\">pH 标度</a>",
   "site.rel.4": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>",
   "site.rel.5": "<a href=\"../../cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>",
+  "site.rel.6": "<a href=\"../../../probability/statistics/central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>",
   "site.rel.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"
 };

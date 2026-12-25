@@ -68,7 +68,7 @@ const STRINGS = {
 
     s5k: '第 5 步 · 被定罪的硬币里有多少冤案',
     s5t: '一枚硬币被定罪了，它真的偏的可能有多大？',
-    s5e: '这一步要回答：「p ≤ 0.05，被定罪」之后，这枚硬币真有问题的概率是多少？它不等于 1 − 0.05。设想一批 1000 枚硬币，其中占比 π 的硬币真偏（正面概率 q），其余公平；每枚都抛 n 次、按 α = 5% 审判。下图每个点是一枚硬币，按「真相 × 判决」分组上色。冤案在定罪中的占比取决于<strong>真偏硬币本来有多少</strong>（π），这是 p 值本身不包含的信息（<a class="xlink" href="../../../probability/inference/bayes-updating/#step1">→ 贝叶斯更新第 1 步：亮灯的卡片里，有多少真的带星标</a>）。π = 0 时，被定罪的全是冤案；同时测很多枚公平硬币（<strong>多重检验</strong>），几乎一定会冤枉几枚。',
+    s5e: '这一步要回答：「p ≤ 0.05，被定罪」之后，这枚硬币真有问题的概率是多少？它不等于 1 − 0.05。设想一批 1000 枚硬币，其中占比 π 的硬币真偏（正面概率 q），其余公平；每枚都抛 n 次、按 α = 5% 审判。下图每个点是一枚硬币，按「真相 × 判决」分组上色。冤案在定罪中的占比取决于<strong>真偏硬币本来有多少</strong>（π），这是 p 值本身不包含的信息（<a class="xlink" href="../../../probability/inference/bayes-updating/#step1">→ 贝叶斯更新第 1 步：「垃圾邮件里 90% 会报警」和「报警的里 90% 是垃圾」是一回事吗</a>）。π = 0 时，被定罪的全是冤案；同时测很多枚公平硬币（<strong>多重检验</strong>），几乎一定会冤枉几枚。',
     c5title: '1000 枚硬币：真相 × 判决（每点一枚）',
     lg5_fairAcq: '公平、放走：{c}', lg5_fairConv: '公平、被定罪（冤案）：{c}', lg5_biasConv: '偏、被定罪：{c}', lg5_biasAcq: '偏、被放走：{c}',
     pi5: '真偏硬币的占比 π', q5: '偏硬币的正面概率 q', n5: '每枚抛的次数 n',
@@ -83,7 +83,7 @@ const STRINGS = {
     boundary: '适用范围：本页只讲公平硬币的精确双侧二项检验，「至少这么偏」按离 n/2 的距离计；各次抛掷独立；模拟用固定种子的伪随机数；「一批硬币」和其中偏硬币的比例是教学设定。p 值与贝叶斯后验回答的是不同的问题；页面不涉及任何具体研究的结论。',
     linksTitle: '接着去哪',
     lk1: '→ 统计推断第 3 步：p 值衡量「在原假设下有多意外」',
-    lk2: '→ 贝叶斯更新第 1 步：亮灯的卡片里，有多少真的带星标',
+    lk2: '→ 贝叶斯更新第 1 步：「垃圾邮件里 90% 会报警」和「报警的里 90% 是垃圾」是一回事吗',
     lk3: '→ 二项与正态第 0 步：正面次数的概率从哪来',
     lk4: '→ 贝叶斯更新第 4 步：换个问法，这枚硬币偏多少',
     foot: '本页由 Claude Code（claude-opus-5-5）独立编写，是《假设检验与 p 值 · 法庭模型判硬币冤不冤》的平行版本。'
@@ -153,7 +153,7 @@ const STRINGS = {
 
     s5k: 'Step 5 · How many convicted coins are innocent?',
     s5t: 'A coin has been convicted. How likely is it to be truly biased?',
-    s5e: 'This step answers: after “p ≤ 0.05, convicted”, what is the chance that this coin really is biased? It is not 1 − 0.05. Picture a batch of 1000 coins, a share π of them truly biased (heads probability q) and the rest fair; each is tossed n times and tried at α = 5%. Each dot below is one coin, grouped and coloured by truth × verdict. The share of wrongful convictions among all convictions depends on <strong>how many biased coins there were to begin with</strong> (π), information the p-value itself does not contain (<a class="xlink" href="../../../probability/inference/bayes-updating/#step1">→ Bayesian updating, step 1: of the cards that light up, how many really carry a star</a>). With π = 0 every conviction is wrongful, and if you test many fair coins at once (<strong>multiple testing</strong>) you will almost certainly convict a few.',
+    s5e: 'This step answers: after “p ≤ 0.05, convicted”, what is the chance that this coin really is biased? It is not 1 − 0.05. Picture a batch of 1000 coins, a share π of them truly biased (heads probability q) and the rest fair; each is tossed n times and tried at α = 5%. Each dot below is one coin, grouped and coloured by truth × verdict. The share of wrongful convictions among all convictions depends on <strong>how many biased coins there were to begin with</strong> (π), information the p-value itself does not contain (<a class="xlink" href="../../../probability/inference/bayes-updating/#step1">→ Bayesian updating, step 1: is “90% of spam gets flagged” the same as “90% of flagged mail is spam”?</a>). With π = 0 every conviction is wrongful, and if you test many fair coins at once (<strong>multiple testing</strong>) you will almost certainly convict a few.',
     c5title: '1000 coins: truth × verdict (one dot per coin)',
     lg5_fairAcq: 'fair, set free: {c}', lg5_fairConv: 'fair, convicted (wrongful): {c}', lg5_biasConv: 'biased, convicted: {c}', lg5_biasAcq: 'biased, set free: {c}',
     pi5: 'Share of truly biased coins π', q5: 'Heads probability q of a biased coin', n5: 'Tosses per coin n',
@@ -168,7 +168,7 @@ const STRINGS = {
     boundary: 'Scope: this page covers only the exact two-sided binomial test for a fair coin, with “at least as extreme” measured by distance from n/2; tosses are independent; simulations use a seeded pseudo-random generator; the batch of coins and its share of biased ones are teaching assumptions. p-values and Bayesian posteriors answer different questions, and nothing here describes the findings of any particular study.',
     linksTitle: 'Where to go next',
     lk1: '→ Statistical inference, step 3: a p-value measures surprise under the null',
-    lk2: '→ Bayesian updating, step 1: of the cards that light up, how many really carry a star',
+    lk2: '→ Bayesian updating, step 1: is “90% of spam gets flagged” the same as “90% of flagged mail is spam”?',
     lk3: '→ Binomial and normal, step 0: where the head-count probabilities come from',
     lk4: '→ Bayesian updating, step 4: ask instead how biased this coin is',
     foot: 'Written independently by Claude Code (claude-opus-5-5) as a parallel edition of “Hypothesis Testing & p-Values · A Courtroom for a Coin”.'

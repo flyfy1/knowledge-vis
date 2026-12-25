@@ -329,7 +329,7 @@
     <div class="num">08</div>
     <h2 data-i18n="ch8.title">周期能预测吗</h2>
     <p class="law" data-i18n-html="ch8.law">一个衰退信号好不好，不能只看它抓住了几次衰退，还要看它虚惊了几次；衰退本来就少见，所以就算信号很准，“亮灯就衰退”的概率也可能远低于你以为的。</p>
-    <p data-i18n-html="ch8.p1">医生用一个 95% 准确的检查去查一种罕见病，查出阳性的人多数其实没病，这是<a href="../../../probability/everyday/numbers-lie/#c6">忽视基础比率</a>。衰退信号是同一件事：衰退在任意一年开始的概率不高，信号亮灯时真正来衰退的概率，要用<a href="../../../variants/claude-code/bayes-updating/">贝叶斯公式</a>算。</p>
+    <p data-i18n-html="ch8.p1">医生用一个 95% 准确的检查去查一种罕见病，查出阳性的人多数其实没病，这是<a href="../../../probability/everyday/numbers-lie/#c6">忽视基础比率</a>。衰退信号是同一件事：衰退在任意一年开始的概率不高，信号亮灯时真正来衰退的概率，要用<a href="../../../probability/inference/bayes-updating/">贝叶斯公式</a>算。</p>
     <figure class="dia" id="dg-conf"><svg viewBox="0 0 360 244" role="img" data-i18n-aria="dg.conf.aria" aria-label="二乘二表格：信号与实际衰退的四种组合，命中、虚惊、漏报、安静"><defs><marker id="ak" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#a3aab8"/></marker></defs><text x="120" y="24" font-size="14" text-anchor="middle" data-i18n="dg.conf.c1">真的衰退了</text><text x="270" y="24" font-size="14" text-anchor="middle" data-i18n="dg.conf.c2">没有衰退</text><text x="4" y="80" font-size="14" class="m" data-i18n="dg.conf.r1">亮灯</text><text x="4" y="160" font-size="14" class="m" data-i18n="dg.conf.r2">没亮</text><rect x="62" y="40" width="116" height="70" rx="6" fill="rgba(233,185,73,0.12)" stroke="#e9b949" stroke-width="1.2"/><text x="120" y="72" font-size="14" text-anchor="middle" class="g" data-i18n="dg.conf.tp">命中</text><text x="120" y="96" font-size="14" text-anchor="middle" class="m" data-i18n="dg.conf.tps">抓住了</text><rect x="212" y="40" width="116" height="70" rx="6" fill="rgba(240,122,109,0.14)" stroke="#f07a6d" stroke-width="1.2"/><text x="270" y="72" font-size="14" text-anchor="middle" class="r" data-i18n="dg.conf.fp">虚惊</text><text x="270" y="96" font-size="14" text-anchor="middle" class="m" data-i18n="dg.conf.fps">白担心</text><rect x="62" y="124" width="116" height="70" rx="6" fill="rgba(179,157,251,0.12)" stroke="#b39dfb" stroke-width="1.2"/><text x="120" y="156" font-size="14" text-anchor="middle" class="v" data-i18n="dg.conf.fn">漏报</text><text x="120" y="180" font-size="14" text-anchor="middle" class="m" data-i18n="dg.conf.fns">没看见</text><rect x="212" y="124" width="116" height="70" rx="6" fill="rgba(160,170,190,0.10)" stroke="#3a4254" stroke-width="1.2"/><text x="270" y="156" font-size="14" text-anchor="middle" data-i18n="dg.conf.tn">安静</text><text x="270" y="180" font-size="14" text-anchor="middle" class="m" data-i18n="dg.conf.tns">平安无事</text><text x="180" y="228" font-size="14" text-anchor="middle" class="mono" data-i18n="dg.conf.f">P(衰退 | 亮灯) = 命中 ÷ (命中 + 虚惊)</text></svg><figcaption data-i18n="dg.conf.cap">图 8　一个衰退信号的四种结果（示意）。信号亮灯以后真的衰退的概率 = 命中 ÷（命中 + 虚惊）。</figcaption></figure>
   </div>
   <div class="wide"><figure class="lab" id="lab-ch8-model">
@@ -417,7 +417,7 @@
       <li data-i18n-html="site.rel.5"><a href="../../money/where-money-comes-from/">钱是从哪里来的</a></li>
       <li data-i18n-html="site.rel.6"><a href="../../../signal/control/inverted-pendulum/">反馈与控制 · 双轮车为什么倒不下去</a></li>
       <li data-i18n-html="site.rel.7"><a href="../../../variants/claude-code/tcp-congestion/">网络流 · 一封消息的旅程</a></li>
-      <li data-i18n-html="site.rel.8"><a href="../../../variants/claude-code/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
+      <li data-i18n-html="site.rel.8"><a href="../../../probability/inference/bayes-updating/">贝叶斯 · 先查底子，再看证据</a></li>
       <li data-i18n-html="site.rel.9"><a href="../../../probability/everyday/numbers-lie/">数字没有说谎，结论却错了</a></li>
       <li data-i18n-html="site.rel.10"><a href="../how-an-economy-is-measured/">经济是怎样被计量的</a></li>
     </ul>
@@ -428,8 +428,8 @@
 <footer><div class="wrap"><p data-i18n-html="footer.sources">模型来源：节约悖论（Keynes 1936；教科书收入–支出模型）；加速原理（Clark 1917）；乘数–加速数（Samuelson 1939）与冲击–传导（Frisch 1933）；库存加速数（Metzler 1941）、供应链动力学（Forrester 1961）与啤酒游戏（Sterman 1989）；资产负债表衰退（Koo 2003；Eggertsson & Krugman 2012；Mian, Rao & Sufi 2013）；自动稳定器（Dolls, Fuest & Peichl 2012）；信号的贝叶斯分析。全部事实的出处和查阅日期见本页目录下的 BRIEF.md。</p><p data-i18n-html="footer.ai">本文由 AI（Claude Code，claude-opus-5-5）撰写，2026 年 12 月 2 日经另一个 AI 代理独立评审（模型数字与部分出处）。模型都是简化的玩具，不是预测，也不构成投资建议。</p></div></footer>
 
 <script src="models.js?v=0c2fe76d"></script>
-<script src="copy.zh.js?v=440482dd"></script>
-<script src="copy.en.js?v=9ca7399d" onerror="void 0"></script>
+<script src="copy.zh.js?v=e7d93a98"></script>
+<script src="copy.en.js?v=6317b168" onerror="void 0"></script>
 <script src="app.js?v=0ff83cb6"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

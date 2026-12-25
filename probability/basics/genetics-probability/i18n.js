@@ -179,7 +179,7 @@ const STR = {
     partnerAa1: "紫花 Aa 杂交",
     c5baria: "概率树：紫花后代再杂交时出现白花的两条路径",
     s5hint2: "试一试：杂交对象从 aa 换成 Aa，白花的机会减半，因为 Aa 只有一半的配子带 a。",
-    x3p4: "原来的看法加上新证据，得到新的看法，这就是<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯更新</a>。从四种机会相等的情形里划掉一种，再重新数：<a href=\"../why-probability-fools-us/#ch5\">男孩女孩悖论</a>用的也是这个算法。",
+    x3p4: "原来的看法加上新证据，得到新的看法，这就是<a href=\"../../inference/bayes-updating/\">贝叶斯更新</a>。从四种机会相等的情形里划掉一种，再重新数：<a href=\"../why-probability-fools-us/#ch5\">男孩女孩悖论</a>用的也是这个算法。",
     treeRoot: "紫花植株",
     pnAa0: "白花 aa",
     pnAa1: "紫花 Aa",
@@ -275,7 +275,8 @@ const STR = {
     "site.bl.5": "<a href=\"../../../biology/ecology/how-evolution-works/\">进化是怎么发生的</a>：→ <a href=\"#step1\">本页「方格与 3」</a>",
     "site.bl.6": "<a href=\"../../../biology/ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../../biology/ecology/natural-selection/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页「分离定律」</a>",
     "site.bl.7": "<a href=\"../../../childhood/mind/how-attachment-works/\">依恋是怎么回事，它到底决定多少</a>：<a href=\"../../../childhood/mind/how-attachment-works/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页「方格与 3」</a>",
-    "site.bl.8": "<a href=\"../../../childhood/parenting/discipline-that-works/\">管教：什么真的管用</a>：<a href=\"../../../childhood/parenting/discipline-that-works/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页「方格与 3」</a>"
+    "site.bl.8": "<a href=\"../../../childhood/parenting/discipline-that-works/\">管教：什么真的管用</a>：<a href=\"../../../childhood/parenting/discipline-that-works/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页「方格与 3」</a>",
+    "site.bl.9": "<a href=\"../../inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../inference/bayes-updating/#step6\">该课第 6 步</a> → <a href=\"#step3\">本页「倒推基因型」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -455,7 +456,7 @@ const STR = {
     partnerAa1: "a purple Aa plant",
     c5baria: "Probability tree: the two paths to a white offspring when the purple plant is crossed again",
     s5hint2: "What to try: switch the partner from aa to Aa and the chance of white halves, because only half the gametes of Aa carry a.",
-    x3p4: "An earlier belief plus new evidence gives a new belief: this is <a href=\"../../../variants/claude-code/bayes-updating/\">Bayesian updating</a>. Crossing off one of four equally likely cases and counting again is also the way through <a href=\"../why-probability-fools-us/#ch5\">the boy or girl paradox</a>.",
+    x3p4: "An earlier belief plus new evidence gives a new belief: this is <a href=\"../../inference/bayes-updating/\">Bayesian updating</a>. Crossing off one of four equally likely cases and counting again is also the way through <a href=\"../why-probability-fools-us/#ch5\">the boy or girl paradox</a>.",
     treeRoot: "purple plant",
     pnAa0: "white aa",
     pnAa1: "purple Aa",
@@ -551,7 +552,8 @@ const STR = {
     "site.bl.5": "<a href=\"../../../biology/ecology/how-evolution-works/\">How Evolution Works</a>: → <a href=\"#step1\">this page’s “Punnett square”</a>",
     "site.bl.6": "<a href=\"../../../biology/ecology/natural-selection/\">Natural Selection · Why the Peppered Moth Flipped Colour</a>: <a href=\"../../../biology/ecology/natural-selection/#step5\">its step 5</a> → <a href=\"#step0\">this page’s “Segregation”</a>",
     "site.bl.7": "<a href=\"../../../childhood/mind/how-attachment-works/\">Attachment in Children: How It Works, and How Much It Decides</a>: <a href=\"../../../childhood/mind/how-attachment-works/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page’s “Punnett square”</a>",
-    "site.bl.8": "<a href=\"../../../childhood/parenting/discipline-that-works/\">Discipline: What Actually Works</a>: <a href=\"../../../childhood/parenting/discipline-that-works/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page’s “Punnett square”</a>"
+    "site.bl.8": "<a href=\"../../../childhood/parenting/discipline-that-works/\">Discipline: What Actually Works</a>: <a href=\"../../../childhood/parenting/discipline-that-works/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page’s “Punnett square”</a>",
+    "site.bl.9": "<a href=\"../../inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../inference/bayes-updating/#step6\">its step 6</a> → <a href=\"#step3\">this page’s “Working back”</a>"
   }
 };
 let currentLang = 'en';

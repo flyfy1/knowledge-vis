@@ -386,6 +386,6 @@ window.ESSAY_COPY.en = {
   "site.rel.3": "<a href=\"../../../variants/claude-code/ph-scale/\">The pH Scale</a>",
   "site.rel.4": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>",
   "site.rel.5": "<a href=\"../../cooking/how-bread-rises/\">How Dough Becomes Bread</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/central-limit-theorem/\">Central Limit Theorem · Averages Always Turn Bell-Shaped</a>",
+  "site.rel.6": "<a href=\"../../../probability/statistics/central-limit-theorem/\">Central Limit Theorem · Averages Always Turn Bell-Shaped</a>",
   "site.rel.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>"
 };

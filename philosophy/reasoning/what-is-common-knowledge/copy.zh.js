@@ -227,7 +227,7 @@ window.ESSAY_COPY.zh = {
   "toc.ch7": "能一直各持己见吗",
   "ch7.law": "如果出发点相同、彼此信得过，而且双方的判断已是公共知识，那么两个判断必定相等。把判断说出来，本身就在交换证据。",
   "ch7.p1": "两个人对明天下不下雨看法不同。一个说三成，一个说五成，说完各自点头：“好，我们保留分歧。”奥曼在 1976 年证明，在一定条件下，这件事不可能发生。",
-  "ch7.p2": "条件有三个。一，两个人<strong>出发点相同</strong>：在各自得到消息之前，对各种可能性的估计一样。二，两个人都按<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯的办法</a>根据消息更新。三，各自的结论成了公共知识，不只是互相知道。那时两个数必定相等，哪怕他们依据的消息完全不同。",
+  "ch7.p2": "条件有三个。一，两个人<strong>出发点相同</strong>：在各自得到消息之前，对各种可能性的估计一样。二，两个人都按<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯的办法</a>根据消息更新。三，各自的结论成了公共知识，不只是互相知道。那时两个数必定相等，哪怕他们依据的消息完全不同。",
   "ch7.p3": "奥曼的论文只有四页。他自己说，有了合适的框架，这个结论在数学上不值一提，只是直觉上不那么明显。",
   "ch7.p4": "它说的是终点。中途会发生什么？下面有十二张奖券，抽出一张。安只被告知它在哪一行，博只被告知它在哪一列。两个人轮流说出自己认为中奖的可能，别的什么也不说。",
   "ch7.model.title": "只说数字，不说理由",
@@ -367,9 +367,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../computing/systems/how-machines-agree/\">几台随时会坏的机器怎么说出同一个答案</a>：<a href=\"../../../computing/systems/how-machines-agree/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.2": "<a href=\"../../../history/states/what-caused-the-french-revolution/\">法国大革命的原因：债务、面包和一张选票</a>：<a href=\"../../../history/states/what-caused-the-french-revolution/#ch8\">该文第 8 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.3": "<a href=\"../what-is-newcombs-paradox/\">纽科姆悖论：拿一个盒子，还是两个都拿？</a>：<a href=\"../what-is-newcombs-paradox/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step5\">该课第 5 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.5": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>：<a href=\"../../../psychology/social/why-we-go-along/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.4": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>：<a href=\"../../../psychology/social/why-we-go-along/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>",
+  "site.rel.3": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>"
 };

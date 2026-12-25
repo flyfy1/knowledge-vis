@@ -214,15 +214,6 @@
    ]
   },
   {
-   "from": "bayes-updating",
-   "links": [
-    {
-     "from": "step1",
-     "to": "ch5"
-    }
-   ]
-  },
-  {
    "from": "how-we-know-what-causes-what",
    "links": [
     {
@@ -260,6 +251,7 @@
   }
  ],
  "related": [
+  "bayes-updating",
   "why-we-go-along",
   "probability-frequency"
  ],

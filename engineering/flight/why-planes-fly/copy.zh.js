@@ -247,7 +247,7 @@ window.ESSAY_COPY.zh = {
   "toc.ch9": "航程公式",
   "ch9.law": "航程等于三件事相乘：发动机把燃料变成功的本事，机翼的升阻比，以及燃料占起飞重量的比例（取对数）。烧掉的燃料会让飞机变轻，所以越飞越省。",
   "ch9.p1": "背着一箱水去徒步，边走边喝，下午的背包比早上轻。飞机也是这样：长途客机起飞时，燃油可以占到总重的三到四成，落地时大部分已经烧掉。",
-  "ch9.p2": "每飞一米，需要的能量等于阻力，也就是重量除以升阻比。重量在变小，所以把一路上的消耗加起来，会得到一个对数（<a href=\"../../../variants/claude-code/exponents-logarithms/\">对数是什么</a>；火箭方程里也是它，见<a href=\"../how-rockets-reach-orbit/#ch2\">《火箭原理》第 2 章</a>）。这就是<strong>布雷盖航程公式</strong>：",
+  "ch9.p2": "每飞一米，需要的能量等于阻力，也就是重量除以升阻比。重量在变小，所以把一路上的消耗加起来，会得到一个对数（<a href=\"../../../math/algebra/exponents-logarithms/\">对数是什么</a>；火箭方程里也是它，见<a href=\"../how-rockets-reach-orbit/#ch2\">《火箭原理》第 2 章</a>）。这就是<strong>布雷盖航程公式</strong>：",
   "ch9.p3": "<strong>航程 = 燃料的能量密度 × 总效率 × 升阻比 ÷ g × ln（起飞重量 ÷ 落地重量）</strong>",
   "ch9.model.title": "把一段航程飞完：煤油和电池",
   "ch9.model.how": "升阻比、效率和电池能量密度都是假设的典型值。先看煤油，拖动燃料比例；再切换到电池，看同样的重量能飞多远。曲线是飞机的重量随距离的变化，灰色虚线假设重量一直不减。注意电池那条线是平的，而且很短。",
@@ -323,5 +323,5 @@ window.ESSAY_COPY.zh = {
   "site.bl.8": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>：<a href=\"../../../physics/thermal/carnot-cycle/#step7\">该课「问答」</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/momentum-collision/\">动量与碰撞 · 速度不是全部</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>"
+  "site.rel.2": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>"
 };
