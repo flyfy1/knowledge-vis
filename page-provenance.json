@@ -319,13 +319,13 @@
       "developer": "Claude Code",
       "edition": "claude-code-bayes-updating-20261109",
       "kind": "original",
-      "sourceRevision": "a63149f9a25a7bc769168c28e30bfb9cf6ec2429",
+      "sourceRevision": "00671455befadcb0c54ff01eee0097e05e4c2775",
       "scope": {
         "zh": "整课由 Claude Code 从零编写，2026-12-25 起取代本地址上的原版",
         "en": "Whole lesson written from scratch by Claude Code; since 2026-12-25 it replaces the earlier lesson at this address"
       },
       "originalAuthorship": "written from scratch by Claude Code; at this address since 2026-12-25",
-      "previousSourceRevision": "4b806203cb012d0ceb70eec49c0e5d7016af23e0"
+      "previousSourceRevision": "a63149f9a25a7bc769168c28e30bfb9cf6ec2429"
     },
     "interference": {
       "developer": "Codex",
@@ -3649,8 +3649,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-children-melt-down-20261210",
       "kind": "original",
-      "sourceRevision": "5c1d285dabca3ce307e40530608ed896a3fc6424",
-      "previousSourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
+      "sourceRevision": "db7c79c9c83aa0ebb39ac83fb6f384b9cde3b08b",
+      "previousSourceRevision": "5c1d285dabca3ce307e40530608ed896a3fc6424",
       "scope": {
         "zh": "整篇长文从零编写：一次崩溃的解剖；多久算常见：一条长尾巴；情绪来得快，刹车长得慢；先靠大人：静止脸实验；不同步是常态，要紧的是修回来；天生的差别：气质；大人怎么回应，证据说了什么；饿了、困了、要换场了：触发条件；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: The anatomy of a meltdown; How long is usual: a long tail; Feelings come fast, the brakes grow slowly; Leaning on the adult: the still-face experiment; Out of step is normal; what matters is getting back; Born different: temperament; How adults respond, and what the evidence says; Hungry, tired, time to go: triggers; Which claims held up; Where the frontier is; What this means at home"
@@ -3664,8 +3664,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-discipline-that-works-20261210",
       "kind": "original",
-      "sourceRevision": "6edc8782f75c73b2c664ad0e29e36c0ccd29defe",
-      "previousSourceRevision": "218157208ab22362f864c419a9e1ccd636a2bcfd",
+      "sourceRevision": "b99cd859c56af15322bc6ac37c12df719813459e",
+      "previousSourceRevision": "6edc8782f75c73b2c664ad0e29e36c0ccd29defe",
       "scope": {
         "zh": "整篇长文从零编写：为什么罚看起来有效，夸看起来没用；行为跟着后果走：匹配律；强制循环：两个人互相训练；偶尔让一次步，最难改；一个效应有多大：读懂 d = 0.33；打屁股的证据；又暖又有规矩：权威型教养，和“管”；父母课程里哪些成分起作用；哪些说法站住了；前沿在哪；在家里，这意味着什么",
         "en": "Whole essay written from scratch: Why Punishment Seems to Work and Praise Seems to Backfire; Behaviour Follows Its Consequences: the Matching Law; The Coercion Cycle: Two People Training Each Other; Giving In Now and Then Is the Hardest Habit to Break; How Big Is an Effect? Reading d = 0.33; The Evidence on Spanking; Warm and Firm: Authoritative Parenting, and Guan; Which Parts of Parenting Programmes Do the Work; Which Claims Held Up; Where the Frontier Is; What This Means at Home"
@@ -3679,8 +3679,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-children-learn-to-talk-20261210",
       "kind": "original",
-      "sourceRevision": "6edc8782f75c73b2c664ad0e29e36c0ccd29defe",
-      "previousSourceRevision": "80cff63999d3074ca7a5378d44faa18dc06849ff",
+      "sourceRevision": "db7c79c9c83aa0ebb39ac83fb6f384b9cde3b08b",
+      "previousSourceRevision": "6edc8782f75c73b2c664ad0e29e36c0ccd29defe",
       "scope": {
         "zh": "整篇长文从零编写：一串没有空格的声音；先收窄，再精通；第一个词到词汇爆发；差别有多大才算正常；听到多少话，重要吗；两种语言一起学；学汉语的孩子；窗口什么时候关；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: A Stream of Sound with No Spaces; Narrowing First, Then Mastery; From First Word to Word Spurt; How Much Variation Is Normal?; Does the Amount of Talk Matter?; Learning Two Languages at Once; Children Learning Chinese; When Does the Window Close?; Which Claims Held Up; Where Is the Frontier?; What This Means at Home"
@@ -3975,7 +3975,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-to-read-a-medical-study-20261210",
       "kind": "original",
-      "sourceRevision": "1da1778c3fa476239a6f07fe30714b1c50294493",
+      "sourceRevision": "4b806203cb012d0ceb70eec49c0e5d7016af23e0",
       "scope": {
         "zh": "整篇长文从零编写：一条健康新闻该信几分",
         "en": "Whole essay written from scratch: How to Read a Medical Study"
@@ -3984,7 +3984,7 @@
       "path": "health/evidence/how-to-read-a-medical-study/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "5b85b93513b4d5457d376da023bae9b1f32f6cf2"
+      "previousSourceRevision": "1da1778c3fa476239a6f07fe30714b1c50294493"
     },
     "how-we-see-inside-the-body": {
       "developer": "Claude Code",
@@ -4210,8 +4210,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-stress-does-20261223",
       "kind": "original",
-      "sourceRevision": "39fec919ca52fdc847118be9d23cb5cd2a5e39a2",
-      "previousSourceRevision": "005592486453eb52f06cc23d53867dac5749f293",
+      "sourceRevision": "bc35ca56864eadb238775c0761bbf06d6660e6d6",
+      "previousSourceRevision": "39fec919ca52fdc847118be9d23cb5cd2a5e39a2",
       "scope": {
         "zh": "整篇长文从零编写：人一紧张，身体里先后发生了什么？；皮质醇是怎么把自己关掉的？；有点压力，真的能发挥得更好吗？；长期压力对身体有什么影响？；压力会伤脑子吗？；为什么自己能控制的压力没那么伤人？；同一件事，为什么有人觉得是挑战，有人觉得是威胁？；职位越低，压力越大、身体越差吗？；运动、冥想和朋友，哪个真能减压？；关于压力，哪些说法站住了，哪些没有？；哪种压力该减，哪种可以留？",
         "en": "Whole essay written from scratch: What Happens in Your Body When You're Stressed?; How Does Your Body Turn Cortisol Off?; Does a Little Stress Help You Perform Better?; What Does Chronic Stress Do to Your Body?; Does Stress Damage Your Brain?; Why Is Stress Easier to Bear When You Have Control?; Why Do Some People See a Challenge and Others a Threat?; Do People in Lower-Ranked Jobs Have More Stress and Worse Health?; What Actually Reduces Stress? Exercise, Meditation and Friends Compared; Which Famous Claims About Stress Turned Out to Be Wrong?; Which Stress Should You Cut, and Which Can You Keep?"
@@ -4315,8 +4315,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-brain-divides-its-work-20261223",
       "kind": "original",
-      "sourceRevision": "fb301ec24d9549748e13836521f990144912f460",
-      "previousSourceRevision": "87e37b0bd0bef3a242af6ebe40057c0c18655bbe",
+      "sourceRevision": "db7c79c9c83aa0ebb39ac83fb6f384b9cde3b08b",
+      "previousSourceRevision": "fb301ec24d9549748e13836521f990144912f460",
       "scope": {
         "zh": "整篇长文从零编写：大脑各个区域分别管什么？；大脑受伤，为什么会丢掉某一样本事？；怎样才能证明两件事归两处管？；大脑里真的有一张身体地图吗？；大脑地图会改吗？失去一根手指以后；左脑管逻辑，右脑管创意，是真的吗？；切断左右脑的连接，会变成两个人吗？；彩色脑图上的亮点，量的到底是什么？；拿起一杯水，要动用大脑的多少地方？；前沿：连接图谱和脑机接口（2026）；看到“科学家发现大脑某区管某事”，该怎么读？",
         "en": "Whole essay written from scratch: What are the main parts of the brain and their functions?; Why does brain damage take away one particular ability?; How can you prove that two abilities depend on different parts of the brain?; Is there really a map of the body in the brain?; Can the brain rewire itself? What happens after losing a finger; Left brain vs right brain: is the difference real?; What happens if you cut the connection between left and right brain?; How does fMRI work, and what do the coloured spots measure?; How many parts of the brain does it take to pick up a glass of water?; The frontier: connectomes and brain–computer interfaces (2026); “Scientists find the brain area for X”: how should you read that?"
@@ -4630,8 +4630,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-believe-wrong-things-20261223",
       "kind": "original",
-      "sourceRevision": "1da1778c3fa476239a6f07fe30714b1c50294493",
-      "previousSourceRevision": "218157208ab22362f864c419a9e1ccd636a2bcfd",
+      "sourceRevision": "3cc790670db9c38e3780b68512fb78ef3a74446c",
+      "previousSourceRevision": "1da1778c3fa476239a6f07fe30714b1c50294493",
       "scope": {
         "zh": "整篇长文从零编写：确认偏误是什么？先玩一局 2-4-6；四张卡片：为什么想不到去翻那张能推翻的？；面对同一份证据，两边为什么还是谈不拢？；聪明人是不是更会骗自己？；为什么听多了就觉得是真的？；为什么事后总觉得“我早就知道”？；达克效应是什么？原论文里没有那座“愚昧之山”；达克效应是真的吗，还是统计造成的？；纠正错误信息，会适得其反吗？；能不能提前打预防针？AI 又带来了什么？；怎样克服确认偏误？什么办法有用，有多大用？",
         "en": "Whole essay written from scratch: What is confirmation bias? Start with a round of 2-4-6; The Wason card task: why don’t we turn the card that could prove us wrong?; Why do two sides read the same evidence and still disagree?; Are smart people better at fooling themselves?; Why does hearing something often make it feel true?; Hindsight bias: why does it feel as if we knew it all along?; What is the Dunning–Kruger effect? There is no “Mount Stupid” in the paper; Is the Dunning–Kruger effect real, or a statistical artifact?; Does correcting misinformation backfire?; Can prebunking protect us, and which side is AI on?; How to overcome confirmation bias: what works, and by how much?"
@@ -4660,8 +4660,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-noise-cancelling-works-20261223",
       "kind": "original",
-      "sourceRevision": "6edc8782f75c73b2c664ad0e29e36c0ccd29defe",
-      "previousSourceRevision": "74b9f4823a7f627b55dfd9b92db610eb16327678",
+      "sourceRevision": "bf558853b05a9a42e1b5b63074e1f607c9681be3",
+      "previousSourceRevision": "6edc8782f75c73b2c664ad0e29e36c0ccd29defe",
       "scope": {
         "zh": "整篇长文从零编写：声音是怎么被另一个声音抵消的？；反相声要多准，噪声才会消失？；为什么降噪只对低沉的声音管用？；能量去哪了？两个声音加起来怎么会更少；耳机怎么提前知道噪声要来？；耳朵边的麦克风怎么纠错？又为什么会啸叫？；为什么稳定的嗡嗡声好消，突然的响声难消？；为什么开了降噪还听得见人声？；通透模式是怎么工作的？；耳压感从哪来？降噪耳机能保护听力吗？；降噪的前沿在哪里？怎么读懂一条降噪曲线？",
         "en": "Whole essay written from scratch: How can one sound cancel another?; How exact must the opposite sound be?; Why does noise cancelling only work on low sounds?; Where does the energy go?; How do the headphones know the noise is coming?; Why do some headphones squeal? The microphone at your ear; Why is a steady hum easy and a sudden noise hard?; Why can I still hear voices with noise cancelling on?; How does transparency mode work?; Why does noise cancelling cause ear pressure, and does it protect your hearing?; What comes next, and how do you read a noise-cancelling graph?"
@@ -4780,8 +4780,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-children-draw-that-way-20261223",
       "kind": "original",
-      "sourceRevision": "c7c69a27dd70f4d1d0632c1fa451ee8a3598ff59",
-      "previousSourceRevision": "5aa96ebe3f9b9e428b14f0bd25cabef54146526d",
+      "sourceRevision": "26ac796e5119ae6c51e7305a734a0ae96e7f1050",
+      "previousSourceRevision": "c7c69a27dd70f4d1d0632c1fa451ee8a3598ff59",
       "scope": {
         "zh": "整篇长文从零编写：孩子画画分几个阶段，各在几岁？；为什么孩子画人，是一个头长出两条腿？；孩子画的是知道的，还是看到的？；孩子什么时候明白，画是在代表别的东西？；是手跟不上，还是脑子没想好？；文化和教法会改变孩子的画吗？；从画里能看出孩子聪明不聪明吗？；从画里能看出情绪、心理问题或者虐待吗？；哪些说法站住了，哪些还不知道？（截至 2026 年 12 月）；孩子拿画给你看，该怎么说？",
         "en": "Whole essay written from scratch: What are the stages of children's drawing, and at what age?; Why do children draw people as a head with legs?; Do children draw what they know, or what they see?; When does a child understand that a picture stands for something?; Is it the hand that can't keep up, or the head?; How do culture and teaching change children's drawings?; Can a drawing show how clever a child is?; Can a drawing reveal feelings, problems or abuse?; Which claims held up, and what is still unknown? (as of December 2026); What should you say about a child's drawing?"
@@ -4795,8 +4795,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-can-children-wait-20261223",
       "kind": "original",
-      "sourceRevision": "5c1d285dabca3ce307e40530608ed896a3fc6424",
-      "previousSourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
+      "sourceRevision": "070072136e333d6820f77b16ee4a342fda8b6781",
+      "previousSourceRevision": "5c1d285dabca3ce307e40530608ed896a3fc6424",
       "scope": {
         "zh": "整篇长文从零编写：棉花糖实验本来在测什么？；棉花糖实验真的预测了人生吗？；更大的研究发现了什么？；什么时候不等下去才合理？；孩子信不信大人，有多要紧？；孩子几岁才会等？；为什么有的孩子等得久？；自控力能练出来吗？；关于自控力，哪些说法站住了？；研究的前沿在哪？；在家里能做什么？",
         "en": "Whole essay written from scratch: What was the marshmallow test really testing?; Does the marshmallow test predict success in life?; What did the bigger marshmallow study find?; When does it make sense not to wait?; Does a child's trust in the adult matter?; At what age can children wait?; Why can some children wait longer than others?; Can self-control be trained?; Which claims about self-control held up?; Where is the research going?; How can you help a child wait?"
@@ -4810,8 +4810,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-keeps-us-going-20261223",
       "kind": "original",
-      "sourceRevision": "22545030c394fd4887af997031890e91987015bd",
-      "previousSourceRevision": "0ebb193467fa840faf13184c90ba46642b2839e7",
+      "sourceRevision": "070072136e333d6820f77b16ee4a342fda8b6781",
+      "previousSourceRevision": "22545030c394fd4887af997031890e91987015bd",
       "scope": {
         "zh": "整篇长文从零编写：内在动机和外在动机有什么区别？；多巴胺会给你动力吗？；为什么开头最难？；为什么一个长项目做到中段就没劲了？；自主、胜任和归属，在工作里真的有用吗？；奖励会毁掉兴趣吗？给钱什么时候管用？；目标有用吗？什么时候会坏事？；什么能让人进入心流？；意志力会用完吗？；还有哪些没搞清楚？；一件拖着的事，可以改哪里？",
         "en": "Whole essay written from scratch: What Is the Difference Between Intrinsic and Extrinsic Motivation?; Does Dopamine Give You Motivation?; Why Is Starting the Hardest Part?; Why Do We Lose Motivation in the Middle of a Long Project?; Do Autonomy, Competence and Relatedness Really Matter at Work?; Do Rewards Kill Motivation, and When Does Pay Work?; Do Goals Work, and When Do They Backfire?; What Puts You in a Flow State?; Does Willpower Run Out?; What Do We Still Not Know About Motivation?; What Can You Change About a Task You Keep Putting Off?"
@@ -4930,8 +4930,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-genes-become-traits-20261223",
       "kind": "original",
-      "sourceRevision": "6edc8782f75c73b2c664ad0e29e36c0ccd29defe",
-      "previousSourceRevision": "4f4e0805d7c3a3ff94250ecf1226bc4aebb37279",
+      "sourceRevision": "bc35ca56864eadb238775c0761bbf06d6660e6d6",
+      "previousSourceRevision": "6edc8782f75c73b2c664ad0e29e36c0ccd29defe",
       "scope": {
         "zh": "整篇长文从零编写：从 DNA 到性状，中间经过什么？；每个细胞的 DNA 都一样，为什么长得不同？；基因是怎么打开和关上的？；眼睛颜色、卷舌头，是一个基因决定的吗？；为什么身高是一条钟形曲线，而不是几个档次？；全基因组关联分析找到了什么，找不到什么？；遗传率 80% 是什么意思？身高有多少由遗传决定？；环境能改变基因吗？表观遗传会传给孩子吗？；基因检测准吗？风险分说明什么？；还有哪些不知道？；“科学家发现了某某基因”，这种新闻怎么读？",
         "en": "Whole essay written from scratch: How do genes determine traits? From DNA to RNA to protein; What is gene expression, and why do cells with the same DNA look different?; How are genes turned on and off?; Is eye colour controlled by one gene? What about tongue rolling?; What is a polygenic trait, and why is height a bell curve?; What is a GWAS, and what can it find?; What does heritability mean, and how much of height is genetic?; Can your environment change your genes? Is epigenetics inherited?; Are genetic tests accurate? What a polygenic risk score means; What do we still not know?; How to read a headline that says “scientists find the gene for…”"
@@ -5138,8 +5138,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-attachment-works-20261223",
       "kind": "original",
-      "sourceRevision": "cf139f80028cad06170150f9fff0ec59348d280b",
-      "previousSourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
+      "sourceRevision": "db7c79c9c83aa0ebb39ac83fb6f384b9cde3b08b",
+      "previousSourceRevision": "cf139f80028cad06170150f9fff0ec59348d280b",
       "scope": {
         "zh": "整篇长文从零编写：孩子为什么总要黏着大人？；黏人和独立，是反着来的吗？；陌生情境到底测的是什么？；不同国家的孩子，依恋不一样吗？；父母要多敏感，孩子才会安全？；依恋能预测孩子的将来吗？；小时候的依恋，会跟一辈子吗？；没有固定的人照顾，会怎样？；托班、老人带、哭着睡，会伤到依恋吗？；关于依恋，哪些说法站住了？；在家里，这意味着什么？",
         "en": "Whole essay written from scratch: Why do young children cling to their parents?; Are clinginess and independence opposites?; What does the Strange Situation measure?; Is attachment different in different countries?; How sensitive do parents need to be?; Does attachment predict a child's future?; Does early attachment last a lifetime?; What happens when nobody stays?; Do day care, grandparents or sleep training harm attachment?; Which claims about attachment hold up?; What does this mean at home?"
@@ -5183,8 +5183,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-tap-water-reaches-you-20261224",
       "kind": "original",
-      "sourceRevision": "71ff298c7192180a3f1daaf7ef550da454f0c8d5",
-      "previousSourceRevision": "44f1902c2171e2be90711f7d31e8c0b994a98fc6",
+      "sourceRevision": "df04b44ed3c9ed5a6ff6f7ba82af05b03c157d90",
+      "previousSourceRevision": "71ff298c7192180a3f1daaf7ef550da454f0c8d5",
       "scope": {
         "zh": "整篇长文从零编写：自来水从哪里来？；浑水放着，为什么不会自己变清？；砂粒之间的缝那么大，怎么拦得住细菌？；自来水怎么消毒？要加多少氯？；自来水为什么有氯味？；水塔有什么用？高楼怎么供水？；水管为什么会漏，为什么会“砰”地响？；从水厂到水龙头，还会出什么问题？；自来水能直接喝吗？；供水的前沿在哪里？；水发白、发黄、有味，怎么办？",
         "en": "Whole essay written from scratch: Where does tap water come from?; Why doesn’t muddy water clear by itself?; How can sand catch things smaller than its gaps?; How is drinking water disinfected, and how much chlorine is needed?; Why does tap water smell like chlorine?; How do water towers work, and how does water reach tall buildings?; Why do water pipes leak, and why do they bang?; What can go wrong between the plant and the tap?; Is tap water safe to drink?; What is new in water supply?; Why is my tap water cloudy, brown or smelly, and what should I do?"
@@ -5489,8 +5489,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-bacteria-beat-antibiotics-20261224",
       "kind": "original",
-      "sourceRevision": "fb301ec24d9549748e13836521f990144912f460",
-      "previousSourceRevision": "7388200dc173f9278ce40acce3ccad6ea544895a",
+      "sourceRevision": "974ca3af2a67b7d47ba3ee3473de5e3cc323a880",
+      "previousSourceRevision": "fb301ec24d9549748e13836521f990144912f460",
       "scope": {
         "zh": "整篇长文从零编写：细菌是什么，和病毒差在哪？；抗生素打的是细菌的哪几个地方？；耐药是用了药才产生的吗？；细菌靠什么躲过抗生素？；耐药基因怎么在细菌之间传？；为什么用药越多，耐药越多？；抗生素一定要吃完一个疗程吗？；医院、农场和河流，各占多少责任？；为什么新的抗生素这么少？；噬菌体能代替抗生素吗？还有哪些新办法？；拿到一张抗生素处方，该问什么？",
         "en": "Whole essay written from scratch: What is the difference between bacteria and viruses?; What do antibiotics attack in bacteria?; Do antibiotics cause resistance, or was it there before?; How do bacteria resist antibiotics? Four ways; How do resistance genes spread between bacteria?; Why does using antibiotics more lead to more resistance?; Do you have to finish a course of antibiotics?; How do hospitals, farms and rivers spread resistance?; Why are there so few new antibiotics?; Can phages replace antibiotics? What else is being tried?; What should you ask when you are prescribed antibiotics?"
@@ -5609,8 +5609,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-rhythm-moves-us-20261224",
       "kind": "original",
-      "sourceRevision": "6edc8782f75c73b2c664ad0e29e36c0ccd29defe",
-      "previousSourceRevision": "852481852b499207633f629933936f04a9f87379",
+      "sourceRevision": "974ca3af2a67b7d47ba3ee3473de5e3cc323a880",
+      "previousSourceRevision": "6edc8782f75c73b2c664ad0e29e36c0ccd29defe",
       "scope": {
         "zh": "整篇长文从零编写：节奏和节拍有什么区别？；多快的拍子最舒服？；拍号是什么意思？3/4 和 6/8 差在哪里？；什么是切分音？；复节奏是怎么算出来的？；摇摆是什么？机器打的鼓为什么听着硬？；你跟拍子能跟多准？；为什么有的音乐让人特别想动？；一起动为什么会亲近？动物也会打拍子吗？；世界各地都是这样数拍子的吗？；还有什么没弄清？怎么给一首歌数拍子？",
         "en": "Whole essay written from scratch: What is the difference between rhythm and beat?; What tempo feels most natural?; What does a time signature mean, and how do 3/4 and 6/8 differ?; What is syncopation?; How does a polyrhythm work?; What is swing, and why can drum machines sound stiff?; How accurately can you tap to a beat?; Why does some music make you want to move so much?; Why does moving together bring people closer, and can animals keep a beat?; Does everyone in the world count beats this way?; What is still unknown, and how do you count a song?"
@@ -5894,7 +5894,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-eye-vision-20261224",
       "kind": "original",
-      "sourceRevision": "5c1d285dabca3ce307e40530608ed896a3fc6424",
+      "sourceRevision": "32679aeebdf24498da673e305142e8fdc9926cb8",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-10 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；近视、远视、老花对照表、瞳孔大小（原版主题，新图与新模型）、度数算例与验光单、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-10); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the comparison of myopia, hyperopia and presbyopia, pupil size (a subject of the earlier lesson, with a new figure and model), the prescription examples and the questions are new, by claude-opus-5-6"
@@ -5903,7 +5903,7 @@
       "path": "physics/optics/eye-vision/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
-      "previousSourceRevision": "030b4615ded625bd3155a5b64ebc7c65d36af17e"
+      "previousSourceRevision": "5c1d285dabca3ce307e40530608ed896a3fc6424"
     },
     "activation-energy": {
       "developer": "Claude Code",
@@ -6133,8 +6133,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-cells-divide-20261224",
       "kind": "original",
-      "sourceRevision": "6edc8782f75c73b2c664ad0e29e36c0ccd29defe",
-      "previousSourceRevision": "4f4e0805d7c3a3ff94250ecf1226bc4aebb37279",
+      "sourceRevision": "01f2d9903d1ffb67e368c892656e44514ca341a6",
+      "previousSourceRevision": "6edc8782f75c73b2c664ad0e29e36c0ccd29defe",
       "scope": {
         "zh": "整篇长文从零编写：细胞为什么要分裂，而不是一直长大？；细胞周期分为哪几个时期？为什么要先复制？；染色体怎样平均分到两个细胞？；纺锤丝怎么找到每一条染色体？；还差一条没挂上，细胞怎么知道要等？；有丝分裂的几个时期，各有什么特点？；细胞质怎么分开？动物、植物和细菌有什么不同？；谁说“可以开始了”？；减数分裂为什么会分错？和妈妈的年龄有什么关系？；身体每天换掉几千亿个细胞，为什么没有越长越大？；前沿在哪里？怎么在显微镜下认出各个时期？",
         "en": "Whole essay written from scratch: Why do cells divide instead of growing larger?; What are the phases of the cell cycle, and why copy first?; How are chromosomes shared equally between two cells?; How does the spindle find every chromosome?; How does a cell know to wait for the last chromosome?; What are the stages of mitosis in order?; How do animal, plant and bacterial cells split in two?; Who tells a cell to start dividing?; Why does meiosis go wrong, and why does the mother's age matter?; Why don't we grow, if hundreds of billions of cells are replaced a day?; What is still unknown, and how do you spot each stage under a microscope?"
@@ -6268,8 +6268,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-bicycles-stay-upright-20261224",
       "kind": "original",
-      "sourceRevision": "1254b7e5b002634ca53cfce3517d593290b99612",
-      "previousSourceRevision": "7111c131c95fa971ed21c0a69c5c07188f5a05d9",
+      "sourceRevision": "91c523694265d55fe97c69fe9e4331d693271e34",
+      "previousSourceRevision": "1254b7e5b002634ca53cfce3517d593290b99612",
       "scope": {
         "zh": "整篇长文从零编写：没人骑的自行车为什么也能自己走一段？；自行车不倒，是陀螺效应吗？；自行车的前叉为什么是斜的？；往右拐，为什么要先往左一点？；骑多快才稳？；骑车的人在做什么？；自行车变速是怎么省力的？；骑车时，力气都花在哪里了？；刹前轮会翻过去吗？；前沿：还没解决的问题（2026 年 12 月）；学骑车时，这些知识有用吗？",
         "en": "Whole essay written from scratch: Why can a bicycle with no rider keep going?; Do bikes stay up because of the gyroscopic effect?; Why is a bicycle’s front fork tilted?; What is countersteering, and why steer left to turn right?; How fast does a bicycle have to go to stay upright?; How do people balance on a bicycle?; How do bike gears work?; Where does your energy go when cycling?; Will the front brake flip you over?; What is still unknown about bicycles? (December 2026); Does knowing this help you learn to ride?"

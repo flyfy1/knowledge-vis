@@ -89,6 +89,15 @@
      "to": "ch11"
     }
    ]
+  },
+  {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch11"
+    }
+   ]
   }
  ],
  "related": [
