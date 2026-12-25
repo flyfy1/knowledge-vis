@@ -90,7 +90,10 @@ function fetchIn(ms, req, init) {
 let packP = null, packNow = null; // packNow: the same, for decisions that cannot wait
 function packs(again) {
   if (!packP || again) {
-    const read = async name => { const r = await caches.match(PACK_AT + name, {cacheName: PACK}); return r ? r.json() : null; };
+    const read = async name => { // a damaged list counts as none, and doesn't take the other one with it
+      const r = await caches.match(PACK_AT + name, {cacheName: PACK}), l = r ? await r.json().catch(() => null) : null;
+      return l && l.files && typeof l.files === 'object' ? l : null;
+    };
     packP = Promise.all([read('active'), read('draft')]).then(([active, draft]) => (packNow = {active, draft}), () => ({}));
   }
   return packP;

@@ -60,7 +60,11 @@
     let s = ''; for (let i = 0; i < 8; i++) s += d[i].toString(16).padStart(2, '0');
     return s;
   }
-  const readList = async name => { const r = await caches.match(AT + name, {cacheName: PACK}); return r ? r.json().catch(() => null) : null; };
+  // A stored list, or null: also when it can't be read or names no file. An empty list would make every file a leftover.
+  const readList = async name => {
+    const r = await caches.match(AT + name, {cacheName: PACK}), l = r ? await r.json().catch(() => null) : null;
+    return l && l.release && l.files && typeof l.files === 'object' && Object.keys(l.files).length ? l : null;
+  };
   const summary = a => a && {release: a.release, checked: a.checked, count: Object.keys(a.files).length, bytes: a.stored || a.bytes, langs: a.langs || null};
   // Is what is saved what was asked for: the same form, the same languages?
   const asWanted = a => small() ? !!a.langs && a.langs.slice().sort().join() === langs().slice().sort().join() : !a.langs;
@@ -211,6 +215,7 @@
     return answer;
   }
   async function clearUp(cache, need, names, compress) {
+    if (!need.size) return;
     for (const h of await storedHashes(names)) if (!need.has(h)) await drop(h);
     if (compress) await squeeze(cache, need);
     await cache.delete(AT + 'draft');

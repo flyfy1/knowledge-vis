@@ -13,7 +13,7 @@ if (!OLD || !NEW || !PROFILE) throw new Error('OLD_DIR, PACK_DIR and PACK_PROFIL
 const TYPES = {html: 'text/html; charset=utf-8', js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', json: 'application/json', svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg', webmanifest: 'application/manifest+json', txt: 'text/plain'};
 // "TOUCHED" is a release that changes every page: the same package with a comment added to each HTML file.
 const TOUCH = '<!-- another release -->', touchedLists = new Map();
-let dir = OLD, touched = false, up = true, files = 0, bytes = 0, cutAfter = 0, held = false; const sockets = new Set(), zipped = new Map();
+let dir = OLD, touched = false, up = true, badList = false, files = 0, bytes = 0, cutAfter = 0, held = false; const sockets = new Set(), zipped = new Map();
 const cut = () => { up = false; for (const s of sockets) s.destroy(); };
 const sha = b => crypto.createHash('sha256').update(b).digest('hex').slice(0, 16);
 function contents(file, t = touched) {
@@ -32,6 +32,7 @@ function contents(file, t = touched) {
 const server = http.createServer((req, res) => {
   const url = new URL(req.url, SITE), p = url.pathname, file = path.join(dir, decodeURIComponent(p), p.endsWith('/') ? 'index.html' : '');
   if (!file.startsWith(dir) || !fs.existsSync(file) || !fs.statSync(file).isFile()) { res.writeHead(404); return res.end('no'); }
+  if (badList && /^\/offline-pack.*json$/.test(p)) { res.writeHead(200, {'Content-Type': 'text/html'}); return res.end('<h1>Wi-Fi login</h1>'); }
   const type = TYPES[p.endsWith('/') ? 'html' : p.split('.').pop()] || 'application/octet-stream', text = !/octet|png|jpeg/.test(type);
   const key = file + touched;
   if (text && !zipped.has(key)) zipped.set(key, zlib.gzipSync(contents(file), {level: 1}));
@@ -59,7 +60,8 @@ const kept = () => page.evaluate(async () => {
   const s = window.KGReader.store, all = n => new Promise((ok, no) => { const r = s.db.transaction([n]).objectStore(n).getAll(); r.onsuccess = () => ok(r.result); r.onerror = () => no(r.error); });
   const notes = (await all('notes')).map(n => ({id: n.id, page: n.page, body: n.body, sel: n.sel, waits: !!n.dirty})).sort((a, b) => a.id < b.id ? -1 : 1);
   const read = (await all('progress')).filter(p => p.read && p.read.length).map(p => ({page: p.page, read: [...p.read].sort(), waits: !!p.dirty})).sort((a, b) => a.page < b.page ? -1 : 1);
-  return {notes, read};
+  const rated = Object.entries(await s.ratings()).map(([page, r]) => ({page, value: r.value, text: r.text, waits: !!r.dirty}));
+  return {notes, read, rated};
 });
 const reading = async p => { await page.goto(SITE + p, {waitUntil: 'load'}); await page.waitForFunction(() => window.KGReader && window.KGReader.notes && window.KGReader.store, null, {timeout: 60000}); await page.waitForTimeout(800); };
 async function note(p, k, text) {
@@ -155,7 +157,39 @@ async function change(name, {query = '', serve, was, langs, after = 25, touch = 
   assert.equal(raw.left, 0, name + ': nothing of another version is left');
   await page.goto(SITE + '/offline/', {waitUntil: 'load'}); await page.waitForFunction(() => window.KGPack && window.KGPack.state().active, null, {timeout: 60000});
   assert.deepEqual(ctx.errors, [], name + ': script errors'); await reading(ESSAY);
-  console.log(name + ':', JSON.stringify({files, MB: +(bytes / 1e6).toFixed(1), halfway, listed: s.active.count, ...raw, notes: before.notes.length, waiting: before.notes.filter(n => n.waits).length + before.read.filter(n => n.waits).length}));
+  console.log(name + ':', JSON.stringify({files, MB: +(bytes / 1e6).toFixed(1), halfway, listed: s.active.count, ...raw, notes: before.notes.length, waiting: before.notes.filter(n => n.waits).length + before.read.filter(n => n.waits).length + before.rated.filter(n => n.waits).length}));
+}
+const names = () => page.evaluate(async () => { const out = []; for (const n of ['visual-pack-v1', 'visual-pack-gz-v1']) if (await caches.has(n)) for (const k of await (await caches.open(n)).keys()) if (!/(active|draft|updater)$/.test(k.url)) out.push(n + k.url); return out.sort(); });
+const start = async () => { await page.goto(SITE + '/offline/', {waitUntil: 'load'}); await page.waitForFunction(() => window.KGPack && window.KGReader && window.KGReader.store); await page.waitForTimeout(6000); };
+// A new version is out, but its list never arrives (a Wi-Fi login page answers): the old copy stays whole.
+async function noNewList() {
+  const before = await kept(), had = await names(); dir = NEW; touched = false; badList = true;
+  for (let i = 0; i < 3; i++) await start(); // old updater, new worker, new updater
+  assert.ok((await state()).phase !== 'done' || (await state()).newer, 'does not say that all is saved'); assert.deepEqual(await names(), had, 'nothing deleted, nothing added');
+  cut(); await ctx.setOffline(true); await restart(); await ctx.setOffline(true); await reading(ESSAY);
+  const all = JSON.parse(fs.readFileSync(path.join(OLD, 'offline-pack.json'), 'utf8')).files, wrong = [];
+  const pages = all.filter(f => f[0].endsWith('/'));
+  for (let i = 0; i < pages.length; i += 200) {
+    const got = await page.evaluate(async l => Promise.all(l.map(async u => { const r = await fetch(u).catch(() => null); return r && r.ok ? [...new Uint8Array(await crypto.subtle.digest('SHA-256', await r.arrayBuffer()))].slice(0, 8).map(b => b.toString(16).padStart(2, '0')).join('') : null; })), pages.slice(i, i + 200).map(f => f[0]));
+    got.forEach((h, k) => { if (h !== pages[i + k][2]) wrong.push(pages[i + k][0]); });
+  }
+  assert.deepEqual(wrong.slice(0, 5), [], wrong.length + ' pages of the old copy do not open'); assert.deepEqual(await names(), had); assert.deepEqual(await kept(), before);
+  badList = false; await ctx.setOffline(false); up = true; console.log('new version, its list unreadable: all', pages.length, 'pages of the old copy open offline, nothing deleted, what waits is the same');
+}
+// The stored list of the finished copy is gone or damaged, and no new one can be had: nothing is deleted. Then one comes.
+async function damaged() {
+  const before = await kept(), had = await names();
+  for (const [what, body] of [['missing', null], ['not JSON', '<h1>?'], ['empty', '{}'], ['without files', '{"release":"x","files":{}}']]) {
+    badList = true;
+    await page.evaluate(async b => { const c = await caches.open('visual-pack-v1'), at = location.origin + '/__pack/active'; if (b === null) await c.delete(at); else await c.put(at, new Response(b, {headers: {'Content-Type': 'application/json'}})); }, body);
+    await start(); await start();
+    assert.ok((await state()).phase !== 'done', what); assert.deepEqual(await names(), had, 'list ' + what + ': nothing deleted'); assert.deepEqual(await kept(), before, 'list ' + what);
+  }
+  // Only the draft is damaged: the finished copy goes on answering.
+  badList = false; files = 0; await start(); await until(releaseOf(NEW), ''); assert.deepEqual(await names(), had); const again = files;
+  await page.evaluate(async () => (await caches.open('visual-pack-v1')).put(location.origin + '/__pack/draft', new Response('{"release":')));
+  cut(); await ctx.setOffline(true); await restart(); await ctx.setOffline(true); await reading(ESSAY); await answers(NEW, 'damaged draft'); assert.deepEqual(await kept(), before);
+  await online(); console.log('list missing, not JSON, empty, without files: nothing deleted, what waits is the same; whole again with', again, 'files fetched');
 }
 const online = async () => { await ctx.setOffline(false); up = true; };
 
@@ -170,7 +204,8 @@ const online = async () => { await ctx.setOffline(false); up = true; };
     // From here the server of the notes can't be reached, also when the site can: nothing may be sent by accident.
     held = true; cut(); await ctx.setOffline(true);
     await note(ESSAY, 1, 'written offline, old copy'); await note(FRAMED, 0, 'written offline, second page');
-    const first = await kept(); assert.equal(first.notes.length, 3); assert.equal(first.notes.filter(n => n.waits).length, 2); assert.ok(first.read.some(p => p.waits));
+    await page.evaluate(() => window.KGReader.store.rate(window.KGReader.tracker.page, {value: 1, text: 'rated offline'}));
+    const first = await kept(); assert.deepEqual(first.rated.map(r => [r.value, r.waits]), [[1, true]]); assert.equal(first.notes.length, 3); assert.equal(first.notes.filter(n => n.waits).length, 2); assert.ok(first.read.some(p => p.waits));
 
     if (process.env.STUCK) { // OLD_DIR from before 2026-12-26: a release that changes every page leaves its updater unable to finish
       await online(); dir = OLD; touched = true; await page.goto(SITE + '/offline/', {waitUntil: 'load'});
@@ -183,13 +218,15 @@ const online = async () => { await ctx.setOffline(false); up = true; };
     await online(); await change('rollback, switch never used', {serve: OLD, was: NEW, langs: '', after: 2});
     await online(); await change('update again', {serve: NEW, was: OLD, langs: '', after: 5});
     await online(); await change('rollback once more', {serve: OLD, was: NEW, langs: '', after: 0});
-    await online(); await change('update again, page reopened twice', {serve: NEW, was: OLD, langs: '', after: 0, reopen: true});
+    await online(); await noNewList();
+    await change('update again, page reopened twice', {serve: NEW, was: OLD, langs: '', after: 0, reopen: true});
     // A release that changes every page: more entries than the browser lists, while old and new stand side by side.
     await online(); await change('every page changed', {serve: NEW, was: NEW, langs: '', after: 200, touch: true});
     await online(); await change('and back', {serve: NEW, was: NEW, langs: '', after: 200, wasTouched: true});
     await online(); await change('every page changed, page reopened twice', {serve: NEW, was: NEW, langs: '', after: 0, touch: true, reopen: true});
     await online(); await change('back again', {serve: NEW, was: NEW, langs: '', after: 0, wasTouched: true});
-    await online(); await change('?pack=2', {query: '?pack=2', serve: NEW, was: NEW, langs: 'zh'});
+    await online(); await damaged();
+    await change('?pack=2', {query: '?pack=2', serve: NEW, was: NEW, langs: 'zh'});
     await note(FRAMED, 1, 'written offline, source pack');
     await online(); await change('?pack=1', {query: '?pack=1', serve: NEW, was: NEW, langs: ''});
     // Text that stayed compressed is lost to the old worker, so its copy has holes until it has fetched that again: not cut here.
@@ -204,7 +241,8 @@ const online = async () => { await ctx.setOffline(false); up = true; };
 
     // Back online: what waited arrives, and another device of the same reader gets it.
     held = false; await online(); await reading(ESSAY); await page.evaluate(() => window.KGReader.store.sync()); await sent(page, 60000);
-    const mine = await kept(); assert.equal(mine.notes.length, 4); assert.ok(mine.notes.every(n => !n.waits) && mine.read.every(n => !n.waits));
+    const mine = await kept(); assert.equal(mine.notes.length, 4); assert.ok(mine.notes.every(n => !n.waits) && mine.read.every(n => !n.waits) && mine.rated.length === 1);
+    for (const end = Date.now() + 20000; (await kept()).rated[0].waits;) { assert.ok(Date.now() < end, 'the rating arrives'); await page.waitForTimeout(300); }
     const b = await open(), second = await b.newPage(); await second.goto(SITE + ESSAY, {waitUntil: 'load'}); await login(second, 'pilot@example.test'); await ready(second);
     const there = page; page = second; const got = await kept(); page = there;
     assert.deepEqual(got.notes.map(n => [n.id, n.body]), mine.notes.map(n => [n.id, n.body])); assert.deepEqual(got.read.map(r => [r.page, r.read]), mine.read.map(r => [r.page, r.read]));
