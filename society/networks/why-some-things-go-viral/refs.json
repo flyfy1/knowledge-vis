@@ -33,6 +33,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-so-many-people-share-a-surname",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch5.p4",
    "to": "how-small-choices-become-big-patterns",
    "anchor": "ch7"
@@ -104,6 +109,15 @@
    ]
   },
   {
+   "from": "public-health",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "how-search-engines-rank-pages",
    "links": [
     {
@@ -160,10 +174,22 @@
      "to": "ch5"
     }
    ]
+  },
+  {
+   "from": "why-so-many-people-share-a-surname",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    },
+    {
+     "from": "ch11",
+     "to": "ch3"
+    }
+   ]
   }
  ],
  "related": [
-  "public-health",
   "how-a-reactor-stays-critical",
   "why-markets-go-mad",
   "how-we-know-what-causes-what"

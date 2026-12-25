@@ -13,6 +13,16 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-children-learn-to-read",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "how-braille-works",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch3.limit",
    "to": "how-machine-translation-works",
    "anchor": "ch3"
@@ -75,6 +85,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-children-learn-to-read",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "overfitting",
    "links": [
     {
@@ -134,6 +153,15 @@
     {
      "from": "ch4",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-braille-works",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
     }
    ]
   },

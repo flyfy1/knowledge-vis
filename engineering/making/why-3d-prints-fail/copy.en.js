@@ -355,11 +355,11 @@ window.ESSAY_COPY.en = {
   "site.bl.4": "<a href=\"../../materials/why-concrete-hardens/\">Why Does Concrete Harden, and Why Does It Crack?</a>: <a href=\"../../materials/why-concrete-hardens/#ch7\">its chapter 7</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.5": "<a href=\"../../structures/why-bridges-stand/\">Why Bridges Stand</a>: <a href=\"../../structures/why-bridges-stand/#ch2\">its chapter 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.6": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
-  "site.bl.7": "<a href=\"../../../physics/mechanics/velocity-vt/\">Velocity–Time Graph: Slope, Area, Distance and Examples</a>: <a href=\"../../../physics/mechanics/velocity-vt/#step2\">its “Thin strips”</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.8": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step1\">its step 1</a> → <a href=\"#ch8\">this page chapter 8</a>",
-  "site.bl.9": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.7": "<a href=\"../../../physics/matter/materials-science/\">Materials Science · When Stress Becomes Fracture</a>: <a href=\"../../../physics/matter/materials-science/#step3\">its step 3</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.8": "<a href=\"../../../physics/mechanics/velocity-vt/\">Velocity–Time Graph: Slope, Area, Distance and Examples</a>: <a href=\"../../../physics/mechanics/velocity-vt/#step2\">its “Thin strips”</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.9": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step1\">its step 1</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.10": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">Why Atoms Stick Together</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
-  "site.rel.3": "<a href=\"../../../math/calculus/taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>"
+  "site.rel.2": "<a href=\"../../../math/calculus/taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>"
 };

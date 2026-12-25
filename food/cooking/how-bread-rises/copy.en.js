@@ -367,7 +367,9 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../why-browning-tastes-good/#ch3\">its chapter 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.6": "<a href=\"../why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../why-cooking-times-vary/#ch2\">its chapter 2</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.7": "<a href=\"../why-popcorn-pops/\">Why Does Popcorn Pop? A Pressure Cooker in Every Kernel</a>: <a href=\"../why-popcorn-pops/#ch4\">its chapter 4</a> → <a href=\"#ch8\">this page chapter 8</a>, <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.8": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../flavor/how-soy-sauce-gets-its-flavor/#ch4\">its chapter 4</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.8": "<a href=\"../../drinks/why-soda-fizzes/\">Why Does Soda Fizz, and Why Does It Explode When You Shake It?</a>: <a href=\"../../drinks/why-soda-fizzes/#ch4\">its chapter 4</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.9": "<a href=\"../../flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../flavor/how-soy-sauce-gets-its-flavor/#ch4\">its chapter 4</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.10": "<a href=\"../../keeping/why-food-goes-bad/\">Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does</a>: <a href=\"../../keeping/why-food-goes-bad/#ch5\">its chapter 5</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/ph-scale/\">The pH Scale</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/kinetic-theory/\">The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits</a>"

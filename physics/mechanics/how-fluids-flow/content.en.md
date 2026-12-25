@@ -283,7 +283,7 @@ An example. A syringe needle is 0.2 mm across inside and 13 mm long, and you pus
 
 Blood vessels work with this rule. The body steers its blood mainly by changing the width of small vessels. By this formula, a vessel narrowed to 80% of its radius lets through only {=ch5.r80}% of the flow at the same pressure. That is the "peripheral resistance" in [[blood-circulation#step3|step 3 of the lesson on blood circulation]].
 
-Poiseuille's law holds only for smooth, laminar flow in a long, straight pipe, with a fluid of fixed viscosity. Blood is full of cells, its viscosity changes in very thin vessels, and it flows in pulses. So for blood vessels the law is only a rough guide, and not a way to judge anyone's health. When the flow gets too fast the law fails all at once, which is the subject of the next chapter. {.take}
+Poiseuille's law holds only for smooth, laminar flow in a long, straight pipe, with a fluid of fixed viscosity. Blood is full of cells, its viscosity changes in very thin vessels, and it flows in pulses. So for blood vessels the law is only a rough guide, and not a way to judge anyone's health. When the flow gets too fast the law fails all at once, which is the subject of the next chapter. For how the body controls blood pressure by narrowing small arteries, see [[what-blood-pressure-means#ch3|What Do Blood Pressure Numbers Mean?, chapter 3]]. {.take}
 
 ## Laminar vs turbulent flow: what is the Reynolds number? {#ch6}
 

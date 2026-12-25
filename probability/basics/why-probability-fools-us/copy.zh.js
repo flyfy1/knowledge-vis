@@ -241,7 +241,7 @@ window.ESSAY_COPY.zh = {
   "ch6.say.hit": "上面这一屋<em>撞上了</em>，看金色的高线。",
   "ch6.say.miss": "上面这一屋没有撞上。",
   "ch6.p6": "用排列数把这个算式写成一条公式，见<a href=\"../counting-permutations/#step5\">《排列与组合》第 5 步</a>；同一个算法为什么决定了数字指纹要用多少位，见<a href=\"../../../computing/algorithms/hashing/#step3\">《哈希》第 3 步</a>。",
-  "ch6.limit": "“过半”不等于“一定”。23 个人的房间，几乎有一半时候谁也撞不上。拿一个班做实验没撞上，不说明算错了；要多找几个班。",
+  "ch6.limit": "“过半”不等于“一定”。23 个人的房间，几乎有一半时候谁也撞不上。拿一个班做实验没撞上，不说明算错了；要多找几个班。两个陌生人同姓的机会，也可以这样算，见<a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch7\">《为什么姓王的人那么多》第 7 章</a>。",
   "ch7.title": "真实的生日并不均匀，23 还对吗？",
   "toc.ch7": "真实生日不均匀呢",
   "ch7.law": "生日不均匀，只会让撞上的机会变大。用美国 15 年的真实出生记录来算，过半的人数还是 23。",
@@ -376,6 +376,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.9": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.10": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../../psychology/decision/why-we-choose-badly/#ch6\">该文第 6 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.11": "<a href=\"../../../society/law/how-courts-decide/\">法院怎么判案：疑罪从无，以及两大法系的区别</a>：<a href=\"../../../society/law/how-courts-decide/#ch5\">该文第 5 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.12": "<a href=\"../../../society/population/why-so-many-people-share-a-surname/\">为什么姓王的人那么多？姓氏会消失吗</a>：<a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>",
   "site.rel.2": "<a href=\"../../stochastic/random-walks/\">随机游走与布朗运动</a>"

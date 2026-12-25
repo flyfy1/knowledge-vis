@@ -6,6 +6,11 @@
    "from": "s2hint",
    "to": "what-causes-tides",
    "anchor": "ch8"
+  },
+  {
+   "from": "finaleText",
+   "to": "how-jpeg-shrinks-a-photo",
+   "anchor": "ch3"
   }
  ],
  "backlinks": [
@@ -252,6 +257,15 @@
    "links": [
     {
      "from": "ch7",
+     "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "how-jpeg-shrinks-a-photo",
+   "links": [
+    {
+     "from": "ch3",
      "to": "step5"
     }
    ]

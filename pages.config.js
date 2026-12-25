@@ -146,7 +146,8 @@ window.KNOWLEDGE_SUBTOPICS = {
   "food": [
     { id: "flavor", name: { zh: "味道从哪来", en: "Where Flavor Comes From" } },
     { id: "cooking", name: { zh: "烹饪的物理", en: "The Physics of Cooking" } },
-    { id: "drinks", name: { zh: "饮品", en: "Drinks" } }
+    { id: "drinks", name: { zh: "饮品", en: "Drinks" } },
+    { id: "keeping", name: { zh: "保存", en: "Keeping Food" } }
   ],
   "society": [
     { id: "civics", name: { zh: "投票与规则", en: "Voting & Rules" } },
@@ -500,6 +501,16 @@ window.KNOWLEDGE_ESSAYS = [
   "how-children-learn-to-count",
   "how-brunelleschis-dome-was-built",
   "is-math-invented-or-discovered",
+  "why-so-many-people-share-a-surname",
+  "how-children-learn-to-read",
+  "why-some-countries-drive-on-the-left",
+  "how-jpeg-shrinks-a-photo",
+  "why-the-tower-of-pisa-leans",
+  "why-soda-fizzes",
+  "how-braille-works",
+  "why-food-goes-bad",
+  "what-blood-pressure-means",
+  "why-teeth-decay",
   "scarcity-moves"
 ];
 
@@ -2596,6 +2607,13 @@ window.KNOWLEDGE_PAGES = [
     category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/how-children-learn-to-count/", created: "2026-12-24"
   },
   {
+    slug: "how-children-learn-to-read",
+    title: { zh: "孩子是怎么学会认字和阅读的？", en: "How Do Children Learn to Read?" },
+    desc: { zh: "说话差不多自己就会，阅读为什么非教不可？这篇讲孩子怎样学会认字和阅读：字母怎么连上声音，自然拼读管不管用，学汉字走不走同一条路，拼音帮了什么忙，读得出为什么不等于读得懂，以及陪孩子读书有哪些做法真的有人试过。", en: "How do children learn to read, and why must reading be taught? What phonics is and what trials found, how Chinese characters are learnt, and what helps at home." },
+    tags: [{ zh: "阅读", en: "Reading" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "育儿", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/how-children-learn-to-read/", created: "2026-12-24"
+  },
+  {
     slug: "how-children-learn-to-talk",
     title: { zh: "孩子是怎么学会说话的", en: "How Children Learn to Talk" },
     desc: { zh: "没人教语法，也没人告诉孩子一串声音里哪里是词的边界，他却在三年里学会一门语言，有时候是两门。这篇从婴儿怎样在没有空格的语音里找出词、怎样把耳朵调成母语的形状讲起，看词汇为什么先慢后快、同龄孩子的差别有多大、“三千万词差距”经过重新检验还剩多少、双语孩子的词该怎么数、汉语孩子有什么不同、学语言的窗口什么时候关，六个可以动手的模型，最后是哪些说法站住了、前沿在哪，以及在家里能做什么。", en: "Nobody teaches a toddler grammar or tells them where one word ends and the next begins, yet within three years they learn a language, sometimes two. How babies find words in speech that has no spaces, how their ears tune to the home language, why vocabulary grows slowly and then fast, how far apart children of the same age are, what is left of the \"30-million-word gap\" after re-examination, how to count a bilingual child's words, what is different for children learning Chinese, and when the window for language closes. Six hands-on models, then which claims held up, where the frontier is, and what all this means at home." },
@@ -3205,6 +3223,13 @@ window.KNOWLEDGE_PAGES = [
     category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/why-bridges-stand/", created: "2026-12-02"
   },
   {
+    slug: "why-the-tower-of-pisa-leans",
+    title: { zh: "比萨斜塔为什么是斜的，却不倒？", en: "Why Does the Leaning Tower of Pisa Lean, and Why Hasn't It Fallen?" },
+    desc: { zh: "比萨斜塔为什么会斜，又为什么没倒？软黏土、两次停工、差点出事的 1995 年，以及从高的一侧掏土的办法。哪些是量出来的，哪些是解释，哪些是传说。五个可以动手的模型。", en: "Why the Tower of Pisa leans and why it hasn't fallen: soft clay, two long pauses, a close call in 1995 and soil taken from under the high side." },
+    tags: [{ zh: "建筑", en: "Architecture" }, { zh: "地基", en: "Foundations" }, { zh: "土力学", en: "Soil Mechanics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "engineering", subtopic: "structures", stage: "senior", status: "live", path: "engineering/structures/why-the-tower-of-pisa-leans/", created: "2026-12-24"
+  },
+  {
     slug: "how-tunnels-are-built-underwater",
     title: { zh: "海底隧道是怎么建的，水为什么不灌进来", en: "How Are Underwater Tunnels Built, and Why Don't They Flood?" },
     desc: { zh: "海底隧道大多不在水里，而在海床下面的岩石和泥土里。这篇讲清三种建法：钻爆、盾构机、沉管，盾构机的工作原理，管子在水下怎么接得不漏，隧道里的水怎么排，附五个可以动手的模型。", en: "Most underwater tunnels run through the ground below the sea. How they are blasted, bored or sunk, how joints are sealed, and where leaks go, with five models." },
@@ -3275,6 +3300,13 @@ window.KNOWLEDGE_PAGES = [
     category: "food", subtopic: "drinks", stage: "senior", status: "live", path: "food/drinks/how-coffee-and-tea-extract/", created: "2026-12-24"
   },
   {
+    slug: "why-soda-fizzes",
+    title: { zh: "可乐为什么会冒泡？摇了为什么会喷？", en: "Why Does Soda Fizz, and Why Does It Explode When You Shake It?" },
+    desc: { zh: "汽水打开以后，溶着的气比它留得住的多，所以要冒泡。摇过的可乐为什么会喷、敲罐子有没有用、可乐加曼妥思为什么会喷出来、气为什么会跑光。配五个可以动手的模型。", en: "An open soda holds more gas than it can keep. Why bubbles need a starting point, why shaken cans spray, whether tapping helps, and what Mentos do." },
+    tags: [{ zh: "汽水", en: "Soda" }, { zh: "气泡", en: "Bubbles" }, { zh: "溶解", en: "Dissolving" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "drinks", stage: "senior", status: "live", path: "food/drinks/why-soda-fizzes/", created: "2026-12-25"
+  },
+  {
     slug: "why-spicy-is-not-a-taste",
     title: { zh: "辣为什么不是一种味道", en: "Why Spicy Is Not a Taste" },
     desc: { zh: "辣不是味道，是辣椒素骗了嘴里感觉烫的神经。从辣椒素、史高维尔辣度单位讲到花椒的麻、喝牛奶管不管用、能不能越吃越能吃，以及吃辣对身体好不好。", en: "Spicy is not a taste: capsaicin tricks nerves that sense heat. What Scoville units measure, whether milk helps, and if tolerance can be built." },
@@ -3282,11 +3314,25 @@ window.KNOWLEDGE_PAGES = [
     category: "food", subtopic: "flavor", stage: "senior", status: "live", path: "food/flavor/why-spicy-is-not-a-taste/", created: "2026-12-23"
   },
   {
+    slug: "why-food-goes-bad",
+    title: { zh: "食物为什么会变质，保质期说的又是什么", en: "Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does" },
+    desc: { zh: "冰箱没有杀菌，只是把细菌按了慢放。这篇讲清腐败和食物中毒是两件事、温度怎么决定细菌长多快、盐糖酸和干燥在拦什么、冷冻停住了什么，以及各国的保质期和「此日期前食用」分别是什么意思，带四个可以拖动的模型。", en: "A fridge kills nothing; it only slows microbes down. Spoilage versus food poisoning, how temperature sets growth rate, what salt, sugar, acid and drying take away, what freezing pauses, and what best before and use by mean in the UK, EU, US and China. Four models you can drag." },
+    tags: [{ zh: "食品安全", en: "Food safety" }, { zh: "保存", en: "Food preservation" }, { zh: "微生物", en: "Microbes" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "food", subtopic: "keeping", stage: "senior", status: "live", path: "food/keeping/why-food-goes-bad/", created: "2026-12-24"
+  },
+  {
     slug: "how-the-immune-system-decides",
     title: { zh: "免疫系统怎么分清敌我", en: "How the Immune System Works: Telling Friend from Foe" },
     desc: { zh: "身体从没见过的病毒，免疫系统凭什么认得出来？从随机造受体、胸腺筛选、克隆扩增，讲到抗体越打越准、发炎发烧、过敏和自身免疫，最后读懂血常规里的白细胞。", en: "How does the immune system recognise a virus it has never met? Random receptors, clonal selection, fever, allergies, autoimmunity and blood counts explained." },
     tags: [{ zh: "免疫学", en: "Immunology" }, { zh: "过敏与自身免疫", en: "Allergy & Autoimmunity" }, { zh: "健康", en: "Health" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/how-the-immune-system-decides/", created: "2026-12-23"
+  },
+  {
+    slug: "what-blood-pressure-means",
+    title: { zh: "高压和低压是什么意思：血压的两个数字", en: "What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained" },
+    desc: { zh: "高压和低压是同一条压力波的顶和底。讲清血压为什么会高、血管怎么变硬和堵住、多少算高、降压的好处和坏处，以及什么会让家里的读数不准，带五个可以拖动的模型。", en: "What systolic and diastolic mean, what counts as high in the US, Europe and China, why arteries stiffen and clog, and what throws off a home reading. Five models." },
+    tags: [{ zh: "血压", en: "Blood pressure" }, { zh: "血管", en: "Arteries" }, { zh: "临床试验", en: "Clinical trials" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-blood-pressure-means/", created: "2026-12-24"
   },
   {
     slug: "what-exercise-changes",
@@ -3301,6 +3347,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "睡眠分哪几个阶段，深度睡眠和快速眼动睡眠各在做什么？用真实的整夜记录看周期是不是 90 分钟、手表准不准、少睡两周会怎样，以及哪些说法还在争论。", en: "Stages of sleep explained with real overnight recordings: what deep sleep and REM do, how long a cycle lasts, how accurate trackers are, what short nights cost." },
     tags: [{ zh: "睡眠", en: "Sleep" }, { zh: "健康", en: "Health" }, { zh: "脑电波", en: "Brain Waves" }, { zh: "长文", en: "Long-form Essay" }],
     category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/what-sleep-does/", created: "2026-12-23"
+  },
+  {
+    slug: "why-teeth-decay",
+    title: { zh: "蛀牙是怎么形成的：糖、酸和一直在修补的牙", en: "What Causes Cavities? How Teeth Dissolve and Repair Themselves" },
+    desc: { zh: "蛀牙是细菌把糖变成酸、酸把牙溶掉，唾液又来不及补回的结果。讲清吃糖后一小时发生什么、次数和总量哪个要紧、氟的好处和争议，以及各种防蛀办法的证据有多硬，带五个模型。", en: "Bacteria turn sugar into acid, acid dissolves the tooth, and saliva can't always keep up. How often or how much, what fluoride does, and how solid the evidence is." },
+    tags: [{ zh: "牙齿", en: "Teeth" }, { zh: "糖", en: "Sugar" }, { zh: "氟", en: "Fluoride" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "health", subtopic: "body", stage: "senior", status: "live", path: "health/body/why-teeth-decay/", created: "2026-12-24"
   },
   {
     slug: "why-we-age",
@@ -3574,6 +3627,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "最常用的词又短又少，少得很有规律：第二名出现的次数约是第一名的一半，一百个词就占了一半的话。这篇从一本书里数词讲起：齐夫定律、读得越多新词越少的希普斯定律、常用词为什么短、一句话里有多少是多余的、猴子打字也有齐夫律时什么才算解释、大模型怎样把词切成词元，六个可以动手的模型，最后是各种语言的信息速率和语言模型的每字比特数。", en: "The most common words are short and few, and few in a regular way: the second most common word turns up about half as often as the first, and a hundred words make up half of what we say. Starting from counting the words in one book: Zipf's law, Heaps' law of ever-slower new words, why common words are short, how much of a sentence is redundant, what counts as an explanation when random typing also gives Zipf's law, and how language models cut words into tokens, with six hands-on models, ending with the information rate of languages and the bits per character of language models." },
     tags: [{ zh: "语言统计", en: "Language Statistics" }, { zh: "信息论", en: "Information Theory" }, { zh: "幂律", en: "Power Laws" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "statistics", stage: "senior", status: "live", path: "language/statistics/why-a-few-words-do-most-of-the-work/", created: "2026-12-02"
+  },
+  {
+    slug: "how-braille-works",
+    title: { zh: "盲文怎么读？盲文是全世界通用的吗？", en: "How Does Braille Work? Is It the Same in Every Language?" },
+    desc: { zh: "盲文怎么读？每一方有六个点位，凸起的点不同，读音就不同。全世界共用这六个点，但各国读法不一样：中文盲文写的是拼音和声调，不是汉字。五个可以动手的模型，每个图形都注明点位。", en: "How does braille work? Six dot positions make 64 patterns, read by touch. Every language shares the dots, but not what they mean. Letters, numbers and Chinese." },
+    tags: [{ zh: "盲文", en: "Braille" }, { zh: "文字系统", en: "Writing Systems" }, { zh: "触觉", en: "Touch" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "writing", stage: "senior", status: "live", path: "language/writing/how-braille-works/", created: "2026-12-24"
   },
   {
     slug: "how-chinese-characters-work",
@@ -3877,11 +3937,25 @@ window.KNOWLEDGE_PAGES = [
     category: "signal", subtopic: "systems", stage: "senior", status: "live", path: "signal/systems/how-radar-works/", created: "2026-12-24"
   },
   {
+    slug: "how-jpeg-shrinks-a-photo",
+    title: { zh: "JPG 为什么这么小？图片为什么越传越模糊？", en: "How Does JPEG Compression Work, and Why Do Photos Lose Quality?" },
+    desc: { zh: "一张照片原本有 36 MB，存成 JPG 只剩两三 MB，扔掉的是什么？亲手拆开一个 8×8 的小方块：换成花纹、除一除、四舍五入、收起一串零。再看图片为什么越传越模糊，JPG 和 PNG 有什么区别、该用哪个。", en: "Take one 8×8 block of a photo apart and see what JPEG throws away. Then see why photos lose quality when uploaded again and again, and when PNG is better." },
+    tags: [{ zh: "JPEG", en: "JPEG" }, { zh: "图片压缩", en: "Image Compression" }, { zh: "离散余弦变换", en: "Discrete Cosine Transform" }, { zh: "图片格式", en: "Image Formats" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "signal", subtopic: "transforms", stage: "senior", status: "live", path: "signal/transforms/how-jpeg-shrinks-a-photo/", created: "2026-12-24"
+  },
+  {
     slug: "why-cities-grow",
     title: { zh: "城市为什么越来越大，为什么会莫名堵车", en: "Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?" },
     desc: { zh: "大城市又贵又堵，人和公司为什么还往里挤？从共享、匹配、学习讲到城市规模的规律、修路为什么不解堵、拥堵费的实测效果，再亲手造一场没有原因的堵车。", en: "Why do cities keep growing when they are expensive and crowded? Zipf's law, induced demand, congestion pricing and phantom traffic jams, explained." },
     tags: [{ zh: "城市", en: "Cities" }, { zh: "堵车", en: "Traffic Jams" }, { zh: "城市经济学", en: "Urban Economics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "cities", stage: "senior", status: "live", path: "society/cities/why-cities-grow/", created: "2026-12-24"
+  },
+  {
+    slug: "why-some-countries-drive-on-the-left",
+    title: { zh: "为什么有的国家靠左行驶，有的靠右？", en: "Why Do Some Countries Drive on the Left?" },
+    desc: { zh: "为什么英国、日本靠左行驶，中国、美国靠右？拔剑和拿破仑的故事有没有证据，规矩怎样自己长出来，瑞典和中国为什么换过边，方向盘为什么有左有右，一篇讲清。", en: "Which countries drive on the left, whether the sword and Napoleon stories hold up, how a rule grows with nobody in charge, and why Sweden and China changed sides." },
+    tags: [{ zh: "交通规则", en: "Rules of the Road" }, { zh: "博弈论", en: "Game Theory" }, { zh: "惯例", en: "Conventions" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "cooperation", stage: "senior", status: "live", path: "society/cooperation/why-some-countries-drive-on-the-left/", created: "2026-12-24"
   },
   {
     slug: "why-strangers-cooperate",
@@ -3924,6 +3998,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "生育率今天降下来，为什么人口要几十年后才开始减，而且很难再升回去？从人口金字塔和总和生育率讲起：2.1 为什么是更替水平，推迟生育怎样让数字暂时偏低，人口惯性怎样让已经出生的人决定未来三十年，人口转变的几个阶段和生育率下降的原因，东亚为什么低到 1 以下，鼓励生育的政策效果有多大，老龄化怎样改变养老金的账，联合国和 IHME 的预测为什么不同。六个可以动手的模型，最后是 2026 年的前沿和读人口新闻的五个问题。", en: "If fertility falls today, why does a population take decades to start shrinking, and why is it so hard to turn back? Starting from the population pyramid and the total fertility rate: why 2.1 is the replacement level, how postponing births pushes the numbers down for a while, how population momentum lets the people already born set the next thirty years, the stages of the demographic transition and why fertility falls, why East Asia has fallen to around one child per woman or below, how much pro-natal policies achieve, how ageing changes the arithmetic of pensions, and why the UN and IHME projections differ. Six hands-on models, ending with the 2026 frontier and five questions for reading population news." },
     tags: [{ zh: "人口学", en: "Demography" }, { zh: "生育率", en: "Fertility" }, { zh: "老龄化", en: "Population Ageing" }, { zh: "人口预测", en: "Population Projections" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "population", stage: "senior", status: "live", path: "society/population/why-fewer-babies/", created: "2026-12-10"
+  },
+  {
+    slug: "why-so-many-people-share-a-surname",
+    title: { zh: "为什么姓王的人那么多？姓氏会消失吗", en: "Why Do So Many People Share a Surname?" },
+    desc: { zh: "为什么姓王的人那么多？不需要这些家族做对什么：新的姓几乎不再添，每一代又有小姓碰巧断掉，还有许多人改用了现成的大姓。姓氏是怎么来的、为什么会消失、同姓是不是一家，一篇讲清。", en: "What is the most common last name? Why do so many Chinese people share a few surnames, where do last names come from, and why do they die out by luck alone?" },
+    tags: [{ zh: "姓氏", en: "Surnames" }, { zh: "人口学", en: "Demography" }, { zh: "随机过程", en: "Random Processes" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "population", stage: "senior", status: "live", path: "society/population/why-so-many-people-share-a-surname/", created: "2026-12-24"
   },
   {
     slug: "how-religions-spread",

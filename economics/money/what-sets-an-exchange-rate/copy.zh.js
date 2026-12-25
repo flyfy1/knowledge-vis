@@ -485,6 +485,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../public-finance/can-a-country-go-bankrupt/\">国家会破产吗</a>：<a href=\"../../public-finance/can-a-country-go-bankrupt/#ch4\">该文第 4 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.5": "<a href=\"../../../history/economy/how-money-changed-shape/\">货币的起源：从贝壳、金本位到今天的钱</a>：<a href=\"../../../history/economy/how-money-changed-shape/#ch8\">该文第 8 章</a>；<a href=\"../../../history/economy/how-money-changed-shape/#ch9\">该文第 9 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.6": "<a href=\"../../../history/economy/what-caused-the-great-depression/\">1929 年大萧条的原因：银行、黄金和物价</a>：<a href=\"../../../history/economy/what-caused-the-great-depression/#ch6\">该文第 6 章</a> → <a href=\"#ch7\">本页第 7 章</a>、<a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.7": "<a href=\"../../../society/cooperation/why-some-countries-drive-on-the-left/\">为什么有的国家靠左行驶，有的靠右？</a>：<a href=\"../../../society/cooperation/why-some-countries-drive-on-the-left/#ch11\">该文第 11 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../trade/who-pays-a-tariff/\">关税到底谁付</a>",
   "site.rel.2": "<a href=\"../../macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>",

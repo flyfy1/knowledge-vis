@@ -107,6 +107,24 @@
    ]
   },
   {
+   "from": "game-theory",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "mechanism-design",
+   "links": [
+    {
+     "from": null,
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "why-we-choose-badly",
    "links": [
     {
@@ -144,11 +162,9 @@
   }
  ],
  "related": [
-  "game-theory",
   "scarcity-moves",
   "the-best-under-constraints",
   "how-we-know-what-causes-what",
-  "mechanism-design",
   "auction-basics"
  ],
  "bindings": [

@@ -1,0 +1,36 @@
+{
+  "slug": "why-food-goes-bad",
+  "kind": "essay",
+  "status": "live",
+  "created": "2026-12-24",
+  "category": "food",
+  "subtopic": "keeping",
+  "stage": "senior",
+  "path": "food/keeping/why-food-goes-bad/",
+  "tags": [
+    { "zh": "食品安全", "en": "Food safety" },
+    { "zh": "保存", "en": "Food preservation" },
+    { "zh": "微生物", "en": "Microbes" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成，未经医生或食品安全专家审阅。机构页面与文献于 2026-12-23 和 24 日打开核对，只读了摘要或只读到转述的在文中写明。页面模型只算腐败菌的生长，不判断任何一份食物是否安全。",
+    "en": "Written by Claude Code (claude-opus-5-6); not reviewed by a doctor or a food-safety professional. Agency pages and papers were opened and checked on 23 and 24 December 2026; where only an abstract or a second-hand account was read, the text says so. The page's models only compute spoilage growth and never judge whether a particular food is safe."
+  },
+  "dynamicKeys": {
+    "u": ["deg", "log", "logday", "perh", "h", "d", "pct"],
+    "ch3.say": ["near", "far", "above", "below"],
+    "ch8.say": ["mid", "tiny", "most", "uniform"],
+    "ch9.say": ["none", "bagbig", "bagwins", "fridgewins", "past"],
+    "ch9.b.say": ["early", "rising", "arrived", "past"]
+  },
+  "urgent": ["ch11.b0", "ch11.b3", "ch11.b8"]
+}

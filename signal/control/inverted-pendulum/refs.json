@@ -8,6 +8,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "s1e",
+   "to": "why-the-tower-of-pisa-leans",
+   "anchor": "ch6"
+  },
+  {
    "from": "s2e",
    "to": "why-bicycles-stay-upright",
    "anchor": "ch6"
@@ -151,6 +156,24 @@
    "links": [
     {
      "from": "ch6",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-the-tower-of-pisa-leans",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "what-blood-pressure-means",
+   "links": [
+    {
+     "from": "ch3",
      "to": "step2"
     }
    ]

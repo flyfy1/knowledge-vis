@@ -259,9 +259,9 @@ const f = (x, d) => x.toFixed(d);
   }
   check('six or more diagrams', [...html.matchAll(/class="dia" data-dg="/g)].length >= 6, true);
   // A4/A5 registrar, 2026-11-15: copy changed after ?v=20261115 was deployed, so the same-day letter key (specs/essays.md step 7)
-  // a template page (specs/site-template.md) takes its ?v= key from page.json (§9 step 4); the hand-written page keeps the pinned one
-  const VER = fs.existsSync(path.join(DIR, 'page.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8')).version : null;
-  check('script cache keys', [...html.matchAll(/src="(\w+(?:\.\w+)?\.js)\?v=(\d+[a-z]?)"/g)].map(m => m[1] + '@' + m[2]).join(' '), ['models.js', 'copy.zh.js', 'copy.en.js', 'app.js'].map(f => f + '@' + (VER || '20261115b')).join(' '));
+  // the build writes each own script's content key (specs/site-template.md 「缓存键」)
+  const { cacheKeyFor } = require(path.join(DIR, '../../../scripts/lib/template.cjs'));
+  check('script cache keys', [...html.matchAll(/src="(\w+(?:\.\w+)?\.js)\?v=([^"]*)"/g)].map(m => m[1] + '@' + m[2]).join(' '), ['models.js', 'copy.zh.js', 'copy.en.js', 'app.js'].map(f => f + '@' + cacheKeyFor(fs.readFileSync(path.join(DIR, f)))).join(' '));
   for (const file of ['index.html', 'app.js', 'models.js']) {
     let src = fs.readFileSync(path.join(DIR, file), 'utf8');
     if (file === 'index.html') {

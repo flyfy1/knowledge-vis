@@ -75,7 +75,7 @@ const STR={
     s4t: "把三件事分开，缓冲就不神秘",
     nav4: "4 收束",
     s4k: "第 4 步 · 收束",
-    s4e: "<strong>比值</strong>决定当前 pH；<strong>pKa</strong>描述酸的身份；<strong>总浓度</strong>决定能中和多少外来酸碱。缓冲在 pH ≈ pKa 附近最强，这时 HA 与 A⁻ 都有可观的库存。",
+    s4e: "<strong>比值</strong>决定当前 pH；<strong>pKa</strong>描述酸的身份；<strong>总浓度</strong>决定能中和多少外来酸碱。缓冲在 pH ≈ pKa 附近最强，这时 HA 与 A⁻ 都有可观的库存。唾液里也有缓冲物质，见<a href=\"../../../health/body/why-teeth-decay/#ch4\">《蛀牙是怎么形成的》第 4 章</a>。",
     modelTitle: "模型假设",
     modelBody: "本页用理想浓度和固定温度（25 °C）。第 1 步用 Henderson–Hasselbalch 公式；加入酸或碱之后，pH 由完整的电荷平衡算出，包含水的自解离。没有考虑活度和体积变化，真实滴定中两者都要修正。",
     linkAcid: "→ 回到酸碱平衡：看 Ka、稀释与共同离子",
@@ -123,7 +123,8 @@ const STR={
     "site.bl.3": "<a href=\"../ph-scale/\">pH 标度</a>：<a href=\"../ph-scale/#step5\">该课第 5 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../titration-curves/\">酸碱滴定曲线：化学计量点、突跃范围、pKa 与指示剂选择</a>：<a href=\"../titration-curves/#step2\">该课「弱酸与 pKa」</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../titration-curves/#step5\">该课「小结」</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.5": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>：<a href=\"../../../earth/climate/carbon-cycle/#step3\">该课第 3 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>"
+    "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.7": "<a href=\"../../../health/body/why-teeth-decay/\">蛀牙是怎么形成的：糖、酸和一直在修补的牙</a>：<a href=\"../../../health/body/why-teeth-decay/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>"
   },
   en: {
     docTitle: "Buffer Solutions: How They Work, pH Formula and Examples",
@@ -199,7 +200,7 @@ const STR={
     s4t: "Separate three ideas and buffers make sense",
     nav4: "4 Wrap-up",
     s4k: "STEP 4 · WRAP-UP",
-    s4e: "The <strong>ratio</strong> sets current pH; <strong>pKa</strong> describes the acid identity; <strong>total concentration</strong> sets how much outside acid/base can be neutralized. Buffering is strongest near pH ≈ pKa, when both HA and A⁻ have useful inventory.",
+    s4e: "The <strong>ratio</strong> sets current pH; <strong>pKa</strong> describes the acid identity; <strong>total concentration</strong> sets how much outside acid/base can be neutralized. Buffering is strongest near pH ≈ pKa, when both HA and A⁻ have useful inventory. Saliva contains buffers too; see <a href=\"../../../health/body/why-teeth-decay/#ch4\">What Causes Cavities?, chapter 4</a>.",
     modelTitle: "Model assumptions",
     modelBody: "This lesson uses ideal concentrations and a fixed temperature of 25 °C. Step 1 uses the Henderson–Hasselbalch formula; once acid or base is added, pH comes from a full charge balance that includes the ionization of water. Activities and volume change are left out, and real titrations need both.",
     linkAcid: "→ Acid–base equilibrium: Ka, dilution, and common ion",
@@ -247,7 +248,8 @@ const STR={
     "site.bl.3": "<a href=\"../ph-scale/\">The pH Scale</a>: <a href=\"../ph-scale/#step5\">its step 5</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../titration-curves/\">Titration Curve Explained: Equivalence Point, pKa, Indicator</a>: <a href=\"../titration-curves/#step2\">its “Weak acid”</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../titration-curves/#step5\">its “Summary”</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.5": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>: <a href=\"../../../earth/climate/carbon-cycle/#step3\">its step 3</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>"
+    "site.bl.6": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.7": "<a href=\"../../../health/body/why-teeth-decay/\">What Causes Cavities? How Teeth Dissolve and Repair Themselves</a>: <a href=\"../../../health/body/why-teeth-decay/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>"
   }
 };
 let current=stored()||((typeof navigator!=='undefined'&&(navigator.language||'zh').toLowerCase().startsWith('en'))?'en':'zh'); // known before the first canvas is drawn

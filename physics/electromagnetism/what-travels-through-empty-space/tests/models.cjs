@@ -361,7 +361,8 @@ const dB = x => 10 * Math.log10(x);
   for (const f of dgs) ok(`${f} is inline SVG with wide and narrow drawings`, (fs.readFileSync(path.join(DIR, 'figures', f), 'utf8').match(/<svg /g) || []).length === 2);
   check('14 labs in the page', (html.match(/<canvas /g) || []).length >= 14 && (html.match(/class="[^"]*\bsay\b/g) || []).length, 14);
   ok('no "left/right figure" wording', !/左图|右图|上图|下图/.test(md));
-  ok('scripts are versioned with page.json version', html.includes('app.js?v=' + PJ.version));
+  const { cacheKeyFor } = require(path.join(DIR, '../../../scripts/lib/template.cjs'));
+  ok('every page script carries its content cache key', PJ.scripts.length > 0 && PJ.scripts.every(f => html.includes(`src="${f}?v=${cacheKeyFor(fs.readFileSync(path.join(DIR, f)))}"`)));
 }
 
 /* ── 15. registry ── */

@@ -14,7 +14,7 @@ const STR = {
     nav0: "0 一次博弈",
     s0step: "第 0 步 · ",
     s0k: "为什么两人都背叛",
-    s0e: "这一步要回答：为什么两个人明明都想要“一起合作”，却会一起背叛？每人有两个选择：<strong>合作</strong>（C）或<strong>背叛</strong>（D）。格子里青色数字是“我”的得分，紫色是对方的得分：双方合作各得 3；双方背叛各得 1；我背叛而对方合作，我得 5、对方得 0（反之亦然）。<strong>占优策略</strong>指不管对方怎么选都不比别的选择差的选择（概念见<a href=\"../game-theory/#step1\">博弈论</a>）。<strong>观察：</strong>先点对方的选择，绿色格子标出此时我的最佳选择：对方合作时背叛得 5 > 3，对方背叛时背叛得 1 > 0，所以背叛总是更好；但双方都背叛只得 1+1，比双方合作的 3+3 差。这是一次性对局，没有“下一次”。",
+    s0e: "这一步要回答：为什么两个人明明都想要“一起合作”，却会一起背叛？每人有两个选择：<strong>合作</strong>（C）或<strong>背叛</strong>（D）。格子里青色数字是“我”的得分，紫色是对方的得分：双方合作各得 3；双方背叛各得 1；我背叛而对方合作，我得 5、对方得 0（反之亦然）。<strong>占优策略</strong>指不管对方怎么选都不比别的选择差的选择（概念见<a href=\"../game-theory/#step1\">博弈论</a>）。<strong>观察：</strong>先点对方的选择，绿色格子标出此时我的最佳选择：对方合作时背叛得 5 > 3，对方背叛时背叛得 1 > 0，所以背叛总是更好；但双方都背叛只得 1+1，比双方合作的 3+3 差。这是一次性对局，没有“下一次”。靠左还是靠右行驶，就没有这种背叛的诱惑，见<a href=\"../../../society/cooperation/why-some-countries-drive-on-the-left/#ch5\">《为什么有的国家靠左行驶，有的靠右》第 5 章</a>。",
     s0cv: "收益矩阵：每格左数字是我的得分，右数字是对方的得分",
     opPick: "对方出：",
     opC: "对方合作 (C)",
@@ -129,9 +129,10 @@ const STR = {
     "site.bl.8": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../../psychology/social/what-couples-arguments-predict/#ch10\">该文第 10 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.9": "<a href=\"../../../society/cities/why-cities-grow/\">城市为什么越来越大，为什么会莫名堵车</a>：<a href=\"../../../society/cities/why-cities-grow/#ch7\">该文第 7 章</a>",
     "site.bl.10": "<a href=\"../../../society/civics/same-votes-different-winner/\">同一批选票，不同的赢家 · 投票规则与公平</a>：<a href=\"../../../society/civics/same-votes-different-winner/#ch10\">该文第 10 章</a>",
-    "site.bl.11": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">该文第 4 章</a> → <a href=\"#step5\">本页第 5 步</a>",
-    "site.bl.12": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.13": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch7\">该文第 7 章</a>"
+    "site.bl.11": "<a href=\"../../../society/cooperation/why-some-countries-drive-on-the-left/\">为什么有的国家靠左行驶，有的靠右？</a>：<a href=\"../../../society/cooperation/why-some-countries-drive-on-the-left/#ch5\">该文第 5 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.12": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">该文第 1 章</a> → <a href=\"#step0\">本页第 0 步</a>；<a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">该文第 4 章</a> → <a href=\"#step5\">本页第 5 步</a>",
+    "site.bl.13": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.14": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch7\">该文第 7 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -146,7 +147,7 @@ const STR = {
     nav0: "0 One round",
     s0step: "STEP 0 · ",
     s0k: "Why both defect",
-    s0e: "This step asks: why do two people who would both love to cooperate end up defecting together? Each has two choices: <strong>cooperate</strong> (C) or <strong>defect</strong> (D). In each cell the cyan number is “my” score and the violet one is the other player’s: both cooperate, 3 each; both defect, 1 each; I defect while the other cooperates, I get 5 and they get 0 (and vice versa). A <strong>dominant strategy</strong> is a choice that does no worse whatever the other player picks (see <a href=\"../game-theory/#step1\">game theory</a>). <strong>What to do:</strong> first click the other player’s move; the green cell marks my best reply. If they cooperate, defecting gives 5 > 3; if they defect, defecting gives 1 > 0 — so defecting is always better for me, yet mutual defection (1+1) is worse than mutual cooperation (3+3). This is a one-off game with no “next time”.",
+    s0e: "This step asks: why do two people who would both love to cooperate end up defecting together? Each has two choices: <strong>cooperate</strong> (C) or <strong>defect</strong> (D). In each cell the cyan number is “my” score and the violet one is the other player’s: both cooperate, 3 each; both defect, 1 each; I defect while the other cooperates, I get 5 and they get 0 (and vice versa). A <strong>dominant strategy</strong> is a choice that does no worse whatever the other player picks (see <a href=\"../game-theory/#step1\">game theory</a>). <strong>What to do:</strong> first click the other player’s move; the green cell marks my best reply. If they cooperate, defecting gives 5 > 3; if they defect, defecting gives 1 > 0 — so defecting is always better for me, yet mutual defection (1+1) is worse than mutual cooperation (3+3). This is a one-off game with no “next time”. Which side of the road to drive on holds no such temptation to defect; see <a href=\"../../../society/cooperation/why-some-countries-drive-on-the-left/#ch5\">Why Do Some Countries Drive on the Left?, chapter 5</a>.",
     s0cv: "Payoff matrix: in each cell the left number is my score and the right one the other player’s",
     opPick: "The other plays:",
     opC: "Other cooperates (C)",
@@ -261,9 +262,10 @@ const STR = {
     "site.bl.8": "<a href=\"../../../psychology/social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../../psychology/social/what-couples-arguments-predict/#ch10\">its chapter 10</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.9": "<a href=\"../../../society/cities/why-cities-grow/\">Why Do Cities Grow, and Why Do Traffic Jams Happen for No Reason?</a>: <a href=\"../../../society/cities/why-cities-grow/#ch7\">its chapter 7</a>",
     "site.bl.10": "<a href=\"../../../society/civics/same-votes-different-winner/\">Same Ballots, Different Winner · Voting Rules and Fairness</a>: <a href=\"../../../society/civics/same-votes-different-winner/#ch10\">its chapter 10</a>",
-    "site.bl.11": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">its chapter 4</a> → <a href=\"#step5\">this page step 5</a>",
-    "site.bl.12": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.13": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch7\">its chapter 7</a>"
+    "site.bl.11": "<a href=\"../../../society/cooperation/why-some-countries-drive-on-the-left/\">Why Do Some Countries Drive on the Left?</a>: <a href=\"../../../society/cooperation/why-some-countries-drive-on-the-left/#ch5\">its chapter 5</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.12": "<a href=\"../../../society/cooperation/why-strangers-cooperate/\">Why Strangers Cooperate</a>: <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch1\">its chapter 1</a> → <a href=\"#step0\">this page step 0</a>; <a href=\"../../../society/cooperation/why-strangers-cooperate/#ch4\">its chapter 4</a> → <a href=\"#step5\">this page step 5</a>",
+    "site.bl.13": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.14": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch7\">its chapter 7</a>"
   }
 };
 let currentLang = 'en';

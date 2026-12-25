@@ -33,6 +33,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-soda-fizzes",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch3.p1",
    "to": "how-fluids-flow",
    "anchor": "ch1"
@@ -135,6 +140,15 @@
    "links": [
     {
      "from": "ch4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-soda-fizzes",
+   "links": [
+    {
+     "from": "ch6",
      "to": "ch2"
     }
    ]

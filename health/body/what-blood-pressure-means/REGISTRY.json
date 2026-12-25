@@ -1,0 +1,97 @@
+{
+  "slug": "what-blood-pressure-means",
+  "path": "health/body/what-blood-pressure-means/",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "title": { "zh": "高压和低压是什么意思：血压的两个数字", "en": "What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained" },
+  "desc": {
+    "zh": "高压和低压是同一条压力波的顶和底。讲清血压为什么会高、血管怎么变硬和堵住、多少算高、降压的好处和坏处，以及什么会让家里的读数不准，带五个可以拖动的模型。",
+    "en": "What systolic and diastolic mean, what counts as high in the US, Europe and China, why arteries stiffen and clog, and what throws off a home reading. Five models."
+  },
+  "tags": [
+    { "zh": "血压", "en": "Blood pressure" },
+    { "zh": "血管", "en": "Arteries" },
+    { "zh": "临床试验", "en": "Clinical trials" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "systolic-diastolic-waveform",
+      "anchor": "#ch1",
+      "title": { "zh": "收缩压与舒张压", "en": "Systolic and diastolic pressure" },
+      "desc": { "zh": "收缩压是一次心跳里动脉压力的最高点，舒张压是最低点；它们是同一条波的顶和底，平均压力更靠近低的那个。", "en": "Systolic pressure is the highest arterial pressure in a heartbeat and diastolic the lowest: the top and bottom of one wave, with the mean nearer the bottom." },
+      "aliases": {
+        "zh": ["收缩压", "舒张压", "柯氏音"],
+        "en": ["systolic pressure", "diastolic pressure", "systolic vs diastolic", "Korotkoff sounds"]
+      },
+      "relatedPages": ["blood-circulation", "pressure"]
+    },
+    {
+      "id": "arterial-stiffness-windkessel",
+      "anchor": "#ch2",
+      "title": { "zh": "动脉弹性与弹性贮器", "en": "Arterial stiffness and the windkessel" },
+      "desc": { "zh": "有弹性的大动脉在射血时存血、休息时放血，让血流不断。动脉变硬后平均压力不变，但高压升、低压降。", "en": "Elastic arteries store blood during the beat and release it between beats. When they stiffen the mean can stay the same while systolic rises and diastolic falls." },
+      "aliases": {
+        "zh": ["动脉变硬", "弹性贮器", "脉压", "单纯收缩期高血压"],
+        "en": ["arterial stiffness", "windkessel", "pulse pressure", "isolated systolic hypertension"]
+      },
+      "relatedPages": ["power-converters", "blood-circulation"]
+    },
+    {
+      "id": "blood-pressure-regulation",
+      "anchor": "#ch3",
+      "title": { "zh": "血压的调节与高血压的成因", "en": "How blood pressure is controlled and why it runs high" },
+      "desc": { "zh": "小动脉半径的一点变化会大幅改变阻力；神经在几秒内、激素在几分钟内、肾脏在几小时到几天内调节。多数高血压没有单一原因。", "en": "A small change in the radius of small arteries changes resistance a lot. Nerves act in seconds, hormones in minutes, kidneys over hours to days. Most high blood pressure has no single cause." },
+      "aliases": {
+        "zh": ["高血压是怎么引起的", "高血压的原因", "血压调节", "外周阻力", "原发性高血压", "醛固酮增多"],
+        "en": ["what causes high blood pressure", "blood pressure regulation", "peripheral resistance", "essential hypertension", "primary aldosteronism"]
+      },
+      "relatedPages": ["how-fluids-flow", "body-in-balance", "inverted-pendulum"]
+    },
+    {
+      "id": "atherosclerosis-plaque-rupture",
+      "anchor": "#ch5",
+      "title": { "zh": "动脉斑块与破裂", "en": "Atherosclerosis and plaque rupture" },
+      "desc": { "zh": "斑块先向血管外侧长，长期没有症状；很多心肌梗死来自并不很窄、却突然破裂的斑块。", "en": "Plaque first grows outward and stays silent for years. Many heart attacks come from plaques that were not very narrow but suddenly broke." },
+      "aliases": {
+        "zh": ["动脉粥样硬化", "动脉斑块", "血管堵塞", "血管是怎么堵住的", "斑块破裂", "冠状动脉狭窄"],
+        "en": ["atherosclerosis", "how do arteries get clogged", "arterial plaque", "plaque rupture", "coronary stenosis", "coronary flow reserve"]
+      },
+      "relatedPages": ["how-fluids-flow"]
+    },
+    {
+      "id": "white-coat-masked-hypertension",
+      "anchor": "#ch6",
+      "title": { "zh": "白大衣高血压与隐蔽性高血压", "en": "White-coat and masked hypertension" },
+      "desc": { "zh": "诊室和家里的血压可以不一致。多量几天取平均能减小随机起伏，但消不掉每次都偏高的误差。", "en": "Clinic and home readings can disagree. Averaging several days shrinks random scatter but not an error that is always in the same direction." },
+      "aliases": {
+        "zh": ["白大衣高血压", "隐蔽性高血压", "家里量和医院量不一样", "家用血压计准吗", "家里量血压为什么不准"],
+        "en": ["white coat hypertension", "masked hypertension", "home vs clinic blood pressure", "why are home blood pressure readings different", "are home blood pressure monitors accurate"]
+      },
+      "relatedPages": ["numbers-lie", "what-a-smartwatch-can-measure"]
+    },
+    {
+      "id": "blood-pressure-thresholds-trials",
+      "anchor": "#ch7",
+      "title": { "zh": "高血压的诊断线与降压试验", "en": "Blood pressure thresholds and the trials behind them" },
+      "desc": { "zh": "风险连续上升，线由人来画：中国和欧洲 2024 年用 140/90，美国 2017 和 2025 年用 130/80。试验给出每 1,000 人少了几个事件、多了几个不良反应。", "en": "Risk rises without a step, so people draw the line: 140/90 in China and Europe (2024), 130/80 in the US (2017, 2025). Trials give events avoided and harms added per 1,000." },
+      "aliases": {
+        "zh": ["高血压标准", "高血压诊断标准", "SPRINT 试验"],
+        "en": ["what is high blood pressure", "130/80 or 140/90", "SPRINT trial"]
+      },
+      "relatedPages": ["how-to-read-a-medical-study", "numbers-lie", "how-science-decides"]
+    },
+    {
+      "id": "cardiovascular-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "前沿：血压的新药与未解之问", "en": "Frontier: new blood pressure treatments and open questions" },
+      "desc": { "zh": "截至 2026 年 12 月：减少醛固酮的药、几个月一针的药和肾神经处理都能再降一些血压；对中风和死亡的作用多数还没有试验回答。", "en": "As of December 2026: aldosterone synthase inhibitors, an injection lasting months and renal denervation lower pressure further; effects on stroke and death are mostly untested." },
+      "aliases": {
+        "zh": ["高血压新药", "巴克沙司他", "去肾神经术", "几个月打一针的降压药"],
+        "en": ["new blood pressure drugs", "baxdrostat", "lorundrostat", "zilebesiran", "renal denervation"]
+      },
+      "relatedPages": ["what-a-smartwatch-can-measure", "how-drugs-work"]
+    }
+  ]
+}

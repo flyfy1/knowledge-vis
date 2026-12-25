@@ -372,9 +372,9 @@ window.ESSAY_COPY.en = {
   "site.bl.6": "<a href=\"../../../food/cooking/why-popcorn-pops/\">Why Does Popcorn Pop? A Pressure Cooker in Every Kernel</a>: <a href=\"../../../food/cooking/why-popcorn-pops/#ch4\">its chapter 4</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.7": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>: <a href=\"../../../health/evidence/how-to-read-a-medical-study/#ch1\">its chapter 1</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.8": "<a href=\"../../../math/applied/externalities/\">Externalities and Pigouvian Taxes · Who Pays the Bill</a>: <a href=\"../../../math/applied/externalities/#step3\">its step 3</a> → <a href=\"#ch12\">this page chapter 12</a>",
+  "site.bl.9": "<a href=\"../../../physics/matter/materials-science/\">Materials Science · When Stress Becomes Fracture</a>: <a href=\"../../../physics/matter/materials-science/#step1\">its step 1</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../molecules-atoms/\">Atoms and Molecules</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">Materials Science · When Stress Becomes Fracture</a>",
-  "site.rel.3": "<a href=\"../../reactions/activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>",
-  "site.rel.4": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>"
+  "site.rel.2": "<a href=\"../../reactions/activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>",
+  "site.rel.3": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>"
 };

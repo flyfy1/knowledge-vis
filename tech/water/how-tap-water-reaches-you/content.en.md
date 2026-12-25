@@ -531,7 +531,7 @@ Look at the latest test report, then at the last stretch in your own building. I
 
 China’s standard GB 5749-2022, in force since 1 April 2023, applies to water **at the user’s tap**, not only at the plant. Utilities publish their results. Here are the ranges that Beijing’s water company reported for water leaving its city plants in the second quarter of 2026, next to the national limits. Reports elsewhere list much the same items.
 
-- **Coliforms and *E. coli*:** none may be detected, and none were. They are sentinels: finding them means faecal contamination is possible. {#r1}
+- <strong>Coliforms and <em>E. coli</em>:</strong> none may be detected, and none were. They are sentinels: finding them means faecal contamination is possible. {#r1}
 - **Turbidity (cloudiness):** limit 1 NTU (3 for small supplies that cannot do better), reported 0.07 to 0.23. {#r2}
 - **Free chlorine:** at least 0.3 mg/L at the plant, reported 0.35 to 0.70. {#r3}
 - **Lead:** limit 0.01 mg/L, all reported below 0.001. This is water leaving the plant, so it says nothing about your own pipes. {#r4}
@@ -594,7 +594,7 @@ Killing germs is a mature craft. The hard parts are old pipes under the ground, 
 - **Which by-products have we missed, and what do they do over a lifetime?** The ones in the standards are only some of them. {#o1}
 - **How will sources change as downpours and droughts become more common?** In both Walkerton and Milwaukee the source had suddenly become worse. Giving plants a few days’ warning is still work in progress. {#o2}
 
-This chapter was written in December 2026 and will go out of date sooner than the others. {.take}
+This chapter was written in December 2026 and will go out of date sooner than the others. Some places add fluoride to tap water; for the evidence on benefit and risk, see [[why-teeth-decay#ch7|What Causes Cavities?, chapter 7]]. {.take}
 
 ## Why is my tap water cloudy, brown or smelly, and what should I do? {#ch11}
 

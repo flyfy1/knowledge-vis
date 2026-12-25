@@ -372,10 +372,10 @@ window.ESSAY_COPY.en = {
   "site.bl.2": "<a href=\"../../visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../visual/how-perspective-works/#ch6\">its chapter 6</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.3": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>: <a href=\"../../../computing/systems/how-pixels-reach-a-screen/#ch9\">its chapter 9</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.bl.4": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">Zeno’s Paradox, the Ship of Theseus and the Heap: Famous Paradoxes Explained</a>: <a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch5\">its chapter 5</a> → <a href=\"#ch1\">this page chapter 1</a>",
-  "site.bl.5": "<a href=\"../../../psychology/cognition/what-switching-tasks-costs/\">Is Multitasking a Myth? What Context Switching Costs Your Attention</a>: <a href=\"../../../psychology/cognition/what-switching-tasks-costs/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.5": "<a href=\"../../../psychology/cognition/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>: <a href=\"../../../psychology/cognition/memory-attention/#step0\">its step 0</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.6": "<a href=\"../../../psychology/cognition/what-switching-tasks-costs/\">Is Multitasking a Myth? What Context Switching Costs Your Attention</a>: <a href=\"../../../psychology/cognition/what-switching-tasks-costs/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../signal/sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>",
-  "site.rel.3": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>",
-  "site.rel.4": "<a href=\"../../../society/networks/why-some-things-go-viral/\">Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts</a>"
+  "site.rel.2": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>",
+  "site.rel.3": "<a href=\"../../../society/networks/why-some-things-go-viral/\">Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts</a>"
 };

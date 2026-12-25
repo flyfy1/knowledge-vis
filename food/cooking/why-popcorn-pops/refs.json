@@ -23,6 +23,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-soda-fizzes",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch4.p1",
    "to": "what-plastic-is",
    "anchor": "ch4"
@@ -85,11 +90,28 @@
      "to": "ch2"
     }
    ]
+  },
+  {
+   "from": "why-soda-fizzes",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "materials-science",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch9"
+    }
+   ]
   }
  ],
  "related": [
-  "pressure",
-  "materials-science"
+  "pressure"
  ],
  "bindings": [
   "ch1.wet",

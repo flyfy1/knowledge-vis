@@ -28,6 +28,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch3.limit",
+   "to": "why-soda-fizzes",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch4.p2",
    "to": "signal-detection",
    "anchor": "step2"
@@ -70,6 +75,15 @@
  ],
  "backlinks": [
   {
+   "from": "action-potential",
+   "links": [
+    {
+     "from": null,
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "why-onions-make-you-cry",
    "links": [
     {
@@ -84,6 +98,15 @@
     {
      "from": "ch8",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-soda-fizzes",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch3"
     }
    ]
   },
@@ -134,7 +157,6 @@
   }
  ],
  "related": [
-  "action-potential",
   "neuroscience-basics",
   "signal-detection",
   "what-makes-people-happy",

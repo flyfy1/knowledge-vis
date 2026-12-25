@@ -78,6 +78,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-some-countries-drive-on-the-left",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch3.p3",
    "to": "shortest-path",
    "anchor": "step1"
@@ -290,6 +295,19 @@
    ]
   },
   {
+   "from": "why-some-countries-drive-on-the-left",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    },
+    {
+     "from": "ch11",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "why-strangers-cooperate",
    "links": [
     {
@@ -329,6 +347,15 @@
     {
      "from": "ch8",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-so-many-people-share-a-surname",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
     }
    ]
   },

@@ -164,11 +164,19 @@
      "to": "ch12"
     }
    ]
+  },
+  {
+   "from": "materials-science",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch3"
+    }
+   ]
   }
  ],
  "related": [
   "molecules-atoms",
-  "materials-science",
   "activation-energy",
   "carbon-cycle"
  ],

@@ -346,13 +346,13 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../why-markets-go-mad/\">价格可以离谱多久</a>：<a href=\"../why-markets-go-mad/#ch7\">该文第 7 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.4": "<a href=\"../../portfolio/how-leverage-cuts-both-ways/\">杠杆和爆仓是什么意思：保证金、强制平仓和杠杆 ETF</a>：<a href=\"../../portfolio/how-leverage-cuts-both-ways/#ch5\">该文第 5 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.5": "<a href=\"../../../math/applied/auction-basics/\">维克里拍卖（第二价格拍卖）：为什么报真实价格最划算</a>：<a href=\"../../../math/applied/auction-basics/#step5\">该课「赢家诅咒」</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.6": "<a href=\"../../../math/applied/supply-demand/\">供需与市场均衡 · 价格线如何相交</a>：<a href=\"../../../math/applied/supply-demand/#step0\">该课第 0 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/supply-demand/\">供需与市场均衡 · 价格线如何相交</a>",
-  "site.rel.2": "<a href=\"../../../economics/markets/how-prices-are-chosen/\">商家是怎么定价的：分档、捆绑、浮动价和 9.9 元</a>",
-  "site.rel.3": "<a href=\"../../derivatives/what-volatility-is/\">波动率是什么，能不能拿来交易</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
-  "site.rel.5": "<a href=\"../../../economics/markets/how-online-ads-pay-a-page/\">网站广告是怎么赚钱的：一次展示背后的竞价</a>",
-  "site.rel.6": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>",
-  "site.rel.7": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">稳定币、数字人民币和“新钱”</a>",
-  "site.rel.8": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">一家出事，为什么全市场一起缺钱</a>"
+  "site.rel.1": "<a href=\"../../../economics/markets/how-prices-are-chosen/\">商家是怎么定价的：分档、捆绑、浮动价和 9.9 元</a>",
+  "site.rel.2": "<a href=\"../../derivatives/what-volatility-is/\">波动率是什么，能不能拿来交易</a>",
+  "site.rel.3": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.4": "<a href=\"../../../economics/markets/how-online-ads-pay-a-page/\">网站广告是怎么赚钱的：一次展示背后的竞价</a>",
+  "site.rel.5": "<a href=\"../../derivatives/a-fair-price-for-a-bet/\">对未来的一个赌注，怎么可能有“公道价”</a>",
+  "site.rel.6": "<a href=\"../../../economics/money/what-makes-a-stablecoin-stable/\">稳定币、数字人民币和“新钱”</a>",
+  "site.rel.7": "<a href=\"../../../economics/money/how-a-crisis-spreads/\">一家出事，为什么全市场一起缺钱</a>"
 };

@@ -109,6 +109,15 @@
    ]
   },
   {
+   "from": "how-children-learn-to-read",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "how-children-learn-to-talk",
    "links": [
     {

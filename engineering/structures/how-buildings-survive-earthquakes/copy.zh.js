@@ -75,7 +75,7 @@ window.ESSAY_COPY.zh = {
   "ch2.say.even": "周期 {t} 秒时，两地的力差不多。",
   "ch2.p5": "0.2 秒的“矮楼”在岩石上受的力是自重的 87%，在湖泥上只有 31%。换成 3 秒的“高楼”，结果倒过来：岩石上 8%，湖泥上 53%，差了约 7 倍。同一场地震，同样的最大加速度，怕它的楼完全不同。所以“几级地震能震倒几层楼”这种问法，没有答案。",
   "ch2.p6": "论文作者自己也指出，这种慢晃足以破坏周期 3 到 5 秒的高楼，而当时谷地里没有这样的高楼或隔震建筑。这是一种侥幸，不是一次考验。",
-  "ch2.limit": "<strong>这一章的局限。</strong>记录里的仪器放在两栋小楼里，不在空地上，楼本身会稍微改变读数。墨西哥城的 2 秒和加德满都的 3 到 5 秒，是两个湖各自的脾气，不能搬到别的城市。周期相近只是遭殃的一个原因，楼造得怎样同样要紧。",
+  "ch2.limit": "<strong>这一章的局限。</strong>记录里的仪器放在两栋小楼里，不在空地上，楼本身会稍微改变读数。墨西哥城的 2 秒和加德满都的 3 到 5 秒，是两个湖各自的脾气，不能搬到别的城市。周期相近只是遭殃的一个原因，楼造得怎样同样要紧。软土也可能让一座塔躲过最猛的晃动，见<a href=\"../why-the-tower-of-pisa-leans/#ch9\">《比萨斜塔为什么是斜的，却不倒》第 9 章</a>。",
   "ch3.title": "什么是反应谱？",
   "toc.ch3": "反应谱：一张图看完所有高度",
   "ch3.law": "把上一章的实验对每一种周期都做一遍，只记最大值，连成一条线，就是反应谱。它回答：这场晃动对快慢不同的楼，各有多狠。",
@@ -343,9 +343,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../../../earth/geo/what-magnitude-means/\">“7 级”到底是什么意思</a>：<a href=\"../../../earth/geo/what-magnitude-means/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../../earth/geo/what-magnitude-means/#ch4\">该文第 4 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
   "site.bl.4": "<a href=\"../../materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>：<a href=\"../../materials/why-concrete-hardens/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.5": "<a href=\"../why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
-  "site.bl.6": "<a href=\"../../tunnels/how-tunnels-are-built-underwater/\">海底隧道是怎么建的，水为什么不灌进来</a>：<a href=\"../../tunnels/how-tunnels-are-built-underwater/#ch6\">该文第 6 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.7": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.8": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>"
+  "site.bl.6": "<a href=\"../why-the-tower-of-pisa-leans/\">比萨斜塔为什么是斜的，却不倒？</a>：<a href=\"../why-the-tower-of-pisa-leans/#ch9\">该文第 9 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.7": "<a href=\"../../tunnels/how-tunnels-are-built-underwater/\">海底隧道是怎么建的，水为什么不灌进来</a>：<a href=\"../../tunnels/how-tunnels-are-built-underwater/#ch6\">该文第 6 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.8": "<a href=\"../../../physics/matter/materials-science/\">材料科学 · 应力如何变成断裂</a>：<a href=\"../../../physics/matter/materials-science/#step1\">该课第 1 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.9": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.10": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>"
 };

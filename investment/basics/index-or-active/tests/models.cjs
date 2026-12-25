@@ -120,7 +120,7 @@ for (const fn of ['models.js', 'app.js']) {
   const txt = fs.readFileSync(path.join(dir, fn), 'utf8');
   ok(`no CJK in ${fn}`, !/[\u4e00-\u9fff]/.test(txt));
 }
-const stripped = html.replace(Z['doc.title'], '').replace(Z['doc.desc'], '').replace(/<button[^>]*>中<\/button>/g, '');
+const stripped = html.replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta[^>]*>/g, '').replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/<button[^>]*>中<\/button>/g, '');
 ok('no leftover CJK in unprefilled index.html', !/[\u4e00-\u9fff]/.test(stripped));
 ok('disclaimer present in zh', Z['hero.note'] && Z['hero.note'].includes('不构成投资建议'));
 ok('all 11 chapters in zh', [1,2,3,4,5,6,7,8,9,10,11].every(i => Z[`ch${i}.title`]));

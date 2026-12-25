@@ -169,7 +169,7 @@ coin.say.fair: A fair coin: the entropy is exactly 1 bit/flip, and nothing can c
 
 Arithmetic coding (proposed in the 1970s by Rissanen, Pasco and others; the integer implementation used today was given by Witten, Neal and Cleary in 1987) does not assign a codeword to each symbol. Instead it maps the whole message to a small interval between 0 and 1: each symbol read shrinks the current interval in proportion to its probability. The final interval's width equals the probability of the whole message, and writing it down takes −log₂(probability) bits, about n·H, plus two or three more. At p = 0.1 the entropy is 0.469 and per-symbol Huffman gives 1.000, while arithmetic coding measured 0.468: the 2000 flips were encoded in 936 bits. That string of flips had slightly fewer than a tenth heads, which is why it comes out a little below the entropy. In today's image, video and general-purpose compression formats, the last step is mostly this kind of coding or a close relative.
 
-Caveat: the code here is "static". It counts the letter frequencies of the whole text first, then encodes. A real compressor also has to transmit the code table or model, and for a short text that cost cannot be ignored. The entropy here also applies only to symbols treated as independent. The next chapter shows that once context is taken into account, the floor can be lower. {.take}
+Caveat: the code here is "static". It counts the letter frequencies of the whole text first, then encodes. A real compressor also has to transmit the code table or model, and for a short text that cost cannot be ignored. The entropy here also applies only to symbols treated as independent. The next chapter shows that once context is taken into account, the floor can be lower. For how a photo file uses Huffman codes, see [[how-jpeg-shrinks-a-photo#ch6|How Does JPEG Compression Work?, chapter 6]]. {.take}
 
 ## Compression is prediction {#ch3}
 
@@ -191,7 +191,7 @@ leg.cold: Starting from scratch, learning while encoding
 leg.warm: Having read the training text first
 leg.flat: log₂ 27 = 4.75
 ctl.src: Text to compress
-src.alice: End of *Alice*
+src.alice: End of Alice
 src.random: Random letters
 ctl.order: Letters of context the model looks at, k
 read.cold: From scratch (bits/letter)

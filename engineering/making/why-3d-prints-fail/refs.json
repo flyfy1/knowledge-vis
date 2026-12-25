@@ -124,6 +124,15 @@
    ]
   },
   {
+   "from": "materials-science",
+   "links": [
+    {
+     "from": "step3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "velocity-vt",
    "links": [
     {
@@ -153,7 +162,6 @@
  ],
  "related": [
   "why-atoms-stick-together",
-  "materials-science",
   "taylor-series"
  ],
  "bindings": [

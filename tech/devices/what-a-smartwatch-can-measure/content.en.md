@@ -393,7 +393,7 @@ The commonly used standard asks for an average error of 5 or less and a standard
 
 Some watches show no blood pressure number and only warn of "possible hypertension". That is a different kind of feature, covered in the next chapter.
 
-The UK's National Health Service (NHS) says blood pressure is measured with a cuff around the upper arm, that high blood pressure usually has no symptoms, and that the only way to know is to have it checked. High means 135/85 or more at home, or 140/90 or more in a clinic. The line differs between countries; the United States uses 130/80. {.take}
+The UK's National Health Service (NHS) says blood pressure is measured with a cuff around the upper arm, that high blood pressure usually has no symptoms, and that the only way to know is to have it checked. High means 135/85 or more at home, or 140/90 or more in a clinic. The line differs between countries; the United States uses 130/80. For why readings at a clinic and at home differ, see [[what-blood-pressure-means#ch6|What Do Blood Pressure Numbers Mean?, chapter 6]]. {.take}
 
 ## If a watch warns of AFib or high blood pressure, how often is it right? {#ch9}
 

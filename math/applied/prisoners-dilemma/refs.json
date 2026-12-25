@@ -8,6 +8,11 @@
    "anchor": "step1"
   },
   {
+   "from": "s0e",
+   "to": "why-some-countries-drive-on-the-left",
+   "anchor": "ch5"
+  },
+  {
    "from": "s3e",
    "to": "why-cities-grow",
    "anchor": "ch7"
@@ -115,6 +120,15 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-some-countries-drive-on-the-left",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step0"
     }
    ]
   },

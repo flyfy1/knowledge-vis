@@ -336,7 +336,7 @@ K 是种群能达到的最大数量吗？ {#x9h1 .sub tag=h3 i18n=text}
 
 S 形曲线还用在哪里？ {#x9h7 .sub tag=h3 i18n=text}
 
-凡是「有的越多传得越快，剩下的越少传得越慢」的地方：新词的流行（[[how-languages-change#ch4|语言为什么会变]]）、面团里酵母的生长（[[how-bread-rises#ch4|面团怎样变成面包]]）、新产品的普及。 {#x9p8 .explain}
+凡是「有的越多传得越快，剩下的越少传得越慢」的地方：新词的流行（[[how-languages-change#ch4|语言为什么会变]]）、面团里酵母的生长（[[how-bread-rises#ch4|面团怎样变成面包]]）、新产品的普及。肉上的细菌也走这条曲线，见[[why-food-goes-bad#ch2|《食物为什么会变质》第 2 章]]。 {#x9p8 .explain}
 
 ## 小结 {#step5 h2=h5t pre=1}
 

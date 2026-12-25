@@ -366,7 +366,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.6": "<a href=\"../../../investment/portfolio/how-much-risk-is-worth-taking/\">多少风险值得冒</a>：→ <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.7": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：→ <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.8": "<a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/\">先有鸡还是先有蛋？科学怎么回答</a>：<a href=\"../../../philosophy/reasoning/which-came-first-chicken-or-egg/#ch4\">该文第 4 章</a>",
-  "site.bl.9": "<a href=\"../../basics/probability-distribution/\">概率分布 · 随机性也有形状</a>：→ <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.9": "<a href=\"../../basics/probability-distribution/\">概率分布 · 随机性也有形状</a>：<a href=\"../../basics/probability-distribution/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.10": "<a href=\"../../inference/statistical-inference/\">统计推断：标准误、置信区间和 p 值怎么算（附例题）</a>：<a href=\"../../inference/statistical-inference/#step6\">该课第 6 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.11": "<a href=\"../central-limit-theorem/\">中心极限定理 · 平均值总会变成钟形</a>：<a href=\"../central-limit-theorem/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>；<a href=\"../central-limit-theorem/#step3\">该课第 3 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.12": "<a href=\"../mean-median-mode/\">平均数、中位数、众数之争 · 三个“平均”三个故事</a>：<a href=\"../mean-median-mode/#step5\">该课第 5 步</a> → <a href=\"#ch1\">本页第 1 章</a>",

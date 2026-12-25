@@ -3,6 +3,11 @@
  "page": "buffer-capacity",
  "refs": [
   {
+   "from": "s4e",
+   "to": "why-teeth-decay",
+   "anchor": "ch4"
+  },
+  {
    "from": "fa5",
    "to": "titration-curves",
    "anchor": "step2"
@@ -64,6 +69,15 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-teeth-decay",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
     }
    ]
   }

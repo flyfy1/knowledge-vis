@@ -395,7 +395,7 @@ window.ESSAY_COPY.zh = {
   "ch7.p3": "红字蓝底的图在 4:2:0 下平均偏 {subT}，{subTbad} 的像素偏差超过 16；平缓的照片平均只偏 {subP}，没有一个像素超过 16。红绿相间的竖线连 4:2:2 都扛不住，最大偏 {subLworst}。所以电视当电脑屏用、或者线不够只能用 4:2:0 的时候，网页和代码的彩色文字会发虹、发糊，视频却看不出来。",
   "ch7.p4": "<strong>DSC</strong>（Display Stream Compression，VESA 2014 年发布）是另一条路。它一行一行地压，只看上一行和这一行已经送出的像素来预测，延迟只有几行，屏里的解码器也小。按 VESA 的说法，RGB 能压 3:1，原生的 4:2:0 再压 2:1。拿模型 6 算：4:4:4 10 位的 4K 240 Hz 要 {need4k240} Gb/s，要放进 HBR3，每像素要压到 {dsc240} 位以下，约 {dscRatio240}:1。这里有个容易漏的细节：DP 1.4 这种 8b/10b 链路用 DSC 时必须同时开纠错码（FEC），它占掉 {fecPct}，HBR3 只剩 {capHbr3Fec} Gb/s；不算这一笔会以为 {dsc240nf} 位就够。压到 12 位还要 {need240d} Gb/s，放不下；8K 60 Hz 要压到 {dsc8k} 位。",
   "ch7.p5": "「视觉无损」是 VESA 的说法，意思是在规定的主观测试里，看的人分不出压过没压过；它不是数学上的无损，个别图案（比如测试用的细纹）可能看得出来。压缩还有一个实际的代价：显卡要有编码器、屏要有解码器，一些显卡在 DSC 下能接的屏幕数量会变少。",
-  "ch7.limit": "模型的 4:2:0 用的是最简单的 2×2 平均和复制还原，真实的视频编码器和电视会用更好的滤波器，偏差会小一些，但彩色细线的问题不会消失。DSC 的算法（预测、量化、码率控制）这里没有实现，只用了它的目标位数。",
+  "ch7.limit": "模型的 4:2:0 用的是最简单的 2×2 平均和复制还原，真实的视频编码器和电视会用更好的滤波器，偏差会小一些，但彩色细线的问题不会消失。DSC 的算法（预测、量化、码率控制）这里没有实现，只用了它的目标位数。JPEG 照片也常把颜色存得更粗，见<a href=\"../../../signal/transforms/how-jpeg-shrinks-a-photo/#ch5\">《JPG 为什么这么小》第 5 章</a>。",
   "ch8.title": "屏里面：一行有几微秒",
   "toc.ch8": "屏里面：一行有几微秒",
   "ch8.law": "屏里没有「一下子换一帧」：栅极驱动器一次打开一行，源极驱动器把这一行每个像素的电压同时写进去，然后换下一行。刷新率越高、行越多，每行能充电的时间越短。",
@@ -603,5 +603,6 @@ window.ESSAY_COPY.zh = {
   "site.bl.8": "<a href=\"../how-a-gpu-computes/\">GPU 是怎么算的</a>：<a href=\"../how-a-gpu-computes/#ch9\">该文第 9 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.9": "<a href=\"../how-thunderbolt-works/\">雷电接口是怎么工作的</a>：<a href=\"../how-thunderbolt-works/#ch6\">该文第 6 章</a> → <a href=\"#ch2\">本页第 2 章</a>、<a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.10": "<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/\">一张大表里到底有多少信息</a>：<a href=\"../../../math/linear-algebra/how-much-is-in-a-table/#ch2\">该文第 2 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.11": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">该文第 3 章</a> → <a href=\"#ch7\">本页第 7 章</a>"
+  "site.bl.11": "<a href=\"../../../signal/transforms/how-jpeg-shrinks-a-photo/\">JPG 为什么这么小？图片为什么越传越模糊？</a>：<a href=\"../../../signal/transforms/how-jpeg-shrinks-a-photo/#ch5\">该文第 5 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.12": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch3\">该文第 3 章</a> → <a href=\"#ch7\">本页第 7 章</a>"
 };

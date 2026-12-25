@@ -126,7 +126,7 @@ diagram, allowing only the referenced specimen characters.
 | 42 | PEP 686: UTF-8 mode default from Python 3.15; 3.15 scheduled Oct 2026 (not checked whether shipped) | PEP 686, PEP 790 | memory; graded 某方声称 | |
 | 43 | HDR10 10-bit, PQ = SMPTE ST 2084; 12-bit (e.g. Dolby Vision) | SMPTE ST 2084 | confident | |
 | 44 | AVIF from AOMedia 2019, supported by all major browsers | caniuse | memory, fairly confident | |
-| 45 | JPEG XL ISO/IEC 18181 (2022); lossless JPEG recompression; Safari since 2023 (17); Chrome removed 2023, stance changed later | caniuse; Chromium bug tracker | memory; graded 某方声称, wording kept vague | |
+| 45 | JPEG XL ISO/IEC 18181 (2022); lossless JPEG recompression; Safari, part of it, since 2023; Chrome removed 2023, back in 155 (6 October 2026); Firefox 158 (13 October 2026); Edge not listed as supporting it in December 2026 | see the source table in signal/transforms/how-jpeg-shrinks-a-photo/BRIEF.md | corrected 2026-12-25; still graded 某方声称 | |
 | 46 | Apple Music lossless since 2021 up to 24-bit/192 kHz; Spotify lossless 2025 (per its announcement) | Apple / Spotify newsrooms | memory; graded 某方声称 | |
 
 ## Changes from the brief

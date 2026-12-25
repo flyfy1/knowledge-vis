@@ -142,6 +142,15 @@
    ]
   },
   {
+   "from": "memory-attention",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "signal-detection",
    "links": [
     {

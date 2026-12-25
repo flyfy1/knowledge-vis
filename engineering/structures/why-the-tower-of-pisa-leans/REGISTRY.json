@@ -1,0 +1,63 @@
+{
+  "slug": "why-the-tower-of-pisa-leans",
+  "path": "engineering/structures/why-the-tower-of-pisa-leans/",
+  "category": "engineering",
+  "subtopic": "structures",
+  "stage": "senior",
+  "title": {
+    "zh": "比萨斜塔为什么是斜的，却不倒？",
+    "en": "Why Does the Leaning Tower of Pisa Lean, and Why Hasn't It Fallen?"
+  },
+  "desc": {
+    "zh": "比萨斜塔为什么会斜，又为什么没倒？软黏土、两次停工、差点出事的 1995 年，以及从高的一侧掏土的办法。哪些是量出来的，哪些是解释，哪些是传说。五个可以动手的模型。",
+    "en": "Why the Tower of Pisa leans and why it hasn't fallen: soft clay, two long pauses, a close call in 1995 and soil taken from under the high side."
+  },
+  "tags": [
+    { "zh": "建筑", "en": "Architecture" },
+    { "zh": "地基", "en": "Foundations" },
+    { "zh": "土力学", "en": "Soil Mechanics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "differential-settlement",
+      "anchor": "#ch2",
+      "title": { "zh": "不均匀沉降", "en": "Differential settlement" },
+      "desc": { "zh": "房子整体下沉未必要命，一边比另一边沉得多，才会歪、会裂。", "en": "A building can sink evenly without harm; it tilts and cracks when one side sinks more than the other." },
+      "aliases": { "zh": ["差异沉降", "地基沉降"], "en": ["uneven settlement", "foundation settlement", "why buildings tilt"] },
+      "relatedPages": ["why-concrete-hardens"]
+    },
+    {
+      "id": "clay-consolidation",
+      "anchor": "#ch3",
+      "title": { "zh": "黏土固结", "en": "Consolidation of clay" },
+      "desc": { "zh": "黏土受压后水慢慢挤出，土粒靠紧，土变硬；这要很多年。", "en": "Under a load water slowly leaves the clay, the grains move closer and the soil grows stronger, over many years." },
+      "aliases": { "zh": ["土的固结", "软土固结"], "en": ["soil consolidation", "clay hardening under load", "consolidation settlement"] },
+      "relatedPages": ["pressure"]
+    },
+    {
+      "id": "leaning-instability",
+      "anchor": "#ch6",
+      "title": { "zh": "倾斜失稳", "en": "Leaning instability" },
+      "desc": { "zh": "地面不够硬时，高塔歪一点，地面就让一点，塔再歪一点，直到停不下来。", "en": "On ground that is too soft, each small tilt makes the ground give, and the tower tilts more until nothing stops it." },
+      "aliases": { "zh": ["高塔失稳", "地基刚度不足"], "en": ["leaning instability of towers", "soft ground tower stability"] },
+      "relatedPages": ["why-bridges-stand", "why-ships-float"]
+    },
+    {
+      "id": "soil-extraction-righting",
+      "anchor": "#ch8",
+      "title": { "zh": "掏土纠偏", "en": "Righting a building by soil extraction" },
+      "desc": { "zh": "从高的一侧底下一点点取土，让它慢慢沉下来，房子就往回转。", "en": "Soil is taken little by little from under the high side, so that it settles and the building turns back." },
+      "aliases": { "zh": ["掏土法", "建筑纠偏", "地基应力解除"], "en": ["underexcavation", "under-excavation", "soil extraction"] },
+      "relatedPages": ["how-buildings-survive-earthquakes"]
+    },
+    {
+      "id": "soil-structure-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "比萨斜塔的未解问题（2026）", "en": "Open questions about the Tower of Pisa (2026)" },
+      "desc": { "zh": "塔以后会停住还是再往南歪，找直有没有帮倒忙，深处的硬地层在哪里，到 2026 年 12 月仍无定论。", "en": "Whether it will stay put or start south again, whether the masons made it worse and where the hard rock lies are open as of December 2026." },
+      "aliases": { "zh": ["斜塔监测", "土与结构相互作用"], "en": ["is the tower of pisa still moving", "pisa tower monitoring", "soil structure interaction"] },
+      "relatedPages": ["how-buildings-survive-earthquakes"]
+    }
+  ]
+}

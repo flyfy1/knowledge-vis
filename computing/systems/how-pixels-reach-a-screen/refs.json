@@ -3,6 +3,11 @@
  "page": "how-pixels-reach-a-screen",
  "refs": [
   {
+   "from": "ch7.limit",
+   "to": "how-jpeg-shrinks-a-photo",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch9.limit",
    "to": "how-film-editing-works",
    "anchor": "ch1"
@@ -152,6 +157,15 @@
    "links": [
     {
      "from": "ch2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-jpeg-shrinks-a-photo",
+   "links": [
+    {
+     "from": "ch5",
      "to": "ch7"
     }
    ]

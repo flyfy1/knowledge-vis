@@ -225,7 +225,9 @@ function ownRing(N, F, VDD) {
   const atlas = fs.readFileSync(path.join(ROOT, 'atlas', 'data.js'), 'utf8');
   ok('at most 6 concepts + frontier', REG.concepts.length <= 7);
   for (const c of REG.concepts) {
-    ok('atlas id free: ' + c.id, !atlas.includes(`"id":"${c.id}"`) && !atlas.includes(`id:"${c.id}"`) && !atlas.includes(`id: '${c.id}'`));
+    const atlasCtx = { window: {} }; vm.runInNewContext(atlas, atlasCtx);
+    const own = nd => String(nd.source).startsWith('../' + path.relative(ROOT, DIR) + '/');
+    ok('atlas id not held by another page: ' + c.id, atlasCtx.window.ATLAS.nodes.filter(nd => nd.id === c.id).every(own));
     for (const l of ['zh', 'en']) for (const a of c.aliases[l].concat(c.title[l])) ok(`alias free: ${a}`, !owned.has(a.toLowerCase()));
     ok('anchor exists: ' + c.anchor, (c.anchor.slice(1) + '.title') in Z || Object.keys(Z).some(k => k.startsWith(c.anchor.slice(1) + '.')));
   }

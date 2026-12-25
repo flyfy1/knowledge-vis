@@ -324,6 +324,7 @@ window.ESSAY_COPY.en = {
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../biology/cells/how-cells-divide/\">How Cells Divide</a>: <a href=\"../../../biology/cells/how-cells-divide/#ch10\">its chapter 10</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.2": "<a href=\"../../../biology/ecology/how-evolution-works/\">How Evolution Works</a>: <a href=\"../../../biology/ecology/how-evolution-works/#ch9\">its chapter 9</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.3": "<a href=\"../what-blood-pressure-means/\">What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained</a>: <a href=\"../what-blood-pressure-means/#ch4\">its chapter 4</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../investment/planning/how-long-will-the-money-last/\">How Long Will the Money Last?</a>",
   "site.rel.2": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",

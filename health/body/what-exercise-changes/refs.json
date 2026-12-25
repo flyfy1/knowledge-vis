@@ -78,6 +78,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch8.limit",
+   "to": "what-blood-pressure-means",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch9.p3",
    "to": "body-in-balance",
    "anchor": "ch1"
@@ -99,6 +104,15 @@
     {
      "from": "ch11",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "what-blood-pressure-means",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
     }
    ]
   },

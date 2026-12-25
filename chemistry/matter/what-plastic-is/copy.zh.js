@@ -372,9 +372,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.6": "<a href=\"../../../food/cooking/why-popcorn-pops/\">爆米花为什么会爆开：一粒玉米里的高压锅</a>：<a href=\"../../../food/cooking/why-popcorn-pops/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.7": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>：<a href=\"../../../health/evidence/how-to-read-a-medical-study/#ch1\">该文第 1 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.8": "<a href=\"../../../math/applied/externalities/\">外部性与庇古税 · 账记在谁头上</a>：<a href=\"../../../math/applied/externalities/#step3\">该课第 3 步</a> → <a href=\"#ch12\">本页第 12 章</a>",
+  "site.bl.9": "<a href=\"../../../physics/matter/materials-science/\">材料科学 · 应力如何变成断裂</a>：<a href=\"../../../physics/matter/materials-science/#step1\">该课第 1 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../molecules-atoms/\">分子与原子</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>",
-  "site.rel.3": "<a href=\"../../reactions/activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>",
-  "site.rel.4": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>"
+  "site.rel.2": "<a href=\"../../reactions/activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>",
+  "site.rel.3": "<a href=\"../../../earth/climate/carbon-cycle/\">碳循环 · 大气里的碳去了哪里</a>"
 };

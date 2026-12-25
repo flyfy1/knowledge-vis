@@ -405,8 +405,8 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../../reasoning/how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>: <a href=\"../../reasoning/how-arguments-work/#ch8\">its chapter 8</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.4": "<a href=\"../../../physics/mechanics/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>: <a href=\"../../../physics/mechanics/mechanical-energy/#step5\">its step 5</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.5": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">Why We Choose Badly, Predictably</a>: <a href=\"../../../psychology/decision/why-we-choose-badly/#ch7\">its chapter 7</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.6": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">its step 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.6": "<a href=\"../../../psychology/ethics/ethics-decisions/\">Ethical Decisions · Make the Trade-off Visible</a>: <a href=\"../../../psychology/ethics/ethics-decisions/#step0\">its step 0</a> → <a href=\"#ch2\">this page chapter 2</a>, <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.7": "<a href=\"../../../psychology/ethics/veil-of-ignorance/\">The Veil of Ignorance · Choosing a Society Before You Know Who You Will Be</a>: <a href=\"../../../psychology/ethics/veil-of-ignorance/#step1\">its step 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/ethics-decisions/\">Ethical Decisions · Make the Trade-off Visible</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>"
 };

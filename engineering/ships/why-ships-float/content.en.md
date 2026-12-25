@@ -155,7 +155,7 @@ One thing is often told the wrong way round. In many perfectly stable ships G is
 
 For a box-shaped ship the height of M above the bottom has an exact formula: KM = T ÷ 2 + B² ÷ (12T), where B here is the width and T the draught. Width is squared, so making a ship wider is the most effective step. With a width of 20 metres and a draught of 6, M is {=ch3.km} metres above the bottom. A US Naval Academy textbook has an exercise about a barge that gives M at three draughts, and the formula matches all three.
 
-"M hardly moves" holds only for small angles, up to about ten degrees. Beyond that you have to work out the underwater shape itself, which is what the model in the next chapter does. {.take}
+"M hardly moves" holds only for small angles, up to about ten degrees. Beyond that you have to work out the underwater shape itself, which is what the model in the next chapter does. When a ship leans, the water pushes her upright. When a tower leans, soft ground can make it lean more; see [[why-the-tower-of-pisa-leans#ch6|Why Does the Leaning Tower of Pisa Lean?, chapter 6]]. {.take}
 
 ## How far can a ship lean before she can't come back? {#ch4}
 

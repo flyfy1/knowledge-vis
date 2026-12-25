@@ -176,12 +176,14 @@ function memo(fn) { let k = null, v = null; return P => { const key = JSON.strin
       axes(c, f, '', '');
       const names = ['ch2.cv.gen0', 'ch2.cv.gen1', 'ch2.cv.gen2', 'ch2.cv.gen3'];
       const bw = Math.min(90, (f.R - f.L) / 4 * 0.6);
+      // names wider than their bar's share of the axis: two alternating rows, each name kept inside the canvas
+      const tw = names.map(k => c.measureText(t(k)).width), rows = Math.max(...tw) > (f.R - f.L) / 4 - 6;
       vals.forEach((v, i) => {
         const cx = f.X(i + 0.5);
         c.fillStyle = i === 0 ? 'rgba(163,170,184,0.6)' : r.R0 < 1 ? 'rgba(240,122,109,0.75)' : 'rgba(122,214,160,0.75)';
         c.fillRect(cx - bw / 2, f.Y(v), bw, f.B - f.Y(v));
         c.fillStyle = C.ink; c.textAlign = 'center'; c.fillText(fmt(v, 0), cx, Math.max(f.T + 6, f.Y(v) - 10));
-        c.fillStyle = C.mute; c.fillText(t(names[i]), cx, f.B + 14);
+        c.fillStyle = C.mute; c.fillText(t(names[i]), Math.min(cx, w - 2 - tw[i] / 2), f.B + (rows && i % 2 ? 29 : 14));
       });
       line(c, [[f.L, f.Y(100)], [f.R, f.Y(100)]], C.gold, 1.4, [6, 4]);
       const placed = []; label(c, t('ch2.cv.line'), f.R - 4, f.Y(100) - 12, C.gold, placed, f, 'right');

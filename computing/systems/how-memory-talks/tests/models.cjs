@@ -424,9 +424,9 @@ function replay(T, r, o) {
   }
   check('six or more diagrams', [...html.matchAll(/class="dia" data-dg="/g)].length >= 6, true);
   check('every diagram has a DG spec', [...html.matchAll(/data-dg="(\w+)"/g)].every(m => app.includes('DG.' + m[1] + ' = ')), true);
-  // a template page (specs/site-template.md) takes its ?v= key from page.json (§9 step 4); the hand-written page keeps the pinned one
-  const VER = fs.existsSync(path.join(DIR, 'page.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8')).version : null;
-  check('scripts carry the cache key', (html.match(new RegExp('\\?v=' + (VER ? VER + '"' : '20261115'), 'g')) || []).length, 4);
+  // the build writes each own script's content key (specs/site-template.md 「缓存键」)
+  const { cacheKeyFor } = require(path.join(DIR, '../../../scripts/lib/template.cjs'));
+  check('scripts carry the cache key', ['models.js', 'copy.zh.js', 'copy.en.js', 'app.js'].filter(f => html.includes(`src="${f}?v=${cacheKeyFor(fs.readFileSync(path.join(DIR, f)))}"`)).length, 4);
   // the page-provenance label was added at registration (011e6f9b); it is bilingual by contract and skipped in the CJK check below
   check('one page-provenance label', (html.match(/<details class="page-provenance"/g) || []).length, 1);
   for (const file of ['index.html', 'app.js', 'models.js']) {
@@ -461,7 +461,9 @@ function replay(T, r, o) {
         let J; try { J = JSON.parse(fs.readFileSync(p, 'utf8')); } catch (e) { continue; }
         for (const c of J.concepts || []) for (const a of [...(c.aliases.zh || []), ...(c.aliases.en || [])]) owned.set(norm(a), slug); } } }
   // words the series task file keeps with other pages even before they register
-  for (const a of ['ECC', 'ecc memory', '内存纠错ECC', 'NUMA', '内存控制器', '内存墙', 'AMAT', '延迟与带宽的区别', '利特尔法则', '内存带宽瓶颈', 'HBM', 'PAM3 是什么', 'PAM4', 'NRZ', '为什么并行总线被串行取代', '内存怎么存一位', '内存带宽', 'CXL 内存池', 'CXL']) if (!owned.has(norm(a))) owned.set(norm(a), 'TASK');
+  // bare "ECC" was held for the elliptic-curve draft; that page registered without it, and commit 4ddcf7910 (2026-12-24) made it an exact search alias of this page
+  check('bare ECC belongs to this page only', Object.entries(JSON.parse(fs.readFileSync(path.join(root, 'site-registry.json'), 'utf8')).concepts).filter(([, c]) => ['zh', 'en'].some(l => ((c.aliases || {})[l] || []).some(a => norm(a) === 'ecc'))).map(([id, c]) => c.page + '/' + id).join(), 'how-memory-talks/ddr5-ecc');
+  for (const a of ['ecc memory', '内存纠错ECC', 'NUMA', '内存控制器', '内存墙', 'AMAT', '延迟与带宽的区别', '利特尔法则', '内存带宽瓶颈', 'HBM', 'PAM3 是什么', 'PAM4', 'NRZ', '为什么并行总线被串行取代', '内存怎么存一位', '内存带宽', 'CXL 内存池', 'CXL']) if (!owned.has(norm(a))) owned.set(norm(a), 'TASK');
   for (const c of R.concepts) for (const a of [...c.aliases.zh, ...c.aliases.en]) { n++; if (owned.has(norm(a))) { fails++; console.error(`FAIL alias owned by ${owned.get(norm(a))}: ${a}`); } }
   for (const l of ['zh', 'en']) { const mine = R.concepts.flatMap(c => c.aliases[l].map(norm)); check('aliases unique within the page, ' + l, new Set(mine).size, mine.length); }
   // sibling links point at chapters that exist

@@ -1,0 +1,215 @@
+{
+  "slug": "how-children-learn-to-read",
+  "path": "childhood/learning/how-children-learn-to-read/",
+  "category": "childhood",
+  "subtopic": "learning",
+  "stage": "senior",
+  "title": {
+    "zh": "孩子是怎么学会认字和阅读的？",
+    "en": "How Do Children Learn to Read?"
+  },
+  "desc": {
+    "zh": "说话差不多自己就会，阅读为什么非教不可？这篇讲孩子怎样学会认字和阅读：字母怎么连上声音，自然拼读管不管用，学汉字走不走同一条路，拼音帮了什么忙，读得出为什么不等于读得懂，以及陪孩子读书有哪些做法真的有人试过。",
+    "en": "How do children learn to read, and why must reading be taught? What phonics is and what trials found, how Chinese characters are learnt, and what helps at home."
+  },
+  "tags": [
+    {
+      "zh": "阅读",
+      "en": "Reading"
+    },
+    {
+      "zh": "发展心理学",
+      "en": "Developmental Psychology"
+    },
+    {
+      "zh": "育儿",
+      "en": "Parenting"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "phonemic-awareness",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "音素意识：把话拆成一个个音",
+        "en": "Phonemic awareness: taking speech apart into sounds"
+      },
+      "desc": {
+        "zh": "学过拼音的北京成年人答对 83%，只识汉字的 21%；它多半是学了字母或拼音才长出来的，又反过来帮助阅读。",
+        "en": "Beijing adults who had learnt pinyin got 83% right, those who read only characters 21%; the skill grows mostly with letters, and helps reading in turn."
+      },
+      "aliases": {
+        "zh": [
+          "音素意识",
+          "语音意识和阅读"
+        ],
+        "en": [
+          "phonemic awareness",
+          "phoneme awareness",
+          "why is learning to read so hard"
+        ]
+      },
+      "relatedPages": [
+        "why-english-spelling-is-strange"
+      ]
+    },
+    {
+      "id": "letter-sound-decoding",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "自然拼读：字母怎样连上声音",
+        "en": "Phonics: joining letters to sounds"
+      },
+      "desc": {
+        "zh": "直接教字母和音的对应再拼合。汇总实验平均高 0.24 到 0.41 个标准差；教多少、留多久还在争。",
+        "en": "Teaching letter-sound links and blending directly. Pooled trials find gains of 0.24 to 0.41 standard deviations; how much and how lasting is disputed."
+      },
+      "aliases": {
+        "zh": [
+          "自然拼读",
+          "自然拼读是什么意思",
+          "全语言教学"
+        ],
+        "en": [
+          "phonics",
+          "what is phonics",
+          "systematic phonics",
+          "synthetic phonics",
+          "whole language",
+          "balanced literacy"
+        ]
+      },
+      "relatedPages": [
+        "discipline-that-works",
+        "how-to-read-a-medical-study"
+      ]
+    },
+    {
+      "id": "orthographic-depth-reading",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "拼写越规则，阅读起步越快",
+        "en": "Regular spelling and a faster start in reading"
+      },
+      "desc": {
+        "zh": "十三种语言的孩子在第一学年快结束时，最熟的词从对 34% 到 98% 不等；拼写和音节的结构是作者给出的主要原因。",
+        "en": "Near the end of year one, children in thirteen languages read 34% to 98% of the most familiar words; the authors point to spelling and syllable structure."
+      },
+      "aliases": {
+        "zh": [
+          "不同语言学阅读的快慢",
+          "英语阅读为什么难学"
+        ],
+        "en": [
+          "learning to read in different languages",
+          "why is English hard to read for children"
+        ]
+      },
+      "relatedPages": [
+        "why-english-spelling-is-strange"
+      ]
+    },
+    {
+      "id": "self-teaching-hypothesis",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "自我教学假说：读出来一次，就记住一点",
+        "en": "The self-teaching hypothesis: each word read teaches a little"
+      },
+      "desc": {
+        "zh": "孩子每次把生词变成声音，也在记它的样子；英文和汉字的实验都支持，但“读对一次就记住”说得太死。",
+        "en": "Each time a child turns a new word into sound, its look sticks a little; trials in English and Chinese support this, though one success is no guarantee."
+      },
+      "aliases": {
+        "zh": [
+          "自我教学假说",
+          "孩子怎么读生词"
+        ],
+        "en": [
+          "self-teaching hypothesis",
+          "self-teaching in reading",
+          "orthographic learning"
+        ]
+      },
+      "relatedPages": [
+        "why-a-few-words-do-most-of-the-work",
+        "memory-attention"
+      ]
+    },
+    {
+      "id": "learning-chinese-characters",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "孩子怎样学汉字：声旁、形旁和拼音",
+        "en": "How children learn Chinese characters"
+      },
+      "desc": {
+        "zh": "孩子会用声旁和形旁猜字，线索不完整时靠句子补上；先认字还是先学拼音，没有找到能分高下的实验。",
+        "en": "Children use sound parts and meaning parts, and let the sentence fill the gaps; no experiment found settles whether characters or pinyin should come first."
+      },
+      "aliases": {
+        "zh": [
+          "孩子怎么学认字"
+        ],
+        "en": [
+          "how children learn Chinese characters",
+          "learning to read Chinese"
+        ]
+      },
+      "relatedPages": [
+        "how-chinese-characters-work"
+      ]
+    },
+    {
+      "id": "simple-view-of-reading",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "阅读的简单观点：读得出乘以听得懂",
+        "en": "The simple view of reading: decoding times comprehension"
+      },
+      "desc": {
+        "zh": "读懂是两样本事的乘积，一样是零，结果就是零；字母文字和汉字里都检验过，说明了很大一部分差别。",
+        "en": "Understanding is a product: if either skill is zero, so is the result. Tested in alphabetic writing and in Chinese, it explains much of the variation."
+      },
+      "aliases": {
+        "zh": [
+          "阅读的简单观点",
+          "会读不等于读懂"
+        ],
+        "en": [
+          "simple view of reading",
+          "decoding and comprehension"
+        ]
+      },
+      "relatedPages": [
+        "how-children-learn-to-talk"
+      ]
+    },
+    {
+      "id": "reading-research-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "儿童阅读研究的前沿（2026）",
+        "en": "The frontier of research on learning to read (2026)"
+      },
+      "desc": {
+        "zh": "好处能留多久，大项目答得不一样；教哪些规则、按什么顺序，以及英文的结论能搬多远，仍然开放。",
+        "en": "Large programmes disagree on how long gains last; which rules to teach, in what order, and how far findings from English carry over remain open."
+      },
+      "aliases": {
+        "zh": [
+          "阅读研究前沿"
+        ],
+        "en": [
+          "reading wars",
+          "science of reading"
+        ]
+      },
+      "relatedPages": []
+    }
+  ]
+}

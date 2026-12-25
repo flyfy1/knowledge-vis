@@ -33,6 +33,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-food-goes-bad",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch3.p1",
    "to": "power-converters",
    "anchor": "step0"
@@ -164,6 +169,15 @@
     {
      "from": "ch2",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-food-goes-bad",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch2"
     }
    ]
   },

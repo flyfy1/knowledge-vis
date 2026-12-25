@@ -1,0 +1,33 @@
+{
+  "slug": "how-jpeg-shrinks-a-photo",
+  "kind": "essay",
+  "status": "live",
+  "category": "signal",
+  "subtopic": "transforms",
+  "stage": "senior",
+  "path": "signal/transforms/how-jpeg-shrinks-a-photo/",
+  "tags": [
+    { "zh": "JPEG", "en": "JPEG" },
+    { "zh": "图片压缩", "en": "Image Compression" },
+    { "zh": "离散余弦变换", "en": "Discrete Cosine Transform" },
+    { "zh": "图片格式", "en": "Image Formats" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261224b",
+  "provenanceNote": {
+    "zh": "本文由 Claude Code（claude-opus-5-6）从零编写；外部说法逐条对照来源核对（一篇论文只读到摘要，文中注明），图片大小和误差都由页面自己的代码实际压出来，并用别的 JPEG 程序核对过；三张小图是页面自己算出来的，没有使用任何照片。",
+    "en": "This essay was written from scratch with Claude Code (claude-opus-5-6); outside claims were checked against their sources (for one paper only the abstract, as noted in the text). File sizes and errors come from the page's own coder and were checked with other JPEG programs. The three small pictures are computed by the page; no photograph is used."
+  },
+  "dynamicKeys": {
+    "ch3.say": ["none", "clip", "lost", "cut", "flat", "one", "all"],
+    "ch4.say": ["zero", "one", "few", "some", "many"],
+    "ch5.say": ["full", "col", "bri", "both"],
+    "ch6.say": ["dc", "ac", "zrl", "eob"],
+    "ch8.say": ["first", "each", "turn", "cut", "cut16", "still", "almost"],
+    "ch9.say": ["jpg", "png", "drawing", "text"]
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+}

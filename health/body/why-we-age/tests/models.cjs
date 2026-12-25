@@ -139,17 +139,17 @@ const eq = (name, key, want) => ok(name, B[key] === want, `${key} = ${B[key]}, e
   ok('every literal key app.js uses exists', missing.length === 0, missing.join());
   for (const [pre, keys] of Object.entries(PJ.dynamicKeys || {})) for (const k of keys) ok(`dynamic key ${pre}.${k} exists`, Z[pre + '.' + k] != null);
   ok('page.json layout is essay', PJ.layout === 'essay');
-  ok('page.json has no status while a draft', PJ.status == null);
+  ok('page.json status is live (registered)', PJ.status === 'live');
   const REG = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8'));
   ok('REGISTRY has <= 6 concepts (5 + 1 frontier)', REG.concepts.length <= 6);
   for (const c of REG.concepts) ok(`anchor ${c.anchor} exists in index.html`, rawHtml.includes(`id="${c.anchor.slice(1)}"`));
   const all = REG.concepts.flatMap(c => [...c.aliases.zh, ...c.aliases.en].map(a => a.toLowerCase()));
   ok('no duplicate alias', new Set(all).size === all.length, all.filter((a, i) => all.indexOf(a) !== i).join());
   const SR = JSON.parse(fs.readFileSync(path.join(ROOT, 'site-registry.json'), 'utf8')), taken = new Map();
-  for (const [id, c] of Object.entries(SR.concepts)) for (const a of [...((c.aliases || {}).zh || []), ...((c.aliases || {}).en || [])]) taken.set(a.toLowerCase(), id);
+  for (const [id, c] of Object.entries(SR.concepts)) { if (c.page === PJ.slug) continue; for (const a of [...((c.aliases || {}).zh || []), ...((c.aliases || {}).en || [])]) taken.set(a.toLowerCase(), id); }
   const clash = all.filter(a => taken.has(a));
-  ok('no alias collides with a live concept', clash.length === 0, clash.map(a => a + '<-' + taken.get(a)).join());
-  ok('no concept id already in the atlas', REG.concepts.every(c => !SR.concepts[c.id]));
+  ok('no alias collides with a live concept of another page', clash.length === 0, clash.map(a => a + '<-' + taken.get(a)).join());
+  ok('every concept id is registered to this page, not another', REG.concepts.every(c => SR.concepts[c.id] && SR.concepts[c.id].page === PJ.slug));
   ok('relatedPages are live pages', REG.concepts.every(c => c.relatedPages.every(p => SR.pages[p] && SR.pages[p].status === 'live')));
 }
 

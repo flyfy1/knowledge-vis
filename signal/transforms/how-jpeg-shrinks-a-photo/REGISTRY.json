@@ -1,0 +1,250 @@
+{
+  "slug": "how-jpeg-shrinks-a-photo",
+  "path": "signal/transforms/how-jpeg-shrinks-a-photo/",
+  "category": "signal",
+  "subtopic": "transforms",
+  "stage": "senior",
+  "title": {
+    "zh": "JPG 为什么这么小？图片为什么越传越模糊？",
+    "en": "How Does JPEG Compression Work, and Why Do Photos Lose Quality?"
+  },
+  "desc": {
+    "zh": "一张照片原本有 36 MB，存成 JPG 只剩两三 MB，扔掉的是什么？亲手拆开一个 8×8 的小方块：换成花纹、除一除、四舍五入、收起一串零。再看图片为什么越传越模糊，JPG 和 PNG 有什么区别、该用哪个。",
+    "en": "Take one 8×8 block of a photo apart and see what JPEG throws away. Then see why photos lose quality when uploaded again and again, and when PNG is better."
+  },
+  "tags": [
+    {
+      "zh": "JPEG",
+      "en": "JPEG"
+    },
+    {
+      "zh": "图片压缩",
+      "en": "Image Compression"
+    },
+    {
+      "zh": "离散余弦变换",
+      "en": "Discrete Cosine Transform"
+    },
+    {
+      "zh": "图片格式",
+      "en": "Image Formats"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "block-cosine-transform",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "离散余弦变换（DCT）",
+        "en": "The discrete cosine transform (DCT)"
+      },
+      "desc": {
+        "zh": "把 8×8 个点改写成 64 种固定花纹的强度。本身不丢东西，好处是照片的强度多半集中在几种粗花纹上。",
+        "en": "Rewrites 8×8 dots as the strengths of 64 fixed patterns. It loses nothing by itself; in photos most of the strength ends up in a few coarse patterns."
+      },
+      "aliases": {
+        "zh": [
+          "DCT",
+          "离散余弦变换",
+          "DCT 变换",
+          "二维余弦变换"
+        ],
+        "en": [
+          "DCT",
+          "discrete cosine transform",
+          "8x8 block DCT",
+          "2D DCT"
+        ]
+      },
+      "relatedPages": [
+        "fourier",
+        "wavelets"
+      ]
+    },
+    {
+      "id": "quantisation-table",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "JPEG 的量化表与“质量”",
+        "en": "JPEG quantisation tables and \"quality\""
+      },
+      "desc": {
+        "zh": "每种花纹的强度除以表里的一个数再四舍五入，细花纹除得多，先变成零。质量数字调的是这张表，不是百分比。",
+        "en": "Each strength is divided by a number from a table and rounded; fine patterns are divided by more. The quality setting scales this table and is not a percentage."
+      },
+      "aliases": {
+        "zh": [
+          "量化表",
+          "JPEG 质量",
+          "JPG 质量 75 是什么意思",
+          "有损压缩"
+        ],
+        "en": [
+          "quantization table",
+          "JPEG quality setting",
+          "what does JPEG quality mean",
+          "lossy compression"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "jpeg-coarse-colour",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "JPEG 为什么把颜色存得更粗",
+        "en": "Why JPEG stores colour more coarsely"
+      },
+      "desc": {
+        "zh": "太细的彩色条纹眼睛分不开，所以颜色每 2×2 个点存一份也不显眼。标准并没有规定要减半，由软件决定。",
+        "en": "The eye cannot separate very fine coloured stripes, so colour can be kept once per 2×2 dots. The standard does not require it; the program decides."
+      },
+      "aliases": {
+        "zh": [
+          "图片颜色减半",
+          "明暗和颜色分开存",
+          "JFIF"
+        ],
+        "en": [
+          "JPEG chroma",
+          "luma and chroma in JPEG",
+          "JFIF"
+        ]
+      },
+      "relatedPages": [
+        "what-colour-is",
+        "how-pixels-reach-a-screen"
+      ]
+    },
+    {
+      "id": "zigzag-run-length",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "之字形扫描与游程编码",
+        "en": "Zigzag scan and run-length coding"
+      },
+      "desc": {
+        "zh": "按之字形从粗到细读 64 个数，零就排到一起，只需说跳过几个零、下一个是几、后面全是零。",
+        "en": "Reading the 64 numbers in a zigzag puts the zeros together, so the file only says how many to skip, what comes next, and when the rest is zero."
+      },
+      "aliases": {
+        "zh": [
+          "之字形扫描",
+          "zigzag 扫描",
+          "游程编码",
+          "行程编码"
+        ],
+        "en": [
+          "zigzag scan",
+          "run-length encoding",
+          "end of block"
+        ]
+      },
+      "relatedPages": [
+        "how-much-a-wire-can-carry"
+      ]
+    },
+    {
+      "id": "generation-loss",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "反复保存的损失",
+        "en": "Generation loss"
+      },
+      "desc": {
+        "zh": "设置和格子都不变，有的软件存到后来就不再丢，有的一直在丢；裁剪、缩放或换设置，就要重新舍入，误差叠加。",
+        "en": "With the same settings and grid, some programs soon stop losing anything and others keep on. Cropping, resizing or a new setting forces fresh rounding, and errors add up."
+      },
+      "aliases": {
+        "zh": [
+          "图片越传越糊",
+          "转发图片变模糊",
+          "图片画质损失",
+          "电子包浆"
+        ],
+        "en": [
+          "generation loss",
+          "photo quality loss when re-saving",
+          "does saving a JPEG again reduce quality",
+          "JPEG artifacts from re-saving"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "jpeg-or-png",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "JPG 和 PNG 的区别",
+        "en": "JPEG vs PNG"
+      },
+      "desc": {
+        "zh": "照片用 JPG，截图、文字、线条画用 PNG。PNG 一个数都不改，JPG 丢掉细节换小文件。",
+        "en": "JPEG for photos, PNG for screenshots, text and line drawings. PNG changes nothing; JPEG gives up detail for a small file."
+      },
+      "aliases": {
+        "zh": [
+          "jpg和png的区别",
+          "png和jpg哪个清晰",
+          "PNG 是无损的吗",
+          "截图存什么格式"
+        ],
+        "en": [
+          "jpeg vs png",
+          "png vs jpg",
+          "difference between jpg and png",
+          "is PNG lossless"
+        ]
+      },
+      "relatedPages": []
+    },
+    {
+      "id": "image-coding-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "图片格式的前沿（2026 年 12 月）",
+        "en": "The image format frontier (December 2026)"
+      },
+      "desc": {
+        "zh": "WebP、HEIC、AVIF、JPEG XL 先猜再存差别或用更多工具；JPEG AI 用神经网络。省多少多是推广者自己的说法。",
+        "en": "WebP, HEIC and AVIF guess first and store the difference; JPEG XL and JPEG AI add other tools. How much they save is mostly their promoters' claim."
+      },
+      "aliases": {
+        "zh": [
+          "WebP",
+          "HEIC 是什么",
+          "HEIF",
+          "JPEG AI",
+          "AVIF 和 WebP 区别"
+        ],
+        "en": [
+          "WebP vs JPEG",
+          "what is HEIC",
+          "HEIF",
+          "JPEG AI",
+          "AVIF vs JPEG XL"
+        ]
+      },
+      "relatedPages": [
+        "how-everything-becomes-bits"
+      ]
+    }
+  ],
+  "edges": [
+    "fourier>block-cosine-transform:foundation",
+    "low-rank-approximation>block-cosine-transform:connection",
+    "wavelets>block-cosine-transform:connection",
+    "block-cosine-transform>quantisation-table:foundation",
+    "cone-response-trichromacy>jpeg-coarse-colour:foundation",
+    "dsc-chroma>jpeg-coarse-colour:connection",
+    "quantisation-table>zigzag-run-length:foundation",
+    "source-coding-huffman-arithmetic>zigzag-run-length:foundation",
+    "quantisation-table>generation-loss:foundation",
+    "quantisation-table>jpeg-or-png:foundation",
+    "block-cosine-transform>image-coding-frontier:foundation"
+  ]
+}

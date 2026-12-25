@@ -1,0 +1,15 @@
+<figure class="lab" id="lab2">
+  <h3 data-i18n="ch2.model.title"></h3>
+  <p class="how" data-i18n="ch2.model.how"></p>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch2.ctl.group"><label><input type="radio" name="c2g" value="free"><span data-i18n="ch2.opt.free"></span></label><label><input type="radio" name="c2g" value="inactive"><span data-i18n="ch2.opt.inactive"></span></label><label><input type="radio" name="c2g" value="slight" checked><span data-i18n="ch2.opt.slight"></span></label><label><input type="radio" name="c2g" value="marked"><span data-i18n="ch2.opt.marked"></span></label><label><input type="radio" name="c2g" value="extreme"><span data-i18n="ch2.opt.extreme"></span></label></div>
+    <label class="rng"><span data-i18n="ch2.ctl.line"></span><input type="range" id="c2L" min="5" max="6.5" step="0.1" value="5.5"><output id="c2Lo" for="c2L"></output></label>
+  </div>
+  <canvas class="cv " id="c2Cv" role="img" data-i18n-aria="ch2.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch2.read.rest"></span><b id="c2r" class="n"></b></div>
+    <div><span data-i18n="ch2.read.low"></span><b id="c2l" class="r"></b></div>
+    <div><span data-i18n="ch2.read.min"></span><b id="c2m" class="g"></b></div>
+  </div>
+  <p class="say" id="c2Say" aria-live="polite"></p>
+</figure>

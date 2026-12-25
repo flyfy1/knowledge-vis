@@ -252,7 +252,7 @@ window.ESSAY_COPY.zh = {
   "ch9.p3": "什么时候裂的，说法不一。到 1639 年，已经有人用灰泥和铁件修补裂缝；有人推测 1453 年的地震就开了头 <span class=\"tag th\">推想</span>。原因也有争论：多数结构研究认为主要是自重，地震和冷热是次要的；另一些作者把地震看得更重。冷热的作用倒是量得到：<strong>裂缝夏天合拢，冬天张开</strong>，穹顶像在呼吸。",
   "ch9.p4": "除去这种呼吸，长期的趋势是：一位研究者给的是每世纪 5.5 毫米，另一位是约 3 毫米，2016 年一篇论文引的是 7.5 毫米。数字不同，因为取的年份和裂缝不同；大小是一致的，几毫米，不是几厘米。",
   "ch9.p5": "机械的测缝计从 1950 年代就装上了。1987 到 1988 年又装了一套自动的：166 个仪器，量裂缝、温度、倾斜和水位，每天记录至少四次。每天的起伏比每年的趋势大得多，所以要量几十年，才能把趋势从起伏里分出来。",
-  "ch9.limit": "有裂缝不等于快塌了。裂开以后，穹顶变成几瓣互相顶着，仍然可以站住，它这样站了几百年。也有研究者提醒，裂开的穹顶不如完整的稳，大地震时会怎样还不清楚。一条还在变宽的裂缝不能不管，所以才要一直量。墙上的裂缝能说明什么、不能说明什么，见<a href=\"../../../engineering/materials/why-concrete-hardens/#ch11\">讲混凝土的那篇第 11 章</a>。",
+  "ch9.limit": "有裂缝不等于快塌了。裂开以后，穹顶变成几瓣互相顶着，仍然可以站住，它这样站了几百年。也有研究者提醒，裂开的穹顶不如完整的稳，大地震时会怎样还不清楚。一条还在变宽的裂缝不能不管，所以才要一直量。墙上的裂缝能说明什么、不能说明什么，见<a href=\"../../../engineering/materials/why-concrete-hardens/#ch11\">讲混凝土的那篇第 11 章</a>。比萨斜塔也一直有人在量，见<a href=\"../../../engineering/structures/why-the-tower-of-pisa-leans/#ch10\">《比萨斜塔为什么是斜的，却不倒》第 10 章</a>。",
   "ch10.title": "截至 2026 年 12 月，还有什么没解开？",
   "toc.ch10": "还没解开的问题",
   "ch10.law": "大道理已经清楚，没定下来的是具体怎么做的，和今后会怎样。",
@@ -299,8 +299,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../visual/how-perspective-works/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.2": "<a href=\"../../../engineering/materials/why-concrete-hardens/\">混凝土为什么会变硬，为什么又会开裂？</a>：<a href=\"../../../engineering/materials/why-concrete-hardens/#ch9\">该文第 9 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.3": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch4\">该文第 4 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.4": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.5": "<a href=\"../../../physics/mechanics/lever-pulley/\">杠杆与滑轮 · 支点挪一挪，省力见分晓</a>：<a href=\"../../../physics/mechanics/lever-pulley/#step2\">该课第 2 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.4": "<a href=\"../../../engineering/structures/why-the-tower-of-pisa-leans/\">比萨斜塔为什么是斜的，却不倒？</a>：<a href=\"../../../engineering/structures/why-the-tower-of-pisa-leans/#ch10\">该文第 10 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.5": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.6": "<a href=\"../../../physics/mechanics/lever-pulley/\">杠杆与滑轮 · 支点挪一挪，省力见分晓</a>：<a href=\"../../../physics/mechanics/lever-pulley/#step2\">该课第 2 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../engineering/structures/how-buildings-survive-earthquakes/\">高楼怎么抗震？</a>"
 };

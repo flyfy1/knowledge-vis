@@ -140,6 +140,15 @@
    ]
   },
   {
+   "from": "momentum-collision",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "newton-laws",
    "links": [
     {
@@ -177,7 +186,6 @@
   }
  ],
  "related": [
-  "momentum-collision",
   "thermodynamics",
   "kinetic-theory",
   "mechanical-energy",

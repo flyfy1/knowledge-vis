@@ -102,6 +102,15 @@
      "to": "ch1"
     }
    ]
+  },
+  {
+   "from": "why-food-goes-bad",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
   }
  ],
  "related": [

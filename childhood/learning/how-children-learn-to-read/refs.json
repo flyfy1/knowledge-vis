@@ -1,0 +1,161 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-children-learn-to-read",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-children-learn-to-talk",
+   "anchor": null
+  },
+  {
+   "from": "hero.note",
+   "to": "how-children-learn-to-count",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p1",
+   "to": "how-children-learn-to-talk",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "how-chinese-characters-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch2.p2",
+   "to": "how-lost-scripts-are-read",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch2.limit",
+   "to": "why-english-spelling-is-strange",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "discipline-that-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "why-english-spelling-is-strange",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch5.p4",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch6.p1",
+   "to": "how-chinese-characters-work",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "why-english-spelling-is-strange",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "how-chinese-characters-work",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "memory-attention",
+   "anchor": null
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-the-brain-divides-its-work",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-count",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-children-learn-to-talk",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-chinese-characters-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-lost-scripts-are-read",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-english-spelling-is-strange",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-the-brain-divides-its-work",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "discipline-that-works",
+  "how-to-read-a-medical-study",
+  "why-a-few-words-do-most-of-the-work",
+  "memory-attention"
+ ],
+ "bindings": [
+  "ch2.four",
+  "ch2.all",
+  "ch2.last",
+  "ch3.ps",
+  "ch4.fi",
+  "ch4.da",
+  "ch4.sc",
+  "ch4.sc2",
+  "ch4.r",
+  "ch4.rx",
+  "ch5.words",
+  "ch5.text",
+  "ch6.exact",
+  "ch7.low",
+  "ch8.w",
+  "ch8.l",
+  "ch8.a",
+  "ch9.two",
+  "ch9.four",
+  "ch9.eight",
+  "ch9.twelve"
+ ]
+}

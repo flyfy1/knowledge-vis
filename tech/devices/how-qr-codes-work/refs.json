@@ -92,6 +92,15 @@
    ]
   },
   {
+   "from": "how-braille-works",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "inside-a-phone",
    "links": [
     {

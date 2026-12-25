@@ -1401,6 +1401,34 @@
     "ch11": "daa3a656"
    }
   },
+  "childhood/learning/how-children-learn-to-read/": {
+   "zh": {
+    "ch1": "f1e2e7d6",
+    "ch2": "cfb7174b",
+    "ch3": "671e6d9c",
+    "ch4": "a16abfcf",
+    "ch5": "d6126058",
+    "ch6": "a07b988a",
+    "ch7": "355cbe80",
+    "ch8": "0ad46a19",
+    "ch9": "279b4c84",
+    "ch10": "47d50b72",
+    "ch11": "821c2555"
+   },
+   "en": {
+    "ch1": "824c338b",
+    "ch2": "eb7c4795",
+    "ch3": "a0c2f778",
+    "ch4": "ccd32583",
+    "ch5": "83768c5e",
+    "ch6": "2e91d85a",
+    "ch7": "29589600",
+    "ch8": "58058789",
+    "ch9": "8ca0c4fa",
+    "ch10": "f5eab018",
+    "ch11": "68d01211"
+   }
+  },
   "childhood/learning/how-children-learn-to-talk/": {
    "zh": {
     "ch1": "9aec8209",
@@ -5389,6 +5417,34 @@
     "ch8": "ec9d7b90"
    }
   },
+  "engineering/structures/why-the-tower-of-pisa-leans/": {
+   "zh": {
+    "ch1": "1b19d85a",
+    "ch2": "e9d1d3bd",
+    "ch3": "2e1de0bd",
+    "ch4": "1c4ce07b",
+    "ch5": "89e03847",
+    "ch6": "32d69e62",
+    "ch7": "bf78ba12",
+    "ch8": "784b98c1",
+    "ch9": "0b5e6ef5",
+    "ch10": "3aca1082",
+    "ch11": "a7d4ba92"
+   },
+   "en": {
+    "ch1": "bd67514f",
+    "ch2": "95ae9ed4",
+    "ch3": "33053d60",
+    "ch4": "40e03919",
+    "ch5": "03320ff4",
+    "ch6": "6a31dcf2",
+    "ch7": "418e55e6",
+    "ch8": "f5100dee",
+    "ch9": "ed6bb7db",
+    "ch10": "6cfbe279",
+    "ch11": "5688cb10"
+   }
+  },
   "engineering/tunnels/how-tunnels-are-built-underwater/": {
    "zh": {
     "ch1": "d8ace1f6",
@@ -5669,6 +5725,34 @@
     "ch11": "e0fdd40f"
    }
   },
+  "food/drinks/why-soda-fizzes/": {
+   "zh": {
+    "ch1": "dd1c2c5a",
+    "ch2": "bb71e7c7",
+    "ch3": "017d0dfa",
+    "ch4": "c2986829",
+    "ch5": "9bac9758",
+    "ch6": "d3bd39a6",
+    "ch7": "36b2a793",
+    "ch8": "35a73538",
+    "ch9": "cc941848",
+    "ch10": "d4102aed",
+    "ch11": "64dd54da"
+   },
+   "en": {
+    "ch1": "fa498a0f",
+    "ch2": "bdfc56dd",
+    "ch3": "4cf87205",
+    "ch4": "33e89cf3",
+    "ch5": "11dc5683",
+    "ch6": "f5724372",
+    "ch7": "fb57dcd8",
+    "ch8": "19b6ca3c",
+    "ch9": "8b0380a9",
+    "ch10": "88f3d93f",
+    "ch11": "b7df45bb"
+   }
+  },
   "food/flavor/how-soy-sauce-gets-its-flavor/": {
    "zh": {
     "ch1": "885795bc",
@@ -5747,6 +5831,34 @@
     "ch11": "1e71d2e0"
    }
   },
+  "food/keeping/why-food-goes-bad/": {
+   "zh": {
+    "ch1": "0378e841",
+    "ch2": "595a4b8d",
+    "ch3": "e6fc01fd",
+    "ch4": "2bf08214",
+    "ch5": "cb5dc831",
+    "ch6": "847edbd3",
+    "ch7": "0ca9aada",
+    "ch8": "56d9904e",
+    "ch9": "4ff26b97",
+    "ch10": "1cd5651f",
+    "ch11": "067c7026"
+   },
+   "en": {
+    "ch1": "2239c98a",
+    "ch2": "f357841c",
+    "ch3": "b0578769",
+    "ch4": "8b7c49c6",
+    "ch5": "0d7e0c10",
+    "ch6": "729d0eeb",
+    "ch7": "d3138dab",
+    "ch8": "728485d4",
+    "ch9": "fd4bf01a",
+    "ch10": "12b80d06",
+    "ch11": "cc4843dc"
+   }
+  },
   "health/body/how-the-immune-system-decides/": {
    "zh": {
     "ch1": "c78fe247",
@@ -5773,6 +5885,34 @@
     "ch9": "966543ee",
     "ch10": "e97d23f5",
     "ch11": "133e1498"
+   }
+  },
+  "health/body/what-blood-pressure-means/": {
+   "zh": {
+    "ch1": "9dde699e",
+    "ch2": "77f7798c",
+    "ch3": "92093b73",
+    "ch4": "760670f8",
+    "ch5": "39e2e2a2",
+    "ch6": "292066db",
+    "ch7": "e2af083e",
+    "ch8": "0e441d72",
+    "ch9": "6b41b728",
+    "ch10": "769c831d",
+    "ch11": "f77c1cb6"
+   },
+   "en": {
+    "ch1": "bced112d",
+    "ch2": "759e6dce",
+    "ch3": "06952a6a",
+    "ch4": "29598817",
+    "ch5": "5557b4bc",
+    "ch6": "04c67376",
+    "ch7": "b4a07ee4",
+    "ch8": "49f98351",
+    "ch9": "fc41cc17",
+    "ch10": "008aa7e4",
+    "ch11": "612116f7"
    }
   },
   "health/body/what-exercise-changes/": {
@@ -5829,6 +5969,34 @@
     "ch9": "d3a97aad",
     "ch10": "29c141f3",
     "ch11": "acd08540"
+   }
+  },
+  "health/body/why-teeth-decay/": {
+   "zh": {
+    "ch1": "60cff8be",
+    "ch2": "01f93983",
+    "ch3": "060d8ec8",
+    "ch4": "b293d21d",
+    "ch5": "58614a07",
+    "ch6": "d7b26886",
+    "ch7": "f2e775db",
+    "ch8": "4feff81c",
+    "ch9": "eefa2f29",
+    "ch10": "58810654",
+    "ch11": "950c57b6"
+   },
+   "en": {
+    "ch1": "760f793a",
+    "ch2": "1fdc35c4",
+    "ch3": "2b4ca5c1",
+    "ch4": "ad489aa4",
+    "ch5": "fc106fc9",
+    "ch6": "26f453aa",
+    "ch7": "3fa32f1e",
+    "ch8": "3b88ee28",
+    "ch9": "3f60a568",
+    "ch10": "5e7da87d",
+    "ch11": "daa04082"
    }
   },
   "health/body/why-we-age/": {
@@ -7077,6 +7245,34 @@
     "ch6": "d07110a5",
     "ch7": "cfd8948e",
     "ch8": "b997ff02"
+   }
+  },
+  "language/writing/how-braille-works/": {
+   "zh": {
+    "ch1": "ed25fee1",
+    "ch2": "17cdaa9f",
+    "ch3": "5f96183a",
+    "ch4": "95873c7b",
+    "ch5": "f06a466e",
+    "ch6": "5cf0e4f8",
+    "ch7": "1e2a4941",
+    "ch8": "2f5f9107",
+    "ch9": "3c2da81a",
+    "ch10": "deb58e4c",
+    "ch11": "5e1f8b56"
+   },
+   "en": {
+    "ch1": "568f54af",
+    "ch2": "08571e1b",
+    "ch3": "d611e95b",
+    "ch4": "823d55af",
+    "ch5": "6ed44e6d",
+    "ch6": "bb1d825b",
+    "ch7": "4ff74eb8",
+    "ch8": "bd22a6e8",
+    "ch9": "97c75d66",
+    "ch10": "5584e7c7",
+    "ch11": "c6f78498"
    }
   },
   "language/writing/how-chinese-characters-work/": {
@@ -10245,6 +10441,34 @@
     "ch11": "6e2e2705"
    }
   },
+  "signal/transforms/how-jpeg-shrinks-a-photo/": {
+   "zh": {
+    "ch1": "94aa5157",
+    "ch2": "660400eb",
+    "ch3": "2f3e0c49",
+    "ch4": "2cc195bf",
+    "ch5": "10386f75",
+    "ch6": "d11e42fc",
+    "ch7": "4f5e0978",
+    "ch8": "e1285626",
+    "ch9": "a4427d2e",
+    "ch10": "39fccadf",
+    "ch11": "6467a134"
+   },
+   "en": {
+    "ch1": "e51c4c61",
+    "ch2": "7b121dda",
+    "ch3": "e659894b",
+    "ch4": "89127564",
+    "ch5": "7715cf37",
+    "ch6": "075bde85",
+    "ch7": "fbd7bb61",
+    "ch8": "baf5182d",
+    "ch9": "f087d53b",
+    "ch10": "12b9ba09",
+    "ch11": "7f90ee96"
+   }
+  },
   "signal/transforms/wavelets/": {
    "zh": {
     "step0": "5efa8cf3",
@@ -10335,6 +10559,34 @@
     "ch8": "534f7e60",
     "ch9": "63eaf383",
     "ch10": "0a46db8e"
+   }
+  },
+  "society/cooperation/why-some-countries-drive-on-the-left/": {
+   "zh": {
+    "ch1": "49985018",
+    "ch2": "cdba982a",
+    "ch3": "d00f0a5a",
+    "ch4": "b6fde3ea",
+    "ch5": "eae78e61",
+    "ch6": "175f1fa0",
+    "ch7": "23da02a3",
+    "ch8": "c622a6e5",
+    "ch9": "63dd0cdf",
+    "ch10": "8f207554",
+    "ch11": "b74a4fab"
+   },
+   "en": {
+    "ch1": "8f762a91",
+    "ch2": "a607070d",
+    "ch3": "37ffed0d",
+    "ch4": "442e499a",
+    "ch5": "64a264e2",
+    "ch6": "94e4bcc1",
+    "ch7": "a475d8b3",
+    "ch8": "936f7613",
+    "ch9": "0e6e1be0",
+    "ch10": "c642772a",
+    "ch11": "83757c74"
    }
   },
   "society/cooperation/why-strangers-cooperate/": {
@@ -10497,6 +10749,34 @@
     "ch9": "d989045b",
     "ch10": "78282215",
     "ch11": "8bd2df45"
+   }
+  },
+  "society/population/why-so-many-people-share-a-surname/": {
+   "zh": {
+    "ch1": "092e1fc8",
+    "ch2": "a336f399",
+    "ch3": "17aa1e39",
+    "ch4": "af792d90",
+    "ch5": "7b985d35",
+    "ch6": "38053098",
+    "ch7": "c5f2deb9",
+    "ch8": "07284497",
+    "ch9": "509ef9c3",
+    "ch10": "e259b007",
+    "ch11": "5f083054"
+   },
+   "en": {
+    "ch1": "31c364ce",
+    "ch2": "604f7ab2",
+    "ch3": "9f4f520f",
+    "ch4": "439144b8",
+    "ch5": "b3dcc333",
+    "ch6": "cd866f22",
+    "ch7": "2c5ca36c",
+    "ch8": "9a7bd705",
+    "ch9": "a0d51ea4",
+    "ch10": "d8f48025",
+    "ch11": "508c3ec0"
    }
   },
   "society/religion/how-religions-spread/": {

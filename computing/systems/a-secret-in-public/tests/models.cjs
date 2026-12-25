@@ -403,7 +403,8 @@ const attr = (sel, a) => { const m = html(sel).match(new RegExp(a + '="([^"]*)"'
   // the page-provenance label (added at registration) is bilingual by contract; strip it before the CJK check
   const stripped = HTML.replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/<title>[^<]*<\/title>/, '').replace(/<meta name="description" content="[^"]*">/, '').replace(/>中</g, '><');
   check('no other Chinese in index.html', han.test(stripped), false);
-  ok('no lesson-shell.js', !HTML.includes('lesson-shell')); ok('copy.en.js loaded optionally', /copy\.en\.js(?:\?v=\d{8}[a-z]?)?"[^>]*onerror/.test(HTML));
+  ok('no lesson-shell.js', !HTML.includes('lesson-shell')); ok('copy.en.js loaded optionally', new RegExp('copy\\.en\\.js\\?v=' + require(path.join(DIR, '../../../scripts/lib/template.cjs')).cacheKeyFor(fs.readFileSync(path.join(DIR, 'copy.en.js'))) + '"[^>]*onerror').test(HTML));
+  for (const f of ['models.js', 'copy.zh.js', 'app.js']) ok(f + ' carries its content cache key', HTML.includes(`src="${f}?v=${require(path.join(DIR, '../../../scripts/lib/template.cjs')).cacheKeyFor(fs.readFileSync(path.join(DIR, f)))}"`));
   check('one page-provenance label (added at registration)', (HTML.match(/<details class="page-provenance"/g) || []).length, 1);
   ok('safety warning shown', Z['hero.warn'].includes('绝不能用来保护任何东西') && Z['ch11.warn'].includes('不要用它保护任何东西'));
   // no "left/right figure" phrasing

@@ -312,9 +312,9 @@ const P = M.prose();
     const others = (src.match(/[一-鿿、，。：；（）「」《》]+/g) || []).filter(x => !(file === 'index.html' && x === '中'));
     if (others.length) { fails++; console.error(`FAIL Chinese text in ${file}: ${others.slice(0, 3).join(' ')}`); }
   }
-  // a template page (specs/site-template.md) takes its ?v= key from page.json (§9 step 4); the hand-written page keeps the pinned one
-  const VER = fs.existsSync(path.join(DIR, 'page.json')) ? JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8')).version : null;
-  check('four scripts with one dated key (?v=20261115, a letter allowed; page.json version on a template page)', (html.match(new RegExp('src="(models|copy\\.zh|copy\\.en|app)\\.js\\?v=' + (VER || '20261115[a-z]?') + '"', 'g')) || []).length, 4);
+  // the build writes each own script's content key (specs/site-template.md 「缓存键」)
+  const { cacheKeyFor } = require(path.join(DIR, '../../../scripts/lib/template.cjs'));
+  check('four scripts, each with its content cache key', ['models.js', 'copy.zh.js', 'copy.en.js', 'app.js'].filter(f => html.includes(`src="${f}?v=${cacheKeyFor(fs.readFileSync(path.join(DIR, f)))}"`)).length, 4);
   check('site-nav included', /site-nav\.css/.test(html) && /site-nav\.js/.test(html), true);
   check('at most one provenance label', (html.match(/<details class="page-provenance"/g) || []).length <= 1, true);
   const R = JSON.parse(fs.readFileSync(path.join(DIR, 'REGISTRY.json'), 'utf8'));

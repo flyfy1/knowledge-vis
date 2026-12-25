@@ -1,0 +1,130 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-some-countries-drive-on-the-left",
+ "refs": [
+  {
+   "from": "ch5.p3",
+   "to": "prisoners-dilemma",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "game-theory",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p4",
+   "to": "why-banks-run",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "why-inventions-spread-slowly",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch11.q2",
+   "to": "why-strangers-cooperate",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "what-sets-an-exchange-rate",
+   "anchor": "ch11"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "why-a-few-firms-win",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-banks-run",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "game-theory",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "prisoners-dilemma",
+   "links": [
+    {
+     "from": "step0",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-strangers-cooperate",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-small-choices-become-big-patterns",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "why-we-go-along",
+  "why-inventions-spread-slowly"
+ ],
+ "bindings": [
+  "ch1.n",
+  "ch1.c",
+  "ch1.p",
+  "ch1.i",
+  "ch1.o",
+  "ch6.m68",
+  "ch6.l68",
+  "ch6.l69",
+  "ch8.f",
+  "ch8.t",
+  "ch9.a",
+  "ch9.b"
+ ]
+}

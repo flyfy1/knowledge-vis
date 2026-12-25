@@ -128,11 +128,11 @@
    "from": "climate-feedback",
    "links": [
     {
-     "from": null,
+     "from": "step2",
      "to": "ch8"
     },
     {
-     "from": null,
+     "from": "step2",
      "to": "ch9"
     }
    ]

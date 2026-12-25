@@ -28,6 +28,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-children-learn-to-read",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch4.limit",
    "to": "how-lost-scripts-are-read",
    "anchor": "ch4"
@@ -58,12 +63,34 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch9.limit",
+   "to": "how-braille-works",
+   "anchor": "ch8"
+  },
+  {
    "from": "footer",
    "to": "why-a-few-words-do-most-of-the-work",
    "anchor": null
   }
  ],
  "backlinks": [
+  {
+   "from": "how-children-learn-to-read",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    },
+    {
+     "from": "ch6",
+     "to": "ch3"
+    },
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
   {
    "from": "how-languages-change",
    "links": [
@@ -79,6 +106,19 @@
     {
      "from": "ch6",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-braille-works",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    },
+    {
+     "from": "ch8",
+     "to": "ch9"
     }
    ]
   },

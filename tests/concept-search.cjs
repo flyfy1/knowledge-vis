@@ -2377,6 +2377,108 @@ chapters.push(
   ['数学为什么有用', 'why does math work', MATHREAL + '#ch9'],
   ['机器证明算不算证明', 'computer-checked proof', MATHREAL + '#ch11'],
 );
+// why-so-many-people-share-a-surname (2026-12-24, society/population).
+const SURNAMES = 'society/population/why-so-many-people-share-a-surname/';
+chapters.push(
+  ['中国最多的姓', 'most common last name', SURNAMES + '#ch1'],
+  ['姓和氏的区别', 'when did surnames start', SURNAMES + '#ch2'],
+  ['姓氏会消失吗', 'last name dying out', SURNAMES + '#ch3'],
+  ['同姓是不是亲戚', 'same last name are we related', SURNAMES + '#ch7'],
+  ['孩子随母姓', 'double-barrelled surname', SURNAMES + '#ch8'],
+  ['佐藤 2531', 'everyone in Japan Sato 2531', SURNAMES + '#ch10'],
+);
+// how-children-learn-to-read (2026-12-24, childhood/learning).
+const READING = 'childhood/learning/how-children-learn-to-read/';
+chapters.push(
+  ['音素意识', 'phonemic awareness', READING + '#ch1'],
+  ['自然拼读是什么意思', 'what is phonics', READING + '#ch3'],
+  ['英语阅读为什么难学', 'learning to read in different languages', READING + '#ch4'],
+  ['自我教学假说', 'self-teaching hypothesis', READING + '#ch5'],
+  ['孩子怎么学认字', 'how children learn Chinese characters', READING + '#ch6'],
+  ['会读不等于读懂', 'simple view of reading', READING + '#ch8'],
+  ['阅读研究前沿', 'reading wars', READING + '#ch10'],
+);
+// why-some-countries-drive-on-the-left (2026-12-24, society/cooperation).
+const DRIVELEFT = 'society/cooperation/why-some-countries-drive-on-the-left/';
+chapters.push(
+  ['哪些国家靠左行驶', 'which countries drive on the left', DRIVELEFT + '#ch1'],
+  ['规矩怎样形成', 'how conventions form', DRIVELEFT + '#ch4'],
+  ['协调博弈和囚徒困境的区别', 'pure coordination game', DRIVELEFT + '#ch5'],
+  ['瑞典改靠右', 'Dagen H', DRIVELEFT + '#ch6'],
+  ['方向盘在左还是在右', 'why is the steering wheel on the left', DRIVELEFT + '#ch9'],
+  ['卢旺达换边', 'Rwanda driving side', DRIVELEFT + '#ch10'],
+);
+// how-jpeg-shrinks-a-photo (2026-12-24, signal/transforms).
+const JPEGPHOTO = 'signal/transforms/how-jpeg-shrinks-a-photo/';
+chapters.push(
+  ['离散余弦变换', 'discrete cosine transform', JPEGPHOTO + '#ch3'],
+  ['JPEG 质量', 'what does JPEG quality mean', JPEGPHOTO + '#ch4'],
+  ['图片颜色减半', 'JPEG chroma', JPEGPHOTO + '#ch5'],
+  ['之字形扫描', 'run-length encoding', JPEGPHOTO + '#ch6'],
+  ['图片越传越糊', 'generation loss', JPEGPHOTO + '#ch8'],
+  ['jpg和png的区别', 'jpeg vs png', JPEGPHOTO + '#ch9'],
+  ['HEIC 是什么', 'WebP vs JPEG', JPEGPHOTO + '#ch10'],
+);
+// why-the-tower-of-pisa-leans (2026-12-24, engineering/structures).
+const PISATOWER = 'engineering/structures/why-the-tower-of-pisa-leans/';
+chapters.push(
+  ['不均匀沉降', 'differential settlement', PISATOWER + '#ch2'],
+  ['黏土固结', 'soil consolidation', PISATOWER + '#ch3'],
+  ['倾斜失稳', 'leaning instability', PISATOWER + '#ch6'],
+  ['掏土纠偏', 'underexcavation', PISATOWER + '#ch8'],
+  ['斜塔监测', 'is the tower of pisa still moving', PISATOWER + '#ch10'],
+);
+// why-soda-fizzes (2026-12-24, food/drinks).
+const SODA = 'food/drinks/why-soda-fizzes/';
+chapters.push(
+  ['亨利定律', 'Henry\'s law', SODA + '#ch2'],
+  ['气泡成核', 'bubble nucleation', SODA + '#ch4'],
+  ['曼妥思可乐', 'why do Mentos make Coke explode', SODA + '#ch8'],
+  ['健怡可乐为什么喷得更高', 'why does Diet Coke work better with Mentos', SODA + '#ch10'],
+  ['可乐没气了', 'how to keep soda from going flat', SODA + '#ch11'],
+);
+// how-braille-works (2026-12-24, language/writing).
+const BRAILLE = 'language/writing/how-braille-works/';
+chapters.push(
+  ['盲文有多少种符号', 'how many braille characters are there', BRAILLE + '#ch2'],
+  ['盲文字母表', 'braille alphabet', BRAILLE + '#ch3'],
+  ['盲文尺寸', 'braille dot spacing', BRAILLE + '#ch5'],
+  ['二级盲文', 'grade 2 braille', BRAILLE + '#ch7'],
+  ['汉语盲文', 'how does Chinese braille work', BRAILLE + '#ch8'],
+  ['盲文点显器', 'refreshable braille display', BRAILLE + '#ch10'],
+);
+// why-food-goes-bad (2026-12-24, food/keeping).
+const SPOILAGE = 'food/keeping/why-food-goes-bad/';
+chapters.push(
+  ['腐败菌和致病菌', 'spoilage bacteria vs pathogens', SPOILAGE + '#ch1'],
+  ['冰箱杀菌吗', 'does a fridge kill bacteria', SPOILAGE + '#ch3'],
+  ['腌制为什么能保存食物', 'how does salting preserve food', SPOILAGE + '#ch5'],
+  ['冷冻能杀死细菌吗', 'does freezing kill bacteria', SPOILAGE + '#ch6'],
+  ['保质期是什么意思', 'best before vs use by', SPOILAGE + '#ch8'],
+  ['预测微生物学', 'time temperature indicator label', SPOILAGE + '#ch10'],
+);
+// what-blood-pressure-means (2026-12-24, health/body).
+const BLOODNUMBERS = 'health/body/what-blood-pressure-means/';
+chapters.push(
+  ['收缩压', 'systolic vs diastolic', BLOODNUMBERS + '#ch1'],
+  ['脉压', 'pulse pressure', BLOODNUMBERS + '#ch2'],
+  ['高血压是怎么引起的', 'what causes high blood pressure', BLOODNUMBERS + '#ch3'],
+  ['动脉斑块', 'how do arteries get clogged', BLOODNUMBERS + '#ch5'],
+  ['白大衣高血压', 'white coat hypertension', BLOODNUMBERS + '#ch6'],
+  ['高血压标准', 'what is high blood pressure', BLOODNUMBERS + '#ch7'],
+  ['去肾神经术', 'renal denervation', BLOODNUMBERS + '#ch10'],
+);
+// why-teeth-decay (2026-12-24, health/body).
+const TEETHDECAY = 'health/body/why-teeth-decay/';
+chapters.push(
+  ['羟基磷灰石', 'critical pH', TEETHDECAY + '#ch1'],
+  ['牙菌斑 pH', 'Stephan curve', TEETHDECAY + '#ch2'],
+  ['维佩霍尔姆实验', 'Vipeholm experiment', TEETHDECAY + '#ch3'],
+  ['再矿化', 'remineralisation', TEETHDECAY + '#ch4'],
+  ['氟磷灰石', 'fluorapatite', TEETHDECAY + '#ch5'],
+  ['牙酸蚀', 'dental erosion', TEETHDECAY + '#ch8'],
+  ['牙釉质再生', 'enamel regeneration', TEETHDECAY + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -2873,6 +2975,56 @@ for (const q of ['佛罗伦萨大教堂穹顶是怎么建的', 'how was Brunelle
 for (const q of ['数学是发明的还是发现的', 'is math invented or discovered', '数学是发现还是发明', 'was math invented or discovered']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === MATHREAL, `"${q}" opens the page ${MATHREAL} itself (got ${hit && hit.href})`);
+}
+// why-so-many-people-share-a-surname: the question of the whole page opens the page itself.
+for (const q of ['为什么那么多人同姓', 'why do so many people share a surname', '日本人都姓佐藤', 'why do so many people have the same last name']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SURNAMES, `"${q}" opens the page ${SURNAMES} itself (got ${hit && hit.href})`);
+}
+// how-children-learn-to-read: the question of the whole page opens the page itself.
+for (const q of ['孩子怎么学会阅读', 'how do children learn to read', '孩子怎么学会认字', 'how do kids learn to read', '先认字还是先学拼音', 'pinyin or characters first', '孩子认字和拼音先学哪个']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === READING, `"${q}" opens the page ${READING} itself (got ${hit && hit.href})`);
+}
+// why-some-countries-drive-on-the-left: the question of the whole page opens the page itself.
+for (const q of ['为什么有的国家靠左行驶', 'why do some countries drive on the left', '为什么英国靠左行驶', 'why does the UK drive on the left', '为什么日本靠左行驶', 'why does Japan drive on the left', 'countries that changed driving side']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === DRIVELEFT, `"${q}" opens the page ${DRIVELEFT} itself (got ${hit && hit.href})`);
+}
+// how-jpeg-shrinks-a-photo: the question of the whole page opens the page itself.
+for (const q of ['JPEG 是怎么压缩照片的', 'how does JPEG compression work', '8×8 分块', 'why JPEG uses 8x8 blocks']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === JPEGPHOTO, `"${q}" opens the page ${JPEGPHOTO} itself (got ${hit && hit.href})`);
+}
+// why-the-tower-of-pisa-leans: the question of the whole page opens the page itself.
+for (const q of ['比萨斜塔为什么是斜的', 'why does the tower of Pisa lean', '比萨斜塔为什么不倒', 'why hasn’t the leaning tower of Pisa fallen']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PISATOWER, `"${q}" opens the page ${PISATOWER} itself (got ${hit && hit.href})`);
+}
+// why-soda-fizzes: the question of the whole page opens the page itself.
+for (const q of ['可乐为什么会冒泡', 'why does soda fizz', '汽水为什么冒泡', 'why is soda fizzy', '敲可乐罐有用吗', 'does tapping a can work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SODA, `"${q}" opens the page ${SODA} itself (got ${hit && hit.href})`);
+}
+// how-braille-works: the question of the whole page opens the page itself.
+for (const q of ['盲文怎么读', 'how does braille work', '盲文是怎么回事', 'is braille the same in every language', '盲文是全世界通用的吗', 'why does braille have six dots', '盲文为什么是六个点']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === BRAILLE, `"${q}" opens the page ${BRAILLE} itself (got ${hit && hit.href})`);
+}
+// why-food-goes-bad: the question of the whole page opens the page itself.
+for (const q of ['食物为什么会变质', 'why does food spoil']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SPOILAGE, `"${q}" opens the page ${SPOILAGE} itself (got ${hit && hit.href})`);
+}
+// what-blood-pressure-means: the question of the whole page opens the page itself.
+for (const q of ['高压和低压是什么意思', 'what do blood pressure numbers mean', '高压低压是什么意思']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === BLOODNUMBERS, `"${q}" opens the page ${BLOODNUMBERS} itself (got ${hit && hit.href})`);
+}
+// why-teeth-decay: the question of the whole page opens the page itself.
+for (const q of ['蛀牙是怎么形成的', 'what causes cavities']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TEETHDECAY, `"${q}" opens the page ${TEETHDECAY} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

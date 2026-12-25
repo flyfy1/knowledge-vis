@@ -38,6 +38,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-jpeg-shrinks-a-photo",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch2.p1",
    "to": "eigenvectors",
    "anchor": "step1"
@@ -249,6 +254,15 @@
    "links": [
     {
      "from": "step10",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-jpeg-shrinks-a-photo",
+   "links": [
+    {
+     "from": "ch5",
      "to": "ch1"
     }
    ]

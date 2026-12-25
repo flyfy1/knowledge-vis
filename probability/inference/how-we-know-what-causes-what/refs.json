@@ -443,6 +443,15 @@
    ]
   },
   {
+   "from": "why-teeth-decay",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-we-age",
    "links": [
     {

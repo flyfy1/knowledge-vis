@@ -138,6 +138,15 @@
    ]
   },
   {
+   "from": "mechanism-design",
+   "links": [
+    {
+     "from": null,
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "expected-value",
    "links": [
     {
@@ -148,7 +157,6 @@
   }
  ],
  "related": [
-  "mechanism-design",
   "numbers-lie",
   "how-we-know-what-causes-what"
  ],

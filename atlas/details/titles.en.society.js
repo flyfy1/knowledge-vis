@@ -7,6 +7,7 @@ Agglomeration economies: how much crowding together pays
 Auctions: bidding and telling the truth
 The Bass diffusion model: arriving alone or brought along
 BATNA and reservation price: your fallback and your limit
+The braille cell: six dots, 64 patterns
 Branching processes: fizzling on average, exploding now and then
 Burden of proof and the presumption of innocence
 What Was Exchanged in the Columbian Exchange
@@ -28,6 +29,7 @@ The rater effect: part of the rating is the rater
 The imperial examination system (keju)
 Interest rates & bond prices · rates up, prices down
 How many hours it takes to learn a language
+Countries that drive on the left
 Three stages of machine translation
 The Malthusian Trap: Progress Turned into More People
 Money as an IOU everyone accepts
@@ -44,6 +46,7 @@ Schelling's segregation model: mild preferences, strong patterns
 Base 60 (sexagesimal)
 Counting signs: letters, syllables or words
 Silent letters
+The most common surnames and the share they cover
 Ping and ze: level and oblique tones
 Total fertility rate and the replacement level of 2.1
 The veil of ignorance · average rule vs maximin
@@ -54,6 +57,7 @@ Zipf's law: the second is half the first
 Who it pays for: hybrid corn and the tractor
 The level-payment (annuity) formula
 Anonymous marking
+The pattern in the braille alphabet: ten shapes plus dots
 The bread bill of 1789: wages, the price of a loaf and what was left
 The comparative method: reconstructing an ancestor
 The demographic-fiscal model (Turchin)
@@ -67,6 +71,7 @@ Comparing Gini coefficients by country
 The Great Vowel Shift
 The halo effect: one impression colours every rating
 Heaps' law: the more you read, the slower new words come
+Where surnames come from
 High Wages, Cheap Energy and Induced Innovation (Allen)
 The iambic pentameter line
 Loans create deposits
@@ -81,6 +86,7 @@ Receptive bilingualism: understands but does not speak
 Forgiving mistakes: generous tit for tat
 Compound Growth of a Religion
 The rule of three: when nobody buys
+Convention: a rule that holds with nobody in charge
 The six categories and the three: how characters are classified
 Sledges on wet sand
 The spoiler effect and independence of irrelevant alternatives
@@ -101,6 +107,7 @@ Debasement: More Coins from the Same Silver
 How Many Indigenous People Died After 1492
 Luck in hits: the parallel-worlds music experiment
 Duverger's tendency
+A coordination game with two equally good endings
 The Estates-General: voting by order or by head
 Etymological respelling
 Fake doors and minimum viable products
@@ -126,6 +133,8 @@ Seasonal hours
 Critical period for second language acquisition: cliff or slope?
 Small-world networks and six degrees
 How new forms spread: preference and drift
+Why surnames die out
+Size and spacing of braille dots
 The shrinking tax base: heavier loads, more flight
 Belief Along Trade Routes
 The banking panics of the 1930s and the shrinking of money
@@ -137,10 +146,12 @@ Floor prices for ads
 Do animal call combinations count as syntax?
 The Atlantic Slave Trade
 BLEU score: likeness, not correctness
+Contracted braille (grade 2)
 How Buddhism Took Root in China
 Character frequency and coverage: a few thousand characters cover a book
 Chinese shichen and ke
 Common law vs civil law
+Changing together at one moment: Sweden, 1967
 The long tail of overruns: the middle project is on budget, the average is not
 The grid method: how Linear B was read
 Deep and shallow spelling systems
@@ -158,6 +169,7 @@ Gresham's Law
 Induced demand and Braess's paradox
 Language shift across three generations
 The gold standard between the wars
+Isonymy: the chance that two strangers share a surname
 Redundancy and entropy rate of language
 The median voter theorem
 The Health Cost of Early Farming
@@ -177,6 +189,7 @@ Vocabulary coverage: how many words you need to understand
 Brooks's law: adding people to a late project
 Contamination and the limit of radiocarbon
 China's silver standard in the 1930s
+Chinese braille: consonant, ending, tone
 Pinyin input and Unicode: guessing characters, numbering them once
 Paper Money in Song, Yuan and Ming China
 The Condorcet paradox (majority cycles)
@@ -212,6 +225,8 @@ Plea bargains and settlements: how most cases end
 The trade-off in spelling reform
 States and Conversion
 Steam Engine Efficiency: From Newcomen to Cornwall
+Why the steering wheel is on the left or the right
+Whose surname the child gets: what four rules lead to
 What the original leaves out: he or she
 Unicity distance: how much text is enough
 Monkeys typing obey Zipf too: what counts as an explanation
@@ -220,12 +235,14 @@ The illusion in 'adoption is getting faster'
 Frontier: can AI translate animals? (December 2026)
 Hidden limits: why good deals break down
 The bomb pulse
+Frontier: multi-line displays and eBraille (December 2026)
 Can you predict what will go viral?
 Metre by accident
 Frontier: deciphering oracle bones, encoding rare characters, the future of handwriting
 The tragedy of the commons and how commons are governed
 Input and output: why you understand but can't speak
 Open questions about testing demand (2026)
+Will any other country change sides? (December 2026)
 Frontier: autocorrect and language models (December 2026)
 Epidemics and Scapegoats
 How Farming Spread
@@ -255,6 +272,7 @@ The Smoot-Hawley tariff
 The frontier of research on state collapse (2026)
 Strategic voting and the Gibbard–Satterthwaite theorem
 Auto-renewal and hard-to-cancel subscriptions
+Open questions about surnames (December 2026)
 Undeciphered scripts: Linear A, Indus, rongorongo
 Open: many users, few visible results
 Open Questions on the Origins of Agriculture

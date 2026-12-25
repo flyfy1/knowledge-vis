@@ -371,10 +371,10 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>：<a href=\"../why-a-few-firms-win/#ch1\">该文第 1 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../why-a-few-firms-win/#ch9\">该文第 9 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.4": "<a href=\"../will-anyone-want-it/\">最小可行产品：做出来之前，怎么知道有没有人要</a>：<a href=\"../will-anyone-want-it/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.5": "<a href=\"../../../investment/basics/how-a-trade-gets-done/\">股票是怎么成交的：订单簿和买卖价差</a>：<a href=\"../../../investment/basics/how-a-trade-gets-done/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.6": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>：<a href=\"../../../probability/stochastic/poisson-process/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.7": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../../psychology/decision/why-we-choose-badly/#ch1\">该文第 1 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../../psychology/decision/why-we-choose-badly/#ch3\">该文第 3 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.6": "<a href=\"../../../math/applied/supply-demand/\">供需与市场均衡 · 价格线如何相交</a>：<a href=\"../../../math/applied/supply-demand/#step2\">该课第 2 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.7": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>：<a href=\"../../../probability/stochastic/poisson-process/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.8": "<a href=\"../../../psychology/decision/why-we-choose-badly/\">明知道不划算，为什么还是这么选</a>：<a href=\"../../../psychology/decision/why-we-choose-badly/#ch1\">该文第 1 章</a> → <a href=\"#ch4\">本页第 4 章</a>；<a href=\"../../../psychology/decision/why-we-choose-badly/#ch3\">该文第 3 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/supply-demand/\">供需与市场均衡 · 价格线如何相交</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>",
-  "site.rel.3": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"
+  "site.rel.1": "<a href=\"../../../variants/claude-code/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>",
+  "site.rel.2": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>"
 };

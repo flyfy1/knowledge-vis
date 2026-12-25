@@ -30,5 +30,13 @@
   "arts/craft/how-porcelain-is-made/": ["瓷器是怎么做的", "陶和瓷的区别"],
   "childhood/learning/how-children-learn-to-count/": ["怎么教孩子数数", "how to teach a child to count"],
   "arts/architecture/how-brunelleschis-dome-was-built/": ["佛罗伦萨大教堂穹顶是怎么建的", "圣母百花大教堂穹顶怎么建成的", "how was the florence dome built"],
-  "philosophy/reasoning/is-math-invented-or-discovered/": ["数学是发现还是发明"]
+  "philosophy/reasoning/is-math-invented-or-discovered/": ["数学是发现还是发明"],
+  "society/population/why-so-many-people-share-a-surname/": ["为什么那么多人同姓", "日本人都姓佐藤", "why do so many people have the same last name"],
+  "childhood/learning/how-children-learn-to-read/": ["孩子怎么学会阅读", "how do kids learn to read", "先认字还是先学拼音", "pinyin or characters first", "孩子认字和拼音先学哪个"],
+  "society/cooperation/why-some-countries-drive-on-the-left/": ["为什么英国靠左行驶", "why does the UK drive on the left", "why does Japan drive on the left", "countries that changed driving side"],
+  "signal/transforms/how-jpeg-shrinks-a-photo/": ["JPEG 是怎么压缩照片的", "8×8 分块", "why JPEG uses 8x8 blocks"],
+  "food/drinks/why-soda-fizzes/": ["why is soda fizzy", "敲可乐罐有用吗", "does tapping a can work"],
+  "language/writing/how-braille-works/": ["why does braille have six dots", "盲文为什么是六个点"],
+  "health/body/what-blood-pressure-means/": ["高压低压是什么意思"],
+  "health/body/why-teeth-decay/": ["tooth decay"]
 }

@@ -1,0 +1,143 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-so-many-people-share-a-surname",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "why-cities-grow",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "why-some-things-go-viral",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch3.p7",
+   "to": "how-evolution-works",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.p7",
+   "to": "natural-selection",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "why-fewer-babies",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch4.p7",
+   "to": "how-small-choices-become-big-patterns",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p5",
+   "to": "why-probability-fools-us",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "why-some-things-go-viral",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch11.p2",
+   "to": "why-a-few-words-do-most-of-the-work",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p2",
+   "to": "why-fewer-babies",
+   "anchor": null
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "natural-selection",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-a-few-words-do-most-of-the-work",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-probability-fools-us",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-some-things-go-viral",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-fewer-babies",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch3"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "why-cities-grow",
+  "how-chinese-characters-work"
+ ],
+ "bindings": [
+  "ch1.us1",
+  "ch1.us10",
+  "ch1.us1000",
+  "ch1.usq",
+  "ch1.tw1",
+  "ch1.tw10",
+  "ch1.twq",
+  "ch3.q1",
+  "ch3.q10",
+  "ch3.q30",
+  "ch3.live",
+  "ch4.k10",
+  "ch4.k30",
+  "ch4.drift",
+  "ch7.tw",
+  "ch7.us",
+  "ch7.cn",
+  "ch7.kr",
+  "ch9.z1",
+  "ch9.z2"
+ ]
+}

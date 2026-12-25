@@ -509,7 +509,7 @@ What follows covers only mechanisms and current standards, and is not dietary ad
 {.plain .qs}
 1. **Who is doing the cutting?** Living microbes, enzymes the food carries itself, or just chemical conditions as with century egg? Only cutting down to single amino acids produces umami (Chapters 1–2). {#ch9.q1}
 2. **What did the cutting release?** Glutamate gives umami, and paired with nucleotides from meat or mushrooms the umami multiplies (Chapter 3). Fat cut into fatty acids that combine with alcohol to form esters, giving fruity aromas (Chapter 5). {#ch9.q2}
-3. **What holds back the spoilage bacteria, and at what cost?** Most often it is salt: it lowers water activity, and it also slows the enzymes (Chapter 4). The “sodium” on the nutrition label shows how much was used. {#ch9.q3}
+3. **What holds back the spoilage bacteria, and at what cost?** Most often it is salt: it lowers water activity, and it also slows the enzymes (Chapter 4). The “sodium” on the nutrition label shows how much was used. For how salt, sugar, acid and drying work together, see [[why-food-goes-bad#ch5|Why Does Food Spoil?, chapter 5]]. {#ch9.q3}
 
 Sufu tastes good because in two days the mould produces *two enzymes that work together*. In the brine, these enzymes spend months cutting protein that has no taste into *glutamate* that does, and turning fat into aromatic esters. Salt decides *who can live and how fast the enzymes can cut*. Century egg borrows only the step of “unpicking the protein structure”, with alkali in place of the enzymes, and what it gains is mainly *texture* and smell; in the measurements available, its umami does not go up. {#ch9.sum .sum tag=div}
 

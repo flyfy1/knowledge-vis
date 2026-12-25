@@ -320,8 +320,8 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../how-children-learn-to-talk/#ch4\">该文第 4 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.4": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.5": "<a href=\"../../../probability/statistics/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>：<a href=\"../../../probability/statistics/regression-correlation/#step0\">该课第 0 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.6": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step3\">该课第 3 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.6": "<a href=\"../../../psychology/cognition/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>：<a href=\"../../../psychology/cognition/memory-attention/#step0\">该课第 0 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.7": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step3\">该课第 3 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>",
-  "site.rel.2": "<a href=\"../../../physics/optics/eye-vision/\">近视为什么戴凹透镜？近视、远视、老花的原理与度数</a>"
+  "site.rel.1": "<a href=\"../../../physics/optics/eye-vision/\">近视为什么戴凹透镜？近视、远视、老花的原理与度数</a>"
 };

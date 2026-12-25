@@ -144,7 +144,7 @@ nav4: 4 Wrap-up
 
 STEP 4 · WRAP-UP {#s4k .step-kicker i18n=text}
 
-The **ratio** sets current pH; **pKa** describes the acid identity; **total concentration** sets how much outside acid/base can be neutralized. Buffering is strongest near pH ≈ pKa, when both HA and A⁻ have useful inventory. {#s4e .explain}
+The **ratio** sets current pH; **pKa** describes the acid identity; **total concentration** sets how much outside acid/base can be neutralized. Buffering is strongest near pH ≈ pKa, when both HA and A⁻ have useful inventory. Saliva contains buffers too; see [[why-teeth-decay#ch4|What Causes Cavities?, chapter 4]]. {#s4e .explain}
 
 ::: html step4-1
 modelTitle: Model assumptions
