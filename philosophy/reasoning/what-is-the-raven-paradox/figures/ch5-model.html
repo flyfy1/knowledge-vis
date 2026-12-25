@@ -1,0 +1,31 @@
+<figure class="lab" id="lab5">
+  <h3 data-i18n="ch5.model.title"></h3>
+  <p class="how" data-i18n-html="ch5.model.how"></p>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch5.how.label">
+    <span class="lbl" data-i18n="ch5.how.label"></span>
+    <label><input type="radio" name="c5H" value="nonblack" checked><span data-i18n="ch5.how.nonblack"></span></label>
+    <label><input type="radio" name="c5H" value="nonravens"><span data-i18n="ch5.how.nonravens"></span></label>
+    <label><input type="radio" name="c5H" value="ravens"><span data-i18n="ch5.how.ravens"></span></label>
+    <label><input type="radio" name="c5H" value="all"><span data-i18n="ch5.how.all"></span></label>
+  </div>
+  <div class="seg" id="c5Keep" role="radiogroup" data-i18n-aria="ch5.keep.label">
+    <span class="lbl" data-i18n="ch5.keep.label"></span>
+    <label><input type="radio" name="c5K" value="paint" checked><span data-i18n="ch5.keep.paint"></span></label>
+    <label><input type="radio" name="c5K" value="total"><span data-i18n="ch5.keep.total"></span></label>
+  </div>
+  <div class="seg" role="radiogroup" data-i18n-aria="ch5.size.label">
+    <span class="lbl" data-i18n="ch5.size.label"></span>
+    <label><input type="radio" name="c5Z" value="big" checked><span data-i18n="ch5.size.big"></span></label>
+    <label><input type="radio" name="c5Z" value="small"><span data-i18n="ch5.size.small"></span></label>
+  </div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch5.ctl.f"></span><input type="range" id="c5F" min="10" max="90" step="10" value="10"><output id="c5Fo" for="c5F"></output></label>
+  </div>
+  <canvas class="cv" id="c5Cv" role="img" data-i18n-aria="ch5.cv.aria"></canvas>
+  <div class="read">
+    <div><span data-i18n="ch5.read.apple"></span><b id="c5A"></b></div>
+    <div><span data-i18n="ch5.read.raven"></span><b id="c5B"></b></div>
+    <div><span data-i18n="ch5.read.cat"></span><b id="c5C"></b></div>
+  </div>
+  <p class="say" id="c5Say" aria-live="polite"></p>
+</figure>

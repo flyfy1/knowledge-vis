@@ -1,0 +1,36 @@
+{
+  "slug": "what-is-the-raven-paradox",
+  "path": "philosophy/reasoning/what-is-the-raven-paradox/",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "title": { "zh": "乌鸦悖论：看见一个绿苹果，能证明乌鸦是黑的吗？", "en": "What Is the Raven Paradox? Meaning, Example and Solutions" },
+  "desc": {
+    "zh": "乌鸦悖论是什么？“乌鸦都是黑的”和“不黑的都不是乌鸦”说的是一回事，那绿苹果也算证据吗？本文一步步画给你看，讲清亨佩尔、古德、奎因各自的回答，以及为什么东西是怎么找来的最要紧。",
+    "en": "The raven paradox in plain words: why a green apple seems to support “all ravens are black”, what Hempel, Good and Quine answered, and what is still disputed."
+  },
+  "tags": [ { "zh": "乌鸦悖论", "en": "Raven Paradox" }, { "zh": "证据与归纳", "en": "Evidence & Induction" }, { "zh": "科学哲学", "en": "Philosophy of Science" }, { "zh": "长文", "en": "Long-form Essay" } ],
+  "concepts": [
+    { "id": "equivalence-of-statements", "anchor": "#ch1", "title": { "zh": "等价的说法：“不黑的都不是乌鸦”", "en": "Equivalent statements: “nothing that isn’t black is a raven”" },
+      "desc": { "zh": "“甲都是乙”和“不是乙的都不是甲”禁止的是同一样东西，所以在同样的情况下对，在同样的情况下错。", "en": "“All A are B” and “whatever isn’t B isn’t A” forbid the same thing, so they are true and false in the same situations." },
+      "aliases": { "zh": ["逆否命题"], "en": ["contrapositive", "logically equivalent statements"] }, "relatedPages": ["how-arguments-work"] },
+    { "id": "nicod-instance-confirmation", "anchor": "#ch2", "title": { "zh": "正例算不算支持：尼科德条件", "en": "Do instances support a rule? Nicod’s condition" },
+      "desc": { "zh": "“是甲又是乙的东西支持‘甲都是乙’”看似当然，却和等价的说法一起推出了绿苹果。", "en": "“An A that is B supports ‘all A are B’” sounds obvious, yet together with equivalence it leads to the green apple." },
+      "aliases": { "zh": ["尼科德条件", "尼科德标准", "等价条件"], "en": ["nicod's condition", "nicod's criterion", "instance confirmation", "equivalence condition"] }, "relatedPages": ["how-science-decides"] },
+    { "id": "confirmation-strength", "anchor": "#ch4", "title": { "zh": "一个发现值多少：支持的分量", "en": "How much a find is worth: degrees of confirmation" },
+      "desc": { "zh": "看一个发现在规则对时出现的机会，是规则错时的几倍；乌鸦少、不黑的东西多，苹果就轻。", "en": "Compare the chance of a find if the rule is true and if it is false. With few ravens and many non-black things, the apple weighs little." },
+      "aliases": { "zh": ["确证度", "乌鸦悖论 贝叶斯"], "en": ["degree of confirmation", "bayesian confirmation theory", "raven paradox bayesian solution"] }, "relatedPages": ["bayes-updating"] },
+    { "id": "sampling-protocol-matters", "anchor": "#ch5", "title": { "zh": "怎么找来的，决定它算不算证据", "en": "How a thing was found decides whether it is evidence" },
+      "desc": { "zh": "找法不可能撞上反例，“没撞上”就说明不了什么。同一个苹果，来自果盘和来自不黑的东西，分量不同。", "en": "If a search could not turn up a counterexample, not meeting one tells you nothing. The same apple weighs differently by where it came from." },
+      "aliases": { "zh": ["抽样方式", "证据的来路"], "en": ["sampling protocol", "how the evidence was found"] }, "relatedPages": ["why-probability-fools-us", "numbers-lie"] },
+    { "id": "falsifying-instance", "anchor": "#ch8", "title": { "zh": "一只白乌鸦：反例和看错的机会", "en": "One white raven: counterexamples and the chance of error" },
+      "desc": { "zh": "真的反例能推翻“每一只”，推不翻“几乎每一只”；一份反例的报告还可能是看错了。", "en": "A real counterexample refutes “every one” but not “nearly every one”, and a report of one may be a mistake." },
+      "aliases": { "zh": ["白乌鸦", "有白色的乌鸦吗"], "en": ["white raven", "are all ravens black", "one counterexample"] }, "relatedPages": ["how-science-decides"] },
+    { "id": "new-riddle-of-induction", "anchor": "#ch9", "title": { "zh": "绿蓝悖论：归纳的新谜题", "en": "The grue paradox: Goodman’s new riddle of induction" },
+      "desc": { "zh": "见过的祖母绿个个是绿的，也个个是“绿蓝”的；同样的正例，预言却相反。", "en": "Every emerald seen so far is green and also “grue”. The same instances back opposite predictions." },
+      "aliases": { "zh": ["绿蓝悖论", "新归纳之谜", "古德曼悖论"], "en": ["grue paradox", "grue and bleen", "new riddle of induction", "goodman's paradox"] }, "relatedPages": ["how-science-decides"] },
+    { "id": "confirmation-frontier", "anchor": "#ch10", "title": { "zh": "前沿：乌鸦悖论解决了吗（2026 年 12 月）", "en": "Frontier: has the raven paradox been solved? (December 2026)" },
+      "desc": { "zh": "一个苹果只算一丁点，可是一万个加起来几乎抵得上一只乌鸦；要不要接受，还没有定论。", "en": "One apple counts a sliver, but ten thousand add up to almost a raven. Whether to accept that is still disputed." },
+      "aliases": { "zh": ["乌鸦悖论 解决"], "en": ["raven paradox solution", "paradox of confirmation solution"] }, "relatedPages": ["bayes-updating"] }
+  ]
+}

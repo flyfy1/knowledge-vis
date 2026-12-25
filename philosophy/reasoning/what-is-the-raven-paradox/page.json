@@ -1,0 +1,37 @@
+{
+  "slug": "what-is-the-raven-paradox",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "path": "philosophy/reasoning/what-is-the-raven-paradox/",
+  "tags": [
+    { "zh": "乌鸦悖论", "en": "Raven Paradox" },
+    { "zh": "证据与归纳", "en": "Evidence & Induction" },
+    { "zh": "科学哲学", "en": "Philosophy of Science" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261225a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；各家的回答依据亨佩尔、霍西亚松-林登鲍姆、古德、古德曼、奎因、弗拉纳斯、卡蒙等人的原文，写作时对照过，清单见 BRIEF.md，只读到转述的都有标明；模型由页面代码精确计算，并另行核对。本页不判断哪个回答对。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). The answers follow the texts of Hempel, Hosiasson-Lindenbaum, Good, Goodman, Quine, Vranas, Karmon and others, checked while writing and listed in BRIEF.md, which says where only a second-hand account was read. The models are computed exactly by the page’s own code and checked separately. The page does not say which answer is right. No human expert has reviewed it."
+  },
+  "generators": [
+    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }
+  ],
+  "dynamicKeys": {
+    "u": ["x", "pct", "mil", "bil"],
+    "kind": ["black", "white", "apple", "cat"],
+    "ch4.say": ["raven", "apple", "same"],
+    "ch5.cv": ["for", "none", "against", "out"],
+    "ch5.say": ["ravens", "nonblack", "nonravens", "paint", "total"],
+    "ch6.cv": ["crow", "black", "sum"],
+    "ch6.say": ["against", "for", "crows"],
+    "ch7.cv": ["ravens1", "ravens2", "trip1", "trip2"],
+    "ch7.say": ["first", "second", "same"],
+    "ch8.say": ["zero", "out", "strict", "loose", "even"]
+  }
+}
