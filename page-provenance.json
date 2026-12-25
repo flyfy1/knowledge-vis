@@ -6881,6 +6881,21 @@
       "path": "food/drinks/why-soda-fizzes/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-braille-works": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-braille-works-20261224",
+      "kind": "original",
+      "sourceRevision": "1f35d0621a2efad32e70e8e4fe933b11cf83f3f0",
+      "previousSourceRevision": "1f35d0621a2efad32e70e8e4fe933b11cf83f3f0",
+      "scope": {
+        "zh": "整篇长文从零编写：盲文是谁发明的？为什么是六个点？；六个点能组成多少种图形？；盲文字母表有什么规律？；盲文怎么写数字和大写？；盲文的点有多大？可以放大吗？；盲文书为什么那么厚？；英文盲文的缩写怎么省地方？；中文没有字母，盲文怎么写？；盲文是全世界通用的吗？；截至 2026 年 12 月，屏幕和语音会代替盲文吗？；电梯按钮上的盲文写了什么？",
+        "en": "Whole essay written from scratch: Who invented braille, and why six dots?; How many patterns can six dots make?; What is the pattern in the braille alphabet?; How does braille write numbers and capital letters?; How big are braille dots, and can they be enlarged?; Why are braille books so thick?; What is contracted braille?; How does Chinese braille work without an alphabet?; Is braille the same in every language?; Will screens and speech replace braille? As of December 2026; What does the braille on a lift button say?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "language/writing/how-braille-works/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

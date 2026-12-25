@@ -1,6 +1,7 @@
 {
   "slug": "how-braille-works",
   "kind": "essay",
+  "status": "live",
   "category": "language",
   "subtopic": "writing",
   "stage": "senior",
@@ -14,7 +15,7 @@
   "created": "2026-12-24",
   "layout": "essay",
   "scripts": ["data.js", "models.js", "copy.zh.js", "copy.en.js", "app.js"],
-  "version": "20261224a",
+  "version": "20261224b",
   "dynamicKeys": {
     "d": ["none", "one", "many", "sep", "semi", "space"],
     "u": ["pct", "pages", "chars", "chars2", "times", "cells", "forms"],

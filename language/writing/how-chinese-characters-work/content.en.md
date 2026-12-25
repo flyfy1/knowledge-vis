@@ -466,7 +466,7 @@ v5: {=ch9.p3}
 
 How many bytes a character takes in a file depends on the encoding: in UTF-8, the most common, a character in the basic block takes 3 bytes and one from the second or third plane takes 4. How characters become bits step by step is the subject of a separate essay on how everything becomes bits, and is not repeated here.
 
-The input model has only 14 sentences, its candidates are first-level characters only, and one novel's statistics are sparse: most pair counts are 0 or 1, so the result jumps about when the weight changes a little. Real input methods work in words and keep adjusting to what you pick. The Unicode counts are those of the data files used by this page, and new versions will add more. {.take}
+The input model has only 14 sentences, its candidates are first-level characters only, and one novel's statistics are sparse: most pair counts are 0 or 1, so the result jumps about when the weight changes a little. Real input methods work in words and keep adjusting to what you pick. The Unicode counts are those of the data files used by this page, and new versions will add more. Chinese braille writes only the sound too; for how readers tell characters that sound alike apart, see [[how-braille-works#ch8|How Does Braille Work?, chapter 8]]. {.take}
 
 ## Which claims hold up, and where the frontier is (December 2026) {#ch10}
 

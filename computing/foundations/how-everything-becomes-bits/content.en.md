@@ -93,7 +93,7 @@ A last convention. Eight bits are a **byte**, today the smallest unit almost eve
 
 Lots of bytes need bigger units, and here is a small trap that confuses many people. In the international system kilo is 1,000, mega a million and giga a billion, and that is how disk makers count: a "1 TB" drive holds 10¹² bytes. But much inside a computer comes naturally in powers of two, and 2¹⁰ = 1,024 is close to 1,000, so early software also called 1,024 bytes "1 K" and 1,024 × 1,024 "1 M". The two ways differ by only 2.4% at the small end, but by almost 10% at tera: plug the same drive into Windows and it shows {=ch1.tb} GB, because Windows divides by powers of 1,024. The drive has not shrunk; the two sides just use different-sized "G"s. Standards bodies later coined KiB, MiB and GiB for the powers of 1,024, but in everyday use both meanings are still mixed. {#p-units}
 
-This model does one thing: it asks halving questions, so each answer is exactly one bit. It does not handle cases that are not equally likely, where the average can be less, nor answers that can be wrong, where extra bits are spent on correcting errors (chapter 9). {.take}
+This model does one thing: it asks halving questions, so each answer is exactly one bit. It does not handle cases that are not equally likely, where the average can be less, nor answers that can be wrong, where extra bits are spent on correcting errors (chapter 9). Braille rests on the same arithmetic: six positions, each raised or flat; see [[how-braille-works#ch2|How Does Braille Work?, chapter 2]]. {.take}
 
 ## Numbers: one number, several spellings {#ch2}
 

@@ -506,6 +506,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-jpeg-shrinks-a-photo",
   "why-the-tower-of-pisa-leans",
   "why-soda-fizzes",
+  "how-braille-works",
   "scarcity-moves"
 ];
 
@@ -3604,6 +3605,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "最常用的词又短又少，少得很有规律：第二名出现的次数约是第一名的一半，一百个词就占了一半的话。这篇从一本书里数词讲起：齐夫定律、读得越多新词越少的希普斯定律、常用词为什么短、一句话里有多少是多余的、猴子打字也有齐夫律时什么才算解释、大模型怎样把词切成词元，六个可以动手的模型，最后是各种语言的信息速率和语言模型的每字比特数。", en: "The most common words are short and few, and few in a regular way: the second most common word turns up about half as often as the first, and a hundred words make up half of what we say. Starting from counting the words in one book: Zipf's law, Heaps' law of ever-slower new words, why common words are short, how much of a sentence is redundant, what counts as an explanation when random typing also gives Zipf's law, and how language models cut words into tokens, with six hands-on models, ending with the information rate of languages and the bits per character of language models." },
     tags: [{ zh: "语言统计", en: "Language Statistics" }, { zh: "信息论", en: "Information Theory" }, { zh: "幂律", en: "Power Laws" }, { zh: "长文", en: "Long-form Essay" }],
     category: "language", subtopic: "statistics", stage: "senior", status: "live", path: "language/statistics/why-a-few-words-do-most-of-the-work/", created: "2026-12-02"
+  },
+  {
+    slug: "how-braille-works",
+    title: { zh: "盲文怎么读？盲文是全世界通用的吗？", en: "How Does Braille Work? Is It the Same in Every Language?" },
+    desc: { zh: "盲文怎么读？每一方有六个点位，凸起的点不同，读音就不同。全世界共用这六个点，但各国读法不一样：中文盲文写的是拼音和声调，不是汉字。五个可以动手的模型，每个图形都注明点位。", en: "How does braille work? Six dot positions make 64 patterns, read by touch. Every language shares the dots, but not what they mean. Letters, numbers and Chinese." },
+    tags: [{ zh: "盲文", en: "Braille" }, { zh: "文字系统", en: "Writing Systems" }, { zh: "触觉", en: "Touch" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "language", subtopic: "writing", stage: "senior", status: "live", path: "language/writing/how-braille-works/", created: "2026-12-24"
   },
   {
     slug: "how-chinese-characters-work",

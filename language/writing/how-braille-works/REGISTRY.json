@@ -24,7 +24,7 @@
       "anchor": "#ch2",
       "title": { "zh": "一方盲文：六个点位，64 种图形", "en": "The braille cell: six dots, 64 patterns" },
       "desc": { "zh": "六个点位各有凸和平两种状态，共 64 种；同一方在不同位置读法不同。", "en": "Six positions, raised or flat, give 64 patterns, and one pattern can have several readings." },
-      "aliases": { "zh": ["盲文有多少种符号", "盲文为什么是六个点", "盲文点位"], "en": ["braille cell", "why does braille have six dots", "how many braille characters are there", "braille dot numbers"] },
+      "aliases": { "zh": ["盲文有多少种符号", "盲文点位"], "en": ["braille cell", "how many braille characters are there", "braille dot numbers"] },
       "relatedPages": ["how-everything-becomes-bits", "switches-that-compute", "how-lost-scripts-are-read"]
     },
     {
