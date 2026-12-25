@@ -1,0 +1,248 @@
+{
+  "slug": "how-kidneys-clean-blood",
+  "path": "health/body/how-kidneys-clean-blood/",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "title": {
+    "zh": "肾脏是怎么工作的：先全倒掉，再捡回来",
+    "en": "How Do Kidneys Work? The Nephron, Step by Step"
+  },
+  "desc": {
+    "zh": "肾脏一天滤出约 180 升液体，再把 99% 捡回来。讲清肾单位怎样过滤、重吸收、省水、管血压，肾病为什么常常没感觉，透析替代了什么，哪些伤肾和养肾的说法有根据，带六个模型。",
+    "en": "Kidneys filter about 180 litres a day and take 99% back. How the nephron works, why kidney disease is often silent, and which kidney claims hold up. Six models."
+  },
+  "tags": [
+    {
+      "zh": "肾脏",
+      "en": "Kidneys"
+    },
+    {
+      "zh": "人体生理",
+      "en": "Physiology"
+    },
+    {
+      "zh": "慢性肾病",
+      "en": "Chronic Kidney Disease"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "nephron-filtration",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "肾单位与肾小球滤过",
+        "en": "The nephron and glomerular filtration"
+      },
+      "desc": {
+        "zh": "血压把水和小分子压过肾小球，一天约 180 升；血细胞和绝大多数蛋白质留下。",
+        "en": "Blood pressure pushes water and small molecules through the glomerulus, about 180 litres a day, while cells and nearly all protein stay behind."
+      },
+      "aliases": {
+        "zh": [
+          "肾脏是怎么过滤血液的",
+          "肾单位",
+          "肾小球",
+          "肾小球滤过率",
+          "原尿",
+          "肾脏的功能和工作原理"
+        ],
+        "en": [
+          "how do kidneys filter blood",
+          "nephron",
+          "glomerulus",
+          "glomerular filtration",
+          "GFR",
+          "how much blood do kidneys filter"
+        ]
+      },
+      "relatedPages": [
+        "blood-circulation",
+        "membrane-transport"
+      ]
+    },
+    {
+      "id": "tubular-reabsorption-secretion",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "肾小管的重吸收与分泌",
+        "en": "Tubular reabsorption and secretion"
+      },
+      "desc": {
+        "zh": "肾小管把 99% 的水和盐捡回血里，又把一部分没滤出的物质推进尿里；三笔账合起来就是清除率。",
+        "en": "The tubule returns 99% of the water and salt to the blood and pushes some unfiltered substances into the urine; the three amounts together give clearance."
+      },
+      "aliases": {
+        "zh": [
+          "肾小管重吸收",
+          "肾小管分泌",
+          "肾脏是怎么产生尿液的",
+          "尿是怎么形成的",
+          "肾脏清除率"
+        ],
+        "en": [
+          "tubular reabsorption",
+          "tubular secretion",
+          "how is urine formed",
+          "renal clearance"
+        ]
+      },
+      "relatedPages": [
+        "membrane-transport",
+        "how-drugs-work"
+      ]
+    },
+    {
+      "id": "countercurrent-multiplier",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "逆流倍增",
+        "en": "The countercurrent multiplier"
+      },
+      "desc": {
+        "zh": "发夹形的髓袢让两股液体反向流动，把每一层的小差别叠成肾脏深处的高浓度。",
+        "en": "The hairpin loop of Henle runs two streams in opposite directions and stacks small differences into the high concentration deep in the kidney."
+      },
+      "aliases": {
+        "zh": [
+          "逆流倍增机制",
+          "髓袢的作用",
+          "尿液浓缩",
+          "尿为什么比血浓",
+          "肾髓质高渗"
+        ],
+        "en": [
+          "countercurrent multiplication",
+          "loop of Henle function",
+          "how do kidneys concentrate urine",
+          "medullary gradient"
+        ]
+      },
+      "relatedPages": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "id": "water-saving-hormone",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "抗利尿激素与水通道",
+        "en": "Antidiuretic hormone and water channels"
+      },
+      "desc": {
+        "zh": "缺水时，抗利尿激素让集合管装上水通道，水回到血里，尿变少变浓。",
+        "en": "When water is short, antidiuretic hormone puts water channels into the collecting duct, water returns to the blood, and urine becomes scarce and strong."
+      },
+      "aliases": {
+        "zh": [
+          "抗利尿激素",
+          "血管加压素",
+          "集合管",
+          "尿崩症是怎么回事",
+          "更格卢鼠为什么不用喝水"
+        ],
+        "en": [
+          "antidiuretic hormone",
+          "ADH",
+          "vasopressin and kidneys",
+          "collecting duct",
+          "kangaroo rat kidney",
+          "salt glands"
+        ]
+      },
+      "relatedPages": [
+        "membrane-transport",
+        "body-in-balance"
+      ]
+    },
+    {
+      "id": "nephron-reserve-hyperfiltration",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "肾单位的储备与代偿",
+        "en": "Nephron reserve and hyperfiltration"
+      },
+      "desc": {
+        "zh": "剩下的肾单位会多干活，废物水平又与过滤量成反比，所以肾病早期常常没有感觉。",
+        "en": "Remaining nephrons work harder, and waste is inversely related to filtration, so early kidney disease is often silent."
+      },
+      "aliases": {
+        "zh": [
+          "肾病为什么没有症状",
+          "肾脏代偿",
+          "慢性肾病是怎么查出来的"
+        ],
+        "en": [
+          "why is kidney disease silent",
+          "hyperfiltration",
+          "how is kidney disease detected"
+        ]
+      },
+      "relatedPages": [
+        "body-in-balance",
+        "why-we-age"
+      ]
+    },
+    {
+      "id": "dialysis-clearance",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "透析替代了什么",
+        "en": "What dialysis replaces"
+      },
+      "desc": {
+        "zh": "透析让血隔着薄膜和透析液交换废物；机器只能洗到血，组织里的废物随后流出来，水平又回升。",
+        "en": "Dialysis lets blood exchange waste with a fluid across a membrane; it washes only the blood, so waste from the tissues makes the level climb again."
+      },
+      "aliases": {
+        "zh": [
+          "透析的原理",
+          "血液透析和腹膜透析的区别",
+          "人工肾",
+          "肾移植",
+          "谁发明了透析机"
+        ],
+        "en": [
+          "how does dialysis work",
+          "haemodialysis vs peritoneal dialysis",
+          "artificial kidney",
+          "Willem Kolff",
+          "first kidney transplant"
+        ]
+      },
+      "relatedPages": [
+        "membrane-transport",
+        "how-the-immune-system-decides"
+      ]
+    },
+    {
+      "id": "kidney-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "肾脏研究的前沿",
+        "en": "The frontier in kidney medicine"
+      },
+      "desc": {
+        "zh": "猪肾移植、延缓肾病的药、可以戴着走的透析机，以及肾脏深处为什么那么咸。",
+        "en": "Pig kidney transplants, medicines that slow kidney disease, wearable dialysis, and why the deepest part of the kidney is so salty."
+      },
+      "aliases": {
+        "zh": [
+          "猪肾移植",
+          "人工肾脏研究进展"
+        ],
+        "en": [
+          "pig kidney transplant",
+          "wearable artificial kidney"
+        ]
+      },
+      "relatedPages": [
+        "why-weight-is-hard-to-lose"
+      ]
+    }
+  ]
+}
