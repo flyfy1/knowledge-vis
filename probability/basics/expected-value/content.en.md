@@ -25,7 +25,7 @@ s0step: "Step 0 · "
 s0k: The weighted sum
 :::
 
-<b>This step answers: how is the expected value computed?</b> Multiply each outcome by its probability and add them all: E = Σ p·x. Each table row is “value × probability = contribution”, and the bar lays the contributions end to end; the black line marks E. Pick one of four games: a die (E = 3.5, yet you can never roll 3.5), a coin that pays 2 or 0, a roulette bet on red (returns 2 with probability 18/38), and a lottery (a tiny chance of one million). {#s0e .explain}
+<b>This step answers: how is the expected value computed?</b> Multiply each outcome by its probability and add them all: E = Σ p·x. Each table row is “value × probability = contribution”, and the bar lays the contributions end to end; the black line marks E. Pick one of four games: a die (E = 3.5, yet you can never roll 3.5), a coin that pays 2 or 0, a roulette bet on red (returns 2 with probability 18/38), and a lottery (a tiny chance of one million). In one puzzle, two ways of working out the average give opposite answers; see [[what-is-newcombs-paradox#ch5|Newcomb’s Paradox Explained, chapter 5]]. {#s0e .explain}
 
 ::: html step0-2
 s0cv: A table of outcome, probability and contribution, and a bar laying the contributions end to end

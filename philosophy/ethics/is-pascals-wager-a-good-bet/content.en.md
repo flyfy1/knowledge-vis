@@ -104,7 +104,7 @@ Every box has been disputed:
 - **Is the table the same for everyone?** If who will be saved was settled long ago, each person has a different table. Others think that a forgiving God would reward both rows alike. {#h2}
 - **Do motives count?** William James said that a faith adopted by such a calculation “would lack the inner soul of faith’s reality”. If so, “bet” has to be split into several rows. {#h3}
 
-Another of Voltaire’s remarks is worth keeping: my interest in believing a thing is no proof that the thing is so. That is right, and Pascal does not say that it is. He asks a different question. When the evidence can’t decide, can a benefit be a reason to act? {.take}
+Another of Voltaire’s remarks is worth keeping: my interest in believing a thing is no proof that the thing is so. That is right, and Pascal does not say that it is. He asks a different question. When the evidence can’t decide, can a benefit be a reason to act? An argument of the same kind, “better in every case”, has been disputed for decades when it is about two boxes; see [[what-is-newcombs-paradox#ch3|Newcomb’s Paradox Explained, chapter 3]]. {.take}
 
 ## How does expected value work? Two lives, three lives {#ch3}
 

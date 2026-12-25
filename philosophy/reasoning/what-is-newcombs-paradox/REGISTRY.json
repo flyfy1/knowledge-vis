@@ -13,7 +13,7 @@
   "concepts": [
     { "id": "newcombs-problem", "anchor": "#ch1", "title": { "zh": "纽科姆问题的设定：先预测，后选择", "en": "The set-up of Newcomb’s problem: guess first, choice later" },
       "desc": { "zh": "预测者先猜你会怎么选，再决定盒子里放不放钱；轮到你选时，盒子已经定了。", "en": "A predictor guesses your choice and fills a box accordingly. By the time you choose, the box is settled." },
-      "aliases": { "zh": ["纽康姆悖论", "纽康姆难题", "纽科姆难题", "一盒还是两盒"], "en": ["newcomb's problem", "newcombs problem", "one-boxing", "two-boxing", "one box or two boxes"] }, "relatedPages": ["prisoners-dilemma", "expected-value"] },
+      "aliases": { "zh": ["纽康姆悖论", "纽康姆难题", "纽科姆难题"], "en": ["newcomb's problem", "newcombs problem", "one-boxing", "two-boxing"] }, "relatedPages": ["prisoners-dilemma", "expected-value"] },
     { "id": "dominance-reasoning", "anchor": "#ch3", "title": { "zh": "占优推理和怎样划分各种可能", "en": "Dominance reasoning, and how you divide up the possibilities" },
       "desc": { "zh": "一个选项在每种情况下都更好，似乎就不用想概率了；可是换一种划分，占优可能就消失。", "en": "If one option is better in every case, chances seem not to matter. Divide the cases another way and the dominance can vanish." },
       "aliases": { "zh": ["占优原则", "占优推理"], "en": ["dominance principle", "dominance argument newcomb"] }, "relatedPages": ["game-theory", "prisoners-dilemma"] },

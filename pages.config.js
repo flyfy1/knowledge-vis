@@ -514,6 +514,7 @@ window.KNOWLEDGE_ESSAYS = [
   "why-we-change-the-clocks",
   "how-sailors-found-longitude",
   "how-to-split-things-fairly",
+  "what-is-newcombs-paradox",
   "scarcity-moves"
 ];
 
@@ -3764,6 +3765,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "数学是发明还是发现？符号、定义和公理是人选的，选定之后的结果却由不得人。动手定几条规则，看它们逼出什么，再听柏拉图主义、形式主义等五种立场各自最强的理由。", en: "Is math invented or discovered? We choose the axioms, but not what follows from them. Set some rules, see what they force, and weigh five serious answers." },
     tags: [{ zh: "发明还是发现", en: "Invented or Discovered" }, { zh: "哲学", en: "Philosophy" }, { zh: "数学", en: "Mathematics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/is-math-invented-or-discovered/", created: "2026-12-24"
+  },
+  {
+    slug: "what-is-newcombs-paradox",
+    title: { zh: "纽科姆悖论：拿一个盒子，还是两个都拿？", en: "Newcomb’s Paradox Explained: One Box or Two?" },
+    desc: { zh: "纽科姆悖论是什么？一个很准的预测者先猜了你会怎么选，再往盒子里放钱。本文讲清只拿一个和两个都拿各自最有力的理由，预测要多准才算数，它和自由意志有什么关系，以及哲学家为什么到今天还没有谈拢。", en: "Newcomb’s paradox in plain words: why one box makes sense, why two boxes make sense, how accurate the predictor must be, and why philosophers still disagree." },
+    tags: [{ zh: "纽科姆悖论", en: "Newcomb’s Paradox" }, { zh: "决策理论", en: "Decision Theory" }, { zh: "思想实验", en: "Thought Experiments" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/what-is-newcombs-paradox/", created: "2026-12-25"
   },
   {
     slug: "which-came-first-chicken-or-egg",

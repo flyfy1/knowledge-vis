@@ -6993,6 +6993,21 @@
       "path": "philosophy/ethics/how-to-split-things-fairly/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "what-is-newcombs-paradox": {
+      "developer": "Claude Code",
+      "edition": "claude-code-what-is-newcombs-paradox-20261225",
+      "kind": "original",
+      "sourceRevision": "48ae424a5fee90136333d31d8e47b2baaa9dee67",
+      "previousSourceRevision": "48ae424a5fee90136333d31d8e47b2baaa9dee67",
+      "scope": {
+        "zh": "整篇长文从零编写：纽科姆悖论是什么？；为什么只拿一个？；为什么两个都拿？；预测要多准才算数？；证据决策论和因果决策论差在哪里？；生活里有纽科姆问题吗？；真有这样的预测者吗？和自由意志有什么关系？；要是能提前定下来呢？；“死神在大马士革”是什么？；有公认的答案吗？谁选哪个（2026 年 12 月）；这个谜题有什么用？",
+        "en": "Whole essay written from scratch: What is Newcomb’s paradox?; Why take only one box?; Why take both boxes?; How accurate must the predictor be?; What is the difference between evidential and causal decision theory?; Are there Newcomb problems in real life?; Could such a predictor exist? What about free will?; What if you could decide in advance?; What is Death in Damascus?; Is there a correct answer? Who takes which, as of December 2026; What is the puzzle good for?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/reasoning/what-is-newcombs-paradox/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

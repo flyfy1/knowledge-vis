@@ -276,7 +276,7 @@ Later work also asks which decisions the signal belongs to. In 2019 Uri Maoz and
 
 This model does not prove Libet wrong. A 2021 review by Schurger and colleagues says that which reading fits the data better is still an open question, and that the model may explain the early part of the signal but not its final peak. In 2023 Carsten Bogler and colleagues added two doubts. In the 2012 model the steady push supplies more of the input than the random drift does. And a model with no random drift during the wait can give a similar average.
 
-Libet measured which comes first, a feeling of wanting to move or an averaged signal. He did not measure free will. Even if every decision has brain activity before it, that shows only that decisions happen in brains. Whether they are still free depends on what “free” means. {.take}
+Libet measured which comes first, a feeling of wanting to move or an averaged signal. He did not measure free will. Even if every decision has brain activity before it, that shows only that decisions happen in brains. Whether they are still free depends on what “free” means. If somebody can predict your choice, does that make it unfree? See [[what-is-newcombs-paradox#ch7|Newcomb’s Paradox Explained, chapter 7]]. {.take}
 
 ## What are the main theories of consciousness? {#ch6}
 
