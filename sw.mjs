@@ -193,7 +193,7 @@ async function answer(event, url) {
   // What saves and updates the copy comes from the network when there is one: from the copy itself, a device whose updater
   // has a fault could never get the repaired one.
   if (url.pathname === '/offline-pack.mjs' && (await packs()).active) {
-    const res = await fetchIn(4000, event.request).catch(() => null);
+    const res = await fetchIn(4000, url.href, {cache: 'no-cache', credentials: 'same-origin'}).catch(() => null); // the server names no lifetime, so ask
     if (storable(res) && !isHtml(res)) return res;
   }
   const asPage = event.request.mode === 'navigate' || isPageUrl(url), p = (await packs()).active, from = event.request.referrer;

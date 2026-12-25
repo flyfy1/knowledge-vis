@@ -153,6 +153,9 @@ const online = async () => { await ctx.setOffline(false); up = true; };
     await online(); await change('?pack=2', {query: '?pack=2', serve: NEW, was: NEW, langs: 'zh'});
     await note(FRAMED, 1, 'written offline, source pack');
     await online(); await change('?pack=1', {query: '?pack=1', serve: NEW, was: NEW, langs: ''});
+    // Text that stayed compressed is lost to the old worker, so its copy has holes until it has fetched that again: not cut here.
+    await online(); await change('rollback after ?pack=1', {serve: OLD, was: NEW, langs: '', after: 0});
+    await online(); await change('update after it', {serve: NEW, was: OLD, langs: '', after: 5});
     await online(); await change('?pack=2 again', {query: '?pack=2', serve: NEW, was: NEW, langs: 'zh'});
     // A rollback: the old worker does not know the source pack and saves its own copy again.
     await online(); dir = OLD; const before = await kept();
