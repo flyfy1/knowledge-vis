@@ -1,0 +1,45 @@
+{
+  "slug": "why-babies-love-peekaboo",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "path": "childhood/mind/why-babies-love-peekaboo/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261225a",
+  "dynamicKeys": {
+    "ch3.say": [
+      "old",
+      "fresh",
+      "none"
+    ],
+    "ch6.say": [
+      "same",
+      "part",
+      "small",
+      "end"
+    ],
+    "ch6.cv": [
+      "k",
+      "f",
+      "full",
+      "short"
+    ],
+    "ch7.say": [
+      "gap",
+      "near",
+      "same"
+    ],
+    "ch8.cv": [
+      "a",
+      "b"
+    ]
+  }
+}

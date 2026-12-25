@@ -1,0 +1,197 @@
+{
+  "slug": "why-babies-love-peekaboo",
+  "path": "childhood/mind/why-babies-love-peekaboo/",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "title": {
+    "zh": "宝宝为什么爱玩躲猫猫？客体永久性是怎么回事",
+    "en": "Why Do Babies Like Peekaboo? Object Permanence Explained"
+  },
+  "desc": {
+    "zh": "宝宝为什么爱玩躲猫猫？把脸藏起来，他会以为你不见了吗？这篇讲客体永久性、皮亚杰的布、“还去老地方找”的错误、看得久说明什么，以及研究者为什么争了几十年。五个可以动手的模型，不是给宝宝做的测验。",
+    "en": "Why do babies like peekaboo so much? They seem to expect you back. What object permanence means, how it is tested, and why researchers still disagree."
+  },
+  "tags": [
+    {
+      "zh": "儿童发展",
+      "en": "Child Development"
+    },
+    {
+      "zh": "婴儿",
+      "en": "Babies"
+    },
+    {
+      "zh": "实验方法",
+      "en": "Experimental Method"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "object-permanence",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "客体永久性",
+        "en": "Object permanence"
+      },
+      "desc": {
+        "zh": "看不见的东西仍然存在；皮亚杰从婴儿不掀布推断他们还没有这个想法，观察很稳，解释有争议。",
+        "en": "Things out of sight still exist. Piaget inferred from babies not lifting a cloth that they lack the idea; the observation is solid, the explanation disputed."
+      },
+      "aliases": {
+        "zh": [
+          "客体永久性",
+          "物体恒存",
+          "客体恒常性",
+          "皮亚杰的布"
+        ],
+        "en": [
+          "object permanence",
+          "object permanence definition",
+          "object permanence examples"
+        ]
+      },
+      "relatedPages": [
+        "why-children-draw-that-way"
+      ]
+    },
+    {
+      "id": "a-not-b-error",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "A 非 B 错误",
+        "en": "The A-not-B error"
+      },
+      "desc": {
+        "zh": "眼看着东西改藏在 B，手却伸向先前找到过的 A；等待越久、线索越弱，越容易出错。",
+        "en": "A baby sees the object hidden at B yet reaches to A, where it was found before; longer waits and weaker cues bring more errors."
+      },
+      "aliases": {
+        "zh": [
+          "A 非 B 错误",
+          "A非B任务"
+        ],
+        "en": [
+          "A-not-B error",
+          "A-not-B task",
+          "perseverative reaching"
+        ]
+      },
+      "relatedPages": [
+        "can-children-wait"
+      ]
+    },
+    {
+      "id": "violation-of-expectation",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "违背预期法",
+        "en": "Violation of expectation"
+      },
+      "desc": {
+        "zh": "比较婴儿看“说得通”和“说不通”两个结局的时间，用来推断他们预期什么。",
+        "en": "Comparing how long babies look at an ending that makes sense and one that does not, to infer what they expected."
+      },
+      "aliases": {
+        "zh": [
+          "违背预期法",
+          "违反预期",
+          "吊桥实验"
+        ],
+        "en": [
+          "violation of expectation",
+          "violation-of-expectation method",
+          "drawbridge experiment"
+        ]
+      },
+      "relatedPages": [
+        "how-science-decides"
+      ]
+    },
+    {
+      "id": "peekaboo-expectation",
+      "anchor": "#ch1",
+      "title": {
+        "zh": "躲猫猫里的预期",
+        "en": "Expectation in peekaboo"
+      },
+      "desc": {
+        "zh": "有条理的躲猫猫让婴儿笑得更多，换人换地方则笑得更少：预期应验是乐趣的一部分。",
+        "en": "Babies smile more at an orderly game and less when the face or place is switched: a met expectation is part of the fun."
+      },
+      "aliases": {
+        "zh": [
+          "躲猫猫",
+          "躲猫猫游戏",
+          "藏猫猫",
+          "宝宝为什么笑"
+        ],
+        "en": [
+          "peekaboo",
+          "peek-a-boo",
+          "why babies laugh at peekaboo"
+        ]
+      },
+      "relatedPages": [
+        "why-rhythm-moves-us",
+        "entropy"
+      ]
+    },
+    {
+      "id": "looking-time-ambiguity",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "看得久该怎么读",
+        "en": "What looking time can mean"
+      },
+      "desc": {
+        "zh": "婴儿多看几秒，可能因为意外、新鲜，也可能因为还没看够；要找两种解释猜得不同的设置去量。",
+        "en": "A longer look can mean surprise, novelty or unfinished looking; the way out is a setting where the explanations predict different results."
+      },
+      "aliases": {
+        "zh": [
+          "注视时间",
+          "熟悉偏好与新异偏好"
+        ],
+        "en": [
+          "looking time",
+          "familiarity preference",
+          "novelty preference in infants"
+        ]
+      },
+      "relatedPages": [
+        "how-science-decides",
+        "how-we-know-what-causes-what"
+      ]
+    },
+    {
+      "id": "infant-cognition-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "婴儿认知研究的前沿（2026）",
+        "en": "The frontier of infant cognition research (2026)"
+      },
+      "desc": {
+        "zh": "看得久还能不能用、多实验室重做、手和眼睛谁更算数：截至 2026 年 12 月还没有答案的问题。",
+        "en": "Whether looking time can still be used, repeats across many laboratories, and whether eyes or hands count: questions open in December 2026."
+      },
+      "aliases": {
+        "zh": [
+          "婴儿认知研究前沿",
+          "许多婴儿计划"
+        ],
+        "en": [
+          "infant cognition research 2026",
+          "ManyBabies"
+        ]
+      },
+      "relatedPages": [
+        "how-science-decides"
+      ]
+    }
+  ]
+}

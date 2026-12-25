@@ -1,0 +1,92 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-babies-love-peekaboo",
+ "refs": [
+  {
+   "from": "ch1.p7",
+   "to": "entropy",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p7",
+   "to": "bayes-updating",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch1.p7",
+   "to": "why-rhythm-moves-us",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "what-newborns-can-see",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p3",
+   "to": "why-we-cannot-remember-being-babies",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch6.p7",
+   "to": "how-science-decides",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "why-children-draw-that-way",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.p7",
+   "to": "why-children-draw-that-way",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.p3",
+   "to": "how-habits-form",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch8.p4",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "how-attachment-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch11.laugh",
+   "to": "why-children-melt-down",
+   "anchor": "ch4"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-children-draw-that-way",
+  "can-children-wait",
+  "how-science-decides",
+  "why-rhythm-moves-us",
+  "entropy",
+  "how-we-know-what-causes-what"
+ ],
+ "bindings": [
+  "ch1.reg",
+  "ch1.any",
+  "ch3.def",
+  "ch3.zero",
+  "ch3.bright",
+  "ch6.b",
+  "ch6.f7",
+  "ch6.q",
+  "ch7.e",
+  "ch7.h",
+  "ch8.k1",
+  "ch8.k5",
+  "ch8.k20",
+  "ch8.a",
+  "ch8.b"
+ ]
+}
