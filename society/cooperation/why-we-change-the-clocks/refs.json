@@ -1,0 +1,117 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "why-we-change-the-clocks",
+ "refs": [
+  {
+   "from": "ch1.p3",
+   "to": "seasons-orbit",
+   "anchor": null
+  },
+  {
+   "from": "ch1.p3",
+   "to": "latitude-longitude",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p2",
+   "to": "why-an-hour-has-sixty-minutes",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "how-we-know-what-causes-what",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "how-electricity-is-priced",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch4.p6",
+   "to": "how-electricity-reaches-you",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "day-night-rotation",
+   "anchor": "step7"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "how-to-read-a-medical-study",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch6.p6",
+   "to": "what-sleep-does",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p4",
+   "to": "why-a-few-firms-win",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p4",
+   "to": "why-some-countries-drive-on-the-left",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch11.p3",
+   "to": "how-calendars-keep-time",
+   "anchor": "ch4"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "seasons-orbit",
+  "latitude-longitude",
+  "day-night-rotation",
+  "how-calendars-keep-time",
+  "how-electricity-is-priced",
+  "how-electricity-reaches-you",
+  "how-we-know-what-causes-what",
+  "what-sleep-does",
+  "how-to-read-a-medical-study",
+  "why-a-few-firms-win"
+ ],
+ "bindings": [
+  "ch1.l22",
+  "ch1.l35",
+  "ch1.l52",
+  "ch1.r0",
+  "ch1.r1",
+  "ch1.s0",
+  "ch1.s1",
+  "ch4.n",
+  "ch4.k",
+  "ch4.m",
+  "ch4.us",
+  "ch4.one",
+  "ch4.lo",
+  "ch4.hi",
+  "ch5.a",
+  "ch5.b",
+  "ch5.c",
+  "ch6.g7",
+  "ch6.g5",
+  "ch6.d0",
+  "ch6.d1",
+  "ch7.nb",
+  "ch7.nu",
+  "ch7.us",
+  "ch7.ue",
+  "ch8.lr",
+  "ch8.ln",
+  "ch8.lo",
+  "ch8.gr",
+  "ch8.nr",
+  "ch8.e0",
+  "ch8.e1",
+  "ch8.m0",
+  "ch8.m1",
+  "ch8.u0",
+  "ch8.u1"
+ ]
+}
