@@ -59,7 +59,7 @@ The numbers come from a 2021 meta-analysis by Anja Van den Broeck and colleagues
 
 In 2014 Christopher Cerasoli and colleagues pooled 183 samples from school, work and sport, about 210,000 people, and found correlations of 0.21 to 0.45 between intrinsic motivation and performance. Interest was better at predicting how **well** people did. Incentives were better at predicting how **much**. That distinction will come back.
 
-These are all correlations. People who do well may come to like the job because of it, which would reverse the arrow, and motivation is mostly measured by asking. Nor are the five grades separate boxes: one person doing one task often has several at once. {.take}
+These are all correlations. People who do well may come to like the job because of it, which would reverse the arrow, and motivation is mostly measured by asking. Nor are the five grades separate boxes: one person doing one task often has several at once. Children mostly play for the sake of playing too; for whether that counts as learning, see [[why-play-is-learning#ch11|Is Play Really Learning?, chapter 11]]. {.take}
 
 ## Does Dopamine Give You Motivation? {#ch2}
 

@@ -363,7 +363,7 @@ The gap between the two curves is more interesting still. If the adult holds up 
 
 Another study followed 1,386 children from age 3 to 7. Most went through a stretch of rapid progress, but it began earlier for some than for others, and the timing went with sex, early language and mother's education. Starting later is not the same as stopping there.
 
-The curve is drawn from different children in different studies, not from the same children followed month by month, and it assumes the wording helps equally at every age. There are few data below three or above five. It says how many in a hundred, not in which month a particular child will manage it. {.take}
+The curve is drawn from different children in different studies, not from the same children followed month by month, and it assumes the wording helps equally at every age. There are few data below three or above five. It says how many in a hundred, not in which month a particular child will manage it. For whether pretend play is what makes some children better at self-control, see [[why-play-is-learning#ch7|Is Play Really Learning?, chapter 7]]. {.take}
 
 ## Why can some children wait longer than others? {#ch7}
 

@@ -232,7 +232,7 @@ b: "I'm drawing"
 
 Children learn to make a sound stand for a thing earlier than this ([[how-children-learn-to-talk#ch3|Chapter 3 of "How Children Learn to Talk"]]). A picture is a symbol just as a word is, but a picture also has to be made by hand.
 
-The model-room experiments used rooms, not drawing. They show how hard "stands for" is; they do not convert into the age at which a child should be drawing something. That the last number counted stands for the total also takes children a long time; see [[how-children-learn-to-count#ch5|How Do Children Learn to Count?, chapter 5]]. {.take}
+The model-room experiments used rooms, not drawing. They show how hard "stands for" is; they do not convert into the age at which a child should be drawing something. That the last number counted stands for the total also takes children a long time; see [[how-children-learn-to-count#ch5|How Do Children Learn to Count?, chapter 5]]. A box that is also a boat works the same way; for the evidence on what such pretending does for children, see [[why-play-is-learning#ch7|Is Play Really Learning?, chapter 7]]. {.take}
 
 ## Is it the hand that can't keep up, or the head? {#ch5}
 

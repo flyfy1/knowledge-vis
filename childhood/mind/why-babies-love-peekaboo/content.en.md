@@ -398,7 +398,7 @@ say.against: This time it came out <em>the wrong way round</em>, though the true
 
 With one baby a side, the averages come out in the right order only {=ch8.k1}% of the time, not much better than a coin. With 5 it is {=ch8.k5}%, and with the paper's 20, {=ch8.k20}%. So the result can say something about **a group** of babies and nothing about **the one in your home**. Small studies also tend to overstate a gap; drag the second slider left to see what happens if the true one is smaller ([[how-we-know-what-causes-what#ch6|how big a study must be]]).
 
-Nor does it mean “show babies strange things and they'll grow up clever”. The experiment measured a few minutes' interest in a toy. Nobody measured what came later. {.take}
+Nor does it mean “show babies strange things and they'll grow up clever”. The experiment measured a few minutes' interest in a toy. Nobody measured what came later. For whether older children work out by themselves a toy they don’t yet understand, see [[why-play-is-learning#ch2|Is Play Really Learning?, chapter 2]]. {.take}
 
 ## Does the whole world play peekaboo? {#ch9}
 

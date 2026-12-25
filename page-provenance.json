@@ -7384,6 +7384,21 @@
       "path": "childhood/mind/how-a-young-brain-grows/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-play-is-learning": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-play-is-learning-20261225",
+      "kind": "original",
+      "sourceRevision": "e7b943d44fa4d37b46f8b42069d2788653b78545",
+      "previousSourceRevision": "e7b943d44fa4d37b46f8b42069d2788653b78545",
+      "scope": {
+        "zh": "整篇长文从零编写：什么才算“玩”？；孩子玩玩具，是在乱玩吗？；示范一次，孩子为什么反而少试？；奇怪的规则，小孩反而更容易接受？；为什么说小时候适合到处试？；动物为什么玩？；过家家到底有什么证据？；放手玩、带着玩、直接教，哪种学得多？；各地的孩子都这样玩吗？；截至 2026 年 12 月，还在争什么？；那么，玩是学习吗？",
+        "en": "Whole essay written from scratch: What counts as play?; Are children just messing about with a toy?; Why do children try less after being shown?; Are small children better at odd rules?; Why would childhood be the time to try things?; Why do animals play?; Is pretend play important for development?; Free play, guided play or teaching: which works better?; Do children everywhere play like this?; What is still disputed? (December 2026); So, is play learning?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/learning/why-play-is-learning/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

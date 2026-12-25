@@ -541,6 +541,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-roman-aqueducts-worked",
   "when-is-a-true-belief-knowledge",
   "how-a-young-brain-grows",
+  "why-play-is-learning",
   "scarcity-moves"
 ];
 
@@ -2692,6 +2693,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "四岁的孩子为什么把人画成一个大头长两条腿？这篇讲涂鸦、蝌蚪人到写实的大致年龄和出处，知道、看见、计划和手各起什么作用，画能不能看出智力和情绪，以及大人怎么说。", en: "Why do 4-year-olds draw people as a head with legs? Drawing stages by age, what children know and see, and what a drawing can't tell you about a child." },
     tags: [{ zh: "儿童画", en: "Children's Drawings" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "育儿", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/why-children-draw-that-way/", created: "2026-12-23"
+  },
+  {
+    slug: "why-play-is-learning",
+    title: { zh: "玩真的是在学习吗？没人教的时候，孩子学到什么", en: "Is Play Really Learning? What Children Find Out When Nobody Teaches Them" },
+    desc: { zh: "常听人说“玩就是学习”。这句话有多少证据？这篇讲孩子玩的时候怎样自己试出规则，示范为什么会让他们少试，假装游戏的研究说了什么，以及各地的孩子怎么玩。五个可以动手的模型。", en: "Is play really learning, and how important is it for child development? What children work out alone, why being shown makes them try less, and how weak some of the evidence is." },
+    tags: [{ zh: "玩", en: "Play" }, { zh: "探索", en: "Exploration" }, { zh: "儿童发展", en: "Child Development" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/why-play-is-learning/", created: "2026-12-25"
   },
   {
     slug: "can-children-wait",
