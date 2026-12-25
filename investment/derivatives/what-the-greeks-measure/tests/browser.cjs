@@ -4,7 +4,7 @@
 // motion; fails on console/page errors, horizontal overflow, empty readouts or live sentences, untouched labs that
 // disagree with the prose, small targets, and diagram labels that leave their SVG or overlap. Drives a few controls and
 // writes screenshots to SHOT_DIR (default /tmp/agent-tasks/greeks-essay/shots).
-// Run: NODE_PATH=/Users/songyy/fast/integ-life/integ-games/node_modules node investment/derivatives/what-the-greeks-measure/tests/browser.cjs
+// Run: NODE_PATH=~/fast/integ-life/integ-games/node_modules node investment/derivatives/what-the-greeks-measure/tests/browser.cjs
 const fs = require('fs'), path = require('path'), http = require('http');
 const { chromium } = require('playwright');
 const ROOT = path.join(__dirname, '..', '..', '..', '..'), rel = 'investment/derivatives/what-the-greeks-measure/';

@@ -153,6 +153,15 @@
    ]
   },
   {
+   "from": "supply-demand",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "poisson-process",
    "links": [
     {
@@ -176,7 +185,6 @@
   }
  ],
  "related": [
-  "supply-demand",
   "expected-value",
   "how-we-know-what-causes-what"
  ],

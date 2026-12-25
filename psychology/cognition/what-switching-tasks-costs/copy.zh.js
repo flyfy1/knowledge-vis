@@ -333,9 +333,9 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.5": "<a href=\"../../behaviour/how-habits-form/\">习惯养成：习惯是怎么形成的，要多少天，为什么难改</a>：<a href=\"../../behaviour/how-habits-form/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.6": "<a href=\"../how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../how-the-brain-divides-its-work/#ch8\">该文第 8 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.7": "<a href=\"../../motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>：<a href=\"../../motivation/what-keeps-us-going/#ch8\">该文第 8 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.8": "<a href=\"../../../society/work/why-projects-run-late/\">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</a>：<a href=\"../../../society/work/why-projects-run-late/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.7": "<a href=\"../memory-attention/\">心理与认知 · 注意、记忆与干扰</a>：<a href=\"../memory-attention/#step1\">该课第 1 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.8": "<a href=\"../../motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>：<a href=\"../../motivation/what-keeps-us-going/#ch8\">该文第 8 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.9": "<a href=\"../../../society/work/why-projects-run-late/\">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</a>：<a href=\"../../../society/work/why-projects-run-late/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/memory-attention/\">心理与认知 · 注意、记忆与干扰</a>",
-  "site.rel.2": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>"
+  "site.rel.1": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">一条健康新闻该信几分</a>"
 };

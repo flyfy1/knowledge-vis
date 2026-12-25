@@ -196,7 +196,7 @@ const STR = {
     "site.bl.10": "<a href=\"../../../physics/waves/standing-wave/\">驻波：形成、波节与波腹、公式和常见例子</a>：<a href=\"../../../physics/waves/standing-wave/#step0\">该课第 0 步</a> → <a href=\"#step2\">本页「正弦波」</a>；<a href=\"../../../physics/waves/standing-wave/#step6\">该课第 7 步</a> → <a href=\"#step2\">本页「正弦波」</a>",
     "site.bl.11": "<a href=\"../../../signal/transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../../signal/transforms/fourier/#step3\">该课第 3 步</a> → <a href=\"#step1\">本页「sin 与 cos」</a>",
     "site.bl.12": "<a href=\"../../../signal/transforms/z-transform/\">Z 变换 · 把 s 平面卷成单位圆</a>：<a href=\"../../../signal/transforms/z-transform/#step6\">该课第 6 步</a> → <a href=\"#step0\">本页「单位圆」</a>",
-    "site.bl.13": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页「sin 与 cos」</a>、<a href=\"#step3\">本页「余弦」</a>"
+    "site.bl.13": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页「sin 与 cos」</a>、<a href=\"#step2\">本页「正弦波」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -393,7 +393,7 @@ const STR = {
     "site.bl.10": "<a href=\"../../../physics/waves/standing-wave/\">Standing Waves: Nodes, Antinodes, Equations and Examples</a>: <a href=\"../../../physics/waves/standing-wave/#step0\">its step 0</a> → <a href=\"#step2\">this page’s “Sine wave”</a>; <a href=\"../../../physics/waves/standing-wave/#step6\">its step 7</a> → <a href=\"#step2\">this page’s “Sine wave”</a>",
     "site.bl.11": "<a href=\"../../../signal/transforms/fourier/\">The Fourier Transform · One Interaction at a Time</a>: <a href=\"../../../signal/transforms/fourier/#step3\">its step 3</a> → <a href=\"#step1\">this page’s “Sin and cos”</a>",
     "site.bl.12": "<a href=\"../../../signal/transforms/z-transform/\">The Z-Transform · Rolling the s-Plane into the Unit Circle</a>: <a href=\"../../../signal/transforms/z-transform/#step6\">its step 6</a> → <a href=\"#step0\">this page’s “Unit circle”</a>",
-    "site.bl.13": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page’s “Sin and cos”</a>, <a href=\"#step3\">this page’s “Cosine”</a>"
+    "site.bl.13": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page’s “Sin and cos”</a>, <a href=\"#step2\">this page’s “Sine wave”</a>"
   }
 };
 let currentLang = 'en';

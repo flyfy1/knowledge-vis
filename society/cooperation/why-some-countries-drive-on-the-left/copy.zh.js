@@ -338,11 +338,11 @@ window.ESSAY_COPY.zh = {
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">为什么总是少数几家公司拿走整个市场</a>：<a href=\"../../../economics/markets/why-a-few-firms-win/#ch6\">该文第 6 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.2": "<a href=\"../../../economics/money/why-banks-run/\">银行为什么会挤兑</a>：<a href=\"../../../economics/money/why-banks-run/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.3": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step0\">该课第 0 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.4": "<a href=\"../why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../why-strangers-cooperate/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
-  "site.bl.5": "<a href=\"../../networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.3": "<a href=\"../../../math/applied/game-theory/\">博弈论 · 先看对手会怎么选</a>：<a href=\"../../../math/applied/game-theory/#step2\">该课第 2 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.4": "<a href=\"../../../math/applied/prisoners-dilemma/\">囚徒困境与演化博弈 · 合作怎样活下来</a>：<a href=\"../../../math/applied/prisoners-dilemma/#step0\">该课第 0 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.5": "<a href=\"../why-strangers-cooperate/\">陌生人为什么能合作</a>：<a href=\"../why-strangers-cooperate/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.6": "<a href=\"../../networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../networks/how-small-choices-become-big-patterns/#ch2\">该文第 2 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../psychology/social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/game-theory/\">博弈论 · 先看对手会怎么选</a>",
-  "site.rel.3": "<a href=\"../../../history/technology/why-inventions-spread-slowly/\">创新扩散曲线：好发明为什么要几十年才普及</a>"
+  "site.rel.2": "<a href=\"../../../history/technology/why-inventions-spread-slowly/\">创新扩散曲线：好发明为什么要几十年才普及</a>"
 };

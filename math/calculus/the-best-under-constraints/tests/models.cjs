@@ -238,12 +238,12 @@ ok('ch8 binds', B['ch8.t1'] === '0.064' && B['ch8.g1'] === '78.1' && B['ch8.d1']
 /* page hygiene: no CJK in code; every must-link of the brief is present; C3 stays out of C16's and C2's territory */
 for (const f of ['models.js', 'app.js', 'bindings.cjs']) ok('no CJK in ' + f, !/[㐀-鿿]/.test(fs.readFileSync(path.join(DIR, f), 'utf8').replace(/\/\*[\s\S]*?\*\/|\/\/.*$/gm, '')));
 for (const f of fs.readdirSync(path.join(DIR, 'figures'))) ok('no CJK in figures/' + f, !/[㐀-鿿]/.test(fs.readFileSync(path.join(DIR, 'figures', f), 'utf8')));
-const MUST = ['gradient-descent#step0', 'gradient-descent#step4', 'gradient-descent#step5', 'newton-method#step2', 'contour-lines#step1', 'taylor-series#step2',
+const MUST = ['gradient-descent#step0', 'gradient-descent#step4', 'gradient-descent#step5', 'newton-method#step2', 'contour-lines#step1', 'taylor-series#step7',
   'scarcity-moves#c2', 'scarcity-moves#c1', 'supply-demand#step0', 'how-electricity-is-priced#ch2', 'how-electricity-is-priced#ch7', 'how-electricity-is-priced#ch4',
   'how-much-risk-is-worth-taking#ch2', 'how-much-risk-is-worth-taking#ch3', 'how-much-risk-is-worth-taking#ch9', 'why-a-few-firms-win#ch1',
   'how-a-chatbot-writes#ch7', 'backpropagation#step2', 'overfitting#step1', 'shortest-path#step1', 'how-postgresql-runs-a-query#ch2', 'how-llvm-compiles-your-code#ch8',
-  'sorting#step4', 'auction-basics#step2', 'mechanism-design', 'where-taxes-fall#ch8', 'derivative#step2', 'linear-functions#step2', 'inequalities#step3',
-  'simultaneous-equations#step4', 'eigenvectors#step1', 'regression-correlation#step1'];
+  'sorting#step4', 'auction-basics#step1', 'mechanism-design', 'where-taxes-fall#ch8', 'derivative#step2', 'linear-functions#step2', 'inequalities#step1',
+  'simultaneous-equations#step1', 'simultaneous-equations#step2', 'eigenvectors#step1', 'regression-correlation#step1'];
 for (const m of MUST) ok('must-link ' + m, md.includes('[[' + m));
 ok('no Bellman / dynamic programming (C16 owns them)', !/贝尔曼|动态规划|Bellman|dynamic programming/i.test(md));
 ok('C2 linked at its ch4 (live since w2)', md.includes('[[how-much-is-in-a-table#ch4|') && !md.replace(/\[\[[^\]]*\]\]/g, '').includes('一张大表里到底有多少信息'));

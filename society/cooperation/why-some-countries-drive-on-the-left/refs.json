@@ -73,6 +73,15 @@
    ]
   },
   {
+   "from": "game-theory",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "prisoners-dilemma",
    "links": [
     {
@@ -102,7 +111,6 @@
  ],
  "related": [
   "why-we-go-along",
-  "game-theory",
   "why-inventions-spread-slowly"
  ],
  "bindings": [

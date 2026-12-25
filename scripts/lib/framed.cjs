@@ -230,6 +230,23 @@ function buildFramed(dir, opts = {}) {
   };
 }
 
+// The strings of a framed page that can hold links, for the "Linked from" scan (template.cjs scanLinks): [[key, html]] in
+// Chinese, compiled from content.zh.md. A string in ::: prose step2-3 sits in step 2, so its key becomes step2.<key>;
+// a key that names its chapter itself (ch3.p1) stays. A string that sits in neither has no section.
+function linkEntries(dir, site, page) {
+  const { entries, slots } = parseFramed(fs.readFileSync(path.join(dir, 'content.zh.md'), 'utf8'), 'content.zh.md');
+  const slotOf = {};
+  for (const [name, blocks] of Object.entries(slots)) for (const b of blocks) for (const k of b.type === 'list' ? b.items.map(i => i.key) : [b.key]) slotOf[k] = name;
+  const ctx = { site, page, lang: 'zh', ownAnchors: new Set(), refs: null };
+  return entries.map(e => {
+    let v = e.value;
+    // an error in the text is reported when the page itself is built
+    try { v = buildValue(e, ctx); } catch (x) { /* scan it as it stands */ }
+    const sec = /^(?:ch|step)\d+(?=-|$)/.exec(slotOf[e.key] || '');
+    return [/^(?:ch|step)\d+\./.test(e.key) || !sec ? e.key : sec[0] + '.' + e.key, typeof v === 'string' ? v : JSON.stringify(v)];
+  });
+}
+
 /* ───────── converter: a live hand-written page -> framed sources ───────── */
 function loadTables(dir) {
   if (fs.existsSync(path.join(dir, 'copy.zh.js'))) {
@@ -522,4 +539,4 @@ function convertFramed(dir, { root = T.REPO_ROOT } = {}) {
   };
 }
 
-module.exports = { buildFramed, convertFramed, parseFramed, GENERATED };
+module.exports = { linkEntries, buildFramed, convertFramed, parseFramed, GENERATED };

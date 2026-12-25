@@ -345,8 +345,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../why-bridges-stand/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.6": "<a href=\"../why-the-tower-of-pisa-leans/\">比萨斜塔为什么是斜的，却不倒？</a>：<a href=\"../why-the-tower-of-pisa-leans/#ch9\">该文第 9 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.7": "<a href=\"../../tunnels/how-tunnels-are-built-underwater/\">海底隧道是怎么建的，水为什么不灌进来</a>：<a href=\"../../tunnels/how-tunnels-are-built-underwater/#ch6\">该文第 6 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.8": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.9": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/materials-science/\">材料科学 · 应力如何变成断裂</a>"
+  "site.bl.8": "<a href=\"../../../physics/matter/materials-science/\">材料科学 · 应力如何变成断裂</a>：<a href=\"../../../physics/matter/materials-science/#step1\">该课第 1 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.9": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.10": "<a href=\"../../../signal/systems/frequency-response/\">频率响应与滤波 · 按频率挑食的盒子</a>：<a href=\"../../../signal/systems/frequency-response/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>"
 };

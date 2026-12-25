@@ -198,7 +198,7 @@
 <text x="60" y="192" font-size="14" text-anchor="middle" class="n" data-i18n="dg.fission.next">下一次裂变</text><text x="180" y="192" font-size="14" text-anchor="middle" class="m" data-i18n="dg.fission.abs">被吸收</text><text x="300" y="192" font-size="14" text-anchor="middle" class="m" data-i18n="dg.fission.leak">漏出堆外</text>
 <circle cx="60" cy="222" r="12" fill="#1a1f2b" stroke="#e9b949" stroke-width="1.4"/><line x1="60" y1="168" x2="60" y2="206" stroke="#7ad6a0" stroke-width="1.4" stroke-dasharray="3 3"/>
 <text x="180" y="272" font-size="14" text-anchor="middle" data-i18n="dg.fission.k">k = 下一代中子数 ÷ 这一代中子数</text></svg><figcaption data-i18n-html="dg.fission.cap">图 2　一次裂变和下一代。一个中子被铀-235 吸收，核裂成两块碎片，放出约 200 MeV 的能量和两三个新中子；这些中子有的引起下一次裂变，有的被别的东西吸收，有的漏出堆外。示意，不按比例。</figcaption></figure>
-    <p data-i18n-html="ch2.p2">能量从哪里来？裂变后两块碎片的总质量比原来的铀核加一个中子轻了约千分之一，少掉的质量按 E = mc² 变成了碎片的动能（见<a href="../why-fusion-is-hard/#ch1">《核聚变》第 1 章</a>的结合能曲线，和<a href="../relativity/#step1">《狭义相对论》</a>）。200 MeV 一次，1 克铀-235 全部裂变放出的热约 0.95 兆瓦·天，相当于 2.8 吨标准煤。</p>
+    <p data-i18n-html="ch2.p2">能量从哪里来？裂变后两块碎片的总质量比原来的铀核加一个中子轻了约千分之一，少掉的质量按 E = mc² 变成了碎片的动能（见<a href="../why-fusion-is-hard/#ch1">《核聚变》第 1 章</a>的结合能曲线，和<a href="../relativity/#step5">《狭义相对论》</a>）。200 MeV 一次，1 克铀-235 全部裂变放出的热约 0.95 兆瓦·天，相当于 2.8 吨标准煤。</p>
     <p data-i18n-html="ch2.p3">一次裂变平均放出 2.43 个中子。如果每个中子引起下一次裂变的概率是 p，k 就是 2.43 × p。但每一代的个数是随机的：有的中子引出 3 个，有的引出 0 个。下面的模型让你从一个中子开始，看 40 条链各自的命运。</p>
   </div>
   <div class="wide"><figure class="lab" id="lab2">
@@ -306,7 +306,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch5.p2">默认温度系数 −2 pcm/K，插入 100 pcm：燃料温度升高 50 K 后，温度带来的 −100 pcm 正好抵消插入的反应性，功率停在 1.17 倍。这一步可以直接算出来：新的平衡里反应性必须回到零，所以温度升高 = 插入的反应性 ÷ 温度系数的绝对值。把系数改成 +1 pcm/K，在这个模型里同样的扰动在 12 秒后到达瞬发临界。</p>
-    <p data-i18n-html="ch5.p3">线性化以后，这个系统的稳不稳，就是<a href="../../../signal/transforms/laplace/#step4">《拉普拉斯变换》第 4 步</a>讲的极点问题：温度系数为负时，两个极点（默认是 −0.043 和 −0.34，单位 1/秒）都是负实数，扰动像<a href="../../../engineering/control/step-response/#step2">二阶阶跃响应</a>里过阻尼的系统一样平滑地收敛；温度系数一旦为正，一个极点就跑到右半平面，扰动指数增长。电池的热失控也是同一种赛跑：产热随温度加速，散热跟不上（见<a href="../../../chemistry/reactions/why-batteries-hold-so-little/#ch6">《电池为什么装不了更多的电》第 6 章</a>）。</p>
+    <p data-i18n-html="ch5.p3">线性化以后，这个系统的稳不稳，就是<a href="../../../signal/transforms/laplace/#step4">《拉普拉斯变换》第 4 步</a>讲的极点问题：温度系数为负时，两个极点（默认是 −0.043 和 −0.34，单位 1/秒）都是负实数，扰动像<a href="../../../engineering/control/step-response/#step1">二阶阶跃响应</a>里过阻尼的系统一样平滑地收敛；温度系数一旦为正，一个极点就跑到右半平面，扰动指数增长。电池的热失控也是同一种赛跑：产热随温度加速，散热跟不上（见<a href="../../../chemistry/reactions/why-batteries-hold-so-little/#ch6">《电池为什么装不了更多的电》第 6 章</a>）。</p>
     <p data-i18n-html="ch5.p4">1986 年 4 月 26 日的切尔诺贝利 4 号机组是 RBMK 型石墨水冷堆。国际原子能机构国际核安全咨询组 1992 年的报告（INSAG-7）认定：这种堆的空泡系数为正，水沸腾变成蒸汽以后反应性上升，在低功率下它大到让整体的功率系数也变成正的；控制棒底部的石墨段在刚插入时反而增加反应性（“正停堆效应”）。那天的试验在低功率下进行，插在堆芯里的控制棒也少于规程要求的下限（报告同时指出，运行人员并不清楚这个下限对安全有多重要）；这两个设计特性叠加，功率在几秒内失控。事故以后，RBMK 机组都做了改造。今天大多数商业堆是轻水堆，水本身就是慢化剂，水一沸腾慢化就变差，按设计空泡系数为负。</p>
     <p class="take" data-i18n-html="ch5.limit">模型把整座堆芯当成一个温度，用一个时间常数（5 秒）代表燃料向冷却水传热，并用“瞬发跳跃近似”略去了万分之一秒量级的瞬发过程。真实的堆有燃料、包壳、冷却剂几个温度，各有各的系数和时间尺度，空泡系数也随功率和燃耗变化。恒星用同样的办法给自己调温，见<a href="../../../earth/astronomy/how-stars-live-and-die/#ch2">《恒星的一生》第 2 章</a>。</p>
   </div>
@@ -464,8 +464,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>来源。</strong>J. R. Lamarsh、A. J. Baratta，Introduction to Nuclear Engineering（第 3 版，Prentice Hall，2001）：慢化参数 ξ、碰撞次数、缓发中子份额（铀-235 为 0.0065，钚-239 为 0.0021）、单组点堆动力学和反应堆周期。K. S. Krane，Introductory Nuclear Physics（Wiley，1988）：衰变规律、Bateman 方程、α 衰变与隧穿。半衰期取自美国国家核数据中心（NNDC）的数据库并取整。K. Way、E. P. Wigner，The Rate of Decay of Fission Products，Physical Review 73，1948。IAEA INSAG-7，The Chernobyl Accident: Updating of INSAG-1（1992）。IAEA，The Fukushima Daiichi Accident: Report by the Director General（2015）。IAEA PRIS（2026 年 1 月 17 日和 5 月 21 日的更新）。A. Grubler，The costs of the French nuclear scale-up: A case of negative learning by doing，Energy Policy 38(9)，2010。J. R. Lovering、A. Yip、T. Nordhaus，Historical construction costs of global nuclear power reactors，Energy Policy 91，2016。N. Hultman、J. Koomey、A. Grubler 的回应，Energy Policy 102，2017。Z. Zhang 等，Loss-of-cooling tests to verify inherent safety feature in the world's first HTR-PM nuclear power plant，Joule，2024 年 7 月。Cour des comptes，La filière EPR（2025 年 1 月）。世界核新闻（World Nuclear News）关于 HTR-PM 商运的报道（2023 年 12 月 6 日）。加拿大核安全委员会关于达灵顿新核电项目的公告（2025 年 4 月）和项目页面。芬兰政府关于 Posiva 运行许可的公告（2026 年 10 月）。关于沃格特勒、NuScale 和玲龙一号的媒体报道（美联社、路透社、Utility Dive，2023–2026）。</p><p><strong>模型。</strong>第 1 章：两步衰变链的 Bateman 解，以及 400 个原子的逐小时随机模拟（固定种子）。第 2 章：分支过程，每个中子以 k/2.43 的概率引起裂变，每次裂变放出 2 或 3 个中子；灭绝概率由生成函数的不动点求出。第 3 章：静止靶核上质心系各向同性的弹性散射，碰撞后能量均匀落在 [αE, E] 上。第 4 章：单组缓发中子的点堆动力学，阶跃反应性的解析解（倒时方程的两个根）。第 5 章：瞬发跳跃近似下的点堆加一个集总燃料温度，四阶龙格—库塔积分；线性化求极点。第 6 章：威–维格纳公式。第 7 章：等原子数的纯指数衰变，燃耗换算乏燃料质量。第 8 章：建设期均匀投入、按年复利的建设期利息，资本回收系数折算到每兆瓦时。所有参数都是为模型挑的；随机数用固定种子。这篇文章由 Claude（Anthropic 的 AI）写成。</p></div></footer>
 
 <script src="models.js?v=11643d33"></script>
-<script src="copy.zh.js?v=aef7f506"></script>
-<script src="copy.en.js?v=8474a65c" onerror="void 0"></script>
+<script src="copy.zh.js?v=cbff1cfa"></script>
+<script src="copy.en.js?v=ce15f67e" onerror="void 0"></script>
 <script src="app.js?v=e81edf76"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

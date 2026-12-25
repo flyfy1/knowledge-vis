@@ -68,7 +68,7 @@ d: Ground below:
 d2: plus charge drawn here
 :::
 
-The model below shrinks the cloud to three balls of charge and works out the electric field at the ground. Think of the field as how hard a charge would be pushed or pulled ([[electric-fields#step1|the lesson on electric fields starts with one charge]]).
+The model below shrinks the cloud to three balls of charge and works out the electric field at the ground. Think of the field as how hard a charge would be pushed or pulled ([[electric-fields#step0|the lesson on electric fields starts with one charge]]).
 
 ::: lab ch1-model
 model.title: Three charges, and what the ground feels
@@ -105,7 +105,7 @@ toc: How it gets through air
 
 A strong enough field breaks air down and turns it into hot gas that conducts. Lightning does not find a ready-made path. It builds one, piece by piece. {.law}
 
-Switch on a kettle and current flows along copper. [[simple-circuits#step3|Break the loop anywhere and it stops]]. Between a cloud and the ground there are kilometres of air, which is a very large break. Yet a switch sometimes sparks as it opens, so air is not a perfect barrier. In a strong field the few loose electrons in air are flung so hard that they knock out more, and those knock out more again. That stretch of air becomes a conductor. This is called **breakdown**.
+Switch on a kettle and current flows along copper. [[simple-circuits#step1|Break the loop anywhere and it stops]]. Between a cloud and the ground there are kilometres of air, which is a very large break. Yet a switch sometimes sparks as it opens, so air is not a perfect barrier. In a strong field the few loose electrons in air are flung so hard that they knock out more, and those knock out more again. That stretch of air becomes a conductor. This is called **breakdown**.
 
 ::: diagram dg-gap keys=dg.gap
 cap: Fig. 2  Fields measured in clouds, and the field needed to break down air. Each step along the axis is a factor of ten.

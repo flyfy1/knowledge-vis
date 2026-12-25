@@ -1,5 +1,5 @@
 // Rewrites data.js: spread.s becomes GS10 − bond-equivalent TB3MS (rounded to 2 dp), from the FRED CSVs in ./fred (retrieved 2026-11-18).
-const fs=require('fs');const P='/Users/songyy/fast/knowledge-vis/economics/money/why-one-rate-moves-everything/data.js';
+const fs=require('fs');const P=require('path').join(__dirname,'..','data.js');
 const src=fs.readFileSync(P,'utf8');const D=require(P);
 const rd=id=>new Map(fs.readFileSync(__dirname+'/fred/'+id+'.csv','utf8').trim().split('\n').slice(1).map(l=>l.split(',')).filter(a=>a[1]!=='').map(a=>[a[0],+a[1]]));
 const g=rd('GS10'),b=rd('TB3MS');const bey=d=>100*365*(d/100)/(360-91*(d/100));

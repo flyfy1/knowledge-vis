@@ -320,8 +320,8 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../how-children-learn-to-talk/\">How Children Learn to Talk</a>: <a href=\"../how-children-learn-to-talk/#ch4\">its chapter 4</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.4": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>: → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.5": "<a href=\"../../../probability/statistics/regression-correlation/\">Regression & Correlation · The Best Line Through a Cloud</a>: <a href=\"../../../probability/statistics/regression-correlation/#step0\">its step 0</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.6": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step3\">its step 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.6": "<a href=\"../../../psychology/cognition/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>: <a href=\"../../../psychology/cognition/memory-attention/#step0\">its step 0</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.7": "<a href=\"../../../psychology/cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>: <a href=\"../../../psychology/cognition/signal-detection/#step3\">its step 3</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/memory-attention/\">Psychology & Cognition · Attention, Memory & Interference</a>",
-  "site.rel.2": "<a href=\"../../../physics/optics/eye-vision/\">Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight</a>"
+  "site.rel.1": "<a href=\"../../../physics/optics/eye-vision/\">Myopia, Hyperopia and Presbyopia: How Glasses Correct Sight</a>"
 };

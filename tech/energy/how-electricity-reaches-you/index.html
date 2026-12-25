@@ -166,7 +166,7 @@
     <h2 data-i18n="ch1.title">电线里没有仓库</h2>
     <p class="law" data-i18n-html="ch1.law">电网不存电：每一秒发出来的电，必须等于这一秒用掉的电。差额只能从发电机转子的转动里先借。</p>
     <p data-i18n-html="ch1.p1">自来水有水塔，超市有仓库，可电线里没有。一根输电线就像一根绷紧的皮带：电厂那头一用力，你这头就有电，中间不能囤。你按下开关的那一刻，全网的用电多了一点，可没有哪台发电机事先知道。那多出来的电，第一下是从哪里来的？</p>
-    <p data-i18n-html="ch1.p2">答案是转动。电网里的大发电机都在同步地转（中国和欧洲每秒 50 圈的节拍，北美是 60），转子是又大又重的钢件。发电机靠<a href="../../../physics/electromagnetism/electromagnetic-induction/#step1">电磁感应</a>把转动变成电流；用电多了，线圈里的电流变大，<a href="../../../physics/electromagnetism/magnetic-force/#step1">磁场对电流的力</a>就把转子往回拽得更狠，转子慢一点，它的<a href="../../../physics/mechanics/mechanical-energy/#step1">动能</a>就变成了电。转得慢，<strong>频率</strong>就往下掉。所以频率就是全网的“账本”：发多了它升，用多了它降。</p>
+    <p data-i18n-html="ch1.p2">答案是转动。电网里的大发电机都在同步地转（中国和欧洲每秒 50 圈的节拍，北美是 60），转子是又大又重的钢件。发电机靠<a href="../../../physics/electromagnetism/electromagnetic-induction/#step1">电磁感应</a>把转动变成电流；用电多了，线圈里的电流变大，<a href="../../../physics/electromagnetism/magnetic-force/#step8">磁场对电流的力</a>就把转子往回拽得更狠，转子慢一点，它的<a href="../../../physics/mechanics/mechanical-energy/#step1">动能</a>就变成了电。转得慢，<strong>频率</strong>就往下掉。所以频率就是全网的“账本”：发多了它升，用多了它降。</p>
   </div>
   <div class="wide"><figure class="lab">
     <h3 data-i18n="ch1.model.title">一个 30 吉瓦的电网，突然少了一块</h3>
@@ -380,7 +380,7 @@
   </figure></div>
   <div class="wrap">
     <p data-i18n-html="ch6.p3">这就是三角恒等式 sin²θ + sin²(θ − 120°) + sin²(θ − 240°) = 3/2 和 sinθ + sin(θ − 120°) + sin(θ − 240°) = 0。前一个说三相总功率是常数，后一个说三相电流平衡时，回到电源的电流加起来是零，所以三根线就够了（低压配电通常还会带一根零线，给不平衡的那一点电流走）。单相时，总功率在 0 和平均值的 2 倍之间来回，起伏 200%。有意思的是 60°：总功率也是常数，可三相之和不为零。</p>
-    <p data-i18n-html="ch6.p4">更直观的看法是把每一相画成一根绕圆心转的箭头：箭头在竖轴上的投影就是那一刻的电压（<a href="../../../math/geometry/trigonometry/#step1">单位圆</a>上的点投影出<a href="../../../math/geometry/trigonometry/#step3">正弦</a>）。三根等长的箭头互隔 120°，首尾相接正好围成一个封闭的三角形，所以和为零；电气工程里把这种箭头写成复数，乘一个模为 1 的复数就是转一个角度（<a href="../../../math/algebra/complex-numbers/#step4">复数与旋转</a>），这就是“相量”。</p>
+    <p data-i18n-html="ch6.p4">更直观的看法是把每一相画成一根绕圆心转的箭头：箭头在竖轴上的投影就是那一刻的电压（<a href="../../../math/geometry/trigonometry/#step1">单位圆</a>上的点投影出<a href="../../../math/geometry/trigonometry/#step2">正弦</a>）。三根等长的箭头互隔 120°，首尾相接正好围成一个封闭的三角形，所以和为零；电气工程里把这种箭头写成复数，乘一个模为 1 的复数就是转一个角度（<a href="../../../math/algebra/complex-numbers/#step4">复数与旋转</a>），这就是“相量”。</p>
     <p data-i18n-html="ch6.p5">两相之间的电压是一相的 2·sin(间隔/2) 倍，120° 时正好是 √3 ≈ 1.732 倍。所以中国低压配电的 220 伏（相线对零线）和 380 伏（相线对相线）是同一套电：220 × 1.732 ≈ 381。工厂的三相电机用 380 伏，你家插座用其中一相的 220 伏。</p>
     <p class="take" data-i18n-html="ch6.limit">这里三相负载完全平衡、纯电阻。真实的居民用电三相并不平衡，零线上会有电流；电动机这样的负载还有相位差（功率因数），本页没有涉及。三相电怎样让电动机转起来，见<a href="../../vehicles/how-an-engine-moves-a-car/#ch5">《发动机和电动机的工作原理》第 5 章</a>。</p>
   </div>
@@ -570,8 +570,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>关于这一页。</strong>由 Claude Code（claude-opus-5-5）编写，2026 年 11 月；2026 年 12 月由另一个 Claude Code（claude-opus-5-5）会话转成站点模板、核对来源、补示意图，并把价格一章让给<a href="../../../economics/markets/how-electricity-is-priced/">电价是怎么定出来的</a>。所有模型都在页面的 models.js 里，可以逐行核对。文中凡是“模型里”的数，都由这些模型算出，并由页面目录下的测试固定；凡是查来的数，出处如下。</p><p><strong>模型来源。</strong>摇摆方程、下垂调速器、再热汽轮机和自动发电控制：P. Kundur, <em>Power System Stability and Control</em>（1994），第 9、11 章；A. Bergen &amp; V. Vittal, <em>Power Systems Analysis</em>。线损 P²R/V²、理想变压器、三相恒等式：电工教材的标准结果。储能：按功率、能量和往返效率的调度。连锁故障：直流潮流近似加单母线频率模型。</p><p><strong>查到的数据。</strong></p><p>转动惯量 H 2–7 秒、负荷让步 1–2、美国低频减载 59.5 赫兹（得州 59.3）：P. Denholm 等，<em>Inertia and the Power Grid: A Guide Without the Spin</em>，NREL/TP-6A20-73856，2020 年 5 月。</p><p>下垂不超过 5%（联合循环燃气轮机不超过 4%）：NERC, <em>Reliability Guideline: Primary Frequency Control</em>，2023 年 9 月版，表 4.2。</p><p>中国电网频率偏差限值 ±0.2 赫兹（系统容量较小时可放宽到 ±0.5）：GB/T 15945-2008（只见到标准网站的摘录，未打开标准原文）。低压 220/380 伏：GB/T 156-2017（同样只见到摘录）。</p><p>2019 年 8 月 9 日英国停电：Ofgem, <em>9 August 2019 power outage report</em>，2020 年 1 月 3 日。</p><p>美国输配电损耗约 5%（2018–2022）：EIA，常见问题“How much electricity is lost in transmission and distribution in the United States?”，2023 年 11 月更新。输电电压 110 千伏以上、长距离 115–1200 千伏：维基百科 Electric power transmission 条目。</p><p>导线电阻：Southwire 产品规格表（Drake 795 千圆密耳级）。</p><p>电流之战、尼亚加拉、高压直流：美国能源部，<em>The War of the Currents: AC vs. DC Power</em>。</p><p>用电、太阳能、风电曲线：CAISO Today's Outlook 历史数据，2024 年 7 月 16 日和 4 月 14 日，每 5 分钟值取小时平均；“用电”不含正在充电的电池和抽水蓄能水泵（CAISO Today's Outlook 页面说明）。</p><p>储能往返效率 82%（电池）、79%（抽水蓄能），2019 年；加州电池 4.9 吉瓦（2023 年 4 月）：EIA Today in Energy，2021 年 2 月 12 日和 2023 年 6 月 21 日。加州电池 21,112 兆瓦：加州能源委员会（CEC）新闻稿，2026 年 8 月 7 日。</p><p>全网规模、备用、爬坡速度、小电网的参数都是示意值，正文里已标明。本页不讨论能源政策。</p></div></footer>
 
 <script src="models.js?v=d1100b6b"></script>
-<script src="copy.zh.js?v=bcdf38d7"></script>
-<script src="copy.en.js?v=4c3bac10" onerror="void 0"></script>
+<script src="copy.zh.js?v=863fffec"></script>
+<script src="copy.en.js?v=6f264c03" onerror="void 0"></script>
 <script src="app.js?v=94900044"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

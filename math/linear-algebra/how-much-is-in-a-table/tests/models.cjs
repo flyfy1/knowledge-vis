@@ -205,9 +205,9 @@ near('Gavish–Donoho 4/√3', 4 / Math.sqrt(3), 2.309, 5e-4);
 for (const f of ['models.js', 'app.js', 'bindings.cjs']) ok('no CJK in ' + f, !/[㐀-鿿]/.test(fs.readFileSync(path.join(DIR, f), 'utf8').replace(/\/\*[\s\S]*?\*\/|\/\/.*$/gm, '')));
 for (const f of fs.readdirSync(path.join(DIR, 'figures'))) ok('no CJK in figures/' + f, !/[㐀-鿿]/.test(fs.readFileSync(path.join(DIR, 'figures', f), 'utf8')));
 const MUST = ['linear-transform#step0', 'linear-transform#step2', 'eigenvectors#step1', 'regression-correlation#step1', 'what-standard-deviation-means#ch4', 'central-limit-theorem#step2',
-  'embeddings#step1', 'how-a-chatbot-writes#ch4', 'what-a-frontier-model-takes#ch7', 'how-hybrid-attention-remembers#ch3', 'how-hybrid-attention-remembers#ch2', 'what-the-yield-curve-says#ch8',
+  'embeddings#step0', 'how-a-chatbot-writes#ch4', 'what-a-frontier-model-takes#ch7', 'how-hybrid-attention-remembers#ch3', 'how-hybrid-attention-remembers#ch2', 'what-the-yield-curve-says#ch8',
   'what-a-stock-is-worth#ch7', 'diversification#step1', 'how-much-risk-is-worth-taking#ch6', 'how-much-risk-is-worth-taking#ch2', 'pagerank#step2', 'inside-a-phone#compress',
-  'how-pixels-reach-a-screen#ch7', 'kalman#step2', 'what-a-frontier-model-takes#ch9', 'pythagoras#step1'];
+  'how-pixels-reach-a-screen#ch7', 'kalman#step2', 'kalman#step5', 'what-a-frontier-model-takes#ch9', 'pythagoras#step1'];
 for (const m of MUST) ok('must-link ' + m, md.includes('[[' + m));
 // every {=binding} in the prose exists and every binding is used
 const used = new Set((md.match(/\{=([\w.]+)\}/g) || []).map(s => s.slice(2, -1)));

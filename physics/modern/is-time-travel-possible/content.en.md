@@ -347,7 +347,7 @@ no: no match
 yes: match
 :::
 
-No: what drops out is **grey**, and its picture is the same grey. Such a grey must exist as long as the brightness that goes in depends continuously on the brightness that came out. Draw it as a graph, and a curve that runs from the left side to the right side has to meet the diagonal somewhere. A point where it does is called a **fixed point**. (For what “continuous” means exactly, see [[limits-epsilon#step1]].)
+No: what drops out is **grey**, and its picture is the same grey. Such a grey must exist as long as the brightness that goes in depends continuously on the brightness that came out. Draw it as a graph, and a curve that runs from the left side to the right side has to meet the diagonal somewhere. A point where it does is called a **fixed point**. (“Continuous” means that a small enough change going in makes only a small change coming out. For how to make “small enough” exact, see [[limits-epsilon#step1]].)
 
 In the 1980s the Soviet physicist Igor Novikov made this demand into a rule, the **Novikov self-consistency principle**: even where there is a time machine, only events that agree with themselves can happen. It is an assumption, not a theorem derived from known laws. In 2002 Visser wrote that it had fallen somewhat out of favour, more for philosophical reasons than physical ones. {#novikov}
 

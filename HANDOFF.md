@@ -37,7 +37,7 @@
   git archive HEAD | tar -x -C <临时目录>
   rsync -a --exclude='.git' --exclude='.github' --exclude='node_modules' --exclude='.agent' --exclude='.runs' \
     --exclude='worklog' --exclude='specs/reviews' --exclude='leetcode/*/tests' \
-    <临时目录>/ songyy-pi:~/projects/visual-site/
+    <临时目录>/ HOST:~/projects/visual-site/
   ```
   不带 `--delete`。部署后用 curl 抽查线上 URL。
 - GH Pages 迁移是以后的事，不阻塞：工作流已提交，等站长在网页上启用 Pages。在那之前继续用 Pi。

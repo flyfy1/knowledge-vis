@@ -44,7 +44,7 @@ toc: Why does rock melt underground?
 
 The mantle is solid. Rock usually melts not because it gets hotter, but because the pressure on it drops or water gets into it. {.law}
 
-Many pictures show the Earth as a thin shell around a belly full of magma. That is wrong. One kind of earthquake wave, the S wave, cannot pass through liquid, yet it passes through the mantle, so the mantle must be almost entirely solid (see [[seismic-waves#step3|Seismic Waves]]). Magma forms in only a few places, and in small amounts.
+Many pictures show the Earth as a thin shell around a belly full of magma. That is wrong. One kind of earthquake wave, the S wave, cannot pass through liquid, yet it passes through the mantle, so the mantle must be almost entirely solid (see [[seismic-waves#step6|Seismic Waves]]). Magma forms in only a few places, and in small amounts.
 
 The rock down there is already hot. A hundred kilometres below us it is around 1,300 or 1,400 °C, hot enough to start melting if it were at the surface. It stays solid because of the weight above it: the higher the pressure, the harder rock is to melt. So there are two ways to melt it without heating it.
 
