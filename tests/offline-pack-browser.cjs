@@ -48,7 +48,7 @@ async function launch(offline) {
   // The installed app: what the pages can see of it.
   await ctx.addInitScript(() => { const real = matchMedia.bind(window); window.matchMedia = q => /display-mode:\s*standalone/.test(q) ? {matches: !!localStorage.getItem('test-installed'), media: q, addEventListener() {}, removeEventListener() {}, addListener() {}} : real(q); });
   failed = [];
-  // The worker itself asks the network for the updater first (sw.mjs); the page then gets the saved one, checked below.
+  // The worker itself fetches a fresh updater in the background (sw.mjs); the page gets the saved one, checked below.
   ctx.on('requestfailed', r => { if (r.url().startsWith(SITE) && !(r.serviceWorker() && r.url() === SITE + '/offline-pack.mjs') && !/google-analytics|integ-gtm|sw\.mjs/.test(r.url()) && !/ERR_ABORTED/.test((r.failure() || {}).errorText || '')) failed.push(r.url()); });
   if (offline) await ctx.setOffline(true);
   page = ctx.pages()[0] || await ctx.newPage();
@@ -59,7 +59,7 @@ const at = (p, ms = 180000) => until('phase ' + p, async () => (await phase()) =
 const shot = async name => { if (SHOTS) await page.screenshot({path: SHOTS + '/' + name + '.png'}); };
 
 (async () => {
-  await new Promise((ok, no) => server.listen(18951, '127.0.0.1', ok).on('error', no));
+  await new Promise((ok, no) => server.listen(+new URL(SITE).port, '127.0.0.1', ok).on('error', no));
   const who = 'pilot' + Date.now() + '@example.test', out = {};
   try {
     /* 1. One download, interrupted in every way. */

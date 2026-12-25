@@ -116,7 +116,7 @@ async function change(name, {query = '', serve, was, langs, after = 25, touch = 
   assert.deepEqual(await kept(), before, name + ': notes, progress and what waits are the same');
   const placed = {}; for (const p of [ESSAY, FRAMED]) { await reading(p); placed[p] = await page.evaluate(() => window.KGReader.notes.placed().size); }
   for (const p of [ESSAY, FRAMED]) assert.equal(placed[p], before.notes.filter(n => ('/' + n.page + '/').replace(/\/+/g, '/') === p).length, name + ': notes stand on their words ' + p);
-  const raw = await page.evaluate(async () => { const n = async c => (await caches.has(c)) ? (await (await caches.open(c)).keys()).length : 0; const a = await (await caches.match('/__pack/active', {cacheName: 'visual-pack-v1'})).json(), entries = await n('visual-pack-v1'), gz = await n('visual-pack-gz-v1'); return {entries, gz, left: entries + gz - 1 - new Set(Object.values(a.files)).size}; }).catch(e => ({left: e.message}));
+  const raw = await page.evaluate(async () => { const n = async c => (await caches.has(c)) ? (await (await caches.open(c)).keys()).filter(k => !/updater$/.test(k.url)).length : 0; const a = await (await caches.match('/__pack/active', {cacheName: 'visual-pack-v1'})).json(), entries = await n('visual-pack-v1'), gz = await n('visual-pack-gz-v1'); return {entries, gz, left: entries + gz - 1 - new Set(Object.values(a.files)).size}; }).catch(e => ({left: e.message}));
   assert.equal(raw.left, 0, name + ': nothing of another version is left');
   await page.goto(SITE + '/offline/', {waitUntil: 'load'}); await page.waitForFunction(() => window.KGPack && window.KGPack.state().active, null, {timeout: 60000});
   assert.deepEqual(ctx.errors, [], name + ': script errors'); await reading(ESSAY);
@@ -125,7 +125,7 @@ async function change(name, {query = '', serve, was, langs, after = 25, touch = 
 const online = async () => { await ctx.setOffline(false); up = true; };
 
 (async () => {
-  await new Promise((ok, no) => server.listen(18951, '127.0.0.1', ok).on('error', no));
+  await new Promise((ok, no) => server.listen(+new URL(SITE).port, '127.0.0.1', ok).on('error', no));
   try {
     await launch();
     await page.goto(SITE + ESSAY, {waitUntil: 'load'}); await login(page, 'pilot@example.test');

@@ -72,7 +72,7 @@
     const out = new Set();
     try {
       for (const n of [PACK, PACK_GZ]) if (await caches.has(n)) for (const r of await (await caches.open(n)).keys()) out.add(r.url.slice(AT.length));
-      out.delete('active'); out.delete('draft');
+      for (const n of ['active', 'draft', 'updater']) out.delete(n);
     } catch (e) {
       out.clear();
       const todo = [...new Set(names)];
@@ -163,6 +163,7 @@
       if (halted()) return;
       if (bad.length) { set({phase: 'missing', missing: bad.map(f => f.path)}); return; }
       await writeList(cache, 'active', {release, files, bytes, ...kept, checked: Date.now()});
+      await cache.delete(AT + 'updater'); // the new version brings its own
       await askWorker({type: 'pack-changed'});
       for (const h of await storedHashes(before)) if (!need.has(h)) await drop(h);
       await cache.delete(AT + 'draft');

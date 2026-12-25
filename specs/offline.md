@@ -328,8 +328,8 @@ the parallel editions first, then smaller thumbnails; never the text.
   goes back the same way (files that both have stay, compressed or not).
 - **Chromium lists at most about 19,000 entries of a cache** (`keys()`: "Operation too large"). The full copy has 15,100, so an
   update that changes most pages goes over it while old and new files stand side by side; `storedHashes` then looks each name
-  up. The worker takes `offline-pack.mjs` from the network first, so a fault in the updater can be repaired on every device;
-  it therefore has to work with the `/offline/` page of any saved version.
+  up. At every page the worker also fetches `offline-pack.mjs` in the background (`/__pack/updater`) and answers with it from the
+  next page on, so a fault in the updater can be repaired on every device; it therefore has to work with the `/offline/` page of any saved version.
 - **A rollback of the site** to a version before the source pack: its worker finds its list out of date and saves the finished files
   again; until that is done, a device with the source pack has no pages offline. A device that never used the switch keeps its copy.
 

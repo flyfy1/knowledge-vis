@@ -189,13 +189,16 @@ self.addEventListener('fetch', event => {
   if (url.pathname === MANIFEST) event.respondWith(manifest(event));
   else event.respondWith(answer(event, url));
 });
+// What saves and updates the copy is refreshed from the network in the background, for the next page: from the copy itself, a
+// device whose updater has a fault could never get the repaired one. The page never waits for it (Wi-Fi that does not answer).
+async function updater(event) {
+  const key = PACK_AT + 'updater';
+  event.waitUntil(fetchIn(FILE_WAIT, '/offline-pack.mjs', {cache: 'no-cache', credentials: 'same-origin'}) // the server names no lifetime, so ask
+    .then(async res => { if (storable(res) && !isHtml(res)) await (await caches.open(PACK)).put(key, res); }).catch(() => null));
+  return caches.match(key, {cacheName: PACK});
+}
 async function answer(event, url) {
-  // What saves and updates the copy comes from the network when there is one: from the copy itself, a device whose updater
-  // has a fault could never get the repaired one.
-  if (url.pathname === '/offline-pack.mjs' && (await packs()).active) {
-    const res = await fetchIn(4000, url.href, {cache: 'no-cache', credentials: 'same-origin'}).catch(() => null); // the server names no lifetime, so ask
-    if (storable(res) && !isHtml(res)) return res;
-  }
+  if (url.pathname === '/offline-pack.mjs' && (await packs()).active) { const res = await updater(event); if (res) return res; }
   const asPage = event.request.mode === 'navigate' || isPageUrl(url), p = (await packs()).active, from = event.request.referrer;
   // The files of a page that came from the network come from there too, so versions don't mix; the pack is the way out.
   const foreign = !asPage && from && otherOnly(p, new URL(from).pathname);

@@ -90,7 +90,7 @@ async function save(query) {
     let before = null;
     if (OLD) { console.log('old pack', JSON.stringify(await save(''))); before = await write(); }
     console.log('source pack', JSON.stringify(await save('?pack=2')));
-    const lists = await page.evaluate(async () => { const c = await caches.open('visual-pack-v1'), z = await caches.open('visual-pack-gz-v1'), a = await (await c.match('/__pack/active')).json(); let plain = 0; for (const k of await c.keys()) { const r = await c.match(k); if (!/active$/.test(k.url) && !r.headers.get('X-Gz') && /^text|json|svg/.test(r.headers.get('Content-Type') || '')) plain++; } return {hashes: new Set(Object.values(a.files)).size, entries: (await c.keys()).length + (await z.keys()).length, langs: a.langs, plain}; });
+    const lists = await page.evaluate(async () => { const c = await caches.open('visual-pack-v1'), z = await caches.open('visual-pack-gz-v1'), a = await (await c.match('/__pack/active')).json(); let plain = 0; for (const k of await c.keys()) { const r = await c.match(k); if (!/(active|updater)$/.test(k.url) && !r.headers.get('X-Gz') && /^text|json|svg/.test(r.headers.get('Content-Type') || '')) plain++; } return {hashes: new Set(Object.values(a.files)).size, entries: (await c.keys()).filter(k => !/updater$/.test(k.url)).length + (await z.keys()).length, langs: a.langs, plain}; });
     assert.equal(lists.entries, lists.hashes + 1, 'nothing of the old pack is left'); assert.deepEqual(lists.langs, [LANG]);
     console.log('text entries that did not get smaller:', lists.plain);
 
