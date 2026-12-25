@@ -423,7 +423,7 @@ Three things to bear in mind about this result. *Science* later printed a letter
 
 Earlier work was mostly undramatic too. A study in 1993 surveyed a thousand schoolchildren in each of four provinces. It found very few differences in personality, and in some places only children did slightly better on verbal tests (abstract only).
 
-**The limit of this chapter.** Only children in different countries and generations live in different conditions, and a result from one place cannot simply be moved to another. No study here can say why any one person is the way they are. {.take}
+**The limit of this chapter.** Only children in different countries and generations live in different conditions, and a result from one place cannot simply be moved to another. No study here can say why any one person is the way they are. For whether having siblings goes with understanding what others think, see [[how-children-read-minds#ch9|Theory of Mind, chapter 9]]. {.take}
 
 ## Why won't the birth order myth die? {#ch9}
 

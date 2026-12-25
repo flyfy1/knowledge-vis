@@ -195,7 +195,7 @@ Does that mean young children can't tell? Probably not. Three- to five-year-olds
 
 How children look changes as well. One study found that children who looked to the model more efficiently drew it more as it appeared. That is a correlation and does not say which comes first: children who can draw may simply know better where to look. The eye itself is not the problem ([[eye-vision#step2|"The Eye and Glasses"]]). What has to be learned is to put the word "cup" aside for a moment and look at the edge.
 
-I read the 1972 paper only through later accounts of it. The model calculates geometry; it does not predict what a child of any age will draw. {.take}
+I read the 1972 paper only through later accounts of it. The model calculates geometry; it does not predict what a child of any age will draw. Younger children also tend to assume that others know what they know; see [[how-children-read-minds#ch1|Theory of Mind, chapter 1]]. {.take}
 
 ## When does a child understand that a picture stands for something? {#ch4}
 

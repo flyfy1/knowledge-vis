@@ -211,7 +211,7 @@ x: extra looking (standard deviations)
 
 Both are real, about equal in size, and independent of each other. An event that made no sense got about 2.1 seconds more on average, and one that merely looked new about 1.7. <span class="g g1">Established</span> On these figures, “babies are only looking at what's new” can't explain everything, and neither can “a longer look means they understand”. The authors also asked whether studies that found nothing had gone unpublished. The evidence was mixed; after correcting for it, the surprise effect was smaller but still there. Most of the babies were from North America and Western Europe.
 
-An average describes a body of studies. It can't vouch for the interpretation of any one of them, still less tell you from a few seconds of looking what one baby understands. {.take}
+An average describes a body of studies. It can't vouch for the interpretation of any one of them, still less tell you from a few seconds of looking what one baby understands. Whether babies know that other people can be wrong is argued over in the same few seconds; see [[how-children-read-minds#ch4|Theory of Mind, chapter 4]]. {.take}
 
 ## Do babies know at three or four months? {#ch5}
 

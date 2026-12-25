@@ -69,7 +69,7 @@ vb: {=ch1.c80} min
 vc: {=ch1.c00} min
 :::
 
-All three groups came mostly from white, better-off families near universities, and nobody has pinned down the cause, so this does not extend to all children. The groups also differed by a few months in average age (with age corrected for, children in the 2000s still waited longer than those in the 1960s). I read only the abstract of the 1972 paper; the figure for covering the rewards is quoted from a later study. {.take}
+All three groups came mostly from white, better-off families near universities, and nobody has pinned down the cause, so this does not extend to all children. The groups also differed by a few months in average age (with age corrected for, children in the 2000s still waited longer than those in the 1960s). I read only the abstract of the 1972 paper; the figure for covering the rewards is quoted from a later study. “Don’t touch, I’ll be back” is also how researchers study children’s lies; see [[how-children-read-minds#ch6|Theory of Mind, chapter 6]]. {.take}
 
 ## Does the marshmallow test predict success in life? {#ch2}
 

@@ -463,7 +463,7 @@ The result had two sides. The deeper the layers, the less sure people were, and 
 
 The authors think that we have two abilities. One climbs the layers step by step and soon gets tired. The other simply recognises that a thing is “out there” in front of everyone. Daily life runs on the second. In a footnote they confess that, while designing the study, two of them had themselves counted a layer too many, and that the other one caught it.
 
-These studies used invented stories and people recruited online, and the first kept only 60 of them. They show how people judge such cases. They don’t show that anyone holds six layers in their head. {.take}
+These studies used invented stories and people recruited online, and the first kept only 60 of them. They show how people judge such cases. They don’t show that anyone holds six layers in their head. For how children reach the first layer, that others may think something they themselves know to be wrong, see [[how-children-read-minds#ch1|Theory of Mind, chapter 1]]. {.take}
 
 ## The emperor’s new clothes, and your next meeting {#ch9}
 

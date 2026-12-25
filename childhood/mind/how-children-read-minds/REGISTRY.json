@@ -33,8 +33,8 @@
       "title": { "zh": "心理理论的台阶：各地顺序不全一样", "en": "The steps of theory of mind, and where the order differs" },
       "desc": { "zh": "五道题排成台阶，大方向各地相同；美国和澳大利亚的孩子多半先懂“看法不同”，中国和伊朗的孩子多半先懂“没看见就不知道”。", "en": "Five tasks form a staircase with a shared direction; American and Australian children mostly grasp differing opinions first, Chinese and Iranian children mostly grasp that not seeing means not knowing." },
       "aliases": {
-        "zh": ["心理理论量表", "心理理论的发展顺序"],
-        "en": ["theory of mind scale", "stages of theory of mind", "knowledge access task"]
+        "zh": ["心理理论的发展顺序"],
+        "en": ["stages of theory of mind", "knowledge access task"]
       },
       "relatedPages": ["how-children-learn-to-talk"]
     },

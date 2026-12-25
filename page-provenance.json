@@ -7144,6 +7144,21 @@
       "path": "childhood/learning/how-babies-learn-to-walk/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-children-read-minds": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-children-read-minds-20261225",
+      "kind": "original",
+      "sourceRevision": "b0d9473207b6546830f96171a8dfeab04bc271c3",
+      "previousSourceRevision": "b0d9473207b6546830f96171a8dfeab04bc271c3",
+      "scope": {
+        "zh": "整篇长文从零编写：巧克力在哪儿？错误信念测验问的是什么；多大的孩子能答对？一百多项研究的一条曲线；心理理论分哪几级？中国孩子和西方孩子的顺序一样吗；婴儿是不是早就懂了？；孩子怎样改掉一个错的想法？；小孩为什么撒谎？偷看了却说没看；会撒谎，说明孩子聪明吗？；懂得别人的想法，就会更公平吗？；聊天、语言和兄弟姐妹有帮助吗？；哪些说法站住了，还在争什么？（截至 2026 年 12 月）；下次听到“孩子会读心了”，可以问什么？",
+        "en": "Whole essay written from scratch: Where will she look? What a false-belief test asks; At what age do children pass the false-belief test?; What are the stages of theory of mind? Are they the same in China and the West?; Do babies already understand false beliefs?; How do children change a wrong idea?; Why do children lie? “I didn't peek”; Is lying a sign of intelligence in children?; Does understanding others make children fairer?; Do talk, language and siblings help?; What has held up, and what is still disputed? (December 2026); What can you ask when you hear “children can read minds by…”?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/mind/how-children-read-minds/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

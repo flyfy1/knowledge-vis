@@ -524,6 +524,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-newborns-can-see",
   "why-babies-love-peekaboo",
   "how-babies-learn-to-walk",
+  "how-children-read-minds",
   "scarcity-moves"
 ];
 
@@ -2668,6 +2669,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "孩子黏人正常吗？安全型依恋怎么来，又能决定多少？这篇讲陌生情境测的是什么、各国比例、父母敏感度的分量（相关约 0.25）、依恋会不会跟一辈子，以及托班、老人带、爸爸带、哭着睡会不会伤到依恋，把早期剥夺和普通家庭分开讲。六个可以动手的模型。", en: "What is secure attachment, where does it come from, and does it last? Attachment theory, day care and sleep training, with real effect sizes and six models." },
     tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "依恋", en: "Attachment" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/how-attachment-works/", created: "2026-12-23"
+  },
+  {
+    slug: "how-children-read-minds",
+    title: { zh: "孩子什么时候懂得别人在想什么？从撒谎说起", en: "Theory of Mind: When Do Children Understand What Others Think?" },
+    desc: { zh: "三岁的孩子为什么以为你知道他知道的事？这篇讲心理理论和错误信念测验、一百多项研究的年龄曲线、婴儿实验的争论，中国和西方孩子的顺序差别，以及小孩为什么会撒谎。", en: "Why does a three-year-old think you know what they know? Theory of mind, false belief and the Sally-Anne test, the baby debate, and why children lie." },
+    tags: [{ zh: "心理理论", en: "Theory of Mind" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "育儿", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/how-children-read-minds/", created: "2026-12-25"
   },
   {
     slug: "what-newborns-can-see",
