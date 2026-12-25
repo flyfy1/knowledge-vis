@@ -1,0 +1,126 @@
+{
+ "schema": 1,
+ "package": "pilot",
+ "links": [
+  { "edge": "exp-log:logistic-growth", "show": "first", "say": {
+    "from": { "zh": "这里的翻倍一直翻下去。那里加上一个上限，曲线就变成先快后慢的 S 形。", "en": "Here the doubling never stops. Add a ceiling, and the curve becomes an S: fast at first, then slow." },
+    "to": { "zh": "S 形曲线开头那一段就是指数增长：每过同样长的时间，就乘上同一个倍数。", "en": "The first part of the S-curve is exponential growth: each equal stretch of time multiplies by the same factor." } } },
+  { "edge": "exp-log:epidemic-r0", "show": "used", "say": {
+    "from": { "zh": "一个病人传给几个人，就是每一代乘上的倍数。大于 1 越传越多，小于 1 慢慢停下。", "en": "How many people one patient infects is the factor each round multiplies by: above 1 it spreads, below 1 it dies out." },
+    "to": { "zh": "病例在开头一代乘一次 R，这就是指数增长：起初看着不多，很快就多得惊人。", "en": "Early on, cases multiply by R each round. That is exponential growth: few at first, then suddenly very many." } } },
+  { "edge": "exp-log:radioactive-decay-half-life", "show": "used", "say": {
+    "from": { "zh": "每过一个半衰期就剩一半，是反过来的翻倍。十个半衰期后只剩大约千分之一。", "en": "Each half-life leaves half: doubling in reverse. After ten of them, about a thousandth is left." },
+    "to": { "zh": "从“还剩多少”倒推“过了多久”，要用对数。那里讲怎样把问题反过来问。", "en": "Working back from how much is left to how long it took needs a logarithm, which asks the question the other way round." } } },
+  { "edge": "exp-log:compound-interest", "show": "used", "at": { "from": "step1" }, "say": {
+    "from": { "zh": "利息也生利息，钱就成倍地长。那里把计息次数越加越多，看它为什么有个上限。", "en": "When interest earns interest, money grows by a factor. Pay it more and more often, and see why there is still a limit." },
+    "to": { "zh": "每期乘同一个倍数，就是指数增长。那里拖动这个倍数，看曲线差多少。", "en": "Multiplying by the same factor each period is exponential growth. Drag the factor there and watch the curve change." } } },
+  { "edge": "poisson-process:radioactive-decay-half-life", "show": "used", "say": {
+    "from": { "zh": "单个原子何时衰变说不准，但一秒里衰变几个，个数就按这里的泊松分布。", "en": "Nobody can say when one atom will decay, but the number decaying in a second follows the Poisson distribution shown here." },
+    "to": { "zh": "一秒里数到几个衰变，每次都不同。那里讲这些个数怎样散开。", "en": "Count the decays in a second and the number changes every time. See how such counts spread out." } } },
+  { "edge": "bayes:positive-predictive-value", "show": "used", "say": {
+    "from": { "zh": "拿到阳性报告，真有病的机会多大？就是这里的算法，先验换成患病率。", "en": "A test comes back positive: how likely is the illness? The same calculation, with the share of people who have it as the prior." },
+    "to": { "zh": "“看到阳性之后”的概率，是一次贝叶斯更新。那里用亮灯的卡片，只改先验，看答案怎样变。", "en": "The chance after a positive result is one Bayesian update. There, with cards and a lamp, you change only the prior." } } },
+  { "edge": "bayes:prosecutors-fallacy", "show": "used", "say": {
+    "from": { "zh": "“无辜的人碰巧吻合”和“吻合的人是无辜的”，是两个方向的概率。法庭上有人把它们当成一个。", "en": "“An innocent person matches” and “a person who matches is innocent” are two different chances. In court they have been confused." },
+    "to": { "zh": "两个方向的概率为什么不一样？那里用一批亮灯的卡片，把它们分开来数。", "en": "Why do the two directions give different chances? A batch of cards and a lamp lets you count each one." } } },
+  { "edge": "positive-predictive-value:base-rate-neglect", "show": "same", "say": {
+    "from": { "zh": "同一笔账，换成一万个小格来数：病很少见时，阳性里大多是误报。", "en": "The same sum, counted on ten thousand squares: when an illness is rare, most positives are false alarms." },
+    "to": { "zh": "那里用一千个圆点拆同一笔账，还能换到结果是阴性的那群人里去数。", "en": "The same sum with a thousand dots, where you can also count among the people who tested negative." } } },
+  { "edge": "positive-predictive-value:wearable-alert-predictive-value", "show": "used", "say": {
+    "from": { "zh": "同一种高血压提醒，在三十岁以下的人里约一半是虚惊，在六十岁以上的人里大多是真的。", "en": "The same high blood pressure alert is wrong about half the time under 30, and mostly right over 60." },
+    "to": { "zh": "真阳性除以全部阳性，就是“有几成是真的”。那里用一千个圆点，一步步数给你看。", "en": "True positives divided by all positives gives the share that is real. A thousand dots show it step by step." } } },
+  { "edge": "positive-predictive-value:signal-detection-theory", "show": "same", "say": {
+    "from": { "zh": "这张四格表，那里换了名字：灵敏度叫命中率，误报的比例叫虚报率。门槛一挪，两个一起变。", "en": "The same four boxes under other names: sensitivity becomes the hit rate. Move the threshold and hits and false alarms change together." },
+    "to": { "zh": "命中和虚报，在看病时就是查出的病人和误报。那里接着问：报了阳性的人里，几个真有病？", "en": "In medicine, hits and false alarms are patients found and healthy people flagged. The next question: how many positives are ill?" } } },
+  { "edge": "gaussian:signal-detection-theory", "show": "first", "say": {
+    "from": { "zh": "两条一样宽的钟形曲线，一条是噪声，一条是信号。隔得越远，越分得清。", "en": "Take two bell curves of equal width, one for noise and one for signal. The further apart, the easier to tell them apart." },
+    "to": { "zh": "d′ 用标准差来量两条钟形曲线隔多远。那里可以看着钟形一点点长出来。", "en": "d′ measures the gap between two bell curves in standard deviations. Watch a bell curve take shape there." } } },
+  { "edge": "binomial-normal:gaussian", "show": "same", "say": {
+    "from": { "zh": "落点是许多次左右相加。换成骰子、换成歪的分布，平均值照样堆成钟形。", "en": "Each landing spot is many small steps added up. Use dice or a lopsided source instead, and averages still pile into a bell." },
+    "to": { "zh": "钟形最容易看见的样子：小球落过一排排钉子，落点自己堆成一座山。", "en": "The easiest way to see a bell curve: balls fall through rows of pegs and heap up into a hill by themselves." } } },
+  { "edge": "binomial-normal:polygenic-trait-bell-curve", "show": "used", "say": {
+    "from": { "zh": "把钉子换成基因，左右换成矮一点、高一点。许多基因加起来，身高就成了钟形。", "en": "Swap the pegs for genes, each nudging height up or down a little. Add up many of them and height forms a bell curve." },
+    "to": { "zh": "许多小小的推力加起来，为什么是钟形？那里让小球落过一排排钉子，落给你看。", "en": "Why do many small nudges add up to a bell curve? Balls falling through rows of pegs show it." } } },
+  { "edge": "binomial-normal:condorcet-jury-theorem", "show": "used", "say": {
+    "from": { "zh": "每人判对六成，11 人投票，多数判对约七成五；101 人约九成八。算的就是这种分布。", "en": "If each person is right 60% of the time, a majority of 11 is right about 75% of the time, and of 101 about 98%." },
+    "to": { "zh": "“多数判对”和抛很多次硬币是同一种算法。那里看人数一多，结果怎样挤到中间。", "en": "A majority being right works like many coin tosses. See how the results crowd together as the number grows." } } },
+  { "edge": "variance:gaussian", "show": "first", "say": {
+    "from": { "zh": "求平均会让散布变小：每组人数变成四倍，平均值的散布减半。那里一次抽一万组给你看。", "en": "Averaging shrinks the spread: four times as many per group halves it. Ten thousand groups show it at once." },
+    "to": { "zh": "钟形有多宽，由原来的标准差决定。标准差量的是什么，那里用看手机的时间讲清楚。", "en": "The bell’s width comes from the original standard deviation. What that measures is explained with hours of phone use." } } },
+  { "edge": "variance:overfitting", "show": "used", "at": { "to": "step3" }, "say": {
+    "from": { "zh": "换一批数据，拟合出的曲线就变一个样。这种晃动有多大，就用方差来量。", "en": "Refit a curve to fresh data and it comes out different. Variance measures how much it wobbles." },
+    "to": { "zh": "这里说的“方差大”，就是每次画出来差得远。那里讲方差是什么，和标准差差在哪。", "en": "“High variance” here means the curves differ a lot. What variance is, and how it differs from standard deviation, is there." } } },
+  { "edge": "variance:montecarlo", "show": "used", "say": {
+    "from": { "zh": "撒点估面积，撒得越多越准，但只按平方根变准：想准十倍，要多撒一百倍。", "en": "Scatter points to estimate an area: more points help, but only by the square root. Ten times better needs a hundred times more." },
+    "to": { "zh": "“精度只认 1/√N”里的根号从哪来？独立的波动，相加的是方差，不是标准差。", "en": "Where does the root in 1/√N come from? When independent wobbles add up, variances add, not standard deviations." } } },
+  { "edge": "regression-correlation:confounding-causal-diagram", "show": "first", "say": {
+    "from": { "zh": "斜率算得再准，也说不出谁推动谁。那里亲手去调 X，Y 却一点不动。", "en": "However exact the slope, it can’t say what drives what. There you change X by hand, and Y doesn’t move." },
+    "to": { "zh": "“Y 对 X 的斜率”是怎么定出来的？那里拖动一条直线，让它离所有的点最近。", "en": "How is the slope of Y on X found? Drag a line there until it lies as close as possible to all the points." } } },
+  { "edge": "survivorship-bias:confounding-causal-diagram", "show": "same", "say": {
+    "from": { "zh": "只看留下来的，也会凭空造出联系。那里把它和“共同的原因”摆在一起比。", "en": "Looking only at what survived can create a link out of nothing. There it stands beside the other cause of false links." },
+    "to": { "zh": "第四种来源，是你只看到了被挑过的那部分。那里用一千只毫无本事的基金演给你看。", "en": "The fourth source is seeing only what was selected. A thousand funds with no skill at all show how it works." } } },
+  { "edge": "confounding-causal-diagram:marshmallow-replication", "show": "used", "say": {
+    "from": { "zh": "能等的孩子后来成绩更好，是会等的功劳吗？那里换一换箭头，数字不变，结论就变。", "en": "Children who could wait did better later. Was it the waiting? Redraw the arrows there: same numbers, different conclusion." },
+    "to": { "zh": "“固定住家庭背景”是什么意思？那里可以自己连箭头，看共同的原因怎样造出一个假联系。", "en": "What does holding family background fixed mean? Draw the arrows yourself and see a shared cause make a false link." } } },
+  { "edge": "confounding-causal-diagram:agglomeration-economies", "show": "used", "say": {
+    "from": { "zh": "大城市的人挣得多，是城市的功劳，还是能挣的人都去了？办法是跟着同一个人，看他搬家前后。", "en": "Do big cities raise pay, or do high earners move there? One way to tell: follow the same person before and after a move." },
+    "to": { "zh": "“城市让人能挣”和“能挣的人进城”，只看平均数分不开。那里讲怎样分开这两种箭头。", "en": "Averages can’t separate “cities raise pay” from “high earners move in”. See how the two arrows are told apart." } } },
+  { "edge": "derivative:electromagnetic-induction", "show": "used", "say": {
+    "from": { "zh": "穿过线圈的磁通量再大，不变就没有电压；变得越快，电压越高。这个“多快”就是导数。", "en": "However large the magnetic flux, no change means no voltage. The faster it changes, the higher the voltage: a derivative." },
+    "to": { "zh": "式子里的 dΦ/dt 就是“磁通量此刻变得多快”。那里讲怎样量出“此刻”的快慢。", "en": "dΦ/dt means how fast the flux is changing right now. See how a rate “right now” can be measured at all." } } },
+  { "edge": "derivative:newton-laws", "show": "used", "say": {
+    "from": { "zh": "速度此刻变得多快，就是加速度。那里推箱子：合力越大，速度变得越快。", "en": "How fast the speed is changing right now is the acceleration. Push a box: the larger the net force, the faster it changes." },
+    "to": { "zh": "a 是速度变化的快慢，也就是速度的导数。那里讲“此刻的快慢”怎么量。", "en": "a is how fast the velocity changes, the derivative of velocity. See how such a momentary rate is measured." } } },
+  { "edge": "derivative:gradient-descent", "show": "first", "say": {
+    "from": { "zh": "看不见谷底，只知道脚下的坡度，也能一步步走下去。机器就是这样学习的。", "en": "You can’t see the valley floor, only the slope under your feet, and still you can walk down. Machines learn this way." },
+    "to": { "zh": "f′(x) 是脚下的坡度。那里拖着一个点沿同一条 y = x² 走，量出坡度正好是 2x。", "en": "f′(x) is the slope under your feet. Drag a point along the same y = x² and measure that the slope is 2x." } } },
+  { "edge": "electromagnetic-induction:groove-modulation", "show": "used", "say": {
+    "from": { "zh": "唱针的另一头是小磁铁或线圈。针尖晃得越快，电压越大，一支乐队就这样变成了电。", "en": "At the other end of a record needle is a tiny magnet or coil. The faster the tip moves, the higher the voltage." },
+    "to": { "zh": "磁铁动得越快，电压越大，为什么？那里让磁铁来回穿过线圈，把两条曲线一起画出来。", "en": "Why does a faster magnet give more voltage? One moves back and forth through a coil there while both curves are drawn." } } },
+  { "edge": "sine:fourier", "show": "first", "at": { "from": "step2" }, "say": {
+    "from": { "zh": "把许多条快慢不同的正弦波加起来，能拼出方波；反过来，也能把一个波形拆回正弦波。", "en": "Add sine waves of different speeds and you can build a square wave, or go the other way and take a wave apart." },
+    "to": { "zh": "拆出来的每一条都是正弦波。那里看一个点绕圆转一圈，怎样画出这条曲线。", "en": "Every piece you get is a sine wave. See how a point going round a circle draws that curve." } } },
+  { "edge": "eigen:pagerank", "show": "used", "at": { "from": "step3" }, "say": {
+    "from": { "zh": "给网页排名次，用的就是这个笨办法：反复乘同一张表，直到得分不再变。", "en": "Ranking web pages uses this same plain method: multiply by one table again and again until the scores stop changing." },
+    "to": { "zh": "反复乘，为什么会停在固定的结果上？那里可以看着箭头一步步贴向一个方向。", "en": "Why does repeated multiplying settle down? Watch an arrow close in on one direction, step by step." } } },
+  { "edge": "eigen:markov-chains", "show": "used", "say": {
+    "from": { "zh": "每天乘同一张转移表，各站的份额最后停住。停住的那一组，就是乘了也不变的方向。", "en": "Multiply by the same table every day and the shares settle. The settled set is a direction the table leaves alone." },
+    "to": { "zh": "“明天和今天一模一样”，就是乘了表也不变。那里亲手去找乘了以后不转的方向。", "en": "“Tomorrow looks like today” means multiplying changes nothing. Find by hand the directions that don’t turn." } } },
+  { "edge": "markov-chains:pagerank", "show": "used", "say": {
+    "from": { "zh": "把车换成乱点链接的人，把站换成网页。他在每一页停留的比例，就是网页的得分。", "en": "Replace the vehicles with someone clicking links at random, and stations with web pages. Time spent on a page is its score." },
+    "to": { "zh": "乱点链接的人，下一步只看他此刻在哪一页。那里用几个站之间来往的车，讲清这种过程。", "en": "A random clicker’s next step depends only on the current page. Vehicles moving between stations explain this kind of process." } } },
+  { "edge": "kinetic-theory:pressure", "show": "same", "say": {
+    "from": { "zh": "这里的压强，是粒子一下下撞出来的。那里站到雪地上看：同样的力，面积越大，压强越小。", "en": "Here pressure comes from particles hitting a wall. There you stand on snow: the same force on a larger area presses less." },
+    "to": { "zh": "空气没有脚，怎么也有压强？那里一下一下数粒子撞墙，加起来就是压强。", "en": "Air has no feet, so how can it press? Count the particles hitting a wall, add them up, and that is pressure." } } },
+  { "edge": "kinetic-theory:activation-energy", "show": "first", "say": {
+    "from": { "zh": "粒子有快有慢，只有最猛的那一小部分能翻过反应的门槛。所以温度高一点，反应会快很多。", "en": "Only the few hardest collisions get over the barrier to a reaction. That is why a little more heat speeds it up a lot." },
+    "to": { "zh": "这里数的是能量特别高的那一小部分。那里可以看到，同一盒粒子本来就有快有慢。", "en": "This chapter counts the few with very high energy. There you can see that particles in one box move at different speeds." } } },
+  { "edge": "particles-states:kinetic-theory", "show": "first", "say": {
+    "from": { "zh": "温度越高，粒子动得越凶。那里再往前一步：它们撞在墙上，就成了压强。", "en": "The hotter it is, the harder particles move. One step further: when they hit a wall, that is pressure." },
+    "to": { "zh": "粒子动得多快，和温度是什么关系？那里拖动温度，看同一群粒子越闹越凶。", "en": "How is particle speed tied to temperature? Drag the temperature and watch the same particles grow wilder." } } },
+  { "edge": "activation-energy:enzymes", "show": "used", "say": {
+    "from": { "zh": "酶不靠升温，它把门槛放低，所以在体温下反应也能很快。", "en": "Enzymes don’t heat things up. They lower the barrier, so reactions run fast even at body temperature." },
+    "to": { "zh": "酶能让反应变快，是因为它把门槛放低了。那里看门槛高低对快慢的影响有多大。", "en": "Enzymes speed reactions up by lowering the barrier. See how much the height of that barrier matters." } } },
+  { "edge": "activation-energy:soy-sauce-browning", "show": "used", "say": {
+    "from": { "zh": "酱油放久了变深，也用这条公式来估。难处在于，没人在酱油上测准过那道门槛。", "en": "The same formula estimates how soy sauce darkens over time. The catch: nobody has measured the barrier for soy sauce well." },
+    "to": { "zh": "这里的公式，那里从头讲：为什么只升温 10 度，反应就可能快一倍。", "en": "The formula used here is explained there from the start: why just 10 degrees more can double the speed of a reaction." } } },
+  { "edge": "logistic-growth:epidemic-r0", "show": "same", "say": {
+    "from": { "zh": "疫情也是开头成倍地涨，后来被自己压住：还没得过的人越来越少。不同的是，它会掉头。", "en": "An epidemic also multiplies at first and then checks itself, as fewer people are left to infect. But it turns back down." },
+    "to": { "zh": "种群也是开头成倍地涨，后来被自己压住：食物和空间不够了。不同的是，它停在上限。", "en": "A population also multiplies at first and then checks itself, as food and space run short. But it settles at a ceiling." } } },
+  { "edge": "logistic-growth:threshold-cascade", "show": "same", "say": {
+    "from": { "zh": "新东西流行起来，也常画出这条 S 形。那里问：为什么过了某一点，它会突然铺开？", "en": "New things often catch on along this same S-curve. The question there: why do they suddenly take off past a certain point?" },
+    "to": { "zh": "流行的 S 形，和种群增长的形状一样。那里看这条曲线为什么先快后慢。", "en": "The S-curve of a trend has the shape of a growing population. See why that curve speeds up and then slows." } } },
+  { "edge": "prisoners-dilemma:threshold-cascade", "show": "contrast", "say": {
+    "from": { "zh": "困境里，人人都有背叛的理由。那里不一样：每个人只看有多少人先动，再决定跟不跟。", "en": "In the dilemma, everyone has a reason to betray. There it differs: each person only watches how many moved first." },
+    "to": { "zh": "这不是囚徒困境。困境里，别人合作时背叛反而占便宜；那里看合作怎样才划算。", "en": "This is no prisoner’s dilemma. There, betraying a partner who cooperates pays off; see when cooperating is worth it." } } },
+  { "edge": "prisoners-dilemma:natural-selection", "show": "same", "say": {
+    "from": { "zh": "哪种策略得分高，用它的就越来越多。胡椒蛾的颜色也是这样翻转的。", "en": "The strategy that scores best becomes more common. The colour of the peppered moth flipped in just this way." },
+    "to": { "zh": "把颜色换成“合作”和“背叛”，得分高的越来越多，也是同一种挑选。", "en": "Replace the colours with “cooperate” and “betray”: whatever scores best grows more common, by the same kind of selection." } } },
+  { "edge": "externalities:lemons-market", "show": "contrast", "say": {
+    "from": { "zh": "这里，代价落到了不在桌上的人头上。那里人都在桌上，只是有一方看不清货。", "en": "Here the cost falls on someone who isn’t at the table. There everyone is at the table, but one side can’t judge the goods." },
+    "to": { "zh": "两种毛病，治法不同。那里是代价甩给了外人，靠收税算回来；这里要让信息流过去。", "en": "Two faults, two cures. There a cost lands on outsiders and a tax brings it back; here information has to get across." } } },
+  { "edge": "epidemic-r0:plague-transmission-routes", "show": "used", "say": {
+    "from": { "zh": "黑死病也能这样算：靠老鼠传，还是靠人身上的虱子传，哪条路能让疫情起来？", "en": "The Black Death can be worked out this way too: rats, or the lice on people? Which route could start an epidemic?" },
+    "to": { "zh": "一个病人平均传给不止一个人，疫情才起得来。那里拖动这个数，看整条曲线怎么变。", "en": "An epidemic only takes off if each patient infects more than one person. Drag that number and watch the whole curve." } } }
+ ]
+}

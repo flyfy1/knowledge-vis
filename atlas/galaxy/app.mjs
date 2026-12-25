@@ -35,6 +35,10 @@ const loadCluster=id=>once('cluster.'+id,async()=>{
   for(const [group,rows]of Object.entries(d.out))for(const [i,other,type,starts,zh,en]of rows){know(other,zh,en,group);const from=starts?list[i].id:other,to=starts?other:list[i].id;list[i].relations.push({id:from+':'+to,from,to,type:types[type],out:group});}
   const cluster={id,list,d,color:colors[id],pages:d.pages.map(([path,zh,en,n])=>({path,title:{zh,en},n}))};clusters.set(id,cluster);return cluster;});
 // Explanations and reasons are the atlas page's own detail files (atlas/details/<subject>.<kind>.js).
+// The same words as on the atlas page (specs/links.md), in the same order. `show` arrives with the reasons.
+const SHOWS={foundation:'first',application:'used',representation:'same'};
+const kindOf=(e,id)=>{const s=reasons.get(e.id)?.show||SHOWS[e.type];return !s?'related':s==='same'||s==='contrast'?s:s+(e.to===id?'.to':'.from');};
+const byKind=n=>{const order=Object.keys(O.words),place=e=>order.indexOf(kindOf(e,n.id))*2+(reasons.get(e.id)?.say?0:1);return [...n.relations].sort((a,b)=>place(a)-place(b));};
 window.ATLAS={addDetails(id,parts){for(const [k,v]of Object.entries(parts.nodes||{}))texts.set(k,v);for(const [k,v]of Object.entries(parts.edges||{}))reasons.set(k,v);}};
 const loadText=(group,kind)=>once(group+'.'+kind,()=>new Promise((done,fail)=>{const key=group+'.'+kind;if(!O.details[key])return done();const s=document.createElement('script');s.src=new URL('../../details/'+key+'.js?v='+O.details[key],overviewURL);s.onload=()=>{s.remove();done();};s.onerror=()=>{s.remove();fail(new Error(key));};document.head.append(s);}));
 const loadMap=()=>once('map',async()=>{
@@ -182,11 +186,11 @@ function conceptDetail(target,heading){
   }
   target.append(tools,make('h3','',t('neighbors')+' · '+n.relations.length));
   const related=make('div','neighbors');if(!n.relations.length)related.append(make('p','',t('isolated')));
-  for(const e of n.relations){const other=e.from===n.id?e.to:e.from,box=make('div','relation'),why=reasons.get(e.id);
-   box.append(make('span','relation-type',(O.types[e.type]?.[lang]||e.type)+(e.out?' · '+name(e.out):'')));
+  for(const e of byKind(n)){const other=e.from===n.id?e.to:e.from,box=make('div','relation'),why=reasons.get(e.id);
+   box.append(make('span','relation-type',O.words[kindOf(e,n.id)][lang]+(e.out?' · '+name(e.out):'')));
    const b=button(concepts.get(other).title[lang]+' →',()=>openConcept(other,{focus:true}));b.dataset.neighbor=other;if(e.out)hint(b,e.out);box.append(b);
-   if(why){box.append(make('p','',concepts.get(e.from).title[lang]+' → '+concepts.get(e.to).title[lang]+': '+why.label[lang]));
-    const d=make('details');d.dataset.key=e.id;d.append(make('summary','',t('evidence')),make('p','',why.reason[lang]));const a=make('a','',t('source'));a.href=why.source;d.append(a);if(why.reading)d.append(reading(e.id,why.reading));box.append(d);}
+   if(why){box.append(make('p','',(why.say?why.say[e.to===n.id?'to':'from']:why.reason)[lang]));
+    const d=make('details');d.dataset.key=e.id;d.append(make('summary','',t('evidence')),make('p','',why.say?why.reason[lang]:concepts.get(e.from).title[lang]+' → '+concepts.get(e.to).title[lang]+': '+why.label[lang]));const a=make('a','',t('source'));a.href=why.source;d.append(a);if(why.reading)d.append(reading(e.id,why.reading));box.append(d);}
    related.append(box);
   }target.append(related);
 }
