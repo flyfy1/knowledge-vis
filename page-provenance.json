@@ -7008,6 +7008,21 @@
       "path": "philosophy/reasoning/what-is-newcombs-paradox/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-jam-sets": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-jam-sets-20261225",
+      "kind": "original",
+      "sourceRevision": "c279fd817e8fd42b56eef1a3905ebc51cdbebc7c",
+      "previousSourceRevision": "c279fd817e8fd42b56eef1a3905ebc51cdbebc7c",
+      "scope": {
+        "zh": "整篇长文从零编写：果酱里的水去哪了？；果胶是什么，哪些水果多？；为什么非要那么多糖？；为什么要加柠檬？；怎么知道煮够了？；果酱为什么不凝固？；果冻为什么入口就化，果酱不会？；为什么鲜菠萝会让果冻变成水？；琼脂、淀粉、鸡蛋、豆腐，凝固的办法有什么不同？；截至 2026 年 12 月，还在研究什么？；下一锅怎么想？",
+        "en": "Whole essay written from scratch: Where does the water in jam go?; What is pectin, and which fruits have the most?; Why does jam need so much sugar?; Why do you add lemon juice to jam?; How do you know when jam is done?; Why is my jam not setting?; Why does jello melt in your mouth, and jam doesn't?; Why can't you put pineapple in jello?; Agar, starch, egg, tofu: how are they different?; What is still being worked out, as of December 2026?; How to think about the next batch"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "food/cooking/why-jam-sets/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

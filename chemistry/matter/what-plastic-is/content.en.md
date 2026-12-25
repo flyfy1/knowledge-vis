@@ -62,7 +62,7 @@ Nor is a plastic object pure polymer. Geyer and colleagues tallied world product
 
 The idea of a polymer is not very old. In the early 1920s the chemist Hermann Staudinger argued that these materials really are long joined-up chains, while many colleagues thought they were just small molecules clumped together. He received the 1953 Nobel Prize in Chemistry.
 
-The 93% is an average over the whole world and every kind of plastic. A soft hose can hold far more than 7% additives and a baby bottle far less. The carbon count for paraffin comes from an encyclopedia entry, not a measurement paper. {.take}
+The 93% is an average over the whole world and every kind of plastic. A soft hose can hold far more than 7% additives and a baby bottle far less. The carbon count for paraffin comes from an encyclopedia entry, not a measurement paper. Jam depends on long chains too; see [[why-jam-sets#ch2|Why Does Jam Set?, chapter 2]]. {.take}
 
 ## How do small molecules become a long chain? {#ch2}
 
