@@ -64,7 +64,7 @@ Step 2 · Stable points {#s2k .step-kicker i18n=text}
 ## Nash equilibrium: neither player improves by switching alone {#s2t}
 
 ::: prose step2-2
-A cell where both players are best responding is a Nash equilibrium. There may be several; when no pure cell works, mixed probabilities describe stable randomisation. {#s2e .explain}
+A cell where both players are best responding is a Nash equilibrium. There may be several; when no pure cell works, mixed probabilities describe stable randomisation. Driving on the left and driving on the right are two equally stable cells; see [[why-some-countries-drive-on-the-left#ch5|Why Do Some Countries Drive on the Left?, chapter 5]]. {#s2e .explain}
 :::
 
 ::: strings

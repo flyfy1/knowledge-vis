@@ -1,6 +1,18 @@
 {
   "slug": "why-some-countries-drive-on-the-left",
   "kind": "essay",
+  "created": "2026-12-24",
+  "category": "society",
+  "subtopic": "cooperation",
+  "stage": "senior",
+  "status": "live",
+  "path": "society/cooperation/why-some-countries-drive-on-the-left/",
+  "tags": [
+    { "zh": "交通规则", "en": "Rules of the Road" },
+    { "zh": "博弈论", "en": "Game Theory" },
+    { "zh": "惯例", "en": "Conventions" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
   "layout": "essay",
   "scripts": [
     "models.js",

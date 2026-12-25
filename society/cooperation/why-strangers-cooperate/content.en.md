@@ -57,7 +57,7 @@ This situation is the **prisoner's dilemma**. Merrill Flood and Melvin Dresher d
 
 The reasoning says everyone will defect. Real people don't. In one experiment, strangers played exactly once and never met again. Defecting on a cooperator paid 7, being defected on paid 1, and mutual defection paid 2 each. When mutual cooperation paid 3 each, 23% of people cooperated. When it paid 4, 5 and 6, the share rose to 34%, 51% and 60%. Defecting earned more in every version, and still this many people passed it up. The more there was to gain from cooperating, the more people did it.
 
-The table counts only points. Some people care how the other person fares, and some would rather not feel like a cheat, and neither is in the table. So what the experiment refutes is the idea that people look only at their own score, not the arithmetic above. The next chapters begin with score alone, to see how far calculation can go, and add the rest afterwards. {.take}
+The table counts only points. Some people care how the other person fares, and some would rather not feel like a cheat, and neither is in the table. So what the experiment refutes is the idea that people look only at their own score, not the arithmetic above. The next chapters begin with score alone, to see how far calculation can go, and add the rest afterwards. Some rules leave nobody anything to gain by cheating, such as which side of the road to keep to; see [[why-some-countries-drive-on-the-left#ch5|Why Do Some Countries Drive on the Left?, chapter 5]]. {.take}
 
 ## What changes if you will meet again? {#ch2}
 

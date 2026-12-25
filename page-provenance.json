@@ -6821,6 +6821,21 @@
       "path": "childhood/learning/how-children-learn-to-read/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-some-countries-drive-on-the-left": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-some-countries-drive-on-the-left-20261224",
+      "kind": "original",
+      "sourceRevision": "2e861ca719f76981d1e38a1c1d602794c986aa65",
+      "previousSourceRevision": "2e861ca719f76981d1e38a1c1d602794c986aa65",
+      "scope": {
+        "zh": "整篇长文从零编写：哪些国家靠左行驶？；骑士拔剑、教皇下令，有证据吗？；是拿破仑让欧洲靠右的吗？；没人下命令，规矩怎样自己出现？；选定以后，为什么很难改？；瑞典怎样在一夜之间换边？；中国、冲绳和萨摩亚为什么换过边？；两个国家靠不同的边，边境上怎么办？；方向盘为什么有的在左，有的在右？；截至 2026 年 12 月，还有国家会改吗？；遇到一条规矩，怎样看出它是不是这一类？",
+        "en": "Whole essay written from scratch: Which countries drive on the left?; Is it true about knights, swords and the Pope?; Did Napoleon make Europe drive on the right?; How can a rule appear when nobody orders it?; Why is it so hard to change sides once chosen?; How did Sweden change sides overnight?; Why did China, Okinawa and Samoa change sides?; What happens at the border between left and right?; Why is the steering wheel on the left in some cars and on the right in others?; Will any other country change sides? (December 2026); How can you tell whether a rule is this kind of rule?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/cooperation/why-some-countries-drive-on-the-left/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

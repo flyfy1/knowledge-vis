@@ -502,6 +502,7 @@ window.KNOWLEDGE_ESSAYS = [
   "is-math-invented-or-discovered",
   "why-so-many-people-share-a-surname",
   "how-children-learn-to-read",
+  "why-some-countries-drive-on-the-left",
   "scarcity-moves"
 ];
 
@@ -3894,6 +3895,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "大城市又贵又堵，人和公司为什么还往里挤？从共享、匹配、学习讲到城市规模的规律、修路为什么不解堵、拥堵费的实测效果，再亲手造一场没有原因的堵车。", en: "Why do cities keep growing when they are expensive and crowded? Zipf's law, induced demand, congestion pricing and phantom traffic jams, explained." },
     tags: [{ zh: "城市", en: "Cities" }, { zh: "堵车", en: "Traffic Jams" }, { zh: "城市经济学", en: "Urban Economics" }, { zh: "长文", en: "Long-form Essay" }],
     category: "society", subtopic: "cities", stage: "senior", status: "live", path: "society/cities/why-cities-grow/", created: "2026-12-24"
+  },
+  {
+    slug: "why-some-countries-drive-on-the-left",
+    title: { zh: "为什么有的国家靠左行驶，有的靠右？", en: "Why Do Some Countries Drive on the Left?" },
+    desc: { zh: "为什么英国、日本靠左行驶，中国、美国靠右？拔剑和拿破仑的故事有没有证据，规矩怎样自己长出来，瑞典和中国为什么换过边，方向盘为什么有左有右，一篇讲清。", en: "Which countries drive on the left, whether the sword and Napoleon stories hold up, how a rule grows with nobody in charge, and why Sweden and China changed sides." },
+    tags: [{ zh: "交通规则", en: "Rules of the Road" }, { zh: "博弈论", en: "Game Theory" }, { zh: "惯例", en: "Conventions" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "society", subtopic: "cooperation", stage: "senior", status: "live", path: "society/cooperation/why-some-countries-drive-on-the-left/", created: "2026-12-24"
   },
   {
     slug: "why-strangers-cooperate",
