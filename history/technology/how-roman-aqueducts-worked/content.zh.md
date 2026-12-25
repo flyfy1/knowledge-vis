@@ -223,7 +223,7 @@ above: 地上
 - **伊拉克北部的杰尔万（Jerwan）。** 公元前 703 年到前 690 年，亚述王辛那赫里布修了一条渠，把山里的水引到都城尼尼微的园子里。渠在杰尔万从地面上跨过一条山谷，下面是白色石灰岩块砌的渡槽，今天还留着一部分 <span class="tag as">二手</span>。 {#e5}
 - **中国吐鲁番的坎儿井。** 结构相近，竖井供挖掘、通风和检修用。1960 年以后，特别是 1990 年以后，许多坎儿井干了，因为机井越打越多，地下水位下降。它是本地发明的还是从别处传来的，学者至今没有一致看法。 {#e2}
 - **秘鲁纳斯卡的 puquio。** 沙漠里的地下水沟，有的开敞，有的加盖。2003 年的调查记下 36 条还在用。有学者认为是古代纳斯卡人修的，也有学者认为是西班牙人来了以后才有的，争论没有结束。 {#e3}
-- **四川的都江堰。** 它不是暗沟，要解决的是另一个问题：怎样把一条大河分开。公元前三世纪中叶，秦国蜀郡守李冰主持修建，用江心的鱼嘴分水，用飞沙堰泄洪排沙，用宝瓶口控制进水，不筑拦河大坝。今天还在灌溉成都平原。 {#e4}
+- **四川的都江堰。** 它不是暗沟，要解决的是另一个问题：怎样把一条大河分开。公元前三世纪中叶，秦国蜀郡守李冰主持修建，用江心的鱼嘴分水，用飞沙堰泄洪排沙，用宝瓶口控制进水。那里没有拦河的高坝，但 1974 年起，泄洪的外江口上有了一道水闸。今天还在灌溉成都平原。 {#e4}
 
 ::: diagram dg-qanat keys=dg.qanat
 cap: 图 6  qanat 的原理。隧道的上游一端伸进含水的地层，水顺着比地面更缓的坡流出来。高低有夸张。
@@ -354,9 +354,11 @@ toc: 一天多少水
 
 `流速 = R^(2/3) × √坡度 ÷ n`
 
-R 是水的截面积除以水碰到的边长，n 是粗糙程度，抹平的灰泥约 0.013，粗些的石墙约 0.017。流速再乘截面积就是流量。下水道也用它，[[where-wastewater-goes#ch2|污水那一篇]]里有个模型。
+流速的单位是米每秒。R 是水的截面积除以水碰到的边长，单位是米；坡度是每走 1 米降多少米，n 是粗糙程度，抹平的灰泥约 0.013，粗些的石墙约 0.017。流速再乘截面积就是流量。下水道也用它，[[where-wastewater-goes#ch2|污水那一篇]]里有个模型。
 
-拿尼姆试试：宽 1.2 米，水深 1 米，坡度三千分之一。算出来是每天 {=m.rough} 到 {=m.smooth} 立方米 <span class="tag th">推算</span>。可是常见的说法是 20,000 到 40,000。奥特洛夫的论文转引了这个数，说泉水有的季节多、有的季节少；景区资料写的是 35,000 到 40,000。为什么算出来高这么多？
+**这个式子从哪来？** 它不是推导出来的，是配出来的。爱尔兰工程师曼宁（Robert Manning）取了当时常用的七个流速公式，其中有的来自达西和巴赞的水渠实验。他用它们算出许多情况下的流速，取平均，再找一个最贴近的简单式子，1889 年宣读，1891 年印出。三分之二次方就是这样定的，n 则要靠测量真的渠道才知道。只有开平方说得出道理：水流得急，摩擦大约按流速的平方变大，所以坡度要变成四倍，流速才加倍。 {#manning .org}
+
+拿尼姆试试：宽 1.2 米，水深 1 米，坡度三千分之一。R = 1.2 ÷ 3.2 = 0.375 米，它的三分之二次方是 0.52；坡度开平方是 0.0183。光滑的渠壁，流速是 0.52 × 0.0183 ÷ 0.013 ≈ 0.73 米每秒，乘截面积 1.2 平方米，再乘一天的 86,400 秒。渠壁从粗到滑，算出来是每天 {=m.rough} 到 {=m.smooth} 立方米 <span class="tag th">推算</span>。可是常见的说法是 20,000 到 40,000。奥特洛夫的论文转引了这个数，说泉水有的季节多、有的季节少；景区资料写的是 35,000 到 40,000。为什么算出来高这么多？
 
 因为没有哪一段的坡真的等于平均坡度。同一股水要一段接一段地走完全程。坡陡的地方，水又快又浅；坡平的地方，水慢下来，也就变深。拿每秒 400 升的水在光滑的渠里试：第一段每公里降 67 厘米，水深约 {=m.shallow} 米；到了每公里 7 厘米的那段，同样的水深约 {=m.deep} 米 <span class="tag th">推算</span>。再多放一些水，先溢出来的一定是最平的那段。所以上限由最平的一段定，别处再陡也补不回来。
 
@@ -562,7 +564,7 @@ arch: 拱和桥墩
 
 **萨尔代。** JSTOR Daily，<a href="https://daily.jstor.org/fixing-the-aqueduct-from-hell/" rel="noopener">Fixing the Aqueduct from Hell</a>，介绍塞拉菲娜·库奥莫的论文；论文本身只读到摘要和注释。
 
-**水垢和流量。** Benjelloun 等，<a href="https://doi.org/10.1038/s41598-019-41620-4" rel="noopener">尼姆水渠的水垢</a>（2019 年）。美因茨大学，<a href="https://www.eurekalert.org/news-releases/1144265" rel="noopener">尼姆新闻稿</a>（2026 年 9 月 16 日）。Sürmelihindi 等，<a href="https://doi.org/10.1038/s41598-023-38655-z" rel="noopener">卡奥尔水渠的清理</a>（2023 年）。Keenan-Jones 等，<a href="https://doi.org/10.1016/j.jasrep.2015.05.006" rel="noopener">新阿尼奥水渠的流量</a>（2015 年，只读摘要和新闻稿）和<a href="https://doi.org/10.1038/s41598-022-05158-2" rel="noopener">水垢波纹</a>（2022 年）。戴维·戴明，<a href="https://doi.org/10.1111/gwat.12958" rel="noopener">The Aqueducts and Water Supply of Ancient Rome</a>（2020 年：46 厘米、qanat、维戈水渠）。
+**水垢和流量。** 曼宁公式的来历：圣地亚哥州立大学庞塞（V. M. Ponce）的<a href="https://ponce.sdsu.edu/manning_history.html" rel="noopener">曼宁公式简史</a>（二手；曼宁 1891 年的论文没有读）。Benjelloun 等，<a href="https://doi.org/10.1038/s41598-019-41620-4" rel="noopener">尼姆水渠的水垢</a>（2019 年）。美因茨大学，<a href="https://www.eurekalert.org/news-releases/1144265" rel="noopener">尼姆新闻稿</a>（2026 年 9 月 16 日）。Sürmelihindi 等，<a href="https://doi.org/10.1038/s41598-023-38655-z" rel="noopener">卡奥尔水渠的清理</a>（2023 年）。Keenan-Jones 等，<a href="https://doi.org/10.1016/j.jasrep.2015.05.006" rel="noopener">新阿尼奥水渠的流量</a>（2015 年，只读摘要和新闻稿）和<a href="https://doi.org/10.1038/s41598-022-05158-2" rel="noopener">水垢波纹</a>（2022 年）。戴维·戴明，<a href="https://doi.org/10.1111/gwat.12958" rel="noopener">The Aqueducts and Water Supply of Ancient Rome</a>（2020 年：46 厘米、qanat、维戈水渠）。
 
 **每人多少升。** <a href="http://penelope.uchicago.edu/~grout/encyclopaedia_romana/romanurbs/quinaria.html" rel="noopener">Encyclopaedia Romana 的奎纳里亚条目</a>（转述迪·费尼齐奥和泰勒）。Hanson 等，<a href="https://www.cambridge.org/core/product/916430725F526CD4DB503DBED2CF8E51/core-reader" rel="noopener">《古物》论文</a>（2026 年）。六十万到一百万人口出自<a href="https://www.sciencedaily.com/releases/2015/06/150610161736.htm" rel="noopener">伊利诺伊大学 2015 年新闻稿</a>。
 

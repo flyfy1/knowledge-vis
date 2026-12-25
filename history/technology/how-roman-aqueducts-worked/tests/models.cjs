@@ -45,6 +45,9 @@ near(100 * M.paces.under / M.paces.all, 87, 0.5, 'underground'); ok(M.ROME.lengt
 for (const w of [0.9, 1.2, 1.8]) for (const s of [7, 25, 33.3, 67]) for (const r of [0.013, 0.017]) { let last = 2; for (let y = 0; y <= 200; y += 5) { const q = M.crust(w, s, y, r); near(q.width, w - 0.004 * y, 1e-9, 'width'); ok(q.left < last && q.day > 0, 'less every year'); last = q.left; ok(q.state === (q.day >= 40000 ? 'over' : q.day >= 20000 ? 'near' : 'under'), 'state'); } near(M.crust(w, s, 0, r).left, 1, 1e-9, 'clean'); }
 ok(M.crust(1.2, 33.3, 0, 0.013).state === 'over' && M.crust(1.2, 7, 0, 0.013).state === 'near' && M.crust(1.2, 7, 200, 0.013).left < 0.12, 'what the text says');
 
+/* ── the worked line for Nîmes ── */
+{ const R = 1.2 / 3.2, v = R ** (2 / 3) * Math.sqrt(1 / 3000) / 0.013; near(R, 0.375, 1e-12, 'R'); near(R ** (2 / 3), 0.52, 0.001, 'R to the two thirds'); near(Math.sqrt(1 / 3000), 0.0183, 0.0001, 'root of the slope'); near(v, 0.73, 0.001, 'speed'); near(v * 1.2 * 86400, M.flow(1.2, 1, 1 / 3000, 0.013).day, 1, 'a day'); }
+
 /* ── the page ── */
 { const B = require('../bindings.cjs')(M), DIR = path.join(__dirname, '..'), HELD = ['how-cancer-starts', 'why-teeth-decay', 'what-blood-pressure-means', 'why-food-goes-bad', 'how-kidneys-clean-blood', 'how-digestion-works'];
   ok(Object.values(B).every(v => typeof v === 'string' && v && !/NaN|undefined/.test(v)), 'bindings');
