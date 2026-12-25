@@ -13,6 +13,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "s2e",
+   "to": "how-brunelleschis-dome-was-built",
+   "anchor": "ch8"
+  },
+  {
    "from": "s2hint",
    "to": "why-bicycles-stay-upright",
    "anchor": "ch7"
@@ -24,6 +29,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-brunelleschis-dome-was-built",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "step2"
+    }
+   ]
+  },
   {
    "from": "how-elevators-work",
    "links": [

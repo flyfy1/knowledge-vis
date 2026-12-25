@@ -13,6 +13,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch2.limit",
+   "to": "how-porcelain-is-made",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch3.p4",
    "to": "how-a-camera-makes-a-picture",
    "anchor": "ch8"
@@ -44,6 +49,15 @@
     {
      "from": "ch6",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-porcelain-is-made",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch2"
     }
    ]
   },

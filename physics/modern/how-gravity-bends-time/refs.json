@@ -58,6 +58,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch6.limit",
+   "to": "is-math-invented-or-discovered",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch8.p8",
    "to": "how-science-decides",
    "anchor": "ch4"
@@ -177,6 +182,19 @@
     {
      "from": "ch3",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "is-math-invented-or-discovered",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch6"
+    },
+    {
+     "from": "ch9",
+     "to": null
     }
    ]
   },

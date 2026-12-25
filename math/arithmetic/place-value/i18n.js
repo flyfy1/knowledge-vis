@@ -25,7 +25,7 @@ const STR = {
     nav1: "1 满十进一",
     s1step: "第 1 步 · ",
     s1k: "满十进一",
-    s1e: "这一步要回答：为什么一列最多只有 9 颗珠子？每一列满 10 颗，就把这 10 颗换成左边一列的 1 颗（因为 10 个 1 就是 1 个 10，10 个 10 就是 1 个 100）。按“个位加 1”，一路数到 10，看珠子怎样“进位”；橙色是刚发生进位的列。",
+    s1e: "这一步要回答：为什么一列最多只有 9 颗珠子？每一列满 10 颗，就把这 10 颗换成左边一列的 1 颗（因为 10 个 1 就是 1 个 10，10 个 10 就是 1 个 100）。按“个位加 1”，一路数到 10，看珠子怎样“进位”；橙色是刚发生进位的列。“十一”和 eleven，哪个更好学，见<a href=\"../../../childhood/learning/how-children-learn-to-count/#ch6\">《孩子是怎么学会数数的》第 6 章</a>。",
     s1cv: "每次加珠，满十就进位",
     add1: "个位加 1",
     add10: "十位加 1",
@@ -99,8 +99,10 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "数与运算",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../../../computing/systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../../computing/systems/switches-that-compute/#ch3\">该文第 3 章</a>；<a href=\"../../../computing/systems/switches-that-compute/#ch11\">该文第 11 章</a>",
-    "site.bl.2": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历</a>：<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.1": "<a href=\"../../../childhood/learning/how-children-learn-to-count/\">孩子是怎么学会数数的？</a>：<a href=\"../../../childhood/learning/how-children-learn-to-count/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../../../childhood/learning/how-children-learn-to-count/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.2": "<a href=\"../../../computing/systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>：<a href=\"../../../computing/systems/switches-that-compute/#ch3\">该文第 3 章</a>；<a href=\"../../../computing/systems/switches-that-compute/#ch11\">该文第 11 章</a>",
+    "site.bl.3": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历</a>：<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch3\">该文第 3 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -126,7 +128,7 @@ const STR = {
     nav1: "1 Ten makes one",
     s1step: "STEP 1 · ",
     s1k: "TEN MAKES ONE",
-    s1e: "This step answers: why does a column hold at most 9 beads? When a column reaches 10 beads, the 10 are traded for 1 bead in the column on the left (10 ones make 1 ten, 10 tens make 1 hundred). Press “Add 1 to ones” and count up to 10 to watch the carry; the orange column is where a carry just happened.",
+    s1e: "This step answers: why does a column hold at most 9 beads? When a column reaches 10 beads, the 10 are traded for 1 bead in the column on the left (10 ones make 1 ten, 10 tens make 1 hundred). Press “Add 1 to ones” and count up to 10 to watch the carry; the orange column is where a carry just happened. For whether “ten-one” is easier to learn than eleven, see <a href=\"../../../childhood/learning/how-children-learn-to-count/#ch6\">How Do Children Learn to Count?, chapter 6</a>.",
     s1cv: "Each added bead may carry when a column fills",
     add1: "Add 1 to ones",
     add10: "Add 1 to tens",
@@ -200,8 +202,10 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Numbers & Operations",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../../../computing/systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../../computing/systems/switches-that-compute/#ch3\">its chapter 3</a>; <a href=\"../../../computing/systems/switches-that-compute/#ch11\">its chapter 11</a>",
-    "site.bl.2": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero</a>: <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.1": "<a href=\"../../../childhood/learning/how-children-learn-to-count/\">How Do Children Learn to Count?</a>: <a href=\"../../../childhood/learning/how-children-learn-to-count/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../../../childhood/learning/how-children-learn-to-count/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.2": "<a href=\"../../../computing/systems/switches-that-compute/\">How a Pile of Switches Learned to Do Arithmetic</a>: <a href=\"../../../computing/systems/switches-that-compute/#ch3\">its chapter 3</a>; <a href=\"../../../computing/systems/switches-that-compute/#ch11\">its chapter 11</a>",
+    "site.bl.3": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero</a>: <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch3\">its chapter 3</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.4": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

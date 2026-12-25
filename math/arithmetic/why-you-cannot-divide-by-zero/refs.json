@@ -127,6 +127,15 @@
      "to": "ch6"
     }
    ]
+  },
+  {
+   "from": "is-math-invented-or-discovered",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch10"
+    }
+   ]
   }
  ],
  "related": [

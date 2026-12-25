@@ -372,7 +372,7 @@ window.ESSAY_COPY.zh = {
   "ch9.p8": "<strong>哥德尔。</strong>图灵之前五年，1931 年，奥地利逻辑学家哥德尔证明了著名的<strong>不完备定理</strong>：任何一个足够强（能表达自然数的加法和乘法）、无矛盾、公理能被机械地列出的形式系统，都存在它既不能证明、也不能否证的命题。这和停机问题关系密切。",
   "ch9.p9": "可以用停机问题给出不完备定理的一个弱一点的版本，只要三句话。假设某个形式系统只证明真命题，而且它能证明所有真的“机器 M 不停”这类命题。那么，要判断任意一台 M 停不停，就同时做两件事：一边运行 M，一边按顺序检查这个系统里所有可能的证明，看有没有一个证明了“M 不停”。M 如果停，第一件事会发现；M 如果不停，按假设第二件事迟早会找到证明。这就判定了停机问题，矛盾。所以，<strong>总有一些真的“M 不停”，这个系统证明不了</strong>。",
   "ch9.p10": "把这个推到忙碌海狸上，就得到一个惊人的结论：对足够大的 n，BB(n) 的值在今天数学的标准公理体系（ZFC 集合论）里无法确定，假如这个体系本身无矛盾的话。原因是可以构造一台机器，它“停下”当且仅当 ZFC 推出矛盾；而 ZFC 无法证明自己无矛盾（这是哥德尔的第二不完备定理），也就无法证明这台机器不停，于是也无法确定它所在规模的 BB 值。这样的机器目前已知可以做到几百个状态（见下一章）。",
-  "ch9.limit": "哥德尔定理不是说“数学里有些真理永远不可知”，也不是说“任何系统都是矛盾的”。它说的是：任何一个固定的、能机械地检查的规则集合，都不能证明所有的真命题。你可以加新的公理，但加了之后，又会有新的证明不了的命题。这一段里的“三句话证明”只给出了较弱的版本（要求系统只证明真命题）；哥德尔本人的版本只要求系统无矛盾，证明也更细。有人拿这些定理来论证世界不可能是模拟，见<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/#ch6\">《我们是不是活在模拟世界里》第 6 章</a>。",
+  "ch9.limit": "哥德尔定理不是说“数学里有些真理永远不可知”，也不是说“任何系统都是矛盾的”。它说的是：任何一个固定的、能机械地检查的规则集合，都不能证明所有的真命题。你可以加新的公理，但加了之后，又会有新的证明不了的命题。这一段里的“三句话证明”只给出了较弱的版本（要求系统只证明真命题）；哥德尔本人的版本只要求系统无矛盾，证明也更细。有人拿这些定理来论证世界不可能是模拟，见<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/#ch6\">《我们是不是活在模拟世界里》第 6 章</a>。一个命题证不出也推翻不了是什么意思，见<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch5\">《数学是发明的还是发现的》第 5 章</a>。",
   "ch10.title": "前沿：已经知道的和还不知道的（2026 年 12 月）",
   "toc.ch10": "前沿（2026 年 12 月）",
   "ch10.law": "可计算性的边界在 1936 年就划定了，此后几十年没有动摇；在变的，是我们在边界附近能走多远：小机器的停机问题被一台一台地解决，形式化证明从实验室走进了工业界，而“哪些具体的数无法确定”这个问题有了具体的数字。",
@@ -414,7 +414,8 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/\">帕斯卡的赌注：赌上帝存在，划算吗？</a>：<a href=\"../../../philosophy/ethics/is-pascals-wager-a-good-bet/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.6": "<a href=\"../../../philosophy/mind/what-the-turing-test-shows/\">图灵测试是什么？AI 通过了吗？</a>：<a href=\"../../../philosophy/mind/what-the-turing-test-shows/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.7": "<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/\">我们是不是活在模拟世界里：缸中之脑和睡美人</a>：<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/#ch5\">该文第 5 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../../../philosophy/reasoning/are-we-living-in-a-simulation/#ch6\">该文第 6 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
-  "site.bl.8": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.8": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch5\">该文第 5 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.9": "<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../../philosophy/reasoning/why-achilles-catches-the-tortoise/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../systems/switches-that-compute/\">一堆开关是怎么学会算数的</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/recursion-divide/\">递归与分治 · 把大问题劈成小问题</a>"

@@ -140,8 +140,8 @@ const near = (name, got, want, tol) => ok(name, Math.abs(got - want) <= tol, `go
   const rawHtml = fs.readFileSync(path.join(DIR, 'index.html'), 'utf8');
   const html = unprefill(rawHtml, Z);
   const pj = JSON.parse(fs.readFileSync(path.join(DIR, 'page.json'), 'utf8'));
-  ok('page.json is unregistered essay template', pj.layout === 'essay' && !('status' in pj) && !!pj.provenanceNote);
-  const leftover = (html.replace(/<!--[\s\S]*?-->/g, '').replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta[^>]*>/g, '').match(/[一-鿿]+/g) || []).filter(s => s !== '中');
+  ok('page.json is a registered (live) essay template', pj.layout === 'essay' && pj.status === 'live' && !!pj.provenanceNote);
+  const leftover = (html.replace(/<!--[\s\S]*?-->/g, '').replace(/<details class="page-provenance"[\s\S]*?<\/details>/, '').replace(/<title>[\s\S]*?<\/title>/, '').replace(/<meta[^>]*>/g, '').match(/[一-鿿]+/g) || []).filter(s => s !== '中');
   ok('no hand-typed Chinese in index.html', leftover.length === 0, leftover.slice(0, 5).join(' '));
   const app = fs.readFileSync(path.join(DIR, 'app.js'), 'utf8');
   const used = [...app.matchAll(/t\('([a-z0-9.]+)'[,)]/gi)].map(m => m[1]).filter(k => k.includes('.') && !k.endsWith('.'));

@@ -215,7 +215,9 @@ window.KNOWLEDGE_SUBTOPICS = {
     { id: "film", name: { zh: "电影", en: "Film" } },
     { id: "music", name: { zh: "音乐", en: "Music" } },
     { id: "colour", name: { zh: "色彩", en: "Colour" } },
-    { id: "visual", name: { zh: "绘画与图像", en: "Pictures & Drawing" } }
+    { id: "visual", name: { zh: "绘画与图像", en: "Pictures & Drawing" } },
+    { id: "craft", name: { zh: "工艺", en: "Craft" } },
+    { id: "architecture", name: { zh: "建筑", en: "Architecture" } }
   ]
 };
 
@@ -493,6 +495,11 @@ window.KNOWLEDGE_ESSAYS = [
   "how-vinyl-records-work",
   "why-we-cannot-remember-being-babies",
   "how-fake-paintings-are-caught",
+  "does-birth-order-shape-personality",
+  "how-porcelain-is-made",
+  "how-children-learn-to-count",
+  "how-brunelleschis-dome-was-built",
+  "is-math-invented-or-discovered",
   "scarcity-moves"
 ];
 
@@ -2400,6 +2407,13 @@ window.KNOWLEDGE_PAGES = [
     category: "investment", stage: "university", status: "live", path: "investment/atlas/", created: "2026-10-30"
   },
   {
+    slug: "how-brunelleschis-dome-was-built",
+    title: { zh: "圣母百花大教堂的穹顶是怎么建成的？", en: "How Was Brunelleschi's Dome Built?" },
+    desc: { zh: "四十多米的大口，没有从地面搭起的木拱架，布鲁内莱斯基的穹顶怎么一圈圈砌到顶？鱼骨纹、双层壳、牛拉吊机和裂缝，文书写了什么，哪些只是后人推想。五个可以动手的模型。", en: "How was Brunelleschi's dome built with no timber frame from the ground? Rings, herringbone brick, two shells and an ox hoist: what is documented, what is theory." },
+    tags: [{ zh: "建筑", en: "Architecture" }, { zh: "穹顶", en: "Domes" }, { zh: "文艺复兴", en: "Renaissance" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "architecture", stage: "senior", status: "live", path: "arts/architecture/how-brunelleschis-dome-was-built/", created: "2026-12-24"
+  },
+  {
     slug: "how-paint-colours-mix",
     title: { zh: "什么颜色加什么颜色等于紫色、棕色？", en: "What Colors Make Brown or Purple?" },
     desc: { zh: "偏蓝的红加蓝，再加白，才调得出紫；棕色其实是暗下去的橙。为什么黄颜料加蓝颜料变绿，黄光加蓝光却不会？用实测的油画颜料光谱讲清混色，附六个可动手的模型和一张调色对照表。", en: "Purple needs a bluish red and a blue, plus white. Brown is a dark orange. Why yellow and blue paint give green when lights don't, with six labs to try." },
@@ -2412,6 +2426,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "光只有波长，可“品红”没有对应的波长，那它是什么？这篇从眼睛里的三种视锥讲起：一整条光谱怎样被压成三个数，所有颜色怎样画进一张图，光为什么越加越亮、颜料为什么越混越暗，屏幕和打印机各能显示多少，亮度为什么不是线性的，同一条裙子为什么有人看成白金、有人看成蓝黑，以及颜料和肥皂泡的颜色从哪来。七个可以动手的模型，最后是广色域显示、色觉矫正和量子点的前沿。", en: "Light has only wavelengths, yet magenta has no wavelength of its own, so what is it? This essay starts from the three kinds of cone cell in the eye: how a whole spectrum is squeezed into three numbers, how every colour fits on one chart, why lights get brighter as you add them while paints get darker, how much a screen or a printer can show, why brightness is not linear, why the same dress looks white and gold to some people and blue and black to others, and where the colours of pigments and soap bubbles come from. Seven hands-on models, ending with the frontier: wide-gamut displays, correcting colour blindness and quantum dots." },
     tags: [{ zh: "色彩", en: "Colour" }, { zh: "色觉", en: "Colour Vision" }, { zh: "色度学", en: "Colorimetry" }, { zh: "显示与印刷", en: "Displays & Print" }, { zh: "长文", en: "Long-form Essay" }],
     category: "arts", subtopic: "colour", stage: "senior", status: "live", path: "arts/colour/what-colour-is/", created: "2026-12-02"
+  },
+  {
+    slug: "how-porcelain-is-made",
+    title: { zh: "瓷器是怎么烧成的？陶和瓷有什么区别？", en: "How Is Porcelain Made, and How Is It Different from Pottery?" },
+    desc: { zh: "陶的泥坯烧完仍有孔，会吸水；瓷里的长石化成玻璃，把孔填满，所以不吸水，薄处还透光。从高岭土、窑里每一段温度讲到青花、开片和迈森，附五个可以动手的模型。", en: "Fired pottery is still full of pores. In porcelain, melted feldspar fills them with glass, so it holds water and lets light through. Five labs to try." },
+    tags: [{ zh: "陶瓷", en: "Ceramics" }, { zh: "工艺", en: "Craft" }, { zh: "材料", en: "Materials" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "arts", subtopic: "craft", stage: "senior", status: "live", path: "arts/craft/how-porcelain-is-made/", created: "2026-12-24"
   },
   {
     slug: "how-animation-works",
@@ -2568,6 +2589,13 @@ window.KNOWLEDGE_PAGES = [
     category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/why-salt-melts-ice/", created: "2026-12-24"
   },
   {
+    slug: "how-children-learn-to-count",
+    title: { zh: "孩子是怎么学会数数的？", en: "How Do Children Learn to Count?" },
+    desc: { zh: "会背“一二三”为什么还拿不准三块积木？这篇讲孩子怎样学会数数：一眼认出三个以内，听懂“给我三个”，明白最后一个数就是总数，数手指有没有用，中文数词是不是更好学，以及哪些数数游戏真的有人试过。", en: "How do children learn to count? Why reciting to ten isn't counting, what \"give me three\" shows, whether finger counting helps, and which games were tested." },
+    tags: [{ zh: "数感", en: "Number Sense" }, { zh: "发展心理学", en: "Developmental Psychology" }, { zh: "育儿", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/how-children-learn-to-count/", created: "2026-12-24"
+  },
+  {
     slug: "how-children-learn-to-talk",
     title: { zh: "孩子是怎么学会说话的", en: "How Children Learn to Talk" },
     desc: { zh: "没人教语法，也没人告诉孩子一串声音里哪里是词的边界，他却在三年里学会一门语言，有时候是两门。这篇从婴儿怎样在没有空格的语音里找出词、怎样把耳朵调成母语的形状讲起，看词汇为什么先慢后快、同龄孩子的差别有多大、“三千万词差距”经过重新检验还剩多少、双语孩子的词该怎么数、汉语孩子有什么不同、学语言的窗口什么时候关，六个可以动手的模型，最后是哪些说法站住了、前沿在哪，以及在家里能做什么。", en: "Nobody teaches a toddler grammar or tells them where one word ends and the next begins, yet within three years they learn a language, sometimes two. How babies find words in speech that has no spaces, how their ears tune to the home language, why vocabulary grows slowly and then fast, how far apart children of the same age are, what is left of the \"30-million-word gap\" after re-examination, how to count a bilingual child's words, what is different for children learning Chinese, and when the window for language closes. Six hands-on models, then which claims held up, where the frontier is, and what all this means at home." },
@@ -2587,6 +2615,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "四岁时能不能忍住不吃那块棉花糖，预测得了一生吗？这篇从斯坦福的棉花糖实验讲起，看后来更大的研究重做出了什么、为什么有时候不等才合理、大人说话算不算数有多要紧、等待的本事怎样随年龄长、练习能不能迁移，以及在家里什么真的帮得上忙。五个可以动手的模型。", en: "What did the marshmallow test really show? Larger replications, trust, age, culture, training, and what helps a young child wait. With five interactive models." },
     tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "自控力", en: "Self-Control" }, { zh: "养育", en: "Parenting" }, { zh: "长文", en: "Long-form Essay" }],
     category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/can-children-wait/", created: "2026-12-23"
+  },
+  {
+    slug: "does-birth-order-shape-personality",
+    title: { zh: "老大、老二、老三，性格真的不一样吗？", en: "Does Birth Order Affect Personality?" },
+    desc: { zh: "出生顺序对性格的影响有多大？几项大研究几乎找不到，可在自己家里看着总是特别准。这篇讲年龄和家庭大小怎样造出这种错觉、智力测验上的小差别有多小、独生子女是不是真的不一样，以及到 2026 年还在争什么。五个可以动手的模型。", en: "Does birth order affect personality? Large studies find almost no link. Why it still looks true at home, and how small the gap in test scores really is." },
+    tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "性格", en: "Personality" }, { zh: "研究方法", en: "Research Methods" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "mind", stage: "senior", status: "live", path: "childhood/mind/does-birth-order-shape-personality/", created: "2026-12-24"
   },
   {
     slug: "how-attachment-works",
@@ -3644,6 +3679,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "可证伪性是说，一个说法得讲清什么结果会证明它错了。从波普尔讲到库恩和拉卡托斯，用水星、1919 年日食、大陆漂移的真实历史，看科学怎样在理论之间做选择，又怎样和伪科学分开。", en: "Falsifiability means a claim must say what would prove it wrong. From Popper to Kuhn, with real cases, see how science picks theories and how it differs from pseudoscience." },
     tags: [{ zh: "科学哲学", en: "Philosophy of Science" }, { zh: "科学史", en: "History of Science" }, { zh: "证据", en: "Evidence" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/how-science-decides/", created: "2026-12-23"
+  },
+  {
+    slug: "is-math-invented-or-discovered",
+    title: { zh: "数学是发明的还是发现的？", en: "Is Math Invented or Discovered?" },
+    desc: { zh: "数学是发明还是发现？符号、定义和公理是人选的，选定之后的结果却由不得人。动手定几条规则，看它们逼出什么，再听柏拉图主义、形式主义等五种立场各自最强的理由。", en: "Is math invented or discovered? We choose the axioms, but not what follows from them. Set some rules, see what they force, and weigh five serious answers." },
+    tags: [{ zh: "发明还是发现", en: "Invented or Discovered" }, { zh: "哲学", en: "Philosophy" }, { zh: "数学", en: "Mathematics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/is-math-invented-or-discovered/", created: "2026-12-24"
   },
   {
     slug: "which-came-first-chicken-or-egg",

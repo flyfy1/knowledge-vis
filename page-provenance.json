@@ -413,7 +413,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-signal-detection-20261108",
       "kind": "original",
-      "sourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2",
+      "sourceRevision": "5aa96ebe3f9b9e428b14f0bd25cabef54146526d",
       "scope": {
         "zh": "整课从零编写：证据分布、判断标准、敏感度 d'、ROC 曲线与代价最优",
         "en": "Whole lesson written from scratch: evidence distributions, criterion, sensitivity d', ROC curve and cost-optimal criterion"
@@ -421,7 +421,7 @@
       "originalAuthorship": "written from scratch by Claude Code (claude-opus-5-5); independently reviewed 2026-11-09 by a separate Claude Code session (same model), see specs/reviews/claude-pages-review-20261109.md; cross-model review pending",
       "path": "psychology/cognition/signal-detection/index.html",
       "originalSourceRevision": "f04007b5c827cbb15cf7fd6f16bff0e0e747902e",
-      "previousSourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8"
+      "previousSourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2"
     },
     "veil-of-ignorance": {
       "developer": "Claude Code",
@@ -3410,8 +3410,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-which-way-reactions-go-20261202",
       "kind": "original",
-      "sourceRevision": "8163f8a028aa0fe6f0adf85f617f0f0bce8641e3",
-      "previousSourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
+      "sourceRevision": "1899c13792bb9f4db0c434a7c5cbee00b25f2165",
+      "previousSourceRevision": "8163f8a028aa0fe6f0adf85f617f0f0bce8641e3",
       "scope": {
         "zh": "整篇长文从零编写：能量不是裁判；熵是在数排法；向周围借能量要付多少：玻尔兹曼因子；把总熵换成只看系统：吉布斯自由能；每种物质的那一份：化学势；Q、K 和平衡往哪边挪；多快是另一回事；把上坡的反应拖上去：耦合；合成氨：两头都不讨好；混还是不混：相分离；前沿在哪（2026 年 11 月）；收尾：看到一个反应，先问四件事",
         "en": "Whole essay written from scratch: Energy is not the judge; Entropy is counting arrangements; The cost of borrowing energy from the surroundings: the Boltzmann factor; Turning total entropy into a system-only quantity: Gibbs free energy ΔG; Each substance's share: chemical potential; Q, K and which way equilibrium shifts; How fast is a separate question; Pulling uphill reactions along: coupling; Ammonia synthesis: neither hot nor cold works; To mix or not: phase separation; Where the frontier is (November 2026); Closing: four questions to ask about any reaction"
@@ -3485,8 +3485,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-we-know-what-causes-what-20261202",
       "kind": "original",
-      "sourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
-      "previousSourceRevision": "0b8ccf0b52ffd7420282d3076d19fdc65528d587",
+      "sourceRevision": "218157208ab22362f864c419a9e1ccd636a2bcfd",
+      "previousSourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
       "scope": {
         "zh": "整篇长文从零编写：相关从哪里来；随机分组为什么管用；不能做实验时：前后对比加对照组；借一个只影响原因的变量；门槛两边的人；实验多大才够，结论能重复吗；前沿在哪；收尾：读一条“研究发现”，问三件事",
         "en": "Whole essay written from scratch: Where Correlation Comes From; Why Random Assignment Works; When You Cannot Experiment: Before-and-After Plus a Control Group; Borrowing a Variable That Moves Only the Cause; People on Either Side of a Cut-Off; How Big a Study Must Be, and Do Results Replicate?; Where the Frontier Is; Wrap-up: Reading a \"Study Finds\" Headline, Three Questions"
@@ -3695,8 +3695,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-bridges-stand-20261202",
       "kind": "original",
-      "sourceRevision": "1ef6c3f2681aa13891542e3a9e2a885db0fd5bb7",
-      "previousSourceRevision": "8cf00fe0bff8bfad13f67479ecd6204649f0f40d",
+      "sourceRevision": "2f7705cc9869a01b4f2b862edb53610f3a3cb7b5",
+      "previousSourceRevision": "1ef6c3f2681aa13891542e3a9e2a885db0fd5bb7",
       "scope": {
         "zh": "整篇长文从零编写：每个节点上，力都要抵消；梁怎么弯：弯矩和截面形状；细长的柱子不是被压碎的，是被压弯的；拱、悬索和斜拉：让材料只受拉或只受压；放大一倍为什么不行；风、人群和共振；留多少余量：安全系数与疲劳；前沿在哪（2026 年 12 月）：最长跨度、健康监测、垮塌调查",
         "en": "Whole essay written from scratch: Force balance at every joint; How a beam bends: bending moment and section shape; Slender columns are not crushed, they buckle; Arches, cables and cable-stays: keeping material in tension or compression; Why you cannot simply scale a bridge up; Wind, crowds and resonance; How much margin to leave: safety factors and fatigue; Where the frontier is (December 2026): record spans, health monitoring, collapse investigations"
@@ -3740,8 +3740,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-discipline-that-works-20261210",
       "kind": "original",
-      "sourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
-      "previousSourceRevision": "5b65da322361d2e14c7ad470037f5bd71a748b8b",
+      "sourceRevision": "218157208ab22362f864c419a9e1ccd636a2bcfd",
+      "previousSourceRevision": "e2dd14564e38cd18d8c2feec9bbe18985a7ead98",
       "scope": {
         "zh": "整篇长文从零编写：为什么罚看起来有效，夸看起来没用；行为跟着后果走：匹配律；强制循环：两个人互相训练；偶尔让一次步，最难改；一个效应有多大：读懂 d = 0.33；打屁股的证据；又暖又有规矩：权威型教养，和“管”；父母课程里哪些成分起作用；哪些说法站住了；前沿在哪；在家里，这意味着什么",
         "en": "Whole essay written from scratch: Why Punishment Seems to Work and Praise Seems to Backfire; Behaviour Follows Its Consequences: the Matching Law; The Coercion Cycle: Two People Training Each Other; Giving In Now and Then Is the Hardest Habit to Break; How Big Is an Effect? Reading d = 0.33; The Evidence on Spanking; Warm and Firm: Authoritative Parenting, and Guan; Which Parts of Parenting Programmes Do the Work; Which Claims Held Up; Where the Frontier Is; What This Means at Home"
@@ -3755,8 +3755,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-children-learn-to-talk-20261210",
       "kind": "original",
-      "sourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
-      "previousSourceRevision": "c3119261fd4030e8668605eab854d3b9c2bba2b8",
+      "sourceRevision": "5aa96ebe3f9b9e428b14f0bd25cabef54146526d",
+      "previousSourceRevision": "1f186c374e8897bed8d6e4ee4333d9cd3d387adc",
       "scope": {
         "zh": "整篇长文从零编写：一串没有空格的声音；先收窄，再精通；第一个词到词汇爆发；差别有多大才算正常；听到多少话，重要吗；两种语言一起学；学汉语的孩子；窗口什么时候关；哪些说法站住了；前沿在哪；在家里这意味着什么",
         "en": "Whole essay written from scratch: A Stream of Sound with No Spaces; Narrowing First, Then Mastery; From First Word to Word Spurt; How Much Variation Is Normal?; Does the Amount of Talk Matter?; Learning Two Languages at Once; Children Learning Chinese; When Does the Window Close?; Which Claims Held Up; Where Is the Frontier?; What This Means at Home"
@@ -3946,7 +3946,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-computers-cannot-compute-20261210",
       "kind": "original",
-      "sourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2",
+      "sourceRevision": "cd80ce25b2783001249d141aa64585fe0fbd2850",
       "scope": {
         "zh": "整篇长文从零编写：什么是“计算”，有什么是永远算不出来的",
         "en": "Whole essay written from scratch: What Computing Is, and What Can Never Be Computed"
@@ -3955,7 +3955,7 @@
       "path": "computing/foundations/what-computers-cannot-compute/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "0c00a736a4bd0857eb6d574f800bf83d24aa1aab"
+      "previousSourceRevision": "67d1e2eaa1ceb4f4b9dfd1053a72309f8de4d9c2"
     },
     "how-habits-form": {
       "developer": "Claude Code",
@@ -4196,7 +4196,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-fewer-babies-20261210",
       "kind": "original",
-      "sourceRevision": "73e95831e709ac6f479cef73f025c2661e769478",
+      "sourceRevision": "218157208ab22362f864c419a9e1ccd636a2bcfd",
       "scope": {
         "zh": "整篇长文从零编写：人口为什么会变少、变老",
         "en": "Whole essay written from scratch: Why Populations Shrink and Age"
@@ -4205,7 +4205,7 @@
       "path": "society/population/why-fewer-babies/index.html",
       "model": "claude-opus-5-5",
       "thinking": "thinking default",
-      "previousSourceRevision": "c473aa0229fe369fcb15a1681746bb35ca25ca34"
+      "previousSourceRevision": "73e95831e709ac6f479cef73f025c2661e769478"
     },
     "why-planes-fly": {
       "developer": "Claude Code",
@@ -4331,8 +4331,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-perspective-works-20261223",
       "kind": "original",
-      "sourceRevision": "07c1342aa4e778fecaea7a37193a2fdb9dc90056",
-      "previousSourceRevision": "0902d36cc2c1687655c00770068341ba55a0cf9b",
+      "sourceRevision": "2f7705cc9869a01b4f2b862edb53610f3a3cb7b5",
+      "previousSourceRevision": "07c1342aa4e778fecaea7a37193a2fdb9dc90056",
       "scope": {
         "zh": "整篇长文从零编写：一张平的画怎么显出远近？一扇窗，一只眼；平行线为什么会相交于一个消失点？；一点、两点、三点透视有什么区别？；近的东西比远的大多少？地砖该怎么画；中国的长卷为什么不用一个视点？；焦距会改变透视吗？；滑动变焦是怎么拍出来的？；除了透视，还有什么让画面显得深？；眼睛为什么会上当？错觉和歪像；还有哪些问题没有解决？（截至 2026 年 12 月）；怎么在一张照片里找到消失点？",
         "en": "Whole essay written from scratch: How does a flat picture show depth? One window, one eye; Why do parallel lines meet at a vanishing point?; What is the difference between one-, two- and three-point perspective?; How much smaller do things get with distance? Drawing a tiled floor; Why don’t Chinese scroll paintings use a single viewpoint?; Does focal length change perspective?; How does a dolly zoom work?; What creates depth in a picture besides perspective?; Why do optical illusions and anamorphic drawings work?; What is still unsolved? (as of December 2026); How do you find the vanishing point in a photo?"
@@ -4511,8 +4511,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-arguments-work-20261223",
       "kind": "original",
-      "sourceRevision": "71d41f9cfde9943a06a8b76649606a0ad7f68a72",
-      "previousSourceRevision": "7554a37f89c3aa2973c66e20a6d95b4144f5c378",
+      "sourceRevision": "cd80ce25b2783001249d141aa64585fe0fbd2850",
+      "previousSourceRevision": "71d41f9cfde9943a06a8b76649606a0ad7f68a72",
       "scope": {
         "zh": "整篇长文从零编写：什么是论证？前提、结论，和中间那一步；有效、真、可靠，有什么区别？；“如果……那么……”的四种用法，哪两种靠不住？；所有、有些、没有：怎么用三个圆圈检查？；演绎和归纳有什么区别？大多数论证是在加分；常见的逻辑谬误有哪些？什么时候它们不算错？；稻草人谬误是什么？先把对方的话说强；滑坡谬误是什么？什么时候真的会滑下去？；偷换概念和循环论证错在哪里？；机器会检查论证吗？2026 年的前沿；怎样分析一篇文章的论证？拆一份倡议书",
         "en": "Whole essay written from scratch: What is an argument? Premises, a conclusion, and the step between; Valid vs sound: what is the difference?; Which “if … then” arguments are valid?; All, some, none: how do you test a syllogism with a Venn diagram?; Deductive vs inductive: what if an argument only makes things likely?; What are the most common logical fallacies, and when are they not mistakes?; What is a straw man argument, and what is steelmanning?; Slippery slope fallacy: when does the slope really slip?; What is equivocation, and what is wrong with circular reasoning?; Can AI check an argument? The frontier in 2026; How do you analyse an argument in a text? Take a letter apart"
@@ -4706,8 +4706,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-we-believe-wrong-things-20261223",
       "kind": "original",
-      "sourceRevision": "7554a37f89c3aa2973c66e20a6d95b4144f5c378",
-      "previousSourceRevision": "d96ce39544674d6f8fe38fd792aa07e1b666dd85",
+      "sourceRevision": "218157208ab22362f864c419a9e1ccd636a2bcfd",
+      "previousSourceRevision": "7554a37f89c3aa2973c66e20a6d95b4144f5c378",
       "scope": {
         "zh": "整篇长文从零编写：确认偏误是什么？先玩一局 2-4-6；四张卡片：为什么想不到去翻那张能推翻的？；面对同一份证据，两边为什么还是谈不拢？；聪明人是不是更会骗自己？；为什么听多了就觉得是真的？；为什么事后总觉得“我早就知道”？；达克效应是什么？原论文里没有那座“愚昧之山”；达克效应是真的吗，还是统计造成的？；纠正错误信息，会适得其反吗？；能不能提前打预防针？AI 又带来了什么？；怎样克服确认偏误？什么办法有用，有多大用？",
         "en": "Whole essay written from scratch: What is confirmation bias? Start with a round of 2-4-6; The Wason card task: why don’t we turn the card that could prove us wrong?; Why do two sides read the same evidence and still disagree?; Are smart people better at fooling themselves?; Why does hearing something often make it feel true?; Hindsight bias: why does it feel as if we knew it all along?; What is the Dunning–Kruger effect? There is no “Mount Stupid” in the paper; Is the Dunning–Kruger effect real, or a statistical artifact?; Does correcting misinformation backfire?; Can prebunking protect us, and which side is AI on?; How to overcome confirmation bias: what works, and by how much?"
@@ -4721,8 +4721,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-science-decides-20261223",
       "kind": "original",
-      "sourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
-      "previousSourceRevision": "15f4cef8f189c779f58bccda5f49b07ac1536066",
+      "sourceRevision": "cd80ce25b2783001249d141aa64585fe0fbd2850",
+      "previousSourceRevision": "ac99c76bb2542d7e872bb8a74bdb8202b8314fef",
       "scope": {
         "zh": "整篇长文从零编写：可证伪性是什么意思？；理论为什么永远不能被证明？；预测错了，理论就该扔掉吗？；为什么冒险的预测说对了更有分量？；简单的理论更可能是对的吗？；什么是范式转移？；科学和伪科学怎么区分？；科学共识算不算证据？；科学家为什么会错很久？；重复危机之后，科学在怎么改？；听到一个新说法，该问哪五个问题？",
         "en": "Whole essay written from scratch: What does falsifiability mean?; Why can a theory never be proved?; If a prediction fails, is the theory wrong?; Why is a risky prediction worth more?; Is a simpler theory more likely to be true?; What is a paradigm shift?; Science vs pseudoscience: where is the line?; Does scientific consensus count as evidence?; Why can scientists be wrong for so long?; What has changed since the replication crisis?; What five questions should you ask about a new claim?"
@@ -4856,8 +4856,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-children-draw-that-way-20261223",
       "kind": "original",
-      "sourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
-      "previousSourceRevision": "db19a99b578ce83fe41d4a9d9479ec7e18c52755",
+      "sourceRevision": "5aa96ebe3f9b9e428b14f0bd25cabef54146526d",
+      "previousSourceRevision": "1c4a523cec3422c61d0e7e65ea6f4356befe78e9",
       "scope": {
         "zh": "整篇长文从零编写：孩子画画分几个阶段，各在几岁？；为什么孩子画人，是一个头长出两条腿？；孩子画的是知道的，还是看到的？；孩子什么时候明白，画是在代表别的东西？；是手跟不上，还是脑子没想好？；文化和教法会改变孩子的画吗？；从画里能看出孩子聪明不聪明吗？；从画里能看出情绪、心理问题或者虐待吗？；哪些说法站住了，哪些还不知道？（截至 2026 年 12 月）；孩子拿画给你看，该怎么说？",
         "en": "Whole essay written from scratch: What are the stages of children's drawing, and at what age?; Why do children draw people as a head with legs?; Do children draw what they know, or what they see?; When does a child understand that a picture stands for something?; Is it the hand that can't keep up, or the head?; How do culture and teaching change children's drawings?; Can a drawing show how clever a child is?; Can a drawing reveal feelings, problems or abuse?; Which claims held up, and what is still unknown? (as of December 2026); What should you say about a child's drawing?"
@@ -5229,8 +5229,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-tests-measure-20261224",
       "kind": "original",
-      "sourceRevision": "93c9f569394e2dc5ae0019e7af96fd4bfc16af26",
-      "previousSourceRevision": "26c0eb14f89c7478475e19105fc0851055373eed",
+      "sourceRevision": "218157208ab22362f864c419a9e1ccd636a2bcfd",
+      "previousSourceRevision": "93c9f569394e2dc5ae0019e7af96fd4bfc16af26",
       "scope": {
         "zh": "整篇长文从零编写：智商 100 是什么意思？；同一个人再测一次，会差多少？；“准”是什么意思？信度和效度；真有一个总的“聪明”吗？g 因素的争论；为什么人类的智商分数一代比一代高，最近又停了？；智商能提高吗？上学、刷题和补习的作用有多大；智商能预测成绩、工作和收入吗？；大五人格是什么，怎么数出来的？；MBTI 准吗？16 型人格为什么测两次不一样；测验被怎样误用过？公平是什么意思？；前沿：AI 做智商测验说明什么，手机能看出性格吗？（2026）；怎么读一份测评报告？",
         "en": "Whole essay written from scratch: What does an IQ score of 100 mean?; How accurate is one IQ score? Taking the test twice; What makes a test accurate? Reliability and validity; Is there one general intelligence? The g factor debate; Why did IQ scores rise for a century, and why have some stopped? The Flynn effect; Can you raise your IQ? What schooling, practice and coaching do; Does IQ predict grades, job performance and income?; What are the Big Five personality traits, and where do they come from?; How accurate is the MBTI, and why does your type change?; How have intelligence tests been misused, and what is a fair test?; What happens when AI takes an IQ test? The frontier in 2026; How do you read a test report?"
@@ -5390,7 +5390,7 @@
       "developer": "Claude Code",
       "edition": "claude-code-polygon-angles-20261224",
       "kind": "original",
-      "sourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645",
+      "sourceRevision": "cd80ce25b2783001249d141aa64585fe0fbd2850",
       "scope": {
         "zh": "课文、图和模型由 claude-opus-5-5 从零编写（2026-11-09 作为平行版本写成），2026-12-24 起取代本地址上的原版，由 claude-opus-5-6 合并修订；公式的直接答案、四边形、正多边形角度表与反求边数、问答由 claude-opus-5-6 新写",
         "en": "Text, figures and model written from scratch by claude-opus-5-5 (as a parallel edition, 2026-11-09); since 2026-12-24 it replaces the earlier lesson at this address, merged and revised by claude-opus-5-6; the direct answer with the formula, the quadrilateral, the table of regular polygons with finding the number of sides, and the questions are new, by claude-opus-5-6"
@@ -5399,7 +5399,7 @@
       "path": "math/geometry/polygon-angles/index.html",
       "model": "claude-opus-5-5 (2026-12-24 merge: claude-opus-5-6)",
       "thinking": "thinking unavailable (2026-12-24 merge: on, effort unavailable)",
-      "previousSourceRevision": "8d0bceeece099b035808a2ce091c48d63fad6248"
+      "previousSourceRevision": "015111d5f34aa9a813debc23a0df6bf3cc00c645"
     },
     "doppler-effect": {
       "developer": "Claude Code",
@@ -5594,8 +5594,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-rocks-form-20261224",
       "kind": "original",
-      "sourceRevision": "755625884924999c1ed3921fa798eed29f0eec51",
-      "previousSourceRevision": "02ef269ce0880e410dc738c275235e3a8df3b9bd",
+      "sourceRevision": "1899c13792bb9f4db0c434a7c5cbee00b25f2165",
+      "previousSourceRevision": "755625884924999c1ed3921fa798eed29f0eec51",
       "scope": {
         "zh": "整篇长文从零编写：三大类岩石怎么区分？；岩浆要多久才能变成石头？；花岗岩和玄武岩有什么区别？；沙子和泥是怎么变成石头的？；没有熔化，石头怎么也会变？；岩石循环为什么不是一个圈？；怎么看出哪层石头更老？；怎么知道一块石头几岁？；恐龙灭绝是 6,600 万年前，这个数怎么来的？；关于石头，还有哪些事没有定论？；捡起一块石头，怎么认出它是什么？",
         "en": "Whole essay written from scratch: What are the three types of rock?; How long does magma take to turn into rock?; What is the difference between granite and basalt?; How do sand and mud turn into stone?; How do metamorphic rocks form without melting?; Why is the rock cycle not a circle?; How can you tell which rock layer is older?; How do we know how old a rock is?; How do we know the dinosaurs died out 66 million years ago?; What do geologists still not know about rocks?; How do you identify a rock you have picked up?"
@@ -5729,8 +5729,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-what-plastic-is-20261224",
       "kind": "original",
-      "sourceRevision": "755625884924999c1ed3921fa798eed29f0eec51",
-      "previousSourceRevision": "80d892f7b82de8821084c053c3b1cb7dd65a1863",
+      "sourceRevision": "1899c13792bb9f4db0c434a7c5cbee00b25f2165",
+      "previousSourceRevision": "755625884924999c1ed3921fa798eed29f0eec51",
       "scope": {
         "zh": "整篇长文从零编写：塑料是什么做的？；小分子怎么连成一条长链？；链长一点，为什么就结实？；塑料为什么有的硬、有的软？；为什么有的能熔化重做，有的不能？；瓶底三角里的数字是什么意思？；塑料为什么这么难降解？“450 年”是真的吗？；微塑料是怎么来的？；微塑料对人有害吗？；塑料能回收几次？；“可降解”塑料真的能降解吗？；纸、玻璃、棉布就比塑料好吗？",
         "en": "Whole essay written from scratch: What is plastic made of?; How do small molecules become a long chain?; Why does a longer chain make a stronger plastic?; Why are some plastics hard and others soft?; Why can some plastics be melted again and others not?; What do the recycling numbers on plastic mean?; Why doesn't plastic decompose, and does a bottle really take 450 years?; Where do microplastics come from?; Are microplastics harmful to humans?; How many times can plastic be recycled?; Is “biodegradable” plastic really biodegradable?; Are paper, glass and cotton better than plastic?"
@@ -5819,8 +5819,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-gravity-bends-time-20261224",
       "kind": "original",
-      "sourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
-      "previousSourceRevision": "8cf00fe0bff8bfad13f67479ecd6204649f0f40d",
+      "sourceRevision": "cd80ce25b2783001249d141aa64585fe0fbd2850",
+      "previousSourceRevision": "6b39ec7ecd7617eda6f1304397efae841a619af3",
       "scope": {
         "zh": "整篇长文从零编写：往下掉的人，为什么感觉不到自己有重量？；光没有重量，为什么也会被引力弯曲？；高处的时间真的走得更快吗？快多少？；什么叫“自己的时间”？为什么照直走的人老得最多？；没有力在拉，苹果为什么还是会落下来？；掉下去就没有重量，那引力是假的吗？；爱因斯坦方程到底说了什么？；星光为什么比牛顿算的多弯一倍？；水星的轨道为什么自己会转？；广义相对论被证实了吗？；它还有什么解释不了？（2026 年 12 月）；橡皮膜的比喻错在哪？",
         "en": "Whole essay written from scratch: Why do you feel weightless in free fall?; Light has no weight. Why does gravity bend it?; Does time run faster higher up, and by how much?; What is your own time, and why does going straight make you oldest?; Why does an apple fall if nothing pulls it?; If falling removes gravity, is gravity just an illusion?; What does Einstein’s field equation say?; Why does starlight bend twice as much as Newton’s sum says?; Why does Mercury’s orbit slowly turn?; Has general relativity been proven?; What can’t general relativity explain? (December 2026); What is wrong with the rubber sheet picture of gravity?"
@@ -6147,8 +6147,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-the-pyramids-were-built-20261224",
       "kind": "original",
-      "sourceRevision": "95b4a147c5cb91f13032989e16b779c088e8176d",
-      "previousSourceRevision": "a3aa8c1005f3fcd0553c8d2e82ce38d012111b8f",
+      "sourceRevision": "2f7705cc9869a01b4f2b862edb53610f3a3cb7b5",
+      "previousSourceRevision": "95b4a147c5cb91f13032989e16b779c088e8176d",
       "scope": {
         "zh": "整篇长文从零编写：胡夫金字塔用了多少块石头？；第一座金字塔是谁建的？他们失败过吗？；石头从哪里来，用什么工具凿下来？；石头怎么运到工地？一本四千多年前的日记；古埃及人怎么在沙地上拖几吨重的石头？；金字塔的坡道是什么样的？；越往上越难，还是越往上越省？；金字塔为什么能对得这么准？；金字塔是奴隶建的吗？；建金字塔用了多少人？他们吃什么？；金字塔还有哪些未解之谜？怎样判断一条“终于破解”的新闻？",
         "en": "Whole essay written from scratch: How many blocks are in the Great Pyramid?; Who built the first pyramid, and did any of them fail?; Where did the stone come from, and what tools cut it?; How did the stone reach the site? A diary over four thousand years old; How did the Egyptians drag heavy blocks over sand?; What did the pyramid ramps look like?; Does it get harder or easier towards the top?; How were the pyramids aligned so accurately?; Did slaves build the pyramids?; How many people did it take, and what did they eat?; What is still a mystery, and how do you check a “mystery solved” story?"
@@ -6282,8 +6282,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-why-concrete-hardens-20261224",
       "kind": "original",
-      "sourceRevision": "1ef6c3f2681aa13891542e3a9e2a885db0fd5bb7",
-      "previousSourceRevision": "b97ad6bc39b4b1f81b698fe2bb0041218459df28",
+      "sourceRevision": "2f7705cc9869a01b4f2b862edb53610f3a3cb7b5",
+      "previousSourceRevision": "1ef6c3f2681aa13891542e3a9e2a885db0fd5bb7",
       "scope": {
         "zh": "整篇长文从零编写：混凝土是晾干的吗？；水泥是怎么做的？；水泥遇到水发生了什么？；水加多了会怎样？；为什么要浇水养护，水下也能硬吗？；混凝土为什么怕拉不怕压？；混凝土为什么会开裂？；钢筋为什么会生锈，把混凝土胀裂？；古罗马混凝土为什么能用两千年？；怎样做少排碳的水泥？（截至 2026 年 12 月）；看到一条裂缝，能看出什么、不能看出什么？",
         "en": "Whole essay written from scratch: Does concrete harden by drying?; How is cement made?; What happens when cement meets water?; What happens if you add too much water to concrete?; Why does concrete need curing, and does it harden under water?; Why is concrete strong in compression but weak in tension?; Why does concrete crack?; Why does the steel in concrete rust and split it?; Why has Roman concrete lasted 2,000 years?; How can cement give off less carbon? (as of December 2026); What can a crack in concrete tell you, and what can't it?"
@@ -6417,8 +6417,8 @@
       "developer": "Claude Code",
       "edition": "claude-code-how-paint-colours-mix-20261224",
       "kind": "original",
-      "sourceRevision": "2d1b42bd0c746879f8753fbab9abfe140f4210d2",
-      "previousSourceRevision": "3d2b80e9a0dcab839debf44cd644a3efcad7b3f6",
+      "sourceRevision": "1899c13792bb9f4db0c434a7c5cbee00b25f2165",
+      "previousSourceRevision": "2d1b42bd0c746879f8753fbab9abfe140f4210d2",
       "scope": {
         "zh": "整篇长文从零编写：为什么黄颜料加蓝颜料变绿，屏幕上却不会？；光进了颜料，去了哪里？；什么颜色加什么颜色等于紫色？；棕色怎么调？棕色到底是什么颜色？；红加绿为什么会变成一团泥？；为什么一点点蓝就能盖过一大堆白？；为什么加白或加黑，颜色会跑偏？；三原色真的是红黄蓝吗？；为什么颜料涂薄和涂厚，颜色不一样？；关于混色，还有什么没弄清楚？（2026 年 12 月）；调色对照表，以及怎么用",
         "en": "Whole essay written from scratch: Why do yellow and blue make green in paint but not on a screen?; Where does the light go inside paint?; What colours make purple?; What colours make brown, and what is brown anyway?; Why do red and green paint turn muddy?; Why does a little blue take over all the white?; Why does adding white or black change the hue?; Are red, yellow and blue really the primary colours?; Why does thin paint look different from thick paint?; What is still open about mixing colours? (December 2026); A mixing chart, and how to use it"
@@ -6695,6 +6695,81 @@
       },
       "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
       "path": "arts/visual/how-fake-paintings-are-caught/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "does-birth-order-shape-personality": {
+      "developer": "Claude Code",
+      "edition": "claude-code-does-birth-order-shape-personality-20261224",
+      "kind": "original",
+      "sourceRevision": "218157208ab22362f864c419a9e1ccd636a2bcfd",
+      "previousSourceRevision": "9ceb414f0829ad51e6a838a9ee9faccc54c5f215",
+      "scope": {
+        "zh": "整篇长文从零编写：出生顺序的说法是从哪来的？；为什么在自己家里看着特别准？；老大总是比老二大，这会骗到我们吗？；为什么不能拿别人家的老大比？；几万人的研究发现了什么？；智力上的小差别有多小？；差别是生出来的，还是排位带来的？；独生子女真的不一样吗？；为什么这个说法怎么也打不死？；截至 2026 年 12 月，还有什么在争？；听到“老大就是这样”，可以怎么想？",
+        "en": "Whole essay written from scratch: Where does birth order theory come from?; Why do birth order stereotypes seem so accurate?; Are firstborns more responsible, or just older?; Why can't you compare firstborns from different families?; What do the big birth order studies show?; Does birth order affect intelligence?; Is it being born first, or being raised first?; Are only children really different?; Why won't the birth order myth die?; What is still debated about birth order in December 2026?; What should you make of “typical firstborn”?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/mind/does-birth-order-shape-personality/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-porcelain-is-made": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-porcelain-is-made-20261224",
+      "kind": "original",
+      "sourceRevision": "1899c13792bb9f4db0c434a7c5cbee00b25f2165",
+      "previousSourceRevision": "472f2877448e3a23800357da467c92ef92accd60",
+      "scope": {
+        "zh": "整篇长文从零编写：陶和瓷到底差在哪里？；瓷器是用什么做的？；泥巴为什么能捏成形，晾干时又为什么会裂？；泥进了窑，先跑掉的是什么水？；长石怎样变成“胶水”？；为什么烧完会小一圈？；光为什么能透过瓷？；釉面为什么会裂出细纹？；青瓷的青、釉里红和青花的蓝从哪里来？；瓷器最早是谁烧出来的？；欧洲人为什么花了几百年才烧出来？；关于瓷器，还在研究什么？；怎样自己分辨陶和瓷？",
+        "en": "Whole essay written from scratch: What is the difference between pottery and porcelain?; What is porcelain made of?; Why can clay be shaped, and why does it crack as it dries?; What happens to clay in the kiln?; What does feldspar do in porcelain?; Why does porcelain shrink in the kiln?; Why can light pass through porcelain?; Why does glaze crack into fine lines?; Where do celadon green, copper red and cobalt blue come from?; Who made the first porcelain?; Why did Europe take so long to make porcelain?; What are researchers still working out about porcelain?; How can you tell pottery from porcelain?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/craft/how-porcelain-is-made/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-children-learn-to-count": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-children-learn-to-count-20261224",
+      "kind": "original",
+      "sourceRevision": "5aa96ebe3f9b9e428b14f0bd25cabef54146526d",
+      "previousSourceRevision": "9d128bd5088fe8b9a215b620d3caef36c1b3a06e",
+      "scope": {
+        "zh": "整篇长文从零编写：会背“一二三”算会数数吗？；为什么三个以内一眼就看得出来？；婴儿分得清多和少吗？；“给我三个”为什么这么难？；孩子怎样突然明白“最后一个数就是总数”？；中文的数词更好学吗？；数手指在帮什么忙？；从数数到加法，中间多了什么？；没有数词的语言里，人怎么数？；截至 2026 年 12 月，还有什么没弄清？；怎么教孩子数数？在家里可以玩什么？",
+        "en": "Whole essay written from scratch: Is reciting numbers the same as counting?; Why can we see three things without counting?; Can babies tell more from less?; Why is \"give me three\" so hard?; How do children learn that the last number is the total?; Are Chinese number words easier to learn?; Does counting on fingers help?; How do children get from counting to adding?; How do people count in languages without number words?; What is still unknown about how children learn to count? (as of December 2026); How do you teach a child to count? Games to play at home"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/learning/how-children-learn-to-count/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "how-brunelleschis-dome-was-built": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-brunelleschis-dome-was-built-20261224",
+      "kind": "original",
+      "sourceRevision": "2f7705cc9869a01b4f2b862edb53610f3a3cb7b5",
+      "previousSourceRevision": "2ac03d214bc4a5fa503bcaccaff79886f73718ad",
+      "scope": {
+        "zh": "整篇长文从零编写：大教堂为什么开着口等了一百多年？；拱砌到一半，为什么站不住？；穹顶和拱有什么不同？；斜面上的砖为什么没有滑下来？；鱼骨纹到底起什么作用？；为什么要做两层壳？；穹顶为什么会往外撑？；几百万块砖是怎么吊上去的？；今天的裂缝说明了什么？；截至 2026 年 12 月，还有什么没解开？；站在穹顶下，该看哪里？",
+        "en": "Whole essay written from scratch: Why did the cathedral wait over a century for its dome?; Why can't half an arch stand up?; How is a dome different from an arch?; Why didn't the bricks slide off?; What does the herringbone pattern do?; Why does the dome have two shells?; Why does a dome push outwards?; How were millions of bricks lifted up there?; What do the cracks tell us today?; What is still unsolved? (as of December 2026); Where should you look when you stand under the dome?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "arts/architecture/how-brunelleschis-dome-was-built/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
+    },
+    "is-math-invented-or-discovered": {
+      "developer": "Claude Code",
+      "edition": "claude-code-is-math-invented-or-discovered-20261224",
+      "kind": "original",
+      "sourceRevision": "cd80ce25b2783001249d141aa64585fe0fbd2850",
+      "previousSourceRevision": "ce91fc923d4e619a100d70aeee308027d45339f3",
+      "scope": {
+        "zh": "整篇长文从零编写：问“发明还是发现”，到底在问什么？；数学里哪些部分明摆着是人造的？；选好了规则，还剩多少自由？；三角形的内角和一定是 180° 吗？；有没有既证不出、也推翻不了的命题？；互不相识的人，为什么会得到同样的结果？；数存在吗？五种认真的回答；如果数不在世界里，我们怎么会知道它们？；数学为什么这么管用？；数学不管用的时候呢？；机器证明了，算不算我们知道了？；怎样给出一个站得住的回答？",
+        "en": "Whole essay written from scratch: What does “invented or discovered” actually ask?; Which parts of math did people plainly make up?; Once you choose the rules, how much freedom is left?; Do the angles of a triangle always add up to 180°?; Can a statement be impossible to prove or disprove?; Why do people who never met find the same math?; Do numbers exist? Five serious answers; If numbers aren’t in the world, how do we know about them?; Why does math work so well in the real world?; And when math doesn’t fit?; If a computer proves it, do we know it?; How can you give an answer that holds up?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/reasoning/is-math-invented-or-discovered/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
     },

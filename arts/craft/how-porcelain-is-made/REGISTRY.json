@@ -1,0 +1,235 @@
+{
+  "slug": "how-porcelain-is-made",
+  "path": "arts/craft/how-porcelain-is-made/",
+  "category": "arts",
+  "subtopic": "craft",
+  "stage": "senior",
+  "title": {
+    "zh": "瓷器是怎么烧成的？陶和瓷有什么区别？",
+    "en": "How Is Porcelain Made, and How Is It Different from Pottery?"
+  },
+  "desc": {
+    "zh": "陶的泥坯烧完仍有孔，会吸水；瓷里的长石化成玻璃，把孔填满，所以不吸水，薄处还透光。从高岭土、窑里每一段温度讲到青花、开片和迈森，附五个可以动手的模型。",
+    "en": "Fired pottery is still full of pores. In porcelain, melted feldspar fills them with glass, so it holds water and lets light through. Five labs to try."
+  },
+  "tags": [
+    {
+      "zh": "陶瓷",
+      "en": "Ceramics"
+    },
+    {
+      "zh": "工艺",
+      "en": "Craft"
+    },
+    {
+      "zh": "材料",
+      "en": "Materials"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "kaolinite-dehydroxylation",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "高岭石脱羟基：泥不再是泥",
+        "en": "Kaolinite dehydroxylation: when clay stops being mud"
+      },
+      "desc": {
+        "zh": "加热到 400 至 700 °C，高岭石交出约 14% 重量的结构水，晶体散开，再也变不回泥。",
+        "en": "Heated to 400–700 °C, kaolinite gives up about 14% of its weight as bound water and can never turn back into mud."
+      },
+      "aliases": {
+        "zh": [
+          "高岭土烧成会怎样",
+          "偏高岭石",
+          "结晶水和结构水",
+          "泥烧了为什么变硬"
+        ],
+        "en": [
+          "metakaolin",
+          "what happens to clay in the kiln",
+          "why does fired clay not dissolve in water"
+        ]
+      },
+      "relatedPages": [
+        "how-rocks-form",
+        "why-concrete-hardens"
+      ]
+    },
+    {
+      "id": "vitrification",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "玻璃化：长石熔成玻璃填满孔",
+        "en": "Vitrification: feldspar glass fills the pores"
+      },
+      "desc": {
+        "zh": "长石先熔成黏稠的玻璃，把颗粒拉拢、填孔，莫来石的针在里面长出来。",
+        "en": "Feldspar melts first into thick glass that pulls the grains together and fills the pores, while mullite needles grow in it."
+      },
+      "aliases": {
+        "zh": [
+          "玻璃化",
+          "长石的作用",
+          "莫来石",
+          "瓷化",
+          "助熔剂"
+        ],
+        "en": [
+          "vitrification",
+          "mullite",
+          "what does feldspar do in porcelain",
+          "flux in ceramics"
+        ]
+      },
+      "relatedPages": [
+        "what-plastic-is",
+        "why-concrete-hardens"
+      ]
+    },
+    {
+      "id": "firing-shrinkage",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "烧成收缩：为什么烧完小一圈",
+        "en": "Firing shrinkage"
+      },
+      "desc": {
+        "zh": "孔闭合，坯就缩小；长度缩 12%，体积约少 32%，而实测的盘子厚度缩得更多。",
+        "en": "Pores close and the piece gets smaller: 12% off the length is about 32% off the volume, and real plates shrink more in thickness."
+      },
+      "aliases": {
+        "zh": [
+          "陶瓷收缩率",
+          "烧成收缩",
+          "坯体为什么会缩小"
+        ],
+        "en": [
+          "clay shrinkage rate",
+          "why does clay shrink when fired",
+          "firing shrinkage"
+        ]
+      },
+      "relatedPages": [
+        "materials-science"
+      ]
+    },
+    {
+      "id": "porcelain-translucency",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "瓷为什么透光",
+        "en": "Why porcelain is translucent"
+      },
+      "desc": {
+        "zh": "孔越少，光拐弯越少；厚度每加一点，透过的光按同一比例减少。",
+        "en": "Fewer pores turn less light aside, and each extra bit of thickness takes the same share of it."
+      },
+      "aliases": {
+        "zh": [
+          "瓷器为什么透光",
+          "薄胎瓷",
+          "瓷器透光是真的吗"
+        ],
+        "en": [
+          "why is porcelain translucent",
+          "bone china translucency"
+        ]
+      },
+      "relatedPages": [
+        "why-the-sky-is-blue",
+        "how-paint-colours-mix"
+      ]
+    },
+    {
+      "id": "glaze-fit-crazing",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "釉与坯的膨胀差：开片",
+        "en": "Glaze fit and crazing"
+      },
+      "desc": {
+        "zh": "釉冷却时想比坯缩得多就被拉裂；缩得略少则受压，器物更结实。",
+        "en": "A glaze that wants to shrink more than the body is pulled until it cracks; one that shrinks slightly less is squeezed and makes the pot stronger."
+      },
+      "aliases": {
+        "zh": [
+          "开片",
+          "瓷器为什么会有裂纹",
+          "冰裂纹",
+          "釉面开裂"
+        ],
+        "en": [
+          "crazing",
+          "why does glaze crack",
+          "crackle glaze",
+          "glaze fit"
+        ]
+      },
+      "relatedPages": [
+        "materials-science"
+      ]
+    },
+    {
+      "id": "kiln-atmosphere-glaze-colour",
+      "anchor": "#ch9",
+      "title": {
+        "zh": "窑里的空气与釉色：青瓷、铜红、青花",
+        "en": "Kiln air and glaze colour"
+      },
+      "desc": {
+        "zh": "铁和铜在有氧和缺氧的窑里显出不同的颜色，钴在两种窑里都是蓝。",
+        "en": "Iron and copper give different colours in a kiln with oxygen and one without; cobalt is blue in both."
+      },
+      "aliases": {
+        "zh": [
+          "还原焰和氧化焰",
+          "青瓷为什么是青色",
+          "釉里红",
+          "青花瓷的蓝色是什么",
+          "窑变"
+        ],
+        "en": [
+          "reduction firing",
+          "why is celadon green",
+          "copper red glaze",
+          "cobalt blue porcelain"
+        ]
+      },
+      "relatedPages": [
+        "which-way-reactions-go",
+        "how-paint-colours-mix"
+      ]
+    },
+    {
+      "id": "ceramics-frontier",
+      "anchor": "#ch12",
+      "title": {
+        "zh": "瓷器研究的前沿",
+        "en": "Open questions about porcelain"
+      },
+      "desc": {
+        "zh": "二元配方始于何时，进口钴怎么认，老窑怎么烧，能不能烧得凉一点。",
+        "en": "When the two-part mix began, how to tell imported cobalt, how old kilns fired, and whether porcelain can be fired cooler."
+      },
+      "aliases": {
+        "zh": [
+          "二元配方起源",
+          "瓷器起源之争"
+        ],
+        "en": [
+          "origin of porcelain debate",
+          "binary formula porcelain",
+          "low-temperature porcelain firing"
+        ]
+      },
+      "relatedPages": [
+        "how-money-changed-shape"
+      ]
+    }
+  ]
+}

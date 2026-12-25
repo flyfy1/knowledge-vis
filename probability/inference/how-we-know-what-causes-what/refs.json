@@ -63,6 +63,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch1.limit",
+   "to": "does-birth-order-shape-personality",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch2.p5",
    "to": "numbers-lie",
    "anchor": "c2"
@@ -213,6 +218,19 @@
    ]
   },
   {
+   "from": "how-children-learn-to-count",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    },
+    {
+     "from": "ch11",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-children-learn-to-talk",
    "links": [
     {
@@ -247,6 +265,19 @@
     },
     {
      "from": "ch2",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "does-birth-order-shape-personality",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
+    },
+    {
+     "from": "ch10",
      "to": "ch6"
     }
    ]

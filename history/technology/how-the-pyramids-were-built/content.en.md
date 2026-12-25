@@ -479,7 +479,7 @@ What should we call them, then? Hawass says they were peasants conscripted in ro
 
 What lets a state call people up, and what makes that fail, is told with Chinese examples in [[why-dynasties-cycle#ch3|how a state loses its tax base]]. That is another place with other institutions: worth comparing, not copying across.
 
-Where does the story of slaves come from? Partly from Exodus and Hollywood. Herodotus wrote of a hundred thousand men at a time, changed every three months. He did not call them slaves, and he lived two thousand years after Khufu. {.take}
+Where does the story of slaves come from? Partly from Exodus and Hollywood. Herodotus wrote of a hundred thousand men at a time, changed every three months. He did not call them slaves, and he lived two thousand years after Khufu. For another building site that kept records of its workers, see [[how-brunelleschis-dome-was-built#ch8|How Was Brunelleschi’s Dome Built?, chapter 8]]. {.take}
 
 ## How many people did it take, and what did they eat? {#ch10}
 

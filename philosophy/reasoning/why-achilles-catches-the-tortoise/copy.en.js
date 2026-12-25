@@ -450,8 +450,9 @@ window.ESSAY_COPY.en = {
   "site.bl.5": "<a href=\"../../../math/calculus/limits-epsilon/\">Limits and ε–δ · Name How Close, and I Can Get That Close</a>: <a href=\"../../../math/calculus/limits-epsilon/#step1\">its step 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.6": "<a href=\"../how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>: <a href=\"../how-arguments-work/#ch8\">its chapter 8</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.bl.7": "<a href=\"../how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../how-science-decides/#ch7\">its chapter 7</a> → <a href=\"#ch6\">this page chapter 6</a>",
-  "site.bl.8": "<a href=\"../which-came-first-chicken-or-egg/\">Which Came First, the Chicken or the Egg? The Scientific Answer</a>: <a href=\"../which-came-first-chicken-or-egg/#ch5\">its chapter 5</a> → <a href=\"#ch6\">this page chapter 6</a>",
-  "site.bl.9": "<a href=\"../../../physics/modern/is-time-travel-possible/\">Is Time Travel Possible? The Grandfather Paradox Explained</a>: <a href=\"../../../physics/modern/is-time-travel-possible/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../../../physics/modern/is-time-travel-possible/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.8": "<a href=\"../is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../is-math-invented-or-discovered/#ch8\">its chapter 8</a>",
+  "site.bl.9": "<a href=\"../which-came-first-chicken-or-egg/\">Which Came First, the Chicken or the Egg? The Scientific Answer</a>: <a href=\"../which-came-first-chicken-or-egg/#ch5\">its chapter 5</a> → <a href=\"#ch6\">this page chapter 6</a>",
+  "site.bl.10": "<a href=\"../../../physics/modern/is-time-travel-possible/\">Is Time Travel Possible? The Grandfather Paradox Explained</a>: <a href=\"../../../physics/modern/is-time-travel-possible/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>; <a href=\"../../../physics/modern/is-time-travel-possible/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../mind/what-consciousness-is/\">What Is Consciousness? The Hard Problem, the Main Theories, and AI</a>"
 };

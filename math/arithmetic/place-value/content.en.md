@@ -49,7 +49,7 @@ s1step: "STEP 1 · "
 s1k: TEN MAKES ONE
 :::
 
-This step answers: why does a column hold at most 9 beads? When a column reaches 10 beads, the 10 are traded for 1 bead in the column on the left (10 ones make 1 ten, 10 tens make 1 hundred). Press “Add 1 to ones” and count up to 10 to watch the carry; the orange column is where a carry just happened. {#s1e .explain}
+This step answers: why does a column hold at most 9 beads? When a column reaches 10 beads, the 10 are traded for 1 bead in the column on the left (10 ones make 1 ten, 10 tens make 1 hundred). Press “Add 1 to ones” and count up to 10 to watch the carry; the orange column is where a carry just happened. For whether “ten-one” is easier to learn than eleven, see [[how-children-learn-to-count#ch6|How Do Children Learn to Count?, chapter 6]]. {#s1e .explain}
 
 ::: html step1-2
 s1cv: Each added bead may carry when a column fills

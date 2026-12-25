@@ -47,6 +47,15 @@
    ]
   },
   {
+   "from": "how-children-learn-to-count",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "how-children-learn-to-talk",
    "links": [
     {

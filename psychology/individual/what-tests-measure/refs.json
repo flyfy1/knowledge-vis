@@ -63,6 +63,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch8.limit",
+   "to": "does-birth-order-shape-personality",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch10.p7",
    "to": "how-genes-become-traits",
    "anchor": "ch7"
@@ -80,6 +85,23 @@
     {
      "from": "ch4",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "does-birth-order-shape-personality",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    },
+    {
+     "from": "ch6",
+     "to": "ch2"
+    },
+    {
+     "from": "ch6",
+     "to": "ch7"
     }
    ]
   },

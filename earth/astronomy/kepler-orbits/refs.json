@@ -38,6 +38,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "s3e",
+   "to": "is-math-invented-or-discovered",
+   "anchor": "ch10"
+  },
+  {
    "from": "s5e",
    "to": "how-the-solar-system-formed",
    "anchor": "ch10"
@@ -118,6 +123,15 @@
     {
      "from": "step8",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "is-math-invented-or-discovered",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "step3"
     }
    ]
   },

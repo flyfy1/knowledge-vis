@@ -48,6 +48,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch4.limit",
+   "to": "how-porcelain-is-made",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch5.k3",
    "to": "why-atoms-stick-together",
    "anchor": "ch8"
@@ -84,6 +89,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-porcelain-is-made",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch4"
+    }
+   ]
+  },
   {
    "from": "enzymes",
    "links": [

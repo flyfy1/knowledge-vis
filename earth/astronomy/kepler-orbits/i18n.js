@@ -70,7 +70,7 @@ const STR = {
     h3t: "第三定律：轨道大一倍，一圈要多久？",
     nav3: "周期",
     k3: "周期",
-    s3e: "开普勒第三定律说：<strong>T² ∝ a³</strong>。绕太阳时，用「年」量 T、用 AU 量 a，比例系数正好是 1：<strong>T = √(a³) 年</strong>。准确形式是 T = 2π√(a³/GM)，只含 a，不含 e（<a href=\"../gravity-orbits/#step4\">引力与轨道：轨道越大一圈越久</a>）。轨道图让两颗行星同时从近日点出发：青色走半长轴为 a 的圆，橙色走同样 a、偏心率 e 的椭圆。周期图用<strong>对数坐标</strong>（每走一格就乘以同一个倍数：纵向每格 10 倍，横向每格约 3 倍）：横轴 a，纵轴 T，斜线是 T = √(a³)，圆点是八大行星和哈雷彗星的实测周期。星系外圈的星不守这条规律，见<a href=\"../what-dark-matter-is/#ch2\">《暗物质是什么，和暗能量有什么区别》第 2 章</a>。",
+    s3e: "开普勒第三定律说：<strong>T² ∝ a³</strong>。绕太阳时，用「年」量 T、用 AU 量 a，比例系数正好是 1：<strong>T = √(a³) 年</strong>。准确形式是 T = 2π√(a³/GM)，只含 a，不含 e（<a href=\"../gravity-orbits/#step4\">引力与轨道：轨道越大一圈越久</a>）。轨道图让两颗行星同时从近日点出发：青色走半长轴为 a 的圆，橙色走同样 a、偏心率 e 的椭圆。周期图用<strong>对数坐标</strong>（每走一格就乘以同一个倍数：纵向每格 10 倍，横向每格约 3 倍）：横轴 a，纵轴 T，斜线是 T = √(a³)，圆点是八大行星和哈雷彗星的实测周期。星系外圈的星不守这条规律，见<a href=\"../what-dark-matter-is/#ch2\">《暗物质是什么，和暗能量有什么区别》第 2 章</a>。开普勒更早的一套漂亮理论为什么错了，见<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch10\">《数学是发明的还是发现的》第 10 章</a>。",
     c3a: "同一个 a：圆（青）与椭圆（橙）",
     c3b: "周期 T（年）对半长轴 a（AU），对数坐标",
     s3lgCirc: "圆轨道",
@@ -186,9 +186,10 @@ const STR = {
     "site.bl.4": "<a href=\"../../climate/what-causes-ice-ages/\">冰河时期是怎么来的：米兰科维奇循环</a>：<a href=\"../../climate/what-causes-ice-ages/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页「面积」</a>",
     "site.bl.5": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">该文第 7 章</a> → <a href=\"#step2\">本页「速度」</a>",
     "site.bl.6": "<a href=\"../../../math/geometry/conic-sections/\">圆锥曲线：椭圆、抛物线、双曲线的定义、方程与离心率</a>：<a href=\"../../../math/geometry/conic-sections/#step8\">该课「问答」</a>",
-    "site.bl.7": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页「面积」</a>",
-    "site.bl.8": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页「椭圆」</a>",
-    "site.bl.9": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">该文第 1 章</a>"
+    "site.bl.7": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch10\">该文第 10 章</a> → <a href=\"#step3\">本页「周期」</a>",
+    "site.bl.8": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页「面积」</a>",
+    "site.bl.9": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页「椭圆」</a>",
+    "site.bl.10": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">该文第 1 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -259,7 +260,7 @@ const STR = {
     h3t: "Third law: how does the period depend on the orbit’s size?",
     nav3: "Period",
     k3: "Period",
-    s3e: "Kepler’s third law says <strong>T² ∝ a³</strong>. Around the Sun, measuring T in years and a in AU, the constant is exactly 1: <strong>T = √(a³) years</strong>. The precise form is T = 2π√(a³/GM): it contains a but not e (<a href=\"../gravity-orbits/#step4\">Gravity and orbits: bigger orbits take longer</a>). In the orbit plot two planets leave perihelion together: cyan follows a circle of radius a, orange an ellipse with the same a and eccentricity e. The period plot uses <strong>log scales</strong> (equal steps multiply by the same factor: 10 per grid step upwards, about 3 across): a across, T up; the line is T = √(a³) and the dots are the measured periods of the eight planets and Halley’s comet. Stars in the outer parts of galaxies do not follow this rule; see <a href=\"../what-dark-matter-is/#ch2\">What Is Dark Matter?, chapter 2</a>.",
+    s3e: "Kepler’s third law says <strong>T² ∝ a³</strong>. Around the Sun, measuring T in years and a in AU, the constant is exactly 1: <strong>T = √(a³) years</strong>. The precise form is T = 2π√(a³/GM): it contains a but not e (<a href=\"../gravity-orbits/#step4\">Gravity and orbits: bigger orbits take longer</a>). In the orbit plot two planets leave perihelion together: cyan follows a circle of radius a, orange an ellipse with the same a and eccentricity e. The period plot uses <strong>log scales</strong> (equal steps multiply by the same factor: 10 per grid step upwards, about 3 across): a across, T up; the line is T = √(a³) and the dots are the measured periods of the eight planets and Halley’s comet. Stars in the outer parts of galaxies do not follow this rule; see <a href=\"../what-dark-matter-is/#ch2\">What Is Dark Matter?, chapter 2</a>. For why Kepler’s earlier, beautiful theory was wrong, see <a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch10\">Is Math Invented or Discovered?, chapter 10</a>.",
     c3a: "Same a: circle (cyan) and ellipse (orange)",
     c3b: "Period T (years) vs semi-major axis a (AU), log scales",
     s3lgCirc: "Circular orbit",
@@ -375,9 +376,10 @@ const STR = {
     "site.bl.4": "<a href=\"../../climate/what-causes-ice-ages/\">What Caused the Ice Ages? Milankovitch Cycles Explained</a>: <a href=\"../../climate/what-causes-ice-ages/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page’s “Areas”</a>",
     "site.bl.5": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch7\">its chapter 7</a> → <a href=\"#step2\">this page’s “Speed”</a>",
     "site.bl.6": "<a href=\"../../../math/geometry/conic-sections/\">Conic Sections: Ellipse, Parabola, Hyperbola, Equations</a>: <a href=\"../../../math/geometry/conic-sections/#step8\">its “Q&A”</a>",
-    "site.bl.7": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">Torque, Moment of Inertia and Angular Momentum Explained</a>: <a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page’s “Areas”</a>",
-    "site.bl.8": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../../physics/modern/how-gravity-bends-time/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page’s “Ellipse”</a>",
-    "site.bl.9": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">its chapter 1</a>"
+    "site.bl.7": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch10\">its chapter 10</a> → <a href=\"#step3\">this page’s “Period”</a>",
+    "site.bl.8": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">Torque, Moment of Inertia and Angular Momentum Explained</a>: <a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page’s “Areas”</a>",
+    "site.bl.9": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">General Relativity Explained: How Mass Bends Space and Time</a>: <a href=\"../../../physics/modern/how-gravity-bends-time/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page’s “Ellipse”</a>",
+    "site.bl.10": "<a href=\"../../../tech/networks/how-gps-finds-you/\">How Does GPS Work, and Why Does It Fail Between Tall Buildings?</a>: <a href=\"../../../tech/networks/how-gps-finds-you/#ch1\">its chapter 1</a>"
   }
 };
 let currentLang = 'en';

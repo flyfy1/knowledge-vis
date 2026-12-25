@@ -105,6 +105,15 @@
    ]
   },
   {
+   "from": "is-math-invented-or-discovered",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "bayes-updating",
    "links": [
     {

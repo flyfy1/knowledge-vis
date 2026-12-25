@@ -379,5 +379,6 @@ window.ESSAY_COPY.en = {
   "site.bl.3": "<a href=\"../../ethics/is-pascals-wager-a-good-bet/\">Pascal’s Wager Explained: Is It a Good Bet?</a>: <a href=\"../../ethics/is-pascals-wager-a-good-bet/#ch8\">its chapter 8</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.4": "<a href=\"../../mind/what-consciousness-is/\">What Is Consciousness? The Hard Problem, the Main Theories, and AI</a>: <a href=\"../../mind/what-consciousness-is/#ch11\">its chapter 11</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.5": "<a href=\"../how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>: <a href=\"../how-arguments-work/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
-  "site.bl.6": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step1\">its step 1</a> → <a href=\"#ch4\">this page chapter 4</a>"
+  "site.bl.6": "<a href=\"../is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../is-math-invented-or-discovered/#ch11\">its chapter 11</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.7": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step1\">its step 1</a> → <a href=\"#ch4\">this page chapter 4</a>"
 };

@@ -1,0 +1,196 @@
+{
+  "slug": "does-birth-order-shape-personality",
+  "path": "childhood/mind/does-birth-order-shape-personality/",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "title": {
+    "zh": "老大、老二、老三，性格真的不一样吗？",
+    "en": "Does Birth Order Affect Personality?"
+  },
+  "desc": {
+    "zh": "出生顺序对性格的影响有多大？几项大研究几乎找不到，可在自己家里看着总是特别准。这篇讲年龄和家庭大小怎样造出这种错觉、智力测验上的小差别有多小、独生子女是不是真的不一样，以及到 2026 年还在争什么。五个可以动手的模型。",
+    "en": "Does birth order affect personality? Large studies find almost no link. Why it still looks true at home, and how small the gap in test scores really is."
+  },
+  "tags": [
+    {
+      "zh": "儿童发展",
+      "en": "Child Development"
+    },
+    {
+      "zh": "性格",
+      "en": "Personality"
+    },
+    {
+      "zh": "研究方法",
+      "en": "Research Methods"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "birth-order-effect",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "出生顺序对性格的影响",
+        "en": "The effect of birth order on personality"
+      },
+      "desc": {
+        "zh": "大研究里几乎为零：凭排行猜一项性格的高低，100 次大约对 51 到 53 次。",
+        "en": "Close to zero in large studies: a guess about a trait from birth order is right about 51 to 53 times in 100."
+      },
+      "aliases": {
+        "zh": [
+          "出生顺序",
+          "出生顺序对性格的影响",
+          "老大和老二性格的区别",
+          "排行和性格"
+        ],
+        "en": [
+          "birth order",
+          "birth order effect",
+          "birth order and personality",
+          "firstborn personality"
+        ]
+      },
+      "relatedPages": [
+        "what-tests-measure",
+        "discipline-that-works"
+      ]
+    },
+    {
+      "id": "birth-order-intelligence",
+      "anchor": "#ch6",
+      "title": {
+        "zh": "出生顺序和智力测验",
+        "en": "Birth order and intelligence tests"
+      },
+      "desc": {
+        "zh": "平均差一两分，两组人几乎完全重叠；对一家里的两个孩子不能预言什么。",
+        "en": "A point or two on average, with almost complete overlap; it predicts nothing about two children in one family."
+      },
+      "aliases": {
+        "zh": [
+          "老大更聪明吗",
+          "出生顺序和智商"
+        ],
+        "en": [
+          "birth order and intelligence",
+          "birth order and IQ",
+          "are firstborns smarter"
+        ]
+      },
+      "relatedPages": [
+        "what-tests-measure"
+      ]
+    },
+    {
+      "id": "age-order-confound",
+      "anchor": "#ch3",
+      "title": {
+        "zh": "年龄冒充排行",
+        "en": "Age posing as birth order"
+      },
+      "desc": {
+        "zh": "同一天里老大总是更年长，成长的差别看起来就像排行的差别。",
+        "en": "On any one day the eldest is older, so growing up looks like an effect of being first."
+      },
+      "aliases": {
+        "zh": [
+          "老大更懂事",
+          "年龄和排行混淆"
+        ],
+        "en": [
+          "are firstborns more responsible",
+          "age and birth order confound"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what"
+      ]
+    },
+    {
+      "id": "within-family-comparison",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "家庭之内的比较",
+        "en": "Comparing within families"
+      },
+      "desc": {
+        "zh": "只比同一家的兄弟姐妹，家庭大小和家境这类共有的东西就自动抵消。",
+        "en": "Comparing siblings of one family cancels what they share, such as family size and circumstances."
+      },
+      "aliases": {
+        "zh": [
+          "家庭内比较",
+          "兄弟姐妹对照",
+          "家庭大小的混杂"
+        ],
+        "en": [
+          "within-family comparison",
+          "sibling comparison design",
+          "sibship size confound"
+        ]
+      },
+      "relatedPages": [
+        "how-we-know-what-causes-what",
+        "numbers-lie"
+      ]
+    },
+    {
+      "id": "only-child-stereotype",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "独生子女的刻板印象",
+        "en": "The only-child stereotype"
+      },
+      "desc": {
+        "zh": "人们以为独生子女更自我；量出来的差别接近零，或者小得看不出。",
+        "en": "People expect only children to be self-centred; measured gaps are near zero or too small to notice."
+      },
+      "aliases": {
+        "zh": [
+          "独生子女性格",
+          "独生子女自私吗",
+          "小皇帝"
+        ],
+        "en": [
+          "only child",
+          "only child syndrome",
+          "are only children selfish",
+          "little emperors"
+        ]
+      },
+      "relatedPages": [
+        "why-fewer-babies"
+      ]
+    },
+    {
+      "id": "birth-order-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "出生顺序研究的前沿（2026）",
+        "en": "The frontier of birth order research (2026)"
+      },
+      "desc": {
+        "zh": "长问卷找到的小差别、瑞典的面谈、欧美以外的数据，以及还缺的家庭之内的重做。",
+        "en": "Small gaps in long questionnaires, the Swedish interviews, data beyond the West, and the missing within-family repeat."
+      },
+      "aliases": {
+        "zh": [
+          "出生顺序 最新研究"
+        ],
+        "en": [
+          "birth order research 2026",
+          "latest birth order study"
+        ]
+      },
+      "relatedPages": [
+        "how-science-decides"
+      ]
+    }
+  ]
+}

@@ -43,6 +43,11 @@
    "anchor": null
   },
   {
+   "from": "ch4.limit",
+   "to": "how-porcelain-is-made",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch5.limit",
    "to": "plate-tectonics",
    "anchor": "step1"
@@ -94,6 +99,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-porcelain-is-made",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
+  },
   {
    "from": "natural-selection",
    "links": [

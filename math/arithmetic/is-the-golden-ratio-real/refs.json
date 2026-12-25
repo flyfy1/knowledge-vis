@@ -137,6 +137,15 @@
    ]
   },
   {
+   "from": "is-math-invented-or-discovered",
+   "links": [
+    {
+     "from": "ch10",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "numbers-lie",
    "links": [
     {

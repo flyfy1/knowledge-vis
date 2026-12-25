@@ -1,0 +1,66 @@
+{
+  "slug": "does-birth-order-shape-personality",
+  "kind": "essay",
+  "status": "live",
+  "tags": [
+    { "zh": "儿童发展", "en": "Child Development" },
+    { "zh": "性格", "en": "Personality" },
+    { "zh": "研究方法", "en": "Research Methods" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-24",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "path": "childhood/mind/does-birth-order-shape-personality/",
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224b",
+  "dynamicKeys": {
+    "ch2.say": [
+      "half",
+      "all",
+      "one"
+    ],
+    "ch3.say": [
+      "day",
+      "flat",
+      "age"
+    ],
+    "ch4.say": [
+      "pool",
+      "low",
+      "home",
+      "none"
+    ],
+    "ch5.say": [
+      "start",
+      "run",
+      "rule"
+    ],
+    "ch5.r": [
+      "ok",
+      "no"
+    ],
+    "ch5.p": [
+      "first",
+      "later"
+    ],
+    "ch5.tr": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+    ],
+    "ch6.say": [
+      "zero",
+      "gap"
+    ]
+  }
+}

@@ -53,6 +53,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch9.limit",
+   "to": "is-math-invented-or-discovered",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch10.f10",
    "to": "which-shapes-tile-a-floor",
    "anchor": "ch10"
@@ -126,6 +131,15 @@
     },
     {
      "from": "ch6",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "is-math-invented-or-discovered",
+   "links": [
+    {
+     "from": "ch5",
      "to": "ch9"
     }
    ]

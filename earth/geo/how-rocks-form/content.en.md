@@ -214,7 +214,7 @@ Limestone takes another road. Most of it comes from the shells and skeletons of 
 
 A piece of sedimentary rock can be read. Rounded grains have been rolled a long way. Grains all of one size were sorted by water or wind. Ripples mean shallow water or dunes, and shells tell you who lived there.
 
-The figure of 54 metres is a median, not the speed of any one mountain, and places differ by hundreds of times. The method also measures only the last few thousand to few hundred thousand years, so stretching it over tens of millions gives an order of magnitude at best. Nor is there one depth or time at which sand becomes stone: some sand is still loose after a hundred million years of burial, and some beach sand has turned to rock within decades, with glass bottles from the twentieth century inside it. {.take}
+The figure of 54 metres is a median, not the speed of any one mountain, and places differ by hundreds of times. The method also measures only the last few thousand to few hundred thousand years, so stretching it over tens of millions gives an order of magnitude at best. Nor is there one depth or time at which sand becomes stone: some sand is still loose after a hundred million years of burial, and some beach sand has turned to rock within decades, with glass bottles from the twentieth century inside it. White clay from weathered feldspar can be fired into porcelain; see [[how-porcelain-is-made#ch2|How Is Porcelain Made?, chapter 2]]. {.take}
 
 ## How do metamorphic rocks form without melting? {#ch5}
 

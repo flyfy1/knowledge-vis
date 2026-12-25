@@ -153,8 +153,9 @@ const STR = {
     "site.bl.3": "<a href=\"../../calculus/taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>：<a href=\"../../calculus/taylor-series/#step2\">该课「收敛半径」</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../../calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../calculus/what-is-eulers-number/#ch8\">该文第 8 章</a> → <a href=\"#step3\">本页第 3 步</a>",
     "site.bl.5": "<a href=\"../../geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../geometry/trigonometry/#step7\">该课「小结」</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">该文第 6 章</a> → <a href=\"#step4\">本页第 4 步</a>",
-    "site.bl.7": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">该文第 11 章</a>"
+    "site.bl.6": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch9\">该文第 9 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.7": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>：<a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">该文第 6 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.8": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">一根线到底能传多少信息</a>：<a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">该文第 11 章</a>"
   },
   en: {
     docTitle: "Complex Numbers · Multiplying by i Is a 90° Turn — One Interaction at a Time",
@@ -301,8 +302,9 @@ const STR = {
     "site.bl.3": "<a href=\"../../calculus/taylor-series/\">Taylor Series Formula: Examples, Common Series and Error</a>: <a href=\"../../calculus/taylor-series/#step2\">its “Radius”</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../../calculus/what-is-eulers-number/\">What Is Euler's Number (e)? From Compound Interest to Euler's Identity</a>: <a href=\"../../calculus/what-is-eulers-number/#ch8\">its chapter 8</a> → <a href=\"#step3\">this page step 3</a>",
     "site.bl.5": "<a href=\"../../geometry/trigonometry/\">Unit Circle Explained: Sin, Cos, Tan Chart and Graphs</a>: <a href=\"../../geometry/trigonometry/#step7\">its “Summary”</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.6": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">its chapter 6</a> → <a href=\"#step4\">this page step 4</a>",
-    "site.bl.7": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">its chapter 11</a>"
+    "site.bl.6": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">Is Math Invented or Discovered?</a>: <a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch9\">its chapter 9</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.7": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch6\">its chapter 6</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.8": "<a href=\"../../../tech/networks/how-much-a-wire-can-carry/\">How Much a Wire Can Carry</a>: <a href=\"../../../tech/networks/how-much-a-wire-can-carry/#ch11\">its chapter 11</a>"
   }
 };
 
