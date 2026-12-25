@@ -1,3 +1,8 @@
+Translated-By: Claude Haiku 5.5 (claude-haiku-5-5), 2026-12-25: English of the 28 new keys translated from content.zh.md (fx21). Checks: tests/core.cjs PASS 1516 checks, 266 keys/lang; build-pages --check OK; cache-keys PASS; canvas-growth PASS (9 canvases); English at 1280, 390, 320 px: no overflow, no console errors; browser sweep and figure look at 320 px not run.
+- New keys: s7a, s7q, s1f, sv0, sv1, sv2, sv3, sv4, s3f, s3g, s8g, gd1, gd2, gd3, gd4, gd5, gd6, gw0, gw1, gw2, gw3, gw4, s5f, ew0, ew1, ew2, ew3, fnote
+- Changed Chinese, English not yet changed: none
+- Reviewed 2026-12-25, Chinese only (base c2ec6d296). Verified-By: Claude Code (claude-opus-5-6), a separate session from the writer: independent review of claims, formulas and worked numbers (own code), text keys, model tests, canvas sweep and growth, changed parts in zh at 320 px. Added: where the factors 0.4 and 0.3 come from (s3f), ruin from the middle (gw4); s3f split into s3f and s3g. The key formula has the same content with real sub- and superscripts, zh and en.
+
 # BRIEF · markov-chains 马尔可夫链
 
 category `probability`, stage `university`. Built-By: Claude Sonnet 5.5 (via Mini Claude Code, batch r1); template: mean-median-mode skeleton (shared r1 generator); Verified-By: self-probe only, no independent review. Visible identifier: bilingual footer credit (no provenance rule for Claude editions; uncertainty noted).
