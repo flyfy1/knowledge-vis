@@ -217,7 +217,7 @@ Northern elephant seals were hunted almost to extinction in the nineteenth centu
 
 Drift also gives us a clock. Harmless, useless variants appear in numbers proportional to N each generation, and each has a chance of 1/N of taking over. The two Ns cancel. So **neutral changes build up at the rate of mutation itself, whatever the population size**. In 1968 Motoo Kimura argued from this that most changes in genomes arose this way. The next chapter and chapter 6 both borrow the clock.
 
-An “effective size” squeezes mating patterns, sex ratios and good and bad years into one number. That is handy, and it hides the causes. The model takes bw75 to be perfectly neutral, which is an approximation; in real populations drift and selection always work together. {.take}
+An “effective size” squeezes mating patterns, sex ratios and good and bad years into one number. That is handy, and it hides the causes. The model takes bw75 to be perfectly neutral, which is an approximation; in real populations drift and selection always work together. Surnames drift like this too; see [[why-so-many-people-share-a-surname#ch4|Why Do So Many People Share a Surname?, chapter 4]]. {.take}
 
 ## What is speciation? How one species becomes two {#ch5}
 

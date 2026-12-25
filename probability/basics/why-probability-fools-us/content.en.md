@@ -358,7 +358,7 @@ say.miss: " The room drawn above has no match."
 
 For the same sum written as a formula with permutations, see [[counting-permutations#step5|step 5 of “Permutations & Combinations”]]. For why the same sum decides how long a digital fingerprint must be, see [[hashing#step3|step 3 of “Hashing”]].
 
-“More likely than not” does not mean “certain”. In almost half of all rooms of 23, nobody matches. If you try it on one class and find no match, the calculation is not refuted. Try several classes. {.take}
+“More likely than not” does not mean “certain”. In almost half of all rooms of 23, nobody matches. If you try it on one class and find no match, the calculation is not refuted. Try several classes. The chance that two strangers share a surname can be worked out too; see [[why-so-many-people-share-a-surname#ch7|Why Do So Many People Share a Surname?, chapter 7]]. {.take}
 
 ## Real birthdays are not spread evenly. Is it still 23? {#ch7}
 

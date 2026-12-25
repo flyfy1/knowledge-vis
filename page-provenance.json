@@ -6791,6 +6791,21 @@
       "path": "philosophy/reasoning/is-math-invented-or-discovered/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "why-so-many-people-share-a-surname": {
+      "developer": "Claude Code",
+      "edition": "claude-code-why-so-many-people-share-a-surname-20261224",
+      "kind": "original",
+      "sourceRevision": "c3c83ea664949a660c7603a22ef28162dd3192a0",
+      "previousSourceRevision": "c3c83ea664949a660c7603a22ef28162dd3192a0",
+      "scope": {
+        "zh": "整篇长文从零编写：哪些姓最多，占了多少人？；姓氏是怎么来的？；没人做错什么，姓为什么也会消失？；大姓为什么越来越大？；为什么中国的姓少，美国的姓多？；改姓、赐姓、登记改变了什么？；同姓的人五百年前是一家吗？；孩子随父姓还是随母姓，有什么不同？；从姓氏能看出人口迁移吗？；截至 2026 年 12 月，还有什么不清楚？；看到一条关于姓氏的说法，怎么读？",
+        "en": "Whole essay written from scratch: What is the most common last name, and how many people have it?; Where do surnames come from?; Why do surnames die out if nobody did anything wrong?; Why do big surnames get bigger?; Why do so many Chinese people have the same last name?; What did name changes, grants and registers do?; Were people with the same surname once one family?; Father’s or mother’s surname: what difference does it make?; Can surnames show where people moved?; What is still unsettled, as of December 2026?; How should you read a claim about a surname?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-24; reviewed on 2026-12-24 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "society/population/why-so-many-people-share-a-surname/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {
