@@ -1,0 +1,187 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-digestion-works",
+ "refs": [
+  {
+   "from": "hero.note",
+   "to": "how-digestion-works",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "membrane-transport",
+   "anchor": "step7"
+  },
+  {
+   "from": "ch1.p2",
+   "to": "how-genes-become-traits",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "enzymes",
+   "anchor": "step0"
+  },
+  {
+   "from": "ch1.p4",
+   "to": "how-soy-sauce-gets-its-flavor",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p1",
+   "to": "ph-scale",
+   "anchor": null
+  },
+  {
+   "from": "ch3.p2",
+   "to": "enzymes",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch4.p2",
+   "to": "buffer-capacity",
+   "anchor": null
+  },
+  {
+   "from": "ch4.p2",
+   "to": "body-in-balance",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "why-spicy-is-not-a-taste",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch4.p5",
+   "to": "what-stress-does",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch4.ppi",
+   "to": "how-drugs-work",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch4.ppi",
+   "to": "how-drugs-work",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p2",
+   "to": "body-in-balance",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch5.p3",
+   "to": "body-in-balance",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.fast",
+   "to": "why-weight-is-hard-to-lose",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch6.panc",
+   "to": "how-digestion-works",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "membrane-transport",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-genes-become-traits",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.p4",
+   "to": "how-evolution-works",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.lactose",
+   "to": "how-the-immune-system-decides",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "why-weight-is-hard-to-lose",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.p4",
+   "to": "how-drugs-work",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch7.gall",
+   "to": "how-digestion-works",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "membrane-transport",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch8.p5",
+   "to": "membrane-transport",
+   "anchor": "step10"
+  },
+  {
+   "from": "ch8.coeliac",
+   "to": "how-the-immune-system-decides",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch8.coeliac",
+   "to": "how-bread-rises",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "membrane-transport",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "how-bacteria-beat-antibiotics",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.p2",
+   "to": "how-bacteria-beat-antibiotics",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch11.c1",
+   "to": "why-weight-is-hard-to-lose",
+   "anchor": "ch2"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "enzymes",
+  "membrane-transport",
+  "body-in-balance",
+  "why-weight-is-hard-to-lose",
+  "ph-scale",
+  "buffer-capacity",
+  "how-bacteria-beat-antibiotics"
+ ],
+ "bindings": [
+  "ch5.empty",
+  "ch8.tube",
+  "ch8.fold",
+  "ch8.lo",
+  "ch8.hi",
+  "ch8.large",
+  "ch8.half",
+  "ch8.tennis",
+  "ch9.arrive"
+ ]
+}

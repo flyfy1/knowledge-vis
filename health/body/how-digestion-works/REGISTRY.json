@@ -1,0 +1,121 @@
+{
+  "slug": "how-digestion-works",
+  "path": "health/body/how-digestion-works/",
+  "category": "health",
+  "subtopic": "body",
+  "stage": "senior",
+  "title": {
+    "zh": "食物是怎么消化的：从一口饭到血里要走多久",
+    "en": "How Does Digestion Work? The Stages, and How Long Each One Takes"
+  },
+  "desc": {
+    "zh": "一口饭在胃里停几小时，在小肠和大肠里各走多久？用图和四个模型讲清消化的全过程：胃酸、胆汁、小肠面积、吸收糖的泵、收回水分、肠道细菌，以及“宿便”“排毒”站不站得住。",
+    "en": "How digestion works, stage by stage: how long food stays in the stomach and gut, what acid, bile and enzymes do, and whether \"detox\" claims hold up. Four models."
+  },
+  "tags": [
+    { "zh": "消化系统", "en": "Digestive System" },
+    { "zh": "人体", "en": "Human Body" },
+    { "zh": "生理学", "en": "Physiology" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "digestion-stages-transit",
+      "anchor": "#ch1",
+      "title": { "zh": "消化的全过程", "en": "The stages of digestion" },
+      "desc": {
+        "zh": "食物在一根管子里被切成小分子，穿过肠壁才算进了身体；胃 2 到 4 小时，小肠 3 到 5 小时，走完全程约一天。",
+        "en": "Food is cut into small molecules inside a tube and enters the body only through its wall: 2 to 4 hours in the stomach, 3 to 5 in the small intestine, about a day in all."
+      },
+      "aliases": {
+        "zh": ["食物是怎么消化的全过程", "消化系统图解", "消化系统的组成", "食物消化的过程", "消化道"],
+        "en": ["how does digestion work", "digestive system diagram labeled", "stages of digestion", "digestive system in order", "path of food through the body"]
+      },
+      "relatedPages": ["enzymes", "membrane-transport"]
+    },
+    {
+      "id": "gastric-emptying",
+      "anchor": "#ch5",
+      "title": { "zh": "胃多久排空", "en": "Gastric emptying" },
+      "desc": {
+        "zh": "液体先走，越走越慢；固体等约半小时，再差不多匀速离开，一半用 112 分钟（1984 年，50 人）。",
+        "en": "Liquid leaves first and more and more slowly; solid food waits about half an hour and then leaves steadily, half of it in 112 minutes (50 people, 1984)."
+      },
+      "aliases": {
+        "zh": ["食物消化需要多久", "饭后多久胃里就空了", "胃排空时间", "食物在胃里停留多久"],
+        "en": ["how long does digestion take", "how long does it take to digest food", "how long does food stay in the stomach", "gastric emptying time"]
+      },
+      "relatedPages": ["body-in-balance", "why-weight-is-hard-to-lose"]
+    },
+    {
+      "id": "digestive-enzymes-ph",
+      "anchor": "#ch3",
+      "title": { "zh": "胃酸与沿途的酸度", "en": "Stomach acid and acidity along the gut" },
+      "desc": {
+        "zh": "胃里 pH 1.0 到 2.5，小肠上段约 6.6：环境一变，酶就换班；胃壁靠含碱的黏液保护自己。",
+        "en": "The stomach is at pH 1.0 to 2.5 and the upper small intestine near 6.6; the change of surroundings changes the enzymes on duty, and mucus with base protects the stomach wall."
+      },
+      "aliases": {
+        "zh": ["胃酸的作用", "胃酸的 pH 是多少", "胃为什么不会消化自己", "胃蛋白酶", "圣马丁与博蒙特"],
+        "en": ["what does stomach acid do", "pH of stomach acid", "why doesn't the stomach digest itself", "pepsin", "Alexis St. Martin and William Beaumont"]
+      },
+      "relatedPages": ["enzymes", "ph-scale", "buffer-capacity"]
+    },
+    {
+      "id": "intestinal-surface-area",
+      "anchor": "#ch8",
+      "title": { "zh": "小肠的面积与吸收", "en": "Surface area of the small intestine" },
+      "desc": {
+        "zh": "2014 年重新测量，整个消化道约 32 平方米，不是一个网球场；搭钠便车的门把最后一点糖也拉进来。",
+        "en": "Measured again in 2014, the gut has about 32 square metres, not a tennis court; a door that carries sodium and glucose together pulls in the last of the sugar."
+      },
+      "aliases": {
+        "zh": ["小肠面积有多大", "小肠绒毛", "小肠有多长", "营养物质的吸收"],
+        "en": ["surface area of the small intestine", "small intestine tennis court", "intestinal villi", "nutrient absorption", "how long is the small intestine"]
+      },
+      "relatedPages": ["membrane-transport"]
+    },
+    {
+      "id": "gut-water-balance",
+      "anchor": "#ch9",
+      "title": { "zh": "肠道的水账与口服补液", "en": "Water in the gut and oral rehydration" },
+      "desc": {
+        "zh": "每天约 9 升水流进小肠，几乎全部收回；糖和盐一起能打开同一扇门，水跟着进，这就是口服补液的原理。",
+        "en": "About 9 litres flow into the small intestine each day and nearly all is taken back; sugar and salt together open one door and water follows, which is how oral rehydration works."
+      },
+      "aliases": {
+        "zh": ["口服补液盐的原理", "口服补液的历史", "大肠怎么吸收水分"],
+        "en": ["how does oral rehydration work", "history of oral rehydration therapy", "water absorption in the intestine", "Dilip Mahalanabis"]
+      },
+      "relatedPages": ["membrane-transport"]
+    },
+    {
+      "id": "gut-bacteria-fermentation",
+      "anchor": "#ch10",
+      "title": { "zh": "大肠与细菌发酵", "en": "The large intestine and fermentation" },
+      "desc": {
+        "zh": "细菌发酵你切不动的纤维，产出气体和短链脂肪酸；什么是“健康的菌群”，还没有定论。",
+        "en": "Bacteria ferment the fibre you cannot cut and give off gas and short-chain fatty acids; what a healthy community looks like is not settled."
+      },
+      "aliases": {
+        "zh": ["肠道菌群", "大肠的作用", "膳食纤维怎么消化", "短链脂肪酸"],
+        "en": ["gut microbiome", "what does the large intestine do", "how is fibre digested", "short-chain fatty acids"]
+      },
+      "relatedPages": ["how-bacteria-beat-antibiotics"]
+    },
+    {
+      "id": "digestion-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "消化研究的前沿", "en": "Open questions about the gut" },
+      "desc": {
+        "zh": "沿途取样的胶囊、肠子怎样通知脑子、菌群移植、补上缺失的神经：截至 2026 年 12 月。",
+        "en": "Capsules that sample on the way, how the gut informs the brain, microbiota transplants and replacing missing nerves, as of December 2026."
+      },
+      "aliases": {
+        "zh": ["粪菌移植", "肠脑轴"],
+        "en": ["fecal microbiota transplant", "gut-brain axis"]
+      },
+      "relatedPages": ["how-bacteria-beat-antibiotics"]
+    }
+  ]
+}
