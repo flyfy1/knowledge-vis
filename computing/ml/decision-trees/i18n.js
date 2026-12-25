@@ -211,8 +211,8 @@ const STR = {
     "site.crumb.cat": "计算与智能",
     "site.crumb.sub": "机器学习",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../overfitting/\">过拟合</a>：<a href=\"../overfitting/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.2": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>；<a href=\"../what-a-neural-network-is/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页第 1 步</a>"
+    "site.bl.1": "<a href=\"../overfitting/\">过拟合</a>：<a href=\"../overfitting/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页「过拟合与深度」</a>",
+    "site.bl.2": "<a href=\"../what-a-neural-network-is/\">神经网络到底是什么</a>：<a href=\"../what-a-neural-network-is/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页「信息增益」</a>；<a href=\"../what-a-neural-network-is/#ch9\">该文第 9 章</a> → <a href=\"#step1\">本页「信息增益」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -424,8 +424,8 @@ const STR = {
     "site.crumb.cat": "Computing & AI",
     "site.crumb.sub": "Machine Learning",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../overfitting/\">Overfitting</a>: <a href=\"../overfitting/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.2": "<a href=\"../what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../what-a-neural-network-is/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>; <a href=\"../what-a-neural-network-is/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page step 1</a>"
+    "site.bl.1": "<a href=\"../overfitting/\">Overfitting</a>: <a href=\"../overfitting/#step5\">its step 5</a> → <a href=\"#step3\">this page’s “Overfitting”</a>",
+    "site.bl.2": "<a href=\"../what-a-neural-network-is/\">What Is a Neural Network?</a>: <a href=\"../what-a-neural-network-is/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page’s “Information gain”</a>; <a href=\"../what-a-neural-network-is/#ch9\">its chapter 9</a> → <a href=\"#step1\">this page’s “Information gain”</a>"
   }
 };
 let currentLang = 'en';

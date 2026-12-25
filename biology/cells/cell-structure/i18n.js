@@ -106,8 +106,8 @@ const STR = {
     "site.bl.3": "<a href=\"../how-bacteria-beat-antibiotics/\">细菌耐药性是怎么产生的</a>：<a href=\"../how-bacteria-beat-antibiotics/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../how-cells-divide/\">细胞是怎么分裂的</a>：<a href=\"../how-cells-divide/#ch7\">该文第 7 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../how-cells-make-energy/\">细胞呼吸：食物是怎么变成 ATP 的</a>：<a href=\"../how-cells-make-energy/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.6": "<a href=\"../meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../meiosis/#step4\">该课第 4 步</a>",
-    "site.bl.7": "<a href=\"../membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../membrane-transport/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.6": "<a href=\"../meiosis/\">减数分裂：过程图解、各时期特点、与有丝分裂的区别</a>：<a href=\"../meiosis/#step4\">该课「与有丝分裂比较」</a>",
+    "site.bl.7": "<a href=\"../membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../membrane-transport/#step5\">该课「小结」</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.8": "<a href=\"../photosynthesis/\">光合作用 · 用光开工的糖厂</a>：<a href=\"../photosynthesis/#step6\">该课第 6 步</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.9": "<a href=\"../../../food/cooking/why-onions-make-you-cry/\">切洋葱为什么会流泪，苹果切开为什么会变黄</a>：<a href=\"../../../food/cooking/why-onions-make-you-cry/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
@@ -217,8 +217,8 @@ const STR = {
     "site.bl.3": "<a href=\"../how-bacteria-beat-antibiotics/\">How Antibiotic Resistance Works</a>: <a href=\"../how-bacteria-beat-antibiotics/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../how-cells-divide/\">How Cells Divide</a>: <a href=\"../how-cells-divide/#ch7\">its chapter 7</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../how-cells-make-energy/\">Cellular Respiration Explained: How Cells Turn Food into ATP</a>: <a href=\"../how-cells-make-energy/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.6": "<a href=\"../meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../meiosis/#step4\">its step 4</a>",
-    "site.bl.7": "<a href=\"../membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>: <a href=\"../membrane-transport/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.6": "<a href=\"../meiosis/\">Meiosis: Stages, Diagram and How It Differs from Mitosis</a>: <a href=\"../meiosis/#step4\">its “vs Mitosis”</a>",
+    "site.bl.7": "<a href=\"../membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>: <a href=\"../membrane-transport/#step5\">its “Summary”</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.8": "<a href=\"../photosynthesis/\">Photosynthesis · A Sugar Factory Run by Light</a>: <a href=\"../photosynthesis/#step6\">its step 6</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.9": "<a href=\"../../../food/cooking/why-onions-make-you-cry/\">Why Do Onions Make You Cry and Apples Turn Brown?</a>: <a href=\"../../../food/cooking/why-onions-make-you-cry/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>"
   }

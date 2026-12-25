@@ -5,11 +5,11 @@
   record of the measurements and the prototype. The reference copies in [site-template/](site-template/) are
   superseded by `scripts/build-pages.cjs`, `scripts/lib/template.cjs`, `scripts/convert-essay.cjs` and
   `templates/layouts/essay.html`.
-- Author: Claude Code (claude-opus-5-5), 2026-11-15, at Yangyu's request (this thread).
+- Author: Claude Code (claude-opus-5-5), 2026-11-15, at the owner's request (this thread).
 - Supporting files: [site-template/](site-template/) (prototype build script, converter, chrome CSS, a sample chapter).
   Full prototype output and screenshots are archived at `~/Documents/archive/knowledge-vis/site-template-20261115/`.
 
-Yangyu's direction (2026-11-15, verbatim):
+the owner's direction (2026-11-15, verbatim):
 
 > 1. 先明确我们全站的整体 template 是什么。为了做类似于"百科全书 + Knowledge Graph"的内容，它们之间应该有互相 reference 的能力。
 > 2. 可以写底层的一些东西，比如使用 Markdown，但可能需要支持动态的 component，看看怎么做。
@@ -385,7 +385,7 @@ The safe sequence:
 2. Commit the conversion as `Built-By: script (scripts/convert-essay.cjs; run by Claude Code claude-opus-5-5)`,
    `Authorship-Impact: mechanical`.
 3. To carry authorship to the new Markdown, add a `Derived-From: <old path> -> <new path>` trailer that
-   `authorship.cjs` treats like a rename. This is an AUTHORSHIP.md change, so it **needs Yangyu's consent and a §9
+   `authorship.cjs` treats like a rename. This is an AUTHORSHIP.md change, so it **needs the owner's consent and a §9
    entry** (D3). The alternative, per-file `overrides.json` entries, needs a human confirmation for each of about
    70 files.
 4. **`sourceRevision` is not repointed by the mechanical migration.** `tests/page-provenance-core.cjs` requires the
@@ -489,7 +489,7 @@ in zh and en, plus JS off. The screenshots are in `~/Documents/archive/knowledge
 - `::: diagram` (the drive essay has no SVG diagrams yet).
 - Generating `pages.config.js`. Static `/en/` pages.
 
-## 9. Open decisions for Yangyu
+## 9. Open decisions for the owner
 
 | # | Decision | Recommendation |
 | --- | --- | --- |

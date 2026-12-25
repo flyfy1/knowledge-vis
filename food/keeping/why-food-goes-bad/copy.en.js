@@ -376,7 +376,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.sub": "Keeping Food",
   "site.bl.title": "Linked from",
   "site.bl.1": "<a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/\">How Antibiotic Resistance Works</a>: <a href=\"../../../biology/cells/how-bacteria-beat-antibiotics/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
-  "site.bl.2": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step9\">its step 9</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step9\">its “Q&A”</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.3": "<a href=\"../../cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../cooking/why-cooking-times-vary/#ch9\">its chapter 9</a> → <a href=\"#ch3\">this page chapter 3</a>",
   "site.bl.4": "<a href=\"../../flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.5": "<a href=\"../../../tech/home/how-a-heat-pump-moves-heat/\">How a Heat Pump Moves Heat</a>: <a href=\"../../../tech/home/how-a-heat-pump-moves-heat/#ch2\">its chapter 2</a> → <a href=\"#ch3\">this page chapter 3</a>",

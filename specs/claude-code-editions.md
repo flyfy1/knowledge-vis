@@ -1,6 +1,6 @@
 # Claude Code 平行版本 · 任务书与约定
 
-- **目标**：Yangyu 于 2026-11-09 要求，每个课程 topic 都由 Claude Code 独立写一份自己的版本，标明是 Claude 的作品、由哪个模型编写。原版和 Claude 版要能互相跳转，方便对比两边的出品。
+- **目标**：站长于 2026-11-09 要求，每个课程 topic 都由 Claude Code 独立写一份自己的版本，标明是 Claude 的作品、由哪个模型编写。原版和 Claude 版要能互相跳转，方便对比两边的出品。
 - **规则依据**：[visual-page-provenance](visual-page-provenance.md)「Parallel editions」。
 
 ## 进度
@@ -15,7 +15,7 @@
 - 两边单元测试和 canvas 扫描都通过。差别在图表可读性：
   - Opus 版每张图都有坐标刻度和图例；
   - Sonnet 版 convolution 第 1 步各行茎线被压得很矮，几乎读不出数值。
-- Yangyu 要求挑「最能代表 Claude 质量」的产出，因此正式批次全部用 `claude-opus-5-5`。
+- 站长要求挑「最能代表 Claude 质量」的产出，因此正式批次全部用 `claude-opus-5-5`。
 - Sonnet 试点不进仓库，归档在 `~/Documents/archive/knowledge-vis/claude-pilots-20261109/`。
 
 ## 目录与链接
@@ -95,7 +95,7 @@ lead 在原版 `</header>` 之后加一行静态链接「对照 Claude Code 版 
 
 ## 2026-11-17：四个平行版本成为正式版本
 
-按 Yangyu 2026-11-17「多 agent 写同一篇的话 默认用更好的那个版本」，对比后把 kepler-orbits、acid-base-equilibrium、
+按站长 2026-11-17「多 agent 写同一篇的话 默认用更好的那个版本」，对比后把 kepler-orbits、acid-base-equilibrium、
 bayes-diagnostics、photosynthesis 的 Claude Code 版本搬到了原版地址（408201ac、b383c6dc、a3a44e7d、5f94f8bc），
 power-converters 保留 Codex 原版。理由见 [reviews/lesson-version-choice-20261117.md](reviews/lesson-version-choice-20261117.md)。
 
@@ -104,9 +104,7 @@ power-converters 保留 Codex 原版。理由见 [reviews/lesson-version-choice-
 - 原版地址上去掉了「对照 Claude Code 版 →」。
 - 署名怎么记见 [visual-page-provenance](visual-page-provenance.md)「Promoting a parallel edition」。
 
-## 2026-11-19：默认版本（Claude Code 版作为默认版本）
-
-Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本都作为默认版本吧」。
+## 2026-11-19：默认版本（Claude Code 版作为默认版本）站长 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本都作为默认版本吧」。
 
 **注意：Claude Code 平行版只做过自查**（编写会话自己跑单元测试、画布扫描、看截图，见上文「自检」），没有独立评审，
 也没有人工或跨模型评审；2026-11-17 只有被搬到原版地址的四课经过对比和独立评审。把它们设为默认版本，读者默认看到的
@@ -415,7 +413,9 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
    `variants/claude-code/editions.js` 的那一行（同时换 `index.html` 里它的 `?v=`）。
 4. 重新生成注册表、site-nav、页面、搜索索引、首页、pagefind。`scripts/lib/editions.cjs` 的 `detect()` 不把跳转页算作一个版本，
    所以各处默认链接自动回到原版。
-5. `tests/default-edition.cjs` 从 `scripts/lib/retired-editions.cjs` 读退役名单：检查跳转页与生成脚本的输出一致、映射到的步骤都存在、目录里只剩跳转页、目标正确、没有钉住、原版不再链接它、汇总页与实际存在的版本一致。
+5. 改标题以后，检查别的页面怎么称呼这一课：用旧标题写的链接（「课名 · 副标题」那种）要换成现在的标题，zh、en 都要，
+   由 `tests/link-titles.cjs` 把关（2026-12-25 加；当时 42 条链接还在用合并前的旧标题）。描述性的链接文字（「酶那一页」）不在此列。
+6. `tests/default-edition.cjs` 从 `scripts/lib/retired-editions.cjs` 读退役名单：检查跳转页与生成脚本的输出一致、映射到的步骤都存在、目录里只剩跳转页、目标正确、没有钉住、原版不再链接它、汇总页与实际存在的版本一致。
 
 | 课 | 并进原版的内容 |
 | --- | --- |
@@ -485,4 +485,5 @@ Yangyu 2026-11-19：「请你做一个配置，让 Claude Code 开发的版本�
 | activation-energy | 整页换成 Claude 版（能量图、碰撞能量、等待时间、升温、催化剂、逆反应）；新增定义、HI 分解的阿伦尼乌斯计算与数据表、问答；锚点按原版主题：#step2 升温、#step3 催化剂、#step4 正反两向、#step5 小结，等待时间移到 #step6，新增 #step7 计算、#step8 问答 |
 | membrane-transport | 整页重写，两版合并（扩散随机行走、协助扩散饱和、细胞大小与扩散时间、渗透与红细胞、钠钾泵）；新增自由扩散/协助扩散/主动运输对照、植物细胞质壁分离、渗透浓度与等渗（290/310 mOsm/L）、继发性主动运输（小肠 SGLT1）、问答与小结；锚点 #step0–#step5 按旧版主题沿用（扩散、协助扩散、细胞大小、渗透、主动运输、小结），新增 #step6 导言、#step7 什么分子能过膜、#step8 质壁分离、#step9 渗透浓度与等渗、#step10 继发性主动运输、#step11 问答；因此旧版六步编号不变 |
 | inverted-pendulum | 保留原版的七个实验，只并进平行版的线性分析：第 1 步新增 τ = √(L/g)、翻倍时间与杆长平方根定律表；第 4 步新增特征方程、极点与阻尼比表（Kp = 25）；第 7 步新增电机极限的硬边界 ω₀ < a_max/(g·τ) 与实测边界表；新增第 6 步「车也要回家」整章（位置回路、极点配置、非最小相位「先往外走一步」）。平行版的 model.js 改名 analysis.js 留在本页（g 改 9.8），854 项测试重写为本页 383 项（2026-12-24 独立比对之后加强：四张表逐格重算、位置曲线逐点比对；同日补回平行版的位置实验）。锚点 #step0–#step6 不变，新增 #step7；平行版步骤 0→1、1→3、2→4、3→6、4→7、5→6、6→6 |
-| cosmology-expansion | 整页换成 Claude 版（尺度因子、哈勃定律、从带噪声数据量 H₀、红移、膨胀史、三种距离、收束），步骤编号不变；新增最前面的「先看答案」#step7（三条公式与数值表：13.97 Gyr、13.47 Gyr、4,283 Mpc、q₀ = −0.55）、z = 0.1 的算例与三种距离对照表 #step8、问答 #step9；H₀ 的两个实测值按 Planck 2018 VI 与 SH0ES 原文核对；原版的三张玩具画布与三选一小测不再保留（站内链接只用 #step0、#step1，含义不变）
+| cosmology-expansion | 整页换成 Claude 版（尺度因子、哈勃定律、从带噪声数据量 H₀、红移、膨胀史、三种距离、收束），步骤编号不变；新增最前面的「先看答案」#step7（三条公式与数值表：13.97 Gyr、13.47 Gyr、4,283 Mpc、q₀ = −0.55）、z = 0.1 的算例与三种距离对照表 #step8、问答 #step9；H₀ 的两个实测值按 Planck 2018 VI 与 SH0ES 原文核对；原版的三张玩具画布不再保留；三选一小测在上线前按评审意见放回收束一节（站内链接只用 #step0、#step1，含义不变）
+| statistical-inference | 整页换成 Claude 版（一批瓶子、抽样分布、z 分数、p 值与零假设世界的 4000 批模拟、置信区间的 50 行覆盖率、显著≠重要、收束），七步编号不变；新增最前面的「先看答案」#step7（标准误/置信区间/p 值对照表，σ = 6、n = 16、x̄ = 497 的一行例）、算例 #step8（SE = 1.5、z = −2.00、p = 0.0455、95% 区间 [494.06, 499.94]，另给 n = 64）、问答 #step9（p 值的含义、95% 的含义、显著≠重要、σ 未知用 t、单双侧、样本量 n ≥ (1.96σ/d)²）；原版四步的行文与小测并入新页，原版 #step1（置信区间）在新页是 #step4，站内两条入链已改指 #step4 |

@@ -199,10 +199,10 @@ const STR = {
     "site.crumb.cat": "数学基础",
     "site.crumb.sub": "代数与函数",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../sequences-series/\">数列与求和 · 叠砖与棋盘麦粒</a>：<a href=\"../sequences-series/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.2": "<a href=\"../../arithmetic/chicken-rabbit/\">鸡兔同笼 · 先假设，差额会说话</a>：<a href=\"../../arithmetic/chicken-rabbit/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.3": "<a href=\"../../arithmetic/intervals-fences/\">间隔与植树 · 段数和点数差一</a>：<a href=\"../../arithmetic/intervals-fences/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch3\">该文第 3 章</a> → <a href=\"#step4\">本页第 4 步</a>"
+    "site.bl.1": "<a href=\"../sequences-series/\">数列与求和 · 叠砖与棋盘麦粒</a>：<a href=\"../sequences-series/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页「先数一数」</a>",
+    "site.bl.2": "<a href=\"../../arithmetic/chicken-rabbit/\">鸡兔同笼 · 先假设，差额会说话</a>：<a href=\"../../arithmetic/chicken-rabbit/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页「每次多几个」</a>",
+    "site.bl.3": "<a href=\"../../arithmetic/intervals-fences/\">间隔与植树 · 段数和点数差一</a>：<a href=\"../../arithmetic/intervals-fences/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页「每次多几个」</a>",
+    "site.bl.4": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">黄金分割和斐波那契数列：哪些是真的，哪些是传说</a>：<a href=\"../../arithmetic/is-the-golden-ratio-real/#ch3\">该文第 3 章</a> → <a href=\"#step4\">本页「差会变」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -402,10 +402,10 @@ const STR = {
     "site.crumb.cat": "Mathematical Foundations",
     "site.crumb.sub": "Algebra & Functions",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../sequences-series/\">Sequences & Series · Stacked Bricks and Chessboard Grains</a>: <a href=\"../sequences-series/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.2": "<a href=\"../../arithmetic/chicken-rabbit/\">Chickens & Rabbits · Assume First, Let the Gap Speak</a>: <a href=\"../../arithmetic/chicken-rabbit/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.3": "<a href=\"../../arithmetic/intervals-fences/\">Intervals & Fences · Gaps and Posts Differ by One</a>: <a href=\"../../arithmetic/intervals-fences/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch3\">its chapter 3</a> → <a href=\"#step4\">this page step 4</a>"
+    "site.bl.1": "<a href=\"../sequences-series/\">Sequences & Series · Stacked Bricks and Chessboard Grains</a>: <a href=\"../sequences-series/#step5\">its step 5</a> → <a href=\"#step0\">this page’s “Count a few”</a>",
+    "site.bl.2": "<a href=\"../../arithmetic/chicken-rabbit/\">Chickens & Rabbits · Assume First, Let the Gap Speak</a>: <a href=\"../../arithmetic/chicken-rabbit/#step5\">its step 5</a> → <a href=\"#step1\">this page’s “The difference”</a>",
+    "site.bl.3": "<a href=\"../../arithmetic/intervals-fences/\">Intervals & Fences · Gaps and Posts Differ by One</a>: <a href=\"../../arithmetic/intervals-fences/#step5\">its step 5</a> → <a href=\"#step1\">this page’s “The difference”</a>",
+    "site.bl.4": "<a href=\"../../arithmetic/is-the-golden-ratio-real/\">Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth</a>: <a href=\"../../arithmetic/is-the-golden-ratio-real/#ch3\">its chapter 3</a> → <a href=\"#step4\">this page’s “Changing differences”</a>"
   }
 };
 let currentLang = 'en';

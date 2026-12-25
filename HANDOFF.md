@@ -1,10 +1,10 @@
 # HANDOFF.md — 开工前先读
 
-最后更新：2026-12-02，经济/投资知识图谱第二轮：15 篇草稿全部上线，加上 57 条边（team lead，claude-opus-5-5）。详见第二部分第一节。之前 2026-11-25，经济/投资知识图谱第一轮收尾。之前 2026-11-20，软件原理系列 W1（Three.js 长文）由登记者（Claude Code，claude-opus-5-5）在 `main` 上登记，team lead 已推送并部署到 `f38ea31b`（总览「已完成」里一条）。之前 2026-11-19，默认版本开关（Claude Code 平行版作为默认版本，未推送、未部署；总览「已完成」里一条）。之前 2026-11-18 登记者（Claude Code，claude-opus-5-5）登记了 9 篇已评审长文（未推送、未部署），更新了「总览」「2026-11-18 这一轮」「未上线」和「等 Yangyu 决定」；未解决的问题汇总在 [specs/essays-status-20261119.md](specs/essays-status-20261119.md)。之前 team lead 加了「2026-11-18 这一轮」和「总览」两节。之前的逐条更新记录见 git log HANDOFF.md。
+最后更新：2026-12-02，经济/投资知识图谱第二轮：15 篇草稿全部上线，加上 57 条边（team lead，claude-opus-5-5）。详见第二部分第一节。之前 2026-11-25，经济/投资知识图谱第一轮收尾。之前 2026-11-20，软件原理系列 W1（Three.js 长文）由登记者（Claude Code，claude-opus-5-5）在 `main` 上登记，team lead 已推送并部署到 `f38ea31b`（总览「已完成」里一条）。之前 2026-11-19，默认版本开关（Claude Code 平行版作为默认版本，未推送、未部署；总览「已完成」里一条）。之前 2026-11-18 登记者（Claude Code，claude-opus-5-5）登记了 9 篇已评审长文（未推送、未部署），更新了「总览」「2026-11-18 这一轮」「未上线」和「等站长决定」；未解决的问题汇总在 [specs/essays-status-20261119.md](specs/essays-status-20261119.md)。之前 team lead 加了「2026-11-18 这一轮」和「总览」两节。之前的逐条更新记录见 git log HANDOFF.md。
 
 这份文件有两部分：
 
-- **第一部分「约定」**：Yangyu 在 2026-11-11 的会话里和 team lead 定下的工作方式。它对之后接手的 Claude Code 主会话及其子 Agent 有约束力，改动需要 Yangyu 同意。
+- **第一部分「约定」**：站长在 2026-11-11 的会话里和 team lead 定下的工作方式。它对之后接手的 Claude Code 主会话及其子 Agent 有约束力，改动需要站长同意。
 - **第二部分「现状」**：做到哪了、下一步从哪开始。每轮工作收尾时由 team lead 更新。
 
 与其他文件的关系：署名规则仍以 [AUTHORSHIP.md](AUTHORSHIP.md) 为准；测试命令和页面标注规则见 [AGENTS.md](AGENTS.md)。本文件与 AGENTS.md 冲突的只有两条（分支、推送部署授权），见下面第 2 条，那两条以本文件为准，且只适用于 Claude Code 主会话这条线。
@@ -17,15 +17,15 @@
 
 - **主会话是 team lead**：发现问题、定计划、评审、做决定。它不亲自写实现，把注意力留给判断。
 - **实现交给 Opus 子 Agent**。**简单翻译交给 Haiku**（长文的 `copy.en.js`），翻译后跑机械检查。
-- **评审在 Claude Code 会话内做**，由另一个会话的 Opus 担任评审，不交给 Codex（Yangyu 认为 Codex 的评审不稳定）。
+- **评审在 Claude Code 会话内做**，由另一个会话的 Opus 担任评审，不交给 Codex（站长认为 Codex 的评审不稳定）。
 - 可以并行开多个子 Agent 分头做不同方向。并发上限是 20（`CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS`）。
 
 ### 2. 分支、提交、上线
 
-- **在 `main` 上工作**，提交、推送、部署都不用再问 Yangyu（纯前端站点）。这一条覆盖 AGENTS.md 里「在自己的分支上提交」和「push、部署要等授权」两条，仅限 Claude Code 主会话这条线；其他 Agent（Codex、Alberto/Muse）仍按 AGENTS.md。
+- **在 `main` 上工作**，提交、推送、部署都不用再问站长（纯前端站点）。这一条覆盖 AGENTS.md 里「在自己的分支上提交」和「push、部署要等授权」两条，仅限 Claude Code 主会话这条线；其他 Agent（Codex、Alberto/Muse）仍按 AGENTS.md。
 - **只有 team lead 指定的 Agent 才提交**。其余子 Agent 只在自己的目录里写文件，不提交。
 - 提交时写明路径：`git commit -m … -- <路径>`。不用 `git add -A`，不用 stash / reset / rebase / amend，不用 `git clean`（工作区里有未提交的草稿）。
-- **阶段性进度都进 git**（Yangyu，2026-11-12）。任何工作做到一个阶段，就提交，不让它只留在工作区或 `/tmp` 里：
+- **阶段性进度都进 git**（站长，2026-11-12）。任何工作做到一个阶段，就提交，不让它只留在工作区或 `/tmp` 里：
   - 已评审、可上线的内容提交到 `main`。
   - 未评审的草稿提交到草稿分支 `drafts/<主题>-<日期>` 并推送；评审通过后再并入 `main`。草稿分支不部署。
   - 简报、排队规格、审计结论这类工作文件放进 `specs/`。
@@ -37,28 +37,28 @@
   git archive HEAD | tar -x -C <临时目录>
   rsync -a --exclude='.git' --exclude='.github' --exclude='node_modules' --exclude='.agent' --exclude='.runs' \
     --exclude='worklog' --exclude='specs/reviews' --exclude='leetcode/*/tests' \
-    <临时目录>/ songyy-pi:/home/songyy/projects/visual-site/
+    <临时目录>/ songyy-pi:~/projects/visual-site/
   ```
   不带 `--delete`。部署后用 curl 抽查线上 URL。
-- GH Pages 迁移是以后的事，不阻塞：工作流已提交，等 Yangyu 在网页上启用 Pages。在那之前继续用 Pi。
+- GH Pages 迁移是以后的事，不阻塞：工作流已提交，等站长在网页上启用 Pages。在那之前继续用 Pi。
 
 ### 3. 子 Agent 的行为
 
-- **不发删除命令**（`rm`、清理步骤）。它们会弹权限确认让 Yangyu 审，他不想审。临时文件留在原地即可。
+- **不发删除命令**（`rm`、清理步骤）。它们会弹权限确认让站长审，而站长不想审。临时文件留在原地即可。
 - 只动自己被分配的目录；临时脚本、截图、日志放 `/tmp/agent-tasks/<任务名>/`。
 - 本地服务器用完要停；浏览器测试串行跑。
 - 子 Agent 写不了名为 `REPORT.md` 的文件（被运行环境拦截），报告直接写在返回结果里。
 
 ### 4. 内容方向
 
-- **选题由 team lead 自己定**，不用让 Yangyu 挑。
+- **选题由 team lead 自己定**，不用让站长挑。
 - **优先级**：较深的数学、物理、化学、计算机。目标是让读者能看懂主流科技和经济的最前沿（芯片、AI、量子、密码、能源、货币政策、金融）。日常好奇类的题目可以做，但不是重点。
 - 深度长文的写法：从第一性原理搭梯子到前沿，用真实的方程和小规模的真实模型；最后有一章「前沿在哪」，每个事实带日期和来源，并把「已确立」「已演示」「某方声称」分开。
 - 质量标准是 `demos/scarcity-moves` 和 [specs/essays.md](specs/essays.md)。未经独立评审的长文不上线。
 
 ### 5. 用量与汇报
 
-- Yangyu 的 token 是按周算的。他说收敛就收敛：让在跑的写完，不开新题，已评审的登记上线，然后给阶段总结。
+- 站长的 token 是按周算的。说收敛就收敛：让在跑的写完，不开新题，已评审的登记上线，然后给阶段总结。
 - 汇报要短。每个 Agent 结束时一两段话：结果、需要他知道的问题。
 - 如实汇报：没验证的写明没验证，测试没跑的写明没跑。
 
@@ -66,9 +66,7 @@
 
 ## 第二部分：现状
 
-### 2026-12-09 首页改版（先读 [specs/home.md](specs/home.md)）
-
-Yangyu：「这个页面有点太乱了… 首先要有图。然后分类可以展示出来，但不用这么多 card，这么多字。」首页改成五带：知识地图做头图（`home-map.svg`，由 `scripts/build-home.cjs` 从 `atlas/data.js` 生成）、12 个领域图块（封面是各页真实图形的缩略图，`thumbs/`，`scripts/capture-thumbs.cjs` 截取，`thumbs/covers.json` 手选封面）、最新 4 篇、一行链接。精选和长文搬到 `?view=featured`、`?view=essays`；所有列表视图改为带缩略图的紧凑行。
+### 2026-12-09 首页改版（先读 [specs/home.md](specs/home.md)）站长：「这个页面有点太乱了… 首先要有图。然后分类可以展示出来，但不用这么多 card，这么多字。」首页改成五带：知识地图做头图（`home-map.svg`，由 `scripts/build-home.cjs` 从 `atlas/data.js` 生成）、12 个领域图块（封面是各页真实图形的缩略图，`thumbs/`，`scripts/capture-thumbs.cjs` 截取，`thumbs/covers.json` 手选封面）、最新 4 篇、一行链接。精选和长文搬到 `?view=featured`、`?view=essays`；所有列表视图改为带缩略图的紧凑行。
 
 - **登记页面多一步**（AGENTS.md「登记页面」第 3 步、specs/essays.md 第 5b 步）：`capture-thumbs.cjs --slug <slug>`，再 `build-home.cjs`，把 `thumbs/`、`home-map.svg`、`home-data.js`、`index.html` 一起提交。漏了不会坏：占位面板 + 部署警告。
 - 首页测试：`tests/home-redesign.cjs`（浏览器），`scripts/test_index_pagination.cjs`（源码契约）。
@@ -135,9 +133,7 @@ market-failure 的柠檬别名已在 `demos/scarcity-moves/REGISTRY.json` 源头
 
 ### 2026-11-25 这一轮：经济/投资知识图谱（第一轮，背景）
 
-完整交接文档：[specs/handover-econ-graph-20261125.md](specs/handover-econ-graph-20261125.md)。
-
-Yangyu 的目标：「建立非常好的 knowledge graph」，这一轮专注经济/投资。做法：Fable 设计图谱，Opus 子 Agent 写，另一个 Opus 评审，一个登记者串行改共享文件，team lead 提交部署。Yangyu 这一轮给的规矩（对之后的轮次也适用）：
+完整交接文档：[specs/handover-econ-graph-20261125.md](specs/handover-econ-graph-20261125.md)。站长的目标：「建立非常好的 knowledge graph」，这一轮专注经济/投资。做法：Fable 设计图谱，Opus 子 Agent 写，另一个 Opus 评审，一个登记者串行改共享文件，team lead 提交部署。站长这一轮给的规矩（对之后的轮次也适用）：
 - 「不要专注于文章的验收，主要专注于文章的内容输出；但是对于系统结构的话，该做检查还是要做检查」：不做截图矩阵、逐状态句子核对；构建 --check、模型测试、登记/图谱/搜索 --check 照做。
 - 「尽量不要用任何可能会被判断为危险的命令」：子 Agent 不用 rm / sed -i / kill / chmod / 任何 git 写；改文件用 Edit/Write。草稿 page.json 不写 status（build-registry 拒绝 "draft"）。
 
@@ -163,13 +159,13 @@ Yangyu 的目标：「建立非常好的 knowledge graph」，这一轮专注经
 本节是摘要，细节在下面各节；有冲突以本节为准。线上与 `origin/main` 一致，到 `5df928f9` 为止（https://knowledge.integ.life，部署方式见第 2 条）。工作区干净，只有别人的未跟踪草稿目录（见下面「未上线：17 篇中文草稿」），不要碰。
 
 **已完成**
-- **站点模板（Yangyu 2026-11-16 批准，D1–D10）**：Phase 0–3 全部完成并上线。规格 [specs/site-template.md](specs/site-template.md)，记录见下面「模板迁移与示意图补齐」第 1–1g 条。
+- **站点模板（站长 2026-11-16 批准，D1–D10）**：Phase 0–3 全部完成并上线。规格 [specs/site-template.md](specs/site-template.md)，记录见下面「模板迁移与示意图补齐」第 1–1g 条。
   - 已迁移 204 页（`page.json` 带 `"layout"`）：计算机等长文、全部可转换的讲义课。登记表由 `page.json` 生成（`scripts/build-registry.cjs`），不手改 `pages.config.js` 的 KNOWLEDGE_PAGES。
-  - 2026-11-17 Yangyu：「请你把他们分别手工处理一下 而且多agent写同一篇的话 默认用更好的那个版本。做完直接部署上线」。批次 B 跳过的五课逐页比较了原版与 `variants/claude-code/` 平行版（[specs/reviews/lesson-version-choice-20261117.md](specs/reviews/lesson-version-choice-20261117.md)）：kepler-orbits、acid-base-equilibrium、bayes-diagnostics、photosynthesis 换成 Claude Code 版；power-converters 保留 Codex 版（图谱有 22 处深链指向它的具体步骤），文字抽成 `i18n.js` 后转换，读者所见不变。两批都经独立评审后上线（第 1f、1g 条）。
+  - 2026-11-17 站长：「请你把他们分别手工处理一下 而且多agent写同一篇的话 默认用更好的那个版本。做完直接部署上线」。批次 B 跳过的五课逐页比较了原版与 `variants/claude-code/` 平行版（[specs/reviews/lesson-version-choice-20261117.md](specs/reviews/lesson-version-choice-20261117.md)）：kepler-orbits、acid-base-equilibrium、bayes-diagnostics、photosynthesis 换成 Claude Code 版；power-converters 保留 Codex 版（图谱有 22 处深链指向它的具体步骤），文字抽成 `i18n.js` 后转换，读者所见不变。两批都经独立评审后上线（第 1f、1g 条）。
   - 「用更好的版本」这次只用在这五课上；其余 196 个平行版没逐个比较过，2026-11-19 起改为由默认版本开关整体指向（下一条）。
-- **默认版本（2026-11-19，Yangyu：「请你做一个配置，让 Claude Code 开发的版本都作为默认版本吧」）**：`pages.config.js` 的 `KNOWLEDGE_DEFAULT_EDITION = "claude-code"`。196 课的页面级链接（首页卡片与搜索的页面结果、子主题目录、《标题》自动链接、模板页里不带锚点的 `[[slug]]` 和相关页面）默认打开 `variants/claude-code/<slug>/`；power-converters 和已搬过的四课钉在原版（`page.json` 的 `"defaultEdition": "original"`）。带锚点的链接（图谱、概念搜索、`[[slug#anchor]]`）和原版地址不变。平行版只做过自查。改回原版、数字和后续（把 214 处概念深链和 614 条带锚点的链接映射到平行版步骤）见 [specs/claude-code-editions.md](specs/claude-code-editions.md)「默认版本」。
+- **默认版本（2026-11-19，站长：「请你做一个配置，让 Claude Code 开发的版本都作为默认版本吧」）**：`pages.config.js` 的 `KNOWLEDGE_DEFAULT_EDITION = "claude-code"`。196 课的页面级链接（首页卡片与搜索的页面结果、子主题目录、《标题》自动链接、模板页里不带锚点的 `[[slug]]` 和相关页面）默认打开 `variants/claude-code/<slug>/`；power-converters 和已搬过的四课钉在原版（`page.json` 的 `"defaultEdition": "original"`）。带锚点的链接（图谱、概念搜索、`[[slug#anchor]]`）和原版地址不变。平行版只做过自查。改回原版、数字和后续（把 214 处概念深链和 614 条带锚点的链接映射到平行版步骤）见 [specs/claude-code-editions.md](specs/claude-code-editions.md)「默认版本」。
 - **存储 S1–S5 补示意图**、**CPU SIMD 与浮点长文**：已上线（第 2、3 条）。
-- **9 篇长文已评审、已在 `main` 上登记，等 team lead 推送部署**（2026-11-18/19）：how-a-chatbot-writes、what-a-frontier-model-takes、a-secret-in-public、what-quantum-computers-do、why-chips-are-hard、why-fusion-is-hard、why-batteries-hold-so-little、why-atoms-stick-together、why-one-rate-moves-everything。新子主题 `computing/quantum`、`tech/semiconductors`。提交、各篇未解决的问题和剩下的草稿见 [specs/essays-status-20261119.md](specs/essays-status-20261119.md)。图谱首屏索引上限临时从 150,000 提到 160,000 字节，下一批导入前要先压缩索引（见「等 Yangyu 决定」）。
+- **9 篇长文已评审、已在 `main` 上登记，等 team lead 推送部署**（2026-11-18/19）：how-a-chatbot-writes、what-a-frontier-model-takes、a-secret-in-public、what-quantum-computers-do、why-chips-are-hard、why-fusion-is-hard、why-batteries-hold-so-little、why-atoms-stick-together、why-one-rate-moves-everything。新子主题 `computing/quantum`、`tech/semiconductors`。提交、各篇未解决的问题和剩下的草稿见 [specs/essays-status-20261119.md](specs/essays-status-20261119.md)。图谱首屏索引上限临时从 150,000 提到 160,000 字节，下一批导入前要先压缩索引（见「等站长决定」）。
 - **软件原理系列 W1 已上线**（2026-11-20，推送并部署到 `f38ea31b`，线上地址 curl 抽查 200）：《Three.js 是怎么把一个场景画出来的》`computing/software/how-threejs-draws-a-scene/`（Opus 写、Haiku 译、另一个 Opus 会话独立评审，[评审记录](specs/reviews/how-threejs-draws-a-scene-review-20261120.md)）。新子主题 `computing/software`（软件原理）。提交 f75ec123（正文）、f118add3（登记、标签、反向链接）、168d2ce0（图谱 14 个概念 12 条边、搜索别名），之后一条重指标签并更新缓存键。图谱首屏索引 155,399 / 160,000 字节。系列计划与状态见 [specs/essay-briefs/TASK-software-series.md](specs/essay-briefs/TASK-software-series.md)，登记细节见 [specs/essays.md](specs/essays.md) 该篇一节；兄弟页回链（how-pixels-reach-a-screen、how-a-gpu-computes、computer-graphics、fable-flight）未做。
 
 **没做的事（按建议顺序）**
@@ -189,11 +185,11 @@ Yangyu 的目标：「建立非常好的 knowledge graph」，这一轮专注经
 - 子 Agent 不许删文件（`rm` 一律不用；仓库里要删用 `git rm` 显式路径）。2026-11-16 有评审 Agent 用写错引号的 `rm -rf` 误删过四个课目录，靠 `git checkout HEAD --` 恢复。
 - 部署前在干净的 HEAD 上至少跑：`node scripts/build-pages.cjs --all --check`、`node scripts/build-registry.cjs --check`、`node tests/page-provenance-core.cjs`，以及 AGENTS.md「测试」一节里与改动相关的检查；浏览器测试串行。
 
-### 2026-11-18 这一轮：做到一半按 Yangyu 的要求收敛（token 用得太快）
+### 2026-11-18 这一轮：做到一半按站长的要求收敛（token 用得太快）
 
 **更新（2026-11-18/19）：** 下表 8 篇旧草稿和 why-atoms-stick-together 已评审完、已在 `main` 上登记（what-quantum-computers-do 也在其中），等推送部署；各篇剩下的问题、其余 3 篇新长文和 9 篇旧草稿的状态以 [specs/essays-status-20261119.md](specs/essays-status-20261119.md) 为准。下面是当时的记录，保留原样。
 
-当时都没登记、没部署。工作区文件已提交到草稿分支 `drafts/essays-20261118`（已推送，基于 `main` 的 `2aa71ba4`），在 `main` 的工作区里仍是未跟踪文件，内容相同。这次 Yangyu 的模型安排：逻辑深的用 Fable，其余用 Opus，翻译用 Haiku。
+当时都没登记、没部署。工作区文件已提交到草稿分支 `drafts/essays-20261118`（已推送，基于 `main` 的 `2aa71ba4`），在 `main` 的工作区里仍是未跟踪文件，内容相同。这次站长的模型安排：逻辑深的用 Fable，其余用 Opus，翻译用 Haiku。
 
 **8 篇旧草稿：中文已收尾（核来源、重推模型、补示意图），Haiku 已译英文，独立评审被中途叫停。** 每篇的评审记录在 `specs/reviews/<slug>-review-20261118.md`，里面有「已核 / 已改 / 没核」，接手的评审从那里继续，不用重来。
 
@@ -201,7 +197,7 @@ Yangyu 的目标：「建立非常好的 knowledge graph」，这一轮专注经
 |---|---|---|
 | `computing/ml/how-a-chatbot-writes/` | 基本可登记 | 最后几处英文版式修改后复跑 browser.cjs，看截图 |
 | `physics/modern/why-fusion-is-hard/` | 已改，没看截图 | 中英 1280/390/320 截图、画布扫描、browser.cjs 复跑。SPARC：辐射项改对后 152 MW、Q 6.8（论文约 11），页面已解释 |
-| `computing/systems/a-secret-in-public/` | 已改，英文版式没过 | 英文示意图 clock、rsa、ladder、chain、shor 在 390/320 伸出画面，shor 在 1280 重叠；画布扫描。RSA-896 一句只写作者帖子里说的内容（措辞在评审文件），等 Yangyu 看一眼 |
+| `computing/systems/a-secret-in-public/` | 已改，英文版式没过 | 英文示意图 clock、rsa、ladder、chain、shor 在 390/320 伸出画面，shor 在 1280 重叠；画布扫描。RSA-896 一句只写作者帖子里说的内容（措辞在评审文件），等站长看一眼 |
 | `computing/quantum/what-quantum-computers-do/` | 已改，英文版式没过 | 英文示意图 mz、chsh、shor、noise、gap 标签重叠；复跑 browser.cjs、画布扫描。表面码改为 d = 21 / 881 |
 | `computing/ml/what-a-frontier-model-takes/` | 只找出问题，页面没改 | 九处事实或措辞、第 2 章「17 倍」是离群种子、六处对各公司不对等的地方（自利检查）、英文；然后全部版式检查 |
 | `tech/semiconductors/why-chips-are-hard/` | 只找出问题，页面没改 | 评审文件里有 13 处写好的修改方案：前沿表四行说得比来源多、Nc/Nv（Sze & Lee 第三版是 2.86 / 2.66×10¹⁹）、第 5 章「正入射」、七处英文；别名与线上页面的重叠也列在里面 |
@@ -228,9 +224,9 @@ Yangyu 的目标：「建立非常好的 knowledge graph」，这一轮专注经
 线上内容到 `b38d9e07` 为止（其后只有本文件和任务书的更新）（https://knowledge.integ.life），已推送到 `origin/main`。
 
 - **长文 30 篇加《稀缺》**，都是中英双语、经过独立评审；另有 Antigravity 的 4 篇只做过自查（见 specs/essays.md）。清单见 `pages.config.js` 的 `KNOWLEDGE_ESSAYS`。
-- **食物分区**（Yangyu 2026-11-12 提出）：新分类 `food`（饮食与风味）、子主题 `flavor`（味道从哪来），第一篇是 `food/flavor/why-fermented-tofu-tastes-good/`（酱豆腐为什么好吃，兼讲松花蛋）。图谱里归在 `matter` 分区，后续食物长文导入时继续用 `--region matter`。任务书在 [specs/essay-briefs/TASK-why-fermented-tofu-tastes-good.md](specs/essay-briefs/TASK-why-fermented-tofu-tastes-good.md)，可作为下一篇的模板。第二篇是 `food/flavor/how-soy-sauce-gets-its-flavor/`（酱油是怎么酿出来的），任务书 [specs/essay-briefs/TASK-how-soy-sauce-gets-its-flavor.md](specs/essay-briefs/TASK-how-soy-sauce-gets-its-flavor.md)。草稿分支 `drafts/food-20261112` 上的两篇都已被 `main` 上的版本取代。它的第 7 章有一张「谁来切、切什么、靠什么挡住腐败」的表（酱油、奶酪、火腿、鱼露、纳豆、臭豆腐），每一行都可以是这个分区的下一篇。
-- **存储系列**（Yangyu 2026-11-14，任务书 [specs/essay-briefs/TASK-storage-series.md](specs/essay-briefs/TASK-storage-series.md)）：S1 `computing/systems/what-a-drive-is-made-of/`（硬盘里到底是什么）和 S2 `computing/systems/how-sata-works/`（SATA 为什么用了二十多年）已上线（`bb361d4b`），S3 `computing/systems/how-sas-works/`（服务器硬盘为什么用 SAS）已上线（`cfc408ab`），S4 `computing/systems/how-usb-drives-talk/`（移动硬盘为什么跑不满）已上线（`d3848685`），S5 `computing/systems/storage-over-a-network/`（隔着网线的硬盘）已上线（`d604470d`），都是中英双语、经另一个 Claude Code 会话独立评审，图谱归 `computing` 分区。S1 第 7 章已链接 S2、S3 第 7 章和 S4；S2 第 1、10 章链接 S3，第 10 章链接 S4；S3 第 1、11 章链接 S4；S4 第 6、11 章链接 S3 第 2 章。S5 上线时补齐了网络存储一条：S1 第 7 章、S2 第 10 章链接 S5；S3 第 1 章链接 S5 第 3、4 章，第 11 章链接 S5 及其第 3、4、7 章；S4 第 6、11 章链接 S5 第 3 章；S5 第 11 章链接 S4 及其第 6 章。S5 拿的词：NAS 和 SAN 区别、iSCSI、光纤通道、RDMA、RoCE、NVMe-oF、NVMe over TCP、多路径 / multipath、三副本、纠删码等；「多路径是什么」「multipath storage」留在 S3 第 4 章，副本一致性和网络延迟的词留在 distributed-systems 和 tcp-congestion。「SAS 和 SATA 能混用吗」「SAS 盘能插 SATA 口吗」2026-11-15 从 S1 第 7 章移到 S3 第 7 章；「移动硬盘盒怎么工作」留在 S1 第 7 章。「固态硬盘为什么比机械硬盘快」在 S1 第 8 章。NVMe 那篇仍是 Antigravity 原创版本，两次重指（别名、缓存键）的方式见 specs/visual-page-provenance.md（2026-11-14）和 specs/reviews/。这六页的脚本带日期缓存键（Cloudflare 把 JS 缓存 4 小时，HTML 不缓存），约定写在 specs/essays.md 第 7 步；2026-11-16 补图后 S1–S3 为 `?v=20261116a`、S4/S5 为 `?v=20261116d`（同一天再次改动加字母）。S1、S2 的 browser.cjs 偶发失败已修（平滑滚动中强制点击 1 px 单选框会点空）。系列 S1–S5 收尾，状态表在任务书「Status」一节；S6 `how-phone-storage-works`（可选）未开始，S1–S5 里没有等它的纯文本。
-- **总线系列**（Yangyu 2026-11-15，任务书 [specs/essay-briefs/TASK-bus-series.md](specs/essay-briefs/TASK-bus-series.md)）：B1 `computing/systems/how-pcie-works/`（PCIe 为什么能一代一代翻倍，建页 `7174f8e4`）、B2 `computing/systems/how-a-computer-is-wired/`（电脑里的零件是怎么连起来的，`56d96c4c`）、B6 `computing/systems/how-thunderbolt-works/`（雷电接口是怎么工作的，`3954bb68`）已上线（`81155e94`），中英双语、经另一个 Claude Code 会话独立评审，每篇都有 STANDARD §4a 要求的静态示意图（12、8、9 张），图谱归 `computing` 分区。三篇互相链接（B2 → B1 第 1、2、11 章，B6 → B1 第 2 章，B1 → B2 第 5 章，结尾都链接其余两篇）；S4 第 8 章链接 B6 第 2、9 章和 B1 第 1 章，S1 第 7 章、NVMe 第 2 章链接 B1，S2 第 2 章链接 B2 第 2 章（NVMe 是 Antigravity 版本，重指证据 specs/reviews/why-nvme-is-fast-pcie-link-20261115.md）。别名：「USB4 和雷电区别 / Thunderbolt vs USB4」从 S4 第 8 章移到 B6 第 9 章；「主板上的 PCIe 是从哪来的」和 DMI/PCH/芯片组在 B2 第 5 章；通用的 PCIe 词归 B1，NVMe 保留存储专用的词（含 MSI-X 中断）；芯粒 / chiplets 只靠 B2 第 7 章标题落点，草稿 why-chips-are-hard 的 REGISTRY 里有这几个别名，它登记时要决定归属（见 specs/essays.md）。缓存键：三篇新长文 `?v=20261115`；S1、S2、S4 现为 `?v=20261115c`，S3、S5 仍 `?v=20261115b` / `?v=20261115`，NVMe `?v=20261115b`。B3 `computing/systems/how-memory-talks/`（内存是怎么和 CPU 说话的，建页 `d165655d`，11 张静态示意图）和 B4 `computing/systems/coherent-interconnects/`（芯片之间怎么共用内存，建页 `0f6572c0`，10 张）已上线（`922cad5c`），中英双语、经另一个 Claude Code 会话独立评审；标签指向 `52df5521`（交叉链接、别名、一键别名），登记 `011e6f9b`；脚本都是 `?v=20261115r`。B3、B4 互相链接；A5 第 11、12 章、B2 第 9 章、B1 第 11 章链接 B4，A2 第 12 章、why-compute-waits-for-memory 第 5 章链接 B3（这几页标签重指到 `52df5521`，脚本 A2 `?v=20261115d`，A5、B1、B2、内存那篇 `?v=20261115b`）。别名：「CXL 内存池 / CXL memory pooling」从内存那篇第 10 章移到 B4 第 6 章，「NVLink 带宽 / NVLink vs PCIe」从第 9 章移到 B4 第 8 章（Antigravity 版本，证据 specs/reviews/why-compute-waits-for-memory-cxl-nvlink-alias-move-20261115.md）；B3 拿 DDR 专属的词和「ECC 内存」，单独的 ECC、ecc memory 留给未登记的草稿 a-secret-in-public、how-much-a-wire-can-carry，它们登记时再定；纯 CXL、NVLink 落在 B4 第 3、8 章，内存、内存条、DRAM 打开 B3 页首。B5 `small-buses`（可选）未开始，B2 第 8 章仍以纯文本提到它。
+- **食物分区**（站长 2026-11-12 提出）：新分类 `food`（饮食与风味）、子主题 `flavor`（味道从哪来），第一篇是 `food/flavor/why-fermented-tofu-tastes-good/`（酱豆腐为什么好吃，兼讲松花蛋）。图谱里归在 `matter` 分区，后续食物长文导入时继续用 `--region matter`。任务书在 [specs/essay-briefs/TASK-why-fermented-tofu-tastes-good.md](specs/essay-briefs/TASK-why-fermented-tofu-tastes-good.md)，可作为下一篇的模板。第二篇是 `food/flavor/how-soy-sauce-gets-its-flavor/`（酱油是怎么酿出来的），任务书 [specs/essay-briefs/TASK-how-soy-sauce-gets-its-flavor.md](specs/essay-briefs/TASK-how-soy-sauce-gets-its-flavor.md)。草稿分支 `drafts/food-20261112` 上的两篇都已被 `main` 上的版本取代。它的第 7 章有一张「谁来切、切什么、靠什么挡住腐败」的表（酱油、奶酪、火腿、鱼露、纳豆、臭豆腐），每一行都可以是这个分区的下一篇。
+- **存储系列**（站长 2026-11-14，任务书 [specs/essay-briefs/TASK-storage-series.md](specs/essay-briefs/TASK-storage-series.md)）：S1 `computing/systems/what-a-drive-is-made-of/`（硬盘里到底是什么）和 S2 `computing/systems/how-sata-works/`（SATA 为什么用了二十多年）已上线（`bb361d4b`），S3 `computing/systems/how-sas-works/`（服务器硬盘为什么用 SAS）已上线（`cfc408ab`），S4 `computing/systems/how-usb-drives-talk/`（移动硬盘为什么跑不满）已上线（`d3848685`），S5 `computing/systems/storage-over-a-network/`（隔着网线的硬盘）已上线（`d604470d`），都是中英双语、经另一个 Claude Code 会话独立评审，图谱归 `computing` 分区。S1 第 7 章已链接 S2、S3 第 7 章和 S4；S2 第 1、10 章链接 S3，第 10 章链接 S4；S3 第 1、11 章链接 S4；S4 第 6、11 章链接 S3 第 2 章。S5 上线时补齐了网络存储一条：S1 第 7 章、S2 第 10 章链接 S5；S3 第 1 章链接 S5 第 3、4 章，第 11 章链接 S5 及其第 3、4、7 章；S4 第 6、11 章链接 S5 第 3 章；S5 第 11 章链接 S4 及其第 6 章。S5 拿的词：NAS 和 SAN 区别、iSCSI、光纤通道、RDMA、RoCE、NVMe-oF、NVMe over TCP、多路径 / multipath、三副本、纠删码等；「多路径是什么」「multipath storage」留在 S3 第 4 章，副本一致性和网络延迟的词留在 distributed-systems 和 tcp-congestion。「SAS 和 SATA 能混用吗」「SAS 盘能插 SATA 口吗」2026-11-15 从 S1 第 7 章移到 S3 第 7 章；「移动硬盘盒怎么工作」留在 S1 第 7 章。「固态硬盘为什么比机械硬盘快」在 S1 第 8 章。NVMe 那篇仍是 Antigravity 原创版本，两次重指（别名、缓存键）的方式见 specs/visual-page-provenance.md（2026-11-14）和 specs/reviews/。这六页的脚本带日期缓存键（Cloudflare 把 JS 缓存 4 小时，HTML 不缓存），约定写在 specs/essays.md 第 7 步；2026-11-16 补图后 S1–S3 为 `?v=20261116a`、S4/S5 为 `?v=20261116d`（同一天再次改动加字母）。S1、S2 的 browser.cjs 偶发失败已修（平滑滚动中强制点击 1 px 单选框会点空）。系列 S1–S5 收尾，状态表在任务书「Status」一节；S6 `how-phone-storage-works`（可选）未开始，S1–S5 里没有等它的纯文本。
+- **总线系列**（站长 2026-11-15，任务书 [specs/essay-briefs/TASK-bus-series.md](specs/essay-briefs/TASK-bus-series.md)）：B1 `computing/systems/how-pcie-works/`（PCIe 为什么能一代一代翻倍，建页 `7174f8e4`）、B2 `computing/systems/how-a-computer-is-wired/`（电脑里的零件是怎么连起来的，`56d96c4c`）、B6 `computing/systems/how-thunderbolt-works/`（雷电接口是怎么工作的，`3954bb68`）已上线（`81155e94`），中英双语、经另一个 Claude Code 会话独立评审，每篇都有 STANDARD §4a 要求的静态示意图（12、8、9 张），图谱归 `computing` 分区。三篇互相链接（B2 → B1 第 1、2、11 章，B6 → B1 第 2 章，B1 → B2 第 5 章，结尾都链接其余两篇）；S4 第 8 章链接 B6 第 2、9 章和 B1 第 1 章，S1 第 7 章、NVMe 第 2 章链接 B1，S2 第 2 章链接 B2 第 2 章（NVMe 是 Antigravity 版本，重指证据 specs/reviews/why-nvme-is-fast-pcie-link-20261115.md）。别名：「USB4 和雷电区别 / Thunderbolt vs USB4」从 S4 第 8 章移到 B6 第 9 章；「主板上的 PCIe 是从哪来的」和 DMI/PCH/芯片组在 B2 第 5 章；通用的 PCIe 词归 B1，NVMe 保留存储专用的词（含 MSI-X 中断）；芯粒 / chiplets 只靠 B2 第 7 章标题落点，草稿 why-chips-are-hard 的 REGISTRY 里有这几个别名，它登记时要决定归属（见 specs/essays.md）。缓存键：三篇新长文 `?v=20261115`；S1、S2、S4 现为 `?v=20261115c`，S3、S5 仍 `?v=20261115b` / `?v=20261115`，NVMe `?v=20261115b`。B3 `computing/systems/how-memory-talks/`（内存是怎么和 CPU 说话的，建页 `d165655d`，11 张静态示意图）和 B4 `computing/systems/coherent-interconnects/`（芯片之间怎么共用内存，建页 `0f6572c0`，10 张）已上线（`922cad5c`），中英双语、经另一个 Claude Code 会话独立评审；标签指向 `52df5521`（交叉链接、别名、一键别名），登记 `011e6f9b`；脚本都是 `?v=20261115r`。B3、B4 互相链接；A5 第 11、12 章、B2 第 9 章、B1 第 11 章链接 B4，A2 第 12 章、why-compute-waits-for-memory 第 5 章链接 B3（这几页标签重指到 `52df5521`，脚本 A2 `?v=20261115d`，A5、B1、B2、内存那篇 `?v=20261115b`）。别名：「CXL 内存池 / CXL memory pooling」从内存那篇第 10 章移到 B4 第 6 章，「NVLink 带宽 / NVLink vs PCIe」从第 9 章移到 B4 第 8 章（Antigravity 版本，证据 specs/reviews/why-compute-waits-for-memory-cxl-nvlink-alias-move-20261115.md）；B3 拿 DDR 专属的词和「ECC 内存」，单独的 ECC、ecc memory 留给未登记的草稿 a-secret-in-public、how-much-a-wire-can-carry，它们登记时再定；纯 CXL、NVLink 落在 B4 第 3、8 章，内存、内存条、DRAM 打开 B3 页首。B5 `small-buses`（可选）未开始，B2 第 8 章仍以纯文本提到它。
 - **存储系列 S1–S5 的静态示意图 2026-11-16 已上线**：共 45 张（S1 8、S2 8、S3 10、S4 9、S5 10），提交 `9fcb9fac`，标签重指 `b2d49a1c`，脚本键 S1–S3 `?v=20261116a`、S4/S5 `?v=20261116d`；评审见 specs/reviews/storage-diagrams-s1-s3-review-20261116.md 和 storage-diagrams-s4-s5-review-20261116.md，各页修复记录在 `specs/<slug>.md`。
 - **计算机体系结构系列**（任务书 [specs/essay-briefs/TASK-arch-series.md](specs/essay-briefs/TASK-arch-series.md)，A1–A6，状态表在「Status」一节）：A2 `computing/systems/how-cpu-caches-work/`（CPU 的三级缓存是怎么工作的，建页 `476c9f45`）已上线（`781c2db7`），中英双语、经另一个 Claude Code 会话独立评审，11 张静态示意图，图谱归 `computing` 分区，脚本 `?v=20261115`。别名：L1 L2 L3 缓存、缓存行、组相联缓存、cache line、set associative cache 从 why-compute-waits-for-memory 第 2 章移到 A2 第 1–3 章（那篇保留缓存命中率、cache hierarchy 和局部性的词，第 2 章末加了一句链接 A2；它是 Antigravity 版本，标签首次重指到 `88dafe9c`，证据 specs/reviews/why-compute-waits-for-memory-alias-move-20261115.md，脚本加了 `?v=20261115`）。缓存一致性 / cache coherence / MESI 协议 / MOESI 当时留给 A5，A5 上线后归它。switches-that-compute 第 11 章没加链接（那句是列表项，该页浏览器测试要求链接 48×48）。A1 `computing/systems/how-a-cpu-runs-a-program/`（CPU 是怎么运行一个程序的，建页 `0daab2e9`，8 张静态示意图）和 A3 `computing/systems/how-virtual-memory-works/`（虚拟内存是怎么工作的，建页 `df11763e`，9 张）已上线（`e41b1fe0`），中英双语、经另一个 Claude Code 会话独立评审，脚本 `?v=20261115`；两页标签指向 `c0cc5c40`（别名迁移、交叉链接、一键别名），登记 `601bf01c`。别名：指令集 / ISA / instruction set、CPU 怎么执行程序 / how a CPU runs a program、机器码 / machine code、流水线 / pipelining 从 switches-that-compute 第 9、11 章移到 A1 第 1、3、6 章（switches 保留程序计数器、取指 译码 执行、冯·诺依曼结构、关键路径；它是 Claude Code 版本，标签首次重指到 `c0cc5c40`，不需要评审说明）；停顿、转发、CPI 留在 why-compute-waits-for-memory 第 1 章。A3 拿 Belady 异常，A2 第 4 章保留 Belady 最优替换 / LRU；IOMMU 留在雷电第 8 章（那里没有讲页表的句子，没加回链），NUMA 在 B2，CXL 内存池在内存那篇。A2 第 7、10、12 章原来写「后续一篇讲虚拟内存的文章」的四处已改成链接 A3（A2 标签重指到 `c0cc5c40`，脚本 `?v=20261115b`）；A2 里的 A5、A1 和 A3 里的 A4 原来是纯文本，现已改成链接（见下）。A4 `computing/systems/how-a-cpu-guesses-ahead/`（CPU 是怎么猜着往前跑的，建页 `50a4a3c2`，8 张静态示意图）和 A5 `computing/systems/how-cores-share-memory/`（多个核心怎么共用一块内存，建页 `445f4b67`，12 张）已上线（`c79af41c`），中英双语、经另一个 Claude Code 会话独立评审；标签指向 `d34e98bb`（交叉链接、别名、一键别名），登记 `1aa9a22f`；脚本 A4 `?v=20261115r`、A5 `?v=20261115`。A1（第 6、8、12 章）、A3（第 10、13 章）、A2（第 9、12 章）原来的纯文本都改成了链接，A4、A5 互相链接；A1、A3 脚本 `?v=20261115b`，A2 `?v=20261115c`，三页和 why-compute-waits-for-memory 的标签重指到 `d34e98bb`。别名：A5 拿缓存一致性 / cache coherence、MESI 协议、MOESI、MSI 协议、总线窥探；A2 保留伪共享、MESI 状态；单独的 MSI 留在 PCIe 第 7 章；推测执行 / speculative execution 在 A4 第 8 章（A3 从来没有）。「取指 译码 执行」已从 why-compute-waits-for-memory 第 1 章删掉（Antigravity 版本，证据 specs/reviews/why-compute-waits-for-memory-fetch-decode-alias-20261115.md），现在落到 switches 第 9 章。A1–A5 收尾。A6 `computing/systems/how-a-gpu-computes/`（GPU 是怎么算的，建页 `e844143c`，11 张静态示意图）和开机那篇 `computing/systems/how-a-computer-boots/`（电脑是怎么开机的，建页 `509b4d6e`，13 张）已上线（`9b09a7f7`），中英双语、经另一个 Claude Code 会话独立评审（评审记录 specs/reviews/how-a-gpu-computes-review-20261115.md、how-a-computer-boots-review-20261115.md）；标签指向 `4e4585ca`（交叉链接、别名、一键别名），登记 `0f111cc4`；两篇脚本 `?v=20261115r`。链接：内存那篇第 6 章（Antigravity 版本，证据 specs/reviews/why-compute-waits-for-memory-gpu-link-20261115.md）链接 A6 第 3 章，A5 第 12 章链接 A6 第 10 章；B3 第 7 章、B1 第 6 章、B2 第 8 章、S1 第 1 章分别链接开机第 5、6、3、7 章（这六页标签重指到 `4e4585ca`，脚本 B3 `?v=20261115s`，S1 `?v=20261115d`，其余 `?v=20261115c`）。A1、A3、A4 查过，没有可链接的纯文本；A6 和开机两篇不互链。别名：开机第 8 章用「安全启动信任链 / Secure Boot chain of trust」，单独的 chain of trust 留给未登记的 a-secret-in-public 第 6 章；开机第 3 章保留 SPI 闪存 / quad SPI read，单独的 SPI / SPI bus 仍在 B2 第 8 章；A6 保留「GPU cache coherence」「GPU shared memory」，单独的缓存一致性仍落 A5，单独的 shared memory / 共享内存原来无主，现在靠 A6 第 6 章标题落点；单独的 BIOS、TF-A 原来落到生物页和 B3 tFAW，现在落开机第 6、12 章。开机那篇第 8 章和结尾以纯文本提到《当着所有人的面约定一个秘密》，那篇登记时改成链接。另：B3 的 tests/models.cjs 自登记（`011e6f9b`）起有两项检查失败（禁止页面标注、CJK 检查没剥掉标注），已在 `4e4585ca` 修好；B4（coherent-interconnects）的 tests/models.cjs 原来也有同样一项「no provenance label yet」失败，2026-11-15 已在 `888856c4` 改成要求恰好一个标签。操作系统那篇 `computing/systems/how-the-os-talks-to-hardware/`（操作系统是怎么和硬件说话的，建页 `20a942e2`，10 张静态示意图）和像素那篇 `computing/systems/how-pixels-reach-a-screen/`（像素是怎么到屏幕上的，建页 `3e6bf23d`，12 张）已上线（`26daf4af`），中英双语、经另一个 Claude Code 会话独立评审（评审记录 specs/reviews/how-the-os-talks-to-hardware-review-20261115.md、how-pixels-reach-a-screen-review-20261115.md）；标签指向 `e916a267`（交叉链接、别名、一键别名），登记 `863f6b5f`；脚本操作系统那篇 `?v=20261115`、像素那篇 `?v=20261115b`。链接：A3 第 10 章（limit）、第 11 章分别链接操作系统那篇第 3、8 章，B1 第 6、7 章链接其第 4、5 章，NVMe 第 7 章（Antigravity 版本，证据 specs/reviews/why-nvme-is-fast-os-link-20261115.md）链接其第 11 章，开机第 11 章链接其第 9 章，雷电第 8 章链接其第 8 章，S5 第 6 章链接其第 12 章；雷电第 6 章链接像素那篇第 2、7 章，A6 第 9 章链接其第 1 章（这七页标签重指到 `e916a267`，脚本 A3、NVMe `?v=20261115c`，B1 `?v=20261115d`，开机、A6 `?v=20261115s`，雷电、S5 `?v=20261115b`）。B3 第 9 章、S4 第 8 章、inside-a-phone 屏幕一节查过，没有讲这个话题的句子，没加。别名：操作系统那篇不拿 RDMA（S5 第 6 章），DMA 只拿「DMA 是什么 / what is DMA」，单独的 DMA 无主（在操作系统那篇第 7 章和 B1 第 7 章之间同分，没钉；未登记的草稿 why-a-few-firms-win 用它指《数字市场法》）；「kernel bypass / 内核旁路」落操作系统那篇第 12 章，S5 的「kernel bypass zero copy」仍落 S5 第 6 章；单独的中断 / interrupt、io_uring、操作系统 / operating system 原来无主或同分，现在落操作系统那篇第 5、11、1 章。像素那篇不拿「显示流压缩 / Display Stream Compression」，它们原来无主、搜不到东西，现在和单独的 DSC 一起归雷电第 6 章；像素那篇第 7 章保留「DSC 有损吗 / is DSC lossy / 视觉无损 / visually lossless」；像素那篇的页面标签「显卡」会抢走单独的「显卡」，所以「显卡 / graphics card」加到 A6 第 1 章。操作系统那篇第 14 章以纯文本提到《网页是怎么来到你手机上的》，tech/networks/how-a-web-page-arrives 登记时改成链接。雷电第 6 章原来说 8K60 30 位用 DSC 能放进 HBR3 的 25.92 Gb/s；2026-11-15 已改（`93d7b195`）：8b/10b 的 DP 用 DSC 必须开 FEC（2.4016%，见像素那篇评审记录），HBR3 四条线只剩 25.31 Gb/s，按 CVT-RB2 时序要压到每像素 12.2 位以下（像素那篇按 CTA 时序是 10.63，时序不同，不矛盾）；模型对 Alt Mode 和雷电 4 隧道里的 DSC 流扣掉 FEC，UHBR 不扣；雷电标签指向 `93d7b195`，脚本 `?v=20261115c`。供电那篇 `computing/systems/how-power-reaches-the-cpu/`（电是怎么送进 CPU 的，建页 `e8b05fa7`，10 张静态示意图）和网卡那篇 `computing/systems/how-a-nic-moves-packets/`（网卡是怎么搬运数据包的，建页 `230d5aac`，8 张）已上线（`b38d9e07`），中英双语、经另一个 Claude Code 会话独立评审（评审记录 specs/reviews/how-power-reaches-the-cpu-review-20261115.md、how-a-nic-moves-packets-review-20261115.md）；标签指向 `d0821bc1`（交叉链接、别名、一键别名），登记 `3539c70a`；两篇脚本 `?v=20261115b`。链接：开机第 1 章链接供电那篇第 4 章，A6 第 11 章链接其第 10 章，内存那篇第 5 章（Antigravity 版本，证据 specs/reviews/why-compute-waits-for-memory-power-link-20261115.md）把原有的「动态功耗公式」链接到其第 2 章；操作系统那篇第 6、7 章的局限说明链接网卡那篇第 5、3 章，S5 第 6 章链接其第 11 章，B4 第 10 章链接其第 12 章（这七页加 B1 的标签重指到 `d0821bc1`，脚本开机、A6 `?v=20261115t`，内存那篇 `?v=20261115d`，操作系统那篇 `?v=20261115b`，S5 `?v=20261115c`，B4 `?v=20261115s`，B1 只改了 REGISTRY，脚本不变）。power-converters、雷电第 7 章、B1 第 10 章、A2 查过，没有讲这个话题的句子，没加。别名：供电那篇按评审用「防掉压」，不拿单独的 LLC（会被当成末级缓存）；第 3 章加「电源怎么选 / PSU wattage」。网卡那篇第 1 章拿「网卡 / network card / NIC」；它的页面标签从「网络 / Networking」改成「网络硬件 / Network Hardware」，否则会抢走 tcp-congestion 的单独「网络」。为了让原主人保住词：S5 第 6 章加单独的 RDMA（原来和网卡那篇第 11 章同分 80），B1 第 3 章加「PCIe 开销 / PCIe overhead / PCIe bandwidth」，内存那篇第 10 章加 CPO（它差一个字母匹配到供电那篇的 CPU power formula），tcp-congestion 加 packet。单独的 TSO 仍落 A5（total store order）。供电那篇以纯文本提到《芯片为什么越来越难做》《按下开关的那一刻，电是从哪儿来的》，网卡那篇提到《网页是怎么来到你手机上的》《一根线到底能传多少信息》，那几篇草稿登记时改成链接。另：`scripts/test_index_pagination.cjs` 原来钉着一张 2026-11-13 的长文清单，此后每次登记都失败；`dc85cae0` 改为按 REGISTRY.json 推出成员、只钉顺序（specs/index-pagination.md）。内存那篇第 5 章仍链接未登记的草稿 why-chips-are-hard（线上是 404），留给那篇登记时处理。另：A1/A3 登记（`601bf01c`）生成了 `search/chunks/computing-3.js` 并写进 manifest，却没提交，线上首页搜索从 `e41b1fe0` 起一直请求一个 404 的分片；`1aa9a22f` 已补上。以后登记跑完 build-search-index 要看 `git status search/`，把新分片加进提交；B3/B4 登记（`4c9542bb`）起 `build-search-index.cjs --check` 会对 manifest 列出的每个文件跑 `git ls-files --error-unmatch`，没 `git add` 的分片直接报错。
 - **LeetCode**：登记表 204 条。2026-11-11 新增 12 课、修订 28 课，评审记录在 [specs/leetcode-review-2026-11-11.md](specs/leetcode-review-2026-11-11.md)。
@@ -316,8 +312,8 @@ Yangyu 的目标：「建立非常好的 knowledge graph」，这一轮专注经
    - **规则变了：登记一个页面 = 在页面目录写 `page.json`（有 `"status": "live"`），再跑 `node scripts/build-registry.cjs`。** `pages.config.js` 的 `KNOWLEDGE_PAGES` 一段夹在 GENERATED 标记之间、由脚本生成，手改会让 `--check` 失败（报错里写明怎么办，`--adopt` 能把手贴的行搬进 page.json）。分类、子主题、FEATURED、ESSAYS 顺序仍手改。步骤写在 AGENTS.md「登记页面」和 specs/essays.md「Registering an essay」第 4 步。
    - **提交：** `75228954` 工具（authored；`scripts/build-registry.cjs`、`scripts/lib/registry.cjs`、`tests/build-registry.cjs`，template.cjs / build-site-nav / convert-essay 改为「page.json 有 layout 才是模板页」）；`71144070` 种子（mechanical，`--adopt` 生成 227 个新 page.json、给 22 个模板页的 page.json 加登记字段，pages.config.js 换成生成段；求值后与 `356de782` 逐项相等，重新生成逐字节一致，site-nav-data.js 和 22 个模板页都没变）；`c51930a1` `[[concept:…]]` 走搜索的别名表（squash 归一，仍是精确匹配，两个概念共有的词报错），`languages.en: "stub"` 在已登记页面上是错误、草稿上是警告，英文里属性中的中文和小写 `[en pending]` 也报错，tests/site-template.cjs 失败时也清理临时目录；`5de49541` 「被这些页面引用」一行开头的标题改成 inline，320 宽下冒号不再单独换行（site-nav.css，include 键 `sn-20261116b`，249 个页面的 include 行跟着变）。
    - **新生成物：** `site-registry.json`（页面、锚点、概念、ref / seeAlso 边、被引用、LeetCode 适配行）、CONCEPT-MAP.md 末尾的「页面 → 概念 → 锚点」表（生成段；以后登记不再手写逐页概念表）、`specs/atlas-edge-todo.md`（D9：有链接但没有图谱边的页面对，335 对待人工判断，脚本从不写边）。
-   - **署名缺口（不能用提交修复）：** `71144070` 的 Built-By 里写了「run by Claude Code」，authorship.cjs 因此把 227 个新 page.json 记成 `created: claude-code`（应为 script；内容不受影响）。要改得由 Yangyu 确认 `authorship/overrides.json`，见规范 §3b。Pages 工作流还没跑 `build-registry --check`（稀疏检出不含 specs/，原因见 §3b）；`site-registry.json`（约 750 KB）不在部署排除表里，要不要排除由 Yangyu 定。
-   - **独立评审（2026-11-16，specs/reviews/site-template-phase2-review-20261116.md）：结论是修完即可部署（推送仍需授权）。** 修复 `e0c9483b`：手贴行时普通运行不再悄悄丢掉它（改为拒绝并指向 `--adopt`），`--adopt` 先全部校验再写，`build-pages` 对只有登记字段的 page.json 给出明确报错；§3b 补了两人同时登记的合并办法。待 Yangyu 决定：`5de49541` 标为 authored 却改了 227 个手写页的 include 行，使 earth/astronomy/kepler-orbits/index.html 的 primary 从 unattributed 变成 claude-code（无标签受影响）。（2026-11-17 更新：这一页已换成 Claude Code 版本，`408201ac` 是 Claude Code（claude-opus-5-5）的写作提交，现在 primary 为 claude-code 是真实的，这一例不用再决定；见第 1f 条。）
+   - **署名缺口（不能用提交修复）：** `71144070` 的 Built-By 里写了「run by Claude Code」，authorship.cjs 因此把 227 个新 page.json 记成 `created: claude-code`（应为 script；内容不受影响）。要改得由站长确认 `authorship/overrides.json`，见规范 §3b。Pages 工作流还没跑 `build-registry --check`（稀疏检出不含 specs/，原因见 §3b）；`site-registry.json`（约 750 KB）不在部署排除表里，要不要排除由站长定。
+   - **独立评审（2026-11-16，specs/reviews/site-template-phase2-review-20261116.md）：结论是修完即可部署（推送仍需授权）。** 修复 `e0c9483b`：手贴行时普通运行不再悄悄丢掉它（改为拒绝并指向 `--adopt`），`--adopt` 先全部校验再写，`build-pages` 对只有登记字段的 page.json 给出明确报错；§3b 补了两人同时登记的合并办法。待站长决定：`5de49541` 标为 authored 却改了 227 个手写页的 include 行，使 earth/astronomy/kepler-orbits/index.html 的 primary 从 unattributed 变成 claude-code（无标签受影响）。（2026-11-17 更新：这一页已换成 Claude Code 版本，`408201ac` 是 Claude Code（claude-opus-5-5）的写作提交，现在 primary 为 claude-code 是真实的，这一例不用再决定；见第 1f 条。）
    - **没做 / 推迟：** page.json 取代 REGISTRY.json（概念仍在 REGISTRY.json，`atlas-import-registry.cjs` 已能读 page.json 的 `concepts`；理由见规范 §3b）；手写页面上不显示被引用列表（registry 里有）。
 1d. **Phase 3 批次 A（课程页，lesson-shell 那一批）：2026-11-16 提交，未推送、未部署，等独立评审**（规范 specs/site-template.md §3c、§10）。
    - **工具：** `8a781839`（authored）：`scripts/lib/lesson.cjs`、`templates/layouts/lesson.html`，convert-essay.cjs 认得课程页（有 i18n.js、没有 copy.zh.js）。键名原样保留，生成的文件仍叫 `i18n.js`，app.js 和各页测试不用改。转换过的课程页改字：改 `content.zh.md` / `content.en.md`（步骤里不是普通段落的标记在 `figures/stepN-K.html`），然后跑 `node scripts/build-pages.cjs <目录>`，升 page.json 的 `version`；**不要再手改 index.html 或 i18n.js**（`--check` 会报漂移）。
@@ -335,7 +331,7 @@ Yangyu 的目标：「建立非常好的 knowledge graph」，这一轮专注经
    - **遗留：** 390/320 宽下 44 页被引用块比步骤多缩进 4 px；lever-pulley 的 `#step2/#step3` 深链接在构建上落点偏短；c2905d2b 提交说明里的数字不准（见规范 §10）。
    - **独立评审（2026-11-16，specs/reviews/site-template-phase3b-review-20261116.md）：结论是 `e92e2ac8` 之后可以部署（推送仍需授权）。** 160 个转换提交的 trailer、Derived-From、改动范围逐个脚本核对；160 页全部在 HEAD 上逐字节往返、两张表逐键相等；作者沿用原作者。修了两处（`e92e2ac8`，site-nav.js，include 键仍是未上线的 `sn-20261116c`）：第 0 步按钮在 40 % 处被撤掉，和 84 页滚动监听的判定线重合，滚轮滚动时 0 和 1 之间有一帧没有亮的按钮——改成第 0 步完全离开窗口才撤；被引用块在 390/320 宽下比步骤多缩进 4 px（实测 45 页）——改成照抄步骤的左右内边距。lever-pulley 深链接「偏短」不是缺陷：页面用平滑滚动，构建的 `load` 早约 0.9 秒，测量时滚动还没结束，4 秒后两边落点一样。溢出（rsa-encryption、fractions、coordinate-plane）、16 条 `stale:`、`atlas/?trail=` 链接都是转换前就有的。小问题留给页面作者：pinhole-camera 被引用行显示 `本页#geometry-bridge`；particles-states 英文「noted here in text only」现在包着链接。
 
-1f. **Phase 3 批次 C（批次 B 跳过的五课）：2026-11-17 提交，未推送、未部署，等独立评审**（Yangyu 2026-11-17：「请你把他们分别手工处理一下 而且多agent写同一篇的话 默认用更好的那个版本。做完直接部署上线」；规范 specs/site-template.md §10「Phase 3 batch C」）。
+1f. **Phase 3 批次 C（批次 B 跳过的五课）：2026-11-17 提交，未推送、未部署，等独立评审**（站长 2026-11-17：「请你把他们分别手工处理一下 而且多agent写同一篇的话 默认用更好的那个版本。做完直接部署上线」；规范 specs/site-template.md §10「Phase 3 batch C」）。
    - **先选版本：** 五课都有 `variants/claude-code/<slug>/` 的 Claude Code 版。按读者看到的样子逐对比较（科学与数学、步数与深度、交互、中英文、各自的测试、画布扫描、截图、站内指向它的链接），结论和理由在 specs/reviews/lesson-version-choice-20261117.md。kepler-orbits（原来只有一步，画布扫描在 320 失败）、acid-base-equilibrium、bayes-diagnostics、photosynthesis（原为 Codex 改进版）**换成 Claude Code 版**（`408201ac`、`b383c6dc`、`a3a44e7d`、`5f94f8bc`）；**power-converters 保留 Codex 版**：两版质量相当，而图谱 circuits 分区约二十处概念、边、问题和电容速率、伏秒两座桥都建在它的具体步骤上，换掉会让这些链接落到讲别的东西的步骤。
    - **署名：** 搬过来的提交写 `Built-By: Claude Code (claude-opus-5-5)`、authored，因为内容就是这个 Agent 和模型写的，而这些路径已存在，`Derived-From` 用不上（AUTHORSHIP.md §4）；`node scripts/authorship.cjs` 给出 primary claude-code（`created` 仍是旧文件的首个提交）。标签（`1eec3614`）：三页新登记、photosynthesis 由 Codex · 改进版改为 Claude Code · 原创版，旧 sourceRevision 进 previousSourceRevision；不设 originalSourceRevision（理由见 specs/visual-page-provenance.md「Promoting a parallel edition」）。原版地址去掉了「对照 Claude Code 版 →」（会指向同一课）；`variants/claude-code/` 下没动，那四个变体和汇总页仍指向原版地址。
    - **其他页面：** bayes-diagnostics 的旧锚点 `#step-posterior` / `#step-likelihood` / `#step-prior` 不存在了，图谱片段和 numbers-lie 第 6 章改到 `#step3` / `#step2` / `#step1`（同一提交；numbers-lie 标签重指，copy 首次加 `?v=20261117`）；photosynthesis 的 `#step2` 入链（cell-structure、energy-pyramid、carbon-cycle）落在「糖的重量从哪来」，仍在题内，没改。
@@ -403,11 +399,11 @@ Yangyu 的目标：「建立非常好的 knowledge graph」，这一轮专注经
 - 房贷那篇的 BRIEF 里记了一条中国 2026-08-01 生效的综合融资成本披露规定，只见到报道，没有原文，没写进页面。
 - 工作区里有未提交的杂项：`leetcode/1063/tests/evidence/*`、`leetcode/765/tests/evidence/zoom-profile/`、`leetcode/920/__pycache__`。
 
-### 等 Yangyu 决定
+### 等站长决定
 
 2026-11-17/18 新增（都不影响线上）：
-- **图谱首屏索引上限**：登记 9 篇长文后 `atlas/atlas-index.js` 约 153 KB，超过 150,000 字节的上限；team lead 临时提到 160,000（`5a55828e`，已报告 Yangyu）。正式的办法是压缩索引（方案 B，例如长文概念不再每行重复 lesson slug），要在下一批长文导入前做完并独立评审；见 specs/atlas-search-index.md「Limits」。**2026-12-10 已解决**：格式 v4 把概念标题按语言拆到 `atlas/details/titles.zh.js` / `titles.en.js`，读者只先加载自己语言那份；首屏 148,953 → 104,884（英）/ 97,309（中）字节，上限 160,000 现在算「索引 + 较大的标题文件」，还能放约 650–700 个概念（specs/atlas-search-index.md「Index format v4」）。
-- a-secret-in-public 里 RSA-896 那一句的措辞（评审记录 §4），等 Yangyu 看一眼。
+- **图谱首屏索引上限**：登记 9 篇长文后 `atlas/atlas-index.js` 约 153 KB，超过 150,000 字节的上限；team lead 临时提到 160,000（`5a55828e`，已报告站长）。正式的办法是压缩索引（方案 B，例如长文概念不再每行重复 lesson slug），要在下一批长文导入前做完并独立评审；见 specs/atlas-search-index.md「Limits」。**2026-12-10 已解决**：格式 v4 把概念标题按语言拆到 `atlas/details/titles.zh.js` / `titles.en.js`，读者只先加载自己语言那份；首屏 148,953 → 104,884（英）/ 97,309（中）字节，上限 160,000 现在算「索引 + 较大的标题文件」，还能放约 650–700 个概念（specs/atlas-search-index.md「Index format v4」）。
+- a-secret-in-public 里 RSA-896 那一句的措辞（评审记录 §4），等站长看一眼。
 - `variants/claude-code/` 对照页：换成 Claude Code 版的四课，两栏现在指向同一版本，要不要改。
 - power-converters 的两个图谱 core 测试（`atlas/tests/capacitor-rate-core.cjs`、`volt-second-core.cjs`）钉的提交 `1707df17` 不在本仓库，一直失败；是否改钉 `b5a9d242`。
 - power-converters 英文里 Codex 原文的两处标点（句号前多空格、`Vµs,negative` 等逗号后缺空格），要不要改。
@@ -422,4 +418,4 @@ Yangyu 的目标：「建立非常好的 knowledge graph」，这一轮专注经
 - 内容单薄或重复的页面、`780` 与 `780-claude`、`-codex` 跳转占位页。
 - LeetCode 登记表是 204 条还是 201 条（1159 / 1168 / 1192 是在 `38f476d7` 里单独登记的，可以回退）。
 - 在 GitHub 网页上启用 Pages。
-- ~~站点模板提案~~：**2026-11-16 Yangyu 批准**（原话：「OK，就按照你的方案来吧。补设计图的话，你可以先通过 SVG 生成的方式去；如果需要画图的话，你可以通过我的 LLM proxy 去调用其他的 API 做图片生成」）。按提案推荐取 D1–D10，含 D3（`Derived-From:` trailer，AUTHORSHIP.md §9 记录）。执行见下方「模板迁移与示意图补齐（2026-11-16 起）」。
+- ~~站点模板提案~~：**2026-11-16 站长批准**（原话：「OK，就按照你的方案来吧。补设计图的话，你可以先通过 SVG 生成的方式去；如果需要画图的话，你可以通过我的 LLM proxy 去调用其他的 API 做图片生成」）。按提案推荐取 D1–D10，含 D3（`Derived-From:` trailer，AUTHORSHIP.md §9 记录）。执行见下方「模板迁移与示意图补齐（2026-11-16 起）」。

@@ -411,7 +411,7 @@ window.ESSAY_COPY.zh = {
   "site.crumb.sub": "力学",
   "site.bl.title": "被这些页面引用",
   "site.bl.1": "<a href=\"../../../earth/astronomy/how-the-solar-system-formed/\">太阳系是怎么形成的：从一团气体到八颗行星</a>：<a href=\"../../../earth/astronomy/how-the-solar-system-formed/#ch2\">该文第 2 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
-  "site.bl.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>：<a href=\"../../../earth/astronomy/kepler-orbits/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../../../earth/astronomy/kepler-orbits/\">开普勒三定律：椭圆轨道、面积、周期公式与算例</a>：<a href=\"../../../earth/astronomy/kepler-orbits/#step1\">该课「面积」</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.3": "<a href=\"../../../earth/astronomy/what-causes-tides/\">潮汐是怎么形成的，为什么一天涨两次</a>：<a href=\"../../../earth/astronomy/what-causes-tides/#ch9\">该文第 9 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.4": "<a href=\"../../../engineering/machines/why-bicycles-stay-upright/\">自行车为什么骑起来不会倒：平衡、转弯、变速和刹车</a>：<a href=\"../../../engineering/machines/why-bicycles-stay-upright/#ch2\">该文第 2 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.5": "<a href=\"../../../engineering/structures/why-bridges-stand/\">桥为什么不塌</a>：<a href=\"../../../engineering/structures/why-bridges-stand/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",

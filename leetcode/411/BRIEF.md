@@ -10,7 +10,7 @@ Reuse the existing bilingual LeetCode lesson pattern, as approved in
 `specs/reviews/leetcode-all-hard-design-review.md` and its dispatcher adjudication.
 Apply `WORKFLOW.md`, `UI-I18N-SPEC.md`, both explainer/trace specifications,
 `specs/leetcode-review-gates.md`, and the website-design skill read at
-`/home/songyy/Documents/agent-skills/website-design/SKILL.md`.
+`~/Documents/agent-skills/website-design/SKILL.md`.
 Category: leetcode (computing learning content); stage: university.
 Target reader: a reader with basic programming knowledge seeking to reconstruct
 and implement this problem's verified algorithm.

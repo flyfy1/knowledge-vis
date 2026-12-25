@@ -2,8 +2,8 @@
 
 ## Repository and checkout evidence
 
-- Mac mini host: `Yangyus-Mac-mini.local`.
-- Existing checkout reused: `/Users/songyy/Documents/projects/knowledge-vis`.
+- Host: the Mac mini.
+- Existing checkout reused: `~/Documents/projects/knowledge-vis`.
 - `~/Documents/knowledge-vis` did not exist at the start. A temporary shallow clone of
   `flyfy1/knowledge-vis` was created while resolving the user's initial repository hint,
   then removed after the user clarified that the owner/repository name was uncertain.
@@ -117,7 +117,7 @@ Physical phone, Safari and screen-reader speech remain manual review items.
 
 - Implementation commit `49f5c7be` was pushed to `origin/main` without force-push.
 - Deployment copied only `atlas/galaxy/app.mjs` and `atlas/galaxy/renderer.mjs` to
-  `songyy-pi:/home/songyy/projects/visual-site/` with an explicit no-`--delete` rsync.
+  `songyy-pi:~/projects/visual-site/` with an explicit no-`--delete` rsync.
   `visual-site.service` remained active; local and remote SHA-256 values matched:
   `app.mjs` `7026565666b4aa008fad406055ff59406d36dbf5bdae2e6fb7e33ec4fb916623`,
   `renderer.mjs` `c09fcc166e044ae93980c4185ba733370e9bd856764866da51847e43f28f1dd8`.

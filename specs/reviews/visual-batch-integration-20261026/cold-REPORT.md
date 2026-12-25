@@ -4,7 +4,7 @@
 
 - 日期：2026-10-26，约 06:00–06:07 UTC。
 - URL：http://127.0.0.1:18789/frozen-bubble/ （隔离集成预览）。
-- 审阅前只读 `/Users/songyy/Documents/agent-skills/website-design/SKILL.md`，未读源码、BRIEF、历史 before 或既有报告。
+- 审阅前只读 `~/Documents/agent-skills/website-design/SKILL.md`，未读源码、BRIEF、历史 before 或既有报告。
 - 从 zh-CN 390×844 首次访问，后切 EN 320×740。Playwright + Chrome headless，模拟手机视口，非真实手机。
 - 本次按普通读者理解与少量必要操作收敛；不是完整网站设计、科学事实或无障碍认证。Chrome 已关闭。
 

@@ -33,7 +33,7 @@ u/v60…180、H30…90，均为整数cm，u始终正，无可达零分母。孔�
 运行变更：pinhole-camera四件套；linear-functions四件套；atlas/data.js、app.js、index.html；pages.config.js只改atlas的两语描述。原两BRIEF追加当前契约；新增本课tests/geometry-core.cjs与geometry-browser.cjs，atlas/tests/browser.cjs仅按新真实节点/关系数修正断言。没有无关框架/配置/首页重构。
 
 ```sh
-# 仓库根目录 /Users/songyy/Documents/knowledge-vis
+# 仓库根目录 ~/Documents/knowledge-vis
 python3 -m http.server 18775 --bind 127.0.0.1
 node pinhole-camera/tests/geometry-core.cjs
 node atlas/tests/data-quality.cjs
@@ -41,7 +41,7 @@ NODE_PATH=/path/to/existing/node_modules ATLAS_BASE_URL=http://127.0.0.1:18775 \
   GEOMETRY_EVIDENCE=/tmp/pinhole-geometry node pinhole-camera/tests/geometry-browser.cjs
 ```
 
-本机使用既有Playwright(/Users/songyy/Documents/integ-life/integ-games/node_modules)与Chrome，无新依赖。累计命令见atlasREADME，所有Chrome套件串行。项目无npm构建/lint/TypeScript配置，不虚报不存在的命令。
+本机使用既有Playwright(~/Documents/integ-life/integ-games/node_modules)与Chrome，无新依赖。累计命令见atlasREADME，所有Chrome套件串行。项目无npm构建/lint/TypeScript配置，不虚报不存在的命令。
 
 证据入口：[最终摘要](pinhole-geometry-verification-20261026/acceptance-summary.json)、[独立科学复核](pinhole-geometry-verification-20261026/independent/actual-final-review.md)、[独立UI-first复验](pinhole-geometry-verification-20261026/cold-ui/postfix-ui-review.md)。同名目录保存原发现、失败、修复与累计结果。
 

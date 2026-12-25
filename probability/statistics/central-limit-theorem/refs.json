@@ -122,6 +122,19 @@
    ]
   },
   {
+   "from": "statistical-inference",
+   "links": [
+    {
+     "from": "step1",
+     "to": "step3"
+    },
+    {
+     "from": "step6",
+     "to": "step3"
+    }
+   ]
+  },
+  {
    "from": "mean-median-mode",
    "links": [
     {

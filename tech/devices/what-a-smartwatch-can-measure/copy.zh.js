@@ -331,7 +331,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.3": "<a href=\"../../../health/body/what-sleep-does/\">睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么</a>：<a href=\"../../../health/body/what-sleep-does/#ch4\">该文第 4 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.4": "<a href=\"../../../probability/inference/bayes-diagnostics/\">贝叶斯诊断 · 阳性结果说明什么？</a>：<a href=\"../../../probability/inference/bayes-diagnostics/#step3\">该课第 3 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.5": "<a href=\"../../../psychology/emotion/what-stress-does/\">压力对身体和脑做了什么</a>：<a href=\"../../../psychology/emotion/what-stress-does/#ch10\">该文第 10 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.6": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../../signal/sampling/sampling/#step7\">该课第 7 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.6": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>：<a href=\"../../../signal/sampling/sampling/#step7\">该课「听和看」</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/fourier/\">傅里叶变换 · 一步一交互</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/convolution/\">卷积 · 一步一交互</a>",

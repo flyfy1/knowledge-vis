@@ -347,7 +347,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "History",
   "site.crumb.sub": "Technology",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step3\">its step 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step3\">its “Above K”</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.2": "<a href=\"../../../economics/growth/why-some-countries-got-rich/\">Why Some Countries Got Rich</a>: <a href=\"../../../economics/growth/why-some-countries-got-rich/#ch9\">its chapter 9</a> → <a href=\"#ch11\">this page chapter 11</a>",
   "site.bl.3": "<a href=\"../../../economics/markets/why-a-few-firms-win/\">Why Do a Few Companies End Up Owning Whole Markets?</a>: <a href=\"../../../economics/markets/why-a-few-firms-win/#ch6\">its chapter 6</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.4": "<a href=\"../../economy/what-the-columbian-exchange-changed/\">What Was the Columbian Exchange? Crops, Diseases and People After 1492</a>: <a href=\"../../economy/what-the-columbian-exchange-changed/#ch8\">its chapter 8</a>",

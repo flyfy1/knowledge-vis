@@ -336,7 +336,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.2": "<a href=\"../../body/how-vaccines-work/\">疫苗是怎么保护人的</a>：<a href=\"../../body/how-vaccines-work/#ch8\">该文第 8 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.3": "<a href=\"../how-cells-divide/\">细胞是怎么分裂的</a>：<a href=\"../how-cells-divide/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.4": "<a href=\"../how-cells-make-energy/\">细胞呼吸：食物是怎么变成 ATP 的</a>：<a href=\"../how-cells-make-energy/#ch10\">该文第 10 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.5": "<a href=\"../membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../membrane-transport/#step5\">该课第 5 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.5": "<a href=\"../membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../membrane-transport/#step5\">该课「小结」</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.6": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../../ecology/how-evolution-works/#ch2\">该文第 2 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.7": "<a href=\"../../ecology/natural-selection/\">自然选择 · 胡椒蛾的颜色为什么翻转</a>：<a href=\"../../ecology/natural-selection/#step3\">该课第 3 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.8": "<a href=\"../../../food/keeping/why-food-goes-bad/\">食物为什么会变质，保质期说的又是什么</a>：<a href=\"../../../food/keeping/why-food-goes-bad/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",

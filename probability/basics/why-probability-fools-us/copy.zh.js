@@ -368,7 +368,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../computing/algorithms/hashing/\">哈希 · 把任意输入压成固定指纹</a>：<a href=\"../../../computing/algorithms/hashing/#step3\">该课第 3 步</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.bl.2": "<a href=\"../../../economics/markets/will-anyone-want-it/\">最小可行产品：做出来之前，怎么知道有没有人要</a>：<a href=\"../../../economics/markets/will-anyone-want-it/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.3": "<a href=\"../counting-permutations/\">排列与组合 · 数清楚有多少种</a>：<a href=\"../counting-permutations/#step5\">该课第 5 步</a> → <a href=\"#ch6\">本页第 6 章</a>、<a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.4": "<a href=\"../genetics-probability/\">孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）</a>：<a href=\"../genetics-probability/#step3\">该课第 3 步</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.4": "<a href=\"../genetics-probability/\">孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率）</a>：<a href=\"../genetics-probability/#step3\">该课「倒推基因型」</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.5": "<a href=\"../probability-frequency/\">概率与频率 · 转得越多，越贴近概率</a>：<a href=\"../probability-frequency/#step4\">该课第 4 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.6": "<a href=\"../../everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.7": "<a href=\"../../inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../inference/bayes-updating/#step2\">该课第 2 步</a> → <a href=\"#ch2\">本页第 2 章</a>",

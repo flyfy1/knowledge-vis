@@ -8,7 +8,7 @@ Reviewed source `8402db810c0d65fe3ef8cadbbd816941f0b86ce7`; operator SHA256 `d05
 
 Fresh read-only capture at23:43:10UTC matched **every frozen pins field**, including accepted histories, release ledger, queued995 state, HEAD `3f86d6a43303d4dedcc1f9e2aafe1449e8fd43af`, `879-author-ce034589b597`, runner1865819/native1900058 and session `01a1756d-2f73-7060-8df8-f3bacfc08a6b`. See `comparison.json`. No pins were rewritten.
 
-Three exact files were exclusively transferred and remotely hash-verified under `/home/songyy/projects/leetcode-hard-campaign-state-20261018/import9961000-only-20261026-641c280f-dispatch/`. One detached dispatch created PID1904720. The owned STOP was created23:43:26UTC; #879 author completed naturally at boundary `cdb3caf0e2b26c04f6521215fe65c88280fe8ad9`. No agent was signaled or restarted during the boundary wait.
+Three exact files were exclusively transferred and remotely hash-verified under `~/projects/leetcode-hard-campaign-state-20261018/import9961000-only-20261026-641c280f-dispatch/`. One detached dispatch created PID1904720. The owned STOP was created23:43:26UTC; #879 author completed naturally at boundary `cdb3caf0e2b26c04f6521215fe65c88280fe8ad9`. No agent was signaled or restarted during the boundary wait.
 
 ## Imports and ordinary resume
 
@@ -21,7 +21,7 @@ Three exact files were exclusively transferred and remotely hash-verified under 
 
 The exact imported head was pushed to `codex/all-hard-20261018` and read-only remote verification matched. No pending registration prefix was needed. New continuous runner **1965599**, native Codex **1965929**, started `879-review-f819a846b820` at23:51:55UTC, session `01a1757a-5dad-7a63-ab9f-51fad99ac40f`. Receipt and subsequent capture verify fresh thread/turn events, native ancestry, central cwd and matching output directory. The existing every20/max-rounds6 settings and984-ID selection were retained.
 
-Terminal receipt is `/home/songyy/projects/leetcode-hard-campaign-state-20261018/import9961000-only-20261026-641c280f.json`, SHA256 **`483b6b7723bd84fa174afe8f7e58051653ebe56b2e793ad1694f5f4a4f7e9cbe`**. PID1904720 exited, owned STOP absent, exactly one central runner remained. No repeated dispatch or retry occurred.
+Terminal receipt is `~/projects/leetcode-hard-campaign-state-20261018/import9961000-only-20261026-641c280f.json`, SHA256 **`483b6b7723bd84fa174afe8f7e58051653ebe56b2e793ad1694f5f4a4f7e9cbe`**. PID1904720 exited, owned STOP absent, exactly one central runner remained. No repeated dispatch or retry occurred.
 
 ## Preservation and evidence
 

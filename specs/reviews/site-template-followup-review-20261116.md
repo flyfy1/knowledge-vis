@@ -19,7 +19,7 @@ Three defects needed fixes:
 - the `--check` generator rerun could execute a script outside the page;
 - `--print-bindings` exited 0 on errors.
 
-One authorship gap cannot be repaired by a commit and goes to Yangyu (4). Push and deploy still need Yangyu's or
+One authorship gap cannot be repaired by a commit and goes to the owner (4). Push and deploy still need the owner's or
 Alberto's go-ahead.
 
 ## 1. Defects and fixes (7747b048)
@@ -29,7 +29,7 @@ Alberto's go-ahead.
 | D1 | `tests/site-nav-browser.cjs` failed at HEAD (`essay zh auto-links`: `[]` vs two links). It used how-sas-works as its auto-link host; since 0c3676fa the runtime linker is off there (D10). The builder did not run this test. | how-sas-works is now checked for `SiteNav.skipped === 'data-template'`, no runtime links, and its two restored static links (ch1.p2, ch7.p1 → what-a-drive-is-made-of#ch7) in zh and en. The auto-link, language-switch and skip-rule checks moved to the hand-written why-compute-waits-for-memory, with one paragraph added to both copy tables at run time: a scan of all 18 hand-written essays found no organic auto-link left. The `#self` fixture now uses that page's title. PASS 374. specs/site-navigation.md records it. |
 | D2 | `page.json generators[].run` was not confined. A `run` of `../` × 40 plus an absolute path reached the same file from the page directory and from the scratch copy, and `build-pages --check` executed it. A marker file showed it on the d54606f9 library. The spec says "a generator reads and writes only inside its page directory", but nothing enforced it. | `run` must be a relative `.cjs`/`.js` path with no `..`, and `writes` must be globs under `figures/`. Otherwise the build fails and `--check` runs no generator. Two new failure modes in tests/site-template.cjs; one checks that the outside script did not run. Spec §3a says the rerun is not a sandbox: a generator is page code and writes through `__dirname`. |
 | D3 | `--print-bindings` printed ERROR lines but exited 0. | Exits 1 when the page has build errors (new assertion). Spec §2. |
-| D4 | The two conversion commits lack `Derived-From: index.html -> page.json`. All 19 batch A conversions carry it, written by hand: the converter never printed it. As a result `node scripts/authorship.cjs computing/systems/how-pcie-works/page.json` gives `primary: unattributed`, and how-sas-works/page.json shows `created: script` (its `primary: claude-code` comes only from b5cdc9bd's version bump). page.json carries the bilingual provenance note shown on the page, so this matters a little, not a lot. | convert-essay.cjs now prints the line (new assertion). The two commits cannot be repaired: AUTHORSHIP.md §4 honours Derived-From only in the commit that creates the file, and amend is not allowed. **For Yangyu:** two `authorship/overrides.json` entries (the page.json files at 0c3676fa and 50e7421e, inheriting from index.html) if he wants them; only he may confirm. Recorded in specs/site-template.md §10. |
+| D4 | The two conversion commits lack `Derived-From: index.html -> page.json`. All 19 batch A conversions carry it, written by hand: the converter never printed it. As a result `node scripts/authorship.cjs computing/systems/how-pcie-works/page.json` gives `primary: unattributed`, and how-sas-works/page.json shows `created: script` (its `primary: claude-code` comes only from b5cdc9bd's version bump). page.json carries the bilingual provenance note shown on the page, so this matters a little, not a lot. | convert-essay.cjs now prints the line (new assertion). The two commits cannot be repaired: AUTHORSHIP.md §4 honours Derived-From only in the commit that creates the file, and amend is not allowed. **For the owner:** two `authorship/overrides.json` entries (the page.json files at 0c3676fa and 50e7421e, inheriting from index.html) if he wants them; only he may confirm. Recorded in specs/site-template.md §10. |
 
 ## 2. SAS and PCIe conversions
 
@@ -118,7 +118,7 @@ All on copies of real pages in a `git archive HEAD` mirror.
   - On a converted page, whose app.js does not read `data-lang-en`, readers who choose EN would see Chinese or
     `[EN pending]` text. Only how-a-cpu-does-math's app.js implements the fallback.
   - This is the spec's design. Making a stub on a registered, non-draft page an error is a policy choice for
-    Yangyu.
+    the owner.
 - **Languages check blind spots.** Chinese inside an attribute (`<abbr title="目录">`) of an English string passes,
   because `plainText` strips tags. Lowercase `[en pending]` passes. Literal Chinese in a language-neutral partial
   is not judged (§9a says so).

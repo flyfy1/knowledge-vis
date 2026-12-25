@@ -358,7 +358,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../../algebra/sequences-series/\">数列与求和 · 叠砖与棋盘麦粒</a>：<a href=\"../../algebra/sequences-series/#step5\">该课第 5 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.5": "<a href=\"../real-number-line/\">实数与数轴 · √2 落在哪一点</a>：<a href=\"../real-number-line/#step5\">该课第 5 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.6": "<a href=\"../../calculus/what-is-eulers-number/\">自然常数 e 是怎么来的：从复利到欧拉公式</a>：<a href=\"../../calculus/what-is-eulers-number/#ch10\">该文第 10 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
-  "site.bl.7": "<a href=\"../../geometry/polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../../geometry/polygon-angles/#step5\">该课第 5 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.7": "<a href=\"../../geometry/polygon-angles/\">多边形内角和公式：(n − 2) × 180°，推导、例题与角度表</a>：<a href=\"../../geometry/polygon-angles/#step5\">该课「角度表」</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.8": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch10\">该文第 10 章</a>",
   "site.bl.9": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>：→ <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.10": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>：<a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch1\">该文第 1 章</a> → <a href=\"#ch6\">本页第 6 章</a>",

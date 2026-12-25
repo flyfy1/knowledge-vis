@@ -15,7 +15,7 @@
   {
    "from": "hero.note",
    "to": "statistical-inference",
-   "anchor": "step1"
+   "anchor": "step4"
   },
   {
    "from": "hero.note",
@@ -75,7 +75,7 @@
   {
    "from": "ch2.p5",
    "to": "statistical-inference",
-   "anchor": "step1"
+   "anchor": "step4"
   },
   {
    "from": "ch2.p6",

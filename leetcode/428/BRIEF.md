@@ -16,7 +16,7 @@ interface.
 Read before work: WORKFLOW.md, UI-I18N-SPEC.md,
 specs/leetcode-explainers.md, specs/leetcode-hard-traces.md,
 specs/leetcode-review-gates.md, specs/reviews/leetcode-all-hard-design-review.md,
-and /home/songyy/Documents/agent-skills/website-design/SKILL.md.
+and ~/Documents/agent-skills/website-design/SKILL.md.
 
 ## Source verification and blocker
 
@@ -78,7 +78,7 @@ Required non-mutating preflight, run from repository root:
 
 Exit status: 2. Output:
 
-    Metadata validation failed: [Errno 2] No such file or directory: '/home/songyy/projects/leetcode-hard-campaign-20261018/leetcode/428/lesson-entry.json'
+    Metadata validation failed: [Errno 2] No such file or directory: '~/projects/leetcode-hard-campaign-20261018/leetcode/428/lesson-entry.json'
 
 This failure is expected for the blocked, unimplemented lesson and prevents
 readiness. No registration, shared-file edits, campaign-state changes, commits,

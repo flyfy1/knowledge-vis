@@ -23,7 +23,7 @@ Root authorized the reviewed payload committed in `266e153c`: recovery SHA `1745
 | Successful receipt SHA256 | `15fe60191bada03236ebbaa1fd56705d670447ccdfb21615782ae8551f553949` |
 | Retained STOP SHA256 | `3f6953af77d712e814a5c3f2e49b1b1d478f7fce7f7981eff3bcf84ff6d4983b` |
 
-Remote owner: `818-search-author-startup-recovery-20261026-32c8d741`. Receipt and `-waiting-for-mac-state.json` backup are under `/home/songyy/projects/leetcode-hard-campaign-state-20261018/`. STOP owner is `818-search-author-startup-recovery-20261026-32c8d741-author-to-mac`; its exact bytes are archived in `STOP-frozen.json`.
+Remote owner: `818-search-author-startup-recovery-20261026-32c8d741`. Receipt and `-waiting-for-mac-state.json` backup are under `~/projects/leetcode-hard-campaign-state-20261018/`. STOP owner is `818-search-author-startup-recovery-20261026-32c8d741-author-to-mac`; its exact bytes are archived in `STOP-frozen.json`.
 
 At 19:55:36 UTC, the worktree was clean, local/saved/remote heads matched, both original failed operation PIDs and all three recovery PIDs were absent, no campaign process remained, and runner/release/checkout locks were free. Persisted status is `stopped`; `current` retains the completed fix identity as normal runner history. The #818 entry is `review_pending`, phase `review`, round1. This persisted current field does not indicate a live worker.
 

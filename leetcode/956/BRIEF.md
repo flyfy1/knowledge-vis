@@ -6,7 +6,7 @@ Smallest outcome: derive three choices per rod, compress by absolute difference,
 explain shorter-side dominance and implement the official Python method.
 Design authority: specs/reviews/leetcode-all-hard-design-review.md and dispatcher
 adjudication; no new product or shared framework. Independent lesson review pending.
-Website-design skill read at /home/songyy/Documents/agent-skills/website-design/SKILL.md.
+Website-design skill read at ~/Documents/agent-skills/website-design/SKILL.md.
 
 ## Verified official contract
 2026-10-26, https://leetcode.com/problems/tallest-billboard/ and public

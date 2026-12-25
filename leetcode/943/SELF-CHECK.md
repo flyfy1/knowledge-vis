@@ -8,7 +8,7 @@ Date: 2026-10-26. Author: Codex; exact model identifier unavailable. This is an 
 
 ## Actual commands and results
 
-Run from `/home/songyy/projects/leetcode-hard-campaign-20261018`:
+Run from `~/projects/leetcode-hard-campaign-20261018`:
 
 - `python3 -B leetcode/943/tests/numerical.py` — PASS, 334 canonical Python cases: 75 exhaustive valid small word sets checked by enumerating output strings, 250 seeded cases checked by permutation enumeration, 7 explicit cases including both official examples and the fresh exercise, and 2 maximum n=12 / L=20 cases. Outputs contain every input word, match the independent minimum/expected lengths, and do not mutate input. Exact displayed baseline is also executed and mirror bytes match canonical source, including final newline.
 - `node leetcode/943/tests/core.cjs` — PASS, 61 cases / 807 complete frames. Every settled DP cell is checked against separately merged permutation enumeration, as are current candidates, best values, parent identities, unchanged cells and deep snapshot isolation. Copy dictionaries are checked for duplicate keys before evaluation and valid bilingual pairs afterward.

@@ -12,8 +12,8 @@ After transfer guards, adapter PID2478586 was launched once at15:06:17 UTC. It a
 
 External durable paths:
 
-- `/home/songyy/projects/leetcode-hard-campaign-state-20261018/1092-header-adoption-dispatch-20261026/` — exact inputs, source-transfer and dispatch receipts, fetch/adapter logs.
-- `/home/songyy/projects/leetcode-hard-campaign-state-20261018/1092-header-adoption-20261026/` — before/after progress, unchanged ledger, run backups, exact19-file quarantine/mapping and adoption receipt.
+- `~/projects/leetcode-hard-campaign-state-20261018/1092-header-adoption-dispatch-20261026/` — exact inputs, source-transfer and dispatch receipts, fetch/adapter logs.
+- `~/projects/leetcode-hard-campaign-state-20261018/1092-header-adoption-20261026/` — before/after progress, unchanged ledger, run backups, exact19-file quarantine/mapping and adoption receipt.
 
 ## Independent post-verification
 

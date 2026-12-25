@@ -8,7 +8,7 @@ Scope: isolated tooling worktree only, starting at immutable candidate `b713024f
 2. A saved `new=true, phase=review` entry has the same gap. Early rejection must preserve existing author/review provenance and create no reviewer run record.
 3. A registered historical `new=false` lesson without `lesson-entry.json` must retain review dispatch. A valid new lesson must also dispatch normally.
 
-The regression will exercise the real `process_problem` transition through the public runner, replacing only agent execution with a recorder. Disposable Git fixtures and full non-Git filesystem snapshots will verify rejection does not write registry, concepts, index, lesson sources, metadata, or any other fixture path. Diagnostics belong only under `/home/songyy/projects/leetcode-tooling-metadata-fix-state-115-r1` or disposable temporary fixtures.
+The regression will exercise the real `process_problem` transition through the public runner, replacing only agent execution with a recorder. Disposable Git fixtures and full non-Git filesystem snapshots will verify rejection does not write registry, concepts, index, lesson sources, metadata, or any other fixture path. Diagnostics belong only under `~/projects/leetcode-tooling-metadata-fix-state-115-r1` or disposable temporary fixtures.
 
 ## Confirmed cause and narrow change
 
@@ -20,10 +20,10 @@ Four regressions use `campaign.main` → real `process_problem` in disposable Gi
 
 ## Red and green commands and evidence
 
-Evidence directory **S**: `/home/songyy/projects/leetcode-tooling-metadata-fix-state-115-r1`. Every test command below was run with:
+Evidence directory **S**: `~/projects/leetcode-tooling-metadata-fix-state-115-r1`. Every test command below was run with:
 
 ```sh
-export TMPDIR=/home/songyy/projects/leetcode-tooling-metadata-fix-state-115-r1/test-tmp
+export TMPDIR=~/projects/leetcode-tooling-metadata-fix-state-115-r1/test-tmp
 export PYTHONDONTWRITEBYTECODE=1
 ```
 
@@ -55,7 +55,7 @@ python3 -B -m unittest discover -s scripts -p test_import_leetcode_lane.py -v
 
 The incident metadata suite exercises the frozen incident metadata through registration/readiness and normal positional CLI, including nonmutating plain CLI validation. The registry suite retains metadata/language contract and parity coverage. Campaign, publication and importer suites use disposable local fixtures, fake agents and verification adapters; they do not run a real campaign or deploy anything. Python 3.12.3; Node v20.20.2.
 
-The copied original independent report is byte-for-byte identical (`cmp` exit 0) to the read-only reviewer report. SHA-256 of both copies: `41dc099f2bf7089c63ed5fc9b16c219251ba90211829b3241c6ff66dc5138a60`. Reviewer session: `01a14ece-e73d-7470-b594-a2747a223a02`. Its separate worktree and `/home/songyy/projects/leetcode-metadata-review-state-115-da946ab5` evidence were not edited. Only the four allowed paths change in this fix: campaign script, campaign tests, preserved original report, and this report. No metadata/source/registry/index/concept files in this or any active lesson checkout are edited. The synthetic tests write only disposable fixtures under S. No debugging instrumentation was introduced.
+The copied original independent report is byte-for-byte identical (`cmp` exit 0) to the read-only reviewer report. SHA-256 of both copies: `41dc099f2bf7089c63ed5fc9b16c219251ba90211829b3241c6ff66dc5138a60`. Reviewer session: `01a14ece-e73d-7470-b594-a2747a223a02`. Its separate worktree and `~/projects/leetcode-metadata-review-state-115-da946ab5` evidence were not edited. Only the four allowed paths change in this fix: campaign script, campaign tests, preserved original report, and this report. No metadata/source/registry/index/concept files in this or any active lesson checkout are edited. The synthetic tests write only disposable fixtures under S. No debugging instrumentation was introduced.
 
 All six suites passed, each exit 0. Exact commands, statuses and summaries are captured in `S/suite-results.json`; full logs use `<suite filename>.log` under S.
 
@@ -69,6 +69,6 @@ All six suites passed, each exit 0. Exact commands, statuses and summaries are c
 | Lane importer regression | 24 | 16.772s |
 | Total | 90 | |
 
-Final checks: `git diff --check` passed; `cmp specs/reviews/leetcode-metadata-preflight-review.md /home/songyy/projects/leetcode-tooling-metadata-review-115-da946ab5/specs/reviews/leetcode-metadata-preflight-review.md` passed; `git merge-base --is-ancestor b713024f7081a96e2b400eb569d7fa18f5c5d49a HEAD` passed. `rg -n '\[DEBUG-' scripts/leetcode_campaign.py scripts/test_leetcode_campaign.py` returned 1 (no debug markers). The original commit is retained as the parent of this fix; no history rewrite is performed.
+Final checks: `git diff --check` passed; `cmp specs/reviews/leetcode-metadata-preflight-review.md ~/projects/leetcode-tooling-metadata-review-115-da946ab5/specs/reviews/leetcode-metadata-preflight-review.md` passed; `git merge-base --is-ancestor b713024f7081a96e2b400eb569d7fa18f5c5d49a HEAD` passed. `rg -n '\[DEBUG-' scripts/leetcode_campaign.py scripts/test_leetcode_campaign.py` returned 1 (no debug markers). The original commit is retained as the parent of this fix; no history rewrite is performed.
 
 Limitations: this run is the author's self-check. No independent re-review, real agent/campaign, browser/teaching evaluation, or lesson acceptance occurred. Positive dispatch recorders deliberately interrupt before reviewer work; successful fake-agent integration is covered separately by the existing runner tests. No new claim is made about mathematical complexity semantics. No push, deployment, or edits to central/active lesson/state checkouts occurred. R1 remains open in the preserved independent report; independent re-review of the new commit is pending.

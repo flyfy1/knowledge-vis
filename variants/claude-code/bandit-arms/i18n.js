@@ -13,7 +13,7 @@ const STRINGS = {
 
     s0k: '第 0 步 · 问题本身',
     s0t: '20 次机会，四台看不出差别的机器，你怎么分配？',
-    s0e: '这一步要回答：中奖率看不见时，有限的拉动次数该怎么分？四台机器 A–D 每拉一次，要么中奖（记 1）要么不中（记 0），各自的中奖概率固定不变、彼此独立，这种设定叫<strong>多臂老虎机</strong>（每台机器叫一条「臂」）。你唯一能看到的是每台的<strong>估计中奖率</strong> = 中奖次数 ÷ 拉的次数；拉得越少，这个估计越不可靠（<a class="xlink" href="../statistical-inference/#step1">→ 统计推断（Claude Code 版）第 1 步：样本少时估计晃多大</a>）。用完 20 次后可以揭晓真实中奖率，并算出你的<strong>遗憾</strong>（regret）：每拉一次，记下「最好那台的中奖率 − 你拉的这台的中奖率」，全部加起来。它衡量的是「因为没一直拉最好的，平均少中了几次」，越小越好；只有知道真实中奖率的模拟才算得出来。',
+    s0e: '这一步要回答：中奖率看不见时，有限的拉动次数该怎么分？四台机器 A–D 每拉一次，要么中奖（记 1）要么不中（记 0），各自的中奖概率固定不变、彼此独立，这种设定叫<strong>多臂老虎机</strong>（每台机器叫一条「臂」）。你唯一能看到的是每台的<strong>估计中奖率</strong> = 中奖次数 ÷ 拉的次数；拉得越少，这个估计越不可靠（<a class="xlink" href="../../../probability/inference/statistical-inference/#step1">→ 统计推断第 1 步：样本少时估计晃多大</a>）。用完 20 次后可以揭晓真实中奖率，并算出你的<strong>遗憾</strong>（regret）：每拉一次，记下「最好那台的中奖率 − 你拉的这台的中奖率」，全部加起来。它衡量的是「因为没一直拉最好的，平均少中了几次」，越小越好；只有知道真实中奖率的模拟才算得出来。',
     pull: '拉 {m}', reveal0: '揭晓真实中奖率', newGame0: '换一局（重新洗牌，清空记录）',
     c0: '估计中奖率（柱）与每一次的结果（方块）',
     s0lgEst: '估计中奖率', s0lgWin: '中奖', s0lgLose: '没中', s0lgTrue: '真实中奖率（揭晓后）',
@@ -82,7 +82,7 @@ const STRINGS = {
     lk1: '→ 贝叶斯更新第 4 步：硬币的中奖率怎样用 Beta 曲线更新',
     lk2: '→ 蒙特卡洛第 1 步：频率多起来，就会靠近概率',
     lk3: '→ 期望值第 2 步：多次平均为什么会靠近期望',
-    lk4: '→ 统计推断（Claude Code 版）第 1 步：估计为什么会晃、晃多大',
+    lk4: '→ 统计推断第 1 步：估计为什么会晃、晃多大',
     foot: '本页由 Claude Code（claude-opus-5-5）独立编写，是《多臂老虎机 · 探索还是利用》的平行版本。'
   },
   en: {
@@ -95,7 +95,7 @@ const STRINGS = {
 
     s0k: 'Step 0 · The problem itself',
     s0t: '20 pulls, four machines that look alike: how do you spend them?',
-    s0e: 'This step asks: when the payout rates are hidden, how should a limited number of pulls be split? Each pull of machines A–D either wins (counted as 1) or doesn’t (0); each machine’s win probability is fixed and pulls are independent. This setup is a <strong>multi-armed bandit</strong> (each machine is an “arm”). All you can see is each machine’s <strong>estimated win rate</strong> = wins ÷ pulls; the fewer the pulls, the less reliable it is (<a class="xlink" href="../statistical-inference/#step1">→ Statistical inference (Claude Code edition), step 1: how much a small-sample estimate wobbles</a>). After 20 pulls you can reveal the true rates and compute your <strong>regret</strong>: for every pull, take “best machine’s rate − rate of the machine you pulled”, and add them up. It measures how many wins you gave up on average by not always pulling the best one; smaller is better, and only a simulation that knows the true rates can compute it.',
+    s0e: 'This step asks: when the payout rates are hidden, how should a limited number of pulls be split? Each pull of machines A–D either wins (counted as 1) or doesn’t (0); each machine’s win probability is fixed and pulls are independent. This setup is a <strong>multi-armed bandit</strong> (each machine is an “arm”). All you can see is each machine’s <strong>estimated win rate</strong> = wins ÷ pulls; the fewer the pulls, the less reliable it is (<a class="xlink" href="../../../probability/inference/statistical-inference/#step1">→ Statistical inference, step 1: how much a small-sample estimate wobbles</a>). After 20 pulls you can reveal the true rates and compute your <strong>regret</strong>: for every pull, take “best machine’s rate − rate of the machine you pulled”, and add them up. It measures how many wins you gave up on average by not always pulling the best one; smaller is better, and only a simulation that knows the true rates can compute it.',
     pull: 'Pull {m}', reveal0: 'Reveal true rates', newGame0: 'New round (reshuffle, clear history)',
     c0: 'Estimated win rate (bars) and every result (squares)',
     s0lgEst: 'estimated win rate', s0lgWin: 'win', s0lgLose: 'no win', s0lgTrue: 'true win rate (after reveal)',
@@ -164,7 +164,7 @@ const STRINGS = {
     lk1: '→ Bayesian updating, step 4: updating a coin’s rate with a Beta curve',
     lk2: '→ Monte Carlo, step 1: with more trials, frequencies approach probabilities',
     lk3: '→ Expected value, step 2: why long-run averages approach the expectation',
-    lk4: '→ Statistical inference (Claude Code edition), step 1: why estimates wobble, and by how much',
+    lk4: '→ Statistical inference, step 1: why estimates wobble, and by how much',
     foot: 'Written independently by Claude Code (claude-opus-5-5) as a parallel edition of “Multi-Armed Bandits · Explore or Exploit”.'
   }
 };

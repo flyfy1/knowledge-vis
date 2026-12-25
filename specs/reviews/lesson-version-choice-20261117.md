@@ -2,7 +2,7 @@
 
 - Author: Claude Code (claude-opus-5-5), designated committer of site-template Phase 3 batch C. Self-check; independent
   review pending.
-- Instruction (Yangyu, 2026-11-17): 「请你把他们分别手工处理一下 而且多agent写同一篇的话 默认用更好的那个版本。做完直接部署上线」.
+- Instruction (站长, 2026-11-17): 「请你把他们分别手工处理一下 而且多agent写同一篇的话 默认用更好的那个版本。做完直接部署上线」.
   The five are the lessons Phase 3 batch B skipped; each has a Claude Code parallel edition under
   `variants/claude-code/<slug>/` (written 2026-11-09/10 by Claude Code (claude-opus-5-5), self-checked only, see
   specs/claude-code-editions.md).

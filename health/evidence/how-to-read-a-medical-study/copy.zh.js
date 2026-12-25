@@ -204,7 +204,7 @@ window.ESSAY_COPY.zh = {
   "ch6.title": "一条横线和许多块：置信区间与亚组",
   "toc.ch6": "置信区间与亚组",
   "ch6.law": "一条置信区间比一个 p 值说得多：它同时告诉你效果可能有多大、可能有多小。而把一个试验切成很多块再看，总有一块显得“不一样”，那多半只是运气。",
-  "ch6.p1": "先用三句话回顾。p 值是“如果药毫无作用，碰巧得到这么极端或更极端结果的概率”，不是“药无效的概率”（<a href=\"../../../probability/inference/hypothesis-testing/#step0\">假设检验那一课</a>）。95% 置信区间是按同一方法反复做实验时，有 95% 的机会盖住真实值的范围，它的宽度随人数的平方根缩小（<a href=\"../../../probability/inference/statistical-inference/#step1\">置信区间与标准误</a>，以及<a href=\"../../../probability/statistics/central-limit-theorem/#step2\">中心极限定理</a>）。医学论文里，相对风险的区间如果不包含 1，就对应 p < 0.05。",
+  "ch6.p1": "先用三句话回顾。p 值是“如果药毫无作用，碰巧得到这么极端或更极端结果的概率”，不是“药无效的概率”（<a href=\"../../../probability/inference/hypothesis-testing/#step0\">假设检验那一课</a>）。95% 置信区间是按同一方法反复做实验时，有 95% 的机会盖住真实值的范围，它的宽度随人数的平方根缩小（<a href=\"../../../probability/inference/statistical-inference/#step4\">置信区间与标准误</a>，以及<a href=\"../../../probability/statistics/central-limit-theorem/#step2\">中心极限定理</a>）。医学论文里，相对风险的区间如果不包含 1，就对应 p < 0.05。",
   "dg.ci.cap": "图 5　四种置信区间，四种读法。竖线是“没有差别”（相对风险 1），左边是药更好。A 显著而且重要；B 显著，但好处小到可能不值得；C 不显著，可区间太宽，药可能很好也可能有害，什么都没证明；D 不显著，而且区间窄，可以说药大概没有值得一提的作用。示意。",
   "dg.ci.aria": "示意图：一条竖线表示相对风险等于 1，四条横线 A、B、C、D。A 整体在左边远处；B 很短，紧贴竖线左侧；C 很长，跨过竖线；D 很短，跨过竖线",
   "dg.ci.one": "1：没有差别",

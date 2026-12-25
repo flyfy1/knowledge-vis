@@ -7,7 +7,7 @@ Base: `1d90150cf9c1db194769dff92dc4178ce7779fb0`, verified as the latest commit 
 Isolated branch: `codex/frozen-bubble-learning-20261026`.
 Worktree: `/tmp/knowledge-vis-frozen-learning-20261026`.
 
-Repository-level `AGENTS.md` and `.agents/skills` were absent in the shared checkout and delivery base; applicable `/Users/songyy/AGENTS.md` was read. The app managed-worktree API reported unsupported execution context; an explicitly authorized Git worktree was created successfully instead. Loopback serving and temporary Chrome required successful sandbox escalation. No approval was denied and no uncertain write remains.
+Repository-level `AGENTS.md` and `.agents/skills` were absent in the shared checkout and delivery base; applicable `~/AGENTS.md` was read. The app managed-worktree API reported unsupported execution context; an explicitly authorized Git worktree was created successfully instead. Loopback serving and temporary Chrome required successful sandbox escalation. No approval was denied and no uncertain write remains.
 
 Owned changes: `frozen-bubble/{index.html,i18n.js,app.js,style.css,BRIEF.md,README.md,tests/browser.cjs,tests/teaching.cjs}` and this page-specific review/evidence folder. `model.js`, global registry, shell, shared attribution, and unrelated lessons are untouched. Integration task owns shared attribution/deployment; this task supplies a local commit only.
 

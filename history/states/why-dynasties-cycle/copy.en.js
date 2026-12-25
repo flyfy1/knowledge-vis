@@ -321,7 +321,7 @@ window.ESSAY_COPY.en = {
   "site.crumb.cat": "History",
   "site.crumb.sub": "States and Dynasties",
   "site.bl.title": "Linked from",
-  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step3\">its step 3</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)</a>: <a href=\"../../../biology/ecology/logistic-growth/#step3\">its “Above K”</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.2": "<a href=\"../../../computing/ml/overfitting/\">Overfitting</a>: <a href=\"../../../computing/ml/overfitting/#step3\">its step 3</a> → <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.3": "<a href=\"../../../earth/geo/why-volcanoes-erupt/\">Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes</a>: <a href=\"../../../earth/geo/why-volcanoes-erupt/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.4": "<a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/\">Can a Country Go Bankrupt?</a>: <a href=\"../../../economics/public-finance/can-a-country-go-bankrupt/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",

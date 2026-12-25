@@ -431,7 +431,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../../philosophy/reasoning/how-science-decides/#ch3\">该文第 3 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.8": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch4\">该文第 4 章</a> → <a href=\"#ch6\">本页第 6 章</a>；<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch9\">该文第 9 章</a>",
   "site.bl.9": "<a href=\"../is-time-travel-possible/\">时间旅行可能吗：祖父悖论怎么破解</a>：<a href=\"../is-time-travel-possible/#ch2\">该文第 2 章</a> → <a href=\"#ch3\">本页第 3 章</a>、<a href=\"#ch10\">本页第 10 章</a>；<a href=\"../is-time-travel-possible/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../is-time-travel-possible/#ch11\">该文第 11 章</a> → <a href=\"#ch11\">本页第 11 章</a>",
-  "site.bl.10": "<a href=\"../relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../relativity/#step4\">该课第 4 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.10": "<a href=\"../relativity/\">狭义相对论：时间膨胀、同时性与双生子悖论</a>：<a href=\"../relativity/#step4\">该课「速度相加」</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.11": "<a href=\"../../../tech/networks/how-gps-finds-you/\">北斗和 GPS 的定位原理，为什么在高楼间会漂移</a>：<a href=\"../../../tech/networks/how-gps-finds-you/#ch7\">该文第 7 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/gravity-orbits/\">万有引力与轨道 · 横着扔出去，会落下、绕圈还是飞走</a>",

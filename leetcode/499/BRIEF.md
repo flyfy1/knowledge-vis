@@ -13,7 +13,7 @@ Reuse the lesson pattern approved and adjudicated in
 `specs/reviews/leetcode-all-hard-design-review.md`, with the workflow,
 UI-I18N specification, explainer, trace, review-gate and rendered-state contracts.
 The website-design skill at
-`/home/songyy/Documents/agent-skills/website-design/SKILL.md` was read.
+`~/Documents/agent-skills/website-design/SKILL.md` was read.
 No new design or independent lesson acceptance is asserted.
 
 ## Verification blocker / 核验阻塞

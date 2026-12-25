@@ -407,7 +407,7 @@ say.mid: With {n} people the standard deviation is still around 8, while the sta
 say.big: With {n} people the mean is known to about <em>{se} minutes</em>, yet people still differ by about {s}.
 :::
 
-Ask 100 times as many people and the standard error falls to a tenth, while the standard deviation stays where it was. Chapter 9 says why it is √n; to watch it shrink, see [[central-limit-theorem#step3|the central limit theorem]]; for how a standard error becomes a confidence interval, see [[statistical-inference#step1|the lesson on statistical inference]].
+Ask 100 times as many people and the standard error falls to a tenth, while the standard deviation stays where it was. Chapter 9 says why it is √n; to watch it shrink, see [[central-limit-theorem#step3|the central limit theorem]]; for how a standard error becomes a confidence interval, see [[statistical-inference#step4|the lesson on statistical inference]].
 
 To keep them apart, ask **whether you want to know about the next person or about the average**.
 

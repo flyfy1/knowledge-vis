@@ -257,10 +257,10 @@ const STR = {
     "site.crumb.cat": "化学",
     "site.crumb.sub": "化学反应",
     "site.bl.title": "被这些页面引用",
-    "site.bl.1": "<a href=\"../activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>：<a href=\"../activation-energy/#step8\">该课第 8 步</a>",
-    "site.bl.2": "<a href=\"../equation-balancing/\">化学方程式配平：方法、步骤与例题</a>：<a href=\"../equation-balancing/#step5\">该课第 5 步</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.3": "<a href=\"../mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../mass-conservation/#step5\">该课第 5 步</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.4": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.1": "<a href=\"../activation-energy/\">活化能是什么？定义、能量图与阿伦尼乌斯公式计算</a>：<a href=\"../activation-energy/#step8\">该课「问答」</a>",
+    "site.bl.2": "<a href=\"../equation-balancing/\">化学方程式配平：方法、步骤与例题</a>：<a href=\"../equation-balancing/#step5\">该课「小结」</a> → <a href=\"#step0\">本页「三要素」</a>",
+    "site.bl.3": "<a href=\"../mass-conservation/\">质量守恒定律：内容、原因、计算与敞口实验</a>：<a href=\"../mass-conservation/#step5\">该课「小结」</a> → <a href=\"#step1\">本页「罩住蜡烛」</a>",
+    "site.bl.4": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">火箭原理：在太空怎么加速，为什么要分级</a>：<a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch1\">该文第 1 章</a> → <a href=\"#step3\">本页「灭火」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -518,10 +518,10 @@ const STR = {
     "site.crumb.cat": "Chemistry",
     "site.crumb.sub": "Reactions",
     "site.bl.title": "Linked from",
-    "site.bl.1": "<a href=\"../activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>: <a href=\"../activation-energy/#step8\">its step 8</a>",
-    "site.bl.2": "<a href=\"../equation-balancing/\">How to Balance Chemical Equations: Steps and Examples</a>: <a href=\"../equation-balancing/#step5\">its step 5</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.3": "<a href=\"../mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../mass-conservation/#step5\">its step 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.4": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.1": "<a href=\"../activation-energy/\">Activation Energy: Definition, Diagram and Arrhenius Equation</a>: <a href=\"../activation-energy/#step8\">its “Q&A”</a>",
+    "site.bl.2": "<a href=\"../equation-balancing/\">How to Balance Chemical Equations: Steps and Examples</a>: <a href=\"../equation-balancing/#step5\">its “Summary”</a> → <a href=\"#step0\">this page’s “Three sides”</a>",
+    "site.bl.3": "<a href=\"../mass-conservation/\">Law of Conservation of Mass: Definition, Examples and Math</a>: <a href=\"../mass-conservation/#step5\">its “Summary”</a> → <a href=\"#step1\">this page’s “Candle in a jar”</a>",
+    "site.bl.4": "<a href=\"../../../engineering/flight/how-rockets-reach-orbit/\">How Do Rockets Work in Space? The Rocket Equation, Staging and Orbit</a>: <a href=\"../../../engineering/flight/how-rockets-reach-orbit/#ch1\">its chapter 1</a> → <a href=\"#step3\">this page’s “Putting it out”</a>"
   }
 };
 let currentLang = 'en';

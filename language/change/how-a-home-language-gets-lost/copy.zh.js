@@ -335,12 +335,12 @@ window.ESSAY_COPY.zh = {
   "site.crumb.cat": "语言与语言学",
   "site.crumb.sub": "语言变化",
   "site.bl.title": "被这些页面引用",
-  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step2\">该课第 2 步</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.1": "<a href=\"../../../biology/ecology/logistic-growth/\">种群增长曲线：S 形曲线和 J 形曲线的区别</a>：<a href=\"../../../biology/ecology/logistic-growth/#step2\">该课「容纳量 K」</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.2": "<a href=\"../../../childhood/learning/how-children-learn-to-talk/\">孩子是怎么学会说话的</a>：<a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch6\">该文第 6 章</a> → <a href=\"#ch3\">本页第 3 章</a>；<a href=\"../../../childhood/learning/how-children-learn-to-talk/#ch8\">该文第 8 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.3": "<a href=\"../how-languages-change/\">语言为什么会变</a>：<a href=\"../how-languages-change/#ch8\">该文第 8 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.bl.4": "<a href=\"../how-many-languages-are-there/\">世界上有多少种语言？为什么各家数字不一样</a>：<a href=\"../how-many-languages-are-there/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>、<a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.5": "<a href=\"../../learning/why-learning-a-language-is-hard/\">学会一门外语要多久，成年人为什么学得慢</a>",
   "site.bl.6": "<a href=\"../../phonology/phonemes/\">语音与音位 · 从口腔到对立</a>：<a href=\"../../phonology/phonemes/#step1\">该课第 1 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.bl.7": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>：<a href=\"../../../probability/inference/how-we-know-what-causes-what/#ch2\">该文第 2 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
-  "site.bl.8": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href=\"../../../probability/stochastic/markov-chains/#step2\">该课第 2 步</a> → <a href=\"#ch7\">本页第 7 章</a>"
+  "site.bl.8": "<a href=\"../../../probability/stochastic/markov-chains/\">马尔可夫链：转移矩阵、稳态分布和例子</a>：<a href=\"../../../probability/stochastic/markov-chains/#step2\">该课「一整个车队」</a> → <a href=\"#ch7\">本页第 7 章</a>"
 };

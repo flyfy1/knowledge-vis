@@ -1,19 +1,29 @@
 #!/usr/bin/env node
 'use strict';
-/* Generated link labels name a step number ("该课第 6 步", "this page step 6"). A lesson may print its sections
- * in another order than its anchors run — the pendulum's #step6 is printed as step 7 — and then the label has to
- * follow what the reader sees, not the anchor. page.json declares the mapping ("stepNumbers": {"6": 7, "7": 6});
- * scripts/lib/lesson.cjs and scripts/lib/template.cjs build the labels from it. This test reads the numbers back
- * out of the built pages (their kicker lines), so a wrong or missing declaration is caught, in both languages.
+/* Generated link labels have to name something the reader finds on the page they point into.
  *
  *   node tests/step-labels.cjs
  *
- * Pages that print no step numbers at all are counted and reported, not failed: their generated labels still say
- * "第 N 步" after a rebuild into question headings. That is a separate, older fault, tracked in BRIEF notes.
+ * A lesson section is named one of two ways (scripts/lib/template.cjs, scripts/lib/sections.cjs):
+ *   - the page prints a number beside it ("第 6 步 · 小结", "第 2 / 6 · 电容", "Step 2 · Capacitors"), and the
+ *     label names that number - "该课第 6 步", "its step 6". A lesson may print its sections in another order
+ *     than its anchors run (the pendulum's #step6 is printed as step 7) and then declares the printed numbers
+ *     in page.json ("stepNumbers": {"6": 7, "7": 6}).
+ *   - the page prints no number there, only a heading and a menu entry, and the label quotes that entry:
+ *     "该课「两波相加」", "its “Adding two waves”". A number would name something that is not on the page.
+ *
+ * This test reads the labels and their targets out of the built pages and fails on a label that names a number
+ * its target does not print, in either language. Run it after a rebuild.
  */
 const assert = require('node:assert/strict');
 const fs = require('fs'), path = require('path'), vm = require('vm');
 const root = path.join(__dirname, '..');
+// Not scripts/lib/sections.cjs, which the generator reads: this test has to see what a reader sees. When both
+// sides shared that module, two defects in it went unnoticed because the test agreed with the generator
+// (2026-12-24). scripts/lib/built-sections.cjs opens the built page instead, so run this after a rebuild.
+const { builtSectionsOf } = require('../scripts/lib/built-sections.cjs');
+const T_TEXT = require('../scripts/lib/template.cjs').CHROME_TEXT;
+const shortName = require('../scripts/lib/template.cjs').shortName;
 const noop = () => {};
 
 // i18n.js comes either as a CommonJS table or as a browser shell that touches document on load: run it in a sandbox.
@@ -39,38 +49,11 @@ function strings(dir) {
   return out;
 }
 
-const NUM = { zh: /第\s*(\d+)\s*步/, en: /\bstep\s*(\d+)\b/i };
-const numberIn = (text, lang) => { const m = String(text).match(NUM[lang]); return m ? Number(m[1]) : null; };
-
-// anchor -> the number the built page prints beside that section (null: it prints none)
-const navCache = new Map();
-function shownNumbers(dir, lang) {
-  const key = dir + lang;
-  if (navCache.has(key)) return navCache.get(key);
-  const out = new Map();
-  let html = '';
-  try { html = fs.readFileSync(path.join(dir, 'index.html'), 'utf8'); } catch (e) { /* no built page */ }
-  const S = strings(dir), T = S ? S[lang] || {} : {};
-  for (const part of html.split(/<section\b/).slice(1)) {
-    const id = (part.match(/^[^>]*id="(step\d+)"/) || [])[1];
-    if (!id) continue;
-    const k = part.match(/class="step-kicker"([^>]*)>([^<]*)/);
-    if (!k) { out.set(id, null); continue; }
-    const dp = k[1].match(/data-p='([^']*)'/), tkey = (k[1].match(/data-i18n="([^"]+)"/) || [])[1];
-    let n = null;
-    if (dp && tkey && /\{\s*n\s*\}/.test(String(T[tkey] || ''))) { try { n = Number(JSON.parse(dp[1]).n); } catch (e) { n = null; } }
-    if (n === null && tkey) n = numberIn(T[tkey] || '', lang);
-    if (n === null) n = numberIn(k[2], lang);
-    out.set(id, Number.isFinite(n) ? n : null);
-  }
-  navCache.set(key, out);
-  return out;
-}
-
 const pages = JSON.parse(fs.readFileSync(path.join(root, 'site-registry.json'), 'utf8')).pages;
 const LABEL = { zh: /第 (\d+) 步/, en: /\bstep (\d+)\b/i };
-let checked = 0, unnumbered = 0, declared = 0;
-const bad = [], wrongDecl = [];
+const NAMED = { zh: /「([^」]+)」/, en: /[“"]([^”"]+)[”"]/ };
+let checked = 0, named = 0, declared = 0;
+const bad = [], wrongDecl = [], wrongName = [];
 
 for (const [slug, p] of Object.entries(pages)) {
   const dir = path.join(root, p.path);
@@ -78,10 +61,11 @@ for (const [slug, p] of Object.entries(pages)) {
   if (p.stepNumbers) {
     declared++;
     for (const lang of ['zh', 'en']) {
-      const shown = shownNumbers(dir, lang);
+      const shown = builtSectionsOf(dir, lang);
       for (const [anchor, want] of Object.entries(p.stepNumbers)) {
         const got = shown.get('step' + anchor);
-        if (got !== want) wrongDecl.push(`${slug} ${lang}: page.json says #step${anchor} is shown as ${want}, the page prints ${got === null ? 'no number' : got}`);
+        const num = got ? got.num : undefined;
+        if (num !== want) wrongDecl.push(`${slug} ${lang}: page.json says #step${anchor} is shown as ${want}, the page prints ${num == null ? 'no number' : num}`);
       }
     }
   }
@@ -91,20 +75,30 @@ for (const [slug, p] of Object.entries(pages)) {
     for (const [k, v] of Object.entries(S[lang] || {})) {
       if (!/^site\.(bl|rel)\./.test(k) || typeof v !== 'string') continue;
       for (const m of v.matchAll(/<a href="([^"]*)#(step\d+)">([^<]*)<\/a>/g)) {
-        const num = (m[3].match(LABEL[lang]) || [])[1];
-        if (num === undefined) continue;
-        checked++;
         const tgt = m[1] ? path.resolve(dir, m[1]) : dir;
-        const want = shownNumbers(tgt, lang).get(m[2]);
-        if (want === undefined) continue;          // the target has no such section built
-        if (want === null) { unnumbered++; continue; }
-        if (want !== Number(num)) bad.push(`${slug} ${lang} ${k}: "${m[3]}" → ${path.relative(root, tgt)}#${m[2]}, which the page prints as step ${want}`);
+        const info = builtSectionsOf(tgt, lang).get(m[2]);
+        if (!info) continue;                               // the target has no such section on its built page
+        const num = (m[3].match(LABEL[lang]) || [])[1];
+        if (num !== undefined) {
+          checked++;
+          if (info.num === null) bad.push(`${slug} ${lang} ${k}: "${m[3]}" → ${path.relative(root, tgt)}#${m[2]}, where the page prints no step number`);
+          else if (info.num !== Number(num)) bad.push(`${slug} ${lang} ${k}: "${m[3]}" → ${path.relative(root, tgt)}#${m[2]}, which the page prints as step ${info.num}`);
+          continue;
+        }
+        // the other form: the label quotes the section's own menu entry
+        const q = (m[3].match(NAMED[lang]) || [])[1];
+        if (q === undefined) continue;
+        named++;
+        const want = shortName(info.nav, T_TEXT[lang]);
+        const heading = String(info.h2 || '').replace(/\s+/g, ' ').trim();
+        if (q !== want && !heading.includes(q)) wrongName.push(`${slug} ${lang} ${k}: "${m[3]}" → ${path.relative(root, tgt)}#${m[2]}, whose menu says "${want}"`);
       }
     }
   }
 }
 
 assert.deepEqual(wrongDecl, [], 'page.json stepNumbers that the built page does not print');
-assert.deepEqual(bad, [], 'generated labels that name a step number the target page prints differently');
-assert.ok(checked > 100, 'the scan found generated step labels to check');
-console.log(`PASS step labels: ${checked} generated labels name the number their target prints (${declared} page(s) declare stepNumbers; ${unnumbered} labels point at sections that print no number)`);
+assert.deepEqual(bad.slice(0, 20), [], `generated labels that name a step number their target does not print (${bad.length} in all)`);
+assert.deepEqual(wrongName.slice(0, 20), [], `generated labels that quote a section name the target does not use (${wrongName.length} in all)`);
+assert.ok(checked + named > 100, 'the scan found generated step labels to check');
+console.log(`PASS step labels: ${checked} name the number their target prints, ${named} quote the target section's own menu entry (${declared} page(s) declare stepNumbers)`);

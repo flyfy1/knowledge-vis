@@ -306,11 +306,6 @@ window.CLAUDE_EDITIONS = [
   "model": "claude-opus-5-5"
  },
  {
-  "slug": "statistical-inference",
-  "original": "statistical-inference",
-  "model": "claude-opus-5-5"
- },
- {
   "slug": "robot-kinematics",
   "original": "robot-kinematics",
   "model": "claude-opus-5-5"

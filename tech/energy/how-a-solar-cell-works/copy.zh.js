@@ -304,7 +304,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.1": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>：<a href=\"../../../chemistry/matter/why-atoms-stick-together/#ch5\">该文第 5 章</a>",
   "site.bl.2": "<a href=\"../../../earth/climate/how-lightning-forms/\">闪电是怎么形成的？雷声又是怎么来的</a>：<a href=\"../../../earth/climate/how-lightning-forms/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.3": "<a href=\"../../../economics/public-finance/what-carbon-should-cost/\">排一吨碳该付多少钱</a>：<a href=\"../../../economics/public-finance/what-carbon-should-cost/#ch3\">该文第 3 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.4": "<a href=\"../../../physics/modern/photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../../../physics/modern/photoelectric-effect/#step7\">该课第 7 步</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.4": "<a href=\"../../../physics/modern/photoelectric-effect/\">光电效应 · 光是一份一份的</a>：<a href=\"../../../physics/modern/photoelectric-effect/#step7\">该课「7 问答」</a> → <a href=\"#ch1\">本页第 1 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../physics/modern/blackbody-radiation/\">黑体辐射：普朗克定律、维恩位移定律与辐射曲线</a>",
   "site.rel.2": "<a href=\"../../../physics/optics/why-the-sky-is-blue/\">天为什么是蓝的</a>",
