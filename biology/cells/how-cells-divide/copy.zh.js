@@ -362,7 +362,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>",
   "site.rel.2": "<a href=\"../../../probability/stochastic/poisson-process/\">泊松过程：定义、公式和算例</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
+  "site.rel.3": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
   "site.rel.4": "<a href=\"../enzymes/\">酶：怎样起作用，受什么影响，酶活力单位怎么算</a>",
   "site.rel.5": "<a href=\"../../body/body-in-balance/\">身体是怎么稳住的</a>",
   "site.rel.6": "<a href=\"../../ecology/how-evolution-works/\">进化是怎么发生的</a>"

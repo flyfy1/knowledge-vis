@@ -43,6 +43,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch6.limit",
+   "to": "are-some-infinities-bigger",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch7.p2",
    "to": "how-a-cpu-does-math",
    "anchor": "ch4"
@@ -124,6 +129,19 @@
    "links": [
     {
      "from": "step4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "are-some-infinities-bigger",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    },
+    {
+     "from": "ch7",
      "to": "ch6"
     }
    ]

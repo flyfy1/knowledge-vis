@@ -280,7 +280,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.14": "<a href=\"../../../society/cities/why-cities-grow/\">城市为什么越来越大，为什么会莫名堵车</a>：<a href=\"../../../society/cities/why-cities-grow/#ch5\">该文第 5 章</a> → <a href=\"#ch1\">本页第 1 章</a>、<a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.15": "<a href=\"../../../society/population/why-so-many-people-share-a-surname/\">为什么姓王的人那么多？姓氏会消失吗</a>：<a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch1\">该文第 1 章</a> → <a href=\"#ch1\">本页第 1 章</a>；<a href=\"../../../society/population/why-so-many-people-share-a-surname/#ch11\">该文第 11 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
+  "site.rel.1": "<a href=\"../../../math/algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/regression-correlation/\">回归与相关 · 散点云里拉一条最贴的线</a>",
   "site.rel.3": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
   "site.rel.4": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>",

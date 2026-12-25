@@ -68,6 +68,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch7.limit",
+   "to": "what-is-newcombs-paradox",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch8.w3",
    "to": "what-entanglement-is",
    "anchor": "ch9"
@@ -114,6 +119,15 @@
     {
      "from": "ch1",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-is-newcombs-paradox",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
     }
    ]
   },

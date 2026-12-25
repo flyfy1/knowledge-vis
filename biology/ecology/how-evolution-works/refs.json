@@ -149,15 +149,6 @@
    ]
   },
   {
-   "from": "natural-selection",
-   "links": [
-    {
-     "from": "step4",
-     "to": "ch4"
-    }
-   ]
-  },
-  {
    "from": "what-killed-the-dinosaurs",
    "links": [
     {
@@ -185,6 +176,15 @@
     {
      "from": "ch9",
      "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-digestion-works",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
     }
    ]
   },
@@ -261,6 +261,7 @@
   }
  ],
  "related": [
+  "natural-selection",
   "logistic-growth",
   "binomial-normal",
   "eye-vision"

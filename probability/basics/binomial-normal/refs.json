@@ -172,6 +172,15 @@
    ]
   },
   {
+   "from": "central-limit-theorem",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "what-standard-deviation-means",
    "links": [
     {

@@ -2371,7 +2371,6 @@ const MATHREAL = 'philosophy/reasoning/is-math-invented-or-discovered/';
 chapters.push(
   ['公理和定理的区别', 'what is an axiom', MATHREAL + '#ch3'],
   ['球面三角形内角和', 'triangle with angles more than 180 degrees', MATHREAL + '#ch4'],
-  ['连续统假设', 'continuum hypothesis', MATHREAL + '#ch5'],
   ['数存在吗', 'do numbers exist', MATHREAL + '#ch7'],
   ['不可或缺论证', 'Benacerraf problem', MATHREAL + '#ch8'],
   ['数学为什么有用', 'why does math work', MATHREAL + '#ch9'],
@@ -2478,6 +2477,113 @@ chapters.push(
   ['氟磷灰石', 'fluorapatite', TEETHDECAY + '#ch5'],
   ['牙酸蚀', 'dental erosion', TEETHDECAY + '#ch8'],
   ['牙釉质再生', 'enamel regeneration', TEETHDECAY + '#ch10'],
+);
+// why-we-change-the-clocks (2026-12-24, society/cooperation).
+const DST = 'society/cooperation/why-we-change-the-clocks/';
+chapters.push(
+  ['夏令时是什么意思', 'spring forward fall back', DST + '#ch1'],
+  ['夏令时是谁发明的', 'who invented daylight saving time', DST + '#ch2'],
+  ['夏令时省电吗', 'does daylight saving time save energy', DST + '#ch4'],
+  ['夏令时 心脏病', 'daylight saving time heart attacks', DST + '#ch6'],
+  ['中国为什么取消夏令时', 'why doesn’t China use daylight saving time', DST + '#ch7'],
+  ['哪些国家实行夏令时', 'which countries use daylight saving time', DST + '#ch10'],
+);
+// how-sailors-found-longitude (2026-12-24, history/technology).
+const SAILORS = 'history/technology/how-sailors-found-longitude/';
+chapters.push(
+  ['经度为什么难测', 'why was longitude hard to find', SAILORS + '#ch2'],
+  ['牵星术', 'Polynesian wayfinding', SAILORS + '#ch4'],
+  ['经度法案', 'longitude prize', SAILORS + '#ch5'],
+  ['航海钟', 'Harrison H4', SAILORS + '#ch7'],
+  ['月亮测距法', 'lunar distances', SAILORS + '#ch8'],
+  ['天文导航', 'celestial navigation today', SAILORS + '#ch10'],
+);
+// how-to-split-things-fairly (2026-12-24, philosophy/ethics).
+const SPLITTING = 'philosophy/ethics/how-to-split-things-fairly/';
+chapters.push(
+  ['一人切一人选', 'I cut you choose', SPLITTING + '#ch1'],
+  ['三个人分蛋糕', 'how to divide a cake among three people', SPLITTING + '#ch2'],
+  ['无嫉妒分配', 'envy-free division', SPLITTING + '#ch3'],
+  ['合租怎么分房租', 'how to split rent', SPLITTING + '#ch5'],
+  ['夏普利值', 'Shapley value', SPLITTING + '#ch7'],
+  ['塔木德破产问题', 'contested garment', SPLITTING + '#ch8'],
+  ['EFX 分配', 'EFX allocation', SPLITTING + '#ch10'],
+);
+// what-is-newcombs-paradox (2026-12-24, philosophy/reasoning).
+const NEWCOMB = 'philosophy/reasoning/what-is-newcombs-paradox/';
+chapters.push(
+  ['纽康姆难题', 'one-boxing', NEWCOMB + '#ch1'],
+  ['占优推理', 'dominance principle', NEWCOMB + '#ch3'],
+  ['因果决策理论', 'evidential decision theory', NEWCOMB + '#ch5'],
+  ['痒感辩护', 'smoking lesion problem', NEWCOMB + '#ch6'],
+  ['死神在大马士革', 'death in damascus', NEWCOMB + '#ch9'],
+  ['纽科姆悖论 答案', 'newcomb\'s paradox correct answer', NEWCOMB + '#ch10'],
+);
+// why-jam-sets (2026-12-24, food/cooking).
+const JAMSETS = 'food/cooking/why-jam-sets/';
+chapters.push(
+  ['凝胶是什么', 'what is a gel', JAMSETS + '#ch1'],
+  ['哪些水果果胶多', 'fruits high in pectin', JAMSETS + '#ch2'],
+  ['果胶是怎么起作用的', 'how does pectin work', JAMSETS + '#ch2'],
+  ['果酱为什么要放很多糖', 'why does jam need sugar', JAMSETS + '#ch3'],
+  ['果冻为什么会凝固', 'why does jello set', JAMSETS + '#ch7'],
+  ['明胶和琼脂的区别', 'agar vs gelatin', JAMSETS + '#ch7'],
+  ['菠萝蛋白酶', 'why can\'t you put pineapple in jello', JAMSETS + '#ch8'],
+  ['果胶研究前沿', 'pectin gelation research', JAMSETS + '#ch10'],
+);
+// when-crowds-are-wise (2026-12-24, society/cooperation).
+const CROWDS = 'society/cooperation/when-crowds-are-wise/';
+chapters.push(
+  ['群体智慧', 'wisdom of crowds', CROWDS + '#ch2'],
+  ['高尔顿猜牛', 'Galton\'s ox', CROWDS + '#ch2'],
+  ['人越多越准吗', 'is a bigger crowd more accurate', CROWDS + '#ch4'],
+  ['讨论会让估计更准吗', 'does discussion improve accuracy', CROWDS + '#ch5'],
+  ['多数人都错了怎么办', 'surprisingly popular', CROWDS + '#ch7'],
+  ['什么是预测市场', 'how do prediction markets work', CROWDS + '#ch8'],
+  ['AI 的群体智慧', 'wisdom of the silicon crowd', CROWDS + '#ch10'],
+);
+// are-some-infinities-bigger (2026-12-24, philosophy/reasoning).
+const INFINITIES = 'philosophy/reasoning/are-some-infinities-bigger/';
+chapters.push(
+  ['希尔伯特旅馆', 'Hilbert\'s hotel', INFINITIES + '#ch2'],
+  ['偶数和自然数一样多吗', 'Galileo\'s paradox', INFINITIES + '#ch3'],
+  ['分数比整数多吗', 'countably infinite', INFINITIES + '#ch4'],
+  ['实数不可数', 'uncountably infinite', INFINITIES + '#ch5'],
+  ['最大的无穷', 'is there a biggest infinity', INFINITIES + '#ch7'],
+  ['连续统假设', 'continuum hypothesis', INFINITIES + '#ch9'],
+  ['真实世界有没有无穷', 'does infinity exist in the real world', INFINITIES + '#ch10'],
+);
+// what-is-common-knowledge (2026-12-24, philosophy/reasoning).
+const COMMONKNOW = 'philosophy/reasoning/what-is-common-knowledge/';
+chapters.push(
+  ['蓝眼睛谜题', 'blue eyes puzzle', COMMONKNOW + '#ch2'],
+  ['长老说了什么新信息', 'what did the guru tell them', COMMONKNOW + '#ch3'],
+  ['公共知识和共有知识的区别', 'common knowledge vs mutual knowledge', COMMONKNOW + '#ch4'],
+  ['奥曼一致定理', 'agree to disagree theorem', COMMONKNOW + '#ch7'],
+  ['脏脸博弈', 'dirty faces game', COMMONKNOW + '#ch8'],
+  ['公共知识能否达到', 'is common knowledge possible', COMMONKNOW + '#ch10'],
+);
+// how-kidneys-clean-blood (2026-12-24, health/body).
+const KIDNEYS = 'health/body/how-kidneys-clean-blood/';
+chapters.push(
+  ['肾小球', 'glomerulus', KIDNEYS + '#ch2'],
+  ['肾小管重吸收', 'how is urine formed', KIDNEYS + '#ch3'],
+  ['逆流倍增机制', 'countercurrent multiplication', KIDNEYS + '#ch5'],
+  ['抗利尿激素', 'antidiuretic hormone', KIDNEYS + '#ch6'],
+  ['肾脏代偿', 'hyperfiltration', KIDNEYS + '#ch9'],
+  ['透析的原理', 'how does dialysis work', KIDNEYS + '#ch10'],
+  ['猪肾移植', 'pig kidney transplant', KIDNEYS + '#ch10'],
+);
+// how-digestion-works (2026-12-24, health/body).
+const DIGESTION = 'health/body/how-digestion-works/';
+chapters.push(
+  ['消化道', 'stages of digestion', DIGESTION + '#ch1'],
+  ['胃酸的作用', 'what does stomach acid do', DIGESTION + '#ch3'],
+  ['胃排空时间', 'gastric emptying time', DIGESTION + '#ch5'],
+  ['小肠绒毛', 'intestinal villi', DIGESTION + '#ch8'],
+  ['口服补液的历史', 'history of oral rehydration therapy', DIGESTION + '#ch9'],
+  ['大肠的作用', 'what does the large intestine do', DIGESTION + '#ch10'],
+  ['肠脑轴', 'gut-brain axis', DIGESTION + '#ch10'],
 );
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
@@ -3025,6 +3131,56 @@ for (const q of ['高压和低压是什么意思', 'what do blood pressure numbe
 for (const q of ['蛀牙是怎么形成的', 'what causes cavities']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === TEETHDECAY, `"${q}" opens the page ${TEETHDECAY} itself (got ${hit && hit.href})`);
+}
+// why-we-change-the-clocks: the question of the whole page opens the page itself.
+for (const q of ['为什么要调夏令时', 'why do we change the clocks', 'daylight saving time', '为什么要实行夏令时', 'why do we have daylight saving time', '永久夏令时', 'permanent daylight saving time']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === DST, `"${q}" opens the page ${DST} itself (got ${hit && hit.href})`);
+}
+// how-sailors-found-longitude: the question of the whole page opens the page itself.
+for (const q of ['经度是怎么测出来的', 'how did sailors find longitude', '古代航海怎么确定经度', 'how was longitude discovered', '古代航海如何确定自己位置', 'how did sailors navigate before GPS']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SAILORS, `"${q}" opens the page ${SAILORS} itself (got ${hit && hit.href})`);
+}
+// how-to-split-things-fairly: the question of the whole page opens the page itself.
+for (const q of ['怎样分才公平', 'how to split things fairly', '怎么分蛋糕最公平', 'how to divide a cake fairly', '车费分摊', 'how to split a taxi fare']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SPLITTING, `"${q}" opens the page ${SPLITTING} itself (got ${hit && hit.href})`);
+}
+// what-is-newcombs-paradox: the question of the whole page opens the page itself.
+for (const q of ['纽康悖论是什么', 'what is Newcomb\'s paradox', '纽科姆悖论', 'Newcomb\'s problem explained', '一盒还是两盒', 'one box or two boxes']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === NEWCOMB, `"${q}" opens the page ${NEWCOMB} itself (got ${hit && hit.href})`);
+}
+// why-jam-sets: the question of the whole page opens the page itself.
+for (const q of ['果酱为什么会凝固', 'why does jam set', '果冻和果酱为什么会凝固']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === JAMSETS, `"${q}" opens the page ${JAMSETS} itself (got ${hit && hit.href})`);
+}
+// when-crowds-are-wise: the question of the whole page opens the page itself.
+for (const q of ['群体智慧是什么', 'what is the wisdom of crowds', '为什么很多人一起猜会更准', 'when are crowds wise']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === CROWDS, `"${q}" opens the page ${CROWDS} itself (got ${hit && hit.href})`);
+}
+// are-some-infinities-bigger: the question of the whole page opens the page itself.
+for (const q of ['无穷也有大小吗', 'are some infinities bigger than others', '无穷大可以比较大小吗', '无穷大有大小吗']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === INFINITIES, `"${q}" opens the page ${INFINITIES} itself (got ${hit && hit.href})`);
+}
+// what-is-common-knowledge: the question of the whole page opens the page itself.
+for (const q of ['公共知识是什么', 'what is common knowledge in game theory', '共同知识是什么', 'what is common knowledge', '公共知识和共同知识']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === COMMONKNOW, `"${q}" opens the page ${COMMONKNOW} itself (got ${hit && hit.href})`);
+}
+// how-kidneys-clean-blood: the question of the whole page opens the page itself.
+for (const q of ['肾脏是怎么工作的', 'how do kidneys work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === KIDNEYS, `"${q}" opens the page ${KIDNEYS} itself (got ${hit && hit.href})`);
+}
+// how-digestion-works: the question of the whole page opens the page itself.
+for (const q of ['食物是怎么消化的', 'how does digestion work']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === DIGESTION, `"${q}" opens the page ${DIGESTION} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

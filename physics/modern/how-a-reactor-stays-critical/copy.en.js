@@ -354,7 +354,7 @@ window.ESSAY_COPY.en = {
   "site.bl.13": "<a href=\"../../../society/networks/why-some-things-go-viral/\">Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts</a>: <a href=\"../../../society/networks/why-some-things-go-viral/#ch2\">its chapter 2</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.14": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>: <a href=\"../../../tech/medical/how-we-see-inside-the-body/#ch8\">its chapter 8</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
+  "site.rel.1": "<a href=\"../../../math/algebra/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/quantum-tunneling/\">Quantum Tunnelling · What Passes Through the Wall Is a Probability</a>",
   "site.rel.3": "<a href=\"../../../biology/body/body-in-balance/\">How the Body Keeps Things Steady</a>",
   "site.rel.4": "<a href=\"../../../probability/stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>",

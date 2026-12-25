@@ -33,6 +33,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch5.limit",
+   "to": "what-is-newcombs-paradox",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch6.p4",
    "to": "how-small-choices-become-big-patterns",
    "anchor": "ch2"
@@ -141,6 +146,15 @@
     {
      "from": "ch7",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-is-newcombs-paradox",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
     }
    ]
   },

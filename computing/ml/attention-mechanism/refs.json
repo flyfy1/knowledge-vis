@@ -3,8 +3,58 @@
  "page": "attention-mechanism",
  "refs": [
   {
-   "from": "s1e",
+   "from": "s0d",
+   "to": "embeddings",
+   "anchor": "step0"
+  },
+  {
+   "from": "s0l",
+   "to": "embeddings",
+   "anchor": "step1"
+  },
+  {
+   "from": "s1b",
+   "to": "attention-mechanism",
+   "anchor": "step4"
+  },
+  {
+   "from": "s1g",
    "to": "what-a-neural-network-is",
+   "anchor": "ch5"
+  },
+  {
+   "from": "s1i",
+   "to": "gradient-descent",
+   "anchor": "step0"
+  },
+  {
+   "from": "s1l",
+   "to": "llm-sampling",
+   "anchor": "step1"
+  },
+  {
+   "from": "s2f",
+   "to": "linear-transform",
+   "anchor": "step0"
+  },
+  {
+   "from": "s3f",
+   "to": "how-machine-translation-works",
+   "anchor": "ch5"
+  },
+  {
+   "from": "s3g",
+   "to": "how-hybrid-attention-remembers",
+   "anchor": null
+  },
+  {
+   "from": "s4h",
+   "to": "backpropagation",
+   "anchor": "step4"
+  },
+  {
+   "from": "s6d",
+   "to": "how-a-chatbot-writes",
    "anchor": "ch5"
   }
  ],
@@ -53,7 +103,7 @@
     },
     {
      "from": null,
-     "to": "step1"
+     "to": "step0"
     }
    ]
   },

@@ -253,7 +253,8 @@ function label(c, s, x, y, color, placed, f, align) {
     draw() {
       const { c, w, h } = fit(cv); if (!run) return;
       const total = run.tries.length + run.quit, cols = Math.max(20, Math.floor((w - 20) / 14));
-      const cell = Math.min(14, (w - 20) / cols), rowsN = Math.ceil(total / cols), top = 30;
+      const cell = Math.min(14, (w - 20) / cols), rowsN = Math.ceil(total / cols);
+      c.font = FONT; const two = c.measureText(t('ch4.cv.a')).width + c.measureText(t('ch4.cv.b')).width + 32 > w, top = two ? 47 : 30; // two headings on one line only if both fit
       const s = Math.max(4, cell - 3);
       for (let i = 0; i < Math.min(total, Math.floor(shown)); i++) {
         const x = 10 + (i % cols) * cell, y = top + Math.floor(i / cols) * (cell + 4);
@@ -261,7 +262,7 @@ function label(c, s, x, y, color, placed, f, align) {
         else { c.strokeStyle = C.cyan; c.lineWidth = 1; c.strokeRect(x + 0.5, y + 0.5, s - 1, s - 1); }
       }
       c.font = FONT; c.textAlign = 'left'; c.fillStyle = C.gold; c.fillText(t('ch4.cv.a'), 10, 14);
-      c.fillStyle = C.cyan; const tx = t('ch4.cv.b'); c.textAlign = 'right'; c.fillText(tx, w - 10, 14);
+      c.fillStyle = C.cyan; const tx = t('ch4.cv.b'); c.textAlign = 'right'; c.fillText(tx, w - 10, two ? 31 : 14);
       if (shown >= total) { c.fillStyle = C.ink; c.textAlign = 'left'; c.fillText(t('ch4.cv.quit', { v: String(run.quit) }), 10, Math.min(h - 10, top + rowsN * (cell + 4) + 12)); }
     },
   });

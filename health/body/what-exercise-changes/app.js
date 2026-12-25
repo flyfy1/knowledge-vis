@@ -81,6 +81,12 @@ function axes(c, f, xLab, yLab) {
   if (yLab) { c.textAlign = 'left'; c.fillText(yLab, f.L + 6, f.T - 10); }
   if (xLab) { c.textAlign = 'right'; c.fillText(xLab, f.R, f.B + 28); }
 }
+// break a label at spaces (or before a full-width bracket) so that every line is at most maxW wide
+function wrap(c, s, maxW) {
+  const lines = []; let cur = '';
+  for (const part of s.split(/(?<=\s)|(?=（)/)) { if (cur && c.measureText((cur + part).trimEnd()).width > maxW) { lines.push(cur.trimEnd()); cur = part; } else cur += part; }
+  return lines.concat(cur);
+}
 function xTicks(c, f, items) {
   c.fillStyle = C.mute; c.font = FONT; c.textAlign = 'center'; let lastR = -Infinity;
   for (const [x, s] of items) { const px = f.X(x), w = c.measureText(s).width, cx = Math.min(Math.max(px, f.L + w / 2), f.R - w / 2); if (cx - w / 2 < lastR + 8) continue; c.fillText(s, cx, f.B + 12); lastR = cx + w / 2; c.strokeStyle = C.line; c.beginPath(); c.moveTo(px, f.B); c.lineTo(px, f.B + 4); c.stroke(); }
@@ -168,9 +174,11 @@ const niceMax = v => { if (v <= 0) return 1; const p = Math.pow(10, Math.floor(M
         const y0 = f.Y(row + 0.85), y1 = f.Y(row + 0.25);
         c.fillStyle = col; c.globalAlpha = lim ? 0.95 : 0.45; c.fillRect(f.X(0), y0, f.X(v) - f.X(0), y1 - y0); c.globalAlpha = 1;
         c.fillStyle = C.ink; c.textAlign = 'left'; c.font = FONT;
-        const s = lab + ' · ' + fmt(v, 1);
-        const tw = c.measureText(s).width, inside = f.X(v) - f.X(0) > tw + 12;
-        c.fillStyle = inside ? '#0f1219' : C.ink; c.fillText(s, inside ? f.X(0) + 6 : f.X(v) + 6, (y0 + y1) / 2);
+        // one line inside the bar or after it; when neither has room, break the label in the wider of the two places
+        const s = lab + ' · ' + fmt(v, 1), tw = c.measureText(s).width, rIn = f.X(v) - f.X(0) - 12, rOut = w - 4 - (f.X(v) + 6);
+        const inside = rIn > tw || (rOut < tw && rIn > rOut), lines = wrap(c, s, Math.max(rIn, rOut)).map(q => q.replace(/^· | ·$/g, ''));
+        c.fillStyle = inside ? '#0f1219' : C.ink;
+        lines.forEach((q, i) => c.fillText(q, inside ? f.X(0) + 6 : f.X(v) + 6, (y0 + y1) / 2 + (i - (lines.length - 1) / 2) * 15));
         if (lim) { c.fillStyle = C.green; c.textAlign = 'right'; c.fillText(t('ch2.cv.lim'), f.R, y0 - 8); }
       };
       bar(1, R.supply, C.red, t('ch2.cv.supply'), R.limit === 'heart');

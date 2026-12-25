@@ -1,0 +1,27 @@
+<figure class="lab" id="lab10">
+  <h3 data-i18n="ch10.model.title"></h3>
+  <p class="how" data-i18n="ch10.model.how"></p>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch10.ctl.w">
+      <span class="lbl" data-i18n="ch10.ctl.w"></span>
+      <label><input type="radio" name="c10w" value="small" checked><span data-i18n="ch10.opt.small"></span></label>
+      <label><input type="radio" name="c10w" value="slow"><span data-i18n="ch10.opt.slow"></span></label>
+    </div>
+  </div>
+  <div class="ctl">
+    <div class="seg" role="radiogroup" data-i18n-aria="ch10.ctl.v">
+      <span class="lbl" data-i18n="ch10.ctl.v"></span>
+      <label><input type="radio" name="c10v" value="one" checked><span data-i18n="ch10.opt.one"></span></label>
+      <label><input type="radio" name="c10v" value="week"><span data-i18n="ch10.opt.week"></span></label>
+    </div>
+  </div>
+  <div class="ctl">
+    <label class="rng"><span data-i18n="ch10.ctl.k"></span><input type="range" id="c10K" min="0.5" max="2" step="0.1" value="1"><output id="c10Ko" for="c10K"></output></label>
+  </div>
+  <canvas class="cv " id="c10Cv" role="img" data-i18n-aria="ch10.cv.aria"></canvas>
+  <div class="read">
+    <div><span id="c10la"></span><b id="c10a" class="r"></b></div>
+    <div><span id="c10lb"></span><b id="c10b" class="g"></b></div>
+  </div>
+  <p class="say" id="c10Say" aria-live="polite"></p>
+</figure>

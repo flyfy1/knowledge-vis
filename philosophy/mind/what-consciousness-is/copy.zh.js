@@ -179,7 +179,7 @@ window.ESSAY_COPY.zh = {
   "ch5.p4": "默认设置下，平均线在动手前约 1.9 秒开始升高，模型里却没有一刻是“决定要动”的，直到越过那条线。单次里有 24% 在动手前 1 秒还不比前 3 秒高。单靠那点推力，只能走到离线三分之二的地方，剩下的靠起伏。方程就是 2012 年论文里的，默认参数和论文公布的接近；但是从大脑到肌肉还有别的步骤没有算进来，所以时间不能和脑电直接比。",
   "ch5.p5": "后来的研究还问：这种信号管的是哪一种决定？2019 年，毛兹（Uri Maoz）等人让人决定把 1,000 美元捐给哪家机构。随便选、结果都一样时，有准备电位；认真选、结果真的算数时，几乎看不到。",
   "ch5.p6": "这个模型没有证明里贝特错了。舒尔格等人 2021 年的综述说，哪种读法更符合数据，仍然是开放的问题；这个模型也许能解释信号的前半段，但解释不了最后的高峰。2023 年，博格勒（Carsten Bogler）等人又提出两点疑问：在 2012 年的模型里，恒定的推力贡献的输入比随机起伏多；而且，等待过程中没有随机起伏的模型，也能得到相似的平均曲线。",
-  "ch5.limit": "里贝特测的是“想动的感觉”和一种平均信号谁先谁后。它没有测自由意志。就算每个决定都有事先的大脑活动，这也只说明决定发生在大脑里。至于这还算不算自由，要看“自由”是什么意思。",
+  "ch5.limit": "里贝特测的是“想动的感觉”和一种平均信号谁先谁后。它没有测自由意志。就算每个决定都有事先的大脑活动，这也只说明决定发生在大脑里。至于这还算不算自由，要看“自由”是什么意思。别人能猜中你的选择，说不说明你不自由，见<a href=\"../../reasoning/what-is-newcombs-paradox/#ch7\">《纽科姆悖论》第 7 章</a>。",
   "ch6.title": "意识的主要理论有哪些？",
   "toc.ch6": "意识的主要理论",
   "ch6.law": "几种主要的科学理论，大多同意大脑要把信息反复送回去，不同意的是哪一步让它成为感受。",
@@ -396,9 +396,10 @@ window.ESSAY_COPY.zh = {
   "site.bl.5": "<a href=\"../../reasoning/are-we-living-in-a-simulation/\">我们是不是活在模拟世界里：缸中之脑和睡美人</a>：<a href=\"../../reasoning/are-we-living-in-a-simulation/#ch2\">该文第 2 章</a> → <a href=\"#ch11\">本页第 11 章</a>；<a href=\"../../reasoning/are-we-living-in-a-simulation/#ch10\">该文第 10 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.6": "<a href=\"../../reasoning/how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../../reasoning/how-arguments-work/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.7": "<a href=\"../../reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../../reasoning/how-science-decides/#ch6\">该文第 6 章</a> → <a href=\"#ch8\">本页第 8 章</a>；<a href=\"../../reasoning/how-science-decides/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.8": "<a href=\"../../reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../reasoning/why-achilles-catches-the-tortoise/#ch7\">该文第 7 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../../reasoning/why-achilles-catches-the-tortoise/#ch9\">该文第 9 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
-  "site.bl.9": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
-  "site.bl.10": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.8": "<a href=\"../../reasoning/what-is-newcombs-paradox/\">纽科姆悖论：拿一个盒子，还是两个都拿？</a>：<a href=\"../../reasoning/what-is-newcombs-paradox/#ch7\">该文第 7 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.9": "<a href=\"../../reasoning/why-achilles-catches-the-tortoise/\">芝诺悖论错在哪里，忒修斯之船还是原来那艘吗</a>：<a href=\"../../reasoning/why-achilles-catches-the-tortoise/#ch7\">该文第 7 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../../reasoning/why-achilles-catches-the-tortoise/#ch9\">该文第 9 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.10": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.11": "<a href=\"../../../psychology/cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>：<a href=\"../../../psychology/cognition/signal-detection/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">每个人只动一小步，为什么结果这么极端</a>"
 };

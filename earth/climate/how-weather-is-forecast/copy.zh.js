@@ -340,6 +340,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.7": "<a href=\"../../../physics/waves/doppler-effect/\">多普勒效应：公式、原理、例题与救护车警笛</a>：<a href=\"../../../physics/waves/doppler-effect/#step7\">该课「回声测速」</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.8": "<a href=\"../../../signal/control/kalman/\">卡尔曼滤波原理：预测、更新与算例，一步步看懂</a>：<a href=\"../../../signal/control/kalman/#step8\">该课「问答」</a> → <a href=\"#ch4\">本页第 4 章</a>",
   "site.bl.9": "<a href=\"../../../signal/systems/how-radar-works/\">雷达原理：一声回波怎么说出距离、速度和雨量</a>：<a href=\"../../../signal/systems/how-radar-works/#ch6\">该文第 6 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.10": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">群体智慧什么时候可靠，什么时候一起错？</a>：<a href=\"../../../society/cooperation/when-crowds-are-wise/#ch8\">该文第 8 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">压强</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>",
@@ -351,7 +352,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.8": "<a href=\"../../../variants/claude-code/ode-phase-portraits/\">微分方程相图 · 捕食者与猎物的回路</a>",
   "site.rel.9": "<a href=\"../../../variants/claude-code/thermodynamics/\">热力学 · 一口气追踪能量</a>",
   "site.rel.10": "<a href=\"../../../signal/sampling/sampling/\">采样定理与混叠：奈奎斯特频率、算例与频谱图解</a>",
-  "site.rel.11": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.11": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.12": "<a href=\"../../../variants/claude-code/chaos-threebody/\">混沌与三体 · 初始差一丝，结果天壤</a>",
   "site.rel.13": "<a href=\"../why-the-planet-warms/\">一点点二氧化碳 · 地球为什么会变暖</a>",
   "site.rel.14": "<a href=\"../../../variants/claude-code/monte-carlo/\">蒙特卡洛 · 撒豆子算 π</a>",
@@ -362,7 +363,7 @@ window.ESSAY_COPY.zh = {
   "site.rel.19": "<a href=\"../../../economics/macro/why-recessions-happen/\">经济为什么会突然少生产一截</a>",
   "site.rel.20": "<a href=\"../../../physics/thermal/carnot-cycle/\">卡诺循环 · 热机的效率上限</a>",
   "site.rel.21": "<a href=\"../water-cycle/\">水循环：蒸发、凝结、降水、径流的过程和顺序</a>",
-  "site.rel.22": "<a href=\"../../../variants/claude-code/attention-mechanism/\">注意力机制 · 每个词决定看谁</a>",
+  "site.rel.22": "<a href=\"../../../computing/ml/attention-mechanism/\">注意力机制 · 每个词决定看谁</a>",
   "site.rel.23": "<a href=\"../../../computing/systems/how-a-gpu-computes/\">GPU 是怎么算的</a>",
   "site.rel.24": "<a href=\"../../../computing/ml/what-a-frontier-model-takes/\">造出并运行一个最前沿的大语言模型，需要什么</a>"
 };

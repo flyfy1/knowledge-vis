@@ -114,16 +114,18 @@
    ]
   },
   {
-   "from": "bayes-updating",
+   "from": "what-is-newcombs-paradox",
    "links": [
     {
-     "from": "step1",
+     "from": "ch11",
      "to": "ch4"
     }
    ]
   }
  ],
- "related": [],
+ "related": [
+  "bayes-updating"
+ ],
  "bindings": [
   "ch2.f",
   "ch2.s1",

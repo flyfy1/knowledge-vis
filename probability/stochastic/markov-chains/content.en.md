@@ -113,7 +113,11 @@ wc2: "Sunny today, sunny in two days: the day between can be sunny or rainy, so 
 wc3: "What share of days is sunny in the long run? Call it π and ask that a day leaves it unchanged: π = 0.8π + 0.4(1 − π), so π = 0.4 ÷ (0.2 + 0.4) = <b>2/3 ≈ 66.7%</b>."
 :::
 
+How to read the third equation: tomorrow’s sunny days have two sources. One is sunny today and still sunny tomorrow, 0.8π. The other is rainy today (share 1 − π) and sunny tomorrow, 0.4(1 − π). “Unchanged” means the two still add up to π. Expanding gives π = 0.4 + 0.4π; subtracting 0.4π from both sides gives 0.6π = 0.4, so π = 2/3. Here π is just the name for the long-run share, not the circle number. {#s7a .explain}
+
 In general, with probability a of sun turning to rain and b of rain turning to sun, the long-run share of sunny days is b ÷ (a + b). Drag a and b below and watch both starting points arrive at the same number. The multiplier in the readout, 1 − a − b, is the second [[eigenvectors#step6|eigenvalue]] of this 2 × 2 table (the first is always 1): it is what remains each day of today’s influence. {#s7p .explain}
+
+Both results come from one line. Let x be the chance that today is sunny. Then tomorrow is sunny with chance (1 − a)x + b(1 − x), which tidies to b + (1 − a − b)x. Setting tomorrow equal to today gives (a + b)x = b, so the long-run share is π = b ÷ (a + b). Subtract the long-run line from the tomorrow line and b cancels, leaving: tomorrow’s gap = (1 − a − b) × today’s gap. With a = 0.2 and b = 0.4 the multiplier is 0.4. From a sunny day the gap to the long-run share is 1 − 0.667 = 0.333; tomorrow it is 0.133, and the day after 0.053. Adding back 0.667 gives the 0.8 and 0.72 above. {#s7q .explain}
 
 ::: html step1-3
 c7t: "Probability of sun after n days"
@@ -157,6 +161,8 @@ s1k: "The whole fleet"
 :::
 
 Can you compute the fleet’s distribution without tracking every bike? Write the shares of bikes at each station on day t as a row of numbers π<sub>t</sub>. Tomorrow’s share at a station is each station’s share today times the chance of moving from there to here, summed: **π<sub>t+1</sub> = π<sub>t</sub> P**. Multiply by P again and again and you get the distribution on any day: π<sub>t</sub> = π<sub>0</sub>Pᵗ, where row i of Pᵗ is the distribution t days after starting from station i ([[eigenvectors#step3|Eigenvectors: multiply by the same matrix many times and the dominant direction emerges]]). The top chart shows how many bikes each station has on the chosen day (white ticks mark the steady-state shares explained next); the bottom chart shows the shares day by day, with the steady-state shares dashed. Bike counts are 300 × share, rounded: they describe the average, not one simulation. You can follow a language through three generations by multiplying in the same way; see [[how-a-home-language-gets-lost#ch7|Can You Forget Your Native Language?, chapter 7]]. {#s1e .explain}
+
+Two days by hand. Notation: π<sub>t</sub> is a row of three shares, where the t at the bottom right is the day number; Pᵗ is P multiplied by itself t times. With all 300 bikes at the metro, π<sub>0</sub> = (1, 0, 0). Day 1 is the metro row of P: (0.5, 0.3, 0.2). On day 2 the bikes at the metro come from three places: 0.5 × 0.5 from staying at the metro, 0.3 × 0.1 from campus, and 0.2 × 0.4 from the park. Together 0.25 + 0.03 + 0.08 = 0.36, that is 108 bikes. Why multiply, then add: on each route both “being there today” and “coming from there” must happen, so the chances multiply; the bikes take only one of the routes, so the routes add. {#s1f .explain}
 
 ::: html step2-2
 st1_m: "All start at Metro"
@@ -202,6 +208,14 @@ solve2: "Solve for the steady state (πP = π)"
 
 What to try: start from the default (60% at Metro). Metro’s pink bar towers over its green one: bikes are draining away. Press “Next day” repeatedly and the pink and green bars level up. Then press “Solve for the steady state”: every station has equal bars, the change is 0, and the shares are 13/42 ≈ 31.0%, 17/42 ≈ 40.5%, 12/42 ≈ 28.6%. Each station still sends out about 12%–16% of all bikes every day, and takes in just as many. {#s2hint .hint i18n=text}
 
+::: html step3-3
+sv0: "Work it out: where 13/42, 17/42 and 12/42 come from"
+sv1: "Call the steady shares of metro, campus and park x, y, z; they add up to 1. For each station, outflow = inflow, with the chances read from the matrix."
+sv2: "Park: the chance of staying is 0.5, so outflow is 0.5z. Metro and campus each send 0.2 of their bikes to the park each day, so inflow is 0.2x + 0.2y = 0.2(1 − z). So 0.7z = 0.2, z = 2/7 = <b>12/42</b>."
+sv3: "Metro: outflow 0.5x, inflow 0.1y + 0.4z. Substitute z = 2/7 and y = 5/7 − x: 0.5x = 0.1 × (5/7 − x) + 0.4 × 2/7, which tidies to 0.6x = 1.3/7, so x = <b>13/42</b>."
+sv4: "Campus gets the rest: y = 1 − 13/42 − 12/42 = <b>17/42</b>."
+:::
+
 ::: strings
 s2readout: "Today: {now}. After one day: {next}. Stations: {flows}. The distribution changed by {gap} in one day (total variation): {st}."
 s2steady: "inflow equals outflow everywhere, so the distribution no longer changes. This is the steady state"
@@ -219,6 +233,10 @@ s3k: "How long to forget the start"
 :::
 
 What sets the speed of convergence? Measure the distance from the steady state with the total variation distance used above (half the sum of absolute share differences; 0 means identical) and plot it on a **logarithmic vertical axis**, where each gridline down is ten times smaller, so “shrinking by the same factor every day” draws a straight line. In the long run that factor is the **modulus of the second-largest eigenvalue** of P, |λ₂|. P always has eigenvalue 1, and it belongs to the steady state π ([[eigenvectors#step6|Eigenvectors: the steady state is the eigenvector with λ = 1]]); every other eigenvalue has modulus below 1, and the departure from the steady state is multiplied by roughly |λ₂| each day. The slider adds **stickiness** s: each day every bike first stays put with probability s, and otherwise moves according to P. The steady state is unchanged, but each eigenvalue becomes (1 − s)λ + s, closer to 1. {#s3e .explain}
+
+What an eigenvalue means here? In the deviation “today’s shares minus steady shares”, some special patterns exist: multiplying by P once keeps the ratios between the stations’ deviations and only shrinks the whole pattern, and the shrink factor is an eigenvalue. The bike network has two such factors, 0.4 and 0.3 (“modulus” means the size, ignoring the sign). Check with the transition matrix: take 1 extra bike at the metro, 1 fewer at campus, and none extra at the park. After a day the metro deviation is 0.5 − 0.1 = 0.4, campus is 0.3 − 0.7 = −0.4, and the park is 0.2 − 0.2 = 0; the whole pattern is multiplied by exactly 0.4. The other pattern: 3 extra at the metro, 2 fewer at campus, 1 fewer at the park; the same calculation shows each station multiplied by 0.3. Any deviation is a mix of these two patterns. After t days they have left 0.4<sup>t</sup> and 0.3<sup>t</sup>; the smaller one dies out first, and what remains visible is the larger one, so the pace is set by |λ₂| = 0.4. Multiplying by 0.4 each day, five days leave 0.4⁵ ≈ 0.01. {#s3f .explain}
+
+The stickiness formula can be read directly too: each day a bike stays put with chance s, and the deviation is multiplied by 1; with chance 1 − s it moves by P, and the deviation is multiplied by λ. Together: s + (1 − s)λ. For s = 0.5 that is 0.5 + 0.5 × 0.4 = 0.7. {#s3g .explain}
 
 ::: html step4-2
 c3title: "Distance from the steady state (log axis) against days"
@@ -304,6 +322,25 @@ gr4a: "0.40"
 gr4b: "88%"
 :::
 
+Where the formula comes from. Write u<sub>i</sub> for the chance of ending in ruin when starting with i euros, and r for q/p (how many times likelier a loss is than a win). {#s8g .explain}
+
+::: html step5-3
+gd1: "Look at the next game only: a win takes you to i + 1 euros, a loss to i − 1, so u<sub>i</sub> = p·u<sub>i+1</sub> + q·u<sub>i−1</sub>. The two ends are known: u<sub>0</sub> = 1 (already ruined), u<sub>10</sub> = 0 (already reached the target and stopped)."
+gd2: "Because p + q = 1, the left side can be written as p·u<sub>i</sub> + q·u<sub>i</sub>. Moving terms: q·(u<sub>i−1</sub> − u<sub>i</sub>) = p·(u<sub>i</sub> − u<sub>i+1</sub>). Read it this way: each extra 1 euro of capital lowers the ruin chance by one step, and each step is r times the step before it."
+gd3: "Call the first step d. The ten steps are d, dr, dr², … dr⁹; together they fall from 1 to 0, so d(1 + r + … + r⁹) = 1."
+gd4: "Standing at i euros, the steps numbered i + 1 to 10 are still to come, so u<sub>i</sub> = d(r<sup>i</sup> + … + r⁹). Divide by the line above and d cancels: u<sub>i</sub> = (r<sup>i</sup> + … + r⁹) ÷ (1 + r + … + r⁹)."
+gd5: "Multiply top and bottom by (1 − r); the middle terms cancel in pairs and only the ends remain: <b>u<sub>i</sub> = (r<sup>i</sup> − r¹⁰) ÷ (1 − r¹⁰)</b>."
+gd6: "When p = ½, r = 1: all ten steps are equally high, 1/10 each; there are 10 − i steps left, so the chance is 1 − i/10."
+:::
+
+::: html step5-4
+gw0: "Work it out: p = 0.4, starting with 5 euros"
+gw1: "r = 0.6 ÷ 0.4 = 1.5; r⁵ = 7.594, r¹⁰ = 57.665."
+gw2: "(7.594 − 57.665) ÷ (1 − 57.665) = 50.071 ÷ 56.665 ≈ <b>0.88</b>, the last row of the table. (Top and bottom are both negative, so the minus signs cancel.)"
+gw3: "Each step is 1.5 times the one before, so the tall steps all lie near the 10-euro end: from 5 euros upward, the ruin chance only then starts to drop clearly."
+gw4: "The same works if the target is not 10 euros: replace the 10 in the formula. Starting from the exact middle it simplifies further: r¹⁰ − 1 = (r⁵ − 1)(r⁵ + 1), so the chance of ruin = r⁵ ÷ (1 + r⁵) = 7.594 ÷ 8.594 ≈ 0.88. In other words, the ratio of the chance of going broke before reaching the target to the chance of the reverse is r⁵; the number of times r is multiplied is the number of steps to each end."
+:::
+
 A small disadvantage per round grows large over many rounds. For the same story seen as a walk, see [[random-walks#ch6|random walks]]. {#s8q .explain}
 
 ## Waiting times: how many tosses until HH appears? {#step7 h2=s5t pre=1}
@@ -318,6 +355,8 @@ s5k: "Waiting for a pattern"
 
 Both patterns are two tosses long and each has probability 1/4 at any given spot, so are the waits the same? Use a Markov chain to record how much of the pattern you have built so far: state ∅ means nothing yet, H means the last toss matches the first letter, and so on. The last state (double circle) ends the game once reached: an absorbing state, like 0 and 10 for the gambler. Orange arrows show where you go if the next toss is H (heads), cyan arrows if it is T (tails). Let E<sub>s</sub> be the average number of tosses still needed from state s and look at the next toss: **E<sub>s</sub> = 1 + ½E<sub>state after H</sub> + ½E<sub>state after T</sub>**, with E = 0 at the absorbing state. Solving these equations gives the expected wait (**first-step analysis**). Below, the simulated distribution of waits (violet) is compared with the exact one (orange dashes); the green line is the exact mean. {#s5e .explain}
 
+The 1 in the equation is the toss about to be made. The two ½ are the chances of getting H and T, and the number of tosses still needed afterwards is averaged over these two chances. For HH, write two lines. E<sub>H</sub> = 1 + ½ × 0 + ½E<sub>∅</sub> (an H finishes the game; a T returns to the start). E<sub>∅</sub> = 1 + ½E<sub>H</sub> + ½E<sub>∅</sub>; subtract ½E<sub>∅</sub> from both sides and multiply by 2, giving E<sub>∅</sub> = 2 + E<sub>H</sub>. Put the first line in: E<sub>∅</sub> = 3 + ½E<sub>∅</sub>, so E<sub>∅</sub> = 6 and E<sub>H</sub> = 4. {#s5f .explain}
+
 ::: html step7-2
 s5lgH: "next toss is H"
 s5lgT: "next toss is T"
@@ -330,6 +369,13 @@ reset5: "Restart with new random numbers"
 :::
 
 What to try: look at the diagram for HH first. A T in state H sends you back to ∅ along a cyan arrow and all progress is lost. Switch to HT: another H in state H keeps you at H on an orange loop, so nothing is lost. That is why HH takes 6 tosses on average and HT only 4. Press “Simulate 1000 more” a few times for each: the violet bars settle onto the orange dashes and the average approaches the green line. HHH (14) and HTH (10) work the same way. {#s5hint .hint i18n=text}
+
+::: html step7-3
+ew0: "Work it out: HT, HHH and HTH"
+ew1: "HT: in state H, another H keeps you in H, and a T finishes the game: E<sub>H</sub> = 1 + ½E<sub>H</sub> + ½ × 0, so E<sub>H</sub> = 2. From the start, E<sub>∅</sub> = 2 + E<sub>H</sub> = <b>4</b>."
+ew2: "HHH: first make HH, which takes 6 tosses on average; then 1 more toss finishes with chance ½, and otherwise you start again: E = 6 + 1 + ½E, so E = <b>14</b>."
+ew3: "HTH: E<sub>∅</sub> = 2 + E<sub>H</sub>; E<sub>H</sub> = 1 + ½E<sub>H</sub> + ½E<sub>HT</sub>, so E<sub>H</sub> = 2 + E<sub>HT</sub>; E<sub>HT</sub> = 1 + ½ × 0 + ½E<sub>∅</sub>. Chained together: E<sub>∅</sub> = 5 + ½E<sub>∅</sub>, so E<sub>∅</sub> = <b>10</b>."
+:::
 
 ::: strings
 c5a: "State diagram for waiting for {pat}"
@@ -378,7 +424,8 @@ s6k: "Summary"
 
 ::: html step8-2
 s6fin: "A <strong>Markov chain</strong> describes a random process where the next step depends only on now, using nothing but a transition matrix P. The distribution is multiplied by P once per day; in a finite chain that is <strong>irreducible</strong> and <strong>aperiodic</strong> it converges from any start to a single <strong>steady state</strong> π with πP = π, meaning inflow equals outflow at every state. The speed of convergence is set by the second-largest eigenvalue modulus |λ₂|: the closer to 1, the slower the start is forgotten. Make some states enter-only (absorbing) and the same matrix gives waiting times and the chances of ending up in each place."
-formula: "π_{t+1} = π_t · P\nsteady state: π P = π, Σ π = 1 (in = out at every state)\ndistance from it ≈ C·|λ₂|^t"
+formula: "πₜ₊₁ = πₜ · P\nsteady state: π P = π, Σ π = 1 (in = out at every state)\ndistance from it ≈ C·|λ₂|ᵗ"
+fnote: "The letters: π<sub>t</sub> holds the shares on day t, P is the transition matrix, and Σπ = 1 says the shares add up to 1. λ₂ is the second-largest eigenvalue; |λ₂| is the share of today’s influence still left after each day (where it comes from: see the step “How long to forget the start”). C is a fixed number set by the starting point. In the weather example λ₂ = 0.4, and from a sunny day C = 1/3: the distance after two days is 1/3 × 0.4² ≈ 0.053, which is 0.72 minus the long-run 0.667."
 boundary: "Scope: this page covers chains with finitely many states, time moving in whole steps, and transition probabilities that do not change over time. The bike-network probabilities are teaching values, not data from any city; memorylessness is a modelling assumption that real systems must be tested against; |λ₂| describes the long-run shrink factor, and the first few days can be faster or slower; simulations use a seeded pseudo-random generator."
 linksTitle: "Where to go next"
 lk1: "→ PageRank: click links at random; where do you end up?"

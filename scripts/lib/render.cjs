@@ -1,10 +1,12 @@
 'use strict';
 /* The page renderer (specs/page-renderer.md): Markdown sources in, the files the site publishes for one page out.
  *
- *   render(path, lang, sources, siteData) -> { files: { name: text }, single } or null
+ *   render(path, lang, sources, siteData, options) -> { files: { name: text }, single } or null
  *     path      the page's folder, "computing/systems/x/"
  *     lang      'zh' (the page at /path) or 'en' (at /en/path); null when the page has no English address
  *     sources   { name: text }: page.json, content.zh.md, content.en.md, page.css, layout.html, i18n.shell.js, figures/*.html
+ *     options   { oneLanguage: true }: only that language's content file is needed. The page is the same; its string table holds
+ *               that language alone (in i18n.js the other one is empty, copy.*.js of the other one is left out), no refs.json
  *     siteData  what the page takes from the rest of the site (scripts/lib/render-data.cjs), plain JSON
  *
  * It uses the page builders (template, framed, lesson) and the publication functions (publish-page.cjs) themselves, so there
@@ -65,21 +67,22 @@ function sourcesOf(files, facts) {
 }
 
 // The committed form: what scripts/build-pages.cjs writes into the page's folder.
-function build(path, sources, siteData) {
+function build(path, sources, siteData, only) {
   const facts = siteData.pages[path] || missing('facts of ' + path);
-  const res = T.buildEssay('', { site: siteOf(siteData), sources: sourcesOf(sources, facts), sitePath: path, checks: false });
+  const res = T.buildEssay('', { site: siteOf(siteData), sources: sourcesOf(sources, facts), sitePath: path, checks: false, only });
   if (res.errors.length) throw new Error(path + ': ' + res.errors.slice(0, 5).join('; '));
   return res;
 }
 // The published form of one language.
-function render(path, lang, sources, siteData) {
+function render(path, lang, sources, siteData, options) {
   const facts = siteData.pages[path] || missing('facts of ' + path), tree = lang === 'en' ? 'en/' : '';
   if (facts.single && lang === 'en') return null;
   // a parallel edition stands in for the registered page it is an edition of (facts.canonical)
   const main = facts.canonical || path, own = main === path;
   const row = siteOf(siteData).byPath.get(main) || missing('row of ' + main), relative = path + 'index.html', home = 'https://knowledge.integ.life/';
-  const res = build(path, sources, siteData), files = {};
-  for (const [name, text] of Object.entries(res.outputs)) files[name] = /\.(html|js)$/.test(name) ? P.rename(text) : text;
+  const only = options && options.oneLanguage ? lang : undefined, other = `copy.${lang === 'en' ? 'zh' : 'en'}.js`;
+  const res = build(path, sources, siteData, only), files = {};
+  for (const [name, text] of Object.entries(res.outputs)) if (!only || (name !== other && name !== 'refs.json')) files[name] = /\.(html|js)$/.test(name) ? P.rename(text) : text;
   const pg = { title: row.title, desc: facts.desc, kind: facts.kind, created: facts.created };
   let html = P.analytics(files['index.html'], relative, siteData.keys.analytics);
   if (!facts.single) {

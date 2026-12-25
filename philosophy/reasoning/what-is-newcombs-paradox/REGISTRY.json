@@ -1,0 +1,33 @@
+{
+  "slug": "what-is-newcombs-paradox",
+  "path": "philosophy/reasoning/what-is-newcombs-paradox/",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "title": { "zh": "纽科姆悖论：拿一个盒子，还是两个都拿？", "en": "Newcomb’s Paradox Explained: One Box or Two?" },
+  "desc": {
+    "zh": "纽科姆悖论是什么？一个很准的预测者先猜了你会怎么选，再往盒子里放钱。本文讲清只拿一个和两个都拿各自最有力的理由，预测要多准才算数，它和自由意志有什么关系，以及哲学家为什么到今天还没有谈拢。",
+    "en": "Newcomb’s paradox in plain words: why one box makes sense, why two boxes make sense, how accurate the predictor must be, and why philosophers still disagree."
+  },
+  "tags": [ { "zh": "纽科姆悖论", "en": "Newcomb’s Paradox" }, { "zh": "决策理论", "en": "Decision Theory" }, { "zh": "思想实验", "en": "Thought Experiments" }, { "zh": "长文", "en": "Long-form Essay" } ],
+  "concepts": [
+    { "id": "newcombs-problem", "anchor": "#ch1", "title": { "zh": "纽科姆问题的设定：先预测，后选择", "en": "The set-up of Newcomb’s problem: guess first, choice later" },
+      "desc": { "zh": "预测者先猜你会怎么选，再决定盒子里放不放钱；轮到你选时，盒子已经定了。", "en": "A predictor guesses your choice and fills a box accordingly. By the time you choose, the box is settled." },
+      "aliases": { "zh": ["纽康姆悖论", "纽康姆难题", "纽科姆难题"], "en": ["newcomb's problem", "newcombs problem", "one-boxing", "two-boxing"] }, "relatedPages": ["prisoners-dilemma", "expected-value"] },
+    { "id": "dominance-reasoning", "anchor": "#ch3", "title": { "zh": "占优推理和怎样划分各种可能", "en": "Dominance reasoning, and how you divide up the possibilities" },
+      "desc": { "zh": "一个选项在每种情况下都更好，似乎就不用想概率了；可是换一种划分，占优可能就消失。", "en": "If one option is better in every case, chances seem not to matter. Divide the cases another way and the dominance can vanish." },
+      "aliases": { "zh": ["占优原则", "占优推理"], "en": ["dominance principle", "dominance argument newcomb"] }, "relatedPages": ["game-theory", "prisoners-dilemma"] },
+    { "id": "evidential-vs-causal-choice", "anchor": "#ch5", "title": { "zh": "证据决策论和因果决策论", "en": "Evidential and causal decision theory" },
+      "desc": { "zh": "一条规则看选择透露了什么，另一条看选择带来什么；平时答案一样，在纽科姆问题里分开。", "en": "One rule looks at what a choice is a sign of, the other at what it brings about. They usually agree and part in Newcomb’s problem." },
+      "aliases": { "zh": ["证据决策理论", "因果决策理论"], "en": ["evidential decision theory", "causal decision theory", "edt vs cdt"] }, "relatedPages": ["expected-value", "how-we-know-what-causes-what"] },
+    { "id": "common-cause-choice", "anchor": "#ch6", "title": { "zh": "共同原因下的选择和“痒感辩护”", "en": "Choosing when a hidden cause is at work: the tickle defence" },
+      "desc": { "zh": "某种体质既让人爱做一件事，又带来不舒服；察觉到自己的愿望之后，选择本身就不再透露多少。", "en": "A hidden trait makes both a habit and a nuisance likely. Once you notice your own wish, the choice itself tells you little more." },
+      "aliases": { "zh": ["痒感辩护", "医学版纽科姆问题"], "en": ["tickle defence", "tickle defense", "medical newcomb problem", "smoking lesion problem"] }, "relatedPages": ["how-we-know-what-causes-what"] },
+    { "id": "self-undermining-choice", "anchor": "#ch9", "title": { "zh": "死神在大马士革：越倾向越不该选", "en": "Death in Damascus: choices that undermine themselves" },
+      "desc": { "zh": "倾向于一边，就成了去另一边的理由；因果规则只能找到一个平衡点，或者永远摇摆。", "en": "Leaning one way becomes a reason to go the other way. The causal rule finds only a balance point, or wavers for ever." },
+      "aliases": { "zh": ["死神在大马士革", "决策不稳定性"], "en": ["death in damascus", "decision instability"] }, "relatedPages": ["game-theory"] },
+    { "id": "decision-theory-frontier", "anchor": "#ch10", "title": { "zh": "前沿：纽科姆问题谁选哪个，还在争什么（2026 年 12 月）", "en": "Frontier: who takes which box, and what is still disputed (December 2026)" },
+      "desc": { "zh": "报纸读者和哲学家的比例不同；现实版本、规则的调和、AI 系统的选择，都还没有定论。", "en": "Newspaper readers and philosophers split differently. Realistic versions, reconciling the rules and the choices of AI systems remain open." },
+      "aliases": { "zh": ["纽科姆悖论 答案"], "en": ["newcomb's paradox survey", "newcomb's paradox correct answer"] }, "relatedPages": ["what-computers-cannot-compute"] }
+  ]
+}

@@ -23,6 +23,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-digestion-works",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch4.p1",
    "to": "genetics-probability",
    "anchor": "step1"
@@ -114,6 +119,19 @@
     {
      "from": "ch6",
      "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-digestion-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    },
+    {
+     "from": "ch6",
+     "to": "ch3"
     }
    ]
   },

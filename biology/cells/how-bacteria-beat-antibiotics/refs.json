@@ -43,6 +43,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-digestion-works",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch3.p3",
    "to": "poisson-process",
    "anchor": "step2"
@@ -144,20 +149,24 @@
    ]
   },
   {
-   "from": "natural-selection",
-   "links": [
-    {
-     "from": "step3",
-     "to": "ch6"
-    }
-   ]
-  },
-  {
    "from": "why-food-goes-bad",
    "links": [
     {
      "from": "ch2",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-digestion-works",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch1"
+    },
+    {
+     "from": "ch10",
+     "to": "ch7"
     }
    ]
   },
@@ -182,6 +191,7 @@
  ],
  "related": [
   "cell-structure",
+  "natural-selection",
   "poisson-process",
   "enzymes",
   "public-health",

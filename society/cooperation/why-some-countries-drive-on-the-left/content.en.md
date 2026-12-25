@@ -250,7 +250,7 @@ You can check it by hand. Waiting a year saves a year’s interest and costs you
 
 This is a cousin of [[why-a-few-firms-win#ch6|a market locked into one standard]] and of the [[why-inventions-spread-slowly#ch8|old story about keyboards]], with one difference. There the argument is about whether something better was buried. Here the two are equally good, and only the step between them is stuck.
 
-“Equally good” describes the two endings. It doesn’t mean nobody cares whether to change. People used to the left are perfectly reasonable to object: the cost and bother fall on them, while most of the benefit goes to people later on. {.take}
+“Equally good” describes the two endings. It doesn’t mean nobody cares whether to change. People used to the left are perfectly reasonable to object: the cost and bother fall on them, while most of the benefit goes to people later on. Ending the clock change also takes everyone moving together; see [[why-we-change-the-clocks#ch9|Why Do We Change the Clocks?, chapter 9]]. {.take}
 
 ## How did Sweden change sides overnight? {#ch6}
 

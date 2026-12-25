@@ -86,7 +86,7 @@ The proof takes one sentence. Suppose a protocol exists that leaves both general
 
 This is not a game of conflicting interests: both generals want the same thing, and nobody is trying to cheat—the difficulty comes purely from the channel (unlike two players with opposing interests in [[prisoners-dilemma#step3|The Prisoner's Dilemma]]). Real systems do not chase "simultaneous certainty on both sides"; instead they make decisions **retryable and queryable**: if the last acknowledgment is lost, resend until the peer answers.
 
-Real networks also duplicate, reorder, and occasionally deliver a stale packet minutes later. Every protocol in this essay assumes messages are not tampered with and that a machine remembers what it flushed to disk across a reboot; both assumptions take real engineering to uphold—disks can corrupt silently, and <code>fsync</code> can fail to report an error. {.take}
+Real networks also duplicate, reorder, and occasionally deliver a stale packet minutes later. Every protocol in this essay assumes messages are not tampered with and that a machine remembers what it flushed to disk across a reboot; both assumptions take real engineering to uphold—disks can corrupt silently, and <code>fsync</code> can fail to report an error. For why two people who keep confirming messages never get far enough, see [[what-is-common-knowledge#ch5|What Is Common Knowledge?, chapter 5]]. {.take}
 
 ## A Wall: FLP Impossibility {#ch2}
 

@@ -38,5 +38,12 @@
   "food/drinks/why-soda-fizzes/": ["why is soda fizzy", "敲可乐罐有用吗", "does tapping a can work"],
   "language/writing/how-braille-works/": ["why does braille have six dots", "盲文为什么是六个点"],
   "health/body/what-blood-pressure-means/": ["高压低压是什么意思"],
-  "health/body/why-teeth-decay/": ["tooth decay"]
+  "health/body/why-teeth-decay/": ["tooth decay"],
+  "society/cooperation/why-we-change-the-clocks/": ["为什么要调夏令时", "永久夏令时", "permanent daylight saving time"],
+  "history/technology/how-sailors-found-longitude/": ["经度是怎么测出来的", "古代航海怎么确定经度", "how was longitude discovered", "古代航海如何确定自己位置"],
+  "philosophy/ethics/how-to-split-things-fairly/": ["怎么分蛋糕最公平", "how to divide a cake fairly", "车费分摊"],
+  "philosophy/reasoning/what-is-newcombs-paradox/": ["纽康悖论是什么", "what is Newcomb's paradox", "Newcomb's problem explained", "一盒还是两盒", "one box or two boxes"],
+  "society/cooperation/when-crowds-are-wise/": ["群体智慧是什么", "what is the wisdom of crowds", "为什么很多人一起猜会更准", "when are crowds wise"],
+  "philosophy/reasoning/are-some-infinities-bigger/": ["无穷也有大小吗", "无穷大可以比较大小吗"],
+  "philosophy/reasoning/what-is-common-knowledge/": ["共同知识是什么", "公共知识和共同知识"]
 }

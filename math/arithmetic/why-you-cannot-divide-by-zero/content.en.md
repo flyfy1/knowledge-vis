@@ -279,7 +279,7 @@ say.inf: For ∞, <em>not one</em> of the three old rules holds.
 
 The model compares only five numbers and three rules, but a pattern already shows: the more questions a system answers, the fewer rules it keeps. None of them is wrong. They have different uses. The circle is handy for drawing and for slopes. Most of the maths you will meet stays with ordinary numbers, because solving equations depends on the old rules.
 
-Books don’t all agree either. On a circle with one ∞, ∞ + ∞ and ∞ − ∞ ought to be the same question, so here both have no answer. One textbook on complex numbers that I looked at sets ∞ + ∞ = ∞ and leaves ∞ − ∞ blank. Check what a book has decided before you use it. {.take}
+Books don’t all agree either. On a circle with one ∞, ∞ + ∞ and ∞ − ∞ ought to be the same question, so here both have no answer. One textbook on complex numbers that I looked at sets ∞ + ∞ = ∞ and leaves ∞ − ∞ blank. Check what a book has decided before you use it. This ∞ does not say how many of something there are; for the difference, see [[are-some-infinities-bigger#ch7|Are Some Infinities Bigger Than Others?, chapter 7]]. {.take}
 
 ## What happens when a computer divides by zero? {#ch7}
 

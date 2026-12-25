@@ -41,12 +41,8 @@
    "from": "central-limit-theorem",
    "links": [
     {
-     "from": "step5",
-     "to": "step3"
-    },
-    {
-     "from": "step6",
-     "to": "step3"
+     "from": "step2",
+     "to": "step1"
     }
    ]
   },

@@ -72,6 +72,10 @@
    "from": "natural-selection",
    "links": [
     {
+     "from": "step0",
+     "to": "step4"
+    },
+    {
      "from": "step5",
      "to": "step4"
     }

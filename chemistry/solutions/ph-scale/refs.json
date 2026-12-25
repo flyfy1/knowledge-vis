@@ -69,6 +69,15 @@
    ]
   },
   {
+   "from": "why-jam-sets",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "why-onions-make-you-cry",
    "links": [
     {
@@ -122,6 +131,24 @@
    "links": [
     {
      "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-digestion-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-kidneys-clean-blood",
+   "links": [
+    {
+     "from": "ch8",
      "to": "step1"
     }
    ]

@@ -143,7 +143,7 @@ ea: Sherif's light
 eb: Asch's lines
 :::
 
-Informational influence is not stupid. When everyone in a group has a bit of information of their own, the majority view is often more reliable than your judgement alone; that is the logic of the "wisdom of crowds" ([[same-votes-different-winner#ch9|Condorcet's jury theorem]]). The catch is a condition the logic depends on: **each person's judgement has to be formed independently**. If the people later in line are just copying those earlier, ten voices may have a single source. The model below calculates this exactly.
+Informational influence is not stupid. When everyone in a group has a bit of information of their own, the majority view is often more reliable than your judgement alone; that is the logic of the [[when-crowds-are-wise#ch2|"wisdom of crowds"]] ([[same-votes-different-winner#ch9|Condorcet's jury theorem]]). The catch is a condition the logic depends on: **each person's judgement has to be formed independently**. If the people later in line are just copying those earlier, ten voices may have a single source. The model below calculates this exactly.
 
 ::: lab ch2-model
 model.title: A whole group disagrees with you: whom should you believe?
@@ -379,7 +379,7 @@ But revealing the truth doesn't always work. Drag "privately disapprove" to one 
 
 **The same mechanism is used to sell things.** The psychologist Robert Cialdini called deciding what to do by watching what others do **social proof**. In 2008 Goldstein, Cialdini and Griskevicius ran an experiment in a hotel: when the card in the bathroom said "please reuse your towels for the environment", about 35% of guests reused them; when it said "most guests who stayed here reused their towels", about 44%; when it said "most guests who stayed in this room…", slightly more. However, a later replication in Germany didn't find the effect, and the influence of such "descriptive norm" messages is smaller and less stable than first reported. Larger-scale evidence comes from home energy reports in the United States: telling households "you use more electricity than your neighbours" reduced use by about 2% on average. Two per cent isn't much, but across millions of households it is a real number. The research also found that telling people only "how much the average household uses" led homes that had been using less to **increase** their use towards the average; adding a smiley face of approval removed this "boomerang". Describing "what others do" and expressing "what is right" are two different messages.
 
-The model's thresholds follow a bell curve, people see the share of the whole room who have spoken, and everyone can see everyone; real people see only those near them, and thresholds shift with time and consequences. "Two stable states" depends on the shape of the threshold distribution; if the average threshold is very low, the room can't stay silent at all. {.take}
+The model's thresholds follow a bell curve, people see the share of the whole room who have spoken, and everyone can see everyone; real people see only those near them, and thresholds shift with time and consequences. "Two stable states" depends on the shape of the threshold distribution; if the average threshold is very low, the room can't stay silent at all. One public sentence can sometimes break such a silence; see [[what-is-common-knowledge#ch9|What Is Common Knowledge?, chapter 9]]. {.take}
 
 ## Discussion makes groups more extreme {#ch7}
 

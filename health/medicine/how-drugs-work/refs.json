@@ -108,6 +108,32 @@
    ]
   },
   {
+   "from": "how-digestion-works",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
+    },
+    {
+     "from": "ch4",
+     "to": "ch6"
+    },
+    {
+     "from": "ch7",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-kidneys-clean-blood",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "how-the-immune-system-decides",
    "links": [
     {

@@ -389,7 +389,7 @@ window.ESSAY_COPY.en = {
   "site.bl.10": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>: <a href=\"../../../probability/statistics/what-standard-deviation-means/#ch6\">its chapter 6</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../earth/climate/carbon-cycle/\">The Carbon Cycle · Where the Atmosphere’s Carbon Goes</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
+  "site.rel.2": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
   "site.rel.3": "<a href=\"../../../earth/climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>",
   "site.rel.4": "<a href=\"../../../language/change/how-languages-change/\">Why Languages Change</a>"
 };

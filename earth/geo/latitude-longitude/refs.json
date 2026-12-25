@@ -31,6 +31,16 @@
    "from": "s5e",
    "to": "day-night-rotation",
    "anchor": "step2"
+  },
+  {
+   "from": "s5e",
+   "to": "why-we-change-the-clocks",
+   "anchor": "ch1"
+  },
+  {
+   "from": "s5e",
+   "to": "how-sailors-found-longitude",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
@@ -62,6 +72,27 @@
    ]
   },
   {
+   "from": "how-sailors-found-longitude",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    },
+    {
+     "from": "ch2",
+     "to": "step4"
+    },
+    {
+     "from": "ch3",
+     "to": "step3"
+    },
+    {
+     "from": "ch11",
+     "to": "step6"
+    }
+   ]
+  },
+  {
    "from": "why-an-hour-has-sixty-minutes",
    "links": [
     {
@@ -75,6 +106,15 @@
    "links": [
     {
      "from": "step3",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-we-change-the-clocks",
+   "links": [
+    {
+     "from": "ch1",
      "to": null
     }
    ]

@@ -368,9 +368,10 @@ window.ESSAY_COPY.zh = {
   "site.bl.17": "<a href=\"../../motivation/what-keeps-us-going/\">内在动机和外在动机：干劲是从哪来的</a>：<a href=\"../../motivation/what-keeps-us-going/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>；<a href=\"../../motivation/what-keeps-us-going/#ch9\">该文第 9 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.18": "<a href=\"../../social/what-couples-arguments-predict/\">夫妻吵架能预测离婚吗：研究到底发现了什么</a>：<a href=\"../../social/what-couples-arguments-predict/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.bl.19": "<a href=\"../../social/why-we-go-along/\">明明看得出别人错了，为什么还是跟着说</a>：→ <a href=\"#ch7\">本页第 7 章</a>；<a href=\"../../social/why-we-go-along/#ch9\">该文第 9 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.20": "<a href=\"../../../society/law/how-courts-decide/\">法院怎么判案：疑罪从无，以及两大法系的区别</a>：<a href=\"../../../society/law/how-courts-decide/#ch10\">该文第 10 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.21": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch5\">该文第 5 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.22": "<a href=\"../../../society/work/why-projects-run-late/\">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</a>：<a href=\"../../../society/work/why-projects-run-late/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.20": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">群体智慧什么时候可靠，什么时候一起错？</a>：<a href=\"../../../society/cooperation/when-crowds-are-wise/#ch8\">该文第 8 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.21": "<a href=\"../../../society/law/how-courts-decide/\">法院怎么判案：疑罪从无，以及两大法系的区别</a>：<a href=\"../../../society/law/how-courts-decide/#ch10\">该文第 10 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.22": "<a href=\"../../../society/work/how-negotiation-works/\">谈判技巧背后的道理：底线、BATNA 和先开价</a>：<a href=\"../../../society/work/how-negotiation-works/#ch5\">该文第 5 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.23": "<a href=\"../../../society/work/why-projects-run-late/\">项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律</a>：<a href=\"../../../society/work/why-projects-run-late/#ch4\">该文第 4 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../investment/basics/why-markets-go-mad/\">价格可以离谱多久</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/expected-value/\">期望 · 彩票、骰子、保险放在同一台秤上</a>",
@@ -383,6 +384,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.9": "<a href=\"../../../demos/scarcity-moves/\">稀缺会搬家</a>",
   "site.rel.10": "<a href=\"../../cognition/signal-detection/\">信号检测论 · 分得清，和愿意说“有”，是两回事</a>",
   "site.rel.11": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
-  "site.rel.12": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
+  "site.rel.12": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.13": "<a href=\"../../../variants/claude-code/hypothesis-testing/\">假设检验与 p 值 · 法庭模型判硬币冤不冤</a>"
 };

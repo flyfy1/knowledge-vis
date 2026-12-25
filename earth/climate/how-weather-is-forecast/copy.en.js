@@ -340,6 +340,7 @@ window.ESSAY_COPY.en = {
   "site.bl.7": "<a href=\"../../../physics/waves/doppler-effect/\">Doppler Effect: Formula, Examples and Why Sirens Drop</a>: <a href=\"../../../physics/waves/doppler-effect/#step7\">its “Speed from an echo”</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.8": "<a href=\"../../../signal/control/kalman/\">Kalman Filter Explained: Predict, Update and an Example</a>: <a href=\"../../../signal/control/kalman/#step8\">its “Q&A”</a> → <a href=\"#ch4\">this page chapter 4</a>",
   "site.bl.9": "<a href=\"../../../signal/systems/how-radar-works/\">How Does Radar Work? Echoes, Range, Speed and Rain</a>: <a href=\"../../../signal/systems/how-radar-works/#ch6\">its chapter 6</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.10": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails</a>: <a href=\"../../../society/cooperation/when-crowds-are-wise/#ch8\">its chapter 8</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/newton-laws/\">Newton’s Laws of Motion · F = ma, Tuned by Hand</a>",
@@ -351,7 +352,7 @@ window.ESSAY_COPY.en = {
   "site.rel.8": "<a href=\"../../../variants/claude-code/ode-phase-portraits/\">ODE Phase Portraits · Predators and Prey in a Loop</a>",
   "site.rel.9": "<a href=\"../../../variants/claude-code/thermodynamics/\">Thermodynamics · Track Energy Through a Gas</a>",
   "site.rel.10": "<a href=\"../../../signal/sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>",
-  "site.rel.11": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
+  "site.rel.11": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
   "site.rel.12": "<a href=\"../../../variants/claude-code/chaos-threebody/\">Chaos and the Three-Body Problem · Tiny Differences, Huge Outcomes</a>",
   "site.rel.13": "<a href=\"../why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>",
   "site.rel.14": "<a href=\"../../../variants/claude-code/monte-carlo/\">Monte Carlo · Counting π with Scattered Beans</a>",
@@ -362,7 +363,7 @@ window.ESSAY_COPY.en = {
   "site.rel.19": "<a href=\"../../../economics/macro/why-recessions-happen/\">Why the Economy Suddenly Produces Less</a>",
   "site.rel.20": "<a href=\"../../../physics/thermal/carnot-cycle/\">The Carnot Cycle · The Ceiling on Heat-Engine Efficiency</a>",
   "site.rel.21": "<a href=\"../water-cycle/\">The Water Cycle: Steps in Order, From Evaporation to Runoff</a>",
-  "site.rel.22": "<a href=\"../../../variants/claude-code/attention-mechanism/\">Attention · Every Word Decides Where to Look</a>",
+  "site.rel.22": "<a href=\"../../../computing/ml/attention-mechanism/\">Attention · Every Word Decides Where to Look</a>",
   "site.rel.23": "<a href=\"../../../computing/systems/how-a-gpu-computes/\">How a GPU Computes</a>",
   "site.rel.24": "<a href=\"../../../computing/ml/what-a-frontier-model-takes/\">What It Takes to Build and Run a Frontier Large Language Model</a>"
 };

@@ -424,6 +424,6 @@ window.ESSAY_COPY.en = {
   "site.rel.1": "<a href=\"../how-perspective-works/\">How Does Perspective Work?</a>",
   "site.rel.2": "<a href=\"../how-a-camera-makes-a-picture/\">How Does a Camera Make a Picture?</a>",
   "site.rel.3": "<a href=\"../../../tech/medical/how-we-see-inside-the-body/\">How X-rays, CT, Ultrasound and MRI See Inside the Body</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
+  "site.rel.4": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/overfitting/\">Overfitting</a>"
 };

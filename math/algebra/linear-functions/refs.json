@@ -38,10 +38,6 @@
    "from": "exponents-logarithms",
    "links": [
     {
-     "from": "step0",
-     "to": "step0"
-    },
-    {
      "from": "step5",
      "to": "step0"
     }

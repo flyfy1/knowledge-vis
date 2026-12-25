@@ -368,9 +368,10 @@ window.ESSAY_COPY.en = {
   "site.bl.17": "<a href=\"../../motivation/what-keeps-us-going/\">Intrinsic vs Extrinsic Motivation: Where Motivation Comes From</a>: <a href=\"../../motivation/what-keeps-us-going/#ch3\">its chapter 3</a> → <a href=\"#ch2\">this page chapter 2</a>; <a href=\"../../motivation/what-keeps-us-going/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.18": "<a href=\"../../social/what-couples-arguments-predict/\">Can Arguments Predict Divorce? What Research on Couples Shows, Including Gottman's Four Horsemen</a>: <a href=\"../../social/what-couples-arguments-predict/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.bl.19": "<a href=\"../../social/why-we-go-along/\">Why We Go Along with Others</a>: → <a href=\"#ch7\">this page chapter 7</a>; <a href=\"../../social/why-we-go-along/#ch9\">its chapter 9</a> → <a href=\"#ch7\">this page chapter 7</a>",
-  "site.bl.20": "<a href=\"../../../society/law/how-courts-decide/\">Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law</a>: <a href=\"../../../society/law/how-courts-decide/#ch10\">its chapter 10</a> → <a href=\"#ch1\">this page chapter 1</a>",
-  "site.bl.21": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch5\">its chapter 5</a> → <a href=\"#ch1\">this page chapter 1</a>",
-  "site.bl.22": "<a href=\"../../../society/work/why-projects-run-late/\">Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law</a>: <a href=\"../../../society/work/why-projects-run-late/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.20": "<a href=\"../../../society/cooperation/when-crowds-are-wise/\">The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails</a>: <a href=\"../../../society/cooperation/when-crowds-are-wise/#ch8\">its chapter 8</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.21": "<a href=\"../../../society/law/how-courts-decide/\">Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law</a>: <a href=\"../../../society/law/how-courts-decide/#ch10\">its chapter 10</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.22": "<a href=\"../../../society/work/how-negotiation-works/\">How Negotiation Works: BATNA, First Offers and Fair Splits</a>: <a href=\"../../../society/work/how-negotiation-works/#ch5\">its chapter 5</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.23": "<a href=\"../../../society/work/why-projects-run-late/\">Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law</a>: <a href=\"../../../society/work/why-projects-run-late/#ch4\">its chapter 4</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../investment/basics/why-markets-go-mad/\">How Long Can a Price Stay Wrong?</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/expected-value/\">Expected Value · Lotteries, Dice and Insurance on One Scale</a>",
@@ -383,6 +384,6 @@ window.ESSAY_COPY.en = {
   "site.rel.9": "<a href=\"../../../demos/scarcity-moves/\">Scarcity Moves</a>",
   "site.rel.10": "<a href=\"../../cognition/signal-detection/\">Signal Detection Theory · Telling Apart vs. Willing to Say “Yes”</a>",
   "site.rel.11": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
-  "site.rel.12": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
+  "site.rel.12": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
   "site.rel.13": "<a href=\"../../../variants/claude-code/hypothesis-testing/\">Hypothesis Testing & p-Values · A Courtroom for a Coin</a>"
 };

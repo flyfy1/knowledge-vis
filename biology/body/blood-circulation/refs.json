@@ -16,6 +16,11 @@
    "from": "s3e",
    "to": "what-blood-pressure-means",
    "anchor": "ch2"
+  },
+  {
+   "from": "s4e",
+   "to": "how-kidneys-clean-blood",
+   "anchor": "ch2"
   }
  ],
  "backlinks": [
@@ -51,6 +56,15 @@
     {
      "from": "step0",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "how-kidneys-clean-blood",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step4"
     }
    ]
   },

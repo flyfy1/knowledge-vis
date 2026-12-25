@@ -357,8 +357,7 @@ window.ESSAY_COPY.zh = {
   "site.bl.6": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch2\">该文第 2 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.bl.7": "<a href=\"../../../physics/matter/materials-science/\">材料科学 · 应力如何变成断裂</a>：<a href=\"../../../physics/matter/materials-science/#step3\">该课第 3 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.8": "<a href=\"../../../physics/mechanics/velocity-vt/\">v-t 图像怎么看？斜率是加速度，面积是位移</a>：<a href=\"../../../physics/mechanics/velocity-vt/#step2\">该课「切成窄条」</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.9": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step1\">该课第 1 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
-  "site.bl.10": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.9": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch3\">该文第 3 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../chemistry/matter/why-atoms-stick-together/\">原子为什么会粘在一起</a>",
   "site.rel.2": "<a href=\"../../../math/calculus/taylor-series/\">泰勒级数（泰勒展开）：公式、常用展开式与误差</a>"

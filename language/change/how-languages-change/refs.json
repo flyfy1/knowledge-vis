@@ -99,15 +99,6 @@
    ]
   },
   {
-   "from": "natural-selection",
-   "links": [
-    {
-     "from": "step1",
-     "to": "ch5"
-    }
-   ]
-  },
-  {
    "from": "how-carbon-dating-works",
    "links": [
     {
@@ -254,6 +245,7 @@
   }
  ],
  "related": [
+  "natural-selection",
   "how-small-choices-become-big-patterns",
   "how-a-reactor-stays-critical",
   "how-children-learn-to-talk"

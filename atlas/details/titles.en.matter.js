@@ -21,6 +21,7 @@ How emulsions break: creaming, clumping, merging
 Chemical equilibrium · dynamic balance and Le Chatelier
 Enzyme and raw material kept apart until the cell is cut
 Freezing-point depression
+A gel: threads linked into a net that holds water
 Gluten: the net that holds the gas
 Henry's law in a bottle of soda
 Maillard vs caramelisation: two browning routes
@@ -41,6 +42,7 @@ Temperature sets how fast bacteria grow
 The cost of oil in water: entropy when small, energy when large
 Koji: growing a batch of enzymes
 The onion's tear-making molecule
+Pectin: high-methoxyl and low-methoxyl
 What temperature does popcorn pop at
 Eggs and meat: the temperatures at which proteins set
 Rennet and acid: how milk sets
@@ -60,6 +62,7 @@ Why ice and salt get colder
 The Scoville scale
 Why soy sauce uses wheat
 Starch foam: from hard kernel to white flake
+How sugar ties up water
 Umami and umami synergy
 How yeast makes dough rise
 The aroma window: why too much heat burns aroma
@@ -77,6 +80,7 @@ The six types of tea, by deciding step
 The Mentos and Coke fountain
 Sourdough: the balance of yeast and lactic bacteria
 Sugar bloom and the dew point: why to warm chocolate before unwrapping
+Gels that melt again
 Why some kernels never pop
 Building tolerance to spicy food
 Why Swiss cheese has holes
@@ -90,6 +94,7 @@ Odour activity value: what you smell is not what is most abundant
 Oven spring
 Enzymatic browning: why cut apples turn brown
 Popcorn moisture: too dry, too wet
+Why pineapple ruins jello
 Searing does not seal in juices; reverse searing
 Why soy sauce is brown
 Why tea is astringent
@@ -103,6 +108,7 @@ Cheese without cows, and open questions
 Chocolate without tempering: the frontier
 The frontier of cooking physics: periodic heating, RF ovens and predicting thermometers
 Alternatives to road salt: the frontier
+Pectin gels: what is still open
 Open questions about popcorn
 Recycling losses and downcycling
 Soap and micelles

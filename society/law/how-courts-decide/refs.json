@@ -64,15 +64,6 @@
    ]
   },
   {
-   "from": "bayes-updating",
-   "links": [
-    {
-     "from": "step6",
-     "to": "ch5"
-    }
-   ]
-  },
-  {
    "from": "hypothesis-testing",
    "links": [
     {
@@ -100,6 +91,15 @@
    ]
   },
   {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "how-negotiation-works",
    "links": [
     {
@@ -110,6 +110,7 @@
   }
  ],
  "related": [
+  "bayes-updating",
   "bayes-diagnostics",
   "numbers-lie",
   "game-theory",

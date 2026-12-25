@@ -10,6 +10,19 @@
  ],
  "backlinks": [
   {
+   "from": "attention-mechanism",
+   "links": [
+    {
+     "from": "step4",
+     "to": "step4"
+    },
+    {
+     "from": "step7",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "cnn-feature-maps",
    "links": [
     {

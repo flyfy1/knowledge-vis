@@ -1,0 +1,71 @@
+{
+  "slug": "when-crowds-are-wise",
+  "path": "society/cooperation/when-crowds-are-wise/",
+  "category": "society",
+  "subtopic": "cooperation",
+  "stage": "senior",
+  "title": {
+    "zh": "群体智慧什么时候可靠，什么时候一起错？",
+    "en": "The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails"
+  },
+  "desc": {
+    "zh": "为什么很多人猜错，平均起来却几乎猜对？从 1907 年高尔顿那头牛讲起：误差怎样抵消，人越多为什么不一定越准，先讨论再猜好不好，什么时候该听专家，预测市场的价格是什么意思，以及开会时怎样不浪费大家的判断。五个可以动手的模型。",
+    "en": "Why can the average of many wrong guesses be nearly right? The wisdom of crowds explained, from Galton's ox to prediction markets, with five models to try."
+  },
+  "tags": [
+    { "zh": "群体智慧", "en": "Wisdom of Crowds" },
+    { "zh": "合作", "en": "Cooperation" },
+    { "zh": "统计", "en": "Statistics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "error-cancellation-in-averages",
+      "anchor": "#ch2",
+      "title": { "zh": "错误在平均数里抵消", "en": "How errors cancel in an average" },
+      "desc": { "zh": "平均数的错误² 等于每人错误² 的平均减去意见的分散：它不大过各人平方错误的平均，但不保证胜过最好的人，也不保证胜过多数人。", "en": "The squared error of the average equals the average squared error minus the spread: never larger than the members’ average squared error, but not always better than the best member, or than most." },
+      "aliases": { "zh": ["群体智慧", "群众的智慧", "群体智慧效应", "高尔顿猜牛", "猜牛的重量", "多样性预测定理", "为什么平均数更准"], "en": ["wisdom of crowds", "wisdom of crowds effect", "wisdom of the crowd", "wisdom of crowds theory", "Galton's ox", "Galton ox experiment", "diversity prediction theorem", "crowd error"] },
+      "relatedPages": ["averaging-leveling", "what-standard-deviation-means"]
+    },
+    {
+      "id": "correlated-errors-limit",
+      "anchor": "#ch4",
+      "title": { "zh": "错误相像时，人再多也有上限", "en": "Why alike errors cap a crowd's accuracy" },
+      "desc": { "zh": "两两相像 10% 时，再多的人也只抵得上 10 个独立的人。", "en": "When any two people's errors are 10% alike, no crowd is worth more than 10 independent people." },
+      "aliases": { "zh": ["有效人数", "共同的错误", "一起错", "人越多越准吗"], "en": ["correlated errors", "effective number of independent judges", "shared bias in groups", "is a bigger crowd more accurate"] },
+      "relatedPages": ["diversification", "central-limit-theorem", "statistical-inference", "same-votes-different-winner"]
+    },
+    {
+      "id": "social-influence-on-estimates",
+      "anchor": "#ch5",
+      "title": { "zh": "先讨论再估计", "en": "Social influence on estimates" },
+      "desc": { "zh": "讨论让意见靠拢；人人联系一样多时平均数大体不变或变准，有中心时偏向那个人。", "en": "Talk narrows opinions; among equals the average holds or improves, with a centre it leans to that one person." },
+      "aliases": { "zh": ["讨论会让估计更准吗", "先讨论还是先写下来", "德格鲁特模型"], "en": ["does discussion improve accuracy", "social influence and wisdom of crowds", "DeGroot model"] },
+      "relatedPages": ["why-some-things-go-viral", "why-we-go-along", "why-markets-go-mad"]
+    },
+    {
+      "id": "surprisingly-popular-answer",
+      "anchor": "#ch7",
+      "title": { "zh": "出人意料地受欢迎的答案", "en": "The surprisingly popular answer" },
+      "desc": { "zh": "同时问“别人会怎么答”，选得票超过预料的那个答案，能找回少数知情者。", "en": "Also ask what others will say, then pick the answer that beats its predicted share; it recovers an informed minority." },
+      "aliases": { "zh": ["出人意料的受欢迎答案", "多数人都错了怎么办", "费城是宾州首府吗"], "en": ["surprisingly popular", "surprisingly popular algorithm", "when the majority is wrong"] },
+      "relatedPages": ["same-votes-different-winner"]
+    },
+    {
+      "id": "price-as-forecast",
+      "anchor": "#ch8",
+      "title": { "zh": "把价格读成概率", "en": "Reading a price as a probability" },
+      "desc": { "zh": "预测市场的价格大致是参加者看法按财力加权的平均；对重做结果的研究里，市场和问卷相差不大。", "en": "A prediction market's price is roughly the traders' average belief, weighted by money; in replication studies markets and surveys did about equally well." },
+      "aliases": { "zh": ["预测市场", "什么是预测市场", "预测比赛"], "en": ["prediction market", "prediction markets", "how do prediction markets work", "forecasting tournament"] },
+      "relatedPages": ["why-markets-go-mad", "how-weather-is-forecast"]
+    },
+    {
+      "id": "collective-judgement-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "群体判断研究的前沿（2026）", "en": "The frontier of collective judgement (2026)" },
+      "desc": { "zh": "该给人看平均数还是中位数，讨论的好处从哪来，以及许多个 AI 算不算许多人。", "en": "Whether to show people the mean or the median, where the benefit of discussion comes from, and whether many AIs count as many people." },
+      "aliases": { "zh": ["群体智慧 最新研究", "AI 的群体智慧"], "en": ["wisdom of the silicon crowd", "collective intelligence research 2026", "AI forecasting"] },
+      "relatedPages": ["how-science-decides", "why-we-go-along"]
+    }
+  ]
+}

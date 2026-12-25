@@ -379,6 +379,6 @@ window.ESSAY_COPY.zh = {
   "site.rel.2": "<a href=\"../../../variants/claude-code/climate-energy/\">气候能量账本 · 太阳光如何变成温度</a>",
   "site.rel.3": "<a href=\"../../geo/how-rocks-form/\">三大类岩石是怎么形成的，又怎么知道它几岁</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/fourier/\">傅里叶变换 · 一步一交互</a>",
-  "site.rel.5": "<a href=\"../../../variants/claude-code/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
+  "site.rel.5": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
   "site.rel.6": "<a href=\"../../../variants/claude-code/climate-feedback/\">气候反馈 · 一笔一笔对上能量账</a>"
 };

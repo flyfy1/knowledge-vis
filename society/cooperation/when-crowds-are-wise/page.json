@@ -1,0 +1,38 @@
+{
+  "slug": "when-crowds-are-wise",
+  "kind": "essay",
+  "status": "live",
+  "category": "society",
+  "subtopic": "cooperation",
+  "stage": "senior",
+  "path": "society/cooperation/when-crowds-are-wise/",
+  "tags": [
+    { "zh": "群体智慧", "en": "Wisdom of Crowds" },
+    { "zh": "合作", "en": "Cooperation" },
+    { "zh": "统计", "en": "Statistics" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "created": "2026-12-25",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261225b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；高尔顿的数字对照过原文和沃利斯 2014 年的核对，其他实验数字对照过公开来源，清单见 BRIEF.md，只读过摘要或标题的在文中注明；模型在测试里用另一种算法重算过。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). Galton's figures were checked against his article and Wallis's 2014 check, other experimental figures against published sources listed in BRIEF.md; the text says where only an abstract or title was read. The models are recomputed in tests by a second method. No human expert has reviewed it."
+  },
+  "generators": [
+    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] },
+    { "run": "tools/labs.cjs", "writes": ["figures/ch*-model.html"] }
+  ],
+  "dynamicKeys": {
+    "ch2.say": ["hide", "win", "lose", "tie"],
+    "ch3.say": ["none", "pull", "hold", "trim", "break"],
+    "ch3.read": ["mean", "trim", "med"],
+    "ch4.say": ["one", "free", "like", "push"],
+    "ch4.cv": ["one", "many"],
+    "ch5.say": ["start", "flat", "toward", "starToward", "starAway"],
+    "ch7.say": ["save", "both", "tie", "same"],
+    "ch7.v": ["yes", "no", "tie", "none"],
+    "ch7.cv": ["act", "pre"]
+  }
+}

@@ -314,6 +314,15 @@
    ]
   },
   {
+   "from": "why-jam-sets",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
    "from": "why-oil-and-water-dont-mix",
    "links": [
     {

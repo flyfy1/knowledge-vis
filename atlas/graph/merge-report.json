@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2462,
-    "edges": 4195,
+    "nodes": 2526,
+    "edges": 4302,
     "trails": 14,
     "questions": 124,
-    "fragments": 458
+    "fragments": 468
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -198,6 +198,163 @@
       "page": "quantum-basics",
       "taughtBy": [
         "quantum-amplitude"
+      ]
+    },
+    {
+      "concept": "one-to-one-pairing",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "hilberts-hotel",
+      "page": "why-achilles-catches-the-tortoise",
+      "taughtBy": [
+        "zeno-dichotomy-achilles",
+        "supertask",
+        "sorites-vagueness",
+        "identity-over-time",
+        "liar-self-reference",
+        "paradox-resolution-cost",
+        "paradox-frontier"
+      ]
+    },
+    {
+      "concept": "hilberts-hotel",
+      "page": "number-combinatorics",
+      "taughtBy": [
+        "euclidean-algorithm",
+        "prime-factorization",
+        "counting-permutations"
+      ]
+    },
+    {
+      "concept": "countable-sets",
+      "page": "fractions",
+      "taughtBy": [
+        "fractions"
+      ]
+    },
+    {
+      "concept": "countable-sets",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "uncountable-reals",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "uncountable-reals",
+      "page": "why-you-cannot-divide-by-zero",
+      "taughtBy": [
+        "division-by-zero",
+        "zero-over-zero-indeterminate",
+        "division-by-zero-in-computers",
+        "uss-yorktown-divide-by-zero",
+        "repeating-nines-equal-one",
+        "negative-times-negative",
+        "zero-to-the-zero",
+        "extended-number-systems"
+      ]
+    },
+    {
+      "concept": "uncountable-reals",
+      "page": "real-number-line",
+      "taughtBy": [
+        "real-number-line"
+      ]
+    },
+    {
+      "concept": "sizes-of-infinity",
+      "page": "limits-epsilon",
+      "taughtBy": [
+        "limit-epsilon-delta"
+      ]
+    },
+    {
+      "concept": "sizes-of-infinity",
+      "page": "why-you-cannot-divide-by-zero",
+      "taughtBy": [
+        "division-by-zero",
+        "zero-over-zero-indeterminate",
+        "division-by-zero-in-computers",
+        "uss-yorktown-divide-by-zero",
+        "repeating-nines-equal-one",
+        "negative-times-negative",
+        "zero-to-the-zero",
+        "extended-number-systems"
+      ]
+    },
+    {
+      "concept": "sizes-of-infinity",
+      "page": "is-pascals-wager-a-good-bet",
+      "taughtBy": [
+        "pascals-wager",
+        "infinite-expected-value",
+        "many-gods-objection",
+        "belief-at-will",
+        "pascals-mugging",
+        "wager-frontier"
+      ]
+    },
+    {
+      "concept": "continuum-hypothesis",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
+      ]
+    },
+    {
+      "concept": "continuum-hypothesis",
+      "page": "is-math-invented-or-discovered",
+      "taughtBy": [
+        "axioms-choice-consequence",
+        "spherical-triangle-excess",
+        "independent-statement",
+        "mathematical-platonism",
+        "access-problem-mathematics",
+        "effectiveness-of-mathematics",
+        "philosophy-of-math-frontier"
+      ]
+    },
+    {
+      "concept": "infinity-frontier",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
       ]
     },
     {
@@ -5915,6 +6072,108 @@
       ]
     },
     {
+      "concept": "digestion-stages-transit",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "digestion-stages-transit",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "gastric-emptying",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "gastric-emptying",
+      "page": "why-weight-is-hard-to-lose",
+      "taughtBy": [
+        "body-weight-energy-dynamics",
+        "metabolic-adaptation",
+        "appetite-feedback-leptin",
+        "diet-trials-low-carb-low-fat",
+        "glp1-weight-loss-drugs",
+        "weight-loss-frontier"
+      ]
+    },
+    {
+      "concept": "digestive-enzymes-ph",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "digestive-enzymes-ph",
+      "page": "ph-scale",
+      "taughtBy": [
+        "ph-scale"
+      ]
+    },
+    {
+      "concept": "digestive-enzymes-ph",
+      "page": "buffer-capacity",
+      "taughtBy": [
+        "buffer-solution"
+      ]
+    },
+    {
+      "concept": "intestinal-surface-area",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "gut-water-balance",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "gut-bacteria-fermentation",
+      "page": "how-bacteria-beat-antibiotics",
+      "taughtBy": [
+        "bacterial-cell-vs-virus",
+        "luria-delbruck-fluctuation",
+        "resistance-mechanisms",
+        "horizontal-gene-transfer-plasmid",
+        "course-length-evidence",
+        "antibiotic-pipeline-economics",
+        "antimicrobial-resistance-frontier"
+      ]
+    },
+    {
+      "concept": "digestion-frontier",
+      "page": "how-bacteria-beat-antibiotics",
+      "taughtBy": [
+        "bacterial-cell-vs-virus",
+        "luria-delbruck-fluctuation",
+        "resistance-mechanisms",
+        "horizontal-gene-transfer-plasmid",
+        "course-length-evidence",
+        "antibiotic-pipeline-economics",
+        "antimicrobial-resistance-frontier"
+      ]
+    },
+    {
       "concept": "drug-targets-occupancy",
       "page": "enzymes",
       "taughtBy": [
@@ -8079,6 +8338,127 @@
         "replication-vs-erasure-coding",
         "network-storage-frontier",
         "network-storage-checklist"
+      ]
+    },
+    {
+      "concept": "nephron-filtration",
+      "page": "blood-circulation",
+      "taughtBy": [
+        "blood-circulation"
+      ]
+    },
+    {
+      "concept": "nephron-filtration",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "tubular-reabsorption-secretion",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "tubular-reabsorption-secretion",
+      "page": "how-drugs-work",
+      "taughtBy": [
+        "drug-targets-occupancy",
+        "agonist-potency-efficacy",
+        "first-pass-bioavailability",
+        "cyp-drug-interactions",
+        "antibiotics-vs-viruses-trials",
+        "pharmacology-frontier"
+      ]
+    },
+    {
+      "concept": "countercurrent-multiplier",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "water-saving-hormone",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "water-saving-hormone",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "nephron-reserve-hyperfiltration",
+      "page": "body-in-balance",
+      "taughtBy": [
+        "steady-state-set-point",
+        "drug-half-life-plateau",
+        "alcohol-zero-order",
+        "glucose-feedback",
+        "fever-set-point",
+        "therapeutic-window",
+        "cardiac-output-budget",
+        "antibiotic-selection-window",
+        "herd-immunity-threshold"
+      ]
+    },
+    {
+      "concept": "nephron-reserve-hyperfiltration",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "dialysis-clearance",
+      "page": "membrane-transport",
+      "taughtBy": [
+        "membrane-transport"
+      ]
+    },
+    {
+      "concept": "dialysis-clearance",
+      "page": "how-the-immune-system-decides",
+      "taughtBy": [
+        "innate-vs-adaptive-immunity",
+        "vdj-recombination",
+        "clonal-selection",
+        "affinity-maturation",
+        "allergy-ige-mast-cells",
+        "self-tolerance-autoimmunity",
+        "immunology-frontier"
+      ]
+    },
+    {
+      "concept": "kidney-frontier",
+      "page": "why-weight-is-hard-to-lose",
+      "taughtBy": [
+        "body-weight-energy-dynamics",
+        "metabolic-adaptation",
+        "appetite-feedback-leptin",
+        "diet-trials-low-carb-low-fat",
+        "glp1-weight-loss-drugs",
+        "weight-loss-frontier"
       ]
     },
     {
@@ -12785,6 +13165,127 @@
       ]
     },
     {
+      "concept": "longitude-by-time",
+      "page": "latitude-longitude",
+      "taughtBy": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "concept": "longitude-by-time",
+      "page": "day-night-rotation",
+      "taughtBy": [
+        "earth-rotation-day-night"
+      ]
+    },
+    {
+      "concept": "wayfinding-running-down-latitude",
+      "page": "latitude-longitude",
+      "taughtBy": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "concept": "wayfinding-running-down-latitude",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "longitude-prize-1714",
+      "page": "why-inventions-spread-slowly",
+      "taughtBy": [
+        "bass-diffusion-model",
+        "adoption-depends-on-payoff",
+        "woodblock-versus-movable-type",
+        "factory-electrification-j-curve",
+        "s-curve-ceiling-problem",
+        "adoption-speed-right-censoring",
+        "adoption-without-results"
+      ]
+    },
+    {
+      "concept": "longitude-prize-1714",
+      "page": "latitude-longitude",
+      "taughtBy": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "concept": "marine-chronometer",
+      "page": "how-gps-finds-you",
+      "taughtBy": [
+        "spread-spectrum-correlation",
+        "satellite-geometry-dilution",
+        "ionospheric-delay-correction",
+        "multipath-urban-canyon",
+        "carrier-phase-rtk",
+        "indoor-positioning-fusion",
+        "satellite-navigation-frontier"
+      ]
+    },
+    {
+      "concept": "marine-chronometer",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "lunar-distance-method",
+      "page": "moon-phases",
+      "taughtBy": [
+        "moon-phases"
+      ]
+    },
+    {
+      "concept": "lunar-distance-method",
+      "page": "gravity-orbits",
+      "taughtBy": [
+        "gravity-orbits"
+      ]
+    },
+    {
+      "concept": "navigation-frontier",
+      "page": "how-gps-finds-you",
+      "taughtBy": [
+        "spread-spectrum-correlation",
+        "satellite-geometry-dilution",
+        "ionospheric-delay-correction",
+        "multipath-urban-canyon",
+        "carrier-phase-rtk",
+        "indoor-positioning-fusion",
+        "satellite-navigation-frontier"
+      ]
+    },
+    {
+      "concept": "navigation-frontier",
+      "page": "inside-a-phone",
+      "taughtBy": [
+        "gps-pseudorange-clock-bias",
+        "accelerometer-proof-mass",
+        "dead-reckoning-drift",
+        "capacitive-touch-interpolation",
+        "shot-noise-frame-stacking",
+        "metamerism-rgb-subpixels",
+        "predictive-compression-entropy",
+        "path-loss-shannon-capacity",
+        "hamming-code",
+        "handover-hysteresis",
+        "battery-internal-resistance",
+        "measurement-signal-noise-method"
+      ]
+    },
+    {
       "concept": "sas-protocol-layers",
       "page": "how-sata-works",
       "taughtBy": [
@@ -14976,6 +15477,43 @@
         "efficient-markets-random-walk",
         "active-management-arithmetic",
         "stock-market-frontier-2026"
+      ]
+    },
+    {
+      "concept": "cut-and-choose",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "proportional-vs-envy-free",
+      "page": "same-votes-different-winner",
+      "taughtBy": [
+        "voting-rules-disagree",
+        "spoiler-effect",
+        "duverger-tendency",
+        "median-voter",
+        "condorcet-paradox",
+        "strategic-voting",
+        "arrow-impossibility",
+        "apportionment-alabama-paradox",
+        "gerrymandering",
+        "condorcet-jury-theorem",
+        "reading-fairness-claims"
+      ]
+    },
+    {
+      "concept": "shapley-value",
+      "page": "how-negotiation-works",
+      "taughtBy": [
+        "batna-reservation-price",
+        "zone-of-possible-agreement",
+        "nash-bargaining-solution",
+        "first-offer-effect",
+        "integrative-logrolling",
+        "bargaining-private-information",
+        "negotiation-frontier"
       ]
     },
     {
@@ -20487,6 +21025,82 @@
       ]
     },
     {
+      "concept": "blue-eyes-induction",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "public-announcement",
+      "page": "how-machines-agree",
+      "taughtBy": [
+        "two-generals-flp",
+        "quorums-and-paxos",
+        "raft-consensus",
+        "linearizability-consistency",
+        "cap-pacelc-leases",
+        "consensus-frontier"
+      ]
+    },
+    {
+      "concept": "common-vs-mutual-knowledge",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "common-vs-mutual-knowledge",
+      "page": "why-we-go-along",
+      "taughtBy": [
+        "asch-conformity",
+        "informational-normative-influence",
+        "obedience-authority-milgram",
+        "bystander-diffusion-responsibility",
+        "pluralistic-ignorance",
+        "social-influence-frontier"
+      ]
+    },
+    {
+      "concept": "agreement-theorem",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "limited-depth-reasoning",
+      "page": "why-we-go-along",
+      "taughtBy": [
+        "asch-conformity",
+        "informational-normative-influence",
+        "obedience-authority-milgram",
+        "bystander-diffusion-responsibility",
+        "pluralistic-ignorance",
+        "social-influence-frontier"
+      ]
+    },
+    {
+      "concept": "common-knowledge-frontier",
+      "page": "how-machines-agree",
+      "taughtBy": [
+        "two-generals-flp",
+        "quorums-and-paxos",
+        "raft-consensus",
+        "linearizability-consistency",
+        "cap-pacelc-leases",
+        "consensus-frontier"
+      ]
+    },
+    {
       "concept": "eulers-number",
       "page": "compound-interest",
       "taughtBy": [
@@ -20614,6 +21228,86 @@
       "page": "real-number-line",
       "taughtBy": [
         "real-number-line"
+      ]
+    },
+    {
+      "concept": "newcombs-problem",
+      "page": "prisoners-dilemma",
+      "taughtBy": [
+        "prisoners-dilemma"
+      ]
+    },
+    {
+      "concept": "newcombs-problem",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "dominance-reasoning",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "dominance-reasoning",
+      "page": "prisoners-dilemma",
+      "taughtBy": [
+        "prisoners-dilemma"
+      ]
+    },
+    {
+      "concept": "evidential-vs-causal-choice",
+      "page": "expected-value",
+      "taughtBy": [
+        "expected-value"
+      ]
+    },
+    {
+      "concept": "evidential-vs-causal-choice",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "common-cause-choice",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "self-undermining-choice",
+      "page": "game-theory",
+      "taughtBy": [
+        "game-theory"
+      ]
+    },
+    {
+      "concept": "decision-theory-frontier",
+      "page": "what-computers-cannot-compute",
+      "taughtBy": [
+        "turing-machine",
+        "universal-turing-machine",
+        "diagonal-argument",
+        "halting-problem",
+        "rice-theorem-undecidability",
+        "computability-frontier-2026"
       ]
     },
     {
@@ -24083,6 +24777,175 @@
         "mean-vs-median-long-tail",
         "goodharts-law",
         "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "error-cancellation-in-averages",
+      "page": "averaging-leveling",
+      "taughtBy": [
+        "averaging-leveling"
+      ]
+    },
+    {
+      "concept": "error-cancellation-in-averages",
+      "page": "what-standard-deviation-means",
+      "taughtBy": [
+        "calculate-standard-deviation",
+        "variance",
+        "bessel-correction",
+        "empirical-rule-chebyshev",
+        "sd-vs-standard-error",
+        "independent-errors-in-quadrature",
+        "robust-spread-mad"
+      ]
+    },
+    {
+      "concept": "correlated-errors-limit",
+      "page": "diversification",
+      "taughtBy": [
+        "diversification"
+      ]
+    },
+    {
+      "concept": "correlated-errors-limit",
+      "page": "central-limit-theorem",
+      "taughtBy": [
+        "variance",
+        "gaussian"
+      ]
+    },
+    {
+      "concept": "correlated-errors-limit",
+      "page": "statistical-inference",
+      "taughtBy": [
+        "confidence-interval",
+        "hypothesis-testing"
+      ]
+    },
+    {
+      "concept": "correlated-errors-limit",
+      "page": "same-votes-different-winner",
+      "taughtBy": [
+        "voting-rules-disagree",
+        "spoiler-effect",
+        "duverger-tendency",
+        "median-voter",
+        "condorcet-paradox",
+        "strategic-voting",
+        "arrow-impossibility",
+        "apportionment-alabama-paradox",
+        "gerrymandering",
+        "condorcet-jury-theorem",
+        "reading-fairness-claims"
+      ]
+    },
+    {
+      "concept": "social-influence-on-estimates",
+      "page": "why-some-things-go-viral",
+      "taughtBy": [
+        "branching-process-extinction",
+        "structural-virality",
+        "cultural-market-luck",
+        "emotion-and-sharing",
+        "false-news-spread",
+        "cascade-predictability-limit",
+        "virality-frontier"
+      ]
+    },
+    {
+      "concept": "social-influence-on-estimates",
+      "page": "why-we-go-along",
+      "taughtBy": [
+        "asch-conformity",
+        "informational-normative-influence",
+        "obedience-authority-milgram",
+        "bystander-diffusion-responsibility",
+        "pluralistic-ignorance",
+        "social-influence-frontier"
+      ]
+    },
+    {
+      "concept": "social-influence-on-estimates",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "surprisingly-popular-answer",
+      "page": "same-votes-different-winner",
+      "taughtBy": [
+        "voting-rules-disagree",
+        "spoiler-effect",
+        "duverger-tendency",
+        "median-voter",
+        "condorcet-paradox",
+        "strategic-voting",
+        "arrow-impossibility",
+        "apportionment-alabama-paradox",
+        "gerrymandering",
+        "condorcet-jury-theorem",
+        "reading-fairness-claims"
+      ]
+    },
+    {
+      "concept": "price-as-forecast",
+      "page": "why-markets-go-mad",
+      "taughtBy": [
+        "bubbles-limits-to-arbitrage",
+        "limits-to-arbitrage",
+        "short-selling-squeeze",
+        "information-cascade-herding",
+        "prospect-theory-loss-aversion",
+        "disposition-effect-overtrading",
+        "reflexivity-price-feedback",
+        "behavioural-finance-frontier-2026"
+      ]
+    },
+    {
+      "concept": "price-as-forecast",
+      "page": "how-weather-is-forecast",
+      "taughtBy": [
+        "coriolis-geostrophic-wind",
+        "fronts-midlatitude-cyclones",
+        "numerical-weather-prediction",
+        "data-assimilation",
+        "predictability-limit-lorenz",
+        "ensemble-probability-forecast",
+        "tropical-cyclone-heat-engine",
+        "weather-forecast-frontier"
+      ]
+    },
+    {
+      "concept": "collective-judgement-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "collective-judgement-frontier",
+      "page": "why-we-go-along",
+      "taughtBy": [
+        "asch-conformity",
+        "informational-normative-influence",
+        "obedience-authority-milgram",
+        "bystander-diffusion-responsibility",
+        "pluralistic-ignorance",
+        "social-influence-frontier"
       ]
     },
     {
@@ -28822,6 +29685,118 @@
       ]
     },
     {
+      "concept": "gel-network-percolation",
+      "page": "what-plastic-is",
+      "taughtBy": [
+        "polymerisation-chain-growth",
+        "glass-transition-crystallinity",
+        "resin-identification-code",
+        "plastic-persistence",
+        "microplastics-measurement-health",
+        "recycling-yield-downcycling",
+        "plastics-frontier"
+      ]
+    },
+    {
+      "concept": "gel-network-percolation",
+      "page": "how-small-choices-become-big-patterns",
+      "taughtBy": [
+        "schelling-segregation",
+        "threshold-cascade",
+        "small-world-network",
+        "preferential-attachment-hubs",
+        "friendship-paradox",
+        "network-contagion-threshold",
+        "collective-behaviour-frontier"
+      ]
+    },
+    {
+      "concept": "pectin-gel",
+      "page": "how-cheese-is-made",
+      "taughtBy": [
+        "casein-micelle",
+        "rennet-clotting",
+        "cheese-yield-balance",
+        "cheese-stretch-calcium",
+        "cheese-eye-formation",
+        "cheese-frontier"
+      ]
+    },
+    {
+      "concept": "pectin-gel",
+      "page": "why-atoms-stick-together",
+      "taughtBy": [
+        "confinement-kinetic-energy",
+        "h2-plus-lcao",
+        "bond-order-mo-filling",
+        "huckel-aromaticity",
+        "polar-to-ionic-bond",
+        "madelung-lattice-energy",
+        "energy-bands-band-gap",
+        "vsepr-hybridisation",
+        "intermolecular-forces",
+        "lennard-jones-md",
+        "structure-determines-properties",
+        "polymer-entropic-spring",
+        "protein-folding-hp",
+        "electronic-structure-frontier",
+        "four-questions-for-a-material"
+      ]
+    },
+    {
+      "concept": "sugar-binds-water",
+      "page": "why-fermented-tofu-tastes-good",
+      "taughtBy": [
+        "protein-hydrolysis-taste",
+        "endo-exo-peptidase",
+        "umami-synergy",
+        "salt-water-activity",
+        "odour-activity-value",
+        "century-egg-alkali",
+        "fermented-food-family",
+        "why-stinky-smells",
+        "fermented-tofu-safety"
+      ]
+    },
+    {
+      "concept": "thermoreversible-gel",
+      "page": "why-cooking-times-vary",
+      "taughtBy": [
+        "cooking-time-thickness",
+        "protein-set-temperatures",
+        "collagen-gelatin-time",
+        "carry-over-cooking",
+        "time-temperature-pasteurisation",
+        "cooking-frontier"
+      ]
+    },
+    {
+      "concept": "thermoreversible-gel",
+      "page": "why-chocolate-turns-white",
+      "taughtBy": [
+        "cocoa-butter-polymorphs",
+        "chocolate-tempering",
+        "fat-bloom",
+        "sugar-bloom-dew-point",
+        "chocolate-seizing",
+        "chocolate-frontier"
+      ]
+    },
+    {
+      "concept": "protease-breaks-gel",
+      "page": "enzymes",
+      "taughtBy": [
+        "enzymes"
+      ]
+    },
+    {
+      "concept": "protease-breaks-gel",
+      "page": "activation-energy",
+      "taughtBy": [
+        "activation-energy"
+      ]
+    },
+    {
       "concept": "language-distance-hours",
       "page": "how-children-learn-to-talk",
       "taughtBy": [
@@ -32602,6 +33577,131 @@
       ]
     },
     {
+      "concept": "daylight-saving-time",
+      "page": "seasons-orbit",
+      "taughtBy": [
+        "seasons-orbit"
+      ]
+    },
+    {
+      "concept": "daylight-saving-time",
+      "page": "latitude-longitude",
+      "taughtBy": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "concept": "daylight-saving-time",
+      "page": "day-night-rotation",
+      "taughtBy": [
+        "earth-rotation-day-night"
+      ]
+    },
+    {
+      "concept": "dst-origins",
+      "page": "how-calendars-keep-time",
+      "taughtBy": [
+        "leap-year-rule",
+        "lunisolar-calendar",
+        "gregorian-reform-1582",
+        "islamic-lunar-calendar",
+        "twenty-four-solar-terms",
+        "chinese-leap-month",
+        "calendar-frontier"
+      ]
+    },
+    {
+      "concept": "dst-energy-effect",
+      "page": "how-electricity-is-priced",
+      "taughtBy": [
+        "merit-order-marginal-pricing",
+        "scarcity-pricing-inelastic-demand",
+        "negative-prices-renewables",
+        "storage-arbitrage",
+        "missing-money-capacity-payment",
+        "lcoe-capture-price",
+        "electricity-markets-frontier-2026"
+      ]
+    },
+    {
+      "concept": "dst-energy-effect",
+      "page": "how-electricity-reaches-you",
+      "taughtBy": [
+        "grid-inertia-swing-equation",
+        "governor-droop-agc",
+        "load-following-dispatch",
+        "high-voltage-line-loss",
+        "transformer-ac-dc",
+        "three-phase-power",
+        "duck-curve-net-load",
+        "grid-storage-round-trip",
+        "cascading-blackout-ufls"
+      ]
+    },
+    {
+      "concept": "dst-energy-effect",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "social-clock-vs-sun",
+      "page": "what-sleep-does",
+      "taughtBy": [
+        "sleep-stages-cycle",
+        "rem-vs-deep-sleep",
+        "sleep-memory-consolidation",
+        "chronic-sleep-restriction",
+        "sleep-duration-need",
+        "insomnia-cbt-evidence",
+        "sleep-function-frontier"
+      ]
+    },
+    {
+      "concept": "social-clock-vs-sun",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "china-summer-time",
+      "page": "latitude-longitude",
+      "taughtBy": [
+        "latitude-longitude"
+      ]
+    },
+    {
+      "concept": "dst-frontier",
+      "page": "why-a-few-firms-win",
+      "taughtBy": [
+        "monopoly-pricing-lerner",
+        "minimum-efficient-scale-natural-monopoly",
+        "cournot-bertrand-hhi",
+        "free-entry-contestability",
+        "network-effects-critical-mass",
+        "lock-in-switching-costs",
+        "two-sided-platforms",
+        "data-feedback-loops",
+        "tying-self-preferencing",
+        "interoperability-multihoming",
+        "measuring-market-power",
+        "ai-stack-antitrust"
+      ]
+    },
+    {
       "concept": "anchoring-adjustment",
       "page": "why-markets-go-mad",
       "taughtBy": [
@@ -33400,66 +34500,66 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 5253585,
+  "sizeBytes": 5368791,
   "questionsBytes": 173006,
-  "combinedBytes": 5426591,
-  "indexBytes": 96118,
+  "combinedBytes": 5541797,
+  "indexBytes": 98335,
   "chunkBytes": {
     "math.nodes": 81985,
-    "math.edges": 268029,
+    "math.edges": 270562,
     "math.questions": 36438,
     "waves.nodes": 159689,
-    "waves.edges": 302090,
+    "waves.edges": 302528,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 109283,
     "circuits.questions": 12351,
     "systems.nodes": 95361,
-    "systems.edges": 216594,
+    "systems.edges": 218570,
     "systems.questions": 21577,
-    "measurement.nodes": 103512,
-    "measurement.edges": 363188,
+    "measurement.nodes": 120881,
+    "measurement.edges": 386388,
     "measurement.questions": 30126,
-    "matter.nodes": 128940,
-    "matter.edges": 164012,
+    "matter.nodes": 133035,
+    "matter.edges": 170178,
     "matter.questions": 7898,
-    "life.nodes": 229939,
-    "life.edges": 264452,
+    "life.nodes": 239934,
+    "life.edges": 277037,
     "life.questions": 2806,
     "earth.nodes": 112655,
-    "earth.edges": 182083,
+    "earth.edges": 184163,
     "earth.questions": 6822,
     "computing.nodes": 515624,
-    "computing.edges": 563021,
+    "computing.edges": 564535,
     "computing.questions": 2766,
-    "society.nodes": 487363,
-    "society.edges": 736855,
+    "society.nodes": 500131,
+    "society.edges": 757844,
     "society.questions": 3743,
     "tech.nodes": 90065,
-    "tech.edges": 171801,
+    "tech.edges": 173423,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3598,
     "titles.zh.waves": 6739,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 4294,
-    "titles.zh.measurement": 5457,
-    "titles.zh.matter": 6173,
-    "titles.zh.life": 11531,
+    "titles.zh.measurement": 6479,
+    "titles.zh.matter": 6350,
+    "titles.zh.life": 11863,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 22194,
+    "titles.zh.society": 22691,
     "titles.zh.tech": 4325,
     "titles.en.math": 4262,
     "titles.en.waves": 7959,
     "titles.en.circuits": 1871,
     "titles.en.systems": 5175,
-    "titles.en.measurement": 6040,
-    "titles.en.matter": 7437,
-    "titles.en.life": 13934,
+    "titles.en.measurement": 7171,
+    "titles.en.matter": 7629,
+    "titles.en.life": 14388,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 25660,
+    "titles.en.society": 26277,
     "titles.en.tech": 5175
   },
   "titleBytes": {
@@ -33467,28 +34567,28 @@
     "titles.zh.waves": 6739,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 4294,
-    "titles.zh.measurement": 5457,
-    "titles.zh.matter": 6173,
-    "titles.zh.life": 11531,
+    "titles.zh.measurement": 6479,
+    "titles.zh.matter": 6350,
+    "titles.zh.life": 11863,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 22194,
+    "titles.zh.society": 22691,
     "titles.zh.tech": 4325,
     "titles.en.math": 4262,
     "titles.en.waves": 7959,
     "titles.en.circuits": 1871,
     "titles.en.systems": 5175,
-    "titles.en.measurement": 6040,
-    "titles.en.matter": 7437,
-    "titles.en.life": 13934,
+    "titles.en.measurement": 7171,
+    "titles.en.matter": 7629,
+    "titles.en.life": 14388,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 25660,
+    "titles.en.society": 26277,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 123573
+  "upfrontBytes": 125790
 }

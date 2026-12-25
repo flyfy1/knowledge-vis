@@ -58,6 +58,23 @@
    ]
   },
   {
+   "from": "how-digestion-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch8"
+    },
+    {
+     "from": "ch7",
+     "to": "ch4"
+    },
+    {
+     "from": "ch11",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-blood-pressure-means",
    "links": [
     {

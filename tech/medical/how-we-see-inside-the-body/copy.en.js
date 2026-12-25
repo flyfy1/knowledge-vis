@@ -418,7 +418,7 @@ window.ESSAY_COPY.en = {
   "site.rel.5": "<a href=\"../../../variants/claude-code/fourier/\">The Fourier Transform · One Interaction at a Time</a>",
   "site.rel.6": "<a href=\"../../../signal/sampling/sampling/\">Nyquist Sampling Theorem and Aliasing, with Examples</a>",
   "site.rel.7": "<a href=\"../../../physics/waves/interference/\">Wave Interference: Constructive vs Destructive, with Examples</a>",
-  "site.rel.8": "<a href=\"../../../variants/claude-code/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
+  "site.rel.8": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
   "site.rel.9": "<a href=\"../../../variants/claude-code/electromagnetic-induction/\">Electromagnetic Induction · Change the Flux, Get a Voltage</a>",
   "site.rel.10": "<a href=\"../../../physics/electromagnetism/magnetic-force/\">Magnetic Force on a Moving Charge: F = qvB and r = mv/qB</a>",
   "site.rel.11": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>"

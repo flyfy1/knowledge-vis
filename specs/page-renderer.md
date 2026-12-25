@@ -4,13 +4,14 @@ One generator makes every page, on the server and (later steps) on a reader's de
 bytes, whoever runs it.
 
 ```
-render(path, lang, sources, siteData) -> { files: { name: text }, single } or null
+render(path, lang, sources, siteData, options) -> { files: { name: text }, single } or null
 build(path, sources, siteData)        -> the committed files, as scripts/build-pages.cjs writes them
 ```
 
 - `sources`: `page.json`, `content.zh.md`, `content.en.md`, `page.css`, `layout.html`, `i18n.shell.js`, `figures/*.html`
-  of one page, as `{ name: text }`. Both languages are needed for either page: the structure check compares them, and
-  `i18n.js` holds both tables.
+  of one page, as `{ name: text }`.
+- `options.oneLanguage`: only `content.<lang>.md` is needed. The HTML is the same byte for byte. `i18n.js` keeps the other
+  language's table as `{}`, `copy.*.js` of the other language and `refs.json` are left out.
 - `siteData`: what a page takes from the rest of the site. Plain JSON, below.
 - `files`: `index.html` in that language and the generated `copy.zh.js`, `copy.en.js` or `i18n.js`, and `refs.json`.
 - `null`: the page has no English address.
@@ -24,7 +25,9 @@ build(path, sources, siteData)        -> the committed files, as scripts/build-p
 | `scripts/lib/publish-page.cjs` | what publication does to one page: site name, analytics tag, language, search data, head tags, family bar, offline block. The `inject-*` scripts walk the package and call it |
 | `scripts/lib/render-data.cjs` | collects `siteData` from the repository. Uses files |
 | `scripts/build-renderer.cjs` | packs the renderer into one file for a browser. Node's modules are absent there; using one throws |
+| `scripts/build-offline-src.cjs` | writes the renderer, siteData and each page's sources per language into the package (`offline-src/`) |
 | `tests/render-pages.cjs` | the proof, in every deploy |
+| `tests/render-worker.cjs` | the same proof in a browser's service worker, run by hand |
 
 ## Rules for changes
 
@@ -49,7 +52,7 @@ renderer never runs page code.
 
 ## The proof
 
-`node tests/render-pages.cjs PACKAGE_DIR --dates FILE`, called by `scripts/deploy-pi.py` on the finished package. Every
+`node tests/render-pages.cjs PACKAGE_DIR`, called by `scripts/deploy-pi.py` on the finished package. Every
 registered page, and every parallel edition that has Markdown, in both languages: the renderer's files must equal the
 package's. Three times: in a fresh renderer, in another in reverse order, and again in that one, so nothing may depend on what was rendered
 before. It runs the browser file in a sandbox where `require`, `process`, `fetch` and `console` don't exist and `Date`,
@@ -64,3 +67,15 @@ It fails in the deploy, after the push. When a page or a builder changed, run it
 
 Pages it can't make are named with a reason in `tests/render-exceptions.json`. The list may only shrink: a listed page that
 renders fails the check (converting a page and removing its entry belong in one commit), and so does a listed page that is newer than the list. A new page must have Markdown sources.
+
+## In a browser
+
+`tests/render-worker.cjs PACKAGE_DIR` starts Chromium with a module service worker that imports the packed renderer,
+gets siteData and one page's sources, and answers with the rendered page. Every page in both languages must have the
+published bytes. `/rendered/` never reaches the server, so an answer can only come from the worker. Run it when
+`scripts/build-renderer.cjs` or something the renderer reaches changes in more than wording:
+
+```
+python3 scripts/deploy-pi.py --package DIR
+node tests/render-worker.cjs DIR --slow 6
+```

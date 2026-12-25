@@ -124,12 +124,8 @@
    "from": "resonance",
    "links": [
     {
-     "from": "step3",
-     "to": "step5"
-    },
-    {
      "from": "step5",
-     "to": "step0"
+     "to": "step5"
     }
    ]
   },

@@ -362,7 +362,7 @@ window.ESSAY_COPY.en = {
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>",
   "site.rel.2": "<a href=\"../../../probability/stochastic/poisson-process/\">Poisson Process: Definition, Formulas and Worked Examples</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
+  "site.rel.3": "<a href=\"../../../math/algebra/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
   "site.rel.4": "<a href=\"../enzymes/\">Enzymes: How They Work, What Affects Them, Enzyme Units</a>",
   "site.rel.5": "<a href=\"../../body/body-in-balance/\">How the Body Keeps Things Steady</a>",
   "site.rel.6": "<a href=\"../../ecology/how-evolution-works/\">How Evolution Works</a>"

@@ -219,9 +219,10 @@ const STR = {
     "site.bl.11": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../../../food/cooking/why-browning-tastes-good/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页「升温」</a>",
     "site.bl.12": "<a href=\"../../../food/cooking/why-chocolate-turns-white/\">巧克力为什么会变白</a>：<a href=\"../../../food/cooking/why-chocolate-turns-white/#ch3\">该文第 3 章</a> → <a href=\"#step0\">本页「能量图」</a>",
     "site.bl.13": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">一块肉要煮多久</a>：<a href=\"../../../food/cooking/why-cooking-times-vary/#ch4\">该文第 4 章</a> → <a href=\"#step2\">本页「升温」</a>；<a href=\"../../../food/cooking/why-cooking-times-vary/#ch9\">该文第 9 章</a> → <a href=\"#step2\">本页「升温」</a>",
-    "site.bl.14": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch5\">该文第 5 章</a>；<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.15": "<a href=\"../../../food/keeping/why-food-goes-bad/\">食物为什么会变质，保质期说的又是什么</a>：<a href=\"../../../food/keeping/why-food-goes-bad/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页「升温」</a>",
-    "site.bl.16": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
+    "site.bl.14": "<a href=\"../../../food/cooking/why-jam-sets/\">果冻和果酱为什么会凝固？</a>：<a href=\"../../../food/cooking/why-jam-sets/#ch8\">该文第 8 章</a> → <a href=\"#step2\">本页「升温」</a>",
+    "site.bl.15": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch5\">该文第 5 章</a>；<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.16": "<a href=\"../../../food/keeping/why-food-goes-bad/\">食物为什么会变质，保质期说的又是什么</a>：<a href=\"../../../food/keeping/why-food-goes-bad/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页「升温」</a>",
+    "site.bl.17": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">核聚变为什么总是“还要三十年”</a>：<a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">该文第 11 章</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -441,9 +442,10 @@ const STR = {
     "site.bl.11": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../../../food/cooking/why-browning-tastes-good/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page’s “Heating”</a>",
     "site.bl.12": "<a href=\"../../../food/cooking/why-chocolate-turns-white/\">Why Does Chocolate Turn White?</a>: <a href=\"../../../food/cooking/why-chocolate-turns-white/#ch3\">its chapter 3</a> → <a href=\"#step0\">this page’s “The hill”</a>",
     "site.bl.13": "<a href=\"../../../food/cooking/why-cooking-times-vary/\">How Long Food Takes to Cook</a>: <a href=\"../../../food/cooking/why-cooking-times-vary/#ch4\">its chapter 4</a> → <a href=\"#step2\">this page’s “Heating”</a>; <a href=\"../../../food/cooking/why-cooking-times-vary/#ch9\">its chapter 9</a> → <a href=\"#step2\">this page’s “Heating”</a>",
-    "site.bl.14": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch5\">its chapter 5</a>; <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.15": "<a href=\"../../../food/keeping/why-food-goes-bad/\">Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does</a>: <a href=\"../../../food/keeping/why-food-goes-bad/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page’s “Heating”</a>",
-    "site.bl.16": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
+    "site.bl.14": "<a href=\"../../../food/cooking/why-jam-sets/\">Why Does Jam Set?</a>: <a href=\"../../../food/cooking/why-jam-sets/#ch8\">its chapter 8</a> → <a href=\"#step2\">this page’s “Heating”</a>",
+    "site.bl.15": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch5\">its chapter 5</a>; <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.16": "<a href=\"../../../food/keeping/why-food-goes-bad/\">Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does</a>: <a href=\"../../../food/keeping/why-food-goes-bad/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page’s “Heating”</a>",
+    "site.bl.17": "<a href=\"../../../physics/modern/why-fusion-is-hard/\">Why Fusion Is Always “Thirty Years Away”</a>: <a href=\"../../../physics/modern/why-fusion-is-hard/#ch11\">its chapter 11</a>"
   }
 };
 let currentLang = 'en';

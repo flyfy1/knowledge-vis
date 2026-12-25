@@ -417,7 +417,7 @@ window.ESSAY_COPY.en = {
   "site.bl.13": "<a href=\"../../../society/networks/why-some-things-go-viral/\">Why Do Some Things Go Viral? Reproduction Numbers, Luck and Big Accounts</a>: <a href=\"../../../society/networks/why-some-things-go-viral/#ch7\">its chapter 7</a> → <a href=\"#ch5\">this page chapter 5</a>, <a href=\"#ch9\">this page chapter 9</a>",
   "site.bl.14": "<a href=\"../../../society/work/why-performance-ratings-go-wrong/\">Why Performance Reviews Go Wrong: Rater Bias, Forced Ranking and the Peter Principle</a>: <a href=\"../../../society/work/why-performance-ratings-go-wrong/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
+  "site.rel.1": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
   "site.rel.2": "<a href=\"../../../biology/body/how-vaccines-work/\">How Vaccines Protect You and the People Around You</a>",
   "site.rel.3": "<a href=\"../../../health/evidence/how-to-read-a-medical-study/\">How to Read a Medical Study</a>",
   "site.rel.4": "<a href=\"../../../computing/ml/how-a-chatbot-writes/\">How a Chatbot Writes a Sentence</a>"

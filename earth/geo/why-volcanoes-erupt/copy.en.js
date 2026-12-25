@@ -382,6 +382,6 @@ window.ESSAY_COPY.en = {
   "site.rel.3": "<a href=\"../../../variants/claude-code/dissolution-saturation/\">Dissolution & Saturation</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/pressure/\">Pressure</a>",
   "site.rel.5": "<a href=\"../../climate/atmospheric-circulation/\">Atmospheric Circulation & Monsoons · Where Winds Come From</a>",
-  "site.rel.6": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
+  "site.rel.6": "<a href=\"../../../math/algebra/exponents-logarithms/\">Exponentials & Logarithms · Doubling and the Reverse Question</a>",
   "site.rel.7": "<a href=\"../../../probability/inference/bayes-diagnostics/\">Bayes Diagnostics · What Does a Positive Mean?</a>"
 };

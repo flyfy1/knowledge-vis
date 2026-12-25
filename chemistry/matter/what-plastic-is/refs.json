@@ -13,6 +13,11 @@
    "anchor": "step0"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-jam-sets",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch3.p2",
    "to": "why-atoms-stick-together",
    "anchor": "ch7"
@@ -135,6 +140,15 @@
     {
      "from": "ch3",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-jam-sets",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
     }
    ]
   },

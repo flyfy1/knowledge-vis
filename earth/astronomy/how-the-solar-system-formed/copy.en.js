@@ -369,7 +369,6 @@ window.ESSAY_COPY.en = {
   "site.bl.9": "<a href=\"../../geo/how-rocks-form/\">The Rock Cycle: Three Types of Rock and How We Know Their Age</a>: <a href=\"../../geo/how-rocks-form/#ch9\">its chapter 9</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.bl.10": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">Torque, Moment of Inertia and Angular Momentum Explained</a>: <a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch1\">its chapter 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.bl.11": "<a href=\"../../../physics/modern/how-a-reactor-stays-critical/\">How a Reactor Stays Critical</a>: <a href=\"../../../physics/modern/how-a-reactor-stays-critical/#ch1\">its chapter 1</a> → <a href=\"#ch8\">this page chapter 8</a>",
-  "site.bl.12": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>: <a href=\"../../../physics/waves/resonance/#step2\">its step 2</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/gravity-orbits/\">Gravity and Orbits · Throw It Sideways: Fall, Circle or Escape</a>",
   "site.rel.2": "<a href=\"../../climate/why-the-planet-warms/\">A Little CO₂ · Why the Planet Warms</a>",
@@ -377,7 +376,8 @@ window.ESSAY_COPY.en = {
   "site.rel.4": "<a href=\"../../../variants/claude-code/particles-states/\">Particles & States · Temperature Is How Wildly They Move</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/momentum-collision/\">Momentum & Collisions · Speed Is Not the Whole Story</a>",
   "site.rel.6": "<a href=\"../../../variants/claude-code/chaos-threebody/\">Chaos and the Three-Body Problem · Tiny Differences, Huge Outcomes</a>",
-  "site.rel.7": "<a href=\"../moon-phases/\">Moon Phases: The 8 Phases in Order, Names and Causes</a>",
-  "site.rel.8": "<a href=\"../../geo/seismic-waves/\">Seismic Waves: P, S and L Waves, and What They Reveal</a>",
-  "site.rel.9": "<a href=\"../../geo/plate-tectonics/\">Plate Tectonics · Boundaries, Causes and Evidence</a>"
+  "site.rel.7": "<a href=\"../../../physics/waves/resonance/\">Resonance · Push in Time and a Small Force Goes a Long Way</a>",
+  "site.rel.8": "<a href=\"../moon-phases/\">Moon Phases: The 8 Phases in Order, Names and Causes</a>",
+  "site.rel.9": "<a href=\"../../geo/seismic-waves/\">Seismic Waves: P, S and L Waves, and What They Reveal</a>",
+  "site.rel.10": "<a href=\"../../geo/plate-tectonics/\">Plate Tectonics · Boundaries, Causes and Evidence</a>"
 };

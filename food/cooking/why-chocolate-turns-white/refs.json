@@ -79,6 +79,15 @@
      "to": "ch2"
     }
    ]
+  },
+  {
+   "from": "why-jam-sets",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
+    }
+   ]
   }
  ],
  "related": [

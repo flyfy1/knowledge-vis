@@ -1,0 +1,159 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-kidneys-clean-blood",
+ "refs": [
+  {
+   "from": "ch1.p4",
+   "to": "body-in-balance",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch1.limit",
+   "to": "how-drugs-work",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "blood-circulation",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch2.p4",
+   "to": "how-kidneys-clean-blood",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch3.p2",
+   "to": "membrane-transport",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "membrane-transport",
+   "anchor": "step10"
+  },
+  {
+   "from": "ch3.p3",
+   "to": "membrane-transport",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "enzymes",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch3.p5",
+   "to": "how-kidneys-clean-blood",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch4.p4",
+   "to": "body-in-balance",
+   "anchor": "ch6"
+  },
+  {
+   "from": "ch5.p1",
+   "to": "membrane-transport",
+   "anchor": "step9"
+  },
+  {
+   "from": "ch6.p2",
+   "to": "membrane-transport",
+   "anchor": "step11"
+  },
+  {
+   "from": "ch7.p3",
+   "to": "inverted-pendulum",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "what-blood-pressure-means",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "buffer-capacity",
+   "anchor": "step6"
+  },
+  {
+   "from": "ch8.p1",
+   "to": "ph-scale",
+   "anchor": "step1"
+  },
+  {
+   "from": "ch10.p5",
+   "to": "how-the-immune-system-decides",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch10.f5",
+   "to": "how-kidneys-clean-blood",
+   "anchor": "ch5"
+  }
+ ],
+ "backlinks": [
+  {
+   "from": "blood-circulation",
+   "links": [
+    {
+     "from": "step4",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "body-in-balance",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "membrane-transport",
+   "links": [
+    {
+     "from": "step10",
+     "to": "ch3"
+    },
+    {
+     "from": "step11",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-blood-pressure-means",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
+ "related": [
+  "how-drugs-work",
+  "why-we-age",
+  "how-the-immune-system-decides",
+  "why-weight-is-hard-to-lose"
+ ],
+ "bindings": [
+  "ch2.share",
+  "ch2.men",
+  "ch2.women",
+  "ch2.cup",
+  "ch2.nfp",
+  "ch3.salt",
+  "ch3.glu",
+  "ch3.one",
+  "ch4.ff",
+  "ch5.four",
+  "ch6.min",
+  "ch8.hco3",
+  "ch9.donor"
+ ]
+}

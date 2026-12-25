@@ -70,6 +70,8 @@ if (require.main === module) {
     for (const s of slugs) {
       if (!RETIRED[s] || !pages[s]) { console.error(`${s}: add it to scripts/lib/retired-editions.cjs, and check that it is a registered page`); process.exit(1); }
       fs.writeFileSync(path.join(root, 'variants', 'claude-code', s, 'index.html'), forwardingPage(pages[s], RETIRED[s]));
+      // the edition's Markdown sources go with it: a build would write the lesson back over the forwarding page
+      for (const f of ['page.json', 'content.zh.md', 'content.en.md', 'layout.html', 'i18n.shell.js', 'figures']) fs.rmSync(path.join(root, 'variants', 'claude-code', s, f), { recursive: true, force: true });
       const bad = problems(s, pages);
       if (bad.length) { console.error(bad.join('\n')); process.exit(1); }
       console.log('wrote variants/claude-code/' + s + '/index.html');

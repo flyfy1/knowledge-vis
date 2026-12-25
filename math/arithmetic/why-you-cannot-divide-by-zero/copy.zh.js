@@ -172,7 +172,7 @@ window.ESSAY_COPY.zh = {
   "ch6.say.zero": "0 除以自己得不到 1，哪一套都不行。",
   "ch6.say.inf": "对 ∞，三条老规则<em>一条都不灵了</em>。",
   "ch6.p7": "这个模型只拿五个数、三条规则来比，也看得出来：答得越全的，保得住的规则越少。它们都没有错，只是各有各的用处。画图、算坡度时圈很顺手；小学到大学大部分时候用的还是普通的数，因为解方程要靠那些老规则。",
-  "ch6.limit": "书和书的约定也有出入。圈上只有一个 ∞，∞ + ∞ 和 ∞ − ∞ 就该是一回事，所以这里都算没有；我查的一本复变函数教材却规定 ∞ + ∞ = ∞，同时把 ∞ − ∞ 留空。用之前要先看清楚那本书怎么定的。",
+  "ch6.limit": "书和书的约定也有出入。圈上只有一个 ∞，∞ + ∞ 和 ∞ − ∞ 就该是一回事，所以这里都算没有；我查的一本复变函数教材却规定 ∞ + ∞ = ∞，同时把 ∞ − ∞ 留空。用之前要先看清楚那本书怎么定的。这个 ∞ 说的不是“有多少个”，两者的区别见<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/#ch7\">《无穷大有大小吗》第 7 章</a>。",
   "ch7.title": "电脑除以 0 会怎样？",
   "toc.ch7": "电脑除以 0 会怎样",
   "ch7.law": "小数除以 0，电脑多半给出“无穷”接着算；整数除以 0，常常当场停下。这是工程上的约定，不是算出来的真相。",
@@ -356,11 +356,12 @@ window.ESSAY_COPY.zh = {
   "site.bl.4": "<a href=\"../negative-numbers/\">负数 · 0 以下的世界</a>：<a href=\"../negative-numbers/#step3\">该课第 3 步</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.bl.5": "<a href=\"../../calculus/derivative/\">导数 · 把平均压成此刻</a>：<a href=\"../../calculus/derivative/#step1\">该课第 1 步</a> → <a href=\"#ch3\">本页第 3 章</a>",
   "site.bl.6": "<a href=\"../../geometry/trigonometry/\">单位圆：sin、cos、tan 的定义、数值表与图像</a>：<a href=\"../../geometry/trigonometry/#step4\">该课「正切」</a> → <a href=\"#ch6\">本页第 6 章</a>",
-  "site.bl.7": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch3\">该文第 3 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
+  "site.bl.7": "<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/\">无穷大有大小吗？希尔伯特旅馆讲清楚</a>：<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/#ch5\">该文第 5 章</a> → <a href=\"#ch9\">本页第 9 章</a>；<a href=\"../../../philosophy/reasoning/are-some-infinities-bigger/#ch7\">该文第 7 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
+  "site.bl.8": "<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/\">数学是发明的还是发现的？</a>：<a href=\"../../../philosophy/reasoning/is-math-invented-or-discovered/#ch3\">该文第 3 章</a> → <a href=\"#ch10\">本页第 10 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/division-remainder/\">除法与余数 · 分不完的那一点</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/limits-epsilon/\">极限与 ε–δ · 你说多近，我就能多近</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/real-number-line/\">实数与数轴 · √2 落在哪一点</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
+  "site.rel.4": "<a href=\"../../algebra/exponents-logarithms/\">指数与对数 · 翻倍与逆问</a>",
   "site.rel.5": "<a href=\"../../../variants/claude-code/complex-numbers/\">复数 · 平面上的旋转</a>"
 };

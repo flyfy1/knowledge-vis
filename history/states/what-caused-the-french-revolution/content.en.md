@@ -453,7 +453,7 @@ Towns A and B differ by one small hesitation in one person. In A everyone ends u
 
 Back to 1789. By calling the Estates and inviting the whole country to write down its complaints, the king let everyone see that others were unhappy too. In July some soldiers would not act against the crowds, and the price of coming out fell again. All this fits the model. Fitting is not proof, though. Nobody measured where Parisians drew their lines in 1789, and nobody can now. The model explains **why it was hard to predict**. It does not say why people were unhappy, or whether crowds are right or wrong.
 
-In 1856 Tocqueville wrote something that sounds like the opposite: though the Revolution took the world by surprise, it was the inevitable outcome of a long process, and chance played no part. Kuran replies that the two can be true together. Every step may have its causes in hindsight, and still nobody could have been sure beforehand. {.take}
+In 1856 Tocqueville wrote something that sounds like the opposite: though the Revolution took the world by surprise, it was the inevitable outcome of a long process, and chance played no part. Kuran replies that the two can be true together. Every step may have its causes in hindsight, and still nobody could have been sure beforehand. Everyone being unhappy is not the same as everyone knowing that the others are; see [[what-is-common-knowledge#ch9|What Is Common Knowledge?, chapter 9]]. {.take}
 
 ## How Do Historians Explain the French Revolution? {#ch9}
 

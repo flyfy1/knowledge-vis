@@ -66,7 +66,7 @@ const STR = {
     s4t: "跑步时，心脏多泵出来的血都去了哪里？",
     nav4: "4 运动时去哪了",
     s4k: "第 4 步 · 运动时去哪了",
-    s4e: "这一步要回答：运动时增加的心输出量怎样分配到各器官？静息时 5 L/min 的血流大致分给脑、心脏、肌肉、消化道、肾和皮肤；运动时心率加快、每搏输出量增大，总量最高可到约 20 L/min，而且大部分改道流向骨骼肌，消化道和肾的血流反而减少。拖运动强度，看各器官血流（L/min）的变化。",
+    s4e: "这一步要回答：运动时增加的心输出量怎样分配到各器官？静息时 5 L/min 的血流大致分给脑、心脏、肌肉、消化道、肾和皮肤；运动时心率加快、每搏输出量增大，总量最高可到约 20 L/min，而且大部分改道流向骨骼肌，消化道和肾的血流反而减少。拖运动强度，看各器官血流（L/min）的变化。流过肾脏的血去做什么，见<a href=\"../../../health/body/how-kidneys-clean-blood/#ch2\">《肾脏是怎么工作的》第 2 章</a>。",
     s4stage: "各器官的血流量（L/min）：柱子是当前值，竖线是静息时的值；右下读数给出心率与每搏输出量",
     s4canvas: "运动强度改变时，各器官血流量的分配：骨骼肌大幅增加，消化道和肾减少",
     s4result: "结论：运动时总血流量增加，并重新分配到最需要氧气的肌肉。条件：数据为常见生理教材的近似值，强度线性插值；个体差异很大，本页不能用于评估运动能力。",
@@ -140,9 +140,10 @@ const STR = {
     "site.bl.1": "<a href=\"../body-in-balance/\">身体是怎么稳住的</a>：<a href=\"../body-in-balance/#ch7\">该文第 7 章</a> → <a href=\"#step4\">本页第 4 步</a>、<a href=\"#step3\">本页第 3 步</a>；<a href=\"../body-in-balance/#ch10\">该文第 10 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.2": "<a href=\"../../cells/how-cells-make-energy/\">细胞呼吸：食物是怎么变成 ATP 的</a>：<a href=\"../../cells/how-cells-make-energy/#ch1\">该文第 1 章</a>",
     "site.bl.3": "<a href=\"../../cells/membrane-transport/\">物质跨膜运输：自由扩散、协助扩散、主动运输与渗透作用</a>：<a href=\"../../cells/membrane-transport/#step0\">该课「扩散」</a>",
-    "site.bl.4": "<a href=\"../../../health/body/what-blood-pressure-means/\">高压和低压是什么意思：血压的两个数字</a>：<a href=\"../../../health/body/what-blood-pressure-means/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.5": "<a href=\"../../../health/body/what-exercise-changes/\">运动到底改变了身体什么</a>：→ <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
+    "site.bl.4": "<a href=\"../../../health/body/how-kidneys-clean-blood/\">肾脏是怎么工作的：先全倒掉，再捡回来</a>：<a href=\"../../../health/body/how-kidneys-clean-blood/#ch2\">该文第 2 章</a> → <a href=\"#step4\">本页第 4 步</a>",
+    "site.bl.5": "<a href=\"../../../health/body/what-blood-pressure-means/\">高压和低压是什么意思：血压的两个数字</a>：<a href=\"../../../health/body/what-blood-pressure-means/#ch2\">该文第 2 章</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.6": "<a href=\"../../../health/body/what-exercise-changes/\">运动到底改变了身体什么</a>：→ <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">伯努利原理、层流和湍流：水和空气是怎么流的</a>：<a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>；<a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">该文第 5 章</a> → <a href=\"#step3\">本页第 3 步</a>"
   },
   en: {
     languageLabel: "Language",
@@ -209,7 +210,7 @@ const STR = {
     s4t: "When you run, where does the extra blood from the heart go?",
     nav4: "4 During exercise",
     s4k: "Step 4 · During exercise",
-    s4e: "This step asks: how is the extra cardiac output shared among organs during exercise? At rest 5 L/min is divided roughly among brain, heart, muscle, gut, kidneys and skin; in exercise the heart rate and stroke volume rise, the total can reach about 20 L/min, and most of it is redirected to skeletal muscle while gut and kidney flow actually drops. Drag the exercise intensity and watch each organ’s flow (L/min).",
+    s4e: "This step asks: how is the extra cardiac output shared among organs during exercise? At rest 5 L/min is divided roughly among brain, heart, muscle, gut, kidneys and skin; in exercise the heart rate and stroke volume rise, the total can reach about 20 L/min, and most of it is redirected to skeletal muscle while gut and kidney flow actually drops. Drag the exercise intensity and watch each organ’s flow (L/min). For what happens to the blood that goes through the kidneys, see <a href=\"../../../health/body/how-kidneys-clean-blood/#ch2\">How Do Kidneys Work?, chapter 2</a>.",
     s4stage: "Blood flow to each organ (L/min): the bar is the current value, the tick is the resting value; the readout gives heart rate and stroke volume",
     s4canvas: "How exercise intensity changes each organ’s share of blood flow: muscle rises sharply, gut and kidneys fall",
     s4result: "Takeaway: exercise raises total flow and redistributes it to the muscles that need oxygen. Holds with approximate textbook values interpolated linearly with intensity; individuals differ a lot and this page cannot assess anyone’s fitness.",
@@ -283,9 +284,10 @@ const STR = {
     "site.bl.1": "<a href=\"../body-in-balance/\">How the Body Keeps Things Steady</a>: <a href=\"../body-in-balance/#ch7\">its chapter 7</a> → <a href=\"#step4\">this page step 4</a>, <a href=\"#step3\">this page step 3</a>; <a href=\"../body-in-balance/#ch10\">its chapter 10</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.2": "<a href=\"../../cells/how-cells-make-energy/\">Cellular Respiration Explained: How Cells Turn Food into ATP</a>: <a href=\"../../cells/how-cells-make-energy/#ch1\">its chapter 1</a>",
     "site.bl.3": "<a href=\"../../cells/membrane-transport/\">Membrane Transport and Osmosis: Passive vs Active Transport</a>: <a href=\"../../cells/membrane-transport/#step0\">its “Diffusion”</a>",
-    "site.bl.4": "<a href=\"../../../health/body/what-blood-pressure-means/\">What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained</a>: <a href=\"../../../health/body/what-blood-pressure-means/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.5": "<a href=\"../../../health/body/what-exercise-changes/\">What Exercise Changes in the Body</a>: → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
+    "site.bl.4": "<a href=\"../../../health/body/how-kidneys-clean-blood/\">How Do Kidneys Work? The Nephron, Step by Step</a>: <a href=\"../../../health/body/how-kidneys-clean-blood/#ch2\">its chapter 2</a> → <a href=\"#step4\">this page step 4</a>",
+    "site.bl.5": "<a href=\"../../../health/body/what-blood-pressure-means/\">What Do Blood Pressure Numbers Mean? Systolic and Diastolic Explained</a>: <a href=\"../../../health/body/what-blood-pressure-means/#ch2\">its chapter 2</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.6": "<a href=\"../../../health/body/what-exercise-changes/\">What Exercise Changes in the Body</a>: → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../../physics/mechanics/how-fluids-flow/\">Bernoulli's Principle, and Laminar vs Turbulent Flow</a>: <a href=\"../../../physics/mechanics/how-fluids-flow/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>; <a href=\"../../../physics/mechanics/how-fluids-flow/#ch5\">its chapter 5</a> → <a href=\"#step3\">this page step 3</a>"
   }
 };
 let currentLang = null;

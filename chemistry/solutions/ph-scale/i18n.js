@@ -122,14 +122,17 @@ const STR = {
     "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">面团是怎么变成面包和馒头的</a>：<a href=\"../../../food/cooking/how-bread-rises/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/how-cheese-is-made/\">奶酪是怎么做的，为什么有的会拉丝</a>：<a href=\"../../../food/cooking/how-cheese-is-made/#ch2\">该文第 2 章</a> → <a href=\"#step1\">本页第 1 步</a>",
     "site.bl.5": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">为什么煎过烤过的更香</a>：<a href=\"../../../food/cooking/why-browning-tastes-good/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.6": "<a href=\"../../../food/cooking/why-onions-make-you-cry/\">切洋葱为什么会流泪，苹果切开为什么会变黄</a>：<a href=\"../../../food/cooking/why-onions-make-you-cry/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.7": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>：<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.8": "<a href=\"../../../food/drinks/why-soda-fizzes/\">可乐为什么会冒泡？摇了为什么会喷？</a>：<a href=\"../../../food/drinks/why-soda-fizzes/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
-    "site.bl.9": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
-    "site.bl.10": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">该文第 6 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
-    "site.bl.11": "<a href=\"../../../food/keeping/why-food-goes-bad/\">食物为什么会变质，保质期说的又是什么</a>：<a href=\"../../../food/keeping/why-food-goes-bad/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.12": "<a href=\"../../../health/body/why-teeth-decay/\">蛀牙是怎么形成的：糖、酸和一直在修补的牙</a>：<a href=\"../../../health/body/why-teeth-decay/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
-    "site.bl.13": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">该文第 4 章</a>"
+    "site.bl.6": "<a href=\"../../../food/cooking/why-jam-sets/\">果冻和果酱为什么会凝固？</a>：<a href=\"../../../food/cooking/why-jam-sets/#ch4\">该文第 4 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.7": "<a href=\"../../../food/cooking/why-onions-make-you-cry/\">切洋葱为什么会流泪，苹果切开为什么会变黄</a>：<a href=\"../../../food/cooking/why-onions-make-you-cry/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.8": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">咖啡和茶是怎么泡出味道的</a>：<a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch6\">该文第 6 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.9": "<a href=\"../../../food/drinks/why-soda-fizzes/\">可乐为什么会冒泡？摇了为什么会喷？</a>：<a href=\"../../../food/drinks/why-soda-fizzes/#ch8\">该文第 8 章</a> → <a href=\"#step0\">本页第 0 步</a>",
+    "site.bl.10": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">酱油是怎么酿出来的</a>：<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">该文第 10 章</a>",
+    "site.bl.11": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">酱豆腐为什么好吃</a>：<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">该文第 6 章</a>；<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">该文第 9 章</a>",
+    "site.bl.12": "<a href=\"../../../food/keeping/why-food-goes-bad/\">食物为什么会变质，保质期说的又是什么</a>：<a href=\"../../../food/keeping/why-food-goes-bad/#ch5\">该文第 5 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.13": "<a href=\"../../../health/body/how-digestion-works/\">食物是怎么消化的：从一口饭到血里要走多久</a>：<a href=\"../../../health/body/how-digestion-works/#ch3\">该文第 3 章</a>",
+    "site.bl.14": "<a href=\"../../../health/body/how-kidneys-clean-blood/\">肾脏是怎么工作的：先全倒掉，再捡回来</a>：<a href=\"../../../health/body/how-kidneys-clean-blood/#ch8\">该文第 8 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.15": "<a href=\"../../../health/body/why-teeth-decay/\">蛀牙是怎么形成的：糖、酸和一直在修补的牙</a>：<a href=\"../../../health/body/why-teeth-decay/#ch1\">该文第 1 章</a> → <a href=\"#step1\">本页第 1 步</a>",
+    "site.bl.16": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">自来水是怎么来的，能直接喝吗</a>：<a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">该文第 4 章</a>"
   },
   en: {
     languageLabel: "Language",
@@ -252,14 +255,17 @@ const STR = {
     "site.bl.3": "<a href=\"../../../food/cooking/how-bread-rises/\">How Dough Becomes Bread</a>: <a href=\"../../../food/cooking/how-bread-rises/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.4": "<a href=\"../../../food/cooking/how-cheese-is-made/\">How Is Cheese Made, and Why Does It Melt?</a>: <a href=\"../../../food/cooking/how-cheese-is-made/#ch2\">its chapter 2</a> → <a href=\"#step1\">this page step 1</a>",
     "site.bl.5": "<a href=\"../../../food/cooking/why-browning-tastes-good/\">Why Browned Food Tastes Better</a>: <a href=\"../../../food/cooking/why-browning-tastes-good/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.6": "<a href=\"../../../food/cooking/why-onions-make-you-cry/\">Why Do Onions Make You Cry and Apples Turn Brown?</a>: <a href=\"../../../food/cooking/why-onions-make-you-cry/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.7": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>: <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.8": "<a href=\"../../../food/drinks/why-soda-fizzes/\">Why Does Soda Fizz, and Why Does It Explode When You Shake It?</a>: <a href=\"../../../food/drinks/why-soda-fizzes/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
-    "site.bl.9": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
-    "site.bl.10": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">its chapter 6</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
-    "site.bl.11": "<a href=\"../../../food/keeping/why-food-goes-bad/\">Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does</a>: <a href=\"../../../food/keeping/why-food-goes-bad/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.12": "<a href=\"../../../health/body/why-teeth-decay/\">What Causes Cavities? How Teeth Dissolve and Repair Themselves</a>: <a href=\"../../../health/body/why-teeth-decay/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
-    "site.bl.13": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">its chapter 4</a>"
+    "site.bl.6": "<a href=\"../../../food/cooking/why-jam-sets/\">Why Does Jam Set?</a>: <a href=\"../../../food/cooking/why-jam-sets/#ch4\">its chapter 4</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.7": "<a href=\"../../../food/cooking/why-onions-make-you-cry/\">Why Do Onions Make You Cry and Apples Turn Brown?</a>: <a href=\"../../../food/cooking/why-onions-make-you-cry/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.8": "<a href=\"../../../food/drinks/how-coffee-and-tea-extract/\">How Coffee and Tea Give Up Their Flavour</a>: <a href=\"../../../food/drinks/how-coffee-and-tea-extract/#ch6\">its chapter 6</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.9": "<a href=\"../../../food/drinks/why-soda-fizzes/\">Why Does Soda Fizz, and Why Does It Explode When You Shake It?</a>: <a href=\"../../../food/drinks/why-soda-fizzes/#ch8\">its chapter 8</a> → <a href=\"#step0\">this page step 0</a>",
+    "site.bl.10": "<a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/\">How Soy Sauce Gets Its Flavor</a>: <a href=\"../../../food/flavor/how-soy-sauce-gets-its-flavor/#ch10\">its chapter 10</a>",
+    "site.bl.11": "<a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/\">Why Fermented Tofu Tastes Good</a>: <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch6\">its chapter 6</a>; <a href=\"../../../food/flavor/why-fermented-tofu-tastes-good/#ch9\">its chapter 9</a>",
+    "site.bl.12": "<a href=\"../../../food/keeping/why-food-goes-bad/\">Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does</a>: <a href=\"../../../food/keeping/why-food-goes-bad/#ch5\">its chapter 5</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.13": "<a href=\"../../../health/body/how-digestion-works/\">How Does Digestion Work? The Stages, and How Long Each One Takes</a>: <a href=\"../../../health/body/how-digestion-works/#ch3\">its chapter 3</a>",
+    "site.bl.14": "<a href=\"../../../health/body/how-kidneys-clean-blood/\">How Do Kidneys Work? The Nephron, Step by Step</a>: <a href=\"../../../health/body/how-kidneys-clean-blood/#ch8\">its chapter 8</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.15": "<a href=\"../../../health/body/why-teeth-decay/\">What Causes Cavities? How Teeth Dissolve and Repair Themselves</a>: <a href=\"../../../health/body/why-teeth-decay/#ch1\">its chapter 1</a> → <a href=\"#step1\">this page step 1</a>",
+    "site.bl.16": "<a href=\"../../../tech/water/how-tap-water-reaches-you/\">How Water Treatment and Water Towers Work: From River to Tap</a>: <a href=\"../../../tech/water/how-tap-water-reaches-you/#ch4\">its chapter 4</a>"
   }
 };
 let currentLang = null;

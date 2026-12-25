@@ -152,6 +152,15 @@
    ]
   },
   {
+   "from": "how-to-split-things-fairly",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-is-the-trolley-problem",
    "links": [
     {
@@ -161,10 +170,37 @@
    ]
   },
   {
+   "from": "what-is-common-knowledge",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-is-newcombs-paradox",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "why-we-go-along",
    "links": [
     {
      "from": "ch6",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch9",
      "to": "ch6"
     }
    ]

@@ -248,7 +248,7 @@ nav7: "Around the world"
 k7: "Around the world"
 :::
 
-By the Sun, when it is 12:00 in Beijing it is about 4:14 in the morning in London, and about 23:18 in New York, late the evening before. The Earth turns 15° an hour, so every 15° of longitude makes one hour’s difference. {#x7p1 .explain}
+By the Sun, when it is 12:00 in Beijing it is about 4:14 in the morning in London, and about 23:18 in New York, late the evening before. The Earth turns 15° an hour, so every 15° of longitude makes one hour’s difference. China is about sixty degrees wide and still keeps one clock; see [[why-we-change-the-clocks#ch7|Why Do We Change the Clocks?, chapter 7]]. {#x7p1 .explain}
 
 Because the Earth turns, different places take turns being carried into the lit half. Maps give east–west position as **longitude**: a full circle is 360°, London is near 0°, Beijing is at about 116° east, Tokyo about 140° east and New York about 74° west. A place 15° of longitude further east gets the Sun overhead one hour earlier. The picture again looks down from above the North Pole; the four coloured dots are four cities (drawn on one circle so they are easy to see). {#s3e .explain}
 

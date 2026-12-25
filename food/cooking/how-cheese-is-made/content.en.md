@@ -126,7 +126,7 @@ In 1874 it was already known that clotting time falls in proportion as enzyme is
 
 The two nets are not alike. The rennet net keeps its calcium, and is firm and springy. The acid net has lost it, and is more fragile. The secret of stretching lies in that difference.
 
-The 30 minutes and the “1× enzyme” in the model are my choice, not a recipe. In real milk the time needed for clumping changes with temperature and acidity; the model keeps it fixed. For acid it marks only the few values that the sources give, and the way the balls draw together is schematic. {.take}
+The 30 minutes and the “1× enzyme” in the model are my choice, not a recipe. In real milk the time needed for clumping changes with temperature and acidity; the model keeps it fixed. For acid it marks only the few values that the sources give, and the way the balls draw together is schematic. Tofu, egg and jello also set by joining into a net; see [[why-jam-sets#ch9|Why Does Jam Set?, chapter 9]]. {.take}
 
 ## What separates yogurt, paneer and other cheeses? {#ch3}
 

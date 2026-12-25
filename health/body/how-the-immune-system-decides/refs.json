@@ -91,11 +91,24 @@
    ]
   },
   {
-   "from": "natural-selection",
+   "from": "how-digestion-works",
    "links": [
     {
-     "from": "step2",
-     "to": "ch6"
+     "from": "ch6",
+     "to": "ch8"
+    },
+    {
+     "from": "ch8",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-kidneys-clean-blood",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch4"
     }
    ]
   },
@@ -132,6 +145,7 @@
   }
  ],
  "related": [
+  "natural-selection",
   "bayes-diagnostics",
   "why-we-age"
  ],

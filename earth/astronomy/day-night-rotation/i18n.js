@@ -157,7 +157,7 @@ const STR = {
     h7t: "北京正午时，伦敦和纽约是几点？",
     nav7: "各地时刻",
     k7: "各地时刻",
-    x7p1: "按太阳算，北京 12:00 时，伦敦约 4:14，是凌晨；纽约约 23:18，还是前一天深夜。地球每小时转 15°，所以经度每差 15°，时刻就差 1 小时。",
+    x7p1: "按太阳算，北京 12:00 时，伦敦约 4:14，是凌晨；纽约约 23:18，还是前一天深夜。地球每小时转 15°，所以经度每差 15°，时刻就差 1 小时。中国东西相隔六十来度，全国却用一个钟，见<a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch7\">《为什么要实行夏令时》第 7 章</a>。",
     s3e: "地球在转，不同的地方会轮流转进亮的半边。地图上用<strong>经度</strong>表示东西方向的位置：一圈是 360°，伦敦附近是 0°，北京约在东经 116°，东京约在东经 140°，纽约约在西经 74°。一个地方比另一个地方往东多 15° 经度，太阳就早一小时到它头顶。图还是从北极上空往下看，四个彩色点是四座城市（为了看清楚，都画在同一圈上）。",
     c3title: "同一时刻的四座城市（从北极上空看）",
     bjSlider: "北京的地方时",
@@ -245,7 +245,8 @@ const STR = {
     "site.bl.7": "<a href=\"../../geo/latitude-longitude/\">经度和纬度：怎么读、怎么写，一度有多少千米</a>：<a href=\"../../geo/latitude-longitude/#step4\">该课「经度与时间」</a> → <a href=\"#step2\">本页「转一圈」</a>；<a href=\"../../geo/latitude-longitude/#step5\">该课「小结」</a> → <a href=\"#step2\">本页「转一圈」</a>",
     "site.bl.8": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">金字塔是怎么建成的：石头、坡道和人力的账</a>：<a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">该文第 8 章</a> → <a href=\"#step4\">本页「方向和时间」</a>",
     "site.bl.9": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">为什么一小时有 60 分钟？六十进制、巴比伦和 0 的来历</a>：<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch4\">该文第 4 章</a> → <a href=\"#step4\">本页「方向和时间」</a>",
-    "site.bl.10": "<a href=\"../../../math/geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../../math/geometry/clock-angles/#step1\">该课第 1 步</a> → <a href=\"#step4\">本页「方向和时间」</a>"
+    "site.bl.10": "<a href=\"../../../math/geometry/clock-angles/\">时钟与角度 · 两根针的赛跑</a>：<a href=\"../../../math/geometry/clock-angles/#step1\">该课第 1 步</a> → <a href=\"#step4\">本页「方向和时间」</a>",
+    "site.bl.11": "<a href=\"../../../society/cooperation/why-we-change-the-clocks/\">为什么要实行夏令时？中国为什么取消了？</a>：<a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch6\">该文第 6 章</a> → <a href=\"#step7\">本页「各地时刻」</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -403,7 +404,7 @@ const STR = {
     h7t: "When it is noon in Beijing, what time is it in London and New York?",
     nav7: "Around the world",
     k7: "Around the world",
-    x7p1: "By the Sun, when it is 12:00 in Beijing it is about 4:14 in the morning in London, and about 23:18 in New York, late the evening before. The Earth turns 15° an hour, so every 15° of longitude makes one hour’s difference.",
+    x7p1: "By the Sun, when it is 12:00 in Beijing it is about 4:14 in the morning in London, and about 23:18 in New York, late the evening before. The Earth turns 15° an hour, so every 15° of longitude makes one hour’s difference. China is about sixty degrees wide and still keeps one clock; see <a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch7\">Why Do We Change the Clocks?, chapter 7</a>.",
     s3e: "Because the Earth turns, different places take turns being carried into the lit half. Maps give east–west position as <strong>longitude</strong>: a full circle is 360°, London is near 0°, Beijing is at about 116° east, Tokyo about 140° east and New York about 74° west. A place 15° of longitude further east gets the Sun overhead one hour earlier. The picture again looks down from above the North Pole; the four coloured dots are four cities (drawn on one circle so they are easy to see).",
     c3title: "Four cities at one moment (from above the North Pole)",
     bjSlider: "Local time in Beijing",
@@ -491,7 +492,8 @@ const STR = {
     "site.bl.7": "<a href=\"../../geo/latitude-longitude/\">Latitude and Longitude: How to Read and Write Coordinates</a>: <a href=\"../../geo/latitude-longitude/#step4\">its “Longitude & time”</a> → <a href=\"#step2\">this page’s “One turn”</a>; <a href=\"../../geo/latitude-longitude/#step5\">its “Summary”</a> → <a href=\"#step2\">this page’s “One turn”</a>",
     "site.bl.8": "<a href=\"../../../history/technology/how-the-pyramids-were-built/\">How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour</a>: <a href=\"../../../history/technology/how-the-pyramids-were-built/#ch8\">its chapter 8</a> → <a href=\"#step4\">this page’s “Direction and time”</a>",
     "site.bl.9": "<a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/\">Why Are There 60 Minutes in an Hour? Babylon, Base 60 and Zero</a>: <a href=\"../../../history/technology/why-an-hour-has-sixty-minutes/#ch4\">its chapter 4</a> → <a href=\"#step4\">this page’s “Direction and time”</a>",
-    "site.bl.10": "<a href=\"../../../math/geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../../math/geometry/clock-angles/#step1\">its step 1</a> → <a href=\"#step4\">this page’s “Direction and time”</a>"
+    "site.bl.10": "<a href=\"../../../math/geometry/clock-angles/\">Clocks & Angles · A Race Between Two Hands</a>: <a href=\"../../../math/geometry/clock-angles/#step1\">its step 1</a> → <a href=\"#step4\">this page’s “Direction and time”</a>",
+    "site.bl.11": "<a href=\"../../../society/cooperation/why-we-change-the-clocks/\">Daylight Saving Time: Why Do We Change the Clocks?</a>: <a href=\"../../../society/cooperation/why-we-change-the-clocks/#ch6\">its chapter 6</a> → <a href=\"#step7\">this page’s “Around the world”</a>"
   }
 };
 let currentLang = 'en';

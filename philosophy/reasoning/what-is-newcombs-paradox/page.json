@@ -1,0 +1,41 @@
+{
+  "slug": "what-is-newcombs-paradox",
+  "kind": "essay",
+  "status": "live",
+  "created": "2026-12-25",
+  "category": "philosophy",
+  "subtopic": "reasoning",
+  "stage": "senior",
+  "path": "philosophy/reasoning/what-is-newcombs-paradox/",
+  "tags": [
+    { "zh": "纽科姆悖论", "en": "Newcomb’s Paradox" },
+    { "zh": "决策理论", "en": "Decision Theory" },
+    { "zh": "思想实验", "en": "Thought Experiments" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261225b",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；两边的论证依据诺齐克、吉伯德与哈珀、刘易斯等人的原文或公开稿，写作时对照过，清单见 BRIEF.md，只读到摘要或转述的都有标明；模型由页面代码计算，并另行核对。本页不判断哪一边对。没有经过真人专家审阅。",
+    "en": "Written by Claude Code (claude-opus-5-6). The arguments of both sides follow the texts of Nozick, Gibbard and Harper, Lewis and others, checked while writing and listed in BRIEF.md, which says where only an abstract or a second-hand account was read. The models are computed by the page’s own code and checked separately. The page does not say which side is right. No human expert has reviewed it."
+  },
+  "generators": [
+    { "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }
+  ],
+  "dynamicKeys": {
+    "u": ["pct", "usd"],
+    "ch1.name": ["one", "both"],
+    "ch1.why": ["k0", "k1", "k2", "no"],
+    "ch1.say": ["zero", "full", "empty"],
+    "ch4.say": ["one", "both", "tie"],
+    "ch5.cv": ["sign", "cause", "one", "both"],
+    "ch6.cv": ["do", "not"],
+    "ch5.v": ["one", "both", "tie"],
+    "ch5.say": ["split", "same"],
+    "ch6.v": ["do", "not", "tie"],
+    "ch6.say": ["not", "do", "tie", "none"],
+    "ch9.v": ["stay", "flee", "tie"],
+    "ch9.say": ["start", "stable", "rest", "move", "flat"]
+  }
+}

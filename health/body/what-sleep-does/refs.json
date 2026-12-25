@@ -185,6 +185,15 @@
    ]
   },
   {
+   "from": "why-we-change-the-clocks",
+   "links": [
+    {
+     "from": "ch6",
+     "to": null
+    }
+   ]
+  },
+  {
    "from": "what-a-smartwatch-can-measure",
    "links": [
     {

@@ -287,7 +287,7 @@ toc: Bandwidth and signal-to-noise ratio
 
 Bandwidth sets how many symbols can be sent per second; the signal-to-noise ratio sets how many bits each symbol can carry. The SNR sits inside a logarithm; bandwidth does not. {.law}
 
-Wires, fibre and air all carry continuous waveforms, and two things limit them. First, a channel passes only a band of frequencies of width B, so at most about 2B independent real samples per second can be sent (Nyquist; see [[sampling#step3|sampling and aliasing]] on the site, and for how much frequency a signal occupies, see [[fourier#step5|the spectrum in Fourier analysis]]). Second, the receiver always has thermal noise. It is [[central-limit-theorem#step2|Gaussian]], and its power (the [[central-limit-theorem#step3|variance]] of the noise voltage) is written N; the signal power is written S.
+Wires, fibre and air all carry continuous waveforms, and two things limit them. First, a channel passes only a band of frequencies of width B, so at most about 2B independent real samples per second can be sent (Nyquist; see [[sampling#step3|sampling and aliasing]] on the site, and for how much frequency a signal occupies, see [[fourier#step5|the spectrum in Fourier analysis]]). Second, the receiver always has thermal noise. It is [[central-limit-theorem#step1|Gaussian]], and its power (the [[central-limit-theorem#step3|variance]] of the noise voltage) is written N; the signal power is written S.
 
 C = B · log₂(1 + S/N)    bits/s<small>The Shannon–Hartley formula. log₂(1 + S/N) is called the **spectral efficiency**, in bit/s/Hz: how many bits per second each hertz of bandwidth can carry. SNR is often given in decibels: S/N (dB) = 10·log₁₀(S/N), so 20 dB is 100 times.</small> {#eq .eq tag=div}
 

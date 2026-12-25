@@ -123,15 +123,6 @@
    ]
   },
   {
-   "from": "resonance",
-   "links": [
-    {
-     "from": "step1",
-     "to": "ch5"
-    }
-   ]
-  },
-  {
    "from": "inverted-pendulum",
    "links": [
     {
@@ -143,7 +134,8 @@
  ],
  "related": [
   "density",
-  "lever-pulley"
+  "lever-pulley",
+  "resonance"
  ],
  "bindings": [
   "ch1.edge",

@@ -38,6 +38,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch5.limit",
+   "to": "are-some-infinities-bigger",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch6.limit",
    "to": "why-achilles-catches-the-tortoise",
    "anchor": "ch8"
@@ -123,6 +128,27 @@
    ]
   },
   {
+   "from": "are-some-infinities-bigger",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    },
+    {
+     "from": "ch6",
+     "to": "ch5"
+    },
+    {
+     "from": "ch9",
+     "to": "ch10"
+    },
+    {
+     "from": "ch9",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "are-we-living-in-a-simulation",
    "links": [
     {
@@ -141,6 +167,15 @@
     {
      "from": "ch5",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "what-is-newcombs-paradox",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch6"
     }
    ]
   },

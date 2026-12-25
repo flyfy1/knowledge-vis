@@ -82,6 +82,15 @@
    ]
   },
   {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "how-we-know-what-causes-what",
    "links": [
     {
@@ -104,6 +113,15 @@
    ]
   },
   {
+   "from": "central-limit-theorem",
+   "links": [
+    {
+     "from": "step6",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "regression-correlation",
    "links": [
     {
@@ -121,6 +139,15 @@
     },
     {
      "from": "ch11",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "when-crowds-are-wise",
+   "links": [
+    {
+     "from": "ch4",
      "to": null
     }
    ]

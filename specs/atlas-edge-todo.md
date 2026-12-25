@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4325 linked page pairs · 2737 covered by an atlas edge · 14 with no concept on one side · **1574 to do**.
+4476 linked page pairs · 2825 covered by an atlas edge · 14 with no concept on one side · **1637 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -48,6 +48,10 @@ anchor; a link to the page top has no anchor).
 ## 钱是从哪里来的 / Where Money Comes From → 股票与债券 · 买到的到底是什么 / Stocks & Bonds · What Do You Actually Buy
 
 - `where-money-comes-from` → `stocks-bonds`
+
+## 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness → 怎样分才公平？分蛋糕、分房租和夏普利值 / How to Split Things Fairly: Cake, Rent and Shapley Values Explained
+
+- `same-votes-different-winner#ch7` → `how-to-split-things-fairly#ch4`: apportionment-alabama-paradox → ?
 
 ## 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness → 法院怎么判案：疑罪从无，以及两大法系的区别 / Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law
 
@@ -160,7 +164,7 @@ anchor; a link to the page top has no anchor).
 
 - `how-hybrid-attention-remembers#ch1` → `attention-mechanism#step0`: kv-cache-vs-fixed-state → ?
 - `how-hybrid-attention-remembers#ch2` → `attention-mechanism#step2`: linear-attention-associativity → attention-mechanism
-- `how-hybrid-attention-remembers` → `attention-mechanism#step1`
+- `how-hybrid-attention-remembers` → `attention-mechanism#step0`
 
 ## 混合注意力是怎么“记住”长文的 / How Hybrid Attention Models Remember → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
 
@@ -497,7 +501,7 @@ anchor; a link to the page top has no anchor).
 
 ## 熵 · 惊讶的平均值 / Entropy · The Average of Surprise → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `entropy#step6` → `central-limit-theorem#step0`
+- `entropy#step6` → `central-limit-theorem#step1`: ? → gaussian
 
 ## 冲激与 LTI · 给系统一巴掌 / Impulse & LTI · Slap the System → Z 变换 · 把 s 平面卷成单位圆 / The Z-Transform · Rolling the s-Plane into the Unit Circle
 
@@ -619,8 +623,11 @@ anchor; a link to the page top has no anchor).
 
 ## 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question → 一次函数 · 斜率是陡缓，截距是起点 / Linear Functions · Slope Is Steepness, Intercept Is the Start
 
-- `exponents-logarithms#step0` → `linear-functions#step0`
 - `exponents-logarithms#step5` → `linear-functions#step0`
+
+## 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question → 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains
+
+- `exponents-logarithms#step5` → `sequences-series#step2`
 
 ## 圆周角定理：定义、证明、推论和算例 / Inscribed Angle Theorem: Definition, Proof and Examples → 对称与旋转 · 对折与转圈 / Symmetry & Rotation · Folding and Turning
 
@@ -1027,6 +1034,10 @@ anchor; a link to the page top has no anchor).
 
 - `latitude-longitude#step0` → `how-gps-finds-you#ch11`
 
+## 经度和纬度：怎么读、怎么写，一度有多少千米 / Latitude and Longitude: How to Read and Write Coordinates → 为什么要实行夏令时？中国为什么取消了？ / Daylight Saving Time: Why Do We Change the Clocks?
+
+- `latitude-longitude#step4` → `why-we-change-the-clocks#ch1`: ? → daylight-saving-time
+
 ## 洛伦兹力：公式、左手定则、圆周运动半径与周期 / Magnetic Force on a Moving Charge: F = qvB and r = mv/qB → 抛体与圆周 · 一直在掉，但总掉不到地上 / Projectiles & Circular Motion · Always Falling, Never Landing
 
 - `magnetic-force#step1` → `projectile-circular#step3`: magnetic-force → ?
@@ -1075,21 +1086,14 @@ anchor; a link to the page top has no anchor).
 
 - `molecules-atoms#step7` → `how-a-reactor-stays-critical#ch2`: ? → fission-chain-reaction-k
 
-## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
-
-- `natural-selection#step3` → `how-bacteria-beat-antibiotics#ch6`
-
-## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 为什么姓王的人那么多？姓氏会消失吗 / Why Do So Many People Share a Surname?
-
-- `natural-selection#step4` → `why-so-many-people-share-a-surname#ch3`: ? → surname-extinction
-
-## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 三大类岩石是怎么形成的，又怎么知道它几岁 / The Rock Cycle: Three Types of Rock and How We Know Their Age
-
-- `natural-selection#step5` → `how-rocks-form#ch9`: ? → geological-time-scale
-
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
 
+- `natural-selection#step0` → `dna-replication#step4`
 - `natural-selection#step5` → `dna-replication#step4`
+
+## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 减数分裂：过程图解、各时期特点、与有丝分裂的区别 / Meiosis: Stages, Diagram and How It Differs from Mitosis
+
+- `natural-selection#step5` → `meiosis#step2`: ? → meiosis
 
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 孟德尔遗传定律：3:1 和 9:3:3:1 怎么算（遗传与概率） / Punnett Squares and Probability: Why 3:1 and 9:3:3:1?
 
@@ -1097,7 +1101,7 @@ anchor; a link to the page top has no anchor).
 
 ## 自然选择 · 胡椒蛾的颜色为什么翻转 / Natural Selection · Why the Peppered Moth Flipped Colour → 种群生态学 · 增长如何被反馈改变 / Population Ecology · Growth Reshaped by Feedback
 
-- `natural-selection#step5` → `population-ecology#step1`: ? → logistic-growth
+- `natural-selection#step5` → `population-ecology#step2`: ? → predator-prey
 
 ## 找规律：怎样找出规律、算出第 n 个（图解和例题） / Number Patterns: How to Find the Rule and the nth Term → 数列与求和 · 叠砖与棋盘麦粒 / Sequences & Series · Stacked Bricks and Chessboard Grains
 
@@ -1142,22 +1146,19 @@ anchor; a link to the page top has no anchor).
 
 - `pressure#step5` → `particles-states#step1`: ? → particles-states
 
-## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail
+## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 牛顿运动定律 · F = ma 是调出来的 / Newton’s Laws of Motion · F = ma, Tuned by Hand
 
-- `resonance#step1` → `why-3d-prints-fail#ch8`
-
-## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out
-
-- `resonance#step1` → `how-animation-works#ch6`: ? → overlapping-action
-
-## 共振 · 踩中节拍，小推也能荡高 / Resonance · Push in Time and a Small Force Goes a Long Way → 波的干涉：加强与抵消的条件、公式和算例 / Wave Interference: Constructive vs Destructive, with Examples
-
-- `resonance#step5` → `interference#step3`
+- `resonance#step0` → `newton-laws#step0`
+- `resonance#step5` → `newton-laws#step0`
 
 ## 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons → 气候能量账本 · 太阳光如何变成温度 / Climate Energy Ledger · How Sunlight Becomes Temperature
 
 - `seasons-orbit#step2` → `climate-energy#step0`: seasons-orbit → ?
 - `seasons-orbit#step5` → `climate-energy#step0`
+
+## 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons → 没有 GPS，古代水手怎么知道自己在哪里？纬度、经度和海上的钟 / How Did Sailors Find Longitude? Navigating Before GPS
+
+- `seasons-orbit#step2` → `how-sailors-found-longitude#ch2`: seasons-orbit → longitude-by-time
 
 ## 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons → 太阳系是怎么形成的：从一团气体到八颗行星 / How Did the Solar System Form? From Gas Cloud to Planets
 
@@ -1180,17 +1181,40 @@ anchor; a link to the page top has no anchor).
 
 - `attention-mechanism#step1` → `what-a-neural-network-is#ch5`: ? → softmax-loss
 
-## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
 
-- `attention-mechanism#step5` → `entropy#step1`
+- `attention-mechanism#step1` → `gradient-descent#step0`: ? → gradient-descent
+- `attention-mechanism#step7` → `gradient-descent#step0`: ? → gradient-descent
 
 ## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 线性变换（线性映射）：矩阵、行列式与算例 / Linear Map (Linear Transformation): Matrix and Examples
 
-- `attention-mechanism#step5` → `linear-transform#step1`
+- `attention-mechanism#step2` → `linear-transform#step0`: attention-mechanism → matrix-transform
+- `attention-mechanism#step7` → `linear-transform#step1`
 
-## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 梯度下降 · 摸黑下山 / Gradient Descent · Feeling Your Way Downhill
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 机器翻译的原理：翻译软件为什么还会翻错 / How Does Google Translate Work, and How Accurate Is It?
 
-- `attention-mechanism#step5` → `gradient-descent#step0`: ? → gradient-descent
+- `attention-mechanism#step3` → `how-machine-translation-works#ch5`
+
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 混合注意力是怎么“记住”长文的 / How Hybrid Attention Models Remember
+
+- `attention-mechanism#step3` → `how-hybrid-attention-remembers`
+
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 反向传播 · 误差沿网络回流 / Backpropagation · Error Flows Back Through the Network
+
+- `attention-mechanism#step4` → `backpropagation#step4`
+- `attention-mechanism#step7` → `backpropagation#step0`
+
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 聊天 AI 是怎么“写”出一句话的 / How a Chatbot Writes a Sentence
+
+- `attention-mechanism#step6` → `how-a-chatbot-writes#ch5`: ? → attention-head
+
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 造出并运行一个最前沿的大语言模型，需要什么 / What It Takes to Build and Run a Frontier Large Language Model
+
+- `attention-mechanism#step7` → `what-a-frontier-model-takes#ch1`: ? → transformer-block, induction-head
+
+## 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look → 熵 · 惊讶的平均值 / Entropy · The Average of Surprise
+
+- `attention-mechanism#step7` → `entropy#step1`
 
 ## 平均数 · 移多补少 / Averages · Level by Pouring → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
@@ -1206,7 +1230,7 @@ anchor; a link to the page top has no anchor).
 
 ## 多臂老虎机 · 探索还是利用 / Multi-Armed Bandits · Explore or Exploit → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `bandit-arms#step5` → `central-limit-theorem#step2`: ? → gaussian
+- `bandit-arms#step5` → `central-limit-theorem#step1`: ? → gaussian
 
 ## 条形图 · 让数字站成一排比高矮 / Bar Charts · Numbers Standing in a Row → 概率分布 · 随机性也有形状 / Probability Distributions · Randomness Has a Shape
 
@@ -1214,7 +1238,7 @@ anchor; a link to the page top has no anchor).
 
 ## 条形图 · 让数字站成一排比高矮 / Bar Charts · Numbers Standing in a Row → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `bar-charts#step5` → `central-limit-theorem#step0`
+- `bar-charts#step5` → `central-limit-theorem#step1`: ? → gaussian
 
 ## 条形图 · 让数字站成一排比高矮 / Bar Charts · Numbers Standing in a Row → 坐标系 · 点的地址 / The Coordinate Plane · Addresses for Points
 
@@ -1320,6 +1344,10 @@ anchor; a link to the page top has no anchor).
 
 - `magnets#step5` → `coordinate-plane#step2`: ? → coordinate-plane
 
+## 平均数、中位数、众数之争 · 三个“平均”三个故事 / Mean, Median, Mode · Three “Averages”, Three Stories → 群体智慧什么时候可靠，什么时候一起错？ / The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails
+
+- `mean-median-mode#step4` → `when-crowds-are-wise#ch3`
+
 ## 平均数、中位数、众数之争 · 三个“平均”三个故事 / Mean, Median, Mode · Three “Averages”, Three Stories → 条形图 · 让数字站成一排比高矮 / Bar Charts · Numbers Standing in a Row
 
 - `mean-median-mode#step5` → `bar-charts#step3`: ? → bar-charts
@@ -1372,7 +1400,11 @@ anchor; a link to the page top has no anchor).
 
 ## 概率与频率 · 转得越多，越贴近概率 / Probability & Frequency · The More Spins, the Closer to the Probability → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `probability-frequency#step5` → `central-limit-theorem#step0`
+- `probability-frequency#step5` → `central-limit-theorem#step1`: ? → gaussian
+
+## 实数与数轴 · √2 落在哪一点 / Real Numbers & the Number Line · Where √2 Lands → 无穷大有大小吗？希尔伯特旅馆讲清楚 / Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained
+
+- `real-number-line#step2` → `are-some-infinities-bigger#ch5`: real-number-line → uncountable-reals
 
 ## 实数与数轴 · √2 落在哪一点 / Real Numbers & the Number Line · Where √2 Lands → 坐标系 · 点的地址 / The Coordinate Plane · Addresses for Points
 
@@ -2728,7 +2760,7 @@ anchor; a link to the page top has no anchor).
 
 ## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `noise-into-pictures#ch2` → `central-limit-theorem#step2`: forward-diffusion-process → gaussian
+- `noise-into-pictures#ch2` → `central-limit-theorem#step1`: forward-diffusion-process → gaussian
 
 ## AI 是怎么把一团噪声变成一张图的 / How a Machine Turns Noise into a Picture → 标准差和方差的区别：数据散得有多开 / Standard Deviation vs Variance: What Spread Really Tells You
 
@@ -4039,6 +4071,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-cheese-is-made#ch1` → `why-oil-and-water-dont-mix#ch8`: casein-micelle → ?
 
+## 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt? → 果冻和果酱为什么会凝固？ / Why Does Jam Set?
+
+- `how-cheese-is-made#ch2` → `why-jam-sets#ch9`: rennet-clotting → ?
+
 ## 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt? → 为什么煎过烤过的更香 / Why Browned Food Tastes Better
 
 - `how-cheese-is-made#ch11` → `why-browning-tastes-good#ch1`: ? → maillard-vs-caramelisation
@@ -4145,6 +4181,43 @@ anchor; a link to the page top has no anchor).
 ## 一块肉要煮多久 / How Long Food Takes to Cook → 指数与对数 · 翻倍与逆问 / Exponentials & Logarithms · Doubling and the Reverse Question
 
 - `why-cooking-times-vary#ch9` → `exponents-logarithms`: time-temperature-pasteurisation → ?
+
+## 果冻和果酱为什么会凝固？ / Why Does Jam Set? → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
+
+- `why-jam-sets#ch2` → `why-oil-and-water-dont-mix#ch2`: pectin-gel → hydrophobic-hydration-cost
+- `why-jam-sets#ch9` → `why-oil-and-water-dont-mix#ch5`
+
+## 果冻和果酱为什么会凝固？ / Why Does Jam Set? → 原子为什么会粘在一起 / Why Atoms Stick Together
+
+- `why-jam-sets#ch2` → `why-atoms-stick-together#ch7`: pectin-gel → intermolecular-forces, lennard-jones-md
+
+## 果冻和果酱为什么会凝固？ / Why Does Jam Set? → pH 标度 / The pH Scale
+
+- `why-jam-sets#ch4` → `ph-scale#step1`: ? → ph-scale
+
+## 果冻和果酱为什么会凝固？ / Why Does Jam Set? → 溶解与饱和 / Dissolution & Saturation
+
+- `why-jam-sets#ch6` → `dissolution-saturation#step2`: ? → dissolution-saturation
+
+## 果冻和果酱为什么会凝固？ / Why Does Jam Set? → 巧克力为什么会变白 / Why Does Chocolate Turn White?
+
+- `why-jam-sets#ch7` → `why-chocolate-turns-white#ch4`: thermoreversible-gel → chocolate-tempering
+
+## 果冻和果酱为什么会凝固？ / Why Does Jam Set? → 切洋葱为什么会流泪，苹果切开为什么会变黄 / Why Do Onions Make You Cry and Apples Turn Brown?
+
+- `why-jam-sets#ch8` → `why-onions-make-you-cry#ch1`: protease-breaks-gel → ?
+
+## 果冻和果酱为什么会凝固？ / Why Does Jam Set? → 活化能是什么？定义、能量图与阿伦尼乌斯公式计算 / Activation Energy: Definition, Diagram and Arrhenius Equation
+
+- `why-jam-sets#ch8` → `activation-energy#step2`: protease-breaks-gel → activation-energy
+
+## 果冻和果酱为什么会凝固？ / Why Does Jam Set? → 面团是怎么变成面包和馒头的 / How Dough Becomes Bread
+
+- `why-jam-sets#ch9` → `how-bread-rises#ch8`: ? → starch-gelatinisation-crumb-set
+
+## 果冻和果酱为什么会凝固？ / Why Does Jam Set? → 奶酪是怎么做的，为什么有的会拉丝 / How Is Cheese Made, and Why Does It Melt?
+
+- `why-jam-sets#ch9` → `how-cheese-is-made#ch2`: ? → rennet-clotting
 
 ## 油和水为什么不相溶 / Why Don't Oil and Water Mix? → 密度是什么？公式、单位换算与常见物质密度表 / Density: Formula, Units, Table and How to Calculate It
 
@@ -4282,6 +4355,63 @@ anchor; a link to the page top has no anchor).
 ## 食物为什么会变质，保质期说的又是什么 / Why Does Food Spoil? Best Before vs Use By, and What a Fridge Really Does → 面团是怎么变成面包和馒头的 / How Dough Becomes Bread
 
 - `why-food-goes-bad#ch5` → `how-bread-rises#ch6`: hurdle-preservation → sourdough-yeast-lab-balance
+
+## 食物是怎么消化的：从一口饭到血里要走多久 / How Does Digestion Work? The Stages, and How Long Each One Takes → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
+
+- `how-digestion-works#ch1` → `how-soy-sauce-gets-its-flavor`: digestion-stages-transit → ?
+
+## 食物是怎么消化的：从一口饭到血里要走多久 / How Does Digestion Work? The Stages, and How Long Each One Takes → 辣为什么不是一种味道 / Why Spicy Is Not a Taste
+
+- `how-digestion-works#ch4` → `why-spicy-is-not-a-taste#ch9`: ? → spicy-food-health-evidence
+
+## 食物是怎么消化的：从一口饭到血里要走多久 / How Does Digestion Work? The Stages, and How Long Each One Takes → 压力对身体和脑做了什么 / What Stress Does to Your Body and Brain
+
+- `how-digestion-works#ch4` → `what-stress-does#ch10`: ? → stress-research-frontier
+
+## 食物是怎么消化的：从一口饭到血里要走多久 / How Does Digestion Work? The Stages, and How Long Each One Takes → 药是怎么起作用的 / How Drugs Work
+
+- `how-digestion-works#ch4` → `how-drugs-work#ch1`
+- `how-digestion-works#ch4` → `how-drugs-work#ch6`: ? → cyp-drug-interactions
+- `how-digestion-works#ch7` → `how-drugs-work#ch5`: ? → first-pass-bioavailability
+
+## 食物是怎么消化的：从一口饭到血里要走多久 / How Does Digestion Work? The Stages, and How Long Each One Takes → 体重为什么难减 / Why Weight Is Hard to Lose
+
+- `how-digestion-works#ch5` → `why-weight-is-hard-to-lose#ch8`: gastric-emptying → glp1-weight-loss-drugs
+- `how-digestion-works#ch7` → `why-weight-is-hard-to-lose#ch4`: ? → appetite-feedback-leptin
+- `how-digestion-works#ch11` → `why-weight-is-hard-to-lose#ch2`: ? → body-weight-energy-dynamics
+
+## 食物是怎么消化的：从一口饭到血里要走多久 / How Does Digestion Work? The Stages, and How Long Each One Takes → 进化是怎么发生的 / How Evolution Works
+
+- `how-digestion-works#ch6` → `how-evolution-works#ch3`: ? → selection-coefficient-fixation
+
+## 食物是怎么消化的：从一口饭到血里要走多久 / How Does Digestion Work? The Stages, and How Long Each One Takes → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
+
+- `how-digestion-works#ch6` → `how-the-immune-system-decides#ch8`: ? → allergy-ige-mast-cells
+- `how-digestion-works#ch8` → `how-the-immune-system-decides#ch9`: intestinal-surface-area → self-tolerance-autoimmunity
+
+## 食物是怎么消化的：从一口饭到血里要走多久 / How Does Digestion Work? The Stages, and How Long Each One Takes → 面团是怎么变成面包和馒头的 / How Dough Becomes Bread
+
+- `how-digestion-works#ch8` → `how-bread-rises#ch6`: intestinal-surface-area → sourdough-yeast-lab-balance
+
+## 肾脏是怎么工作的：先全倒掉，再捡回来 / How Do Kidneys Work? The Nephron, Step by Step → 药是怎么起作用的 / How Drugs Work
+
+- `how-kidneys-clean-blood#ch1` → `how-drugs-work#ch6`: ? → cyp-drug-interactions
+
+## 肾脏是怎么工作的：先全倒掉，再捡回来 / How Do Kidneys Work? The Nephron, Step by Step → 酶：怎样起作用，受什么影响，酶活力单位怎么算 / Enzymes: How They Work, What Affects Them, Enzyme Units
+
+- `how-kidneys-clean-blood#ch3` → `enzymes#step1`: tubular-reabsorption-secretion → enzymes
+
+## 肾脏是怎么工作的：先全倒掉，再捡回来 / How Do Kidneys Work? The Nephron, Step by Step → 反馈与控制 · 双轮车为什么倒不下去 / Feedback & Control · Why the Two-Wheeled Bot Never Falls
+
+- `how-kidneys-clean-blood#ch7` → `inverted-pendulum#step2`: ? → feedback
+
+## 肾脏是怎么工作的：先全倒掉，再捡回来 / How Do Kidneys Work? The Nephron, Step by Step → pH 标度 / The pH Scale
+
+- `how-kidneys-clean-blood#ch8` → `ph-scale#step1`: ? → ph-scale
+
+## 肾脏是怎么工作的：先全倒掉，再捡回来 / How Do Kidneys Work? The Nephron, Step by Step → 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe
+
+- `how-kidneys-clean-blood#ch10` → `how-the-immune-system-decides#ch4`: dialysis-clearance, kidney-frontier → ?
 
 ## 免疫系统怎么分清敌我 / How the Immune System Works: Telling Friend from Foe → 细菌耐药性是怎么产生的 / How Antibiotic Resistance Works
 
@@ -4502,7 +4632,7 @@ anchor; a link to the page top has no anchor).
 
 ## 一条健康新闻该信几分 / How to Read a Medical Study → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `how-to-read-a-medical-study#ch6` → `central-limit-theorem#step2`: ? → gaussian
+- `how-to-read-a-medical-study#ch6` → `central-limit-theorem#step1`: ? → gaussian
 
 ## 药是怎么起作用的 / How Drugs Work → 身体是怎么稳住的 / How the Body Keeps Things Steady
 
@@ -4740,6 +4870,22 @@ anchor; a link to the page top has no anchor).
 ## 王朝为什么兴衰：“周期”是真的吗 / Why Did Chinese Dynasties Rise and Fall? Testing the Dynastic Cycle → 火山为什么会喷发，为什么有的流、有的炸 / Why Do Volcanoes Erupt? Magma, Gas and Types of Volcanoes
 
 - `why-dynasties-cycle#ch10` → `why-volcanoes-erupt#ch9`: state-collapse-frontier-2026 → ?
+
+## 没有 GPS，古代水手怎么知道自己在哪里？纬度、经度和海上的钟 / How Did Sailors Find Longitude? Navigating Before GPS → 地轴倾斜 23.4° 与四季的成因：公转、昼长、太阳高度 / Earth’s Tilt (23.4°) and Orbit: What Causes the Seasons
+
+- `how-sailors-found-longitude#ch2` → `seasons-orbit#step2`: longitude-by-time → seasons-orbit
+
+## 没有 GPS，古代水手怎么知道自己在哪里？纬度、经度和海上的钟 / How Did Sailors Find Longitude? Navigating Before GPS → 随机游走与布朗运动 / Random Walks and Brownian Motion
+
+- `how-sailors-found-longitude#ch3` → `random-walks#ch2`: ? → random-walk-sqrt-t
+
+## 没有 GPS，古代水手怎么知道自己在哪里？纬度、经度和海上的钟 / How Did Sailors Find Longitude? Navigating Before GPS → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
+
+- `how-sailors-found-longitude#ch5` → `how-calendars-keep-time#ch4`: longitude-prize-1714 → gregorian-reform-1582
+
+## 没有 GPS，古代水手怎么知道自己在哪里？纬度、经度和海上的钟 / How Did Sailors Find Longitude? Navigating Before GPS → 转动惯量、力矩和角动量：转起来的东西为什么停不下来 / Torque, Moment of Inertia and Angular Momentum Explained
+
+- `how-sailors-found-longitude#ch10` → `why-things-keep-spinning#ch10`: navigation-frontier → ?
 
 ## 金字塔是怎么建成的：石头、坡道和人力的账 / How Were the Pyramids Built? Ramps, Sledges and the Arithmetic of Labour → 黄金分割和斐波那契数列：哪些是真的，哪些是传说 / Golden Ratio and Fibonacci Sequence in Nature: What Is True, What Is Myth
 
@@ -5413,6 +5559,22 @@ anchor; a link to the page top has no anchor).
 
 - `how-much-is-in-a-table#ch6` → `diversification#step1`: random-matrix-noise-floor → diversification
 
+## 怎样分才公平？分蛋糕、分房租和夏普利值 / How to Split Things Fairly: Cake, Rent and Shapley Values Explained → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `how-to-split-things-fairly#ch11` → `why-strangers-cooperate#ch2`
+
+## 怎样分才公平？分蛋糕、分房租和夏普利值 / How to Split Things Fairly: Cake, Rent and Shapley Values Explained → 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness
+
+- `how-to-split-things-fairly#ch11` → `same-votes-different-winner#ch7`: ? → apportionment-alabama-paradox
+
+## 怎样分才公平？分蛋糕、分房租和夏普利值 / How to Split Things Fairly: Cake, Rent and Shapley Values Explained → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `how-to-split-things-fairly#ch11` → `what-is-the-trolley-problem#ch2`: ? → act-rule-consequentialism
+
+## 怎样分才公平？分蛋糕、分房租和夏普利值 / How to Split Things Fairly: Cake, Rent and Shapley Values Explained → 伦理决策 · 把取舍说清楚 / Ethical Decisions · Make the Trade-off Visible
+
+- `how-to-split-things-fairly#ch11` → `ethics-decisions`
+
 ## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 看不清质量的时候：柠檬市场与保险 / When Buyers Can't See Quality: Lemons and Insurance
 
 - `is-pascals-wager-a-good-bet#ch3` → `when-buyers-cant-see-quality#ch1`: ? → certainty-equivalent-insurance
@@ -5420,6 +5582,10 @@ anchor; a link to the page top has no anchor).
 ## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 什么是“计算”，有什么是永远算不出来的 / What Computing Is, and What Can Never Be Computed
 
 - `is-pascals-wager-a-good-bet#ch4` → `what-computers-cannot-compute#ch5`: ? → diagonal-argument
+
+## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 无穷大有大小吗？希尔伯特旅馆讲清楚 / Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained
+
+- `is-pascals-wager-a-good-bet#ch4` → `are-some-infinities-bigger#ch7`: ? → sizes-of-infinity
 
 ## 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet? → 习惯养成：习惯是怎么形成的，要多少天，为什么难改 / Habit Formation: How Habits Form, and How Long It Takes
 
@@ -5465,6 +5631,10 @@ anchor; a link to the page top has no anchor).
 
 - `what-consciousness-is#ch4` → `how-the-brain-divides-its-work#ch7`
 
+## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 纽科姆悖论：拿一个盒子，还是两个都拿？ / Newcomb’s Paradox Explained: One Box or Two?
+
+- `what-consciousness-is#ch5` → `what-is-newcombs-paradox#ch7`
+
 ## 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
 
 - `what-consciousness-is#ch11` → `what-is-the-trolley-problem#ch10`: machine-consciousness-question → ethics-of-machines-frontier
@@ -5484,6 +5654,18 @@ anchor; a link to the page top has no anchor).
 ## 图灵测试是什么？AI 通过了吗？ / Has Any AI Passed the Turing Test, and What Would That Show? → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
 
 - `what-the-turing-test-shows#ch10` → `do-animals-have-language#ch1`: turing-test-frontier → design-features-of-language
+
+## 无穷大有大小吗？希尔伯特旅馆讲清楚 / Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained → 分数 · 把整体切开来数 / Fractions · Cutting the Whole to Count
+
+- `are-some-infinities-bigger#ch4` → `fractions#step1`: countable-sets → fractions
+
+## 无穷大有大小吗？希尔伯特旅馆讲清楚 / Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained → 实数与数轴 · √2 落在哪一点 / Real Numbers & the Number Line · Where √2 Lands
+
+- `are-some-infinities-bigger#ch5` → `real-number-line#step2`: uncountable-reals → real-number-line
+
+## 无穷大有大小吗？希尔伯特旅馆讲清楚 / Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained → 帕斯卡的赌注：赌上帝存在，划算吗？ / Pascal’s Wager Explained: Is It a Good Bet?
+
+- `are-some-infinities-bigger#ch7` → `is-pascals-wager-a-good-bet#ch4`: sizes-of-infinity → ?
 
 ## 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
@@ -5573,6 +5755,38 @@ anchor; a link to the page top has no anchor).
 ## 数学是发明的还是发现的？ / Is Math Invented or Discovered? → 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
 
 - `is-math-invented-or-discovered#ch11` → `are-we-living-in-a-simulation#ch9`: philosophy-of-math-frontier → ?
+
+## 公共知识是什么？从蓝眼睛谜题说起 / What Is Common Knowledge? The Blue Eyes Puzzle Explained → 纽科姆悖论：拿一个盒子，还是两个都拿？ / Newcomb’s Paradox Explained: One Box or Two?
+
+- `what-is-common-knowledge#ch1` → `what-is-newcombs-paradox#ch1`: ? → newcombs-problem
+
+## 公共知识是什么？从蓝眼睛谜题说起 / What Is Common Knowledge? The Blue Eyes Puzzle Explained → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `what-is-common-knowledge#ch6` → `why-strangers-cooperate#ch1`
+
+## 纽科姆悖论：拿一个盒子，还是两个都拿？ / Newcomb’s Paradox Explained: One Box or Two? → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `what-is-newcombs-paradox#ch6` → `why-strangers-cooperate#ch2`: common-cause-choice → ?
+
+## 纽科姆悖论：拿一个盒子，还是两个都拿？ / Newcomb’s Paradox Explained: One Box or Two? → 意识是什么：几种理论，以及人工智能会不会有意识 / What Is Consciousness? The Hard Problem, the Main Theories, and AI
+
+- `what-is-newcombs-paradox#ch7` → `what-consciousness-is#ch5`
+
+## 纽科姆悖论：拿一个盒子，还是两个都拿？ / Newcomb’s Paradox Explained: One Box or Two? → 公共知识是什么？从蓝眼睛谜题说起 / What Is Common Knowledge? The Blue Eyes Puzzle Explained
+
+- `what-is-newcombs-paradox#ch7` → `what-is-common-knowledge#ch6`
+
+## 纽科姆悖论：拿一个盒子，还是两个都拿？ / Newcomb’s Paradox Explained: One Box or Two? → 博弈论 · 先看对手会怎么选 / Game Theory · Look at the Other Choice First
+
+- `what-is-newcombs-paradox#ch9` → `game-theory#step2`: self-undermining-choice → ?
+
+## 纽科姆悖论：拿一个盒子，还是两个都拿？ / Newcomb’s Paradox Explained: One Box or Two? → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `what-is-newcombs-paradox#ch11` → `what-is-the-trolley-problem#ch9`: ? → thought-experiment-method
+
+## 纽科姆悖论：拿一个盒子，还是两个都拿？ / Newcomb’s Paradox Explained: One Box or Two? → 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
+
+- `what-is-newcombs-paradox#ch11` → `are-we-living-in-a-simulation#ch4`: ? → sleeping-beauty-problem
 
 ## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
@@ -6227,6 +6441,10 @@ anchor; a link to the page top has no anchor).
 - `why-we-go-along` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
 - `why-we-go-along#ch9` → `why-we-choose-badly#ch7`: ? → behavioural-replication-record
 
+## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 群体智慧什么时候可靠，什么时候一起错？ / The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails
+
+- `why-we-go-along#ch2` → `when-crowds-are-wise#ch2`: informational-normative-influence → error-cancellation-in-averages
+
 ## 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others → 同一批选票，不同的赢家 · 投票规则与公平 / Same Ballots, Different Winner · Voting Rules and Fairness
 
 - `why-we-go-along#ch2` → `same-votes-different-winner#ch9`: informational-normative-influence → condorcet-jury-theorem
@@ -6305,6 +6523,35 @@ anchor; a link to the page top has no anchor).
 
 - `why-cities-grow#ch10` → `what-the-black-death-changed#ch6`: cities-after-remote-work-frontier → labour-scarcity-real-wages
 
+## 群体智慧什么时候可靠，什么时候一起错？ / The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails → 平均数、中位数、众数之争 · 三个“平均”三个故事 / Mean, Median, Mode · Three “Averages”, Three Stories
+
+- `when-crowds-are-wise#ch3` → `mean-median-mode#step4`
+
+## 群体智慧什么时候可靠，什么时候一起错？ / The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails → 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values
+
+- `when-crowds-are-wise#ch4` → `statistical-inference`: correlated-errors-limit → ?
+
+## 群体智慧什么时候可靠，什么时候一起错？ / The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails → 法院怎么判案：疑罪从无，以及两大法系的区别 / Beyond a Reasonable Doubt: How Courts Decide, and Common Law vs Civil Law
+
+- `when-crowds-are-wise#ch4` → `how-courts-decide#ch7`: correlated-errors-limit → ?
+
+## 群体智慧什么时候可靠，什么时候一起错？ / The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails → 明明看得出别人错了，为什么还是跟着说 / Why We Go Along with Others
+
+- `when-crowds-are-wise#ch5` → `why-we-go-along#ch7`: social-influence-on-estimates → ?
+- `when-crowds-are-wise#ch9` → `why-we-go-along#ch11`
+
+## 群体智慧什么时候可靠，什么时候一起错？ / The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails → 天气预报是怎么算出来的 / How Weather Is Forecast
+
+- `when-crowds-are-wise#ch8` → `how-weather-is-forecast#ch6`: price-as-forecast → ensemble-probability-forecast
+
+## 群体智慧什么时候可靠，什么时候一起错？ / The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `when-crowds-are-wise#ch9` → `why-strangers-cooperate#ch6`: ? → public-goods-game
+
+## 群体智慧什么时候可靠，什么时候一起错？ / The Wisdom of Crowds: When the Average Beats the Expert, and When It Fails → 项目为什么总是延期：规划谬误、关键路径和布鲁克斯定律 / Why Projects Run Late: The Planning Fallacy, Critical Path and Brooks's Law
+
+- `when-crowds-are-wise#ch11` → `why-projects-run-late#ch9`: ? → reference-class-forecasting
+
 ## 为什么有的国家靠左行驶，有的靠右？ / Why Do Some Countries Drive on the Left? → 陌生人为什么能合作 / Why Strangers Cooperate
 
 - `why-some-countries-drive-on-the-left#ch5` → `why-strangers-cooperate#ch1`: equal-coordination-game → ?
@@ -6345,6 +6592,22 @@ anchor; a link to the page top has no anchor).
 ## 陌生人为什么能合作 / Why Strangers Cooperate → 机制设计与拍卖 · 报价如何改变结果 / Mechanism Design & Auctions · How Bids Change Outcomes
 
 - `why-strangers-cooperate#ch11` → `mechanism-design`
+
+## 为什么要实行夏令时？中国为什么取消了？ / Daylight Saving Time: Why Do We Change the Clocks? → 经度和纬度：怎么读、怎么写，一度有多少千米 / Latitude and Longitude: How to Read and Write Coordinates
+
+- `why-we-change-the-clocks#ch1` → `latitude-longitude`: daylight-saving-time → ?
+
+## 为什么要实行夏令时？中国为什么取消了？ / Daylight Saving Time: Why Do We Change the Clocks? → 按下开关的那一刻，电是从哪儿来的 / Where the Power Comes From the Instant You Flip the Switch
+
+- `why-we-change-the-clocks#ch4` → `how-electricity-reaches-you#ch8`: dst-energy-effect → duck-curve-net-load
+
+## 为什么要实行夏令时？中国为什么取消了？ / Daylight Saving Time: Why Do We Change the Clocks? → 睡眠的几个阶段：深度睡眠和快速眼动睡眠各在做什么 / Stages of Sleep: What Deep Sleep and REM Do
+
+- `why-we-change-the-clocks#ch6` → `what-sleep-does`: social-clock-vs-sun → ?
+
+## 为什么要实行夏令时？中国为什么取消了？ / Daylight Saving Time: Why Do We Change the Clocks? → 农历是怎么算的：闰年、闰月和二十四节气 / Why Do We Have Leap Years? How Solar and Lunar Calendars Work
+
+- `why-we-change-the-clocks#ch11` → `how-calendars-keep-time#ch4`: ? → gregorian-reform-1582
 
 ## 基尼系数是什么意思：贫富差距是怎么拉开的 / Wealth Inequality and the Gini Coefficient: Why the Rich Get Richer → 房价为什么这么贵 / Why Housing Costs So Much
 
@@ -6670,7 +6933,7 @@ anchor; a link to the page top has no anchor).
 
 ## 一根线到底能传多少信息 / How Much a Wire Can Carry → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
-- `how-much-a-wire-can-carry#ch5` → `central-limit-theorem#step2`: shannon-hartley → gaussian
+- `how-much-a-wire-can-carry#ch5` → `central-limit-theorem#step1`: shannon-hartley → gaussian
 - `how-much-a-wire-can-carry#ch5` → `central-limit-theorem#step3`: shannon-hartley → variance
 
 ## 一根线到底能传多少信息 / How Much a Wire Can Carry → 信号穿过真空的时候，到底是什么在传 / What Is Actually Travelling When a Signal Crosses Empty Space

@@ -252,7 +252,7 @@ window.ESSAY_COPY.en = {
   "ch8.title": "Can cycles be predicted?",
   "toc.ch8": "Leading indicators and the forecasting record",
   "ch8.law": "How good a recession signal is cannot be judged by how many recessions it caught alone. You must also look at how many false alarms it gave. Recessions are rare, so even an accurate signal's chance of a real recession when it lights up can be far lower than you think.",
-  "ch8.p1": "A doctor who tests for a rare disease with a 95%-accurate test finds that most people who test positive are actually healthy; this is <a href=\"../../../probability/everyday/numbers-lie/#c6\">base-rate neglect</a>. A recession signal is the same thing: a recession is unlikely to begin in any given year, and the chance that a recession really follows when the signal lights up has to be worked out with <a href=\"../../../variants/claude-code/bayes-updating/\">Bayes' formula</a>.",
+  "ch8.p1": "A doctor who tests for a rare disease with a 95%-accurate test finds that most people who test positive are actually healthy; this is <a href=\"../../../probability/everyday/numbers-lie/#c6\">base-rate neglect</a>. A recession signal is the same thing: a recession is unlikely to begin in any given year, and the chance that a recession really follows when the signal lights up has to be worked out with <a href=\"../../../probability/inference/bayes-updating/\">Bayes' formula</a>.",
   "dg.conf.cap": "Figure 8. The four outcomes of a recession signal (schematic). The chance that a recession really follows a lit signal = hits ÷ (hits + false alarms).",
   "dg.conf.aria": "Two-by-two table: the four combinations of signal and actual recession: hit, false alarm, miss, quiet",
   "dg.conf.c1": "Recession happened",
@@ -341,7 +341,7 @@ window.ESSAY_COPY.en = {
   "site.rel.5": "<a href=\"../../money/where-money-comes-from/\">Where Money Comes From</a>",
   "site.rel.6": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
   "site.rel.7": "<a href=\"../../../variants/claude-code/tcp-congestion/\">Network Flow · A Message’s Journey</a>",
-  "site.rel.8": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
+  "site.rel.8": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
   "site.rel.9": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
   "site.rel.10": "<a href=\"../how-an-economy-is-measured/\">How an Economy Is Measured</a>"
 };

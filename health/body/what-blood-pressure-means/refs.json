@@ -48,6 +48,11 @@
    "anchor": null
   },
   {
+   "from": "ch3.limit",
+   "to": "how-kidneys-clean-blood",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch4.p3",
    "to": "why-we-age",
    "anchor": "ch1"
@@ -120,6 +125,15 @@
   },
   {
    "from": "body-in-balance",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-kidneys-clean-blood",
    "links": [
     {
      "from": "ch7",

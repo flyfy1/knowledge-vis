@@ -3,280 +3,199 @@ lang: en
 ---
 
 ::: strings
+pageTitle: Bayes · Check the Base Rate Before the Evidence
 back: ← Knowledge Index
-pageTitle: Bayes
-tagline: A test says you have a disease only 1% of people get, and the test itself is pretty accurate — yet your actual chance of having it is only about 9%. Bayes' theorem is not about how good the test is; it is about how thin the base rate underneath the evidence is. This page turns priors, likelihood ratios and posteriors into a ledger you update with your own hands: check the base rate first, then weigh the evidence.
-foot: knowledge.integ.life · Bayes — one interaction per step
+navLabel: Bayes step navigation
+tagline: The spam filter fires. How likely is it that this email really is spam? It depends on two things: how common spam was before the alarm, and how common the alarm is for spam versus normal mail. Over seven steps you will count heads, rewrite the rule as “prior odds × likelihood ratio”, and finally use it to estimate an unknown rate from a stream of clicks.
+nav0: 0 Count 1000
+nav1: 1 Two directions
+nav2: 2 Odds
+nav3: 3 Chained evidence
+nav4: 4 Unknown rate
+nav5: 5 Duelling priors
+nav6: 6 Wrap-up
 :::
 
-## The test says positive — hold on, place a bet first {#step0 h2=s0t}
+## The filter fired. How likely is this email to be spam? {#step0 h2=s0t}
 
-::: strings
-nav0: 0 The Hook
-:::
+STEP 0 · COUNT HEADS FIRST {#s0k .step-kicker i18n=text}
 
-Step 0 · The Hook {#s0k .step-kicker i18n=text}
-
-A disease with **prevalence 1%**: about 100 in 10,000 people truly have it. You take a test: it catches **90%** of true cases (sensitivity), but it also falsely flags **9%** of healthy people (false-positive rate). Your result comes back **positive**. So: what is the probability you actually have the disease? Place your bet, then we reveal it. {#s0e .explain}
-
-Place your bet: roughly what is the chance you truly have it? {#s0betQ .seq-label i18n=text}
+This step asks: knowing how accurate the filter is, what is the chance that a **flagged** email is spam? The set-up: the filter flags **90%** of spam, and it also wrongly flags **10%** of normal mail (false alarms). Before any alarm, the share of spam among all mail is the **base rate**; start it at 1%. The hardest method to get wrong is counting: picture 1000 emails split by these proportions, then look only at the flagged group. Each small square below is one email; the counts are expected counts from the proportions, not one random draw. {#s0e .explain}
 
 ::: html step0-1
-bet90: ≈ 90%
-bet50: ≈ 50%
-bet9: ≈ 9%
-bet1: ≈ 1%
-s0reveal: Reveal: lay out all 10,000 people ↓
+quizPrompt: Guess first: base rate 1%, and the filter fires. The chance that this email is spam is closest to…
+quizA: 90% — the filter catches 90% of spam
+quizB: 50% — it either is or it isn’t
+quizC: 8% — most alarms are false alarms
+check: Check
+c0aria: Square chart of 1000 emails and a bar showing what the flagged pool is made of
+lgSpamF: Spam · flagged
+lgSpam: Spam · not flagged
+lgHamF: Normal · false alarm
+lgHam: Normal · not flagged
+baseRate: Base rate (share of spam before any alarm)
+onlyFlagged: Show flagged emails only
 :::
 
-This is no word game: mammograms, infectious-disease screening and airport security alerts all share this exact structure and this exact ledger. Remember the picture: **most of the positive pile is false alarms** — whenever the condition is rare enough. Over the next few steps we turn this count into a formula, and then into a habit. {#s0hint .hint}
-
-::: html step0-2
-start: Start exploring ↓
-:::
+What to try: first press “Show flagged emails only”. The unflagged squares fade, and the bright ones left are everything you can actually see once the alarm goes off; the orange share among them is the answer. Then drag the base rate up from 1%. The filter has not changed (still 90% and 10%), yet the orange share of the flagged pool keeps climbing, reaching 50% at a 10% base rate. {#s0hint .hint i18n=text}
 
 ::: strings
-s0fbNone: No bet yet — pick what your gut says, then reveal.
-s0fbRight: You bet {pick} — **and you are right**. Most people bet 90% or even 50%: they stare at how accurate the test is and forget that only 100 of the 10,000 people are sick at all. Below, we lay out all 10,000 people and count.
-s0fbWrong: You bet {pick} — the most common answer in the world, and it is wrong. The test is not the problem; the base is: there are so few sick people that the false alarms outnumber the true cases. Let us lay out all 10,000 people and count.
-s0again: Fold it back & re-bet
-cAll: 10,000 people, one cell each
-cSickCap: 100 orange cells = truly sick
-cTPCap: cyan = true positives
-cFPCap: orange = false positives
-cFNCap: dark red = missed cases
-s0ro: Out of 10,000 people: <span>100</span> are sick and <span>90</span> are caught; <span>9,900</span> are healthy and <span>891</span> are falsely flagged. Of the <span>981</span> who test positive, the truly sick are just 90 / 981 = <span>{ppv}</span>. The test did not lie to you — the base of sick people is so thin that false alarms outnumber them.
+correct: Right. Of 1000 emails only 10 are spam, and 9 of those are flagged; of the 990 normal ones, 99 are false alarms. Among the 108 flagged emails just 9 are spam, about 8.3%. Drag the slider below to see how this moves with the base rate.
+wrong: Look at the picture below: among the flagged emails (bright squares), how many are orange and how many cyan? “90%” is the share of spam that gets flagged, not the share of flagged mail that is spam.
+c0grid: 1000 emails (one per square)
+c0bar: Flagged pool: how much of it is spam?
+s0readout: Of 1000 emails, {S} are spam and {Fs} of them are flagged (90%); {H} are normal and {Fh} of them are false alarms (10%). {F} are flagged in all, {Fs} of them spam: P(spam | flagged) = {Fs}/{F} = {post}.
 :::
 
-## Among cards that light the lamp, how many have a star? {#step1 h2=s1t pre=1}
+## Is “90% of spam gets flagged” the same as “90% of flagged mail is spam”? {#step1 h2=s1t}
 
-::: strings
-nav1: 1 The Prior
-:::
+STEP 1 · TWO DIRECTIONS OF CONDITIONING {#s1k .step-kicker i18n=text}
+
+This step asks: what are the two directions of **conditional probability**, and how do you convert one into the other? P(B | A) reads “the probability of B given A”: look only at the part where A happened and ask what share of it is B. The square below has area 1 and stands for all mail. Slice it vertically first: the left strip, of width π, is spam (π is the **base rate**, also called the **prior**: the probability before seeing evidence); the right strip, of width 1 − π, is normal mail. Then light up the flagged part of each strip from the bottom: the spam strip up to height a = P(flag | spam), the normal strip up to height b = P(flag | normal). a and b are **likelihoods**: the chance of seeing this evidence if a given hypothesis is true. The two lit areas are πa and (1 − π)b. The **posterior** we want, P(spam | flag), is the orange share of all lit area — which is **Bayes’ rule**: P(spam | flag) = πa ÷ (πa + (1 − π)b). {#s1e .explain}
 
 ::: html step1-1
-s1k: Step1 · Measurement direction and posterior
+c1aria: Area chart of all mail and the flagged pool
+lg1A: Spam and flagged: area πa
+lg1B: Normal and flagged: area (1 − π)b
+lg1N: Not flagged
+prior1: Prior π (share of spam)
+hit1: Likelihood a = P(flag | spam)
+fa1: Likelihood b = P(flag | normal)
 :::
 
-This section applies the same update to a **hypothetical card reader**. H means “the card has a star”; E means “the lamp lights”. Draw one card randomly from a batch. Its marked fraction p, before this reading, is the prior P(H). Assume P(E|H)=90% and P(E|not H)=9%. After seeing the lamp, the question is the reverse P(H|E), not the original 90%. In everyday arguments the weight of a reason is worked out the same way; see [[how-arguments-work#ch5|Logical Fallacies and Valid vs Sound Arguments, chapter 5]]. Even with a single coin, people still argue about what someone who wakes up should believe; see [[are-we-living-in-a-simulation#ch4|Are We Living in a Simulation?, chapter 4]]. {#s1e .explain}
-
-::: html step1-2
-s1priorLab: Marked fraction before the reading: p=P(H) (original log slider)
-s1p1: Prior 1% (default)
-s1p10: Prior 10%
-s1poolTitle: Restrict to lamp results: where do they come from?
-s1poolIntro: The whole strip is all lamp results E, normalized to 100%. A is “star and lamp”; B is “no star but lamp”. Their shares within this pool follow the same prior slider above.
-s1proof: Why add both sources of lamp results in the denominator?
-s1jointA: Among all cards: A=P(H∩E)=0.90p
-s1jointB: Among all cards: B=P(not H∩E)=0.09(1−p)
-s1evidence: Probability that a random card lights the lamp: P(E)=A+B
-s1direction: P(E|H) first restricts to marked cards, then asks about the lamp. P(H|E) first restricts to lamp results, then asks about the star. Their denominators differ. The 90% and 9% concern opposite hypotheses, not complementary events; they need not sum to 100%. These are model probabilities, not actual card counts or measured device performance.
-s1source: Conditional probabilities and denominators · textbook
-s1chain: Next: Step3 compares new readings with copies (fixed 1% prior; this slider is not transferred)
-s1map: Return to Bayesian updating on the knowledge map →
-:::
-
-The 90% and 9% are two assumed conditional probabilities, not the reader’s overall accuracy. Only the prior changes here; reader parameters stay fixed. Other sections retain the original test example and do not synchronize this slider. {#s1hint .hint}
+What to try: drag only the prior π. The orange strip widens and narrows while its lit height a stays put, yet the orange share of the flagged pool moves. Then hold π and drag the false-alarm rate b toward 1%: the lit part of the normal strip shrinks, the cyan part of the pool gets shorter, and the posterior rises. The two conditional probabilities only come close when π is not small and b is tiny at the same time. {#s1hint .hint i18n=text}
 
 ::: strings
-s1poolCaption: Within lamp results: A with a star≈{yes}; B without a star≈{no}. The denominator is lamp results, not all cards.
-s1formula: P(H|E)=A/(A+B)≈{post}. Sum and normalize unrounded A and B before displaying approximate values.
-docTitle: Bayes · Check the Base Rate First · One Interaction per Step
-s1ro: Prior P(H)≈<span>{prior}</span> + lamp E → Posterior P(H|E)≈<span>{post}</span>. LR=10 stays fixed; posterior probability is not simply ten times the prior.
-cPrior: Prior
-cPost: Posterior P(H|E)
-cHair: too thin to see — and that is the point
+c1mosaic: All mail: width = share, lit height = flag rate
+c1pool: Flagged pool: the two lit areas laid end to end
+s1readout: a = P(flag | spam) = {a} reads vertically: how much of the orange strip is lit. P(spam | flag) = {A} ÷ ({A} + {B}) = {post} reads horizontally: how much of the flagged pool is orange. They differ by {gap} percentage points.
 :::
 
-## Put on odds glasses: posterior = prior × likelihood ratio {#step2 h2=s2t}
+## Why does the same evidence sometimes move the probability a lot and sometimes barely at all? {#step2 h2=s2t}
 
-::: strings
-nav2: 2 Evidence Multiplies
-:::
+STEP 2 · SWITCH TO ODDS {#s2k .step-kicker i18n=text}
 
-Step 2 · Evidence Is One Multiplication {#s2k .step-kicker i18n=text}
-
-Probabilities are squeezed between 0 and 1, where multiplication has no room to breathe. Switch to **odds** (probability ÷ its complement): a 1% prior is odds of 1 : 99. Evidence strength is the **likelihood ratio**, LR = P(evidence | sick) / P(evidence | healthy) — the vertical bar reads "given": P(evidence | sick) is the probability that this evidence shows up, given that the person truly is sick (and likewise for healthy). For this test a positive has LR+ = 0.90 / 0.09 = **10**, a negative LR− = 0.10 / 0.91 ≈ **0.11**. Posterior odds = prior odds × LR — one multiplication and you are done. On a log₁₀ odds axis, multiplication becomes a **shift**: the weight of the evidence is exactly how far it pushes you, right or left. In the Monty Hall problem, whether the host knows where the car is changes exactly this ratio; see [[why-probability-fools-us#ch2|Monty Hall Problem and Birthday Paradox, chapter 2]]. Two scientific theories can be compared the same way; for which one the 1919 eclipse favoured, see [[how-science-decides#ch4|What Is Falsifiability?, chapter 4]]. {#s2e .explain}
+This step asks: can we separate “the prior” from “the strength of the evidence”, so that evidence acts as one fixed amount? The trick is to trade probability for **odds**: odds = P ÷ (1 − P), the ratio of “yes” to “no”; 1% is odds of 1 : 99. Evidence strength is the **likelihood ratio** LR = P(evidence | yes) ÷ P(evidence | no); the filter of step 0 has LR = 0.9 ÷ 0.1 = 9. In odds, Bayes’ rule is a single multiplication: **posterior odds = prior odds × LR** (split step 1’s πa ÷ (1 − π)b and that is what you get). Take logs and the multiplication becomes addition: on a “log-odds” axis the same evidence always pushes you right by the same distance, log₁₀ LR. The top axis is log-odds, labelled with the matching probabilities; the bottom chart has the prior across and the posterior up, for the current LR. {#s2e .explain}
 
 ::: html step2-1
-s2priorLab: Prior probability (log scale)
-s2lrLab: Likelihood ratio LR (log scale)
-s2lrPos: Preset: positive LR+ = 10
-s2lrNeg: Preset: negative LR− ≈ 0.11
+c2aria: Prior and posterior on a log-odds axis, and the posterior as a function of the prior
+lg2Prior: Prior
+lg2Arrow: Push from the evidence, log₁₀ LR
+lg2Post: Posterior
+lg2Diag: Diagonal: LR = 1, evidence changes nothing
+prior2: Prior P
+lr2: Likelihood ratio LR
+clearHist: Clear history
 :::
 
-Log-odds has another name: the **weight of evidence**. LR = 10 weighs +1, LR = 100 weighs +2, LR = 0.1 weighs −1. For the first time, evidence can be weighed — and added up. Step 3 chains exactly this. {#s2hint .hint}
+What to try: keep LR = 9 and drag the prior from 0.1% to 99.9%. Each prior you try leaves an arrow on the top axis, and every arrow has the same length — that is “evidence only multiplies the odds”. Converted back to probability, though, a 1% prior only reaches 8%, while a 50% prior reaches 90%. In the bottom chart, the vertical distance between the curve and the diagonal is how far the probability got pushed: it is small when the prior is near 0 or 100%, and for LR = 9 it peaks at a 25% prior (25% → 75%). Then change LR: evidence with LR < 1 turns the arrow around to point left, and at LR = 1 the arrow has zero length. {#s2hint .hint i18n=text}
 
 ::: strings
-s2ro: Prior {p0} → odds <span>{o0}</span> (log₁₀ odds {l0}) · × LR {lr} → posterior odds <span>{o1}</span> (log₁₀ odds {l1}) → posterior probability <span>{p1}</span>
-cAxisLab: log₁₀ odds axis (corresponding probabilities below)
-cPriorPt: prior
-cPostPt: posterior
+c2line: Log-odds axis (ticks show the matching probability)
+c2curve: Posterior (up) against prior (across), current LR
+s2readout: Prior {p}, odds {po}  ×  LR {lr}  =  posterior odds {qo}, posterior {q}. Log-odds moves from {lp} to {lq}, a shift of {d} (= log₁₀ {lr}).
 :::
 
-## Do not count the same reading twice {#step3 h2=s3t}
+## An email contains several telling words. How does the evidence add up? {#step3 h2=s3t}
 
-::: strings
-nav3: 3 Chaining Evidence
-:::
+STEP 3 · ONE PIECE OF EVIDENCE AFTER ANOTHER {#s3k .step-kicker i18n=text}
 
-Step 3 · New measurement or old record? {#s3k .step-kicker i18n=text}
-
-Use Step1’s hypothetical card reader: H means a starred card, E a lit lamp. This ledger fixes the prior at 1% (it does not inherit the Step1 slider); P(E|H)=90% and P(E|¬H)=9%. **New measurement** selects a model assumption: readings are conditionally independent both given H and given ¬H. Within either case, knowing previous readings leaves the next lamp probability unchanged. A record number labels its source; it does not prove independence. {#s3e .explain}
+This step asks: with more than one piece of evidence, how does the posterior update step by step? The rule chains: the posterior after the first piece of evidence is the prior for the second. In odds, you multiply in each likelihood ratio in turn. Each card below is a word: how often it appears in spam, how often in normal mail, and their ratio LR. Chaining has a precondition, **conditional independence**: once you know an email is spam, whether one word appears tells you nothing about another, and likewise for normal mail. That is exactly the assumption of a naive Bayes filter. In real mail words are often correlated, and then chaining overstates the total strength of the evidence. {#s3e .explain}
 
 ::: html step3-1
+c3aria: Evidence ledger: a staircase of log-odds against the number of words seen
+lg3Up: LR > 1: pushes toward spam
+lg3Down: LR < 1: pushes toward normal
+lg3Ghost: Order before shuffling
+prior3: Prior (before any word)
+undo: Undo last word
+shuffle: Shuffle order and recompute
+clearAll: Clear
 :::
 
-Predict, then try: Clear → new lit reading R1 → copy R1. Will the probability rise again? Undo the copy, then add a new lit reading R2. Compare the same curve: about 9.17% → 9.17%, versus 9.17% → 50.25%. {#s3task .hint i18n=text}
-
-::: html step3-2
-addPos: + New measurement: lit (×10)
-addNeg: + New measurement: unlit (×0.11)
-s3copy: Copy last record (×1)
-undo: Undo last
-clear: Clear
-s3warn: **A copy is the same known reading, not another measurement.** It adds no information: multiply odds by 1 and the curve stays flat. A genuinely new, dependent measurement can still add information, but needs probabilities conditional on previous results and H / ¬H; do not reuse ×10 automatically. Conditional independence also differs from independence in the mixed population. **The independent product is not a general upper or lower bound.**
-:::
-
-A lit lamp has likelihood ratio 0.90 / 0.09 = 10; an unlit lamp has 0.10 / 0.91 ≈ 0.11. Multiply odds, not probability, by this ratio. The horizontal axis counts display entries, including copies. {#s3hint .hint}
-
-::: html step3-3
-s3proof: More: why is the independent product not an upper bound?
-s3proofIntro: This is a constructed, valid two-reading probability model, not measured reader performance. + means lit and − unlit; +− means lit first, unlit second. Each column sums to 1 under its hypothesis.
-s3jointCaption: Joint probabilities given H or ¬H (scroll sideways on narrow screens)
-s3pair: Results
-s3proofMargins: Each reading still has lamp probability 0.90 given H and 0.09 given ¬H, but the readings are not conditionally independent. Even positive correlation under both hypotheses does not guarantee an upper bound.
-s3independent: Conditionally independent: two lit readings, joint probabilities 0.81 / 0.0081 → posterior
-s3dependent: Dependent table above: two lit readings, joint probabilities 0.89 / 0.0082 → posterior
-s3proofConclusion: With the same 1% prior, the dependent model gives a higher result. This is a counterexample, not a rule for all dependence. Generally use the conditional likelihood ratio below; for a copy of the same known reading, numerator and denominator are both 1.
-s3source: Math source: ProbabilityCourse §1.4.4, conditional versus marginal independence
-:::
+What to try: press “free”, “winner”, “meeting” in turn and watch the staircase go up, up, down; the height of each step is set by that word’s LR alone. Then press “Shuffle order and recompute”: the grey dashed line is the old path, the new path passes through different probabilities, yet it lands on the same point, because multiplication does not care about order. Finally drag the prior to 50%: the whole staircase slides, its shape unchanged. {#s3hint .hint i18n=text}
 
 ::: strings
-s3copied: copy of same reading
-s3empty: No records yet
-chipPos: lit
-chipNeg: unlit
-s3ro0: Empty ledger. Posterior = prior = <span>1.00%</span>. Add one lit-lamp measurement first.
-s3ro: Odds {chain} → posterior odds <span>{odds}</span> → starred-card probability <span>{post}</span>. Entries: {n}; distinct records: {unique}.
-s3cap: The display holds {max} entries, including copies. Undo or clear to continue.
-cTrajLab: star probability after each display entry
-cStartPt: prior
+w_free: free
+w_prize: winner
+w_link: click here
+w_invoice: invoice
+w_attach: attachment
+w_meeting: meeting
+wcard: spam {s} · normal {h}
+wlr: LR = {lr}
+c3title: Log-odds as evidence accumulates (ticks show probability)
+s3readout: Ledger: {ledger}  →  posterior {p} ({n} words)
+s3empty: No evidence yet: posterior = prior {p}. Press a word button above to add it to this email.
+s3shuf: Order shuffled: the probabilities along the way changed, the end point did not.
 :::
 
-## A coin whose bias nobody knows {#step4 h2=s4t}
+## How do you update when the unknown is a proportion, not a yes or no? {#step4 h2=s4t}
 
-::: strings
-nav4: 4 Continuous · The Coin
-:::
+STEP 4 · THE UNKNOWN IS A RATE {#s4k .step-kicker i18n=text}
 
-Step 4 · The Continuous Version {#s4k .step-kicker i18n=text}
-
-Now the continuous version: the coin's heads probability θ is unknown, so the prior is no longer a number but a whole **distribution curve**. Every flip tightens the curve by Bayes' rule: prior Beta(α, β) + data (H heads, T tails) → posterior Beta(α+H, β+T) — a closed-form update, no simulation needed. A secret up front: this coin is actually biased, <strong>θ\* = 0.65</strong> — so you can watch where the posterior is heading. Random flips come from a seeded generator (mulberry32); the seed is printed in the readout, and the same seed replays the same sequence. Manual tallies are counted separately from the random stream — changing the seed restarts only the random stream and never clears the manual tally. {#s4e .explain}
+This step asks: a new button has an unknown click rate θ (the share of visitors who click it). After watching some visitors, where could θ be, and how much uncertainty is left? Now there are not two hypotheses but one for every possible value of θ. The recipe is the same as before: give every θ between 0 and 1 a **prior** weight (here equal everywhere, meaning no preference); for each visitor, multiply every θ’s weight by its **likelihood** (θ if they clicked, 1 − θ if not), then rescale so the total area is 1. The resulting curve is the **posterior distribution**: the area under any stretch of it is the probability that θ lies there. The data are **simulated**: the program generated 400 visitors with a true click rate of 0.3. The page draws the truth as a dashed line; in real life you never see it. A **90% credible interval** is the middle stretch left after trimming 5% of the posterior area from each side. {#s4e .explain}
 
 ::: html step4-1
-priFlat: Flat Beta(1, 1) · no opinion
-priWeak: Mild Beta(8, 8) · probably fair
-priStrong: Strong Beta(40, 10) · sure it favors heads
-flip1: Flip +1
-flip10: Flip +10
-flip100: Flip +100
-manH: Tally a head
-manT: Tally a tail
-newSeed: New seed
-reset: Reset
+c4aria: Posterior distribution of the click rate, and its mean and 90% credible interval as visitors arrive
+lg4Now: Current posterior
+lg4Old: Earlier posteriors (one per press)
+lg4Band: 90% credible interval
+lgTrue: True θ = 0.3 used by the simulation
+add1: One more visitor
+add10: 10 more
+add100: 100 more
+reset: Start over
 :::
 
-This page reports the mean and the mode but no credible interval (a credible interval is the range the true θ most likely falls inside) — an interval needs numerical integration of the posterior, a machine of its own; first get clear on how the curve tightens with data. The more flips, the narrower the curve: **the width of the posterior is exactly how much you still do not know**. {#s4hint .hint}
+What to try: press “One more visitor” a few times and watch the curve tilt a little toward clicked or not clicked each time. Then press “100 more”: the old curves stay behind in grey while the new one is taller and narrower. The bottom chart keeps the interval at every n: it narrows, and in this stream it misses the dashed truth only once between n = 0 and 400, at n = 21 (10 of the first 21 visitors happened to click). In the readout, “width × √n” settles between 1.4 and 1.6 once n ≥ 25: the interval shrinks roughly like 1/√n, so you need four times the data to halve it. {#s4hint .hint i18n=text}
 
 ::: strings
-dash: —
-s4ro: Seed {seed} · random stream: {rh} heads / {rt} tails · manual tally: {mh} heads / {mt} tails · total n = {n} ({h} heads)<br>Posterior Beta(<span>{a}</span>, <span>{b}</span>) · mean <span>{mean}</span> · most likely θ <span>{mode}</span> · prior mean {pmean}
-s4seedNote: New seed in place: the random stream restarts from scratch; your manual tally ({mh} heads / {mt} tails) is kept, not cleared.
-cPriorPdf: prior
-cPostPdf: posterior
-cMean: posterior mean
-cTrue: true θ\* = 0.65
-cRecent: recent random flips (cyan = heads, grey = tails)
-cThetaLab: θ (probability of heads)
+c4top: Posterior of the click rate θ (up: probability density)
+c4bot: Posterior mean and 90% credible interval against visitors n
+s4readout: {n}/400 visitors, {k} clicked. Posterior mean {m}, 90% credible interval [{lo}, {hi}], width {w}; width × √n = {ws}.
+s4zero: 0/400 visitors: posterior = prior (flat), mean 0.5, 90% credible interval [0.05, 0.95].
+s4full: All 400 simulated visitors used.
 :::
 
-## With enough data, priors wash out {#step5 h2=s5t}
+## Two people start with different priors and see the same data. Do they end up agreeing? {#step5 h2=s5t}
 
-::: strings
-nav5: 5 Washout + Frequencies
-:::
+STEP 5 · HOW MUCH THE PRIOR MATTERS {#s5k .step-kicker i18n=text}
 
-Step 5 · Prior Washout + Frequencies Revisited {#s5k .step-kicker i18n=text}
-
-Two priors — flat Beta(1, 1) and the strong opinion Beta(40, 10) — are fed the **same** flip sequence (same seed, θ\* = 0.65). Watch the two posterior curves and the gap between their means: at small n the opinion still rules; by a few hundred flips, the data has washed both curves together. **Washout is real, but data is the price** — the smaller the sample, the more the prior costs you. {#s5e .explain}
+This step asks: the prior is a choice — does its influence on the conclusion last forever? Two people watch the same stream of visitors (the 400 from step 4). The orange one expects most visitors to click, so their prior is concentrated near 0.7. For the cyan one you can pick between two priors: one expects few clicks, concentrated near 0.1; the other is more extreme and insists θ cannot exceed 0.2, giving zero prior weight to everything above 0.2. Both update with step 4’s method. Dashed curves are their priors; solid curves are their **posteriors** after n visitors. {#s5e .explain}
 
 ::: html step5-1
-w10: +10 more
-w100: +100 more
-w600: Run to 600
+c5aria: Posteriors under two priors on the same data, and the paths of their posterior means
+lg5A: High prior (concentrated near 0.7)
+lg5Prior: Dashed: each prior
+n5: Visitors seen n
+bLow: Cyan: low prior
+bCap: Cyan: insists θ ≤ 0.2
+play5: Play from 0 to 400
 :::
 
-Back to plain language: the frequency tree {#s5treeT .sub-t tag=h3 i18n=text}
-
-The same ledger in a different dialect: no probabilities, just head counts. Drag the prevalence slider and the tree's counts and the "truly sick given positive" figure recompute together — the PPV from the formula (positive predictive value — out of everyone who tests positive, the share who are truly sick) and the ratio counted on the tree agree exactly. **Natural frequencies are Bayes in plain clothes**: when a doctor explains a screening result, this tree — not percentages — is the honest way to do it. {#s5treeE .explain}
-
-::: html step5-2
-s5prevLab: Prevalence (whole-percent steps)
-:::
-
-Why whole percents? At 1% steps, every head count out of 10,000 stays an integer — every number on the tree can be counted directly, with no "expected people" fudge. Drag the slider back to 1% and you are looking at step 0's tree again. {#s5hint .hint}
+What to try: pick “low prior” and drag n from 0 to 400 (or press play). In the bottom chart the two mean lines start 0.53 apart and end only 0.02 apart at n = 400, both near the dashed line. The more data, the sharper the product of likelihoods, and the less the prior matters. Then switch to “insists θ ≤ 0.2” and replay: the cyan mean presses against 0.2 and cannot pass it. Priors wash out only under conditions: the prior must leave the truth some non-zero chance, and the data must really come from the model. {#s5hint .hint i18n=text}
 
 ::: strings
-s5ro: Same sequence: seed {seed} · n = {n} · {h} heads · flat-prior posterior mean <span>{ma}</span> · strong-prior posterior mean <span>{mb}</span> · gap <span>{diff}</span>
-s5noteSmall: n is still small: the strong prior's posterior is still being dragged by its prior, {diff} away from the flat prior's — this is the half of the truth where priors dominate small samples.
-s5noteBig: n is large now: the two prior means differ by only {diff} and the curves nearly coincide — the data has washed the priors out. This half is true too.
-cFlatPost: posterior from flat prior
-cStrongPost: posterior from strong prior
-s5treRo: Per 10,000 people: sick <span>{sick}</span> ({tp} true positives · {fn} missed) · healthy <span>{healthy}</span> ({fp} false positives · {tn} true negatives) · {pool} test positive → truly sick <span>{ppv}</span> · formula PPV agrees: {ppvf} ✓
-tbAll: 10,000 people
-tbSick: sick
-tbHealthy: healthy
-tbTP: positive · true
-tbFN: negative · missed
-tbFP: positive · false alarm
-tbTN: negative · true
-tbPoolCap: {pool} test positive → truly sick {tp} / {pool} = {ppv}
+lg5Blow: Low prior (concentrated near 0.1)
+lg5Bcap: Insists θ ≤ 0.2
+c5top: Both posteriors right now
+c5bot: Both posterior means against visitors n
+s5readout: n = {n}, {k} clicked. Orange posterior mean {a}, cyan {b}, a gap of {gap}.
+s5capNote: The cyan prior is zero above 0.2; any likelihood times zero is still zero, so this posterior can never move above 0.2.
 :::
 
-## Check the base rate first, then weigh the evidence {#step6 h2=s6t}
+## One rule, three ways to write it {#step6 h2=s6t}
 
-::: strings
-nav6: 6 Finale · Fallacy Guard
-:::
-
-Step 6 · Finale {#s6k .step-kicker i18n=text}
-
-Bayes is not a formula; it is a bookkeeping habit: for any new evidence, first ask how thick the base underneath it is, then enter it at its likelihood ratio. It is on duty everywhere in the real world: {#s6e .explain}
+STEP 6 · WRAP-UP {#s6k .step-kicker i18n=text}
 
 ::: html step6-1
-app1t: Spam filtering
-app1d: Every word is a piece of evidence — "free" and "winner" each carry a likelihood ratio — and naive Bayes multiplies the whole email's words together and weighs the result against the prior that a message is spam.
-app2t: Medical screening
-app2d: This page's running case: for rare diseases, most screening positives are false alarms. A responsible follow-up protocol is just step 3's evidence chain, continued.
-app3t: A/B tests & product decisions
-app3d: "\"The metric went up\" is one piece of evidence; how much it counts depends on your prior that the change actually works. The wilder the prior, the more data you owe — step 5 priced the washout."
-app4t: Machine learning: priors = regularization
-app4d: Putting a prior on parameters is the same as adding a penalty term to the loss: the prior says "stay small", the data says "but fit" — the posterior is the truce, the same ledger as step 4.
-s6qT: Final guard · the prosecutor's fallacy
-s6q: In court, the prosecutor says: "The chance of this DNA evidence appearing on an innocent person is **one in a million**, so the probability the defendant is innocent is one in a million." — Where exactly does that sentence go wrong?
-s6qa: The test itself is unreliable; the DNA data is flawed
-s6qb: It swaps P(evidence | innocent) for P(innocent | evidence) — conditional probabilities in opposite directions are entirely different things
-s6qc: One in a million is so small it can simply be ignored
-s6fin: **To close.** This page taught a single move: **check the base rate first, then weigh the evidence** — however loud the evidence shouts, ask how thick the base beneath it is. A prior is not a bias; ignoring the prior is the biggest bias of all.
-s6lkClt: What more data does: watch averages grow into a bell →
-s6lkKal: The industrial version of posterior-becomes-prior: how Kalman updates, round after round →
-s6lkMc: The frequency road: toss enough, and frequency shows probability's face →
-s6linkIdx: ← Back to the index, for the next stop on the probability line
-:::
-
-::: strings
-s6fbNone: Pick one — see whether this page has trained your Bayesian instincts.
-s6fbRight: **Correct.** P(evidence | innocent) = one in a million talks about a random innocent person matching the evidence; P(innocent | evidence) still has to be multiplied by the prior and divided by how often the evidence shows up at all — in a city of millions, several innocent people may match. Swap the direction and drop the base rate, and you get step 0's ledger wearing a wig in court. Real courts have made this mistake; see <a href="../../../society/law/how-courts-decide/#ch5">How Courts Decide, chapter 5</a>.
-s6fbWrong: Not quite. Think back to step 0: however accurate a test is, you cannot read P(positive | healthy) as P(healthy | positive). **The error is swapping the two directions of a conditional probability**: P(evidence | innocent) being one in a million does not make P(innocent | evidence) one in a million — the latter still depends on the base: how many people could produce this evidence.
+s6fin: The whole page used one rule. **Counting**: look only at the group where the evidence happened and count the share where the hypothesis holds. **Area**: posterior = the area of “hypothesis true and evidence seen” ÷ the total area of “evidence seen”. **Odds**: posterior odds = prior odds × likelihood ratio, and after taking logs each piece of evidence just adds a fixed distance. When the unknown is a continuous rate the rule does not change: multiply every possible value by its likelihood, then renormalise.
+formula: "P(H | E) = P(H)·P(E | H) ÷ P(E)\nposterior odds = prior odds × LR, LR = P(E | H) ÷ P(E | ¬H)\nposterior(θ) ∝ prior(θ) × likelihood(data | θ)"
+boundary: Where it holds: the likelihoods must be known and trustworthy (the filter may not be 90% and 10% on your inbox); chaining several pieces of evidence needs conditional independence, or correlated evidence gets counted twice; reading the same record twice is not two pieces of evidence; a prior that gives some value zero weight can never be rescued by data; the click data on this page are simulated, so model and data agree — in practice the model itself can be wrong.
+linksTitle: Where to next
+lk1: Genetics probability, step 3: infer the genotype from a dominant trait (the same “reverse” question) →
+lk2: Hypothesis testing, step 2: the false-alarm risk of p ≤ 0.05 answers the other direction of conditioning →
+lk3: Statistical inference, step 4: frequentist confidence intervals, to set beside this page’s credible intervals →
+lk4: Probability as frequency, step 1: the more spins, the steadier the frequency →
 :::

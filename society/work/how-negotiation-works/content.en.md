@@ -140,7 +140,7 @@ It was barely a contest. The £2 fallback hardly changed the split, and the £4 
 
 Taking turns does not pass every test either. Ochs and Roth found in 1989 (abstract only) that the theory predicts badly if money is all people care about. Some turned down an offer and then proposed a split that gave themselves even less. That is no longer about money. It is about fairness.
 
-In the lab both sides can see the total. In real life few people know what "half" is, so these results don't carry straight over to pay talks. {.take}
+In the lab both sides can see the total. In real life few people know what "half" is, so these results don't carry straight over to pay talks. Nash’s four conditions settle on one split, and four others on a different one; see [[how-to-split-things-fairly#ch7|How to Split Things Fairly, chapter 7]]. {.take}
 
 ## The ultimatum game: why do people turn down free money? {#ch4}
 

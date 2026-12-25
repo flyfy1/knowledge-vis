@@ -369,11 +369,11 @@ window.ESSAY_COPY.zh = {
   "site.bl.8": "<a href=\"../../climate/how-ocean-currents-work/\">洋流是怎么形成的，厄尔尼诺和拉尼娜有什么区别</a>：<a href=\"../../climate/how-ocean-currents-work/#ch8\">该文第 8 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.bl.9": "<a href=\"../../../physics/mechanics/why-things-keep-spinning/\">转动惯量、力矩和角动量：转起来的东西为什么停不下来</a>：<a href=\"../../../physics/mechanics/why-things-keep-spinning/#ch10\">该文第 10 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
   "site.bl.10": "<a href=\"../../../physics/modern/how-gravity-bends-time/\">广义相对论：质量怎么让时间变慢、让空间弯曲</a>：<a href=\"../../../physics/modern/how-gravity-bends-time/#ch6\">该文第 6 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
-  "site.bl.11": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>：<a href=\"../../../physics/waves/resonance/#step3\">该课第 3 步</a> → <a href=\"#ch7\">本页第 7 章</a>",
-  "site.bl.12": "<a href=\"../../../signal/transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../../signal/transforms/fourier/#step2\">该课第 2 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.11": "<a href=\"../../../signal/transforms/fourier/\">傅里叶变换 · 一步一交互</a>：<a href=\"../../../signal/transforms/fourier/#step2\">该课第 2 步</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/newton-laws/\">牛顿运动定律 · F = ma 是调出来的</a>",
   "site.rel.2": "<a href=\"../../climate/how-weather-is-forecast/\">天气预报是怎么算出来的</a>",
-  "site.rel.3": "<a href=\"../../../physics/waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>",
-  "site.rel.4": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>"
+  "site.rel.3": "<a href=\"../../../physics/waves/resonance/\">共振 · 踩中节拍，小推也能荡高</a>",
+  "site.rel.4": "<a href=\"../../../physics/waves/interference/\">波的干涉：加强与抵消的条件、公式和算例</a>",
+  "site.rel.5": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">按下开关的那一刻，电是从哪儿来的</a>"
 };

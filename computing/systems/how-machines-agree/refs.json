@@ -33,6 +33,11 @@
    "anchor": "step3"
   },
   {
+   "from": "ch1.limit",
+   "to": "what-is-common-knowledge",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch3.p1",
    "to": "distributed-systems",
    "anchor": "step0"
@@ -94,6 +99,15 @@
     {
      "from": "ch10",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-is-common-knowledge",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
     }
    ]
   }
