@@ -101,15 +101,22 @@ function hGrid(c, f, ys) {
   c.strokeStyle = C.grid; c.lineWidth = 1;
   for (const y of ys) { const py = f.Y(y); c.beginPath(); c.moveTo(f.L, py); c.lineTo(f.R, py); c.stroke(); }
 }
-function legend(c, x, y, items, wMax) {
-  c.font = FONT; c.textAlign = 'left'; let cx = x, cy = y;
+// top margin for a chart whose legend stands above the title of its vertical axis: legend rows, then the title, then the plot
+const headroom = (c, w, left, items) => legend(c, left + 8, 12, items, w - 16, true) + 30;
+// draws the legend (or, with dry = true, only measures it) and returns the y of its last row
+function legend(c, x, y, items, wMax, dry) {
+  c.font = FONT; c.textAlign = 'left';
+  if (wMax) x = Math.min(x, wMax - 8 - Math.max(...items.map(q => c.measureText(q[1]).width))); // the longest entry ends 8 px before the canvas edge
+  let cx = x, cy = y;
   for (const [col, txt] of items) {
     const w = 18 + c.measureText(txt).width + 14;
     if (wMax && cx + w > wMax && cx > x) { cx = x; cy += 18; }
+    if (dry) { cx += w; continue; }
     c.strokeStyle = col; c.lineWidth = 2.5; c.beginPath(); c.moveTo(cx, cy); c.lineTo(cx + 12, cy); c.stroke();
     c.fillStyle = C.mute; c.fillText(txt, cx + 16, cy);
     cx += w;
   }
+  return cy;
 }
 
 /* ───────── Ch 3: Surface-drying sear simulator ───────── */
@@ -136,7 +143,8 @@ const sim3 = reg([$('#c3Cv'), $('#c3Cv2')], {
       const { c, w, h } = fit($('#c3Cv'));
       const tMax = Math.min(600, Math.max(180, isFinite(r.tGold) ? r.tGold * 1.45 : 360));
       const yMax = Math.max(220, panT + 10);
-      const f = frame(0, 0, w, h, [28, 48, 42, 48], 0, tMax, 0, yMax);
+      const items = [[C.red, t('ch3.cv.t')], [C.gold, t('ch3.cv.b')], [C.cyan, '100 °C']];
+      const f = frame(0, 0, w, h, [headroom(c, w, 48, items), 48, 42, 48], 0, tMax, 0, yMax);
       hGrid(c, f, [100, 150, 200]);
       // 100 °C line
       c.save(); c.setLineDash([4, 4]); c.strokeStyle = C.cyan; c.beginPath(); c.moveTo(f.L, f.Y(100)); c.lineTo(f.R, f.Y(100)); c.stroke(); c.restore();
@@ -176,7 +184,7 @@ const sim3 = reg([$('#c3Cv'), $('#c3Cv2')], {
         const dx = f.X(r.tDry), dy = f.Y(100);
         c.fillStyle = C.cyan; c.beginPath(); c.arc(dx, dy, 4.5, 0, Math.PI * 2); c.fill();
       }
-      legend(c, f.L + 8, 12, [[C.red, t('ch3.cv.t')], [C.gold, t('ch3.cv.b')], [C.cyan, '100 °C']], w - 16);
+      legend(c, f.L + 8, 12, items, w - 16);
     }
     // Bottom canvas: depth profile at tGold (or end)
     {
@@ -198,7 +206,7 @@ const sim3 = reg([$('#c3Cv'), $('#c3Cv2')], {
         if (i === 0) c.moveTo(px, py); else c.lineTo(px, py);
       }
       c.stroke();
-      c.fillStyle = C.mute; c.textAlign = 'left'; c.fillText(t('ch3.cv2.grey'), f.L + 8, f.Y(70) - 10);
+      c.fillStyle = C.mute; c.textAlign = 'right'; c.fillText(t('ch3.cv2.grey'), f.R, f.Y(70) - 10);
     }
   }
 });
@@ -224,7 +232,8 @@ const sim4 = reg($('#c4Cv'), {
     const { c, w, h } = fit($('#c4Cv'));
     // Plot log10(rateRel vs 150 °C) from 100 to 220 °C
     const yMin = -2.5, yMax = 2.5;
-    const f = frame(0, 0, w, h, [28, 22, 42, 54], 100, 220, yMin, yMax);
+    const items = [[C.gold, t('ch4.cv.cur', { ea: fmt(Ea, 0) })], [C.mute, t('ch4.cv.def')]];
+    const f = frame(0, 0, w, h, [headroom(c, w, 54, items), 22, 42, 54], 100, 220, yMin, yMax);
     hGrid(c, f, [-2, -1, 0, 1, 2]);
     axes(c, f, t('ch4.cv.x'), t('ch4.cv.y'));
     xTicks(c, f, [[100, '100'], [120, '120'], [140, '140'], [160, '160'], [180, '180'], [200, '200'], [220, '220']]);
@@ -246,7 +255,7 @@ const sim4 = reg($('#c4Cv'), {
     // Cursor dot
     const curY = Math.max(yMin, Math.min(yMax, Math.log10(M.rateRel(Tcur, Ea, 150))));
     c.fillStyle = C.red; c.beginPath(); c.arc(f.X(Tcur), f.Y(curY), 5, 0, Math.PI * 2); c.fill();
-    legend(c, f.L + 8, 12, [[C.gold, t('ch4.cv.cur', { ea: fmt(Ea, 0) })], [C.mute, t('ch4.cv.def')]], w - 16);
+    legend(c, f.L + 8, 12, items, w - 16);
   }
 });
 onIn(['c4T', 'c4Ea'], () => sim4.dirty = true);
@@ -275,7 +284,8 @@ const sim5 = reg($('#c5Cv'), {
     read5();
     const pH = num('c5Ph');
     const { c, w, h } = fit($('#c5Cv'));
-    const f = frame(0, 0, w, h, [28, 20, 42, 52], 2, 13.5, 0, 100);
+    const items = [[C.green, 'Lys (pKa 10.5)'], [C.cyan, 'α-NH₂ (pKa 9.6)']];
+    const f = frame(0, 0, w, h, [headroom(c, w, 52, items), 20, 42, 52], 2, 13.5, 0, 100);
     hGrid(c, f, [25, 50, 75, 100]);
     axes(c, f, 'pH', t('ch5.cv.y'));
     xTicks(c, f, [[2, '2'], [4, '4'], [6, '6'], [8, '8'], [10, '10'], [12, '12']]);
@@ -298,7 +308,7 @@ const sim5 = reg($('#c5Cv'), {
     c.save(); c.setLineDash([4, 4]); c.strokeStyle = C.gold; c.beginPath(); c.moveTo(f.X(pH), f.T); c.lineTo(f.X(pH), f.B); c.stroke(); c.restore();
     const curY = M.amineFrac(pH, M.PKA.lysine) * 100;
     c.fillStyle = C.gold; c.beginPath(); c.arc(f.X(pH), f.Y(curY), 5, 0, Math.PI * 2); c.fill();
-    legend(c, f.L + 8, 12, [[C.green, 'Lys (pKa 10.5)'], [C.cyan, 'α-NH₂ (pKa 9.6)']], w - 16);
+    legend(c, f.L + 8, 12, items, w - 16);
   }
 });
 onIn(['c5Ph'], () => {
@@ -325,7 +335,8 @@ const sim6 = reg($('#c6Cv'), {
     const T = num('c6T'), Ea2 = num('c6Ea2'), r = M.aroma(T, { Ea2 });
     const { c, w, h } = fit($('#c6Cv'));
     const tMax = Math.max(2, Math.min(60, r.tBurnt * 1.4));
-    const f = frame(0, 0, w, h, [28, 20, 42, 48], 0, tMax, 0, 100);
+    const items = [[C.cyan, t('ch6.cv.p')], [C.gold, t('ch6.cv.a')], [C.red, t('ch6.cv.c')]];
+    const f = frame(0, 0, w, h, [headroom(c, w, 48, items), 20, 42, 48], 0, tMax, 0, 100);
     hGrid(c, f, [25, 50, 75, 100]);
     // Shade 80%-peak aroma window
     c.fillStyle = 'rgba(233,185,73,0.13)';
@@ -347,7 +358,7 @@ const sim6 = reg($('#c6Cv'), {
     drawCurve(r.P, C.cyan);
     drawCurve(r.A, C.gold);
     drawCurve(r.C, C.red);
-    legend(c, f.L + 8, 12, [[C.cyan, t('ch6.cv.p')], [C.gold, t('ch6.cv.a')], [C.red, t('ch6.cv.c')]], w - 16);
+    legend(c, f.L + 8, 12, items, w - 16);
   }
 });
 onIn(['c6T', 'c6Ea2'], () => sim6.dirty = true);
@@ -372,7 +383,8 @@ const sim7 = reg($('#c7Cv'), {
     const { c, w, h } = fit($('#c7Cv'));
     const depthMm = M.SEAR.depth * 1000;
     const yMax = Math.max(200, panT);
-    const f = frame(0, 0, w, h, [28, 20, 42, 48], 0, depthMm, 0, yMax);
+    const items = [[C.cyan, t('ui.start.fridge')], [C.gold, t('ui.start.oven')]];
+    const f = frame(0, 0, w, h, [headroom(c, w, 48, items), 20, 42, 48], 0, depthMm, 0, yMax);
     hGrid(c, f, [70, 100, 150]);
     c.save(); c.setLineDash([4, 4]); c.strokeStyle = C.mute; c.beginPath(); c.moveTo(f.L, f.Y(70)); c.lineTo(f.R, f.Y(70)); c.stroke(); c.restore();
     axes(c, f, t('ch7.cv.x'), t('ch7.cv.y'));
@@ -390,7 +402,7 @@ const sim7 = reg($('#c7Cv'), {
     };
     drawProf(rF, C.cyan, st === 'fridge');
     drawProf(rO, C.gold, st === 'oven');
-    legend(c, f.L + 8, 12, [[C.cyan, t('ui.start.fridge')], [C.gold, t('ui.start.oven')]], w - 16);
+    legend(c, f.L + 8, 12, items, w - 16);
   }
 });
 onIn(['c7Pan'], () => sim7.dirty = true);
@@ -414,7 +426,8 @@ const sim9 = reg($('#c9Cv'), {
     const T = num('c9T'), tm = num('c9Tm'), r = M.aroma(T);
     const { c, w, h } = fit($('#c9Cv'));
     const tMax = 15;
-    const f = frame(0, 0, w, h, [28, 20, 42, 48], 0, tMax, 0, 100);
+    const items = [[C.gold, t('ch6.cv.a')], [C.red, t('ch6.cv.c')]];
+    const f = frame(0, 0, w, h, [headroom(c, w, 48, items), 20, 42, 48], 0, tMax, 0, 100);
     hGrid(c, f, [33.3, 50, 75, 100]);
     c.save(); c.setLineDash([4, 4]); c.strokeStyle = C.red; c.beginPath(); c.moveTo(f.L, f.Y(33.3)); c.lineTo(f.R, f.Y(33.3)); c.stroke(); c.restore();
     axes(c, f, t('ch9.cv.x'), t('ch9.cv.y'));
@@ -433,7 +446,7 @@ const sim9 = reg($('#c9Cv'), {
     // Current time marker
     c.save(); c.setLineDash([3, 3]); c.strokeStyle = C.ink; c.beginPath(); c.moveTo(f.X(tm), f.T); c.lineTo(f.X(tm), f.B); c.stroke(); c.restore();
     c.fillStyle = C.red; c.beginPath(); c.arc(f.X(tm), f.Y(r.C(tm) * 100), 5, 0, Math.PI * 2); c.fill();
-    legend(c, f.L + 8, 12, [[C.gold, t('ch6.cv.a')], [C.red, t('ch6.cv.c')]], w - 16);
+    legend(c, f.L + 8, 12, items, w - 16);
   }
 });
 onIn(['c9T', 'c9Tm'], () => sim9.dirty = true);
