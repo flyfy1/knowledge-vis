@@ -80,7 +80,7 @@ say.drop: Every star got one word, but "four" was skipped, so everything after i
 
 The final answer alone, then, can't tell you whether someone counted or was lucky. Children themselves may not believe that you can start anywhere: in a 2010 study, most five- to eleven-year-olds thought things ought to be counted from left to right and top to bottom, although they counted perfectly well (I read the abstract only).
 
-Real children also get tired, get distracted, or decide that a big handful is more fun. One wrong count doesn't show what a child understands. Reciting numbers isn’t counting, and knowing the letters isn’t reading; see [[how-children-learn-to-read#ch2|How Do Children Learn to Read?, chapter 2]]. {.take}
+Real children also get tired, get distracted, or decide that a big handful is more fun. One wrong count doesn't show what a child understands. Reciting numbers isn’t counting, and knowing the letters isn’t reading; see [[how-children-learn-to-read#ch2|How Do Children Learn to Read?, chapter 2]]. What counts as walking also depends on the rule you use; see [[how-babies-learn-to-walk#ch8|How Do Babies Learn to Walk?, chapter 8]]. {.take}
 
 ## Why can we see three things without counting? {#ch2}
 

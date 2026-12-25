@@ -523,6 +523,7 @@ window.KNOWLEDGE_ESSAYS = [
   "how-digestion-works",
   "what-newborns-can-see",
   "why-babies-love-peekaboo",
+  "how-babies-learn-to-walk",
   "scarcity-moves"
 ];
 
@@ -2611,6 +2612,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "盐不是把冰烤化的，它让水更难冻回去。撒盐融雪的原理、为什么冰加盐反而更冷、氯化钠和氯化钙冷到几度就不管用、冰淇淋为什么有冰碴，以及路上的盐最后去了哪里。配五个可以动手的模型。", en: "Salt does not heat ice; it stops meltwater freezing back. Why ice and salt get colder, when road salt stops working, and why homemade ice cream turns icy." },
     tags: [{ zh: "溶液", en: "Solutions" }, { zh: "凝固点", en: "Freezing Point" }, { zh: "冰淇淋", en: "Ice Cream" }, { zh: "长文", en: "Long-form Essay" }],
     category: "chemistry", subtopic: "solutions", stage: "senior", status: "live", path: "chemistry/solutions/why-salt-melts-ice/", created: "2026-12-24"
+  },
+  {
+    slug: "how-babies-learn-to-walk",
+    title: { zh: "宝宝是怎么学会走路的？一小时两千步和十几次摔跤", en: "How Do Babies Learn to Walk? Steps, Falls and Practice" },
+    desc: { zh: "宝宝是怎么学会走路的？靠的是一小时两千多步、又短又弯的练习，外加十几次摔跤。这篇讲走路和爬、斜坡、长个子、新生儿的踏步反射，以及不同地方抱孩子的办法。四个可以动手的模型，没有月龄表，也不是测验。", en: "How do babies learn to walk? By practising: thousands of short, crooked steps an hour, and many falls. What studies show about slopes, growth and culture." },
+    tags: [{ zh: "儿童发展", en: "Child Development" }, { zh: "婴儿", en: "Babies" }, { zh: "学习", en: "Learning" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "childhood", subtopic: "learning", stage: "senior", status: "live", path: "childhood/learning/how-babies-learn-to-walk/", created: "2026-12-25"
   },
   {
     slug: "how-children-learn-to-count",

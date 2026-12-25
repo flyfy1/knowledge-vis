@@ -352,7 +352,7 @@ One study used both measures on the same babies. Cuevas and Bell saw 20 babies e
 
 Hands and eyes can disagree in drawing too: a child's odd-looking picture doesn't have to mean they see badly ([[why-children-draw-that-way#ch5|chapter 5 of the essay on children's drawings]]). Older children have something further to learn, that one thing can be itself and also stand for something else ([[concept:dual-representation-symbols|dual representation]]).
 
-The model assumes that looking and reaching draw on the same memory, which is itself disputed; they may use two different systems. The model shows that it could be so. It does not show that it is. {.take}
+The model assumes that looking and reaching draw on the same memory, which is itself disputed; they may use two different systems. The model shows that it could be so. It does not show that it is. When babies change posture, they have to learn to judge slopes again; see [[how-babies-learn-to-walk#ch4|How Do Babies Learn to Walk?, chapter 4]]. {.take}
 
 ## Why does surprise make babies want to learn? {#ch8}
 

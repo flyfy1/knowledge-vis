@@ -28,8 +28,8 @@
         "en": "In free play, over two thousand steps an hour on average, split into many short bursts, nearly half of them one to three steps long."
       },
       "aliases": {
-        "zh": ["宝宝学走路", "宝宝怎么学会走路", "宝宝一天走多少步"],
-        "en": ["how do babies learn to walk", "how do toddlers learn to walk", "how many steps does a toddler take"]
+        "zh": ["宝宝一天走多少步"],
+        "en": ["how many steps does a toddler take"]
       },
       "relatedPages": ["how-children-learn-to-talk"]
     },
@@ -42,8 +42,8 @@
         "en": "In a playroom with adults close by, falls cost little: babies play on within seconds and do not walk any less."
       },
       "aliases": {
-        "zh": ["宝宝学走路摔跤", "学走路总是摔跤"],
-        "en": ["toddler falling", "why do toddlers fall so much"]
+        "zh": ["宝宝学走路摔跤"],
+        "en": ["why do toddlers fall so much"]
       },
       "relatedPages": ["bandit-arms", "mechanical-energy"]
     },

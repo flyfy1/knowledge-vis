@@ -458,7 +458,7 @@ x: age in years
 
 **When do the two eyes start working together?** Each eye gets a slightly different picture, and the brain uses the difference to judge depth. This is called **stereo vision**. It arrives late but fast. In a 1980 study, the average age at which babies first showed it was 16 weeks; five weeks later, on average, it was already fine. In a 1996 study of 149 babies, few showed it at 2 to 3 months, and most of those aged 5 months or more did. Until then, size, overlap and movement can still give clues to depth.
 
-Every age in this chapter is an average over a group. In these studies, earlier and later were both common. {.take}
+Every age in this chapter is an average over a group. In these studies, earlier and later were both common. For how blind babies learn to walk, see [[how-babies-learn-to-walk#ch9|How Do Babies Learn to Walk?, chapter 9]]. {.take}
 
 ## What don't we know yet? (as of December 2026) {#ch10}
 

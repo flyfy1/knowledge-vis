@@ -7129,6 +7129,21 @@
       "path": "childhood/mind/why-babies-love-peekaboo/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "how-babies-learn-to-walk": {
+      "developer": "Claude Code",
+      "edition": "claude-code-how-babies-learn-to-walk-20261225",
+      "kind": "original",
+      "sourceRevision": "dee396bc4426e6f31ff8d965c7e7a2d6c8b38490",
+      "previousSourceRevision": "dee396bc4426e6f31ff8d965c7e7a2d6c8b38490",
+      "scope": {
+        "zh": "整篇长文从零编写：宝宝一天要练多少步？；摔跤是失败，还是练习的一部分？；会爬了，为什么还要站起来走？；学会走了，就什么路面都会走吗？；身体一直在长，平衡怎么办？；为什么新生儿就会“踏步”，后来又不会了？；抱着、按摩、绑在摇篮里，会影响走路吗？；宝宝多大会走？怎样才算会走？；看不见的孩子怎么学走路？；截至 2026 年 12 月，还有什么不清楚？；在家里可以看出什么？",
+        "en": "Whole essay written from scratch: How many steps does a baby take in a day?; Is falling a failure, or part of the practice?; Why do babies walk when they can already crawl?; Can a baby who walks cope with any surface?; How do babies keep their balance while they grow?; Why do newborns make stepping movements, and then stop?; Do carrying, massage or cradles change when babies walk?; When do babies start walking, and what counts?; How do blind babies learn to walk?; What is still unknown in December 2026?; What can you notice at home?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "childhood/learning/how-babies-learn-to-walk/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

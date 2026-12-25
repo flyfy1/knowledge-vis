@@ -318,7 +318,7 @@ Researchers who filmed people riding on a treadmill saw the same. Normally the r
 
 So is a bicycle that balances itself easier to ride? **Not necessarily.** In 1988 the researcher Doyle reported on a bicycle specially altered so that it could not balance itself. People could still ride it, in the experiment even blindfolded (not something to copy). In the other direction, the 2013 review says that a link between self-stability and good handling has never been shown.
 
-How the brain turns what it sees and feels into one movement is still without an agreed model. The delays and observations in this chapter come from the review; I did not read the original experiments. The 1-degree example only counts the steering needed to stop the fall, and coming upright again takes a little more. {.take}
+How the brain turns what it sees and feels into one movement is still without an agreed model. The delays and observations in this chapter come from the review; I did not read the original experiments. The 1-degree example only counts the steering needed to stop the fall, and coming upright again takes a little more. For how babies keep their balance in a body that keeps growing, see [[how-babies-learn-to-walk#ch5|How Do Babies Learn to Walk?, chapter 5]]. {.take}
 
 ## How do bike gears work? {#ch7}
 
