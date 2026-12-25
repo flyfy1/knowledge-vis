@@ -121,6 +121,14 @@ async function extremes(p, id, sayId, tag) {
     ok(!errs.length, `zh ${width}: no console errors ${errs.join(' | ')}`);
     await ctx.close();
   }
+  // English on the narrowest phone: layout, and every canvas label inside its canvas (checked state by state by tests/canvas-text-overlap.cjs --sweep)
+  {
+    const { ctx, p, errs } = await open(b, 320, { lang: 'en' });
+    await visitAll(p); await layout(p, 'en 320');
+    ok(!errs.length, 'en 320: no console errors ' + errs.join(' | '));
+    if (SHOT) await p.screenshot({ path: `${SHOT}/browser-en-320.png`, fullPage: true });
+    await ctx.close();
+  }
   // reduced motion: models jump to their end state and stay still
   {
     const { ctx, p, errs } = await open(b, 1280, { reduce: true });
