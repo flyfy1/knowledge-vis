@@ -1,0 +1,107 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-children-read-minds",
+ "refs": [
+  {
+   "from": "ch1.p6",
+   "to": "what-is-common-knowledge",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch4.p1",
+   "to": "why-babies-love-peekaboo",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "bayes-updating",
+   "anchor": null
+  },
+  {
+   "from": "ch5.p5",
+   "to": "how-science-decides",
+   "anchor": "ch5"
+  },
+  {
+   "from": "ch5.p5",
+   "to": "why-we-believe-wrong-things",
+   "anchor": "ch3"
+  },
+  {
+   "from": "ch6.p3",
+   "to": "can-children-wait",
+   "anchor": null
+  },
+  {
+   "from": "ch7.p3",
+   "to": "why-children-draw-that-way",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.p6",
+   "to": "why-strangers-cooperate",
+   "anchor": null
+  },
+  {
+   "from": "ch8.p6",
+   "to": "what-is-the-trolley-problem",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch9.p3",
+   "to": "how-children-learn-to-talk",
+   "anchor": null
+  },
+  {
+   "from": "ch9.p4",
+   "to": "does-birth-order-shape-personality",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "how-attachment-works",
+   "anchor": null
+  },
+  {
+   "from": "ch10.d1",
+   "to": "what-consciousness-is",
+   "anchor": "ch11"
+  },
+  {
+   "from": "ch10.d2",
+   "to": "do-animals-have-language",
+   "anchor": null
+  },
+  {
+   "from": "ch11.p3",
+   "to": "discipline-that-works",
+   "anchor": null
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "why-children-draw-that-way",
+  "how-children-learn-to-talk",
+  "how-science-decides",
+  "bayes-updating",
+  "can-children-wait",
+  "discipline-that-works",
+  "do-animals-have-language",
+  "what-consciousness-is"
+ ],
+ "bindings": [
+  "ch2.half",
+  "ch2.halfall",
+  "ch2.p56",
+  "ch3.slip",
+  "ch3.wrong",
+  "ch5.n",
+  "ch5.n3",
+  "ch5.n12",
+  "ch5.sc",
+  "ch5.ss",
+  "ch7.p",
+  "ch7.p2",
+  "ch7.sq"
+ ]
+}

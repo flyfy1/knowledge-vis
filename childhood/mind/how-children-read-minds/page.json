@@ -1,0 +1,26 @@
+{
+  "slug": "how-children-read-minds",
+  "kind": "essay",
+  "created": "2026-12-25",
+  "layout": "essay",
+  "scripts": ["models.js", "copy.zh.js", "copy.en.js", "app.js"],
+  "version": "20261225a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成。出处在写作时打开核对，许多论文只读到摘要，逐条记录在 BRIEF.md；模型数字由页面代码算出并有测试钉住。没有医生或心理专业人员核对过。图都是为本页写的矢量图。",
+    "en": "Written by Claude Code (claude-opus-5-6). Sources were opened while writing; many papers were read only as abstracts, and BRIEF.md says which. Every model number comes from the page's own code and is pinned by tests. No doctor or psychologist has checked it. All drawings are vector art made for this page."
+  },
+  "dynamicKeys": {
+    "ch1.pl": ["0", "1"],
+    "ch1.name": ["m", "b"],
+    "ch1.cv": ["mimi", "bo", "window", "gone"],
+    "ch1.say": ["hide", "none", "one", "both", "two"],
+    "ch2.say": ["below", "near", "above"],
+    "ch3.cv": ["0", "1", "2", "3", "4"],
+    "ch3.say": ["perfect", "same", "gap"],
+    "ch5.pl": ["c", "s", "e", "never"],
+    "ch5.say": ["zero", "copy", "seen", "none"],
+    "ch7.cv": ["lied", "told"],
+    "ch7.say": ["start", "right", "wronglow", "wronghigh", "zero"]
+  },
+  "generators": [{ "run": "tools/diagrams.cjs", "writes": ["figures/dg-*.html"] }]
+}

@@ -1,0 +1,86 @@
+{
+  "slug": "how-children-read-minds",
+  "path": "childhood/mind/how-children-read-minds/",
+  "category": "childhood",
+  "subtopic": "mind",
+  "stage": "senior",
+  "title": { "zh": "孩子什么时候懂得别人在想什么？从撒谎说起", "en": "Theory of Mind: When Do Children Understand What Others Think?" },
+  "desc": {
+    "zh": "三岁的孩子为什么以为你知道他知道的事？这篇讲心理理论和错误信念测验、一百多项研究的年龄曲线、婴儿实验的争论，中国和西方孩子的顺序差别，以及小孩为什么会撒谎。",
+    "en": "Why does a three-year-old think you know what they know? Theory of mind, false belief and the Sally-Anne test, the baby debate, and why children lie."
+  },
+  "tags": [
+    { "zh": "心理理论", "en": "Theory of Mind" },
+    { "zh": "发展心理学", "en": "Developmental Psychology" },
+    { "zh": "育儿", "en": "Parenting" },
+    { "zh": "长文", "en": "Long-form Essay" }
+  ],
+  "concepts": [
+    {
+      "id": "false-belief-task",
+      "anchor": "#ch1",
+      "title": { "zh": "错误信念测验：她会去哪里找", "en": "The false-belief task: where will she look?" },
+      "desc": { "zh": "东西被挪走而主人不知道，问主人会去哪里找。178 项研究合起来，平均答对的比例在三岁半以前低于一半，四岁以后高于一半；问法和国家会让曲线平移。", "en": "An object is moved without its owner knowing; where will the owner look? Across 178 studies the average goes from below half before three and a half to above half after four, and the wording and country shift the curve." },
+      "aliases": {
+        "zh": ["错误信念", "错误信念任务", "莎莉安妮测验", "心理理论", "心智理论"],
+        "en": ["false belief", "false belief task", "Sally-Anne test", "theory of mind", "Maxi task"]
+      },
+      "relatedPages": ["why-children-draw-that-way", "how-children-learn-to-talk"]
+    },
+    {
+      "id": "theory-of-mind-steps",
+      "anchor": "#ch3",
+      "title": { "zh": "心理理论的台阶：各地顺序不全一样", "en": "The steps of theory of mind, and where the order differs" },
+      "desc": { "zh": "五道题排成台阶，大方向各地相同；美国和澳大利亚的孩子多半先懂“看法不同”，中国和伊朗的孩子多半先懂“没看见就不知道”。", "en": "Five tasks form a staircase with a shared direction; American and Australian children mostly grasp differing opinions first, Chinese and Iranian children mostly grasp that not seeing means not knowing." },
+      "aliases": {
+        "zh": ["心理理论量表", "心理理论的发展顺序"],
+        "en": ["theory of mind scale", "stages of theory of mind", "knowledge access task"]
+      },
+      "relatedPages": ["how-children-learn-to-talk"]
+    },
+    {
+      "id": "implicit-false-belief-dispute",
+      "anchor": "#ch4",
+      "title": { "zh": "婴儿懂不懂错误信念：看眼睛的实验之争", "en": "Do babies grasp false beliefs? The dispute over looking tests" },
+      "desc": { "zh": "2005 年起有实验用眼睛的动作说一两岁就懂，后来的重做多半没有看到；到 2026 年底没有定论。", "en": "From 2005 some experiments read understanding in the eyes of one- and two-year-olds; most later repeats did not find it, and at the end of 2026 it is unresolved." },
+      "aliases": {
+        "zh": ["内隐错误信念", "婴儿心理理论", "预期注视"],
+        "en": ["implicit false belief", "infant theory of mind", "anticipatory looking", "ManyBabies 2"]
+      },
+      "relatedPages": ["how-science-decides"]
+    },
+    {
+      "id": "rational-theory-change",
+      "anchor": "#ch5",
+      "title": { "zh": "理论怎样被证据换掉：先简单，后复杂", "en": "How evidence replaces a theory: simple first, richer later" },
+      "desc": { "zh": "把“别人知道的就是真的”和“看见了才知道”写成两个可以计算的模型：证据少时简单的占优，说不通的事攒够了，复杂的才赢。", "en": "Two calculable ideas, “what people think is true” and “people know what they have seen”: with little evidence the simpler one leads, and the richer one wins once enough fails to fit." },
+      "aliases": {
+        "zh": ["理论论", "儿童像小科学家"],
+        "en": ["theory theory", "child as scientist"]
+      },
+      "relatedPages": ["bayes-updating"]
+    },
+    {
+      "id": "lying-development",
+      "anchor": "#ch6",
+      "title": { "zh": "小孩为什么撒谎：偷看实验", "en": "Why children lie: the peeking experiments" },
+      "desc": { "zh": "150 个三到八岁的孩子里 123 个偷看，其中 79 个否认，否认的又有 57 个说出了答案；圆谎随年龄变好，而撒谎和心理理论得分的相关只有 0.17。", "en": "Of 150 children aged three to eight, 123 peeked, 79 of those denied it and 57 of the deniers then gave the answer away; keeping the story straight improves with age, while lying and theory-of-mind scores correlate at only 0.17." },
+      "aliases": {
+        "zh": ["小孩撒谎", "孩子说谎", "偷看实验", "几岁会撒谎"],
+        "en": ["why do children lie", "children lying", "temptation resistance paradigm", "when do kids start lying"]
+      },
+      "relatedPages": ["can-children-wait", "discipline-that-works"]
+    },
+    {
+      "id": "social-cognition-frontier",
+      "anchor": "#ch10",
+      "title": { "zh": "懂得别人心思的前沿（2026）", "en": "The frontier of understanding other minds (2026)" },
+      "desc": { "zh": "测验到底量的是什么，机器和别的动物答对算不算懂，都还在争。", "en": "What the tasks measure, and whether a machine or an ape that passes really understands, are both still disputed." },
+      "aliases": {
+        "zh": ["机器有没有心理理论"],
+        "en": ["theory of mind in language models"]
+      },
+      "relatedPages": ["do-animals-have-language", "what-consciousness-is"]
+    }
+  ]
+}
