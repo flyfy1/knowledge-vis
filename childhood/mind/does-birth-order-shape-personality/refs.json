@@ -53,6 +53,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-children-read-minds",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch9.p4",
    "to": "how-science-decides",
    "anchor": "ch1"
@@ -64,6 +69,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-children-read-minds",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  },
   {
    "from": "discipline-that-works",
    "links": [

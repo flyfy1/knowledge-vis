@@ -83,6 +83,15 @@
    ]
   },
   {
+   "from": "why-people-are-taller-than-before",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "what-the-columbian-exchange-changed",
    "links": [
     {

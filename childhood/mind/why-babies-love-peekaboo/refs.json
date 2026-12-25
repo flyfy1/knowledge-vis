@@ -18,6 +18,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch1.limit",
+   "to": "what-makes-a-story-suspenseful",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch4.p1",
    "to": "what-newborns-can-see",
    "anchor": "ch1"
@@ -26,6 +31,11 @@
    "from": "ch4.p3",
    "to": "why-we-cannot-remember-being-babies",
    "anchor": "ch2"
+  },
+  {
+   "from": "ch4.limit",
+   "to": "how-children-read-minds",
+   "anchor": "ch4"
   },
   {
    "from": "ch6.p7",
@@ -40,6 +50,11 @@
   {
    "from": "ch7.p7",
    "to": "why-children-draw-that-way",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch7.limit",
+   "to": "how-babies-learn-to-walk",
    "anchor": "ch4"
   },
   {
@@ -63,12 +78,82 @@
    "anchor": "ch4"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-rhythm-moves-us",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-a-story-suspenseful",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-babies-learn-to-walk",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-children-draw-that-way",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-attachment-works",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-children-read-minds",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-we-cannot-remember-being-babies",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-children-draw-that-way",
   "can-children-wait",
-  "how-science-decides",
-  "why-rhythm-moves-us",
   "entropy",
   "how-we-know-what-causes-what"
  ],

@@ -357,9 +357,12 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "艺术",
   "site.crumb.sub": "电影",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../colour/what-colour-is/\">颜色到底是什么</a>：<a href=\"../../colour/what-colour-is/#ch5\">该文第 5 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.2": "<a href=\"../how-film-editing-works/\">蒙太奇是什么：剪辑为什么看着不跳</a>：<a href=\"../how-film-editing-works/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.3": "<a href=\"../../visual/how-a-camera-makes-a-picture/\">相机是怎么拍出一张照片的？</a>：<a href=\"../../visual/how-a-camera-makes-a-picture/#ch8\">该文第 8 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.4": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>：<a href=\"../../../computing/systems/how-pixels-reach-a-screen/#ch5\">该文第 5 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../../../signal/transforms/how-jpeg-shrinks-a-photo/\">JPG 为什么这么小？图片为什么越传越模糊？</a>：<a href=\"../../../signal/transforms/how-jpeg-shrinks-a-photo/#ch5\">该文第 5 章</a> → <a href=\"#ch6\">本页第 6 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">像素是怎么到屏幕上的</a>",
-  "site.rel.2": "<a href=\"../../colour/what-colour-is/\">颜色到底是什么</a>",
-  "site.rel.3": "<a href=\"../../visual/how-a-camera-makes-a-picture/\">相机是怎么拍出一张照片的？</a>",
-  "site.rel.4": "<a href=\"../../../computing/ml/what-a-neural-network-is/\">神经网络到底是什么</a>"
+  "site.rel.1": "<a href=\"../../../computing/ml/what-a-neural-network-is/\">神经网络到底是什么</a>"
 };

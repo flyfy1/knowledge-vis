@@ -23,6 +23,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch2.limit",
+   "to": "what-is-the-raven-paradox",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch3.p5",
    "to": "bayes-updating",
    "anchor": "step1"
@@ -124,6 +129,15 @@
    ]
   },
   {
+   "from": "how-children-read-minds",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "will-anyone-want-it",
    "links": [
     {
@@ -156,6 +170,15 @@
     {
      "from": "ch7",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "what-is-the-raven-paradox",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch2"
     }
    ]
   },

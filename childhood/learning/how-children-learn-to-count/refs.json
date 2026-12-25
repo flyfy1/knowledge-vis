@@ -18,6 +18,11 @@
    "anchor": "ch2"
   },
   {
+   "from": "ch1.limit",
+   "to": "how-babies-learn-to-walk",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch3.p4",
    "to": "binomial-normal",
    "anchor": "step3"
@@ -84,6 +89,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-babies-learn-to-walk",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  },
   {
    "from": "how-children-learn-to-read",
    "links": [

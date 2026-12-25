@@ -2585,6 +2585,112 @@ chapters.push(
   ['大肠的作用', 'what does the large intestine do', DIGESTION + '#ch10'],
   ['肠脑轴', 'gut-brain axis', DIGESTION + '#ch10'],
 );
+// what-newborns-can-see (2026-12-24, childhood/mind).
+const NEWBORNSEE = 'childhood/mind/what-newborns-can-see/';
+chapters.push(
+  ['优先注视', 'preferential looking', NEWBORNSEE + '#ch1'],
+  ['新生儿视力多少', 'newborn visual acuity', NEWBORNSEE + '#ch2'],
+  ['婴儿对比敏感度', 'contrast sensitivity in infants', NEWBORNSEE + '#ch3'],
+  ['新生儿看得见颜色吗', 'can newborns see color', NEWBORNSEE + '#ch4'],
+  ['新生儿认识人脸吗', 'can newborns see faces', NEWBORNSEE + '#ch5'],
+  ['黑白卡', 'high contrast cards', NEWBORNSEE + '#ch8'],
+  ['视力什么时候发育完全', 'when is baby vision fully developed', NEWBORNSEE + '#ch9'],
+  ['婴儿 脑成像', 'infant fMRI vision', NEWBORNSEE + '#ch10'],
+);
+// why-babies-love-peekaboo (2026-12-24, childhood/mind).
+const PEEKABOO = 'childhood/mind/why-babies-love-peekaboo/';
+chapters.push(
+  ['躲猫猫', 'why babies laugh at peekaboo', PEEKABOO + '#ch1'],
+  ['物体恒存', 'object permanence examples', PEEKABOO + '#ch2'],
+  ['A非B任务', 'A-not-B task', PEEKABOO + '#ch3'],
+  ['吊桥实验', 'violation-of-expectation method', PEEKABOO + '#ch5'],
+  ['注视时间', 'looking time', PEEKABOO + '#ch6'],
+  ['许多婴儿计划', 'ManyBabies', PEEKABOO + '#ch10'],
+);
+// how-babies-learn-to-walk (2026-12-24, childhood/learning).
+const BABYWALK = 'childhood/learning/how-babies-learn-to-walk/';
+chapters.push(
+  ['宝宝一天走多少步', 'how many steps does a toddler take', BABYWALK + '#ch1'],
+  ['宝宝学走路摔跤', 'why do toddlers fall so much', BABYWALK + '#ch2'],
+  ['宝宝怕高吗', 'are babies afraid of heights', BABYWALK + '#ch4'],
+  ['长个子和平衡', 'growth and balance', BABYWALK + '#ch5'],
+  ['踏步反射', 'stepping reflex', BABYWALK + '#ch6'],
+  ['绑摇篮', 'gahvora cradle', BABYWALK + '#ch7'],
+  ['婴儿动作发展研究前沿', 'infant motor development research 2026', BABYWALK + '#ch10'],
+);
+// how-children-read-minds (2026-12-24, childhood/mind).
+const READMINDS = 'childhood/mind/how-children-read-minds/';
+chapters.push(
+  ['心理理论', 'false belief task', READMINDS + '#ch1'],
+  ['错误信念任务', 'Sally-Anne test', READMINDS + '#ch1'],
+  ['心理理论的发展顺序', 'stages of theory of mind', READMINDS + '#ch3'],
+  ['内隐错误信念', 'infant theory of mind', READMINDS + '#ch4'],
+  ['理论论', 'child as scientist', READMINDS + '#ch5'],
+  ['小孩撒谎', 'why do children lie', READMINDS + '#ch6'],
+  ['机器有没有心理理论', 'theory of mind in language models', READMINDS + '#ch10'],
+);
+// why-people-are-taller-than-before (2026-12-24, health/evidence).
+const TALLER = 'health/evidence/why-people-are-taller-than-before/';
+chapters.push(
+  ['身高的长期趋势', 'secular trend in height', TALLER + '#ch1'],
+  ['身高与生活水平', 'height and living standards', TALLER + '#ch3'],
+  ['股骨推算身高', 'stature estimation from femur', TALLER + '#ch7'],
+  ['征兵身高选择偏差', 'antebellum puzzle', TALLER + '#ch8'],
+  ['人类身高有极限吗', 'is there a limit to human height', TALLER + '#ch10'],
+);
+// is-sign-language-universal (2026-12-24, language/change).
+const SIGNLANG = 'language/change/is-sign-language-universal/';
+chapters.push(
+  ['手语象似性', 'are signs pictures', SIGNLANG + '#ch4'],
+  ['手语音系学', 'sign language phonology', SIGNLANG + '#ch5'],
+  ['美国手语和英国手语', 'ASL and BSL difference', SIGNLANG + '#ch6'],
+  ['手语语法', 'does sign language have grammar', SIGNLANG + '#ch7'],
+  ['尼加拉瓜手语', 'Nicaraguan Sign Language', SIGNLANG + '#ch8'],
+  ['国际手语', 'International Sign', SIGNLANG + '#ch10'],
+  ['手语识别', 'sign language recognition', SIGNLANG + '#ch11'],
+);
+// how-cancer-starts (2026-12-24, health/body).
+const CANCERSTART = 'health/body/how-cancer-starts/';
+chapters.push(
+  ['抑癌基因', 'what is an oncogene', CANCERSTART + '#ch2'],
+  ['多阶段模型', 'why does cancer risk increase with age', CANCERSTART + '#ch3'],
+  ['克隆演化', 'clonal evolution', CANCERSTART + '#ch4'],
+  ['肿瘤倍增时间', 'tumour doubling time', CANCERSTART + '#ch5'],
+  ['癌症是运气吗', 'is cancer just bad luck', CANCERSTART + '#ch6'],
+  ['癌症为什么会复发', 'why does cancer come back', CANCERSTART + '#ch10'],
+  ['癌症疫苗', 'cancer vaccine', CANCERSTART + '#ch11'],
+);
+// how-green-screen-works (2026-12-24, arts/film).
+const GREENSCREEN = 'arts/film/how-green-screen-works/';
+chapters.push(
+  ['alpha通道', 'alpha channel', GREENSCREEN + '#ch2'],
+  ['为什么绿幕是绿色', 'why is green screen green', GREENSCREEN + '#ch3'],
+  ['溢色', 'green spill', GREENSCREEN + '#ch5'],
+  ['活动遮罩', 'travelling matte', GREENSCREEN + '#ch7'],
+  ['双背景抠图', 'triangulation matting', GREENSCREEN + '#ch8'],
+  ['视频抠图', 'video matting', GREENSCREEN + '#ch10'],
+);
+// what-makes-a-story-suspenseful (2026-12-24, arts/story).
+const SUSPENSE = 'arts/story/what-makes-a-story-suspenseful/';
+chapters.push(
+  ['悬念的定义', 'suspense definition', SUSPENSE + '#ch2'],
+  ['悬念和惊讶的区别', 'suspense vs surprise', SUSPENSE + '#ch1'],
+  ['反转放在哪里', 'plot twist', SUSPENSE + '#ch5'],
+  ['剧透', 'spoilers', SUSPENSE + '#ch6'],
+  ['戏剧性反讽', 'dramatic irony', SUSPENSE + '#ch7'],
+  ['悬念研究前沿', 'suspense research 2026', SUSPENSE + '#ch10'],
+);
+// what-is-the-raven-paradox (2026-12-24, philosophy/reasoning).
+const RAVEN = 'philosophy/reasoning/what-is-the-raven-paradox/';
+chapters.push(
+  ['逆否命题', 'contrapositive', RAVEN + '#ch1'],
+  ['尼科德条件', 'equivalence condition', RAVEN + '#ch2'],
+  ['确证度', 'bayesian confirmation theory', RAVEN + '#ch4'],
+  ['抽样方式', 'sampling protocol', RAVEN + '#ch5'],
+  ['白乌鸦', 'white raven', RAVEN + '#ch8'],
+  ['绿蓝悖论', 'grue paradox', RAVEN + '#ch9'],
+  ['乌鸦悖论 解决', 'raven paradox solution', RAVEN + '#ch10'],
+);
 // how-evolution-works (2026-12-23, biology/ecology). Drift belongs to its chapter 4; the peppered-moth lesson keeps selection.
 const EVO = 'biology/ecology/how-evolution-works/';
 chapters.push(
@@ -3181,6 +3287,56 @@ for (const q of ['肾脏是怎么工作的', 'how do kidneys work']) {
 for (const q of ['食物是怎么消化的', 'how does digestion work']) {
   const hit = first(q);
   ok(hit && hit.kind === 'page' && hit.href === DIGESTION, `"${q}" opens the page ${DIGESTION} itself (got ${hit && hit.href})`);
+}
+// what-newborns-can-see: the question of the whole page opens the page itself.
+for (const q of ['新生儿能看见什么', 'how far can newborns see', '新生儿看得见什么', 'what do babies see']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === NEWBORNSEE, `"${q}" opens the page ${NEWBORNSEE} itself (got ${hit && hit.href})`);
+}
+// why-babies-love-peekaboo: the question of the whole page opens the page itself.
+for (const q of ['宝宝为什么喜欢躲猫猫', 'why do babies love peekaboo', '宝宝为什么爱玩躲猫猫', 'why do babies like peekaboo']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === PEEKABOO, `"${q}" opens the page ${PEEKABOO} itself (got ${hit && hit.href})`);
+}
+// how-babies-learn-to-walk: the question of the whole page opens the page itself.
+for (const q of ['宝宝是怎么学会走路的', 'how do babies learn to walk', '宝宝怎么学会走路', 'how do toddlers learn to walk']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === BABYWALK, `"${q}" opens the page ${BABYWALK} itself (got ${hit && hit.href})`);
+}
+// how-children-read-minds: the question of the whole page opens the page itself.
+for (const q of ['孩子什么时候懂得别人在想什么', 'when do children understand what others think', 'theory of mind']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === READMINDS, `"${q}" opens the page ${READMINDS} itself (got ${hit && hit.href})`);
+}
+// why-people-are-taller-than-before: the question of the whole page opens the page itself.
+for (const q of ['现在的人为什么比以前高', 'why are people taller now', '为什么现在的人比以前高', 'why are people taller than before', '荷兰人为什么那么高', 'why are Dutch people so tall', '古人身高一般多少', 'how tall were people in ancient times', '人会一直长高吗', 'will humans keep getting taller']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === TALLER, `"${q}" opens the page ${TALLER} itself (got ${hit && hit.href})`);
+}
+// is-sign-language-universal: the question of the whole page opens the page itself.
+for (const q of ['手语是世界通用的吗', 'is sign language universal', '手语', 'sign language']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SIGNLANG, `"${q}" opens the page ${SIGNLANG} itself (got ${hit && hit.href})`);
+}
+// how-cancer-starts: the question of the whole page opens the page itself.
+for (const q of ['癌症是怎么开始的', 'how does cancer start']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === CANCERSTART, `"${q}" opens the page ${CANCERSTART} itself (got ${hit && hit.href})`);
+}
+// how-green-screen-works: the question of the whole page opens the page itself.
+for (const q of ['绿幕', 'green screen', '抠像', 'chroma key', '蓝幕', 'blue screen', '绿幕抠图的原理', 'how does green screen work', '钠黄光', 'sodium vapor process', 'LED虚拟拍摄', 'virtual production LED wall']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === GREENSCREEN, `"${q}" opens the page ${GREENSCREEN} itself (got ${hit && hit.href})`);
+}
+// what-makes-a-story-suspenseful: the question of the whole page opens the page itself.
+for (const q of ['悬念', 'suspense', '悬念是怎么造出来的', 'what makes a story suspenseful', '悬念的悖论', 'paradox of suspense']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === SUSPENSE, `"${q}" opens the page ${SUSPENSE} itself (got ${hit && hit.href})`);
+}
+// what-is-the-raven-paradox: the question of the whole page opens the page itself.
+for (const q of ['乌鸦悖论', 'raven paradox', '亨佩尔悖论', 'paradox of confirmation']) {
+  const hit = first(q);
+  ok(hit && hit.kind === 'page' && hit.href === RAVEN, `"${q}" opens the page ${RAVEN} itself (got ${hit && hit.href})`);
 }
 for (const [zh, en, href] of chapters) for (const q of [zh, en]) {
   const hit = first(q);

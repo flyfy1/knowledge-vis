@@ -28,6 +28,11 @@
    "anchor": null
   },
   {
+   "from": "ch8.limit",
+   "to": "how-children-read-minds",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch9.p3",
    "to": "why-we-go-along",
    "anchor": "ch6"
@@ -39,6 +44,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-children-read-minds",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  },
   {
    "from": "how-machines-agree",
    "links": [

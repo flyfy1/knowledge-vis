@@ -348,12 +348,14 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Health & the Body",
   "site.crumb.sub": "Medical Evidence",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../../biology/cells/how-genes-become-traits/\">How Genes Become Traits</a>: <a href=\"../../../biology/cells/how-genes-become-traits/#ch7\">its chapter 7</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.2": "<a href=\"../../../biology/ecology/how-evolution-works/\">How Evolution Works</a>: <a href=\"../../../biology/ecology/how-evolution-works/#ch1\">its chapter 1</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.3": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>: <a href=\"../../../history/economy/why-farming-began/#ch7\">its chapter 7</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.4": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">Why the Industrial Revolution Began in Britain</a>: <a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/#ch9\">its chapter 9</a> → <a href=\"#ch8\">this page chapter 8</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../biology/cells/how-genes-become-traits/\">How Genes Become Traits</a>",
-  "site.rel.2": "<a href=\"../../body/why-we-age/\">Why We Age</a>",
-  "site.rel.3": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">How an Economy Is Measured</a>",
-  "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
-  "site.rel.5": "<a href=\"../../../history/economy/why-farming-began/\">The Neolithic Revolution: Why Did Humans Start Farming?</a>",
-  "site.rel.6": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>",
-  "site.rel.7": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">Why the Industrial Revolution Began in Britain</a>"
+  "site.rel.1": "<a href=\"../../body/why-we-age/\">Why We Age</a>",
+  "site.rel.2": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">How an Economy Is Measured</a>",
+  "site.rel.3": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
+  "site.rel.4": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>"
 };

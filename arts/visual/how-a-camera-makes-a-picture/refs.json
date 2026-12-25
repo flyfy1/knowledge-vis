@@ -63,6 +63,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-green-screen-works",
+   "anchor": "ch3"
+  },
+  {
    "from": "ch10.m2",
    "to": "noise-into-pictures",
    "anchor": "ch1"
@@ -98,6 +103,23 @@
     {
      "from": "ch1",
      "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-green-screen-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch8"
+    },
+    {
+     "from": "ch4",
+     "to": "ch4"
+    },
+    {
+     "from": "ch9",
+     "to": "ch9"
     }
    ]
   },

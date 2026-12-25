@@ -81,9 +81,27 @@
    "from": "ch8.p4",
    "to": "why-some-countries-got-rich",
    "anchor": "ch10"
+  },
+  {
+   "from": "ch9.p2",
+   "to": "why-people-are-taller-than-before",
+   "anchor": "ch8"
   }
  ],
  "backlinks": [
+  {
+   "from": "why-people-are-taller-than-before",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
+    },
+    {
+     "from": "ch10",
+     "to": "ch1"
+    }
+   ]
+  },
   {
    "from": "what-the-black-death-changed",
    "links": [

@@ -38,6 +38,15 @@
    ]
   },
   {
+   "from": "how-babies-learn-to-walk",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step0"
+    }
+   ]
+  },
+  {
    "from": "how-rockets-reach-orbit",
    "links": [
     {

@@ -40,6 +40,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-babies-learn-to-walk",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
    "from": "how-attachment-works",
    "links": [
     {

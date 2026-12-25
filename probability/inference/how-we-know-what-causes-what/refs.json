@@ -209,6 +209,15 @@
    ]
   },
   {
+   "from": "what-makes-a-story-suspenseful",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "how-genes-become-traits",
    "links": [
     {
@@ -291,6 +300,15 @@
     },
     {
      "from": "ch4",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "why-babies-love-peekaboo",
+   "links": [
+    {
+     "from": "ch8",
      "to": "ch6"
     }
    ]
@@ -491,6 +509,15 @@
     {
      "from": "ch1",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "why-people-are-taller-than-before",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
     }
    ]
   },

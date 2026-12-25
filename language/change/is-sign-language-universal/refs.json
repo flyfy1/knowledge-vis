@@ -33,20 +33,67 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch10.p6",
+   "to": "how-braille-works",
+   "anchor": "ch8"
+  },
+  {
    "from": "ch11.p3",
    "to": "how-machine-translation-works",
    "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-languages-change",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "how-many-languages-are-there",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "do-animals-have-language",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-machine-translation-works",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "how-braille-works",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
-  "do-animals-have-language",
   "signal-detection",
   "phonemes",
-  "how-children-learn-to-talk",
-  "how-languages-change",
-  "how-many-languages-are-there",
-  "how-machine-translation-works"
+  "how-children-learn-to-talk"
  ],
  "bindings": [
   "d.n",

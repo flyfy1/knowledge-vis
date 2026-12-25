@@ -357,9 +357,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
   "site.crumb.sub": "Film",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../colour/what-colour-is/\">What Colour Is</a>: <a href=\"../../colour/what-colour-is/#ch5\">its chapter 5</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.2": "<a href=\"../how-film-editing-works/\">Types of Cuts and the Kuleshov Effect: How Film Editing Works</a>: <a href=\"../how-film-editing-works/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.3": "<a href=\"../../visual/how-a-camera-makes-a-picture/\">How Does a Camera Make a Picture?</a>: <a href=\"../../visual/how-a-camera-makes-a-picture/#ch8\">its chapter 8</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.4": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>: <a href=\"../../../computing/systems/how-pixels-reach-a-screen/#ch5\">its chapter 5</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../../../signal/transforms/how-jpeg-shrinks-a-photo/\">How Does JPEG Compression Work, and Why Do Photos Lose Quality?</a>: <a href=\"../../../signal/transforms/how-jpeg-shrinks-a-photo/#ch5\">its chapter 5</a> → <a href=\"#ch6\">this page chapter 6</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../computing/systems/how-pixels-reach-a-screen/\">How Pixels Reach a Screen</a>",
-  "site.rel.2": "<a href=\"../../colour/what-colour-is/\">What Colour Is</a>",
-  "site.rel.3": "<a href=\"../../visual/how-a-camera-makes-a-picture/\">How Does a Camera Make a Picture?</a>",
-  "site.rel.4": "<a href=\"../../../computing/ml/what-a-neural-network-is/\">What Is a Neural Network?</a>"
+  "site.rel.1": "<a href=\"../../../computing/ml/what-a-neural-network-is/\">What Is a Neural Network?</a>"
 };

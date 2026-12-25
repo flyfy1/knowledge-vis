@@ -13,6 +13,7 @@ How to calculate standard deviation
 Eggs are far older than chickens
 Confidence intervals & standard error
 Cut and choose
+Equivalent statements: “nothing that isn’t black is a raven”
 Estimation & uncertainty
 Falsifiability: say what would prove it wrong
 The hard problem of consciousness: why is anything felt?
@@ -45,6 +46,7 @@ Infinite expected value: the coin toss ties
 How the news reached you: does the host know?
 Last diminisher: enough for any number of people
 Neural correlates of consciousness: rivalry, masking and blindsight
+Do instances support a rule? Nicod’s condition
 What a pass rate is compared with
 The problem of induction: why theories cannot be proved
 What a public announcement adds
@@ -54,6 +56,7 @@ Supertasks: can infinitely many things be finished?
 Auxiliary hypotheses: when a prediction fails, what is wrong?
 Bertrand’s box paradox
 Common knowledge vs mutual knowledge
+How much a find is worth: degrees of confirmation
 Countable: every fraction gets a number
 The ELIZA effect: the listener supplies the meaning
 The 68–95–99.7 rule and Chebyshev's inequality
@@ -82,6 +85,7 @@ The answer book: is looking things up intelligence?
 Do numbers exist? Platonism and four rivals
 What people choose: surveys of moral intuitions
 Many comparisons
+How a thing was found decides whether it is evidence
 Standard deviation vs standard error
 Simplicity: fitting the past is not predicting the future
 The decimals are uncountable: every list misses one
@@ -89,6 +93,7 @@ How can we know about numbers? Benacerraf’s problem
 The birthday paradox: 23 people are enough
 The Chinese room: right answers without understanding
 How circular dependence gets started
+One white raven: counterexamples and the chance of error
 Combining two errors: squares add when they are unrelated
 The liar paradox and sentences that point at each other
 How many layers people reason
@@ -113,6 +118,7 @@ Why math works, and when it doesn’t
 Frontier: who writes the rules for machines (December 2026)
 The law of truly large numbers: why coincidences are common
 Are animals or AI conscious? The criteria and why they disagree
+The grue paradox: Goodman’s new riddle of induction
 What solving a paradox costs
 Outliers and robust spread: the MAD
 The simulation debate (2026)
@@ -120,6 +126,7 @@ Slippery slope: the probability of a chain
 Replies to the Chinese room
 Frontier: infinite values and tiny chances (December 2026)
 Machines and arguments: the frontier (December 2026)
+Frontier: has the raven paradox been solved? (December 2026)
 The frontier: rival theories tested together (December 2026)
 Frontier: open questions in fair division (December 2026)
 What is unsettled about infinity (December 2026)

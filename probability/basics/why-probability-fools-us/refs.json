@@ -8,6 +8,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch2.limit",
+   "to": "what-is-the-raven-paradox",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch4.limit",
    "to": "bayes-updating",
    "anchor": "step2"
@@ -84,6 +89,19 @@
     {
      "from": "ch6",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-is-the-raven-paradox",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch2"
+    },
+    {
+     "from": "ch5",
+     "to": "ch4"
     }
    ]
   },

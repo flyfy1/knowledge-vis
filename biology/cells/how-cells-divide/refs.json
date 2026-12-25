@@ -58,6 +58,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch8.limit",
+   "to": "how-cancer-starts",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch9.p1",
    "to": "meiosis",
    "anchor": "step1"

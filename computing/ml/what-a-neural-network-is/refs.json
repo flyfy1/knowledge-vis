@@ -175,6 +175,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-green-screen-works",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
    "from": "attention-mechanism",
    "links": [
     {

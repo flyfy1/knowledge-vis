@@ -33,6 +33,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch3.limit",
+   "to": "is-sign-language-universal",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch4.p2",
    "to": "logistic-growth",
    "anchor": "step2"
@@ -152,6 +157,15 @@
     {
      "from": "ch7",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "is-sign-language-universal",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
     }
    ]
   },

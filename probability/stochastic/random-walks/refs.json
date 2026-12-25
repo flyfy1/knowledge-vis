@@ -43,6 +43,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "ch2.limit",
+   "to": "what-makes-a-story-suspenseful",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch3.p2",
    "to": "kinetic-theory",
    "anchor": null
@@ -149,6 +154,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "what-makes-a-story-suspenseful",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch2"
+    }
+   ]
+  },
   {
    "from": "how-cells-divide",
    "links": [

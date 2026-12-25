@@ -48,12 +48,54 @@
    "anchor": "ch3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-arguments-work",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-science-decides",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-probability-fools-us",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "bayes-updating",
+   "links": [
+    {
+     "from": "step2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-we-believe-wrong-things",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch7"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-arguments-work",
-  "how-science-decides",
-  "bayes-updating",
-  "why-probability-fools-us",
   "numbers-lie"
  ],
  "bindings": [

@@ -18,6 +18,11 @@
    "anchor": "ch4"
   },
   {
+   "from": "s2e",
+   "to": "what-newborns-can-see",
+   "anchor": "ch1"
+  },
+  {
    "from": "s3e",
    "to": "why-we-believe-wrong-things",
    "anchor": "ch10"
@@ -95,6 +100,15 @@
    ]
   },
   {
+   "from": "what-newborns-can-see",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step2"
+    }
+   ]
+  },
+  {
    "from": "how-weather-is-forecast",
    "links": [
     {
@@ -136,6 +150,15 @@
     {
      "from": "ch10",
      "to": "step5"
+    }
+   ]
+  },
+  {
+   "from": "is-sign-language-universal",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "step3"
     }
    ]
   },

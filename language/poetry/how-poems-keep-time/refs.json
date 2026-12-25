@@ -48,6 +48,11 @@
    "anchor": "ch3"
   },
   {
+   "from": "ch7.limit",
+   "to": "what-makes-a-story-suspenseful",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch8.p3",
    "to": "why-a-few-words-do-most-of-the-work",
    "anchor": null
@@ -70,6 +75,15 @@
     {
      "from": "ch3",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-a-story-suspenseful",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch7"
     }
    ]
   },

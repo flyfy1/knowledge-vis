@@ -145,6 +145,15 @@
    ]
   },
   {
+   "from": "why-babies-love-peekaboo",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
    "from": "what-sleep-does",
    "links": [
     {

@@ -73,6 +73,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch8.limit",
+   "to": "is-sign-language-universal",
+   "anchor": "ch11"
+  },
+  {
    "from": "ch10.limit",
    "to": "what-a-frontier-model-takes",
    "anchor": "ch7"
@@ -98,6 +103,15 @@
     {
      "from": "ch8",
      "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "is-sign-language-universal",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch1"
     }
    ]
   },

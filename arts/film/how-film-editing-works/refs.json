@@ -38,6 +38,16 @@
    "anchor": "step0"
   },
   {
+   "from": "ch8.p5",
+   "to": "what-makes-a-story-suspenseful",
+   "anchor": "ch7"
+  },
+  {
+   "from": "ch8.limit",
+   "to": "how-green-screen-works",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch10.p2",
    "to": "why-some-things-go-viral",
    "anchor": "ch10"
@@ -63,6 +73,28 @@
     {
      "from": "ch8",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "how-green-screen-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-makes-a-story-suspenseful",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch8"
+    },
+    {
+     "from": "ch7",
+     "to": "ch9"
     }
    ]
   },

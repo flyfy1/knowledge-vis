@@ -320,10 +320,12 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "哲学与思辨",
   "site.crumb.sub": "推理与论证",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>：<a href=\"../how-arguments-work/#ch3\">该文第 3 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.2": "<a href=\"../how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>：<a href=\"../how-science-decides/#ch2\">该文第 2 章</a> → <a href=\"#ch1\">本页第 1 章</a>",
+  "site.bl.3": "<a href=\"../../../probability/basics/why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>：<a href=\"../../../probability/basics/why-probability-fools-us/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>：<a href=\"../../../probability/inference/bayes-updating/#step2\">该课第 2 步</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">确认偏误和达克效应：聪明人为什么也会信错</a>：<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch2\">该文第 2 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../how-arguments-work/\">逻辑谬误有哪些：一个论证怎样才算成立</a>",
-  "site.rel.2": "<a href=\"../how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
-  "site.rel.4": "<a href=\"../../../probability/basics/why-probability-fools-us/\">三门问题和生日悖论：概率为什么总骗人</a>",
-  "site.rel.5": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>"
+  "site.rel.1": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>"
 };

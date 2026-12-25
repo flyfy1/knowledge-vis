@@ -3,12 +3,26 @@
  "page": "entropy",
  "refs": [
   {
+   "from": "s1hint",
+   "to": "what-makes-a-story-suspenseful",
+   "anchor": "ch2"
+  },
+  {
    "from": "s2hint",
    "to": "do-animals-have-language",
    "anchor": "ch3"
   }
  ],
  "backlinks": [
+  {
+   "from": "what-makes-a-story-suspenseful",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "which-way-reactions-go",
    "links": [
@@ -28,6 +42,15 @@
     {
      "from": "ch1",
      "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "why-babies-love-peekaboo",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "step1"
     }
    ]
   },

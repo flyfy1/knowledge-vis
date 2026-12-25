@@ -53,11 +53,54 @@
    "anchor": "ch6"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "what-colour-is",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-film-editing-works",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "how-a-camera-makes-a-picture",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-pixels-reach-a-screen",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-jpeg-shrinks-a-photo",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-pixels-reach-a-screen",
-  "what-colour-is",
-  "how-a-camera-makes-a-picture",
   "what-a-neural-network-is"
  ],
  "bindings": [

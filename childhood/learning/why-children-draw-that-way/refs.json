@@ -33,6 +33,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch3.limit",
+   "to": "how-children-read-minds",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch4.p6",
    "to": "how-children-learn-to-talk",
    "anchor": "ch3"
@@ -46,6 +51,11 @@
    "from": "ch5.p5",
    "to": "memory-attention",
    "anchor": "step0"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "why-babies-love-peekaboo",
+   "anchor": "ch7"
   },
   {
    "from": "ch6.p4",
@@ -94,6 +104,15 @@
    ]
   },
   {
+   "from": "how-babies-learn-to-walk",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "how-children-learn-to-count",
    "links": [
     {
@@ -107,6 +126,37 @@
    "links": [
     {
      "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-children-read-minds",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "what-newborns-can-see",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-babies-love-peekaboo",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
+    },
+    {
+     "from": "ch7",
      "to": "ch4"
     }
    ]

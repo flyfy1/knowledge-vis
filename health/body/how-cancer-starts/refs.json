@@ -58,7 +58,44 @@
    "anchor": "ch3"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-bacteria-beat-antibiotics",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch10"
+    }
+   ]
+  },
+  {
+   "from": "how-cells-divide",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-to-read-a-medical-study",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch9"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-genes-become-traits",
   "why-we-age",
@@ -66,15 +103,12 @@
   "poisson-process",
   "exponents-logarithms",
   "natural-selection",
-  "how-evolution-works",
-  "how-bacteria-beat-antibiotics",
   "logistic-growth",
   "how-we-see-inside-the-body",
   "how-we-know-what-causes-what",
   "numbers-lie",
   "how-drugs-work",
   "how-the-immune-system-decides",
-  "how-to-read-a-medical-study",
   "how-vaccines-work"
  ],
  "bindings": [

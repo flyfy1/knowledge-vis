@@ -258,7 +258,7 @@
   <div class="wrap">
     <p data-i18n-html="ch5.p4">质量 75 时，湖边小图把颜色横竖减半，数的个数少了一半，JPG 文件从 3,812 降到 3,022 字节，只小了 21%。为什么不是一半？因为颜色变化平缓，本来就压得很小，减半能省的不多。把明暗横竖减半反而省得更多，可是明暗的误差从 3.1 升到 6.8，一眼就看得出来。</p>
     <p data-i18n-html="ch5.p5">把几个点并成一个，就是取样取得更稀：比新格子还细的变化，存不下来，也补不回来（见<a href="../../sampling/sampling/#step3">采样定理</a>）。所以颜色存粗有一个大弱点：红字印在蓝底上，颜色的边就是字的边，一粗字就糊。屏幕和视频也用这个办法，叫 4:2:0，见<a href="../../../computing/systems/how-pixels-reach-a-screen/#ch7">《像素是怎么到屏幕上的》第 7 章</a>。</p>
-    <p class="take" data-i18n-html="ch5.limit">“JPG 标准规定颜色减半”是常见的误会。标准 T.81 根本不管用什么颜色，只说能有几层、每层多粗。分成一层明暗、两层颜色的公式，来自另一份几页纸的约定 JFIF（1992 年）；减不减半由存图的软件决定。本页的模型把颜色放大回去时直接照抄，很多软件会再抹匀一下，看上去更平滑。</p>
+    <p class="take" data-i18n-html="ch5.limit">“JPG 标准规定颜色减半”是常见的误会。标准 T.81 根本不管用什么颜色，只说能有几层、每层多粗。分成一层明暗、两层颜色的公式，来自另一份几页纸的约定 JFIF（1992 年）；减不减半由存图的软件决定。本页的模型把颜色放大回去时直接照抄，很多软件会再抹匀一下，看上去更平滑。颜色存得粗，绿幕抠像为什么会出现锯齿边，见<a href="../../../arts/film/how-green-screen-works/#ch6">《绿幕抠图的原理》第 6 章</a>。</p>
   </div>
 </section>
 <section class="ch" id="ch6">
@@ -400,11 +400,13 @@
     <h2 data-i18n="site.bl.title">被这些页面引用</h2>
     <ul class="xref-list">
       <li data-i18n-html="site.bl.1"><a href="../../../arts/colour/what-colour-is/">颜色到底是什么</a>：<a href="../../../arts/colour/what-colour-is/#ch1">该文第 1 章</a> → <a href="#ch5">本页第 5 章</a></li>
-      <li data-i18n-html="site.bl.2"><a href="../../../computing/foundations/how-everything-becomes-bits/">一切是怎么变成 0 和 1 的</a>：<a href="../../../computing/foundations/how-everything-becomes-bits/#ch9">该文第 9 章</a> → <a href="#ch4">本页第 4 章</a></li>
-      <li data-i18n-html="site.bl.3"><a href="../../../computing/systems/how-pixels-reach-a-screen/">像素是怎么到屏幕上的</a>：<a href="../../../computing/systems/how-pixels-reach-a-screen/#ch7">该文第 7 章</a> → <a href="#ch5">本页第 5 章</a></li>
-      <li data-i18n-html="site.bl.4"><a href="../../../math/linear-algebra/how-much-is-in-a-table/">一张大表里到底有多少信息</a>：<a href="../../../math/linear-algebra/how-much-is-in-a-table/#ch2">该文第 2 章</a> → <a href="#ch3">本页第 3 章</a></li>
-      <li data-i18n-html="site.bl.5"><a href="../fourier/">傅里叶变换 · 一步一交互</a>：<a href="../fourier/#step6">该课第 6 步</a> → <a href="#ch3">本页第 3 章</a></li>
-      <li data-i18n-html="site.bl.6"><a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>：<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch2">该文第 2 章</a> → <a href="#ch6">本页第 6 章</a></li>
+      <li data-i18n-html="site.bl.2"><a href="../../../arts/film/how-green-screen-works/">绿幕抠图的原理：为什么是绿色，头发丝怎么办</a>：<a href="../../../arts/film/how-green-screen-works/#ch6">该文第 6 章</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.3"><a href="../../../childhood/mind/what-newborns-can-see/">新生儿能看见什么？</a>：<a href="../../../childhood/mind/what-newborns-can-see/#ch3">该文第 3 章</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.4"><a href="../../../computing/foundations/how-everything-becomes-bits/">一切是怎么变成 0 和 1 的</a>：<a href="../../../computing/foundations/how-everything-becomes-bits/#ch9">该文第 9 章</a> → <a href="#ch4">本页第 4 章</a></li>
+      <li data-i18n-html="site.bl.5"><a href="../../../computing/systems/how-pixels-reach-a-screen/">像素是怎么到屏幕上的</a>：<a href="../../../computing/systems/how-pixels-reach-a-screen/#ch7">该文第 7 章</a> → <a href="#ch5">本页第 5 章</a></li>
+      <li data-i18n-html="site.bl.6"><a href="../../../math/linear-algebra/how-much-is-in-a-table/">一张大表里到底有多少信息</a>：<a href="../../../math/linear-algebra/how-much-is-in-a-table/#ch2">该文第 2 章</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.7"><a href="../fourier/">傅里叶变换 · 一步一交互</a>：<a href="../fourier/#step6">该课第 6 步</a> → <a href="#ch3">本页第 3 章</a></li>
+      <li data-i18n-html="site.bl.8"><a href="../../../tech/networks/how-much-a-wire-can-carry/">一根线到底能传多少信息</a>：<a href="../../../tech/networks/how-much-a-wire-can-carry/#ch2">该文第 2 章</a> → <a href="#ch6">本页第 6 章</a></li>
     </ul>
     <h2 data-i18n="site.rel.title">相关页面</h2>
     <ul class="xref-list">
@@ -417,8 +419,8 @@
 <footer><div class="wrap" data-i18n-html="footer"><p><strong>主要来源</strong>（“摘要”表示只读到摘要；完整的对照表在本页的编写记录里）</p><p><strong>标准</strong>：<a href="https://www.w3.org/Graphics/JPEG/itu-t81.pdf" rel="noopener">ITU-T T.81，1992</a>（示例表 K.1 到 K.6）；<a href="https://www.w3.org/Graphics/JPEG/jfif3.pdf" rel="noopener">JFIF 1.02，1992</a>（颜色公式）；<a href="https://www.w3.org/TR/png-3/" rel="noopener">PNG 第三版，2025</a>；WebP，<a href="https://www.rfc-editor.org/rfc/rfc9649.html" rel="noopener">RFC 9649</a> 和 <a href="https://www.rfc-editor.org/rfc/rfc6386.html" rel="noopener">RFC 6386</a>；<a href="https://aomediacodec.github.io/av1-avif/" rel="noopener">AVIF</a> 和 <a href="https://arxiv.org/abs/2008.06091" rel="noopener">AV1 概述</a>；<a href="https://nokiatech.github.io/heif/technical.html" rel="noopener">HEIF</a>；<a href="https://jpeg.org/jpegxl/" rel="noopener">JPEG XL</a>；<a href="https://jpeg.org/jpegai/" rel="noopener">JPEG AI</a>。</p><p><strong>历史</strong>：Ahmed，<a href="https://www.cse.iitd.ac.in/~pkalra/siv864-2019/assignment/DCT-History.pdf" rel="noopener">1991</a>；Wallace，<a href="https://www.ijg.org/files/Wallace.JPEG.pdf" rel="noopener">1991</a>；Sebestyén，<a href="https://www.itu.int/dms_pub/itu-s/opb/journal/S-JOURNAL-ICTS.V3I1-2020-13-PDF-E.pdf" rel="noopener">2020</a>（小组成立、PICA、专利过期）；专利复审，<a href="https://www.tvtechnology.com/opinions/key-parts-of-jpeg-patent-rejected-by-government" rel="noopener">TV Technology 2006</a>。</p><p><strong>眼睛</strong>：Mullen，<a href="https://doi.org/10.1113/jphysiol.1985.sp015591" rel="noopener">1985</a>（摘要）；Williams、Sekiguchi、Brainard，<a href="https://doi.org/10.1073/pnas.90.21.9770" rel="noopener">1993</a>（<a href="https://aria.cvs.rochester.edu/papers/williams-etal_PNAS1993.pdf" rel="noopener">免费全文</a>）。</p><p><strong>软件</strong>：<a href="https://ftp.lip6.fr/pub/doc/faqs/jpeg-faq/part1" rel="noopener">JPEG 问答，Tom Lane，1999</a>；<a href="https://github.com/libjpeg-turbo/libjpeg-turbo" rel="noopener">libjpeg-turbo</a>（质量怎么换成表）；<a href="https://support.google.com/photos/answer/6220791" rel="noopener">谷歌相册</a>；<a href="https://support.apple.com/en-us/116944" rel="noopener">苹果</a>；<a href="https://developer.chrome.com/blog/jpeg-xl-in-chrome" rel="noopener">Chrome 与 JPEG XL</a>；<a href="https://www.firefox.com/en-US/firefox/158.0/releasenotes/" rel="noopener">火狐 158</a>；<a href="https://caniuse.com/jpegxl" rel="noopener">caniuse：各浏览器对 JPEG XL 的支持</a>。</p></div></footer>
 
 <script src="models.js?v=20e0d323"></script>
-<script src="copy.zh.js?v=f3f76942"></script>
-<script src="copy.en.js?v=14fe71c0" onerror="void 0"></script>
+<script src="copy.zh.js?v=17f7b771"></script>
+<script src="copy.en.js?v=c41779b1" onerror="void 0"></script>
 <script src="app.js?v=e0356776"></script>
 <script defer src="../../../site-nav.js?v=sn-20261224b"></script>
 </body>

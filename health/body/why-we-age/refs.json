@@ -68,11 +68,29 @@
    ]
   },
   {
+   "from": "how-cancer-starts",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "what-blood-pressure-means",
    "links": [
     {
      "from": "ch4",
      "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-people-are-taller-than-before",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
     }
    ]
   }

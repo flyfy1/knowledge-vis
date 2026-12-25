@@ -23,12 +23,26 @@
    "anchor": "ch4"
   },
   {
+   "from": "s2hint",
+   "to": "what-is-the-raven-paradox",
+   "anchor": "ch4"
+  },
+  {
    "from": "s5e",
    "to": "what-is-common-knowledge",
    "anchor": "ch7"
   }
  ],
  "backlinks": [
+  {
+   "from": "what-makes-a-story-suspenseful",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "how-fake-paintings-are-caught",
    "links": [
@@ -74,6 +88,24 @@
    "links": [
     {
      "from": "ch5",
+     "to": "step1"
+    }
+   ]
+  },
+  {
+   "from": "how-children-read-minds",
+   "links": [
+    {
+     "from": "ch5",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "why-babies-love-peekaboo",
+   "links": [
+    {
+     "from": "ch1",
      "to": "step1"
     }
    ]
@@ -267,6 +299,15 @@
     {
      "from": "ch7",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-is-the-raven-paradox",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "step2"
     }
    ]
   },

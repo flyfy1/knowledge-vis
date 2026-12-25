@@ -276,12 +276,16 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "儿童成长与养育",
   "site.crumb.sub": "语言、画画与玩",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../how-children-learn-to-count/\">孩子是怎么学会数数的？</a>：<a href=\"../how-children-learn-to-count/#ch1\">该文第 1 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
+  "site.bl.2": "<a href=\"../../mind/what-newborns-can-see/\">新生儿能看见什么？</a>：<a href=\"../../mind/what-newborns-can-see/#ch9\">该文第 9 章</a> → <a href=\"#ch9\">本页第 9 章</a>",
+  "site.bl.3": "<a href=\"../../mind/why-babies-love-peekaboo/\">宝宝为什么爱玩躲猫猫？客体永久性是怎么回事</a>：<a href=\"../../mind/why-babies-love-peekaboo/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.4": "<a href=\"../../../engineering/machines/why-bicycles-stay-upright/\">自行车为什么骑起来不会倒：平衡、转弯、变速和刹车</a>：<a href=\"../../../engineering/machines/why-bicycles-stay-upright/#ch6\">该文第 6 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.5": "<a href=\"../../../probability/stochastic/bandit-arms/\">多臂老虎机 · 探索还是利用</a>：<a href=\"../../../probability/stochastic/bandit-arms/#step1\">该课第 1 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../how-children-learn-to-talk/\">孩子是怎么学会说话的</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/bandit-arms/\">多臂老虎机 · 探索还是利用</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
-  "site.rel.5": "<a href=\"../../../engineering/machines/why-bicycles-stay-upright/\">自行车为什么骑起来不会倒：平衡、转弯、变速和刹车</a>",
-  "site.rel.6": "<a href=\"../../mind/how-attachment-works/\">依恋是怎么回事，它到底决定多少</a>",
-  "site.rel.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/mechanical-energy/\">机械能守恒 · 过山车的能量账本</a>",
+  "site.rel.3": "<a href=\"../../../signal/control/inverted-pendulum/\">反馈与控制 · 双轮车为什么倒不下去</a>",
+  "site.rel.4": "<a href=\"../../mind/how-attachment-works/\">依恋是怎么回事，它到底决定多少</a>",
+  "site.rel.5": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"
 };

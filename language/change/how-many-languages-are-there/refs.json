@@ -8,6 +8,11 @@
    "anchor": "ch1"
   },
   {
+   "from": "ch1.limit",
+   "to": "is-sign-language-universal",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.p1",
    "to": "how-languages-change",
    "anchor": "ch8"
@@ -92,6 +97,15 @@
    "links": [
     {
      "from": "ch8",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "is-sign-language-universal",
+   "links": [
+    {
+     "from": "ch1",
      "to": "ch3"
     }
    ]

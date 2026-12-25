@@ -38,6 +38,11 @@
    "anchor": "step1"
   },
   {
+   "from": "ch8.limit",
+   "to": "is-sign-language-universal",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch9.p6",
    "to": "what-computers-cannot-compute",
    "anchor": "ch1"
@@ -80,6 +85,15 @@
     {
      "from": "ch1",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-children-read-minds",
+   "links": [
+    {
+     "from": "ch10",
+     "to": null
     }
    ]
   },

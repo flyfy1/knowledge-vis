@@ -12,6 +12,7 @@ Pressure
 Snell relation & total internal reflection
 Sound Is a Wave
 Velocity–time graphs
+Alpha and compositing
 Apparent motion and flicker fusion
 Closed timelike curves: paths into your own past
 Three cones, three numbers: trichromacy and colour blindness
@@ -37,6 +38,7 @@ Seismic Waves Probing the Earth’s Core
 Rings that hold themselves: building a dome without centring
 Skylight is sunlight scattered by air
 Standing waves · nodes and antinodes
+Suspense as the variance of beliefs to come
 Tessellation and the 360° condition
 The 12 principles of animation
 Van Meegeren’s fake Vermeers
@@ -45,6 +47,7 @@ Work & energy changes
 Conservation of angular momentum
 Depth of field: how small a disc counts as sharp
 Bernoulli's principle and its conditions
+Chroma key and colour difference
 The chromaticity diagram and colour spaces: why magenta is not in the rainbow
 The chronology protection conjecture
 Continuity editing and types of cuts
@@ -59,6 +62,7 @@ Plucked strings and the Karplus–Strong loop
 Rayleigh's 1/λ⁴ law
 Simple ratios share harmonics
 The 45/45 stereo groove
+Surprise as a jump in belief
 Syncopation and groove
 Timing and spacing in animation
 Vanishing points and the horizon: why parallel lines meet
@@ -73,7 +77,9 @@ Double-shell domes
 Firing shrinkage
 Flat folding at a point: Kawasaki’s and Maekawa’s theorems
 The grandfather paradox
+Green spill
 Poiseuille's law: flow and the fourth power of radius
+Beliefs as a martingale with a fixed budget
 One-, two- and three-point perspective: one projection
 How a piano makes sound
 Polyrhythm
@@ -90,6 +96,7 @@ The crystallographic restriction
 Device gamuts: sRGB, P3, Rec. 2020 and the RGB-to-XYZ matrix
 The dissonance curve
 Hoop force in a dome
+The bomb under the table: dramatic irony
 Edit blindness and change blindness
 Einstein’s field equation
 How a flute makes sound
@@ -104,6 +111,7 @@ Rolling without slipping: ring against disc
 Self-consistent histories and fixed points
 Swing ratio and microtiming
 Tinting strength
+Travelling matte
 Why the sky isn't violet: the eye's three cones
 Bayer filter, demosaicing and white balance
 Distance, not focal length, sets perspective: the dolly zoom
@@ -123,8 +131,10 @@ How far three paints reach
 Penrose tilings
 Record pressing and off-centre records
 Tapping in time: prediction and error correction
+Experiments on spoilers
 Why sunsets are red: air mass
 Timbre decides which intervals are smooth
+Triangulation matting
 Kármán vortex street and Strouhal number
 Average shot length
 The bootstrap paradox
@@ -133,6 +143,7 @@ Colour temperature and colour constancy: why one dress has two colours
 Computational photography: merged bursts and synthetic blur
 How a drumhead vibrates
 Using entanglement: keys and teleportation
+Open questions about keying
 Kiln air and glaze colour
 Mercury’s extra 43 arcseconds
 How traditions count beats
@@ -144,6 +155,7 @@ Copies, seals and colophons
 Size constancy, perspective illusions and anamorphosis
 Deepest blue overhead, white at the horizon
 Stop motion, hand-drawn, 3D and motion capture
+The frontier of suspense research (2026)
 Turning with zero angular momentum: cats and reaction wheels
 Vinyl versus digital
 Open questions about AI in animation

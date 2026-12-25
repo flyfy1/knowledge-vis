@@ -8,6 +8,11 @@
    "anchor": "ch8"
   },
   {
+   "from": "ch1.limit",
+   "to": "what-makes-a-story-suspenseful",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch4.p1",
    "to": "why-babies-love-peekaboo",
    "anchor": "ch4"
@@ -78,13 +83,57 @@
    "anchor": null
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "why-children-draw-that-way",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "can-children-wait",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch6"
+    }
+   ]
+  },
+  {
+   "from": "does-birth-order-shape-personality",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-babies-love-peekaboo",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "what-is-common-knowledge",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch1"
+    }
+   ]
+  }
+ ],
  "related": [
-  "why-children-draw-that-way",
   "how-children-learn-to-talk",
   "how-science-decides",
   "bayes-updating",
-  "can-children-wait",
   "discipline-that-works",
   "do-animals-have-language",
   "what-consciousness-is"

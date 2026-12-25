@@ -51,6 +51,11 @@
    "from": "ch9.p4",
    "to": "why-a-few-firms-win",
    "anchor": "ch6"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "is-sign-language-universal",
+   "anchor": "ch1"
   }
  ],
  "backlinks": [
@@ -60,6 +65,15 @@
     {
      "from": "ch1",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "is-sign-language-universal",
+   "links": [
+    {
+     "from": "ch10",
+     "to": "ch8"
     }
    ]
   },

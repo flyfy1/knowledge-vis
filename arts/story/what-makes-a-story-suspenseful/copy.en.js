@@ -313,12 +313,17 @@ window.ESSAY_COPY.en = {
   "site.crumb.aria": "Breadcrumb",
   "site.crumb.home": "Home",
   "site.crumb.cat": "Arts",
+  "site.crumb.sub": "Story",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../../film/how-film-editing-works/\">Types of Cuts and the Kuleshov Effect: How Film Editing Works</a>: <a href=\"../../film/how-film-editing-works/#ch8\">its chapter 8</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.2": "<a href=\"../../../childhood/mind/how-children-read-minds/\">Theory of Mind: When Do Children Understand What Others Think?</a>: <a href=\"../../../childhood/mind/how-children-read-minds/#ch1\">its chapter 1</a> → <a href=\"#ch7\">this page chapter 7</a>",
+  "site.bl.3": "<a href=\"../../../childhood/mind/why-babies-love-peekaboo/\">Why Do Babies Like Peekaboo? Object Permanence Explained</a>: <a href=\"../../../childhood/mind/why-babies-love-peekaboo/#ch1\">its chapter 1</a> → <a href=\"#ch3\">this page chapter 3</a>",
+  "site.bl.4": "<a href=\"../../../language/poetry/how-poems-keep-time/\">What Is Iambic Pentameter? How Poems Keep Time in English and Chinese</a>: <a href=\"../../../language/poetry/how-poems-keep-time/#ch7\">its chapter 7</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.5": "<a href=\"../../../probability/stochastic/entropy/\">Entropy · The Average of Surprise</a>: <a href=\"../../../probability/stochastic/entropy/#step1\">its step 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
+  "site.bl.6": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>: <a href=\"../../../probability/stochastic/random-walks/#ch2\">its chapter 2</a> → <a href=\"#ch5\">this page chapter 5</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
   "site.rel.2": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">Standard Deviation vs Variance: What Spread Really Tells You</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/entropy/\">Entropy · The Average of Surprise</a>",
-  "site.rel.4": "<a href=\"../../../probability/stochastic/random-walks/\">Random Walks and Brownian Motion</a>",
-  "site.rel.5": "<a href=\"../../film/how-film-editing-works/\">Types of Cuts and the Kuleshov Effect: How Film Editing Works</a>",
-  "site.rel.6": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
-  "site.rel.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>"
+  "site.rel.3": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">How Do We Know What Causes What?</a>",
+  "site.rel.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>"
 };

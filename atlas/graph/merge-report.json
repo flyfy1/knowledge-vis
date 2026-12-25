@@ -1,11 +1,11 @@
 {
   "counts": {
     "groups": 11,
-    "nodes": 2526,
-    "edges": 4302,
+    "nodes": 2591,
+    "edges": 4411,
     "trails": 14,
     "questions": 124,
-    "fragments": 468
+    "fragments": 478
   },
   "conflicts": [],
   "suspendedEdges": [],
@@ -3938,6 +3938,86 @@
       ]
     },
     {
+      "concept": "locomotor-practice-volume",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "falling-as-practice",
+      "page": "bandit-arms",
+      "taughtBy": [
+        "bandit-arms"
+      ]
+    },
+    {
+      "concept": "falling-as-practice",
+      "page": "mechanical-energy",
+      "taughtBy": [
+        "mechanical-energy"
+      ]
+    },
+    {
+      "concept": "learning-the-surface",
+      "page": "bandit-arms",
+      "taughtBy": [
+        "bandit-arms"
+      ]
+    },
+    {
+      "concept": "body-changes-relearning",
+      "page": "inverted-pendulum",
+      "taughtBy": [
+        "feedback"
+      ]
+    },
+    {
+      "concept": "body-changes-relearning",
+      "page": "why-bicycles-stay-upright",
+      "taughtBy": [
+        "bicycle-self-stability",
+        "steering-trail",
+        "countersteering",
+        "bicycle-gear-development",
+        "cycling-power-balance",
+        "bicycle-pitchover",
+        "bicycle-frontier"
+      ]
+    },
+    {
+      "concept": "cradling-and-motor-onset",
+      "page": "how-attachment-works",
+      "taughtBy": [
+        "attachment-behavioural-system",
+        "secure-base-control-loop",
+        "strange-situation-patterns",
+        "sensitivity-transmission-gap",
+        "attachment-outcome-effect-sizes",
+        "attachment-stability-prototype",
+        "attachment-frontier"
+      ]
+    },
+    {
+      "concept": "motor-development-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
       "concept": "bacterial-cell-vs-virus",
       "page": "cell-structure",
       "taughtBy": [
@@ -4548,6 +4628,238 @@
       "page": "moon-phases",
       "taughtBy": [
         "moon-phases"
+      ]
+    },
+    {
+      "concept": "oncogene-tumour-suppressor",
+      "page": "how-genes-become-traits",
+      "taughtBy": [
+        "cell-differentiation-same-genome",
+        "gene-regulation-switch",
+        "epistasis-gene-interaction",
+        "polygenic-trait-bell-curve",
+        "genome-wide-association",
+        "heritability",
+        "polygenic-score-limits",
+        "genotype-phenotype-frontier"
+      ]
+    },
+    {
+      "concept": "oncogene-tumour-suppressor",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "oncogene-tumour-suppressor",
+      "page": "dna-replication",
+      "taughtBy": [
+        "dna-replication"
+      ]
+    },
+    {
+      "concept": "multistage-carcinogenesis",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "multistage-carcinogenesis",
+      "page": "poisson-process",
+      "taughtBy": [
+        "poisson-process"
+      ]
+    },
+    {
+      "concept": "multistage-carcinogenesis",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "clonal-evolution-tumour",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "clonal-evolution-tumour",
+      "page": "how-evolution-works",
+      "taughtBy": [
+        "sources-of-genetic-variation",
+        "selection-coefficient-fixation",
+        "genetic-drift",
+        "speciation-reproductive-isolation",
+        "common-ancestry-phylogeny",
+        "complex-trait-stepwise-evolution",
+        "evolution-frontier"
+      ]
+    },
+    {
+      "concept": "clonal-evolution-tumour",
+      "page": "how-bacteria-beat-antibiotics",
+      "taughtBy": [
+        "bacterial-cell-vs-virus",
+        "luria-delbruck-fluctuation",
+        "resistance-mechanisms",
+        "horizontal-gene-transfer-plasmid",
+        "course-length-evidence",
+        "antibiotic-pipeline-economics",
+        "antimicrobial-resistance-frontier"
+      ]
+    },
+    {
+      "concept": "tumour-doubling-time",
+      "page": "logistic-growth",
+      "taughtBy": [
+        "logistic-growth"
+      ]
+    },
+    {
+      "concept": "tumour-doubling-time",
+      "page": "exponents-logarithms",
+      "taughtBy": [
+        "exp-log"
+      ]
+    },
+    {
+      "concept": "tumour-doubling-time",
+      "page": "how-we-see-inside-the-body",
+      "taughtBy": [
+        "xray-attenuation",
+        "ct-filtered-back-projection",
+        "ultrasound-echo-doppler",
+        "mri-spin-k-space",
+        "radiation-dose-sievert",
+        "medical-imaging-frontier"
+      ]
+    },
+    {
+      "concept": "cancer-cause-attribution",
+      "page": "how-genes-become-traits",
+      "taughtBy": [
+        "cell-differentiation-same-genome",
+        "gene-regulation-switch",
+        "epistasis-gene-interaction",
+        "polygenic-trait-bell-curve",
+        "genome-wide-association",
+        "heritability",
+        "polygenic-score-limits",
+        "genotype-phenotype-frontier"
+      ]
+    },
+    {
+      "concept": "cancer-cause-attribution",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "cancer-cause-attribution",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "combination-therapy-resistance",
+      "page": "how-bacteria-beat-antibiotics",
+      "taughtBy": [
+        "bacterial-cell-vs-virus",
+        "luria-delbruck-fluctuation",
+        "resistance-mechanisms",
+        "horizontal-gene-transfer-plasmid",
+        "course-length-evidence",
+        "antibiotic-pipeline-economics",
+        "antimicrobial-resistance-frontier"
+      ]
+    },
+    {
+      "concept": "combination-therapy-resistance",
+      "page": "how-drugs-work",
+      "taughtBy": [
+        "drug-targets-occupancy",
+        "agonist-potency-efficacy",
+        "first-pass-bioavailability",
+        "cyp-drug-interactions",
+        "antibiotics-vs-viruses-trials",
+        "pharmacology-frontier"
+      ]
+    },
+    {
+      "concept": "combination-therapy-resistance",
+      "page": "natural-selection",
+      "taughtBy": [
+        "natural-selection"
+      ]
+    },
+    {
+      "concept": "cancer-frontier",
+      "page": "how-the-immune-system-decides",
+      "taughtBy": [
+        "innate-vs-adaptive-immunity",
+        "vdj-recombination",
+        "clonal-selection",
+        "affinity-maturation",
+        "allergy-ige-mast-cells",
+        "self-tolerance-autoimmunity",
+        "immunology-frontier"
+      ]
+    },
+    {
+      "concept": "cancer-frontier",
+      "page": "how-to-read-a-medical-study",
+      "taughtBy": [
+        "study-designs-healthy-user",
+        "number-needed-to-treat",
+        "surrogate-endpoint",
+        "lead-time-overdiagnosis",
+        "meta-analysis-forest-plot",
+        "medical-evidence-frontier"
+      ]
+    },
+    {
+      "concept": "cancer-frontier",
+      "page": "how-vaccines-work",
+      "taughtBy": [
+        "primary-immune-response",
+        "secondary-response-memory-cells",
+        "infection-vs-severe-disease",
+        "vaccine-efficacy-relative-risk",
+        "vaccinated-share-of-cases",
+        "vaccination-coverage-needed",
+        "waning-immunity-boosters",
+        "reading-vaccine-numbers"
       ]
     },
     {
@@ -5355,6 +5667,117 @@
         "availability-representativeness",
         "behavioural-replication-record",
         "behavioural-frontier"
+      ]
+    },
+    {
+      "concept": "false-belief-task",
+      "page": "why-children-draw-that-way",
+      "taughtBy": [
+        "scribble-to-shape",
+        "tadpole-figure",
+        "intellectual-visual-realism",
+        "dual-representation-symbols",
+        "hand-and-planning-drawing",
+        "drawing-as-test-validity",
+        "drawing-development-frontier"
+      ]
+    },
+    {
+      "concept": "false-belief-task",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "theory-of-mind-steps",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "implicit-false-belief-dispute",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "rational-theory-change",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "lying-development",
+      "page": "can-children-wait",
+      "taughtBy": [
+        "delay-of-gratification-task",
+        "marshmallow-replication",
+        "rational-waiting-trust",
+        "executive-function-components",
+        "self-control-culture",
+        "executive-function-training-transfer",
+        "self-control-frontier"
+      ]
+    },
+    {
+      "concept": "lying-development",
+      "page": "discipline-that-works",
+      "taughtBy": [
+        "matching-law-behaviour",
+        "coercion-cycle",
+        "partial-reinforcement-extinction-burst",
+        "effect-size-overlap",
+        "physical-punishment-evidence",
+        "authoritative-parenting-culture",
+        "discipline-frontier"
+      ]
+    },
+    {
+      "concept": "social-cognition-frontier",
+      "page": "do-animals-have-language",
+      "taughtBy": [
+        "design-features-of-language",
+        "waggle-dance-code",
+        "referential-alarm-calls",
+        "animal-syntax-evidence",
+        "recursion-in-language",
+        "animal-communication-frontier"
+      ]
+    },
+    {
+      "concept": "social-cognition-frontier",
+      "page": "what-consciousness-is",
+      "taughtBy": [
+        "hard-problem-of-consciousness",
+        "neural-correlates-of-consciousness",
+        "global-workspace-ignition",
+        "integrated-information",
+        "mind-body-positions",
+        "machine-consciousness-question",
+        "consciousness-frontier"
       ]
     },
     {
@@ -7791,6 +8214,65 @@
         "sgr-a-star-s2",
         "gravitational-wave-chirp",
         "hawking-radiation-limits"
+      ]
+    },
+    {
+      "concept": "alpha-compositing",
+      "page": "how-pixels-reach-a-screen",
+      "taughtBy": [
+        "framebuffer",
+        "pixel-clock",
+        "tearing-vsync",
+        "variable-refresh",
+        "display-engine",
+        "display-link",
+        "dsc-chroma",
+        "panel-rows",
+        "motion-blur",
+        "hdr-pq",
+        "display-latency",
+        "display-frontier",
+        "display-troubleshoot"
+      ]
+    },
+    {
+      "concept": "alpha-compositing",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "chroma-key-matte",
+      "page": "how-a-camera-makes-a-picture",
+      "taughtBy": [
+        "exposure-stops",
+        "aperture-depth-of-field",
+        "shutter-motion-blur",
+        "iso-gain-noise",
+        "bayer-demosaicing",
+        "computational-photography",
+        "photography-frontier"
+      ]
+    },
+    {
+      "concept": "keying-frontier",
+      "page": "what-a-neural-network-is",
+      "taughtBy": [
+        "learning-from-examples",
+        "artificial-neuron-perceptron",
+        "hidden-layers-nonlinearity",
+        "universal-approximation",
+        "softmax-loss",
+        "learned-features-representation",
+        "neural-network-scale-frontier"
       ]
     },
     {
@@ -17231,6 +17713,130 @@
       ]
     },
     {
+      "concept": "sign-iconicity-transparency",
+      "page": "do-animals-have-language",
+      "taughtBy": [
+        "design-features-of-language",
+        "waggle-dance-code",
+        "referential-alarm-calls",
+        "animal-syntax-evidence",
+        "recursion-in-language",
+        "animal-communication-frontier"
+      ]
+    },
+    {
+      "concept": "sign-iconicity-transparency",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "sign-parameters",
+      "page": "phonemes",
+      "taughtBy": [
+        "phonemes"
+      ]
+    },
+    {
+      "concept": "sign-parameters",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "sign-language-families",
+      "page": "how-languages-change",
+      "taughtBy": [
+        "regular-sound-change",
+        "comparative-method",
+        "spread-of-linguistic-forms",
+        "tonogenesis",
+        "dialect-continuum",
+        "glottochronology",
+        "language-change-frontier"
+      ]
+    },
+    {
+      "concept": "sign-language-families",
+      "page": "how-many-languages-are-there",
+      "taughtBy": [
+        "counting-languages",
+        "mutual-intelligibility-threshold",
+        "language-density-geography",
+        "speakers-rank-share",
+        "oldest-language-question",
+        "language-extinction-rate",
+        "language-count-frontier"
+      ]
+    },
+    {
+      "concept": "spatial-grammar",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "emerging-sign-languages",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "emerging-sign-languages",
+      "page": "how-many-languages-are-there",
+      "taughtBy": [
+        "counting-languages",
+        "mutual-intelligibility-threshold",
+        "language-density-geography",
+        "speakers-rank-share",
+        "oldest-language-question",
+        "language-extinction-rate",
+        "language-count-frontier"
+      ]
+    },
+    {
+      "concept": "international-sign-standardisation",
+      "page": "how-many-languages-are-there",
+      "taughtBy": [
+        "counting-languages",
+        "mutual-intelligibility-threshold",
+        "language-density-geography",
+        "speakers-rank-share",
+        "oldest-language-question",
+        "language-extinction-rate",
+        "language-count-frontier"
+      ]
+    },
+    {
+      "concept": "sign-language-frontier",
+      "page": "how-machine-translation-works",
+      "taughtBy": [
+        "machine-translation-history",
+        "word-alignment-em",
+        "noisy-channel-translation",
+        "bleu-score",
+        "translation-underspecification",
+        "low-resource-translation",
+        "machine-translation-frontier"
+      ]
+    },
+    {
       "concept": "golden-ratio",
       "page": "real-number-line",
       "taughtBy": [
@@ -21311,6 +21917,103 @@
       ]
     },
     {
+      "concept": "equivalence-of-statements",
+      "page": "how-arguments-work",
+      "taughtBy": [
+        "valid-vs-sound-argument",
+        "conditional-reasoning-forms",
+        "syllogism-venn-check",
+        "informal-fallacies",
+        "steelman-straw-man",
+        "slippery-slope-probability",
+        "argumentation-frontier"
+      ]
+    },
+    {
+      "concept": "nicod-instance-confirmation",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "confirmation-strength",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "sampling-protocol-matters",
+      "page": "why-probability-fools-us",
+      "taughtBy": [
+        "monty-hall-problem",
+        "information-protocol",
+        "bertrands-box-paradox",
+        "boy-or-girl-paradox",
+        "birthday-problem",
+        "law-of-truly-large-numbers",
+        "probability-intuition-frontier"
+      ]
+    },
+    {
+      "concept": "sampling-protocol-matters",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "falsifying-instance",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "new-riddle-of-induction",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "confirmation-frontier",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
       "concept": "act-rule-consequentialism",
       "page": "ethics-decisions",
       "taughtBy": [
@@ -21933,6 +22636,93 @@
       ]
     },
     {
+      "concept": "suspense-as-belief-variance",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "suspense-as-belief-variance",
+      "page": "what-standard-deviation-means",
+      "taughtBy": [
+        "calculate-standard-deviation",
+        "variance",
+        "bessel-correction",
+        "empirical-rule-chebyshev",
+        "sd-vs-standard-error",
+        "independent-errors-in-quadrature",
+        "robust-spread-mad"
+      ]
+    },
+    {
+      "concept": "surprise-as-belief-jump",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "martingale-of-beliefs",
+      "page": "random-walks",
+      "taughtBy": [
+        "random-walk-sqrt-t",
+        "brownian-motion-diffusion",
+        "fat-tails-levy-stable",
+        "gamblers-ruin-first-passage",
+        "diffusion-models-forward-process"
+      ]
+    },
+    {
+      "concept": "martingale-of-beliefs",
+      "page": "bayes-updating",
+      "taughtBy": [
+        "bayes",
+        "probability"
+      ]
+    },
+    {
+      "concept": "dramatic-irony-two-beliefs",
+      "page": "how-film-editing-works",
+      "taughtBy": [
+        "apparent-motion-flicker",
+        "continuity-editing",
+        "axis-of-action",
+        "edit-change-blindness",
+        "montage-kuleshov",
+        "average-shot-length",
+        "film-editing-frontier"
+      ]
+    },
+    {
+      "concept": "spoiler-experiments",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "story-structure-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
       "concept": "life-evaluation-vs-experience",
       "page": "why-we-choose-badly",
       "taughtBy": [
@@ -22288,6 +23078,113 @@
         "export-controls-chokepoints",
         "measuring-tariff-pass-through",
         "tariff-evidence-frontier-2026"
+      ]
+    },
+    {
+      "concept": "preferential-looking-method",
+      "page": "signal-detection",
+      "taughtBy": [
+        "signal-detection-theory"
+      ]
+    },
+    {
+      "concept": "grating-acuity-development",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "grating-acuity-development",
+      "page": "pinhole-camera",
+      "taughtBy": [
+        "pinhole-ratio"
+      ]
+    },
+    {
+      "concept": "infant-contrast-sensitivity",
+      "page": "eye-vision",
+      "taughtBy": [
+        "eye-vision"
+      ]
+    },
+    {
+      "concept": "infant-colour-categories",
+      "page": "what-colour-is",
+      "taughtBy": [
+        "cone-response-trichromacy",
+        "chromaticity-diagram-colour-space",
+        "additive-subtractive-mixing",
+        "device-gamut-colour-management",
+        "gamma-perceptual-lightness",
+        "colour-constancy",
+        "pigment-structural-colour",
+        "colour-frontier"
+      ]
+    },
+    {
+      "concept": "newborn-face-preference",
+      "page": "how-attachment-works",
+      "taughtBy": [
+        "attachment-behavioural-system",
+        "secure-base-control-loop",
+        "strange-situation-patterns",
+        "sensitivity-transmission-gap",
+        "attachment-outcome-effect-sizes",
+        "attachment-stability-prototype",
+        "attachment-frontier"
+      ]
+    },
+    {
+      "concept": "black-white-cards",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "vision-maturation-age",
+      "page": "how-the-brain-divides-its-work",
+      "taughtBy": [
+        "brain-regions-overview",
+        "lesion-double-dissociation",
+        "cortical-maps-plasticity",
+        "hemisphere-lateralisation",
+        "fmri-bold-signal",
+        "distributed-brain-networks",
+        "brain-mapping-frontier"
+      ]
+    },
+    {
+      "concept": "vision-maturation-age",
+      "page": "how-children-learn-to-talk",
+      "taughtBy": [
+        "statistical-word-segmentation",
+        "perceptual-narrowing-speech",
+        "vocabulary-explosion-model",
+        "vocabulary-norms-variability",
+        "language-input-quantity-quality",
+        "bilingual-first-language-acquisition",
+        "language-acquisition-frontier"
+      ]
+    },
+    {
+      "concept": "infant-vision-frontier",
+      "page": "how-the-brain-divides-its-work",
+      "taughtBy": [
+        "brain-regions-overview",
+        "lesion-double-dissociation",
+        "cortical-maps-plasticity",
+        "hemisphere-lateralisation",
+        "fmri-bold-signal",
+        "distributed-brain-networks",
+        "brain-mapping-frontier"
       ]
     },
     {
@@ -26985,6 +27882,105 @@
       ]
     },
     {
+      "concept": "object-permanence",
+      "page": "why-children-draw-that-way",
+      "taughtBy": [
+        "scribble-to-shape",
+        "tadpole-figure",
+        "intellectual-visual-realism",
+        "dual-representation-symbols",
+        "hand-and-planning-drawing",
+        "drawing-as-test-validity",
+        "drawing-development-frontier"
+      ]
+    },
+    {
+      "concept": "a-not-b-error",
+      "page": "can-children-wait",
+      "taughtBy": [
+        "delay-of-gratification-task",
+        "marshmallow-replication",
+        "rational-waiting-trust",
+        "executive-function-components",
+        "self-control-culture",
+        "executive-function-training-transfer",
+        "self-control-frontier"
+      ]
+    },
+    {
+      "concept": "violation-of-expectation",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "peekaboo-expectation",
+      "page": "why-rhythm-moves-us",
+      "taughtBy": [
+        "rhythm-beat-metre",
+        "syncopation-groove",
+        "polyrhythm-lcm",
+        "swing-microtiming",
+        "sensorimotor-synchronisation",
+        "metre-across-cultures",
+        "rhythm-frontier"
+      ]
+    },
+    {
+      "concept": "peekaboo-expectation",
+      "page": "entropy",
+      "taughtBy": [
+        "cross-entropy",
+        "information-entropy"
+      ]
+    },
+    {
+      "concept": "looking-time-ambiguity",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
+      "concept": "looking-time-ambiguity",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "infant-cognition-frontier",
+      "page": "how-science-decides",
+      "taughtBy": [
+        "falsifiability",
+        "problem-of-induction",
+        "auxiliary-hypotheses-duhem",
+        "simplicity-model-choice",
+        "paradigm-shift",
+        "demarcation-problem",
+        "philosophy-of-science-frontier"
+      ]
+    },
+    {
       "concept": "maturity-liquidity-transformation",
       "page": "where-money-comes-from",
       "taughtBy": [
@@ -30556,6 +31552,102 @@
         "heritability",
         "polygenic-score-limits",
         "genotype-phenotype-frontier"
+      ]
+    },
+    {
+      "concept": "secular-height-trend",
+      "page": "how-genes-become-traits",
+      "taughtBy": [
+        "cell-differentiation-same-genome",
+        "gene-regulation-switch",
+        "epistasis-gene-interaction",
+        "polygenic-trait-bell-curve",
+        "genome-wide-association",
+        "heritability",
+        "polygenic-score-limits",
+        "genotype-phenotype-frontier"
+      ]
+    },
+    {
+      "concept": "secular-height-trend",
+      "page": "why-we-age",
+      "taughtBy": [
+        "gompertz-makeham-mortality",
+        "hamilton-selection-shadow",
+        "antagonistic-pleiotropy",
+        "reliability-theory-ageing",
+        "life-expectancy-vs-lifespan",
+        "ageing-frontier"
+      ]
+    },
+    {
+      "concept": "height-as-living-standard",
+      "page": "how-an-economy-is-measured",
+      "taughtBy": [
+        "gdp-three-ways",
+        "price-indexes-chain-fisher",
+        "cpi-oer-hedonic-core",
+        "growth-traps-saar-revisions",
+        "ppp-balassa-samuelson-gini",
+        "labour-u3-u6-beveridge-okun",
+        "business-cycle-sahm-potential",
+        "solow-growth-accounting-tfp",
+        "beyond-gdp-boundaries",
+        "frontier-gdpb-2025sna-nowcasting"
+      ]
+    },
+    {
+      "concept": "height-as-living-standard",
+      "page": "how-we-know-what-causes-what",
+      "taughtBy": [
+        "confounding-causal-diagram",
+        "randomised-controlled-trial",
+        "difference-in-differences",
+        "instrumental-variables",
+        "regression-discontinuity",
+        "statistical-power-replication",
+        "causal-inference-frontier"
+      ]
+    },
+    {
+      "concept": "stature-from-bones",
+      "page": "why-farming-began",
+      "taughtBy": [
+        "foraging-return-rates",
+        "domestication-syndrome",
+        "independent-origins-agriculture",
+        "neolithic-health-cost",
+        "population-ratchet-farming",
+        "farming-spread-wave",
+        "agriculture-origins-frontier"
+      ]
+    },
+    {
+      "concept": "truncated-height-sample",
+      "page": "numbers-lie",
+      "taughtBy": [
+        "regression-to-the-mean",
+        "small-sample-variability",
+        "survivorship-bias",
+        "multiple-comparisons",
+        "simpsons-paradox",
+        "base-rate-neglect",
+        "relative-vs-absolute-risk",
+        "mean-vs-median-long-tail",
+        "goodharts-law",
+        "questions-to-ask-of-a-number"
+      ]
+    },
+    {
+      "concept": "truncated-height-sample",
+      "page": "why-the-industrial-revolution-started-in-britain",
+      "taughtBy": [
+        "malthusian-trap",
+        "high-wage-induced-innovation",
+        "industrial-enlightenment",
+        "great-divergence-britain-china",
+        "steam-engine-duty-efficiency",
+        "industrial-revolution-explanations"
       ]
     },
     {
@@ -34500,31 +35592,31 @@
     }
   ],
   "unknownAliasIds": [],
-  "sizeBytes": 5066684,
+  "sizeBytes": 5177191,
   "questionsBytes": 173006,
-  "combinedBytes": 5239690,
-  "indexBytes": 97936,
+  "combinedBytes": 5350197,
+  "indexBytes": 100332,
   "chunkBytes": {
     "math.nodes": 81985,
-    "math.edges": 243477,
+    "math.edges": 243898,
     "math.questions": 36438,
-    "waves.nodes": 159517,
-    "waves.edges": 268572,
+    "waves.nodes": 166934,
+    "waves.edges": 279861,
     "waves.questions": 24627,
     "circuits.nodes": 31853,
     "circuits.edges": 98418,
     "circuits.questions": 12351,
     "systems.nodes": 95361,
-    "systems.edges": 193133,
+    "systems.edges": 194911,
     "systems.questions": 21577,
-    "measurement.nodes": 120881,
-    "measurement.edges": 335947,
+    "measurement.nodes": 125312,
+    "measurement.edges": 350600,
     "measurement.questions": 30126,
     "matter.nodes": 132976,
     "matter.edges": 151039,
     "matter.questions": 7898,
-    "life.nodes": 239943,
-    "life.edges": 239458,
+    "life.nodes": 266592,
+    "life.edges": 270135,
     "life.questions": 2806,
     "earth.nodes": 112655,
     "earth.edges": 161659,
@@ -34532,63 +35624,63 @@
     "computing.nodes": 515624,
     "computing.edges": 501797,
     "computing.questions": 2766,
-    "society.nodes": 500131,
-    "society.edges": 665856,
+    "society.nodes": 504582,
+    "society.edges": 672187,
     "society.questions": 3743,
     "tech.nodes": 90041,
     "tech.edges": 153614,
     "trails": 16459,
     "question-list": 28915,
     "titles.zh.math": 3598,
-    "titles.zh.waves": 6739,
+    "titles.zh.waves": 7037,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 4294,
-    "titles.zh.measurement": 6479,
+    "titles.zh.measurement": 6783,
     "titles.zh.matter": 6350,
-    "titles.zh.life": 11860,
+    "titles.zh.life": 13084,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 22691,
+    "titles.zh.society": 22968,
     "titles.zh.tech": 4325,
     "titles.en.math": 4262,
-    "titles.en.waves": 7959,
+    "titles.en.waves": 8316,
     "titles.en.circuits": 1871,
     "titles.en.systems": 5175,
-    "titles.en.measurement": 7171,
+    "titles.en.measurement": 7562,
     "titles.en.matter": 7629,
-    "titles.en.life": 14392,
+    "titles.en.life": 15887,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 26277,
+    "titles.en.society": 26609,
     "titles.en.tech": 5175
   },
   "titleBytes": {
     "titles.zh.math": 3598,
-    "titles.zh.waves": 6739,
+    "titles.zh.waves": 7037,
     "titles.zh.circuits": 1533,
     "titles.zh.systems": 4294,
-    "titles.zh.measurement": 6479,
+    "titles.zh.measurement": 6783,
     "titles.zh.matter": 6350,
-    "titles.zh.life": 11860,
+    "titles.zh.life": 13084,
     "titles.zh.earth": 5111,
     "titles.zh.computing": 24823,
-    "titles.zh.society": 22691,
+    "titles.zh.society": 22968,
     "titles.zh.tech": 4325,
     "titles.en.math": 4262,
-    "titles.en.waves": 7959,
+    "titles.en.waves": 8316,
     "titles.en.circuits": 1871,
     "titles.en.systems": 5175,
-    "titles.en.measurement": 7171,
+    "titles.en.measurement": 7562,
     "titles.en.matter": 7629,
-    "titles.en.life": 14392,
+    "titles.en.life": 15887,
     "titles.en.earth": 6100,
     "titles.en.computing": 27455,
-    "titles.en.society": 26277,
+    "titles.en.society": 26609,
     "titles.en.tech": 5175
   },
   "largestTitles": [
     "titles.en.computing",
     27455
   ],
-  "upfrontBytes": 125391
+  "upfrontBytes": 127787
 }

@@ -43,6 +43,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch1.limit",
+   "to": "what-newborns-can-see",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch2.p1",
    "to": "eigenvectors",
    "anchor": "step1"
@@ -116,6 +121,11 @@
    "from": "ch5.p5",
    "to": "how-pixels-reach-a-screen",
    "anchor": "ch10"
+  },
+  {
+   "from": "ch5.limit",
+   "to": "how-green-screen-works",
+   "anchor": "ch2"
   },
   {
    "from": "ch6.p2",
@@ -192,6 +202,15 @@
    ]
   },
   {
+   "from": "how-green-screen-works",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
    "from": "how-a-camera-makes-a-picture",
    "links": [
     {
@@ -215,6 +234,15 @@
     {
      "from": "ch8",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-newborns-can-see",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch1"
     }
    ]
   },

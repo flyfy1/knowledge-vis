@@ -3,6 +3,11 @@
  "page": "how-pixels-reach-a-screen",
  "refs": [
   {
+   "from": "ch5.limit",
+   "to": "how-green-screen-works",
+   "anchor": "ch2"
+  },
+  {
    "from": "ch7.limit",
    "to": "how-jpeg-shrinks-a-photo",
    "anchor": "ch5"
@@ -59,6 +64,19 @@
     {
      "from": "ch1",
      "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "how-green-screen-works",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch5"
+    },
+    {
+     "from": "ch6",
+     "to": "ch7"
     }
    ]
   },

@@ -313,12 +313,17 @@ window.ESSAY_COPY.zh = {
   "site.crumb.aria": "页面位置",
   "site.crumb.home": "首页",
   "site.crumb.cat": "艺术",
+  "site.crumb.sub": "故事",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../film/how-film-editing-works/\">蒙太奇是什么：剪辑为什么看着不跳</a>：<a href=\"../../film/how-film-editing-works/#ch8\">该文第 8 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.2": "<a href=\"../../../childhood/mind/how-children-read-minds/\">孩子什么时候懂得别人在想什么？从撒谎说起</a>：<a href=\"../../../childhood/mind/how-children-read-minds/#ch1\">该文第 1 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.3": "<a href=\"../../../childhood/mind/why-babies-love-peekaboo/\">宝宝为什么爱玩躲猫猫？客体永久性是怎么回事</a>：<a href=\"../../../childhood/mind/why-babies-love-peekaboo/#ch1\">该文第 1 章</a> → <a href=\"#ch3\">本页第 3 章</a>",
+  "site.bl.4": "<a href=\"../../../language/poetry/how-poems-keep-time/\">平仄怎么分：格律诗和英文诗的节奏是怎么来的</a>：<a href=\"../../../language/poetry/how-poems-keep-time/#ch7\">该文第 7 章</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.5": "<a href=\"../../../probability/stochastic/entropy/\">熵 · 惊讶的平均值</a>：<a href=\"../../../probability/stochastic/entropy/#step1\">该课第 1 步</a> → <a href=\"#ch2\">本页第 2 章</a>",
+  "site.bl.6": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>：<a href=\"../../../probability/stochastic/random-walks/#ch2\">该文第 2 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
   "site.rel.title": "相关页面",
   "site.rel.1": "<a href=\"../../../variants/claude-code/bayes-updating/\">贝叶斯 · 先查底子，再看证据</a>",
   "site.rel.2": "<a href=\"../../../probability/statistics/what-standard-deviation-means/\">标准差和方差的区别：数据散得有多开</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/entropy/\">熵 · 惊讶的平均值</a>",
-  "site.rel.4": "<a href=\"../../../probability/stochastic/random-walks/\">随机游走与布朗运动</a>",
-  "site.rel.5": "<a href=\"../../film/how-film-editing-works/\">蒙太奇是什么：剪辑为什么看着不跳</a>",
-  "site.rel.6": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
-  "site.rel.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"
+  "site.rel.3": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
+  "site.rel.4": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">可证伪性是什么意思：科学和伪科学怎么区分</a>"
 };

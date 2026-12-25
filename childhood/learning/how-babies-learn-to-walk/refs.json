@@ -58,13 +58,57 @@
    "anchor": "ch1"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-children-learn-to-count",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
+   "from": "what-newborns-can-see",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
+   "from": "why-babies-love-peekaboo",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "why-bicycles-stay-upright",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "bandit-arms",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch2"
+    }
+   ]
+  }
+ ],
  "related": [
   "how-children-learn-to-talk",
-  "bandit-arms",
   "mechanical-energy",
   "inverted-pendulum",
-  "why-bicycles-stay-upright",
   "how-attachment-works",
   "how-science-decides"
  ],

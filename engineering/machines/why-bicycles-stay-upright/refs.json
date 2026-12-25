@@ -28,6 +28,11 @@
    "anchor": "step2"
   },
   {
+   "from": "ch6.limit",
+   "to": "how-babies-learn-to-walk",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch7.p4",
    "to": "lever-pulley",
    "anchor": "step2"
@@ -49,6 +54,15 @@
   }
  ],
  "backlinks": [
+  {
+   "from": "how-babies-learn-to-walk",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch6"
+    }
+   ]
+  },
   {
    "from": "eigenvectors",
    "links": [

@@ -276,12 +276,16 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Childhood & Parenting",
   "site.crumb.sub": "Language, Drawing and Play",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../how-children-learn-to-count/\">How Do Children Learn to Count?</a>: <a href=\"../how-children-learn-to-count/#ch1\">its chapter 1</a> → <a href=\"#ch8\">this page chapter 8</a>",
+  "site.bl.2": "<a href=\"../../mind/what-newborns-can-see/\">What Can Newborns See?</a>: <a href=\"../../mind/what-newborns-can-see/#ch9\">its chapter 9</a> → <a href=\"#ch9\">this page chapter 9</a>",
+  "site.bl.3": "<a href=\"../../mind/why-babies-love-peekaboo/\">Why Do Babies Like Peekaboo? Object Permanence Explained</a>: <a href=\"../../mind/why-babies-love-peekaboo/#ch7\">its chapter 7</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.4": "<a href=\"../../../engineering/machines/why-bicycles-stay-upright/\">How Do Bicycles Stay Upright, and How Do Gears Work?</a>: <a href=\"../../../engineering/machines/why-bicycles-stay-upright/#ch6\">its chapter 6</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.5": "<a href=\"../../../probability/stochastic/bandit-arms/\">Multi-Armed Bandits · Explore or Exploit</a>: <a href=\"../../../probability/stochastic/bandit-arms/#step1\">its step 1</a> → <a href=\"#ch2\">this page chapter 2</a>",
   "site.rel.title": "Related pages",
   "site.rel.1": "<a href=\"../how-children-learn-to-talk/\">How Children Learn to Talk</a>",
-  "site.rel.2": "<a href=\"../../../variants/claude-code/bandit-arms/\">Multi-Armed Bandits · Explore or Exploit</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>",
-  "site.rel.4": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
-  "site.rel.5": "<a href=\"../../../engineering/machines/why-bicycles-stay-upright/\">How Do Bicycles Stay Upright, and How Do Gears Work?</a>",
-  "site.rel.6": "<a href=\"../../mind/how-attachment-works/\">Attachment in Children: How It Works, and How Much It Decides</a>",
-  "site.rel.7": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>"
+  "site.rel.2": "<a href=\"../../../variants/claude-code/mechanical-energy/\">Conservation of Mechanical Energy · The Roller Coaster’s Energy Ledger</a>",
+  "site.rel.3": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
+  "site.rel.4": "<a href=\"../../mind/how-attachment-works/\">Attachment in Children: How It Works, and How Much It Decides</a>",
+  "site.rel.5": "<a href=\"../../../philosophy/reasoning/how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>"
 };

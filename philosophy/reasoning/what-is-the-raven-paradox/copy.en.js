@@ -320,10 +320,12 @@ window.ESSAY_COPY.en = {
   "site.crumb.home": "Home",
   "site.crumb.cat": "Philosophy & Reasoning",
   "site.crumb.sub": "Reasoning",
+  "site.bl.title": "Linked from",
+  "site.bl.1": "<a href=\"../how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>: <a href=\"../how-arguments-work/#ch3\">its chapter 3</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.2": "<a href=\"../how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>: <a href=\"../how-science-decides/#ch2\">its chapter 2</a> → <a href=\"#ch1\">this page chapter 1</a>",
+  "site.bl.3": "<a href=\"../../../probability/basics/why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>: <a href=\"../../../probability/basics/why-probability-fools-us/#ch2\">its chapter 2</a> → <a href=\"#ch5\">this page chapter 5</a>",
+  "site.bl.4": "<a href=\"../../../probability/inference/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>: <a href=\"../../../probability/inference/bayes-updating/#step2\">its step 2</a> → <a href=\"#ch4\">this page chapter 4</a>",
+  "site.bl.5": "<a href=\"../../../psychology/cognition/why-we-believe-wrong-things/\">Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things</a>: <a href=\"../../../psychology/cognition/why-we-believe-wrong-things/#ch2\">its chapter 2</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../how-arguments-work/\">Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself</a>",
-  "site.rel.2": "<a href=\"../how-science-decides/\">What Is Falsifiability? Science vs Pseudoscience</a>",
-  "site.rel.3": "<a href=\"../../../variants/claude-code/bayes-updating/\">Bayes · Check the Base Rate Before the Evidence</a>",
-  "site.rel.4": "<a href=\"../../../probability/basics/why-probability-fools-us/\">Monty Hall Problem and Birthday Paradox: Why Probability Fools Us</a>",
-  "site.rel.5": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>"
+  "site.rel.1": "<a href=\"../../../probability/everyday/numbers-lie/\">Every Number Was True, and the Conclusion Was Still Wrong</a>"
 };

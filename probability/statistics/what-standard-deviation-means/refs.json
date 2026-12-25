@@ -115,6 +115,15 @@
  ],
  "backlinks": [
   {
+   "from": "what-makes-a-story-suspenseful",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "noise-into-pictures",
    "links": [
     {

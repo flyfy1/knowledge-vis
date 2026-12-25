@@ -78,9 +78,9 @@ for (const l of ['zh', 'en']) { const s = fs.readFileSync(path.join(__dirname, '
 { for (const e of [-0.05, 0, 0.05]) { let alive = 0, total = 0; for (let s = 1; s <= 30; s++) { const x = M.tissue({ e, weeks: 52 }, s).at(52); alive += x.alive / 12000; total += x.total / 12000; } const X = M.familyExact(0.1, e, 52);
     ok('ch10 families left, e=' + e, near(alive, X.alive, 0.012), alive.toFixed(3) + ' against ' + X.alive.toFixed(3)); ok('ch10 total, e=' + e, Math.abs(total / X.mean - 1) < 0.1, total.toFixed(2) + ' against ' + X.mean.toFixed(2)); }
   ok('ch10 balanced: 1 / (1 + r t)', near(M.familyExact(0.1, 0, 52).alive, 1 / 6.2, 1e-12)); ok('ch10 a tiny tip is continuous with balance', near(M.familyExact(0.1, 1e-9, 52).alive, 1 / 6.2, 1e-5)); }
-/* bound numbers appear in both languages; nothing unpublished is linked */
+/* bound numbers appear in both languages */
 { const dir = path.join(__dirname, '..'), B = require(path.join(dir, 'bindings.cjs'))(M);
   const want = { 'ch1.sec': '3,800,000', 'ch1.max': '79', 'ch2.dna': '2.1', 'ch3.odds': '70', 'ch4.slow': '28', 'ch4.six': '67%', 'ch4.thirteen': '91%', 'ch4.last': '28', 'ch5.h': '5.1', 'ch5.need': '46', 'ch5.cut': '43', 'ch6.share': '2.9%', 'ch9.w': '11%', 'age.w40': '116', 'age.n40': '9,884', 'age.ratio': '16', 'age.p40': '99%', 'age.p45': '97%', 'ch10.alive': '16%', 'ch10.size': '6.2' };
   for (const k in want) ok('bound ' + k, B[k] === want[k], B[k]);
-  for (const l of ['zh', 'en']) { const s = fs.readFileSync(path.join(dir, 'content.' + l + '.md'), 'utf8'); ok(l + ' does not link the unpublished page on cancer', !s.includes('how-cancer-starts')); ok(l + ' says no doctor reviewed it before the subtitle', s.indexOf('{#nodoc') > 0 && s.indexOf('{#nodoc') < s.indexOf('{.sub}')); } }
+  for (const l of ['zh', 'en']) { const s = fs.readFileSync(path.join(dir, 'content.' + l + '.md'), 'utf8'); ok(l + ' links the page on cancer', s.includes('[[how-cancer-starts#')); ok(l + ' says no doctor reviewed it before the subtitle', s.indexOf('{#nodoc') > 0 && s.indexOf('{#nodoc') < s.indexOf('{.sub}')); } }
 console.log((n - fails) + '/' + n + ' model checks passed'); process.exit(fails ? 1 : 0);

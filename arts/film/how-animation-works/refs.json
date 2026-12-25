@@ -59,6 +59,15 @@
    ]
   },
   {
+   "from": "how-green-screen-works",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch9"
+    }
+   ]
+  },
+  {
    "from": "how-threejs-draws-a-scene",
    "links": [
     {

@@ -73,6 +73,11 @@
    "anchor": "ch9"
   },
   {
+   "from": "ch5.limit",
+   "to": "why-babies-love-peekaboo",
+   "anchor": "ch9"
+  },
+  {
    "from": "ch6.p3",
    "to": "numbers-lie",
    "anchor": "c7"
@@ -110,6 +115,15 @@
  ],
  "backlinks": [
   {
+   "from": "how-babies-learn-to-walk",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "how-children-learn-to-talk",
    "links": [
     {
@@ -124,6 +138,33 @@
     {
      "from": "ch5",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "how-children-read-minds",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-newborns-can-see",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-babies-love-peekaboo",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch5"
     }
    ]
   },

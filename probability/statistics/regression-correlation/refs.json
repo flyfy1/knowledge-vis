@@ -87,6 +87,15 @@
    ]
   },
   {
+   "from": "why-people-are-taller-than-before",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step5"
+    }
+   ]
+  },
+  {
    "from": "what-a-stock-is-worth",
    "links": [
     {

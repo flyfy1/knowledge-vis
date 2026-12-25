@@ -83,15 +83,49 @@
    "anchor": "ch2"
   }
  ],
- "backlinks": [],
+ "backlinks": [
+  {
+   "from": "how-genes-become-traits",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
+   "from": "how-evolution-works",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-farming-began",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch7"
+    }
+   ]
+  },
+  {
+   "from": "why-the-industrial-revolution-started-in-britain",
+   "links": [
+    {
+     "from": "ch9",
+     "to": "ch8"
+    }
+   ]
+  }
+ ],
  "related": [
-  "how-genes-become-traits",
   "why-we-age",
   "how-an-economy-is-measured",
   "how-we-know-what-causes-what",
-  "why-farming-began",
-  "numbers-lie",
-  "why-the-industrial-revolution-started-in-britain"
+  "numbers-lie"
  ],
  "bindings": [
   "ch2.even",

@@ -13,6 +13,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch2.limit",
+   "to": "what-is-the-raven-paradox",
+   "anchor": "ch1"
+  },
+  {
    "from": "ch3.limit",
    "to": "how-gravity-bends-time",
    "anchor": "ch9"
@@ -21,6 +26,11 @@
    "from": "ch3.limit",
    "to": "what-dark-matter-is",
    "anchor": "ch10"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "why-babies-love-peekaboo",
+   "anchor": "ch6"
   },
   {
    "from": "ch4.p8",
@@ -129,6 +139,24 @@
    ]
   },
   {
+   "from": "how-children-read-minds",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "why-babies-love-peekaboo",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "overfitting",
    "links": [
     {
@@ -222,6 +250,19 @@
     {
      "from": "ch10",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-is-the-raven-paradox",
+   "links": [
+    {
+     "from": "ch8",
+     "to": "ch2"
+    },
+    {
+     "from": "ch8",
+     "to": "ch3"
     }
    ]
   },

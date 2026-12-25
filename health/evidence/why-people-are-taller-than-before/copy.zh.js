@@ -348,12 +348,14 @@ window.ESSAY_COPY.zh = {
   "site.crumb.home": "首页",
   "site.crumb.cat": "健康与身体",
   "site.crumb.sub": "循证医学",
+  "site.bl.title": "被这些页面引用",
+  "site.bl.1": "<a href=\"../../../biology/cells/how-genes-become-traits/\">基因是怎么决定性状的</a>：<a href=\"../../../biology/cells/how-genes-become-traits/#ch7\">该文第 7 章</a> → <a href=\"#ch4\">本页第 4 章</a>",
+  "site.bl.2": "<a href=\"../../../biology/ecology/how-evolution-works/\">进化是怎么发生的</a>：<a href=\"../../../biology/ecology/how-evolution-works/#ch1\">该文第 1 章</a> → <a href=\"#ch5\">本页第 5 章</a>",
+  "site.bl.3": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>：<a href=\"../../../history/economy/why-farming-began/#ch7\">该文第 7 章</a> → <a href=\"#ch7\">本页第 7 章</a>",
+  "site.bl.4": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">工业革命为什么先在英国发生</a>：<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/#ch9\">该文第 9 章</a> → <a href=\"#ch8\">本页第 8 章</a>",
   "site.rel.title": "相关页面",
-  "site.rel.1": "<a href=\"../../../biology/cells/how-genes-become-traits/\">基因是怎么决定性状的</a>",
-  "site.rel.2": "<a href=\"../../body/why-we-age/\">人为什么会变老</a>",
-  "site.rel.3": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>",
-  "site.rel.4": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
-  "site.rel.5": "<a href=\"../../../history/economy/why-farming-began/\">新石器革命：人类为什么开始种地</a>",
-  "site.rel.6": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>",
-  "site.rel.7": "<a href=\"../../../history/economy/why-the-industrial-revolution-started-in-britain/\">工业革命为什么先在英国发生</a>"
+  "site.rel.1": "<a href=\"../../body/why-we-age/\">人为什么会变老</a>",
+  "site.rel.2": "<a href=\"../../../economics/macro/how-an-economy-is-measured/\">经济是怎样被计量的</a>",
+  "site.rel.3": "<a href=\"../../../probability/inference/how-we-know-what-causes-what/\">怎么知道是 A 导致了 B</a>",
+  "site.rel.4": "<a href=\"../../../probability/everyday/numbers-lie/\">数字没有说谎，结论却错了</a>"
 };

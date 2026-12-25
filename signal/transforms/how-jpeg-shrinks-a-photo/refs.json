@@ -33,6 +33,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch5.limit",
+   "to": "how-green-screen-works",
+   "anchor": "ch6"
+  },
+  {
    "from": "ch6.p3",
    "to": "how-everything-becomes-bits",
    "anchor": "ch1"
@@ -75,6 +80,24 @@
     {
      "from": "ch1",
      "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "how-green-screen-works",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch5"
+    }
+   ]
+  },
+  {
+   "from": "what-newborns-can-see",
+   "links": [
+    {
+     "from": "ch3",
+     "to": "ch4"
     }
    ]
   },

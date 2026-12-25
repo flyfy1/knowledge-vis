@@ -155,6 +155,19 @@
  ],
  "backlinks": [
   {
+   "from": "how-babies-learn-to-walk",
+   "links": [
+    {
+     "from": "ch1",
+     "to": "ch1"
+    },
+    {
+     "from": "ch8",
+     "to": "ch4"
+    }
+   ]
+  },
+  {
    "from": "how-children-learn-to-count",
    "links": [
     {
@@ -211,6 +224,24 @@
    ]
   },
   {
+   "from": "how-children-read-minds",
+   "links": [
+    {
+     "from": "ch9",
+     "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-newborns-can-see",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
    "from": "why-we-cannot-remember-being-babies",
    "links": [
     {
@@ -242,6 +273,19 @@
     {
      "from": "ch10",
      "to": "ch2"
+    }
+   ]
+  },
+  {
+   "from": "is-sign-language-universal",
+   "links": [
+    {
+     "from": "ch5",
+     "to": "ch2"
+    },
+    {
+     "from": "ch8",
+     "to": "ch1"
     }
    ]
   },

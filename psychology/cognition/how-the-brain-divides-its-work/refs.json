@@ -43,6 +43,11 @@
    "anchor": "ch5"
   },
   {
+   "from": "ch5.limit",
+   "to": "what-newborns-can-see",
+   "anchor": "ch10"
+  },
+  {
    "from": "ch7.limit",
    "to": "what-consciousness-is",
    "anchor": "ch4"
@@ -99,6 +104,15 @@
     {
      "from": "ch9",
      "to": null
+    }
+   ]
+  },
+  {
+   "from": "what-newborns-can-see",
+   "links": [
+    {
+     "from": "ch7",
+     "to": "ch5"
     }
    ]
   },

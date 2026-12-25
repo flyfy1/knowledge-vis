@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4590 linked page pairs · 2806 covered by an atlas edge · 161 with no concept on one side · **1623 to do**.
+4590 linked page pairs · 2897 covered by an atlas edge · 14 with no concept on one side · **1679 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -357,6 +357,10 @@ anchor; a link to the page top has no anchor).
 ## 操作系统是怎么和硬件说话的 / How the OS Talks to Hardware → CPU 是怎么运行一个程序的 / How a CPU Runs a Program
 
 - `how-the-os-talks-to-hardware#ch14` → `how-a-cpu-runs-a-program#ch8`: io-troubleshooting → control-hazard
+
+## 像素是怎么到屏幕上的 / How Pixels Reach a Screen → 绿幕抠图的原理：为什么是绿色，头发丝怎么办 / How Does Green Screen Work, and Why Is It Green?
+
+- `how-pixels-reach-a-screen#ch5` → `how-green-screen-works#ch2`: display-engine → alpha-compositing
 
 ## 电是怎么送进 CPU 的 / How Power Reaches the CPU → 欧姆定律 · 电流是调出来的 / Ohm’s Law · Current You Tune by Hand
 
@@ -1924,6 +1928,19 @@ anchor; a link to the page top has no anchor).
 
 - `how-film-editing-works#ch10` → `what-switching-tasks-costs#ch8`: film-editing-frontier → media-multitasking-evidence
 
+## 绿幕抠图的原理：为什么是绿色，头发丝怎么办 / How Does Green Screen Work, and Why Is It Green? → 像素是怎么到屏幕上的 / How Pixels Reach a Screen
+
+- `how-green-screen-works#ch2` → `how-pixels-reach-a-screen#ch5`: alpha-compositing → display-engine
+- `how-green-screen-works#ch6` → `how-pixels-reach-a-screen#ch7`: ? → dsc-chroma
+
+## 绿幕抠图的原理：为什么是绿色，头发丝怎么办 / How Does Green Screen Work, and Why Is It Green? → 动画的原理：静止的画为什么会动得像活的 / How Does Animation Work? The 12 Principles, Tried Out
+
+- `how-green-screen-works#ch7` → `how-animation-works#ch9`: travelling-matte → stop-motion-and-other-kinds
+
+## 绿幕抠图的原理：为什么是绿色，头发丝怎么办 / How Does Green Screen Work, and Why Is It Green? → 神经网络到底是什么 / What Is a Neural Network?
+
+- `how-green-screen-works#ch10` → `what-a-neural-network-is#ch6`: keying-frontier → ?
+
 ## 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums → 黑胶唱片原理：唱片为什么能发出声音？ / How Do Vinyl Records Work? One Groove, a Whole Band
 
 - `how-instruments-make-sound#ch1` → `how-vinyl-records-work#ch2`: ? → groove-modulation
@@ -1986,6 +2003,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-rhythm-moves-us#ch7` → `how-noise-cancelling-works#ch7`: sensorimotor-synchronisation → adaptive-filter-lms
 
+## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 宝宝为什么爱玩躲猫猫？客体永久性是怎么回事 / Why Do Babies Like Peekaboo? Object Permanence Explained
+
+- `why-rhythm-moves-us#ch8` → `why-babies-love-peekaboo#ch1`: ? → peekaboo-expectation
+
 ## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 大脑是怎么分工的 / Parts of the Brain and What They Do
 
 - `why-rhythm-moves-us#ch8` → `how-the-brain-divides-its-work#ch11`
@@ -2001,6 +2022,10 @@ anchor; a link to the page top has no anchor).
 ## 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move → 乐器发声原理：琴弦、笛子和鼓怎么发出声音 / How Do Instruments Make Sound? Strings, Pipes and Drums
 
 - `why-rhythm-moves-us#ch10` → `how-instruments-make-sound#ch8`: metre-across-cultures → drum-membrane-modes
+
+## 悬念是怎么造出来的？剧透会毁掉故事吗 / What Makes a Story Suspenseful, and Do Spoilers Ruin It? → 平仄怎么分：格律诗和英文诗的节奏是怎么来的 / What Is Iambic Pentameter? How Poems Keep Time in English and Chinese
+
+- `what-makes-a-story-suspenseful#ch11` → `how-poems-keep-time#ch7`: ? → metrical-substitution
 
 ## 相机是怎么拍出一张照片的？ / How Does a Camera Make a Picture? → 光的反射与折射：区别、定律和算例 / Reflection vs Refraction: Differences, Laws and Examples
 
@@ -2159,6 +2184,10 @@ anchor; a link to the page top has no anchor).
 ## 进化是怎么发生的 / How Evolution Works → 基因是怎么决定性状的 / How Genes Become Traits
 
 - `how-evolution-works#ch1` → `how-genes-become-traits#ch7`: ? → heritability
+
+## 进化是怎么发生的 / How Evolution Works → 现在的人为什么比以前高？ / Why Are People Taller Than in the Past?
+
+- `how-evolution-works#ch1` → `why-people-are-taller-than-before#ch5`
 
 ## 进化是怎么发生的 / How Evolution Works → 减数分裂：过程图解、各时期特点、与有丝分裂的区别 / Meiosis: Stages, Diagram and How It Differs from Mitosis
 
@@ -2353,6 +2382,26 @@ anchor; a link to the page top has no anchor).
 
 - `why-salt-melts-ice#ch9` → `why-concrete-hardens#ch8`: ? → concrete-carbonation-corrosion
 
+## 宝宝是怎么学会走路的？一小时两千步和十几次摔跤 / How Do Babies Learn to Walk? Steps, Falls and Practice → 宝宝为什么爱玩躲猫猫？客体永久性是怎么回事 / Why Do Babies Like Peekaboo? Object Permanence Explained
+
+- `how-babies-learn-to-walk#ch4` → `why-babies-love-peekaboo#ch7`: learning-the-surface → ?
+
+## 宝宝是怎么学会走路的？一小时两千步和十几次摔跤 / How Do Babies Learn to Walk? Steps, Falls and Practice → 自行车为什么骑起来不会倒：平衡、转弯、变速和刹车 / How Do Bicycles Stay Upright, and How Do Gears Work?
+
+- `how-babies-learn-to-walk#ch5` → `why-bicycles-stay-upright#ch6`: body-changes-relearning → ?
+
+## 宝宝是怎么学会走路的？一小时两千步和十几次摔跤 / How Do Babies Learn to Walk? Steps, Falls and Practice → 新生儿能看见什么？ / What Can Newborns See?
+
+- `how-babies-learn-to-walk#ch9` → `what-newborns-can-see#ch9`: ? → vision-maturation-age
+
+## 宝宝是怎么学会走路的？一小时两千步和十几次摔跤 / How Do Babies Learn to Walk? Steps, Falls and Practice → 孩子的画为什么是那个样子？ / Why Do Children Draw That Way?
+
+- `how-babies-learn-to-walk#ch11` → `why-children-draw-that-way#ch5`: ? → hand-and-planning-drawing
+
+## 宝宝是怎么学会走路的？一小时两千步和十几次摔跤 / How Do Babies Learn to Walk? Steps, Falls and Practice → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
+
+- `how-babies-learn-to-walk#ch11` → `how-attachment-works#ch1`: ? → attachment-behavioural-system
+
 ## 孩子是怎么学会数数的？ / How Do Children Learn to Count? → 孩子是怎么学会说话的 / How Children Learn to Talk
 
 - `how-children-learn-to-count` → `how-children-learn-to-talk`
@@ -2497,6 +2546,10 @@ anchor; a link to the page top has no anchor).
 
 - `does-birth-order-shape-personality#ch8` → `why-fewer-babies#ch6`: only-child-stereotype → ?
 
+## 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality? → 孩子什么时候懂得别人在想什么？从撒谎说起 / Theory of Mind: When Do Children Understand What Others Think?
+
+- `does-birth-order-shape-personality#ch8` → `how-children-read-minds#ch9`: only-child-stereotype → ?
+
 ## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 反馈控制 · 先看差多少，再决定推多少 / Feedback Control · See the Error, Then Act
 
 - `how-attachment-works#ch2` → `pid-control#step1`: secure-base-control-loop → pid-controller
@@ -2509,6 +2562,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-attachment-works#ch5` → `genetics-probability#step1`: sensitivity-transmission-gap → mendelian-inheritance
 
+## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 宝宝为什么爱玩躲猫猫？客体永久性是怎么回事 / Why Do Babies Like Peekaboo? Object Permanence Explained
+
+- `how-attachment-works#ch5` → `why-babies-love-peekaboo#ch9`: sensitivity-transmission-gap → ?
+
 ## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained
 
 - `how-attachment-works#ch7` → `why-we-cannot-remember-being-babies#ch11`: attachment-stability-prototype → ?
@@ -2520,6 +2577,90 @@ anchor; a link to the page top has no anchor).
 ## 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
 
 - `how-attachment-works#ch10` → `can-children-wait#ch5`: attachment-frontier → rational-waiting-trust
+
+## 孩子什么时候懂得别人在想什么？从撒谎说起 / Theory of Mind: When Do Children Understand What Others Think? → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
+
+- `how-children-read-minds#ch5` → `why-we-believe-wrong-things#ch3`: rational-theory-change → motivated-reasoning
+
+## 孩子什么时候懂得别人在想什么？从撒谎说起 / Theory of Mind: When Do Children Understand What Others Think? → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `how-children-read-minds#ch8` → `why-strangers-cooperate`
+
+## 孩子什么时候懂得别人在想什么？从撒谎说起 / Theory of Mind: When Do Children Understand What Others Think? → 电车难题：为什么五比一还不够 / The Trolley Problem Explained: Utilitarianism, Rules and What People Choose
+
+- `how-children-read-minds#ch8` → `what-is-the-trolley-problem#ch4`: ? → trolley-problem-variants
+
+## 孩子什么时候懂得别人在想什么？从撒谎说起 / Theory of Mind: When Do Children Understand What Others Think? → 孩子是怎么学会说话的 / How Children Learn to Talk
+
+- `how-children-read-minds#ch9` → `how-children-learn-to-talk`
+
+## 孩子什么时候懂得别人在想什么？从撒谎说起 / Theory of Mind: When Do Children Understand What Others Think? → 老大、老二、老三，性格真的不一样吗？ / Does Birth Order Affect Personality?
+
+- `how-children-read-minds#ch9` → `does-birth-order-shape-personality#ch8`: ? → only-child-stereotype
+
+## 孩子什么时候懂得别人在想什么？从撒谎说起 / Theory of Mind: When Do Children Understand What Others Think? → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
+
+- `how-children-read-minds#ch9` → `how-attachment-works`
+
+## 孩子什么时候懂得别人在想什么？从撒谎说起 / Theory of Mind: When Do Children Understand What Others Think? → 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say
+
+- `how-children-read-minds#ch10` → `do-animals-have-language`: social-cognition-frontier → ?
+
+## 孩子什么时候懂得别人在想什么？从撒谎说起 / Theory of Mind: When Do Children Understand What Others Think? → 管教：什么真的管用 / Discipline: What Actually Works
+
+- `how-children-read-minds#ch11` → `discipline-that-works`
+
+## 新生儿能看见什么？ / What Can Newborns See? → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
+
+- `what-newborns-can-see#ch5` → `how-attachment-works#ch1`: newborn-face-preference → attachment-behavioural-system
+
+## 新生儿能看见什么？ / What Can Newborns See? → 宝宝是怎么学会走路的？一小时两千步和十几次摔跤 / How Do Babies Learn to Walk? Steps, Falls and Practice
+
+- `what-newborns-can-see#ch9` → `how-babies-learn-to-walk#ch9`: vision-maturation-age → ?
+
+## 新生儿能看见什么？ / What Can Newborns See? → 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained
+
+- `what-newborns-can-see#ch11` → `why-we-cannot-remember-being-babies#ch1`: ? → earliest-memory-dating
+
+## 新生儿能看见什么？ / What Can Newborns See? → 孩子的画为什么是那个样子？ / Why Do Children Draw That Way?
+
+- `what-newborns-can-see#ch11` → `why-children-draw-that-way#ch3`: ? → intellectual-visual-realism
+
+## 新生儿能看见什么？ / What Can Newborns See? → 孩子是怎么学会说话的 / How Children Learn to Talk
+
+- `what-newborns-can-see#ch11` → `how-children-learn-to-talk#ch1`: ? → statistical-word-segmentation
+
+## 宝宝为什么爱玩躲猫猫？客体永久性是怎么回事 / Why Do Babies Like Peekaboo? Object Permanence Explained → 贝叶斯 · 先查底子，再看证据 / Bayes · Check the Base Rate Before the Evidence
+
+- `why-babies-love-peekaboo#ch1` → `bayes-updating#step1`: peekaboo-expectation → bayes
+
+## 宝宝为什么爱玩躲猫猫？客体永久性是怎么回事 / Why Do Babies Like Peekaboo? Object Permanence Explained → 节奏和节拍有什么区别：为什么听了想动 / Rhythm, Time Signatures and Syncopation: Why Music Makes Us Move
+
+- `why-babies-love-peekaboo#ch1` → `why-rhythm-moves-us#ch8`: peekaboo-expectation → ?
+
+## 宝宝为什么爱玩躲猫猫？客体永久性是怎么回事 / Why Do Babies Like Peekaboo? Object Permanence Explained → 新生儿能看见什么？ / What Can Newborns See?
+
+- `why-babies-love-peekaboo#ch4` → `what-newborns-can-see#ch1`: ? → preferential-looking-method
+
+## 宝宝为什么爱玩躲猫猫？客体永久性是怎么回事 / Why Do Babies Like Peekaboo? Object Permanence Explained → 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained
+
+- `why-babies-love-peekaboo#ch4` → `why-we-cannot-remember-being-babies#ch2`: ? → infant-episodic-encoding
+
+## 宝宝为什么爱玩躲猫猫？客体永久性是怎么回事 / Why Do Babies Like Peekaboo? Object Permanence Explained → 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience
+
+- `why-babies-love-peekaboo#ch6` → `how-science-decides#ch3`: looking-time-ambiguity → auxiliary-hypotheses-duhem
+
+## 宝宝为什么爱玩躲猫猫？客体永久性是怎么回事 / Why Do Babies Like Peekaboo? Object Permanence Explained → 宝宝是怎么学会走路的？一小时两千步和十几次摔跤 / How Do Babies Learn to Walk? Steps, Falls and Practice
+
+- `why-babies-love-peekaboo#ch7` → `how-babies-learn-to-walk#ch4`: ? → learning-the-surface
+
+## 宝宝为什么爱玩躲猫猫？客体永久性是怎么回事 / Why Do Babies Like Peekaboo? Object Permanence Explained → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
+
+- `why-babies-love-peekaboo#ch9` → `how-attachment-works#ch5`: ? → sensitivity-transmission-gap
+
+## 宝宝为什么爱玩躲猫猫？客体永久性是怎么回事 / Why Do Babies Like Peekaboo? Object Permanence Explained → 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do
+
+- `why-babies-love-peekaboo#ch11` → `why-children-melt-down#ch4`: ? → co-regulation-mismatch-repair
 
 ## 孩子为什么会崩溃大哭，大人能做什么 / Why Small Children Melt Down, and What an Adult Can Do → 棉花糖之后：孩子的自控力从哪来 / The Marshmallow Test and Self-Control: Can Children Learn to Wait?
 
@@ -2540,6 +2681,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-we-cannot-remember-being-babies#ch2` → `how-we-know-what-causes-what#ch6`: infant-episodic-encoding → statistical-power-replication
 - `why-we-cannot-remember-being-babies#ch7` → `how-we-know-what-causes-what#ch1`: ? → confounding-causal-diagram
+
+## 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained → 宝宝为什么爱玩躲猫猫？客体永久性是怎么回事 / Why Do Babies Like Peekaboo? Object Permanence Explained
+
+- `why-we-cannot-remember-being-babies#ch2` → `why-babies-love-peekaboo#ch4`: infant-episodic-encoding → ?
 
 ## 为什么人不记得三岁以前的事？ / Why Can't We Remember Being Babies? Childhood Amnesia Explained → 依恋是怎么回事，它到底决定多少 / Attachment in Children: How It Works, and How Much It Decides
 
@@ -3907,6 +4052,10 @@ anchor; a link to the page top has no anchor).
 
 - `why-bicycles-stay-upright#ch5` → `how-trains-stay-on-track#ch5`: ? → hunting-oscillation
 
+## 自行车为什么骑起来不会倒：平衡、转弯、变速和刹车 / How Do Bicycles Stay Upright, and How Do Gears Work? → 宝宝是怎么学会走路的？一小时两千步和十几次摔跤 / How Do Babies Learn to Walk? Steps, Falls and Practice
+
+- `why-bicycles-stay-upright#ch6` → `how-babies-learn-to-walk#ch5`: ? → body-changes-relearning
+
 ## 3D 打印是怎么打出来的，又为什么会失败 / How 3D Printing Works, and Why Prints Fail → 气体压强的微观图景 · 撞墙的账本 / The Microscopic Picture of Gas Pressure · A Ledger of Wall Hits
 
 - `why-3d-prints-fail#ch2` → `kinetic-theory#step3`: layer-weld-interdiffusion → ?
@@ -4313,6 +4462,18 @@ anchor; a link to the page top has no anchor).
 
 - `why-food-goes-bad#ch5` → `how-bread-rises#ch6`: hurdle-preservation → sourdough-yeast-lab-balance
 
+## 癌症是怎么开始的 / How Cancer Starts → DNA 复制与翻译 · 拉链、抄写和流水线 / DNA Replication and Translation · A Zipper, a Copy and an Assembly Line
+
+- `how-cancer-starts#ch1` → `dna-replication#step3`: ? → dna-replication
+
+## 癌症是怎么开始的 / How Cancer Starts → 人为什么会变老 / Why We Age
+
+- `how-cancer-starts#ch2` → `why-we-age#ch3`: oncogene-tumour-suppressor → antagonistic-pleiotropy
+
+## 癌症是怎么开始的 / How Cancer Starts → 种群增长曲线：S 形曲线和 J 形曲线的区别 / S-Shaped Growth Curve: Logistic vs Exponential (J-Curve)
+
+- `how-cancer-starts#ch5` → `logistic-growth#step2`: tumour-doubling-time → logistic-growth
+
 ## 食物是怎么消化的：从一口饭到血里要走多久 / How Does Digestion Work? The Stages, and How Long Each One Takes → 酱油是怎么酿出来的 / How Soy Sauce Gets Its Flavor
 
 - `how-digestion-works#ch1` → `how-soy-sauce-gets-its-flavor`: digestion-stages-transit → ?
@@ -4590,6 +4751,38 @@ anchor; a link to the page top has no anchor).
 ## 一条健康新闻该信几分 / How to Read a Medical Study → 中心极限定理 · 平均值总会变成钟形 / Central Limit Theorem · Averages Always Turn Bell-Shaped
 
 - `how-to-read-a-medical-study#ch6` → `central-limit-theorem#step2`: ? → gaussian
+
+## 现在的人为什么比以前高？ / Why Are People Taller Than in the Past? → 人为什么会变老 / Why We Age
+
+- `why-people-are-taller-than-before#ch1` → `why-we-age#ch8`: secular-height-trend → life-expectancy-vs-lifespan
+
+## 现在的人为什么比以前高？ / Why Are People Taller Than in the Past? → 进化是怎么发生的 / How Evolution Works
+
+- `why-people-are-taller-than-before#ch2` → `how-evolution-works#ch1`
+
+## 现在的人为什么比以前高？ / Why Are People Taller Than in the Past? → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
+
+- `why-people-are-taller-than-before#ch2` → `regression-correlation#step5`
+
+## 现在的人为什么比以前高？ / Why Are People Taller Than in the Past? → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
+
+- `why-people-are-taller-than-before#ch3` → `binomial-normal#step3`: height-as-living-standard → binomial-normal
+
+## 现在的人为什么比以前高？ / Why Are People Taller Than in the Past? → 为什么有的国家富 / Why Some Countries Got Rich
+
+- `why-people-are-taller-than-before#ch3` → `why-some-countries-got-rich#ch1`: height-as-living-standard → ?
+
+## 现在的人为什么比以前高？ / Why Are People Taller Than in the Past? → 人口为什么会变少、变老 / Why Populations Shrink and Age
+
+- `why-people-are-taller-than-before#ch4` → `why-fewer-babies#ch5`: ? → demographic-transition
+
+## 现在的人为什么比以前高？ / Why Are People Taller Than in the Past? → 黑死病是怎么传播、怎么结束的，改变了欧洲什么 / The Black Death: How It Spread, How It Ended and What It Changed
+
+- `why-people-are-taller-than-before#ch10` → `what-the-black-death-changed#ch6`: height-history-frontier → labour-scarcity-real-wages
+
+## 现在的人为什么比以前高？ / Why Are People Taller Than in the Past? → 一条健康新闻该信几分 / How to Read a Medical Study
+
+- `why-people-are-taller-than-before#ch11` → `how-to-read-a-medical-study#ch2`
 
 ## 药是怎么起作用的 / How Drugs Work → 身体是怎么稳住的 / How the Body Keeps Things Steady
 
@@ -5279,6 +5472,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-many-languages-are-there#ch7` → `how-lost-scripts-are-read#ch8`: oldest-language-question → ?
 
+## 手语是世界通用的吗？ / Is Sign Language Universal? → 盲文怎么读？盲文是全世界通用的吗？ / How Does Braille Work? Is It the Same in Every Language?
+
+- `is-sign-language-universal#ch10` → `how-braille-works#ch8`: international-sign-standardisation → chinese-braille
+
 ## 学会一门外语要多久，成年人为什么学得慢 / How Long Does It Take to Learn a Language, and Why Is It Hard for Adults? → 母语会忘吗：孩子为什么慢慢不说家里的语言了 / Can You Forget Your Native Language? How Families Lose or Keep a Home Language
 
 - `why-learning-a-language-is-hard` → `how-a-home-language-gets-lost`
@@ -5319,6 +5516,10 @@ anchor; a link to the page top has no anchor).
 
 - `do-animals-have-language#ch6` → `sound-waves#step1`: ? → sound-waves
 
+## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 手语是世界通用的吗？ / Is Sign Language Universal?
+
+- `do-animals-have-language#ch8` → `is-sign-language-universal#ch7`: ? → spatial-grammar
+
 ## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 孩子是怎么学会说话的 / How Children Learn to Talk
 
 - `do-animals-have-language#ch9` → `how-children-learn-to-talk#ch1`: recursion-in-language → statistical-word-segmentation
@@ -5326,6 +5527,10 @@ anchor; a link to the page top has no anchor).
 ## 动物有语言吗：从蜜蜂的舞蹈说起 / Do Animals Have Language? What Bees, Birds and Whales Can Say → 古文字是怎么破译的：从罗塞塔石碑到还没读懂的文字 / How Were Hieroglyphs Deciphered? The Rosetta Stone, Linear B and Scripts We Still Can't Read
 
 - `do-animals-have-language#ch10` → `how-lost-scripts-are-read`: animal-communication-frontier → ?
+
+## 平仄怎么分：格律诗和英文诗的节奏是怎么来的 / What Is Iambic Pentameter? How Poems Keep Time in English and Chinese → 悬念是怎么造出来的？剧透会毁掉故事吗 / What Makes a Story Suspenseful, and Do Spoilers Ruin It?
+
+- `how-poems-keep-time#ch7` → `what-makes-a-story-suspenseful#ch2`: metrical-substitution → suspense-as-belief-variance
 
 ## 平仄怎么分：格律诗和英文诗的节奏是怎么来的 / What Is Iambic Pentameter? How Poems Keep Time in English and Chinese → 为什么一百个词就占了一半的话 / Why a Few Words Do Most of the Work
 
@@ -5374,6 +5579,10 @@ anchor; a link to the page top has no anchor).
 ## 盲文怎么读？盲文是全世界通用的吗？ / How Does Braille Work? Is It the Same in Every Language? → 为什么总是少数几家公司拿走整个市场 / Why Do a Few Companies End Up Owning Whole Markets?
 
 - `how-braille-works#ch9` → `why-a-few-firms-win#ch6`: ? → lock-in-switching-costs
+
+## 盲文怎么读？盲文是全世界通用的吗？ / How Does Braille Work? Is It the Same in Every Language? → 手语是世界通用的吗？ / Is Sign Language Universal?
+
+- `how-braille-works#ch9` → `is-sign-language-universal#ch1`
 
 ## 汉字是怎么造出来、又怎么被认出来的 / How Chinese Characters Are Built and Read → 孩子是怎么学会说话的 / How Children Learn to Talk
 
@@ -5652,6 +5861,10 @@ anchor; a link to the page top has no anchor).
 
 - `how-science-decides#ch3` → `what-dark-matter-is#ch10`: auxiliary-hypotheses-duhem → modified-gravity-mond
 
+## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 宝宝为什么爱玩躲猫猫？客体永久性是怎么回事 / Why Do Babies Like Peekaboo? Object Permanence Explained
+
+- `how-science-decides#ch3` → `why-babies-love-peekaboo#ch6`: auxiliary-hypotheses-duhem → looking-time-ambiguity
+
 ## 可证伪性是什么意思：科学和伪科学怎么区分 / What Is Falsifiability? Science vs Pseudoscience → 费米悖论：宇宙这么大，外星人在哪里 / The Fermi Paradox Explained: The Drake Equation and Where Everybody Is
 
 - `how-science-decides#ch4` → `where-is-everybody#ch9`
@@ -5731,6 +5944,14 @@ anchor; a link to the page top has no anchor).
 ## 纽科姆悖论：拿一个盒子，还是两个都拿？ / Newcomb’s Paradox Explained: One Box or Two? → 我们是不是活在模拟世界里：缸中之脑和睡美人 / Are We Living in a Simulation? What the Argument Really Says
 
 - `what-is-newcombs-paradox#ch11` → `are-we-living-in-a-simulation#ch4`: ? → sleeping-beauty-problem
+
+## 乌鸦悖论：看见一个绿苹果，能证明乌鸦是黑的吗？ / What Is the Raven Paradox? Meaning, Example and Solutions → 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things
+
+- `what-is-the-raven-paradox#ch7` → `why-we-believe-wrong-things#ch2`
+
+## 乌鸦悖论：看见一个绿苹果，能证明乌鸦是黑的吗？ / What Is the Raven Paradox? Meaning, Example and Solutions → 假设检验与 p 值 · 法庭模型判硬币冤不冤 / Hypothesis Testing & p-Values · A Courtroom for a Coin
+
+- `what-is-the-raven-paradox#ch7` → `hypothesis-testing#step3`
 
 ## 先有鸡还是先有蛋？科学怎么回答 / Which Came First, the Chicken or the Egg? The Scientific Answer → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
@@ -6151,6 +6372,10 @@ anchor; a link to the page top has no anchor).
 ## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 逻辑谬误有哪些：一个论证怎样才算成立 / Logical Fallacies and Valid vs Sound Arguments: Test an Argument Yourself
 
 - `why-we-believe-wrong-things#ch2` → `how-arguments-work#ch3`: ? → conditional-reasoning-forms
+
+## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 乌鸦悖论：看见一个绿苹果，能证明乌鸦是黑的吗？ / What Is the Raven Paradox? Meaning, Example and Solutions
+
+- `why-we-believe-wrong-things#ch2` → `what-is-the-raven-paradox#ch7`
 
 ## 确认偏误和达克效应：聪明人为什么也会信错 / Confirmation Bias and the Dunning–Kruger Effect: Why Smart People Believe Wrong Things → 三门问题和生日悖论：概率为什么总骗人 / Monty Hall Problem and Birthday Paradox: Why Probability Fools Us
 

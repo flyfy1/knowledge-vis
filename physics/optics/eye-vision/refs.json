@@ -18,6 +18,11 @@
    "anchor": "step2"
   },
   {
+   "from": "s2e",
+   "to": "what-newborns-can-see",
+   "anchor": "ch7"
+  },
+  {
    "from": "s3e",
    "to": "reflection-refraction",
    "anchor": "step2"
@@ -71,6 +76,15 @@
    "links": [
     {
      "from": "ch3",
+     "to": "step2"
+    }
+   ]
+  },
+  {
+   "from": "what-newborns-can-see",
+   "links": [
+    {
+     "from": "ch2",
      "to": "step2"
     }
    ]

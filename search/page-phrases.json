@@ -45,5 +45,12 @@
   "philosophy/reasoning/what-is-newcombs-paradox/": ["纽康悖论是什么", "what is Newcomb's paradox", "Newcomb's problem explained", "一盒还是两盒", "one box or two boxes"],
   "society/cooperation/when-crowds-are-wise/": ["群体智慧是什么", "what is the wisdom of crowds", "为什么很多人一起猜会更准", "when are crowds wise"],
   "philosophy/reasoning/are-some-infinities-bigger/": ["无穷也有大小吗", "无穷大可以比较大小吗"],
-  "philosophy/reasoning/what-is-common-knowledge/": ["共同知识是什么", "公共知识和共同知识"]
+  "philosophy/reasoning/what-is-common-knowledge/": ["共同知识是什么", "公共知识和共同知识"],
+  "childhood/mind/what-newborns-can-see/": ["how far can newborns see", "新生儿看得见什么", "what do babies see"],
+  "childhood/mind/why-babies-love-peekaboo/": ["宝宝为什么喜欢躲猫猫", "why do babies love peekaboo"],
+  "childhood/learning/how-babies-learn-to-walk/": ["how do toddlers learn to walk"],
+  "health/evidence/why-people-are-taller-than-before/": ["为什么现在的人比以前高", "why are people taller than before", "荷兰人为什么那么高", "古人身高一般多少", "how tall were people in ancient times", "人会一直长高吗", "will humans keep getting taller"],
+  "arts/film/how-green-screen-works/": ["抠像", "chroma key", "蓝幕", "blue screen", "钠黄光", "sodium vapor process", "LED虚拟拍摄", "virtual production LED wall"],
+  "arts/story/what-makes-a-story-suspenseful/": ["悬念", "suspense", "悬念的悖论", "paradox of suspense"],
+  "philosophy/reasoning/what-is-the-raven-paradox/": ["亨佩尔悖论", "paradox of confirmation"]
 }

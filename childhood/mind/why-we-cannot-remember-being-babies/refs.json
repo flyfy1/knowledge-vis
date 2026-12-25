@@ -23,6 +23,11 @@
    "anchor": "ch6"
   },
   {
+   "from": "ch2.limit",
+   "to": "why-babies-love-peekaboo",
+   "anchor": "ch4"
+  },
+  {
    "from": "ch4.p2",
    "to": "why-we-forget",
    "anchor": "ch1"
@@ -84,6 +89,24 @@
     {
      "from": "ch7",
      "to": "ch11"
+    }
+   ]
+  },
+  {
+   "from": "what-newborns-can-see",
+   "links": [
+    {
+     "from": "ch11",
+     "to": "ch1"
+    }
+   ]
+  },
+  {
+   "from": "why-babies-love-peekaboo",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch2"
     }
    ]
   },

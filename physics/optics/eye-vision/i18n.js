@@ -119,7 +119,7 @@ const STR = {
     nav2: "近视",
     k2: "近视",
     x2p1: "近视眼的眼球多半太长，远处来的光还没到视网膜就聚成一点，又散开成一片。近处的光聚得靠后，反而落在视网膜上，所以<strong>近视的人看近处不糊</strong>。",
-    s2e: "眼球前后的长度叫<strong>眼轴</strong>。近视眼的晶状体不用力时仍把平行光聚在 17 mm 处，视网膜却在更后面，像点就落在视网膜<strong>前面</strong>，这就是<strong>近视</strong>。睫状肌用力只会让像点更往前，帮不上忙；只有物体移近，像点才往后退到视网膜上。不用力就能看清的最远位置叫<strong>远点</strong>，正常眼的远点在无穷远。反过来，眼轴太短时像点落在视网膜后面，叫<strong>远视</strong>：年轻人靠调节还能看清远处，但一直在用力。下面这只眼会像真眼睛一样自动对焦（加 0 到 10 D），用屈光度 D（100 度 = 1 D）表示差了多少。",
+    s2e: "眼球前后的长度叫<strong>眼轴</strong>。近视眼的晶状体不用力时仍把平行光聚在 17 mm 处，视网膜却在更后面，像点就落在视网膜<strong>前面</strong>，这就是<strong>近视</strong>。睫状肌用力只会让像点更往前，帮不上忙；只有物体移近，像点才往后退到视网膜上。不用力就能看清的最远位置叫<strong>远点</strong>，正常眼的远点在无穷远。反过来，眼轴太短时像点落在视网膜后面，叫<strong>远视</strong>：年轻人靠调节还能看清远处，但一直在用力。下面这只眼会像真眼睛一样自动对焦（加 0 到 10 D），用屈光度 D（100 度 = 1 D）表示差了多少。新生儿也看不清，但原因不是近视，见<a href=\"../../../childhood/mind/what-newborns-can-see/#ch7\">《新生儿能看见什么》第 7 章</a>。",
     c2eye: "眼睛剖面：自动对焦（加 0–10 D）",
     s2lgNow: "当前眼轴的范围",
     s2lgOld: "试过的其他眼轴",
@@ -239,9 +239,10 @@ const STR = {
     "site.bl.2": "<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/\">相机是怎么拍出一张照片的？</a>：<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch3\">该文第 3 章</a> → <a href=\"#step4\">本页第 4 步</a>",
     "site.bl.3": "<a href=\"../../../arts/visual/how-perspective-works/\">一张平的画，为什么看着有远近？</a>：<a href=\"../../../arts/visual/how-perspective-works/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>",
     "site.bl.4": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">孩子的画为什么是那个样子？</a>：<a href=\"../../../childhood/learning/why-children-draw-that-way/#ch3\">该文第 3 章</a> → <a href=\"#step2\">本页第 2 步</a>",
-    "site.bl.5": "<a href=\"../lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>：<a href=\"../lens/#step7\">该课第 7 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
-    "site.bl.6": "<a href=\"../why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../why-the-sky-is-blue/#ch10\">该文第 10 章</a>",
-    "site.bl.7": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>"
+    "site.bl.5": "<a href=\"../../../childhood/mind/what-newborns-can-see/\">新生儿能看见什么？</a>：<a href=\"../../../childhood/mind/what-newborns-can-see/#ch2\">该文第 2 章</a> → <a href=\"#step2\">本页第 2 步</a>",
+    "site.bl.6": "<a href=\"../lens/\">凸透镜成像规律：表格、光路图、公式与例题</a>：<a href=\"../lens/#step7\">该课第 7 步</a> → <a href=\"#step3\">本页第 3 步</a>；<a href=\"../lens/#step5\">该课第 5 步</a> → <a href=\"#step3\">本页第 3 步</a>",
+    "site.bl.7": "<a href=\"../why-the-sky-is-blue/\">天为什么是蓝的</a>：<a href=\"../why-the-sky-is-blue/#ch10\">该文第 10 章</a>",
+    "site.bl.8": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">大脑是怎么分工的</a>：<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">该文第 1 章</a> → <a href=\"#step2\">本页第 2 步</a>"
   },
   en: {
     back: "← Knowledge Index",
@@ -361,7 +362,7 @@ const STR = {
     nav2: "Short sight",
     k2: "Short sight",
     x2p1: "A short-sighted eye is usually too long. Light from far away meets before the retina and has spread out again by the time it arrives. Light from near objects meets further back, right on the retina, so <strong>close things stay sharp</strong>.",
-    s2e: "The length of the eyeball from front to back is its <strong>axial length</strong>. In a short-sighted eye the relaxed lens still brings parallel light to a point 17 mm behind it, but the retina sits further back, so the image point lands <strong>in front of</strong> it. That is <strong>short sight</strong> (myopia). Effort from the ciliary muscle only moves the image point further forward, so it cannot help; only bringing the object closer moves the image point back onto the retina. The furthest distance seen sharply without effort is the <strong>far point</strong>; for a normal eye it is at infinity. The opposite case, an eyeball that is too short, puts the image point behind the retina: <strong>long sight</strong> (hyperopia). A young long-sighted eye can still see far away by accommodating, but it is working the whole time. The eye below focuses itself like a real one (adding 0 to 10 D), and the mismatch is given in dioptres, D (100 “degrees” = 1 D).",
+    s2e: "The length of the eyeball from front to back is its <strong>axial length</strong>. In a short-sighted eye the relaxed lens still brings parallel light to a point 17 mm behind it, but the retina sits further back, so the image point lands <strong>in front of</strong> it. That is <strong>short sight</strong> (myopia). Effort from the ciliary muscle only moves the image point further forward, so it cannot help; only bringing the object closer moves the image point back onto the retina. The furthest distance seen sharply without effort is the <strong>far point</strong>; for a normal eye it is at infinity. The opposite case, an eyeball that is too short, puts the image point behind the retina: <strong>long sight</strong> (hyperopia). A young long-sighted eye can still see far away by accommodating, but it is working the whole time. The eye below focuses itself like a real one (adding 0 to 10 D), and the mismatch is given in dioptres, D (100 “degrees” = 1 D). Newborns see poorly too, but short sight isn’t the reason; see <a href=\"../../../childhood/mind/what-newborns-can-see/#ch7\">What Can Newborns See?, chapter 7</a>.",
     c2eye: "Cross-section: the eye focuses itself (adds 0–10 D)",
     s2lgNow: "range for the current length",
     s2lgOld: "other lengths tried",
@@ -481,9 +482,10 @@ const STR = {
     "site.bl.2": "<a href=\"../../../arts/visual/how-a-camera-makes-a-picture/\">How Does a Camera Make a Picture?</a>: <a href=\"../../../arts/visual/how-a-camera-makes-a-picture/#ch3\">its chapter 3</a> → <a href=\"#step4\">this page step 4</a>",
     "site.bl.3": "<a href=\"../../../arts/visual/how-perspective-works/\">How Does Perspective Work?</a>: <a href=\"../../../arts/visual/how-perspective-works/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>",
     "site.bl.4": "<a href=\"../../../childhood/learning/why-children-draw-that-way/\">Why Do Children Draw That Way?</a>: <a href=\"../../../childhood/learning/why-children-draw-that-way/#ch3\">its chapter 3</a> → <a href=\"#step2\">this page step 2</a>",
-    "site.bl.5": "<a href=\"../lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>: <a href=\"../lens/#step7\">its step 7</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
-    "site.bl.6": "<a href=\"../why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../why-the-sky-is-blue/#ch10\">its chapter 10</a>",
-    "site.bl.7": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>"
+    "site.bl.5": "<a href=\"../../../childhood/mind/what-newborns-can-see/\">What Can Newborns See?</a>: <a href=\"../../../childhood/mind/what-newborns-can-see/#ch2\">its chapter 2</a> → <a href=\"#step2\">this page step 2</a>",
+    "site.bl.6": "<a href=\"../lens/\">Convex Lens Images: Ray Diagrams, Table and Lens Formula</a>: <a href=\"../lens/#step7\">its step 7</a> → <a href=\"#step3\">this page step 3</a>; <a href=\"../lens/#step5\">its step 5</a> → <a href=\"#step3\">this page step 3</a>",
+    "site.bl.7": "<a href=\"../why-the-sky-is-blue/\">Why Is the Sky Blue?</a>: <a href=\"../why-the-sky-is-blue/#ch10\">its chapter 10</a>",
+    "site.bl.8": "<a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/\">Parts of the Brain and What They Do</a>: <a href=\"../../../psychology/cognition/how-the-brain-divides-its-work/#ch1\">its chapter 1</a> → <a href=\"#step2\">this page step 2</a>"
   }
 };
 let currentLang = 'en';

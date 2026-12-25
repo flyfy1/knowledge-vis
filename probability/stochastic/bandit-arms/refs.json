@@ -3,12 +3,26 @@
  "page": "bandit-arms",
  "refs": [
   {
+   "from": "s1e",
+   "to": "how-babies-learn-to-walk",
+   "anchor": "ch2"
+  },
+  {
    "from": "s2e",
    "to": "will-anyone-want-it",
    "anchor": "ch7"
   }
  ],
  "backlinks": [
+  {
+   "from": "how-babies-learn-to-walk",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "step1"
+    }
+   ]
+  },
   {
    "from": "how-prices-are-chosen",
    "links": [

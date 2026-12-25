@@ -23,6 +23,11 @@
    "anchor": "ch7"
   },
   {
+   "from": "ch1.limit",
+   "to": "why-people-are-taller-than-before",
+   "anchor": "ch5"
+  },
+  {
    "from": "ch2.p1",
    "to": "dna-replication",
    "anchor": "step4"
@@ -55,6 +60,11 @@
   {
    "from": "ch3.limit",
    "to": "why-farming-began",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "how-cancer-starts",
    "anchor": "ch4"
   },
   {
@@ -189,6 +199,15 @@
    ]
   },
   {
+   "from": "how-cancer-starts",
+   "links": [
+    {
+     "from": "ch4",
+     "to": "ch3"
+    }
+   ]
+  },
+  {
    "from": "how-digestion-works",
    "links": [
     {
@@ -203,6 +222,15 @@
     {
      "from": "ch3",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-people-are-taller-than-before",
+   "links": [
+    {
+     "from": "ch2",
+     "to": "ch1"
     }
    ]
   },

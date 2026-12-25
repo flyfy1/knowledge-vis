@@ -47,6 +47,7 @@ Real-time bidding: an auction while the page loads
 Regular sound change: Grimm’s law
 Schelling's segregation model: mild preferences, strong patterns
 Base 60 (sexagesimal)
+Iconicity and transparency in signs
 Counting signs: letters, syllables or words
 Silent letters
 The most common surnames and the share they cover
@@ -92,6 +93,7 @@ Forgiving mistakes: generous tit for tat
 Compound Growth of a Religion
 The rule of three: when nobody buys
 Convention: a rule that holds with nobody in charge
+The parameters of a sign: handshape, place, movement
 The six categories and the three: how characters are classified
 Sledges on wet sand
 The spoiler effect and independence of irrelevant alternatives
@@ -139,6 +141,7 @@ Regional examination quotas
 Regulated verse: opposition and adhesion
 Seasonal hours
 Critical period for second language acquisition: cliff or slope?
+Sign language families: relations that follow schools
 Small-world networks and six degrees
 Social influence on estimates
 How new forms spread: preference and drift
@@ -193,6 +196,7 @@ r > g and the tail of the wealth distribution
 The reservoir effect
 Dynamic pricing and the last seats
 Living by the clock or by the sun
+Spatial grammar: who did what to whom
 Speakers by rank and share
 The Statute of Labourers: Capping Wages by Law
 The surprisingly popular answer
@@ -211,6 +215,7 @@ Costly punishment and cooperation
 French decimal time
 Dialect continuum: language or dialect
 Diminishing returns on complexity (Tainter)
+Emerging sign languages: Nicaragua and the villages
 Many rough tests or one good one
 Explicit and implicit grammar learning
 Does false news spread faster?
@@ -269,6 +274,7 @@ History of zero
 Explaining the Industrial Revolution: A Ledger and the Frontier
 The dispute over measuring inequality (2026)
 Interest as the price of time
+International Sign and national standards
 Hungry judges and judicial consistency
 The frontier of research on the keju (2026)
 The rate at which languages fall silent
@@ -319,6 +325,7 @@ What is still unknown about the pyramids (2026)
 Radiocarbon dating: open questions (2026)
 Open Questions About Religion and Society
 Learning a language with apps and AI: what is unknown
+Frontier: machine translation of signing (December 2026)
 Redefining the second (2026)
 Frontier: machine verse in metre (December 2026)
 Recommendation systems and spread: what is public (2026)

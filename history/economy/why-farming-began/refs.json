@@ -58,6 +58,11 @@
    "anchor": "c3"
   },
   {
+   "from": "ch7.limit",
+   "to": "why-people-are-taller-than-before",
+   "anchor": "ch7"
+  },
+  {
    "from": "ch8.p4",
    "to": "why-the-industrial-revolution-started-in-britain",
    "anchor": "ch1"
@@ -133,6 +138,15 @@
     {
      "from": "ch1",
      "to": "ch3"
+    }
+   ]
+  },
+  {
+   "from": "why-people-are-taller-than-before",
+   "links": [
+    {
+     "from": "ch6",
+     "to": "ch7"
     }
    ]
   },
