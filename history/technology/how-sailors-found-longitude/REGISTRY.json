@@ -1,0 +1,219 @@
+{
+  "slug": "how-sailors-found-longitude",
+  "path": "history/technology/how-sailors-found-longitude/",
+  "category": "history",
+  "subtopic": "technology",
+  "stage": "senior",
+  "title": {
+    "zh": "没有 GPS，古代水手怎么知道自己在哪里？纬度、经度和海上的钟",
+    "en": "How Did Sailors Find Longitude? Navigating Before GPS"
+  },
+  "desc": {
+    "zh": "没有 GPS，古代水手靠什么知道船在哪里？纬度看星星和太阳，经度要比较两地的时间。讲清经度奖金到底付给了谁、哈里森的表和月亮测距法各起了什么作用、1707 年沉船的传说，还有太平洋、阿拉伯和中国的航海者怎样认路，配五个能动手的模型。",
+    "en": "How did sailors navigate before GPS? Latitude came from the sky, longitude from comparing two clocks. Harrison, the Moon method and who got the prize money."
+  },
+  "tags": [
+    {
+      "zh": "航海",
+      "en": "Navigation"
+    },
+    {
+      "zh": "经度",
+      "en": "Longitude"
+    },
+    {
+      "zh": "计时",
+      "en": "Timekeeping"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "concepts": [
+    {
+      "id": "longitude-by-time",
+      "anchor": "#ch2",
+      "title": {
+        "zh": "用时间差求经度",
+        "en": "Longitude from a time difference"
+      },
+      "desc": {
+        "zh": "地球 4 分钟转 1 度，当地时间和格林尼治时间一减，就是经度；太阳要按日期修正，最多十几分钟。",
+        "en": "The Earth turns one degree in 4 minutes, so local time minus Greenwich time gives longitude; the Sun needs a correction for the date of up to 16 minutes."
+      },
+      "aliases": {
+        "zh": [
+          "古代航海如何确定自己位置",
+          "怎样测经度",
+          "四分钟一度",
+          "经度为什么难测"
+        ],
+        "en": [
+          "how did sailors navigate before GPS",
+          "how did sailors find longitude",
+          "why was longitude hard to find",
+          "four minutes per degree"
+        ]
+      },
+      "relatedPages": [
+        "latitude-longitude",
+        "day-night-rotation"
+      ]
+    },
+    {
+      "id": "wayfinding-running-down-latitude",
+      "anchor": "#ch4",
+      "title": {
+        "zh": "沿纬度航行与星星认路",
+        "en": "Latitude sailing and star wayfinding"
+      },
+      "desc": {
+        "zh": "不知道精确经度也能横渡大洋：先到目的地的纬度再沿线走，或者靠星星、涌浪和参照岛记住进度。",
+        "en": "Crossing oceans without an exact longitude: reach the latitude of the port and follow it, or keep track by stars, swells and a reference island."
+      },
+      "aliases": {
+        "zh": [
+          "牵星术",
+          "过洋牵星",
+          "郑和怎样导航",
+          "波利尼西亚航海",
+          "沿纬度航行"
+        ],
+        "en": [
+          "running down the latitude",
+          "latitude sailing",
+          "Polynesian wayfinding",
+          "etak",
+          "star board navigation"
+        ]
+      },
+      "relatedPages": [
+        "latitude-longitude",
+        "random-walks"
+      ]
+    },
+    {
+      "id": "longitude-prize-1714",
+      "anchor": "#ch5",
+      "title": {
+        "zh": "1714 年经度奖金",
+        "en": "The Longitude Prize of 1714"
+      },
+      "desc": {
+        "zh": "英国 1714 年悬赏最高 20,000 英镑求半度以内的经度；哈里森前后得到 22,000 英镑，但不是一次发下的大奖。",
+        "en": "Britain offered up to £20,000 in 1714 for longitude to half a degree; Harrison received £22,000 over the years, never as one prize."
+      },
+      "aliases": {
+        "zh": [
+          "经度奖",
+          "经度法案",
+          "经度委员会",
+          "锡利群岛海难"
+        ],
+        "en": [
+          "Longitude Act 1714",
+          "longitude prize",
+          "Board of Longitude",
+          "Scilly naval disaster 1707"
+        ]
+      },
+      "relatedPages": [
+        "why-inventions-spread-slowly",
+        "latitude-longitude"
+      ]
+    },
+    {
+      "id": "marine-chronometer",
+      "anchor": "#ch7",
+      "title": {
+        "zh": "航海天文钟",
+        "en": "The marine chronometer"
+      },
+      "desc": {
+        "zh": "好的航海表不必一点不差，但每天快慢要一样；这个日差出港前测好，到海上减掉。",
+        "en": "A sea watch need not be exact, but it must gain or lose the same amount every day; that rate is measured ashore and subtracted at sea."
+      },
+      "aliases": {
+        "zh": [
+          "航海钟",
+          "哈里森 H4",
+          "约翰·哈里森",
+          "经度仪",
+          "日差"
+        ],
+        "en": [
+          "chronometer",
+          "Harrison H4",
+          "John Harrison clock",
+          "sea clock",
+          "chronometer rate"
+        ]
+      },
+      "relatedPages": [
+        "how-gps-finds-you",
+        "random-walks"
+      ]
+    },
+    {
+      "id": "lunar-distance-method",
+      "anchor": "#ch8",
+      "title": {
+        "zh": "月距法",
+        "en": "The lunar distance method"
+      },
+      "desc": {
+        "zh": "拿月亮当钟：量出它离一颗星多远，查表得到格林尼治时间；角度错 1 角分，经度错将近半度。",
+        "en": "The Moon as a clock: measure its distance from a star and look up Greenwich time; one arcminute of error costs nearly half a degree of longitude."
+      },
+      "aliases": {
+        "zh": [
+          "月亮测距法",
+          "马斯基林",
+          "航海天文历",
+          "用月亮求经度"
+        ],
+        "en": [
+          "lunar distances",
+          "lunars",
+          "Nevil Maskelyne",
+          "Nautical Almanac",
+          "longitude by the Moon"
+        ]
+      },
+      "relatedPages": [
+        "moon-phases",
+        "gravity-orbits"
+      ]
+    },
+    {
+      "id": "navigation-frontier",
+      "anchor": "#ch10",
+      "title": {
+        "zh": "没有卫星的导航（2026）",
+        "en": "Navigating without satellites (2026)"
+      },
+      "desc": {
+        "zh": "2026 年 10 月英国发布通告，提醒船员练习天文导航和航位推算；陆基后备系统 eLoran 还在计划中。",
+        "en": "In October 2026 the UK advised crews to practise celestial navigation and dead reckoning; the land-based backup, eLoran, is still a plan."
+      },
+      "aliases": {
+        "zh": [
+          "天文导航",
+          "没有 GPS 怎么导航",
+          "陆基无线电导航"
+        ],
+        "en": [
+          "celestial navigation today",
+          "eLoran",
+          "navigation without GPS",
+          "GPS backup for ships"
+        ]
+      },
+      "relatedPages": [
+        "how-gps-finds-you",
+        "inside-a-phone"
+      ]
+    }
+  ]
+}

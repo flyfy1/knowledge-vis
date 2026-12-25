@@ -1,0 +1,128 @@
+{
+ "_generated": "by scripts/build-pages.cjs; do not edit",
+ "page": "how-sailors-found-longitude",
+ "refs": [
+  {
+   "from": "ch1.p3",
+   "to": "latitude-longitude",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch1.p3",
+   "to": "how-gps-finds-you",
+   "anchor": "ch8"
+  },
+  {
+   "from": "ch2.p1",
+   "to": "seasons-orbit",
+   "anchor": "step2"
+  },
+  {
+   "from": "ch2.p3",
+   "to": "latitude-longitude",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch2.p8",
+   "to": "how-gps-finds-you",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "random-walks",
+   "anchor": "ch2"
+  },
+  {
+   "from": "ch3.p4",
+   "to": "inside-a-phone",
+   "anchor": "accel"
+  },
+  {
+   "from": "ch3.limit",
+   "to": "latitude-longitude",
+   "anchor": "step3"
+  },
+  {
+   "from": "ch5.p7",
+   "to": "how-calendars-keep-time",
+   "anchor": "ch4"
+  },
+  {
+   "from": "ch8.m2",
+   "to": "gravity-orbits",
+   "anchor": "step4"
+  },
+  {
+   "from": "ch9.limit",
+   "to": "why-inventions-spread-slowly",
+   "anchor": "ch1"
+  },
+  {
+   "from": "ch10.p1",
+   "to": "how-gps-finds-you",
+   "anchor": "ch9"
+  },
+  {
+   "from": "ch10.limit",
+   "to": "why-things-keep-spinning",
+   "anchor": "ch10"
+  },
+  {
+   "from": "ch11.p3",
+   "to": "latitude-longitude",
+   "anchor": "step6"
+  }
+ ],
+ "backlinks": [],
+ "related": [
+  "latitude-longitude",
+  "day-night-rotation",
+  "random-walks",
+  "why-inventions-spread-slowly",
+  "how-gps-finds-you",
+  "moon-phases",
+  "gravity-orbits",
+  "inside-a-phone"
+ ],
+ "bindings": [
+  "ch1.knot",
+  "ch2.fast",
+  "ch2.slow",
+  "ch2.k0",
+  "ch2.k45",
+  "ch2.k60",
+  "ch2.kmin",
+  "ch2.ksec",
+  "ch3.ew",
+  "ch3.ns",
+  "ch5.sec",
+  "ch5.rate",
+  "ch6.gmin",
+  "ch6.steel",
+  "ch6.brass",
+  "ch7.jam",
+  "ch7.bar",
+  "ch8.month",
+  "ch8.rate",
+  "ch8.per",
+  "ch8.ratio",
+  "ch8.par",
+  "ch8.big",
+  "ch8.xd",
+  "ch8.xg",
+  "ch8.xh",
+  "ch8.xm",
+  "ch8.xl",
+  "ch8.xn",
+  "ch8.xb",
+  "ch9.adv",
+  "ch9.half",
+  "ch9.last",
+  "ch9.all",
+  "ch11.eq",
+  "ch11.sun",
+  "ch11.early",
+  "ch11.lon",
+  "ch11.raw"
+ ]
+}

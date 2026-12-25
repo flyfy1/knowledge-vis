@@ -1,0 +1,99 @@
+{
+  "slug": "how-sailors-found-longitude",
+  "kind": "essay",
+  "created": "2026-12-24",
+  "category": "history",
+  "subtopic": "technology",
+  "stage": "senior",
+  "path": "history/technology/how-sailors-found-longitude/",
+  "tags": [
+    {
+      "zh": "航海",
+      "en": "Navigation"
+    },
+    {
+      "zh": "经度",
+      "en": "Longitude"
+    },
+    {
+      "zh": "计时",
+      "en": "Timekeeping"
+    },
+    {
+      "zh": "长文",
+      "en": "Long-form Essay"
+    }
+  ],
+  "layout": "essay",
+  "scripts": [
+    "models.js",
+    "copy.zh.js",
+    "copy.en.js",
+    "app.js"
+  ],
+  "version": "20261224a",
+  "provenanceNote": {
+    "zh": "由 Claude Code（claude-opus-5-6）写成；说法对照过公开来源，其中一部分只读到摘要或转述，正文里标明，清单见 BRIEF.md；模型数字由页面代码算出并有测试钉住。还没有历史学者或航海人员审过。",
+    "en": "Written by Claude Code (claude-opus-5-6). Claims were checked against published sources, some of them only as abstracts or second-hand, which the text marks; the list is in BRIEF.md. Model numbers come from the page’s own code and are pinned by tests. No historian or navigator has reviewed it yet."
+  },
+  "generators": [
+    {
+      "run": "tools/diagrams.cjs",
+      "writes": [
+        "figures/dg-*.html"
+      ]
+    }
+  ],
+  "dynamicKeys": {
+    "u": [
+      "s",
+      "min",
+      "day",
+      "deg",
+      "arc",
+      "km",
+      "pct",
+      "n",
+      "e",
+      "w",
+      "sd",
+      "gbp"
+    ],
+    "ch2.say": [
+      "off",
+      "good",
+      "west",
+      "east",
+      "zero",
+      "nocor",
+      "truth"
+    ],
+    "ch3.say": [
+      "ew",
+      "ns",
+      "same",
+      "y",
+      "n"
+    ],
+    "ch5.say": [
+      "in",
+      "out",
+      "last",
+      "never"
+    ],
+    "ch7.say": [
+      "known",
+      "unknown",
+      "in",
+      "out",
+      "steady",
+      "none"
+    ],
+    "ch8.say": [
+      "find",
+      "err",
+      "zero",
+      "bad"
+    ]
+  }
+}
