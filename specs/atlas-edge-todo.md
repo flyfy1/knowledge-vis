@@ -11,7 +11,7 @@ taught on B (any `lessons[]` entry). Pairs where either page teaches no atlas co
 counted. Under each pair: every link, with the concepts anchored at its two ends where there are any (`?` = none at that
 anchor; a link to the page top has no anchor).
 
-4139 linked page pairs · 2613 covered by an atlas edge · 14 with no concept on one side · **1512 to do**.
+4165 linked page pairs · 2636 covered by an atlas edge · 14 with no concept on one side · **1515 to do**.
 
 ## 冰冻泡泡怎么做，为什么会结出冰花 / How to Make Frozen Soap Bubbles, and Why They Freeze → 油和水为什么不相溶 / Why Don't Oil and Water Mix?
 
@@ -154,10 +154,13 @@ anchor; a link to the page top has no anchor).
 
 ## 混合注意力是怎么“记住”长文的 / How Hybrid Attention Models Remember → 注意力机制 · 每个词决定看谁 / Attention · Every Word Decides Where to Look
 
+- `how-hybrid-attention-remembers#ch1` → `attention-mechanism#step0`: kv-cache-vs-fixed-state → ?
+- `how-hybrid-attention-remembers#ch2` → `attention-mechanism#step2`: linear-attention-associativity → attention-mechanism
 - `how-hybrid-attention-remembers` → `attention-mechanism#step1`
 
 ## 混合注意力是怎么“记住”长文的 / How Hybrid Attention Models Remember → 词向量 · 把词摆成地图 / Word Embeddings · Words as a Map
 
+- `how-hybrid-attention-remembers#ch3` → `embeddings#step1`: fast-weight-capacity → embeddings
 - `how-hybrid-attention-remembers` → `embeddings#step1`: ? → embeddings
 
 ## 混合注意力是怎么“记住”长文的 / How Hybrid Attention Models Remember → 大语言模型如何逐词生成 / How an LLM Writes Word by Word
@@ -800,6 +803,10 @@ anchor; a link to the page top has no anchor).
 
 - `buffer-capacity#step4` → `chemical-equilibrium#step2`
 
+## 材料科学 · 应力如何变成断裂 / Materials Science · When Stress Becomes Fracture → 塑料是什么做的，瓶底的数字是什么意思 / What Is Plastic Made Of, and What Do the Recycling Numbers Mean?
+
+- `materials-science#step1` → `what-plastic-is#ch3`: stress-strain → ?
+
 ## 宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算 / Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe → 回归与相关 · 散点云里拉一条最贴的线 / Regression & Correlation · The Best Line Through a Cloud
 
 - `cosmology-expansion#step2` → `regression-correlation#step1`: ? → regression-correlation
@@ -812,6 +819,10 @@ anchor; a link to the page top has no anchor).
 ## 宇宙膨胀：哈勃定律、红移和宇宙年龄怎么算 / Cosmic Expansion: Hubble’s Law, Redshift and the Age of the Universe → 狭义相对论：时间膨胀、同时性与双生子悖论 / Special Relativity and Time Dilation, Explained Visually
 
 - `cosmology-expansion#step6` → `relativity#step0`
+
+## 心理与认知 · 注意、记忆与干扰 / Psychology & Cognition · Attention, Memory & Interference → 智商测试和 MBTI 准吗：它们量的到底是什么 / What Do IQ, Big Five and MBTI Tests Actually Measure?
+
+- `memory-attention#step0` → `what-tests-measure#ch6`: working-memory-attention → ?
 
 ## 信号检测论 · 分得清，和愿意说“有”，是两回事 / Signal Detection Theory · Telling Apart vs. Willing to Say “Yes” → 二项分布到正态 · 钉板上长出的钟形 / Binomial to Normal · The Bell Curve Growing on a Pegboard
 
@@ -837,6 +848,10 @@ anchor; a link to the page top has no anchor).
 ## 统计推断：标准误、置信区间和 p 值怎么算（附例题） / Statistical Inference: Standard Error, Confidence Intervals and p-Values → 蒙特卡洛 · 撒豆子算 π / Monte Carlo · Counting π with Scattered Beans
 
 - `statistical-inference#step6` → `monte-carlo#step2`
+
+## 机制设计与拍卖 · 报价如何改变结果 / Mechanism Design & Auctions · How Bids Change Outcomes → 陌生人为什么能合作 / Why Strangers Cooperate
+
+- `mechanism-design` → `why-strangers-cooperate#ch11`
 
 ## 血液循环 / Blood Circulation → 伯努利原理、层流和湍流：水和空气是怎么流的 / Bernoulli's Principle, and Laminar vs Turbulent Flow
 

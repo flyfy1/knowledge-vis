@@ -591,13 +591,15 @@ function scanLinks(site) {
     const figs = migrated && fs.existsSync(path.join(d, 'figures')) ? fs.readdirSync(path.join(d, 'figures')).filter(f => f.endsWith('.html')).sort().map(f => 'figures/' + f) : [];
     // a lesson's ::: html partials sit inside a step: links in figures/<name>.html are credited to that step too
     const partStep = new Map();
-    // A framed lesson's i18n.js holds strings that used to sit in app.js, which was never scanned: scanning it now
-    // would add "referenced by" entries to other pages.
-    for (const f of migrated ? ['content.zh.md', ...figs] : ['copy.zh.js', ...(site.isFramed(p) ? [] : ['i18n.js']), 'index.html']) {
+    // A framed page's links are in its content.zh.md and in the hand-written part of its layout.html.
+    const framed = site.isFramed(p);
+    for (const f of migrated ? ['content.zh.md', ...figs] : framed ? ['content.zh.md', 'layout.html'] : ['copy.zh.js', 'i18n.js', 'index.html']) {
       const file = path.join(d, f);
       if (!fs.existsSync(file)) continue;
       let entries;
-      if (f === 'content.zh.md') {
+      if (framed && f === 'content.zh.md') {
+        try { entries = require('./framed.cjs').linkEntries(d, site, p); } catch (e) { continue; }
+      } else if (f === 'content.zh.md') {
         // Keys come in document order, so a key outside the chN.* namespace (a diagram's dg.x.cap) is credited to the
         // chapter it sits in: the last chN seen before it.
         try {
