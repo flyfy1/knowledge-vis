@@ -336,7 +336,7 @@ window.ESSAY_COPY.en = {
   "site.bl.11": "<a href=\"../../../society/networks/how-small-choices-become-big-patterns/\">How Small Choices Become Big Patterns</a>: <a href=\"../../../society/networks/how-small-choices-become-big-patterns/#ch6\">its chapter 6</a> → <a href=\"#ch7\">this page chapter 7</a>, <a href=\"#ch5\">this page chapter 5</a>",
   "site.bl.12": "<a href=\"../../../tech/energy/how-electricity-reaches-you/\">Where the Power Comes From the Instant You Flip the Switch</a>: <a href=\"../../../tech/energy/how-electricity-reaches-you/#ch10\">its chapter 10</a> → <a href=\"#ch7\">this page chapter 7</a>",
   "site.rel.title": "Related pages",
-  "site.rel.1": "<a href=\"../../../variants/claude-code/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
+  "site.rel.1": "<a href=\"../../../signal/control/inverted-pendulum/\">Feedback & Control · Why the Two-Wheeled Bot Never Falls</a>",
   "site.rel.2": "<a href=\"../../../variants/claude-code/supply-demand/\">Supply & Demand · Where the Market Clears</a>",
   "site.rel.3": "<a href=\"../../../variants/claude-code/diversification/\">Diversification · Why Not Put All Eggs in One Basket</a>",
   "site.rel.4": "<a href=\"../../../variants/claude-code/graph-algorithms/\">Graph Algorithms · Let Edges Lead</a>",

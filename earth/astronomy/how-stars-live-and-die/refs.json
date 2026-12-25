@@ -95,6 +95,15 @@
  ],
  "backlinks": [
   {
+   "from": "cosmology-expansion",
+   "links": [
+    {
+     "from": "step1",
+     "to": "ch8"
+    }
+   ]
+  },
+  {
    "from": "how-the-solar-system-formed",
    "links": [
     {
@@ -193,8 +202,7 @@
   "gravity-orbits",
   "kinetic-theory",
   "atomic-structure",
-  "why-atoms-stick-together",
-  "cosmology-expansion"
+  "why-atoms-stick-together"
  ],
  "bindings": [
   "ch1.mc",

@@ -169,6 +169,15 @@ function pagesFromJson(root, config) {
       if ((f === 'subtopic' || f === 'created') && v == null) continue;
       row[f] = v;
     }
+    // A lesson whose sections are not shown in anchor order declares the shown numbers, anchor → printed number
+    // ("stepNumbers": {"6": 7, "7": 6}). Link labels on this and on every other page use it (scripts/lib/lesson.cjs,
+    // scripts/lib/template.cjs), and tests/step-labels.cjs checks it against the numbers the built page prints.
+    if (meta.stepNumbers != null) {
+      const e = Object.entries(meta.stepNumbers);
+      if (!e.length || e.some(([k, v]) => !/^\d+$/.test(k) || !Number.isInteger(v) || v < 0))
+        problems.push(`${at}: stepNumbers: {"<anchor number>": <shown number>, …} with integers`);
+      else row.stepNumbers = meta.stepNumbers;
+    }
     // Parallel editions (scripts/lib/editions.cjs): detected, never hand-written. The pin only matters with an edition.
     const editions = nonempty(meta.slug) ? ED.detect(root, meta.slug) : null;
     const pin = ED.pinOf(root, meta, rel, editions);

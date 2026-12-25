@@ -88,14 +88,7 @@ function stubFile(cat, sub, catName, subName) {
     '</body>\n</html>\n';
 }
 
-// The two include lines. Depth follows the page path so the files resolve from the site root.
-function includeLines(pagePath) {
-  const up = '../'.repeat(pagePath.split('/').filter(Boolean).length);
-  return {
-    link: '<link rel="stylesheet" href="' + up + 'site-nav.css?v=' + VERSION + '">',
-    script: '<script defer src="' + up + 'site-nav.js?v=' + VERSION + '"></script>',
-  };
-}
+const includeLines = pagePath => require('./lib/nav-lines.cjs').navLines(pagePath, VERSION);
 const LINK_RE = /<link rel="stylesheet" href="(?:\.\.\/)*site-nav\.css(?:\?v=[^"]*)?">/g;
 const SCRIPT_RE = /<script defer src="(?:\.\.\/)*site-nav\.js(?:\?v=[^"]*)?"><\/script>/g;
 

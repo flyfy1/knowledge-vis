@@ -64,6 +64,15 @@
    ]
   },
   {
+   "from": "inverted-pendulum",
+   "links": [
+    {
+     "from": "step4",
+     "to": "step4"
+    }
+   ]
+  },
+  {
    "from": "how-electricity-reaches-you",
    "links": [
     {

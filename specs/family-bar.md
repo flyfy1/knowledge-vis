@@ -59,8 +59,8 @@ Offline: `inject-offline.cjs` lists `family-bar.js/.css` and the vendored module
 ## Upgrading the package
 
 Copy the release tarball's `package/` to `vendor/integ-ui-<version>/` (the README is not published: the Pages
-workflow drops `*.md`), change `UI` in `scripts/inject-family-bar.cjs`, the import in `family-bar.js` and the
-paths in `inject-offline.cjs` `SHARED`, bump `VERSION` in `inject-family-bar.cjs` when `family-bar.js/.css` change.
+workflow drops `*.md`), change `UI` in `scripts/lib/publish-page.cjs`, the import in `family-bar.js` and the
+paths in `inject-offline.cjs` `SHARED`, run `node scripts/reader-key.cjs` when `family-bar.js/.css` change (it writes `FAMILY_BAR_VERSION` in `publish-page.cjs`).
 `node tests/family-bar.cjs` checks that all of these agree.
 
 ## Checks

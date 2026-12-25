@@ -12,43 +12,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 const {omitted} = require('./lib/publish-omit.cjs');
-const UI = '/vendor/integ-ui-0.8.2/';
-// Bump when family-bar.js or family-bar.css change (Cloudflare caches JS/CSS for 4 h, HTML not at all).
-const VERSION = 'fb-ae80713c18';
-const HEAD_START = '<!-- family-bar -->', HEAD_END = '<!-- /family-bar -->';
-const BODY_START = '<!-- family-bar-el -->', BODY_END = '<!-- /family-bar-el -->';
-const HEAD = HEAD_START + '\n<link rel="stylesheet" href="' + UI + 'styles.css">\n<link rel="stylesheet" href="/family-bar.css?v=' + VERSION + '">\n' +
-  '<link rel="modulepreload" href="' + UI + 'static.js">\n<script type="module" src="/family-bar.js?v=' + VERSION + '"></script>\n' + HEAD_END + '\n';
-// Routes (without the /en prefix) whose page is a full-screen canvas: two floating pills instead of the bar.
-// (The atlas, the galaxy and the investment atlas scroll like any page: they get the normal bar.)
-const FLOATING = new Set(['/demos/fable-flight/']);
-
-function stripBlock(html, start, end) {
-  const i = html.indexOf(start); if (i < 0) return html;
-  const j = html.indexOf(end, i); if (j < 0) throw new Error('Unterminated ' + start);
-  return html.slice(0, i) + html.slice(j + end.length).replace(/^\n/, '');
-}
-function element(route) {
-  const en = route.startsWith('/en/');
-  const site = en ? route.slice(3) : route;
-  const lang = en ? 'en' : 'zh';
-  return BODY_START + '<integ-family-bar product="knowledge" name="' + (en ? 'Knowledge Graph' : '知识图谱') + '" home-href="' + (en ? '/en/' : '/') +
-    '" locale="' + lang + '" appearance="none"' + (FLOATING.has(site) ? ' variant="floating"' : '') + '></integ-family-bar>' + BODY_END;
-}
-function eligible(relative, html) {
-  if (/(^|\/)figures\//.test(relative) || /(^|\/)layout\.html$/.test(relative) || html.includes('{{title}}')) return false;
-  if (!/<head\b/i.test(html) || !/<body\b[^>]*>/i.test(html)) return false;
-  return !/<meta\b[^>]*http-equiv=["']refresh["']/i.test(html);
-}
-function transform(html, relative) {
-  html = stripBlock(stripBlock(html, HEAD_START, HEAD_END), BODY_START, BODY_END);
-  if (!eligible(relative, html)) return null;
-  const route = '/' + relative.replace(/index\.html$/, '');
-  html = html.replace(/<\/head\s*>/i, () => HEAD + '</head>');
-  html = html.replace(/<body\b[^>]*>/i, tag => tag + element(route));
-  if (!html.includes(HEAD_START) || !html.includes(BODY_START)) throw new Error('Could not place the family bar: ' + relative);
-  return html;
-}
+const {familyBar: transform, familyBarEligible: eligible, FLOATING, FAMILY_BAR_VERSION: VERSION, UI} = require('./lib/publish-page.cjs');
 function inject(root) {
   root = path.resolve(root);
   if (fs.existsSync(path.join(root, '.git'))) throw new Error('Refusing to mutate a Git checkout; use an exported publication package.');

@@ -133,7 +133,7 @@ function compileLesson(dir, lang, env) {
   const t = T();
   const file = `content.${lang}.md`;
   const { site, page, errors } = env;
-  const { blocks } = t.parseContent(fs.readFileSync(path.join(dir, file), 'utf8'), file);
+  const { blocks } = t.parseContent((env.sources || t.dirSources(dir)).text(file), file);
   const copy = {}, order = [], src = {}, stepOf = {};
   const ctx = { site, page, lang, bindings: {}, refs: [], used: new Set(), ownAnchors: new Set(), key: null };
   for (const b of blocks) if (b.type === 'heading' && b.attrs.key) ctx.ownAnchors.add(b.attrs.key);
@@ -199,8 +199,7 @@ function fillFrame(tpl, slots, errors, where) {
 }
 const sub = (pat, st) => pat.replace(/\{id\}/g, st.id).replace(/\{n\}/g, String(st.n));
 function provenanceFrom(site, page, dir, meta, errors) {
-  const t = T(), file = path.join(site.root, 'page-provenance.json');
-  const entry = fs.existsSync(file) ? (readJson(file).pages || {})[page.slug] : null;
+  const t = T(), entry = site.provenanceOf(page);
   // legacyLayout.label: the hand-written shape of a converted page's label, with {{slots}} for the values (deleting it
   // renders the standard label). The values always come from page-provenance.json.
   const tpl = (meta.legacyLayout || {}).label;
@@ -219,11 +218,12 @@ function provenanceFrom(site, page, dir, meta, errors) {
 
 function buildLesson(dir, opts = {}) {
   const t = T();
-  const site = t.createSite(opts.root || t.REPO_ROOT);
+  const site = opts.site || t.createSite(opts.root || t.REPO_ROOT);
   const CHROME = opts.chrome !== false, errors = [], warnings = [];
-  dir = path.resolve(dir);
-  const sitePath = path.relative(site.root, dir).split(path.sep).join('/') + '/';
-  const meta = readJson(path.join(dir, 'page.json'));
+  if (!opts.sources) dir = path.resolve(dir);
+  const S = opts.sources || t.dirSources(dir), CHECKS = opts.checks !== false;
+  const sitePath = opts.sitePath || path.relative(site.root, dir).split(path.sep).join('/') + '/';
+  const meta = t.json(S, 'page.json');
   const page = site.bySlug.get(meta.slug);
   if (!page) return { errors: [`page.json slug "${meta.slug}" is not a live page in the registry (a lesson is converted from, or registered as, a live page)`], warnings, outputs: {} };
   if (page.path.replace(/\/?$/, '/') !== sitePath) return { errors: [`page.json slug "${meta.slug}" is registered at ${page.path}, not ${sitePath}`], warnings, outputs: {} };
@@ -233,7 +233,7 @@ function buildLesson(dir, opts = {}) {
 
   const C = {};
   for (const l of LANGS) {
-    try { C[l] = compileLesson(dir, l, { site, page, errors }); } catch (e) { errors.push(e.message); }
+    try { C[l] = compileLesson(dir, l, { site, page, errors, sources: S }); } catch (e) { errors.push(e.message); }
   }
   if (!C.zh || !C.en) return { errors, warnings, outputs: {} };
 
@@ -241,8 +241,8 @@ function buildLesson(dir, opts = {}) {
      COMMON table the runtime merges into STR). They are not content: content may not define them, and the build
      checks the shell still defines each in zh and en. */
   const runtimeKeys = new Set(meta.runtimeKeys || []);
-  if (runtimeKeys.size) {
-    const sf = path.join(dir, SHELL), have = fs.existsSync(sf) ? shellKeys(fs.readFileSync(sf, 'utf8').split(MARK).join('{}')) : new Set();
+  if (CHECKS && runtimeKeys.size) {
+    const have = S.has(SHELL) ? shellKeys(S.text(SHELL).split(MARK).join('{}')) : new Set();
     for (const k of runtimeKeys) {
       if (k in C.zh.copy || k in C.en.copy) errors.push(`page.json runtimeKeys names ${k}, which content also defines (a key lives in one place)`);
       else if (!have.has(k)) errors.push(`page.json runtimeKeys names ${k}, but no other zh/en string table in ${SHELL} defines it in both languages`);
@@ -280,9 +280,9 @@ function buildLesson(dir, opts = {}) {
   const partials = {}, stale = [];
   const usePartial = name => {
     if (name in partials) return partials[name];
-    const f = path.join(dir, 'figures', name + '.html');
-    if (!fs.existsSync(f)) { errors.push(`missing partial figures/${name}.html`); return (partials[name] = ''); }
-    const s = fs.readFileSync(f, 'utf8').replace(/\n$/, '');
+    const f = 'figures/' + name + '.html';
+    if (!S.has(f)) { errors.push(`missing partial ${f}`); return (partials[name] = ''); }
+    const s = S.text(f).replace(/\n$/, '');
     for (const k of t.i18nKeysIn(s)) if (!defined(k)) errors.push(`figures/${name}.html names key ${k}, which no content block (or page.json runtimeKeys) defines`);
     // text written inside a keyed element that is not its zh string: shown until the runtime replaces it (no-JS readers keep it)
     for (const m of s.matchAll(/<(\w+)\b[^<>]*?\bdata-i18n(-html)?="([^"]+)"[^<>]*>([^<]+)<\/\1>/g)) if (m[4].trim()) stale.push(`${name}:${m[3]}`);
@@ -292,14 +292,13 @@ function buildLesson(dir, opts = {}) {
   /* chrome: breadcrumb, backlinks, related; site.* strings join the page's own tables */
   const BL = CHROME ? t.scanBacklinks(site, page) : [];
   let related = [];
-  if (CHROME) {
-    const regFile = path.join(dir, 'REGISTRY.json');
-    const reg = fs.existsSync(regFile) ? readJson(regFile) : { concepts: [] };
-    related = [...new Set((reg.concepts || []).flatMap(c => c.relatedPages || []))].filter(s => site.bySlug.has(s) && s !== page.slug && !BL.some(r => r.p.slug === s));
-  }
+  if (CHROME) related = site.relatedOf(page, S).filter(s => site.bySlug.has(s) && s !== page.slug && !BL.some(r => r.p.slug === s));
   const cat = site.cats.find(c => c.id === page.category);
   const subt = (site.subs[page.category] || []).find(s => s.id === page.subtopic);
   const stepIds = new Set(C.zh.skel.steps.map(s => s.id));
+  // A lesson that prints its sections in another order than its anchors run declares the printed numbers
+  // in page.json: "stepNumbers": {"6": 7, "7": 6}. tests/step-labels.cjs checks them against the built page.
+  const shownStep = n => (page.stepNumbers && page.stepNumbers[n] != null) ? page.stepNumbers[n] : n;
   if (CHROME) for (const l of LANGS) {
     const tx = t.CHROME_TEXT[l], cp = C[l].copy, o = C[l].order;
     const add = (k, v) => { if (k in cp) errors.push(`${l}: chrome key ${k} is also defined in content`); cp[k] = v; o.push(k); };
@@ -311,8 +310,9 @@ function buildLesson(dir, opts = {}) {
       BL.forEach((r, i) => {
         const href = t.relHref(page.path, r.p.path), groups = new Map();
         for (const x of r.links) { const g = groups.get(x.from || '') || []; if (x.to && !g.includes(x.to)) g.push(x.to); groups.set(x.from || '', g); }
-        const here = to => `${tx.here}${l === 'zh' ? '' : ' '}${stepIds.has(to) && /\d+$/.test(to) ? tx.step(to.match(/\d+$/)[0]) : '#' + to}`;
-        const parts = [...groups].map(([from, tos]) => (from ? `<a href="${href}#${from}">${t.srcLabel(tx, from)}</a>` : '') +
+        // This page's own sections: name the number the page prints, which page.json may remap (stepNumbers).
+        const here = to => `${tx.here}${l === 'zh' ? '' : ' '}${stepIds.has(to) && /\d+$/.test(to) ? tx.step(shownStep(to.match(/\d+$/)[0])) : '#' + to}`;
+        const parts = [...groups].map(([from, tos]) => (from ? `<a href="${href}#${from}">${t.srcLabel(tx, from, r.p.stepNumbers)}</a>` : '') +
           (tos.length ? (from ? ' → ' : '→ ') + tos.map(to => `<a href="#${to}">${here(to)}</a>`).join(l === 'zh' ? '、' : ', ') : ''));
         add('site.bl.' + (i + 1), `<a href="${href}">${t.titleOf(r.p, l)}</a>` + (parts.some(Boolean) ? (l === 'zh' ? '：' : ': ') + parts.filter(Boolean).join(l === 'zh' ? '；' : '; ') : ''));
       });
@@ -321,14 +321,14 @@ function buildLesson(dir, opts = {}) {
   }
 
   /* raw links: warn when they point at no live page or a missing anchor */
-  for (const k of C.zh.order) for (const m of String(C.zh.copy[k]).matchAll(/href=(["'])(\.\.\/[^"']*)\1/g)) {
+  if (CHECKS) for (const k of C.zh.order) for (const m of String(C.zh.copy[k]).matchAll(/href=(["'])(\.\.\/[^"']*)\1/g)) {
     const r = t.resolveHref(site, page.path, m[2]);
     if (!r) warnings.push(`link: ${k} links to ${m[2]}, which is not a live page`);
     else if (r[1] && !site.anchors(r[0]).has(r[1])) warnings.push(`link: ${k} links to ${m[2]}, but that page has no #${r[1]}`);
   }
   /* D10 lint, as for essays: a mention of another live page's title that is not a link */
   const titleRe = s => t.reEsc(s).replace(/['’]/g, "['’]");
-  for (const l of LANGS) for (const k of C[l].order) {
+  if (CHECKS) for (const l of LANGS) for (const k of C[l].order) {
     if (k.startsWith('site.')) continue;
     const text = String(C[l].copy[k]).replace(/<a\b[\s\S]*?<\/a>/g, '');
     for (const p of site.pages) {
@@ -367,8 +367,7 @@ function buildLesson(dir, opts = {}) {
   })();
   if (legacy.stepNav !== false) for (const st of steps) if (!((st.nav || 'nav' + st.n) in Z)) errors.push(`step nav: ${st.id} has no string ${st.nav || 'nav' + st.n} (name it with {#${st.id} nav=<key>})`);
 
-  const layoutFile = fs.existsSync(path.join(dir, LAYOUT_FILE)) ? path.join(dir, LAYOUT_FILE) : path.join(t.REPO_ROOT, 'templates', 'layouts', 'lesson.html');
-  const frame = fs.readFileSync(layoutFile, 'utf8');
+  const ownLayout = S.has(LAYOUT_FILE), frame = ownLayout ? S.text(LAYOUT_FILE) : site.layout('lesson');
   const crumbsFor = () => {
     if (!CHROME) return '';
     const T1 = k => `data-i18n="${k}"></`;
@@ -389,10 +388,10 @@ function buildLesson(dir, opts = {}) {
     if (related.length) xrefs += `    <h2 ${T1('site.rel.title')}h2>\n    <ul class="xref-list">\n` + related.map((r, i) => `      <li ${TH('site.rel.' + (i + 1))}li>\n`).join('') + '    </ul>\n';
     xrefs += '  </div>\n</section>';
   }
-  const navIncl = t.siteNavIncludes(page.path);
-  const editions = ED.detect(site.root, page.slug); // null once the parallel edition is retired
+  const navIncl = site.navLines(page.path);
+  const editions = site.editionsOf(page); // null once the parallel edition is retired
   let html = fillFrame(frame, {
-    generated: CHROME ? `<!-- GENERATED by scripts/build-pages.cjs from content.zh.md, content.en.md, page.json, ${fs.existsSync(path.join(dir, LAYOUT_FILE)) ? 'layout.html, ' : ''}figures/ and ${SHELL}. Edit those and rebuild; do not edit this file. -->\n` : '',
+    generated: CHROME ? `<!-- GENERATED by scripts/build-pages.cjs from content.zh.md, content.en.md, page.json, ${ownLayout ? 'layout.html, ' : ''}figures/ and ${SHELL}. Edit those and rebuild; do not edit this file. -->\n` : '',
     htmlAttrs: CHROME ? ' data-template="lesson"' : '',
     title: meta.titleKey ? esc(Z[meta.titleKey] != null ? Z[meta.titleKey] : '') : '',
     v: meta.version ? '?v=' + meta.version : '',
@@ -404,30 +403,29 @@ function buildLesson(dir, opts = {}) {
     stepNav: nav,
     steps: stepsHtml,
     linkedFrom: xrefs,
-  }, errors, path.relative(site.root, layoutFile));
+  }, errors, ownLayout ? sitePath + LAYOUT_FILE : 'templates/layouts/lesson.html');
   if (meta.titleKey && !(meta.titleKey in Z)) errors.push(`page.json titleKey ${meta.titleKey} is not defined in content.zh.md`);
   for (const k of t.i18nKeysIn(html)) if (!defined(k)) errors.push(`the page names key ${k} (layout or chrome), which no content block (or page.json runtimeKeys) defines`);
   if (stale.length) warnings.push(`stale: ${stale.length} keyed element(s) in figures/ hold hand-written text that is not their zh string (${stale.slice(0, 4).join(', ')}${stale.length > 4 ? ', …' : ''}); the runtime replaces it, readers without JS see it. Empty them (a rendered change for no-JS readers only) in a commit of their own`);
   // pre-fill: every empty element (§8); without it, exactly the elements the hand-written page had filled
   // aria-labels only where the page's runtime translates data-i18n-aria (most lesson runtimes do not)
-  const runtimeText = ['i18n.shell.js', 'app.js'].map(f => (fs.existsSync(path.join(dir, f)) ? fs.readFileSync(path.join(dir, f), 'utf8') : '')).join('\n');
-  const ariaRuntime = /data-i18n-aria|i18nAria/.test(runtimeText);
+  const runtimeText = S.aria != null ? '' : ['i18n.shell.js', 'app.js'].map(f => (S.has(f) ? S.text(f) : '')).join('\n');
+  const ariaRuntime = S.aria != null ? S.aria : /data-i18n-aria|i18nAria/.test(runtimeText);
   html = PREFILL ? prefill(html, Z, { aria: ariaRuntime }) : fillSome(html, Z, legacy.filled || []);
-  html = t.markUrgent(html, meta, page.path, errors);
+  html = t.markUrgent(html, meta, page.path, errors, site);
 
   /* i18n.js: the page's runtime (i18n.shell.js) around the generated table */
   let i18n = '';
-  const shellFile = path.join(dir, SHELL);
-  if (!fs.existsSync(shellFile)) errors.push(`missing ${SHELL} (the page's i18n runtime with ${MARK} where the string table goes)`);
+  if (!S.has(SHELL)) errors.push(`missing ${SHELL} (the page's i18n runtime with ${MARK} where the string table goes)`);
   else {
-    const shell = fs.readFileSync(shellFile, 'utf8');
+    const shell = S.text(SHELL);
     if (shell.split(MARK).length !== 2) errors.push(`${SHELL} must hold ${MARK} exactly once`);
     else i18n = (CHROME ? `/* GENERATED by scripts/build-pages.cjs from content.zh.md, content.en.md and ${SHELL}. Edit those and rebuild; do not edit this file. */\n` : '') +
       shell.replace(MARK, () => serializeTables({ zh: C.zh.copy, en: C.en.copy }, { zh: C.zh.order, en: C.zh.order }));
   }
   const refs = C.zh.refs.map(r => ({ from: r.key, to: r.to, anchor: r.anchor }));
   // the page's own scripts and stylesheets get a key taken from their content (template.cjs 「cache keys」)
-  html = t.keyOwnFiles(dir, html, { 'i18n.js': i18n });
+  html = t.keyOwnFiles(S, site, html, { 'i18n.js': i18n });
   const outputs = { 'index.html': html, 'i18n.js': i18n };
   if (CHROME) outputs['refs.json'] = JSON.stringify({
     _generated: 'by scripts/build-pages.cjs; do not edit',
@@ -793,7 +791,10 @@ function convertLesson(dir, opts = {}) {
   if (!res.errors.length) {
     // Cache keys aside: the build writes the ?v= of a page's own files from their content (template.cjs
     // keyOwnFiles, specs/site-template.md 「缓存键」), so a converted lesson's own scripts get new keys once.
-    const noKeys = s => s.replace(/(src|href)="([^"\/:?#]+\.(?:js|mjs|css))\?v=[^"&]*/g, '$1="$2?v=');
+    const noKeys = s => s.replace(/(src|href)="([^"\/:?#]+\.(?:js|mjs|css))\?v=[^"&]*/g, '$1="$2?v=')
+      // page-provenance.css gets its key for the first time here, so a live page may have no query at all:
+      // drop the whole query on both sides (scripts/lib/template.cjs keyRootShared).
+      .replace(/(href)="((?:\.\.\/)+page-provenance\.css)(?:\?v=[^"&]*)?/g, '$1="$2');
     const a = noKeys(res.outputs['index.html']), Hk = noKeys(H);
     if (a !== Hk) {
       const i = [...a].findIndex((c, j) => c !== Hk[j]);

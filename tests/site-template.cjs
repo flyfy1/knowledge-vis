@@ -376,7 +376,7 @@ failsWith('--- right after a lab', r => { for (const l of ['zh', 'en']) edit(r, 
   json(root, 'page.json', p => { p.legacyLayout = { gaps: { afterProvenanceCss: '\n' }, compactSections: true, compactToc: true }; });
   { const b0 = build(root, '--no-chrome', '--no-prefill'); assert.equal(b0.code, 0, b0.out); }
   const html = fs.readFileSync(path.join(d, 'index.html'), 'utf8');
-  ok(/<section class="ch" id="ch1"><div class="wrap"><div class="num">01<\/div><h2 data-i18n="ch1\.title"><\/h2><p class="law"/.test(html) && /<ol><li><a href="#ch1">/.test(html) && html.includes('page-provenance.css">\n\n<link rel="stylesheet" href="../../../site-nav.css'), 'compactSections, compactToc and gaps.afterProvenanceCss reproduce the one-line layout');
+  ok(/<section class="ch" id="ch1"><div class="wrap"><div class="num">01<\/div><h2 data-i18n="ch1\.title"><\/h2><p class="law"/.test(html) && /<ol><li><a href="#ch1">/.test(html) && /page-provenance\.css(\?v=[0-9a-f]{8})?">\n\n<link rel="stylesheet" href="\.\.\/\.\.\/\.\.\/site-nav\.css/.test(html), 'compactSections, compactToc and gaps.afterProvenanceCss reproduce the one-line layout');
   const keep = path.join(scratch, 'original-sources-b');
   fs.mkdirSync(keep);
   for (const f of ['content.zh.md', 'content.en.md', 'page.json', 'page.css', 'bindings.cjs', 'figures']) fs.renameSync(path.join(d, f), path.join(keep, f));
