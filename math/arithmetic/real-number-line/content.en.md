@@ -70,7 +70,7 @@ s2step: "STEP 2 · "
 s2k: ENDLESS DECIMAL
 :::
 
-This step answers: how do different numbers differ as decimals? 1/4 = 0.25 stops; 1/3 = 0.333… repeats forever; √2 = 1.41421356… neither stops nor repeats, and such a number is called **irrational**. Pick a number and drag the number of decimal places k: each time the number line zooms in one digit, and the interval trapping the number shrinks to length 10 to the power −k. {#s2e .explain}
+This step answers: how do different numbers differ as decimals? 1/4 = 0.25 stops; 1/3 = 0.333… repeats forever; √2 = 1.41421356… neither stops nor repeats, and such a number is called **irrational**. Pick a number and drag the number of decimal places k: each time the number line zooms in one digit, and the interval trapping the number shrinks to length 10 to the power −k. For why no list can hold every decimal, see [[are-some-infinities-bigger#ch5|Are Some Infinities Bigger Than Others?, chapter 5]]. {#s2e .explain}
 
 ::: html step2-2
 s2cv: Zooming in digit by digit: the interval that traps the number

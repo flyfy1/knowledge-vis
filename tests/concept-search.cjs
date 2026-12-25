@@ -2371,7 +2371,6 @@ const MATHREAL = 'philosophy/reasoning/is-math-invented-or-discovered/';
 chapters.push(
   ['公理和定理的区别', 'what is an axiom', MATHREAL + '#ch3'],
   ['球面三角形内角和', 'triangle with angles more than 180 degrees', MATHREAL + '#ch4'],
-  ['连续统假设', 'continuum hypothesis', MATHREAL + '#ch5'],
   ['数存在吗', 'do numbers exist', MATHREAL + '#ch7'],
   ['不可或缺论证', 'Benacerraf problem', MATHREAL + '#ch8'],
   ['数学为什么有用', 'why does math work', MATHREAL + '#ch9'],

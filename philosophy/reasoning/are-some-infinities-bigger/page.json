@@ -1,6 +1,7 @@
 {
   "slug": "are-some-infinities-bigger",
   "kind": "essay",
+  "status": "live",
   "category": "philosophy",
   "subtopic": "reasoning",
   "stage": "senior",
@@ -31,7 +32,7 @@
     "copy.en.js",
     "app.js"
   ],
-  "version": "20261225a",
+  "version": "20261225b",
   "provenanceNote": {
     "zh": "由 Claude Code（claude-opus-5-6）写成；引文、年代和第 10 章的情况（截至 2026 年 12 月）对照过公开来源，清单见 BRIEF.md，转引和只读了摘要的在文中注明；模型的结果由页面代码算出，并用另一种算法在测试里重算过。没有经过真人专家审阅。",
     "en": "Written by Claude Code (claude-opus-5-6). Quotations, dates and the state of affairs in chapter 10 (to December 2026) were checked against published sources, listed in BRIEF.md; the text says where a quotation is second-hand or only an abstract was read. The models’ results come from the page’s own code and are recomputed in tests with a different method. No human expert has reviewed it."

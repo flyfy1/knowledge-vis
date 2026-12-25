@@ -517,6 +517,7 @@ window.KNOWLEDGE_ESSAYS = [
   "what-is-newcombs-paradox",
   "why-jam-sets",
   "when-crowds-are-wise",
+  "are-some-infinities-bigger",
   "scarcity-moves"
 ];
 
@@ -3746,6 +3747,13 @@ window.KNOWLEDGE_PAGES = [
     desc: { zh: "图灵测试是什么，AI 通过了吗？看规则：2026 年两篇经同行评审的论文，结论正相反。这篇列出每次结果的时长、评判和对照，再讲 ELIZA、答案书和中文房间，附五个可以动手的实验。", en: "Has any AI passed the Turing test? Under some rules yes, under others no. Every result with its rules, then ELIZA, the Chinese room and five labs to try." },
     tags: [{ zh: "图灵测试", en: "Turing Test" }, { zh: "中文房间", en: "Chinese Room" }, { zh: "ELIZA", en: "ELIZA" }, { zh: "长文", en: "Long-form Essay" }],
     category: "philosophy", subtopic: "mind", stage: "senior", status: "live", path: "philosophy/mind/what-the-turing-test-shows/", created: "2026-12-24"
+  },
+  {
+    slug: "are-some-infinities-bigger",
+    title: { zh: "无穷大有大小吗？希尔伯特旅馆讲清楚", en: "Are Some Infinities Bigger Than Others? Hilbert’s Hotel Explained" },
+    desc: { zh: "无穷大有大小之分吗？有：偶数、分数都能和自然数一一配对，一条线上的点却配不上。动手安排希尔伯特旅馆，走遍所有分数，再看“把漏掉的加进去”为什么没用，连续统假设又为什么定不下来。", en: "Are some infinities bigger than others? Yes. Run Hilbert’s hotel, number every fraction, and see why no list can hold every decimal, even if you add what’s missing." },
+    tags: [{ zh: "希尔伯特旅馆", en: "Hilbert’s Hotel" }, { zh: "哲学", en: "Philosophy" }, { zh: "数学", en: "Mathematics" }, { zh: "长文", en: "Long-form Essay" }],
+    category: "philosophy", subtopic: "reasoning", stage: "senior", status: "live", path: "philosophy/reasoning/are-some-infinities-bigger/", created: "2026-12-25"
   },
   {
     slug: "are-we-living-in-a-simulation",

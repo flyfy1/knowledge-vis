@@ -244,7 +244,7 @@ In the opening settings the ball falls from 1 metre and keeps 80% of its speed a
 
 The example shows two things. First, infinitely many events in a finite time involve no contradiction, at least in a mathematical description. Second, knowing every one of the steps is not the same as knowing what comes after them; that needs a further rule. Achilles has no such trouble. His position is continuous, so the point he gets closer and closer to is the point he reaches. The lamp gets no closer to on or to off.
 
-The model is idealised. A real ball stops after some dozens of bounces, each contact takes a moment, and circuits take time to respond. Philosophers do not agree on whether a super-task could happen in the real world, or whether anything we would call a task must take some minimum time. Some also deny that running involves infinitely many acts: the runner makes one run, and it is we who divide it. {.take}
+The model is idealised. A real ball stops after some dozens of bounces, each contact takes a moment, and circuits take time to respond. Philosophers do not agree on whether a super-task could happen in the real world, or whether anything we would call a task must take some minimum time. Some also deny that running involves infinitely many acts: the runner makes one run, and it is we who divide it. For a full hotel that asks endlessly many guests to change rooms at once, see [[are-some-infinities-bigger#ch2|Are Some Infinities Bigger Than Others?, chapter 2]]. {.take}
 
 ## Zeno’s arrow: is there speed at an instant? {#ch5}
 

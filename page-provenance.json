@@ -7038,6 +7038,21 @@
       "path": "society/cooperation/when-crowds-are-wise/index.html",
       "model": "claude-opus-5-6",
       "thinking": "thinking unavailable"
+    },
+    "are-some-infinities-bigger": {
+      "developer": "Claude Code",
+      "edition": "claude-code-are-some-infinities-bigger-20261225",
+      "kind": "original",
+      "sourceRevision": "5a216f2eb55ffce76d55d0f44f4579faf2933491",
+      "previousSourceRevision": "5a216f2eb55ffce76d55d0f44f4579faf2933491",
+      "scope": {
+        "zh": "整篇长文从零编写：数不完的两堆东西，怎么判断一样多？；希尔伯特旅馆：客满了，还能再住人吗？；偶数和自然数一样多吗？；分数比整数多吗？；小数为什么数不过来？；哪些东西还能编号，哪些不能？；“更大的无穷”到底是什么意思？；康托尔是被无穷逼疯的吗？；连续统假设：为什么说它没有答案？；截至 2026 年 12 月，还有什么没有定论？；下次听到“无穷”，先问哪几句？",
+        "en": "Whole essay written from scratch: How can you compare two piles that never end?; Hilbert’s hotel explained: how can a full hotel take more guests?; Are there as many even numbers as whole numbers?; Are there more fractions than whole numbers?; Why can’t the decimals be counted?; Which collections can be counted, and which can’t?; What does “a bigger infinity” actually mean?; Did infinity drive Georg Cantor mad?; Has the continuum hypothesis been solved?; What is still unsettled about infinity in December 2026?; What should you ask when someone says “infinite”?"
+      },
+      "originalAuthorship": "written from scratch in zh and en by Claude Code (claude-opus-5-6) directly in the Markdown site template on 2026-12-25; reviewed on 2026-12-25 by a separate Claude Code session (claude-opus-5-6), which corrected both editions; sources and how far each was read are listed in BRIEF.md",
+      "path": "philosophy/reasoning/are-some-infinities-bigger/index.html",
+      "model": "claude-opus-5-6",
+      "thinking": "thinking unavailable"
     }
   },
   "exceptions": {

@@ -199,7 +199,7 @@ Two kinds of chance fall outside this step:
 
 Pascal saw the second case, which is why he wrote “and there is not an infinity of chances of loss”.
 
-Whether infinity can be a “value” at all is disputed. Standard decision theory assumes that however good a thing is, a small enough chance of it is worth no more than some modest sure thing. An infinite reward breaks that assumption. Some conclude that the table uses a theory which it also undermines. Others say that it is the assumption that should go. For why some infinities are larger than others, see [[what-computers-cannot-compute#ch5]]. {.take}
+Whether infinity can be a “value” at all is disputed. Standard decision theory assumes that however good a thing is, a small enough chance of it is worth no more than some modest sure thing. An infinite reward breaks that assumption. Some conclude that the table uses a theory which it also undermines. Others say that it is the assumption that should go. For why some infinities are larger than others, see [[what-computers-cannot-compute#ch5]]. An infinite prize and an infinite number of things are two different ideas; see [[are-some-infinities-bigger#ch7|Are Some Infinities Bigger Than Others?, chapter 7]]. {.take}
 
 ## Why does tossing a coin score just as well? {#ch5}
 
